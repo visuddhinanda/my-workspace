@@ -122,7 +122,7 @@ dutiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第二条[[sikkhā
 - 律藏另有六因素句，把“不作自己物想、不是[[vissāsagahana]]、不是[[tāvakālika]]”列为成犯条件{{para|id=213-260|style=reference}}；《疑惑度脱》没有把它们列为支分，而是放在不犯句里。{{para|id=207-1353|style=reference}}
 - 律藏逐一列出因素不全时较轻的罪（物品轻犯[[thullaccaya]]或[[dukkaṭa]]，非[[parapariggahita]]之物犯[[dukkaṭa]]）{{para|id=213-258|style=reference}}{{para|id=213-263|style=reference}}，《疑惑度脱》只归纳犯[[pārājika]]须具备的五项。列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 本戒是[[kiriya@十七特征]]：《普端严》说，只有作才犯，不作不犯。{{para|id=138-1540|style=reference}}律藏与注疏中关于“作 / 不作”的情形有：
 
@@ -145,7 +145,7 @@ dutiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第二条[[sikkhā
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1353|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>属于另一个人类的他人所有物（parapariggahita）</li><li>知道是他人所有物（parapariggahitasaññitā）</li><li>贵重的物品（garuparikkhāra）</li><li>盗心（theyyacitta）</li><li>以各种盗取方式盗取（avaharaṇa）</li></ol>{{para|id=207-1353|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。{{para|id=207-1353|style=reference}}《普端严》说本戒有三种[[samuṭṭhāna@十七特征]]：[[sāhatthika]]由身与心起，[[āṇattika]]由语与心起，[[sāhatthika]]兼[[āṇattika]]由身、语、心起。{{para|id=138-1540|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=207-1353|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=207-1353|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1353|style=reference}}没有“我在拿取未给予之物”之想就得脱。{{para|id=138-1540|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1353|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1353|style=reference}} |

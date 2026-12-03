@@ -107,7 +107,7 @@ kāyasaṃsagga 是 kāya（身体）与 saṃsagga（接触、交结）的复�
 
 关于不把“了知接触”列为[[aṅga@十七特征]]，《疑惑度脱旧复注》解释：以毛触毛时不一定生起身识，若列出这一项，有人会以为“我没有感到接触，所以不犯”；了知已经触到，就算了知接触，不限于生起身识。{{para|id=212-178|style=reference}}
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 本戒是[[kiriya@十七特征]]{{para|id=138-2141|style=reference}}；被女人触摸的情形里，[[bhikkhu]]作不作身体的努力，决定犯与不犯。
 
@@ -129,7 +129,7 @@ kāyasaṃsagga 是 kāya（身体）与 saṃsagga（接触、交结）的复�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1379|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>人类女人（manussitthī）</li><li>有女人想（itthisaññitā）</li><li>有身体接触的贪欲（kāyasaṃsaggarāga）</li><li>以此贪欲作努力（vāyāma）</li><li>达成握手等（hatthaggāhādisamāpajjana）</li></ol>{{para|id=207-1379|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[paṭhamapārājikasamuṭṭhāna]]。《疑惑度脱》说本戒的[[samuṭṭhāna@十七特征]]等与[[paṭhamapārājika]]所说相同{{para|id=207-1379|style=reference}}，第 10 至 17 项都依[[paṭhamapārājika]]所列{{para|id=207-1336|style=reference}}；《普端严》对本戒逐项列出，内容一致。{{para|id=138-2141|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。 |

@@ -119,9 +119,9 @@ vihārakāra 是 vihāra（精舍）与 kāra（建造）的复合词。律藏�
 - 地基是否[[sārambha]]、[[aparikkamana]]不在[[aṅga@十七特征]]之内：律藏把它们只判为[[dukkaṭa]]{{para|id=213-1590|style=reference}}，《疑惑度脱》也说单纯[[sārambha]]、[[aparikkamana]]只犯[[dukkaṭa]]。{{para|id=207-1397|style=reference}}
 - 律藏逐一列出各种情形的判罪，《疑惑度脱》把犯[[saṅghādisesa]]须具备的条件归纳为[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
-本戒的[[kiriyā@十七特征]]，注疏的说法不一致：
+本戒的[[kiriyā@十七特征项]]，注疏的说法不一致：
 
 - 《疑惑度脱》说本戒与[[kuṭikārasikkhāpada]]的不同之一，是仅由不作（[[akiriya@十七特征]]）而生起。{{para|id=207-1401|style=reference}}《疑惑度脱新复注》解释：因为是由于没有请求指示地基而犯，所以说“仅由不作而生起”，“仅”字排除了由作而生起；它也记录另一种说法：有人说由不请指示地基与建造[[kuṭī]]两者而生起，即由[[kiriyākiriya]]生起。{{para|id=212-1072|style=reference}}《疑惑度脱旧复注》也说本戒是[[akiriya@十七特征]]，就不作指示而言。{{para|id=212-199|style=reference}}
 - 《普端严》说本戒与[[kuṭikārasikkhāpada]]的不同在于“没有由作而生起”（kiriyato samuṭṭhānābhāvo）等。{{para|id=138-2299|style=reference}}《精髓义灯》引此句作 kiriyato samuṭṭhānabhāvo，解释为否定单由作而生起，因为本戒由不指示地基和建造[[kuṭī]]的动作两者而生起，即由[[kiriyākiriya]]生起。{{para|id=205-1271|style=reference}}《除疑》同样解释为：离开不指示地基这一不作，就不是单由作而生起，本戒由[[kiriyākiriya]]生起。{{para|id=210-839|style=reference}}
@@ -142,7 +142,7 @@ vihārakāra 是 vihāra（精舍）与 kāra（建造）的复合词。律藏�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1400|style=reference}}{{para|id=207-1397|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>是内面涂抹等之一（ullittādīnaṃ aññataratā）</li><li>达到最低尺寸（heṭṭhimapamāṇasambhava）</li><li>未经指示地基（adesitavatthukatā）</li><li>为自己（attuddesikatā）</li><li>是居住用的房屋（vāsāgāratā）</li><li>涂泥接合（lepaghaṭanā）</li></ol>{{para|id=207-1400|style=reference}}{{para|id=207-1397|style=reference}}{{para|id=138-2299|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[chasamuṭṭhāna]]，即[[sañcarittasamuṭṭhāna]]。{{para|id=207-1397|style=reference}}{{para|id=207-1329|style=reference}}《附随》也说本戒由六种[[samuṭṭhāna@十七特征]]生起。{{para|id=217-3110|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[akiriya@十七特征]]。{{para|id=207-1401|style=reference}}《普端严》系的复注作[[kiriyākiriya]]，详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[akiriya@十七特征]]。{{para|id=207-1401|style=reference}}《普端严》系的复注作[[kiriyākiriya]]，详见上文。 |
 | 12 | [[saññā@十七特征]] | [[nosaññāvimokkha]]。第 12 至 17 项，《疑惑度脱》说本戒同于[[kuṭikārasikkhāpada]]{{para|id=207-1400|style=reference}}，[[kuṭikārasikkhāpada]]又同于[[sañcarittasikkhāpada]]{{para|id=207-1397|style=reference}}，都依[[sañcarittasikkhāpada]]所列。{{para|id=207-1393|style=reference}} |
 | 13 | [[citta@十七特征]] | [[acittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[paṇṇattivajja]]。 |
@@ -167,7 +167,7 @@ vihārakāra 是 vihāra（精舍）与 kāra（建造）的复合词。律藏�
 | 尺寸 | 有限制：长十二、宽七[[sugatavidatthi]]{{para|id=207-1396|style=reference}} | 没有限制，指示地基后超过尺寸也可以建造{{para|id=207-1400|style=reference}} |
 | [[nidāna@十七特征]]与[[puggala@十七特征]] | [[āḷavi]]的[[bhikkhu]]们{{para|id=207-1397|style=reference}} | [[kosambi]]、[[channatthera]]{{para|id=207-1401|style=reference}} |
 | [[saṅghādisesa]] | 未指示地基又超过尺寸的，犯两个{{para|id=207-1397|style=reference}} | 只有一个{{para|id=207-1401|style=reference}} |
-| [[kiriyā@十七特征]] | 或由作，或由[[kiriyākiriya]]生起{{para|id=207-1397|style=reference}} | 仅由不作生起（《疑惑度脱》）{{para|id=207-1401|style=reference}} |
+| [[kiriyā@十七特征项]] | 或由作，或由[[kiriyākiriya]]生起{{para|id=207-1397|style=reference}} | 仅由不作生起（《疑惑度脱》）{{para|id=207-1401|style=reference}} |
 
 “mahallaka”一词，《疑惑度脱》解释为：因为有施主，比自己乞求建造的[[kuṭī]]来得大，所以称为大；或者因为指示地基后可以超过尺寸建造，就尺寸而言也是大的；律藏只说“有施主的称为[[mahallaka vihāra]]”，是因为尺寸之大也是由有施主而来。{{para|id=207-1400|style=reference}}《普端严》所说相同。{{para|id=138-2299|style=reference}}
 

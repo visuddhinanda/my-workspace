@@ -135,7 +135,7 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1412|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>以随爱等指责比库们（chandādīhi pāpana）</li><li>以如法的甘马作劝谏（dhammakammena samanubhāsana）</li><li>甘马文结束（kammavācāpariyosāna）</li><li>不舍弃（appaṭinissajjana）</li></ol>{{para|id=207-1412|style=reference}}{{para|id=207-1424|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[samanubhāsanasamuṭṭhāna]]。{{para|id=207-1412|style=reference}}《普端严》说本戒的[[samuṭṭhāna@十七特征]]等与[[saṅghabhedasikkhāpada]]相同。{{para|id=138-2505|style=reference}}《附随》说本戒由身、语、心一种[[samuṭṭhāna@十七特征]]而生起。{{para|id=217-3116|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}} |
+| 11 | [[kiriyā@十七特征项]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}} |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1412|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1412|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1412|style=reference}} |

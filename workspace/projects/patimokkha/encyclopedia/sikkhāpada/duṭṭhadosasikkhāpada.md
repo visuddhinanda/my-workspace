@@ -114,7 +114,7 @@ duṭṭha 意为“被败坏的”，dosa 意为“败坏者、瞋恨”。律�
 - 戒文中“承认过错”一句不列为[[aṅga@十七特征]]；《疑惑度脱》说这句话只指出无根据之事显露的时候，[[āpatti]]在毁谤当下已经成立。{{para|id=207-1404|style=reference}}
 - 列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 本戒属于[[kiriya@十七特征]]：须以身或语作出[[codanā]]。《疑惑度脱》说，以手势表达同样的意思，也算毁谤。{{para|id=207-1404|style=reference}}
 
@@ -134,7 +134,7 @@ duṭṭha 意为“被败坏的”，dosa 意为“败坏者、瞋恨”。律�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1405|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>被举罪者算作已达上者（upasampanna）</li><li>对他持清净之想（suddhasaññitā）</li><li>所举的巴拉基咖就所见等而言没有根据（amūlakatā）</li><li>以使他退失的意图当面举罪（cāvanādhippāyena sammukhācodanā）</li><li>他当下知晓（taṅkhaṇavijānana）</li></ol>{{para|id=207-1405|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。《疑惑度脱》说本戒的[[samuṭṭhāna@十七特征]]等与[[dutiyapārājika]]相同{{para|id=207-1405|style=reference}}，第 10 至 16 项都依[[dutiyapārājika]]所列。{{para|id=207-1354|style=reference}}《普端严》明说本戒由身与心、语与心、身语与心三种方式生起。{{para|id=138-2384|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=138-2384|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=138-2384|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=138-2384|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=138-2384|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=138-2384|style=reference}} |

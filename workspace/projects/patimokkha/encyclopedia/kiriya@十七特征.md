@@ -72,7 +72,7 @@ kiriya 源自动词 karoti（做），本义为“作为、行为”。在律学
 
 ## 相关条目
 
-- [[kiriyā@十七特征]]
+- [[kiriyā@十七特征项]]
 - [[akiriya@十七特征]]
 - [[kiriyākiriya]]
 - [[samuṭṭhāna@十七特征]]

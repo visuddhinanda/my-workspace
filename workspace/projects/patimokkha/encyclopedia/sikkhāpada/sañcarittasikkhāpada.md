@@ -128,7 +128,7 @@ sañcaritta 意为往来于男女之间。律藏的逐词解释说：“*Sañcar
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1392|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>所媒合的双方是人类（manussajātikatā）</li><li>女方不是未被离弃之妻（na nālaṃvacanīyatā）</li><li>接受传话（paṭiggaṇhana）</li><li>前去传达（vīmaṃsana）</li><li>回来回报（paccāharaṇa）</li></ol>{{para|id=207-1392|style=reference}}{{para|id=207-1393|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[chasamuṭṭhāna]]，即[[sañcarittasamuṭṭhāna]]。{{para|id=207-1393|style=reference}}《疑惑度脱》说，由全部六种[[samuṭṭhāna@十七特征]]生起的罪称为[[sañcarittasamuṭṭhāna]]，此名即取自本戒。{{para|id=207-1329|style=reference}}不知道有此戒、或不知道对方是否被离弃时，以身势、以言语、以身与语三种方式接受、传达、回报，分别从身、语、身语生起；两者都知道而这样做时，同样三种方式各加上心而生起。{{para|id=207-1393|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=207-1393|style=reference}} |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=207-1393|style=reference}} |
 | 12 | [[saññā@十七特征]] | [[nosaññāvimokkha]]。{{para|id=207-1393|style=reference}} |
 | 13 | [[citta@十七特征]] | [[acittaka@十七特征]]。{{para|id=207-1393|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[paṇṇattivajja]]。{{para|id=207-1393|style=reference}} |

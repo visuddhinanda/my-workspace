@@ -25,7 +25,7 @@
 
 ## 戒条中的写法
 
-《疑惑度脱》在学处末尾套用时，一般写[[samuṭṭhāna@十七特征]]名，如旧衣学处：“*Sañcarittasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ*”（[[sañcarittasamuṭṭhāna]]，[[kiriya@十七特征]]，[[nosaññāvimokkha]]，[[acittaka@十七特征]]）。{{para|id=207-1477|style=reference}}造小屋学处则直接写数目：“*Chasamuṭṭhānaṃ, kiriyañca, kiriyākiriyañca*”（六重等起，[[kiriya@十七特征]]，也[[kiriya@十七特征]]及未做）。{{para|id=207-1397|style=reference}}
+《疑惑度脱》在学处末尾套用时，一般写[[samuṭṭhāna@十七特征]]名，如旧衣学处：“*Sañcarittasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ*”（[[sañcarittasamuṭṭhāna]]，[[kiriya@十七特征]]，[[nosaññāvimokkha]]，[[acittaka@十七特征]]）。{{para|id=207-1477|style=reference}}造小屋学处则直接写数目：“*Chasamuṭṭhānaṃ, kiriyañca, kiriyākiriyañca*”（六重等起，[[kiriya@十七特征]]，也[[kiriyākiriya]]）。{{para|id=207-1397|style=reference}}
 
 旧衣学处标为“[[acittaka@十七特征]]”，与六重等起包含[[acittaka@十七特征]][[samuṭṭhāna@十七特征]]相合。《疑惑度脱》规定：“*Yā acittakena vā sacittakamissakena vā samuṭṭhāti ayaṃ acittakā*”（由[[acittaka@十七特征]]〔[[samuṭṭhāna@十七特征]]〕、或由与[[sacittaka@十七特征]]〔[[samuṭṭhāna@十七特征]]〕混合者生起的，是[[acittaka@十七特征]]）。{{para|id=207-1331|style=reference}}
 

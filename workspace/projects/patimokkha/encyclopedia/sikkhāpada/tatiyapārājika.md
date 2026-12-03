@@ -139,7 +139,7 @@ manussaviggaha 的意思，律藏解释：“*Manussaviggaho nāma yaṃ mātuku
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1362|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>是人类的有情（manussajātikapāṇa）</li><li>知其为有情（pāṇasaññitā）</li><li>有杀害之心（vadhakacitta）</li><li>作努力（upakkama）</li><li>对方因此而死（tena maraṇa）</li></ol>{{para|id=207-1362|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。{{para|id=207-1362|style=reference}}即由三种[[sacittaka]]的[[samuṭṭhāna@十七特征]]而生{{para|id=207-1329|style=reference}}；《普端严》说本戒由身与心、语与心、身语与心三者[[samuṭṭhāna@十七特征]]。{{para|id=138-1861|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=207-1362|style=reference}} |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=207-1362|style=reference}} |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1362|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1362|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1362|style=reference}} |

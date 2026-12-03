@@ -181,7 +181,7 @@
 
 | # | 术语标记（词头） | 译名 | 来源 | 原文写法 | 隔离 | 批次 |
 |---|---|---|---|---|---|---|
-| 要素名 | kiriyā | 唯作 | 公共 | kiriyā（要素名，与 kiriya 混用，待统一） | ✔ 一级 `[[kiriyā@十七特征]]`：阿毗达摩“唯作（心）”，公共表即作此译 | P1 |
+| 要素名 | kiriyā | 唯作 | 公共 | kiriyā（要素名，与 kiriya 混用，待统一） | ✔ 一级 `[[kiriyā@十七特征项]]`：阿毗达摩“唯作（心）”，公共表即作此译 | P1 |
 | ① | kiriya | 由做 | 自定 | kiriyaṃ / kiriyato | ✔ `[[kiriya@十七特征]]`：同上；草稿已用 @十七特征 | P1 |
 | ② | akiriya | 未做 | 自定 | akiriyaṃ / akiriyato | ✔ `[[akiriya@十七特征]]`：经中“无作论（akiriyavāda）” | P1 |
 | ③ | kiriyākiriya | 做及未做 | 自定 | kiriyākiriyaṃ / kiriyākiriyato |  | P2 |

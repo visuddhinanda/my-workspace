@@ -135,7 +135,7 @@ duṭṭho doso 在戒文里形容作诬谤的[[bhikkhu]]。律藏解释：“*D
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1405|style=reference}}{{para|id=207-1408|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>所举的人算作已达上者（upasampanna）</li><li>认为他清净（suddhasaññitā）</li><li>所举的巴拉基咖就见等而言无根（amūlakatā）</li><li>以使之退失之意当面举罪（cāvanādhippāyena sammukhācodanā）</li><li>对方当下明白（taṅkhaṇavijānana）</li><li>借取别分之事的某一点借口（aññabhāgiyassa adhikaraṇassa kiñcidesaṃ lesamattaṃ upādiyanatā）</li></ol>{{para|id=207-1405|style=reference}}{{para|id=207-1408|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。《疑惑度脱》说前一条的[[samuṭṭhāna@十七特征]]等与[[adinnādāna]]相同{{para|id=207-1405|style=reference}}，本戒其余与前一条相同{{para|id=207-1408|style=reference}}；《普端严》说本戒的[[samuṭṭhāna@十七特征]]等与第一条 duṭṭhadosa 相同。{{para|id=138-2399|style=reference}}第 10 至 16 项依[[adinnādāna]]所列。{{para|id=207-1353|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。 |

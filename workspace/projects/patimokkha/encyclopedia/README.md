@@ -20,7 +20,7 @@
 | samuṭṭhāna | 等起 | `84df88d2-6324-4222-b553-cf70e355ee57` |
 | sacittaka | 有心 | `41228fb3-c1e1-4328-bdaf-1b023e2b0240` |
 | acittaka | 无心 | `2142264f-68d6-4849-8b06-8f3a79258531` |
-| kiriyā | 做 | `e92009c7-44e2-405f-b291-9792277d0c30` |
+| kiriyā@十七特征项 | 做 | `af436547-e148-4567-9c05-0edc7b380d08` |
 | akiriya | 未做 | `15732448-db4b-4086-83da-3a6acc497b0a` |
 | saññā | 想 | `2e9f800c-40cb-4c38-bcfe-e00bdf56ab36` |
 | citta | 心 | `beafcba8-aa77-4e6c-b6b7-ba192a511376` |

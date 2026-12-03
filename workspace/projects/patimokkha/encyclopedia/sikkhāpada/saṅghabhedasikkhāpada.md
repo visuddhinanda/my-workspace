@@ -111,7 +111,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 - 律藏戒文有两种情形：为分裂而致力，或执取会导致分裂的事由而坚持。{{para|id=213-1726|style=reference}}《疑惑度脱》的第一支只说“为分裂而致力”。复注解释，因为戒文把“为分裂而致力”单独列出，所以在执取事由之前，只要以寻求同党等方式为破僧而致力，就应当对他作[[samanubhāsana]]的[[kamma]]。{{para|id=205-1326|style=reference}}{{para|id=212-1105|style=reference}}
 - 《除疑》把第四支说得更明确，作“以‘我不舍弃’之心不舍弃”{{para|id=210-899|style=reference}}，并说昏迷、恐惧、心散乱而不知道应当舍弃或不知道将作[[kamma]]的人不犯。{{para|id=210-899|style=reference}}
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 本戒是[[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}《普端严》说明，本戒只因为不以身体动作或言语表示“我舍弃”而犯，所以是不作而犯。{{para|id=138-2436|style=reference}}《疑惑度脱新复注》所说相同。{{para|id=212-1108|style=reference}}
 
@@ -131,7 +131,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1412|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>为分裂而致力（bhedāya parakkamana）</li><li>以如法的甘马作劝谏（dhammakammena samanubhāsana）</li><li>甘马文结束（kammavācāpariyosāna）</li><li>不舍弃（appaṭinissajjana）</li></ol>{{para|id=207-1412|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[samanubhāsanasamuṭṭhāna]]。{{para|id=207-1412|style=reference}}其[[samuṭṭhāna@十七特征]]是身、语、心三者共同。{{para|id=138-2436|style=reference}}《附随》列出三十七条[[samuṭṭhāna@十七特征]]与此相同的[[sikkhāpada]]，说它们都“如[[samanubhāsana]]”。{{para|id=217-1418|style=reference}}{{para|id=217-1419|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1412|style=reference}}没有“我不舍弃”之想就得脱。{{para|id=212-1108|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1412|style=reference}}以知道“我不舍弃”之心而犯。{{para|id=212-1108|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1412|style=reference}} |

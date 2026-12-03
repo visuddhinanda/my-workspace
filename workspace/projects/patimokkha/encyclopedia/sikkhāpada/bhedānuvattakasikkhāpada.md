@@ -115,7 +115,7 @@ bhedānuvattaka 是 bheda（分裂）与 anuvattaka（追随者）的复合词�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1412|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>追随为分裂僧团而努力者（anuvattana）</li><li>以如法甘马劝谏（dhammakammena samanubhāsana）</li><li>甘马文结束（kammavācāpariyosāna）</li><li>不舍弃（appaṭinissajjana）</li></ol>{{para|id=207-1412|style=reference}}{{para|id=207-1416|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[samanubhāsanasamuṭṭhāna]]。{{para|id=207-1412|style=reference}}《附随》说本戒从身、语、心[[samuṭṭhāna@十七特征]]。{{para|id=217-94|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}《普端严》在第十条解释：不以身体动作或言语表示“我舍弃”而犯，所以是不作。{{para|id=138-2436|style=reference}}本戒的[[samuṭṭhāna@十七特征]]等与第十条相同。{{para|id=138-2442|style=reference}} |
+| 11 | [[kiriyā@十七特征项]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}《普端严》在第十条解释：不以身体动作或言语表示“我舍弃”而犯，所以是不作。{{para|id=138-2436|style=reference}}本戒的[[samuṭṭhāna@十七特征]]等与第十条相同。{{para|id=138-2442|style=reference}} |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1412|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1412|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1412|style=reference}} |

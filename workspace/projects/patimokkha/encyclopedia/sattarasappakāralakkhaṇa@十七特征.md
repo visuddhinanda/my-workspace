@@ -44,7 +44,13 @@
     - [[sagga]]
     - [[bhaggāna]]
 2. [[puggala@十七特征]]：因其而制戒的人。“*Puggalo nāma yaṃ yaṃ ārabbha taṃ taṃ sikkhāpadaṃ paññattaṃ*”（人，是缘之而制定该学处的人）。{{para|id=207-1324|style=reference}}
-    - [[ādikammika]]
+    - [[sudinna]]
+    - [[dhaniya]]
+    - [[seyyasaka]]
+    - [[udāyi]]
+    - [[devadatta]]
+    - [[chabbaggiya]]
+    - 其余见具体戒条
 3. [[vatthu@十七特征]]：该人的违犯行为。“*Vatthu nāma tassa tassa puggalassa ajjhācāro vuccati*”（事，是指那人的违越行为）。{{para|id=207-1324|style=reference}}
 4. [[paññattividhi@十七特征]]：九种制定。“*navavidhā paññatti*”（九种制定）。{{para|id=207-1324|style=reference}}
     - [[paññatti@十七特征]]
@@ -113,10 +119,12 @@
     - [[bhūtārocanasamuṭṭhāna]]
     - [[corivuṭṭhāpanasamuṭṭhāna]]
     - [[ananuññātasamuṭṭhāna]]
-11. [[kiriyā@十七特征]]：罪由作为还是不作为而成立，分五类。“*Sabbāpattiyo hi kiriyāvasena pañcavidhā honti*”（一切罪依作分为五类）。{{para|id=207-1330|style=reference}}
+11. [[kiriyā@十七特征项]]：罪由作为还是不作为而成立，分五类。“*Sabbāpattiyo hi kiriyāvasena pañcavidhā honti*”（一切罪依作分为五类）。{{para|id=207-1330|style=reference}}
     - [[kiriya@十七特征]]
     - [[akiriya@十七特征]]
     - [[kiriyākiriya]]
+    - 有时[[kiriya@十七特征]] 有时[[akiriya@十七特征]]
+    - 有时[[kiriya@十七特征]] 有时[[kiriyākiriya]]
 12. [[saññā@十七特征]]：无违越之想时是否得免。“*Sabbāpattiyo ca saññāvasena duvidhā honti saññāvimokkhā nosaññāvimokkhāti*”（一切罪依想分为两类：由想得脱、非由想得脱）。{{para|id=207-1331|style=reference}}
     - [[saññāvimokkha]]
     - [[nosaññāvimokkha]]
@@ -159,7 +167,7 @@
 - [[vipatti@十七特征]]
 - [[aṅga@十七特征]]
 - [[samuṭṭhānavidhi@十七特征]]
-- [[kiriyā@十七特征]]
+- [[kiriyā@十七特征项]]
 - [[saññā@十七特征]]
 - [[citta@十七特征]]
 - [[vajja@十七特征]]

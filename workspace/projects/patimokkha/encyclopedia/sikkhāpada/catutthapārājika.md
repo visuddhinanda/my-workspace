@@ -126,7 +126,7 @@
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1366|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>上人法在自己身上并不存在（attani asantatā）</li><li>出于恶欲而宣称（pāpicchatāya ārocana）</li><li>不借指他人（anaññāpadesa）</li><li>所告知的对象是人（manussajātikatā）</li><li>对方当下明白（taṅkhaṇavijānana）</li></ol>{{para|id=207-1366|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。《疑惑度脱》说本戒的[[samuṭṭhāna@十七特征]]等与[[dutiyapārājika]]所说相同{{para|id=207-1366|style=reference}}，第 10 至 17 项都依[[dutiyapārājika]]所列。{{para|id=207-1353|style=reference}}《普端严》说明三种[[samuṭṭhāna@十七特征]]：用手势宣称由身与心生起，用言语宣称由语与心生起，两者兼用由身、语、心生起。{{para|id=138-1973|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。 |

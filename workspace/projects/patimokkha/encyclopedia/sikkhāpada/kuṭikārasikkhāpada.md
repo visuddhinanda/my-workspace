@@ -117,9 +117,9 @@ kāra（造作）在戒文中作 kārayamāna（造作者），包括亲手造�
 - 戒文中的[[saññācikā]]与“无施主”两个条件，《疑惑度脱》没有列为[[aṅga@十七特征]]。
 - 律藏以逐词解释和各种组合来判罪，《疑惑度脱》把犯[[saṅghādisesa]]须具备的条件归纳为[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
-《疑惑度脱》讲[[kiriyā@十七特征]]的五种分类时，以本[[āpatti]]作为“或由作、或由作与不作”而等起的例子。{{para|id=207-1330|style=reference}}本戒释文说明：先请指定地基而超量建造的，由[[kiriya@十七特征]]等起；不请指定地基而建造的，由[[kiriyākiriya]]等起。{{para|id=207-1397|style=reference}}《普端严》所说相同。{{para|id=138-2294|style=reference}}《疑惑度脱新复注》解释，其中不请指定地基是[[akiriya@十七特征]]，建造小屋是[[kiriya@十七特征]]。{{para|id=212-1068|style=reference}}
+《疑惑度脱》讲[[kiriyā@十七特征项]]的五种分类时，以本[[āpatti]]作为“或由作、或由作与不作”而等起的例子。{{para|id=207-1330|style=reference}}本戒释文说明：先请指定地基而超量建造的，由[[kiriya@十七特征]]等起；不请指定地基而建造的，由[[kiriyākiriya]]等起。{{para|id=207-1397|style=reference}}《普端严》所说相同。{{para|id=138-2294|style=reference}}《疑惑度脱新复注》解释，其中不请指定地基是[[akiriya@十七特征]]，建造小屋是[[kiriya@十七特征]]。{{para|id=212-1068|style=reference}}
 
 ## [[sattarasappakāralakkhaṇa@十七特征]]
 
@@ -135,7 +135,7 @@ kāra（造作）在戒文中作 kārayamāna（造作者），包括亲手造�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1397|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>是内涂等之一（ullittādīnaṃ aññataratā）</li><li>具备最低限度的量（heṭṭhimapamāṇasambhava）</li><li>未指定地基（adesitavatthukatā）</li><li>超过量（pamāṇātikkantatā）</li><li>为自己（attuddesikatā）</li><li>是住屋（vāsāgāratā）</li><li>涂泥接合（lepaghaṭanā）</li></ol>{{para|id=207-1397|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[chasamuṭṭhāna]]。{{para|id=207-1397|style=reference}}《疑惑度脱》说本戒其余各项与[[sañcarittasikkhāpada]]相同{{para|id=207-1397|style=reference}}，第 12 至 17 项依[[sañcarittasikkhāpada]]所列{{para|id=207-1393|style=reference}}；《普端严》对本戒逐项列出，结果一致。{{para|id=138-2294|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]、[[kiriyākiriya]]。{{para|id=207-1397|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]、[[kiriyākiriya]]。{{para|id=207-1397|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[nosaññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[acittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[paṇṇattivajja]]。 |
@@ -153,7 +153,7 @@ kāra（造作）在戒文中作 kārayamāna（造作者），包括亲手造�
 
 - 施主与大小：本戒的小屋无施主、为自己{{para|id=213-1489|style=reference}}；[[vihārakārasikkhāpada]]的大精舍（mahallaka vihāra）是有施主的{{para|id=213-1567|style=reference}}，戒文中没有量的规定，只要求指定地基。{{para|id=213-1566|style=reference}}《普端严》解释，因为有施主，所以可以在指定地基之后超出量建造，“大”也由此而来。{{para|id=138-2299|style=reference}}
 - 犯罪数目：本戒未指定地基与超过量各犯一个[[saṅghādisesa]]，可以同时犯两个{{para|id=213-1518|style=reference}}；[[vihārakārasikkhāpada]]只有一个[[saṅghādisesa]]。{{para|id=207-1401|style=reference}}《普端严》说，因为没有量的规定，[[vihārakārasikkhāpada]]判罪的四句组合也相应减少。{{para|id=138-2299|style=reference}}
-- [[kiriyā@十七特征]]：本戒或由[[kiriya@十七特征]]、或由[[kiriyākiriya]]等起{{para|id=207-1397|style=reference}}；[[vihārakārasikkhāpada]]没有超量的情形，只由不请指定地基（[[akiriya@十七特征]]）而等起。{{para|id=207-1401|style=reference}}{{para|id=138-2299|style=reference}}
+- [[kiriyā@十七特征项]]：本戒或由[[kiriya@十七特征]]、或由[[kiriyākiriya]]等起{{para|id=207-1397|style=reference}}；[[vihārakārasikkhāpada]]没有超量的情形，只由不请指定地基（[[akiriya@十七特征]]）而等起。{{para|id=207-1401|style=reference}}{{para|id=138-2299|style=reference}}
 - 事与地点：本戒在[[āḷavi]]因[[āḷavaka]][[bhikkhu]]们乞求建屋而制{{para|id=207-1397|style=reference}}；[[vihārakārasikkhāpada]]在[[kosambi]]因[[channatthera]]清理地基时砍伐受供奉的神树而制。{{para|id=207-1401|style=reference}}{{para|id=213-1565|style=reference}}
 - 不犯句：两戒律藏的不犯句文字相同。{{para|id=213-1562|style=reference}}{{para|id=213-1605|style=reference}}
 

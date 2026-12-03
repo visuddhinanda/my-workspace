@@ -113,7 +113,7 @@ sukkavissaṭṭhi 是 sukka（精）与 vissaṭṭhi（出离）的复合词�
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1375|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>有出精之思（cetanā）</li><li>作努力（upakkama）</li><li>精液离开原处（muccana）</li></ol>{{para|id=207-1375|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[paṭhamapārājikasamuṭṭhāna]]。《疑惑度脱》说本戒的[[samuṭṭhāna@十七特征]]等与[[paṭhamapārājika]]相同{{para|id=207-1375|style=reference}}，第 10 至 17 项都依[[paṭhamapārājika]]所列。{{para|id=207-1336|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。 |

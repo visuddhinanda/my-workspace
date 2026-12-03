@@ -26,9 +26,9 @@ kiriyā 是动词 karoti（做）的名词，义为“作为、行为”。在�
 
 ## 五类的内容
 
-根本律《附随（Parivāra）》只列三类：“*Kiriyato samuṭṭhitā āpatti jānitabbā. Akiriyato samuṭṭhitā āpatti jānitabbā. Kiriyākiriyato samuṭṭhitā āpatti jānitabbā*”（应知[[kiriya@十七特征]]、由未做、[[kiriya@十七特征]]及未做而生起之罪）。{{para|id=217-1936|style=reference}}
+根本律《附随（Parivāra）》只列三类：“*Kiriyato samuṭṭhitā āpatti jānitabbā. Akiriyato samuṭṭhitā āpatti jānitabbā. Kiriyākiriyato samuṭṭhitā āpatti jānitabbā*”（应知[[kiriya@十七特征]]、由未做、由[[kiriyākiriya]]而生起之罪）。{{para|id=217-1936|style=reference}}
 
-《普端严（Samantapāsādikā）》在三类之外再加两类，成为五类：“*kiñci siyā kiriyato, siyā akiriyato samuṭṭhāti, kiñci siyā kiriyato siyā kiriyākiriyato samuṭṭhāti*”（有的有时[[kiriya@十七特征]]、有时由未做而生起，有的有时[[kiriya@十七特征]]、有时[[kiriya@十七特征]]及未做而生起）。{{para|id=138-1145|style=reference}}
+《普端严（Samantapāsādikā）》在三类之外再加两类，成为五类：“*kiñci siyā kiriyato, siyā akiriyato samuṭṭhāti, kiñci siyā kiriyato siyā kiriyākiriyato samuṭṭhāti*”（有的有时[[kiriya@十七特征]]、有时由未做而生起，有的有时[[kiriya@十七特征]]、有时由[[kiriyākiriya]]而生起）。{{para|id=138-1145|style=reference}}
 
 五类的例子，《疑惑度脱》逐一举出（定义详见“[[kiriya@十七特征]]”“[[akiriya@十七特征]]”条）：
 

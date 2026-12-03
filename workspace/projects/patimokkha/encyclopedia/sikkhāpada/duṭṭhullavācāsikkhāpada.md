@@ -131,7 +131,7 @@ duṭṭhullavācā 是 duṭṭhulla（粗俗）与 vācā（言语）的复合
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1383|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>人类女人（manussitthī）</li><li>作女人想（itthisaññitā）</li><li>享受粗俗语的贪欲（duṭṭhullavācassādarāga）</li><li>以此贪欲挑逗（tena rāgena obhāsana）</li><li>对方当下明白（taṅkhaṇavijānana）</li></ol>{{para|id=207-1383|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。{{para|id=207-1383|style=reference}}《普端严》说本戒从身与心、语与心、身语与心三种[[samuṭṭhāna@十七特征]]生起{{para|id=138-2175|style=reference}}，《附随》同。{{para|id=217-3106|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=207-1383|style=reference}} |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=207-1383|style=reference}} |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1383|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1383|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1383|style=reference}} |

@@ -122,7 +122,7 @@ pārājika 的意思，律藏以断头为喻：“*Pārājiko hotīti seyyathāp
 - 律藏把由他人使之进入、自己在进入、已入、停留、抽出任何一个阶段乐意接受的情形，也判为[[pārājika]]。{{para|id=213-98|style=reference}}《疑惑度脱》的[[aṅga@十七特征]]没有单列这一点，但本条释文的抉择已说明：他人使之进入时，在四个阶段中任何一个乐意接受，即犯[[pārājika]]。{{para|id=207-1317|style=reference}}
 - 律藏逐一列出各种对象、各道、各种情形的判罪，《疑惑度脱》则把犯[[pārājika]]须具备的条件归纳为两项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 《疑惑度脱》把本戒列为[[kiriya@十七特征]]。{{para|id=207-1336|style=reference}}《普端严》的理由是：只有在作的时候才会犯本戒。{{para|id=138-1151|style=reference}}
 
@@ -145,7 +145,7 @@ pārājika 的意思，律藏以断头为喻：“*Pārājiko hotīti seyyathāp
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1336|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>行淫之心（sevanacitta）</li><li>以道入道（maggena maggapaṭipādana）</li></ol>{{para|id=207-1336|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[paṭhamapārājikasamuṭṭhāna]]。{{para|id=207-1336|style=reference}}由身与心等起，不由语。{{para|id=217-9|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。{{para|id=207-1336|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。{{para|id=207-1336|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1336|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1336|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1336|style=reference}} |

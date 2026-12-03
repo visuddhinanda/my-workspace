@@ -106,7 +106,7 @@ dubbaca 意为难以劝说的人。律藏逐词解释说：“*dubbacajātiko ho
 - 律藏是分别说明各种情形的判罪，《疑惑度脱》则把犯[[saṅghādisesa]]须具备的条件归纳为四项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 - 《疑惑度脱》本戒没有另列[[aṅga@十七特征]]，而是借用[[saṅghabhedasikkhāpada]]的四项并替换第一项。{{para|id=207-1420|style=reference}}《精髓义灯》{{para|id=205-1349|style=reference}}与《除疑》{{para|id=210-907|style=reference}}的说法相同。
 
-## [[kiriyā@十七特征]]
+## [[kiriyā@十七特征项]]
 
 本戒是[[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}《普端严》说本戒的[[samuṭṭhāna@十七特征]]等与[[saṅghabhedasikkhāpada]]相同{{para|id=138-2452|style=reference}}，并在[[saṅghabhedasikkhāpada]]的释文中说明理由：只有不以身体动作或言语表示“我舍弃”的人才犯，所以是[[akiriya@十七特征]]。{{para|id=138-2436|style=reference}}
 
@@ -126,7 +126,7 @@ dubbaca 意为难以劝说的人。律藏逐词解释说：“*dubbacajātiko ho
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1412|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>使自己成为不可劝说者（avacanīyakaraṇatā）</li><li>以如法的甘马劝谏（dhammakammena samanubhāsana）</li><li>甘马文结束（kammavācāpariyosāna）</li><li>不舍弃（appaṭinissajjana）</li></ol>{{para|id=207-1412|style=reference}}{{para|id=207-1420|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[samanubhāsanasamuṭṭhāna]]。{{para|id=207-1412|style=reference}}《疑惑度脱》说本戒的判罪说明与[[saṅghabhedasikkhāpada]]相同{{para|id=207-1419|style=reference}}，第 10 至 17 项都依[[saṅghabhedasikkhāpada]]所列；《附随》说本戒只从身、语、心这一种[[samuṭṭhāna@十七特征]]生起。{{para|id=217-3115|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}详见上文。 |
+| 11 | [[kiriyā@十七特征项]] | [[akiriya@十七特征]]。{{para|id=207-1412|style=reference}}详见上文。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。{{para|id=207-1412|style=reference}} |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。{{para|id=207-1412|style=reference}} |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。{{para|id=207-1412|style=reference}} |

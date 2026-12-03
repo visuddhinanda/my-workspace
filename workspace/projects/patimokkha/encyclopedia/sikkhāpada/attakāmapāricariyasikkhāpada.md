@@ -124,7 +124,7 @@ pāricariyā 是侍奉、服侍。《疑惑度脱新复注》解释：“*parica
 | 8 | [[vipatti@十七特征]] | [[sīlavipatti]]。{{para|id=207-1387|style=reference}} |
 | 9 | [[aṅga@十七特征]] | <ol><li>人类女性（manussitthī）</li><li>作女人想（itthisaññitā）</li><li>对以淫欲侍奉自己的贪（attakāmapāricariyāya rāgo）</li><li>以此贪而赞叹（tena rāgena vaṇṇabhaṇana）</li><li>对方当下明白（taṅkhaṇavijānana）</li></ol>{{para|id=207-1387|style=reference}}详见上文。 |
 | 10 | [[samuṭṭhānavidhi@十七特征]] | [[adinnādānasamuṭṭhāna]]。《疑惑度脱》说本戒的[[samuṭṭhāna@十七特征]]等与[[duṭṭhullavācāsikkhāpada]]相同{{para|id=207-1387|style=reference}}，第 10 至 17 项都依[[duṭṭhullavācāsikkhāpada]]所列{{para|id=207-1383|style=reference}}；《普端严》说法相同。{{para|id=138-2192|style=reference}}《附随》说本罪由三种[[samuṭṭhāna@十七特征]]生起。{{para|id=217-3107|style=reference}} |
-| 11 | [[kiriyā@十七特征]] | [[kiriya@十七特征]]。 |
+| 11 | [[kiriyā@十七特征项]] | [[kiriya@十七特征]]。 |
 | 12 | [[saññā@十七特征]] | [[saññāvimokkha]]。 |
 | 13 | [[citta@十七特征]] | [[sacittaka@十七特征]]。 |
 | 14 | [[vajja@十七特征]] | [[lokavajja]]。 |

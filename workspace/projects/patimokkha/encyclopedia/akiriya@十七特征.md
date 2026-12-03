@@ -49,7 +49,7 @@ akiriya 由否定前缀 a- + kiriya（作为）构成，义为“不作为”。
 
 ## 相关条目
 
-- [[kiriyā@十七特征]]
+- [[kiriyā@十七特征项]]
 - [[kiriya@十七特征]]
 - [[kiriyākiriya]]
 - [[samuṭṭhāna@十七特征]]

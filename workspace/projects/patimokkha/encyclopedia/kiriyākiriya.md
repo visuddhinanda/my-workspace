@@ -1,5 +1,5 @@
 {{quality|pending}}
-做及未做（kiriyākiriya）是十七特征中“[[kiriyā@十七特征]]”的第三类，指**既要作出某种行为、又要未作某件应作之事**才成立的罪，即“[[kiriya@十七特征]]及未做而生起”（kiriyākiriyato samuṭṭhāti）。它与只由作为成立的“[[kiriya@十七特征]]”、只由不作为成立的“[[akiriya@十七特征]]”相对。
+做及未做（kiriyākiriya）是十七特征中“[[kiriyā@十七特征项]]”的第三类，指**既要作出某种行为、又要未作某件应作之事**才成立的罪，即“由[[kiriyākiriya]]而生起”（kiriyākiriyato samuṭṭhāti）。它与只由作为成立的“[[kiriya@十七特征]]”、只由不作为成立的“[[akiriya@十七特征]]”相对。
 
 ## 目录
 
@@ -12,15 +12,15 @@
 
 ## 定义
 
-《疑惑度脱（Kaṅkhāvitaraṇī）》定义：“*Yā karontassa ca akarontassa ca hoti aññātikāya bhikkhuniyā hatthato cīvarappaṭiggahaṇāpatti viya, ayaṃ kiriyākiriyato*”（既作又不作而犯的，如从非亲里[[bhikkhunī]]手中受衣罪，这叫[[kiriya@十七特征]]及未做〔而生起〕）。{{para|id=207-1330|style=reference}}《精髓义灯（Sāratthadīpanī-ṭīkā）》所说全同。{{para|id=205-360|style=reference}}
+《疑惑度脱（Kaṅkhāvitaraṇī）》定义：“*Yā karontassa ca akarontassa ca hoti aññātikāya bhikkhuniyā hatthato cīvarappaṭiggahaṇāpatti viya, ayaṃ kiriyākiriyato*”（既作又不作而犯的，如从非亲里[[bhikkhunī]]手中受衣罪，这叫由[[kiriyākiriya]]〔而生起〕）。{{para|id=207-1330|style=reference}}《精髓义灯（Sāratthadīpanī-ṭīkā）》所说全同。{{para|id=205-360|style=reference}}
 
-《除疑（Vimativinodanī-ṭīkā）》也以同一学处为例：“*Kiriyākiriyatoti aññātikāya bhikkhuniyā hatthato cīvarapaṭiggahaṇādi viya*”（[[kiriya@十七特征]]及未做：如从非亲里[[bhikkhunī]]手中受衣等）。{{para|id=210-418|style=reference}}
+《除疑（Vimativinodanī-ṭīkā）》也以同一学处为例：“*Kiriyākiriyatoti aññātikāya bhikkhuniyā hatthato cīvarapaṭiggahaṇādi viya*”（[[kiriyākiriya]]：如从非亲里[[bhikkhunī]]手中受衣等）。{{para|id=210-418|style=reference}}
 
 ## 根本律与义注
 
-根本律《附随（Parivāra）》已列出这一类：“*Kiriyākiriyato samuṭṭhitā āpatti jānitabbā*”（应知[[kiriya@十七特征]]及未做而生起的罪）。{{para|id=217-1936|style=reference}}
+根本律《附随（Parivāra）》已列出这一类：“*Kiriyākiriyato samuṭṭhitā āpatti jānitabbā*”（应知由[[kiriyākiriya]]而生起的罪）。{{para|id=217-1936|style=reference}}
 
-《普端严（Samantapāsādikā）》把它列为五类中的第三类：“*kiñci kiriyato samuṭṭhāti, kiñci akiriyato samuṭṭhāti, kiñci kiriyākiriyato samuṭṭhāti*”（有的[[kiriya@十七特征]]而生起，有的由未做而生起，有的[[kiriya@十七特征]]及未做而生起）。{{para|id=138-1145|style=reference}}
+《普端严（Samantapāsādikā）》把它列为五类中的第三类：“*kiñci kiriyato samuṭṭhāti, kiñci akiriyato samuṭṭhāti, kiñci kiriyākiriyato samuṭṭhāti*”（有的[[kiriya@十七特征]]而生起，有的由未做而生起，有的由[[kiriyākiriya]]而生起）。{{para|id=138-1145|style=reference}}
 
 ## 戒条中的例子
 
@@ -37,9 +37,9 @@
 
 造小屋罪的归类，注释书之间有出入。《普端严·附随注》把它作为做及未做的例子：“*Kiriyākiriyatoti yaṃ karonto ca akaronto ca āpajjati, kuṭikārāpatti viya*”（做及未做：既作又不作而犯，如造小屋罪）。{{para|id=142-103|style=reference}}
 
-《疑惑度脱》则把它列为“有时[[kiriya@十七特征]]、有时[[kiriya@十七特征]]及未做”，并在本条说明：“*Idañhi vatthuṃ desāpetvā pamāṇātikkantaṃ vā karoto kiriyato samuṭṭhāti, adesāpetvā karoto kiriyākiriyato samuṭṭhāti*”（这一条，指定了地点而造得超过尺寸，[[kiriya@十七特征]]而生起；未经指定地点就造，[[kiriya@十七特征]]及未做而生起）。{{para|id=207-1397|style=reference}}
+《疑惑度脱》则把它列为“有时[[kiriya@十七特征]]、有时[[kiriyākiriya]]”，并在本条说明：“*Idañhi vatthuṃ desāpetvā pamāṇātikkantaṃ vā karoto kiriyato samuṭṭhāti, adesāpetvā karoto kiriyākiriyato samuṭṭhāti*”（这一条，指定了地点而造得超过尺寸，[[kiriya@十七特征]]而生起；未经指定地点就造，由[[kiriyākiriya]]而生起）。{{para|id=207-1397|style=reference}}
 
-造大寺学处也是做及未做。《除疑》说：“*Kiriyākiriyato hi idaṃ samuṭṭhāti*”（此〔罪〕实从做及未做而生起）。{{para|id=210-839|style=reference}}《精髓义灯》解释：“*vatthuno pana adesanāya kuṭikaraṇakiriyāya ca samuṭṭhānato kiriyākiriyato samuṭṭhātīti veditabbaṃ*”（应知，由于是从未指定地点〔之未做〕与造屋之做而生起，所以[[kiriya@十七特征]]及未做而生起）。{{para|id=205-1271|style=reference}}
+造大寺学处也是做及未做。《除疑》说：“*Kiriyākiriyato hi idaṃ samuṭṭhāti*”（此〔罪〕实从做及未做而生起）。{{para|id=210-839|style=reference}}《精髓义灯》解释：“*vatthuno pana adesanāya kuṭikaraṇakiriyāya ca samuṭṭhānato kiriyākiriyato samuṭṭhātīti veditabbaṃ*”（应知，由于是从未指定地点〔之未做〕与造屋之做而生起，所以由[[kiriyākiriya]]而生起）。{{para|id=205-1271|style=reference}}
 
 ## 参考文献
 
@@ -52,7 +52,7 @@
 
 ## 相关条目
 
-- [[kiriyā@十七特征]]
+- [[kiriyā@十七特征项]]
 - [[kiriya@十七特征]]
 - [[akiriya@十七特征]]
 - [[chasamuṭṭhāna]]

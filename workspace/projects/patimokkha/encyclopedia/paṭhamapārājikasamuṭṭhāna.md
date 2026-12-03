@@ -19,7 +19,7 @@
 
 第一[[pārājika]]本身：“*Samuṭṭhānādito idaṃ sikkhāpadaṃ paṭhamapārājikasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ, kāyakammaṃ*”（从[[samuṭṭhāna@十七特征]]等方面说，此学处是第一巴拉基咖等起、[[kiriya@十七特征]]、[[saññāvimokkha]]、[[sacittaka@十七特征]]、[[lokavajja]]、[[kāyakamma@十七特征]]）。{{para|id=207-1336|style=reference}}因为只由身门生起，业的一项只有[[kāyakamma@十七特征]]。
 
-其余同类学处以简写带过，例如泄精学处：“*Samuṭṭhānādīni paṭhamapārājike vuttasadisānevāti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]所说相同）{{para|id=207-1375|style=reference}}；打[[bhikkhu]]学处：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana dukkhavedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条只有苦受）。{{para|id=207-1909|style=reference}}[[bhikkhunī]]独往村落学处则说明其不同之处：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana paṇṇattivajjaṃ, ticittaṃ, tivedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条是[[paṇṇattivajja]]、[[ticitta]]、[[tivedana]]）。{{para|id=207-2209|style=reference}}可见同一[[samuṭṭhāna@十七特征]]之下，罪过、心、受等其余属性仍可不同。
+其余同类学处以简写带过，例如泄精学处：“*Samuṭṭhānādīni paṭhamapārājike vuttasadisānevāti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]所说相同）{{para|id=207-1375|style=reference}}；[[pahārasikkhāpada]]：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana dukkhavedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条只有苦受）。{{para|id=207-1909|style=reference}}[[bhikkhunī]]独往村落学处则说明其不同之处：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana paṇṇattivajjaṃ, ticittaṃ, tivedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条是[[paṇṇattivajja]]、[[ticitta]]、[[tivedana]]）。{{para|id=207-2209|style=reference}}可见同一[[samuṭṭhāna@十七特征]]之下，罪过、心、受等其余属性仍可不同。
 
 {{ref}}
 

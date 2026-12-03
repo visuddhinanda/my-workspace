@@ -200,7 +200,7 @@ duṭṭha 意为“被败坏的”，dosa 意为“败坏者、瞋恨”。律�
 - 《小品（Cūḷavaggapāḷi）》·《灭诤犍度（Samathakkhandhaka）》[[sativinaya]]一节：同一故事的续篇，[[mettiyabhūmajaka]]又以无根据的[[sīlavipatti]]毁谤[[dabbamallaputta]]，[[bhagavant]]令[[saṅgha]]给予他[[sativinaya]]。{{para|id=216-992|style=reference}}{{chapter|id=216-977|style=reference}}
 - 《附随（Parivārapāḷi）》论由[[anuvādādhikaraṇa]]而起的[[āpatti]]：{{chapter|id=217-1626|style=reference}}{{chapter|id=217-2435|style=reference}}
 - [[samodhānaparivāsa]]请求文以本[[āpatti]]为例：《普端严》小品注{{chapter|id=141-85|style=reference}}、《疑惑度脱新复注》{{chapter|id=212-1120|style=reference}}
-- 《金刚觉复注》[[omasavāda]][[sikkhāpada]]释文讨论令人说的情形时，说相关义理应到两条 duṭṭhadosa [[sikkhāpada]]中寻求。{{para|id=209-1008|style=reference}}{{chapter|id=209-1004|style=reference}}
+- 《金刚觉复注》[[omasavādasikkhāpada]]释文讨论令人说的情形时，说相关义理应到两条 duṭṭhadosa [[sikkhāpada]]中寻求。{{para|id=209-1008|style=reference}}{{chapter|id=209-1004|style=reference}}
 - 律学手册：《律摄义注（Vinayasaṅgaha-aṭṭhakathā）》{{chapter|id=208-1024|style=reference}}、《律庄严复注（Vinayālaṅkāra-ṭīkā）》（列出本戒五项[[aṅga@十七特征]]）{{chapter|id=211-1734|style=reference}}、《后抉择（Uttaravinicchaya）》{{chapter|id=200-10262|style=reference}}{{chapter|id=200-11321|style=reference}}及其复注{{chapter|id=201-4326|style=reference}}{{chapter|id=201-4616|style=reference}}
 
 {{ref}}

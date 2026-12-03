@@ -154,7 +154,7 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 
 ## 相似戒条比较
 
-- [[saṅghabhedasikkhāpada]]：《疑惑度脱》说本戒的裁断与第十条相同，差别只在[[vatthu@十七特征]]与[[aṅga@十七特征]]：本戒因[[assaji]]、[[punabbasuka]]以随爱等指责[[bhikkhu]]们而制定，[[aṅga@十七特征]]中第十条的“致力于破[[saṅgha]]”在这里换成“以随爱等指责”。{{para|id=207-1423|style=reference}}{{para|id=207-1424|style=reference}}《普端严》也说本戒的[[samuṭṭhāna@十七特征]]等与第一条破[[saṅgha]]学处相同。{{para|id=138-2505|style=reference}}
+- [[saṅghabhedasikkhāpada]]：《疑惑度脱》说本戒的裁断与第十条相同，差别只在[[vatthu@十七特征]]与[[aṅga@十七特征]]：本戒因[[assaji]]、[[punabbasuka]]以随爱等指责[[bhikkhu]]们而制定，[[aṅga@十七特征]]中第十条的“致力于破[[saṅgha]]”在这里换成“以随爱等指责”。{{para|id=207-1423|style=reference}}{{para|id=207-1424|style=reference}}《普端严》也说本戒的[[samuṭṭhāna@十七特征]]等与第一条[[saṅghabhedasikkhāpada]]相同。{{para|id=138-2505|style=reference}}
 - 与[[saṅghabhedasikkhāpada]]、[[bhedānuvattakasikkhāpada]]、[[dubbacasikkhāpada]]同属[[yāvatatiyaka]]：十三条[[saṅghādisesa]]中九条初犯即成立，四条至第三次才成立。{{para|id=213-1841|style=reference}}《疑惑度脱》比库尼部分也把这四条合在一起解释。{{para|id=207-2241|style=reference}}
 
 ## 相关文本

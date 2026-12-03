@@ -11,15 +11,15 @@
 
 ## 名称
 
-《上抉择复注（Uttaravinicchaya-ṭīkā）》解释偈中“ekato ubhato pubbā”一语：“*Ekatopadaṃ ubhatopadañca pubbamassāti ekatoubhatopubbā, ekatopaññatti ubhatopaññattīti vuttaṃ hoti*”（以 ekato、ubhato 为前词的，即单独适用的规定与[[ubhatopaññatti]]）。{{para|id=201-5013|title=uttaravinicchaya-ṭīkā 5013|style=reference}}ekato 意为“一方”，指只针对[[bhikkhu]]或只针对[[bhikkhunī]]。
+《上抉择复注（Uttaravinicchaya-ṭīkā）》解释偈中“ekato ubhato pubbā”一语：“*Ekatopadaṃ ubhatopadañca pubbamassāti ekatoubhatopubbā, ekatopaññatti ubhatopaññattīti vuttaṃ hoti*”（以 ekato、ubhato 为前词的，即单独适用的规定与[[ubhatopaññatti]]）。{{para|id=201-5013|style=reference}}ekato 意为“一方”，指只针对[[bhikkhu]]或只针对[[bhikkhunī]]。
 
 ## 根本律中的用法
 
-《附随》对每条学处都问：“*Ekatopaññatti, ubhatopaññattīti?*”（是单独适用的规定，还是[[ubhatopaññatti]]？）出精[[saṅghādisesa]]答：“*Ekatopaññatti*”（单独适用的规定）。{{para|id=217-52|title=vinayapitaka 52|style=reference}}
+《附随》对每条学处都问：“*Ekatopaññatti, ubhatopaññattīti?*”（是单独适用的规定，还是[[ubhatopaññatti]]？）出精[[saṅghādisesa]]答：“*Ekatopaññatti*”（单独适用的规定）。{{para|id=217-52|style=reference}}
 
 ## 与非共通制定同义
 
-《疑惑度脱》说：“*sādhāraṇapaññatti dukañca ekatopaññatti dukañca atthato ekaṃ*”（[[sādhāraṇapaññatti]]二分与单独适用二分，意思一样）。{{para|id=207-1324|title=kaṅkhāvitaraṇī 1324|style=reference}}新复注说这两对只是“*byañjanamattaṃ nānaṃ, atthato ekaṃ*”（文字不同，意思一样）。{{para|id=212-909|title=kaṅkhāvitaraṇī 909|style=reference}}《上抉择复注》也把两者并称为“*dukadvayaṃ*”（两对）。{{para|id=201-5018|title=uttaravinicchaya-ṭīkā 5018|style=reference}}因此单独适用的规定就是[[asādhāraṇapaññatti]]，《疑惑度脱》只标后者。
+《疑惑度脱》说：“*sādhāraṇapaññatti dukañca ekatopaññatti dukañca atthato ekaṃ*”（[[sādhāraṇapaññatti]]二分与单独适用二分，意思一样）。{{para|id=207-1324|style=reference}}新复注说这两对只是“*byañjanamattaṃ nānaṃ, atthato ekaṃ*”（文字不同，意思一样）。{{para|id=212-909|style=reference}}《上抉择复注》也把两者并称为“*dukadvayaṃ*”（两对）。{{para|id=201-5018|style=reference}}因此单独适用的规定就是[[asādhāraṇapaññatti]]，《疑惑度脱》只标后者。
 
 ## 参考文献
 

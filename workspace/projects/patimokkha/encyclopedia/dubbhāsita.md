@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 恶说（dubbhāsita）是律藏七罪聚中的第七聚，也是最轻的一聚，指“说得不好的话”。最典型的情形是[[bhikkhu]]不以辱骂为目的、仅为开玩笑而以出身等事说他人。
 
-## 目录
-
-- 词源与定义
-- 在罪聚中的位置
-- 《疑惑度脱》中的用法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -27,15 +21,7 @@
 
 《精髓义灯》对此有所限定：“*Jātiādīhiyeva hi dasahi akkosavatthūhi davakamyatāya vadantassa dubbhāsitaṃ vuttaṃ*”（只有以出身等十种骂詈事、出于开玩笑而说，才说是恶说）。{{para|id=206-11|style=reference}}它并且否定另一种说法：“*Keci pana keḷiṃ kurumānoti vuttattā evaṃ vadanto dubbhāsitaṃ āpajjatī ti vadanti, taṃ na gahetabbaṃ*”（有人说，因为〔经中〕说“开玩笑”，所以这样说〔妄语〕的人犯恶说，这不应采纳）。{{para|id=206-11|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Pārājikādiāpatti, 2395–2397
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 260
-[3] vin3, Mahāvaggapāḷi, Pavāraṇākkhandhaka, 1413
-[4] vin2, Pācittiyapāḷi, Omasavādasikkhāpada, 87
-[5] vin2, Sāratthadīpanī-ṭīkā, Musāvādasikkhāpadavaṇṇanā, 11
-[6] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[7] vin6, Kaṅkhāvitaraṇī, Omasavādasikkhāpadavaṇṇanā, 1602
+{{ref}}
 
 ## 相关条目
 

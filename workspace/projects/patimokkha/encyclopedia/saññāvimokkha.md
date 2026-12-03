@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 由想得脱（saññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[nosaññāvimokkha]]相对：凡是缺少“违越之想”便能脱罪的罪，就是由想得脱。它与“[[sacittaka@十七特征]]”所指的罪相同，只是从“[[anāpatti@十七特征]]”的一面来说。
 
-## 目录
-
-- 词源与定义
-- 与“有心”的关系
-- 各学处中的“想”
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -37,22 +30,7 @@
 
 《疑惑度脱》在每条学处末尾，把“想”这一项列在“作”之后、“心”之前，并且由想得脱总是与“[[sacittaka@十七特征]]”相连。第一[[pārājika]]：“*kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ*”（[[kiriya@十七特征]]，由想得脱，[[sacittaka@十七特征]]，[[lokavajja]]）。{{para|id=207-1336|style=reference}}贼商学处：“*Theyyasatthasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, paṇṇattivajjaṃ*”（[[theyyasatthasamuṭṭhāna]]，[[kiriya@十七特征]]，由想得脱，[[sacittaka@十七特征]]，[[paṇṇattivajja]]）。{{para|id=207-1876|style=reference}}可见由想得脱的罪可以是[[lokavajja]]，也可以是[[paṇṇattivajja]]。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[4] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1146
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Dukavāravaṇṇanā, 111
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 361
-[7] vin1, Sāratthadīpanī-ṭīkā, Saṅghabhedasikkhāpadavaṇṇanā, 1329
-[8] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
-[9] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
-[10] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[11] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 969
-[12] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Saṅghabhedasikkhāpadavaṇṇanā, 1108
-[13] vin8, Vinayavinicchaya-ṭīkā, Nissaggiyakathāvaṇṇanā, 1458
-[14] vin9, Uttaravinicchaya-ṭīkā, Lakkhaṇakathāvaṇṇanā, 5025
+{{ref}}
 
 ## 相关条目
 

@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 始作俑者（ādikammika，最初犯者）指在某一事上最先作出该行为、因而导致佛陀制定学处的人。律中规定始作俑者[[anāpatti@十七特征]]该学处，所以它是“[[anāpatti@十七特征]]”的固定情形之一；而他本人也就是十七特征中“[[puggala@十七特征]]”一项所指的对象。
 
-## 目录
-
-- 定义
-- 不犯的理由
-- 各学处的始作俑者
-- 特例：提婆达多
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -30,16 +23,7 @@
 
 破僧学处的始作俑者是提婆达多，但他的情况不同。《普端严》说：“*bhedāya parakkamane ādikammikassa devadattassa yasmā taṃ kammaṃ na kataṃ, tasmāssa āpattiyeva na jātā*”（为破僧而努力的始作俑者提婆达多，因为〔劝谏〕甘马没有对他作，所以根本没有生罪）；“*Sikkhāpadaṃ pana taṃ ārabbha paññattanti katvā ‘‘ādikammiko’’ti vutto*”（但因为学处是因他而制定的，所以称他为始作俑者）。{{para|id=138-2435|style=reference}}
 
-## 参考文献
-
-[1] vin2, Pācittiyapāḷi, Sekhiyakaṇḍa · Parimaṇḍalavaggo, 1731
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Āpattānāpattivāravaṇṇanā, 1138
-[3] vin1, Samantapāsādikā, Paṭhamasaṅghabhedasikkhāpadavaṇṇanā, 2435
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 968
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kāyasaṃsaggasikkhāpadavaṇṇanā, 1032
+{{ref}}
 
 ## 相关条目
 

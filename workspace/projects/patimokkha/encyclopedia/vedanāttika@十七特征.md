@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 受三法（vedanāttika）是律学“十七特征”的第十七项，也是最后一项。它按犯罪时伴随的受是乐、苦还是不苦不乐（舍），来判定一条罪属于“一受”“[[dvivedana]]”还是“[[tivedana]]”。它与第十六项“[[kusalattika@十七特征]]”合称“两种三法（tikadvaya）”。
 
-## 目录
-
-- 词源与定义
-- 根本律中的三种受
-- 义注：三受、二受、一受
-- 戒条中的套用
-- 复注：无受的情形
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -47,20 +39,7 @@ vedanāttika 由 vedanā（受）与 tika（三法）组成，指“乐受、苦
 
 《疑惑度脱旧复注（Kaṅkhāvitaraṇīpurāṇa-ṭīkā）》同样提到这种情形，说明列出受三法的用意：“*Yā panettha abyākatāpatti, taṃ ekaccaṃ avedanampi nirodhaṃ samāpanno āpajjatīti vedanāttikaṃ ettha na labbhatīti aniṭṭhappasaṅganivāraṇatthaṃ*”（这里的无记罪，有些是入灭尽定者在无受时所犯，因而可能认为这里不适用受三法；为了防止这种不当的推论〔而列出受三法〕）。{{para|id=212-86|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1321
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1334
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[6] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[7] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[8] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[9] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[10] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 365
-[11] vin5, Parivārapāḷi, Ekuttarikanayo · Tikavāro, 1976
-[12] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
+{{ref}}
 
 ## 相关条目
 

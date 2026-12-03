@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 羊毛等起（eḷakalomasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身”与“身心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]羊毛学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以身犯，不能以语犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -32,14 +25,7 @@
 
 同[[samuṭṭhāna@十七特征]]的学处，罪过等属性可以不同。如饮酒学处：“*Samuṭṭhānādīni eḷakalomasadisāni, idaṃ pana lokavajjaṃ, akusalacittaṃ, tivedananti*”（[[samuṭṭhāna@十七特征]]等与羊毛相同，但此条是[[lokavajja]]、不善心、[[tivedana]]）{{para|id=207-1813|style=reference}}；观军阵学处所说全同。{{para|id=207-1800|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[3] vin6, Kaṅkhāvitaraṇī, Uyyuttasenāsikkhāpadavaṇṇanā, 1800
-[4] vin6, Kaṅkhāvitaraṇī, Surāpānasikkhāpadavaṇṇanā, 1813
-[5] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[6] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Eḷakalomasamuṭṭhānaṃ, 1435, 1444–1446
+{{ref}}
 
 ## 相关条目
 

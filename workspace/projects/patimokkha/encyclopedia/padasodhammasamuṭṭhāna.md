@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 句法等起（padasodhammasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“语”与“语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[pācittiya]]第四条句法学处（与未受[[upasampadā]]者逐句同诵法）命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以语犯，不能以身犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -30,12 +23,7 @@
 
 [[bhikkhunī]]问难学处用简写：“*Samuṭṭhānādīni padasodhammasadisāni, idaṃ pana kiriyākiriyanti*”（[[samuṭṭhāna@十七特征]]等与句法相同，但此条是[[kiriyākiriya]]）。{{para|id=207-2661|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[3] vin6, Kaṅkhāvitaraṇī, Pañhāpucchanasikkhāpadavaṇṇanā, 2661
-[4] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Padasodhammasamuṭṭhānaṃ, 1450, 1452–1454
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 单一等起（ekasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指只由一种[[samuṭṭhāna@十七特征]]生起的罪。它只可能出现在后三种[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]上，因此共有三种组合，分别以第一[[pārājika]]、说法、劝谏三条学处作为[[samuṭṭhāna@十七特征]]名。
 
-## 目录
-
-- 定义
-- 三种组合
-- 各组所属的学处
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -35,13 +29,7 @@
 
 [[samanubhāsanasamuṭṭhāna]]一组有三十七条：“*ime sattatiṃsa dhammā sabbe kāyavācādito kāyavācācittato ekasamuṭṭhānā katā samanubhāsanā siyuṃ*”（这三十七条全都由身语心而生起，是单一等起，与劝谏相同）。{{para|id=201-4673|style=reference}}[[dhammadesanāsamuṭṭhāna]]一组有十一条：“*nidassitā sabbe ekādasa dhammā vācācittasaṅkhātena ekena samuṭṭhānena samuṭṭhitā dhammadesanasamuṭṭhānāti saññitā*”（所列的十一条，全都由称为语心的一种[[samuṭṭhāna@十七特征]]生起，被称为[[dhammadesanāsamuṭṭhāna]]）。{{para|id=201-4694|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1327, 1329
-[2] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 910
-[3] vin5, Parivārapāḷi, Samuṭṭhānasīsa, 1368, 1419, 1481
-[4] Uttaravinicchaya, Samuṭṭhānasīsakathā, 11231, 11318, 11319
-[5] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4620, 4626, 4644, 4673, 4694
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 贼商等起（theyyasatthasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第四（身心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪。它以“与贼商约定同行”的学处为名，属于二等起（dvisamuṭṭhāna）的一种；两种[[samuṭṭhāna@十七特征]]都带心，所以此类罪都是[[sacittaka@十七特征]]的。
 
-## 目录
-
-- 定义
-- 所属学处
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -28,17 +22,7 @@
 
 贼商学处是[[paṇṇattivajja]]，夜暗学处却是[[lokavajja]]，可见[[samuṭṭhāna@十七特征]]名只决定罪由哪几种[[samuṭṭhāna@十七特征]]生起，并不决定罪过等其他要素。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[3] vin6, Kaṅkhāvitaraṇī, Upassutisikkhāpadavaṇṇanā, 1924
-[4] vin6, Kaṅkhāvitaraṇī, Sekhiyakaṇḍo, 2141
-[5] vin6, Kaṅkhāvitaraṇī, Rattandhakārasikkhāpadavaṇṇanā, 2348
-[6] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Upassutisikkhāpadavaṇṇanā, 525
-[7] vin5, Parivārapāḷi, Theyyasatthasamuṭṭhānaṃ, 1468–1471
-[8] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Theyyasatthasamuṭṭhānavaṇṇanā, 70
-[9] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 359
+{{ref}}
 
 ## 相关条目
 

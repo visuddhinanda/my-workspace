@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 因缘（nidāna）是律学“十七特征”的第一项，指一条学处**在何处制定**，即佛陀制戒的地点。注释书把一切学处的制戒地归纳为七处，分析每条学处时首先说明它是在哪一处制定的。
 
-## 目录
-
-- 词源与定义
-- 七处制戒地
-- 根本律中的来源
-- 戒条中的套用
-- 异读：sagga 与 sakkesu
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,20 +31,7 @@ nidāna 一般义为“因缘、来源、缘起”。《疑惑度脱新复注（
 
 七处的第六处，《疑惑度脱》的 VRI 本作 *sagga*{{para|id=207-1324|style=reference}}，而《附随》作 *sakkesu*（在释迦族地）{{para|id=217-2221|style=reference}}。两者应指同一地，*sagga* 可能是 *sakka* 的异读或讹写；翻译时宜参照《附随》理解为释迦族地，并加注说明。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1318
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[5] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 898
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 899
-[7] vin5, Parivārapāḷi, Katthapaññattivāro, 9
-[8] vin5, Parivārapāḷi, Sattanagaresu paññattasikkhāpadaṃ, 2215
-[9] vin5, Parivārapāḷi, Sattanagaresu paññattasikkhāpadaṃ, 2220
-[10] vin5, Parivārapāḷi, Sattanagaresu paññattasikkhāpadaṃ, 2221
-[11] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Atthavasavaggādivaṇṇanā, 604
-[12] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12852
+{{ref}}
 
 ## 相关条目
 

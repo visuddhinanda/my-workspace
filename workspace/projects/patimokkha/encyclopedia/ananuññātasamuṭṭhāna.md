@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 不听许等起（ananuññātasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第二（语）、第三（身语）、第五（语心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪，属于四[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“未经〔父母、丈夫〕许可而授[[upasampadā]]”的学处为名，也只有这一条学处属于此类。
 
-## 目录
-
-- 定义
-- 唯一的学处
-- 四种等起怎样生起
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -27,15 +21,7 @@
 - 由身语：“*Upassayato uṭṭhāya upasampādessāmī ti vatvā khaṇḍasīmaṃ gacchantiyā kāyavācato samuṭṭhāti*”（说“我从住处起身去授[[upasampadā]]”而前往小界场，由身语生起）。{{para|id=212-2375|style=reference}}
 - 由语心、身语心：“*Dvīsu ṭhānesu paṇṇattiṃ jānitvā vītikkamaṃ karontiyā vācācittato, kāyavācācittato ca samuṭṭhāti*”（在这两种情形下知道学处而违犯，就由语心、身语心生起）。{{para|id=212-2375|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Ananuññātasikkhāpadavaṇṇanā, 2609
-[3] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Ananuññātasikkhāpadavaṇṇanā, 2375
-[4] vin5, Parivārapāḷi, Ananuññātasamuṭṭhānaṃ, 1498–1501
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Dhammadesanāsamuṭṭhānavaṇṇanā, 72
-[6] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[7] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 359
+{{ref}}
 
 ## 相关条目
 

@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 二想恶作（dvikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者作错误之想或心存怀疑（vematika）时犯[[dukkaṭa]]，作如实之想时则[[anāpatti@十七特征]]——三种想之中只有两种成犯，故名“二想”。它常接在[[tikapācittiya]]之后，说明事实不成立时的罪。
 
-## 目录
-
-- 词源与定义
-- 根本律中的格式
-- 《疑惑度脱》中的用例
-- 疑难：误为“不犯”的异读
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -34,16 +27,7 @@ dvikadukkaṭa 由 dvika（二）与 dukkaṭa（恶作）组成，意为“两�
 
 《律抉择复注》讨论水中嬉戏学处时指出，有本子在第三种想下写作“[[anāpatti@十七特征]]”，应改正为二想恶作：“*tatiyavikappe pāḷiyaṃ anāpatti vuttāti so pamādapāṭho ,‘‘ dvikadukkaṭan ’’ ti pāṭhoyeva gahetabbo*”（说圣典在第三种情形下讲“[[anāpatti@十七特征]]”，那是疏失的读法，应取“二想恶作”的读法）。{{para|id=201-2159|style=reference}}
 
-## 参考文献
-
-[1] vin1, Vinayapiṭaka, Cīvarapaṭiggahaṇasikkhāpadaṃ, 2023
-[2] vin6, Kaṅkhāvitaraṇī, Cīvarappaṭiggahaṇasikkhāpadavaṇṇanā, 1481
-[3] vin6, Kaṅkhāvitaraṇī, Aññaviññāpanasikkhāpadavaṇṇanā, 2267
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamasaṅghikacetāpanasikkhāpadavaṇṇanā, 2274
-[5] vin6, Kaṅkhāvitaraṇī, Garupāvuraṇasikkhāpadavaṇṇanā, 2292
-[6] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 2159
-[7] vin8, Vinayavinicchaya-ṭīkā, Nissaggiyakathāvaṇṇanā (bhikkhunī), 2749
-[8] vin8, Vinayavinicchaya-ṭīkā, Pāṭidesanīyakathāvaṇṇanā (bhikkhunī), 3140
+{{ref}}
 
 ## 相关条目
 

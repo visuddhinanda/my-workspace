@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 身业（kāyakamma）在律学“十七特征”中，是第十五项“[[kamma@十七特征]]”的一类，指**经由身门而犯**的罪；与“[[vacīkamma@十七特征]]”相对。两门都能犯的罪，则身业、[[vacīkamma@十七特征]]并举。这里的“业”是对罪的归类，说明罪从哪一门成立，与阿毗达摩中作为善恶行为的身业用法不同。
 
-## 目录
-
-- 词源与定义
-- 身业、语业与意门
-- 戒条中的套用
-- 复注对身业的推定
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -44,18 +37,7 @@ kāyakamma 由 kāya（身）与 kamma（业）组成。《疑惑度脱（Kaṅk
 
 可见身业指做出来的身体行为（吞食、受用），[[vacīkamma@十七特征]]则包括该说而没有说的情形。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1321
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1332
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[4] vin6, Kaṅkhāvitaraṇī, Duṭṭhullavācāsikkhāpadavaṇṇanā, 1383
-[5] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[6] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[7] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[8] vin9, Uttaravinicchaya-ṭīkā, Lakkhaṇakathāvaṇṇanā, 5031
-[9] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapavāraṇāsikkhāpadavaṇṇanā, 396
-[10] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Vikappanasikkhāpadavaṇṇanā, 481
+{{ref}}
 
 ## 相关条目
 

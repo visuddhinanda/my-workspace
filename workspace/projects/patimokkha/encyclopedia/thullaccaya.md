@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 图拉加亚（thullaccaya）是七罪聚的第三聚，意为“粗重的过失”。它在可以向一位[[bhikkhu]]忏悔的诸罪中最重。在[[pārājika]]、[[saṅghādisesa]]这些学处里，图拉加亚往往是[[garukāpatti]]未完成时的中间一级：已作加行而未达到成立条件，犯图拉加亚；作得更少，犯[[dukkaṭa]]。
 
-## 目录
-
-- 词源与定义
-- 作为重罪的未遂
-- 依对象而定的图拉加亚
-- 比库尼学处中的图拉加亚
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -34,16 +27,7 @@
 
 [[bhikkhunī]]的[[pārājika]]学处也有同样的阶梯。第八[[pārājika]]：“*saṅketagamane pade pade dukkaṭaṃ, purisassa hatthapāsaṃ okkantamatte thullaccayaṃ*”（赴约时每一步犯[[dukkaṭa]]，一进入男子伸手所及的范围，犯图拉加亚）；“*Hatthapāsokkamane thullaccayaṃ, sesesu ekekasmiṃ thullaccayameva, aṭṭhame paripuṇṇe pārājikaṃ*”（进入伸手所及处，犯图拉加亚；其余每一事也都只是图拉加亚；第八事完成，犯[[pārājika]]）。{{para|id=207-2183|style=reference}}
 
-## 参考文献
-
-[1] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 255
-[2] vin8, Vinayavinicchaya-ṭīkā, Dutiyapārājikakathāvaṇṇanā, 350
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1345
-[5] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[6] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[7] vin6, Kaṅkhāvitaraṇī, Sañcarittasikkhāpadavaṇṇanā, 1391
-[8] vin6, Kaṅkhāvitaraṇī, Aṭṭhavatthukāsikkhāpadavaṇṇanā, 2183
+{{ref}}
 
 ## 相关条目
 

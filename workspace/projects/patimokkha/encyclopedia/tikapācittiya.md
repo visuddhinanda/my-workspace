@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 三想巴吉帝亚（tikapācittiya）是律注中用来概括“按想区分罪”的简称，指在同一事实之下，无论行为者作如实之想、心存怀疑（vematika）、还是作相反之想，三种情况都同样犯[[pācittiya]]（含[[nissaggiyapācittiya]]）。《疑惑度脱》从[[nissaggiyapācittiya]]第四条起正式采用这一简称，此后在两部波罗提木叉中反复出现，是“罪的区分（āpattibheda）”最常见的格式之一。
 
-## 目录
-
-- 词源与定义
-- 根本律中的三想格式
-- 《疑惑度脱》采用简称
-- 与恶作并列的用法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,20 +32,7 @@ tikapācittiya 由 tika（三法、三组）与 pācittiya（巴吉帝亚）组�
 - 异语学处：“*dhammakamme tikapācittiyaṃ , adhammakamme tikadukkaṭaṃ*”（对如法甘马，三想巴吉帝亚；对非法甘马，[[tikadukkaṭa]]）。{{para|id=207-1645|style=reference}}讥嫌学处同此。{{para|id=207-1649|style=reference}}
 - [[bhikkhunī]]学处中常与[[dvikadukkaṭa]]对举，如：“*tikapācittiyaṃ , anaññe dvikadukkaṭaṃ*”（三想巴吉帝亚；非他物时，[[dvikadukkaṭa]]）。{{para|id=207-2267|style=reference}}
 
-## 参考文献
-
-[1] vin1, Vinayapiṭaka, Cīvarapaṭiggahaṇasikkhāpadaṃ, 2022–2023
-[2] vin2, Vinayapiṭaka, Ujjhāpanakasikkhāpadaṃ, 386
-[3] vin6, Kaṅkhāvitaraṇī, Purāṇacīvarasikkhāpadavaṇṇanā, 1477
-[4] vin6, Kaṅkhāvitaraṇī, Cīvarappaṭiggahaṇasikkhāpadavaṇṇanā, 1481
-[5] vin6, Kaṅkhāvitaraṇī, Aññātakaviññattisikkhāpadavaṇṇanā, 1485
-[6] vin6, Kaṅkhāvitaraṇī, Suttaviññattisikkhāpadavaṇṇanā, 1572
-[7] vin6, Kaṅkhāvitaraṇī, Aññavādakasikkhāpadavaṇṇanā, 1645
-[8] vin6, Kaṅkhāvitaraṇī, Ujjhāpanakasikkhāpadavaṇṇanā, 1649
-[9] vin6, Kaṅkhāvitaraṇī, Aññaviññāpanasikkhāpadavaṇṇanā, 2267
-[10] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Cīvarappaṭiggahaṇasikkhāpadavaṇṇanā, 1284
-[11] vin1, Sāratthadīpanī-ṭīkā, Cīvarapaṭiggahaṇasikkhāpadavaṇṇanā, 1458
-[12] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1768
+{{ref}}
 
 ## 相关条目
 

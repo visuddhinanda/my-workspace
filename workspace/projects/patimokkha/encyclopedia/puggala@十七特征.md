@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 人（puggala）是律学“十七特征”的第二项，指佛陀**针对哪一个人**而制定某条学处，也就是该学处的“始作者”（ādikammika）。分析每条学处时，注释书在说明制戒地之后，接着说明它是针对谁而制定的。
 
-## 目录
-
-- 词源与定义
-- 人即始作者
-- 始作者的数目
-- 根本律中的来源
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,22 +31,7 @@ puggala 一般义为“人、补特伽罗、个体”。在十七特征中，它
 
 《疑惑度脱》每条学处的分析都以“在某处，针对某人，于某事中制定”起首，其中 *ārabbha*（针对）前面的就是“人”。如第一[[pārājika]]：“*idaṃ vesāliyaṃ sudinnattheraṃ ārabbha methunavītikkamavatthusmiṃ paññattaṃ*”（此学处是在毗舍离，针对苏迪纳长老，于行淫违犯一事中制定）。{{para|id=207-1335|style=reference}}[[bhikkhunī]]学处同样如此：“*Sāvatthiyaṃ thullanandaṃ ārabbha ananuññātavuṭṭhāpanavatthusmiṃ paññattaṃ*”（在舍卫城，针对偷罗难陀，于未经许可而为人授具一事中制定）。{{para|id=207-2609|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1318
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] vin6, Kaṅkhāvitaraṇī, Ananuññātasikkhāpadavaṇṇanā, 2609
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 899
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 905
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 908
-[9] vin5, Parivārapāḷi, Katthapaññattivāro, 9
-[10] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12861
-[11] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12862
-[12] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12864
-[13] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12865
-[14] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12868
+{{ref}}
 
 ## 相关条目
 

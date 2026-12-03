@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 世间罪（lokavajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[paṇṇattivajja]]相对：凡是[[sacittaka@十七特征]]而犯时心必定是不善的罪，就是世间罪。这类罪即使佛陀没有制戒，世人也会认为应当避免，如淫、盗、杀人、饮酒。
 
-## 目录
-
-- 词源与定义
-- 判定的准则
-- 无心而属世间罪的学处
-- 根本律中的名称
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -43,24 +35,7 @@ lokavajja 由 loka（世间）与 vajja（应避免的、过失）组成。《�
 
 可见世间罪在套用中总是与“不善心”同时出现，这正是定义中“心必定不善”的体现。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1332
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[4] vin6, Kaṅkhāvitaraṇī, Surāpānasikkhāpadavaṇṇanā, 1813
-[5] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 87
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 914
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Surāpānasikkhāpadavaṇṇanā, 1734
-[9] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Makkaṭivatthukathāvaṇṇanā, 117
-[10] vin2, Sāratthadīpanī-ṭīkā, Chattupāhanavaggavaṇṇanā, 702
-[11] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[12] vin8, Vinayavinicchaya-ṭīkā, Catutthapārājikakathāvaṇṇanā, 694
-[13] vin8, Vinayavinicchaya-ṭīkā, Bhikkhunivibhaṅgo · Pācittiyakathāvaṇṇanā, 3135
-[14] vin9, Uttaravinicchayo, Lakkhaṇakathā, 12941
-[15] vin2, Pācityādiyojanā, Samathakkhandhakaṃ · Adhikaraṇakathā, 2012
-[16] vin2, Pācityādiyojanā, Ekuttarikanayo · Ekakavāravaṇṇanā, 2510
+{{ref}}
 
 ## 相关条目
 

@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 失坏（vipatti）是律学“十七特征”的第八项，指一条学处所犯的罪属于四种失坏——[[sīlavipatti]]、[[ācāravipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]——中的哪一种。《疑惑度脱》在每条学处末尾标出该罪的失坏类别，并以此作为判定的依据之一。
 
-## 目录
-
-- 词源与定义
-- 根本律中的四种失坏
-- 七罪聚与四失坏的对应
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -44,17 +37,7 @@ vipatti 由前缀 vi-（离、坏）与 patti（到达、成就，源自 pajjati
 - 不定法第一条可能导致两种罪，所以说：“*Siyā sīlavipatti, siyā ācāravipatti*”（有时是[[sīlavipatti]]，有时是[[ācāravipatti]]）。{{para|id=207-1438|style=reference}}
 - 从[[nissaggiyapācittiya]]起，各条都是[[ācāravipatti]]，此后不再逐条说明：“*iti vipattikathā idheva niṭṭhitāti, na naṃ ito paraṃ vicārayissāma*”（关于失坏的讨论到此为止，此后不再讨论）。{{para|id=207-1455|style=reference}}众学法部分也说：“*vipattivicāraṇā vuttāyeva*”（失坏的判定已经说过了）。{{para|id=207-2030|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamāniyatasikkhāpadavaṇṇanā, 1438
-[5] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[6] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2030
-[7] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[8] vin5, Parivārapāḷi, Katipucchāvāro, 1520
-[9] vin5, Parivārapāḷi, Catuvipatti, 2277–2285
+{{ref}}
 
 ## 相关条目
 

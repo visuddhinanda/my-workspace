@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 共通制定（sādhāraṇapaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]都适用的学处，与只对其中一方适用的[[asādhāraṇapaññatti]]相对。它与“[[ubhatopaññatti]]”只是名称不同，意思相同。《疑惑度脱》在每条学处下都注明是否共通。
 
-## 目录
-
-- 定义
-- 判定的依据
-- 与两方制定同义
-- 戒条中的标示
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -26,14 +19,7 @@
 
 《疑惑度脱》在学处开头注明，如句法学处：“*Sāvatthiyaṃ chabbaggiye bhikkhū ārabbha padaso dhammavācanavatthusmiṃ paññattaṃ, sādhāraṇapaññatti*”（在沙瓦提，针对六群[[bhikkhu]]，于逐句教法的事件中制定，属共通制定）{{para|id=207-1610|style=reference}}；第三[[pārājika]]：“*ayamettha anupaññatti, sādhāraṇapaññatti*”（这是[[anupaññatti]]，属共通制定）。{{para|id=207-1362|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Paññattivāravaṇṇanā, 12
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin5, Parivārapāḷi, Katthapaññattivāro · Pārājikakaṇḍaṃ, 9
-[5] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[6] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
+{{ref}}
 
 ## 相关条目
 

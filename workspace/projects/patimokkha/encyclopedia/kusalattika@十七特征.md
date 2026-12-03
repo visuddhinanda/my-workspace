@@ -1,16 +1,7 @@
-{{quality|pending}}
+{{ai}}
 善三法（kusalattika）是律学“十七特征”的第十六项，按犯罪时的心是善、不善还是无记，来判定一条罪属于“一心”“[[dvicitta]]”还是“[[ticitta]]”。它与第十七项“[[vedanāttika@十七特征]]”合称“两种三法（tikadvaya）”。
 
-## 目录
-
-- 词源与定义
-- 根本律中的三种心
-- 义注：犯罪的三十二心
-- 一心、二心、三心
-- 戒条中的套用
-- 复注：为何要列善三法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -52,19 +43,7 @@ kusalattika 由 kusala（善）与 tika（三法）组成，指阿毗达摩“�
 
 注意：《普端严》说“学处”是善、不善、无记的；{{para|id=138-1148|style=reference}}而《疑惑度脱》在第一[[pārājika]]末尾强调：“*imāni ca samuṭṭhānādīni nāma āpattiyā honti, na sikkhāpadassa*”（这些[[samuṭṭhāna@十七特征]]等属性是属于罪的，不是属于学处的）。{{para|id=207-1336|style=reference}}两者说法角度不同，前者以学处为单位举名，后者辨明归属。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1321
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1334
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[6] vin6, Kaṅkhāvitaraṇī, Sañcarittasikkhāpadavaṇṇanā, 1393
-[7] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[8] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[9] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[10] vin5, Parivārapāḷi, Ekuttarikanayo · Tikavāro, 1976
-[11] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
+{{ref}}
 
 ## 相关条目
 

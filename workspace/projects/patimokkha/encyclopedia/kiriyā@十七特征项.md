@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 做（kiriyā）是律学“十七特征”的第十一项，指按“作为”来区分一切罪：一条罪是因作出某种行为而犯，还是因没有作该作的事而犯，或两者兼有。注释书依此把一切罪分为五类，并在每条学处末尾标明该罪属于哪一类。
 
-## 目录
-
-- 词源与定义
-- 在十七特征中的位置
-- 五类的内容
-- 戒条中的写法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -45,17 +38,7 @@ kiriyā 是动词 karoti（做）的名词，义为“作为、行为”。在�
 - 金银学处：“*siyā kiriyaṃ gahaṇena āpajjanato, siyā akiriyaṃ paṭikkhepassa akaraṇato*”（因受取而犯，故有时[[kiriya@十七特征]]；因不拒绝而犯，故有时未做）。{{para|id=207-1536|style=reference}}
 - 造小屋学处：“*Chasamuṭṭhānaṃ, kiriyañca, kiriyākiriyañca*”（六[[samuṭṭhāna@十七特征]]，[[kiriya@十七特征]]，以及[[kiriyākiriya]]）。{{para|id=207-1397|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1145
-[3] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 360
-[4] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1320
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1330
-[7] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1334
-[8] vin6, Kaṅkhāvitaraṇī, Kuṭikārasikkhāpadavaṇṇanā, 1397
-[9] vin6, Kaṅkhāvitaraṇī, Jātarūpasikkhāpadavaṇṇanā, 1536
+{{ref}}
 
 ## 相关条目
 

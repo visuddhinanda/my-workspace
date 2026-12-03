@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 卡提那等起（kathinasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身语”与“身语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]第一条卡提那学处（长衣过限）命名。属于此[[samuṭṭhāna@十七特征]]的学处，都要身、语两门俱全才犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -32,14 +25,7 @@
 
 同类学处多以简写带过，并说明“作”的不同，如[[bhikkhunī]]不告而去学处：“*Samuṭṭhānādīni kathinasadisāni, idaṃ pana kiriyākiriyanti*”（[[samuṭṭhāna@十七特征]]等与卡提那相同，但此条是[[kiriyākiriya]]）{{para|id=207-2362|style=reference}}；[[bhikkhunī]]住处衣学处所说全同。{{para|id=207-2492|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[3] vin6, Kaṅkhāvitaraṇī, Anāpucchāpakkamanasikkhāpadavaṇṇanā, 2362
-[4] vin6, Kaṅkhāvitaraṇī, Āvasathacīvarasikkhāpadavaṇṇanā, 2492
-[5] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[6] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Kathinasamuṭṭhānaṃ, 1423, 1429–1431
+{{ref}}
 
 ## 相关条目
 

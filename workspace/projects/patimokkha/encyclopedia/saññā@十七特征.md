@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 想（saññā）是律学“十七特征”中的第十二项，按“想”把一切罪分为两类：[[saññāvimokkha]]与[[nosaññāvimokkha]]。前者是缺少“违越之想”就可以免罪的罪，后者是即使没有这种想也照样成立的罪。注释书说明，这一对是从“[[anāpatti@十七特征]]”一面来说的，与第十三项“心”从“犯”一面来说的“[[sacittaka@十七特征]]／[[acittaka@十七特征]]”相对应。
 
-## 目录
-
-- 词源与定义
-- 由想得脱
-- 非由想得脱
-- 想与心的关系
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -43,19 +35,7 @@
 
 《疑惑度脱》在每条学处末尾，把“想”这一项列在“作”之后、“心”之前。如第一[[pārājika]]：“*paṭhamapārājikasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ*”（[[paṭhamapārājikasamuṭṭhāna]]，[[kiriya@十七特征]]，[[saññāvimokkha]]，[[sacittaka@十七特征]]，[[lokavajja]]）。{{para|id=207-1336|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[4] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[5] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1146
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 361
-[7] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 362
-[8] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
-[9] Vinayavinicchaya-ṭīkā, Catutthapārājikakathāvaṇṇanā, 694
-[10] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[11] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 969
+{{ref}}
 
 ## 相关条目
 

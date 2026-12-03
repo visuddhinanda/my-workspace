@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 僧始终（saṅghādisesa）是七罪聚的第二聚，[[garukāpatti]]中仅次于[[pārājika]]的一类。犯者可以出罪，但从[[parivāsa]]、[[mānatta]]到出罪的每一步都必须由[[saṅgha]]来作，所以叫“僧始终”。[[bhikkhu]]有十三条，[[bhikkhunī]]有十七条。
 
-## 目录
-
-- 词源与定义
-- 条数与两类
-- 出罪的程序
-- 比库尼的马那达
-- 在罪的区分中的位置
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -45,18 +37,7 @@
 
 同一种妄语，依目的不同分属不同罪聚，僧始终位于[[pārājika]]之下、[[pācittiya]]之上：“*uttarimanussadhammārocanatthaṃ musā bhaṇantassa pārājikaṃ, amūlakena pārājikena anuddhaṃsanatthaṃ saṅghādiseso, saṅghādisesena anuddhaṃsanatthaṃ pācittiyaṃ*”（为宣称上人法而说妄语，犯[[pārājika]]；为以无根[[pārājika]]诽谤，犯僧始终；为以僧始终诽谤，犯[[pācittiya]]）。{{para|id=207-1598|style=reference}}
 
-## 参考文献
-
-[1] vin6, Pātimokkha, Saṅghādisesuddeso, 61
-[2] vin1, Pārājikapāḷi, Sukkavissaṭṭhisikkhāpadaṃ, 813
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 253
-[4] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1374
-[5] vin6, Kaṅkhāvitaraṇī, Saṅghādisesakaṇḍa (nigamana), 1427
-[6] vin6, Kaṅkhāvitaraṇī, Saṅghādisesakaṇḍa (nigamana), 1428
-[7] vin6, Kaṅkhāvitaraṇī, Saṅghādisesakaṇḍa (nigamana), 1429
-[8] vin6, Kaṅkhāvitaraṇī, Saṅghādisesakaṇḍa (nigamana), 1432
-[9] vin6, Kaṅkhāvitaraṇī, Bhikkhunī Saṅghādisesakaṇḍa (nigamana), 2241
-[10] vin6, Kaṅkhāvitaraṇī, Musāvādasikkhāpadavaṇṇanā, 1598
+{{ref}}
 
 ## 相关条目
 

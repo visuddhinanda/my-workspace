@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 做及未做（kiriyākiriya）是十七特征中“[[kiriyā@十七特征项]]”的第三类，指**既要作出某种行为、又要未作某件应作之事**才成立的罪，即“由[[kiriyākiriya]]而生起”（kiriyākiriyato samuṭṭhāti）。它与只由作为成立的“[[kiriya@十七特征]]”、只由不作为成立的“[[akiriya@十七特征]]”相对。
 
-## 目录
-
-- 定义
-- 根本律与义注
-- 戒条中的例子
-- 疑难：造小屋罪的归类
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -41,14 +34,7 @@
 
 造大寺学处也是做及未做。《除疑》说：“*Kiriyākiriyato hi idaṃ samuṭṭhāti*”（此〔罪〕实从做及未做而生起）。{{para|id=210-839|style=reference}}《精髓义灯》解释：“*vatthuno pana adesanāya kuṭikaraṇakiriyāya ca samuṭṭhānato kiriyākiriyato samuṭṭhātīti veditabbaṃ*”（应知，由于是从未指定地点〔之未做〕与造屋之做而生起，所以由[[kiriyākiriya]]而生起）。{{para|id=205-1271|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[3] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1145
-[4] vin1, Sāratthadīpanī-ṭīkā, 360, 1271
-[5] vin1, Vimativinodanī-ṭīkā, 418, 839
-[6] vin6, Kaṅkhāvitaraṇī, 1330, 1397, 1481, 1517, 1622, 1937, 2197, 2609
+{{ref}}
 
 ## 相关条目
 

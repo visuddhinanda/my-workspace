@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 过失（vajja）是律学“十七特征”中的第十四项，与第十五项“业”在论母中合称“罪过与业的区分”（vajjakammappabheda），按“过失”把一切罪分为两类：[[lokavajja]]与[[paṇṇattivajja]]。[[lokavajja]]是[[sacittaka@十七特征]]而犯时心必定是不善的罪，其余的都是[[paṇṇattivajja]]。
 
-## 目录
-
-- 词源与定义
-- 世间罪的判定
-- 判定以“知事”为准，不以“知制”为准
-- 根本律与义注中的对应名称
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -43,21 +35,7 @@ vajja 意为“应避免的、过失”。《疑惑度脱（Kaṅkhāvitaraṇī
 - [[paṇṇattivajja]]：第一卡提那学处“*acittakaṃ, paṇṇattivajjaṃ, kāyakammaṃ, vacīkammaṃ*”（[[acittaka@十七特征]]，[[paṇṇattivajja]]，[[kāyakamma@十七特征]]、[[vacīkamma@十七特征]]）。{{para|id=207-1455|style=reference}}
 - [[sacittaka@十七特征]]而仍是[[paṇṇattivajja]]：贼商学处“*saññāvimokkhaṃ, sacittakaṃ, paṇṇattivajjaṃ*”（[[saññāvimokkha]]，[[sacittaka@十七特征]]，[[paṇṇattivajja]]）{{para|id=207-1876|style=reference}}，可见“[[sacittaka@十七特征]]”不等于“[[lokavajja]]”，关键在心是否必定不善。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1332
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[4] vin6, Kaṅkhāvitaraṇī, Surāpānasikkhāpadavaṇṇanā, 1813
-[5] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[6] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1147
-[7] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Makkaṭivatthukathāvaṇṇanā, 117
-[8] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[9] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[10] Vinayavinicchaya-ṭīkā, Catutthapārājikakathāvaṇṇanā, 694
-[11] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 87
-[12] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[13] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Surāpānasikkhāpadavaṇṇanā, 1734
+{{ref}}
 
 ## 相关条目
 

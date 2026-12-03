@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 轻罪（lahukāpatti）是律学按轻重把罪分为两类时的“轻”的一类，与[[garukāpatti]]相对，指七罪聚中[[pārājika]]、[[saṅghādisesa]]以外的五聚：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。轻罪只要发露忏悔即可出罪。
 
-## 目录
-
-- 定义
-- 出罪方式
-- 同分罪
-- 轻与重的转换
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -28,15 +21,7 @@
 
 同一种行为，因所说内容不同，罪的轻重可以完全相反。《普端严·附随注》解释“说实话者”一偈：“*saccaṃ bhaṇanto garukaṃ āpajjati, sampajānamusāvāde pana musā bhāsato lahukāpatti hoti, abhūtārocane musā bhaṇanto garukaṃ āpajjati, bhūtārocane saccaṃ bhāsato lahukāpatti hotī*”（说实话者犯[[garukāpatti]]，而在故意妄语中说假话者犯轻罪；在宣说不实〔上人法〕中说假话者犯[[garukāpatti]]，在宣说真实〔上人法〕中说实话者犯轻罪）。{{para|id=142-499|style=reference}}
 
-## 参考文献
-
-[1] vin4, Samantapāsādikā (Cūḷavagga-aṭṭhakathā), Upālipañhākathā, 528
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 106
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādipañhāvaṇṇanā, 499
-[4] vin6, Kaṅkhāvitaraṇī, Nidānavaṇṇanā, 1251
-[5] vin6, Kaṅkhāvitaraṇī, Adhikaraṇasamathavaṇṇanā, 2151
-[6] vin8, Vinayavinicchaya-ṭīkā, Samathakkhandhakakathāvaṇṇanā, 3742
-[7] vin9, Uttaravinicchaya-ṭīkā, Ekuttaranayakathāvaṇṇanā, 4720
+{{ref}}
 
 ## 相关条目
 

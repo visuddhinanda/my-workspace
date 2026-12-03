@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 行道等起（addhānasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）之一，指由第一（身）、第三（身语）、第四（身心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪。它以“与[[bhikkhunī]]约定同行一段路”的学处为名，属于四等起（catusamuṭṭhāna）的一种。
 
-## 目录
-
-- 定义
-- 所属学处
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -33,16 +27,7 @@
 
 可见行道等起包含第一、第三两种[[acittaka@十七特征]]的[[samuṭṭhāna@十七特征]]，所以这一类学处在“心”一项都标作[[acittaka@十七特征]]。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Saṃvidhānasikkhāpadavaṇṇanā, 1709
-[3] vin6, Kaṅkhāvitaraṇī, Paṇītabhojanasikkhāpadavaṇṇanā, 1765
-[4] vin6, Kaṅkhāvitaraṇī, Pavāritasikkhāpadavaṇṇanā, 2520
-[5] vin5, Parivārapāḷi, Addhānasamuṭṭhānaṃ, 1458–1463
-[6] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Addhānasamuṭṭhānavaṇṇanā, 68
-[7] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[8] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 359
+{{ref}}
 
 ## 相关条目
 

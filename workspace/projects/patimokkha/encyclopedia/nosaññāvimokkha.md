@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 非由想得脱（nosaññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[saññāvimokkha]]相对：即使没有违越之想、不知自己在违越，也照样成犯，不能因此脱罪。它与“[[acittaka@十七特征]]”所指的罪相同。
 
-## 目录
-
-- 词源与定义
-- 与“无心”的关系
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -27,17 +21,7 @@
 
 羊毛学处：“*kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ, kāyakammaṃ*”（[[kiriya@十七特征]]，非由想得脱，[[acittaka@十七特征]]，[[paṇṇattivajja]]，[[kāyakamma@十七特征]]）。{{para|id=207-1529|style=reference}}告实学处：“*Bhūtārocanasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ*”（[[bhūtārocanasamuṭṭhāna]]，[[kiriya@十七特征]]，非由想得脱，[[acittaka@十七特征]]，[[paṇṇattivajja]]）。{{para|id=207-1626|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[2] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[3] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[4] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[5] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1146
-[6] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Dukavāravaṇṇanā, 111
-[7] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kathinasikkhāpadavaṇṇanā, 1230
-[9] vin9, Uttaravinicchaya-ṭīkā, Lakkhaṇakathāvaṇṇanā, 5026
+{{ref}}
 
 ## 相关条目
 

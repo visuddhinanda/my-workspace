@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 做媒等起（sañcarittasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指六种[[samuṭṭhāna@十七特征]]都能生起的罪，以[[saṅghādisesa]]第五条媒嫁学处命名。它是唯一的六[[samuṭṭhāna@十七特征]]：同一种罪，可以[[acittaka@十七特征]]地由身、由语、由身语犯，也可以[[sacittaka@十七特征]]地由这三门犯。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -30,14 +23,7 @@
 
 旧衣学处：“*Sañcarittasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ*”（做媒等起、[[kiriya@十七特征]]、[[nosaññāvimokkha]]、[[acittaka@十七特征]]、[[paṇṇattivajja]]）。{{para|id=207-1477|style=reference}}受衣学处：“*Sañcarittasamuṭṭhānaṃ, kiriyākiriyaṃ, sesaṃ catutthasadisamevāti*”（做媒等起、[[kiriyākiriya]]，其余与第四条相同）。{{para|id=207-1481|style=reference}}[[bhikkhunī]]第一弃粪学处则用简写：“*Samuṭṭhānādīni sañcarittasadisāni, idaṃ pana kiriyākiriyanti*”（[[samuṭṭhāna@十七特征]]等与媒嫁相同，但此条是[[kiriyākiriya]]）。{{para|id=207-2334|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Sañcarittasikkhāpadavaṇṇanā, 1393
-[3] vin6, Kaṅkhāvitaraṇī, Purāṇacīvarasikkhāpadavaṇṇanā, 1477
-[4] vin6, Kaṅkhāvitaraṇī, Cīvarappaṭiggahaṇasikkhāpadavaṇṇanā, 1481
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamauccārachaḍḍanasikkhāpadavaṇṇanā, 2334
-[6] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Sañcarittasamuṭṭhānaṃ, 1393, 1403, 1407
+{{ref}}
 
 ## 相关条目
 

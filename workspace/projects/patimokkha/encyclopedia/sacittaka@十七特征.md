@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 有心（sacittaka）是律学“十七特征”中第十三项“[[citta@十七特征]]”的两类之一，指**只能带着心**而犯的罪，也就是只由后三种有心的[[samuṭṭhāna@十七特征]]而生起的罪；与[[acittaka@十七特征]]相对。注释书在每条学处末尾标明其罪是有心还是[[acittaka@十七特征]]，用来判断不知情而作时是否成犯。
 
-## 目录
-
-- 词源与定义
-- 与六等起的关系
-- 与“由想得脱”的区别
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,17 +32,7 @@ sacittaka 由 sa-（具有）+ citta（心）+ -ka 构成，字面义为“有�
 - 第一[[pārājika]]：“*paṭhamapārājikasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ, kāyakammaṃ, akusalacittaṃ, dvivedananti*”（[[paṭhamapārājikasamuṭṭhāna]]，[[kiriya@十七特征]]，[[saññāvimokkha]]，有心，[[lokavajja]]，[[kāyakamma@十七特征]]，不善心，[[dvivedana]]）。{{para|id=207-1336|style=reference}}《疑惑度脱新复注》解释此处为何是有心：“*Methunacitteneva naṃ āpajjati, na vinā cittenāti sacittakaṃ*”（只以淫欲心而犯，没有心就[[anāpatti@十七特征]]，所以是有心的）。{{para|id=212-921|style=reference}}
 - 贼商学处：“*Theyyasatthasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, paṇṇattivajjaṃ*”（[[theyyasatthasamuṭṭhāna]]，[[kiriya@十七特征]]，[[saññāvimokkha]]，有心，[[paṇṇattivajja]]）。{{para|id=207-1876|style=reference}}可见有心的罪也可以是[[paṇṇattivajja]]，不一定是[[lokavajja]]。
 
-## 参考文献
-
-[1] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1147
-[2] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 361
-[3] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 362
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[7] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[8] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 85
-[9] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
+{{ref}}
 
 ## 相关条目
 

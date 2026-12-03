@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 两方制定（ubhatopaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]两方都制定的学处，与“[[ekatopaññatti]]”相对。它与[[sādhāraṇapaññatti]]意思一样，只是着眼点不同。
 
-## 目录
-
-- 定义
-- 根本律中的用法
-- 与共通制定同义
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -23,12 +17,7 @@
 
 《疑惑度脱》据此说两对“*atthato ekaṃ*”（意思一样）{{para|id=207-1324|style=reference}}，因此在学处分析中不另标两方制定，只标[[sādhāraṇapaññatti]]。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[2] vin5, Parivārapāḷi, Katthapaññattivāro · Pārājikakaṇḍaṃ, 9
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Paññattivāravaṇṇanā, 12
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
+{{ref}}
 
 ## 相关条目
 

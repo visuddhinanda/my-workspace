@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 第一巴拉基咖等起（paṭhamapārājikasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身与心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以最先制定的第一[[pārājika]]（淫戒）命名。凡属此[[samuṭṭhāna@十七特征]]的学处，都只能以身、并且带着心而犯，不能以语犯。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -28,13 +21,7 @@
 
 其余同类学处以简写带过，例如泄精学处：“*Samuṭṭhānādīni paṭhamapārājike vuttasadisānevāti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]所说相同）{{para|id=207-1375|style=reference}}；打[[bhikkhu]]学处：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana dukkhavedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条只有苦受）。{{para|id=207-1909|style=reference}}[[bhikkhunī]]独往村落学处则说明其不同之处：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana paṇṇattivajjaṃ, ticittaṃ, tivedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条是[[paṇṇattivajja]]、[[ticitta]]、[[tivedana]]）。{{para|id=207-2209|style=reference}}可见同一[[samuṭṭhāna@十七特征]]之下，罪过、心、受等其余属性仍可不同。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329, 1336
-[2] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1375
-[3] vin6, Kaṅkhāvitaraṇī, Pahārasikkhāpadavaṇṇanā, 1909
-[4] vin6, Kaṅkhāvitaraṇī, Ekagāmantaragamanasikkhāpadavaṇṇanā, 2209
-[5] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Paṭhamapārājikasamuṭṭhānaṃ, 1361, 1364, 1367, 1368
+{{ref}}
 
 ## 相关条目
 

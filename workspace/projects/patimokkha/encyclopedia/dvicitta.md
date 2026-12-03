@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 二心（dvicitta）是《疑惑度脱》在学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪只以善心或无记心犯，不以不善心犯。在《疑惑度脱》中只用于告实学处（向未受具足戒者说上人法的实情），与[[ticitta]]、一心（akusalacittaṃ）相对。
 
-## 目录
-
-- 定义
-- 唯一的用例：告实学处
-- 为什么不算不善心：复注的两种解释
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -25,13 +19,7 @@
 
 《精髓义灯（Sāratthadīpanī-ṭīkā）》给出两种解释。其一是只就圣者而言：“*ukkaṭṭhaparicchedena ariyapuggale eva sandhāya ‘‘kusalābyākatacittehi dvicittan’’ti vuttaṃ*”（以最高的界限，只就圣者而说“依善、无记心为二心”）。其二是为了与“[[dvivedana]]”相配：“*Idha dukkhavedanāya abhāvato ‘‘dvivedanan’’ti imassa anurūpaṃ katvā dvicittan ti idaṃ vuttanti evaṃ vā ettha adhippāyo gahetabbo*”（或者，此处因为没有苦受而说“[[dvivedana]]”，为了与之相配才说“二心”，也可以这样理解）。{{para|id=206-55|style=reference}}《疑惑度脱新复注》的说法相同：“*Kusalābyākatacittehi dvicittan’’ti idaṃ ukkaṭṭhaparicchedena ariyapuggaleyeva sandhāya vuttaṃ*”（“依善、无记心为二心”，这是以最高的界限只就圣者而说的）。{{para|id=212-1497|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[2] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[3] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Bhūtārocanasikkhāpadavaṇṇanā, 1497
-[4] vin2, Sāratthadīpanī-ṭīkā, Bhūtārocanasikkhāpadavaṇṇanā, 55
-[5] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1527
+{{ref}}
 
 ## 相关条目
 

@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 罪种分类（āpattibheda）指同一条学处之下，按加行的阶段、对象、所用之物、想（认知）的不同，分别成立哪一级罪的区分。它是律学“十七特征”中第六项“[[āpatti@十七特征]]”的实际内容：注释书在每条学处里由轻到重列出各种情形所犯的罪，并以“这里的罪种分类就是这些”收尾。
 
-## 目录
-
-- 词源与定义
-- 区分的依据
-- 戒条中的写法
-- 没有罪种分类的学处
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -38,19 +31,7 @@
 
 《疑惑度脱》在[[bhikkhunī]][[pācittiya]]拍打学处中声明，此后凡没有罪种分类处就不再提：“*purimanayeneva sāṇattikaṃ, āpattibhedo natthi. Ito paraṃ pana yattha natthi, tattha avatvāva gamissāma*”（按前述方法是[[sāṇattika]]，没有罪种分类。从此以后，凡没有的地方，就不说而略过）。{{para|id=207-2314|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[3] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[4] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[5] vin6, Kaṅkhāvitaraṇī, Suttaviññattisikkhāpadavaṇṇanā, 1572
-[6] vin6, Kaṅkhāvitaraṇī, Uyyodhikasikkhāpadavaṇṇanā, 1807
-[7] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2030
-[8] vin6, Kaṅkhāvitaraṇī, Talaghātakasikkhāpadavaṇṇanā, 2314
-[9] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[10] vin1, Samantapāsādikā, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 2057
-[11] vin2, Samantapāsādikā, Dutiyapavāraṇasikkhāpadavaṇṇanā, 398
+{{ref}}
 
 ## 相关条目
 

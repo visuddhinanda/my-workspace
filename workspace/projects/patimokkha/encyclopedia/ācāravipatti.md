@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 行失坏（ācāravipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]、[[saṅghādisesa]]以外的五类罪：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。《疑惑度脱》指出，两部波罗提木叉中除[[pārājika]]、[[saṅghādisesa]]外，其余的罪都属行失坏，因此从[[nissaggiyapācittiya]]起不再逐条标注。
 
-## 目录
-
-- 定义
-- 根本律中的用法
-- 不定法的两属
-- 《疑惑度脱》中的总结
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -30,17 +23,7 @@
 
 《疑惑度脱》在[[nissaggiyapācittiya]]第一条中标出行失坏，并说此后各条同此：“*Ācāravipatti , yathā ca idaṃ , evaṃ ito parānipi*”（行失坏；如这一条，此后各条也是如此）。{{para|id=207-1455|style=reference}}《疑惑度脱新复注》解释：“*yathā idaṃ atirekacīvaradhāraṇasikkhāpadaṃ ācāravipatti , evaṃ ito parānipi sikkhāpadāni ācāravipattiyevāti attho*”（意思是：如这条持长衣学处是行失坏，此后的学处也都是行失坏）。{{para|id=212-1227|style=reference}}
 
-## 参考文献
-
-[1] vin3, Vinayapiṭaka (Mahāvagga), Pavāraṇāṭhapanaṃ, 1413
-[2] vin5, Parivārapāḷi, Katthapaññattivāro · Aniyatakaṇḍaṃ, 105
-[3] vin5, Parivārapāḷi, Catuvipatti, 2279–2281
-[4] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Codanādipucchāvissajjanāvaṇṇanā, 309
-[5] vin1, Sāratthadīpanī-ṭīkā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā, 1295
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamāniyatasikkhāpadavaṇṇanā, 1438
-[7] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[9] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kathinasikkhāpadavaṇṇanā, 1227
+{{ref}}
 
 ## 相关条目
 

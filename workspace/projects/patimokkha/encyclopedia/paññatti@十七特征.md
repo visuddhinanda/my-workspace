@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 制定（paññatti）在律学“十七特征”中指佛陀为[[bhikkhu]]、[[bhikkhunī]]制定学处的行为及其所立的条文。第四要素“[[paññattividhi@十七特征]]”就是以它为核心，把一切学处的制定分为九种：制定、[[anupaññatti]]、[[anuppannapaññatti]]、[[sabbatthapaññatti]]、[[padesapaññatti]]、[[sādhāraṇapaññatti]]、[[asādhāraṇapaññatti]]、[[ekatopaññatti]]、[[ubhatopaññatti]]。《疑惑度脱》在每条学处末尾都要说明该学处属于哪几种制定。
 
-## 目录
-
-- 词源与定义
-- 九种制定
-- 制定与补充条款
-- 九种可以归并
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -45,17 +37,7 @@ paññatti 源自 paññāpeti（使知、宣布、制定），本义是“使�
 
 《疑惑度脱》在每条学处末尾，紧接“制于某地、因某人、于某事”之后，说明[[anupaññatti]]与共通与否。例如第四[[pārājika]]：“*aññatra adhimānā ti ayamettha anupaññatti, sādhāraṇapaññatti*”（“除增上慢外”是这里的[[anupaññatti]]；是[[sādhāraṇapaññatti]]）。{{para|id=207-1366|style=reference}}第一[[pārājika]]则说明其共通的理由：“*yā pana bhikkhunī chandaso methunaṃ dhammaṃ paṭiseveyyā ti evaṃ bhikkhunīnampi paññattito sādhāraṇapaññatti*”（因为也对[[bhikkhunī]]制定了“任何[[bhikkhunī]]自愿行淫法者”，所以是[[sādhāraṇapaññatti]]）。{{para|id=207-1335|style=reference}}《疑惑度脱旧复注》说法相同：“*yaṃ yaṃ sādhāraṇaṃ, taṃ taṃ bhikkhuṃ ārabbha uppanne eva vatthusmiṃ yā pana bhikkhunī chandaso methunaṃ dhamman tiādinā nayena bhikkhunīnampi paññattaṃ*”（凡是共通的，都是在因[[bhikkhu]]而起的事上，以“任何[[bhikkhunī]]自愿行淫法”等方式，也对[[bhikkhunī]]制定）。{{para|id=212-43|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Katthapaññattivāro · Pārājikakaṇḍaṃ, 9
-[2] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Paññattivāravaṇṇanā, 11
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[6] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[7] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 43
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[9] Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4142
+{{ref}}
 
 ## 相关条目
 

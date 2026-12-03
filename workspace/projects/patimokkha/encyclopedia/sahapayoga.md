@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 自作加行（sahapayoga）是与[[pubbapayoga]]（pubbapayoga，前加行）相对的加行术语，指与罪行本身同时进行的加行。它有两种用法：在第二[[pārājika]]的“前加行五法”中，指亲手移动财物或侵占田地等而成立的偷盗；在[[āpattibheda]]中，指预备阶段结束、正式施工之后的各个加行。
 
-## 目录
-
-- 定义
-- 前加行五法中的自作加行
-- 自作加行与放弃努力
-- 造小屋学处中的自作加行
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -28,15 +21,7 @@
 
 在[[āpattibheda]]的用法里，自作加行指预备阶段之后的施工。《普端严（Samantapāsādikā）》说，砌好基座之前是前加行，“*tato paṭṭhāya sahapayogo nāma*”（从此以后叫作自作加行）；此后“*Evaṃ yaṃ yaṃ upakaraṇaṃ yojeti, sabbattha payoge payoge dukkaṭaṃ*”（如此每安装一件材料，处处每一加行都犯[[dukkaṭa]]）。{{para|id=138-2276|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1347
-[2] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 939
-[3] vin1, Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā, 2276
-[4] vin1, Sāratthadīpanī-ṭīkā, Pañcavīsatiavahārakathāvaṇṇanā, 477
-[5] vin1, Sāratthadīpanī-ṭīkā, Khettaṭṭhakathāvaṇṇanā, 547
-[6] vin1, Vimativinodanī-ṭīkā, Pañcavīsatiavahārakathāvaṇṇanā, 486
-[7] vin8, Vinayavinicchaya-ṭīkā, Dutiyapārājikakathāvaṇṇanā, 301
+{{ref}}
 
 ## 相关条目
 

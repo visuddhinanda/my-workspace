@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 双重等起（dvisamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由两种[[samuṭṭhāna@十七特征]]生起的罪。两种[[samuṭṭhāna@十七特征]]的搭配是固定的，共有五种组合，每种各有一个[[samuṭṭhāna@十七特征]]名：羊毛、句法、卡提那、贼商、贼女[[upasampadā]]。
 
-## 目录
-
-- 定义
-- 五种组合
-- 各组所属的学处
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -37,11 +31,7 @@
 
 [[corivuṭṭhāpanasamuṭṭhāna]]只有一条学处。《上抉择复注》说：“*Corivuṭṭhāpanampi cāti vācācittato, kāyavācācittato cāti dvīhi samuṭṭhitaṃ corivuṭṭhāpanasikkhāpadañca*”（贼女[[upasampadā]]学处，由语心、身语心两种生起），并说这类[[samuṭṭhāna@十七特征]]“*Asambhinnan ti kenaci aññena sikkhāpadena asammissasamuṭṭhānaṃ*”（不混同：[[samuṭṭhāna@十七特征]]不与其他任何学处相混）。{{para|id=201-4696|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1327, 1329, 1331
-[2] Uttaravinicchaya, Samuṭṭhānasīsakathā, 11233–11237, 11442, 11455–11456
-[3] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4621, 4626, 4696
+{{ref}}
 
 ## 相关条目
 

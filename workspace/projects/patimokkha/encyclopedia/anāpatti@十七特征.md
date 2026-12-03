@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 不犯（anāpatti）是律学“十七特征”的第七项，指虽有与学处相关的行为，却不构成罪的情形，如不知、无意、疯狂者、[[ādikammika]]等。《疑惑度脱》在每条学处中都列出该学处的不犯情形；到众学法时更明说：其余各项可以省略，唯独不犯与[[aṅga@十七特征]]在一切学处都必须说明。
 
-## 目录
-
-- 词源与定义
-- 第一巴拉基咖的不犯
-- 各学处的不犯
-- 始作俑者
-- 根本律中的不犯
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -41,16 +33,7 @@ anāpatti 由否定前缀 an- 加 āpatti（罪）构成，意为“不成罪”
 
 《附随》在《一法》中，把罪与不犯并列为应知的对象：“*Āpattikarā dhammā jānitabbā. Anāpattikarā dhammā jānitabbā. Āpatti jānitabbā. Anāpatti jānitabbā*”（应知使成罪之法，应知使不成罪之法，应知罪，应知不犯）。{{para|id=217-1936|style=reference}}第六要素“罪”与第七要素“不犯”成对出现，正对应这一组。
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Padabhājanīyavaṇṇanā, 1138
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[6] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2030
-[7] vin6, Kaṅkhāvitaraṇī, Talaghātakasikkhāpadavaṇṇanā, 2314
-[8] Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4143
+{{ref}}
 
 ## 相关条目
 

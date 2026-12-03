@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 语业（vacīkamma）在律学“十七特征”中，是第十五项“[[kamma@十七特征]]”的一类，指**经由语门而犯**的罪；与“[[kāyakamma@十七特征]]”相对。两门都能犯的罪，则[[kāyakamma@十七特征]]、语业并举。这里的“业”是对罪的归类，说明罪从哪一门成立；该说而没有说所成立的罪，也可归为语业。
 
-## 目录
-
-- 词源与定义
-- 语门与意门
-- 戒条中的套用
-- 复注：不说也是语业
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -40,18 +33,7 @@ vacīkamma 由 vacī（语）与 kamma（业）组成。《疑惑度脱（Kaṅk
 
 同书在《净施学处释》中说：“*Ettha paribhogena kāyakammaṃ*”（这里因受用而是[[kāyakamma@十七特征]]）；“*Apaccuddharaṇena vacīkammaṃ*”（因不舍回而是语业）。{{para|id=212-481|style=reference}}舍回净施要用言语，没有说出舍回，就归为语业。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1321
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1332
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[4] vin6, Kaṅkhāvitaraṇī, Duṭṭhullavācāsikkhāpadavaṇṇanā, 1383
-[5] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[6] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[7] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[8] vin9, Uttaravinicchaya-ṭīkā, Lakkhaṇakathāvaṇṇanā, 5031
-[9] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapavāraṇāsikkhāpadavaṇṇanā, 396
-[10] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Vikappanasikkhāpadavaṇṇanā, 481
+{{ref}}
 
 ## 相关条目
 

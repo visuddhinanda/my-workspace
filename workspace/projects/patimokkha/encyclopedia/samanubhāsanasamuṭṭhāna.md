@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 劝谏等起（samanubhāsanasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身语心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以[[saṅgha]]三次劝谏而不舍才成犯的那类学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，必须同时有身、语与心才犯。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -30,14 +23,7 @@
 
 [[samuṭṭhāna@十七特征]]名只表示生起方式相同，并不表示该学处也要经过劝谏。如不与欲而去学处：“*Samanubhāsanasamuṭṭhānaṃ, kiriyākiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ*”（劝谏等起、[[kiriyākiriya]]、[[saññāvimokkha]]、[[sacittaka@十七特征]]、[[lokavajja]]）{{para|id=207-1937|style=reference}}；[[bhikkhunī]]八事学处的套用也以劝谏等起开头。{{para|id=207-2183|style=reference}}[[bhikkhunī]]哭泣学处用简写，并说明其“作”与破僧学处不同：“*Samuṭṭhānādīni samanubhāsanasadisāni, idaṃ pana kiriyamevāti*”（[[samuṭṭhāna@十七特征]]等与劝谏相同，但此条只是[[kiriya@十七特征]]）。{{para|id=207-2382|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Saṅghabhedasikkhāpadavaṇṇanā, 1412
-[3] vin6, Kaṅkhāvitaraṇī, Chandaṃadatvāgamanasikkhāpadavaṇṇanā, 1937
-[4] vin6, Kaṅkhāvitaraṇī, Aṭṭhavatthukāsikkhāpadavaṇṇanā, 2183
-[5] vin6, Kaṅkhāvitaraṇī, Rodanasikkhāpadavaṇṇanā, 2382
-[6] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Samanubhāsanāsamuṭṭhānaṃ, 1409, 1411, 1418, 1419
+{{ref}}
 
 ## 相关条目
 

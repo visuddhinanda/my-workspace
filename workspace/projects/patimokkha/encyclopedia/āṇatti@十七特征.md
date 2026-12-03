@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 命令（āṇatti）是律学“十七特征”的第五项，指[[bhikkhu]]命令他人去做某事。这一项要判断的是：一条学处的罪，是否也会因为命令别人去做而成立。会因命令而犯的学处称为“[[sāṇattika]]”，只有亲自去做才犯的称为“[[anāṇattika]]”。《疑惑度脱》在每条学处末尾都要标明是哪一种。
 
-## 目录
-
-- 词源与定义
-- 有命令与非命令
-- 非命令的学处里命令者的罪
-- 命令与语业
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -32,18 +25,7 @@
 
 命令通常要借语言下达，所以“[[sāṇattika]]”学处多半也涉及[[vacīkamma@十七特征]]。《疑惑度脱新复注》以掘地学处为例：“*Sayaṃ pathavikhaṇane kāyena, pare āṇāpetvā khaṇāpane vācāya ca āpattisambhavato*”（自己掘地以身犯，命令他人去掘则以语犯）。{{para|id=212-912|style=reference}}这说明第五项命令与第十五项业互相关联。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[3] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[4] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[5] vin6, Kaṅkhāvitaraṇī, Purāṇacīvarasikkhāpadavaṇṇanā, 1477
-[6] vin6, Kaṅkhāvitaraṇī, Talaghātakasikkhāpadavaṇṇanā, 2314
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 912
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Talaghātakasikkhāpadavaṇṇanā, 2199
-[9] Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4144
-[10] Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4145
+{{ref}}
 
 ## 相关条目
 

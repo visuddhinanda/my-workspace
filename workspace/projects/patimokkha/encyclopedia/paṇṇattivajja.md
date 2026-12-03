@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 制定罪（paṇṇattivajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[lokavajja]]相对：凡不属于[[lokavajja]]的罪，都是制定罪。这类行为本身未必为世人所非，是因为佛陀制定了学处才成为应当避免的；[[sacittaka@十七特征]]而犯时，心不一定是不善的。
 
-## 目录
-
-- 词源与定义
-- 有心而仍属制定罪
-- 知道有生物也可能是制定罪
-- 不知而犯不障天界与解脱
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -43,22 +35,7 @@
 
 这与[[lokavajja]]总配“不善心”形成对照：制定罪的心可以是善、不善或无记。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1332
-[2] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[3] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[4] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[5] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Samuṭṭhānavinicchayavaṇṇanā, 659
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 914
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Sappāṇakasikkhāpadavaṇṇanā, 1777
-[8] vin2, Sāratthadīpanī-ṭīkā, Sappāṇakasikkhāpadavaṇṇanā, 141
-[9] vin2, Sāratthadīpanī-ṭīkā, Chattupāhanavaggavaṇṇanā, 702
-[10] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[11] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1728
-[12] vin8, Vinayavinicchaya-ṭīkā, Bhikkhunivibhaṅgo · Pācittiyakathāvaṇṇanā, 3135
-[13] vin2, Pācityādiyojanā, Samathakkhandhakaṃ · Adhikaraṇakathā, 2012
-[14] vin2, Pācityādiyojanā, Ekuttarikanayo · Ekakavāravaṇṇanā, 2510
+{{ref}}
 
 ## 相关条目
 

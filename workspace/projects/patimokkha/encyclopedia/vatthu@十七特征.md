@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 事（vatthu）是律学“十七特征”的第三项，指引发制戒的那件**违犯之事**，即始作者所做的越轨行为。分析每条学处时，注释书依次说明制戒地（因缘）、针对的人，再说明是因哪件事而制定。
 
-## 目录
-
-- 词源与定义
-- 根本律中的来源
-- 戒条中的套用
-- 与其他意义的区别
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -32,19 +25,7 @@ vatthu 一般义为“事、物、基础、处所”，在律中用法很多。�
 
 同一个 vatthu，在律中还常指“处所、地基”。如造小屋学处“*Idañhi vatthuṃ desāpetvā pamāṇātikkantaṃ vā karoto kiriyato samuṭṭhāti*”（请人指定地基而造得超过尺寸，[[kiriya@十七特征]]而生起）{{para|id=207-1397|style=reference}}，这里的 vatthu 是造屋的地基，与十七特征中“违犯之事”的 vatthu 完全不同。同一段落开头又有“*Āḷaviyaṃ āḷavike bhikkhū ārabbha saññācikāya kuṭikaraṇavatthusmiṃ paññattaṃ*”（在阿拉威，针对阿拉威[[bhikkhu]]，于自行乞求造小屋一事中制定）{{para|id=207-1397|style=reference}}，这里才是十七特征意义上的事。两义在同一条注释中并存，翻译时需要区分。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1318
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[5] vin6, Kaṅkhāvitaraṇī, Kāyasaṃsaggasikkhāpadavaṇṇanā, 1379
-[6] vin6, Kaṅkhāvitaraṇī, Kuṭikārasikkhāpadavaṇṇanā, 1397
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[8] vin5, Parivārapāḷi, Katthapaññattivāro, 9
-[9] vin5, Parivārapāḷi, Katthapaññattivāro, 43
-[10] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12870
-[11] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12871
+{{ref}}
 
 ## 相关条目
 

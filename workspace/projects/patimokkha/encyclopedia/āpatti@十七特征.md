@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 罪（āpatti）是律学“十七特征”的第六项。在这个分析里，“罪”不是泛指犯戒，而是**罪的区分（āpattibheda）**：同一条学处之下，依前加行等阶段、对象、想的不同，各犯哪一级罪。《疑惑度脱》在每条学处中把这些情况由轻到重列出，并以“这里的罪的区分就是这些”收尾。
 
-## 目录
-
-- 词源与定义
-- 为什么“罪”指罪的区分
-- 区分的方式
-- 没有区分的学处
-- 根本律的罪类
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,17 +31,7 @@
 
 “依罪作区分”的思路，在根本律中已有基础。《附随》在《一法》中列出多种应知的罪类：“*Lahukā āpatti jānitabbā. Garukā āpatti jānitabbā*”（应知[[lahukāpatti]]，应知[[garukāpatti]]）；“*Sāvasesā āpatti jānitabbā. Anavasesā āpatti jānitabbā*”（应知有余罪，应知无余罪）。{{para|id=217-1936|style=reference}}《疑惑度脱》的第六要素，则是把这类区分具体落实到每一条学处。
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[5] vin6, Kaṅkhāvitaraṇī, Suttaviññattisikkhāpadavaṇṇanā, 1572
-[6] vin6, Kaṅkhāvitaraṇī, Uyyodhikasikkhāpadavaṇṇanā, 1807
-[7] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2030
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[9] Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4143
+{{ref}}
 
 ## 相关条目
 

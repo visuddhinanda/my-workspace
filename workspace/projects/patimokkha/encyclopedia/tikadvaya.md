@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 两组三法（tikadvaya）是《疑惑度脱》论母偈中对十七特征最后两项的合称，即[[kusalattika@十七特征]]与[[vedanāttika@十七特征]]：前者看犯罪时的心是善、不善还是无记，后者看犯罪时的受是乐、苦还是舍。
 
-## 目录
-
-- 出处与定义
-- 为什么要列出两组三法
-- 在十七特征中的位置
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 出处与定义
 
@@ -23,13 +17,7 @@
 
 两组三法是十七特征的最后两项。《疑惑度脱》说：“*idaṃ nidānādivedanāttikapariyosānaṃ sattarasappakāraṃ lakkhaṇaṃ jānitvā yojeyya medhāvī*”（智者知道这从因缘开始、以[[vedanāttika@十七特征]]结束的十七种特相后，应加以套用）。{{para|id=207-1334|style=reference}}在每条学处末尾的套用中，两组三法列在最后，如第一卡提那学处的“*ticittaṃ, tivedananti*”（[[ticitta]]，[[tivedana]]）。{{para|id=207-1455|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1321
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1334
-[4] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[5] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
+{{ref}}
 
 ## 相关条目
 

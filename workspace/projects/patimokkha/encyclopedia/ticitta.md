@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 三心（ticitta）是《疑惑度脱》在每条学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪善心、不善心、无记心三种心都可能犯。与之相对的是[[dvicitta]]与一心（只以不善心犯，原文写作 akusalacittaṃ）。
 
-## 目录
-
-- 定义
-- 三种心各指什么
-- 阿拉汉也会犯：无记心的解释
-- 无心之罪也称三心
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -41,20 +33,7 @@
 
 《律抉择复注》以有虫水学处与杀生学处对比，显示三心与[[paṇṇattivajja]]相连：“*Taṃ lokavajjaṃ, idaṃ paṇṇattivajjaṃ. Taṃ akusalacittaṃ, idaṃ ticittaṃ*”（那是[[lokavajja]]，这是[[paṇṇattivajja]]；那是不善心，这是三心）。{{para|id=201-1728|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[2] vin6, Kaṅkhāvitaraṇī, Sañcarittasikkhāpadavaṇṇanā, 1393
-[3] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[4] vin6, Kaṅkhāvitaraṇī, Theyyasatthasikkhāpadavaṇṇanā, 1876
-[5] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Sappāṇakasikkhāpadavaṇṇanā, 1574
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Ukkhittasambhogasikkhāpadavaṇṇanā, 1805
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Corivuṭṭhāpikāsikkhāpadavaṇṇanā, 2109
-[9] vin2, Sāratthadīpanī-ṭīkā, Ukkhittasambhogasikkhāpadavaṇṇanā, 419
-[10] vin2, Vimativinodanī-ṭīkā, Bhikkhunīvibhaṅga · Dutiyasaṅghādisesavaṇṇanā, 1691
-[11] vin8, Vinayavinicchaya-ṭīkā, Nissaggiyakathāvaṇṇanā, 1115
-[12] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1728
+{{ref}}
 
 ## 相关条目
 

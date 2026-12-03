@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 支分（aṅga）是律学“十七特征”的第九项，指构成某一罪的必要条件。《疑惑度脱》在每条学处末尾列出若干支分，所有支分都具备时才犯该学处的罪，缺任何一支就不成立该罪。
 
-## 目录
-
-- 词源与定义
-- 戒条中的套用
-- 支分与不犯、失坏
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -34,17 +28,7 @@ aṅga 本义为“肢体、部分”，引申为“成分、因素”。
 
 众学法各条的其他要素多半相同，《疑惑度脱》统一交代，只有[[anāpatti@十七特征]]与支分须逐条说明：“*Anāpattimattaṃ pana aṅgañca sabbattha vattabbaṃ*”（但[[anāpatti@十七特征]]与支分须在每一处说明）。{{para|id=207-2030|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[3] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1375
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamāniyatasikkhāpadavaṇṇanā, 1438
-[5] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[6] vin6, Kaṅkhāvitaraṇī, Pathavīkhaṇanasikkhāpadavaṇṇanā, 1634
-[7] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2030
-[8] Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 83
-[9] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 898
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 巴吉帝亚（pācittiya）是律藏七罪聚中的第四聚，属于须向[[bhikkhu]]发露忏悔即可出罪的[[lahukāpatti]]；在波罗提木叉里分为须先舍出物品的[[nissaggiyapācittiya]]（nissaggiya pācittiya）与单纯的巴吉帝亚（suddha pācittiya）两类。《疑惑度脱》对每条学处标注罪名时，“巴吉帝亚”是出现最多的罪名之一。
 
-## 目录
-
-- 词源与定义
-- 在七罪聚中的位置
-- 《疑惑度脱》中的用法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -31,16 +25,7 @@
 
 **三想巴吉帝亚。** 许多学处以“三想巴吉帝亚”（tikapācittiya）概括：实为该对象时，无论作该对象想、怀疑或作非该对象想，都犯巴吉帝亚。例如乞线学处：“*Tikapācittiyaṃ, avāyāpite vāyāpitasaññino vematikassa vā dukkaṭaṃ*”（三想皆巴吉帝亚；未让人织而作已织想或[[vematika]]，犯[[dukkaṭa]]）。{{para|id=207-1572|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Pārājikādiāpatti, 2376–2378
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 250, 257
-[3] vin3, Mahāvaggapāḷi, Pavāraṇākkhandhaka, 1413
-[4] vin4, Samantapāsādikā (Cūḷavagga-aṭṭhakathā), Upālipañhākathā, 528
-[5] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[6] vin6, Kaṅkhāvitaraṇī, Suttaviññattisikkhāpadavaṇṇanā, 1572
-[7] vin6, Kaṅkhāvitaraṇī, Musāvādasikkhāpadavaṇṇanā, 1597
-[8] vin6, Kaṅkhāvitaraṇī, Uyyodhikasikkhāpadavaṇṇanā, 1807
+{{ref}}
 
 ## 相关条目
 

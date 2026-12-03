@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 等起（samuṭṭhāna）在律学“十七特征”中指罪生起的途径，共六种：身、语、身语、身心、语心、身语心。前三种不带心，后三种带心。一切罪都由其中一种或几种等起而生起。各罪按等起怎样组合来分类，属于“[[samuṭṭhānavidhi@十七特征]]”一条。
 
-## 目录
-
-- 词源与定义
-- 根本律中的六种等起
-- 一支、二支、三支
-- 有心与无心
-- 罪的等起，而非学处的等起
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -37,16 +29,7 @@ samuṭṭhāna 由 saṃ- 与 uṭṭhāna（起来）组成，本义为“生�
 
 这六种虽然也叫“学处的等起”，严格说来却属于罪。《疑惑度脱》在第一[[pārājika]]末尾指出：“*imāni ca samuṭṭhānādīni nāma āpattiyā honti, na sikkhāpadassa*”（这些等起等属于罪，而不属于学处）。{{para|id=207-1336|style=reference}}《疑惑度脱新复注》说明为什么仍叫“学处的等起”：“*Etāni hi kiñcāpi āpattiyā samuṭṭhānāni, na sikkhāpadassa, vohārasukhatthaṃ panevaṃ vuccantīti*”（这些虽然是罪的等起，而不是学处的，但为了称呼方便才这样说）。{{para|id=212-910|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Katipucchāvāro, 1521
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[5] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 898
-[6] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 910
-[7] Uttaravinicchayo, Samuṭṭhānasīsakathā, 11225
-[8] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4618
+{{ref}}
 
 ## 相关条目
 

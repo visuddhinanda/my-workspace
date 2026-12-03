@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 尼萨耆巴吉帝亚（nissaggiyapācittiya，舍堕）是[[pācittiya]]中的一类：犯者所得的不如法之物先要“舍出”（nissajjana），然后才能忏悔出罪。舍与悔两步相连，所以叫“应舍的[[pācittiya]]”。[[bhikkhu]]、[[bhikkhunī]]各有三十条，多与衣、钵、金银、卧具等物有关。
 
-## 目录
-
-- 词源与定义
-- 舍出与忏悔的程序
-- 成立的时点
-- 金银的特例
-- 条数
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -37,15 +29,7 @@
 
 [[bhikkhunī]]也是三十条，但组成不同：“*Uddiṭṭhā kho ayyāyo tiṃsa nissaggiyā pācittiyā dhammāti bhikkhū ārabbha paññattā sādhāraṇā aṭṭhārasa, asādhāraṇā dvādasāti evaṃ tiṃsa*”（“诸尊尼，三十尼萨耆巴吉帝亚法已诵出”：因[[bhikkhu]]而制定、〔与[[bhikkhunī]]〕共通的十八条，不共的十二条，合为三十条）。{{para|id=207-2299|style=reference}}
 
-## 参考文献
-
-[1] vin6, Pātimokkha, Nissaggiyapācittiyā, 138
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 256
-[3] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1453
-[4] vin6, Kaṅkhāvitaraṇī, Rājasikkhāpadavaṇṇanā, 1503
-[5] vin6, Kaṅkhāvitaraṇī, Kosiyasikkhāpadavaṇṇanā, 1509
-[6] vin6, Kaṅkhāvitaraṇī, Jātarūpasikkhāpadavaṇṇanā, 1535
-[7] vin6, Kaṅkhāvitaraṇī, Lahupāvuraṇasikkhāpadavaṇṇanā, 2299
+{{ref}}
 
 ## 相关条目
 

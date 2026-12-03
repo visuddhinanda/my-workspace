@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 制戒方式（paññattividhi）是律学“十七特征”的第四项，指一条学处**以何种方式制定**。注释书把制定方式分为九种，分析每条学处时说明它属于哪几种，如是否有[[anupaññatti]]、是否只适用于某一区域、是否[[bhikkhu]]与[[bhikkhunī]]共通。
 
-## 目录
-
-- 词源与定义
-- 九种制定
-- 实际只需判定四种
-- 根本律中的来源
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -43,19 +35,7 @@
 
 此后各条只用简短的写法，如出精学处：“*‘‘aññatra supinantā’’ti ayamettha anupaññatti, asādhāraṇapaññatti*”（“除梦中外”是这里的[[anupaññatti]]，属[[asādhāraṇapaññatti]]）{{para|id=207-1375|style=reference}}；身体接触学处只写“*asādhāraṇapaññatti*”。{{para|id=207-1379|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1318
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[4] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1375
-[5] vin6, Kaṅkhāvitaraṇī, Kāyasaṃsaggasikkhāpadavaṇṇanā, 1379
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 898
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[8] vin5, Parivārapāḷi, Katthapaññattivāro, 9
-[9] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12876
-[10] vin9, Uttaravinicchaya, Lakkhaṇakathā, 12877
-[11] vin8, Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4142
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 三重等起（tisamuṭṭhānā）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由三种[[samuṭṭhāna@十七特征]]生起的罪。它只有两种组合：前三种（[[acittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，或后三种（[[sacittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，分别以告实、不予取两条学处为[[samuṭṭhāna@十七特征]]名。
 
-## 目录
-
-- 定义
-- 两种组合
-- 告实等起只有一条学处
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -32,12 +26,7 @@
 
 《上抉择复注》指出，[[bhūtārocanasamuṭṭhāna]]是“固定[[samuṭṭhāna@十七特征]]”，只属于一条学处：“*niyatasamuṭṭhānaṃ tividhaṃ, taṃ ekasseva sikkhāpadassa hotīti*”（固定[[samuṭṭhāna@十七特征]]有三种，各只属于一条学处），“*Bhūtārocanakañcevāti tīhi acittakasamuṭṭhānehi samuṭṭhitaṃ bhūtārocanasikkhāpadañca*”（告实：由三种[[acittaka@十七特征]][[samuṭṭhāna@十七特征]]生起的告实学处）。{{para|id=201-4696|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1328, 1329
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[3] Uttaravinicchaya, Samuṭṭhānasīsakathā, 11239–11240
-[4] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4622, 4626, 4696
+{{ref}}
 
 ## 相关条目
 

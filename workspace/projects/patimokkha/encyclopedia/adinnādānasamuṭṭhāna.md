@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 不予取等起（adinnādānasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由三种[[sacittaka@十七特征]][[samuṭṭhāna@十七特征]]——身心、语心、身语心——生起的罪，以第二[[pārājika]]（不予取，即盗戒）命名。属于此[[samuṭṭhāna@十七特征]]的学处，可以由身、由语或由身语而犯，但都必须带着心。
 
-## 目录
-
-- 词源与定义
-- 生起方式
-- 所属学处
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -32,14 +25,7 @@
 
 在《疑惑度脱》里，“与不予取相同”是最常见的简写，各条只补说不同之处。如掘地学处：“*Samuṭṭhānādīni adinnādānasadisāni, idaṃ pana paṇṇattivajjaṃ, ticittaṃ, tivedananti*”（[[samuṭṭhāna@十七特征]]等与不予取相同，但此条是[[paṇṇattivajja]]、[[ticitta]]、[[tivedana]]）{{para|id=207-1634|style=reference}}；夺衣学处：“*Samuṭṭhānādīni adinnādānasadisāni aññatra vedanāya*”（[[samuṭṭhāna@十七特征]]等与不予取相同，只有受不同）。{{para|id=207-1568|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[3] vin6, Kaṅkhāvitaraṇī, Duṭṭhullavācāsikkhāpadavaṇṇanā, 1383
-[4] vin6, Kaṅkhāvitaraṇī, Cīvaraacchindanasikkhāpadavaṇṇanā, 1568
-[5] vin6, Kaṅkhāvitaraṇī, Pathavīkhaṇanasikkhāpadavaṇṇanā, 1634
-[6] vin5, Parivārapāḷi, Samuṭṭhānasīsasaṅkhepo · Dutiyapārājikasamuṭṭhānaṃ, 1370, 1372, 1387–1389
+{{ref}}
 
 ## 相关条目
 

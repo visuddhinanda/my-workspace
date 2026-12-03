@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 怀疑者（vematika）指对事实心存疑惑、不能确定的人。在律中，它是判罪“三想”之一：对同一事实，有作“是”想的、怀疑的、作“非”想的三种认知，各判不同的罪。此外，在覆藏与忏悔的规定中，怀疑也影响罪是否成立为覆藏。
 
-## 目录
-
-- 词源
-- 三想判罪
-- 三想巴吉帝亚与怀疑
-- 覆藏与怀疑
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源
 
@@ -38,16 +31,7 @@
 
 忏悔方面，《疑惑度脱新复注》说，怀疑时已经说出的罪，事后不必再忏：“*‘‘Puna nibbematiko hutvā desetabbamevā’’ti neva pāḷiyaṃ, na ca aṭṭhakathāyaṃ atthi, desite pana doso natthi*”（“疑惑消除后必须再忏悔”这话，圣典里没有，义注里也没有；但如果再忏悔，也没有过失）。{{para|id=212-779|style=reference}}
 
-## 参考文献
-
-[1] vin2, Pācittiyapāḷi, Ūnavīsativassasikkhāpadaṃ, 1247
-[2] vin4, Cūḷavaggapāḷi, Mānattasatakaṃ, 871
-[3] vin1, Samantapāsādikā, Purāṇacīvarasikkhāpadavaṇṇanā, 2622
-[4] vin6, Kaṅkhāvitaraṇī, Suttaviññattisikkhāpadavaṇṇanā, 1572
-[5] vin6, Kaṅkhāvitaraṇī, Ūnavīsativassasikkhāpadavaṇṇanā, 1872
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Nidānavaṇṇanā, 779
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kathinasikkhāpadavaṇṇanā, 1224
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Ovādasikkhāpadavaṇṇanā, 1582
+{{ref}}
 
 ## 相关条目
 

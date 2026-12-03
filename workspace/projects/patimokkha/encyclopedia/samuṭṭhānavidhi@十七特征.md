@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 等起的方式（samuṭṭhānavidhi）是律学“十七特征”的第十项。它把六种[[samuṭṭhāna@十七特征]]组合起来，说明每一罪由哪几种[[samuṭṭhāna@十七特征]]生起，并据此把一切罪归入十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）。《疑惑度脱》在每条学处末尾都首先标出它所属的[[samuṭṭhāna@十七特征]]名，十七特征中后面几项的套用也以此为起点。
 
-## 目录
-
-- 词源与定义
-- 按等起数目分类
-- 十三种等起名
-- 戒条中的套用
-- 疑难：《普端严》的简略分组
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -54,15 +46,7 @@ samuṭṭhānavidhi 是 samuṭṭhāna（等起）与 vidhi（方式、规则�
 
 《普端严（Samantapāsādikā）》在《第一巴拉基咖·杂论》中另有一种简略的分组：“*Samāsato pana sikkhāpadaṃ nāma – atthi chasamuṭṭhānaṃ, atthi catusamuṭṭhānaṃ, atthi tisamuṭṭhānaṃ, atthi kathinasamuṭṭhānaṃ, atthi eḷakalomasamuṭṭhānaṃ, atthi dhuranikkhepādisamuṭṭhānanti*”（简略地说，学处有六[[samuṭṭhāna@十七特征]]的、四[[samuṭṭhāna@十七特征]]的、三[[samuṭṭhāna@十七特征]]的、[[kathinasamuṭṭhāna]]的、[[eḷakalomasamuṭṭhāna]]的、放弃努力等[[samuṭṭhāna@十七特征]]的）。{{para|id=138-1144|style=reference}}这里只分六组，其中“放弃努力等[[samuṭṭhāna@十七特征]]”不在上述十三种[[samuṭṭhāna@十七特征]]名之内。两种分法的详略不同，《疑惑度脱》采用的是十三种[[samuṭṭhāna@十七特征]]名。
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1320, 1325, 1327–1329
-[2] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1375
-[3] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[4] vin6, Kaṅkhāvitaraṇī, Pathavīkhaṇanasikkhāpadavaṇṇanā, 1634
-[5] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 898, 910, 911
-[6] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Samuṭṭhānasīsavaṇṇanā, 30
-[7] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
+{{ref}}
 
 ## 相关条目
 

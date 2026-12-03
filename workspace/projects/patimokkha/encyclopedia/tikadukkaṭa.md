@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 三想恶作（tikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者无论作此想、心存怀疑（vematika）、或作彼想，三种情况都犯[[dukkaṭa]]。它多与[[tikapācittiya]]或[[tikasaṅghādisesa]]对举：事实成立时三想皆犯较重的罪，事实另属一类时三想皆犯[[dukkaṭa]]。
 
-## 目录
-
-- 词源与定义
-- 根本律中的格式
-- 《疑惑度脱》中的用例
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -28,14 +22,7 @@ tikadukkaṭa 由 tika（三）与 dukkaṭa（恶作）组成，构词与[[tika
 - 第一卧具学处：“*tikapācittiyaṃ , puggalike tikadukkaṭaṃ*”（〔[[saṅgha]]所属的卧具〕[[tikapācittiya]]；个人所属的，三想恶作）。{{para|id=207-1654|style=reference}}
 - [[bhikkhunī]]的被举者复归学处：“*tikasaṅghādisesaṃ , adhammakamme tikadukkaṭaṃ*”（[[tikasaṅghādisesa]]；非法的甘马上，三想恶作）。{{para|id=207-2213|style=reference}}
 
-## 参考文献
-
-[1] vin2, Vinayapiṭaka, Ujjhāpanakasikkhāpadaṃ, 387
-[2] vin6, Kaṅkhāvitaraṇī, Aññavādakasikkhāpadavaṇṇanā, 1645
-[3] vin6, Kaṅkhāvitaraṇī, Ujjhāpanakasikkhāpadavaṇṇanā, 1649
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamasenāsanasikkhāpadavaṇṇanā, 1654
-[5] vin6, Kaṅkhāvitaraṇī, Ukkhittakaosāraṇasikkhāpadavaṇṇanā, 2213
-[6] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1768, 2092
+{{ref}}
 
 ## 相关条目
 

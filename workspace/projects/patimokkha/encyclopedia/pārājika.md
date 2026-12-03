@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 巴拉基咖（pārājika）是律中最重的一类罪，也是七罪聚的第一聚。犯者“败北”（parājita），失去[[bhikkhu]]（[[bhikkhunī]]）身份，不得再与[[bhikkhu]]共住，此罪不能以忏悔或甘马出罪。[[bhikkhu]]有四条，[[bhikkhunī]]有八条；义注合计列出二十四种巴拉基咖。
 
-## 目录
-
-- 词源与定义
-- 根本律的譬喻
-- 后果：不共住
-- 条数
-- 在罪的区分中的位置
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -45,17 +37,7 @@ pārājika 由 parājita（被击败）而来。《疑惑度脱》在《第一�
 
 同一种行为——说妄语——依目的不同，可以分别落入不同的罪聚：“*uttarimanussadhammārocanatthaṃ musā bhaṇantassa pārājikaṃ, amūlakena pārājikena anuddhaṃsanatthaṃ saṅghādiseso, saṅghādisesena anuddhaṃsanatthaṃ pācittiyaṃ, ācāravipattiyā anuddhaṃsanatthaṃ dukkaṭaṃ*”（为宣称上人法而说妄语，犯巴拉基咖；为以无根巴拉基咖诽谤，犯[[saṅghādisesa]]；为以[[saṅghādisesa]]诽谤，犯[[pācittiya]]；为以[[ācāravipatti]]诽谤，犯[[dukkaṭa]]）。{{para|id=207-1598|style=reference}}
 
-## 参考文献
-
-[1] vin6, Pātimokkha, Pārājikuddeso, 30
-[2] vin1, Pārājikapāḷi, Paṭhamapārājikaṃ, 93
-[3] vin2, Bhikkhunīvibhaṅga, Paṭhamapārājikaṃ, 2184
-[4] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 252
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1316
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[7] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[8] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1368
-[9] vin6, Kaṅkhāvitaraṇī, Musāvādasikkhāpadavaṇṇanā, 1598
+{{ref}}
 
 ## 相关条目
 

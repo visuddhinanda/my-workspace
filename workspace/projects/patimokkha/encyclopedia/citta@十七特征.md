@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 心（citta）是律学“十七特征”中的第十三项，按“心”把一切罪分为两类：[[sacittaka@十七特征]]与[[acittaka@十七特征]]。[[sacittaka@十七特征]]的罪只由[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]而生起，必须知道而犯才成立；[[acittaka@十七特征]]的罪即使不知道也会成立。此项所说的“心”专指犯罪时是否具[[sacittaka@十七特征]]这一支，与第十六项“[[kusalattika@十七特征]]”中按善、不善、无记来计算的“一心、[[dvicitta]]、[[ticitta]]”不同。
 
-## 目录
-
-- 词源与定义
-- 有心与无心
-- 与第十二项“想”的关系
-- 与第十六项“一心、[[dvicitta]]、[[ticitta]]”的区别
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -42,20 +34,7 @@
 - [[sacittaka@十七特征]]：第一[[pārājika]]“*kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ*”（[[kiriya@十七特征]]，[[saññāvimokkha]]，[[sacittaka@十七特征]]，[[lokavajja]]）。{{para|id=207-1336|style=reference}}
 - [[acittaka@十七特征]]：第一卡提那学处“*akiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ*”（未做，[[nosaññāvimokkha]]，[[acittaka@十七特征]]，[[paṇṇattivajja]]）{{para|id=207-1455|style=reference}}；告实学处“*kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ, kāyakammaṃ, vacīkammaṃ, kusalābyākatacittehi dvicittaṃ*”（[[kiriya@十七特征]]，[[nosaññāvimokkha]]，[[acittaka@十七特征]]，[[paṇṇattivajja]]，[[kāyakamma@十七特征]]、[[vacīkamma@十七特征]]，以善与无记心为[[dvicitta]]）。{{para|id=207-1626|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[4] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[5] vin6, Kaṅkhāvitaraṇī, Padasodhammasikkhāpadavaṇṇanā, 1610
-[6] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[7] vin6, Kaṅkhāvitaraṇī, Surāpānasikkhāpadavaṇṇanā, 1813
-[8] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1147
-[9] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 362
-[10] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 921
-[11] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Surāpānasikkhāpadavaṇṇanā, 1734
-[12] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 学处等起（sikkhāpadasamuṭṭhāna）是六种[[samuṭṭhāna@十七特征]]的另一个名称，即身、语、身语、身心、语心、身语心这六种罪的生起原因。注释书说明，[[samuṭṭhāna@十七特征]]本来属于罪而不属于学处，称为“学处等起”只是为了说起来方便。
 
-## 目录
-
-- 定义
-- 六种学处等起
-- 为什么说“学处”等起
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -31,13 +25,7 @@
 
 《疑惑度脱》在第一[[pārājika]]套用十七特征之后，也特别声明：“*imāni ca samuṭṭhānādīni nāma āpattiyā honti, na sikkhāpadassa*”（这些[[samuṭṭhāna@十七特征]]等属于罪，不属于学处）。{{para|id=207-1336|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1336
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[3] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 357
-[4] Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 910
-[5] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4618
+{{ref}}
 
 ## 相关条目
 

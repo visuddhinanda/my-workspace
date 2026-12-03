@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 加行区分（payogabheda）指按加行（payoga，即为达成某事而作的身语努力）的阶段与次数来区分罪。它是[[āpattibheda]]最常用的依据：同一件事从预备到完成，每一阶段所犯的罪不同；同一阶段重复去做，也按次数各别计罪。
 
-## 目录
-
-- 定义
-- 按阶段区分
-- 按次数计罪
-- 不另计的动作
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -30,13 +23,7 @@
 
 并非每个细小动作都算一次加行。《精髓义灯（Sāratthadīpanī-ṭīkā）》在泄精学处的注释中谈到注视女人私处的[[dukkaṭa]]，说睁眼闭眼不另计罪：“*ummīlananimīlanappayogavasaena āpattibhedo na kāretabboti attho. Anekakkhattumpi ummīletvā nimīletvā upanijjhāyantassa ekameva dukkaṭanti vuttaṃ hoti*”（意思是：不应依睁眼、闭眼的动作来区分罪。即使多次睁眼闭眼而注视，也只犯一个[[dukkaṭa]]）。{{para|id=205-1187|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[2] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[3] vin6, Kaṅkhāvitaraṇī, Uyyodhikasikkhāpadavaṇṇanā, 1807
-[4] vin2, Samantapāsādikā, Vehāsakuṭisikkhāpadavaṇṇanā, 187
-[5] vin1, Sāratthadīpanī-ṭīkā, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1187
+{{ref}}
 
 ## 相关条目
 

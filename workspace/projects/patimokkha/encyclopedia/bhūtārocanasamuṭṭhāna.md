@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 告实等起（bhūtārocanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由前三种[[acittaka@十七特征]]的[[samuṭṭhāna@十七特征]]（身、语、身语）生起的罪，属于三等起（tisamuṭṭhāna）。它以“向未受具足戒者告知真实的上人法”学处为名，而且只有这一条学处属于此类。
 
-## 目录
-
-- 词源
-- 定义
-- 唯一的学处
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源
 
@@ -38,18 +31,7 @@
 
 《疑惑度脱旧复注》解释为什么这里不以心为准：“*Cittaṃ panettha appamāṇaṃ bhūtārocanasamuṭṭhānassa kiriyattā, acittakattā ca*”（此处心不作为标准，因为告实等起是[[kiriya@十七特征]]的，又是[[acittaka@十七特征]]的）。{{para|id=212-84|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[3] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 84
-[4] vin5, Parivārapāḷi, Bhūtārocanasamuṭṭhānaṃ, 1485–1488
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Dhammadesanāsamuṭṭhānavaṇṇanā, 72
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 359
-[7] vin2, Pācittiyapāḷi, Bhūtārocanasikkhāpadaṃ, 229
-[10] vin6, Pātimokkhapāḷi, Bhikkhupātimokkhapāḷi · Suddhapācittiyā, 158
-[8] vin1, Samantapāsādikā, Catutthapārājikaṃ, 1917, 1927
-[9] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1625
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 四重等起（catusamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由四种[[samuṭṭhāna@十七特征]]生起的罪。它有两种组合：一种含“身”而不含“语”，一种含“语”而不含“身”，分别以行道、不听许两条学处为[[samuṭṭhāna@十七特征]]名。
 
-## 目录
-
-- 定义
-- 两种组合
-- 各组所属的学处
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -32,12 +26,7 @@
 
 [[ananuññātasamuṭṭhāna]]只有一条学处，属于“固定[[samuṭṭhāna@十七特征]]”。《上抉择复注》说：“*Ananuññātamattan ti vācato, kāyavācato, vācācittato, kāyavācācittato cāti catūhi samuṭṭhitaṃ ananuññātasikkhāpadañcāti*”（不听许：由语、身语、语心、身语心四种生起的不听许学处）。{{para|id=201-4696|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1328, 1329
-[2] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[3] Uttaravinicchaya, Samuṭṭhānasīsakathā, 11242–11245, 11448–11449
-[4] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4623, 4624, 4689, 4696
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 重罪（garukāpatti）是律学按轻重把罪分为两类时的“重”的一类，与[[lahukāpatti]]相对，指七罪聚中的[[pārājika]]与[[saṅghādisesa]]。两者都属[[sīlavipatti]]。
 
-## 目录
-
-- 定义
-- 重罪的范围
-- 出罪方式
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -27,14 +21,7 @@
 
 在灭诤上，《律抉择复注》说：“*Tīheva samathehīti ettha garukāpatti sammukhāvinayena, paṭiññātakaraṇena cāti dvīhi*”（“只以三种灭诤”：此处重罪以现前毗尼、自言治这两种〔平息〕）。{{para|id=201-3742|style=reference}}至于两者为何称“重”，见上节《上抉择复注》的说明。
 
-## 参考文献
-
-[1] vin3, Mahāvaggapāḷi, Pavāraṇākkhandhaka, 1413
-[2] vin4, Samantapāsādikā (Cūḷavagga-aṭṭhakathā), Upālipañhākathā, 528
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 106
-[4] vin8, Vinayavinicchaya-ṭīkā, Saṅghādisesakathāvaṇṇanā, 863
-[5] vin8, Vinayavinicchaya-ṭīkā, Samathakkhandhakakathāvaṇṇanā, 3742
-[6] vin9, Uttaravinicchaya-ṭīkā, Ekuttaranayakathāvaṇṇanā, 4720
+{{ref}}
 
 ## 相关条目
 

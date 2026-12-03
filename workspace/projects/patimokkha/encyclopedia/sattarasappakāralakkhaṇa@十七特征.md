@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 十七特征（sattarasappakāralakkhaṇa）是律注用来分析每一条学处的十七项共通特征，从[[nidāna@十七特征]]到[[vedanāttika@十七特征]]。《疑惑度脱》在第一[[pārājika]]之后列出这份论母，此后每条学处的解说都按这十七项逐一套用；因为它适用于一切学处，复注又称之为“共通特相”（sādhāraṇalakkhaṇa）。
 
-## 目录
-
-- 词源与异称
-- 论母偈的三种版本
-- 十七特征
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与异称
 
@@ -147,13 +141,7 @@
 
 其中第 16、17 两项，论母偈合称“两组三法”（tikadvaya）：“*Tikadvayavidhin ti kusalattikavedanāttikavidhiṃ*”（两组三法的方式，就是善三法与受三法的方式）。{{para|id=207-1333|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1317–1334
-[2] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 917
-[3] vin8, Vinayavinicchayo, Pakiṇṇakavinicchayakathā, 9955–9961
-[4] vin8, Vinayavinicchaya-ṭīkā, Pakiṇṇakavinicchayakathāvaṇṇanā, 4146
-[5] vin9, Uttaravinicchayo, Lakkhaṇakathā, 12852–12856
+{{ref}}
 
 ## 相关条目
 

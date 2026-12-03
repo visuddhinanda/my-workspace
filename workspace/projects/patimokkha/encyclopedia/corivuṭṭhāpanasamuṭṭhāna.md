@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 贼女达上等起（corivuṭṭhāpanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第五（语心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪，属于二[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“为女贼授[[upasampadā]]”的[[saṅghādisesa]]学处为名，也只有这一条学处属于此类。
 
-## 目录
-
-- 定义
-- 唯一的学处
-- 两种等起怎样生起
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -23,14 +17,7 @@
 
 《疑惑度脱新复注》解释：“*agantvā khaṇḍasīmaṃ yathānisinnaṭṭhāneyeva attano nissitakaparisāya saddhiṃ vuṭṭhāpentiyā vācācittato samuṭṭhāti*”（不去小界场，就在原坐处与自己的依止众一起授[[upasampadā]]，由语心生起），“*aññaṃ sīmaṃ vā nadiṃ vā gantvā vuṭṭhāpentiyā kāyavācācittato samuṭṭhātī*”（去别的界场或河中授[[upasampadā]]，由身语心生起）。{{para|id=212-2109|style=reference}}至于“[[kiriyākiriya]]”：“*Anāpucchā vuṭṭhāpanavasena kiriyākiriyaṃ*”（未经请示而授[[upasampadā]]，所以是[[kiriyākiriya]]）。{{para|id=212-2109|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1329
-[2] vin6, Kaṅkhāvitaraṇī, Corivuṭṭhāpikāsikkhāpadavaṇṇanā, 2197
-[3] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Corivuṭṭhāpikāsikkhāpadavaṇṇanā, 2109
-[4] vin5, Parivārapāḷi, Corivuṭṭhāpanasamuṭṭhānaṃ, 1492–1494
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Dhammadesanāsamuṭṭhānavaṇṇanā, 72
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 359
+{{ref}}
 
 ## 相关条目
 

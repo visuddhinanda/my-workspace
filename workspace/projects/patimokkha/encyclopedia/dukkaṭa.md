@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 恶作（dukkaṭa）是律藏七罪聚中的第六聚，字面义为“做得不好的”，是适用很广的[[lahukāpatti]]：众学法全部以恶作论，许多学处的预备行为、对象不足或认知有误的情形，也都判为恶作。
 
-## 目录
-
-- 词源与定义
-- 在罪聚中的位置
-- 《疑惑度脱》中的用法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -29,16 +23,7 @@
 
 **二想恶作。** 认知上的情形也用恶作来区分。比库尼乞酥学处：“*tikapāṭidesanīyaṃ, gilānāya dvikadukkaṭaṃ*”（三想皆[[pāṭidesanīya]]；对生病者，[[dvikadukkaṭa]]）。{{para|id=207-2680|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Pārājikādiāpatti, 2391–2394
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 259
-[3] vin3, Mahāvaggapāḷi, Pavāraṇākkhandhaka, 1413
-[4] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[5] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapāṭidesanīyasikkhāpadavaṇṇanā, 2007
-[7] vin6, Kaṅkhāvitaraṇī, Parimaṇḍalasikkhāpadavaṇṇanā, 2026
-[8] vin6, Kaṅkhāvitaraṇī, Sappiviññāpanasikkhāpadavaṇṇanā, 2680
+{{ref}}
 
 ## 相关条目
 

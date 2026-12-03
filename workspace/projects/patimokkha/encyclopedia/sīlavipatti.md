@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 戒失坏（sīlavipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]与[[saṅghādisesa]]两类[[garukāpatti]]。根本律以它作为举罪、遮止自恣的根据之一；《附随》在逐条学处问答中，把一切[[pārājika]]、[[saṅghādisesa]]学处都判为戒失坏；《疑惑度脱》依此在每条学处末尾标出，并在[[nissaggiyapācittiya]]开头作总结。
 
-## 目录
-
-- 定义
-- 根本律中的用法
-- 注释书的说明
-- 《疑惑度脱》中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -37,18 +30,7 @@
 
 在[[nissaggiyapācittiya]]第一条中总结：“*ubhatopātimokkhesupi hi pārājikāni ca saṅghādisesā ca sīlavipatti , sesāpattiyo ācāravipatti*”（在两部波罗提木叉中，[[pārājika]]与[[saṅghādisesa]]是戒失坏，其余的罪是[[ācāravipatti]]）。{{para|id=207-1455|style=reference}}
 
-## 参考文献
-
-[1] vin3, Vinayapiṭaka (Mahāvagga), Pavāraṇāṭhapanaṃ, 1413
-[2] vin5, Parivārapāḷi, Katthapaññattivāro, 9
-[3] vin5, Parivārapāḷi, Catukkavāro, 2011
-[4] vin5, Parivārapāḷi, Catuvipatti, 2277–2278
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Codanādipucchāvissajjanāvaṇṇanā, 309
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā, 1295
-[7] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[8] vin6, Kaṅkhāvitaraṇī, Catutthapārājikavaṇṇanā, 1366
-[9] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[10] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
+{{ref}}
 
 ## 相关条目
 

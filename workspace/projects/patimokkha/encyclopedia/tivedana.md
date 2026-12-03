@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 三受（tivedana）是《疑惑度脱》在学处末尾套用十七特征时，第十七项[[vedanāttika@十七特征]]的一种标注：表示犯这一罪时，乐受、苦受、舍受三种受都可能伴随。与之相对的是[[dvivedana]]（dvivedana，乐、舍）与一受（只有苦受，原文写作 dukkhavedanaṃ）。
 
-## 目录
-
-- 定义
-- 三种受各指什么
-- 不善心也可以配三受
-- 无心之罪也称三受
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -37,19 +29,7 @@
 
 三受多与[[ticitta]]成对出现，如第一卡提那学处：“*paṇṇattivajjaṃ, kāyakammaṃ, vacīkammaṃ, ticittaṃ, tivedananti*”（[[paṇṇattivajja]]，[[kāyakamma@十七特征]]、[[vacīkamma@十七特征]]，[[ticitta]]，三受）。{{para|id=207-1455|style=reference}}媒嫁学处不用 tivedanaṃ 一词，而写作：“*kusalādivasena cettha tīṇi cittāni, sukhādivasena tisso vedanāti*”（这里依善等有[[ticitta]]，依乐等有三受）。{{para|id=207-1393|style=reference}}
 
-## 参考文献
-
-[1] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[4] vin6, Kaṅkhāvitaraṇī, Sañcarittasikkhāpadavaṇṇanā, 1393
-[5] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[6] vin6, Kaṅkhāvitaraṇī, Surāpānasikkhāpadavaṇṇanā, 1813
-[7] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 86
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 969
-[9] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 365
-[10] vin1, Vimativinodanī-ṭīkā, Cīvaraapanidhānasikkhāpadavaṇṇanā, 1488
-[11] vin8, Vinayavinicchaya-ṭīkā, Nissaggiyakathāvaṇṇanā, 1115
+{{ref}}
 
 ## 相关条目
 

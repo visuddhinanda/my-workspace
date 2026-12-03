@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 事先的准备（pubbapayoga，又作 pubbappayoga，前加行）是律学中的“加行（payoga）”术语，在注释书中有两种用法：一是在[[āpattibheda]]里，指完成罪行之前的预备动作，通常只犯较轻的罪；二是在第二[[pārājika]]的“前加行五法”里，专指以命令他人的方式进行偷盗。与之相对的是[[sahapayoga]]。
 
-## 目录
-
-- 词源
-- 罪种分类中的前加行
-- 前加行五法中的前加行
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源
 
@@ -27,16 +21,7 @@ pubbapayoga 由 pubba（先前的）与 payoga（加行、努力）组成。《�
 
 《精髓义灯（Sāratthadīpanī-ṭīkā）》解释为什么命令叫“前”：“*āṇāpanaṃ bhaṇḍaggahaṇato pubbattā pubbapayogo*”（命令在拿取财物之前，所以是前加行）。{{para|id=205-477|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1324
-[2] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1347
-[3] vin6, Kaṅkhāvitaraṇī, Dutiyapārājikavaṇṇanā, 1353
-[4] vin6, Kaṅkhāvitaraṇī, Gandhavaṇṇakasikkhāpadavaṇṇanā, 2643
-[5] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyapārājikavaṇṇanā, 939
-[7] vin1, Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā, 2276
-[8] vin1, Sāratthadīpanī-ṭīkā, Pañcavīsatiavahārakathāvaṇṇanā, 477
+{{ref}}
 
 ## 相关条目
 

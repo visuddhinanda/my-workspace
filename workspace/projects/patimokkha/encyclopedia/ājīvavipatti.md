@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 命失坏（ājīvavipatti）是四种[[vipatti@十七特征]]之一，指为了活命而犯的罪，具体是因活命而制定的六条学处。与[[diṭṭhivipatti]]一样，它本身不是一类罪的名称，而是制罪的缘由：以命失坏为缘，除[[dubbhāsita]]外的六类罪聚各有一条学处。
 
-## 目录
-
-- 定义
-- 六条学处
-- 作为举罪的根据
-- 《疑惑度脱》的总结
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -32,17 +25,7 @@
 
 《疑惑度脱》在[[nissaggiyapācittiya]]第一条中说：“*ājīvavipatti vā diṭṭhivipatti vā kāci āpatti nāma natthi*”（属于命失坏或[[diṭṭhivipatti]]的罪，一条也没有）；“*Ājīvavipattipaccayā pana ṭhapetvā dubbhāsitaṃ cha āpattikkhandhā paññattā*”（但以命失坏为缘，除[[dubbhāsita]]外制定了六类罪聚）。{{para|id=207-1455|style=reference}}《疑惑度脱新复注》补充：“*Evaṃ pārājikādivasena ṭhapetvā dubbhāsitaṃ ājīvavipattipaccayā cha āpattikkhandhā paññattā*”（如是依[[pārājika]]等，除[[dubbhāsita]]外，以命失坏为缘制定了六类罪聚）。{{para|id=212-1229|style=reference}}由此可见，命失坏的六条学处若按罪的类别归属，前两条（[[pārājika]]、[[saṅghādisesa]]）属[[sīlavipatti]]，后四条属[[ācāravipatti]]。
 
-## 参考文献
-
-[1] vin3, Vinayapiṭaka (Mahāvagga), Pavāraṇāṭhapanaṃ, 1413
-[2] vin5, Parivārapāḷi, Vipattipaccayavāro, 1623
-[3] vin5, Parivārapāḷi, Catukkavāro, 2011
-[4] vin5, Parivārapāḷi, Catuvipatti, 2285
-[5] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Codanādipucchāvissajjanāvaṇṇanā, 309
-[6] vin5, Vimativinodanī-ṭīkā, Vipattipaccayavāravaṇṇanā, 2844
-[7] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[9] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kathinasikkhāpadavaṇṇanā, 1229
+{{ref}}
 
 ## 相关条目
 

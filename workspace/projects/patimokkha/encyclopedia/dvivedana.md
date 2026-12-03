@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 二受（dvivedana）是《疑惑度脱》在学处末尾套用十七特征时，第十七项[[vedanāttika@十七特征]]的一种标注：表示犯这一罪时只伴随乐受或舍受，不伴随苦受。与之相对的是[[tivedana]]与一受（只有苦受，原文写作 dukkhavedanaṃ）。
 
-## 目录
-
-- 定义
-- 不善心而二受：贪欲所犯之罪
-- 善、无记心而二受：告实学处
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -30,18 +23,7 @@
 
 二受在《疑惑度脱》的套用中写作 *dvivedanaṃ*，有时加上说明写作 *sukhamajjhattavedanāhi dvivedanaṃ*（依乐、舍受为二受）。用户的草稿译文中，207:1336 标作 `[[dvivedana]]`，207:1383 标作 `[[dvivedanā]]`，两种词形需要统一。
 
-## 参考文献
-
-[1] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1148
-[2] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1333
-[3] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1336
-[4] vin6, Kaṅkhāvitaraṇī, Duṭṭhullavācāsikkhāpadavaṇṇanā, 1383
-[5] vin6, Kaṅkhāvitaraṇī, Bhūtārocanasikkhāpadavaṇṇanā, 1626
-[6] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Duṭṭhullavācāsikkhāpadavaṇṇanā, 1044
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Dutiyaaniyatasikkhāpadavaṇṇanā, 1177
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Bhūtārocanasikkhāpadavaṇṇanā, 1497
-[9] vin2, Sāratthadīpanī-ṭīkā, Bhūtārocanasikkhāpadavaṇṇanā, 55
-[10] vin8, Vinayavinicchaya-ṭīkā, Pācittiyakathāvaṇṇanā, 1527
+{{ref}}
 
 ## 相关条目
 

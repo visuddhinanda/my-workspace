@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 应悔过（pāṭidesanīya）是律藏七罪聚中的第五聚，指犯后须向一位比库以固定的语句发露忏悔（paṭidesetabba）的罪。根本律所举的情形都与接受、食用饮食有关。
 
-## 目录
-
-- 词源与定义
-- 悔过的语句
-- 根本律中的范围
-- 《疑惑度脱》中的用法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -34,14 +27,7 @@ pāṭidesanīya 来自动词 paṭideseti（对……说出、发露），意�
 
 **三想应悔过。** 与巴吉帝亚一样，应悔过也有三想的格式。比库第一应悔过：“*tikapāṭidesanīyaṃ, yāmakālikādīsu paṭiggahaṇepi ajjhoharaṇepi dukkaṭaṃ*”（三想皆应悔过；接受、吞食夜分药等，犯恶作）。{{para|id=207-2008|style=reference}}比库尼第一应悔过（乞酥学处）：“*tikapāṭidesanīyaṃ, gilānāya dvikadukkaṭaṃ*”（三想皆应悔过；对生病者，[[dvikadukkaṭa]]）。{{para|id=207-2680|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Pārājikādiāpatti, 2379–2381
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Pārājikādiāpattivaṇṇanā, 258
-[3] vin2, Pācittiyapāḷi, Paṭhamapāṭidesanīyasikkhāpada, 1646
-[4] vin3, Mahāvaggapāḷi, Pavāraṇākkhandhaka, 1413
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapāṭidesanīyasikkhāpadavaṇṇanā, 2007–2008
-[6] vin6, Kaṅkhāvitaraṇī, Sappiviññāpanasikkhāpadavaṇṇanā, 2679–2680
+{{ref}}
 
 ## 相关条目
 

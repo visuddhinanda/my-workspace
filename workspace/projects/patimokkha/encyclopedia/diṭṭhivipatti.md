@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 见失坏（diṭṭhivipatti）是四种[[vipatti@十七特征]]之一，指邪见与边执见。它本身不是任何一类罪的名称，而是[[paṇṇattivajja]]的缘由：《附随》与《疑惑度脱》都说，以见失坏为缘，制定了[[pācittiya]]、[[dukkaṭa]]两类罪聚，即对执持恶见、经三次劝谏仍不舍弃者所判的罪。
 
-## 目录
-
-- 定义
-- 邪见与边执见
-- 作为举罪的根据
-- 以见失坏为缘的罪
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -32,16 +25,7 @@
 
 《附随》具体说明是哪两种罪：“*Pāpikāya diṭṭhiyā yāvatatiyaṃ samanubhāsanāya na paṭinissajjati , ñattiyā dukkaṭaṃ*”（因恶见，经劝谏至第三次仍不舍弃，在提案时犯[[dukkaṭa]]）；“*kammavācāpariyosāne āpatti pācittiyassa – diṭṭhivipattipaccayā imā dve āpattiyo āpajjati*”（甘马语结束时犯[[pācittiya]]——以见失坏为缘而犯这两种罪）。{{para|id=217-1621|style=reference}}《疑惑度脱新复注》的解释相同：“*samanubhāsanāya pāpikāya diṭṭhiyā appaṭinissajjane ñattiyā dukkaṭaṃ , kammavācāpariyosāne pācittiyanti*”（在劝谏时不舍弃恶见，提案时犯[[dukkaṭa]]，甘马语结束时犯[[pācittiya]]）。{{para|id=212-1229|style=reference}}
 
-## 参考文献
-
-[1] vin3, Vinayapiṭaka (Mahāvagga), Pavāraṇāṭhapanaṃ, 1413
-[2] vin5, Parivārapāḷi, Vipattipaccayavāro, 1621
-[3] vin5, Parivārapāḷi, Catuvipatti, 2282–2284
-[4] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Codanādipucchāvissajjanāvaṇṇanā, 309
-[5] vin1, Sāratthadīpanī-ṭīkā, Paṭhamaduṭṭhadosasikkhāpadavaṇṇanā, 1295
-[6] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[7] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[8] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Kathinasikkhāpadavaṇṇanā, 1229
+{{ref}}
 
 ## 相关条目
 

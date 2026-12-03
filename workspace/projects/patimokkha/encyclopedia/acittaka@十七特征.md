@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 无心（acittaka）是律学“十七特征”中第十三项“[[citta@十七特征]]”的两类之一，指**没有心也会犯**的罪，也就是可以由前三种无心的[[samuṭṭhāna@十七特征]]生起的罪；与[[sacittaka@十七特征]]相对。被判为无心的学处，不知学处而作也照样成犯。
 
-## 目录
-
-- 词源与定义
-- 与六等起的关系
-- “无心”指什么心
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -39,17 +32,7 @@ acittaka 由否定前缀 a- + citta（心）+ -ka 构成，字面义为“无心
 
 《疑惑度脱旧复注》给出判定的标准：“*Idāni yena cittena sikkhāpadaṃ sacittakaṃ hoti, tadabhāvā acittakaṃ*”（现在，学处凭哪种心而成为[[sacittaka@十七特征]]的，没有那种心就是无心的）。{{para|id=212-85|style=reference}}
 
-## 参考文献
-
-[1] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1147
-[2] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 362
-[3] vin1, Sāratthadīpanī-ṭīkā, Kuṭikārasikkhāpadavaṇṇanā, 1261
-[4] vin1, Vimativinodanī-ṭīkā, Kuṭikārasikkhāpadavaṇṇanā, 835
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1331
-[7] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[8] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[9] vin6, Kaṅkhāvitaraṇīpurāṇa-ṭīkā, Paṭhamapārājikavaṇṇanā, 85
+{{ref}}
 
 ## 相关条目
 

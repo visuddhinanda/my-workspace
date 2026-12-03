@@ -1,15 +1,7 @@
-{{quality|pending}}
+{{ai}}
 由做（kiriya）是律学“十七特征”中第十一项“作（kiriyā）”的第一类，指以身、语**作出**某种行为而犯的罪；与“[[akiriya@十七特征]]”“[[kiriyākiriya]]”相对。注释书据此把一切罪按“作”分为五类，用来判定每条学处的罪是由作为、还是由不作为而成立。
 
-## 目录
-
-- 词源与定义
-- 根本律中的三分
-- 义注的五分
-- 戒条中的套用
-- 疑难：造小屋与造大寺
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -53,22 +45,7 @@ kiriya 源自动词 karoti（做），本义为“作为、行为”。在律学
 
 造大寺学处也有相应讨论。《一切善见》说：“*Sassāmikabhāvamattameva hi ettha kiriyato samuṭṭhānābhāvo pamāṇaniyamābhāvo ca viseso*”（此处的差别只在于有施主、不由做而生起、没有尺寸限制）。{{para|id=138-2299|style=reference}}《显扬心义复注》解释：“*Kiriyato samuṭṭhānabhāvoti kevalaṃ kiriyāmattato samuṭṭhānabhāvaṃ paṭikkhipati*”（“不由做而生起”，是否定它仅由做而生起）。{{para|id=205-1271|style=reference}}《疑惑度脱新注》也说：“*Kiriyākiriyato hi idaṃ samuṭṭhāti*”（此〔罪〕实从[[kiriyākiriya]]而生起）。{{para|id=210-839|style=reference}}也就是说，造大寺罪不能单靠“由做”成立，必须同时有“不请[[bhikkhu]]指定地点”这一未做。
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[3] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1145
-[4] vin1, Samantapāsādikā, Kuṭikārasikkhāpadavaṇṇanā, 2294
-[5] vin1, Samantapāsādikā, Vihārakārasikkhāpadavaṇṇanā, 2299
-[6] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 360
-[7] vin1, Sāratthadīpanī-ṭīkā, Vihārakārasikkhāpadavaṇṇanā, 1271
-[8] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
-[9] vin1, Vimativinodanī-ṭīkā, Vihārakārasikkhāpadavaṇṇanā, 839
-[10] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1330
-[11] vin6, Kaṅkhāvitaraṇī, Kuṭikārasikkhāpadavaṇṇanā, 1397
-[12] vin6, Kaṅkhāvitaraṇī, Purāṇacīvarasikkhāpadavaṇṇanā, 1477
-[13] vin6, Kaṅkhāvitaraṇī, Eḷakalomasikkhāpadavaṇṇanā, 1529
-[14] vin6, Kaṅkhāvitaraṇī, Jātarūpasikkhāpadavaṇṇanā, 1536
+{{ref}}
 
 ## 相关条目
 

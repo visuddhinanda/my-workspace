@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 未做（akiriya）是律学“十七特征”中第十一项“作（kiriyā）”的第二类，指身、语**应作而不作**所犯的罪；与“[[kiriya@十七特征]]”“[[kiriyākiriya]]”相对。被判为未做的罪，不是因为作了什么，而是因为没有作该作的事而成立。
 
-## 目录
-
-- 词源与定义
-- 在根本律与义注中的位置
-- 戒条中的套用
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 词源与定义
 
@@ -34,18 +28,7 @@ akiriya 由否定前缀 a- + kiriya（作为）构成，义为“不作为”。
 - [[bhikkhunī]]雨安居后不游行学处，用简写：“*Samuṭṭhānādīni paṭhamapārājikasadisāni, idaṃ pana akiriyaṃ, dukkhavedananti*”（[[samuṭṭhāna@十七特征]]等与第一[[pārājika]]相同，但此条是未做、苦受）。{{para|id=207-2462|style=reference}}
 - 有时[[kiriya@十七特征]]、有时由未做：金银学处“*siyā kiriyaṃ gahaṇena āpajjanato, siyā akiriyaṃ paṭikkhepassa akaraṇato*”（因受取而犯，故有时[[kiriya@十七特征]]；因不拒绝而犯，故有时未做）。{{para|id=207-1536|style=reference}}
 
-## 参考文献
-
-[1] vin5, Parivārapāḷi, Ekuttarikanayo · Ekakavāro, 1936
-[2] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Ekakavāravaṇṇanā, 103
-[3] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1145
-[4] vin1, Sāratthadīpanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 360
-[5] vin1, Vimativinodanī-ṭīkā, Paṭhamapārājikaṃ · Pakiṇṇakakathāvaṇṇanā, 418
-[6] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1330
-[7] vin6, Kaṅkhāvitaraṇī, Saṅghabhedasikkhāpadavaṇṇanā, 1412
-[8] vin6, Kaṅkhāvitaraṇī, Kathinasikkhāpadavaṇṇanā, 1455
-[9] vin6, Kaṅkhāvitaraṇī, Jātarūpasikkhāpadavaṇṇanā, 1536
-[10] vin6, Kaṅkhāvitaraṇī, Cārikanapakkamanasikkhāpadavaṇṇanā, 2462
+{{ref}}
 
 ## 相关条目
 

@@ -1,13 +1,7 @@
-{{quality|pending}}
+{{ai}}
 六重等起（chasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指六种[[samuṭṭhāna@十七特征]]中任何一种都能生起的罪。它只有一种组合，[[samuṭṭhāna@十七特征]]名为[[sañcarittasamuṭṭhāna]]；由于六种都可能，这类罪既可能[[acittaka@十七特征]]而犯，也可能[[sacittaka@十七特征]]而犯。
 
-## 目录
-
-- 定义
-- 唯一的组合：做媒等起
-- 戒条中的写法
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -29,14 +23,7 @@
 
 旧衣学处标为“[[acittaka@十七特征]]”，与六重等起包含[[acittaka@十七特征]][[samuṭṭhāna@十七特征]]相合。《疑惑度脱》规定：“*Yā acittakena vā sacittakamissakena vā samuṭṭhāti ayaṃ acittakā*”（由[[acittaka@十七特征]]〔[[samuṭṭhāna@十七特征]]〕、或由与[[sacittaka@十七特征]]〔[[samuṭṭhāna@十七特征]]〕混合者生起的，是[[acittaka@十七特征]]）。{{para|id=207-1331|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1325, 1328, 1329, 1331
-[2] vin6, Kaṅkhāvitaraṇī, Kuṭikārasikkhāpadavaṇṇanā, 1397
-[3] vin6, Kaṅkhāvitaraṇī, Purāṇacīvarasikkhāpadavaṇṇanā, 1477
-[4] vin1, Samantapāsādikā, Paṭhamapārājikaṃ · Pakiṇṇakakathā, 1144
-[5] Uttaravinicchaya, Samuṭṭhānasīsakathā, 11246
-[6] Uttaravinicchaya-ṭīkā, Samuṭṭhānasīsakathāvaṇṇanā, 4624, 4626
+{{ref}}
 
 ## 相关条目
 

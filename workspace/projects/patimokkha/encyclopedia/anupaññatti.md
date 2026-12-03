@@ -1,14 +1,7 @@
-{{quality|pending}}
+{{ai}}
 补充条款（anupaññatti）是律学九种制定之一，指佛陀在一条学处最初[[paññatti@十七特征]]之后，因新的事件而追加的规定。补充条款可以使人犯罪、使人[[anāpatti@十七特征]]，或扩大犯罪的范围，是理解每条学处适用范围的关键。
 
-## 目录
-
-- 定义
-- 根本律中的用法
-- 补充条款的三种作用
-- 戒条中的标示
-- 参考文献
-- 相关条目
+{{toc}}
 
 ## 定义
 
@@ -30,17 +23,7 @@
 
 《疑惑度脱》只在第一[[pārājika]]下详述，此后从简：“*Ito paraṃ pana yattha anupaññatti atthi, tattha ‘ayaṃ anupaññattī’ ti ettakameva dassayissāma*”（此后凡有补充条款之处，只指出“这是补充条款”）。{{para|id=207-1335|style=reference}}如出精学处：“*‘aññatra supinantā’ ti ayamettha anupaññatti*”（“除梦中外”是这里的补充条款）{{para|id=207-1375|style=reference}}；第三[[pārājika]]：“*‘maraṇavaṇṇaṃ vā’ ti ayamettha anupaññatti*”（“或赞叹死”是这里的补充条款）。{{para|id=207-1362|style=reference}}
 
-## 参考文献
-
-[1] vin6, Kaṅkhāvitaraṇī-abhinavaṭīkā, Paṭhamapārājikavaṇṇanā, 909
-[2] vin5, Parivārapāḷi, Katthapaññattivāro · Pārājikakaṇḍaṃ, 9
-[3] vin5, Samantapāsādikā (Parivāra-aṭṭhakathā), Paññattivāravaṇṇanā, 11
-[4] vin5, Parivārapāḷi, Katthapaññattivāro · Surāpānavaggo, 256
-[5] vin6, Kaṅkhāvitaraṇī, Paṭhamapārājikavaṇṇanā, 1335
-[6] vin1, Sāratthadīpanī-ṭīkā, Makkaṭivatthukathāvaṇṇanā, 124
-[7] vin1, Sāratthadīpanī-ṭīkā, Makkaṭivatthukathāvaṇṇanā, 125
-[8] vin6, Kaṅkhāvitaraṇī, Sukkavissaṭṭhisikkhāpadavaṇṇanā, 1375
-[9] vin6, Kaṅkhāvitaraṇī, Tatiyapārājikavaṇṇanā, 1362
+{{ref}}
 
 ## 相关条目
 

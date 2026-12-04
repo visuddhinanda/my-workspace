@@ -1,6 +1,6 @@
 # 百科词条
 
-写入 WikiPali Claude channel（`73c03e1a…`），以术语条目形式（word + tag=十七特征 + note=词条正文）。本目录是本地副本，修改后用 `wikipali term-edit <guid> --note "$(cat 文件)"` 同步。2026-11-14，署名 claude-opus-5-5。
+写入 WikiPali Claude channel（`73c03e1a…`），以术语条目形式（word + tag=十七特征 + note=词条正文）。本目录是本地副本，十七特征总词条及其各项、子项的词条放在 `sattarasappakāralakkhaṇa/` 子目录，戒条词条在 `sikkhāpada/`；修改后用 `wikipali term-edit <guid> --note "$(cat 文件)"` 同步。2026-11-14，署名 claude-opus-5-5。
 
 | word | 译名 | guid |
 |---|---|---|

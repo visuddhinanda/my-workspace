@@ -1,5 +1,12 @@
+---
+word: sañcarittasamuṭṭhāna
+meaning: 做媒等起
+summary: 做媒等起（sañcarittasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指六种[[samuṭṭhāna@十七特征]]都能生起的罪，以[[saṅghādisesa]]第五条媒嫁学处命名。它是唯一的六[[samuṭṭhāna@十七特征]]：同一种罪，可以[[acittaka@十七特征]]地由身、由语、由身语犯，也可以[[sacittaka@十七特征]]地由这三门犯。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-做媒等起（sañcarittasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指六种[[samuṭṭhāna@十七特征]]都能生起的罪，以[[saṅghādisesa]]第五条媒嫁学处命名。它是唯一的六[[samuṭṭhāna@十七特征]]：同一种罪，可以[[acittaka@十七特征]]地由身、由语、由身语犯，也可以[[sacittaka@十七特征]]地由这三门犯。
 
 {{toc}}
 

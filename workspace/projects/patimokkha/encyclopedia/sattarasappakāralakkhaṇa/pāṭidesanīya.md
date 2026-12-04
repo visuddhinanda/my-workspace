@@ -1,5 +1,12 @@
+---
+word: pāṭidesanīya
+meaning: 应悔过
+summary: 应悔过（pāṭidesanīya）是律藏七罪聚中的第五聚，指犯后须向一位比库以固定的语句发露忏悔（paṭidesetabba）的罪。根本律所举的情形都与接受、食用饮食有关。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-应悔过（pāṭidesanīya）是律藏七罪聚中的第五聚，指犯后须向一位比库以固定的语句发露忏悔（paṭidesetabba）的罪。根本律所举的情形都与接受、食用饮食有关。
 
 {{toc}}
 

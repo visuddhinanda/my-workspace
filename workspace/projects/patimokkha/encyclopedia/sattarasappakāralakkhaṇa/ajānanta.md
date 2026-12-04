@@ -1,5 +1,12 @@
+---
+word: ajānanta
+meaning: 不知者
+summary: 不知者（ajānanta）是[[anāpatti@十七特征]]中常列的一类人：对构成[[āpatti]]的事实不知情而作的[[bhikkhu]]或[[bhikkhunī]]。在[[paṭhamapārājika]]中，它专指熟睡中不知他人所作所为的人；在其他学处中，指不知道对象是什么、或不知道自己的行为会造成什么后果的人。注释书把不知者与非故意（asañcicca）、失念（asatiyā）分得很清楚，并且指出：不知的是“事”才能免罪，不知学处本身不能免罪。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-不知者（ajānanta）是[[anāpatti@十七特征]]中常列的一类人：对构成[[āpatti]]的事实不知情而作的[[bhikkhu]]或[[bhikkhunī]]。在[[paṭhamapārājika]]中，它专指熟睡中不知他人所作所为的人；在其他学处中，指不知道对象是什么、或不知道自己的行为会造成什么后果的人。注释书把不知者与非故意（asañcicca）、失念（asatiyā）分得很清楚，并且指出：不知的是“事”才能免罪，不知学处本身不能免罪。
 
 {{toc}}
 

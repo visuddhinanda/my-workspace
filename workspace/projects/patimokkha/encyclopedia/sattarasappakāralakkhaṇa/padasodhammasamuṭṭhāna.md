@@ -1,5 +1,12 @@
+---
+word: padasodhammasamuṭṭhāna
+meaning: 句法等起
+summary: 句法等起（padasodhammasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“语”与“语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[pācittiya]]第四条句法学处（与未受[[upasampadā]]者逐句同诵法）命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以语犯，不能以身犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-句法等起（padasodhammasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“语”与“语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[pācittiya]]第四条句法学处（与未受[[upasampadā]]者逐句同诵法）命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以语犯，不能以身犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
 {{toc}}
 

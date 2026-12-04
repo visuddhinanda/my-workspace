@@ -3,6 +3,8 @@ word: uttaravinicchaya
 meaning: 答抉择
 summary: 答抉择（uttaravinicchaya）是 Buddhadatta 长老继[[vinayavinicchaya]]之后所作的偈颂体律学手册，应 Saṅghapāla 长老之请写成，用来概括[[parivārapāḷi]]的内容。全书约九百五十偈，分三十六节，从两部分别的罪数问答，到[[samuṭṭhāna]]、增一法、拭汗论、特相论。复注[[vinayavinicchaya-ṭīkā]]说，书名中的 uttara 指“答”：[[parivārapāḷi]]原本一问一答，本书除了[[pārājika]]一节以外，都只列答案。本书的注释是[[uttaravinicchaya-ṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

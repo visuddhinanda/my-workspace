@@ -1,5 +1,12 @@
+---
+word: dvicitta
+meaning: 二心
+summary: 二心（dvicitta）是[[kaṅkhāvitaraṇī]]在学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪只以善心或无记心犯，不以不善心犯。在[[kaṅkhāvitaraṇī]]中只用于告实学处（向未受具足戒者说上人法的实情），与[[ticitta]]、一心（akusalacittaṃ）相对。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-二心（dvicitta）是[[kaṅkhāvitaraṇī]]在学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪只以善心或无记心犯，不以不善心犯。在[[kaṅkhāvitaraṇī]]中只用于告实学处（向未受具足戒者说上人法的实情），与[[ticitta]]、一心（akusalacittaṃ）相对。
 
 {{toc}}
 

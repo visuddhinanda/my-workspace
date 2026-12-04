@@ -1,0 +1,55 @@
+{
+  "id": "d98358d8-83c7-4c85-bf35-970b2870660e",
+  "word": "padasodhammasamuṭṭhāna",
+  "tag": null,
+  "meaning": "句法等起",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "句法等起（padasodhammasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“语”与“语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[pācittiya]]第四条句法学处（与未受[[upasampadā]]者逐句同诵法）命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以语犯，不能以身犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\n此名由 padasodhamma（逐句法）与 samuṭṭhāna（等起）复合而成。[[kaṅkhāvitaraṇī]]定义：“*Yā dutiyapañcamehi samuṭṭhāti, ayaṃ padasodhammasamuṭṭhānā nāma*”（由第二与第五种生起的，名为句法等起）。({{para|id=207-1329|style=reference}})\n\n## 生起方式\n\n第二种[[samuṭṭhāna@十七特征]]是语，第五种是语心。({{para|id=207-1325|style=reference}})二[[samuṭṭhāna@十七特征]]的五种组合中，句法等起是“第二与第五”：“*Dvisamuṭṭhānā nāma paṭhamacatutthehi ca dutiyapañcamehi ca tatiyachaṭṭhehi ca catutthachaṭṭhehi ca pañcamachaṭṭhehi ca samuṭṭhānehi, samuṭṭhāti, na aññehi*”（二[[samuṭṭhāna@十七特征]]，是由第一与第四、第二与第五、第三与第六、第四与第六、或第五与第六种[[samuṭṭhāna@十七特征]]生起，不由其他）。({{para|id=207-1325|style=reference}})\n\n[[parivārapāḷi]]的偈颂说：“*Vācācittena jāyanti, na tu kāyena jāyare*”（由语心生起，但不由身生起）({{para|id=217-1453|style=reference}})；“*Dvisamuṭṭhānikā sabbe, padasodhammasadisā*”（都是二[[samuṭṭhāna@十七特征]]，与句法相同）。({{para|id=217-1454|style=reference}})\n\n## 所属学处\n\n[[parivārapāḷi]]列出的学处以“*Padaññatra asammatā, tathā atthaṅgatena ca*”（句法、……未受差、日落……）开头({{para|id=217-1450|style=reference}})，只有七条：“*Satta sikkhāpadā ete, vācā na kāyacittato*”（这七条学处，由语，不由身心）。({{para|id=217-1452|style=reference}})\n\n## [[kaṅkhāvitaraṇī]]中的套用\n\n句法学处本身：“*Padasodhammasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ, vacīkammaṃ, ticittaṃ, tivedananti*”（句法等起、[[kiriya@十七特征]]、[[nosaññāvimokkha]]、[[acittaka@十七特征]]、[[paṇṇattivajja]]、[[vacīkamma@十七特征]]、[[ticitta]]、[[tivedana]]）。({{para|id=207-1610|style=reference}})因为只由语门生起，业的一项只有[[vacīkamma@十七特征]]。\n\n[[bhikkhunī]]问难学处用简写：“*Samuṭṭhānādīni padasodhammasadisāni, idaṃ pana kiriyākiriyanti*”（[[samuṭṭhāna@十七特征]]等与句法相同，但此条是[[kiriyākiriya]]）。({{para|id=207-2661|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[samuṭṭhāna@十七特征]]\n- [[samuṭṭhānavidhi@十七特征]]\n- [[dvisamuṭṭhāna]]\n- [[kathinasamuṭṭhāna]]\n- [[eḷakalomasamuṭṭhāna]]\n- [[vacīkamma@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|违犯条件}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "违犯条件"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041345Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=3293372e1b7f5ea6988907aeb5ae537b190fa8c38505cc1ef0522e2d6012e750"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357624000\"",
+  "created_at": "2026-11-14T16:03:08Z",
+  "updated_at": "2026-12-04T04:13:44Z",
+  "deleted_at": null
+}

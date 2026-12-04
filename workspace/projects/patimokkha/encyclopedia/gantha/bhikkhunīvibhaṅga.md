@@ -3,6 +3,8 @@ word: bhikkhunīvibhaṅga
 meaning: 比库尼分别
 summary: 比库尼分别（bhikkhunīvibhaṅga）是律藏中逐条解说[[bhikkhunipātimokkha]]的部分，位于[[pācittiyapāḷi]]后半，不是独立成书的一部；它与[[bhikkhu]]的“大分别”合称“两分别”，同属[[suttavibhaṅga]]。全篇分[[pārājika]]、[[saṅghādisesa]]、[[nissaggiyapācittiya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[sekhiyā]]、七[[samatha@律学]]七篇，只详解[[bhikkhunī]]独有的[[asādhāraṇapaññatti]]。其义注是[[samantapāsādikā]]的[[bhikkhunīvibhaṅgavaṇṇanā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

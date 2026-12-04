@@ -3,6 +3,8 @@ word: mūlasikkhā-ṭīkā
 meaning: 戒训基础复注
 summary: 戒训基础复注（mūlasikkhā-ṭīkā）是律学手册[[mūlasikkhā]]的注释，散文体，按书首偈与六节逐偈解释，结语自述为新受[[upasampadā]]者的利益而作、半个月写成。书名中 mūla 的解释即出自本书。作者在结语中自称住在某精舍的智者，《小书史》归于 Vācissara。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

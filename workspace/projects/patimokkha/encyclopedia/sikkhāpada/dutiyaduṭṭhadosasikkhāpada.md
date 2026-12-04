@@ -1,5 +1,12 @@
+---
+word: dutiyaduṭṭhadosasikkhāpada
+meaning: 第二瞋恨学处
+summary: dutiyaduṭṭhadosasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第九条[[sikkhāpada]]，禁止[[bhikkhu]]出于瞋恨，借取另一件事的某一点[[lesa]]，以[[pārājika]]诬谤清净的[[bhikkhu]]，意图使他离开[[brahmacariya]]；当面[[codanā]]而对方当下明白，每说一句话犯一次[[saṅghādisesa]]。此戒因[[mettiyabhūmajaka]]在[[rājagaha]]把一只公山羊叫作[[dabbamallaputta]]、借此诬谤他而制，是[[sādhāraṇapaññatti]]，[[bhikkhunipātimokkha]]中也有对应的一条。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-dutiyaduṭṭhadosasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第九条[[sikkhāpada]]，禁止[[bhikkhu]]出于瞋恨，借取另一件事的某一点[[lesa]]，以[[pārājika]]诬谤清净的[[bhikkhu]]，意图使他离开[[brahmacariya]]；当面[[codanā]]而对方当下明白，每说一句话犯一次[[saṅghādisesa]]。此戒因[[mettiyabhūmajaka]]在[[rājagaha]]把一只公山羊叫作[[dabbamallaputta]]、借此诬谤他而制，是[[sādhāraṇapaññatti]]，[[bhikkhunipātimokkha]]中也有对应的一条。
 
 {{toc}}
 

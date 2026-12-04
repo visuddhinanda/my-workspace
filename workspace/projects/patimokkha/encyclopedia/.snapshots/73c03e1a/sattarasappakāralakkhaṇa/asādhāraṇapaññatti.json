@@ -1,0 +1,55 @@
+{
+  "id": "9ea3368b-73ef-4e11-bd05-390899904f9a",
+  "word": "asādhāraṇapaññatti",
+  "tag": null,
+  "meaning": "非共通制定",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "非共通制定（asādhāraṇapaññatti）是律学九种制定之一，指只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，与对双方都适用的[[sādhāraṇapaññatti]]相对。它与“[[ekatopaññatti]]”意思相同。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[kaṅkhāvitaraṇī-abhinavaṭīkā]]定义：“*Suddhabhikkhūnameva, suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti*”（只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，是非共通制定）。({{para|id=212-909|style=reference}})[[parivāra-aṭṭhakathā]]说：“*suddhabhikkhūnameva hi suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti nāma hoti*”（只为[[bhikkhu]]或只为[[bhikkhunī]]制定的学处，叫非共通制定）。({{para|id=142-12|style=reference}})\n\n## 实例\n\n[[parivārapāḷi]]问出精[[saṅghādisesa]]：“*Sādhāraṇapaññatti, asādhāraṇapaññattīti?*”（是[[sādhāraṇapaññatti]]，还是非共通制定？）答：“*Asādhāraṇapaññatti*”（非共通制定）。({{para|id=217-52|style=reference}})[[kaṅkhāvitaraṇī]]在同一学处下也注明：“*‘aññatra supinantā’ ti ayamettha anupaññatti, asādhāraṇapaññatti*”（“除梦中外”是[[anupaññatti]]，属非共通制定）。({{para|id=207-1375|style=reference}})\n\n## 与单独适用的规定同义\n\n[[uttaravinicchaya-ṭīkā]]把两对并列：“*Sādhāraṇadukādikan ti sādhāraṇapaññatti asādhāraṇapaññatti, ekatopaññatti ubhatopaññattīti dukadvayaṃ*”（“共通二分等”，即共通、非共通，单独、两方这两对）。({{para|id=201-5018|style=reference}})[[kaṅkhāvitaraṇī]]说这两对“*atthato ekaṃ*”（意思一样）({{para|id=207-1324|style=reference}})，所以分析学处时只判定共通与否即可。\n\n{{ref}}\n\n## 相关条目\n\n- [[paññattividhi@十七特征]]\n- [[sādhāraṇapaññatti]]\n- [[ekatopaññatti]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041129Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=d12b467449292afa61465bab266484b17954e9d228e7c650bc938cc36dbe7461"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357489000\"",
+  "created_at": "2026-11-14T15:56:51Z",
+  "updated_at": "2026-12-04T04:11:29Z",
+  "deleted_at": null
+}

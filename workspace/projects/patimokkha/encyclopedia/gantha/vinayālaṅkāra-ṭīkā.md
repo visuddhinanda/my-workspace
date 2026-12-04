@@ -3,6 +3,8 @@ word: vinayālaṅkāra-ṭīkā
 meaning: 律庄严复注
 summary: 律庄严复注（vinayālaṅkāra-ṭīkā）是[[vinayasaṅgaha-aṭṭhakathā]]的复注，按原书的三十四章逐章解释，并注释原书的书首偈与结语偈。书首偈说，旧有的复注过于简略，所以重作一部繁简适中的解释，取名“律庄严”。据书末结语，作者是住在 Tiriya 山、两度获封“Tipeṭakālaṅkāra”称号的大长老，应比库之请，于国王 Sirīsudhammarājā 治下的宝城（Ratanapura）一带写成。全书一卷（book 211）。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

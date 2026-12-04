@@ -1,5 +1,12 @@
+---
+word: ubhatopaññatti
+meaning: 两方制定
+summary: 两方制定（ubhatopaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]两方都制定的学处，与“[[ekatopaññatti]]”相对。它与[[sādhāraṇapaññatti]]意思一样，只是着眼点不同。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-两方制定（ubhatopaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]两方都制定的学处，与“[[ekatopaññatti]]”相对。它与[[sādhāraṇapaññatti]]意思一样，只是着眼点不同。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: devadatta
+meaning: 天赐
+summary: 天赐（devadatta）是释迦族[[pabbajjā]]的[[bhikkhu]]，以图谋[[saṅghabheda]]著称。在律学十七特征中，他是数条[[sikkhāpada]]的“[[puggala@十七特征]]”，即[[ādikammika]]：[[saṅghādisesa]]第十条（[[saṅghabheda]]）以及[[pācittiya]]中的 paripācita、[[gaṇabhojana]]两条，都是针对他制定的；[[saṅghādisesa]]第十一条则针对追随他的[[bhikkhu]]们而制。律藏中关于他的事迹主要集中在[[cūḷavaggapāḷi]]《破僧犍度》（Saṅghabhedakakkhandhaka）。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-天赐（devadatta）是释迦族[[pabbajjā]]的[[bhikkhu]]，以图谋[[saṅghabheda]]著称。在律学十七特征中，他是数条[[sikkhāpada]]的“[[puggala@十七特征]]”，即[[ādikammika]]：[[saṅghādisesa]]第十条（[[saṅghabheda]]）以及[[pācittiya]]中的 paripācita、[[gaṇabhojana]]两条，都是针对他制定的；[[saṅghādisesa]]第十一条则针对追随他的[[bhikkhu]]们而制。律藏中关于他的事迹主要集中在[[cūḷavaggapāḷi]]《破僧犍度》（Saṅghabhedakakkhandhaka）。
 
 {{toc}}
 
@@ -25,7 +32,7 @@ devadatta 意为“天所赐予的”，是人名。他原是释迦族王子，�
 
 《破僧犍度》中，佛陀也当面告诫他：“*Alaṃ , devadatta . Mā te rucci saṅghabhedo . Garuko kho , devadatta , saṅghabhedo*”（够了，天赐，你不要想[[saṅghabheda]]。天赐，[[saṅghabheda]]是严重的）。({{para|id=216-1905|style=reference}})
 
-天赐虽是本戒的[[ādikammika]]，情形却与一般[[ādikammika]]不同：本戒须经[[saṅgha]]三次劝谏（samanubhāsana）不舍才犯，而[[saṅgha]]并没有对他作劝谏的[[kamma]]。[[samantapāsādikā]]说：“*bhedāya parakkamane ādikammikassa devadattassa yasmā taṃ kammaṃ na kataṃ , tasmāssa āpattiyeva na jātā . Sikkhāpadaṃ pana taṃ ārabbha paññattanti katvā ‘‘ ādikammiko ’’ ti vutto*”（为[[saṅghabheda]]而努力的[[ādikammika]]天赐，因为那[[kamma]]没有对他作，所以根本没有生罪；但因为[[sikkhāpada]]是针对他制定的，所以称他为[[ādikammika]]）。({{para|id=138-2435|style=reference}})
+天赐虽是本戒的[[ādikammika]]，情形却与一般[[ādikammika]]不同：本戒须经[[saṅgha]]三次劝谏（samanubhāsana）不舍才犯，而[[saṅgha]]并没有对他作劝谏的[[kamma@律学]]。[[samantapāsādikā]]说：“*bhedāya parakkamane ādikammikassa devadattassa yasmā taṃ kammaṃ na kataṃ , tasmāssa āpattiyeva na jātā . Sikkhāpadaṃ pana taṃ ārabbha paññattanti katvā ‘‘ ādikammiko ’’ ti vutto*”（为[[saṅghabheda]]而努力的[[ādikammika]]天赐，因为那[[kamma@律学]]没有对他作，所以根本没有生罪；但因为[[sikkhāpada]]是针对他制定的，所以称他为[[ādikammika]]）。({{para|id=138-2435|style=reference}})
 
 ### 第十一条 bhedānuvattakasikkhāpada
 
@@ -47,7 +54,7 @@ devadatta 意为“天所赐予的”，是人名。他原是释迦族王子，�
 
 不在有[[gihi]]的集会中诵[[pātimokkha]]：“*Tena kho pana samayena devadatto sagahaṭṭhāya parisāya pātimokkhaṃ uddisati*”（那时天赐在有[[gihi]]的集会中诵[[pātimokkha]]）；佛陀规定：“*Na , bhikkhave , sagahaṭṭhāya parisāya pātimokkhaṃ uddisitabbaṃ*”（[[bhikkhu]]们，不应在有[[gihi]]的集会中诵[[pātimokkha]]）。({{para|id=215-846|style=reference}})
 
-[[saṅghabhedaka]]不得受[[upasampadā]]：[[kaṅkhāvitaraṇī]]解释受具障碍中的[[saṅghabhedaka]]，就以天赐为典型：“*Yo devadatto viya sāsanaṃ uddhammaṃ ubbinayaṃ katvā catunnaṃ kammānaṃ aññataravasena saṅghaṃ bhindati , ayaṃ saṅghabhedako nāma*”（像天赐那样，把教法说成非法、非律，以四种[[kamma]]之一分裂[[saṅgha]]的，称为[[saṅghabhedaka]]）；[[lohituppādaka]]同样以他为例：“*Yo devadatto viya duṭṭhacittena vadhakacittena tathāgatassa jīvamānakasarīre khuddakamakkhikāya pivanamattampi lohitaṃ uppādeti*”（像天赐那样，以恶心、杀心，在[[tathāgata]]活着的身体上使血流出，哪怕只有小苍蝇吸饮的那么一点）。({{para|id=207-1307|style=reference}})
+[[saṅghabhedaka]]不得受[[upasampadā]]：[[kaṅkhāvitaraṇī]]解释受具障碍中的[[saṅghabhedaka]]，就以天赐为典型：“*Yo devadatto viya sāsanaṃ uddhammaṃ ubbinayaṃ katvā catunnaṃ kammānaṃ aññataravasena saṅghaṃ bhindati , ayaṃ saṅghabhedako nāma*”（像天赐那样，把教法说成非法、非律，以四种[[kamma@律学]]之一分裂[[saṅgha]]的，称为[[saṅghabhedaka]]）；[[lohituppādaka]]同样以他为例：“*Yo devadatto viya duṭṭhacittena vadhakacittena tathāgatassa jīvamānakasarīre khuddakamakkhikāya pivanamattampi lohitaṃ uppādeti*”（像天赐那样，以恶心、杀心，在[[tathāgata]]活着的身体上使血流出，哪怕只有小苍蝇吸饮的那么一点）。({{para|id=207-1307|style=reference}})
 
 {{ref}}
 

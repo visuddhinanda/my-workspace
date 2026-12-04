@@ -1,5 +1,12 @@
+---
+word: tivedana
+meaning: 三受
+summary: 三受（tivedana）是[[kaṅkhāvitaraṇī]]在学处末尾套用十七特征时，第十七项[[vedanāttika@十七特征]]的一种标注：表示犯这一罪时，乐受、苦受、舍受三种受都可能伴随。与之相对的是[[dvivedana]]（dvivedana，乐、舍）与一受（只有苦受，原文写作 dukkhavedanaṃ）。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三受（tivedana）是[[kaṅkhāvitaraṇī]]在学处末尾套用十七特征时，第十七项[[vedanāttika@十七特征]]的一种标注：表示犯这一罪时，乐受、苦受、舍受三种受都可能伴随。与之相对的是[[dvivedana]]（dvivedana，乐、舍）与一受（只有苦受，原文写作 dukkhavedanaṃ）。
 
 {{toc}}
 

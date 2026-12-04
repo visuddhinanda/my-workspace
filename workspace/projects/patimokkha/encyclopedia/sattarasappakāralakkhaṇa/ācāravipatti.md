@@ -1,5 +1,12 @@
+---
+word: ācāravipatti
+meaning: 行失坏
+summary: 行失坏（ācāravipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]、[[saṅghādisesa]]以外的五类罪：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。[[kaṅkhāvitaraṇī]]指出，两部波罗提木叉中除[[pārājika]]、[[saṅghādisesa]]外，其余的罪都属行失坏，因此从[[nissaggiyapācittiya]]起不再逐条标注。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-行失坏（ācāravipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]、[[saṅghādisesa]]以外的五类罪：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。[[kaṅkhāvitaraṇī]]指出，两部波罗提木叉中除[[pārājika]]、[[saṅghādisesa]]外，其余的罪都属行失坏，因此从[[nissaggiyapācittiya]]起不再逐条标注。
 
 {{toc}}
 

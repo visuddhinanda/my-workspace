@@ -3,6 +3,8 @@ word: mahāaṭṭhakathā
 meaning: 大义注
 summary: 大义注（mahāaṭṭhakathā）是已佚的僧伽罗文古义注，WikiPali 未收原书，只见于后世注疏的引用。[[vinayālaṅkāra-ṭīkā]]说它是三次结集所传的全部三藏佛语的义注，由摩哂陀（Mahinda）大[[thera]]带到铜鍱洲，后由当地诸[[thera]]以僧伽罗语编成。[[samantapāsādikā]]以它为“主干”，再参考[[mahāpaccarī]]、[[kurundī]]等古注写成；古注意见不一时，律注常以它的说法为准。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

@@ -1,5 +1,12 @@
+---
+word: sudinna
+meaning: 苏迪纳
+summary: 苏迪纳（sudinna）是[[vesāli]]附近卡兰达村（kalandagāma）的商主之子，律中通称“卡兰达之子苏迪纳”（sudinna kalandaputta），注疏也称[[sudinnatthera]]。他在[[bhagavant]]座下[[pabbajjā]]并受[[upasampadā]]，八年后回乡乞食，应母亲求子嗣之请与前妻[[methuna]]，[[bhagavant]]因此制定[[paṭhamapārājika]]。在律学“十七特征”中，他是第一[[pārājika]]的[[puggala@十七特征]]；他又是该[[sikkhāpada]]的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-苏迪纳（sudinna）是[[vesāli]]附近卡兰达村（kalandagāma）的商主之子，律中通称“卡兰达之子苏迪纳”（sudinna kalandaputta），注疏也称[[sudinnatthera]]。他在[[bhagavant]]座下[[pabbajjā]]并受[[upasampadā]]，八年后回乡乞食，应母亲求子嗣之请与前妻[[methuna]]，[[bhagavant]]因此制定[[paṭhamapārājika]]。在律学“十七特征”中，他是第一[[pārājika]]的[[puggala@十七特征]]；他又是该[[sikkhāpada]]的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。
 
 {{toc}}
 

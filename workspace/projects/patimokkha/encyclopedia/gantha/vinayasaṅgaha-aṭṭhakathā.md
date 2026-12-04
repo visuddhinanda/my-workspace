@@ -3,6 +3,8 @@ word: vinayasaṅgaha-aṭṭhakathā
 meaning: 律摄义注
 summary: 律摄义注（vinayasaṅgaha-aṭṭhakathā）名为义注，实为律学纲要：它不逐句解释某一部根本典，而是把散见于各处、不在巴利原典中的律学抉择（pāḷimuttavinicchaya）按三十四个主题汇集成书，书中自称“巴利外律抉择摄”（Pāḷimuttakavinayavinicchayasaṅgaha）。据书末结语，作者受斯里兰卡国王 Parakkamabāhu 之请，住在 Jetavana 寺写成；结语没有写出作者名。其复注是[[vinayālaṅkāra-ṭīkā]]。全书一卷（book 208）。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

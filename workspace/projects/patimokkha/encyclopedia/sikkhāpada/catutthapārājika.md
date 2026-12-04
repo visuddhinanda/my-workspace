@@ -1,5 +1,12 @@
+---
+word: catutthapārājika
+meaning: 第四巴拉基咖
+summary: '[[catutthapārājika]]是[[bhikkhupātimokkha]]中[[pārājika]]的第四条[[sikkhāpada]]，禁止[[bhikkhu]]把自己并不具有的[[uttarimanussadhamma]]说成是自己所证、出于恶欲向人宣称；对方当下听懂即犯[[pārājika]]，没听懂犯[[thullaccaya]]，借指他人而说的犯[[thullaccaya]]或[[dukkaṭa]]。此戒因[[vaggumudātīriya]][[bhikkhu]]在[[vajjī]]饥荒时为求饮食，向[[gihi]]互相称赞得[[uttarimanussadhamma]]而在[[vesāli]]制定，后因有[[bhikkhu]]以[[adhimāna]]宣称证得[[arahatta]]而生疑，补上“除了[[adhimāna]]”。'
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-[[catutthapārājika]]是[[bhikkhupātimokkha]]中[[pārājika]]的第四条[[sikkhāpada]]，禁止[[bhikkhu]]把自己并不具有的[[uttarimanussadhamma]]说成是自己所证、出于恶欲向人宣称；对方当下听懂即犯[[pārājika]]，没听懂犯[[thullaccaya]]，借指他人而说的犯[[thullaccaya]]或[[dukkaṭa]]。此戒因[[vaggumudātīriya]][[bhikkhu]]在[[vajjī]]饥荒时为求饮食，向[[gihi]]互相称赞得[[uttarimanussadhamma]]而在[[vesāli]]制定，后因有[[bhikkhu]]以[[adhimāna]]宣称证得[[arahatta]]而生疑，补上“除了[[adhimāna]]”。
 
 {{toc}}
 

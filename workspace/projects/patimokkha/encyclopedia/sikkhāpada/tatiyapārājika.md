@@ -1,5 +1,12 @@
+---
+word: tatiyapārājika
+meaning: 第三巴拉基咖
+summary: tatiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第三条[[sikkhāpada]]，又称[[manussaviggaha]]，禁止[[bhikkhu]]故意夺取人的生命、为人寻求夺命的器具、赞叹死亡或劝人去死；对方因此而死，即犯[[pārājika]]。此戒因[[vesāli]]的众多[[bhikkhu]]互相夺命而制，后因[[chabbaggiya]][[bhikkhu]]向一位[[upāsaka]]赞叹死亡，补入“赞叹死亡、劝人去死”。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-tatiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第三条[[sikkhāpada]]，又称[[manussaviggaha]]，禁止[[bhikkhu]]故意夺取人的生命、为人寻求夺命的器具、赞叹死亡或劝人去死；对方因此而死，即犯[[pārājika]]。此戒因[[vesāli]]的众多[[bhikkhu]]互相夺命而制，后因[[chabbaggiya]][[bhikkhu]]向一位[[upāsaka]]赞叹死亡，补入“赞叹死亡、劝人去死”。
 
 {{toc}}
 

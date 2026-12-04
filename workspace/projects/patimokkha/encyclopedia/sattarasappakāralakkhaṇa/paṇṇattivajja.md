@@ -1,5 +1,12 @@
+---
+word: paṇṇattivajja
+meaning: 制定罪
+summary: 制定罪（paṇṇattivajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[lokavajja]]相对：凡不属于[[lokavajja]]的罪，都是制定罪。这类行为本身未必为世人所非，是因为佛陀制定了学处才成为应当避免的；[[sacittaka@十七特征]]而犯时，心不一定是不善的。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-制定罪（paṇṇattivajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[lokavajja]]相对：凡不属于[[lokavajja]]的罪，都是制定罪。这类行为本身未必为世人所非，是因为佛陀制定了学处才成为应当避免的；[[sacittaka@十七特征]]而犯时，心不一定是不善的。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: seyyasaka
+meaning: 赛亚萨格
+summary: 赛亚萨格（seyyasaka）是住在[[sāvatthi]]的[[bhikkhu]]，[[upajjhāya]]是拉卢达夷（lāḷudāyī）。他不乐于修梵行，照[[upajjhāya]]所教以手作努力出不净，[[bhagavant]]因此制定[[sukkavissaṭṭhisikkhāpada]]，即[[saṅghādisesa]]第一条。在律学“十七特征”中，他是该[[sikkhāpada]]的[[puggala@十七特征]]，也是它的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。后来他又因愚钝多犯、与在家人不当交往，被[[saṅgha]]作了[[niyassakamma]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-赛亚萨格（seyyasaka）是住在[[sāvatthi]]的[[bhikkhu]]，[[upajjhāya]]是拉卢达夷（lāḷudāyī）。他不乐于修梵行，照[[upajjhāya]]所教以手作努力出不净，[[bhagavant]]因此制定[[sukkavissaṭṭhisikkhāpada]]，即[[saṅghādisesa]]第一条。在律学“十七特征”中，他是该[[sikkhāpada]]的[[puggala@十七特征]]，也是它的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。后来他又因愚钝多犯、与在家人不当交往，被[[saṅgha]]作了[[niyassakamma]]。
 
 {{toc}}
 

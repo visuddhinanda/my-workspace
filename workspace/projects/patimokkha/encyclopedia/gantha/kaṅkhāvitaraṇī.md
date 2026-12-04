@@ -3,6 +3,8 @@ word: kaṅkhāvitaraṇī
 meaning: 疑惑度脱
 summary: 疑惑度脱（kaṅkhāvitaraṇī）是注释[[bhikkhupātimokkha]]与[[bhikkhunipātimokkha]]两部巴蒂摩卡的义注，又称“论母义注”（mātikaṭṭhakathā）。据书末结语，作者是觉音（Buddhaghosa）[[thera]]，应[[soṇatthera]]之请，依大寺（Mahāvihāra）派的僧伽罗古注写成。全书按[[pārājika]]、[[saṅghādisesa]]等篇逐条解说学处，并在第一条学处之后列出[[sattarasappakāralakkhaṇa@十七特征]]的论母，作为一切学处共通的判定框架。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

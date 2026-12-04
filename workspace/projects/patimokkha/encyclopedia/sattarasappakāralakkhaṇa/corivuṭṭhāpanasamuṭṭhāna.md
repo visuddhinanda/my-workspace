@@ -1,5 +1,12 @@
+---
+word: corivuṭṭhāpanasamuṭṭhāna
+meaning: 贼女达上等起
+summary: 贼女达上等起（corivuṭṭhāpanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第五（语心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪，属于二[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“为女贼授[[upasampadā]]”的[[saṅghādisesa]]学处为名，也只有这一条学处属于此类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-贼女达上等起（corivuṭṭhāpanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第五（语心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪，属于二[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“为女贼授[[upasampadā]]”的[[saṅghādisesa]]学处为名，也只有这一条学处属于此类。
 
 {{toc}}
 

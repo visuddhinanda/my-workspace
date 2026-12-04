@@ -3,6 +3,8 @@ word: pācittiya-aṭṭhakathā
 meaning: 普端严·巴吉帝亚注
 summary: 普端严·巴吉帝亚注（pācittiya-aṭṭhakathā）是[[samantapāsādikā]]的第二卷，注释[[pācittiyapāḷi]]中[[bhikkhu]]的部分，即[[pācittiya]]、[[pāṭidesanīya]]、众学（sekhiya）三篇与七[[samatha@律学]]。本卷结束时，对[[bhikkhu]]分别（Bhikkhuvibhaṅga）的注释即告完成。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

@@ -3,6 +3,8 @@ word: vinayavinicchaya-ṭīkā
 meaning: 律抉择复注
 summary: 律抉择复注（vinayavinicchaya-ṭīkā）是[[vinayavinicchaya]]的逐偈注释，书末自题《律义精要灯（Vinayatthasārasandīpanī）》。复注者没有署名，书首偈称自己是一位[[samantapāsādikā]]复注作者的弟子，又说此前本书只有僧伽罗语注释，因此把它改用巴利语重写。注释方法是先按词序连结各词，再解释词义，内容兼及作者、书名、篇幅、两书分工等书外信息。同一复注者又注了[[uttaravinicchaya]]，即[[uttaravinicchaya-ṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

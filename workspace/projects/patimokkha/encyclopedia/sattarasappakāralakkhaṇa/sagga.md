@@ -1,5 +1,12 @@
+---
+word: sagga
+meaning: 天界
+summary: sagga 一般义为“天界”，但在[[kaṅkhāvitaraṇī]]第一项[[nidāna@十七特征]]所列的七处制戒地中，排在第六位的 sagga 并不指天界。[[parivārapāḷi]]、[[vinayavinicchaya]]、[[uttaravinicchaya]]以及[[kaṅkhāvitaraṇī]]自己的逐条分析，在同一位置都作 sakka（释迦国，都城迦毗罗卫 kapilavatthu），律中也没有任何学处在天界制定。所以这里的 sagga 应按 sakka 理解；它是版本异读还是传抄之误，语料中没有校记可以判定。据[[parivārapāḷi]]，有八条学处在释迦国制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-sagga 一般义为“天界”，但在[[kaṅkhāvitaraṇī]]第一项[[nidāna@十七特征]]所列的七处制戒地中，排在第六位的 sagga 并不指天界。[[parivārapāḷi]]、[[vinayavinicchaya]]、[[uttaravinicchaya]]以及[[kaṅkhāvitaraṇī]]自己的逐条分析，在同一位置都作 sakka（释迦国，都城迦毗罗卫 kapilavatthu），律中也没有任何学处在天界制定。所以这里的 sagga 应按 sakka 理解；它是版本异读还是传抄之误，语料中没有校记可以判定。据[[parivārapāḷi]]，有八条学处在释迦国制定。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: vesāli
+meaning: 韦萨离城
+summary: 韦萨离城（vesāli，又作 vesālī）是律注所说七处制戒地的第一处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。四条[[pārājika]]中有三条在此制定，[[parivārapāḷi]]统计在此制定的[[sikkhāpada]]共十条。[[bhagavant]]在此多住在大林（mahāvana）的重阁讲堂（kūṭāgārasālā）；[[bhikkhunī]]出家的因缘与第二次[[saṅgīti]]也都发生在这里。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-韦萨离城（vesāli，又作 vesālī）是律注所说七处制戒地的第一处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。四条[[pārājika]]中有三条在此制定，[[parivārapāḷi]]统计在此制定的[[sikkhāpada]]共十条。[[bhagavant]]在此多住在大林（mahāvana）的重阁讲堂（kūṭāgārasālā）；[[bhikkhunī]]出家的因缘与第二次[[saṅgīti]]也都发生在这里。
 
 {{toc}}
 

@@ -1,0 +1,55 @@
+{
+  "id": "baf110d0-c309-4277-bef7-791951477567",
+  "word": "lahukāpatti",
+  "tag": null,
+  "meaning": "轻罪",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "轻罪（lahukāpatti）是律学按轻重把罪分为两类时的“轻”的一类，与[[garukāpatti]]相对，指七罪聚中[[pārājika]]、[[saṅghādisesa]]以外的五聚：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。轻罪只要发露忏悔即可出罪。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[cūḷavagga-aṭṭhakathā]]说：“*Pañcāpattikkhandhā lahukāpatti nāma, dve āpattikkhandhā garukāpatti nāma*”（五罪聚名为轻罪，二罪聚名为[[garukāpatti]]）。({{para|id=141-528|style=reference}})[[parivāra-aṭṭhakathā]]说：“*Athullavajjāti lahukāpatti*”（非粗过，就是轻罪）。({{para|id=142-106|style=reference}})\n\n[[uttaravinicchaya-ṭīkā]]说明“轻”的意思：“*Lahukāti lahukena vinayakammena visujjhanato lahukā*”（轻，是因为以轻的律甘马即可清净，所以称为轻）。({{para|id=201-4720|style=reference}})\n\n## 出罪方式\n\n轻罪以发露（desanā）出罪，在灭诤上属于现前毗尼与自言治。[[kaṅkhāvitaraṇī]]说：“*yadā pana ekassa vā bhikkhuno, nissaggiyavaṇṇanāyaṃ vuttanayena saṅghagaṇamajjhesu vā bhikkhu lahukaṃ āpattiṃ deseti, tadā āpattādhikaraṇaṃ sammukhāvinayena ca paṭiññātakaraṇena ca vūpasammati*”（当[[bhikkhu]]在一位[[bhikkhu]]面前，或按尼萨耆释中所说的方式在[[saṅgha]]、众中发露轻罪时，罪诤事就以现前毗尼与自言治平息）。({{para|id=207-2151|style=reference}})[[vinayavinicchaya-ṭīkā]]也说：“*lahukāpattiṃ āpajjitvā saṅghe vā gaṇe vā puggale vā desanāya sammukhāvinayena ceva paṭiññātakaraṇena ca*”（犯了轻罪，在[[saṅgha]]、众或个人面前发露，以现前毗尼与自言治〔平息〕）。({{para|id=201-3742|style=reference}})\n\n## 同分罪\n\n轻罪的发露有一个限制：不能向犯了同类罪的人发露。[[kaṅkhāvitaraṇī]]解释“同分罪”：“*yaṃ sabbo saṅgho vikālabhojanādinā sabhāgavatthunā lahukāpattiṃ āpajjati, evarūpā vatthusabhāgā sabhāgā ti vuccati*”（全体[[saṅgha]]因非时食等同类的事而犯轻罪，这种事同类的罪称为“同分”）。({{para|id=207-1251|style=reference}})\n\n## 轻与重的转换\n\n同一种行为，因所说内容不同，罪的轻重可以完全相反。[[parivāra-aṭṭhakathā]]解释“说实话者”一偈：“*saccaṃ bhaṇanto garukaṃ āpajjati, sampajānamusāvāde pana musā bhāsato lahukāpatti hoti, abhūtārocane musā bhaṇanto garukaṃ āpajjati, bhūtārocane saccaṃ bhāsato lahukāpatti hotī*”（说实话者犯[[garukāpatti]]，而在故意妄语中说假话者犯轻罪；在宣说不实〔上人法〕中说假话者犯[[garukāpatti]]，在宣说真实〔上人法〕中说实话者犯轻罪）。({{para|id=142-499|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[garukāpatti]]\n- [[thullaccaya]]\n- [[pācittiya]]\n- [[pāṭidesanīya]]\n- [[dukkaṭa]]\n- [[dubbhāsita]]\n- [[sabhāgāpatti]]\n- [[āpatti@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|犯罪}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "犯罪"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041326Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=082561edde200df48523eab38a811db718cc9ec293e46b338ef5625dade7c370"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357606000\"",
+  "created_at": "2026-11-14T15:58:27Z",
+  "updated_at": "2026-12-04T04:13:26Z",
+  "deleted_at": null
+}

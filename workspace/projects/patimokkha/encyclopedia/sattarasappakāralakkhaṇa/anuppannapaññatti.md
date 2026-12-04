@@ -1,5 +1,12 @@
+---
+word: anuppannapaññatti
+meaning: 提前制定
+summary: 提前制定（anuppannapaññatti）是律学九种制定之一，指在过失尚未发生之前就预先制定的规定。整部律中只有[[bhikkhunī]]的八敬法属于此类，因此分析学处时通常不必判定这一项。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-提前制定（anuppannapaññatti）是律学九种制定之一，指在过失尚未发生之前就预先制定的规定。整部律中只有[[bhikkhunī]]的八敬法属于此类，因此分析学处时通常不必判定这一项。
 
 {{toc}}
 

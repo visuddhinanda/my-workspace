@@ -1,5 +1,12 @@
+---
+word: tikapācittiya
+meaning: 三想巴吉帝亚
+summary: 三想巴吉帝亚（tikapācittiya）是律注中用来概括“按想区分罪”的简称，指在同一事实之下，无论行为者作如实之想、心存怀疑（vematika）、还是作相反之想，三种情况都同样犯[[pācittiya]]（含[[nissaggiyapācittiya]]）。[[kaṅkhāvitaraṇī]]从[[nissaggiyapācittiya]]第四条起正式采用这一简称，此后在两部波罗提木叉中反复出现，是“罪的区分（āpattibheda）”最常见的格式之一。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三想巴吉帝亚（tikapācittiya）是律注中用来概括“按想区分罪”的简称，指在同一事实之下，无论行为者作如实之想、心存怀疑（vematika）、还是作相反之想，三种情况都同样犯[[pācittiya]]（含[[nissaggiyapācittiya]]）。[[kaṅkhāvitaraṇī]]从[[nissaggiyapācittiya]]第四条起正式采用这一简称，此后在两部波罗提木叉中反复出现，是“罪的区分（āpattibheda）”最常见的格式之一。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: nosaññāvimokkha
+meaning: 非由想得脱
+summary: 非由想得脱（nosaññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[saññāvimokkha]]相对：即使没有违越之想、不知自己在违越，也照样成犯，不能因此脱罪。它与“[[acittaka@十七特征]]”所指的罪相同。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-非由想得脱（nosaññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[saññāvimokkha]]相对：即使没有违越之想、不知自己在违越，也照样成犯，不能因此脱罪。它与“[[acittaka@十七特征]]”所指的罪相同。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: saññāvimokkha
+meaning: 由想得脱
+summary: 由想得脱（saññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[nosaññāvimokkha]]相对：凡是缺少“违越之想”便能脱罪的罪，就是由想得脱。它与“[[sacittaka@十七特征]]”所指的罪相同，只是从“[[anāpatti@十七特征]]”的一面来说。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-由想得脱（saññāvimokkha）是律学按“[[saññā@十七特征]]”对罪所作二分中的一类，与[[nosaññāvimokkha]]相对：凡是缺少“违越之想”便能脱罪的罪，就是由想得脱。它与“[[sacittaka@十七特征]]”所指的罪相同，只是从“[[anāpatti@十七特征]]”的一面来说。
 
 {{toc}}
 

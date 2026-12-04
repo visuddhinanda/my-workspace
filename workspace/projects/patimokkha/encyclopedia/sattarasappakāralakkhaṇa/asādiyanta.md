@@ -1,5 +1,12 @@
+---
+word: asādiyanta
+meaning: 不乐意接受者
+summary: 不乐意接受者（asādiyanta）是[[anāpatti@十七特征]]中的一类人：他人对自己施加淫行或[[kāyasaṃsagga]]时，虽然知道，心里却不乐受。它只出现在四条学处的不犯中，都是可能由他人主动施加的情形：[[bhikkhu]]的[[paṭhamapārājika]]与[[kāyasaṃsaggasikkhāpada]]，[[bhikkhunī]]的 ubbhajāṇumaṇḍalikā 与 aṭṭhavatthukā 两条[[pārājika]]。注释书强调，四个阶段中任何一个阶段乐受都不能免罪，这种“不乐受”也不是人人都做得到的。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-不乐意接受者（asādiyanta）是[[anāpatti@十七特征]]中的一类人：他人对自己施加淫行或[[kāyasaṃsagga]]时，虽然知道，心里却不乐受。它只出现在四条学处的不犯中，都是可能由他人主动施加的情形：[[bhikkhu]]的[[paṭhamapārājika]]与[[kāyasaṃsaggasikkhāpada]]，[[bhikkhunī]]的 ubbhajāṇumaṇḍalikā 与 aṭṭhavatthukā 两条[[pārājika]]。注释书强调，四个阶段中任何一个阶段乐受都不能免罪，这种“不乐受”也不是人人都做得到的。
 
 {{toc}}
 

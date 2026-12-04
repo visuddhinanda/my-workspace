@@ -1,5 +1,13 @@
+---
+word: samuṭṭhānavidhi
+tag: 十七特征
+meaning: 等起的方式
+summary: 等起的方式（samuṭṭhānavidhi）是律学“十七特征”的第十项。它把六种[[samuṭṭhāna@十七特征]]组合起来，说明每一罪由哪几种[[samuṭṭhāna@十七特征]]生起，并据此把一切罪归入十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）。[[kaṅkhāvitaraṇī]]在每条学处末尾都首先标出它所属的[[samuṭṭhāna@十七特征]]名，十七特征中后面几项的套用也以此为起点。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-等起的方式（samuṭṭhānavidhi）是律学“十七特征”的第十项。它把六种[[samuṭṭhāna@十七特征]]组合起来，说明每一罪由哪几种[[samuṭṭhāna@十七特征]]生起，并据此把一切罪归入十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）。[[kaṅkhāvitaraṇī]]在每条学处末尾都首先标出它所属的[[samuṭṭhāna@十七特征]]名，十七特征中后面几项的套用也以此为起点。
 
 {{toc}}
 

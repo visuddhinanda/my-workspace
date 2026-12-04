@@ -5,6 +5,7 @@ summary: 故意出精学处（sukkavissaṭṭhisikkhāpada）是[[bhikkhupātim
 quality: standard
 channels:
 - 311a835d-723e-44ec-957a-2d1127695d95
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

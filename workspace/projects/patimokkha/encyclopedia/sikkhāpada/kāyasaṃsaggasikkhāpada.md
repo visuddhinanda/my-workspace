@@ -1,5 +1,12 @@
+---
+word: kāyasaṃsaggasikkhāpada
+meaning: 身体接触学处
+summary: kāyasaṃsaggasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第二条[[sikkhāpada]]，禁止[[bhikkhu]]以贪染之心与女人身体接触，即握手、握发辫或触摸身体任何部位；犯者成[[saṅghādisesa]]，对象或想有偏差、或只触及[[kāyapaṭibaddha]]的，犯[[thullaccaya]]或[[dukkaṭa]]。此戒因[[udāyi]]在[[sāvatthi]]触摸一位[[brāhmaṇa]]妻子的肢体而制。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-kāyasaṃsaggasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第二条[[sikkhāpada]]，禁止[[bhikkhu]]以贪染之心与女人身体接触，即握手、握发辫或触摸身体任何部位；犯者成[[saṅghādisesa]]，对象或想有偏差、或只触及[[kāyapaṭibaddha]]的，犯[[thullaccaya]]或[[dukkaṭa]]。此戒因[[udāyi]]在[[sāvatthi]]触摸一位[[brāhmaṇa]]妻子的肢体而制。
 
 {{toc}}
 

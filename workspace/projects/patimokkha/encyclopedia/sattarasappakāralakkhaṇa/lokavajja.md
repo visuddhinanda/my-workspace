@@ -1,5 +1,12 @@
+---
+word: lokavajja
+meaning: 世间罪
+summary: 世间罪（lokavajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[paṇṇattivajja]]相对：凡是[[sacittaka@十七特征]]而犯时心必定是不善的罪，就是世间罪。这类罪即使佛陀没有制戒，世人也会认为应当避免，如淫、盗、杀人、饮酒。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-世间罪（lokavajja）是律学按“[[vajja@十七特征]]”对罪所作二分中的一类，与[[paṇṇattivajja]]相对：凡是[[sacittaka@十七特征]]而犯时心必定是不善的罪，就是世间罪。这类罪即使佛陀没有制戒，世人也会认为应当避免，如淫、盗、杀人、饮酒。
 
 {{toc}}
 

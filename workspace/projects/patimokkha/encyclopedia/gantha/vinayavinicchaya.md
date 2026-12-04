@@ -3,6 +3,8 @@ word: vinayavinicchaya
 meaning: 律抉择
 summary: 律抉择（vinayavinicchaya）是一部偈颂体的律学手册，结语记作者为铜叶洲出身的 Buddhadatta 长老，应其[[saddhivihārika]] Buddhasīha 之请，在朱罗国（Coḷa）写成。全书简要汇集两部分别与[[khandhaka]]中的[[vinaya]]抉择，分三十七节。作者另作续篇[[uttaravinicchaya]]，概括[[parivārapāḷi]]；两书由同一位复注者合注为[[vinayavinicchaya-ṭīkā]]与[[uttaravinicchaya-ṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

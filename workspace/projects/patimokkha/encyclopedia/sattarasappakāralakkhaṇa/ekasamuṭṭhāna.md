@@ -1,5 +1,12 @@
+---
+word: ekasamuṭṭhāna
+meaning: 单一等起
+summary: 单一等起（ekasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指只由一种[[samuṭṭhāna@十七特征]]生起的罪。它只可能出现在后三种[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]上，因此共有三种组合，分别以第一[[pārājika]]、说法、劝谏三条学处作为[[samuṭṭhāna@十七特征]]名。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-单一等起（ekasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指只由一种[[samuṭṭhāna@十七特征]]生起的罪。它只可能出现在后三种[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]上，因此共有三种组合，分别以第一[[pārājika]]、说法、劝谏三条学处作为[[samuṭṭhāna@十七特征]]名。
 
 {{toc}}
 

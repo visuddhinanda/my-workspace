@@ -5,6 +5,7 @@ summary: 比库巴蒂摩卡（bhikkhupātimokkha）是[[bhikkhu]]每半月在[[u
 content_type: markdown-e2
 channels:
 - 311a835d-723e-44ec-957a-2d1127695d95
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

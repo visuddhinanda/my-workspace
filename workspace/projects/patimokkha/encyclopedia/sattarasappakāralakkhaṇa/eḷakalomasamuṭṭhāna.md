@@ -1,5 +1,12 @@
+---
+word: eḷakalomasamuṭṭhāna
+meaning: 羊毛等起
+summary: 羊毛等起（eḷakalomasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身”与“身心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]羊毛学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以身犯，不能以语犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-羊毛等起（eḷakalomasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身”与“身心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]羊毛学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，只能以身犯，不能以语犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
 {{toc}}
 

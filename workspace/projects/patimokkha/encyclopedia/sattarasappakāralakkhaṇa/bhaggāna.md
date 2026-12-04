@@ -1,5 +1,12 @@
+---
+word: bhaggāna
+meaning: 婆祇
+summary: 婆祇（bhaggāna）是佛世的一个国（janapada），地名本作 bhagga，[[bhagavant]]在此住于苏苏马拉山城（susumāragira）的毕沙迦罗林鹿野苑（bhesakaḷāvana migadāya）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地中的最后一处。据[[parivārapāḷi]]，有三条学处在婆祇制定：生火取暖的火学处与两条[[sekhiyā]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-婆祇（bhaggāna）是佛世的一个国（janapada），地名本作 bhagga，[[bhagavant]]在此住于苏苏马拉山城（susumāragira）的毕沙迦罗林鹿野苑（bhesakaḷāvana migadāya）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地中的最后一处。据[[parivārapāḷi]]，有三条学处在婆祇制定：生火取暖的火学处与两条[[sekhiyā]]。
 
 {{toc}}
 

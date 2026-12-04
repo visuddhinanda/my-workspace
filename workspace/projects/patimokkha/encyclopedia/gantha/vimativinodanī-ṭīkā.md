@@ -3,6 +3,8 @@ word: vimativinodanī-ṭīkā
 meaning: 除疑
 summary: 除疑（vimativinodanī-ṭīkā）是[[samantapāsādikā]]的复注，书首偈说要为断除比库在律上的疑惑，从前人众多的律注中撷取精要，简要地解释律义注的隐义；书末结语说全书篇幅为五十诵分。全书一卷（book 210），从书首偈依次注到结语。本书没有写出作者的名字。注意它注的是律义注，不是[[kaṅkhāvitaraṇī]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

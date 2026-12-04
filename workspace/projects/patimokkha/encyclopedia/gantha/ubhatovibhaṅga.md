@@ -3,6 +3,8 @@ word: ubhatovibhaṅga
 meaning: 两分别
 summary: 两分别（ubhatovibhaṅga）是律藏中[[bhikkhu]]的大分别（mahāvibhaṅga）与[[bhikkhunīvibhaṅga]]的合称，即逐条解说两部[[pātimokkha]]的部分，实际收在[[pārājikapāḷi]]与[[pācittiyapāḷi]]两书中。义注、复注统称律藏这一部分时多用此名，与[[khandhaka]]、附随并举，构成律藏的三大部分。它是分部名，不是书名。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

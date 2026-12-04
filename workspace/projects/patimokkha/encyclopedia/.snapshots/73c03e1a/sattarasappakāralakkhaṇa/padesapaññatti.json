@@ -1,0 +1,55 @@
+{
+  "id": "1488c46d-e7d5-4ee8-b72a-f86c14908878",
+  "word": "padesapaññatti",
+  "tag": null,
+  "meaning": "区域性规定",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "区域性规定（padesapaññatti）是律学九种制定之一，指只在中部地区（majjhimadesa）适用、边地不适用的规定。注释书列出四条：以持律者为第五人的五人众授[[upasampadā]]、多层鞋、经常沐浴、皮敷具。其中只有“经常沐浴”出现在波罗提木叉中。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[kaṅkhāvitaraṇī-abhinavaṭīkā]]定义：“*Majjhimadeseyeva ṭhapitā paññatti padesapaññatti*”（只在中部地区安立的制定，是区域性规定）。({{para|id=212-909|style=reference}})\n\n## 四条区域性规定\n\n[[kaṅkhāvitaraṇī]]列出：“*Vinayadharapañcamena gaṇena upasampadā, gaṇaṅgaṇūpāhanā dhuvanhānaṃ cammattharaṇanti etesaṃ vasena catubbidhā padesapaññatti nāma*”（以持律者为第五人的众授[[upasampadā]]、多层鞋、经常沐浴、皮敷具，依这四者而有四种区域性规定）。({{para|id=207-1324|style=reference}})[[parivāra-aṭṭhakathā]]所说相同：“*imāni hi cattāri sikkhāpadāni majjhimadeseyeva paññatti*”（这四条学处只在中部地区制定）。({{para|id=142-11|style=reference}})[[uttaravinicchaya-ṭīkā]]也说：“*esā catubbidhā paññatti padesapaññatti nāmāti vuttāti yojanā*”（这四种制定称为区域性规定）。({{para|id=201-5017|style=reference}})\n\n新复注说明其含义：“*Yasmā majjhimadeseyeva yathāvuttavatthuvītikkame āpatti hoti, na paccantimajanapade, tasmā padesapaññattīti attho*”（因为违越上述事项只在中部地区才犯罪，在边地[[anāpatti@十七特征]]，所以叫区域性规定）。({{para|id=212-909|style=reference}})\n\n## 与波罗提木叉的关系\n\n[[kaṅkhāvitaraṇī]]指出：“*Majjhimadeseyeva hi etehi āpatti hoti, tesupi dhuvanhānaṃ paṭikkhepamattameva pātimokkhe āgataṃ, tato aññā padesapaññatti nāma natthi*”（这些只在中部地区才犯；其中只有对经常沐浴的禁止见于波罗提木叉，此外〔波罗提木叉中〕没有别的区域性规定）。({{para|id=207-1324|style=reference}})\n\n[[parivārapāḷi]]对未满半月沐浴学处答：“*Sabbatthapaññatti, padesapaññattīti?*”（是[[sabbatthapaññatti]]，还是区域性规定？）“*Padesapaññatti*”（区域性规定）。({{para|id=217-256|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[paññattividhi@十七特征]]\n- [[sabbatthapaññatti]]\n- [[majjhimadesa]]\n- [[dhuvanhāna]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041347Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=6dc5fcd3b5569e79d559b1c8b1adc9507480f0bb907bdd4bcb47ceb5dc987ba2"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357627000\"",
+  "created_at": "2026-11-14T15:56:36Z",
+  "updated_at": "2026-12-04T04:13:47Z",
+  "deleted_at": null
+}

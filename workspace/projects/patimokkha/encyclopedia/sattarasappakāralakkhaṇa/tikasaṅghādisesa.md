@@ -1,5 +1,12 @@
+---
+word: tikasaṅghādisesa
+meaning: 三想僧始终
+summary: 三想僧始终（tikasaṅghādisesa）是律注对“按想区分罪”的简称，指在某一事实之下，行为者无论作如实之想、心存怀疑（vematika）、还是作相反之想，三种情况都犯[[saṅghādisesa]]。在[[kaṅkhāvitaraṇī]]中，这一简称只出现在[[bhikkhunī]][[saṅghādisesa]]第四条（被举者复归学处）一处。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三想僧始终（tikasaṅghādisesa）是律注对“按想区分罪”的简称，指在某一事实之下，行为者无论作如实之想、心存怀疑（vematika）、还是作相反之想，三种情况都犯[[saṅghādisesa]]。在[[kaṅkhāvitaraṇī]]中，这一简称只出现在[[bhikkhunī]][[saṅghādisesa]]第四条（被举者复归学处）一处。
 
 {{toc}}
 

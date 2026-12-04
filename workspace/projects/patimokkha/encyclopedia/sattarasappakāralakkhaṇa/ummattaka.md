@@ -1,5 +1,12 @@
+---
+word: ummattaka
+meaning: 疯狂者
+summary: 疯狂者（ummattaka）是[[anāpatti@十七特征]]中最常见的一类人：因胆汁失调而失去正常的想、连火与金、粪与檀香都分不清的人。根本律几乎每条学处的不犯句都列有疯狂者，[[kaṅkhāvitaraṇī]]则把这一组通例缩写为“ummattakādīnañca anāpatti”（疯狂者等不犯），用“等”字带过[[khittacitta]]、[[vedanāṭṭa]]与[[ādikammika]]。注释书对疯狂者的病因、与[[khittacitta]]的分别、发作间歇时是否成罪，以及少数不列疯狂者的学处，都有讨论。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-疯狂者（ummattaka）是[[anāpatti@十七特征]]中最常见的一类人：因胆汁失调而失去正常的想、连火与金、粪与檀香都分不清的人。根本律几乎每条学处的不犯句都列有疯狂者，[[kaṅkhāvitaraṇī]]则把这一组通例缩写为“ummattakādīnañca anāpatti”（疯狂者等不犯），用“等”字带过[[khittacitta]]、[[vedanāṭṭa]]与[[ādikammika]]。注释书对疯狂者的病因、与[[khittacitta]]的分别、发作间歇时是否成罪，以及少数不列疯狂者的学处，都有讨论。
 
 {{toc}}
 

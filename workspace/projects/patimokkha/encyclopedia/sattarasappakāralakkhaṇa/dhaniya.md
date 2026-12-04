@@ -1,5 +1,12 @@
+---
+word: dhaniya
+meaning: 达尼耶
+summary: 达尼耶（dhaniya）是[[rājagaha]]的[[bhikkhu]]，因父亲是陶师而称“陶师之子”（kumbhakāraputta）。他先用泥土烧造整座[[sabbamattikamayakuṭikā]]，被[[bhagavant]]下令打破；后又谎称国王已经给予，拿走国王储备的木材，[[bhagavant]]因此制定第二[[pārājika]]。在律学“十七特征”中，他是第二[[pārājika]]的[[puggala@十七特征]]，也是该[[sikkhāpada]]的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-达尼耶（dhaniya）是[[rājagaha]]的[[bhikkhu]]，因父亲是陶师而称“陶师之子”（kumbhakāraputta）。他先用泥土烧造整座[[sabbamattikamayakuṭikā]]，被[[bhagavant]]下令打破；后又谎称国王已经给予，拿走国王储备的木材，[[bhagavant]]因此制定第二[[pārājika]]。在律学“十七特征”中，他是第二[[pārājika]]的[[puggala@十七特征]]，也是该[[sikkhāpada]]的[[ādikammika]]，所以本人[[anāpatti@十七特征]]。
 
 {{toc}}
 

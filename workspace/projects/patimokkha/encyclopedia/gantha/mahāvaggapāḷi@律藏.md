@@ -4,6 +4,8 @@ tag: 律藏
 meaning: 大品巴利
 summary: 大品巴利（mahāvaggapāḷi）是律藏根本典五部中的第三部，是[[khandhaka]]的前半，共十犍度。始于[[buddha]]成道，经初期弟子出家，进而规定[[pabbajjā]]、[[upasampadā]]、[[uposatha]]、[[vassūpanāyikā]]、[[pavāraṇā@自恣邀请]]、皮革、[[bhesajja]]、[[kaṭhina@律学]]、[[cīvara]]等[[saṅgha]]制度，以瞻波、憍赏弥两犍度讲[[kamma@律学]]的如法与非法及[[saṅgha]]诤讼作结。其义注是[[samantapāsādikā]]的[[mahāvagga-aṭṭhakathā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

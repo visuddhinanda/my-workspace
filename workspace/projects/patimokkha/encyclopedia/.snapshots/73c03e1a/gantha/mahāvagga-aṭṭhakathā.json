@@ -1,0 +1,55 @@
+{
+  "id": "852ddf81-ea0c-43f1-b37d-fc2a9d2d8da0",
+  "word": "mahāvagga-aṭṭhakathā",
+  "tag": null,
+  "meaning": "普端严·大品注",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "普端严·大品注（mahāvagga-aṭṭhakathā）是[[samantapāsādikā]]中的一卷，注释[[mahāvaggapāḷi@律藏]]的十个[[khandhaka]]，从大[[khandhaka]]到[[kosambakakkhandhaka]]。卷首偈自称是“对不明显之义的解释”，明显的词义与[[suttavibhaṅga]]的[[padabhājana]]中已说明的意义不再重复。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\n普端严·大品注（mahāvagga-aṭṭhakathā）由 mahāvagga（大品）与 aṭṭhakathā（义注）组成，WikiPali 卷首题作“*Mahāvagga-aṭṭhakathā*”。({{para|id=140-3|style=reference}})\n\n卷首偈说明本卷接续两部[[pātimokkha]]的注释，开始解释[[khandhaka]]：“*Ubhinnaṃ pātimokkhānaṃ, saṅgītisamanantaraṃ; Saṅgāyiṃsu mahātherā, khandhakaṃ khandhakovidā. Yaṃ tassa dāni sampatto, yasmā saṃvaṇṇanākkamo; Tasmā hoti ayaṃ tassa, anuttānatthavaṇṇanā*”（紧接两部[[pātimokkha]]的[[saṅgīti]]之后，通晓[[khandhaka]]的大长老们结集了[[khandhaka]]；现在既已轮到解释它，所以这是它的不明显之义的解释）。({{para|id=140-6|style=reference}})({{para|id=140-9|style=reference}})接着说明为何不重复已说过的意义：“*Padabhājaniye atthā, yehi yesaṃ pakāsitā; Te ce puna vadeyyāma, pariyosānaṃ kadā bhave*”（[[padabhājana]]中已由某些词阐明的某些意义，如果我们再说一遍，何时才能结束）({{para|id=140-10|style=reference}})({{para|id=140-11|style=reference}})；又说明为何只解释不明显之处：“*Uttānā ceva ye atthā, tesaṃ saṃvaṇṇanāya kiṃ*”（那些明显的意义，解释它们又有何用）。({{para|id=140-12|style=reference}})\n\n## 结构\n\n本卷按[[mahāvaggapāḷi@律藏]]分为十个[[khandhaka]]：\n\n1. 大[[khandhaka]]：“*Mahākhandhakaṃ*”({{para|id=140-4|style=reference}})，从佛陀成道后的“*Bodhikathā*”（菩提论）讲起。({{para|id=140-5|style=reference}})\n2. [[uposatha]][[khandhaka]]：“*Uposathakkhandhakaṃ*”。({{para|id=140-379|style=reference}})\n3. [[vassūpanāyikā]][[khandhaka]]：“*Vassūpanāyikakkhandhakaṃ*”。({{para|id=140-522|style=reference}})\n4. [[pavāraṇā]][[khandhaka]]：“*Pavāraṇākkhandhakaṃ*”。({{para|id=140-555|style=reference}})\n5. 皮革[[khandhaka]]：“*Cammakkhandhakaṃ*”。({{para|id=140-593|style=reference}})\n6. [[bhesajja]][[khandhaka]]：“*Bhesajjakkhandhakaṃ*”。({{para|id=140-631|style=reference}})\n7. [[kaṭhina@律学]][[khandhaka]]：“*Kathinakkhandhakaṃ*”。({{para|id=140-700|style=reference}})\n8. [[cīvara]][[khandhaka]]：“*Cīvarakkhandhakaṃ*”。({{para|id=140-737|style=reference}})\n9. 瞻波[[khandhaka]]：“*Campeyyakkhandhakaṃ*”。({{para|id=140-866|style=reference}})\n10. [[kosambakakkhandhaka]]：“*Kosambakakkhandhakaṃ*”。({{para|id=140-886|style=reference}})\n\n## 卷末\n\n卷末作：“*Samantapāsādikāya vinayasaṃvaṇṇanāya Mahāvaggavaṇṇanā samattā*”（在普端严律注中，大品注完毕）({{para|id=140-921|style=reference}})({{para|id=140-922|style=reference}})；最后一行是“*Mahāvagga-aṭṭhakathā niṭṭhitā*”（大品义注完毕）。({{para|id=140-923|style=reference}})\n\n## 复注\n\n[[sāratthadīpanī-ṭīkā]]以“*Mahāvagga-ṭīkā*”注释本卷({{para|id=206-717|style=reference}})；[[vajirabuddhi-ṭīkā]]与[[vimativinodanī-ṭīkā]]的相应部分都题为“*Mahāvaggavaṇṇanā*”({{para|id=209-1708|style=reference}})({{para|id=210-1779|style=reference}})；[[pācityādiyojanā]]的相应部分题为“*Mahāvaggayojanā*”。({{para|id=202-1006|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[samantapāsādikā]]\n- [[mahāvaggapāḷi@律藏]]\n- [[cūḷavagga-aṭṭhakathā]]\n- [[sāratthadīpanī-ṭīkā]]\n- [[vajirabuddhi-ṭīkā]]\n- [[vimativinodanī-ṭīkā]]\n- [[pācityādiyojanā]]\n\n# 分类标签\n\n{{category|经典与文献}} {{category|论藏与注疏}} {{category|义注}}",
+  "redirect": null,
+  "categories": [
+    "经典与文献",
+    "论藏与注疏",
+    "义注"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T034757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=4c0fb3c2a60c48c10cd0f2d5d920da3df6f4c52723a1d267fa756d65a77f98a1"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1796355461000\"",
+  "created_at": "2026-12-04T03:37:41Z",
+  "updated_at": "2026-12-04T03:37:41Z",
+  "deleted_at": null
+}

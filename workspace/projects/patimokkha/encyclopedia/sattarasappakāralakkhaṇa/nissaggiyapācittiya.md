@@ -1,5 +1,12 @@
+---
+word: nissaggiyapācittiya
+meaning: 尼萨耆巴吉帝亚
+summary: 尼萨耆巴吉帝亚（nissaggiyapācittiya，舍堕）是[[pācittiya]]中的一类：犯者所得的不如法之物先要“舍出”（nissajjana），然后才能忏悔出罪。舍与悔两步相连，所以叫“应舍的[[pācittiya]]”。[[bhikkhu]]、[[bhikkhunī]]各有三十条，多与衣、钵、金银、卧具等物有关。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-尼萨耆巴吉帝亚（nissaggiyapācittiya，舍堕）是[[pācittiya]]中的一类：犯者所得的不如法之物先要“舍出”（nissajjana），然后才能忏悔出罪。舍与悔两步相连，所以叫“应舍的[[pācittiya]]”。[[bhikkhu]]、[[bhikkhunī]]各有三十条，多与衣、钵、金银、卧具等物有关。
 
 {{toc}}
 

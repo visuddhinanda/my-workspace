@@ -1,5 +1,13 @@
+---
+word: paññatti
+tag: 十七特征
+meaning: 制戒
+summary: 制定（paññatti）在律学“十七特征”中指佛陀为[[bhikkhu]]、[[bhikkhunī]]制定学处的行为及其所立的条文。第四要素“[[paññattividhi@十七特征]]”就是以它为核心，把一切学处的制定分为九种：制定、[[anupaññatti]]、[[anuppannapaññatti]]、[[sabbatthapaññatti]]、[[padesapaññatti]]、[[sādhāraṇapaññatti]]、[[asādhāraṇapaññatti]]、[[ekatopaññatti]]、[[ubhatopaññatti]]。[[kaṅkhāvitaraṇī]]在每条学处末尾都要说明该学处属于哪几种制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-制定（paññatti）在律学“十七特征”中指佛陀为[[bhikkhu]]、[[bhikkhunī]]制定学处的行为及其所立的条文。第四要素“[[paññattividhi@十七特征]]”就是以它为核心，把一切学处的制定分为九种：制定、[[anupaññatti]]、[[anuppannapaññatti]]、[[sabbatthapaññatti]]、[[padesapaññatti]]、[[sādhāraṇapaññatti]]、[[asādhāraṇapaññatti]]、[[ekatopaññatti]]、[[ubhatopaññatti]]。[[kaṅkhāvitaraṇī]]在每条学处末尾都要说明该学处属于哪几种制定。
 
 {{toc}}
 

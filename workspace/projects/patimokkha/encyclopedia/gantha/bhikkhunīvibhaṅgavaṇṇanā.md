@@ -3,6 +3,8 @@ word: bhikkhunīvibhaṅgavaṇṇanā
 meaning: 普端严·比库尼分别注
 summary: 普端严·比库尼分别注（bhikkhunīvibhaṅgavaṇṇanā）是[[samantapāsādikā]]中注释[[bhikkhunīvibhaṅga]]的部分，在 WikiPali 中与[[pācittiya-aṭṭhakathā]]同卷，分[[pārājika]]、[[saṅghādisesa]]、[[nissaggiyapācittiya]]、[[pācittiya]]、[[pāṭidesanīya]]五篇。它只解释[[bhikkhu]]分别中没有出现过的新词；众学与[[samatha@律学]]不另作注。本篇结束时，两部分别的义注全部完成。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

@@ -1,0 +1,55 @@
+{
+  "id": "52d56194-6523-471e-8866-42029bc8c833",
+  "word": "kurundī",
+  "tag": null,
+  "meaning": "古伦地注",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "古伦地注（kurundī）是已佚的僧伽罗文律学古注，WikiPali 未收原书，只见于后世注疏的引用。复注说它因写于古伦地瓦利寺（Kurundivallivihāra）而得名。[[samantapāsādikā]]把它与[[mahāaṭṭhakathā]]、[[mahāpaccarī]]并列为所依的三部僧伽罗义注，正文常引它的说法，[[kaṅkhāvitaraṇī]]也引用过；复注有时据它立论，有时指出它的说法不妥。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\n古伦地注（kurundī）以写作地点为名。[[sāratthadīpanī-ṭīkā]]说：“*Kurundivallivihāro nāma atthi, tattha katattā kurundīti nāmaṃ jātanti vadanti*”（有一座名为古伦地瓦利的寺院，〔人们〕说，因为在那里写成，所以得名古伦地）。({{para|id=204-120|style=reference}})[[vajirabuddhi-ṭīkā]]写作 Kurundīvallivihāra：“*Kurundīvallivihāro nāma atthi, tattha katattā kurundī nāma jātā*”（有一座名为古伦地瓦利的寺院，因为在那里写成，所以名为古伦地）。({{para|id=209-128|style=reference}})[[vinayālaṅkāra-ṭīkā]]所说相同。({{para|id=211-85|style=reference}})\n\n[[samantapāsādikā]]偶尔也称它为“古伦达义注”（Kurundaṭṭhakathā）：“*Kurundaṭṭhakathāyaṃ pana vaṭṭatīti vuttaṃ*”（而古伦达义注说可以）。({{para|id=139-352|style=reference}})\n\n这部书已经失传，WikiPali 不收原书。\n\n## 与[[samantapāsādikā]]的关系\n\n[[samantapāsādikā]]书首偈在[[mahāaṭṭhakathā]]与[[mahāpaccarī]]之后，提到“以古伦地为首的著名义注”：“*Kurundināmādisu vissutāsu*”({{para|id=138-44|style=reference}})“*Vinicchayo aṭṭhakathāsu vutto*”（以古伦地为名等著名义注中所说的判定）。({{para|id=138-45|style=reference}})复注说这个“等”字还包括别的古注：“*Ādisaddena andhakaṭṭhakathaṃ saṅkhepaṭṭhakathañca saṅgaṇhāti*”（以“等”字摄取安达迦义注与简略义注）。({{para|id=204-120|style=reference}})\n\n[[samantapāsādikā]]的结语把三部古注并称为“僧伽罗义注”：“*Kurundiñcāti tissopi, sīhaḷaṭṭhakathā imā*”（以及古伦地，这三部僧伽罗义注）。({{para|id=142-626|style=reference}})\n\n## 引用举例\n\n注疏引用它时，常用“*Kurundiyaṃ pana …*”（而在古伦地注中……）的句式。\n\n**尺寸的规定。** 解释[[mahallakavihārasikkhāpada]]的“门框四周”（dvārakosa）时：“*Kurundiyaṃ pana ‘‘dvārassa ubhosu passesu kavāṭappamāṇan’’ti*”（而古伦地注说：“门两侧各一扇[[kavāṭa]]的宽度。”）；[[samantapāsādikā]]最后采用的是[[mahāaṭṭhakathā]]的说法。({{para|id=139-191|style=reference}})\n\n**与大义注一致而被采用。** 在[[kāyasaṃsaggasikkhāpada]]中，[[mahāpaccarī]]另判[[dukkaṭa]]，[[samantapāsādikā]]则取古伦地注与[[mahāaṭṭhakathā]]的说法：“*mahāaṭṭhakathāyañca kurundiyañca vutto purimanayoyevettha yuttataro dissati*”（这里还是[[mahāaṭṭhakathā]]与古伦地注所说的前一种方式显得更恰当）。({{para|id=138-2117|style=reference}})\n\n**与大筏注一致而比大义注细。** 在[[kuladūsakasikkhāpada]]的供花问题上，古伦地注与[[mahāpaccarī]]作了限定：“*Mahāpaccariyaṃ pana kurundiyañca ‘‘therā sāmaṇerehi dāpetuṃ na labhanti*”（而大筏注与古伦地注说：“[[thera]]们不得让[[sāmaṇera]]去给〔花〕。”）；[[mahāaṭṭhakathā]]则不加区分。({{para|id=138-2499|style=reference}})\n\n**[[kaṅkhāvitaraṇī]]的引用。** 在[[dubbalasikkhāpada]]的注释中，谈到僧团的皮革是否属于重物（garubhaṇḍa）：“*kappiyacammāni bhājanīyāni, kurundiyaṃ pana sabbaṃ mañcappamāṇaṃ cammaṃ garubhaṇḍanti vuttaṃ*”（如法的皮革可以分配；而古伦地注说，凡是有[[mañca]]那么大的皮革，都是重物）。({{para|id=207-1953|style=reference}})\n\n## 复注中的评价\n\n复注有时以古伦地注的文句为据。[[vajirabuddhi-ṭīkā]]在讨论衣何时舍弃受持（paccuddhāra）时驳斥一种说法：“*Na, kurundi vacanavirodhato. Tattha hi kattikapuṇṇamāya paccuddhāro vutto*”（不对，因为与古伦地注的话相违；那里说的是在[[kattika]]月满月日舍弃受持）。({{para|id=209-797|style=reference}})\n\n但复注并不总是认同它。[[vajirabuddhi-ṭīkā]]说古伦地等注的说法虽不能称为笔误，[[mahāaṭṭhakathā]]的判定却是自结集以来传承下来的：“*Kiñcāpi kurundi ādīsu pāḷiyaṃ vuttavacanānulomavasena vuttattā ‘‘pamādalekhā’’ti na vattabbaṃ, mahāaṭṭhakathāyaṃ vuttavinicchayo saṅgītito paṭṭhāya āgato*”（虽然古伦地等注是顺着圣典的话而说的，不能说是笔误，但[[mahāaṭṭhakathā]]中所说的判定是从结集以来传承下来的）。({{para|id=209-446|style=reference}})[[vimativinodanī-ṭīkā]]解释[[samantapāsādikā]]关于[[ubhatobyañjanaka]]的一段议论时，说那是为了指出古伦地注的说法不妥：“*paṭisandhikkhaṇe eva itthipurisaliṅgānampi pātubhāvappakāsake kurundi vacane ayuttatāpakāsanatthaṃ atthavicāraṇakkamo*”（这一番义理考察，是为了指出古伦地注所说“结生刹那即显现男女相”之语的不妥）。({{para|id=210-2011|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[mahāaṭṭhakathā]]\n- [[mahāpaccarī]]\n- [[samantapāsādikā]]\n- [[kaṅkhāvitaraṇī]]\n- [[sāratthadīpanī-ṭīkā]]\n- [[vajirabuddhi-ṭīkā]]\n- [[vimativinodanī-ṭīkā]]\n\n# 分类标签\n\n{{category|经典与文献}} {{category|论藏与注疏}} {{category|义注}}",
+  "redirect": null,
+  "categories": [
+    "经典与文献",
+    "论藏与注疏",
+    "义注"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T034752Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=8174a95a5297b46ceeda7db84969e79ef3911ee12149709276096f602f828c05"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1796355450000\"",
+  "created_at": "2026-12-04T03:37:30Z",
+  "updated_at": "2026-12-04T03:37:30Z",
+  "deleted_at": null
+}

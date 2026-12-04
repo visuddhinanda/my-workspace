@@ -1,5 +1,12 @@
+---
+word: sahapayoga
+meaning: 自作加行
+summary: 自作加行（sahapayoga）是与[[pubbapayoga]]（pubbapayoga，前加行）相对的加行术语，指与罪行本身同时进行的加行。它有两种用法：在第二[[pārājika]]的“前加行五法”中，指亲手移动财物或侵占田地等而成立的偷盗；在[[āpattibheda]]中，指预备阶段结束、正式施工之后的各个加行。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-自作加行（sahapayoga）是与[[pubbapayoga]]（pubbapayoga，前加行）相对的加行术语，指与罪行本身同时进行的加行。它有两种用法：在第二[[pārājika]]的“前加行五法”中，指亲手移动财物或侵占田地等而成立的偷盗；在[[āpattibheda]]中，指预备阶段结束、正式施工之后的各个加行。
 
 {{toc}}
 

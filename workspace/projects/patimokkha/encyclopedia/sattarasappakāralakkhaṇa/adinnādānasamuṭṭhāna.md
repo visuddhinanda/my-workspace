@@ -1,5 +1,12 @@
+---
+word: adinnādānasamuṭṭhāna
+meaning: 不予取等起
+summary: 不予取等起（adinnādānasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由三种[[sacittaka@十七特征]][[samuṭṭhāna@十七特征]]——身心、语心、身语心——生起的罪，以第二[[pārājika]]（不予取，即盗戒）命名。属于此[[samuṭṭhāna@十七特征]]的学处，可以由身、由语或由身语而犯，但都必须带着心。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-不予取等起（adinnādānasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由三种[[sacittaka@十七特征]][[samuṭṭhāna@十七特征]]——身心、语心、身语心——生起的罪，以第二[[pārājika]]（不予取，即盗戒）命名。属于此[[samuṭṭhāna@十七特征]]的学处，可以由身、由语或由身语而犯，但都必须带着心。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: bhedānuvattakasikkhāpada
+meaning: 追随破僧学处
+summary: '[[bhedānuvattakasikkhāpada]]是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十一条[[sikkhāpada]]，属于四条 yāvatatiyaka（[[samanubhāsana]]至第三次才犯）之一：一至三位[[bhikkhu]]追随为[[saṅghabheda]]而努力的[[bhikkhu]]、为他说话，经[[saṅgha]]如法[[samanubhāsana]]至第三次仍不舍弃，[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因众多[[bhikkhu]]在[[rājagaha]]追随[[devadatta]]而制。'
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-[[bhedānuvattakasikkhāpada]]是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十一条[[sikkhāpada]]，属于四条 yāvatatiyaka（[[samanubhāsana]]至第三次才犯）之一：一至三位[[bhikkhu]]追随为[[saṅghabheda]]而努力的[[bhikkhu]]、为他说话，经[[saṅgha]]如法[[samanubhāsana]]至第三次仍不舍弃，[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因众多[[bhikkhu]]在[[rājagaha]]追随[[devadatta]]而制。
 
 {{toc}}
 
@@ -38,13 +45,13 @@ bhedānuvattaka 是 bheda（分裂）与 anuvattaka（追随者）的复合词�
 
 ## [[āpatti@十七特征]]
 
-- [[dukkaṭa]]：在[[samanubhāsana]]之前，看见或听见的[[bhikkhu]]应当劝告他们三次，不舍弃的犯[[dukkaṭa]]；带到[[saṅgha]]中再劝三次，仍不舍弃，也犯[[dukkaṭa]]。({{para|id=213-1761|style=reference}})在[[samanubhāsana]][[kamma]]中，[[ñatti]]结束时犯[[dukkaṭa]]。({{para|id=213-1766|style=reference}})
+- [[dukkaṭa]]：在[[samanubhāsana]]之前，看见或听见的[[bhikkhu]]应当劝告他们三次，不舍弃的犯[[dukkaṭa]]；带到[[saṅgha]]中再劝三次，仍不舍弃，也犯[[dukkaṭa]]。({{para|id=213-1761|style=reference}})在[[samanubhāsana]][[kamma@律学]]中，[[ñatti]]结束时犯[[dukkaṭa]]。({{para|id=213-1766|style=reference}})
 - [[thullaccaya]]：两次[[kammavācā]]之后各犯[[thullaccaya]]。({{para|id=213-1766|style=reference}})
-- [[saṅghādisesa]]：[[kammavācā]]结束时犯[[saṅghādisesa]]；犯了[[saṅghādisesa]]，前面的[[dukkaṭa]]与[[thullaccaya]]就止息。({{para|id=213-1766|style=reference}})[[kaṅkhāvitaraṇī]]说明，第三次[[kammavācā]]读到“yassa nakkhamati, so bhāseyya”的 yya 字时，前面的[[dukkaṭa]]与[[thullaccaya]]止息，只留[[saṅghādisesa]]。({{para|id=207-1412|style=reference}})例如是如法[[kamma]]而不舍弃，无论作如法[[kamma]]想、怀疑或作非法[[kamma]]想，都犯[[saṅghādisesa]]。({{para|id=213-1768|style=reference}})({{para|id=213-1770|style=reference}})
+- [[saṅghādisesa]]：[[kammavācā]]结束时犯[[saṅghādisesa]]；犯了[[saṅghādisesa]]，前面的[[dukkaṭa]]与[[thullaccaya]]就止息。({{para|id=213-1766|style=reference}})[[kaṅkhāvitaraṇī]]说明，第三次[[kammavācā]]读到“yassa nakkhamati, so bhāseyya”的 yya 字时，前面的[[dukkaṭa]]与[[thullaccaya]]止息，只留[[saṅghādisesa]]。({{para|id=207-1412|style=reference}})例如是如法[[kamma@律学]]而不舍弃，无论作如法[[kamma@律学]]想、怀疑或作非法[[kamma@律学]]想，都犯[[saṅghādisesa]]。({{para|id=213-1768|style=reference}})({{para|id=213-1770|style=reference}})
 
-若是非法[[kamma]]，无论作何想，都犯[[dukkaṭa]]。({{para|id=213-1771|style=reference}})({{para|id=213-1773|style=reference}})
+若是非法[[kamma@律学]]，无论作何想，都犯[[dukkaṭa]]。({{para|id=213-1771|style=reference}})({{para|id=213-1773|style=reference}})
 
-被[[samanubhāsana]]的人数：律藏规定两三人可以一同[[samanubhāsana]]，超过三人不得一同[[samanubhāsana]]。({{para|id=213-1766|style=reference}})[[kaṅkhāvitaraṇī]]解释，戒文所以说“一位、两位或三位”，是因为三人以上不堪作为[[kamma]]的对象：[[saṅgha]]不对[[saṅgha]]作[[kamma]]。({{para|id=207-1415|style=reference}})[[sāratthadīpanī-ṭīkā]]补充，这句话指的是惩治性的[[kamma]]，[[ubbāhika]]等[[kamma]]对多人也可以作。({{para|id=205-1332|style=reference}})
+被[[samanubhāsana]]的人数：律藏规定两三人可以一同[[samanubhāsana]]，超过三人不得一同[[samanubhāsana]]。({{para|id=213-1766|style=reference}})[[kaṅkhāvitaraṇī]]解释，戒文所以说“一位、两位或三位”，是因为三人以上不堪作为[[kamma@律学]]的对象：[[saṅgha]]不对[[saṅgha]]作[[kamma@律学]]。({{para|id=207-1415|style=reference}})[[sāratthadīpanī-ṭīkā]]补充，这句话指的是惩治性的[[kamma@律学]]，[[ubbāhika]]等[[kamma@律学]]对多人也可以作。({{para|id=205-1332|style=reference}})
 
 ## [[anāpatti@十七特征]]
 
@@ -77,7 +84,7 @@ bhedānuvattaka 是 bheda（分裂）与 anuvattaka（追随者）的复合词�
 
 > *Sīlavipatti, bhedāya parakkamanaṃ, dhammakammena samanubhāsanaṃ, kammavācāpariyosānaṃ, appaṭinissajjananti imānettha cattāri aṅgāni.*({{para|id=207-1412|style=reference}})
 >
-> [[sīlavipatti]]。为分裂而努力、以如法[[kamma]][[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
+> [[sīlavipatti]]。为分裂而努力、以如法[[kamma@律学]][[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
 
 > *aṅgesu ca yathā tattha parakkamanaṃ, evaṃ idha anuvattanaṃ daṭṭhabbanti.*({{para|id=207-1416|style=reference}})
 >
@@ -88,18 +95,18 @@ bhedānuvattaka 是 bheda（分裂）与 anuvattaka（追随者）的复合词�
 律藏[[suttavibhaṅga]]没有列出[[aṅga@十七特征]]，与各项对应的判罪依据如下：
 
 - 追随：戒文的主语就是追随为[[saṅghabheda]]而努力者、说朋党之语的[[bhikkhu]]({{para|id=213-1753|style=reference}})；[[samanubhāsana]]的[[ñatti]]也以“追随为[[saṅghabheda]]而努力者、说朋党之语”为事由。({{para|id=213-1762|style=reference}})
-- 如法[[kamma]]：如法[[kamma]]而不舍弃，犯[[saṅghādisesa]]({{para|id=213-1768|style=reference}})；非法[[kamma]]只犯[[dukkaṭa]]。({{para|id=213-1771|style=reference}})
+- 如法[[kamma@律学]]：如法[[kamma@律学]]而不舍弃，犯[[saṅghādisesa]]({{para|id=213-1768|style=reference}})；非法[[kamma@律学]]只犯[[dukkaṭa]]。({{para|id=213-1771|style=reference}})
 - [[kammavācā]]结束：[[kammavācā]]结束时犯[[saṅghādisesa]]。({{para|id=213-1766|style=reference}})
 - 不舍弃：判罪句都以“不舍弃”（na paṭinissajjanti）为条件({{para|id=213-1768|style=reference}})；舍弃者不犯。({{para|id=213-1774|style=reference}})
 
 共同点：
 
-- 四项在律藏判罪里一一对应：追随对应戒文与[[ñatti]]所说的事由({{para|id=213-1762|style=reference}})，如法[[kamma]]对应如法、非法[[kamma]]的判罪分别({{para|id=213-1768|style=reference}})({{para|id=213-1771|style=reference}})，[[kammavācā]]结束对应犯[[saṅghādisesa]]的时点({{para|id=213-1766|style=reference}})，不舍弃对应判罪句的“不舍弃”与不犯句的“舍弃者”。({{para|id=213-1774|style=reference}})
+- 四项在律藏判罪里一一对应：追随对应戒文与[[ñatti]]所说的事由({{para|id=213-1762|style=reference}})，如法[[kamma@律学]]对应如法、非法[[kamma@律学]]的判罪分别({{para|id=213-1768|style=reference}})({{para|id=213-1771|style=reference}})，[[kammavācā]]结束对应犯[[saṅghādisesa]]的时点({{para|id=213-1766|style=reference}})，不舍弃对应判罪句的“不舍弃”与不犯句的“舍弃者”。({{para|id=213-1774|style=reference}})
 
 差异：
 
 - [[kaṅkhāvitaraṇī]]没有为本戒另写[[aṅga@十七特征]]句，只说把第十条的“为分裂而努力”换成“追随”。({{para|id=207-1416|style=reference}})律藏则在本章里独立叙述本戒的[[samanubhāsana]]程序与判罪，不提第十条。({{para|id=213-1761|style=reference}})({{para|id=213-1766|style=reference}})
-- 律藏逐一列出各种[[kamma]]与想的组合来判罪({{para|id=213-1768|style=reference}})，[[kaṅkhāvitaraṇī]]把犯[[saṅghādisesa]]须具备的条件归纳为四项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
+- 律藏逐一列出各种[[kamma@律学]]与想的组合来判罪({{para|id=213-1768|style=reference}})，[[kaṅkhāvitaraṇī]]把犯[[saṅghādisesa]]须具备的条件归纳为四项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 
 ## [[sattarasappakāralakkhaṇa@十七特征]]
 
@@ -143,7 +150,7 @@ bhedānuvattaka 是 bheda（分裂）与 anuvattaka（追随者）的复合词�
 
 ### 四条 yāvatatiyaka
 
-第十至十三条（[[saṅghabhedasikkhāpada]]、本戒、[[dubbacasikkhāpada]]、[[kuladūsakasikkhāpada]]）是[[bhikkhupātimokkha]]十三条[[saṅghādisesa]]中的四条 yāvatatiyaka({{para|id=207-61|style=reference}})；[[kaṅkhāvitaraṇī]]解释，yāvatatiyaka 指在第三次[[samanubhāsana]][[kamma]]时才犯。({{para|id=207-1427|style=reference}})[[vinayālaṅkāra-ṭīkā]]列四条的[[aṅga@十七特征]]，后三条都以第十条为准，只替换第一项：本戒换为追随，[[dubbacasikkhāpada]]换为使自己不可被劝告，[[kuladūsakasikkhāpada]]换为以偏爱等指责。({{para|id=211-1736|style=reference}})
+第十至十三条（[[saṅghabhedasikkhāpada]]、本戒、[[dubbacasikkhāpada]]、[[kuladūsakasikkhāpada]]）是[[bhikkhupātimokkha]]十三条[[saṅghādisesa]]中的四条 yāvatatiyaka({{para|id=207-61|style=reference}})；[[kaṅkhāvitaraṇī]]解释，yāvatatiyaka 指在第三次[[samanubhāsana]][[kamma@律学]]时才犯。({{para|id=207-1427|style=reference}})[[vinayālaṅkāra-ṭīkā]]列四条的[[aṅga@十七特征]]，后三条都以第十条为准，只替换第一项：本戒换为追随，[[dubbacasikkhāpada]]换为使自己不可被劝告，[[kuladūsakasikkhāpada]]换为以偏爱等指责。({{para|id=211-1736|style=reference}})
 
 ### 分裂之后的追随者
 

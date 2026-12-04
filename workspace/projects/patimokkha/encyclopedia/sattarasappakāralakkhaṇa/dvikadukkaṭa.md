@@ -1,5 +1,12 @@
+---
+word: dvikadukkaṭa
+meaning: 二想恶作
+summary: 二想恶作（dvikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者作错误之想或心存怀疑（vematika）时犯[[dukkaṭa]]，作如实之想时则[[anāpatti@十七特征]]——三种想之中只有两种成犯，故名“二想”。它常接在[[tikapācittiya]]之后，说明事实不成立时的罪。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-二想恶作（dvikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者作错误之想或心存怀疑（vematika）时犯[[dukkaṭa]]，作如实之想时则[[anāpatti@十七特征]]——三种想之中只有两种成犯，故名“二想”。它常接在[[tikapācittiya]]之后，说明事实不成立时的罪。
 
 {{toc}}
 

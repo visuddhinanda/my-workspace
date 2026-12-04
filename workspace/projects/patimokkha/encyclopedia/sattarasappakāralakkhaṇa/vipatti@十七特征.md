@@ -1,5 +1,13 @@
+---
+word: vipatti
+tag: 十七特征
+meaning: 失坏
+summary: 失坏（vipatti）是律学“十七特征”的第八项，指一条学处所犯的罪属于四种失坏——[[sīlavipatti]]、[[ācāravipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]——中的哪一种。[[kaṅkhāvitaraṇī]]在每条学处末尾标出该罪的失坏类别，并以此作为判定的依据之一。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-失坏（vipatti）是律学“十七特征”的第八项，指一条学处所犯的罪属于四种失坏——[[sīlavipatti]]、[[ācāravipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]——中的哪一种。[[kaṅkhāvitaraṇī]]在每条学处末尾标出该罪的失坏类别，并以此作为判定的依据之一。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: āḷavi
+meaning: 阿拉威
+summary: 阿拉威（āḷavi，又作 āḷavī）是佛世的一座城邑，[[bhagavant]]到此时住在阿伽阿拉瓦塔庙（aggāḷava cetiya）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地之一。据[[parivārapāḷi]]，有六条学处在阿拉威制定，其中多数因热衷营建的阿拉威[[bhikkhu]]们而起，造小屋学处（kuṭikārasikkhāpada）就是其中之一。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-阿拉威（āḷavi，又作 āḷavī）是佛世的一座城邑，[[bhagavant]]到此时住在阿伽阿拉瓦塔庙（aggāḷava cetiya）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地之一。据[[parivārapāḷi]]，有六条学处在阿拉威制定，其中多数因热衷营建的阿拉威[[bhikkhu]]们而起，造小屋学处（kuṭikārasikkhāpada）就是其中之一。
 
 {{toc}}
 

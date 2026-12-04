@@ -1,5 +1,13 @@
+---
+word: acittaka
+tag: 十七特征
+meaning: 无心
+summary: 无心（acittaka）是律学“十七特征”中第十三项“[[citta@十七特征]]”的两类之一，指**没有心也会犯**的罪，也就是可以由前三种无心的[[samuṭṭhāna@十七特征]]生起的罪；与[[sacittaka@十七特征]]相对。被判为无心的学处，不知学处而作也照样成犯。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-无心（acittaka）是律学“十七特征”中第十三项“[[citta@十七特征]]”的两类之一，指**没有心也会犯**的罪，也就是可以由前三种无心的[[samuṭṭhāna@十七特征]]生起的罪；与[[sacittaka@十七特征]]相对。被判为无心的学处，不知学处而作也照样成犯。
 
 {{toc}}
 

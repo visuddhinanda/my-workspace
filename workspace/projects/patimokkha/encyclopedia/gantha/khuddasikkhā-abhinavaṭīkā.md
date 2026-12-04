@@ -3,6 +3,8 @@ word: khuddasikkhā-abhinavaṭīkā
 meaning: 戒训精要新复注
 summary: 戒训精要新复注（khuddasikkhā-abhinavaṭīkā）是律学手册[[khuddasikkhā]]的第二部注释，自题 Sumaṅgalappasādanī，散文体，逐偈解释全书并附抉择。书首说因旧复注不足以周详了解义理，应 Sumaṅgala 之请而作；书末弟子所述结语称作者为 Saṅgharakkhita 大长老。书中常称引、评议[[khuddasikkhā-purāṇaṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

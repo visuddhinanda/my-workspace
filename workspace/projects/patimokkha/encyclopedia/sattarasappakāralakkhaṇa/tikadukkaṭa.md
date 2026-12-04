@@ -1,5 +1,12 @@
+---
+word: tikadukkaṭa
+meaning: 三想恶作
+summary: 三想恶作（tikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者无论作此想、心存怀疑（vematika）、或作彼想，三种情况都犯[[dukkaṭa]]。它多与[[tikapācittiya]]或[[tikasaṅghādisesa]]对举：事实成立时三想皆犯较重的罪，事实另属一类时三想皆犯[[dukkaṭa]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三想恶作（tikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者无论作此想、心存怀疑（vematika）、或作彼想，三种情况都犯[[dukkaṭa]]。它多与[[tikapācittiya]]或[[tikasaṅghādisesa]]对举：事实成立时三想皆犯较重的罪，事实另属一类时三想皆犯[[dukkaṭa]]。
 
 {{toc}}
 

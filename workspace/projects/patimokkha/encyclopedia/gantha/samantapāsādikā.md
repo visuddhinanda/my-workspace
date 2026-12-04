@@ -3,6 +3,8 @@ word: samantapāsādikā
 meaning: 普端严
 summary: 普端严（samantapāsādikā）是律藏的义注，逐部注释[[pārājikapāḷi]]、[[pācittiyapāḷi]]（含[[bhikkhunīvibhaṅga]]）、[[mahāvaggapāḷi@律藏]]、[[cūḷavaggapāḷi]]与[[parivārapāḷi]]。书末结语说，它由觉音（Buddhaghosa）长老应 Buddhasiri 长老之请，在大寺（Mahāvihāra）以[[mahāaṭṭhakathā]]为主体，兼取[[mahāpaccarī]]、[[kurundī]]等僧伽罗文古注编成。WikiPali 将它分为 6 卷，注释它的复注有[[sāratthadīpanī-ṭīkā]]、[[vajirabuddhi-ṭīkā]]、[[vimativinodanī-ṭīkā]]与[[pācityādiyojanā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

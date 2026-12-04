@@ -1,5 +1,12 @@
+---
+word: sāvatthi
+meaning: 沙瓦提
+summary: 沙瓦提（sāvatthi，又作 sāvatthī）是憍萨罗（Kosala）地方的大城，律注所说七处制戒地的第三处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。它是制戒最多的地方：[[parivārapāḷi]]统计两部律中诵于[[uposatha]]的学处共三百五十条，其中二百九十四条在此制定，其余六城合计只有五十六条。[[bhagavant]]在此多住在给孤独（Anāthapiṇḍika）布施的祇园（jetavana）。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-沙瓦提（sāvatthi，又作 sāvatthī）是憍萨罗（Kosala）地方的大城，律注所说七处制戒地的第三处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。它是制戒最多的地方：[[parivārapāḷi]]统计两部律中诵于[[uposatha]]的学处共三百五十条，其中二百九十四条在此制定，其余六城合计只有五十六条。[[bhagavant]]在此多住在给孤独（Anāthapiṇḍika）布施的祇园（jetavana）。
 
 {{toc}}
 

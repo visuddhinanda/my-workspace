@@ -1,5 +1,12 @@
+---
+word: dhammadesanāsamuṭṭhāna
+meaning: 说法等起
+summary: 说法等起（dhammadesanāsamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指只由第五种[[samuṭṭhāna@十七特征]]（语心）生起的罪，属于一等起（ekasamuṭṭhāna）。它以众学法中“不为持伞者说法”等十一条学处为名，与[[pācittiya]]的“说法学处”不是一回事。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-说法等起（dhammadesanāsamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指只由第五种[[samuṭṭhāna@十七特征]]（语心）生起的罪，属于一等起（ekasamuṭṭhāna）。它以众学法中“不为持伞者说法”等十一条学处为名，与[[pācittiya]]的“说法学处”不是一回事。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: ājīvavipatti
+meaning: 命失坏
+summary: 命失坏（ājīvavipatti）是四种[[vipatti@十七特征]]之一，指为了活命而犯的罪，具体是因活命而制定的六条学处。与[[diṭṭhivipatti]]一样，它本身不是一类罪的名称，而是制罪的缘由：以命失坏为缘，除[[dubbhāsita]]外的六类罪聚各有一条学处。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-命失坏（ājīvavipatti）是四种[[vipatti@十七特征]]之一，指为了活命而犯的罪，具体是因活命而制定的六条学处。与[[diṭṭhivipatti]]一样，它本身不是一类罪的名称，而是制罪的缘由：以命失坏为缘，除[[dubbhāsita]]外的六类罪聚各有一条学处。
 
 {{toc}}
 

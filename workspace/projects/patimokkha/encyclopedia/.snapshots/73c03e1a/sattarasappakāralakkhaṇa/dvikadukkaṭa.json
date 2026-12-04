@@ -1,0 +1,55 @@
+{
+  "id": "707baa3b-b8d0-486e-beb5-3cb937ecc8b3",
+  "word": "dvikadukkaṭa",
+  "tag": null,
+  "meaning": "二想恶作",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "二想恶作（dvikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者作错误之想或心存怀疑（vematika）时犯[[dukkaṭa]]，作如实之想时则[[anāpatti@十七特征]]——三种想之中只有两种成犯，故名“二想”。它常接在[[tikapācittiya]]之后，说明事实不成立时的罪。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\ndvikadukkaṭa 由 dvika（二）与 dukkaṭa（恶作）组成，意为“两个[[dukkaṭa]]”。[[vinayavinicchaya-ṭīkā]]在[[bhikkhunī]]的他物乞求学处中解释：“*Anaññe dvikadukkaṭan ti anaññe aññasaññāya , vematikāya ca vasena dvikadukkaṭaṃ*”（“非他物时二想恶作”：对非他物作他物想、怀疑二者，而有二想恶作）。({{para|id=201-2749|style=reference}})\n\n在[[bhikkhunī]]悔过法中也说：“*Gilānā agilānasaññā , vematikā vāti dvīsu vikappesu dve dukkaṭāni*”（病者作非病想，或怀疑，在这两种情形下有两个[[dukkaṭa]]）。({{para|id=201-3140|style=reference}})\n\n## 根本律中的格式\n\n[[kaṅkhāvitaraṇī]]在受衣学处所说“对亲里作非亲里想或[[vematika]]犯[[dukkaṭa]]”，正对应根本律的句式：“*Ñātikāya aññātikasaññī, āpatti dukkaṭassa. Ñātikāya vematiko, āpatti dukkaṭassa. Ñātikāya ñātikasaññī, anāpatti*”（对亲里作非亲里想，犯[[dukkaṭa]]；对亲里怀疑，犯[[dukkaṭa]]；对亲里作亲里想，[[anāpatti@十七特征]]）。({{para|id=213-2023|style=reference}})[[kaṅkhāvitaraṇī]]此处直接写作：“*ñātikāya ca aññātikasaññissa vematikassa vā dukkaṭaṃ*”（对亲里作非亲里想或[[vematika]]，犯[[dukkaṭa]]）。({{para|id=207-1481|style=reference}})\n\n这与[[tikadukkaṭa]]的区别在第三种想：[[tikadukkaṭa]]连如实之想也犯，二想恶作则如实之想[[anāpatti@十七特征]]。\n\n## [[kaṅkhāvitaraṇī]]中的用例\n\n“二想恶作”的简称集中出现在[[bhikkhunī]][[nissaggiyapācittiya]]中，都与[[tikapācittiya]]成对：\n\n- 他物乞求学处：“*tikapācittiyaṃ , anaññe dvikadukkaṭaṃ*”（[[tikapācittiya]]；非他物时，二想恶作）。({{para|id=207-2267|style=reference}})\n- 第一僧有转换学处：“*tikapācittiyaṃ , anaññadatthike dvikadukkaṭaṃ*”（[[tikapācittiya]]；非为他用者，二想恶作）。({{para|id=207-2274|style=reference}})\n- 重衣学处：“*tikapācittiyaṃ , ūnakacatukkaṃse dvikadukkaṭaṃ*”（[[tikapācittiya]]；不足四钱时，二想恶作）。({{para|id=207-2292|style=reference}})\n\n## 疑难：误为“不犯”的异读\n\n[[vinayavinicchaya-ṭīkā]]讨论水中嬉戏学处时指出，有本子在第三种想下写作“[[anāpatti@十七特征]]”，应改正为二想恶作：“*tatiyavikappe pāḷiyaṃ anāpatti vuttāti so pamādapāṭho ,‘‘ dvikadukkaṭan ’’ ti pāṭhoyeva gahetabbo*”（说圣典在第三种情形下讲“[[anāpatti@十七特征]]”，那是疏失的读法，应取“二想恶作”的读法）。({{para|id=201-2159|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[tikapācittiya]]\n- [[tikadukkaṭa]]\n- [[vematika]]\n- [[dukkaṭa]]\n- [[āpattibheda]]\n- [[āpatti@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|犯罪}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "犯罪"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041238Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=63430442c127584280a686b50c921b0ae63677bfb9b78dea5102ebdf2eb925f3"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357558000\"",
+  "created_at": "2026-11-14T15:59:42Z",
+  "updated_at": "2026-12-04T04:12:38Z",
+  "deleted_at": null
+}

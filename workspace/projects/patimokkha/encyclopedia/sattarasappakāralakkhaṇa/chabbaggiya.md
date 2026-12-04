@@ -1,5 +1,12 @@
+---
+word: chabbaggiya
+meaning: 六人帮
+summary: 六群比库（chabbaggiya）是律藏中一个[[bhikkhu]]团体，由 Paṇḍuka、Lohitaka、Mettiya、Bhūmajaka、Assaji、Punabbasuka 六位为首，连同他们的弟子组成。在律学十七特征中，六群比库是最常见的“[[puggala@十七特征]]”：因他们的行为而制定的[[sikkhāpada]]遍及[[pārājika]]的[[anupaññatti]]、[[nissaggiyapācittiya]]、[[pācittiya]]、[[pāṭidesanīya]]，[[sekhiyā]]更几乎全部因他们而制，[[khandhaka]]中还有大量[[dukkaṭa]]规定也是如此。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-六群比库（chabbaggiya）是律藏中一个[[bhikkhu]]团体，由 Paṇḍuka、Lohitaka、Mettiya、Bhūmajaka、Assaji、Punabbasuka 六位为首，连同他们的弟子组成。在律学十七特征中，六群比库是最常见的“[[puggala@十七特征]]”：因他们的行为而制定的[[sikkhāpada]]遍及[[pārājika]]的[[anupaññatti]]、[[nissaggiyapācittiya]]、[[pācittiya]]、[[pāṭidesanīya]]，[[sekhiyā]]更几乎全部因他们而制，[[khandhaka]]中还有大量[[dukkaṭa]]规定也是如此。
 
 {{toc}}
 
@@ -54,7 +61,7 @@ chabbaggiya 由 cha（六）与 vagga（群）加后缀构成，意为“属于�
 
 ### [[khandhaka]]中的规定
 
-[[khandhaka]]里因六群比库而定的[[dukkaṭa]]规定极多。[[cūḷavaggapāḷi]]《甘马犍度》的第一种[[kamma]][[tajjanīyakamma]]，就是针对 Paṇḍuka、Lohitaka 一派好诤的[[bhikkhu]]们而设：“*tena hi , bhikkhave , saṅgho paṇḍukalohitakānaṃ bhikkhūnaṃ tajjanīyakammaṃ karotu*”（那么，[[bhikkhu]]们，[[saṅgha]]应对 Paṇḍuka、Lohitaka 的[[bhikkhu]]们作[[tajjanīyakamma]]）。({{para|id=216-8|style=reference}})[[samantapāsādikā]]说明，这里的 Paṇḍuka、Lohitaka 是“*chabbaggiyesu dve janā*”（六群比库中的两人）。({{para|id=141-6|style=reference}})
+[[khandhaka]]里因六群比库而定的[[dukkaṭa]]规定极多。[[cūḷavaggapāḷi]]《甘马犍度》的第一种[[kamma@律学]][[tajjanīyakamma]]，就是针对 Paṇḍuka、Lohitaka 一派好诤的[[bhikkhu]]们而设：“*tena hi , bhikkhave , saṅgho paṇḍukalohitakānaṃ bhikkhūnaṃ tajjanīyakammaṃ karotu*”（那么，[[bhikkhu]]们，[[saṅgha]]应对 Paṇḍuka、Lohitaka 的[[bhikkhu]]们作[[tajjanīyakamma]]）。({{para|id=216-8|style=reference}})[[samantapāsādikā]]说明，这里的 Paṇḍuka、Lohitaka 是“*chabbaggiyesu dve janā*”（六群比库中的两人）。({{para|id=141-6|style=reference}})
 
 其他例子如[[cūḷavaggapāḷi]]《小事犍度》：“*Tena kho pana samayena chabbaggiyā bhikkhū nahāyamānā rukkhe kāyaṃ ugghaṃsenti*”（那时六群比库洗浴时在树上磨擦身体）；佛陀规定：“*na , bhikkhave , nahāyamānena bhikkhunā rukkhe kāyo ugghaṃsetabbo*”（[[bhikkhu]]们，洗浴的[[bhikkhu]]不应在树上磨擦身体）。({{para|id=216-1200|style=reference}})[[mahāvaggapāḷi@律藏]]《皮革犍度》禁止各色全色的[[upāhana]]：“*Na , bhikkhave , sabbanīlikā upāhanā dhāretabbā*”（[[bhikkhu]]们，不应穿全青色的[[upāhana]]）。({{para|id=215-1490|style=reference}})
 

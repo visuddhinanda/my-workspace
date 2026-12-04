@@ -1,5 +1,12 @@
+---
+word: khittacitta
+meaning: 心被[外魔]干扰者
+summary: 心被干扰者（khittacitta）是[[anāpatti@十七特征]]名单中的标准不犯者之一，律注解释为被[[yakkha]]扰乱心智的人，即“夜叉狂”（yakkhummattaka），以区别于因胆汁失调而发狂的[[ummattaka]]。判定的关键不在发狂的原因，而在行为当时是否已完全失去分辨能力；时而恢复正常知觉的人，在清醒时所作仍然犯。除不犯之外，律中[[sikkhāpaccakkhāna]]、[[parivāsa]]、[[saṅghakamma]]等规定也把心被干扰者单列一类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-心被干扰者（khittacitta）是[[anāpatti@十七特征]]名单中的标准不犯者之一，律注解释为被[[yakkha]]扰乱心智的人，即“夜叉狂”（yakkhummattaka），以区别于因胆汁失调而发狂的[[ummattaka]]。判定的关键不在发狂的原因，而在行为当时是否已完全失去分辨能力；时而恢复正常知觉的人，在清醒时所作仍然犯。除不犯之外，律中[[sikkhāpaccakkhāna]]、[[parivāsa]]、[[saṅghakamma]]等规定也把心被干扰者单列一类。
 
 {{toc}}
 

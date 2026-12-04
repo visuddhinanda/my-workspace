@@ -3,6 +3,8 @@ word: khuddasikkhā
 meaning: 戒训精要
 summary: 戒训精要（khuddasikkhā）是一部偈颂体的律学手册，书末结语自称由铜叶洲的 Dhammasiri 长老所作，全书约五百偈，按书首的论母分五十节，扼要讲述[[upasampanna]]应学的戒律，从[[pārājika]]、[[garukāpatti]]、[[cīvara]]、[[patta]]，到[[uposatha]]、[[pavāraṇā]]、四护卫与观。它有两部复注：[[khuddasikkhā-purāṇaṭīkā]]与[[khuddasikkhā-abhinavaṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

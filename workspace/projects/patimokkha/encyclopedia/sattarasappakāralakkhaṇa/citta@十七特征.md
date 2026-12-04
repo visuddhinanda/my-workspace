@@ -1,5 +1,13 @@
+---
+word: citta
+tag: 十七特征
+meaning: 心
+summary: 心（citta）是律学“十七特征”中的第十三项，按“心”把一切罪分为两类：[[sacittaka@十七特征]]与[[acittaka@十七特征]]。[[sacittaka@十七特征]]的罪只由[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]而生起，必须知道而犯才成立；[[acittaka@十七特征]]的罪即使不知道也会成立。此项所说的“心”专指犯罪时是否具[[sacittaka@十七特征]]这一支，与第十六项“[[kusalattika@十七特征]]”中按善、不善、无记来计算的“一心、[[dvicitta]]、[[ticitta]]”不同。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-心（citta）是律学“十七特征”中的第十三项，按“心”把一切罪分为两类：[[sacittaka@十七特征]]与[[acittaka@十七特征]]。[[sacittaka@十七特征]]的罪只由[[sacittaka@十七特征]]的[[samuṭṭhāna@十七特征]]而生起，必须知道而犯才成立；[[acittaka@十七特征]]的罪即使不知道也会成立。此项所说的“心”专指犯罪时是否具[[sacittaka@十七特征]]这一支，与第十六项“[[kusalattika@十七特征]]”中按善、不善、无记来计算的“一心、[[dvicitta]]、[[ticitta]]”不同。
 
 {{toc}}
 

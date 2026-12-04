@@ -1,0 +1,55 @@
+{
+  "id": "d1000fb3-aab7-4f4b-82ac-4147c0bc41f1",
+  "word": "vimativinodanī-ṭīkā",
+  "tag": null,
+  "meaning": "除疑",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "除疑（vimativinodanī-ṭīkā）是[[samantapāsādikā]]的复注，书首偈说要为断除比库在律上的疑惑，从前人众多的律注中撷取精要，简要地解释律义注的隐义；书末结语说全书篇幅为五十诵分。全书一卷（book 210），从书首偈依次注到结语。本书没有写出作者的名字。注意它注的是律义注，不是[[kaṅkhāvitaraṇī]]。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\n书名 vimativinodanī 由 vimati（疑惑）与 vinodanī（驱除者）组成，意为“除疑者”。书首偈说明写作目的：“*Vinaye vimatiṃ chetuṃ, bhikkhūnaṃ lahuvuttinaṃ; Saṅkhepena likhissāmi, tassā līnatthavaṇṇanaṃ*”（为断除生活简朴的比库们在律上的疑惑，我将简要写出它〔律义注〕的隐义解释）。({{para|id=210-15|style=reference}})({{para|id=210-16|style=reference}})\n\n所注的书是律义注，即[[samantapāsādikā]]。本书各部分的结尾都写作：“*Iti samantapāsādikāya vinayaṭṭhakathāya vimativinodaniyaṃ*”（以上是律义注[[samantapāsādikā]]的除疑中……）。({{para|id=210-3111|style=reference}})书末结语自称：“*yā vimativinodanī*”（这部除疑）({{para|id=210-3124|style=reference}})，全书以“*Vimativinodanīṭīkā niṭṭhitā*”（除疑复注完毕）收尾。({{para|id=210-3137|style=reference}})\n\n## 写作缘由\n\n书首偈说，前人为律义注写过许多解释，但各有缺点：“*Vaṇṇanā nipuṇāhesuṃ, vinayaṭṭhakathāya yā; Pubbakehi katā nekā, nānānayasamākulā*”（前人为律义注作过许多精细的解释，杂有种种解法）({{para|id=210-7|style=reference}})({{para|id=210-8|style=reference}})；“*Tattha kāci suvitthiṇṇā, dukkhogāhā ca ganthato; Viraddhā atthato cāpi, saddato cāpi katthaci*”（其中有的篇幅过大，难以深入；有的在某些地方义理或文字有误）({{para|id=210-9|style=reference}})({{para|id=210-10|style=reference}})；“*Kāci katthaci apuṇṇā, kāci sammohakārinī*”（有的某些地方不完整，有的令人迷惑）。({{para|id=210-11|style=reference}})因此作者要“*Līnatthañca pakāsento, viraddhañca visodhayaṃ*”（阐明隐义，订正错误）。({{para|id=210-13|style=reference}})\n\n## 篇幅与成书\n\n书末结语说本书不过于繁广而抉择完备，篇幅为五十诵分（bhāṇavāra）：“*Vaṇṇanā nātivitthiṇṇā, paripuṇṇavinicchayā*”（不过于繁广、抉择完备的解释）({{para|id=210-3122|style=reference}})；“*Paññāsabhāṇavārāya, tantiyā parimāṇato*”（篇幅为五十诵分的典籍）。({{para|id=210-3123|style=reference}})结语没有写出作者名、写作地点和年代。\n\n本书释[[samantapāsādikā]]礼敬偈的开头说：“*Visiṭṭhaguṇayogena hi vandanārahabhāvo, vandanārahe ca katā vandanā yathādhippetamatthaṃ sādheti*”（因具足殊胜功德而堪受礼敬；对堪受礼敬者所作的礼敬，能成就所期望的目的）。({{para|id=210-18|style=reference}})[[sāratthadīpanī-ṭīkā]]此处所说全同。({{para|id=204-38|style=reference}})\n\n## 结构\n\n全书一卷，次第与[[samantapāsādikā]]相同：\n\n| 部分 | 起始段 | 对应的义注 |\n|---|---|---|\n| Bhikkhuvibhaṅgavaṇṇanā：书首偈、序论释、外缘起、毗兰若篇 | 210-3（书首偈 210-4，序论释 210-17，外缘起 210-37，毗兰若篇 210-126） | 律注的序论与[[pārājikakaṇḍa-aṭṭhakathā]] |\n| 同上：[[pārājika]]、[[saṅghādisesa]]、[[aniyata@律学]]、[[nissaggiyapācittiya]]各篇 | 210-293、210-722、210-940、210-960 | [[pārājikakaṇḍa-aṭṭhakathā]] |\n| 同上：[[pācittiya]]、[[pāṭidesanīya]]、[[sekhiyā]]各篇 | 210-1183、210-1604、210-1612 | [[pācittiya-aṭṭhakathā]] |\n| Bhikkhunīvibhaṅgavaṇṇanā | 210-1658 | [[bhikkhunīvibhaṅgavaṇṇanā]] |\n| Mahāvaggavaṇṇanā（十[[khandhaka]]） | 210-1779 | [[mahāvagga-aṭṭhakathā]] |\n| Cūḷavaggavaṇṇanā（十二[[khandhaka]]） | 210-2431 | [[cūḷavagga-aṭṭhakathā]] |\n| Parivāravaṇṇanā | 210-2792 | [[parivāra-aṭṭhakathā]] |\n| 结语释、结语 | 210-3113、210-3120 | 律注的结语 |\n\n附随部分分为三大品，本书总结说：“*Iti mahāvaggo, paññattivaggo, saṅgahavaggoti tīhi mahāvaggehi paṭimaṇḍito parivāroti veditabbo*”（附随应知是以大品、施设品、摄品三大品庄严的）。({{para|id=210-3110|style=reference}})结语释部分也解释了[[samantapāsādikā]]书末关于写作因缘的偈颂，如：“*Buddhasiriṃ uddisitvā nissāya, tassa vā ajjhesanampi paṭicca*”（“为 Buddhasiri 而”，即依止他，或由于他的请求）。({{para|id=210-3116|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[samantapāsādikā]]\n- [[sāratthadīpanī-ṭīkā]]\n- [[vajirabuddhi-ṭīkā]]\n- [[kaṅkhāvitaraṇī]]\n\n# 分类标签\n\n{{category|经典与文献}} {{category|论藏与注疏}} {{category|复注}}",
+  "redirect": null,
+  "categories": [
+    "经典与文献",
+    "论藏与注疏",
+    "复注"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T034834Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=bc775f4c047f8237c76d6228eff9e2c20357040e1b88cb28a73d79f8a011bea7"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1796355559000\"",
+  "created_at": "2026-12-04T03:39:19Z",
+  "updated_at": "2026-12-04T03:39:19Z",
+  "deleted_at": null
+}

@@ -3,6 +3,8 @@ word: kurundī
 meaning: 古伦地注
 summary: 古伦地注（kurundī）是已佚的僧伽罗文律学古注，WikiPali 未收原书，只见于后世注疏的引用。复注说它因写于古伦地瓦利寺（Kurundivallivihāra）而得名。[[samantapāsādikā]]把它与[[mahāaṭṭhakathā]]、[[mahāpaccarī]]并列为所依的三部僧伽罗义注，正文常引它的说法，[[kaṅkhāvitaraṇī]]也引用过；复注有时据它立论，有时指出它的说法不妥。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

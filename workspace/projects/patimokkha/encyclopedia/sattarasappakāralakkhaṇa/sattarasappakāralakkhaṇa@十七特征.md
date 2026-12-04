@@ -1,5 +1,13 @@
+---
+word: sattarasappakāralakkhaṇa
+tag: 十七特征
+meaning: 十七特征
+summary: 十七特征（sattarasappakāralakkhaṇa）是律注用来分析每一条学处的十七项共通特征，从[[nidāna@十七特征]]到[[vedanāttika@十七特征]]。[[kaṅkhāvitaraṇī]]在第一[[pārājika]]之后列出这份论母，此后每条学处的解说都按这十七项逐一套用；因为它适用于一切学处，复注又称之为“共通特相”（sādhāraṇalakkhaṇa）。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-十七特征（sattarasappakāralakkhaṇa）是律注用来分析每一条学处的十七项共通特征，从[[nidāna@十七特征]]到[[vedanāttika@十七特征]]。[[kaṅkhāvitaraṇī]]在第一[[pārājika]]之后列出这份论母，此后每条学处的解说都按这十七项逐一套用；因为它适用于一切学处，复注又称之为“共通特相”（sādhāraṇalakkhaṇa）。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: bhūtārocanasamuṭṭhāna
+meaning: 告实等起
+summary: 告实等起（bhūtārocanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由前三种[[acittaka@十七特征]]的[[samuṭṭhāna@十七特征]]（身、语、身语）生起的罪，属于三等起（tisamuṭṭhāna）。它以“向未受具足戒者告知真实的上人法”学处为名，而且只有这一条学处属于此类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-告实等起（bhūtārocanasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由前三种[[acittaka@十七特征]]的[[samuṭṭhāna@十七特征]]（身、语、身语）生起的罪，属于三等起（tisamuṭṭhāna）。它以“向未受具足戒者告知真实的上人法”学处为名，而且只有这一条学处属于此类。
 
 {{toc}}
 

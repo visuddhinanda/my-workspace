@@ -1,5 +1,12 @@
+---
+word: vihārakārasikkhāpada
+meaning: 造大精舍学处
+summary: vihārakārasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第七条[[sikkhāpada]]，规定[[bhikkhu]]为自己建造有施主的[[mahallaka vihāra]]时，必须先请[[saṅgha]]指示[[anārambha]]、[[saparikkamana]]的地基；没有经过指示地基而建成，犯[[saṅghādisesa]]，地基[[sārambha]]或[[aparikkamana]]的另犯[[dukkaṭa]]。此戒因[[channatthera]]在[[kosambi]]清理精舍（vihāra）地基时令人砍伐受人敬奉的支提树而制。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-vihārakārasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第七条[[sikkhāpada]]，规定[[bhikkhu]]为自己建造有施主的[[mahallaka vihāra]]时，必须先请[[saṅgha]]指示[[anārambha]]、[[saparikkamana]]的地基；没有经过指示地基而建成，犯[[saṅghādisesa]]，地基[[sārambha]]或[[aparikkamana]]的另犯[[dukkaṭa]]。此戒因[[channatthera]]在[[kosambi]]清理精舍（vihāra）地基时令人砍伐受人敬奉的支提树而制。
 
 {{toc}}
 

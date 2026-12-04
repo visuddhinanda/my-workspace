@@ -1,0 +1,55 @@
+{
+  "id": "1003434a-55e9-4c3d-8e3f-5b2d9d9204f2",
+  "word": "bhikkhunīvibhaṅgavaṇṇanā",
+  "tag": null,
+  "meaning": "普端严·比库尼分别注",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "普端严·比库尼分别注（bhikkhunīvibhaṅgavaṇṇanā）是[[samantapāsādikā]]中注释[[bhikkhunīvibhaṅga]]的部分，在 WikiPali 中与[[pācittiya-aṭṭhakathā]]同卷，分[[pārājika]]、[[saṅghādisesa]]、[[nissaggiyapācittiya]]、[[pācittiya]]、[[pāṭidesanīya]]五篇。它只解释[[bhikkhu]]分别中没有出现过的新词；众学与[[samatha@律学]]不另作注。本篇结束时，两部分别的义注全部完成。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\n普端严·比库尼分别注（bhikkhunīvibhaṅgavaṇṇanā）由 bhikkhunīvibhaṅga（[[bhikkhunīvibhaṅga]]）与 vaṇṇanā（解释）组成，WikiPali 的题目作“*Bhikkhunīvibhaṅgavaṇṇanā*”。({{para|id=139-925|style=reference}})\n\n篇首偈说明本篇接续[[bhikkhu]]分别，只解释新出现的词：“*Yo bhikkhūnaṃ vibhaṅgassa, saṅgahito anantaraṃ; Bhikkhunīnaṃ vibhaṅgassa, tassa saṃvaṇṇanākkamo. Patto yato tato tassa, apubbapadavaṇṇanaṃ; Kātuṃ pārājike tāva, hoti saṃvaṇṇanā ayaṃ*”（紧接[[bhikkhu]]分别之后结集的[[bhikkhunī]]分别，现在轮到解释它，所以为了解释其中的新词，先从[[pārājika]]开始注释）。({{para|id=139-927|style=reference}})({{para|id=139-930|style=reference}})\n\n## 结构\n\n- [[pārājika]]篇：“*Pārājikakaṇḍaṃ ( bhikkhunīvibhaṅgavaṇṇanā )*”。({{para|id=139-926|style=reference}})\n- [[saṅghādisesa]]篇：“*Saṅghādisesakaṇḍaṃ ( bhikkhunīvibhaṅgavaṇṇanā )*”。({{para|id=139-968|style=reference}})篇首偈称本篇为“*anuttānatthavaṇṇanā*”（对不明显之义的解释）。({{para|id=139-971|style=reference}})\n- [[nissaggiyapācittiya]]篇：“*Nissaggiyakaṇḍaṃ ( bhikkhunīvibhaṅgavaṇṇanā )*”。({{para|id=139-1035|style=reference}})篇首偈：“*Tiṃsa nissaggiyā dhammā, bhikkhunīnaṃ pakāsitā*”（为[[bhikkhunī]]所宣说的三十尼萨耆法）。({{para|id=139-1037|style=reference}})\n- [[pācittiya]]篇：“*Pācittiyakaṇḍaṃ ( bhikkhunīvibhaṅgavaṇṇanā )*”({{para|id=139-1088|style=reference}})，篇首偈说其数为一百六十六：“*Tiṃsakānantaraṃ dhammā, chasaṭṭhisatasaṅgahā*”（紧接三十〔尼萨耆〕之后、合计一百六十六的诸法）。({{para|id=139-1091|style=reference}})\n- [[pāṭidesanīya]]篇：“*Pāṭidesanīyakaṇḍaṃ ( bhikkhunīvibhaṅgavaṇṇanā )*”({{para|id=139-1448|style=reference}})，八条合为一节简略解释：“*Ye dhammā aṭṭha āruḷhā, saṅkhepeneva saṅgahaṃ; Tesaṃ pavattate esā, saṅkhepeneva vaṇṇanā*”（简略归纳的八法，对它们也作简略的解释）。({{para|id=139-1451|style=reference}})({{para|id=139-1452|style=reference}})\n\n众学与七[[samatha@律学]]不另作注，理由是：“*Mahāvibhaṅge yo vutto, tesaṃ atthavinicchayo; Bhikkhunīnaṃ vibhaṅgepi, tādisaṃyeva taṃ vidū*”（在大分别中所说的义抉择，智者知道在[[bhikkhunī]]分别中也是同样的）。({{para|id=139-1458|style=reference}})({{para|id=139-1459|style=reference}})\n\n## 卷末\n\n篇末为“*Bhikkhunīvibhaṅgavaṇṇanā niṭṭhitā*”（[[bhikkhunī]]分别注完毕）({{para|id=139-1463|style=reference}})，最后一行宣告两部分别的义注全部完成：“*Ubhatovibhaṅgaṭṭhakathā niṭṭhitā*”（两部分别义注完毕）。({{para|id=139-1466|style=reference}})\n\n## 复注\n\n注释本篇的复注都有题为“*Bhikkhunīvibhaṅgavaṇṇanā*”的部分：[[sāratthadīpanī-ṭīkā]]({{para|id=206-578|style=reference}})、[[vajirabuddhi-ṭīkā]]({{para|id=209-1433|style=reference}})、[[vimativinodanī-ṭīkā]]({{para|id=210-1658|style=reference}})；[[pācityādiyojanā]]的相应部分题为“*Bhikkhunīvibhaṅgo*”。({{para|id=202-668|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[samantapāsādikā]]\n- [[bhikkhunīvibhaṅga]]\n- [[pācittiya-aṭṭhakathā]]\n- [[sāratthadīpanī-ṭīkā]]\n- [[vajirabuddhi-ṭīkā]]\n- [[vimativinodanī-ṭīkā]]\n- [[pācityādiyojanā]]\n\n# 分类标签\n\n{{category|经典与文献}} {{category|论藏与注疏}} {{category|义注}}",
+  "redirect": null,
+  "categories": [
+    "经典与文献",
+    "论藏与注疏",
+    "义注"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T034730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=a71c80613cb29865fbb0a6c838881e38fbc35b17ecdfce0453cd10104c193ccb"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1796355403000\"",
+  "created_at": "2026-12-04T03:36:43Z",
+  "updated_at": "2026-12-04T03:36:43Z",
+  "deleted_at": null
+}

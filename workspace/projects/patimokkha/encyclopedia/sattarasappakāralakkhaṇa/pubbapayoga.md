@@ -1,5 +1,12 @@
+---
+word: pubbapayoga
+meaning: 事先的准备
+summary: 事先的准备（pubbapayoga，又作 pubbappayoga，前加行）是律学中的“加行（payoga）”术语，在注释书中有两种用法：一是在[[āpattibheda]]里，指完成罪行之前的预备动作，通常只犯较轻的罪；二是在第二[[pārājika]]的“前加行五法”里，专指以命令他人的方式进行偷盗。与之相对的是[[sahapayoga]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-事先的准备（pubbapayoga，又作 pubbappayoga，前加行）是律学中的“加行（payoga）”术语，在注释书中有两种用法：一是在[[āpattibheda]]里，指完成罪行之前的预备动作，通常只犯较轻的罪；二是在第二[[pārājika]]的“前加行五法”里，专指以命令他人的方式进行偷盗。与之相对的是[[sahapayoga]]。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: asādhāraṇapaññatti
+meaning: 非共通制定
+summary: 非共通制定（asādhāraṇapaññatti）是律学九种制定之一，指只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，与对双方都适用的[[sādhāraṇapaññatti]]相对。它与“[[ekatopaññatti]]”意思相同。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-非共通制定（asādhāraṇapaññatti）是律学九种制定之一，指只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，与对双方都适用的[[sādhāraṇapaññatti]]相对。它与“[[ekatopaññatti]]”意思相同。
 
 {{toc}}
 

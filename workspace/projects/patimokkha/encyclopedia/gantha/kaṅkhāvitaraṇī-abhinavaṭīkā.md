@@ -3,6 +3,8 @@ word: kaṅkhāvitaraṇī-abhinavaṭīkā
 meaning: 疑惑度脱新复注
 summary: 疑惑度脱新复注（kaṅkhāvitaraṇī-abhinavaṭīkā）是[[kaṅkhāvitaraṇī]]的复注，书末自题为《律义宝函》（Vinayatthamañjūsā）、《隐义阐明》（Līnatthappakāsanī）。据书末结语，作者是佛那伽[[thera]]（Buddhanāga），舍利弗大[[thera]]（Sāriputtamahāthera）的弟子，应须弥陀[[thera]]（Sumedha）之请，在楞伽王统治下的补拉提城（Pulatthi）写成。全书逐句解释[[kaṅkhāvitaraṇī]]，篇幅远大于[[kaṅkhāvitaraṇīpurāṇa-ṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

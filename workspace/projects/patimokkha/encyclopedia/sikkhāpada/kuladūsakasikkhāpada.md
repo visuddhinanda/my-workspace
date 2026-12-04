@@ -1,5 +1,12 @@
+---
+word: kuladūsakasikkhāpada
+meaning: 污家学处
+summary: kuladūsakasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十三条[[sikkhāpada]]，属于须经三次[[samanubhāsana]]才成立的[[yāvatatiyaka]]类：[[bhikkhu]]污家、有[[pāpasamācāra]]，被[[bhikkhu]]们劝离住处时反指[[bhikkhu]]们随爱、随嗔、随痴、随怖而行，经[[saṅgha]]三次[[samanubhāsana]]仍不舍弃这一说法，在第三次[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[assaji]]、[[punabbasuka]]二[[bhikkhu]]在[[pabbājanīyakamma]]后如此指责[[bhikkhu]]们而在[[sāvatthi]]制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-kuladūsakasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十三条[[sikkhāpada]]，属于须经三次[[samanubhāsana]]才成立的[[yāvatatiyaka]]类：[[bhikkhu]]污家、有[[pāpasamācāra]]，被[[bhikkhu]]们劝离住处时反指[[bhikkhu]]们随爱、随嗔、随痴、随怖而行，经[[saṅgha]]三次[[samanubhāsana]]仍不舍弃这一说法，在第三次[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[assaji]]、[[punabbasuka]]二[[bhikkhu]]在[[pabbājanīyakamma]]后如此指责[[bhikkhu]]们而在[[sāvatthi]]制定。
 
 {{toc}}
 
@@ -34,11 +41,11 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 
 有一位[[bhikkhu]]在[[kāsi]]度过[[vassa]]后前往[[sāvatthi]]拜见[[bhagavant]]，途经[[kīṭāgiri]]入村乞食。他威仪端正，人们却嫌他愁眉苦脸，说[[assaji]]、[[punabbasuka]]才和蔼可亲、笑脸相迎，应当把食物供养给他们。({{para|id=213-1802|style=reference}})一位[[upāsaka]]请他回家用饭，并托他转告[[bhagavant]]：[[kīṭāgiri]]的住处已经败坏，从前有信心的人现在都失去了信心，从前供养[[saṅgha]]的布施也都中断了，善良的[[bhikkhu]]离开，恶劣的[[bhikkhu]]住着，请[[bhagavant]]派[[bhikkhu]]来整顿。({{para|id=213-1803|style=reference}})这位[[bhikkhu]]到[[sāvatthi]]，如实向[[bhagavant]]报告。({{para|id=213-1804|style=reference}})
 
-[[bhagavant]]召集[[bhikkhusaṅgha]]问明属实，呵责二人之后，命[[sāriputta]]、[[moggallāna]]前往[[kīṭāgiri]]，对二人作驱离[[kīṭāgiri]]的[[pabbājanīyakamma]]，因为他们是两位尊者的[[saddhivihārika]]。({{para|id=213-1805|style=reference}})二位尊者说那两个[[bhikkhu]]凶暴粗恶，[[bhagavant]]便让他们与许多[[bhikkhu]]同去，并规定先举发、令其忆念、使其认罪，再由能干的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]({{para|id=213-1806|style=reference}})；[[ñatti]]与[[kammavācā]]的内容是：这二位[[bhikkhu]]污家、有[[pāpasamācāra]]，他们不得住在[[kīṭāgiri]]。({{para|id=213-1807|style=reference}})({{para|id=213-1810|style=reference}})[[samantapāsādikā]]说，[[saṅgha]]并不是一到就强行作[[kamma]]，而是趁诸家邀请[[saṅgha]]供食时，[[thera]]们在各处讲说沙门的正行，让人们分辨谁是沙门、谁不是沙门，再一两个一两个地带进[[sīmā]]内，以这种方式对所有人作了[[pabbājanīyakamma]]。({{para|id=138-2494|style=reference}})
+[[bhagavant]]召集[[bhikkhusaṅgha]]问明属实，呵责二人之后，命[[sāriputta]]、[[moggallāna]]前往[[kīṭāgiri]]，对二人作驱离[[kīṭāgiri]]的[[pabbājanīyakamma]]，因为他们是两位尊者的[[saddhivihārika]]。({{para|id=213-1805|style=reference}})二位尊者说那两个[[bhikkhu]]凶暴粗恶，[[bhagavant]]便让他们与许多[[bhikkhu]]同去，并规定先举发、令其忆念、使其认罪，再由能干的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]({{para|id=213-1806|style=reference}})；[[ñatti]]与[[kammavācā]]的内容是：这二位[[bhikkhu]]污家、有[[pāpasamācāra]]，他们不得住在[[kīṭāgiri]]。({{para|id=213-1807|style=reference}})({{para|id=213-1810|style=reference}})[[samantapāsādikā]]说，[[saṅgha]]并不是一到就强行作[[kamma@律学]]，而是趁诸家邀请[[saṅgha]]供食时，[[thera]]们在各处讲说沙门的正行，让人们分辨谁是沙门、谁不是沙门，再一两个一两个地带进[[sīmā]]内，以这种方式对所有人作了[[pabbājanīyakamma]]。({{para|id=138-2494|style=reference}})
 
 以[[sāriputta]]、[[moggallāna]]为首的[[bhikkhusaṅgha]]在[[kīṭāgiri]]作了[[pabbājanīyakamma]]之后，二人不好好遵行，不服从、不求出离，也不向[[bhikkhu]]们道歉，反而辱骂[[bhikkhu]]们，指责他们随爱、随嗔、随痴、随怖而行，有的离去，有的还俗。少欲的[[bhikkhu]]们讥嫌，报告[[bhagavant]]；[[bhagavant]]问明属实，呵责之后制定本戒。({{para|id=213-1811|style=reference}})据[[samantapāsādikā]]，受[[pabbājanīyakamma]]的人须遵行十八项义务，之后请求才能解除({{para|id=138-2494|style=reference}})；“不好好遵行”就是指二人不遵行这十八项义务。({{para|id=138-2495|style=reference}})
 
-注疏特别说明，本戒的[[samanubhāsana]]是为了让他舍弃指责[[bhikkhu]]们的那番话，不是为了制止污家；污家行为该犯的[[āpatti]]，他早已犯了。({{para|id=207-1423|style=reference}})[[samantapāsādikā]]也说，污家行为本身只犯[[dukkaṭa]]，因为他轻慢[[saṅgha]]，说[[bhikkhu]]们随爱而行等，才要为此作[[samanubhāsana]]。({{para|id=138-2504|style=reference}})律藏逐词解释中的“那位[[bhikkhu]]”，指的就是已被作了[[kamma]]的[[bhikkhu]]。({{para|id=213-1824|style=reference}})
+注疏特别说明，本戒的[[samanubhāsana]]是为了让他舍弃指责[[bhikkhu]]们的那番话，不是为了制止污家；污家行为该犯的[[āpatti]]，他早已犯了。({{para|id=207-1423|style=reference}})[[samantapāsādikā]]也说，污家行为本身只犯[[dukkaṭa]]，因为他轻慢[[saṅgha]]，说[[bhikkhu]]们随爱而行等，才要为此作[[samanubhāsana]]。({{para|id=138-2504|style=reference}})律藏逐词解释中的“那位[[bhikkhu]]”，指的就是已被作了[[kamma@律学]]的[[bhikkhu]]。({{para|id=213-1824|style=reference}})
 
 ## [[paññattividhi@十七特征]]
 
@@ -53,9 +60,9 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 
 ## [[āpatti@十七特征]]
 
-- [[saṅghādisesa]]：[[samanubhāsana]]的第三次[[kammavācā]]结束时仍不舍弃，犯[[saṅghādisesa]]。({{para|id=213-1831|style=reference}})在如法的[[kamma]]中，无论他认为是如法的[[kamma]]、心有怀疑，还是认为是非法的[[kamma]]，只要不舍弃，都犯[[saṅghādisesa]]。({{para|id=213-1833|style=reference}})({{para|id=213-1834|style=reference}})({{para|id=213-1835|style=reference}})
+- [[saṅghādisesa]]：[[samanubhāsana]]的第三次[[kammavācā]]结束时仍不舍弃，犯[[saṅghādisesa]]。({{para|id=213-1831|style=reference}})在如法的[[kamma@律学]]中，无论他认为是如法的[[kamma@律学]]、心有怀疑，还是认为是非法的[[kamma@律学]]，只要不舍弃，都犯[[saṅghādisesa]]。({{para|id=213-1833|style=reference}})({{para|id=213-1834|style=reference}})({{para|id=213-1835|style=reference}})
 - [[thullaccaya]]：[[samanubhāsana]]中，两次[[kammavācā]]各犯一[[thullaccaya]]；犯了[[saṅghādisesa]]之后，先前的[[dukkaṭa]]与[[thullaccaya]]即止息。({{para|id=213-1831|style=reference}})
-- [[dukkaṭa]]：[[samanubhāsana]]的[[ñatti]]结束时犯[[dukkaṭa]]。({{para|id=213-1831|style=reference}})此外，在私下被劝说三次、在[[saṅgha]]中被劝说三次而不舍弃，都犯[[dukkaṭa]]；听说了而不去劝说的[[bhikkhu]]也犯[[dukkaṭa]]。({{para|id=213-1826|style=reference}})在非法的[[kamma]]中，无论他作何想，都只犯[[dukkaṭa]]。({{para|id=213-1836|style=reference}})
+- [[dukkaṭa]]：[[samanubhāsana]]的[[ñatti]]结束时犯[[dukkaṭa]]。({{para|id=213-1831|style=reference}})此外，在私下被劝说三次、在[[saṅgha]]中被劝说三次而不舍弃，都犯[[dukkaṭa]]；听说了而不去劝说的[[bhikkhu]]也犯[[dukkaṭa]]。({{para|id=213-1826|style=reference}})在非法的[[kamma@律学]]中，无论他作何想，都只犯[[dukkaṭa]]。({{para|id=213-1836|style=reference}})
 
 污家行为本身的[[āpatti]]（义注）：
 
@@ -86,7 +93,7 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 - 用词不同而意思相同：律藏作 asamanubhāsantassa，[[kaṅkhāvitaraṇī]]作 asamanubhāsiyamānassa（未被劝谏者）。
 - 律藏逐一列出[[ummattaka]]与[[ādikammika]]两种人，没有列[[khittacitta]]、[[vedanāṭṭa]]({{para|id=213-1839|style=reference}})；[[kaṅkhāvitaraṇī]]合称“[[ummattaka]]等”，没有逐一列举。({{para|id=207-1412|style=reference}})
 - [[kaṅkhāvitaraṇī]]的不犯句是第十条的，本戒只说裁断与第十条相同({{para|id=207-1423|style=reference}})；律藏的不犯句则是本章自己列出的。
-- 律藏另有非法[[kamma]]中犯[[dukkaṭa]]的判罪，这不是不犯({{para|id=213-1836|style=reference}})；[[kaṅkhāvitaraṇī]]把“以如法的[[kamma]]作[[samanubhāsana]]”列为[[aṅga@十七特征]]，从另一面表达了同一点。({{para|id=207-1412|style=reference}})
+- 律藏另有非法[[kamma@律学]]中犯[[dukkaṭa]]的判罪，这不是不犯({{para|id=213-1836|style=reference}})；[[kaṅkhāvitaraṇī]]把“以如法的[[kamma@律学]]作[[samanubhāsana]]”列为[[aṅga@十七特征]]，从另一面表达了同一点。({{para|id=207-1412|style=reference}})
 
 ## [[aṅga@十七特征]]
 
@@ -94,7 +101,7 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 
 > *Sīlavipatti, bhedāya parakkamanaṃ, dhammakammena samanubhāsanaṃ, kammavācāpariyosānaṃ, appaṭinissajjananti imānettha cattāri aṅgāni.*({{para|id=207-1412|style=reference}})
 >
-> [[sīlavipatti]]。致力于破[[saṅgha]]、以如法的[[kamma]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
+> [[sīlavipatti]]。致力于破[[saṅgha]]、以如法的[[kamma@律学]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
 
 本戒释文接着说明不同之处：
 
@@ -102,22 +109,22 @@ kuladūsaka 是 kula（家）与 dūsaka（污染者）的复合词。律藏说 
 >
 > 在[[aṅga@十七特征]]中，那里是“致力”，这里应当看作是“以随爱等指责”。
 
-所以本戒的四项[[aṅga@十七特征]]是：以随爱等指责[[bhikkhu]]们、以如法的[[kamma]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃。
+所以本戒的四项[[aṅga@十七特征]]是：以随爱等指责[[bhikkhu]]们、以如法的[[kamma@律学]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃。
 
 律藏[[suttavibhaṅga]]没有列出[[aṅga@十七特征]]，与之对应的判罪依据是：
 
 - 戒文与[[samanubhāsana]]的[[kammavācā]]都以“指责[[bhikkhu]]们随爱、随嗔、随痴、随怖而行”为所要舍弃之事。({{para|id=213-1812|style=reference}})({{para|id=213-1827|style=reference}})
-- 在如法的[[kamma]]中不舍弃，犯[[saṅghādisesa]]({{para|id=213-1833|style=reference}})；在非法的[[kamma]]中只犯[[dukkaṭa]]。({{para|id=213-1836|style=reference}})
+- 在如法的[[kamma@律学]]中不舍弃，犯[[saṅghādisesa]]({{para|id=213-1833|style=reference}})；在非法的[[kamma@律学]]中只犯[[dukkaṭa]]。({{para|id=213-1836|style=reference}})
 - [[kammavācā]]结束时犯[[saṅghādisesa]]，此前只犯[[dukkaṭa]]、[[thullaccaya]]。({{para|id=213-1831|style=reference}})
 
 共同点：
 
-- 四项[[aṅga@十七特征]]在律藏中都有对应：以随爱等指责（chandādīhi pāpana）对应戒文与[[kammavācā]]中的 chandagāmino … pāpeti({{para|id=213-1812|style=reference}})({{para|id=213-1827|style=reference}})；以如法的[[kamma]]作[[samanubhāsana]]（dhammakammena samanubhāsana）对应 dhammakamme … na paṭinissajjati({{para|id=213-1833|style=reference}})；[[kammavācā]]结束（kammavācāpariyosāna）对应 kammavācāpariyosāne({{para|id=213-1831|style=reference}})；不舍弃（appaṭinissajjana）对应 na paṭinissajjati。({{para|id=213-1833|style=reference}})
-- 两处都以受过[[pabbājanīyakamma]]的[[bhikkhu]]为对象：律藏说“那位[[bhikkhu]]”是已被作了[[kamma]]的[[bhikkhu]]({{para|id=213-1824|style=reference}})，[[kaṅkhāvitaraṇī]]说这里的“他”是指受了[[pabbājanīyakamma]]的人。({{para|id=207-1423|style=reference}})
+- 四项[[aṅga@十七特征]]在律藏中都有对应：以随爱等指责（chandādīhi pāpana）对应戒文与[[kammavācā]]中的 chandagāmino … pāpeti({{para|id=213-1812|style=reference}})({{para|id=213-1827|style=reference}})；以如法的[[kamma@律学]]作[[samanubhāsana]]（dhammakammena samanubhāsana）对应 dhammakamme … na paṭinissajjati({{para|id=213-1833|style=reference}})；[[kammavācā]]结束（kammavācāpariyosāna）对应 kammavācāpariyosāne({{para|id=213-1831|style=reference}})；不舍弃（appaṭinissajjana）对应 na paṭinissajjati。({{para|id=213-1833|style=reference}})
+- 两处都以受过[[pabbājanīyakamma]]的[[bhikkhu]]为对象：律藏说“那位[[bhikkhu]]”是已被作了[[kamma@律学]]的[[bhikkhu]]({{para|id=213-1824|style=reference}})，[[kaṅkhāvitaraṇī]]说这里的“他”是指受了[[pabbājanīyakamma]]的人。({{para|id=207-1423|style=reference}})
 
 差异：
 
-- 律藏按如法、非法[[kamma]]与三种想分别判罪({{para|id=213-1833|style=reference}})({{para|id=213-1836|style=reference}})，[[kaṅkhāvitaraṇī]]只归纳为“以如法的[[kamma]]作[[samanubhāsana]]”一项。({{para|id=207-1412|style=reference}})
+- 律藏按如法、非法[[kamma@律学]]与三种想分别判罪({{para|id=213-1833|style=reference}})({{para|id=213-1836|style=reference}})，[[kaṅkhāvitaraṇī]]只归纳为“以如法的[[kamma@律学]]作[[samanubhāsana]]”一项。({{para|id=207-1412|style=reference}})
 - 污家行为本身不在[[aṅga@十七特征]]之中：[[kaṅkhāvitaraṇī]]说[[samanubhāsana]]不是为了制止污家({{para|id=207-1423|style=reference}})，律藏的[[aṅga@十七特征]]对应项也都落在指责与不舍弃上。({{para|id=213-1827|style=reference}})
 - [[kaṅkhāvitaraṇī]]不为本戒另列[[aṅga@十七特征]]，而是借第十条的四项，只替换第一项。({{para|id=207-1424|style=reference}})列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
 

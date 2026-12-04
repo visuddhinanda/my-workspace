@@ -1,5 +1,12 @@
+---
+word: tikadvaya
+meaning: 两组三法
+summary: 两组三法（tikadvaya）是[[kaṅkhāvitaraṇī]]论母偈中对十七特征最后两项的合称，即[[kusalattika@十七特征]]与[[vedanāttika@十七特征]]：前者看犯罪时的心是善、不善还是无记，后者看犯罪时的受是乐、苦还是舍。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-两组三法（tikadvaya）是[[kaṅkhāvitaraṇī]]论母偈中对十七特征最后两项的合称，即[[kusalattika@十七特征]]与[[vedanāttika@十七特征]]：前者看犯罪时的心是善、不善还是无记，后者看犯罪时的受是乐、苦还是舍。
 
 {{toc}}
 

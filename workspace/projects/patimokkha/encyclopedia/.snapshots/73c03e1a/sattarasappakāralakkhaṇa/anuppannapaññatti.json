@@ -1,0 +1,55 @@
+{
+  "id": "da720504-806e-4ed4-8672-9b6cbd355849",
+  "word": "anuppannapaññatti",
+  "tag": null,
+  "meaning": "提前制定",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "提前制定（anuppannapaññatti）是律学九种制定之一，指在过失尚未发生之前就预先制定的规定。整部律中只有[[bhikkhunī]]的八敬法属于此类，因此分析学处时通常不必判定这一项。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[kaṅkhāvitaraṇī-abhinavaṭīkā]]定义：“*Anuppanne dose ṭhapitā paññatti anuppannapaññatti*”（在过失尚未发生时安立的制定，是提前制定）。({{para|id=212-909|style=reference}})[[uttaravinicchaya-ṭīkā]]同样说：“*Vajjake anuppanneyeva paññattā anuppannapaññatti*”（在罪过还未发生时就制定的，是提前制定）。({{para|id=201-5016|style=reference}})\n\n## 唯一的实例\n\n[[kaṅkhāvitaraṇī]]指出：“*Tattha anuppannapaññatti nāma anuppanne dose paññattā, sā aṭṭhagarudhammappaṭiggahaṇavasena bhikkhunīnaṃyeva āgatā, aññatra natthi*”（提前制定是在过失尚未发生时制定的，只见于[[bhikkhunī]]受八敬法，别处没有）。({{para|id=207-1324|style=reference}})新复注据此说明为何不必逐条判定：“*anuppannapaññatti aṭṭhagarudhammavasena bhikkhunīnaṃyeva āgatā*”（提前制定只依八敬法见于[[bhikkhunī]]）。({{para|id=212-909|style=reference}})\n\n## 根本律中的用法\n\n[[parivārapāḷi]]问到第一[[pārājika]]时答：“*Anuppannapaññatti tasmiṃ natthi*”（其中没有提前制定）。({{para|id=217-9|style=reference}})[[parivāra-aṭṭhakathā]]解释其理由：“*Ayañhi anuppannapaññatti nāma anuppanne dose paññattā*”（提前制定是在过失未发生时制定的）。“*Tasmā vuttaṃ ‘anuppannapaññatti tasmiṃ natthī’ ti*”（所以说“其中没有提前制定”）。({{para|id=142-11|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[paññattividhi@十七特征]]\n- [[anupaññatti]]\n- [[aṭṭhagarudhamma]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041120Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=ed45ba5b79d4512f3f8a6214e4a89ea5665dc7516854fd9828f7429ac26c0a44"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357480000\"",
+  "created_at": "2026-11-14T15:56:23Z",
+  "updated_at": "2026-12-04T04:11:20Z",
+  "deleted_at": null
+}

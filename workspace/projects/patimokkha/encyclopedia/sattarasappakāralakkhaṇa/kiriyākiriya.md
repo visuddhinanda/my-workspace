@@ -1,5 +1,12 @@
+---
+word: kiriyākiriya
+meaning: 做及未做
+summary: 做及未做（kiriyākiriya）是十七特征中“[[kiriyā@十七特征项]]”的第三类，指**既要作出某种行为、又要未作某件应作之事**才成立的罪，即“由[[kiriyākiriya]]而生起”（kiriyākiriyato samuṭṭhāti）。它与只由作为成立的“[[kiriya@十七特征]]”、只由不作为成立的“[[akiriya@十七特征]]”相对。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-做及未做（kiriyākiriya）是十七特征中“[[kiriyā@十七特征项]]”的第三类，指**既要作出某种行为、又要未作某件应作之事**才成立的罪，即“由[[kiriyākiriya]]而生起”（kiriyākiriyato samuṭṭhāti）。它与只由作为成立的“[[kiriya@十七特征]]”、只由不作为成立的“[[akiriya@十七特征]]”相对。
 
 {{toc}}
 

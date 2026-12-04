@@ -1,5 +1,13 @@
+---
+word: kusalattika
+tag: 十七特征
+meaning: 善三法
+summary: 善三法（kusalattika）是律学“十七特征”的第十六项，按犯罪时的心是善、不善还是无记，来判定一条罪属于“一心”“[[dvicitta]]”还是“[[ticitta]]”。它与第十七项“[[vedanāttika@十七特征]]”合称“两种三法（tikadvaya）”。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-善三法（kusalattika）是律学“十七特征”的第十六项，按犯罪时的心是善、不善还是无记，来判定一条罪属于“一心”“[[dvicitta]]”还是“[[ticitta]]”。它与第十七项“[[vedanāttika@十七特征]]”合称“两种三法（tikadvaya）”。
 
 {{toc}}
 

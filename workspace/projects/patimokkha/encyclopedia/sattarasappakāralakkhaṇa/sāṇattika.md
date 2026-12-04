@@ -1,5 +1,12 @@
+---
+word: sāṇattika
+meaning: 有命令的
+summary: 有命令的（sāṇattika）是律学“十七特征”第五项“[[āṇatti@十七特征]]”的两类之一，指命令他人去做时，命令者同样依这条学处犯罪的学处；与[[anāṇattika]]相对。偷盗、杀人等[[pārājika]]都属此类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-有命令的（sāṇattika）是律学“十七特征”第五项“[[āṇatti@十七特征]]”的两类之一，指命令他人去做时，命令者同样依这条学处犯罪的学处；与[[anāṇattika]]相对。偷盗、杀人等[[pārājika]]都属此类。
 
 {{toc}}
 

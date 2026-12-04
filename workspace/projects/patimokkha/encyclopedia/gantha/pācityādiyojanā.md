@@ -3,6 +3,8 @@ word: pācityādiyojanā
 meaning: 巴吉帝亚等注释义
 summary: 巴吉帝亚等注释义（pācityādiyojanā）是[[samantapāsādikā]]从[[pācittiya-aṭṭhakathā]]起各卷的“义的连结”（atthayojanā），逐句说明义注中各词的语法关系与连结方式，从而讲清义注的意思。它解释的对象是律义注，是一部戒律注释书，不是文法书。据书末结语，作者是 Jāgara 长老，住在宝满城（Ratanapuṇṇa）一座王后所建的精舍中写成，完成于佛历 2413 年（sakkarāja 纪年 1231 年）。全书一卷（book 202）。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

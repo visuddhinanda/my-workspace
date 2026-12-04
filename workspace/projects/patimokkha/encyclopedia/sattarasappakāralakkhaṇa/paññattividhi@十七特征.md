@@ -1,5 +1,13 @@
+---
+word: paññattividhi
+tag: 十七特征
+meaning: 制戒方式
+summary: 制戒方式（paññattividhi）是律学“十七特征”的第四项，指一条学处**以何种方式制定**。注释书把制定方式分为九种，分析每条学处时说明它属于哪几种，如是否有[[anupaññatti]]、是否只适用于某一区域、是否[[bhikkhu]]与[[bhikkhunī]]共通。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-制戒方式（paññattividhi）是律学“十七特征”的第四项，指一条学处**以何种方式制定**。注释书把制定方式分为九种，分析每条学处时说明它属于哪几种，如是否有[[anupaññatti]]、是否只适用于某一区域、是否[[bhikkhu]]与[[bhikkhunī]]共通。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: kosambi
+meaning: 高赏比
+summary: 高赏比（kosambi，又作 kosambī）是佛世的一座大城，[[bhagavant]]到此时多住在城中的瞿师多园（ghositārāma）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地之一。据[[parivārapāḷi]]，有八条学处在高赏比制定，其中六条因阐那长老（channatthera）而制；律中著名的高赏比僧团纷争也发生在这里。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-高赏比（kosambi，又作 kosambī）是佛世的一座大城，[[bhagavant]]到此时多住在城中的瞿师多园（ghositārāma）。在律学“十七特征”中，它是第一项[[nidāna@十七特征]]所说的七处制戒地之一。据[[parivārapāḷi]]，有八条学处在高赏比制定，其中六条因阐那长老（channatthera）而制；律中著名的高赏比僧团纷争也发生在这里。
 
 {{toc}}
 

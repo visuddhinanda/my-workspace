@@ -3,6 +3,8 @@ word: sāratthadīpanī-ṭīkā
 meaning: 精髓义灯
 summary: 精髓义灯（sāratthadīpanī-ṭīkā）是[[samantapāsādikā]]的复注，逐卷解释律义注中隐晦的精义，从书首的礼敬偈一直注到书末的结语。据书末结语，作者受斯里兰卡国王 Parakkamabāhu 之请，住在国王所建的 Jetavana 寺写成此书，篇幅约三万颂；结语没有写出作者的名字。WikiPali 本分为三卷（book 204、205、206）。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

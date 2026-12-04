@@ -3,6 +3,8 @@ word: khuddasikkhā-purāṇaṭīkā
 meaning: 戒训精要旧复注
 summary: 戒训精要旧复注（khuddasikkhā-purāṇaṭīkā）是律学手册[[khuddasikkhā]]的第一部注释，散文体，按书首、论母和五十节依次逐偈解释，书首自述是为初学[[bhikkhu]]写的“义的抉择”。书中未记作者名；“旧”是相对后出的[[khuddasikkhā-abhinavaṭīkā]]而言，新复注称它为“古来的复注”。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

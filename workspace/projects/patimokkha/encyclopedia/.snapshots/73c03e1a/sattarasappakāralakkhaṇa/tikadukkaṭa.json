@@ -1,0 +1,55 @@
+{
+  "id": "967dd777-5eb7-4700-8579-d7f36ceb4335",
+  "word": "tikadukkaṭa",
+  "tag": null,
+  "meaning": "三想恶作",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "三想恶作（tikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者无论作此想、心存怀疑（vematika）、或作彼想，三种情况都犯[[dukkaṭa]]。它多与[[tikapācittiya]]或[[tikasaṅghādisesa]]对举：事实成立时三想皆犯较重的罪，事实另属一类时三想皆犯[[dukkaṭa]]。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\ntikadukkaṭa 由 tika（三）与 dukkaṭa（恶作）组成，构词与[[tikapācittiya]]相同，意为“三个[[dukkaṭa]]”。[[vinayavinicchaya-ṭīkā]]在讥嫌学处中解释：“*Adhammakamme dhammakammasaññivematikaadhammakammasaññīnaṃ vasena tikadukkaṭaṃ*”（对非法的甘马，依作如法想、怀疑、作非法想三者，而有三想恶作）。({{para|id=201-1768|style=reference}})\n\n在遣离学处（uyyojana）的解释中又说：“*Tikadukkaṭan ti anupasampanne upasampannasaññivematikaanupasampannasaññīnaṃ vasena tikadukkaṭaṃ*”（三想恶作：对未[[upasampadā]]者，依作已[[upasampadā]]想、怀疑、作未[[upasampadā]]想三者而说）。({{para|id=201-2092|style=reference}})\n\n## 根本律中的格式\n\n讥嫌学处的经分别先列[[tikapācittiya]]，再列非法甘马的三个[[dukkaṭa]]：“*Adhammakamme dhammakammasaññī, āpatti dukkaṭassa. Adhammakamme vematiko, āpatti dukkaṭassa. Adhammakamme adhammakammasaññī āpatti dukkaṭassa*”（对非法甘马作如法想，犯[[dukkaṭa]]；对非法甘马怀疑，犯[[dukkaṭa]]；对非法甘马作非法想，犯[[dukkaṭa]]）。({{para|id=214-387|style=reference}})\n\n可见三想恶作与[[dvikadukkaṭa]]的分别在于第三种想：三想恶作连“如实之想”也犯[[dukkaṭa]]；[[dvikadukkaṭa]]则在如实之想时[[anāpatti@十七特征]]。\n\n## [[kaṅkhāvitaraṇī]]中的用例\n\n- 异语学处：“*dhammakamme tikapācittiyaṃ , adhammakamme tikadukkaṭaṃ*”（对如法甘马，[[tikapācittiya]]；对非法甘马，三想恶作）。({{para|id=207-1645|style=reference}})\n- 讥嫌学处：“*tasmiṃ dhammakamme tikapācittiyaṃ , adhammakamme tikadukkaṭaṃ*”（在那如法的甘马上，[[tikapācittiya]]；非法的甘马上，三想恶作）。({{para|id=207-1649|style=reference}})\n- 第一卧具学处：“*tikapācittiyaṃ , puggalike tikadukkaṭaṃ*”（〔[[saṅgha]]所属的卧具〕[[tikapācittiya]]；个人所属的，三想恶作）。({{para|id=207-1654|style=reference}})\n- [[bhikkhunī]]的被举者复归学处：“*tikasaṅghādisesaṃ , adhammakamme tikadukkaṭaṃ*”（[[tikasaṅghādisesa]]；非法的甘马上，三想恶作）。({{para|id=207-2213|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[tikapācittiya]]\n- [[dvikadukkaṭa]]\n- [[tikasaṅghādisesa]]\n- [[vematika]]\n- [[dukkaṭa]]\n- [[āpattibheda]]\n- [[āpatti@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|犯罪}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "犯罪"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041508Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=38da05b11030139dd49610a92d265b4254f2a0773f59a180a4fa3903bed3a9e1"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357707000\"",
+  "created_at": "2026-11-14T15:59:33Z",
+  "updated_at": "2026-12-04T04:15:07Z",
+  "deleted_at": null
+}

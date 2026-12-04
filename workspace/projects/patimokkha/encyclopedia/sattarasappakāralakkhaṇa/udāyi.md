@@ -1,5 +1,12 @@
+---
+word: udāyi
+meaning: 伍达夷
+summary: 伍达夷（udāyi）是律藏中因其行为而制定[[sikkhāpada]]最多的[[bhikkhu]]之一，属于十七特征中“[[puggala@十七特征]]”一项所指的[[ādikammika]]。律藏这位伍达夷，注释书确认是 Lāḷudāyī，不是同名的 Mahā-udāyī 或 Kāḷudāyī。因他而制定的[[sikkhāpada]]共十二条：[[saṅghādisesa]]第二至第五条、两条[[aniyata]]、两条[[nissaggiyapācittiya]]、四条[[pācittiya]]，内容几乎都与女人或[[bhikkhunī]]有关。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-伍达夷（udāyi）是律藏中因其行为而制定[[sikkhāpada]]最多的[[bhikkhu]]之一，属于十七特征中“[[puggala@十七特征]]”一项所指的[[ādikammika]]。律藏这位伍达夷，注释书确认是 Lāḷudāyī，不是同名的 Mahā-udāyī 或 Kāḷudāyī。因他而制定的[[sikkhāpada]]共十二条：[[saṅghādisesa]]第二至第五条、两条[[aniyata]]、两条[[nissaggiyapācittiya]]、四条[[pācittiya]]，内容几乎都与女人或[[bhikkhunī]]有关。
 
 {{toc}}
 

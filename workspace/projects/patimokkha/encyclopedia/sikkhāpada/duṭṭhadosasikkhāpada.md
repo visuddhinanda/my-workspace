@@ -1,5 +1,12 @@
+---
+word: duṭṭhadosasikkhāpada
+meaning: 瞋恨学处
+summary: duṭṭhadosasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第八条[[sikkhāpada]]，禁止[[bhikkhu]]出于瞋恨，以无根据的[[pārājika]]毁谤另一位[[bhikkhu]]、意图使他退失[[brahmacariya]]；当面[[codanā]]、对方当下知晓，即犯[[saṅghādisesa]]。此戒因[[mettiyabhūmajaka]]唆使[[mettiyā]][[bhikkhunī]]诬告[[dabbamallaputta]]而在[[rājagaha]]制定，[[bhikkhu]]与[[bhikkhunī]]共同适用。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-duṭṭhadosasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第八条[[sikkhāpada]]，禁止[[bhikkhu]]出于瞋恨，以无根据的[[pārājika]]毁谤另一位[[bhikkhu]]、意图使他退失[[brahmacariya]]；当面[[codanā]]、对方当下知晓，即犯[[saṅghādisesa]]。此戒因[[mettiyabhūmajaka]]唆使[[mettiyā]][[bhikkhunī]]诬告[[dabbamallaputta]]而在[[rājagaha]]制定，[[bhikkhu]]与[[bhikkhunī]]共同适用。
 
 {{toc}}
 
@@ -61,7 +68,7 @@ duṭṭha 意为“被败坏的”，dosa 意为“败坏者、瞋恨”。律�
 - [[saṅghādisesa]]：以使对方退失的意图，先请求[[okāsa]]，然后以无根据的[[pārājika]][[codanā]]，犯[[saṅghādisesa]]。({{para|id=213-1658|style=reference}})律藏的判罪是“每说一句话，犯一个[[saṅghādisesa]]”，例如对方未被看见犯[[pārājika]]，却对他说“我看见你犯了[[pārājika]]，你是[[asamaṇa]]、[[asakyaputtiya]]，不与你共行[[uposatha]]、[[pavāraṇā]]或[[saṅghakamma]]”。({{para|id=213-1637|style=reference}})
 - [[saṅghādisesa]]与[[dukkaṭa]]：以使对方退失的意图，不先请求[[okāsa]]就[[codanā]]，犯[[saṅghādisesa]]并犯[[dukkaṭa]]。({{para|id=213-1657|style=reference}})[[kaṅkhāvitaraṇī]]所说相同。({{para|id=207-1405|style=reference}})
 - [[pācittiya]]：以辱骂的意图，先请求[[okāsa]]后说，犯[[omasavāda]]的[[pācittiya]]；不请求[[okāsa]]就说，犯[[omasavāda]]的[[pācittiya]]并犯[[dukkaṭa]]。({{para|id=213-1660|style=reference}})({{para|id=213-1659|style=reference}})[[kaṅkhāvitaraṇī]]所说相同。({{para|id=207-1405|style=reference}})
-- [[dukkaṭa]]：对清净者持不清净之见，以使对方退失的意图、不请求[[okāsa]]而说，犯[[dukkaṭa]]。({{para|id=213-1661|style=reference}})[[kaṅkhāvitaraṇī]]另说，以作[[kamma]]的意图，不当面对他作七种[[kamma]]的，只犯[[dukkaṭa]]。({{para|id=207-1405|style=reference}})
+- [[dukkaṭa]]：对清净者持不清净之见，以使对方退失的意图、不请求[[okāsa]]而说，犯[[dukkaṭa]]。({{para|id=213-1661|style=reference}})[[kaṅkhāvitaraṇī]]另说，以作[[kamma@律学]]的意图，不当面对他作七种[[kamma@律学]]的，只犯[[dukkaṭa]]。({{para|id=207-1405|style=reference}})
 
 ## [[anāpatti@十七特征]]
 

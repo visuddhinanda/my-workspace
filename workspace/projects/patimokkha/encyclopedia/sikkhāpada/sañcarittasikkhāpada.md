@@ -1,5 +1,12 @@
+---
+word: sañcarittasikkhāpada
+meaning: 做媒学处
+summary: sañcarittasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第五条[[sikkhāpada]]，禁止[[bhikkhu]]在男女之间往来传话、促成婚姻或私通，乃至只是片刻的结合；接受传话、前去传达、回来回报三者具足，犯[[saṅghādisesa]]，只具两项犯[[thullaccaya]]，只具一项犯[[dukkaṭa]]。此戒因[[udāyī]]在[[sāvatthi]]为人说合婚事而制，后因他为浪荡子说动一名妓女去游园而补上“乃至片刻之妇”。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-sañcarittasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第五条[[sikkhāpada]]，禁止[[bhikkhu]]在男女之间往来传话、促成婚姻或私通，乃至只是片刻的结合；接受传话、前去传达、回来回报三者具足，犯[[saṅghādisesa]]，只具两项犯[[thullaccaya]]，只具一项犯[[dukkaṭa]]。此戒因[[udāyī]]在[[sāvatthi]]为人说合婚事而制，后因他为浪荡子说动一名妓女去游园而补上“乃至片刻之妇”。
 
 {{toc}}
 

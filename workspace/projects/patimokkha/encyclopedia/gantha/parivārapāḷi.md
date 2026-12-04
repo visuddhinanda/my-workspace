@@ -3,6 +3,8 @@ word: parivārapāḷi
 meaning: 附随巴利
 summary: 附随巴利（parivārapāḷi）是律藏根本典五部中的最后一部，在[[khandhaka]]之后结集。全书以问答、偈颂和数目分类的方式，从[[paññatti@十七特征]]的地点与对象、[[āpatti]]、[[samuṭṭhāna@十七特征]]、[[adhikaraṇa@律学]]、[[samatha@律学]]等角度，对[[suttavibhaṅga]]与[[khandhaka]]的内容作综合分析，是律学的纲要与检索之书。其义注是[[samantapāsādikā]]的最后一卷[[parivāra-aṭṭhakathā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

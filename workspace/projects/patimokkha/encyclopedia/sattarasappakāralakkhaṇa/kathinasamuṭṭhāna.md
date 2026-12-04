@@ -1,5 +1,12 @@
+---
+word: kathinasamuṭṭhāna
+meaning: 卡提那等起
+summary: 卡提那等起（kathinasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身语”与“身语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]第一条卡提那学处（长衣过限）命名。属于此[[samuṭṭhāna@十七特征]]的学处，都要身、语两门俱全才犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-卡提那等起（kathinasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指由“身语”与“身语心”两种[[samuṭṭhāna@十七特征]]生起的罪，以[[nissaggiyapācittiya]]第一条卡提那学处（长衣过限）命名。属于此[[samuṭṭhāna@十七特征]]的学处，都要身、语两门俱全才犯，[[sacittaka@十七特征]][[acittaka@十七特征]]皆可。
 
 {{toc}}
 

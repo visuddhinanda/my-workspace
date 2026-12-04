@@ -1,5 +1,12 @@
+---
+word: ekatopaññatti
+meaning: 单独适用的规定
+summary: 单独适用的规定（ekatopaññatti）是律学九种制定之一，指只对[[bhikkhu]]或[[bhikkhunī]]一方制定的学处，与“[[ubhatopaññatti]]”相对。它与[[asādhāraṇapaññatti]]只是名称不同，意思一样，所以[[kaṅkhāvitaraṇī]]分析学处时不单独标示它。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-单独适用的规定（ekatopaññatti）是律学九种制定之一，指只对[[bhikkhu]]或[[bhikkhunī]]一方制定的学处，与“[[ubhatopaññatti]]”相对。它与[[asādhāraṇapaññatti]]只是名称不同，意思一样，所以[[kaṅkhāvitaraṇī]]分析学处时不单独标示它。
 
 {{toc}}
 

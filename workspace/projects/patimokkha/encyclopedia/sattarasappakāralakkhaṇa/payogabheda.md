@@ -1,5 +1,12 @@
+---
+word: payogabheda
+meaning: 加行区分
+summary: 加行区分（payogabheda）指按加行（payoga，即为达成某事而作的身语努力）的阶段与次数来区分罪。它是[[āpattibheda]]最常用的依据：同一件事从预备到完成，每一阶段所犯的罪不同；同一阶段重复去做，也按次数各别计罪。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-加行区分（payogabheda）指按加行（payoga，即为达成某事而作的身语努力）的阶段与次数来区分罪。它是[[āpattibheda]]最常用的依据：同一件事从预备到完成，每一阶段所犯的罪不同；同一阶段重复去做，也按次数各别计罪。
 
 {{toc}}
 

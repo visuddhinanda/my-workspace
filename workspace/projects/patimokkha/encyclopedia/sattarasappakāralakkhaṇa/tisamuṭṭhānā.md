@@ -1,5 +1,12 @@
+---
+word: tisamuṭṭhānā
+meaning: 三重等起
+summary: 三重等起（tisamuṭṭhānā）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由三种[[samuṭṭhāna@十七特征]]生起的罪。它只有两种组合：前三种（[[acittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，或后三种（[[sacittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，分别以告实、不予取两条学处为[[samuṭṭhāna@十七特征]]名。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三重等起（tisamuṭṭhānā）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由三种[[samuṭṭhāna@十七特征]]生起的罪。它只有两种组合：前三种（[[acittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，或后三种（[[sacittaka@十七特征]]）[[samuṭṭhāna@十七特征]]，分别以告实、不予取两条学处为[[samuṭṭhāna@十七特征]]名。
 
 {{toc}}
 

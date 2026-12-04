@@ -1,5 +1,12 @@
+---
+word: paṭhamapārājikasamuṭṭhāna
+meaning: 第一巴拉基咖等起
+summary: 第一巴拉基咖等起（paṭhamapārājikasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身与心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以最先制定的第一[[pārājika]]（淫戒）命名。凡属此[[samuṭṭhāna@十七特征]]的学处，都只能以身、并且带着心而犯，不能以语犯。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-第一巴拉基咖等起（paṭhamapārājikasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身与心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以最先制定的第一[[pārājika]]（淫戒）命名。凡属此[[samuṭṭhāna@十七特征]]的学处，都只能以身、并且带着心而犯，不能以语犯。
 
 {{toc}}
 

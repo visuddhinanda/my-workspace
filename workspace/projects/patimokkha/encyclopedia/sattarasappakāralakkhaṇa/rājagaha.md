@@ -1,5 +1,12 @@
+---
+word: rājagaha
+meaning: 王舍
+summary: 王舍（rājagaha）是摩揭陀国（Magadha）频毗娑罗王（Bimbisāra）的都城，律注所说七处制戒地的第二处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。第二[[pārājika]]和两条破僧学处都在此制定，[[parivārapāḷi]]统计在此制定的[[sikkhāpada]]共二十一条。[[bhagavant]]在此接受了第一座[[ārāma@律学]]竹林（veḷuvana），在此准许诵[[pātimokkha]]；佛灭后第一次[[saṅgīti]]也在此举行。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-王舍（rājagaha）是摩揭陀国（Magadha）频毗娑罗王（Bimbisāra）的都城，律注所说七处制戒地的第二处，也就是十七特征第一项[[nidāna@十七特征]]所指的地点之一。第二[[pārājika]]和两条破僧学处都在此制定，[[parivārapāḷi]]统计在此制定的[[sikkhāpada]]共二十一条。[[bhagavant]]在此接受了第一座[[ārāma@律学]]竹林（veḷuvana），在此准许诵[[pātimokkha]]；佛灭后第一次[[saṅgīti]]也在此举行。
 
 {{toc}}
 

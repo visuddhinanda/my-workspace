@@ -1,5 +1,12 @@
+---
+word: dubbhāsita
+meaning: 恶说
+summary: 恶说（dubbhāsita）是律藏七罪聚中的第七聚，也是最轻的一聚，指“说得不好的话”。最典型的情形是[[bhikkhu]]不以辱骂为目的、仅为开玩笑而以出身等事说他人。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-恶说（dubbhāsita）是律藏七罪聚中的第七聚，也是最轻的一聚，指“说得不好的话”。最典型的情形是[[bhikkhu]]不以辱骂为目的、仅为开玩笑而以出身等事说他人。
 
 {{toc}}
 

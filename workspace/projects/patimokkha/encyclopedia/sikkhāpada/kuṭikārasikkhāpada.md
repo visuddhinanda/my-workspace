@@ -1,5 +1,12 @@
+---
+word: kuṭikārasikkhāpada
+meaning: 造小屋学处
+summary: kuṭikārasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第六条[[sikkhāpada]]，规定[[bhikkhu]]以[[saññācikā]]为自己建造无施主的小屋时，必须先请[[saṅgha]]作[[vatthudesanā]]，并且不得超过规定的量；未请指定地基或超量建造，在最后一块泥涂上、涂泥接合之时犯[[saṅghādisesa]]。此戒因[[āḷavaka]][[bhikkhu]]们在[[āḷavi]]到处乞求、扰恼民众建造小屋而制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-kuṭikārasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第六条[[sikkhāpada]]，规定[[bhikkhu]]以[[saññācikā]]为自己建造无施主的小屋时，必须先请[[saṅgha]]作[[vatthudesanā]]，并且不得超过规定的量；未请指定地基或超量建造，在最后一块泥涂上、涂泥接合之时犯[[saṅghādisesa]]。此戒因[[āḷavaka]][[bhikkhu]]们在[[āḷavi]]到处乞求、扰恼民众建造小屋而制定。
 
 {{toc}}
 

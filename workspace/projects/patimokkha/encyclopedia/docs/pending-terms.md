@@ -260,6 +260,19 @@
 | ekuttaranaya | 增一法 |
 | sedamocana | 拭汗 |
 | sattādhikaraṇasamatha | 七灭诤 |
+| dhammakamma | 如法甘马 |
+| adhammakamma | 非法甘马 |
+| avinayakamma | 非律甘马 |
+| vaggakamma | 别众甘马 |
+| samaggakamma | 和合甘马 |
+| kammappatta | 参与甘马者 |
+| chandāraha | 应与欲者 |
+| kammāraha | 应受甘马者 |
+| samanubhāsanā | 劝谏 |
+| kammalakkhaṇa | 甘马相 |
+| kammasaṅkara | 甘马混杂 |
+| akuppa | 不可动摇（甘马） |
+| kuppa | 可动摇（甘马） |
 | abhivinaya | 胜律 |
 | sāsana | 教法 |
 | apubbapadavaṇṇanā | 新词解释 |
@@ -297,3 +310,9 @@
 ### 已写成标记、但线上还没有术语的戒条别名
 
 这些在 sikkhāpada/ 词条里已写成 `[[…]]`，发布时需新建（建议重定向到对应戒条术语）：attakāmasikkhāpada、paṭhamasaṅghabhedasikkhāpada、dutiyasaṅghabhedasikkhāpada、saṅghabhedakasikkhāpada、kuladūsa、dubbaca、aññabhāgiyasikkhāpada、aññabhāgiya、duṭṭhullobhāsana、methunadhammasikkhāpada、paṭhamapārājikasikkhāpada、manussaviggaha、uttarimanussadhammasikkhāpada。
+
+### 术语表本身待核
+
+- vinayakamma：vinaya-terms.md 释义只合注释书的泛指义（依律所作的事）；百科把它作为“甘马”主词条，律藏里还有“如法成立的僧团甘马”一义。
+- ~~sammukhāvinaya：vinaya-terms.md 拼作 sammukhavinaya~~ 已改为 sammukhāvinaya（2026-12-04）。
+- pavāraṇā：tag 列填的是“自恣邀请”，像是填错栏。

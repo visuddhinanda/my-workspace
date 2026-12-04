@@ -1,5 +1,12 @@
+---
+word: vedanāṭṭa
+meaning: 为苦受所逼迫者
+summary: 为苦受所逼迫者（vedanāṭṭa）是[[anāpatti@十七特征]]名单中的标准不犯者之一，指因极剧烈的[[dukkhavedanā]]而昏乱、什么都不知道的人。它与[[ummattaka]]、[[khittacitta]]同属“失去知觉”一类，判定的关键是行为当时是否已无所知，而不只是身有病痛；只是生病，律中另以“病者”（gilāna）列为不犯。除不犯之外，[[sikkhāpaccakkhāna]]、[[parivāsa]]、[[saṅghakamma]]等规定也把为苦受所逼迫者单列一类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-为苦受所逼迫者（vedanāṭṭa）是[[anāpatti@十七特征]]名单中的标准不犯者之一，指因极剧烈的[[dukkhavedanā]]而昏乱、什么都不知道的人。它与[[ummattaka]]、[[khittacitta]]同属“失去知觉”一类，判定的关键是行为当时是否已无所知，而不只是身有病痛；只是生病，律中另以“病者”（gilāna）列为不犯。除不犯之外，[[sikkhāpaccakkhāna]]、[[parivāsa]]、[[saṅghakamma]]等规定也把为苦受所逼迫者单列一类。
 
 {{toc}}
 

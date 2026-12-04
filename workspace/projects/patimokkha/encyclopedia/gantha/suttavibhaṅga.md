@@ -3,6 +3,8 @@ word: suttavibhaṅga
 meaning: 经分别
 summary: 经分别（suttavibhaṅga）是律藏中逐条解说两部[[pātimokkha]]戒经的部分的总称，即[[bhikkhu]]的“大分别”与[[bhikkhunīvibhaṅga]]，注释书称之为“两分别”（ubhatovibhaṅga）。这一部分收在[[pārājikapāḷi]]与[[pācittiyapāḷi]]两书中，与[[khandhaka]]（[[mahāvaggapāḷi@律藏]]、[[cūḷavaggapāḷi]]）及[[parivārapāḷi]]共同构成律藏。它是分部名，不是书名。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

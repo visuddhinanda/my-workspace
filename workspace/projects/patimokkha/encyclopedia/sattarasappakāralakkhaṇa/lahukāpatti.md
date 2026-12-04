@@ -1,5 +1,12 @@
+---
+word: lahukāpatti
+meaning: 轻罪
+summary: 轻罪（lahukāpatti）是律学按轻重把罪分为两类时的“轻”的一类，与[[garukāpatti]]相对，指七罪聚中[[pārājika]]、[[saṅghādisesa]]以外的五聚：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。轻罪只要发露忏悔即可出罪。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-轻罪（lahukāpatti）是律学按轻重把罪分为两类时的“轻”的一类，与[[garukāpatti]]相对，指七罪聚中[[pārājika]]、[[saṅghādisesa]]以外的五聚：[[thullaccaya]]、[[pācittiya]]、[[pāṭidesanīya]]、[[dukkaṭa]]、[[dubbhāsita]]。轻罪只要发露忏悔即可出罪。
 
 {{toc}}
 

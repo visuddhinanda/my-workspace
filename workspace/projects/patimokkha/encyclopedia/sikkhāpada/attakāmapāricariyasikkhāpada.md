@@ -1,5 +1,12 @@
+---
+word: attakāmapāricariyasikkhāpada
+meaning: 自赞求淫学处
+summary: attakāmapāricariyasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第四条[[sikkhāpada]]，禁止[[bhikkhu]]怀着染心，在女人身边用与[[methuna]]相关的话赞叹以淫欲侍奉自己；犯者为[[saṅghādisesa]]。此戒因[[udāyi]]在[[sāvatthī]]向一位寡妇索求[[methuna]]而制。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-attakāmapāricariyasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第四条[[sikkhāpada]]，禁止[[bhikkhu]]怀着染心，在女人身边用与[[methuna]]相关的话赞叹以淫欲侍奉自己；犯者为[[saṅghādisesa]]。此戒因[[udāyi]]在[[sāvatthī]]向一位寡妇索求[[methuna]]而制。
 
 {{toc}}
 

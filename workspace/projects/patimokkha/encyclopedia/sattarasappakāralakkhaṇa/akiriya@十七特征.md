@@ -1,5 +1,13 @@
+---
+word: akiriya
+tag: 十七特征
+meaning: 未做
+summary: 未做（akiriya）是律学“十七特征”中第十一项“作（kiriyā）”的第二类，指身、语**应作而不作**所犯的罪；与“[[kiriya@十七特征]]”“[[kiriyākiriya]]”相对。被判为未做的罪，不是因为作了什么，而是因为没有作该作的事而成立。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-未做（akiriya）是律学“十七特征”中第十一项“作（kiriyā）”的第二类，指身、语**应作而不作**所犯的罪；与“[[kiriya@十七特征]]”“[[kiriyākiriya]]”相对。被判为未做的罪，不是因为作了什么，而是因为没有作该作的事而成立。
 
 {{toc}}
 

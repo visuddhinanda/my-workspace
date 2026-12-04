@@ -1,5 +1,12 @@
+---
+word: saṅghabhedasikkhāpada
+meaning: 破僧学处
+summary: saṅghabhedasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十条[[sikkhāpada]]，禁止[[bhikkhu]]为分裂和合的[[saṅgha]]而致力，或执持会导致分裂的事由而坚持不舍；本戒是[[yāvatatiyaka]]，[[bhikkhu]]经[[saṅgha]]以[[samanubhāsana]]劝谏到第三次仍不舍弃，在[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[devadatta]]在[[rājagaha]]向[[bhagavant]]请求五事、并以五事说服众人、图谋破僧而制定，为[[sādhāraṇapaññatti]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-saṅghabhedasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十条[[sikkhāpada]]，禁止[[bhikkhu]]为分裂和合的[[saṅgha]]而致力，或执持会导致分裂的事由而坚持不舍；本戒是[[yāvatatiyaka]]，[[bhikkhu]]经[[saṅgha]]以[[samanubhāsana]]劝谏到第三次仍不舍弃，在[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[devadatta]]在[[rājagaha]]向[[bhagavant]]请求五事、并以五事说服众人、图谋破僧而制定，为[[sādhāraṇapaññatti]]。
 
 {{toc}}
 
@@ -9,7 +16,7 @@ saṅghabhedasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第�
 
 saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。律藏本章的缘起中，[[devadatta]]说“*etha mayaṃ, āvuso, samaṇassa gotamassa saṅghabhedaṃ karissāma cakkabhedan*”（来，[[āvuso]]们，我们来作沙门乔达摩的破僧、[[cakkabheda]]），({{para|id=213-1723|style=reference}})与 saṅghabheda 并用的 cakkabheda（[[cakkabheda]]），[[samantapāsādikā]]解释为“*Cakkabhedāyāti āṇābhedāya*”（为了[[cakkabheda]]，即为了破坏教令）。({{para|id=138-2420|style=reference}})
 
-怎样才算破僧，[[samantapāsādikā]]说：“*kammena, uddesena, vohārena, anusāvanāya, salākaggāhenāti pañcahi kāraṇehi saṅghabhedo hoti*”（以[[kamma]]、以诵戒、以言说、以私下劝说、以[[salākaggāha]]，以这五种方式而有破僧）。({{para|id=138-2423|style=reference}})[[sāratthadīpanī-ṭīkā]]进一步说明其中以[[kamma]]或诵戒为主：“*kammameva uddeso vā saṅghabhede padhānakāraṇanti veditabbaṃ*”（应知只有[[kamma]]或诵戒是破僧的主要原因），言说、私下劝说、[[salākaggāha]]只是前行；“*Yadā pana evaṃ cattāro vā atirekā vā salākaṃ gahetvā āveṇikakammaṃ vā uddesaṃ vā karonti, tadā saṅgho bhinno nāma hoti*”（而当四人或更多的人这样取了筹之后，另行作[[kamma]]或诵戒，那时[[saṅgha]]才称为已被分裂）。({{para|id=205-1326|style=reference}})
+怎样才算破僧，[[samantapāsādikā]]说：“*kammena, uddesena, vohārena, anusāvanāya, salākaggāhenāti pañcahi kāraṇehi saṅghabhedo hoti*”（以[[kamma@律学]]、以诵戒、以言说、以私下劝说、以[[salākaggāha]]，以这五种方式而有破僧）。({{para|id=138-2423|style=reference}})[[sāratthadīpanī-ṭīkā]]进一步说明其中以[[kamma@律学]]或诵戒为主：“*kammameva uddeso vā saṅghabhede padhānakāraṇanti veditabbaṃ*”（应知只有[[kamma@律学]]或诵戒是破僧的主要原因），言说、私下劝说、[[salākaggāha]]只是前行；“*Yadā pana evaṃ cattāro vā atirekā vā salākaṃ gahetvā āveṇikakammaṃ vā uddesaṃ vā karonti, tadā saṅgho bhinno nāma hoti*”（而当四人或更多的人这样取了筹之后，另行作[[kamma@律学]]或诵戒，那时[[saṅgha]]才称为已被分裂）。({{para|id=205-1326|style=reference}})
 
 **别名**：
 
@@ -36,7 +43,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 [[devadatta]]进入[[rājagaha]]，以五事说服众人，说[[bhagavant]]不允许，他们则受持这五事而行。无信的人称赞他们是苦行者、说[[bhagavant]]奢侈；有信的人则讥嫌：[[devadatta]]怎么能为破僧、[[cakkabheda]]而致力！[[bhikkhu]]们报告[[bhagavant]]，[[bhagavant]]问明属实后呵责[[devadatta]]，制定本戒。({{para|id=213-1725|style=reference}})[[samantapāsādikā]]说，此时[[bhagavant]]所说的法语，即《破僧犍度》中“破僧是重大的，破和合僧的人造下一劫的罪恶，在地狱中受苦一劫”等语。({{para|id=138-2421|style=reference}})
 
-据[[parivārapāḷi]]，本戒在[[rājagaha]]因[[devadatta]]而制，事由是[[devadatta]]为分裂和合的[[saṅgha]]而致力。({{para|id=217-93|style=reference}})[[samantapāsādikā]]说明，[[devadatta]]是在为破僧而致力这件事上的[[ādikammika]]，而不是不舍弃这件事上的，因为当时并没有对他作[[samanubhāsana]]的[[kamma]]。({{para|id=138-2434|style=reference}})
+据[[parivārapāḷi]]，本戒在[[rājagaha]]因[[devadatta]]而制，事由是[[devadatta]]为分裂和合的[[saṅgha]]而致力。({{para|id=217-93|style=reference}})[[samantapāsādikā]]说明，[[devadatta]]是在为破僧而致力这件事上的[[ādikammika]]，而不是不舍弃这件事上的，因为当时并没有对他作[[samanubhāsana]]的[[kamma@律学]]。({{para|id=138-2434|style=reference}})
 
 ## [[paññattividhi@十七特征]]
 
@@ -49,17 +56,17 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 ## [[āpatti@十七特征]]
 
-本戒是[[yāvatatiyaka]]：不是在违犯的当下就犯，而是在第三次[[samanubhāsana]]的[[kamma]]时才犯，所以称为“直到第三次的”。({{para|id=207-1427|style=reference}})犯罪之前有一套劝谏的程序：
+本戒是[[yāvatatiyaka]]：不是在违犯的当下就犯，而是在第三次[[samanubhāsana]]的[[kamma@律学]]时才犯，所以称为“直到第三次的”。({{para|id=207-1427|style=reference}})犯罪之前有一套劝谏的程序：
 
 - 看见或听说的[[bhikkhu]]应当劝他“[[āyasmanta]]不要为分裂和合的[[saṅgha]]而致力……”，说三次；他舍弃就好，不舍弃犯[[dukkaṭa]]。听说了而不去劝的[[bhikkhu]]也犯[[dukkaṭa]]。({{para|id=213-1736|style=reference}})[[samantapāsādikā]]说，同一处所的自不必说，半由旬之内的[[bhikkhu]]都有这个责任，派使者或送信去劝不能免罪，要亲自去劝阻。({{para|id=138-2427|style=reference}})[[sāratthadīpanī-ṭīkā]]说，这个[[āpatti]]只就有能力在半由旬内前往的无病者而言。({{para|id=205-1327|style=reference}})
 - 仍不舍弃，就把他拉到[[saṅgha]]中再劝三次，不舍弃犯[[dukkaṭa]]。({{para|id=213-1736|style=reference}})
-- 然后由有能力的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]，以三次[[kammavācā]]对他作[[samanubhāsana]]。({{para|id=213-1737|style=reference}})({{para|id=213-1738|style=reference}})({{para|id=213-1739|style=reference}})({{para|id=213-1740|style=reference}})[[samantapāsādikā]]说，“直到第三次”就是以三次[[samanubhāsana]]的[[kammavācā]]作[[kamma]]。({{para|id=213-1726|style=reference}})({{para|id=138-2429|style=reference}})
+- 然后由有能力的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]，以三次[[kammavācā]]对他作[[samanubhāsana]]。({{para|id=213-1737|style=reference}})({{para|id=213-1738|style=reference}})({{para|id=213-1739|style=reference}})({{para|id=213-1740|style=reference}})[[samantapāsādikā]]说，“直到第三次”就是以三次[[samanubhāsana]]的[[kammavācā]]作[[kamma@律学]]。({{para|id=213-1726|style=reference}})({{para|id=138-2429|style=reference}})
 
 在[[samanubhāsana]]的过程中可能犯的罪：
 
-- [[saṅghādisesa]]：[[kammavācā]]结束时仍不舍弃，犯[[saṅghādisesa]]。({{para|id=213-1741|style=reference}})如法的[[kamma]]，不论他作如法想、有疑还是作非法想，不舍弃都犯[[saṅghādisesa]]。({{para|id=213-1743|style=reference}})({{para|id=213-1745|style=reference}})[[samantapāsādikā]]说，这里想不能保护他，只因[[kamma]]如法，不舍弃就犯。({{para|id=138-2431|style=reference}})
+- [[saṅghādisesa]]：[[kammavācā]]结束时仍不舍弃，犯[[saṅghādisesa]]。({{para|id=213-1741|style=reference}})如法的[[kamma@律学]]，不论他作如法想、有疑还是作非法想，不舍弃都犯[[saṅghādisesa]]。({{para|id=213-1743|style=reference}})({{para|id=213-1745|style=reference}})[[samantapāsādikā]]说，这里想不能保护他，只因[[kamma@律学]]如法，不舍弃就犯。({{para|id=138-2431|style=reference}})
 - [[thullaccaya]]：两次[[kammavācā]]各犯一个[[thullaccaya]]。犯[[saṅghādisesa]]时，[[ñatti]]的[[dukkaṭa]]与两次[[kammavācā]]的[[thullaccaya]]都止息。({{para|id=213-1741|style=reference}})[[kaṅkhāvitaraṇī]]说，第三次[[kammavācā]]念到“不同意的就说”一句末尾的 yya 音时，这些[[dukkaṭa]]、[[thullaccaya]]就止息，只剩下[[saṅghādisesa]]。({{para|id=207-1412|style=reference}})止息的是已犯的还是未犯的罪，[[mahāsumatthera]]与[[mahāpadumatthera]]的看法不同。({{para|id=138-2430|style=reference}})
-- [[dukkaṭa]]：[[ñatti]]结束时不舍弃，犯[[dukkaṭa]]。({{para|id=213-1741|style=reference}})非法的[[kamma]]，不论作如法想、有疑还是作非法想，犯[[dukkaṭa]]。({{para|id=213-1746|style=reference}})({{para|id=213-1748|style=reference}})
+- [[dukkaṭa]]：[[ñatti]]结束时不舍弃，犯[[dukkaṭa]]。({{para|id=213-1741|style=reference}})非法的[[kamma@律学]]，不论作如法想、有疑还是作非法想，犯[[dukkaṭa]]。({{para|id=213-1746|style=reference}})({{para|id=213-1748|style=reference}})
 
 ## [[anāpatti@十七特征]]
 
@@ -83,7 +90,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 - 用词不同而意思相同：律藏作 asamanubhāsantassa（主动形），[[kaṅkhāvitaraṇī]]作 asamanubhāsiyamānassa（被动形）。[[samantapāsādikā]]即以被动形解释律藏的词，并说未被劝谏者即使不舍弃，也不犯[[saṅghādisesa]]({{para|id=138-2432|style=reference}})；[[sāratthadīpanī-ṭīkā]]说明律藏这里是以主动形表示被动的意思。({{para|id=205-1328|style=reference}})
 - 律藏逐一列出[[ummattaka]]、[[khittacitta]]、[[vedanāṭṭa]]、[[ādikammika]]，[[kaṅkhāvitaraṇī]]合称“[[ummattaka]]等”。
-- 律藏的[[ādikammika]]，[[samantapāsādikā]]有专门讨论：[[devadatta]]是本戒的[[ādikammika]]，但没有人对他作[[samanubhāsana]]的[[kamma]]，所以他根本没有犯；既然如此，“未被劝谏者”已经涵盖了这种情形，律藏仍另列[[ādikammika]]，是因为“未被劝谏者”指的只是别人没有对他作劝谏的人，而[[devadatta]]本身是[[ādikammika]]。({{para|id=138-2435|style=reference}})即使有人认为曾对他作过[[kamma]]，[[ādikammika]]不舍弃也没有不犯之说。({{para|id=138-2434|style=reference}})
+- 律藏的[[ādikammika]]，[[samantapāsādikā]]有专门讨论：[[devadatta]]是本戒的[[ādikammika]]，但没有人对他作[[samanubhāsana]]的[[kamma@律学]]，所以他根本没有犯；既然如此，“未被劝谏者”已经涵盖了这种情形，律藏仍另列[[ādikammika]]，是因为“未被劝谏者”指的只是别人没有对他作劝谏的人，而[[devadatta]]本身是[[ādikammika]]。({{para|id=138-2435|style=reference}})即使有人认为曾对他作过[[kamma@律学]]，[[ādikammika]]不舍弃也没有不犯之说。({{para|id=138-2434|style=reference}})
 - 两处所说的“舍弃者不犯”都是指不犯[[saṅghādisesa]]：[[samantapāsādikā]]说，在[[ñatti]]之前、[[ñatti]]当中、[[ñatti]]结束时，或在第一、二、三次[[anussāvana]]念到 yya 字之前舍弃的，不犯[[saṅghādisesa]]({{para|id=138-2433|style=reference}})；[[sāratthadīpanī-ṭīkā]]补充，在第三次[[kammavācā]]时才舍弃的，仍犯[[ñatti]]的[[dukkaṭa]]与两次[[kammavācā]]的[[thullaccaya]]。({{para|id=205-1328|style=reference}})
 
 ## [[aṅga@十七特征]]
@@ -92,24 +99,24 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 > *Sīlavipatti, bhedāya parakkamanaṃ, dhammakammena samanubhāsanaṃ, kammavācāpariyosānaṃ, appaṭinissajjananti imānettha cattāri aṅgāni.*({{para|id=207-1412|style=reference}})
 >
-> [[sīlavipatti]]。为分裂而致力、以如法的[[kamma]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
+> [[sīlavipatti]]。为分裂而致力、以如法的[[kamma@律学]]作[[samanubhāsana]]、[[kammavācā]]结束、不舍弃，这四项是这里的[[aṅga@十七特征]]。
 
 律藏[[suttavibhaṅga]]没有列出[[aṅga@十七特征]]，与各项对应的是以下判罪依据：
 
 - 为分裂而致力：律藏解释“为分裂而致力”是想着“怎样让他们分开、分离、成为分派”而寻求同党、结成徒众。({{para|id=213-1729|style=reference}})
-- 以如法的[[kamma]]作[[samanubhāsana]]：如法的[[kamma]]中不舍弃犯[[saṅghādisesa]]({{para|id=213-1743|style=reference}})，非法的[[kamma]]只犯[[dukkaṭa]]。({{para|id=213-1746|style=reference}})
+- 以如法的[[kamma@律学]]作[[samanubhāsana]]：如法的[[kamma@律学]]中不舍弃犯[[saṅghādisesa]]({{para|id=213-1743|style=reference}})，非法的[[kamma@律学]]只犯[[dukkaṭa]]。({{para|id=213-1746|style=reference}})
 - [[kammavācā]]结束：[[ñatti]]犯[[dukkaṭa]]、两次[[kammavācā]]犯[[thullaccaya]]，[[kammavācā]]结束时才犯[[saṅghādisesa]]。({{para|id=213-1741|style=reference}})
 - 不舍弃：判罪句都以“不舍弃”为条件({{para|id=213-1743|style=reference}})，舍弃者不犯。({{para|id=213-1749|style=reference}})
 
 共同点：
 
-- 四项都能在律藏的判罪中找到对应：致力对应律藏对“为分裂而致力”的解释({{para|id=213-1729|style=reference}})，如法[[kamma]]对应如法、非法[[kamma]]的判罪({{para|id=213-1743|style=reference}})，[[kammavācā]]结束与不舍弃对应[[kammavācā]]结束时不舍弃犯[[saṅghādisesa]]的判罪。({{para|id=213-1741|style=reference}})
+- 四项都能在律藏的判罪中找到对应：致力对应律藏对“为分裂而致力”的解释({{para|id=213-1729|style=reference}})，如法[[kamma@律学]]对应如法、非法[[kamma@律学]]的判罪({{para|id=213-1743|style=reference}})，[[kammavācā]]结束与不舍弃对应[[kammavācā]]结束时不舍弃犯[[saṅghādisesa]]的判罪。({{para|id=213-1741|style=reference}})
 
 差异：
 
-- 律藏逐一列出[[ñatti]]、[[kammavācā]]各阶段与如法、非法[[kamma]]的判罪，[[kaṅkhāvitaraṇī]]则把犯[[saṅghādisesa]]须具备的条件归纳为四项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
-- 律藏戒文有两种情形：为分裂而致力，或执取会导致分裂的事由而坚持。({{para|id=213-1726|style=reference}})[[kaṅkhāvitaraṇī]]的第一支只说“为分裂而致力”。复注解释，因为戒文把“为分裂而致力”单独列出，所以在执取事由之前，只要以寻求同党等方式为破僧而致力，就应当对他作[[samanubhāsana]]的[[kamma]]。({{para|id=205-1326|style=reference}})({{para|id=212-1105|style=reference}})
-- [[vimativinodanī-ṭīkā]]把第四支说得更明确，作“以‘我不舍弃’之心不舍弃”({{para|id=210-899|style=reference}})，并说昏迷、恐惧、心散乱而不知道应当舍弃或不知道将作[[kamma]]的人不犯。({{para|id=210-899|style=reference}})
+- 律藏逐一列出[[ñatti]]、[[kammavācā]]各阶段与如法、非法[[kamma@律学]]的判罪，[[kaṅkhāvitaraṇī]]则把犯[[saṅghādisesa]]须具备的条件归纳为四项[[aṅga@十七特征]]；列[[aṅga@十七特征]]是义注的体例，不是律藏根本的说法。
+- 律藏戒文有两种情形：为分裂而致力，或执取会导致分裂的事由而坚持。({{para|id=213-1726|style=reference}})[[kaṅkhāvitaraṇī]]的第一支只说“为分裂而致力”。复注解释，因为戒文把“为分裂而致力”单独列出，所以在执取事由之前，只要以寻求同党等方式为破僧而致力，就应当对他作[[samanubhāsana]]的[[kamma@律学]]。({{para|id=205-1326|style=reference}})({{para|id=212-1105|style=reference}})
+- [[vimativinodanī-ṭīkā]]把第四支说得更明确，作“以‘我不舍弃’之心不舍弃”({{para|id=210-899|style=reference}})，并说昏迷、恐惧、心散乱而不知道应当舍弃或不知道将作[[kamma@律学]]的人不犯。({{para|id=210-899|style=reference}})
 
 ## [[kiriyā@十七特征项]]
 
@@ -145,7 +152,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 律藏[[bhikkhunīvibhaṅga]]的[[saṅghādisesa]]部分只有十条{{chapter|id=214-2268|style=reference}}；[[kaṅkhāvitaraṇī]]说，[[bhikkhunī]]的十七条[[saṅghādisesa]]中，因[[bhikkhu]]而制、两众共同的有七条，[[bhikkhunī]]独有的十条。({{para|id=207-2241|style=reference}})
 
-[[kaṅkhāvitaraṇī]]把[[bhikkhunī]]的第十四至十七条合在一起解释，说其抉择与[[bhikkhu]]部分所说相同，只是[[bhikkhunī]]不会破僧，只会为破僧而致力，或者随顺。({{para|id=207-2241|style=reference}})[[kaṅkhāvitaraṇī-abhinavaṭīkā]]解释，破僧要靠[[kamma]]与诵戒两者，[[bhikkhunī]]没有这两者，所以不会破僧。({{para|id=212-2135|style=reference}})
+[[kaṅkhāvitaraṇī]]把[[bhikkhunī]]的第十四至十七条合在一起解释，说其抉择与[[bhikkhu]]部分所说相同，只是[[bhikkhunī]]不会破僧，只会为破僧而致力，或者随顺。({{para|id=207-2241|style=reference}})[[kaṅkhāvitaraṇī-abhinavaṭīkā]]解释，破僧要靠[[kamma@律学]]与诵戒两者，[[bhikkhunī]]没有这两者，所以不会破僧。({{para|id=212-2135|style=reference}})
 
 - [[bhikkhunipātimokkha]]·[[saṅghādisesuddesa]]：{{chapter|id=207-561|style=reference}}
 - [[kaṅkhāvitaraṇī]][[bhikkhunī]]部分：{{chapter|id=207-2240|style=reference}}
@@ -159,7 +166,7 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 - [[dubbacasikkhāpada]]：在[[kosambi]]因[[channa]]使自己不可被劝说而制；“致力”换成“使自己不可被劝说”。({{para|id=207-1419|style=reference}})({{para|id=207-1420|style=reference}})
 - [[kuladūsakasikkhāpada]]：在[[sāvatthi]]因[[assajipunabbasuka]]比库们以随欲等指责而制；“致力”换成“以随欲等指责”。({{para|id=207-1423|style=reference}})({{para|id=207-1424|style=reference}})
 
-[[samantapāsādikā]]说，本戒关于[[ādikammika]]与未被劝谏者的抉择，适用于除[[ariṭṭhasikkhāpada]]以外的所有[[samanubhāsana]]类[[sikkhāpada]]({{para|id=138-2435|style=reference}})；因为[[parivārapāḷi]]说[[ariṭṭhasikkhāpada]]的事由是[[ariṭṭha]]被[[samanubhāsana]]到第三次仍不舍弃，可见对[[ariṭṭha]]作了[[kamma]]，而[[parivārapāḷi]]对[[devadatta]]没有这样说。({{para|id=138-2434|style=reference}})
+[[samantapāsādikā]]说，本戒关于[[ādikammika]]与未被劝谏者的抉择，适用于除[[ariṭṭhasikkhāpada]]以外的所有[[samanubhāsana]]类[[sikkhāpada]]({{para|id=138-2435|style=reference}})；因为[[parivārapāḷi]]说[[ariṭṭhasikkhāpada]]的事由是[[ariṭṭha]]被[[samanubhāsana]]到第三次仍不舍弃，可见对[[ariṭṭha]]作了[[kamma@律学]]，而[[parivārapāḷi]]对[[devadatta]]没有这样说。({{para|id=138-2434|style=reference}})
 
 [[bhikkhunipātimokkha]][[saṅghādisesa]]中的[[ukkhittakaosāraṇasikkhāpada]]，[[kaṅkhāvitaraṇī]]说它的[[samuṭṭhāna@十七特征]]等与本戒相同，只是它属于[[kiriyākiriya]]。({{para|id=207-2213|style=reference}})
 

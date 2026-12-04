@@ -1,5 +1,12 @@
+---
+word: garukāpatti
+meaning: 重罪
+summary: 重罪（garukāpatti）是律学按轻重把罪分为两类时的“重”的一类，与[[lahukāpatti]]相对，指七罪聚中的[[pārājika]]与[[saṅghādisesa]]。两者都属[[sīlavipatti]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-重罪（garukāpatti）是律学按轻重把罪分为两类时的“重”的一类，与[[lahukāpatti]]相对，指七罪聚中的[[pārājika]]与[[saṅghādisesa]]。两者都属[[sīlavipatti]]。
 
 {{toc}}
 

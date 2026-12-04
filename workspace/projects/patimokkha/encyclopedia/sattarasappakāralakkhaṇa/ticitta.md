@@ -1,5 +1,12 @@
+---
+word: ticitta
+meaning: 三心
+summary: 三心（ticitta）是[[kaṅkhāvitaraṇī]]在每条学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪善心、不善心、无记心三种心都可能犯。与之相对的是[[dvicitta]]与一心（只以不善心犯，原文写作 akusalacittaṃ）。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-三心（ticitta）是[[kaṅkhāvitaraṇī]]在每条学处末尾套用十七特征时，第十六项[[kusalattika@十七特征]]的一种标注：表示这一罪善心、不善心、无记心三种心都可能犯。与之相对的是[[dvicitta]]与一心（只以不善心犯，原文写作 akusalacittaṃ）。
 
 {{toc}}
 

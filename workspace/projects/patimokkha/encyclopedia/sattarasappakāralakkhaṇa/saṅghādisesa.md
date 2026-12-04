@@ -1,5 +1,12 @@
+---
+word: saṅghādisesa
+meaning: 桑咖地谢沙
+summary: 僧始终（saṅghādisesa）是七罪聚的第二聚，[[garukāpatti]]中仅次于[[pārājika]]的一类。犯者可以出罪，但从[[parivāsa]]、[[mānatta]]到出罪的每一步都必须由[[saṅgha]]来作，所以叫“僧始终”。[[bhikkhu]]有十三条，[[bhikkhunī]]有十七条。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-僧始终（saṅghādisesa）是七罪聚的第二聚，[[garukāpatti]]中仅次于[[pārājika]]的一类。犯者可以出罪，但从[[parivāsa]]、[[mānatta]]到出罪的每一步都必须由[[saṅgha]]来作，所以叫“僧始终”。[[bhikkhu]]有十三条，[[bhikkhunī]]有十七条。
 
 {{toc}}
 

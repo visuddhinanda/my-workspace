@@ -3,6 +3,8 @@ word: pārājikakaṇḍa-aṭṭhakathā
 meaning: 普端严·巴拉基咖注
 summary: 普端严·巴拉基咖注（pārājikakaṇḍa-aṭṭhakathā）是[[samantapāsādikā]]的第一卷，除全书的序论与外因缘论外，注释[[pārājikapāḷi]]的维兰迦篇及[[pārājika]]、[[saṅghādisesa]]、[[aniyata@律学]]、[[nissaggiyapācittiya]]四篇。卷名取自第一篇，实际范围是整部[[pārājikapāḷi]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

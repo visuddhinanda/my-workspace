@@ -1,0 +1,55 @@
+{
+  "id": "b2e1bb72-904e-4bc8-9ecc-a15da0b48dbe",
+  "word": "vatthu",
+  "tag": "十七特征",
+  "meaning": "事",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "事（vatthu）是律学“十七特征”的第三项，指引发制戒的那件**违犯之事**，即始作者所做的越轨行为。分析每条学处时，注释书依次说明制戒地（因缘）、针对的人，再说明是因哪件事而制定。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 词源与定义\n\nvatthu 一般义为“事、物、基础、处所”，在律中用法很多。在十七特征中，它专指制戒的起因事件。\n\n[[kaṅkhāvitaraṇī]]在论母中把事列为第三项：“*Nidānaṃ puggalaṃ vatthuṃ, paññattividhimeva ca*”（因缘、人、事，以及[[paññattividhi@十七特征]]）。({{para|id=207-1318|style=reference}})并定义：“*Vatthu nāma tassa tassa puggalassa ajjhācāro vuccati*”（事，是指那个人的越轨行为）。({{para|id=207-1324|style=reference}})\n\n[[kaṅkhāvitaraṇī-abhinavaṭīkā]]说明“那个人”就是前一项所说的人：“*Tassa tassa puggalassāti yaṃ yaṃ sudinnādikaṃ puggalaṃ ārabbha sikkhāpadaṃ paññattaṃ, tassa tassa puggalassa*”（“那个人的”：针对苏迪纳等哪一个人而制定了学处，就是那个人的）。({{para|id=212-909|style=reference}})\n\n[[uttaravinicchaya]]的偈颂所说全同：“*Vatthūti puggalasseva, tassa tassa ca sabbaso*”（事，是那个人的）({{para|id=200-12870|style=reference}})，“*Vatthuno tassa tasseva, ajjhācāro pavuccati*”（其越轨行为，称为事）。({{para|id=200-12871|style=reference}})\n\n## 根本律中的来源\n\n[[parivārapāḷi]]问每条学处时，在“何处制定”“针对谁”之后，第三问就是“于何事”：“*Kismiṃ vatthusminti? Sudinno kalandaputto purāṇadutiyikāya methunaṃ dhammaṃ paṭisevi, tasmiṃ vatthusmiṃ*”（于何事？迦兰陀子苏迪纳与前妻行淫法，于此事〔制定〕）。({{para|id=217-9|style=reference}})第二[[pārājika]]：“*Dhaniyo kumbhakāraputto rañño dārūni adinnaṃ ādiyi, tasmiṃ vatthusmiṃ*”（陶师子达尼亚拿了国王未给予的木材，于此事〔制定〕）。({{para|id=217-43|style=reference}})\n\n## 戒条中的套用\n\n[[kaṅkhāvitaraṇī]]在每条学处分析开头，以 *…vatthusmiṃ paññattaṃ*（于……事中制定）说出事。如第一[[pārājika]]：“*idaṃ vesāliyaṃ sudinnattheraṃ ārabbha methunavītikkamavatthusmiṃ paññattaṃ*”（此学处是在毗舍离，针对苏迪纳长老，于行淫违犯一事中制定）。({{para|id=207-1335|style=reference}})第三[[pārājika]]：“*Vesāliyaṃ sambahule bhikkhū ārabbha aññamaññaṃ jīvitā voropanavatthusmiṃ paññattaṃ*”（在毗舍离，针对多位[[bhikkhu]]，于互相夺命一事中制定）。({{para|id=207-1362|style=reference}})身体接触学处：“*Sāvatthiyaṃ udāyittheraṃ ārabbha kāyasaṃsaggasamāpajjanavatthusmiṃ paññattaṃ*”（在舍卫城，针对伍达夷长老，于进行身体接触一事中制定）。({{para|id=207-1379|style=reference}})\n\n## 与其他意义的区别\n\n同一个 vatthu，在律中还常指“处所、地基”。如造小屋学处“*Idañhi vatthuṃ desāpetvā pamāṇātikkantaṃ vā karoto kiriyato samuṭṭhāti*”（请人指定地基而造得超过尺寸，[[kiriya@十七特征]]而生起）({{para|id=207-1397|style=reference}})，这里的 vatthu 是造屋的地基，与十七特征中“违犯之事”的 vatthu 完全不同。同一段落开头又有“*Āḷaviyaṃ āḷavike bhikkhū ārabbha saññācikāya kuṭikaraṇavatthusmiṃ paññattaṃ*”（在阿拉威，针对阿拉威[[bhikkhu]]，于自行乞求造小屋一事中制定）({{para|id=207-1397|style=reference}})，这里才是十七特征意义上的事。两义在同一条注释中并存，翻译时需要区分。\n\n{{ref}}\n\n## 相关条目\n\n- [[nidāna@十七特征]]\n- [[puggala@十七特征]]\n- [[paññattividhi@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T035131Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=1a81a2b14b5cf596c71d5879e6ffb4b25bd54c0426b06257e5e39a10d6e353e1"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1796355788000\"",
+  "created_at": "2026-12-04T03:43:08Z",
+  "updated_at": "2026-12-04T03:43:08Z",
+  "deleted_at": null
+}

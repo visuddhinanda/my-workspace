@@ -1,5 +1,12 @@
+---
+word: catusamuṭṭhāna
+meaning: 四重等起
+summary: 四重等起（catusamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由四种[[samuṭṭhāna@十七特征]]生起的罪。它有两种组合：一种含“身”而不含“语”，一种含“语”而不含“身”，分别以行道、不听许两条学处为[[samuṭṭhāna@十七特征]]名。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-四重等起（catusamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由四种[[samuṭṭhāna@十七特征]]生起的罪。它有两种组合：一种含“身”而不含“语”，一种含“语”而不含“身”，分别以行道、不听许两条学处为[[samuṭṭhāna@十七特征]]名。
 
 {{toc}}
 

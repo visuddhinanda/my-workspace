@@ -1,5 +1,12 @@
+---
+word: paṭhamapārājika
+meaning: 第一巴拉基咖
+summary: '[[paṭhamapārājika]]是[[bhikkhupātimokkha]]中[[pārājika]]的第一条[[sikkhāpada]]，禁止[[bhikkhu]][[methuna]]，乃至与雌性[[tiracchānagata]]；以[[methuna]]之心使生殖器进入三十道中任何一道，哪怕只有一粒芝麻那么深，即犯[[pārājika]]，成为[[asaṃvāsa]]。此戒因[[sudinna]]在[[vesāli]]与前妻[[methuna]]而制，后因一位[[bhikkhu]]与母猴[[methuna]]、[[vajjiputtaka]][[bhikkhu]]们未[[sikkhāpaccakkhāna]]而[[methuna]]，先后两次补充。'
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-[[paṭhamapārājika]]是[[bhikkhupātimokkha]]中[[pārājika]]的第一条[[sikkhāpada]]，禁止[[bhikkhu]][[methuna]]，乃至与雌性[[tiracchānagata]]；以[[methuna]]之心使生殖器进入三十道中任何一道，哪怕只有一粒芝麻那么深，即犯[[pārājika]]，成为[[asaṃvāsa]]。此戒因[[sudinna]]在[[vesāli]]与前妻[[methuna]]而制，后因一位[[bhikkhu]]与母猴[[methuna]]、[[vajjiputtaka]][[bhikkhu]]们未[[sikkhāpaccakkhāna]]而[[methuna]]，先后两次补充。
 
 {{toc}}
 

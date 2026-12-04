@@ -3,6 +3,8 @@ word: cūḷavaggapāḷi
 meaning: 小品巴利
 summary: 小品巴利（cūḷavaggapāḷi）是律藏根本典五部中的第四部，是[[khandhaka]]的后半，共十二犍度，接续[[mahāvaggapāḷi@律藏]]的十犍度。前十犍度规定[[saṅgha]]的各种[[kamma@律学]]、[[parivāsa@律学]]、[[samatha@律学]]、日常小事、[[senāsana]]、[[saṅghabheda]]、[[bhikkhu]]的种种义务、遮[[pātimokkha]]以及[[bhikkhunī]]的[[pabbajjā]]等事；最后两犍度记载第一、第二次[[saṅgīti]]。其义注是[[samantapāsādikā]]的[[cūḷavagga-aṭṭhakathā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

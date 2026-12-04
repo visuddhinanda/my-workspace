@@ -3,6 +3,8 @@ word: uttaravinicchaya-ṭīkā
 meaning: 答抉择复注
 summary: 答抉择复注（uttaravinicchaya-ṭīkā）是[[uttaravinicchaya]]的逐偈注释，书末合题为《隐义显明（Līnatthapakāsanī）》。复注者与[[vinayavinicchaya-ṭīkā]]是同一人，书中说礼敬三宝、书名、主题等已在律抉择注中讲过，这里只解释不浅显的词句。全书按[[uttaravinicchaya]]的篇章逐节注释，从大分别摄论、比库尼分别，到[[samuṭṭhāna]]、增一法、拭汗、特相、总摄各论，最后是结语。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

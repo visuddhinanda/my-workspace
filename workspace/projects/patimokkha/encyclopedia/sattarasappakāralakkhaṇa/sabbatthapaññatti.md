@@ -1,5 +1,12 @@
+---
+word: sabbatthapaññatti
+meaning: 一切处制定
+summary: 一切处制定（sabbatthapaññatti）是律学九种制定之一，指在中部地区（majjhimadesa）与边地都同样适用的规定，与只在中部地区适用的[[padesapaññatti]]相对。除了四条[[padesapaññatti]]之外，律中的学处都是一切处制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-一切处制定（sabbatthapaññatti）是律学九种制定之一，指在中部地区（majjhimadesa）与边地都同样适用的规定，与只在中部地区适用的[[padesapaññatti]]相对。除了四条[[padesapaññatti]]之外，律中的学处都是一切处制定。
 
 {{toc}}
 

@@ -1,5 +1,12 @@
+---
+word: ananuññātasamuṭṭhāna
+meaning: 不听许等起
+summary: 不听许等起（ananuññātasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第二（语）、第三（身语）、第五（语心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪，属于四[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“未经〔父母、丈夫〕许可而授[[upasampadā]]”的学处为名，也只有这一条学处属于此类。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-不听许等起（ananuññātasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第二（语）、第三（身语）、第五（语心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪，属于四[[samuṭṭhāna@十七特征]]。它以[[bhikkhunī]]“未经〔父母、丈夫〕许可而授[[upasampadā]]”的学处为名，也只有这一条学处属于此类。
 
 {{toc}}
 

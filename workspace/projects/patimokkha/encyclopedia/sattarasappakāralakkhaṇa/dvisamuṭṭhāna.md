@@ -1,5 +1,12 @@
+---
+word: dvisamuṭṭhāna
+meaning: 双重等起
+summary: 双重等起（dvisamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由两种[[samuṭṭhāna@十七特征]]生起的罪。两种[[samuṭṭhāna@十七特征]]的搭配是固定的，共有五种组合，每种各有一个[[samuṭṭhāna@十七特征]]名：羊毛、句法、卡提那、贼商、贼女[[upasampadā]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-双重等起（dvisamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指可由两种[[samuṭṭhāna@十七特征]]生起的罪。两种[[samuṭṭhāna@十七特征]]的搭配是固定的，共有五种组合，每种各有一个[[samuṭṭhāna@十七特征]]名：羊毛、句法、卡提那、贼商、贼女[[upasampadā]]。
 
 {{toc}}
 

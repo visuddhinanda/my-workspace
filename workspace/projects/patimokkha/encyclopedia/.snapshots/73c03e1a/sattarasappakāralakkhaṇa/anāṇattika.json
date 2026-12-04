@@ -1,0 +1,55 @@
+{
+  "id": "8e74535f-eb10-4c43-b272-63e906d97a53",
+  "word": "anāṇattika",
+  "tag": null,
+  "meaning": "非命令的",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "非命令的（anāṇattika）是律学“十七特征”第五项“[[āṇatti@十七特征]]”的两类之一，指命令他人去做时，命令者并不因这条学处而犯罪的学处；与[[sāṇattika]]相对。注释书在每条学处中标明它属于哪一类。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[kaṅkhāvitaraṇī]]先说明“命令”的意思：“*āṇattī tiāṇāpanā vuccati*”（命令，是指使唤他人）。({{para|id=207-1324|style=reference}})在第一[[pārājika]]中，它给出非命令的定义：“*Āṇattiyā anāpajjanato anāṇattikaṃ*”（因为不由命令而犯，所以是非命令的）。({{para|id=207-1335|style=reference}})\n\n## 命令者并非全然无罪\n\n非命令的，只是说命令者[[anāpatti@十七特征]]本学处的罪，并不等于完全无罪。[[kaṅkhāvitaraṇī]]紧接着说：“*Bhikkhuṃ pana āṇāpento akappiyasamādānāpattito na muccati*”（但命令[[bhikkhu]]去做的人，不能免于劝受不净事之罪）。({{para|id=207-1335|style=reference}})\n\n## 戒条中的标注\n\n“非命令的”与“[[sāṇattika]]”在戒条中紧接在制定的种类之后。例如未满二十岁学处：“*asādhāraṇapaññatti, anāṇattikaṃ*”（[[asādhāraṇapaññatti]]，非命令的）。({{para|id=207-1872|style=reference}})众学法全部如此：“*sabbāni sādhāraṇapaññattiyo, anāṇattikāni*”（全都是[[sādhāraṇapaññatti]]，都是非命令的）。({{para|id=207-2030|style=reference}})\n\n## 自己求取与令人求取\n\n有些学处的条文本身就包含“令人去做”，却仍判为非命令的。向非亲里乞衣学处中，“乞求”一词兼含自己乞与令人乞，[[kaṅkhāvitaraṇī-abhinavaṭīkā]]解释：这里的令人乞求“*attano atthāyevāti daṭṭhabbaṃ. Evañca pana katvā ‘‘anāṇattikan’’ti idaṃ samatthitaṃ hoti*”（应理解为只是为了自己。这样，“非命令的”这一判定就成立了）。({{para|id=212-1287|style=reference}})也就是说，为自己而令人乞求，属于本学处自身的违犯，不是另以命令成罪。\n\n{{ref}}\n\n## 相关条目\n\n- [[āṇatti@十七特征]]\n- [[sāṇattika]]\n- [[akappiyasamādāna]]\n- [[paññattividhi@十七特征]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|违犯条件}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "违犯条件"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041126Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=7be85893b4bd610a774af90c8e5b4c8a60638dffa33d515c3c65eaea6ef8a140"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357486000\"",
+  "created_at": "2026-11-14T15:59:00Z",
+  "updated_at": "2026-12-04T04:11:26Z",
+  "deleted_at": null
+}

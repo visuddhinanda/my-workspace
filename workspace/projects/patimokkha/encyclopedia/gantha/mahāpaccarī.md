@@ -3,6 +3,8 @@ word: mahāpaccarī
 meaning: 大筏注
 summary: 大筏注（mahāpaccarī）是已佚的僧伽罗文律学古注，WikiPali 未收原书，只见于后世注疏的引用。复注解释书名说，paccarī 是“筏”（uḷumpa），此书是坐在筏上写成的，因而得名。[[samantapāsādikā]]把它与[[mahāaṭṭhakathā]]、[[kurundī]]并列为所依的三部僧伽罗义注，正文常引它的异说；[[kaṅkhāvitaraṇī]]也引用过它。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

@@ -1,5 +1,12 @@
+---
+word: theyyasatthasamuṭṭhāna
+meaning: 贼商等起
+summary: 贼商等起（theyyasatthasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第四（身心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪。它以“与贼商约定同行”的学处为名，属于二等起（dvisamuṭṭhāna）的一种；两种[[samuṭṭhāna@十七特征]]都带心，所以此类罪都是[[sacittaka@十七特征]]的。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-贼商等起（theyyasatthasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”之一，指由第四（身心）、第六（身语心）两种[[samuṭṭhāna@十七特征]]生起的罪。它以“与贼商约定同行”的学处为名，属于二等起（dvisamuṭṭhāna）的一种；两种[[samuṭṭhāna@十七特征]]都带心，所以此类罪都是[[sacittaka@十七特征]]的。
 
 {{toc}}
 

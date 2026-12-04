@@ -3,6 +3,8 @@ word: kaṅkhāvitaraṇīpurāṇa-ṭīkā
 meaning: 疑惑度脱旧复注
 summary: 疑惑度脱旧复注（kaṅkhāvitaraṇīpurāṇa-ṭīkā）是[[kaṅkhāvitaraṇī]]的复注，书首自述为阐明觉音（Buddhaghosa）所造“论母义注”的隐晦词句而作，按[[kaṅkhāvitaraṇī]]的篇次从书首偈解释到比库尼巴蒂摩卡注。书中常比对古本、旧注与“记载”（likhita），校订[[kaṅkhāvitaraṇī]]的读法。书末只有尾题，未记作者。与之相对的是篇幅更大的[[kaṅkhāvitaraṇī-abhinavaṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

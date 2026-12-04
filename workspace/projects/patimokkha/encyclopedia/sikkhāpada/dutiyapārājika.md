@@ -1,5 +1,12 @@
+---
+word: dutiyapārājika
+meaning: 第二巴拉基咖
+summary: dutiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第二条[[sikkhāpada]]，禁止[[bhikkhu]]从村落或[[arañña]]以盗心拿取他人所有、未经给予的物品；所取之物值一[[pāda]]（五[[māsaka]]）或以上并使之离开原处，即犯[[pārājika]]，成为[[asaṃvāsa]]。此戒因[[dhaniya]]在[[rājagaha]]未经给予而取用国王的木材而制，后因[[chabbaggiya]][[bhikkhu]]偷取洗衣人的衣物包、辩称学处只管村落而补上“从村落或[[arañña]]”。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-dutiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第二条[[sikkhāpada]]，禁止[[bhikkhu]]从村落或[[arañña]]以盗心拿取他人所有、未经给予的物品；所取之物值一[[pāda]]（五[[māsaka]]）或以上并使之离开原处，即犯[[pārājika]]，成为[[asaṃvāsa]]。此戒因[[dhaniya]]在[[rājagaha]]未经给予而取用国王的木材而制，后因[[chabbaggiya]][[bhikkhu]]偷取洗衣人的衣物包、辩称学处只管村落而补上“从村落或[[arañña]]”。
 
 {{toc}}
 

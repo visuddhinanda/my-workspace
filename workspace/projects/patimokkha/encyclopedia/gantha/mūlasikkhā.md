@@ -3,6 +3,8 @@ word: mūlasikkhā
 meaning: 戒训基础
 summary: 戒训基础（mūlasikkhā）是一部简短的律学手册，主体为编号偈颂，末尾附散文的羯磨用语，分六节，讲[[pārājika]]、[[garukāpatti]]、[[nissaggiyapācittiya]]、[[pācittiya]]、杂项与义务等，书首自述是为新[[bhikkhu]]用根本语（巴利语）学习而作。书中未记作者名。注释书为[[mūlasikkhā-ṭīkā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

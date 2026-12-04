@@ -1,0 +1,55 @@
+{
+  "id": "9c7e9f06-b3d4-428e-8a80-f2a9dfc117d6",
+  "word": "ekatopaññatti",
+  "tag": null,
+  "meaning": "单独适用的规定",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "单独适用的规定（ekatopaññatti）是律学九种制定之一，指只对[[bhikkhu]]或[[bhikkhunī]]一方制定的学处，与“[[ubhatopaññatti]]”相对。它与[[asādhāraṇapaññatti]]只是名称不同，意思一样，所以[[kaṅkhāvitaraṇī]]分析学处时不单独标示它。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 名称\n\n[[uttaravinicchaya-ṭīkā]]解释偈中“ekato ubhato pubbā”一语：“*Ekatopadaṃ ubhatopadañca pubbamassāti ekatoubhatopubbā, ekatopaññatti ubhatopaññattīti vuttaṃ hoti*”（以 ekato、ubhato 为前词的，即单独适用的规定与[[ubhatopaññatti]]）。({{para|id=201-5013|style=reference}})ekato 意为“一方”，指只针对[[bhikkhu]]或只针对[[bhikkhunī]]。\n\n## 根本律中的用法\n\n[[parivārapāḷi]]对每条学处都问：“*Ekatopaññatti, ubhatopaññattīti?*”（是单独适用的规定，还是[[ubhatopaññatti]]？）出精[[saṅghādisesa]]答：“*Ekatopaññatti*”（单独适用的规定）。({{para|id=217-52|style=reference}})\n\n## 与非共通制定同义\n\n[[kaṅkhāvitaraṇī]]说：“*sādhāraṇapaññatti dukañca ekatopaññatti dukañca atthato ekaṃ*”（[[sādhāraṇapaññatti]]二分与单独适用二分，意思一样）。({{para|id=207-1324|style=reference}})新复注说这两对只是“*byañjanamattaṃ nānaṃ, atthato ekaṃ*”（文字不同，意思一样）。({{para|id=212-909|style=reference}})[[uttaravinicchaya-ṭīkā]]也把两者并称为“*dukadvayaṃ*”（两对）。({{para|id=201-5018|style=reference}})因此单独适用的规定就是[[asādhāraṇapaññatti]]，[[kaṅkhāvitaraṇī]]只标后者。\n\n{{ref}}\n\n## 相关条目\n\n- [[paññattividhi@十七特征]]\n- [[ubhatopaññatti]]\n- [[asādhāraṇapaññatti]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=b445697431a836cd8685e03e7e24f9f113c5474a1e26afe0f45aab71fa22a9a5"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357570000\"",
+  "created_at": "2026-11-14T15:56:59Z",
+  "updated_at": "2026-12-04T04:12:50Z",
+  "deleted_at": null
+}

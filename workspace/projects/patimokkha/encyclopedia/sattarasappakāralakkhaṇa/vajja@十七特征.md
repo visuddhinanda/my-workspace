@@ -1,5 +1,13 @@
+---
+word: vajja
+tag: 十七特征
+meaning: 过失
+summary: 过失（vajja）是律学“十七特征”中的第十四项，与第十五项“业”在论母中合称“罪过与业的区分”（vajjakammappabheda），按“过失”把一切罪分为两类：[[lokavajja]]与[[paṇṇattivajja]]。[[lokavajja]]是[[sacittaka@十七特征]]而犯时心必定是不善的罪，其余的都是[[paṇṇattivajja]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-过失（vajja）是律学“十七特征”中的第十四项，与第十五项“业”在论母中合称“罪过与业的区分”（vajjakammappabheda），按“过失”把一切罪分为两类：[[lokavajja]]与[[paṇṇattivajja]]。[[lokavajja]]是[[sacittaka@十七特征]]而犯时心必定是不善的罪，其余的都是[[paṇṇattivajja]]。
 
 {{toc}}
 

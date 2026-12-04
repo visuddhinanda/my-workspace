@@ -1,5 +1,12 @@
+---
+word: addhānasamuṭṭhāna
+meaning: 行道等起
+summary: 行道等起（addhānasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）之一，指由第一（身）、第三（身语）、第四（身心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪。它以“与[[bhikkhunī]]约定同行一段路”的学处为名，属于四等起（catusamuṭṭhāna）的一种。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-行道等起（addhānasamuṭṭhāna）是律学十三种“[[samuṭṭhāna@十七特征]]名”（samuṭṭhānasīsa）之一，指由第一（身）、第三（身语）、第四（身心）、第六（身语心）四种[[samuṭṭhāna@十七特征]]生起的罪。它以“与[[bhikkhunī]]约定同行一段路”的学处为名，属于四等起（catusamuṭṭhāna）的一种。
 
 {{toc}}
 

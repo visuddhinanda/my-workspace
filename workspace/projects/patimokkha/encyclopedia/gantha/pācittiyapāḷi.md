@@ -3,6 +3,8 @@ word: pācittiyapāḷi
 meaning: 巴吉帝亚巴利
 summary: 巴吉帝亚巴利（pācittiyapāḷi）是律藏根本典五部中的第二部，与[[pārājikapāḷi]]合为[[suttavibhaṅga]]。前半接续[[pārājikapāḷi]]，解说[[bhikkhupātimokkha]]的[[pācittiya]]、[[pāṭidesanīya]]、[[sekhiyā]]与七[[samatha@律学]]，至此[[bhikkhu]]的“大分别”结束；后半是[[bhikkhunīvibhaṅga]]，解说[[bhikkhunipātimokkha]]。其义注是[[samantapāsādikā]]的[[pācittiya-aṭṭhakathā]]与[[bhikkhunīvibhaṅgavaṇṇanā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

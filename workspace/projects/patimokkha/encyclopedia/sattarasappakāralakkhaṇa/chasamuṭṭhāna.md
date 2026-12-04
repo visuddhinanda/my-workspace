@@ -1,5 +1,12 @@
+---
+word: chasamuṭṭhāna
+meaning: 六重等起
+summary: 六重等起（chasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指六种[[samuṭṭhāna@十七特征]]中任何一种都能生起的罪。它只有一种组合，[[samuṭṭhāna@十七特征]]名为[[sañcarittasamuṭṭhāna]]；由于六种都可能，这类罪既可能[[acittaka@十七特征]]而犯，也可能[[sacittaka@十七特征]]而犯。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-六重等起（chasamuṭṭhāna）是按[[samuṭṭhāna@十七特征]]数目对罪所作的分类之一，指六种[[samuṭṭhāna@十七特征]]中任何一种都能生起的罪。它只有一种组合，[[samuṭṭhāna@十七特征]]名为[[sañcarittasamuṭṭhāna]]；由于六种都可能，这类罪既可能[[acittaka@十七特征]]而犯，也可能[[sacittaka@十七特征]]而犯。
 
 {{toc}}
 

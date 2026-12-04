@@ -3,6 +3,8 @@ word: mahāvagga-aṭṭhakathā
 meaning: 普端严·大品注
 summary: 普端严·大品注（mahāvagga-aṭṭhakathā）是[[samantapāsādikā]]中的一卷，注释[[mahāvaggapāḷi@律藏]]的十个[[khandhaka]]，从大[[khandhaka]]到[[kosambakakkhandhaka]]。卷首偈自称是“对不明显之义的解释”，明显的词义与[[suttavibhaṅga]]的[[padabhājana]]中已说明的意义不再重复。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

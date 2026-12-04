@@ -1,5 +1,12 @@
+---
+word: thullaccaya
+meaning: 图拉加亚
+summary: 图拉加亚（thullaccaya）是七罪聚的第三聚，意为“粗重的过失”。它在可以向一位[[bhikkhu]]忏悔的诸罪中最重。在[[pārājika]]、[[saṅghādisesa]]这些学处里，图拉加亚往往是[[garukāpatti]]未完成时的中间一级：已作加行而未达到成立条件，犯图拉加亚；作得更少，犯[[dukkaṭa]]。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-图拉加亚（thullaccaya）是七罪聚的第三聚，意为“粗重的过失”。它在可以向一位[[bhikkhu]]忏悔的诸罪中最重。在[[pārājika]]、[[saṅghādisesa]]这些学处里，图拉加亚往往是[[garukāpatti]]未完成时的中间一级：已作加行而未达到成立条件，犯图拉加亚；作得更少，犯[[dukkaṭa]]。
 
 {{toc}}
 

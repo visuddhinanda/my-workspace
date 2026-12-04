@@ -3,6 +3,8 @@ word: cūḷavagga-aṭṭhakathā
 meaning: 普端严·小品注
 summary: 普端严·小品注（cūḷavagga-aṭṭhakathā）是[[samantapāsādikā]]中的一卷，注释[[cūḷavaggapāḷi]]的十二个[[khandhaka]]，从[[kamma@律学]][[khandhaka]]到七百人[[khandhaka]]。卷末偈把大品、小品合起来，称为两品所摄、共二十二个的[[khandhaka]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

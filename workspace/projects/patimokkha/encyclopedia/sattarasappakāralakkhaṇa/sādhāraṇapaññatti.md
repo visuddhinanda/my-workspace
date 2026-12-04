@@ -1,5 +1,12 @@
+---
+word: sādhāraṇapaññatti
+meaning: 共通制定
+summary: 共通制定（sādhāraṇapaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]都适用的学处，与只对其中一方适用的[[asādhāraṇapaññatti]]相对。它与“[[ubhatopaññatti]]”只是名称不同，意思相同。[[kaṅkhāvitaraṇī]]在每条学处下都注明是否共通。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-共通制定（sādhāraṇapaññatti）是律学九种制定之一，指对[[bhikkhu]]与[[bhikkhunī]]都适用的学处，与只对其中一方适用的[[asādhāraṇapaññatti]]相对。它与“[[ubhatopaññatti]]”只是名称不同，意思相同。[[kaṅkhāvitaraṇī]]在每条学处下都注明是否共通。
 
 {{toc}}
 

@@ -3,6 +3,8 @@ word: vajirabuddhi-ṭīkā
 meaning: 金刚觉复注
 summary: 金刚觉复注（vajirabuddhi-ṭīkā）是[[samantapāsādikā]]的复注，书首偈自称要“简要写出”佛音阿阇黎所作[[samantapāsādikā]]中的隐晦之词，书末自称为“普端严难词意趣的阐明”。全书一卷（book 209），从书首偈依次注到结语，覆盖律义注全部各卷。本书没有写出作者的名字。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

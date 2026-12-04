@@ -1,5 +1,12 @@
+---
+word: samanubhāsanasamuṭṭhāna
+meaning: 劝谏等起
+summary: 劝谏等起（samanubhāsanasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身语心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以[[saṅgha]]三次劝谏而不舍才成犯的那类学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，必须同时有身、语与心才犯。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-劝谏等起（samanubhāsanasamuṭṭhāna）是十三种[[samuṭṭhāna@十七特征]]名之一，指只由“身语心”这一种[[samuṭṭhāna@十七特征]]生起的罪，以[[saṅgha]]三次劝谏而不舍才成犯的那类学处命名。属于此[[samuṭṭhāna@十七特征]]的学处，必须同时有身、语与心才犯。
 
 {{toc}}
 

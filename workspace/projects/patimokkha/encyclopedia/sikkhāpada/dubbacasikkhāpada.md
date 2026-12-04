@@ -1,5 +1,12 @@
+---
+word: dubbacasikkhāpada
+meaning: 难以劝说学处
+summary: dubbacasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十二条[[sikkhāpada]]，属于四条[[yāvatatiyaka]]之一：[[bhikkhu]]被[[bhikkhu]]们依[[sikkhāpada]]劝说时使自己成为不可劝说者，经[[saṅgha]][[samanubhāsana]]至第三次仍不舍弃，在[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[channatthera]]在[[kosambi]]拒绝[[bhikkhu]]们的劝说而制。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-dubbacasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十二条[[sikkhāpada]]，属于四条[[yāvatatiyaka]]之一：[[bhikkhu]]被[[bhikkhu]]们依[[sikkhāpada]]劝说时使自己成为不可劝说者，经[[saṅgha]][[samanubhāsana]]至第三次仍不舍弃，在[[kammavācā]]结束时犯[[saṅghādisesa]]。此戒因[[channatthera]]在[[kosambi]]拒绝[[bhikkhu]]们的劝说而制。
 
 {{toc}}
 
@@ -76,7 +83,7 @@ dubbaca 意为难以劝说的人。律藏逐词解释说：“*dubbacajātiko ho
 - 用词不同而意思相同：律藏作 asamanubhāsantassa，[[kaṅkhāvitaraṇī]]作 asamanubhāsiyamānassa。[[samantapāsādikā]]正是用后者解释前者，并说未被[[samanubhāsana]]的，即使不舍弃也不犯[[saṅghādisesa]]。({{para|id=138-2432|style=reference}})
 - 律藏逐一列出[[ummattaka]]与[[ādikammika]]，[[kaṅkhāvitaraṇī]]合称“[[ummattaka]]等”。({{para|id=213-1798|style=reference}})({{para|id=207-1412|style=reference}})
 - 律藏没有说明“舍弃者”舍弃到什么时候为止才不犯。[[samantapāsādikā]]补充：在[[ñatti]]之前、[[ñatti]]进行中、[[ñatti]]结束时，或第一、二、三次[[anussāvana]]还没念到“yya”字以前舍弃的，都不犯[[saṅghādisesa]]。({{para|id=138-2433|style=reference}})
-- 关于[[ādikammika]]：[[samantapāsādikā]]在[[saṅghabhedasikkhāpada]]的释文中说，这类[[sikkhāpada]]的[[ādikammika]]之所以不犯，是因为当初并没有对他作[[samanubhāsana]]的[[kamma]]，[[āpatti]]根本没有成立；[[sikkhāpada]]因他而制定，所以称他为[[ādikammika]]({{para|id=138-2434|style=reference}})；除[[ariṭṭhasikkhāpada]]以外，一切[[samanubhāsana]][[sikkhāpada]]都照此判断。({{para|id=138-2435|style=reference}})
+- 关于[[ādikammika]]：[[samantapāsādikā]]在[[saṅghabhedasikkhāpada]]的释文中说，这类[[sikkhāpada]]的[[ādikammika]]之所以不犯，是因为当初并没有对他作[[samanubhāsana]]的[[kamma@律学]]，[[āpatti]]根本没有成立；[[sikkhāpada]]因他而制定，所以称他为[[ādikammika]]({{para|id=138-2434|style=reference}})；除[[ariṭṭhasikkhāpada]]以外，一切[[samanubhāsana]][[sikkhāpada]]都照此判断。({{para|id=138-2435|style=reference}})
 
 ## [[aṅga@十七特征]]
 

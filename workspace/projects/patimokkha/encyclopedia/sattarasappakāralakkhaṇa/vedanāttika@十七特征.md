@@ -1,5 +1,13 @@
+---
+word: vedanāttika
+tag: 十七特征
+meaning: 受三法
+summary: 受三法（vedanāttika）是律学“十七特征”的第十七项，也是最后一项。它按犯罪时伴随的受是乐、苦还是不苦不乐（舍），来判定一条罪属于“一受”“[[dvivedana]]”还是“[[tivedana]]”。它与第十六项“[[kusalattika@十七特征]]”合称“两种三法（tikadvaya）”。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-受三法（vedanāttika）是律学“十七特征”的第十七项，也是最后一项。它按犯罪时伴随的受是乐、苦还是不苦不乐（舍），来判定一条罪属于“一受”“[[dvivedana]]”还是“[[tivedana]]”。它与第十六项“[[kusalattika@十七特征]]”合称“两种三法（tikadvaya）”。
 
 {{toc}}
 

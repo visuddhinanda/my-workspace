@@ -1,5 +1,12 @@
+---
+word: pācittiya
+meaning: 巴吉帝亚
+summary: 巴吉帝亚（pācittiya）是律藏七罪聚中的第四聚，属于须向[[bhikkhu]]发露忏悔即可出罪的[[lahukāpatti]]；在波罗提木叉里分为须先舍出物品的[[nissaggiyapācittiya]]（nissaggiya pācittiya）与单纯的巴吉帝亚（suddha pācittiya）两类。[[kaṅkhāvitaraṇī]]对每条学处标注罪名时，“巴吉帝亚”是出现最多的罪名之一。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-巴吉帝亚（pācittiya）是律藏七罪聚中的第四聚，属于须向[[bhikkhu]]发露忏悔即可出罪的[[lahukāpatti]]；在波罗提木叉里分为须先舍出物品的[[nissaggiyapācittiya]]（nissaggiya pācittiya）与单纯的巴吉帝亚（suddha pācittiya）两类。[[kaṅkhāvitaraṇī]]对每条学处标注罪名时，“巴吉帝亚”是出现最多的罪名之一。
 
 {{toc}}
 

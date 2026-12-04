@@ -1,5 +1,12 @@
+---
+word: pārājika
+meaning: 巴拉基咖
+summary: 巴拉基咖（pārājika）是律中最重的一类罪，也是七罪聚的第一聚。犯者“败北”（parājita），失去[[bhikkhu]]（[[bhikkhunī]]）身份，不得再与[[bhikkhu]]共住，此罪不能以忏悔或甘马出罪。[[bhikkhu]]有四条，[[bhikkhunī]]有八条；义注合计列出二十四种巴拉基咖。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-巴拉基咖（pārājika）是律中最重的一类罪，也是七罪聚的第一聚。犯者“败北”（parājita），失去[[bhikkhu]]（[[bhikkhunī]]）身份，不得再与[[bhikkhu]]共住，此罪不能以忏悔或甘马出罪。[[bhikkhu]]有四条，[[bhikkhunī]]有八条；义注合计列出二十四种巴拉基咖。
 
 {{toc}}
 

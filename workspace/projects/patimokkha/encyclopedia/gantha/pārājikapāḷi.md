@@ -3,6 +3,8 @@ word: pārājikapāḷi
 meaning: 巴拉基咖巴利
 summary: 巴拉基咖巴利（pārājikapāḷi）是律藏根本典五部中的第一部，与[[pācittiyapāḷi]]合为[[suttavibhaṅga]]。本书以韦兰迦篇开头，依次逐条解说[[bhikkhupātimokkha]]的[[pārājika]]、[[saṅghādisesa]]、[[aniyata@律学]]、[[nissaggiyapācittiya]]四篇[[sikkhāpada]]，每条讲制戒因缘、戒文、[[padabhājana]]、[[āpatti]]与[[anāpatti]]。其义注是[[samantapāsādikā]]的第一卷[[pārājikakaṇḍa-aṭṭhakathā]]。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

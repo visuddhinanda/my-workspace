@@ -1,5 +1,12 @@
+---
+word: duṭṭhullavācāsikkhāpada
+meaning: 粗俗语学处
+summary: duṭṭhullavācāsikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第三条[[sikkhāpada]]，禁止[[bhikkhu]]怀着贪欲，以与[[vaccamagga]]、[[passāvamagga]]及[[methuna]]相关的粗俗言语挑逗女人；女人当下明白其意，即犯[[saṅghādisesa]]。此戒因[[udāyi]]在[[sāvatthi]]以粗俗语挑逗来参观精舍（vihāra）的女人们而制定。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-duṭṭhullavācāsikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第三条[[sikkhāpada]]，禁止[[bhikkhu]]怀着贪欲，以与[[vaccamagga]]、[[passāvamagga]]及[[methuna]]相关的粗俗言语挑逗女人；女人当下明白其意，即犯[[saṅghādisesa]]。此戒因[[udāyi]]在[[sāvatthi]]以粗俗语挑逗来参观精舍（vihāra）的女人们而制定。
 
 {{toc}}
 

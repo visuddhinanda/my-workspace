@@ -1,5 +1,13 @@
+---
+word: kamma
+tag: 十七特征
+meaning: 业
+summary: 业（kamma）是律学“十七特征”中的第十五项，与第十四项“过失”在论母中合称“罪过与业的区分”（vajjakammappabheda），按犯罪所经由的“门”把一切罪分为[[kāyakamma@十七特征]]、[[vacīkamma@十七特征]]以及两者兼具三类。意门不会成立罪。此处的 kamma 指“业”，与[[saṅgha]]的“甘马（羯磨）”不同。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-业（kamma）是律学“十七特征”中的第十五项，与第十四项“过失”在论母中合称“罪过与业的区分”（vajjakammappabheda），按犯罪所经由的“门”把一切罪分为[[kāyakamma@十七特征]]、[[vacīkamma@十七特征]]以及两者兼具三类。意门不会成立罪。此处的 kamma 指“业”，与[[saṅgha]]的“甘马（羯磨）”不同。
 
 {{toc}}
 

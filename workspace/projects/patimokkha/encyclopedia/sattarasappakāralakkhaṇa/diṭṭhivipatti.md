@@ -1,5 +1,12 @@
+---
+word: diṭṭhivipatti
+meaning: 见失坏
+summary: 见失坏（diṭṭhivipatti）是四种[[vipatti@十七特征]]之一，指邪见与边执见。它本身不是任何一类罪的名称，而是[[paṇṇattivajja]]的缘由：[[parivārapāḷi]]与[[kaṅkhāvitaraṇī]]都说，以见失坏为缘，制定了[[pācittiya]]、[[dukkaṭa]]两类罪聚，即对执持恶见、经三次劝谏仍不舍弃者所判的罪。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-见失坏（diṭṭhivipatti）是四种[[vipatti@十七特征]]之一，指邪见与边执见。它本身不是任何一类罪的名称，而是[[paṇṇattivajja]]的缘由：[[parivārapāḷi]]与[[kaṅkhāvitaraṇī]]都说，以见失坏为缘，制定了[[pācittiya]]、[[dukkaṭa]]两类罪聚，即对执持恶见、经三次劝谏仍不舍弃者所判的罪。
 
 {{toc}}
 

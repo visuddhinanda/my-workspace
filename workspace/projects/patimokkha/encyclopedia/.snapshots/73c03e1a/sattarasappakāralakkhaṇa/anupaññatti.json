@@ -1,0 +1,55 @@
+{
+  "id": "2f4759eb-2166-41eb-8166-2b0934c7fc3b",
+  "word": "anupaññatti",
+  "tag": null,
+  "meaning": "补充条款",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": null,
+  "content_type": "markdown-e2",
+  "summary": "补充条款（anupaññatti）是律学九种制定之一，指佛陀在一条学处最初[[paññatti@十七特征]]之后，因新的事件而追加的规定。补充条款可以使人犯罪、使人[[anāpatti@十七特征]]，或扩大犯罪的范围，是理解每条学处适用范围的关键。",
+  "note": "{{ai}}\n\n{{toc}}\n\n## 定义\n\n[[kaṅkhāvitaraṇī-abhinavaṭīkā]]定义：“*Paṭhamapaññattiyā pacchā ṭhapitā paññatti anupaññatti*”（在最初制定之后安立的制定，是补充条款）。({{para|id=212-909|style=reference}})\n\n## 根本律中的用法\n\n[[parivārapāḷi]]对每条学处都问有没有补充条款。第一[[pārājika]]答：“*Ekā paññatti, dve anupaññattiyo*”（一个最初制定，两个补充条款）。({{para|id=217-9|style=reference}})[[parivāra-aṭṭhakathā]]说明这两个补充条款：“*Dve anupaññattiyoti ‘antamaso tiracchānagatāyapī’ ti ca, ‘sikkhaṃ apaccakkhāyā’ ti ca makkaṭivajjiputtakavatthūnaṃ vasena vuttā*”（两个补充条款，即“乃至与畜生”和“未舍学”，是依猕猴事与跋耆子事而说的）。({{para|id=142-11|style=reference}})\n\n一条学处的补充条款可以很多，如未满半月沐浴学处：“*Ekā paññatti, cha anupaññattiyo*”（一个最初制定，六个补充条款）。({{para|id=217-256|style=reference}})\n\n## 补充条款的三种作用\n\n[[kaṅkhāvitaraṇī]]在第一[[pārājika]]下说明：“*Anupaññatti ca nāmesā āpattikarā ca hoti aññavādakasikkhāpadādīsu viya, anāpattikarā ca aññatra supinantātiādīsu viya, āpattiupatthambhakarā ca adinnādānādīsu viya*”（补充条款有使人犯罪的，如异语学处等；有使人[[anāpatti@十七特征]]的，如“除梦中外”等；有扩大犯罪范围的，如不予取等）。({{para|id=207-1335|style=reference}})\n\n[[sāratthadīpanī-ṭīkā]]解释两个“使人[[anāpatti@十七特征]]”的补充条款的理由：“*‘Aññatra adhimānā’ ti imissā anupaññattiyā ‘vītikkamābhāvā’ ti kāraṇaṃ vuttaṃ, ‘aññatra supinantā’ ti imissā ‘abbohārikattā’ ti kāraṇaṃ vuttaṃ*”（“除高估外”这一补充条款，理由是没有违越；“除梦中外”这一条，理由是〔梦中的思〕不算数）。({{para|id=205-124|style=reference}})对于媒嫁学处“乃至一时之妇”这类补充条款，它说：“*Paññattigatikāva hotīti mūlapaññattiyaṃyeva antogadhā hoti*”（“只随同制定”，即包含在根本的制定之中）。({{para|id=205-125|style=reference}})\n\n## 戒条中的标示\n\n[[kaṅkhāvitaraṇī]]只在第一[[pārājika]]下详述，此后从简：“*Ito paraṃ pana yattha anupaññatti atthi, tattha ‘ayaṃ anupaññattī’ ti ettakameva dassayissāma*”（此后凡有补充条款之处，只指出“这是补充条款”）。({{para|id=207-1335|style=reference}})如出精学处：“*‘aññatra supinantā’ ti ayamettha anupaññatti*”（“除梦中外”是这里的补充条款）({{para|id=207-1375|style=reference}})；第三[[pārājika]]：“*‘maraṇavaṇṇaṃ vā’ ti ayamettha anupaññatti*”（“或赞叹死”是这里的补充条款）。({{para|id=207-1362|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[paññattividhi@十七特征]]\n- [[paññatti@十七特征]]\n- [[anuppannapaññatti]]\n\n# 分类标签\n\n{{category|律学}} {{category|戒条罪类}} {{category|学处}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "戒条罪类",
+    "学处"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20261204%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20261204T041118Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=712524c6f7e23281d71441093197c25a3d29b09d5afce43b6b4084ca7ff857e7"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"2.1796357477000\"",
+  "created_at": "2026-11-14T15:56:16Z",
+  "updated_at": "2026-12-04T04:11:17Z",
+  "deleted_at": null
+}

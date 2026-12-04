@@ -1,5 +1,12 @@
+---
+word: sīlavipatti
+meaning: 戒失坏
+summary: 戒失坏（sīlavipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]与[[saṅghādisesa]]两类[[garukāpatti]]。根本律以它作为举罪、遮止自恣的根据之一；[[parivārapāḷi]]在逐条学处问答中，把一切[[pārājika]]、[[saṅghādisesa]]学处都判为戒失坏；[[kaṅkhāvitaraṇī]]依此在每条学处末尾标出，并在[[nissaggiyapācittiya]]开头作总结。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-戒失坏（sīlavipatti）是四种[[vipatti@十七特征]]之一，指[[pārājika]]与[[saṅghādisesa]]两类[[garukāpatti]]。根本律以它作为举罪、遮止自恣的根据之一；[[parivārapāḷi]]在逐条学处问答中，把一切[[pārājika]]、[[saṅghādisesa]]学处都判为戒失坏；[[kaṅkhāvitaraṇī]]依此在每条学处末尾标出，并在[[nissaggiyapācittiya]]开头作总结。
 
 {{toc}}
 

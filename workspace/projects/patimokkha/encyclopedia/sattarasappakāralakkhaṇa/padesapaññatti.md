@@ -1,5 +1,12 @@
+---
+word: padesapaññatti
+meaning: 区域性规定
+summary: 区域性规定（padesapaññatti）是律学九种制定之一，指只在中部地区（majjhimadesa）适用、边地不适用的规定。注释书列出四条：以持律者为第五人的五人众授[[upasampadā]]、多层鞋、经常沐浴、皮敷具。其中只有“经常沐浴”出现在波罗提木叉中。
+content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
+---
 {{ai}}
-区域性规定（padesapaññatti）是律学九种制定之一，指只在中部地区（majjhimadesa）适用、边地不适用的规定。注释书列出四条：以持律者为第五人的五人众授[[upasampadā]]、多层鞋、经常沐浴、皮敷具。其中只有“经常沐浴”出现在波罗提木叉中。
 
 {{toc}}
 

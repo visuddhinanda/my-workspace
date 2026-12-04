@@ -3,6 +3,8 @@ word: parivāra-aṭṭhakathā
 meaning: 普端严·附随注
 summary: 普端严·附随注（parivāra-aṭṭhakathā）是[[samantapāsādikā]]的最后一卷，注释[[parivārapāḷi]]，从十六大章到五品，只解释前面各卷未说过的、不明显的词义。卷末附有全书的结语（Nigamanakathā），记载全书的书名由来、所依古注与作者。
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 

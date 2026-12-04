@@ -12,21 +12,21 @@ channels:
 
 ## 定义
 
-《疑惑度脱（Kaṅkhāvitaraṇī）》在《序释（Nidānavaṇṇanā）》中把[[ganthapātimokkha]]分为[[bhikkhu]]、[[bhikkhunī]]两部，并以开头的称呼和[[uddesa]]的数目界定[[bhikkhunipātimokkha]]：“*‘‘suṇātu me, ayye, saṅgho’’tiādikaṃ catūhi uddesaparicchedehi vavatthitaṃ bhikkhunipātimokkhaṃ*”（以“尊尼[[saṅgha]]，请听我说”开头、由四个[[uddesa]]构成的，是[[bhikkhunipātimokkha]]）。({{para|id=207-1231|style=reference}})
+[[kaṅkhāvitaraṇī]]在《序释（Nidānavaṇṇanā）》中把[[ganthapātimokkha]]分为[[bhikkhu]]、[[bhikkhunī]]两部，并以开头的称呼和[[uddesa]]的数目界定[[bhikkhunipātimokkha]]：“*‘‘suṇātu me, ayye, saṅgho’’tiādikaṃ catūhi uddesaparicchedehi vavatthitaṃ bhikkhunipātimokkhaṃ*”（以“尊尼[[saṅgha]]，请听我说”开头、由四个[[uddesa]]构成的，是[[bhikkhunipātimokkha]]）。({{para|id=207-1231|style=reference}})
 
 ## 四个诵分
 
-《疑惑度脱》列出[[bhikkhupātimokkha]]的五个[[uddesa]]之后说：“*Bhikkhunipātimokkhe pana aniyatuddeso parihāyati, sesaṃ vuttanayameva*”（但在[[bhikkhunipātimokkha]]中缺少[[aniyatuddesa]]，其余与前面所说相同）。({{para|id=207-1231|style=reference}})所以[[bhikkhunipātimokkha]]的四个[[uddesa]]是[[nidānuddesa]]、[[pārājikuddesa]]、[[saṅghādisesuddesa]]、[[vitthāruddesa]]。[[bhikkhunipātimokkha]]本文的结尾以“*Vitthāruddeso catuttho*”（第四，详诵）收束[[nissaggiyapācittiya]]以下各部。({{para|id=207-1212|style=reference}})
+[[kaṅkhāvitaraṇī]]列出[[bhikkhupātimokkha]]的五个[[uddesa]]之后说：“*Bhikkhunipātimokkhe pana aniyatuddeso parihāyati, sesaṃ vuttanayameva*”（但在[[bhikkhunipātimokkha]]中缺少[[aniyatuddesa]]，其余与前面所说相同）。({{para|id=207-1231|style=reference}})所以[[bhikkhunipātimokkha]]的四个[[uddesa]]是[[nidānuddesa]]、[[pārājikuddesa]]、[[saṅghādisesuddesa]]、[[vitthāruddesa]]。[[bhikkhunipātimokkha]]本文的结尾以“*Vitthāruddeso catuttho*”（第四，详诵）收束[[nissaggiyapācittiya]]以下各部。({{para|id=207-1212|style=reference}})
 
 ## 各部条数
 
 [[bhikkhunipātimokkha]]本文在诵毕时逐部总结：“*Uddiṭṭhaṃ kho ayyāyo nidānaṃ*”（尊尼们，已诵出序）({{para|id=207-1204|style=reference}})；“*Uddiṭṭhā aṭṭha pārājikā dhammā*”（已诵八条[[pārājika]]法）({{para|id=207-1205|style=reference}})；“*Uddiṭṭhā sattarasa saṅghādisesā dhammā*”（已诵十七条[[saṅghādisesa]]法）({{para|id=207-1206|style=reference}})；“*Uddiṭṭhā tiṃsa nissaggiyā pācittiyā dhammā*”（已诵三十条[[nissaggiyapācittiya]]法）({{para|id=207-1207|style=reference}})；“*Uddiṭṭhā chasaṭṭhi satā pācittiyā dhammā*”（已诵一百六十六条[[pācittiya]]法）({{para|id=207-1208|style=reference}})；“*Uddiṭṭhā aṭṭha pāṭidesanīyā dhammā*”（已诵八条[[pāṭidesanīya]]法）({{para|id=207-1209|style=reference}})；“*Uddiṭṭhā sekhiyā dhammā*”（已诵[[sekhiyā]]法）({{para|id=207-1210|style=reference}})；“*Uddiṭṭhā satta adhikaraṇasamathā dhammā*”（已诵七条[[adhikaraṇasamatha]]法）。({{para|id=207-1211|style=reference}})最后是：“*Bhikkhunipātimokkhaṃ niṭṭhitaṃ*”（[[bhikkhunipātimokkha]]完毕）。({{para|id=207-1213|style=reference}})
 
-本文没有给出[[sekhiyā]]的条数。《疑惑度脱》说，[[sekhiyā]]和[[adhikaraṇasamatha]]都照[[bhikkhupātimokkha]]的解释理解：“*Ito paraṃ pana sekhiyāni ceva adhikaraṇasamathā ca sabbapakārato bhikkhupātimokkhavaṇṇanāyaṃ vuttanayeneva veditabbāti*”（此后的[[sekhiyā]]和[[adhikaraṇasamatha]]，在各方面都应依[[bhikkhupātimokkha]]释中所说的方法理解）。({{para|id=207-2689|style=reference}})[[bhikkhupātimokkha]]的[[sekhiyā]]共七十五条，比库尼巴蒂摩卡本文的[[sekhiyā]]也逐条排到第七十五条({{para|id=207-1188|style=reference}})。各部相加为三百一十一条。
+本文没有给出[[sekhiyā]]的条数。[[kaṅkhāvitaraṇī]]说，[[sekhiyā]]和[[adhikaraṇasamatha]]都照[[bhikkhupātimokkha]]的解释理解：“*Ito paraṃ pana sekhiyāni ceva adhikaraṇasamathā ca sabbapakārato bhikkhupātimokkhavaṇṇanāyaṃ vuttanayeneva veditabbāti*”（此后的[[sekhiyā]]和[[adhikaraṇasamatha]]，在各方面都应依[[bhikkhupātimokkha]]释中所说的方法理解）。({{para|id=207-2689|style=reference}})[[bhikkhupātimokkha]]的[[sekhiyā]]共七十五条，比库尼巴蒂摩卡本文的[[sekhiyā]]也逐条排到第七十五条({{para|id=207-1188|style=reference}})。各部相加为三百一十一条。
 
 ## 共通与非共通
 
-《疑惑度脱》在各部末尾说明其中多少条是为[[bhikkhu]]制定而比库尼同样遵守的（sādhāraṇa，[[sādhāraṇapaññatti]]），多少条只为比库尼制定（asādhāraṇa，[[asādhāraṇapaññatti]]）：
+[[kaṅkhāvitaraṇī]]在各部末尾说明其中多少条是为[[bhikkhu]]制定而比库尼同样遵守的（sādhāraṇa，[[sādhāraṇapaññatti]]），多少条只为比库尼制定（asādhāraṇa，[[asādhāraṇapaññatti]]）：
 
 - [[pārājika]]：“*Uddiṭṭhā kho ayyāyo aṭṭha pārājikā dhammāti bhikkhū ārabbha paññattā sādhāraṇā cattāro, ime cattāro*”（“尊尼们，已诵八条[[pārājika]]法”：为[[bhikkhu]]而制、共通的四条，以及这四条）。({{para|id=207-2185|style=reference}})即第 1–4 条共通，第 5–8 条非共通。
 - [[saṅghādisesa]]：“*bhikkhū ārabbha paññattā sādhāraṇā satta, asādhāraṇā dasāti evaṃ sattarasa*”（为[[bhikkhu]]而制、共通的七条，非共通的十条，合为十七条）。({{para|id=207-2241|style=reference}})共通的是第 7–9 条与第 14–17 条。
@@ -38,7 +38,7 @@ channels:
 
 下列名称的取法：
 
-- 非共通的[[sikkhāpada]]，取[[bhikkhunipātimokkha]]本文的逐条标题（207:543–1187）。律藏《比库尼分别》的标题只有序数（如“第一学处”），不作戒名用；《疑惑度脱》的标题与本文基本一致，只有个别拼写不同。
+- 非共通的[[sikkhāpada]]，取[[bhikkhunipātimokkha]]本文的逐条标题（207:543–1187）。律藏[[bhikkhunīvibhaṅga]]的标题只有序数（如“第一学处”），不作戒名用；[[kaṅkhāvitaraṇī]]的标题与本文基本一致，只有个别拼写不同。
 - 共通的[[sikkhāpada]]，用[[bhikkhupātimokkha]]目录中同一条戒的名称，以便同一条戒只对应一个条目；对应关系依两部本文的戒文逐条比对确定。
 - 品的划分与品名依[[bhikkhunipātimokkha]]本文。[[nissaggiyapācittiya]]的第一品与第三品本文都称 Pattavagga。
 - 五条非共通戒的名称与[[bhikkhupātimokkha]]中另一条戒同名，加“@比库尼”区分。

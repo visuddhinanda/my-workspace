@@ -1,15 +1,15 @@
 {{ai}}
-不犯（anāpatti）是律学“十七特征”的第七项，指虽有与学处相关的行为，却不构成罪的情形，如不知、无意、疯狂者、[[ādikammika]]等。《疑惑度脱》在每条学处中都列出该学处的不犯情形；到众学法时更明说：其余各项可以省略，唯独不犯与[[aṅga@十七特征]]在一切学处都必须说明。
+不犯（anāpatti）是律学“十七特征”的第七项，指虽有与学处相关的行为，却不构成罪的情形，如不知、无意、疯狂者、[[ādikammika]]等。[[kaṅkhāvitaraṇī]]在每条学处中都列出该学处的不犯情形；到众学法时更明说：其余各项可以省略，唯独不犯与[[aṅga@十七特征]]在一切学处都必须说明。
 
 {{toc}}
 
 ## 词源与定义
 
-anāpatti 由否定前缀 an- 加 āpatti（罪）构成，意为“不成罪”。《疑惑度脱》在解释论母时说：“*Anāpattīti ajānanādivasena anāpatti*”（不犯：依不知等而不成罪）。({{para|id=207-1324|style=reference}})《律抉择复注（Vinayavinicchaya-ṭīkā）》把它解释为未违越佛陀的命令：“*Anāpatti ajānanādivasena āṇāya anatikkamanaṃ*”（不犯：依不知等而未违越〔世尊的〕命令）。({{para|id=201-4143|style=reference}})
+anāpatti 由否定前缀 an- 加 āpatti（罪）构成，意为“不成罪”。[[kaṅkhāvitaraṇī]]在解释论母时说：“*Anāpattīti ajānanādivasena anāpatti*”（不犯：依不知等而不成罪）。({{para|id=207-1324|style=reference}})[[vinayavinicchaya-ṭīkā]]把它解释为未违越佛陀的命令：“*Anāpatti ajānanādivasena āṇāya anatikkamanaṃ*”（不犯：依不知等而未违越〔世尊的〕命令）。({{para|id=201-4143|style=reference}})
 
 ## 第一巴拉基咖的不犯
 
-《疑惑度脱》在第一[[pārājika]]中列出标准的不犯者：“*Ajānantassa asādiyantassa ummattakassa khittacittassa vedanāṭṭassa ādikammikānañca anāpatti*”（不知者、不乐意接受者、疯狂者、心被干扰者、为苦受所逼迫者，以及[[ādikammika]]，不犯）。({{para|id=207-1336|style=reference}})
+[[kaṅkhāvitaraṇī]]在第一[[pārājika]]中列出标准的不犯者：“*Ajānantassa asādiyantassa ummattakassa khittacittassa vedanāṭṭassa ādikammikānañca anāpatti*”（不知者、不乐意接受者、疯狂者、心被干扰者、为苦受所逼迫者，以及[[ādikammika]]，不犯）。({{para|id=207-1336|style=reference}})
 
 并逐一解释：
 
@@ -27,11 +27,11 @@ anāpatti 由否定前缀 an- 加 āpatti（罪）构成，意为“不成罪”
 
 ## 始作俑者
 
-不犯中的“[[ādikammika]]”指最初引发制戒的人。《疑惑度脱》说：“*Yo tasmiṃ tasmiṃ vatthusmiṃ ādibhūto, so ādikammiko*”（在各该事中最先〔犯〕的人，是[[ādikammika]]）。({{para|id=207-1336|style=reference}})《普端严》在第一[[pārājika]]中举出实例：“*Idha pana sudinnatthero ādikammiko, tassa anāpatti*”（此处苏迪纳长老是[[ādikammika]]，他不犯）；“*Avasesānaṃ makkaṭīsamaṇavajjiputtakādīnaṃ āpattiyevāti*”（其余的，如母猴事的沙门、跋耆子等，都犯）。({{para|id=138-1138|style=reference}})
+不犯中的“[[ādikammika]]”指最初引发制戒的人。[[kaṅkhāvitaraṇī]]说：“*Yo tasmiṃ tasmiṃ vatthusmiṃ ādibhūto, so ādikammiko*”（在各该事中最先〔犯〕的人，是[[ādikammika]]）。({{para|id=207-1336|style=reference}})[[samantapāsādikā]]在第一[[pārājika]]中举出实例：“*Idha pana sudinnatthero ādikammiko, tassa anāpatti*”（此处苏迪纳长老是[[ādikammika]]，他不犯）；“*Avasesānaṃ makkaṭīsamaṇavajjiputtakādīnaṃ āpattiyevāti*”（其余的，如母猴事的沙门、跋耆子等，都犯）。({{para|id=138-1138|style=reference}})
 
 ## 根本律中的不犯
 
-《附随》在《一法》中，把罪与不犯并列为应知的对象：“*Āpattikarā dhammā jānitabbā. Anāpattikarā dhammā jānitabbā. Āpatti jānitabbā. Anāpatti jānitabbā*”（应知使成罪之法，应知使不成罪之法，应知罪，应知不犯）。({{para|id=217-1936|style=reference}})第六要素“罪”与第七要素“不犯”成对出现，正对应这一组。
+[[parivārapāḷi]]在《一法》中，把罪与不犯并列为应知的对象：“*Āpattikarā dhammā jānitabbā. Anāpattikarā dhammā jānitabbā. Āpatti jānitabbā. Anāpatti jānitabbā*”（应知使成罪之法，应知使不成罪之法，应知罪，应知不犯）。({{para|id=217-1936|style=reference}})第六要素“罪”与第七要素“不犯”成对出现，正对应这一组。
 
 {{ref}}
 

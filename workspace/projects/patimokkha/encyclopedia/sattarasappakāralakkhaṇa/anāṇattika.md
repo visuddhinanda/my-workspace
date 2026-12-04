@@ -5,11 +5,11 @@
 
 ## 定义
 
-《疑惑度脱（Kaṅkhāvitaraṇī）》先说明“命令”的意思：“*āṇattī tiāṇāpanā vuccati*”（命令，是指使唤他人）。({{para|id=207-1324|style=reference}})在第一[[pārājika]]中，它给出非命令的定义：“*Āṇattiyā anāpajjanato anāṇattikaṃ*”（因为不由命令而犯，所以是非命令的）。({{para|id=207-1335|style=reference}})
+[[kaṅkhāvitaraṇī]]先说明“命令”的意思：“*āṇattī tiāṇāpanā vuccati*”（命令，是指使唤他人）。({{para|id=207-1324|style=reference}})在第一[[pārājika]]中，它给出非命令的定义：“*Āṇattiyā anāpajjanato anāṇattikaṃ*”（因为不由命令而犯，所以是非命令的）。({{para|id=207-1335|style=reference}})
 
 ## 命令者并非全然无罪
 
-非命令的，只是说命令者[[anāpatti@十七特征]]本学处的罪，并不等于完全无罪。《疑惑度脱》紧接着说：“*Bhikkhuṃ pana āṇāpento akappiyasamādānāpattito na muccati*”（但命令[[bhikkhu]]去做的人，不能免于劝受不净事之罪）。({{para|id=207-1335|style=reference}})
+非命令的，只是说命令者[[anāpatti@十七特征]]本学处的罪，并不等于完全无罪。[[kaṅkhāvitaraṇī]]紧接着说：“*Bhikkhuṃ pana āṇāpento akappiyasamādānāpattito na muccati*”（但命令[[bhikkhu]]去做的人，不能免于劝受不净事之罪）。({{para|id=207-1335|style=reference}})
 
 ## 戒条中的标注
 
@@ -17,7 +17,7 @@
 
 ## 自己求取与令人求取
 
-有些学处的条文本身就包含“令人去做”，却仍判为非命令的。向非亲里乞衣学处中，“乞求”一词兼含自己乞与令人乞，《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》解释：这里的令人乞求“*attano atthāyevāti daṭṭhabbaṃ. Evañca pana katvā ‘‘anāṇattikan’’ti idaṃ samatthitaṃ hoti*”（应理解为只是为了自己。这样，“非命令的”这一判定就成立了）。({{para|id=212-1287|style=reference}})也就是说，为自己而令人乞求，属于本学处自身的违犯，不是另以命令成罪。
+有些学处的条文本身就包含“令人去做”，却仍判为非命令的。向非亲里乞衣学处中，“乞求”一词兼含自己乞与令人乞，[[kaṅkhāvitaraṇī-abhinavaṭīkā]]解释：这里的令人乞求“*attano atthāyevāti daṭṭhabbaṃ. Evañca pana katvā ‘‘anāṇattikan’’ti idaṃ samatthitaṃ hoti*”（应理解为只是为了自己。这样，“非命令的”这一判定就成立了）。({{para|id=212-1287|style=reference}})也就是说，为自己而令人乞求，属于本学处自身的违犯，不是另以命令成罪。
 
 {{ref}}
 

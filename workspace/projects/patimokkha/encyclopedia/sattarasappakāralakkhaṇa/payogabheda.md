@@ -5,9 +5,9 @@
 
 ## 定义
 
-《疑惑度脱（Kaṅkhāvitaraṇī）》在第三[[pārājika]]列出各阶段的罪之后，把这种做法推及一切学处：“*Iminā nayena sabbattha payogabhedavasena āpattibhedo veditabbo*”（依此方法，一切处都应依加行区分来了知[[āpattibheda]]）。({{para|id=207-1362|style=reference}})
+[[kaṅkhāvitaraṇī]]在第三[[pārājika]]列出各阶段的罪之后，把这种做法推及一切学处：“*Iminā nayena sabbattha payogabhedavasena āpattibhedo veditabbo*”（依此方法，一切处都应依加行区分来了知[[āpattibheda]]）。({{para|id=207-1362|style=reference}})
 
-《普端严（Samantapāsādikā）》在空中小屋学处中也说：“*Abhinisīdanādīsu pubbe vuttanayeneva payogavasena āpattibhedo veditabbo*”（在坐上去等情形，也应按前面所说的方法，依加行来了知[[āpattibheda]]）。({{para|id=139-187|style=reference}})
+[[samantapāsādikā]]在空中小屋学处中也说：“*Abhinisīdanādīsu pubbe vuttanayeneva payogavasena āpattibhedo veditabbo*”（在坐上去等情形，也应按前面所说的方法，依加行来了知[[āpattibheda]]）。({{para|id=139-187|style=reference}})
 
 ## 按阶段区分
 
@@ -21,7 +21,7 @@
 
 ## 不另计的动作
 
-并非每个细小动作都算一次加行。《精髓义灯（Sāratthadīpanī-ṭīkā）》在泄精学处的注释中谈到注视女人私处的[[dukkaṭa]]，说睁眼闭眼不另计罪：“*ummīlananimīlanappayogavasaena āpattibhedo na kāretabboti attho. Anekakkhattumpi ummīletvā nimīletvā upanijjhāyantassa ekameva dukkaṭanti vuttaṃ hoti*”（意思是：不应依睁眼、闭眼的动作来区分罪。即使多次睁眼闭眼而注视，也只犯一个[[dukkaṭa]]）。({{para|id=205-1187|style=reference}})
+并非每个细小动作都算一次加行。[[sāratthadīpanī-ṭīkā]]在泄精学处的注释中谈到注视女人私处的[[dukkaṭa]]，说睁眼闭眼不另计罪：“*ummīlananimīlanappayogavasaena āpattibhedo na kāretabboti attho. Anekakkhattumpi ummīletvā nimīletvā upanijjhāyantassa ekameva dukkaṭanti vuttaṃ hoti*”（意思是：不应依睁眼、闭眼的动作来区分罪。即使多次睁眼闭眼而注视，也只犯一个[[dukkaṭa]]）。({{para|id=205-1187|style=reference}})
 
 {{ref}}
 

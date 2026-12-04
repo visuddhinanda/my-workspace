@@ -5,7 +5,7 @@
 
 ## 词源与定义
 
-此名由 paṭhamapārājika（第一巴拉基咖）与 samuṭṭhāna（等起）复合而成。《疑惑度脱（Kaṅkhāvitaraṇī）》定义：“*Tattha yā kāyacittato samuṭṭhāti, ayaṃ paṭhamapārājikasamuṭṭhānā nāma*”（其中由身与心生起的，名为第一巴拉基咖等起）。({{para|id=207-1329|style=reference}})
+此名由 paṭhamapārājika（第一巴拉基咖）与 samuṭṭhāna（等起）复合而成。[[kaṅkhāvitaraṇī]]定义：“*Tattha yā kāyacittato samuṭṭhāti, ayaṃ paṭhamapārājikasamuṭṭhānā nāma*”（其中由身与心生起的，名为第一巴拉基咖等起）。({{para|id=207-1329|style=reference}})
 
 ## 生起方式
 
@@ -13,9 +13,9 @@
 
 ## 所属学处
 
-《附随（Parivāra）》以偈颂列出属于此[[samuṭṭhāna@十七特征]]的学处，开头是：“*Methunaṃ sukkasaṃsaggo, aniyatā paṭhamikā*”（淫、泄精、身体接触、第一不定）({{para|id=217-1361|style=reference}})，包括五十三条众学：“*tepaññāsā ca sekhiyā*”（以及五十三条众学）。({{para|id=217-1364|style=reference}})总数与生起方式是：“*Chasattati ime sikkhā, kāyamānasikā katā*”（这七十六条学处，由身与意而作）({{para|id=217-1367|style=reference}})；“*Sabbe ekasamuṭṭhānā, paṭhamaṃ pārājikaṃ yathā*”（都是一[[samuṭṭhāna@十七特征]]，如同第一[[pārājika]]）。({{para|id=217-1368|style=reference}})
+[[parivārapāḷi]]以偈颂列出属于此[[samuṭṭhāna@十七特征]]的学处，开头是：“*Methunaṃ sukkasaṃsaggo, aniyatā paṭhamikā*”（淫、泄精、身体接触、第一不定）({{para|id=217-1361|style=reference}})，包括五十三条众学：“*tepaññāsā ca sekhiyā*”（以及五十三条众学）。({{para|id=217-1364|style=reference}})总数与生起方式是：“*Chasattati ime sikkhā, kāyamānasikā katā*”（这七十六条学处，由身与意而作）({{para|id=217-1367|style=reference}})；“*Sabbe ekasamuṭṭhānā, paṭhamaṃ pārājikaṃ yathā*”（都是一[[samuṭṭhāna@十七特征]]，如同第一[[pārājika]]）。({{para|id=217-1368|style=reference}})
 
-## 《疑惑度脱》中的套用
+## [[kaṅkhāvitaraṇī]]中的套用
 
 第一[[pārājika]]本身：“*Samuṭṭhānādito idaṃ sikkhāpadaṃ paṭhamapārājikasamuṭṭhānaṃ, kiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ, kāyakammaṃ*”（从[[samuṭṭhāna@十七特征]]等方面说，此学处是第一巴拉基咖等起、[[kiriya@十七特征]]、[[saññāvimokkha]]、[[sacittaka@十七特征]]、[[lokavajja]]、[[kāyakamma@十七特征]]）。({{para|id=207-1336|style=reference}})因为只由身门生起，业的一项只有[[kāyakamma@十七特征]]。
 

@@ -5,7 +5,7 @@
 
 ## 词源与定义
 
-tikadukkaṭa 由 tika（三）与 dukkaṭa（恶作）组成，构词与[[tikapācittiya]]相同，意为“三个[[dukkaṭa]]”。《律抉择复注（Vinayavinicchaya-ṭīkā）》在讥嫌学处中解释：“*Adhammakamme dhammakammasaññivematikaadhammakammasaññīnaṃ vasena tikadukkaṭaṃ*”（对非法的甘马，依作如法想、怀疑、作非法想三者，而有三想恶作）。({{para|id=201-1768|style=reference}})
+tikadukkaṭa 由 tika（三）与 dukkaṭa（恶作）组成，构词与[[tikapācittiya]]相同，意为“三个[[dukkaṭa]]”。[[vinayavinicchaya-ṭīkā]]在讥嫌学处中解释：“*Adhammakamme dhammakammasaññivematikaadhammakammasaññīnaṃ vasena tikadukkaṭaṃ*”（对非法的甘马，依作如法想、怀疑、作非法想三者，而有三想恶作）。({{para|id=201-1768|style=reference}})
 
 在遣离学处（uyyojana）的解释中又说：“*Tikadukkaṭan ti anupasampanne upasampannasaññivematikaanupasampannasaññīnaṃ vasena tikadukkaṭaṃ*”（三想恶作：对未[[upasampadā]]者，依作已[[upasampadā]]想、怀疑、作未[[upasampadā]]想三者而说）。({{para|id=201-2092|style=reference}})
 
@@ -15,7 +15,7 @@ tikadukkaṭa 由 tika（三）与 dukkaṭa（恶作）组成，构词与[[tika
 
 可见三想恶作与[[dvikadukkaṭa]]的分别在于第三种想：三想恶作连“如实之想”也犯[[dukkaṭa]]；[[dvikadukkaṭa]]则在如实之想时[[anāpatti@十七特征]]。
 
-## 《疑惑度脱》中的用例
+## [[kaṅkhāvitaraṇī]]中的用例
 
 - 异语学处：“*dhammakamme tikapācittiyaṃ , adhammakamme tikadukkaṭaṃ*”（对如法甘马，[[tikapācittiya]]；对非法甘马，三想恶作）。({{para|id=207-1645|style=reference}})
 - 讥嫌学处：“*tasmiṃ dhammakamme tikapācittiyaṃ , adhammakamme tikadukkaṭaṃ*”（在那如法的甘马上，[[tikapācittiya]]；非法的甘马上，三想恶作）。({{para|id=207-1649|style=reference}})

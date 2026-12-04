@@ -5,19 +5,19 @@
 
 ## 词源与定义
 
-此名由 padasodhamma（逐句法）与 samuṭṭhāna（等起）复合而成。《疑惑度脱（Kaṅkhāvitaraṇī）》定义：“*Yā dutiyapañcamehi samuṭṭhāti, ayaṃ padasodhammasamuṭṭhānā nāma*”（由第二与第五种生起的，名为句法等起）。({{para|id=207-1329|style=reference}})
+此名由 padasodhamma（逐句法）与 samuṭṭhāna（等起）复合而成。[[kaṅkhāvitaraṇī]]定义：“*Yā dutiyapañcamehi samuṭṭhāti, ayaṃ padasodhammasamuṭṭhānā nāma*”（由第二与第五种生起的，名为句法等起）。({{para|id=207-1329|style=reference}})
 
 ## 生起方式
 
 第二种[[samuṭṭhāna@十七特征]]是语，第五种是语心。({{para|id=207-1325|style=reference}})二[[samuṭṭhāna@十七特征]]的五种组合中，句法等起是“第二与第五”：“*Dvisamuṭṭhānā nāma paṭhamacatutthehi ca dutiyapañcamehi ca tatiyachaṭṭhehi ca catutthachaṭṭhehi ca pañcamachaṭṭhehi ca samuṭṭhānehi, samuṭṭhāti, na aññehi*”（二[[samuṭṭhāna@十七特征]]，是由第一与第四、第二与第五、第三与第六、第四与第六、或第五与第六种[[samuṭṭhāna@十七特征]]生起，不由其他）。({{para|id=207-1325|style=reference}})
 
-《附随（Parivāra）》的偈颂说：“*Vācācittena jāyanti, na tu kāyena jāyare*”（由语心生起，但不由身生起）({{para|id=217-1453|style=reference}})；“*Dvisamuṭṭhānikā sabbe, padasodhammasadisā*”（都是二[[samuṭṭhāna@十七特征]]，与句法相同）。({{para|id=217-1454|style=reference}})
+[[parivārapāḷi]]的偈颂说：“*Vācācittena jāyanti, na tu kāyena jāyare*”（由语心生起，但不由身生起）({{para|id=217-1453|style=reference}})；“*Dvisamuṭṭhānikā sabbe, padasodhammasadisā*”（都是二[[samuṭṭhāna@十七特征]]，与句法相同）。({{para|id=217-1454|style=reference}})
 
 ## 所属学处
 
-《附随》列出的学处以“*Padaññatra asammatā, tathā atthaṅgatena ca*”（句法、……未受差、日落……）开头({{para|id=217-1450|style=reference}})，只有七条：“*Satta sikkhāpadā ete, vācā na kāyacittato*”（这七条学处，由语，不由身心）。({{para|id=217-1452|style=reference}})
+[[parivārapāḷi]]列出的学处以“*Padaññatra asammatā, tathā atthaṅgatena ca*”（句法、……未受差、日落……）开头({{para|id=217-1450|style=reference}})，只有七条：“*Satta sikkhāpadā ete, vācā na kāyacittato*”（这七条学处，由语，不由身心）。({{para|id=217-1452|style=reference}})
 
-## 《疑惑度脱》中的套用
+## [[kaṅkhāvitaraṇī]]中的套用
 
 句法学处本身：“*Padasodhammasamuṭṭhānaṃ, kiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ, vacīkammaṃ, ticittaṃ, tivedananti*”（句法等起、[[kiriya@十七特征]]、[[nosaññāvimokkha]]、[[acittaka@十七特征]]、[[paṇṇattivajja]]、[[vacīkamma@十七特征]]、[[ticitta]]、[[tivedana]]）。({{para|id=207-1610|style=reference}})因为只由语门生起，业的一项只有[[vacīkamma@十七特征]]。
 

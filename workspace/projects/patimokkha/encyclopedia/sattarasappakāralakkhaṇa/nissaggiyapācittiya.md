@@ -5,9 +5,9 @@
 
 ## 词源与定义
 
-《普端严·附随注》解释名称：“*nissajjitvā desetabbato nissaggiyan ti vuccatīti attho*”（因为应当舍出之后再忏悔，所以叫尼萨耆〔应舍〕）。({{para|id=142-256|style=reference}})
+[[parivāra-aṭṭhakathā]]解释名称：“*nissajjitvā desetabbato nissaggiyan ti vuccatīti attho*”（因为应当舍出之后再忏悔，所以叫尼萨耆〔应舍〕）。({{para|id=142-256|style=reference}})
 
-《疑惑度脱》在第一条卡提那学处中作了两种解释。第一种以物为主：“*tañca cīvaraṃ nissaggiyaṃ hoti, pācittiyaṃ āpatti cassa hotīti attho*”（那件衣成为应舍之物，他也犯[[pācittiya]]罪）。({{para|id=207-1453|style=reference}})第二种以“舍”这一甘马为主：“*Atha vā nissajjanaṃ nissaggiyaṃ, pubbabhāge kattabbassa vinayakammassetaṃ nāmaṃ, nissaggiyamassa atthīti nissaggiyamicceva*”（或者，舍出叫尼萨耆，这是应在前面先作的戒律甘马的名称；它有这一舍出，所以就叫尼萨耆）；“*Taṃ atikkāmayato saha nissaggiyena nissaggiyavinayakammaṃ pācittiyaṃ hotīti ayamettha attho*”（超过期限的人，犯带有舍出——即舍出这一戒律甘马——的[[pācittiya]]，这是此处的意思）。({{para|id=207-1453|style=reference}})
+[[kaṅkhāvitaraṇī]]在第一条卡提那学处中作了两种解释。第一种以物为主：“*tañca cīvaraṃ nissaggiyaṃ hoti, pācittiyaṃ āpatti cassa hotīti attho*”（那件衣成为应舍之物，他也犯[[pācittiya]]罪）。({{para|id=207-1453|style=reference}})第二种以“舍”这一甘马为主：“*Atha vā nissajjanaṃ nissaggiyaṃ, pubbabhāge kattabbassa vinayakammassetaṃ nāmaṃ, nissaggiyamassa atthīti nissaggiyamicceva*”（或者，舍出叫尼萨耆，这是应在前面先作的戒律甘马的名称；它有这一舍出，所以就叫尼萨耆）；“*Taṃ atikkāmayato saha nissaggiyena nissaggiyavinayakammaṃ pācittiyaṃ hotīti ayamettha attho*”（超过期限的人，犯带有舍出——即舍出这一戒律甘马——的[[pācittiya]]，这是此处的意思）。({{para|id=207-1453|style=reference}})
 
 ## 舍出与忏悔的程序
 
@@ -25,7 +25,7 @@
 
 ## 条数
 
-《比库巴蒂摩卡（Bhikkhupātimokkha）》：“*Uddiṭṭhā kho āyasmanto tiṃsa nissaggiyā pācittiyā dhammā*”（诸尊者，三十尼萨耆巴吉帝亚法已诵出）。({{para|id=207-138|style=reference}})
+[[bhikkhupātimokkha]]：“*Uddiṭṭhā kho āyasmanto tiṃsa nissaggiyā pācittiyā dhammā*”（诸尊者，三十尼萨耆巴吉帝亚法已诵出）。({{para|id=207-138|style=reference}})
 
 [[bhikkhunī]]也是三十条，但组成不同：“*Uddiṭṭhā kho ayyāyo tiṃsa nissaggiyā pācittiyā dhammāti bhikkhū ārabbha paññattā sādhāraṇā aṭṭhārasa, asādhāraṇā dvādasāti evaṃ tiṃsa*”（“诸尊尼，三十尼萨耆巴吉帝亚法已诵出”：因[[bhikkhu]]而制定、〔与[[bhikkhunī]]〕共通的十八条，不共的十二条，合为三十条）。({{para|id=207-2299|style=reference}})
 

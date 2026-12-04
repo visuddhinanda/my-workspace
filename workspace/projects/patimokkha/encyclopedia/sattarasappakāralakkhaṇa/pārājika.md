@@ -5,29 +5,29 @@
 
 ## 词源与定义
 
-pārājika 由 parājita（被击败）而来。《疑惑度脱》在《第一巴拉基咖释》中解释学处中的“成为巴拉基咖”：“*Pārājiko hotīti parājito hoti, parājayaṃ āpanno*”（“成为巴拉基咖”，即是被击败，陷于败北）。({{para|id=207-1316|style=reference}})
+pārājika 由 parājita（被击败）而来。[[kaṅkhāvitaraṇī]]在《第一巴拉基咖释》中解释学处中的“成为巴拉基咖”：“*Pārājiko hotīti parājito hoti, parājayaṃ āpanno*”（“成为巴拉基咖”，即是被击败，陷于败北）。({{para|id=207-1316|style=reference}})
 
-《普端严·附随注》在解释七罪聚名称时说：“*taṃ āpajjanto puggalo yasmā parājito parājayamāpanno saddhammā cuto paraddho bhaṭṭho niraṅkato ca hoti, anihate tasmiṃ puggale puna uposathappavāraṇādibhedo saṃvāso natthi*”（犯此罪的人，因为被击败、陷于败北，从正法中坠落、退堕、失落、被逐出，在此人〔未被驱出之前〕，不再有[[uposatha]]、自恣等共住）。({{para|id=142-252|style=reference}})并总结：“*yasmā parājito hoti tena, tasmā etaṃ pārājikanti vuccati*”（因为以此而被击败，所以称为巴拉基咖）。({{para|id=142-252|style=reference}})
+[[parivāra-aṭṭhakathā]]在解释七罪聚名称时说：“*taṃ āpajjanto puggalo yasmā parājito parājayamāpanno saddhammā cuto paraddho bhaṭṭho niraṅkato ca hoti, anihate tasmiṃ puggale puna uposathappavāraṇādibhedo saṃvāso natthi*”（犯此罪的人，因为被击败、陷于败北，从正法中坠落、退堕、失落、被逐出，在此人〔未被驱出之前〕，不再有[[uposatha]]、自恣等共住）。({{para|id=142-252|style=reference}})并总结：“*yasmā parājito hoti tena, tasmā etaṃ pārājikanti vuccati*”（因为以此而被击败，所以称为巴拉基咖）。({{para|id=142-252|style=reference}})
 
 同一处还指出，“巴拉基咖”一词可指人、罪、学处等，七罪聚中的巴拉基咖是其中的“罪巴拉基咖”（āpattipārājika）：“*yadidaṃ puggalāpattisikkhāpadapārājikesu āpattipārājikaṃ nāma vuttaṃ*”（在人、罪、学处〔等〕诸巴拉基咖中，所说的罪巴拉基咖）。({{para|id=142-252|style=reference}})
 
 ## 根本律的譬喻
 
-根本律《经分别（Suttavibhaṅga）》以断头为喻：“*Pārājiko hotīti seyyathāpi nāma puriso sīsacchinno abhabbo tena sarīrabandhanena jīvituṃ, evameva bhikkhu methunaṃ dhammaṃ paṭisevitvā assamaṇo hoti asakyaputtiyo*”（“成为巴拉基咖”：譬如人被斩首，不可能再以那身体存活；同样，[[bhikkhu]]行淫法后，就不是沙门，不是释迦子）。({{para|id=213-93|style=reference}})
+根本律[[suttavibhaṅga]]以断头为喻：“*Pārājiko hotīti seyyathāpi nāma puriso sīsacchinno abhabbo tena sarīrabandhanena jīvituṃ, evameva bhikkhu methunaṃ dhammaṃ paṭisevitvā assamaṇo hoti asakyaputtiyo*”（“成为巴拉基咖”：譬如人被斩首，不可能再以那身体存活；同样，[[bhikkhu]]行淫法后，就不是沙门，不是释迦子）。({{para|id=213-93|style=reference}})
 
-《比库尼分别（Bhikkhunīvibhaṅga）》对[[bhikkhunī]]的巴拉基咖用同一譬喻：“*Pārājikā hotīti seyyathāpi nāma puriso sīsacchinno abhabbo tena sarīrabandhanena jīvituṃ, evameva bhikkhunī avassutā avassutassa purisapuggalassa adhakkhakaṃ ubbhajāṇumaṇḍalaṃ āmasanaṃ vā parāmasanaṃ vā gahaṇaṃ vā chupanaṃ vā paṭipīḷanaṃ vā sādiyantī assamaṇī hoti asakyadhītā*”（同样，有染心的[[bhikkhunī]]，乐受有染心男子在锁骨以下、膝盖以上的触摸、抚摩、握持、接触或按压，就不是沙门尼，不是释迦女）。({{para|id=214-2184|style=reference}})
+[[bhikkhunīvibhaṅga]]对[[bhikkhunī]]的巴拉基咖用同一譬喻：“*Pārājikā hotīti seyyathāpi nāma puriso sīsacchinno abhabbo tena sarīrabandhanena jīvituṃ, evameva bhikkhunī avassutā avassutassa purisapuggalassa adhakkhakaṃ ubbhajāṇumaṇḍalaṃ āmasanaṃ vā parāmasanaṃ vā gahaṇaṃ vā chupanaṃ vā paṭipīḷanaṃ vā sādiyantī assamaṇī hoti asakyadhītā*”（同样，有染心的[[bhikkhunī]]，乐受有染心男子在锁骨以下、膝盖以上的触摸、抚摩、握持、接触或按压，就不是沙门尼，不是释迦女）。({{para|id=214-2184|style=reference}})
 
 ## 后果：不共住
 
-学处在“成为巴拉基咖”之后接着说“不共住”（asaṃvāsa）。《疑惑度脱》解释：“*Asaṃvāsoti pakatattā bhikkhū saha vasanti etthāti ekakammādikova tividhopi vidhi saṃvāso nāma, so tena saddhiṃ natthīti asaṃvāso*”（“不共住”：本性清净的[[bhikkhu]]们于此共同生活，所以同一甘马等三种方式叫共住；与此人没有共住，所以叫不共住）。({{para|id=207-1316|style=reference}})其结果是：“*Saṅghakammesu hi esa gaṇapūrakopi na hoti*”（在[[saṅgha]]甘马中，此人连补足人数的资格也没有）。({{para|id=207-1316|style=reference}})
+学处在“成为巴拉基咖”之后接着说“不共住”（asaṃvāsa）。[[kaṅkhāvitaraṇī]]解释：“*Asaṃvāsoti pakatattā bhikkhū saha vasanti etthāti ekakammādikova tividhopi vidhi saṃvāso nāma, so tena saddhiṃ natthīti asaṃvāso*”（“不共住”：本性清净的[[bhikkhu]]们于此共同生活，所以同一甘马等三种方式叫共住；与此人没有共住，所以叫不共住）。({{para|id=207-1316|style=reference}})其结果是：“*Saṅghakammesu hi esa gaṇapūrakopi na hoti*”（在[[saṅgha]]甘马中，此人连补足人数的资格也没有）。({{para|id=207-1316|style=reference}})
 
 结尾的套语“如前，如后”也是同一意思：“*Yathā pure, tathā pacchāti yathā pubbe gihikāle anupasampannakāle ca, pacchā pārājikaṃ āpannopi tatheva asaṃvāso hoti, natthi tassa bhikkhūhi saddhiṃ uposathādibhedo saṃvāsoti*”（“如前，如后”：如同从前在家时、未[[upasampadā]]时那样，后来犯了巴拉基咖，也同样是不共住，他与[[bhikkhu]]们没有[[uposatha]]等共住）。({{para|id=207-1368|style=reference}})
 
 ## 条数
 
-《比库巴蒂摩卡（Bhikkhupātimokkha）》诵出四条：“*Uddiṭṭhā kho āyasmanto cattāro pārājikā dhammā*”（诸尊者，四巴拉基咖法已诵出）。({{para|id=207-30|style=reference}})
+[[bhikkhupātimokkha]]诵出四条：“*Uddiṭṭhā kho āyasmanto cattāro pārājikā dhammā*”（诸尊者，四巴拉基咖法已诵出）。({{para|id=207-30|style=reference}})
 
-《疑惑度脱》指出，若把各处合起来，共有二十四种：“*Samodhānetvā pana sabbāneva catuvīsati pārājikāni veditabbāni*”（合起来，应知共有二十四种巴拉基咖）。({{para|id=207-1368|style=reference}})其构成是：“*Pāḷiyaṃ āgatāni tāva bhikkhūnaṃ cattāri bhikkhunīnaṃ asādhāraṇāni cattārīti aṭṭha, tāni ekādasannaṃ paṇḍakādīnaṃ abhabbabhāvasaṅkhātehi ekādasahi pārājikehi saddhiṃ ekūnavīsati, gihibhāvaṃ patthayamānāya bhikkhuniyā vibbhantabhāvapārājikena saddhiṃ vīsati*”（圣典所载：[[bhikkhu]]四条、[[bhikkhunī]]不共的四条，共八条；加上般达咖等十一种人“不能〔[[upasampadā]]〕”的十一种巴拉基咖，为十九；加上希求在家身份的[[bhikkhunī]]还俗的巴拉基咖，为二十）。({{para|id=207-1368|style=reference}})另有四种“随顺巴拉基咖”：“*aparānipi lambī, mudupiṭṭhiko, parassa aṅgajātaṃ mukhena gaṇhāti, parassa aṅgajāte abhinisīdatīti imesaṃ catunnaṃ vasena ‘‘cattāri anulomapārājikānī’’ti vadanti*”（另有长根者、软背者、以口含他人生殖器、坐于他人生殖器上，依这四种而说“四随顺巴拉基咖”）。({{para|id=207-1368|style=reference}})
+[[kaṅkhāvitaraṇī]]指出，若把各处合起来，共有二十四种：“*Samodhānetvā pana sabbāneva catuvīsati pārājikāni veditabbāni*”（合起来，应知共有二十四种巴拉基咖）。({{para|id=207-1368|style=reference}})其构成是：“*Pāḷiyaṃ āgatāni tāva bhikkhūnaṃ cattāri bhikkhunīnaṃ asādhāraṇāni cattārīti aṭṭha, tāni ekādasannaṃ paṇḍakādīnaṃ abhabbabhāvasaṅkhātehi ekādasahi pārājikehi saddhiṃ ekūnavīsati, gihibhāvaṃ patthayamānāya bhikkhuniyā vibbhantabhāvapārājikena saddhiṃ vīsati*”（圣典所载：[[bhikkhu]]四条、[[bhikkhunī]]不共的四条，共八条；加上般达咖等十一种人“不能〔[[upasampadā]]〕”的十一种巴拉基咖，为十九；加上希求在家身份的[[bhikkhunī]]还俗的巴拉基咖，为二十）。({{para|id=207-1368|style=reference}})另有四种“随顺巴拉基咖”：“*aparānipi lambī, mudupiṭṭhiko, parassa aṅgajātaṃ mukhena gaṇhāti, parassa aṅgajāte abhinisīdatīti imesaṃ catunnaṃ vasena ‘‘cattāri anulomapārājikānī’’ti vadanti*”（另有长根者、软背者、以口含他人生殖器、坐于他人生殖器上，依这四种而说“四随顺巴拉基咖”）。({{para|id=207-1368|style=reference}})
 
 ## 在罪的区分中的位置
 

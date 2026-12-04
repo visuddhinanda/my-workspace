@@ -5,9 +5,9 @@
 
 ## 词源与定义
 
-《普端严（Samantapāsādikā）》说：“*Seyyasakoti tassa bhikkhuno nāmaṃ*”（赛亚萨格：是那位[[bhikkhu]]的名字）。({{para|id=138-2033|style=reference}})
+[[samantapāsādikā]]说：“*Seyyasakoti tassa bhikkhuno nāmaṃ*”（赛亚萨格：是那位[[bhikkhu]]的名字）。({{para|id=138-2033|style=reference}})
 
-作为[[puggala@十七特征]]，《疑惑度脱（Kaṅkhāvitaraṇī）》说：“*Sāvatthiyaṃ seyyasakaṃ ārabbha upakkamitvā asucimocanavatthusmiṃ paññattaṃ*”（在[[sāvatthi]]，针对赛亚萨格，于作努力出不净一事中制定）。({{para|id=207-1375|style=reference}})《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》列举[[bhikkhu]][[sikkhāpada]]的始作者，也有他：“*Seyyasako udāyi cā-ḷavakā channamettiyā*”（赛亚萨格、[[udāyi]]、阿拉威〔[[bhikkhu]]〕、阐那、慈地〔[[bhikkhu]]〕）。({{para|id=212-901|style=reference}})
+作为[[puggala@十七特征]]，[[kaṅkhāvitaraṇī]]说：“*Sāvatthiyaṃ seyyasakaṃ ārabbha upakkamitvā asucimocanavatthusmiṃ paññattaṃ*”（在[[sāvatthi]]，针对赛亚萨格，于作努力出不净一事中制定）。({{para|id=207-1375|style=reference}})[[kaṅkhāvitaraṇī-abhinavaṭīkā]]列举[[bhikkhu]][[sikkhāpada]]的始作者，也有他：“*Seyyasako udāyi cā-ḷavakā channamettiyā*”（赛亚萨格、[[udāyi]]、阿拉威〔[[bhikkhu]]〕、阐那、慈地〔[[bhikkhu]]〕）。({{para|id=212-901|style=reference}})
 
 ## 律藏中的事迹
 
@@ -15,7 +15,7 @@
 
 [[bhagavant]]住在[[sāvatthi]]祇树给孤独园时，“*āyasmā seyyasako anabhirato brahmacariyaṃ carati. So tena kiso hoti lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto*”（赛亚萨格尊者不乐于修梵行，因此消瘦、憔悴、难看、面色发黄、青筋暴露）。[[udāyi]]见了，教他吃饱、睡足、洗好，“*yadā te anabhirati uppajjati rāgo cittaṃ anuddhaṃseti tadā hatthena upakkamitvā asuciṃ mocehī*”（当你生起不乐、贪欲侵扰心时，就用手作努力出不净），并说“*Ahampi evaṃ karomī*”（我也这样做）。({{para|id=213-802|style=reference}})
 
-《普端严》解释，“不乐”不是想还俗：“*Anabhiratoti vikkhittacitto kāmarāgapariḷāhena pariḍayhamāno na pana gihibhāvaṃ patthayamāno*”（不乐：心散乱，被欲贪的热恼烧灼，而不是希求在家的身份）({{para|id=138-2033|style=reference}})；又说这位[[udāyi]]就是他的[[upajjhāya]]拉卢达夷，“*Iti taṃ upajjhāyo anusāsi yathā taṃ bālo bālaṃ mago magaṃ*”（[[upajjhāya]]就这样教他，正如愚人教愚人、蠢鹿教蠢鹿）。({{para|id=138-2034|style=reference}})《法句义注（Dhammapada-aṭṭhakathā）》也说：“*So hi lāḷudāyittherassa saddhivihāriko*”（他是拉卢达夷长老的[[saddhivihārika]]）。({{para|id=122-2077|style=reference}})
+[[samantapāsādikā]]解释，“不乐”不是想还俗：“*Anabhiratoti vikkhittacitto kāmarāgapariḷāhena pariḍayhamāno na pana gihibhāvaṃ patthayamāno*”（不乐：心散乱，被欲贪的热恼烧灼，而不是希求在家的身份）({{para|id=138-2033|style=reference}})；又说这位[[udāyi]]就是他的[[upajjhāya]]拉卢达夷，“*Iti taṃ upajjhāyo anusāsi yathā taṃ bālo bālaṃ mago magaṃ*”（[[upajjhāya]]就这样教他，正如愚人教愚人、蠢鹿教蠢鹿）。({{para|id=138-2034|style=reference}})《法句义注（Dhammapada-aṭṭhakathā）》也说：“*So hi lāḷudāyittherassa saddhivihāriko*”（他是拉卢达夷长老的[[saddhivihārika]]）。({{para|id=122-2077|style=reference}})
 
 ### 被呵责与制戒
 
@@ -23,21 +23,21 @@
 
 ### 受[[niyassakamma]]
 
-律藏《小品》甘马篇记载，后来他“*bālo hoti abyatto āpattibahulo anapadāno; gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi*”（愚钝、不精通、多犯[[āpatti]]、没有节制，与在家人不当地交往而住），[[bhikkhu]]们为他忙于给[[parivāsa]]、作[[mūlāyapaṭikassana]]、给[[mānatta]]、作[[abbhāna]]。({{para|id=216-74|style=reference}})[[bhagavant]]呵责后，令[[saṅgha]]对他作[[niyassakamma]]：“*tena hi, bhikkhave, saṅgho seyyasakassa bhikkhuno niyassakammaṃ karotu – nissāya te vatthabbanti*”（那么，诸[[bhikkhu]]，[[saṅgha]]要对赛亚萨格[[bhikkhu]]作[[niyassakamma]]：“你应当[[nissaya@律学]]而住”）。({{para|id=216-75|style=reference}})先由有能力的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]({{para|id=216-76|style=reference}})，最后宣告：“*Kataṃ saṅghena seyyasakassa bhikkhuno niyassakammaṃ – nissāya te vatthabbanti*”（[[saṅgha]]已对赛亚萨格[[bhikkhu]]作了[[niyassakamma]]：“你应当[[nissaya@律学]]而住”）。({{para|id=216-79|style=reference}})
+律藏[[cūḷavaggapāḷi]]甘马篇记载，后来他“*bālo hoti abyatto āpattibahulo anapadāno; gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi*”（愚钝、不精通、多犯[[āpatti]]、没有节制，与在家人不当地交往而住），[[bhikkhu]]们为他忙于给[[parivāsa]]、作[[mūlāyapaṭikassana]]、给[[mānatta]]、作[[abbhāna]]。({{para|id=216-74|style=reference}})[[bhagavant]]呵责后，令[[saṅgha]]对他作[[niyassakamma]]：“*tena hi, bhikkhave, saṅgho seyyasakassa bhikkhuno niyassakammaṃ karotu – nissāya te vatthabbanti*”（那么，诸[[bhikkhu]]，[[saṅgha]]要对赛亚萨格[[bhikkhu]]作[[niyassakamma]]：“你应当[[nissaya@律学]]而住”）。({{para|id=216-75|style=reference}})先由有能力的[[bhikkhu]]向[[saṅgha]]提出[[ñatti]]({{para|id=216-76|style=reference}})，最后宣告：“*Kataṃ saṅghena seyyasakassa bhikkhuno niyassakammaṃ – nissāya te vatthabbanti*”（[[saṅgha]]已对赛亚萨格[[bhikkhu]]作了[[niyassakamma]]：“你应当[[nissaya@律学]]而住”）。({{para|id=216-79|style=reference}})
 
 受罚后他亲近善友、请教问难，“*bahussuto hoti, āgatāgamo dhammadharo vinayadharo mātikādharo paṇḍito viyatto medhāvī lajjī kukkuccako sikkhākāmo*”（成为多闻、通达传承、持法、持律、持论母、有智、精通、聪慧、[[lajjī]]、有顾虑、乐于学习的人），正确行事，于是[[bhagavant]]令[[saṅgha]]为他解除[[niyassakamma]]。({{para|id=216-119|style=reference}})解除时由他本人向[[saṅgha]]三次请求。({{para|id=216-131|style=reference}})
 
 ## 在十七特征中的地位
 
-《附随（Parivāra）》：“*Kaṃ ārabbhāti? Āyasmantaṃ seyyasakaṃ ārabbha. Kismiṃ vatthusminti? Āyasmā seyyasako hatthena upakkamitvā asuciṃ mocesi, tasmiṃ vatthusmiṃ*”（针对谁？针对赛亚萨格尊者。于何事？赛亚萨格尊者用手作努力出不净，于此事）。({{para|id=217-52|style=reference}})
+[[parivārapāḷi]]：“*Kaṃ ārabbhāti? Āyasmantaṃ seyyasakaṃ ārabbha. Kismiṃ vatthusminti? Āyasmā seyyasako hatthena upakkamitvā asuciṃ mocesi, tasmiṃ vatthusmiṃ*”（针对谁？针对赛亚萨格尊者。于何事？赛亚萨格尊者用手作努力出不净，于此事）。({{para|id=217-52|style=reference}})
 
-律藏本戒的[[anāpatti@十七特征]]句以“*ādikammikassāti*”（[[ādikammika]]）作结。({{para|id=213-973|style=reference}})《普端严》说：“*Idha seyyasako ādikammiko, tassa anāpatti ādikammikassāti*”（此处赛亚萨格是[[ādikammika]]，他[[anāpatti@十七特征]]，即“[[ādikammika]][[anāpatti@十七特征]]”）。({{para|id=138-2082|style=reference}})
+律藏本戒的[[anāpatti@十七特征]]句以“*ādikammikassāti*”（[[ādikammika]]）作结。({{para|id=213-973|style=reference}})[[samantapāsādikā]]说：“*Idha seyyasako ādikammiko, tassa anāpatti ādikammikassāti*”（此处赛亚萨格是[[ādikammika]]，他[[anāpatti@十七特征]]，即“[[ādikammika]][[anāpatti@十七特征]]”）。({{para|id=138-2082|style=reference}})
 
 ## 相关学处
 
 ### [[sukkavissaṭṭhisikkhāpada]]
 
-本戒因他而制，最初的戒文见上；《附随》说：“*Ekā paññatti, ekā anupaññatti*”（一次制定，一次[[anupaññatti]]），那次[[anupaññatti]]就是“除梦中外”。({{para|id=217-52|style=reference}})
+本戒因他而制，最初的戒文见上；[[parivārapāḷi]]说：“*Ekā paññatti, ekā anupaññatti*”（一次制定，一次[[anupaññatti]]），那次[[anupaññatti]]就是“除梦中外”。({{para|id=217-52|style=reference}})
 
 ### [[niyassakamma]]
 

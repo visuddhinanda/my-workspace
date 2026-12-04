@@ -5,29 +5,29 @@
 
 ## 词源与定义
 
-根本律《经分别（Suttavibhaṅga）》定义：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo*”（“僧始终”：唯有[[saṅgha]]为这一罪给予[[parivāsa]]、退回原本、给予[[mānatta]]、出罪；不是几位[[bhikkhu]]，也不是一个人）。({{para|id=213-813|style=reference}})
+根本律[[suttavibhaṅga]]定义：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo*”（“僧始终”：唯有[[saṅgha]]为这一罪给予[[parivāsa]]、退回原本、给予[[mānatta]]、出罪；不是几位[[bhikkhu]]，也不是一个人）。({{para|id=213-813|style=reference}})
 
-《疑惑度脱》先说明它是罪聚的名称：“*Saṅghādisesoti yā aññatra supinantā sañcetanikā sukkavissaṭṭhi, ayaṃ saṅghādiseso nāma āpattinikāyoti attho*”（“僧始终”：除梦中以外故意泄精，这叫僧始终罪聚）。({{para|id=207-1374|style=reference}})再解释字义：“*Vacanattho panettha saṅgho ādimhi ceva sese ca icchitabbo assāti saṅghādiseso*”（字义是：在开始和其余〔阶段〕都需要[[saṅgha]]，所以叫僧始终）。({{para|id=207-1374|style=reference}})具体是：“*imaṃ āpattiṃ āpajjitvā vuṭṭhātukāmassa yaṃ taṃ āpattivuṭṭhānaṃ, tassa ādimhi ceva parivāsadānatthāya, ādito sese majjhe mānattadānatthāya mūlāya paṭikassanena vā saha mānattadānatthāya, avasāne abbhānatthāya ca saṅgho icchitabbo, na hettha ekampi kammaṃ vinā saṅghena sakkā kātuṃ*”（犯此罪而想出罪的人，其出罪在开始时为给予[[parivāsa]]，在开始之后其余的中段为给予[[mānatta]]或连同退回原本给予[[mānatta]]，在最后为出罪，都需要[[saṅgha]]；这里没有一个甘马可以离开[[saṅgha]]来作）。({{para|id=207-1374|style=reference}})《普端严·附随注》的解释与此全同。({{para|id=142-253|style=reference}})
+[[kaṅkhāvitaraṇī]]先说明它是罪聚的名称：“*Saṅghādisesoti yā aññatra supinantā sañcetanikā sukkavissaṭṭhi, ayaṃ saṅghādiseso nāma āpattinikāyoti attho*”（“僧始终”：除梦中以外故意泄精，这叫僧始终罪聚）。({{para|id=207-1374|style=reference}})再解释字义：“*Vacanattho panettha saṅgho ādimhi ceva sese ca icchitabbo assāti saṅghādiseso*”（字义是：在开始和其余〔阶段〕都需要[[saṅgha]]，所以叫僧始终）。({{para|id=207-1374|style=reference}})具体是：“*imaṃ āpattiṃ āpajjitvā vuṭṭhātukāmassa yaṃ taṃ āpattivuṭṭhānaṃ, tassa ādimhi ceva parivāsadānatthāya, ādito sese majjhe mānattadānatthāya mūlāya paṭikassanena vā saha mānattadānatthāya, avasāne abbhānatthāya ca saṅgho icchitabbo, na hettha ekampi kammaṃ vinā saṅghena sakkā kātuṃ*”（犯此罪而想出罪的人，其出罪在开始时为给予[[parivāsa]]，在开始之后其余的中段为给予[[mānatta]]或连同退回原本给予[[mānatta]]，在最后为出罪，都需要[[saṅgha]]；这里没有一个甘马可以离开[[saṅgha]]来作）。({{para|id=207-1374|style=reference}})[[parivāra-aṭṭhakathā]]的解释与此全同。({{para|id=142-253|style=reference}})
 
 ## 条数与两类
 
-《比库巴蒂摩卡（Bhikkhupātimokkha）》说：“*Uddiṭṭhā kho āyasmanto terasa saṅghādisesā dhammā nava paṭhamāpattikā, cattāro yāvatatiyakā*”（诸尊者，十三僧始终法已诵出，九条是初犯即成，四条是至第三次〔劝谏〕而成）。({{para|id=207-61|style=reference}})
+[[bhikkhupātimokkha]]说：“*Uddiṭṭhā kho āyasmanto terasa saṅghādisesā dhammā nava paṭhamāpattikā, cattāro yāvatatiyakā*”（诸尊者，十三僧始终法已诵出，九条是初犯即成，四条是至第三次〔劝谏〕而成）。({{para|id=207-61|style=reference}})
 
-《疑惑度脱》解释这两类：“*paṭhamaṃ āpatti etesanti paṭhamāpattikā, paṭhamaṃ vītikkamanakkhaṇeyeva āpajjitabbāti attho*”（这些〔学处〕的罪在最初，所以叫初犯即成，意思是在最初违越的刹那就犯）；“*evaṃ yāvatatiye samanubhāsanakamme hontīti yāvatatiyakāti veditabbā*”（在第三次劝谏甘马时才成立，所以应知叫至第三次）。({{para|id=207-1427|style=reference}})
+[[kaṅkhāvitaraṇī]]解释这两类：“*paṭhamaṃ āpatti etesanti paṭhamāpattikā, paṭhamaṃ vītikkamanakkhaṇeyeva āpajjitabbāti attho*”（这些〔学处〕的罪在最初，所以叫初犯即成，意思是在最初违越的刹那就犯）；“*evaṃ yāvatatiye samanubhāsanakamme hontīti yāvatatiyakāti veditabbā*”（在第三次劝谏甘马时才成立，所以应知叫至第三次）。({{para|id=207-1427|style=reference}})
 
 [[bhikkhunī]]有十七条：“*Uddiṭṭhā kho ayyāyo sattarasa saṅghādisesā dhammāti bhikkhū ārabbha paññattā sādhāraṇā satta, asādhāraṇā dasāti evaṃ sattarasa*”（“诸尊尼，十七僧始终法已诵出”：因[[bhikkhu]]而制定、〔与[[bhikkhunī]]〕共通的七条，不共的十条，合为十七条）。({{para|id=207-2241|style=reference}})
 
 ## 出罪的程序
 
-《比库巴蒂摩卡》规定了出罪的三个步骤：“*Yesaṃ bhikkhu aññataraṃ vā aññataraṃ vā āpajjitvā yāvatīhaṃ jānaṃ paṭicchādeti, tāvatīhaṃ tena bhikkhunā akāmā parivatthabbaṃ*”（[[bhikkhu]]犯了其中任何一条，知而覆藏多少天，就必须不情愿地行[[parivāsa]]多少天）；“*Parivutthaparivāsena bhikkhunā uttari chārattaṃ bhikkhumānattāya paṭipajjitabbaṃ, ciṇṇamānatto bhikkhu yattha siyā vīsatigaṇo bhikkhusaṅgho, tattha so bhikkhu abbhetabbo*”（行完[[parivāsa]]的[[bhikkhu]]，还要再行六夜[[bhikkhu]][[mānatta]]；行完[[mānatta]]的[[bhikkhu]]，在有二十人[[bhikkhu]][[saṅgha]]的地方，应为他出罪）。({{para|id=207-61|style=reference}})
+[[bhikkhupātimokkha]]规定了出罪的三个步骤：“*Yesaṃ bhikkhu aññataraṃ vā aññataraṃ vā āpajjitvā yāvatīhaṃ jānaṃ paṭicchādeti, tāvatīhaṃ tena bhikkhunā akāmā parivatthabbaṃ*”（[[bhikkhu]]犯了其中任何一条，知而覆藏多少天，就必须不情愿地行[[parivāsa]]多少天）；“*Parivutthaparivāsena bhikkhunā uttari chārattaṃ bhikkhumānattāya paṭipajjitabbaṃ, ciṇṇamānatto bhikkhu yattha siyā vīsatigaṇo bhikkhusaṅgho, tattha so bhikkhu abbhetabbo*”（行完[[parivāsa]]的[[bhikkhu]]，还要再行六夜[[bhikkhu]][[mānatta]]；行完[[mānatta]]的[[bhikkhu]]，在有二十人[[bhikkhu]][[saṅgha]]的地方，应为他出罪）。({{para|id=207-61|style=reference}})
 
-**覆藏与别住。**《疑惑度脱》说明何时算覆藏：“*āpattisaññīyeva hutvā ‘‘na dāni naṃ kassaci ārocessāmī’’ti evaṃ chādetukāmova dhuraṃ nikkhipitvā aruṇaṃ uṭṭhāpeti, channā hoti āpatti*”（知道是罪，心想“现在不告诉任何人”，有意隐瞒而放弃责任，到明相出现，罪就成了覆藏）。({{para|id=207-1427|style=reference}})别住有三种：“*Tattha paṭicchannaparivāso suddhantaparivāso samodhānaparivāso cāti tividho parivāso*”（[[parivāsa]]有三种：覆藏[[parivāsa]]、清净边际[[parivāsa]]、合并[[parivāsa]]）。({{para|id=207-1428|style=reference}})
+**覆藏与别住。**[[kaṅkhāvitaraṇī]]说明何时算覆藏：“*āpattisaññīyeva hutvā ‘‘na dāni naṃ kassaci ārocessāmī’’ti evaṃ chādetukāmova dhuraṃ nikkhipitvā aruṇaṃ uṭṭhāpeti, channā hoti āpatti*”（知道是罪，心想“现在不告诉任何人”，有意隐瞒而放弃责任，到明相出现，罪就成了覆藏）。({{para|id=207-1427|style=reference}})别住有三种：“*Tattha paṭicchannaparivāso suddhantaparivāso samodhānaparivāso cāti tividho parivāso*”（[[parivāsa]]有三种：覆藏[[parivāsa]]、清净边际[[parivāsa]]、合并[[parivāsa]]）。({{para|id=207-1428|style=reference}})
 
 **马那达。**“*Uttari chārattan ti parivāsato uttari cha rattiyo*”（“再六夜”，是别住之后再六夜）。({{para|id=207-1432|style=reference}})马那达分两种：“*Tattha yassa appaṭicchannāpatti hoti, tassa parivāsaṃ adatvā mānattameva dātabbaṃ, idaṃ appaṭicchannamānattaṃ*”（罪未覆藏的，不给别住，只给马那达，这是未覆藏马那达）；“*Yassa paṭicchannā hoti, tassa parivāsapariyosāne dātabbaṃ mānattaṃ paṭicchannamānattan ti vuccati*”（罪已覆藏的，在[[parivāsa]]结束时给的[[mānatta]]，叫覆藏[[mānatta]]）。({{para|id=207-1432|style=reference}})
 
 **出罪。**“*Yattha siyā vīsatigaṇoti ettha vīsatisaṅgho gaṇo assāti vīsatigaṇo*”（“有二十人众之处”：其众是二十人的僧团，叫二十人众）。({{para|id=207-1432|style=reference}})人数不足而出罪的，不算出罪，作的比库也有过失：“*Te ca bhikkhū gārayhāti ye ūnabhāvaṃ ñatvā abbhenti, te bhikkhū ca garahitabbā, sātisārā sadosā dukkaṭaṃ āpajjantīti attho*”（“那些[[bhikkhu]]应受呵责”：明知人数不足而出罪的[[bhikkhu]]应受呵责，有过、有失，犯[[dukkaṭa]]）。({{para|id=207-1432|style=reference}})
 
-甘马文的写法，《疑惑度脱》说可以按事、类、名、罪任一种来称说：“*Idañhi parivāsādivinayakammaṃ vatthuvasena gottavasena nāmavasena āpattivasena ca kātuṃ vaṭṭatiyeva*”（[[parivāsa]]等戒律甘马，按事、类、名、罪来作都可以）。({{para|id=207-1429|style=reference}})
+甘马文的写法，[[kaṅkhāvitaraṇī]]说可以按事、类、名、罪任一种来称说：“*Idañhi parivāsādivinayakammaṃ vatthuvasena gottavasena nāmavasena āpattivasena ca kātuṃ vaṭṭatiyeva*”（[[parivāsa]]等戒律甘马，按事、类、名、罪来作都可以）。({{para|id=207-1429|style=reference}})
 
 ## 比库尼的马那达
 

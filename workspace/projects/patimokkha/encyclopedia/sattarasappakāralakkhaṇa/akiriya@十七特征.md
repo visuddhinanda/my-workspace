@@ -7,21 +7,21 @@
 
 akiriya 由否定前缀 a- + kiriya（作为）构成，义为“不作为”。在律学中与 samuṭṭhāti（生起）连用，作 akiriyato samuṭṭhāti（由未做而生起）。
 
-《疑惑度脱（Kaṅkhāvitaraṇī）》在《第一巴拉基咖释》中定义：“*Yā kāyavācāhi kattabbaṃ akarontassa hoti paṭhamakathināpatti viya, ayaṃ akiriyato samuṭṭhāti nāma*”（以身语应作而不作者所犯的，如第一卡提那罪，名为“由未做而生起”）。({{para|id=207-1330|style=reference}})《精髓义灯（Sāratthadīpanī-ṭīkā）》所说全同。({{para|id=205-360|style=reference}})
+[[kaṅkhāvitaraṇī]]在《第一巴拉基咖释》中定义：“*Yā kāyavācāhi kattabbaṃ akarontassa hoti paṭhamakathināpatti viya, ayaṃ akiriyato samuṭṭhāti nāma*”（以身语应作而不作者所犯的，如第一卡提那罪，名为“由未做而生起”）。({{para|id=207-1330|style=reference}})[[sāratthadīpanī-ṭīkā]]所说全同。({{para|id=205-360|style=reference}})
 
-《除疑（Vimativinodanī-ṭīkā）》解释：“*Akiriyatoti paṭhamakathinādi viya kattabbassa akaraṇeneva*”（由未做：如第一卡提那等，仅因不作应作之事〔而生起〕）。({{para|id=210-418|style=reference}})
+[[vimativinodanī-ṭīkā]]解释：“*Akiriyatoti paṭhamakathinādi viya kattabbassa akaraṇeneva*”（由未做：如第一卡提那等，仅因不作应作之事〔而生起〕）。({{para|id=210-418|style=reference}})
 
 ## 在根本律与义注中的位置
 
-根本律《附随（Parivāra）》在《一法》中已列出这一类：“*Akiriyato samuṭṭhitā āpatti jānitabbā*”（应知由未做而生起之罪）。({{para|id=217-1936|style=reference}})《普端严·附随注》举例：“*yaṃ akaronto āpajjati, cīvaraanadhiṭṭhānāpatti viya*”（不作某事而犯，如不受持衣的罪）。({{para|id=142-103|style=reference}})
+根本律[[parivārapāḷi]]在《一法》中已列出这一类：“*Akiriyato samuṭṭhitā āpatti jānitabbā*”（应知由未做而生起之罪）。({{para|id=217-1936|style=reference}})[[parivāra-aṭṭhakathā]]举例：“*yaṃ akaronto āpajjati, cīvaraanadhiṭṭhānāpatti viya*”（不作某事而犯，如不受持衣的罪）。({{para|id=142-103|style=reference}})
 
-《普端严（Samantapāsādikā）》把一切学处依“作”分为五类，未做是其中第二类：“*kiñci kiriyato samuṭṭhāti, kiñci akiriyato samuṭṭhāti*”（有的[[kiriya@十七特征]]而生起，有的由未做而生起）。({{para|id=138-1145|style=reference}})另有第四类“有时[[kiriya@十七特征]]、有时由未做”，见下文。
+[[samantapāsādikā]]把一切学处依“作”分为五类，未做是其中第二类：“*kiñci kiriyato samuṭṭhāti, kiñci akiriyato samuṭṭhāti*”（有的[[kiriya@十七特征]]而生起，有的由未做而生起）。({{para|id=138-1145|style=reference}})另有第四类“有时[[kiriya@十七特征]]、有时由未做”，见下文。
 
-两处所举例子不同：《附随注》举不受持衣，《疑惑度脱》《精髓义灯》举第一卡提那罪。
+两处所举例子不同：[[parivāra-aṭṭhakathā]]举不受持衣，[[kaṅkhāvitaraṇī]][[sāratthadīpanī-ṭīkā]]举第一卡提那罪。
 
 ## 戒条中的套用
 
-在《疑惑度脱》各学处末尾的十七特征清单里，“未做”写作 *akiriyaṃ*，紧跟在[[samuṭṭhāna@十七特征]]之后。
+在[[kaṅkhāvitaraṇī]]各学处末尾的十七特征清单里，“未做”写作 *akiriyaṃ*，紧跟在[[samuṭṭhāna@十七特征]]之后。
 
 - 卡提那学处：“*Kathinasamuṭṭhānaṃ, akiriyaṃ, nosaññāvimokkhaṃ, acittakaṃ, paṇṇattivajjaṃ*”（[[kathinasamuṭṭhāna]]，未做，[[nosaññāvimokkha]]，无意，[[paṇṇattivajja]]）。({{para|id=207-1455|style=reference}})
 - 破僧学处：“*Samanubhāsanasamuṭṭhānaṃ, akiriyaṃ, saññāvimokkhaṃ, sacittakaṃ, lokavajjaṃ*”（[[samanubhāsanasamuṭṭhāna]]，未做，[[saññāvimokkha]]，故意，[[lokavajja]]）。({{para|id=207-1412|style=reference}})此罪的[[aṅga@十七特征]]之一正是“*appaṭinissajjanan*”（不舍弃），即经劝谏而不舍，属于不作为。({{para|id=207-1412|style=reference}})

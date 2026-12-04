@@ -9,7 +9,7 @@ dubbacasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第十二�
 
 dubbaca 意为难以劝说的人。律藏逐词解释说：“*dubbacajātiko hotīti dubbaco hoti dovacassakaraṇehi dhammehi samannāgato akkhamo appadakkhiṇaggāhī anusāsaniṃ*”（性情难以劝说：是难以劝说的人，具有造成难以劝说的诸[[dhamma]]，不能忍受，不恭顺地领受教导）。{{para|id=213-1779|style=reference}}《疑惑度脱》解释：“*dubbacajātikoti dubbacasabhāvo, vattuṃ asakkuṇeyyoti attho*”（性情难以劝说，即本性难以劝说，意思是无法对他说）。{{para|id=207-1419|style=reference}}《普端严》解释律藏的 dubbaco：“*dubbacoti dukkhena kicchena vaditabbo, na sakkā sukhena vattunti attho*”（难以劝说：要费力、艰难地去说，不能顺当地对他说），{{para|id=138-2447|style=reference}}并说造成难以劝说的诸[[dhamma]]“*ekūnavīsati dhammā veditabbā*”（应知是十九种[[dhamma]]），即《思量经（Anumānasutta）》所列的恶欲等[[dhamma]]。{{para|id=138-2447|style=reference}}《精髓义灯》从构词解释：“*Dukkhaṃ vaco etasmiṃ vippaṭikūlaggāhe vipaccanīkavāde anādare puggaleti dubbaco*”（对这种领受相反、说话对立、不恭敬的人，说话是困难的，所以叫难以劝说者）。{{para|id=205-1336|style=reference}}
 
-**别名**：律藏与注疏也单用 dubbaca 指本戒。《经分别》[[saṅghādisesa]]篇的摄颂作“*Dubbacaṃ kuladūsañca, saṅghādisesā terasāti*”（难以劝说、[[kuladūsakasikkhāpada]]，〔共〕十三条[[saṅghādisesa]]）{{para|id=213-1847|style=reference}}；《普端严》所载[[samodhānaparivāsa]]的请求文逐一列举所犯的[[saṅghādisesa]]，本戒作“*ekaṃ dubbacaṃ*”（一条难以劝说〔[[āpatti]]〕）。{{para|id=141-129|style=reference}}
+**别名**：律藏与注疏也单用[[dubbaca]]指本戒。《经分别》[[saṅghādisesa]]篇的摄颂作“*Dubbacaṃ kuladūsañca, saṅghādisesā terasāti*”（难以劝说、[[kuladūsakasikkhāpada]]，〔共〕十三条[[saṅghādisesa]]）{{para|id=213-1847|style=reference}}；《普端严》所载[[samodhānaparivāsa]]的请求文逐一列举所犯的[[saṅghādisesa]]，本戒作“*ekaṃ dubbacaṃ*”（一条难以劝说〔[[āpatti]]〕）。{{para|id=141-129|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

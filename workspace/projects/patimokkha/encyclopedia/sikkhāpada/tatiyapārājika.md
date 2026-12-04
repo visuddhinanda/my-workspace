@@ -1,5 +1,5 @@
 {{ai}}
-tatiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第三条[[sikkhāpada]]，又称 manussaviggaha（人身），禁止[[bhikkhu]]故意夺取人的生命、为人寻求夺命的器具、赞叹死亡或劝人去死；对方因此而死，即犯[[pārājika]]。此戒因[[vesāli]]的众多[[bhikkhu]]互相夺命而制，后因[[chabbaggiya]][[bhikkhu]]向一位[[upāsaka]]赞叹死亡，补入“赞叹死亡、劝人去死”。
+tatiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第三条[[sikkhāpada]]，又称[[manussaviggaha]]，禁止[[bhikkhu]]故意夺取人的生命、为人寻求夺命的器具、赞叹死亡或劝人去死；对方因此而死，即犯[[pārājika]]。此戒因[[vesāli]]的众多[[bhikkhu]]互相夺命而制，后因[[chabbaggiya]][[bhikkhu]]向一位[[upāsaka]]赞叹死亡，补入“赞叹死亡、劝人去死”。
 
 {{toc}}
 
@@ -9,7 +9,7 @@ tatiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第三条[[sikkhā
 
 pārājika 的意思，律藏在本章的逐词解释中说：“*seyyathāpi nāma puthusilā dvidhā bhinnā appaṭisandhikā hoti, evameva bhikkhu sañcicca manussaviggahaṃ jīvitā voropetvā assamaṇo hoti asakyaputtiyo*”（譬如一块大石板裂成两半就无法再接合，同样，[[bhikkhu]]故意夺取人身的生命之后，就成为[[asamaṇa]]、[[asakyaputtiya]]）。{{para|id=213-404|style=reference}}
 
-别名：manussaviggaha（人身）。
+别名：[[manussaviggaha]]。
 
 - [[bhikkhupātimokkha]]中本戒的标题是“*Manussaviggahasikkhāpadaṃ*”{{para|id=207-26|style=reference}}，[[bhikkhunipātimokkha]]中的标题同为“*Manussaviggahasikkhāpadaṃ*”。{{para|id=207-547|style=reference}}
 - 律藏本章第一诵分结束时称本戒为“*Manussaviggahapārājikamhi paṭhamabhāṇavāro niṭṭhito*”（人身[[pārājika]]中第一诵分结束）。{{para|id=213-440|style=reference}}

@@ -376,6 +376,31 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 - **samanubhāsana**：劝谏类诸戒的总称（《附随》217:1411 列 37 条），不是某一条戒的标题名。
 - **corivuṭṭhāpana、ananuññāta**：是比库尼戒（比库尼僧始终 2、比库尼巴吉帝亚，207:2195 / 207:2607），不在比库巴蒂摩卡里。
 
+### 2.4 《普端严》及复注章节标题里的别名
+
+扫描范围：《普端严》（Samantapāsādikā，138 巴拉基咖部、139 巴吉帝亚部）、《精髓义灯》（Sāratthadīpanī-ṭīkā，205、206）、《金刚觉复注》（Vajirabuddhi-ṭīkā，209）、《除疑》（Vimativinodanī-ṭīkā，210）、《疑惑度脱》两部复注（212）的**章节标题**（`wikipali toc`，2026-12-04），与本目录已收名称比对。只按序数命名的标题（Tatiyasikkhāpadavaṇṇanā 等）和比库尼戒不收；正文里的称呼这次没有扫。
+
+| 戒条 | 标题名 / 已收名 | 注疏标题另用的名称 | 出处 |
+|---|---|---|---|
+| 僧始终 8 | Duṭṭhadosa | **Paṭhamaduṭṭhadosa**（与 9 Dutiyaduṭṭhadosa 相对） | 138:2301、205:1273、209:699、210:841 |
+| 僧始终 10 | Saṅghabheda | **Paṭhamasaṅghabheda** | 138:2401、205:1321、209:735、210:890 |
+| 僧始终 11 | Bhedānuvattaka | **Dutiyasaṅghabheda**（138:2439 正文也作 dutiyasaṅghabhedasikkhāpadaṃ） | 138:2438、205:1331、209:743、210:901 |
+| 尼萨耆 8 | Upakkhaṭa | **Paṭhamaupakkhaṭa**（与 9 Dutiyaupakkhaṭa 相对） | 138:2664、205:1476、210:1029、212:1296 |
+| 巴吉帝亚 26 | Cīvarasibbana | **Cīvarasibbāpana** | 206:214 |
+| 巴吉帝亚 27 | Saṃvidhāna | **Saṃvidahana** | 206:219 |
+| 巴吉帝亚 60 | Cīvaraapanidhāna | Cīvarāpanidhāna（只是连声拼写） | 139:598 |
+| 巴吉帝亚 61 | Sañcicca | **Sañciccapāṇa** | 139:603、210:1492 |
+| 巴吉帝亚 77 | Sañcicca | **Kukkuccuppādana** | 210:1559 |
+| 巴吉帝亚 79 | Kammapaṭibāhana | **Khiyyana** | 210:1566 |
+| 巴吉帝亚 80 | Chandaṃ adatvā gamana | **Pakkamana** | 210:1569 |
+| 巴吉帝亚 87 | Mañcapīṭha | **Mañca** | 139:765 |
+| 巴吉帝亚 92 | Nanda | **Nandatthera** | 139:782 |
+| 巴吉帝亚 91–92 | Vassikasāṭikā、Nanda | 合释标题 Vassikasāṭikanandasikkhāpadavaṇṇanā | 212:1924 |
+| 众学 9–10 | Ukkhittaka | 合释标题 **Ukkhittakāya**sikkhāpadavaṇṇanā | 212:1971 |
+| 众学 30–32 | Samatittika | 合释标题 Samatittikādisikkhāpadavaṇṇanā | 212:1996 |
+
+另有几个带 sikkhāpada 的标题不是戒名，不收：Savibhaṅgasikkhāpada（第四巴拉基咖中的一节，138:1926 等）、Sikkhāpadadaṇḍakammavatthukathā（大品）、Khuddānukhuddakasikkhāpadakathā（小品）、Sattanagaresu paññattasikkhāpada（附随）。
+
 ## 三、同名戒条（目录里须加区分）
 
 | 名称 | 指的戒条 | 两书如何区分 |
@@ -383,7 +408,7 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | Sappāṇaka | 巴吉帝亚 20、62 | 律藏、疑惑度脱的标题都同名；巴吉帝亚 62 称 20 为 siñcana（207:1860） |
 | Saṃvidhāna | 巴吉帝亚 27、67 | 标题同名；67 称 27 为 bhikkhuniyā saddhiṃ saṃvidhāna（207:1879），27 称 67 为 mātugāma（207:1709） |
 | Rahonisajja | 巴吉帝亚 30、45 | 标题同名；疑惑度脱把 44–45 合释为 Rahopaṭicchanna-rahonisajja（207:1787） |
-| Sañcicca | 巴吉帝亚 61、77 | 标题同名，未见区分用名 |
+| Sañcicca | 巴吉帝亚 61、77 | 标题同名；注疏标题区分为 Sañciccapāṇa（61，139:603、210:1492）与 Kukkuccuppādana（77，210:1559），见 2.4 |
 | Saṃvidhāna 补 | 巴吉帝亚 27 | 比库尼部分另称 bhikkhuniyā saddhiṃ ekaddhānamaggagamana（207:2310） |
 | Nisīdana | 尼萨耆 2-5（疑惑度脱）、巴吉帝亚 89 | 律藏把尼萨耆那条叫 Nisīdanasanthata，可借此区分 |
 | Vassikasāṭika | 尼萨耆 3-4、巴吉帝亚 91 | 标题同名（律藏巴吉帝亚 91 拼作 Vassikasāṭikā） |
@@ -396,6 +421,7 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 - 巴吉帝亚 27 的 addhānamagga（207:2330）、巴吉帝亚 68 的 paṭhamaariṭṭha（207:2448）两处推断待核。
 - 比库尼部分给比库尼戒也起了别名（如 naccadassana 207:2468 指比库尼巴吉帝亚 Naccagīta），本目录不收；以后做比库尼目录时再整理。
 - 律藏正文（213/214）里的戒名用法，以及《附随》（217）里的称呼，这次没有搜。
+- 《普端严》及复注只扫了章节标题（2.4），正文里的称呼没有扫。
 
 
 ## 五、总表（供建术语表）
@@ -422,10 +448,10 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 编号 | 戒条名称 | 别名 | 单独出现（裸词首见 / 段数） | 未采纳原典的原因 |
 |---|---|---|---|---|
 | **巴拉基咖** | **pārājika**[原典] |  |  |  |
-| 1 | paṭhamapārājika[原典] | methunadhammasikkhāpada（207:2165 比库尼部分标题）、methunadhamma | methunadhamma：213:1239 等 16 段 |  |
-| 2 | dutiyapārājika[原典] | adinnādāna（207:1366） | adinnādāna：213:373 等 12 段 |  |
-| 3 | tatiyapārājika[原典] | manussaviggaha（207:1856） | manussaviggaha：213:404 等 10 段 |  |
-| 4 | catutthapārājika[原典] |  |  |  |
+| 1 | paṭhamapārājika[原典] | methunadhammasikkhāpada（207:22 巴蒂摩卡标题、207:2165 比库尼部分标题）、methunadhamma、paṭhamapārājikasikkhāpada（212:66 复注） | methunadhamma：213:1239 等 16 段 |  |
+| 2 | dutiyapārājika[原典] | adinnādānasikkhāpada（207:24 巴蒂摩卡标题）、adinnādāna（207:1366） | adinnādāna：213:373 等 12 段 |  |
+| 3 | tatiyapārājika[原典] | manussaviggahasikkhāpada（207:26 巴蒂摩卡标题）、manussaviggaha（207:1856） | manussaviggaha：213:404 等 10 段 |  |
+| 4 | catutthapārājika[原典] | uttarimanussadhammasikkhāpada（207:28 巴蒂摩卡标题） |  |  |
 | **僧始终** | **saṅghādisesa**[原典] |  |  |  |
 | 1 | sukkavissaṭṭhisikkhāpada[原典] | sukkavissaṭṭhi | sukkavissaṭṭhi：213:805 等 10 段 |  |
 | 2 | kāyasaṃsaggasikkhāpada[原典] | kāyasaṃsagga | kāyasaṃsagga：213:1844 等 26 段 |  |
@@ -434,12 +460,12 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 5 | sañcarittasikkhāpada[原典] | sañcaritta | sañcaritta：213:1457 等 17 段 |  |
 | 6 | kuṭikārasikkhāpada[原典] |  |  |  |
 | 7 | vihārakārasikkhāpada[原典] |  |  |  |
-| 8 | duṭṭhadosasikkhāpada[原典] |  |  |  |
+| 8 | duṭṭhadosasikkhāpada[原典] | paṭhamaduṭṭhadosasikkhāpada（138:2301 等复注标题） |  |  |
 | 9 | dutiyaduṭṭhadosasikkhāpada[原典] | aññabhāgiyasikkhāpada、aññabhāgiya | aññabhāgiya：207:1408 等 7 段 |  |
-| 10 | saṅghabhedasikkhāpada[原典] | saṅghabheda | saṅghabheda：213:1762 等 18 段 |  |
-| 11 | bhedānuvattakasikkhāpada[原典] |  |  |  |
+| 10 | saṅghabhedasikkhāpada[原典] | saṅghabheda、paṭhamasaṅghabhedasikkhāpada（138:2401 等复注标题）、saṅghabhedakasikkhāpada（201:892） | saṅghabheda：213:1762 等 18 段 |  |
+| 11 | bhedānuvattakasikkhāpada[原典] | dutiyasaṅghabhedasikkhāpada（138:2438 等复注标题） |  |  |
 | 12 | dubbacasikkhāpada[原典] | dubbaca | dubbaca：213:1847 等 2 段 |  |
-| 13 | kuladūsakasikkhāpada[原典] | kuladūsaka | kuladūsaka：213:1825 等 10 段 |  |
+| 13 | kuladūsakasikkhāpada[原典] | kuladūsaka、kuladūsa（213:1847 摄颂） | kuladūsaka：213:1825 等 10 段 |  |
 | **不定** | **aniyata**[原典] | aniyatadvaya | aniyatadvaya：207:1788 总称 |  |
 | 1 | paṭhamaaniyatasikkhāpada[原典] | paṭhamāniyatasikkhāpada |  |  |
 | 2 | dutiyaaniyatasikkhāpada[原典] | dutiyāniyatasikkhāpada、dutiyāniyata、dutiyaaniyata | dutiyāniyata：207:1621 等 1 段；dutiyaaniyata：207:1720 等 1 段 |  |
@@ -452,7 +478,7 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 5 | cīvarapaṭiggahaṇasikkhāpada[原典] | cīvarappaṭiggahaṇasikkhāpada |  |  |
 | 6 | aññātakaviññattisikkhāpada[原典] | aññātakaviññatti | aññātakaviññatti：207:1485 等 3 段 |  |
 | 7 | tatuttarisikkhāpada[原典] | tatuttari | tatuttari：214:995 等 11 段 |  |
-| 8 | upakkhaṭasikkhāpada[原典] | upakkhaṭa | upakkhaṭa：213:2074 等 9 段 |  |
+| 8 | upakkhaṭasikkhāpada[原典] | upakkhaṭa、paṭhamaupakkhaṭasikkhāpada（138:2664 等复注标题） | upakkhaṭa：213:2074 等 9 段 |  |
 | 9 | dutiyaupakkhaṭasikkhāpada[原典] |  |  |  |
 | 10 | rājasikkhāpada[原典] | rāja | rāja：214:1494 等 46 段 |  |
 | *第2品* | *kosiyavagga*[原典] | eḷakalomavagga |  |  |
@@ -506,8 +532,8 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 23 | bhikkhunupassayasikkhāpada[原典] | bhikkhunupassaya | bhikkhunupassaya：214:2711 等 18 段 |  |
 | 24 | āmisasikkhāpada[原典] | āmisa | āmisa：213:337 等 22 段 |  |
 | 25 | cīvaradānasikkhāpada[原典] |  |  |  |
-| 26 | cīvarasibbanasikkhāpada[原典] | cīvarasibbana | cīvarasibbana：207:2483 等 1 段 |  |
-| 27 | saṃvidhānasikkhāpada[原典] | saṃvidhāna、bhikkhuniyā saddhiṃ saṃvidhānasikkhāpada（207:1879）、bhikkhuniyā saddhiṃ ekaddhānamaggagamanasikkhāpada（207:2310）、addhānamaggasikkhāpada（207:2330，推断）、addhānamagga | saṃvidhāna：214:1332 等 3 段；addhānamagga：207:1708 等 1 段 |  |
+| 26 | cīvarasibbanasikkhāpada[原典] | cīvarasibbana、cīvarasibbāpanasikkhāpada（206:214） | cīvarasibbana：207:2483 等 1 段 |  |
+| 27 | saṃvidhānasikkhāpada[原典] | saṃvidhāna、bhikkhuniyā saddhiṃ saṃvidhānasikkhāpada（207:1879）、bhikkhuniyā saddhiṃ ekaddhānamaggagamanasikkhāpada（207:2310）、addhānamaggasikkhāpada（207:2330，推断）、addhānamagga、saṃvidahanasikkhāpada（206:219） | saṃvidhāna：214:1332 等 3 段；addhānamagga：207:1708 等 1 段 |  |
 | 28 | nāvābhiruhanasikkhāpada[原典] |  |  |  |
 | 29 | paripācitasikkhāpada[原典] | paripācita | paripācita：207:1717 等 3 段 |  |
 | 30 | rahonisajjasikkhāpada[原典] | bhikkhuniyā rahonisajjasikkhāpada（212:300 复注） |  |  |
@@ -543,9 +569,9 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 57 | nahānasikkhāpada[原典] | nahāna | nahāna：214:1134 等 3 段 |  |
 | 58 | dubbaṇṇakaraṇasikkhāpada[原典] | dubbaṇṇakaraṇa | dubbaṇṇakaraṇa：214:1147 等 7 段 |  |
 | 59 | vikappanasikkhāpada[原典] | vikappana | vikappana：214:1167 等 3 段 |  |
-| 60 | cīvaraapanidhānasikkhāpada[原典] | apanidhānasikkhāpada、apanidhāna | apanidhāna：207:1850 等 1 段 |  |
+| 60 | cīvaraapanidhānasikkhāpada[原典] | apanidhānasikkhāpada、apanidhāna、cīvarāpanidhānasikkhāpada（139:598，拼写） | apanidhāna：207:1850 等 1 段 |  |
 | *第7品* | *sappāṇakavagga*[原典] |  |  |  |
-| 61 | sañciccasikkhāpada[原典] | sañcicca | sañcicca：214:2992 等 33 段 |  |
+| 61 | sañciccasikkhāpada[原典] | sañcicca、sañciccapāṇasikkhāpada（139:603、210:1492） | sañcicca：214:2992 等 33 段 |  |
 | 62 | sappāṇakasikkhāpada[原典] | sappāṇaka | sappāṇaka：214:494 等 16 段 |  |
 | 63 | ukkoṭanasikkhāpada[原典] | ukkoṭana | ukkoṭana：207:1864 等 1 段 |  |
 | 64 | duṭṭhullasikkhāpada[原典] | duṭṭhulla、duṭṭhullāpattippaṭicchādanasikkhāpada（207:2175） | duṭṭhulla：213:1844 等 31 段 |  |
@@ -562,10 +588,10 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 74 | pahārasikkhāpada[原典] | pahāra | pahāra：214:1380 等 21 段 |  |
 | 75 | talasattikasikkhāpada[原典] | talasattika | talasattika：214:1398 等 8 段 |  |
 | 76 | amūlakasikkhāpada[原典] | amūlaka | amūlaka：213:1627 等 20 段 |  |
-| 77 | sañciccasikkhāpada[原典] | sañcicca | sañcicca：214:2992 等 33 段 |  |
+| 77 | sañciccasikkhāpada[原典] | sañcicca、kukkuccuppādanasikkhāpada（210:1559） | sañcicca：214:2992 等 33 段 |  |
 | 78 | upassutisikkhāpada[原典] | upassuti | upassuti：214:1426 等 11 段 |  |
-| 79 | kammapaṭibāhanasikkhāpada[原典] | kammappaṭibāhanasikkhāpada |  |  |
-| 80 | chandaṃadatvāgamanasikkhāpada[原典] |  |  |  |
+| 79 | kammapaṭibāhanasikkhāpada[原典] | kammappaṭibāhanasikkhāpada、khiyyanasikkhāpada（210:1566） |  |  |
+| 80 | chandaṃadatvāgamanasikkhāpada[原典] | pakkamanasikkhāpada（210:1569） |  |  |
 | 81 | dubbalasikkhāpada[原典] | dubbala | dubbala：213:426 等 3 段 |  |
 | 82 | pariṇāmanasikkhāpada[原典] | pariṇāmana | pariṇāmana：214:1483 等 2 段 |  |
 | *第9品* | *ratanavagga*[原典] |  |  |  |
@@ -573,12 +599,12 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 | 84 | ratanasikkhāpada[原典] | ratana | ratana：214:1491 等 15 段 |  |
 | 85 | vikālagāmappavisanasikkhāpada[原典] | vikālagāmappavesanasikkhāpada |  |  |
 | 86 | sūcigharasikkhāpada[原典] | sūcighara | sūcighara：214:1177 等 11 段 |  |
-| 87 | mañcapīṭhasikkhāpada[原典] | mañcapīṭha | mañcapīṭha：213:1031 等 4 段 |  |
+| 87 | mañcapīṭhasikkhāpada[原典] | mañcapīṭha、mañcasikkhāpada（139:765） | mañcapīṭha：213:1031 等 4 段 |  |
 | 88 | tūlonaddhasikkhāpada[原典] | tūlonaddha | tūlonaddha：207:1985 等 6 段 |  |
 | 89 | nisīdanasikkhāpada[原典] | nisīdana | nisīdana：213:2292 等 29 段 |  |
 | 90 | kaṇḍuppaṭicchādisikkhāpada[原典] | kaṇḍuppaṭicchādi | kaṇḍuppaṭicchādi：214:1608 等 8 段 |  |
 | 91 | vassikasāṭikāsikkhāpada[原典] | vassikasāṭikasikkhāpada、vassikasāṭika、vassikasāṭikā | vassikasāṭika：214:1615 等 13 段；vassikasāṭikā：214:1615 等 13 段 |  |
-| 92 | nandasikkhāpada[原典] | nanda | nanda：207:2000 等 5 段 |  |
+| 92 | nandasikkhāpada[原典] | nanda、nandattherasikkhāpada（139:782） | nanda：207:2000 等 5 段 |  |
 | **应悔过** | **pāṭidesanīya**[原典] |  |  |  |
 | 1 | paṭhamapāṭidesanīyasikkhāpada[原典] |  |  |  |
 | 2 | dutiyapāṭidesanīyasikkhāpada[原典] |  |  |  |

@@ -11,8 +11,8 @@ duṭṭho doso 在戒文里形容作诬谤的[[bhikkhu]]。律藏解释：“*D
 
 别名：
 
-- **aññabhāgiyasikkhāpada**：[[bhikkhupātimokkha]]中本戒的标题是“*Aññabhāgiyasikkhāpadaṃ*”{{para|id=207-51|style=reference}}，《疑惑度脱》的释文以“*Aññabhāgiyasikkhāpadavaṇṇanā*”（aññabhāgiya [[sikkhāpada]]的解释）为题{{para|id=207-1407|style=reference}}，[[bhikkhunipātimokkha]]中对应的一条标题也是“*Aññabhāgiyasikkhāpadaṃ*”{{para|id=207-580|style=reference}}。《根本学复注（Mūlasikkhā-ṭīkā）》在释文末尾也称“*Aññabhāgiyasikkhāpadaṃ*”。{{para|id=203-3520|style=reference}}这个名称取自戒文中的 aññabhāgiya（属于别分的）。《疑惑度脱》解释：“*aññabhāgassa idaṃ, aññabhāgo vā assa atthīti aññabhāgiyaṃ*”（属于别的部分的，或者它具有别的部分，所以叫 aññabhāgiya）。{{para|id=207-1408|style=reference}}
-- **aññabhāgiya**：律学文献单用 aññabhāgiya 指本戒（所犯的罪）。《普端严》小品注所举[[samodhānaparivāsa]]的请求文逐一列出十三条[[saṅghādisesa]]，其中有“*ekaṃ duṭṭhadosaṃ, ekaṃ aññabhāgiyaṃ*”（一条 duṭṭhadosa、一条 aññabhāgiya）{{para|id=141-129|style=reference}}；《上抉择复注（Uttaravinicchaya-ṭīkā）》说明：“*Aññabhāgiyeti aññabhāgiyapadena upalakkhitasikkhāpade*”（aññabhāgiye：指以 aññabhāgiya 一词为标志的[[sikkhāpada]]）。{{para|id=201-4339|style=reference}}
+- [[aññabhāgiyasikkhāpada]]：[[bhikkhupātimokkha]]中本戒的标题是“*Aññabhāgiyasikkhāpadaṃ*”{{para|id=207-51|style=reference}}，《疑惑度脱》的释文以“*Aññabhāgiyasikkhāpadavaṇṇanā*”（aññabhāgiya [[sikkhāpada]]的解释）为题{{para|id=207-1407|style=reference}}，[[bhikkhunipātimokkha]]中对应的一条标题也是“*Aññabhāgiyasikkhāpadaṃ*”{{para|id=207-580|style=reference}}。《根本学复注（Mūlasikkhā-ṭīkā）》在释文末尾也称“*Aññabhāgiyasikkhāpadaṃ*”。{{para|id=203-3520|style=reference}}这个名称取自戒文中的 aññabhāgiya（属于别分的）。《疑惑度脱》解释：“*aññabhāgassa idaṃ, aññabhāgo vā assa atthīti aññabhāgiyaṃ*”（属于别的部分的，或者它具有别的部分，所以叫 aññabhāgiya）。{{para|id=207-1408|style=reference}}
+- [[aññabhāgiya]]：律学文献单用[[aññabhāgiya]]指本戒（所犯的罪）。《普端严》小品注所举[[samodhānaparivāsa]]的请求文逐一列出十三条[[saṅghādisesa]]，其中有“*ekaṃ duṭṭhadosaṃ, ekaṃ aññabhāgiyaṃ*”（一条 duṭṭhadosa、一条[[aññabhāgiya]]）{{para|id=141-129|style=reference}}；《上抉择复注（Uttaravinicchaya-ṭīkā）》说明：“*Aññabhāgiyeti aññabhāgiyapadena upalakkhitasikkhāpade*”（aññabhāgiye：指以 aññabhāgiya 一词为标志的[[sikkhāpada]]）。{{para|id=201-4339|style=reference}}
 - 两条 duṭṭhadosa 合称：《附随》列[[samuṭṭhāna@十七特征]]相同的[[sikkhāpada]]时说“*Amūlā aññabhāgiyā*”（无根的、别分的）{{para|id=217-1373|style=reference}}，《普端严》附随注解释：“*Amūlā aññabhāgiyāti dve duṭṭhadosasikkhāpadāni*”（无根的、别分的：即两条 duṭṭhadosa [[sikkhāpada]]）。{{para|id=142-37|style=reference}}
 
 ## 巴蒂摩卡原文与译文
@@ -148,7 +148,7 @@ duṭṭho doso 在戒文里形容作诬谤的[[bhikkhu]]。律藏解释：“*D
 本戒是[[sādhāraṇapaññatti]]，[[bhikkhunipātimokkha]][[saṅghādisesa]]第九条是对应的戒，标题同为 Aññabhāgiyasikkhāpadaṃ。{{para|id=207-580|style=reference}}戒文把主语和对象换成[[bhikkhunī]]，结尾作：此[[bhikkhunī]]也犯了初犯即成的、应被摈出的[[saṅghādisesa]]。{{para|id=207-581|style=reference}}
 
 - [[bhikkhunipātimokkha]]·[[saṅghādisesa]]：{{chapter|id=207-561|style=reference}}
-- 《疑惑度脱》[[bhikkhunī]]部分合释第七、八、九条，说其抉择依[[bhikkhu]]部分 sañcaritta 等三条（即[[sañcaritta]]、[[duṭṭhadosasikkhāpada]]与本戒）所说的方式理解。{{para|id=207-2224|style=reference}}{{chapter|id=207-2223|style=reference}}
+- 《疑惑度脱》[[bhikkhunī]]部分合释第七、八、九条，说其抉择依[[bhikkhu]]部分[[sañcaritta]]等三条（即[[sañcaritta]]、[[duṭṭhadosasikkhāpada]]与本戒）所说的方式理解。{{para|id=207-2224|style=reference}}{{chapter|id=207-2223|style=reference}}
 - 律藏《比库尼分别》的[[saṅghādisesa]]篇只解说[[bhikkhunī]]独有的十条，没有本戒的专章。{{chapter|id=214-2268|style=reference}}
 
 ## 相似戒条比较

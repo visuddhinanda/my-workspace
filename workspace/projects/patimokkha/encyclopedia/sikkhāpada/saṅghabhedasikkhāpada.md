@@ -13,8 +13,8 @@ saṅghabheda 是 saṅgha（[[saṅgha]]）与 bheda（分裂）的复合词。
 
 **别名**：
 
-- 《普端严》称本戒为 paṭhamasaṅghabhedasikkhāpada，释文以“*Paṭhamasaṅghabhedasikkhāpadavaṇṇanā*”为题{{para|id=138-2401|style=reference}}，下一条[[bhedānuvattakasikkhāpada]]则以“*Dutiyasaṅghabhedasikkhāpadavaṇṇanā*”为题{{para|id=138-2438|style=reference}}；《精髓义灯》{{para|id=205-1321|style=reference}}、《金刚觉复注》{{para|id=209-735|style=reference}}、《除疑》{{para|id=210-890|style=reference}}的释文标题与《普端严》相同。
-- 《律抉择复注》称为 saṅghabhedakasikkhāpada：“*tañca paṭhamameva saṅghabhedakasikkhāpadaṃ gahetabbaṃ*”（应理解为第一条破僧者学处）。{{para|id=201-892|style=reference}}
+- 《普端严》称本戒为[[paṭhamasaṅghabhedasikkhāpada]]，释文以“*Paṭhamasaṅghabhedasikkhāpadavaṇṇanā*”为题{{para|id=138-2401|style=reference}}，下一条[[bhedānuvattakasikkhāpada]]则以“*Dutiyasaṅghabhedasikkhāpadavaṇṇanā*”为题{{para|id=138-2438|style=reference}}；《精髓义灯》{{para|id=205-1321|style=reference}}、《金刚觉复注》{{para|id=209-735|style=reference}}、《除疑》{{para|id=210-890|style=reference}}的释文标题与《普端严》相同。
+- 《律抉择复注》称为[[saṅghabhedakasikkhāpada]]：“*tañca paṭhamameva saṅghabhedakasikkhāpadaṃ gahetabbaṃ*”（应理解为第一条破僧者学处）。{{para|id=201-892|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

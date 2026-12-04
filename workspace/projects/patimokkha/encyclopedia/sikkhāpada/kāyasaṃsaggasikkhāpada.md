@@ -9,7 +9,7 @@ kāyasaṃsaggasikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]的第
 
 kāyasaṃsagga 是 kāya（身体）与 saṃsagga（接触、交结）的复合词。律藏的逐词解释把它归为越轨行为：“*Kāyasaṃsaggaṃ samāpajjeyyāti ajjhācāro vuccati*”（“从事身体接触”，称为越轨行为）。{{para|id=213-1040|style=reference}}《普端严》解释这个词：“*hatthaggahaṇādikāyasampayogaṃ kāyamissībhāvaṃ samāpajjeyya*”（从事握手等身体的结合、身体相混的状态）；并说明所谓越轨行为，是“*rāgavasena abhibhavitvā saññamavelaṃ ācāro*”（由于贪欲而冲破自制界限的行为）。{{para|id=138-2102|style=reference}}《疑惑度脱》对 kāyasaṃsagga 的解释与《普端严》前一句相同。{{para|id=207-1378|style=reference}}
 
-别名：kāyasaṃsagga 单独也用作本戒（及其[[āpatti]]）的名称。律藏[[saṅghādisesa]]篇末的摄颂作“*Vissaṭṭhi kāyasaṃsaggaṃ, duṭṭhullaṃ attakāmañca*”（出精、身体接触、[[duṭṭhullavācā]]、为自己的欲）{{para|id=213-1844|style=reference}}，《附随》的摄颂相同{{para|id=217-99|style=reference}}；《疑惑度脱》讲请求[[samodhānaparivāsa]]的说法时，列举“*ekaṃ kāyasaṃsaggaṃ*”（一个身体接触）等[[saṅghādisesa]]。{{para|id=207-1429|style=reference}}
+别名：[[kāyasaṃsagga]]单独也用作本戒（及其[[āpatti]]）的名称。律藏[[saṅghādisesa]]篇末的摄颂作“*Vissaṭṭhi kāyasaṃsaggaṃ, duṭṭhullaṃ attakāmañca*”（出精、身体接触、[[duṭṭhullavācā]]、为自己的欲）{{para|id=213-1844|style=reference}}，《附随》的摄颂相同{{para|id=217-99|style=reference}}；《疑惑度脱》讲请求[[samodhānaparivāsa]]的说法时，列举“*ekaṃ kāyasaṃsaggaṃ*”（一个身体接触）等[[saṅghādisesa]]。{{para|id=207-1429|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

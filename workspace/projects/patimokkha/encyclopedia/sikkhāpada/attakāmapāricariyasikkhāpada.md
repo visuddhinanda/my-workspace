@@ -13,8 +13,8 @@ pāricariyā 是侍奉、服侍。《疑惑度脱新复注》解释：“*parica
 
 本戒另有别名：
 
-- attakāmasikkhāpada：《疑惑度脱》的释文以“*Attakāmasikkhāpadavaṇṇanā*”（attakāmasikkhāpada 的解释）为题{{para|id=207-1385|style=reference}}；《普端严》在本章开头也称之为“*attakāmasikkhāpadaṃ*”{{para|id=138-2182|style=reference}}。《疑惑度脱旧复注》{{para|id=212-183|style=reference}}与《疑惑度脱新复注》{{para|id=212-1046|style=reference}}的章节标题同样作 Attakāmasikkhāpadavaṇṇanā。
-- attakāma：注疏列举各条[[saṅghādisesa]]时，以 attakāma 称本戒所犯的罪，如《疑惑度脱》所举请求[[parivāsa]]的说法：“*ekaṃ sukkavissaṭṭhiṃ ekaṃ kāyasaṃsaggaṃ ekaṃ duṭṭhullavācaṃ ekaṃ attakāmaṃ ekaṃ sañcarittaṃ*”（一个[[sukkavissaṭṭhi]]、一个[[kāyasaṃsagga]]、一个[[duṭṭhullavācā]]、一个 attakāma、一个[[sañcaritta]]）。{{para|id=207-1429|style=reference}}《附随》也说：“*Attakāmanti vatthu ceva gottañca*”（attakāma 既是事，也是类别）。{{para|id=217-3605|style=reference}}
+- [[attakāmasikkhāpada]]：《疑惑度脱》的释文以“*Attakāmasikkhāpadavaṇṇanā*”（[[attakāmasikkhāpada]]的解释）为题{{para|id=207-1385|style=reference}}；《普端严》在本章开头也称之为“*attakāmasikkhāpadaṃ*”{{para|id=138-2182|style=reference}}。《疑惑度脱旧复注》{{para|id=212-183|style=reference}}与《疑惑度脱新复注》{{para|id=212-1046|style=reference}}的章节标题同样作 Attakāmasikkhāpadavaṇṇanā。
+- [[attakāma]]：注疏列举各条[[saṅghādisesa]]时，以[[attakāma]]称本戒所犯的罪，如《疑惑度脱》所举请求[[parivāsa]]的说法：“*ekaṃ sukkavissaṭṭhiṃ ekaṃ kāyasaṃsaggaṃ ekaṃ duṭṭhullavācaṃ ekaṃ attakāmaṃ ekaṃ sañcarittaṃ*”（一个[[sukkavissaṭṭhi]]、一个[[kāyasaṃsagga]]、一个[[duṭṭhullavācā]]、一个[[attakāma]]、一个[[sañcaritta]]）。{{para|id=207-1429|style=reference}}《附随》也说：“*Attakāmanti vatthu ceva gottañca*”（[[attakāma]]既是事，也是类别）。{{para|id=217-3605|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 
@@ -134,7 +134,7 @@ pāricariyā 是侍奉、服侍。《疑惑度脱新复注》解释：“*parica
 
 ## 比库尼对应戒
 
-本戒是[[asādhāraṇapaññatti]]，只为[[bhikkhu]]制定{{para|id=207-1387|style=reference}}；《附随》的义注列举不与[[bhikkhunī]]共通的六条[[saṅghādisesa]]，其中有本戒（attakāma）{{para|id=142-234|style=reference}}。[[bhikkhunipātimokkha]]中没有对应的[[sikkhāpada]]。
+本戒是[[asādhāraṇapaññatti]]，只为[[bhikkhu]]制定{{para|id=207-1387|style=reference}}；《附随》的义注列举不与[[bhikkhunī]]共通的六条[[saṅghādisesa]]，其中有本戒（[[attakāma]]）{{para|id=142-234|style=reference}}。[[bhikkhunipātimokkha]]中没有对应的[[sikkhāpada]]。
 
 ## 相似戒条比较
 
@@ -169,7 +169,7 @@ pāricariyā 是侍奉、服侍。《疑惑度脱新复注》解释：“*parica
 
 ### 其他提及
 
-- 律藏《经分别》[[saṅghādisesa]]篇末的摄颂（在 Kuladūsakasikkhāpadaṃ 一章末尾）以 attakāma 称本戒：{{chapter|id=213-1800|style=reference}}
+- 律藏《经分别》[[saṅghādisesa]]篇末的摄颂（在 Kuladūsakasikkhāpadaṃ 一章末尾）以[[attakāma]]称本戒：{{chapter|id=213-1800|style=reference}}
 - 《附随（Parivārapāḷi）》：制于何处{{chapter|id=217-50|style=reference}}{{chapter|id=217-756|style=reference}}、犯几种罪{{chapter|id=217-452|style=reference}}{{chapter|id=217-784|style=reference}}、[[samuṭṭhāna@十七特征]]{{chapter|id=217-3103|style=reference}}、事与类别{{chapter|id=217-3594|style=reference}}、[[methuna]]的前行{{chapter|id=217-2677|style=reference}}
 - 《附随》义注：不与[[bhikkhunī]]共通的[[sikkhāpada]]{{chapter|id=142-233|style=reference}}
 - 请求[[parivāsa]]的说法以本罪为例：《疑惑度脱》[[saṅghādisesa]]结语{{chapter|id=207-1426|style=reference}}、《普端严》小品注[[parivāsa]]论{{chapter|id=141-85|style=reference}}、《疑惑度脱新复注》{{chapter|id=212-1120|style=reference}}、《律摄义注（Vinayasaṅgaha-aṭṭhakathā）》{{chapter|id=208-1024|style=reference}}、《律庄严复注（Vinayālaṅkāra-ṭīkā）》{{chapter|id=211-1734|style=reference}}

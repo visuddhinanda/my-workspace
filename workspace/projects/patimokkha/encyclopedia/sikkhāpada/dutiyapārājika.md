@@ -11,7 +11,7 @@ dutiyapārājika 是[[bhikkhupātimokkha]]中[[pārājika]]的第二条[[sikkhā
 
 别名：
 
-- **adinnādāna**。[[bhikkhupātimokkha]]中本戒的标题是“*Adinnādānasikkhāpadaṃ*”{{para|id=207-24|style=reference}}；《疑惑度脱》在[[catutthapārājika]]的释文中也以 adinnādāna 指本戒：“*Samuṭṭhānādīni adinnādāne vuttasadisānevāti*”（[[samuṭṭhāna@十七特征]]等项与[[adinnādāna]]〔学处〕中所说的相同）。{{para|id=207-1366|style=reference}}《疑惑度脱》解释这个词：“*Adinnādāneti adinnassa parasantakassa gahaṇe*”（在[[adinnādāna]]中：在拿取未给予的、属于他人的东西时）。{{para|id=207-1352|style=reference}}《附随》讲处理[[adhikaraṇa]]须知事、种类、名称、罪时说：“*Adinnādānanti vatthu ceva gottañca – pārājikanti nāmañceva āpatti ca*”（[[adinnādāna]]既是事也是种类，[[pārājika]]既是名称也是罪）。{{para|id=217-3599|style=reference}}
+- [[adinnādāna]]。[[bhikkhupātimokkha]]中本戒的标题是“*Adinnādānasikkhāpadaṃ*”{{para|id=207-24|style=reference}}；《疑惑度脱》在[[catutthapārājika]]的释文中也以 adinnādāna 指本戒：“*Samuṭṭhānādīni adinnādāne vuttasadisānevāti*”（[[samuṭṭhāna@十七特征]]等项与[[adinnādāna]]〔学处〕中所说的相同）。{{para|id=207-1366|style=reference}}《疑惑度脱》解释这个词：“*Adinnādāneti adinnassa parasantakassa gahaṇe*”（在[[adinnādāna]]中：在拿取未给予的、属于他人的东西时）。{{para|id=207-1352|style=reference}}《附随》讲处理[[adhikaraṇa]]须知事、种类、名称、罪时说：“*Adinnādānanti vatthu ceva gottañca – pārājikanti nāmañceva āpatti ca*”（[[adinnādāna]]既是事也是种类，[[pārājika]]既是名称也是罪）。{{para|id=217-3599|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

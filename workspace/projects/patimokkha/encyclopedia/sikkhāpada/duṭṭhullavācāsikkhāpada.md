@@ -9,7 +9,7 @@ duṭṭhullavācāsikkhāpada 是[[bhikkhupātimokkha]]中[[saṅghādisesa]]�
 
 duṭṭhullavācā 是 duṭṭhulla（粗俗）与 vācā（言语）的复合词。《疑惑度脱新复注》解释：“*duṭṭhullā vācā duṭṭhullavācā*”（粗俗的言语，即 duṭṭhullavācā）。{{para|id=212-1035|style=reference}}律藏界定什么是粗俗的言语：“*Duṭṭhullā nāma vācā vaccamaggapassāvamaggamethunadhammappaṭisaṃyuttā vācā*”（粗俗的言语：与[[vaccamagga]]、[[passāvamagga]]、[[methuna]]相关的言语）。{{para|id=213-1181|style=reference}}
 
-别名：注疏也称本戒为 duṭṭhullobhāsana（粗俗语挑逗），由 duṭṭhulla 与 obhāsana（挑逗）构成。《疑惑度脱》在下一条[[attakāmapāricariyasikkhāpada]]的释文中说：“*Mātugāmassa santiketi duṭṭhullobhāsane vuttappakārāya itthiyā samīpe*”（在女人跟前：在 duṭṭhullobhāsana 中所说那一类女人的身旁）。{{para|id=207-1386|style=reference}}《疑惑度脱新复注》也用这个名称：“*kāyasaṃsaggaduṭṭhullobhāsanasaṅkhātena saṅghādisesena*”（以称为 kāyasaṃsagga、duṭṭhullobhāsana 的[[saṅghādisesa]]）。{{para|id=212-1176|style=reference}}obhāsana 一词，律藏解释戒文的 obhāseyya 说：“*Obhāseyyāti ajjhācāro vuccati*”（挑逗：称为越轨行为）。{{para|id=213-1182|style=reference}}
+别名：注疏也称本戒为[[duṭṭhullobhāsana]]，由 duṭṭhulla 与 obhāsana（挑逗）构成。《疑惑度脱》在下一条[[attakāmapāricariyasikkhāpada]]的释文中说：“*Mātugāmassa santiketi duṭṭhullobhāsane vuttappakārāya itthiyā samīpe*”（在女人跟前：在[[duṭṭhullobhāsana]]中所说那一类女人的身旁）。{{para|id=207-1386|style=reference}}《疑惑度脱新复注》也用这个名称：“*kāyasaṃsaggaduṭṭhullobhāsanasaṅkhātena saṅghādisesena*”（以称为[[kāyasaṃsagga]]、[[duṭṭhullobhāsana]]的[[saṅghādisesa]]）。{{para|id=212-1176|style=reference}}obhāsana 一词，律藏解释戒文的 obhāseyya 说：“*Obhāseyyāti ajjhācāro vuccati*”（挑逗：称为越轨行为）。{{para|id=213-1182|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

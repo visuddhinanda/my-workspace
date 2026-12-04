@@ -11,8 +11,8 @@ pārājika 的意思，律藏以断头为喻：“*Pārājiko hotīti seyyathāp
 
 别名：
 
-- **methunadhammasikkhāpada**：[[bhikkhupātimokkha]]在本条戒文前的标题是“*Methunadhamma sikkhāpadaṃ*”{{para|id=207-22|style=reference}}；[[bhikkhunipātimokkha]]的对应标题作“*Methunadhammasikkhāpadaṃ*”{{para|id=207-543|style=reference}}，《疑惑度脱》[[bhikkhunī]]部分把四条共通的[[pārājika]]合在一起解释，题为“*methunadhammasikkhāpadavaṇṇanā*”。{{para|id=207-2165|style=reference}}
-- **paṭhamapārājikasikkhāpada**：《疑惑度脱旧复注》称“*imaṃ paṭhamapārājikasikkhāpadaṃ*”（这条[[paṭhamapārājika]][[sikkhāpada]]）。{{para|id=212-66|style=reference}}
+- [[methunadhammasikkhāpada]]：[[bhikkhupātimokkha]]在本条戒文前的标题是“*Methunadhamma sikkhāpadaṃ*”{{para|id=207-22|style=reference}}；[[bhikkhunipātimokkha]]的对应标题作“*Methunadhammasikkhāpadaṃ*”{{para|id=207-543|style=reference}}，《疑惑度脱》[[bhikkhunī]]部分把四条共通的[[pārājika]]合在一起解释，题为“*methunadhammasikkhāpadavaṇṇanā*”。{{para|id=207-2165|style=reference}}
+- [[paṭhamapārājikasikkhāpada]]：《疑惑度脱旧复注》称“*imaṃ paṭhamapārājikasikkhāpadaṃ*”（这条[[paṭhamapārājikasikkhāpada]]）。{{para|id=212-66|style=reference}}
 
 ## 巴蒂摩卡原文与译文
 

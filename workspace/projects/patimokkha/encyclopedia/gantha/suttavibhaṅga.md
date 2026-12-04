@@ -50,6 +50,7 @@ content_type: markdown-e2
 - [[samantapāsādikā]]
 - [[bhikkhupātimokkha]]
 - [[bhikkhunipātimokkha]]
+- [[ubhatovibhaṅga]]
 
 # 分类标签
 

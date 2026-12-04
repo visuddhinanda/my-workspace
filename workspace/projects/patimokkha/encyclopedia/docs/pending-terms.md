@@ -260,6 +260,8 @@
 | ekuttaranaya | 增一法 |
 | sedamocana | 拭汗 |
 | sattādhikaraṇasamatha | 七灭诤 |
+| abhivinaya | 胜律 |
+| sāsana | 教法 |
 | apubbapadavaṇṇanā | 新词解释 |
 | anuttānatthavaṇṇanā | 不明显之义的解释 |
 | likhita | 记载 |

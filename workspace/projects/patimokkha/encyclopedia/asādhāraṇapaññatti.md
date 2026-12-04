@@ -5,15 +5,15 @@
 
 ## 定义
 
-《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》定义：“*Suddhabhikkhūnameva, suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti*”（只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，是非共通制定）。{{para|id=212-909|style=reference}}《普端严·附随注》说：“*suddhabhikkhūnameva hi suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti nāma hoti*”（只为[[bhikkhu]]或只为[[bhikkhunī]]制定的学处，叫非共通制定）。{{para|id=142-12|style=reference}}
+《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》定义：“*Suddhabhikkhūnameva, suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti*”（只为[[bhikkhu]]、或只为[[bhikkhunī]]制定的学处，是非共通制定）。({{para|id=212-909|style=reference}})《普端严·附随注》说：“*suddhabhikkhūnameva hi suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti nāma hoti*”（只为[[bhikkhu]]或只为[[bhikkhunī]]制定的学处，叫非共通制定）。({{para|id=142-12|style=reference}})
 
 ## 实例
 
-《附随》问出精[[saṅghādisesa]]：“*Sādhāraṇapaññatti, asādhāraṇapaññattīti?*”（是[[sādhāraṇapaññatti]]，还是非共通制定？）答：“*Asādhāraṇapaññatti*”（非共通制定）。{{para|id=217-52|style=reference}}《疑惑度脱》在同一学处下也注明：“*‘aññatra supinantā’ ti ayamettha anupaññatti, asādhāraṇapaññatti*”（“除梦中外”是[[anupaññatti]]，属非共通制定）。{{para|id=207-1375|style=reference}}
+《附随》问出精[[saṅghādisesa]]：“*Sādhāraṇapaññatti, asādhāraṇapaññattīti?*”（是[[sādhāraṇapaññatti]]，还是非共通制定？）答：“*Asādhāraṇapaññatti*”（非共通制定）。({{para|id=217-52|style=reference}})《疑惑度脱》在同一学处下也注明：“*‘aññatra supinantā’ ti ayamettha anupaññatti, asādhāraṇapaññatti*”（“除梦中外”是[[anupaññatti]]，属非共通制定）。({{para|id=207-1375|style=reference}})
 
 ## 与单独适用的规定同义
 
-《上抉择复注（Uttaravinicchaya-ṭīkā）》把两对并列：“*Sādhāraṇadukādikan ti sādhāraṇapaññatti asādhāraṇapaññatti, ekatopaññatti ubhatopaññattīti dukadvayaṃ*”（“共通二分等”，即共通、非共通，单独、两方这两对）。{{para|id=201-5018|style=reference}}《疑惑度脱》说这两对“*atthato ekaṃ*”（意思一样）{{para|id=207-1324|style=reference}}，所以分析学处时只判定共通与否即可。
+《上抉择复注（Uttaravinicchaya-ṭīkā）》把两对并列：“*Sādhāraṇadukādikan ti sādhāraṇapaññatti asādhāraṇapaññatti, ekatopaññatti ubhatopaññattīti dukadvayaṃ*”（“共通二分等”，即共通、非共通，单独、两方这两对）。({{para|id=201-5018|style=reference}})《疑惑度脱》说这两对“*atthato ekaṃ*”（意思一样）({{para|id=207-1324|style=reference}})，所以分析学处时只判定共通与否即可。
 
 {{ref}}
 

@@ -5,15 +5,15 @@
 
 ## 定义
 
-《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》定义：“*Anuppanne dose ṭhapitā paññatti anuppannapaññatti*”（在过失尚未发生时安立的制定，是提前制定）。{{para|id=212-909|style=reference}}《上抉择复注（Uttaravinicchaya-ṭīkā）》同样说：“*Vajjake anuppanneyeva paññattā anuppannapaññatti*”（在罪过还未发生时就制定的，是提前制定）。{{para|id=201-5016|style=reference}}
+《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》定义：“*Anuppanne dose ṭhapitā paññatti anuppannapaññatti*”（在过失尚未发生时安立的制定，是提前制定）。({{para|id=212-909|style=reference}})《上抉择复注（Uttaravinicchaya-ṭīkā）》同样说：“*Vajjake anuppanneyeva paññattā anuppannapaññatti*”（在罪过还未发生时就制定的，是提前制定）。({{para|id=201-5016|style=reference}})
 
 ## 唯一的实例
 
-《疑惑度脱》指出：“*Tattha anuppannapaññatti nāma anuppanne dose paññattā, sā aṭṭhagarudhammappaṭiggahaṇavasena bhikkhunīnaṃyeva āgatā, aññatra natthi*”（提前制定是在过失尚未发生时制定的，只见于[[bhikkhunī]]受八敬法，别处没有）。{{para|id=207-1324|style=reference}}新复注据此说明为何不必逐条判定：“*anuppannapaññatti aṭṭhagarudhammavasena bhikkhunīnaṃyeva āgatā*”（提前制定只依八敬法见于[[bhikkhunī]]）。{{para|id=212-909|style=reference}}
+《疑惑度脱》指出：“*Tattha anuppannapaññatti nāma anuppanne dose paññattā, sā aṭṭhagarudhammappaṭiggahaṇavasena bhikkhunīnaṃyeva āgatā, aññatra natthi*”（提前制定是在过失尚未发生时制定的，只见于[[bhikkhunī]]受八敬法，别处没有）。({{para|id=207-1324|style=reference}})新复注据此说明为何不必逐条判定：“*anuppannapaññatti aṭṭhagarudhammavasena bhikkhunīnaṃyeva āgatā*”（提前制定只依八敬法见于[[bhikkhunī]]）。({{para|id=212-909|style=reference}})
 
 ## 根本律中的用法
 
-《附随（Parivāra）》问到第一[[pārājika]]时答：“*Anuppannapaññatti tasmiṃ natthi*”（其中没有提前制定）。{{para|id=217-9|style=reference}}《普端严·附随注》解释其理由：“*Ayañhi anuppannapaññatti nāma anuppanne dose paññattā*”（提前制定是在过失未发生时制定的）。“*Tasmā vuttaṃ ‘anuppannapaññatti tasmiṃ natthī’ ti*”（所以说“其中没有提前制定”）。{{para|id=142-11|style=reference}}
+《附随（Parivāra）》问到第一[[pārājika]]时答：“*Anuppannapaññatti tasmiṃ natthi*”（其中没有提前制定）。({{para|id=217-9|style=reference}})《普端严·附随注》解释其理由：“*Ayañhi anuppannapaññatti nāma anuppanne dose paññattā*”（提前制定是在过失未发生时制定的）。“*Tasmā vuttaṃ ‘anuppannapaññatti tasmiṃ natthī’ ti*”（所以说“其中没有提前制定”）。({{para|id=142-11|style=reference}})
 
 {{ref}}
 

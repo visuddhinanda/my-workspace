@@ -371,8 +371,8 @@
 paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、eḷakaloma、padasodhamma、addhāna、theyyasattha、dhammadesanā、bhūtārocana、corivuṭṭhāpana、ananuññāta。
 
 需要注意：
-- **addhāna**：标题里没有这个戒名。按项目百科 [addhānasamuṭṭhāna](encyclopedia/sattarasappakāralakkhaṇa/addhānasamuṭṭhāna.md) 所引《附随》，它指巴吉帝亚 27「与比库尼约定同行道路」——也就是说，巴吉帝亚 27 在三处有三个名字：Saṃvidhāna（标题）、bhikkhuniyā saddhiṃ saṃvidhāna（207:1879）、addhāna（等起名）。
-- **dhammadesanā**：这个等起名**不是**取自巴吉帝亚 7 Dhammadesanāsikkhāpada，而是取自众学 57 起「不为持伞者说法」那一组（见 [dhammadesanāsamuṭṭhāna](encyclopedia/sattarasappakāralakkhaṇa/dhammadesanāsamuṭṭhāna.md)）。同名不同指，整理目录时要分开。
+- **addhāna**：标题里没有这个戒名。按项目百科 [addhānasamuṭṭhāna](../sattarasappakāralakkhaṇa/addhānasamuṭṭhāna.md) 所引《附随》，它指巴吉帝亚 27「与比库尼约定同行道路」——也就是说，巴吉帝亚 27 在三处有三个名字：Saṃvidhāna（标题）、bhikkhuniyā saddhiṃ saṃvidhāna（207:1879）、addhāna（等起名）。
+- **dhammadesanā**：这个等起名**不是**取自巴吉帝亚 7 Dhammadesanāsikkhāpada，而是取自众学 57 起「不为持伞者说法」那一组（见 [dhammadesanāsamuṭṭhāna](../sattarasappakāralakkhaṇa/dhammadesanāsamuṭṭhāna.md)）。同名不同指，整理目录时要分开。
 - **samanubhāsana**：劝谏类诸戒的总称（《附随》217:1411 列 37 条），不是某一条戒的标题名。
 - **corivuṭṭhāpana、ananuññāta**：是比库尼戒（比库尼僧始终 2、比库尼巴吉帝亚，207:2195 / 207:2607），不在比库巴蒂摩卡里。
 

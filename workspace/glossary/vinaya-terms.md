@@ -15,7 +15,7 @@
       - **tag 为空**：律中专用词，意思各处相同，命中即注入。
       - **tag 有值**：这个词另有一般义或同形异义词，**只有语境与 tag、解释相符时才注入**，否则当普通词照常翻译，不加标记。tag 的含义：
         - `律学`：普通词，律中有专义（如 kamma 业／甘马、vihāra 住／精舍、vassa 年／雨安居、samatha 止／灭诤、abbhantara 内部／长度单位、hattha 手／肘尺、patta 已得／钵、majjhima 中间／中座比库）；
-        - `十七特征`：学处十七特征语境专用，与阿毗达摩、经中同形词区分（另见 `workspace/projects/patimokkha/sattarasa-lakkhana.md`）；
+        - `十七特征`：学处十七特征语境专用，与阿毗达摩、经中同形词区分（另见 `workspace/projects/patimokkha/encyclopedia/docs/sattarasa-lakkhana.md`）；
         - `盗戒`、`淫戒`：只在该学处的判罪语境里是此义（如 sāhatthika「亲手」在杀戒里不是「亲手盗取」，nimittakamma 在《清净道论》邪命里是「示相求利」）；
         - `建筑`、`衣`、`卧具`、`器具`、`饰物`、`饮食`、`药`、`仓储`、`社会`：器物类词，与常见的同形异义词撞车，如 apesi（栅门／「派遣了」）、vāsī（小斧／「住者」）、miḍḍha（台阶／middha 昏沉）、cittaka（毛毯／sacittaka 的「心」）、bhaṅga（麻布／坏灭）、pūga（行会／槟榔）、pāna（浆／pāṇa 有情）。
         - `经`、`外道`、`达上`、`资具`、`威仪`：一词在律中有两个意思时用来区分各义，如 parivāsa@律学（别住）／parivāsa@外道（四个月试住）、antarāyika@律学（遮难）／antarāyika@经（障法）、nissaya@律学（依止）／nissaya@资具（四依）。

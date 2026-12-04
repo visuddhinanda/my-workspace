@@ -17,13 +17,13 @@
   - [ ] 207:1344 标记坏了：`[[adinnan]]`、`[[???]]`
 - [x] kiriyā 五种的 ④⑤：不建词条，译作“有时[[kiriya]]，有时[[akiriya]]”“有时[[kiriya]]，有时[[kiriyākiriya]]”
 - [ ] “做/作”统一：akiriya 未做、kiriyākiriya 做及未做（用户口头用过“未作”“做及未作”）
-- [ ] 十七特征：17 个一级术语都建 tag=十七特征 的词条，草稿里对应位置改成 `[[词@十七特征]]`（清单见 `sattarasa-lakkhana.md`）
+- [ ] 十七特征：17 个一级术语都建 tag=十七特征 的词条，草稿里对应位置改成 `[[词@十七特征]]`（清单见 `encyclopedia/docs/sattarasa-lakkhana.md`）
 - [ ] “Samuṭṭhānādīni X-sadisāni”简写的译法统一：“其等起等，与……相同”（207:1375、207:1387）vs “[[samuṭṭhāna]]等，与……相同”（207:1379）
 - [ ] 统一之后，重新提取草稿术语，更新 `../../glossary/vinaya-terms.md` 和 `terms.md`
 - [ ] 律藏术语表里来源为 `推` 的 70 条（按风格推出的译名）逐条确认
 - [ ] 律藏术语表里标 ⚠ 的 42 条确认
 
-## 十七特征百科（分三批，批次见 `sattarasa-lakkhana.md` 批次列）
+## 十七特征百科（分三批，批次见 `encyclopedia/docs/sattarasa-lakkhana.md` 批次列）
 
 - [x] P1 隔离术语：25 条已写入 Claude channel（清单见 `encyclopedia/README.md`）
   - [ ] 确认拟定译名：kiriyā 做、paññatti 制定、puggala 人、vatthu 事、aṅga 支分；nidāna 现用“来源”（正文作“因缘”）

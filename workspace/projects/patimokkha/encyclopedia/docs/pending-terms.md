@@ -151,3 +151,147 @@
 | mātikā | 1 | kuladūsakasikkhāpada |
 | paṇḍukalohitaka | 1 | kuladūsakasikkhāpada |
 | kāsi | 1 | kuladūsakasikkhāpada |
+
+## 十七特征子项与律藏书名百科（2026-12-04）
+
+下列词在百科正文里写成「中文（pali）」或保留巴利原名，**没有加标记**，两张术语表都没有。来源：十七特征子项 18 条（sattarasappakāralakkhaṇa/）与律藏书名 36 条（gantha/）的撰写报告。「暂用中文」空着的是正文保留巴利原名。逐条决定：建术语 / 保持不标记。
+
+### 人名
+
+| 巴利 | 暂用中文 |
+|---|---|
+| buddhaghosa | 觉音 |
+| buddhadatta |  |
+| buddhanāga | 佛那伽 |
+| buddhasiri |  |
+| buddhasīha |  |
+| buddhamitta |  |
+| saṅghapāla |  |
+| sumedha | 须弥陀 |
+| sumaṅgala |  |
+| dhammasiri |  |
+| saṅgharakkhita |  |
+| vācissara |  |
+| mahāyasa |  |
+| jāgara |  |
+| mahāpajāpatī gotamī | 大爱道 |
+| mahinda | 摩哂陀 |
+| rāhula | 罗睺罗 |
+| lāḷudāyī | 拉卢达夷 |
+| kāḷudāyī |  |
+| mahāudāyī |  |
+| sāgatatthera | 沙竭陀长老 |
+| upananda | 优波难陀 |
+| sattarasavaggiya | 十七众 |
+| yasa | 耶舍 |
+| anāthapiṇḍika | 给孤独 |
+| jeta | 祇陀 |
+| visākhā |  |
+| upatissatthera | 优波底沙长老 |
+
+### 王名
+
+| 巴利 | 暂用中文 |
+|---|---|
+| parakkamabāhu |  |
+| parakkantibhuja |  |
+| accutavikkanta |  |
+| sirinivāsa siripāla |  |
+| sirīsudhammarājā |  |
+
+### 地名、处所
+
+| 巴利 | 暂用中文 |
+|---|---|
+| sakka | 释迦国 |
+| kapilavatthu | 迦毗罗卫 |
+| susumāragira | 苏苏马拉山城 |
+| nigrodhārāma | 尼拘律园 |
+| magadha | 摩揭陀 |
+| kosala | 憍萨罗 |
+| isigili |  |
+| gayāsīsa |  |
+| verañjā | 维兰迦 |
+| uruvelā |  |
+| giribbaja | 山围城 |
+| mahāvihāra | 大寺 |
+| tambapaṇṇi | 铜叶洲 |
+| laṅkā | 楞伽岛 |
+| jambudīpa | 阎浮提 |
+| coḷa | 朱罗国 |
+| pulatthi | 补拉提城 |
+| ratanapura |  |
+| ratanapuṇṇa | 宝满城 |
+
+### 律学用语
+
+| 巴利 | 暂用中文 |
+|---|---|
+| mahāvibhaṅga | 大分别 |
+| bhikkhuvibhaṅga | 比库分别 |
+| dvemātikā | 二论母 |
+| mātikaṭṭhakathā | 论母义注 |
+| bhāṇavāra | 诵分 |
+| gaṇṭhipada | 难词注 |
+| vinicchaya | 抉择 |
+| gilāna | 病者 |
+| assati | 失念 |
+| sādiyana | 乐受 |
+| pittummattaka | 胆汁狂 |
+| yakkhummattaka | 夜叉狂 |
+| paṭikkosanā | 异议 |
+| divāseyya | 白天睡卧 |
+| pañca vatthūni | 五事 |
+| pesuñña | 两舌 |
+| ukkoṭana | 翻案 |
+| kukkucca | 追悔 |
+| cetanā | 思 |
+| purāṇadutiyikā | 前妻 |
+| vibbhama | 还俗 |
+| adhicitta | 增上心 |
+| adhipaññā | 增上慧 |
+| pātimokkhasaṃvarasīla | 防护戒 |
+| kulasaṅgaha | 结交俗家 |
+| vikappana | 净施 |
+| kālika | 时药等 |
+| mukhasannidhi | 口贮 |
+| akappiyakuṭi | 不如法小屋 |
+| paccuddhāra | 舍弃受持 |
+| ekuttaranaya | 增一法 |
+| sedamocana | 拭汗 |
+| sattādhikaraṇasamatha | 七灭诤 |
+| apubbapadavaṇṇanā | 新词解释 |
+| anuttānatthavaṇṇanā | 不明显之义的解释 |
+| likhita | 记载 |
+| porāṇagaṇṭhipada | 旧难词释 |
+| pamādalekhā | 笔误 |
+| vinayapiṭaka | 律藏 |
+| aṭṭhakathā | 义注 |
+| thera | 长老（称号义，非 thera@律学） |
+| pavāraṇā | 足食（受食后遮拒义；另见 vinaya-terms 该行 tag 列疑填错） |
+
+### 戒条名、篇章名
+
+| 巴利 | 暂用中文 |
+|---|---|
+| aṭṭhavatthukāsikkhāpada |  |
+| kosiyasikkhāpada |  |
+| campeyyakkhandhaka | 瞻波犍度 |
+| kosambakakkhandhaka | 憍赏弥犍度 |
+| gāthāsaṅgaṇika | 偈集 |
+
+### 书名表外的书
+
+| 巴利 | 暂用中文 |
+|---|---|
+| cūḷaganthavaṃsa | 小书史 |
+| sāsanavaṃsappadīpikā | 教史灯 |
+| nissandeha |  |
+| abhidhammāvatāra | 入阿毗达摩论 |
+| andhakaṭṭhakathā | 安达迦义注 |
+| saṅkhepaṭṭhakathā | 简略义注 |
+| cūḷapaccarī | 小筏注 |
+
+### 已写成标记、但线上还没有术语的戒条别名
+
+这些在 sikkhāpada/ 词条里已写成 `[[…]]`，发布时需新建（建议重定向到对应戒条术语）：attakāmasikkhāpada、paṭhamasaṅghabhedasikkhāpada、dutiyasaṅghabhedasikkhāpada、saṅghabhedakasikkhāpada、kuladūsa、dubbaca、aññabhāgiyasikkhāpada、aññabhāgiya、duṭṭhullobhāsana、methunadhammasikkhāpada、paṭhamapārājikasikkhāpada、manussaviggaha、uttarimanussadhammasikkhāpada。

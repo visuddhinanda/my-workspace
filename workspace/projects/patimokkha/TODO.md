@@ -27,7 +27,7 @@
 
 - [x] P1 隔离术语：25 条已写入 Claude channel（清单见 `encyclopedia/README.md`）
   - [ ] 确认拟定译名：kiriyā 做、paññatti 制定、puggala 人、vatthu 事、aṅga 支分；nidāna 现用“来源”（正文作“因缘”）
-  - [ ] 新出现的书名确认：《上抉择》(Uttaravinicchaya)、《上抉择复注》、《律抉择复注》(Vinayavinicchaya-ṭīkā)、《除疑》(Vimativinodanī)
+  - [x] 新出现的书名确认：已定为《答抉择》《答抉择复注》《律抉择复注》《除疑》（2026-12-04，见 encyclopedia/docs/vinaya-book-names.md）
 - [ ] tag 统一为“十七特征”（用户定，2026-11-14）：Claude channel 已全部改；用户自己的 3 条 studio 词条 AI 改不了，需在网站上手动改：kiriya（c6304278）、vajja（2452e03f）、āṇatti（75520999，原 tag“律学十七要素分析中的一项”）
 - [ ] 草稿 207:1330 的 `[[kiriya@十七要素分析]]` 需改为 `[[kiriya@十七特征]]`
 - [x] P2 戒律专用术语：63 条已写入 Claude channel（无 tag）
@@ -36,7 +36,7 @@
   - [ ] sañcaritta“媒嫁” vs sañcarittasamuṭṭhāna“做媒等起”
   - [x] pārājika 复合词统一用“巴拉基咖”（用户定）：百科与律藏表已改；用户自己的旧词条（第一巴拉基卡、巴拉基卡篇等）待改
   - [x] bhūtārocana 定为“告实”（用户定，2026-11-14）：告实学处、告实等起；百科与律藏表已改，用户旧词条 bhūtārocanasamuṭṭhāna“告宝等起”待改
-  - [ ] 新书名确认：《巴吉帝亚等义疏》(Pācityādiyojanā)
+  - [x] 新书名确认：Pācityādiyojanā 定为《巴吉帝亚等注释义》（用户定，2026-12-04；书名表见 encyclopedia/docs/vinaya-book-names.md）
 - [ ] P3 公共领域术语（23 行：地名、三门、善/不善/无记心、诸受等）
 
 ## 其他

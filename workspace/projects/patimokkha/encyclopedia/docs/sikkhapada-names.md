@@ -1,6 +1,6 @@
 # 比库巴蒂摩卡戒条名称目录
 
-> 来源：《疑惑度脱》（Kaṅkhāvitaraṇī-aṭṭhakathā）比库巴蒂摩卡部分（207:1296–2159）的章节标题；正文检索范围是全书 207:1229–2713，包括比库尼部分对比库戒的回指；律藏《巴拉基咖》（Pārājikapāḷi，213）、《巴吉帝亚》（Pācittiyapāḷi，214）章节标题。
+> 来源：《疑惑度脱》（Kaṅkhāvitaraṇī-aṭṭhakathā）比库巴蒂摩卡部分（207:1296–2159）的章节标题；正文检索范围是全书 207:1229–2713，包括比库尼部分对比库戒的回指；律藏《巴拉基咖巴利》（Pārājikapāḷi，213）、《巴吉帝亚巴利》（Pācittiyapāḷi，214）章节标题。
 > 标题用 WikiPali next 站 `wikipali paras` 取，2026-11-18；正文用本机 `pali_texts` 表正则检索，证据句的坐标与出处链接经 next 站 `wikipali ref` 核对。
 > 坐标格式 `book:paragraph`。本目录只收比库巴蒂摩卡（227 条）。只给巴利名，中文译名待定。
 
@@ -371,9 +371,9 @@
 paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、eḷakaloma、padasodhamma、addhāna、theyyasattha、dhammadesanā、bhūtārocana、corivuṭṭhāpana、ananuññāta。
 
 需要注意：
-- **addhāna**：标题里没有这个戒名。按项目百科 [addhānasamuṭṭhāna](../sattarasappakāralakkhaṇa/addhānasamuṭṭhāna.md) 所引《附随》，它指巴吉帝亚 27「与比库尼约定同行道路」——也就是说，巴吉帝亚 27 在三处有三个名字：Saṃvidhāna（标题）、bhikkhuniyā saddhiṃ saṃvidhāna（207:1879）、addhāna（等起名）。
+- **addhāna**：标题里没有这个戒名。按项目百科 [addhānasamuṭṭhāna](../sattarasappakāralakkhaṇa/addhānasamuṭṭhāna.md) 所引《附随巴利》，它指巴吉帝亚 27「与比库尼约定同行道路」——也就是说，巴吉帝亚 27 在三处有三个名字：Saṃvidhāna（标题）、bhikkhuniyā saddhiṃ saṃvidhāna（207:1879）、addhāna（等起名）。
 - **dhammadesanā**：这个等起名**不是**取自巴吉帝亚 7 Dhammadesanāsikkhāpada，而是取自众学 57 起「不为持伞者说法」那一组（见 [dhammadesanāsamuṭṭhāna](../sattarasappakāralakkhaṇa/dhammadesanāsamuṭṭhāna.md)）。同名不同指，整理目录时要分开。
-- **samanubhāsana**：劝谏类诸戒的总称（《附随》217:1411 列 37 条），不是某一条戒的标题名。
+- **samanubhāsana**：劝谏类诸戒的总称（《附随巴利》217:1411 列 37 条），不是某一条戒的标题名。
 - **corivuṭṭhāpana、ananuññāta**：是比库尼戒（比库尼僧始终 2、比库尼巴吉帝亚，207:2195 / 207:2607），不在比库巴蒂摩卡里。
 
 ### 2.4 《普端严》及复注章节标题里的别名
@@ -420,7 +420,7 @@ paṭhamapārājika、adinnādāna、sañcaritta、samanubhāsana、kathina、e�
 - 尼萨耆 3-9 的 cīvaravippavāsa（207:2019）具体指哪条，查复注（212）对 207:2019 的解释后确认。
 - 巴吉帝亚 27 的 addhānamagga（207:2330）、巴吉帝亚 68 的 paṭhamaariṭṭha（207:2448）两处推断待核。
 - 比库尼部分给比库尼戒也起了别名（如 naccadassana 207:2468 指比库尼巴吉帝亚 Naccagīta），本目录不收；以后做比库尼目录时再整理。
-- 律藏正文（213/214）里的戒名用法，以及《附随》（217）里的称呼，这次没有搜。
+- 律藏正文（213/214）里的戒名用法，以及《附随巴利》（217）里的称呼，这次没有搜。
 - 《普端严》及复注只扫了章节标题（2.4），正文里的称呼没有扫。
 
 

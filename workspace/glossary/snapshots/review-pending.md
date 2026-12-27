@@ -1,6 +1,6 @@
 # 术语表复核：待用户确定的事项
 
-由 claude-opus-5-5 生成（2026-12-27）。依据：`search.jsonl`（WikiPali 语料检索快照，4516 词）与本地语料索引拼写核对。
+由 claude-opus-5-5 生成（2026-12-28）。依据：`search.jsonl`、`search_pn.jsonl`（WikiPali 语料检索快照）与本地语料索引拼写核对。
 
 ## 律藏表建议：分类/义项/译名（211）
 
@@ -284,192 +284,39 @@
 | asarana | asaraṇa 字面多为“无依怙”；“无诤”应是 araṇa，现行“同 araṇa”疑为误录，语料命中仅 asarante（不忆起）同形异词。 |
 | brāhmana | 现行两行均标类3却无非术语行，两义同译名“婆罗门”；应与正写 brāhmaṇa 的处理统一后再定类（2 或 1/3）。 |
 
-## 拼写拿不准（未改）（57）
+## 拼写拿不准（按意思查过仍未定，未改）（9）
 
 | 表 | 原词头 | 候选 | 原因 |
 |---|---|---|---|
-| abhi | aparakata | aparaṃkata / paraṃkata | paraṃkata 丢否定；aparaṃkata 为0 |
-| abhi | chaṇṇetabba | chādetabba | 字形差距较大 |
-| abhi | yogavibrita | yogavihita | “排列”义存疑 |
-| abhi | vipattipatibāḷha | vipattipaṭibāḷha | paṭibāḷha 语料为0 |
-| abhi | apāsiṃ | āsiṃ / ahosiṃ | 释义“我也有”，原形不明 |
-| abhi | sannaya | samaya | “时机”，疑为 samaya，差异较大 |
-| abhi | asarana | asaraṇa / araṇa | asaraṇa 语料有(58)，但释义同 araṇa |
-| abhi | cittavisamuṭṭhāna | nocittasamuṭṭhāna / acittasamuṭṭhāna | “非心等起”，原形不明 |
-| abhi | dhammaniruttipatipannapaṭisambhidā | niruttipaṭisambhidā | 原词结构不明 |
-| abhi | anusamandanā | anusandhanatā | “积聚”与 anusandhana 义不合 |
-| abhi | anādāvitatta | anādaratā / anādariya | 原形不明 |
-| abhi | alattam | aladdhaṃ / alattha | alattaṃ 语料为0 |
-| abhi | atthajokata | ? | 无可靠候选 |
-| abhi | parihimsattha | paṭicchādanattha | “为遮盖”，字形差距大 |
-| abhi | jātitatthā paññā | jātatthā paññā / atthajāpikā paññā | 原形不明 |
-| abhi | uparitthima | uparima / uparūpari | uparimatthima 语料为0 |
-| abhi | sahetukacevanacahetucitasamaṅgī | sahetukañceva na ca hetu cittasamaṅgī | 语料无此复合，需定分写 |
-| abhi | palibālha | paṭibāḷha / palibuddha | paṭibāḷha 语料为0 |
-| abhi | paṭibāḷha | palibuddha / paṭipīḷita | 语料为0，原形不明 |
-| bud | light-kasiṇa | āloka-kasiṇa | 英文成分，或应保留英译 |
-| pn_00 | abbhasa | abbhāsa | abbhāsa=24，或为普通词 |
-| pn_00 | bāhuputta | bahuputta | bahuputta=26 多指多子塔 |
-| pn_00 | dharanipati | dharaṇīpati | dharaṇīpati=5 为称号 |
-| pn_00 | garītara | garitara | garitara=1 |
-| pn_00 | indavarī | indāvarī | indāvarī=1，不确定是否同人 |
-| pn_00 | kāvīra | kavīra | kavīra=1 |
-| pn_00 | kālagiri | kāḷāgiri | kāḷāgiri=2，或 kāḷagiri |
-| pn_00 | anottapā sutta | anottappa sutta | anottappa=298，原词或另有所指 |
-| pn_00 | ananaka sutta | anaṇaka sutta | anaṇaka=1；无债经或作 ānaṇya |
-| pn_00 | kālussa | kāḷussa | kāḷussa=1，疑偶合 |
-| pn_00 | kondā | koṇḍā | koṇḍā=7，见 Gondā |
-| pn_00 | khandhavatta jātaka | khandhavaṭṭa jātaka | khandhavaṭṭa=2，原词或对 |
-| pn_00 | kotthasāra | koṭṭhasāra | koṭṭhasāra=1，疑偶合 |
-| pn_00 | aputtasetthi vatthu | aputtakaseṭṭhi vatthu | aputtakaseṭṭhi=1，需加字 |
-| pn_00 | kalandakagāma | kalandagāma | CST 作 kalandagāma=13 |
-| pn_00 | kalandakaputta | kalandaputta | CST 作 kalandaputta=73 |
-| pn_00 | dhammacarya-geha | dhammacariya-geha | dhammacariyā=70，梵语形 |
-| pn_00 | mahākālī | mahākāḷī | 仅 mahākāḷi=3 |
-| pn_00 | mahāpunna | mahāpuṇṇa | mahāpuṇṇa=0；mahāpuñña 为普通词 |
-| pn_00 | canndagāmani | caṇḍagāmaṇi | caṇḍagāmaṇi=0，缺附加符号未证 |
-| pn_01 | nandhimitta | nandimitta | CST仅 naṇdhimitta=5，nandimitta=12 |
-| pn_01 | punna parivena | puñña/puṇṇa pariveṇa | Pūjā parivena 别名，punna 未定 |
-| pn_01 | mujalinda | mucalinda | mucalinda=49，DPPN 或另有其王 |
-| pn_01 | makākarañjiya | mahākarañjiya | 疑 maka→mahā，语料无 |
-| pn_01 | sumamapabbata | sumanapabbata | 疑 m→n，语料无 |
-| pn_01 | pindapātiya tissa | piṇḍapātīya tissa | piṇḍapātīya=1，piṇḍapātika 常见 |
-| pn_01 | pañcagati buttā | pañcagati suttā | buttā 疑 suttā 之误 |
-| pn_01 | sabhūti thera | subhūti thera | 给孤独之弟为 Subhūti=85 |
-| pn_01 | nānacchanda jataka | nānāchanda jātaka | CST 作 nānāchanda=7 |
-| pn_01 | vasitthī | vāsiṭṭhī | 见 Vāsettha；vāsiṭṭhī=10 |
-| vinaya | pāṭimokkha | pātimokkha | CST 作 pāti-(1208)；pāṭi 为常见异写，用户统一用法？ |
-| vinaya | pāṭimokkhauddesa | pātimokkhuddesa | 同上，pāṭi/pāti 及连音 |
-| vinaya | parivāsikachanda | pārivāsiyachanda / pārivāsikachanda | pari→pāri 确定；律中“隔宿”义为 pārivāsiya(17) |
-| vinaya | parivāsikapārisuddhi | pārivāsiyapārisuddhi / pārivāsikapārisuddhi | 同上 |
-| vinaya | palattha | pallatthikā | 抱膝坐 CST 作 pallatthikā(45)；pallattha 另义 |
-| vinaya | mahājaṅikā | mahājanikā | mahājanikā(4) 存在但义未必合；原词无频 |
-| vinaya | āpattinikaya | āpattinikāya | 用户注明“异写”，是否有意保留 |
+| abhi | chaṇṇetabba | chaḍḍetabba / chādetabba | 形近chaḍḍetabba应舍(25+);义合chādetabba(17) |
+| abhi | apāsiṃ | api āsiṃ / apāhaṃ | “我也有”;apāsiṃ=0,apāhaṃ=105,来源不明 |
+| abhi | dhammaniruttipatipannapaṭisambhidā | niruttipaṭisambhidā / dhammapaṭisambhidā | patipanna 无解;Vbh“dhammaniruttābhilāpe ñāṇaṃ”=词无碍解 |
+| abhi | alattam | aladdha / alattha | alattha=已得(aor);义“未得”合aladdha(13) |
+| abhi | atthajokata | ? | 仅 atthajotaka(释义者),与“障碍想”不合 |
+| abhi | parihimsattha | paṭicchādanattha / pariharaṇattha | pariharaṇatthaṃ=为防护(8),非遮盖 |
+| pn | dhammacarya-geha | dhammacariyā-geha | carya为梵形;复合语料0 |
+| pn | punna parivena | puñña / puṇṇa pariveṇa | 两形语料均0,无行 |
+| pn | sumamapabbata | sumanapabbata | 译名“须摩那”合sumana,但语料0 |
 
-说明：abhi、bud 的重复项已删去错拼行（保留原正确词条）；pn、vinaya 的重复项未动，待定。
+说明：论藏、佛学表的拼写重复项已删去错拼行；专名、律藏表的重复项未动，待定。
 
-## 拼写改正后与已有词头重复（126）
+## 拼写改正后与已有词头重复（专名、律藏）（24）
 
 | 表 | 错拼词头 | 正确词头 |
 |---|---|---|
-| abhi | abhinibhatti | abhinibbatti |
-| abhi | abhinivera | abhinivesa |
-| abhi | adhāranatā | adhāraṇatā |
-| abhi | ajjhattabahiddhārammana | ajjhattabahiddhārammaṇa |
-| abhi | ajjhattārammana | ajjhattārammaṇa |
-| abhi | ajjkattabahiddha | ajjhattabahiddhā |
-| abhi | ajjkattārammana | ajjhattārammaṇa |
-| abhi | anāgatārammaṅa | anāgatārammaṇa |
-| abhi | anārammaṅa | anārammaṇa |
-| abhi | anidassanappaṭigha | anidassanaappaṭigha |
-| abhi | anigata | aniyata |
-| abhi | aññatāvindriya | aññātāvindriya |
-| abhi | anubyañjanāggāhī | anubyañjanaggāhī |
-| abhi | anupādaniya | anupādāniya |
-| abhi | anusseti | anuseti |
-| abhi | apaccayagāmi | apacayagāmi |
-| abhi | aparāmattha | aparāmaṭṭha |
-| abhi | apilāpannatā | apilāpanatā |
-| abhi | appamāṅa | appamāṇa |
-| abhi | appamāṅārammana | appamāṇārammaṇa |
-| abhi | appatigha | appaṭigha |
-| abhi | appaṭisankhā | appaṭisaṅkhā |
-| abhi | ārammanūpanissaya | ārammaṇūpanissaya |
-| abhi | arūpavacara | arūpāvacara |
-| abhi | asannojaniya | asaññojaniya |
-| abhi | atītārammana | atītārammaṇa |
-| abhi | atthangama | atthaṅgama |
-| abhi | avijjāsaññnojana | avijjāsaññojana |
-| abhi | bāhīra | bāhira |
-| abhi | byāpanacitta | byāpannacitta |
-| abhi | cakkāyatana | cakkhāyatana |
-| abhi | cakkhāvayatana | cakkhāyatana |
-| abhi | cittasamsattha | cittasaṃsaṭṭha |
-| abhi | cittavisamsattha | cittavisaṃsaṭṭha |
-| abhi | davacassatā | dovacassatā |
-| abhi | devacassāya | dovacassāya |
-| abhi | dhammadhāpu | dhammadhātu |
-| abhi | dhammapatisambhidā | dhammapaṭisambhidā |
-| abhi | diṭṭhisannojana | diṭṭhisaññojana |
-| abhi | dukkhanirodhagāmanī | dukkhanirodhagāminī |
-| abhi | evaṃāhāra | evamāhāra |
-| abhi | evaṃāyupariyanta | evamāyupariyanta |
-| abhi | evannāma | evaṃnāma |
-| abhi | ghānaviññāna | ghānaviññāṇa |
-| abhi | ghānaviññānadhātu | ghānaviññāṇadhātu |
-| abhi | hetusapayutta | hetusampayutta |
-| abhi | hiriyatabba | hiriyitabba |
-| abhi | kamabhava | kammabhava |
-| abhi | katattārūpa | kaṭattārūpa |
-| abhi | kulamacchriya | kulamacchariya |
-| abhi | maccarī | maccharī |
-| abhi | maggarammaṇa | maggārammaṇa |
-| abhi | maggasamangī | maggasamaṅgī |
-| abhi | mānasaññnojana | mānasaññojana |
-| abhi | marana | maraṇa |
-| abhi | ninnākaraṇa | ninnānākaraṇa |
-| abhi | ottappītabba | ottappitabba |
-| abhi | pabbjita | pabbajita |
-| abhi | paccuppannārammana | paccuppannārammaṇa |
-| abhi | pallanka | pallaṅka |
-| abhi | parāmasahanta | parāmasanta |
-| abhi | pariharanā | pariharaṇā |
-| abhi | passatvā | passitvā |
-| abhi | paṭikkhanta | paṭikkanta |
-| abhi | pātisahagata | pītisahagata |
-| abhi | paṭisamvedeti | paṭisaṃvedeti |
-| abhi | paṭisankhā | paṭisaṅkhā |
-| abhi | photthabbāyatana | phoṭṭhabbāyatana |
-| abhi | pubbenivāsānussatiñāna | pubbenivāsānussatiñāṇa |
-| abhi | sabbapānabhūtahitānukampī | sabbapāṇabhūtahitānukampī |
-| abhi | sakabhaṇṇa | sakabhaṇḍa |
-| abhi | samanantāra | samanantara |
-| abhi | sāmapatti | samāpatti |
-| abhi | samattaniya | sammattaniyata |
-| abhi | sammatthaniyata | sammattaniyata |
-| abhi | sampavankatā | sampavaṅkatā |
-| abhi | saṃvattakappa | saṃvaṭṭakappa |
-| abhi | sangahita | saṅgahita |
-| abhi | sankhāra | saṅkhāra |
-| abhi | sankhārapaccaya | saṅkhārapaccaya |
-| abhi | sankhata | saṅkhata |
-| abhi | saṇṭāma | saṇṭhāna |
-| abhi | saṇṭapanā | saṇṭhapanā |
-| abhi | sārammana | sārammaṇa |
-| abhi | sotāpannasacchikiriyā | sotāpattiphalasacchikiriyā |
-| abhi | sotaviññāna | sotaviññāṇa |
-| abhi | soviññāṇadhātu | sotaviññāṇadhātu |
-| abhi | tatimagga | tatiyamagga |
-| abhi | ṭhānaṭhānakosalla | ṭhānāṭhānakosalla |
-| abhi | tinnavicikiccha | tiṇṇavicikiccha |
-| abhi | upādānasaṃpayutta | upādānasampayutta |
-| abhi | upalakkhamā | upalakkhaṇā |
-| abhi | vacikamma | vacīkamma |
-| abhi | vancanā | vañcanā |
-| abhi | vannapokkharatā | vaṇṇapokkharatā |
-| abhi | vicikicchānīyaraṇa | vicikicchānīvaraṇa |
-| abhi | vipākāvarana | vipākāvaraṇa |
-| abhi | vippaṭisarī | vippaṭisārī |
-| abhi | yatvādhikarana | yatvādhikaraṇa |
-| abhi | yugagāha | yugaggāha |
-| bud | akusala-sādhārana-cetasika | akusala-sādhāraṇa-cetasika |
-| bud | kalpa | kappa |
-| bud | nirvāna | nibbāna |
-| bud | pañca-dvārāvajjana | pañcadvārāvajjana |
-| bud | patipatti | paṭipatti |
-| bud | patisandhi | paṭisandhi |
-| bud | pativedha | paṭivedha |
-| bud | yamaka-pātihāriya | yamaka-pāṭihāriya |
-| pn_00 | ajapala | ajapāla |
-| pn_00 | anjana | añjana |
-| pn_00 | candgutta | candagutta |
-| pn_00 | kāmboja | kamboja |
-| pn_00 | kāsmīra | kasmīra |
-| pn_01 | māyettikassapāvāsa | mayettikassapāvāsa |
-| pn_01 | sagaradeva | sāgaradeva |
-| pn_01 | suciloma | sūciloma |
-| pn_01 | sucīndhara | sucindhara |
-| pn_01 | sudarī | sundarī |
+| pn | kalandakagāma | kalandagāma |
+| pn | mujalinda | mucalinda |
+| pn | nandhimitta | nandimitta |
+| pn | ajapala | ajapāla |
+| pn | anjana | añjana |
+| pn | candgutta | candagutta |
+| pn | kāmboja | kamboja |
+| pn | kāsmīra | kasmīra |
+| pn | māyettikassapāvāsa | mayettikassapāvāsa |
+| pn | sagaradeva | sāgaradeva |
+| pn | suciloma | sūciloma |
+| pn | sucīndhara | sucindhara |
+| pn | sudarī | sundarī |
 | vinaya | antimavatthuajjhāpanaka | antimavatthuajjhāpannaka |
 | vinaya | anuppaññatti | anupaññatti |
 | vinaya | appaticchannamānatta | appaṭicchannamānatta |
@@ -478,6 +325,9 @@
 | vinaya | dutthullavācā | duṭṭhullavācā |
 | vinaya | miḍḍha | miḍḍhi |
 | vinaya | āpattādhikarana | āpattādhikaraṇa |
+| pn | kalandakagāma | kalandagāma |
+| pn | mujalinda | mucalinda |
+| pn | nandhimitta | nandimitta |
 
 ## 异读（例句中所见词头本身的版本异读）（179）
 

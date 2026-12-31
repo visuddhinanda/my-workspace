@@ -1,0 +1,129 @@
+KEEP	sāṇa
+VINAYA	sāṇa	律藏表只一行无 tag，但该词经律论中都只是普通名物「麻布」（论藏表已作类0），律中仅作六种如法衣料之一被列举；建议律表加 tag=非术语或与论表对齐。
+KEEP	adhimāna
+KEEP	apuññābhisaṅkhāra
+KEEP	dubbalīkaraṇa
+KEEP	saḷāyatanapaccaya
+KEEP	sikkhāpaccakkha
+KEEP	ucchurasa
+ROW	ānantarika	4	经论	无间业	弑母、弑父、杀阿拉汉、出佛身血、破僧五业，造者命终必堕地狱（ānantarikāni kammāni、ānantariko puggalo）。
+ROW	ānantarika	4	经	无间定	ānantariko cetosamādhi，紧接其后即生果的定（注释指道，或道后之果）。
+ROW	ānantarika	4	非术语	紧邻的/邻座	律中 ānantarika bhikkhu 等指紧挨着坐的比库，泛指「紧接、相邻」时不是术语。
+KEEP	dhātunānatta
+ROW	diṭṭhānugati	0	非术语	效仿	diṭṭhānugatiṃ āpajjati 指看到他人（师长等）所为而仿效；注释或兼解作随顺其见解，均为普通用法。
+KEEP	gilānapaccayabhesajjaparikkhāra
+KEEP	najhānapaccaya
+KEEP	padhānasaṅkhāra
+ROW	saritā	3	论	流	法集论、义释等爱的同义词列表中，以急流、湿润譬喻爱（taṇhā）。
+ROW	saritā	3	非术语	河流/忆念者	指河川时；或作 sarati 的施事名词「忆念者」（saritā hoti anussaritā）、过去分词「所忆」（saritaṃ）时不是本词术语义。
+KEEP	virāgadhamma
+KEEP	anatiritta
+KEEP	mūga
+VAR	mūga	mūgamadhārayi → mūgo adhārayi (sī.)
+ROW	iñjita	3	经论	动摇	爱、见、慢等烦恼所生的心之动摇，如九动摇（「我是」等）、taṇhiñjita 等。
+ROW	iñjita	3	非术语	摇动	律注安般念等处 kāyo cittampi iñjitā phanditā，泛指身心扰动、摇动时不是术语。
+KEEP	uccāsayanamahāsayana
+KEEP	uddesabhatta
+KEEP	abrahmacariya
+ROW	adhiccasamuppanna	2	见	无因生	无因论邪见：认为我与世间、苦乐无因偶然而生（adhiccasamuppannikā）。
+ROW	adhiccasamuppanna	2	名	偶成名	四种名（时分名、标志名、因缘名、偶成名）之一，随意所取、不依词义的名字。
+KEEP	brahmacakka
+KEEP	hetuphala
+KEEP	kataññū
+KEEP	kummagga
+KEEP	micchākammanta
+KEEP	namaggapaccaya
+KEEP	paṭisāraṇīyakamma
+ROW	palāsa	3	经论	恼害	与 makkha（覆）并列的烦恼，与他人争比高下（yugaggāha）、不容人胜己的心。
+ROW	palāsa	3	非术语	叶/波罗奢树	指树叶（paṇḍupalāsa 黄叶）或 palāsa 树（紫矿树）时不是术语。
+VAR	palāsa	paḷāso（底本，分别论 833）, palāso (sī. syā.)
+KEEP	vibhavataṇhā
+KEEP	bimbohana
+VINAYA	bimbohana	律藏表只一行无 tag，但该词各处都是普通名物「枕」（论藏表已作类0）；律中只是有尺寸规定的用具，建议律表加 tag=非术语或与论表对齐。
+VAR	bimbohana	bibbohana (syā. ka.；分别论底本作 bibbohanampi，sī. syā. 作 bimbohanampi)
+KEEP	abyāpannacitta
+KEEP	paññāsampanna
+KEEP	tandi
+VAR	tandi	tandinti (sī.), tandi (sī. syā. ka.)
+KEEP	vakka
+ROW	samphassa	3	经论	触	同 phassa，根、境、识和合之触（cakkhusamphassa、手触等六触）。
+ROW	samphassa	3	非术语	接触/触感	律中 itthisamphassa、samphassaṃ sādiyati 等身体接触，及「触感柔软」之类，泛指接触时不是术语。
+ROW	vesārajja	3	经论	无畏	如来四无畏（正等觉、漏尽、障法、出离法四处无所怯畏的智）。
+ROW	vesārajja	3	非术语	自信/无怯	泛指精通而无所畏怯，如律注 vinaye vesārajjaṃ、pariyattivesārajja。
+KEEP	pādakathalikā
+KEEP	acinteyya
+KEEP	paṭhamapārājika
+KEEP	ajjhosāna
+KEEP	cakkhuviññāṇasahagata
+KEEP	jarāmaraṇanirodha
+KEEP	micchāvimutti
+KEEP	siloka
+KEEP	upapatticitta
+KEEP	navakatara
+KEEP	salākaggāha
+KEEP	adhipaññādhammavipassanā
+KEEP	cittasamādhi
+KEEP	kāmarāgabyāpāda
+KEEP	mahārajakkha
+KEEP	saddārammaṇa
+KEEP	sukhavihārī
+KEEP	khittacitta
+VINAYA	khittacitta	律藏表只一行无 tag，释为「被夜叉扰乱者」；经中（长老尼偈注、经集注等）多为因忧恼、邪见而心狂乱的普通义，建议加非术语行「心狂乱者」。
+KEEP	pādukā
+KEEP	saṅghabhatta
+ROW	micchāpaṭipanna	3	经论	邪行者	与 suppaṭipanna 相对，修行不正者（多指外道及其弟子）。
+ROW	micchāpaṭipanna	3	非术语	行事不当	mātari micchāpaṭipanno 等，指对父母、如来等行为不正时不是术语。
+ROW	parantapa	3	经论	苦他者	四种人之一，致力于折磨他人者（屠羊者、猎人等）。
+ROW	parantapa	3	非术语	克敌者/人名	本生中作「折磨敌人者」的称号，或作人名时不是术语。
+KEEP	aggaḷa
+VINAYA	aggaḷa	律藏表只「衣：补丁」一行，但律注中 aggaḷa 也指门闩/门扇（aggaḷaṭṭhapanā、aggaḷanti kavāṭaṃ），经中几乎都是门扇义；建议加 tag=建筑「门闩」行。
+KEEP	bhaṇḍāgāra
+VINAYA	bhaṇḍāgāra	律藏表只一行无 tag，释为僧团设立的库房；经中多指王家库藏（koso vuccati bhaṇḍāgāraṃ），建议加非术语行「库藏」。
+ROW	tisamuṭṭhānā	2	律	三等起	罪的等起：由身心、语心、身语心三种途径生起的罪。
+ROW	tisamuṭṭhānā	2	论	三等起	色法由时节、心、食三者生起（如色轻快性等三等起色）。
+VINAYA	tisamuṭṭhānā	律藏表只「罪的三等起」一行无 tag，但经论义注中多指三等起色（时节、心、食），建议加 tag=律 区分。
+KEEP	chandasamādhi
+KEEP	cittānupassī
+KEEP	dhātusaṅgaha
+KEEP	samādhisampadā
+KEEP	sañcetanā
+KEEP	saṅkhitta
+KEEP	tiṇṇavicikiccha
+KEEP	anāṇattika
+KEEP	cīvaravaṃsa
+KEEP	satthaka
+VINAYA	satthaka	律藏表只一行「缝纫用的小刀」，但该词各处是普通名物（小刀、手术刀；经中 satthakā vātā 如刀割之风），建议改为非术语「小刀」，不限缝纫。
+KEEP	devakāya
+KEEP	dibbasota
+ROW	mucchā	3	经论	迷醉	贪的异名（法集论爱的同义词：bahalakilesabhāvena mucchanti）。
+ROW	mucchā	3	非术语	昏厥	病苦、临终时失去知觉（sativissajjanakā），泛指昏迷时不是术语。
+KEEP	paggāha
+KEEP	sammaggata
+VAR	sammaggata	samaggatā (ka.)
+KEEP	usmā
+KEEP	pāpicchatā
+KEEP	sātacca
+KEEP	vanatha
+KEEP	aviha
+KEEP	asādiyanta
+KEEP	avippavāsasīmā
+KEEP	pūga
+VINAYA	pūga	律藏表只「社会：行会」一行，但经中 pūgampi vassāni 指「多年」（pūga=聚、群）；建议加非术语行「群/众多」。
+KEEP	vinītavatthu
+VINAYA	vinītavatthu	律藏表只「判例」一行，但附随中 pañca/satta/cha vinītavatthūni 指对罪聚的离、远离、不犯（调伏事），与判例义不同；建议加第二义「调伏事」。
+ROW	kesakambala	2	衣	发毛衣	以人发织成的衣，苦行者所穿，律中列为不如法衣。
+ROW	kesakambala	2	人名	翅舍钦婆罗	六师之一阿耆多·翅舍钦婆罗（Ajita Kesakambala）的称号，因穿发毛衣得名。
+KEEP	satisammosa
+KEEP	tadārammaṇatā
+KEEP	vākacīra
+KEEP	vibhūsana
+KEEP	anuvāta
+VINAYA	anuvāta	律藏表只「律学：缘（衣边）」一行，但经中 anuvātaṃ gandho gacchati 指「顺风」，建议加非术语行「顺风」。
+KEEP	pubbakaraṇa
+KEEP	ñattikamma
+KEEP	cittasaṃsaṭṭha
+ROW	ghaṭanā	3	论	组合	《发趣论》中诸缘合并计数的组合（iha ghaṭanā natthi 等）。
+ROW	ghaṭanā	3	非术语	接合/结合	泛指连接、接合（如墙与屋顶涂泥接合、界相首尾相接）、心意相合或击打时不是术语。
+KEEP	gilānapaccaya
+KEEP	sāpattika
+KEEP	avihiṃsā

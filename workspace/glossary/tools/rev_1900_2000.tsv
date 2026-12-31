@@ -1,0 +1,132 @@
+KEEP	paṭivirodha
+KEEP	rūpadhātupariyāpanna
+KEEP	vanamūlaphalāhāra
+KEEP	vijanavāta
+VAR	vijanavāta	vijanavāda（义注、复注所记'tipi pāṭho'）
+ROW	vokāra	4	论	蕴	一蕴有、四蕴有、五蕴有（ekavokāra 等）释词中，指蕴的散布、混杂
+ROW	vokāra	4	语法	vo 字	律注、义注解说虚词 vo 时称'vokāro'，指 vo 这个字
+ROW	vokāra	4	非术语	差别；混杂	经中如'婆罗门、刹帝利'之名称差别，或泛指混杂、散乱
+KEEP	chasamuṭṭhāna
+KEEP	cittaka
+VINAYA	cittaka	律藏表仅'卧具·绣花毛毯'一义；经注中另有人名（质多迦长老/本生呼格），宜加人名行
+KEEP	catutthamagga
+KEEP	gandhataṇhā
+KEEP	pihaka
+KEEP	rogabyasana
+ROW	sambodhiparāyana	2	经论	趣向正觉	说须陀洹'决定、趣向正觉'，正觉指上三道
+ROW	sambodhiparāyana	2	菩萨	趣向正等觉	说得授记的菩萨决定趣向成佛（正等正觉）
+VAR	sambodhiparāyana	sambodhiparāyaṇo (sī. ka.)
+KEEP	saññābhava
+VAR	saññābhava	saññabhavo（mūlaṭīkā 所记'tipi pāṭho'）
+KEEP	vipākamanoviññāṇadhātu
+KEEP	tatramajjhattatā
+KEEP	vedanānupassanā
+KEEP	taṭṭikā
+KEEP	adhikusala
+KEEP	anunaya
+ROW	anuparivatti	3	论	随心转	论藏'心随转法'（cittānuparivattino），指随心而转的心所与色
+ROW	anuparivatti	3	非术语	随转；追随	经中动词用法，如'八世间法随转世间'、外道随日而转
+KEEP	dhammaniruttābhilāpa
+ROW	dvedhāpatha	3	论	犹豫（歧路）	法集论等列为疑的同义词，喻心如临歧路不能决定
+ROW	dvedhāpatha	3	非术语	岔路	叙事中实指道路分岔处
+KEEP	gihisaṃsagga
+KEEP	idaṃsaccābhinivesa
+KEEP	nānādhātu
+VAR	nānādhātu	anekadhātu nānādhātulokaṃ ↔ anekadhātuṃ nānādhātuṃ lokaṃ (syā.)
+KEEP	nepuñña
+KEEP	niyatamicchādiṭṭhi
+KEEP	nonatthipaccaya
+KEEP	cimilikā
+KEEP	ekūposatha
+VINAYA	ekūposatha	经（天宫事、长老尼譬喻）中另有'持一日伍波萨他/同修伍波萨他'义，非结界用语
+KEEP	paṭṭikā
+VINAYA	paṭṭikā	经与义注中另有'金饰带'（suvaṇṇapaṭṭakā，装饰品）义，律藏表两行未涵盖
+VAR	paṭṭikā	pavaṭṭikāya (sī. syā.)；平行经作 muddikāya (a. ni. 5.23)
+KEEP	sanniṭṭhānantika
+KEEP	apaccakkhāya
+KEEP	aparantānudiṭṭhi
+KEEP	avīciniraya
+KEEP	bhogabyasana
+KEEP	diṭṭhadhammanibbānavāda
+KEEP	diṭṭhigahana
+KEEP	diṭṭhigatasampayutta
+KEEP	gandhadhātu
+KEEP	kilomaka
+KEEP	sovacassatā
+KEEP	dhammānussati
+ROW	sudassa	3	经论	善现天	净居天第三层的天众及其天界
+ROW	sudassa	3	非术语	易见	形容词，如法句'他人过失易见'
+KEEP	abaddhasīmā
+KEEP	kañcuka
+VINAYA	kañcuka	律注亦释作铠甲（kavaca），经注中有'以戒为铠'等比喻用法，可加注
+KEEP	sarabhañña
+KEEP	akusalahetu
+KEEP	āsavanirodhagāminī
+ROW	avajja	3	论	过失（可呵责）	论注释 sāvajja/anavajja 时，avajja 指应受呵责的过失
+ROW	avajja	3	非术语	无过失的	a+vajja，如律'无过的手工活可乞求'、法句'于无罪起罪想'
+KEEP	corabhaya
+KEEP	ghānasamphassa
+ROW	pañcāyatana	3	论	五处	某组五种处，依上下文定：如色界受生时现起的眼、色、耳、意、法五处，或内五处、外五处
+ROW	pañcāyatana	3	非术语	五种原因	经注中 āyatana 作 kāraṇa 解，'这五个理由'
+KEEP	payogasampatti
+KEEP	sabhāgāpatti
+KEEP	tumba
+VINAYA	tumba	经注中另作容量单位（四那利为一 tumba），及舍利分配所用量器，律藏表只有'瓶'
+KEEP	ñattidutiyakammavācā
+KEEP	avijjāpariyuṭṭhāna
+ROW	āyāsa	3	论	恼	愁、悲、苦、忧、恼之恼，心的疲惫沮丧；upāyāsa 之释
+ROW	āyāsa	3	非术语	辛劳；费力	泛指劳苦、费力，如'以艰难'、'费力扎筏'
+KEEP	bhattasammada
+KEEP	byāpādapadosa
+KEEP	duggatibhaya
+KEEP	khayañāṇa
+KEEP	mārapāsa
+KEEP	nepakka
+KEEP	nesajjika
+KEEP	saccānulomika
+KEEP	sañcetayitatta
+VAR	sañcetayitatta	cetayitattaṃ (sī. ka.)；又法集论作 cetayitattaṃ 处，syā. 本作 sañcetayitattaṃ
+KEEP	saṅkhārasamudaya
+KEEP	taṇhākāya
+KEEP	kathinasamuṭṭhāna
+ROW	sobhaṇa	4	律	衣缘	律中衣服、缝制品的缘边缝法
+ROW	sobhaṇa	4	论	美	阿毗达摩概要系注释中的美心、美心所（sobhaṇacitta/cetasika）
+ROW	sobhaṇa	4	地名	苏槃那城	佛种姓中某佛的出生城名
+ROW	sobhaṇa	4	非术语	美好；端正	泛指美好、殊胜
+VINAYA	sobhaṇa	律藏表仅'衣缘'一义；该词普通义'美好'常见，论注中另为术语'美（心/心所）'
+KEEP	āgantukavatta
+KEEP	ājīvavipatti
+KEEP	cittādhipateyya
+ROW	kakkhaḷatta	3	论	硬性	地界的特相，坚硬性
+ROW	kakkhaḷatta	3	非术语	粗暴	律中'导致粗暴、激烈、分裂'（kakkhaḷattāya vāḷattāya）
+VAR	kakkhaḷatta	kakkhaḷatāya vāḷatāya (syā. kaṃ.)
+KEEP	padhāniyaṅga
+KEEP	upasamānussati
+KEEP	eḷakalomasamuṭṭhāna
+KEEP	lohituppādaka
+VAR	lohituppādaka	论事作 ruhiruppādako，sī. ka. 本作 lohituppādako
+KEEP	sahapayoga
+VINAYA	sahapayoga	译名'自作加行'与释义'同时的加行'不符，建议改'同时加行'
+KEEP	toraṇa
+KEEP	asamayavimutta
+KEEP	kāmadhātupariyāpanna
+KEEP	nasahajātapaccaya
+KEEP	oghaniya
+KEEP	paracitta
+VAR	paracitta	本生 paricitto aticitto 处，sī. syā. 作 paracittena aticitto，sī. aṭṭha. 作 paracittena acitto
+KEEP	pāragata
+VAR	pāragata	人施设论 pāraṅgato 处，sī. syā. 作 pāragato
+KEEP	rattūparata
+KEEP	saddadhātu
+KEEP	seyyasukha
+ROW	veviccha	2	爱	遍求	法集论等列为贪爱的同义词，释为'欲求种种事物'
+ROW	veviccha	2	悭	悭吝	悭的同义词，释为柔软的悭（不欲他人得共享）
+KEEP	suññatānupassanā
+KEEP	kojava
+KEEP	samaṇakuttaka
+KEEP	satisammosā
+KEEP	avisāhāra
+KEEP	diṭṭhibyasana
+KEEP	diṭṭhikantāra
+VAR	diṭṭhikantāra	diṭṭhikantāraṃ (sī. pī.)，底本作 diṭṭhikantāro
+KEEP	diṭṭhivipanna

@@ -1,0 +1,139 @@
+KEEP	ahirika
+KEEP	paṃsukūla
+KEEP	atītārammaṇa
+KEEP	micchādiṭṭhika
+KEEP	vipākapaccaya
+ROW	sacittaka	3	律	有心	律中指须有心（有意或知情）才成立的罪，与无心（acittaka）相对。
+ROW	sacittaka	3	非术语	有心的、有心识的	经论中泛指有心识的有情、有心结生等，不是戒律分类时。
+KEEP	aniccatā
+KEEP	anupassanā
+ROW	sikkhamānā	3	律	在学尼	律中指受两年六法学习、准备受具足戒的沙马内莉。
+ROW	sikkhamānā	3	非术语	修学中的	sikkhati 的现在分词，经注中释为"正在修行、实践"时不是术语。
+VINAYA	sikkhamānā	律藏表单行无 tag，但律中 sikkhamāna 亦作分词"正在学的"，建议加 tag 律学并补非术语行。
+KEEP	mudita
+KEEP	madhu
+KEEP	lokuttaradhamma
+ROW	aniyatā	4	律	不定	律中两条不定法：比库与女人独处，依可信近事女证词判罪。
+ROW	aniyatā	4	论	不定	论中法的分类，指既非邪性决定亦非正性决定的法（niyata/aniyata 对）。
+ROW	aniyatā	4	非术语	不确定的	泛指不固定、不确定（如注释中"其余是不定的"）时不是术语。
+VINAYA	aniyatā	律藏表单行无 tag，律注中亦有"不确定的"普通义（sesā aniyatā），建议加 tag 律学并补非术语行。
+KEEP	arahattaphala
+ROW	pariyāpanna	3	论	所系	论中指三界所系的世间法，与出世间的不系（apariyāpanna）相对。
+ROW	pariyāpanna	3	非术语	包含在内的、所属的	泛指包含于某范围内（如诤事所属、四谛所摄）时不是术语。
+KEEP	anāgāmiphala
+KEEP	mada
+KEEP	sammākammanta
+ROW	itthatta	4	经	此状态	阿拉汉证知语"nāparaṃ itthattāya"（不再有此状态）中的 itthatta。
+ROW	itthatta	4	论	女性	论中 itthatta = itthibhāva，女根所生的女性相状。
+ROW	itthatta	4	非术语	此世	泛指此世、此生时不是术语。
+ROW	nirāmisa	3	经论	无财食	经论中指离欲界财食的乐、喜、舍、解脱，与有财食（sāmisa）相对。
+ROW	nirāmisa	3	非术语	不含食物的	律注中指不混杂食物、无食物残留时不是术语。
+KEEP	parideva
+KEEP	abhisamaya
+KEEP	dhammābhisamaya
+KEEP	gāha
+KEEP	paccuppannārammaṇa
+ROW	taca	3	禅修	皮	三十二身分之一，身至念、不净观语境。
+ROW	taca	3	非术语	皮肤、树皮	泛指皮肤，或律中作药用、染料的树皮时不是术语。
+ROW	palibodha	4	禅修	障碍	修定前须断的十障碍（住处、家族、利养等）。
+ROW	palibodha	4	律	卡提那障	阻碍卡提那衣功德成立或延续的住处障与衣障。
+ROW	palibodha	4	非术语	牵绊	泛指阻碍、牵挂（如贪等烦恼的束缚）时不是术语。
+ROW	alajjī	3	律	无耻者	律中指故意犯戒、覆藏而不忏悔的比库，不得与之共住、给依止。
+ROW	alajjī	3	非术语	无耻的	经注中泛指不知羞耻的人时不是术语。
+ROW	āṇatti	4	律	命令	律中指令他人作而犯（āṇattika），与自作相对。
+ROW	āṇatti	4	导论	教令	《导论》《藏释》教说分类中的"命令"类经文。
+ROW	āṇatti	4	非术语	命令	泛指吩咐、命令时不是术语。
+ROW	adosa	3	论	无瞋	三善根之一，与瞋相对的心所。
+ROW	adosa	3	非术语	无过失的	dosa 作"过失"解时（如 adosāya vācāya 无过失的语）不是术语。
+KEEP	nibbidā
+ROW	agati	3	经	不应行	贪、瞋、痴、怖四不应行（偏私而行）。
+ROW	agati	3	非术语	无去处、无依处	指无所立足、无归处时不是术语；同形 agata/agami 为 gacchati 变形。
+KEEP	ārammaṇapurejāta
+KEEP	āruppa
+VAR	āruppa	arūpā (syā. kaṃ. pī.)
+ROW	mattikā	0	非术语	泥土	黏土、泥，用于沐浴、涂墙等；同形 mattika 指"母方传来的"。
+VINAYA	mattikā	律藏表单行无 tag，但泥土本是普通词，所述只是用法规定，建议加 tag 律学或标非术语。
+KEEP	kāyaduccarita
+ROW	kasiṇa	3	禅修	遍	十遍业处及其禅相、遍禅。
+ROW	kasiṇa	3	非术语	全部的、整个的	作形容词"全部、一切"时不是术语。
+KEEP	aṭṭhāna
+KEEP	sampajañña
+KEEP	sīlakkhandha
+ROW	takka	3	论	寻思	寻（vitakka）的异名；见处的推理思维。
+ROW	takka	3	非术语	酪浆、纺锤	律中常指酪浆（buttermilk）或纺纱用的锭子时不是术语。
+ROW	vaja	0	非术语	牧牛舍	牧人的棚舍；同形 vajati（去）的变形极常见。
+VINAYA	vaja	律藏表单行无 tag，牧舍是普通词，只是律中许在此安居，建议加 tag 律学；词形多为动词 vajati 混入。
+KEEP	ārammaṇūpanissaya
+KEEP	pariññeyya
+KEEP	saṅkhārapaccaya
+KEEP	napuṃsakan
+KEEP	sacchikiriyā
+KEEP	vītikkama
+KEEP	hetusampayutta
+KEEP	kāyānupassī
+KEEP	nirodhasacca
+ROW	vibhava	3	经	无有	有爱/无有爱（vibhavataṇhā）及断见所执的无有。
+ROW	vibhava	3	非术语	财富、衰坏	泛指财富，或衰退、坏灭（与 bhava 兴盛相对）时不是术语。
+KEEP	avassuta
+KEEP	ariyadhamma
+KEEP	ottappa
+KEEP	sappītika
+KEEP	tevijja
+ROW	āraññika	4	头陀	林野住者	受持林野住头陀支者，非仅住林野。
+ROW	āraññika	4	律	林野学处	律中第四悔过法（住林野处受食）的简称。
+ROW	āraññika	4	非术语	林居的	泛指住在林中（如林中仙人、动物）时不是术语。
+ROW	vitti	3	论	喜悦	喜（pīti）、悦的异名。
+ROW	vitti	3	非术语	喜悦、财富	泛指喜悦时不是术语；同形 vitta（财富）极常见。
+KEEP	upekkhāsambojjhaṅga
+ROW	salāka	4	律学	筹	行筹表决、分配饭食（筹食）所用的竹木筹片。
+ROW	salāka	4	衣	夹衣木片	缝双层衣时夹在两层布间的木片。
+ROW	salāka	4	非术语	签棒	泛指细棒，如眼药棒（añjanisalākā）、箭矛等时不是术语。
+VINAYA	salāka	律藏表只两行术语，缺眼药棒等普通义，建议补非术语行。
+ROW	upāhana	0	非术语	鞋	鞋履，普通词；律中有穿鞋规定。
+VINAYA	upāhana	律藏表单行无 tag，鞋是普通词，所述只是穿用规定，建议加 tag 律学。
+KEEP	byasana
+KEEP	vatthupurejāta
+KEEP	saṃsaya
+KEEP	vimati
+KEEP	sanidassanasappaṭigha
+KEEP	upādānakkhandha
+KEEP	appamāṇārammaṇa
+KEEP	kusīta
+KEEP	pubbenivāsānussatiñāṇa
+KEEP	visattikā
+KEEP	maggaphala
+KEEP	nakha
+ROW	sārambha	4	论	激进	论中烦恼小事之一：争胜、欲凌驾他人的心。
+ROW	sārambha	4	律	有障难	律中造房学处指有蚁、鼠、蛇等栖处的有危险地点（= saupaddava）。
+ROW	sārambha	4	非术语	争胜	泛指争胜、伴有作为时不是术语。
+KEEP	papañca
+KEEP	ekaggatā
+ROW	ṭhapanā	4	律	遮止（遮说戒）	律中遮止巴帝摩卡诵出（pātimokkhaṭṭhapana）。
+ROW	ṭhapanā	4	禅修	安置	入出息念八阶段之一（数、随、触、安置……），即安止。
+ROW	ṭhapanā	4	非术语	放置、建立	泛指放置、安立时不是术语。
+KEEP	paṇḍaka
+KEEP	saṅghabheda
+ROW	appaccaya	2	论	无缘	不依缘而生的法，即涅槃（与有缘相对）。
+ROW	appaccaya	2	经律	不悦	与瞋恚、不喜连用，表不满、忧恼。
+KEEP	akusala citta
+KEEP	sambodhi
+KEEP	bhāvanāpāripūri
+KEEP	saṅga
+KEEP	viññāṇapaccaya
+KEEP	anidassanasappaṭigha
+ROW	cittasampayutta	3	论	与心相应	论中二法分类，指与心相应的心所（受想行三蕴）。
+ROW	cittasampayutta	3	非术语	伴有（某）心的	律注中指伴随某种意欲而作（如舍戒之心）时不是术语。
+KEEP	sammoha
+KEEP	samphappalāpa
+ROW	muditā	3	论	喜	四梵住之一，随喜他人成就。
+ROW	muditā	3	非术语	欢喜的	形容词 mudita 的复数/阴性形式（如"诸天欢喜"）时不是术语。
+KEEP	paṭisanthāra
+KEEP	sambodha
+KEEP	upadhi
+ROW	makkha	3	论	覆	抹杀他人恩德、功德的不善法。
+ROW	makkha	3	非术语	涂抹	同形 makkheti（涂抹、沾污）时不是术语。
+KEEP	dhammassavana
+KEEP	nirodhadhamma
+KEEP	sappaccaya
+KEEP	carita
+KEEP	avahāra

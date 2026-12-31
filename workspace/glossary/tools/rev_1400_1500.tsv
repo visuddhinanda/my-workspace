@@ -1,0 +1,118 @@
+KEEP	buddhānussati
+KEEP	ācāragocarasampanna
+KEEP	titthāyatana
+KEEP	sotāpattiyaṅga
+KEEP	vaccakuṭī
+ROW	vikappanā	3	律	共有	律中把多余衣钵交托他比库使其如法，分对面共有与展转共有。
+ROW	vikappanā	3	非术语	选择、分别	注释中「vā 表选择（vikappane）」等语法/泛义用法，非术语。
+VINAYA	vikappanā	律藏注疏中亦有 vā-saddo vikappane 等「选择、分别」的语法用法，建议加 tag 区分，非术语行译「选择」。
+KEEP	dhammānusārī
+KEEP	dukkarakārika
+ROW	okkanti	3	经论	入胎	缘起、结生语境中指入母胎、结生（gabbhokkanti、okkanti nāmarūpaṃ）。
+ROW	okkanti	3	非术语	进入、降下	泛指进入、降临时不是术语（okkanta 进入村界等）。
+KEEP	kāyagantha
+ROW	passāsa	2	经论	出息	经的义注、论注依「assāso 入、passāso 出」解，取出息。
+ROW	passāsa	2	律注	入息	律义注（及清净道论）反解为「assāso 出、passāso 入」，依该注释语境译入息。
+KEEP	vehapphala
+KEEP	vipañcitaññu
+VAR	vipañcitaññu	vipacitaññū (sī.)
+KEEP	cittaja
+KEEP	idappaccayatā
+KEEP	ñattidutiyakamma
+KEEP	antarāparinibbāyī
+KEEP	cutūpapāta
+KEEP	gehasita
+VAR	gehasita	gehassita (?)
+KEEP	nānārammaṇa
+KEEP	sassatavāda
+KEEP	abbhāna
+KEEP	sādhāraṇapaññatti
+KEEP	vattabheda
+VINAYA	vattabheda	解释过窄：例句中泛指不履行任何应行义务（如雨浴衣等）而犯恶作，不限于别住、马那达期间。
+KEEP	akaniṭṭha
+KEEP	lokuttaramagga
+KEEP	vikālabhojana
+KEEP	atirekacīvara
+KEEP	pārisuddhiuposatha
+VINAYA	pārisuddhiuposatha	译名「清净伍波萨它」用字与规范「伍波萨他」不一致，建议改为「清净伍波萨他」。
+KEEP	brahmajāla
+ROW	byāpannacitta	1	-	瞋恚心	十不善业道中形容心被瞋恚败坏、怀害意者（心怀瞋恚）。
+KEEP	cittasamuṭṭhānarūpa
+ROW	mālāgandhavilepana	0	非术语	花鬘、香、涂香	泛指花鬘、香料与涂身香，见于布施物、装饰等，非术语（戒条中的术语是 mālāgandhavilepanadhāraṇa）。
+KEEP	natthipaccaya
+ROW	siṅga	3	论	轻佻	《分别论》小事分别中贪的表现：卖弄风情、轻佻（siṅgāratā）。
+ROW	siṅga	3	非术语	角	泛指兽角、山峰等，非术语。
+KEEP	micchāsati
+KEEP	rāgadosamoha
+KEEP	ajjhattabahiddhārammaṇa
+ROW	aparāmaṭṭha	2	论	非所执取	论母二法：不被见执（parāmāsa）所执取的法，即出世间道、果与涅槃。
+ROW	aparāmaṭṭha	2	经律	不被执取	戒德套语（acchiddāni…aparāmaṭṭhāni）：不被爱见执取、无可指摘的戒。
+KEEP	itivuttaka
+KEEP	micchāvācā
+KEEP	kulūpaka
+KEEP	nosaññāvimokkha
+KEEP	sañcaritta
+KEEP	vaccamagga
+KEEP	gilānupaṭṭhāka
+KEEP	pātheyya
+KEEP	anabhijjhā
+KEEP	asmimāna
+KEEP	bhavadiṭṭhi
+KEEP	bhavanetti
+KEEP	ucchedavāda
+ROW	somanassadomanassa	1	-	悦与忧	心乐与心苦；四禅套语「先已灭悦与忧」等处。
+ROW	tadadhimuttatā	1	-	倾心于彼	安止善巧及觉支生起因之一：心倾向、趋向于定（或该觉支）。
+KEEP	nānāsaṃvāsaka
+KEEP	saviññāṇaka
+ROW	anāhāra	0	非术语	无食	泛指无食、无燃料、无缘（火无薪而熄、无想有情无食等），非术语。
+ROW	pakiṇṇaka	4	论	杂	阿毗达摩心所分类：六杂心所（寻、伺、胜解、精进、喜、欲）。
+ROW	pakiṇṇaka	4	注释	杂论	注释书中「idaṃ pakiṇṇakaṃ veditabbaṃ」及法句经品名等，指杂项说明、杂品。
+ROW	pakiṇṇaka	4	非术语	杂乱的	泛指散布、混杂时不是术语。
+KEEP	pāpamitta
+KEEP	samuccheda
+KEEP	apparajakkha
+KEEP	catuvokārabhava
+KEEP	jivhindriya
+ROW	maṇḍana	0	非术语	装饰	泛指装饰、庄严（省察套语「不为装饰」、衣钵装饰等），非术语。
+KEEP	pūtikāya
+KEEP	sotāpattiphalasacchikiriyā
+KEEP	vedalla
+KEEP	lasuṇa
+KEEP	ālokita
+KEEP	asaṅkhāra
+KEEP	kammasamādāna
+KEEP	pāpamittatā
+KEEP	abbhānāraha
+KEEP	parissāvana
+VINAYA	parissāvana	律藏表释为「大型滤水布、装框架」不确：例句中泛指比库八资具之一的滤水囊，大型带框者另称 daṇḍaparissāvana/ottharaka，建议改译「滤水囊」。
+KEEP	aṭṭhimiñja
+VAR	aṭṭhimiñja	aṭṭhimiñjā (sī.)
+ROW	kilesavippayutta	1	-	与烦恼不相应	论母二法：不与烦恼相应之法（一切色、涅槃及不与烦恼相应的心心所）。
+KEEP	micchāvāyāma
+ROW	phassasampayutta	1	-	与触相应	《分别论》受蕴一种分类：一切受皆与触相应。
+KEEP	vassagga
+KEEP	dukkhatā
+KEEP	lahutā
+ROW	theravāda	4	部派	上座部	部派史与圣典传承语境，指由大迦叶等结集护持的上座部教法。
+ROW	theravāda	4	注释	长老说	律注、论注中指某长老（如大须摩长老）的主张、见解。
+ROW	theravāda	4	非术语	长老之言	经中「ñāṇavādañca theravādañca」自称为长老、有智之说，非术语。
+ROW	ācaya	1	-	积集	经论中与减损（apacaya）相对，指轮回的增长；论中亦指色法的初生积集。
+ROW	dubbaca	1	-	难调教者	被如法劝诫时不受教、难以劝说的人。
+KEEP	rūparāga
+KEEP	taṇhāvicarita
+KEEP	vilokita
+KEEP	anāvattidhamma
+KEEP	avijjogha
+KEEP	sīlabbatupādāna
+KEEP	niyassakamma
+KEEP	udakukkhepasīmā
+KEEP	napacchājātapaccaya
+ROW	kammaññatā	3	经论	适业性	身、心、色的适业性（论中色/心所法；经中心的柔软适业）。
+ROW	kammaññatā	3	非术语	堪用	律注中「aṅgajāte kammaññataṃ patte」等泛指堪用、起作用的状态，非术语。
+KEEP	bhavarāga
+KEEP	macchera
+KEEP	sīlavipanna
+ROW	suññāgāragata	1	-	去到空闲处	修行住处套语「去到林野、树下、空闲处」之一，指村外无人的静处。
+KEEP	nissāraṇā
+ROW	sāhatthika	1	-	亲手	杀、盗等加行之一：自己亲手所作（对应 āṇattika 命令）。
+VINAYA	sāhatthika	律藏表 tag=盗戒 过窄：杀生（第三巴拉基咖）的六种加行中亦有 sāhatthika，建议改为通用「亲手（加行）」。

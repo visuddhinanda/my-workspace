@@ -1,0 +1,124 @@
+KEEP	bhikkhunidūsaka
+KEEP	brahmadaṇḍa
+KEEP	saṅghasāmaggī
+KEEP	āhaccapādaka
+KEEP	attantapa
+KEEP	gocaravisaya
+KEEP	nāsikagga
+ROW	papañcita	3		戏论	《分别论》九戏论（nava papañcitāni）及经中「papañcitaṃ rogo」，指渴爱、慢、见所造的延滞
+ROW	papañcita	3	非术语	详说/铺陈	律复注中常指注释家把某义「详加铺陈」（vitthārita），如「bahudhā papañcitaṃ」
+KEEP	aviññāṇaka
+KEEP	pārājikavatthu
+VINAYA	udakasāṭikā	经注中 udakasāṭikā 多指佛陀沐浴时所围的浴衣（阿难奉上），并非专指比库尼浴衣；建议律藏表释义改为「浴衣，律中专指比库尼浴衣」或另加经注一行
+KEEP	amarāvikkhepika
+KEEP	avijjāyoga
+KEEP	majjhattatā
+ROW	meraya	1		果酒	五戒所离之酒的一类：以花、果、蜜、糖等酿成的发酵酒（āsava），与谷物所造的 surā 并称
+VINAYA	meraya	律注明言 meraya 是花、果、蜜、糖等所酿的 āsava（「pupphādīhi kato āsavo merayaṃ」），谷物所造者为 surā；律藏表「谷果酒」及「区别于蒸馏的谷酒」不确，建议改译「果酒」
+KEEP	nasampayuttapaccaya
+KEEP	padaparama
+KEEP	cetaso vinibandha
+VAR	cetaso vinibandha	cetasovinibaddhā (ka.)
+KEEP	aññavādaka
+VINAYA	mahāsamaya	经论中 mahāsamaya 多为「大集会」（DN 20《大会经》mahāsamayo pavanasmiṃ，注释 mahāsamūho），律藏表只有「大难时」一行，建议加 tag=经 行译「大集会」，并加经名行「大会经」
+KEEP	paligha
+KEEP	ekabhattika
+KEEP	gāmadhamma
+KEEP	micchādiṭṭhikammasamādāna
+ROW	nānāvatthuka	2	论	种种依处	《分别论》《论事》「nānāvatthukā nānārammaṇā」，指诸识各有不同的依处（眼、耳等）
+ROW	nānāvatthuka	2	律	异事	律注中指罪的事由不同（如酥、生酥等五事各犯一巴吉帝亚），与 ekavatthuka 相对
+KEEP	purisanimitta
+KEEP	rukkhamūlika
+KEEP	saddahanā
+KEEP	uddhambhāgiya
+VINAYA	chandasa	例句中 chandasā/chandaso 多为 chanda 的具格「以爱、以欲贪」（经注 pemena；律注 methunarāgappaṭisaṃyuttena chandena，用于比库尼淫戒），另有复注释 chandaso=vedassa（吠陀）；律藏表只有「梵语」一行，建议加 tag=比库尼戒「以欲贪」行和非术语行
+KEEP	vedanāṭṭa
+ROW	apaccaya	4	法义	无缘	「ahetū apaccayā sattā saṃkilissanti」无因无缘论（邪见），指无因无缘而生
+ROW	apaccaya	4	语法	a 词缀	文法注释中「apaccayaṃ katvā」，指加 a 后缀（paccaya=词缀）
+ROW	apaccaya	4	非术语	不悦	注释释 apaccayo 为不满、不悦（domanassa 的异名）；「无积集」义属 apacaya，非本词
+ROW	lasikā	3		关节滑液	三十二身分之一，关节内滑润的黏液
+ROW	lasikā	3	非术语	脓水	律中疮疖流出的脓血水（「lasikāya cīvarāni kāye lagganti」）
+KEEP	micchāpaṭipadā
+ROW	nimittakamma	2	邪命	示相	以暗示、比划向人求取资具，《分别论》nemittikatā 的释义之一；律注五种不当言说（obhāso nimittakamma）亦此义
+ROW	nimittakamma	2	盗戒	暗号作	五种盗取方式之一，约定以眨眼等暗号，见号即取
+VINAYA	nimittakamma	律注中除盗戒「暗号作」外，「akappiyavohāro kappiyavohāro pariyāyo obhāso nimittakamma」指以示相方式求取资具（建房等），建议律藏表加 tag=资具 行译「示相」
+KEEP	padosa
+KEEP	phoṭṭhabbataṇhā
+KEEP	saddataṇhā
+ROW	sosānika	3		冢间住者	十三头陀支之一，住于冢间的比库
+ROW	sosānika	3	非术语	冢间的	从冢间所得之物，如冢间弃布（粪扫衣之一种）、冢间得来的床
+KEEP	garukāpatti
+KEEP	amahaggata
+KEEP	kāmarāgasaññojana
+KEEP	kusalākusalakamma
+ROW	mūlaka	3	论	根本	《发趣论》等以某缘、某法为根本展开的系列（如 hetumūlaka、ekamūlaka）
+ROW	mūlaka	3	非术语	萝卜/以…为根的	普通义为萝卜（律中可食叶菜之一、天宫事「mūlakaṃ ahamadāsiṃ」），或作复合词尾「以…为根本的」
+KEEP	okappanā
+KEEP	paññāsattha
+KEEP	sotāpannasakadāgāmi
+VAR	sotāpannasakadāgāmi	sotāpannasakadāgāmī (syā. ka.)
+KEEP	omasavāda
+KEEP	udukkhala
+KEEP	vandiya
+KEEP	bhavagāmikamma
+ROW	kālavādī	2	经论	适时语者	离杂秽语者的特质，于应说之时而说
+ROW	kālavādī	2	外道	时论者	论注列举的外道，主张万物皆由时间生灭（kālavaseneva pavattati nivattati）
+ROW	pātabyatā	3		耽溺	「kāmesu pātabyataṃ āpajjati」，认为欲无过患而沉溺欲乐，《分别论》释乐味见
+ROW	pātabyatā	3	非术语	可任意受用	律注 bhūtagāmapātabyatā，指草木可任意斩伐受用的性质
+KEEP	rasadhātu
+KEEP	sotasamphassa
+KEEP	vipākamanodhātu
+VAR	vipākamanodhātu	abhiniropanavipākamanodhātu (syā.)
+KEEP	anuppannapaññatti
+KEEP	uposathagga
+KEEP	avijjālaṅgī
+ROW	dukkhasamphassa	3	论	苦触	《法集论》描述所触，能生苦受的触所缘（dukkhavedanāpaṭilābhapaccayo）
+ROW	dukkhasamphassa	3	非术语	触感粗糙	形容布料、火等摸起来粗糙难受（kharasamphasso），如麻布、粗毛毯
+KEEP	dvākāra
+KEEP	kammassakatā
+KEEP	kusītavatthu
+KEEP	papphāsa
+ROW	pariṇāyika	3		引导	《法集论》慧的异名，引导有情及相应法通达实相
+ROW	pariṇāyika	3	非术语	主导者	本生注中指掌管、安排事务的女主人（issarā saṃvidhāyikā）
+ROW	pariṇāyikā	3		引导	《法集论》慧的异名，引导有情及相应法通达实相
+ROW	pariṇāyikā	3	非术语	主导者	本生注中指掌管、安排事务的女主人（issarā saṃvidhāyikā）
+KEEP	peyyāla
+ROW	phandita	3		动摇	《分别论》九动摇（nava phanditāni）及经中「phanditaṃ rogo」，指慢、见等使心动摇
+ROW	phandita	3	非术语	颤动	安般念中身心因散乱而颤动不安（sāraddhā iñjitā phanditā）
+ROW	usuma	3		暖	《分别论》火界的同义描述（usmā usmāgataṃ usumaṃ usumagataṃ），强烈的热
+ROW	usuma	3	非术语	余热	一般的热气，如律注中被烧地面的余热、热食冷却前的热
+KEEP	vivaṭṭakappa
+KEEP	ahiṃsā
+ROW	daḷhīkamma	3	律	补强	律中缝补加固衣服的做法（aggaḷa、tunna 并列），或重作甘马以确保其成立
+ROW	daḷhīkamma	3	非术语	强调/加强	注释中指为强调而重复言说，或 sādhu 一词的「认真、坚定」义
+VINAYA	daḷhīkamma	律注中 daḷhīkamma 也指为确保甘马成立而重作（akuppakammassa daḷhīkammaṃ），并不限于衣布，建议律藏表译名改「补强/加固」并加此义
+KEEP	lokāyata
+VINAYA	phātikamma	经注中 phātikamma 是「增长、勤修」（bhāvanā vaḍḍhanā phātikammaṃ）的普通义；律中义为以等值或更高价值偿还（vaḍḍhikamma）；建议律藏表加非术语行
+KEEP	ārāmavatthu
+KEEP	āvāsamacchariya
+KEEP	gatisampatti
+KEEP	lokiyadhamma
+KEEP	micchājīvā
+KEEP	sakadāgāmiphalasacchikiriyā
+KEEP	sokasalla
+KEEP	nippapañca
+KEEP	vidhūpana
+KEEP	abhijappā
+KEEP	cutūpapātañāṇa
+KEEP	dukkhasahagata
+KEEP	ghānadhātu
+ROW	mātikāpada	2	论	论母句	阿毗达摩论母（如 kusalā dhammā 等）中的各项
+ROW	mātikāpada	2	经律	本母项	律注、《无碍解道》中先列出再逐一解释的纲目项（如灭诤犍度六本母项）
+KEEP	samasīsī
+KEEP	añjanī
+KEEP	chinnaka
+KEEP	mattikābhaṇḍa
+KEEP	sūcighara
+KEEP	aganthaniya
+KEEP	ākāsānañcāyatanūpaga
+ROW	avihā	3		无烦天	五净居天之第一天
+ROW	avihā	3	非术语	不舍弃	同形异词 avihāya（vijahati 的否定连续体），如律复注「chandaṃ avihāya」
+KEEP	byāpādanīvaraṇa
+KEEP	diṭṭhisampadā
+KEEP	līnatta
+KEEP	mānātimāna

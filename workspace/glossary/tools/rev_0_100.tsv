@@ -1,0 +1,134 @@
+ROW	sati	3	经论	念	念心所，五根、五力、七觉支、八圣道之一；念住、入出息念等修习中的念。
+ROW	sati	3	非术语	记得/有……时	作记忆、忆起时不是术语；作 atthi 的处格分词“有……时”（与 santi、saṃ、sante 等同形）时不是本词。
+KEEP	dhamma
+KEEP	bhikkhu
+KEEP	nāma
+ROW	attha	4	论	义	义无碍解之义；与“法”（因）相对的义（果）。
+ROW	attha	4	经	利益	自利、利他、现世与来世的利益。
+ROW	attha	4	非术语	意思/事情/目的	注释中“……ti attho”（意思是）、泛指事情、目的时不是术语。
+ROW	santa	3	经论	寂静	形容涅槃、禅那、果定等寂静、平息（santaṃ padaṃ、santo nibbuto）。
+ROW	santa	3	非术语	存在的/善人/疲倦	作 atthi 的现在分词“存在的”、复数指“善人”，或作“疲倦的”时不是术语。
+KEEP	bhagavā
+KEEP	paccaya
+KEEP	citta
+ROW	anta	3	经	边	两边、极端（常断二边、欲乐与苦行二边）。
+ROW	anta	3	非术语	末端/肠/内	日常指终点、边缘、肠子时不是术语；anto 作“在……之内”属同形异词。
+KEEP	atthi
+KEEP	khandha
+KEEP	añña
+KEEP	natthi
+KEEP	rūpa
+KEEP	satta
+KEEP	āpatti
+VAR	āpatti	na katamā āpattiyo (ka.)【对 natthi tattha āpatti】
+ROW	dukkha	4	受	苦受	三受、五受中的苦受（身苦）。
+ROW	dukkha	4	谛	苦	苦谛、三相之苦，生老死等一切苦。
+ROW	dukkha	4	非术语	痛苦/困难	日常指疼痛、难受，或副词“难以”时不是术语。
+KEEP	loka
+KEEP	jāti
+KEEP	buddha
+KEEP	kamma
+KEEP	kusala
+ROW	puggala	3	经论	人	补特伽罗，世俗谛的“人”（人施设、四双八辈等分类中的人）。
+ROW	puggala	3	非术语	人、个人	泛指某人、个人时不是术语。
+KEEP	hetu
+KEEP	saṅgha
+KEEP	kāya
+VAR	kāya	katamo ca kāyo (syā. kaṃ.)【对 Katamo kāyo】
+ROW	magga	4	经论	道	四道、八圣道；道心、道智。
+ROW	magga	4	律	道	行淫的三道（大便道、小便道、口道），巴拉基咖等戒条语境。
+ROW	magga	4	非术语	道路	日常指路、途径时不是术语。
+VINAYA	magga	律藏表无此词；律中“三道”（大便道、小便道、口道）是巴拉基咖用语，建议加律学行“道”。
+KEEP	thera
+KEEP	sadda
+KEEP	naya
+KEEP	danta
+ROW	aññā	3	经	完全智	阿拉汉的究竟智（aññaṃ byākaroti 宣说完全智）。
+ROW	aññā	3	非术语	其他	同形的 añña（其他）阴性/复数 aññā 极常见，此时不是本词。
+KEEP	vedanā
+KEEP	vatthu
+KEEP	ṭhāna
+ROW	hetupaccaya	3	论	因缘	二十四缘之第一，六因以因的方式作缘。
+ROW	hetupaccaya	3	非术语	因与缘	作并列复合泛指诸因与缘、原因条件时不是术语（如外在种芽之因缘）。
+ROW	sakka	4	天帝	帝释	三十三天之王。
+ROW	sakka	4	释迦族	释迦族人	释迦族，同 sakya（Sakkesu 在释迦族国）。
+ROW	sakka	4	非术语	能够/可以	sakkā、sakkoti 作“可以、能够”，或 sakkata“受恭敬”时不是术语。
+KEEP	sukha
+ROW	bhava	3	经论	有	欲有、色有、无色有；缘起第十支（业有、生有）。
+ROW	bhava	3	非术语	存在/生成/尊者	泛指存在、生成；bhavaṃ（bhavant）作敬称“尊者、阁下”，或 bhavanti 作动词时不是术语。
+KEEP	kāla
+KEEP	akusala
+ROW	satthā	3	经	大师	佛陀的称号（天人师）。
+ROW	satthā	3	非术语	老师/刀/论书	泛指老师时不是术语；同形的 sattha（刀、论书）不是本词。
+KEEP	ñāṇa
+KEEP	pubba
+KEEP	deva
+KEEP	atta
+KEEP	tathāgata
+KEEP	pubbanta
+KEEP	paññā
+KEEP	attā
+ROW	pada	4	语法	词/句	注释中被解释的词、文句。
+ROW	pada	4	经	境	指涅槃之境（amataṃ padaṃ、santaṃ padaṃ）。
+ROW	pada	4	非术语	足迹/步	日常指脚步、足迹时不是术语。
+KEEP	uppanna
+KEEP	bhikkhunī
+KEEP	patta
+VINAYA	patta	律藏表只有“钵”一行且无 tag；patta 作过去分词“已得到”在律注中也常见，应加非术语行。
+ROW	dukkaṭa	3	律	恶作	五罪聚、七罪聚中最轻的罪名。
+ROW	dukkaṭa	3	非术语	恶行	经中泛指做坏的事、恶行（与 sukata 相对）时不是罪名。
+KEEP	jhāna
+KEEP	santika
+KEEP	āyasmā
+KEEP	arahanta
+ROW	ārammaṇa	3	论	所缘	心与心所所取的对象（六所缘）。
+ROW	ārammaṇa	3	非术语	依据、理由	泛指依据、理由时不是术语。
+KEEP	phala
+ROW	santati	3	论	相续	色相续、心相续等前后连续。
+ROW	santati	3	非术语	延续/后代	泛指延续、家系子嗣时不是术语；santaṃ、santa 等是同形的 santa（寂静/存在），不是本词。
+KEEP	mano
+KEEP	diṭṭhi
+ROW	pavatti	3	论	转起	生命期间（结生之后、死亡之前），与结生相对。
+ROW	pavatti	3	非术语	发生、情况、消息	泛指发生、情况、消息时不是术语。
+ROW	sīla	3	经律论	戒	戒德、持戒（五戒、十戒、巴帝摩卡戒等）。
+ROW	sīla	3	非术语	习性、本性	作复合词尾“有……习性的”、泛指本性时不是术语。
+KEEP	gāthā
+KEEP	mana
+ROW	pavatta	3	论	转起	生命期间（非结生时），与结生相对。
+ROW	pavatta	3	非术语	发生的、进行的	泛指发生的、进行的时不是术语。
+KEEP	kāma
+KEEP	nibbāna
+KEEP	sacca
+KEEP	sutta
+KEEP	saṅkhāra
+KEEP	sāsana
+KEEP	dhātu
+KEEP	āpajjati
+KEEP	samaṇa
+KEEP	cīvara
+KEEP	deseti
+KEEP	abyākata
+ROW	vihāra	4	律学	精舍	比库的住处，五种住处之一。
+ROW	vihāra	4	经	住	天住、梵住、圣住、果定之住；威仪住。
+ROW	vihāra	4	非术语	住处/居住	泛指住所、待着时不是术语。
+KEEP	gati
+KEEP	dutiyā
+KEEP	dāna
+KEEP	cakkhu
+KEEP	kilesa
+KEEP	vipāka
+KEEP	indriya
+KEEP	viññāṇa
+ROW	paññatti	4	论	施设	概念、假名（名施设、义施设、人施设）。
+ROW	paññatti	4	律学	制戒	佛制定学处（根本制、随制等）。
+ROW	paññatti	4	非术语	已敷设/宣告	同形的 paññatta 作“已敷设（座位）”，或泛指宣告、表示时不是术语。
+VINAYA	paññatti	律藏表只有“制戒”一行；律中同形 paññatta“已敷设（座位）”很常见，应加非术语行或注明。
+KEEP	bhāva
+ROW	vācā	3	经	语	正语、恶语、语业等作为道支或业道的语。
+ROW	vācā	3	非术语	话语	日常指话、言语时不是术语。
+KEEP	pācittiya
+KEEP	ṭhiti
+KEEP	ariya
+KEEP	dassana
+KEEP	bodhisatta
+KEEP	saññā

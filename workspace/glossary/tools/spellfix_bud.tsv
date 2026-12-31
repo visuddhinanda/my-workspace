@@ -1,0 +1,57 @@
+FIX	āciṇṇaka-kamma	āciṇṇa-kamma	206	āciṇṇaka 零频，用 āciṇṇa
+FIX	akusala-sādhārana-cetasika	akusala-sādhāraṇa-cetasika	766	缺 ṇ
+FIX	anaññātañ-ñassāmīt'indriya	anaññātaññassāmītindriya	367	去连字符/撇号合写
+FIX	aññāmañña-paccaya	aññamañña-paccaya	3246	ā→a
+FIX	appamānābha	appamāṇābha	39	缺 ṇ
+FIX	appanihita-vimokkha	appaṇihita-vimokkha	444	缺 ṇ
+FIX	arahat	arahant	6557	梵语式词干
+FIX	ārammaṇupanissaya	ārammaṇūpanissaya	345	u→ū
+FIX	arūpa-kkhandha	arūpakkhandha	123	kkhandha 合写
+FIX	avyākata	abyākata	5022	CST 作 aby-
+FIX	bhangānupassanā-ñāṇa	bhaṅgānupassanā-ñāṇa	58	n→ṅ
+FIX	cakkh'āyatana	cakkhāyatana	2009	去撇号
+FIX	citta-mudūta	citta-mudutā	137	元音长短错
+FIX	ditth'upādāna	diṭṭhupādāna	160	缺 ṭ，去撇号
+FIX	kabalinkārāhāra	kabaḷīkārāhāra	151	缺 ḷ ī
+FIX	kalpa	kappa	3074	梵语形
+FIX	kāma-cchanda	kāmacchanda	611	cchanda 合写
+FIX	kāma-sukh'allikānuyoga	kāmasukhallikānuyoga	55	去撇号合写
+FIX	kaṅkhā-vitarana-visuddhi	kaṅkhā-vitaraṇa-visuddhi	41	缺 ṇ
+FIX	karunā	karuṇā	837	缺 ṇ
+FIX	khalu-pacchā-bhattikaṅga	khalupacchābhattikaṅga	20	合写
+FIX	khīnāsava	khīṇāsava	1962	缺 ṇ
+FIX	mangala	maṅgala	617	n→ṅ
+FIX	manovinñāṇa-dhātu	manoviññāṇa-dhātu	454	nñ→ññ
+FIX	n'eva-saññā-n'āsaññāyatana	nevasaññānāsaññāyatana	598	去撇号合写
+FIX	n'eva-sekha-n'āsekha	nevasekkhanāsekkha	401	CST 作 sekkha，合写
+FIX	nesajjikanga	nesajjikaṅga	29	n→ṅ
+FIX	nirvāna	nibbāna	5732	梵语形
+FIX	pañca-dvārāvajjana	pañcadvārāvajjana	24	合写
+FIX	paṭinissaggānupassanāā	paṭinissaggānupassanā	82	多余 ā
+FIX	patipannaka	paṭipannaka	74	缺 ṭ
+FIX	patipatti	paṭipatti	925	缺 ṭ
+FIX	patisandhi	paṭisandhi	1786	缺 ṭ
+FIX	patisandhika	paṭisandhika	35	缺 ṭ
+FIX	pativedha	paṭivedha	406	缺 ṭ
+FIX	patta-pindikaṅga	pattapiṇḍikaṅga	12	缺 ṇḍ，合写
+FIX	rukkha mulik'anga	rukkhamūlikaṅga	16	ū、ṅ，合写
+FIX	rūpa-kkhandha	rūpakkhandha	1547	kkhandha 合写
+FIX	sacchikaranīyā dhammā	sacchikaraṇīyā dhammā	16	缺 ṇ
+FIX	salāyatana	saḷāyatana	400	缺 ḷ
+FIX	sama-sīsī	samasīsī	54	合写
+FIX	samseva	saṃseva	10	缺 ṃ
+FIX	samvejanīya-tthāna	saṃvejanīyaṭṭhāna	5	缺 ṃ ṭ，合写
+FIX	sankhitta citta	saṅkhitta citta	95	n→ṅ
+FIX	santutthitā	santuṭṭhitā	37	缺 ṭ
+FIX	sapadānik'anga	sapadānacārikaṅga	20	CST 作 sapadānacārikaṅga
+FIX	surāmeraya-majja-ppamādatthānā veramaṇī sikkhāpadam samādiyāmi	surāmerayamajjappamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi	25	缺 ṭ ṃ，合写
+FIX	susānik'aṅga	sosānikaṅga	14	CST 作 sosānika
+FIX	te-cīvarik'anga	tecīvarikaṅga	23	去撇号，ṅ
+FIX	uddhamsota-akaṇiṭṭhagāmī	uddhaṃsota-akaniṭṭhagāmī	169	ṃ；ṇ→n
+FIX	upādāna-kkhandha	upādānakkhandha	327	kkhandha 合写
+FIX	upaghāṭaka-kamma	upaghātaka-kamma	49	ṭ→t
+FIX	vimamsā	vīmaṃsā	298	缺 ī ṃ
+FIX	vivattanānupassanā	vivaṭṭanānupassanā	23	缺 ṭṭ
+FIX	votthapana-citta	voṭṭhabbana-citta	149	CST 作 voṭṭhabbana
+FIX	yamaka-pātihāriya	yamaka-pāṭihāriya	517	缺 ṭ
+FIX	yathāsanthatik'anga	yathāsanthatikaṅga	16	去撇号，ṅ

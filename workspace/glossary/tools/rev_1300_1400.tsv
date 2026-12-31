@@ -1,0 +1,117 @@
+KEEP	atiritta
+VINAYA	atiritta	经论注中多作普通义“多余的、额外的”（如 saḷāyatanato atirittaṃ），宜加 tag=非术语 行。
+KEEP	pabbājanīyakamma
+VINAYA	pabbājanīyakamma	本生、增支注中指世俗的驱逐出国/村（raṭṭhā pabbājanīyakammaṃ karissanti），宜加 tag=非术语 行“驱逐”。
+KEEP	diṭṭhāsava
+KEEP	paññāvimutta
+KEEP	koṭṭhaka
+VINAYA	koṭṭhaka	经注中另有“粮仓”义（koṭṭhakassa heṭṭhimatale），律中骂詈之低贱技艺（koṭṭhaka）指木匠，宜补行或加 tag=非术语 行。
+KEEP	anattānupassanā
+KEEP	pātimokkhasaṃvarasaṃvuta
+KEEP	sīlakathā
+KEEP	anantavā
+KEEP	sāriputtamoggallānā
+KEEP	sattāhakaraṇīya
+KEEP	ācāravipatti
+KEEP	dussīlya
+KEEP	geyya
+KEEP	akālacīvara
+KEEP	parimukha
+VINAYA	parimukha	律注中亦常见 parimukhaṃ satiṃ upaṭṭhapetvā（面前/朝向业处）普通义，律表只一行“拔胸毛”，宜加 tag=非术语 行。
+KEEP	bhūrī
+ROW	brahmabhūta	3	经论	梵体	佛陀称号（dhammabhūto brahmabhūto）及阿拉汉“以梵体之自身”而住，义为最胜者。
+ROW	brahmabhūta	3	非术语	成为梵天者、最胜的	复注中指生于梵天界者（brahmabhūtā sotāpannā），或泛作“最胜的”修饰语（brahmabhūtā vihārā）。
+KEEP	byāpādavitakka
+KEEP	diṭṭhigatavippayuttalobhasahagata
+KEEP	līna
+KEEP	manosamphassaja
+KEEP	viññāṇadhātu
+KEEP	salākabhatta
+KEEP	dhammataṇhā
+KEEP	saṅkhatadhamma
+ROW	yuganaddha	3	经论	双运	止观等成对之法同时并行（samathavipassanā yuganaddhā）。
+ROW	yuganaddha	3	非术语	一并、共同	律注中泛指自己与他人一起完成（attanā ca parehi cāti yuganaddhaṃ pariyosāpeti）。
+KEEP	mattaññutā
+KEEP	satibala
+KEEP	paṇītabhojana
+KEEP	upaṭṭhānasālā
+KEEP	bhayāgati
+KEEP	diṭṭhivipatti
+VINAYA	diṭṭhivipatti	律表译“破见”与论表“见失坏”不一致；同组 ācāravipatti 律表作“行失坏”，宜统一为“见失坏”。
+ROW	khandhasaṅgaha	2	论	蕴摄	论藏界论等以五蕴摄法（khandhasaṅgahena saṅgahitā）。
+ROW	khandhasaṅgaha	2	律	罪聚摄	律附随诸摄之一，以罪聚（āpattikkhandha）摄诸学处。
+ROW	āneñja	3	经论	不动	指第四禅及无色定，及其所成不动行（āneñjābhisaṅkhāra）。
+ROW	āneñja	3	非术语	不动摇	作普通词指身心不动摇、不被扰动时不是术语。
+KEEP	udapāna
+KEEP	bhavagga
+KEEP	rāgakkhaya
+KEEP	ugghaṭitaññu
+KEEP	khujja
+KEEP	samādhija
+KEEP	cittānuparivatti
+KEEP	kāmacchandanīvaraṇa
+KEEP	nīvaraṇavippayutta
+KEEP	purisadammasārathi
+KEEP	sabbāsava
+KEEP	upaṭṭhitassati
+KEEP	chandādhipateyya
+KEEP	nimittaggāhī
+KEEP	vippayogo
+KEEP	ghānaviññāṇa
+KEEP	attavādupādāna
+KEEP	avītikkama
+KEEP	khayadhamma
+ROW	sneha	4	经论	爱着	爱的异名，如 taṇhāsneho、diṭṭhisneho 二种爱着。
+ROW	sneha	4	论	湿性	论中以 sineho/sneho snehagataṃ 释水界的黏湿性。
+ROW	sneha	4	非术语	油脂、油	律注中指钵上的油渍、乳酪中的油脂等。
+VAR	sneha	sineho sinehagataṃ → sneho snehagataṃ (syā.)
+KEEP	kāyānupassanā
+ROW	mudutā	3	论	柔软性	论中色的柔软性（rūpassa mudutā）及心、心所的柔软性。
+ROW	mudutā	3	非术语	柔软、柔和	泛指树木、石座等之柔软，或烦恼、心肠之柔和。
+KEEP	kiriyākiriya
+KEEP	mānattāraha
+KEEP	buddhasāvaka
+ROW	saṇṭhiti	3	论	住立	论中心一境性的异名（ṭhiti saṇṭhiti avaṭṭhiti），定的同义词列。
+ROW	saṇṭhiti	3	非术语	安立、构造	泛指世界等的安立布局（esā lokassa saṇṭhiti）或安住。
+KEEP	duppaññā
+KEEP	micchāsamādhi
+KEEP	mudindriya
+KEEP	puthupañña
+KEEP	mahāpadesa
+VINAYA	mahāpadesa	经中（长部大般涅槃经）四大教法指依佛/僧/众长老/一长老所闻而检验，与律中判断如法与否的四大教法内容不同，宜分 tag。
+KEEP	ñatticatuttha
+KEEP	āvasatha
+KEEP	jivhāyatana
+KEEP	kāyasamphassaja
+KEEP	kayavikkaya
+KEEP	maggapariyāpanna
+KEEP	vassūpanāyikā
+KEEP	acelaka
+KEEP	micchācāra
+KEEP	paṭivirati
+KEEP	sīhaseyya
+KEEP	osāraṇā
+KEEP	kadariya
+KEEP	saddhānusārī
+KEEP	saddhānusāri
+KEEP	upassaya
+VINAYA	upassaya	经注、弥兰中泛指住所、依止处（upassayaṃ = vāsāgāraṃ、patiṭṭhā），宜加 tag=非术语 行。
+KEEP	vassāvāsa
+KEEP	akaniṭṭhagāmī
+KEEP	dosāgati
+KEEP	ekaggacitta
+KEEP	kāmasaññā
+KEEP	nāmapaccaya
+KEEP	vassaccheda
+KEEP	sīlamaya
+KEEP	hetuvippayutta
+KEEP	semha
+KEEP	adinnādāyī
+KEEP	attānudiṭṭhi
+ROW	kasāva	3	经论	浊	烦恼的浊秽，如三浊（贪浊、瞋浊、痴浊）及身、语、意浊。
+ROW	kasāva	3	非术语	涩汁、涩味	律中涩药（kasāvabhesajja）、果皮煎汁及蜜久置变涩等。
+KEEP	micchatta
+KEEP	mohāgati
+KEEP	rasataṇhā
+KEEP	upekkhāsatipārisuddhi
+KEEP	vigatapaccaya

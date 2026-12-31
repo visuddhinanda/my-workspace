@@ -1,0 +1,113 @@
+VINAYA	āṇattika	例句中 āṇattika 是「六加行」（杀生，经论注及法集论注）与「五盗取」共用的加行类别，也作业的分类（sāhatthika/āṇattika），律藏表 tag=盗戒 过窄，建议 tag 改泛称或另加杀戒一行，译名「教唆」/「命令作」通用
+KEEP	dosakkhaya
+KEEP	kāyaviññāṇadhātu
+KEEP	naindriyapaccaya
+KEEP	naupanissayapaccaya
+KEEP	samannāhāra
+KEEP	vicāramatta
+KEEP	yakana
+VINAYA	kusi	词形 kuse/kusa 多为同形异词：吉祥草（kusa 草）、分衣时所掷的签（pātite kuse，律注即有）、拘萨王（Kusa）及 kusala 词源里的「恶法」，建议律藏表注明，免得误标为「长接边」
+VINAYA	paribhaṇḍa	例句里建筑义多指「房屋外墙基脚的加固薄泥层」或「外台（bahijagati，浴室外围）」，且经注常见 paribhaṇḍaṃ karoti＝以泥浆涂敷地面；建议建筑行改释义并补「涂敷」义，衣义行例句中未见
+VINAYA	sammajjanī	除扫帚外，伍波萨他前行「sammajjanī padīpo udakaṃ āsanena」中 sammajjanī＝扫地（sammajjanakaraṇa），建议律藏表加一行 tag=伍波萨他前行 译「扫地」
+KEEP	kusalahetu
+ROW	paṭipannaka	3		向者	《人施设论》等：四道具足者（maggasamaṅgī）为证果而行道，与住果者（phale ṭhita）相对
+ROW	paṭipannaka	3	非术语	修行者/如此行事者	泛指正在修行的人（律注释为 āraddhavipassaka「已开始修观者」）或「如此行事的人」
+KEEP	usūyā
+VAR	usūyā	ussuyā ussuyanā ussuyitattaṃ (ka.)
+KEEP	veṭhana
+KEEP	brahmacariyesanā
+KEEP	dovacassatā
+KEEP	manovilekha
+KEEP	socanā
+KEEP	tecīvarika
+KEEP	nirodhānupassanā
+KEEP	sotāpatti
+VINAYA	ghaṭikā	经律注中 ghaṭikā 常指「击棒戏」（以长棒击短棒的游戏，污家者行、沙门不应作的游戏之一，samantapāsādikā 亦有），论中又指时刻单位（一昼夜的六十分之一）；律藏表只有「门闩」一行，建议加 tag=游戏 行
+KEEP	abyāpajjha
+VAR	abyāpajjha	abyāpajjhena, abyāpajjho (sī. syā.)；对应底本 abyābajjha- 拼法
+KEEP	kālaññū
+KEEP	kāyaparihārika
+ROW	palāpa	3		杂语	悲叹（parideva）的释义「vācā palāpo vippalāpo lālappo」，注释为无意义的空洞言语（tucchaṃ niratthakavacanaṃ）
+ROW	palāpa	3	非术语	秕糠	空壳谷，喻外表像比库而内无戒德者（Sn「palāpe vāhayatha」）；同形 palāpeti（palāyati 使役）为「赶走」，律中常见
+KEEP	phoṭṭhabbadhātu
+KEEP	mānattacārika
+KEEP	sekhiyā
+KEEP	kaṇhasukkasappaṭibhāga
+KEEP	omāna
+KEEP	sotasamphassaja
+KEEP	koccha
+KEEP	tūlikā
+KEEP	akammaññatā
+ROW	dhammasaññā	2	经论	法想	六想之一（rūpasaññā…dhammasaññā），以法所缘为对象的想
+ROW	dhammasaññā	2	律	如法想	律判罪「adhamme dhammasaññā」等，指把非法甘马/事认作如法
+KEEP	momūha
+KEEP	khajja
+KEEP	mātughātaka
+KEEP	sattabbhantarasīmā
+KEEP	kāmesanā
+KEEP	khattiyamahāsāla
+KEEP	svākāra
+ROW	thīna	3		昏沉	不善心所之一，心的不堪任性（cittassa akammaññatā），与睡眠合为昏睡盖
+ROW	thīna	3	非术语	诸女人	同形异词：itthīnaṃ 的略形（偈颂常见，如「thīnaṃ bhāvo durājāno」女人的心思难知）
+VAR	thīna	thīnaṃ (sī. syā. kaṃ. pī.)；对应底本 thinaṃ
+KEEP	arahantaghātaka
+KEEP	khañja
+KEEP	paramparabhojana
+KEEP	santaruttara
+KEEP	gandhārammaṇa
+KEEP	samayavimutta
+KEEP	saññojaniya
+VINAYA	cammakhaṇḍa	律藏表一行混了两义：作卧具的兽皮片（十种卧具之一）与装在汲水杆上的皮桶（cammabhājana），建议分两行 tag=卧具 / tag=器具
+VINAYA	nāsanā	经律注中 nāsanā 常为 na āsanā（「不从座起」，paccuṭṭhāna 释义）的连声，属同形异词，建议律藏表注明
+KEEP	kāyadhātu
+KEEP	ñātibyasana
+KEEP	phassāhāra
+VINAYA	attakāma	经注中 attakāma 多为「爱自己的、求自身利益者」（attano hitasukhaṃ icchanta）的普通义；律中义为「自己的淫欲」（用于 attakāmapāricariyā），建议律藏表译名改「自欲」，并加非术语行
+KEEP	anāgāmiphalasacchikiriyā
+KEEP	devaññatara
+KEEP	ghānasamphassaja
+ROW	jālinī	2	经论	网	爱（taṇhā）的异名，喻如网遍覆三有
+ROW	jālinī	2	人名	阇利尼	天女名，前世为阿那律之妻，曾以天衣施阿那律（律注释「天施衣」时引用）
+KEEP	jivhāsamphassaja
+KEEP	rāgaggi
+KEEP	saṃvaṭṭakappa
+KEEP	udariya
+KEEP	asādhāraṇapaññatti
+KEEP	dārubhaṇḍa
+VINAYA	pubbapayoga	律中为五盗取之一「前加行」（以命令方式），释义「偷盗前的预备行为」不够准确；论中又泛指先前的加行（作为业的助缘），建议律藏表改译「前加行」
+KEEP	adhimuccanā
+KEEP	avūpasama
+KEEP	indriyaparopariyatta
+KEEP	manosañcetanāhāra
+KEEP	rasārammaṇa
+ROW	sañjānanā	3		想知	想（saññā）的释词「saññā sañjānanā sañjānitattaṃ」，指对所缘作标记、认知
+ROW	sañjānanā	3	非术语	认定/标识	一般的认定、约定，如律注把约定时刻（saṅketa）释为 sañjānana；复注中指标识（upalakkhaṇa）
+KEEP	satinepakka
+KEEP	tatiyamagga
+KEEP	vicikicchānīvaraṇa
+KEEP	kuladūsaka
+KEEP	kālacīvara
+KEEP	adhimokkhapaccaya
+KEEP	anālaya
+ROW	asaṅgaha	3		不摄	《界论》「saṅgaho asaṅgaho」，指诸法不被蕴、处、界摄入
+ROW	asaṅgaha	3	非术语	不摄受/不包括	一般的不包括在内，或不摄受、不聚积（如「asaṅgahopi na homi」）
+KEEP	gahapatimahāsāla
+KEEP	kāmāvacaradhamma
+KEEP	kāyaviññāṇasahagata
+KEEP	muddhābhisitta
+VAR	muddhābhisitta	muddhābhisittassa (syā.), muddhābhisitto (syā. ka.)；对应底本 muddhāvasitta
+KEEP	nikkama
+ROW	puggalapaññatti	2	书名	人施设论	论藏七论之第四部
+ROW	puggalapaññatti	2	论	人施设	六种施设（蕴、处、界、谛、根、人施设）之一，指对人的假名施设
+KEEP	setughāta
+KEEP	kuṇī
+KEEP	tiṇasanthāraka
+VAR	tiṇasanthāraka	tiṇasantharake (sī. syā. kaṃ. pī.)
+VINAYA	āyoga	律注释 āyoga 为带子（paṭiāyoga、āyogapatta，与 kāyabandhana、aṃsabaddhaka 并列），并不是多层坐具；建议律藏表改译「束膝带/带子」；经注多为「勤修、致力」（adhicitte ca āyogo）的普通义，宜加非术语行
+KEEP	amattaññutā
+KEEP	anupādāniya
+KEEP	bhavesanā
+KEEP	katavedī
+KEEP	kucchiparihārika
+KEEP	novigatapaccaya
+KEEP	pubbenivāsānussati

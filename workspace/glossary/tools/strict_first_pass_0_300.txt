@@ -1,0 +1,300 @@
+PASS	bhikkhu
+PASS	bhagavā
+FAIL	ñāṇa	普通「知道/认知」义泛用
+FAIL	pubbanta	律中指「前端/起始期」，非前际
+FAIL	paññā	普通「聪明/智力」义
+PASS	jhāna
+PASS	āyasmā
+FAIL	mano	形 manasi 入习语 manasi karoti
+FAIL	mana	混入 manasi(作意)等同形
+PASS	nibbāna
+PASS	samaṇa
+PASS	vipāka
+PASS	viññāṇa
+PASS	pācittiya
+PASS	bodhisatta
+PASS	anicca
+PASS	anāpatti
+PASS	cittasamuṭṭhāna
+PASS	arahatta
+PASS	sammāsambuddha
+PASS	samādhi
+PASS	puñña
+PASS	vipassanā
+PASS	bhāvanā
+FAIL	phassa	律中普通「触碰」
+PASS	ārammaṇapaccaya
+PASS	pārājika
+PASS	mahābhūta
+PASS	bhikkhusaṅgha
+PASS	sikkhāpada
+FAIL	cetanā	律中普通「意图/故意」
+PASS	avijjā
+PASS	kāmarāgānusaya
+PASS	paṭighānusaya
+PASS	upāsaka
+PASS	paṭisandhikkhaṇa
+PASS	cakkhundriya
+PASS	cakkhāyatana
+PASS	upanissayapaccaya
+PASS	pahātabbahetuka
+PASS	kāmāvacara
+PASS	mānānusaya
+PASS	saṅghādisesa
+PASS	lokuttara
+PASS	paṭisandhi
+PASS	sāmaṇera
+FAIL	pabbajjā	泛指出家生活/外道出家
+PASS	sammādiṭṭhi
+PASS	vicikicchānusaya
+PASS	dukkhassanta
+PASS	bojjhaṅga
+PASS	atthipaccaya
+FAIL	ariyasāvaka	经中含善凡夫，非仅证果者
+PASS	rūpakkhandha
+PASS	saṃyojana
+PASS	rūpāyatana
+PASS	anantarapaccaya
+FAIL	arūpa	非色法/无色界两义
+FAIL	lobha	普通「贪心」叙述用法
+PASS	asaññasatta
+PASS	jīvitindriya
+PASS	vimutti
+PASS	rūpāvacara
+PASS	anatta
+PASS	nahetupaccaya
+PASS	anattā
+PASS	manindriya
+PASS	savitakkasavicāra
+PASS	sugati
+PASS	adhipatipaccaya
+FAIL	domanassa	普通「忧愁/不快」
+PASS	adukkhamasukha
+PASS	adukkhamasukhā
+PASS	avijjānusaya
+FAIL	mettā	普通「友善/慈爱」
+PASS	satipaṭṭhāna
+FAIL	lokiya	亦作普通「世俗的」
+PASS	thullaccaya
+PASS	avitakkavicāramatta
+PASS	sahajātapaccaya
+PASS	jarāmaraṇa
+FAIL	piṇḍapāta	兼指托钵行与所得食
+PASS	vimokkha
+PASS	ariyamagga
+PASS	cakkavatti
+PASS	pāṇātipāta
+PASS	dhammāyatana
+PASS	nāmarūpa
+PASS	pātimokkha
+PASS	abhiññeyya
+PASS	anusaya
+FAIL	vicikicchā	律中普通「怀疑、不确定」
+PASS	sotāpanna
+PASS	dukkhasacca
+PASS	saddhindriya
+PASS	vippayuttapaccaya
+PASS	paññindriya
+PASS	sekkha
+PASS	purisindriya
+FAIL	kodha	普通「发怒」
+PASS	somanassindriya
+PASS	upekkhindriya
+PASS	manāyatana
+PASS	bhavarāgānusaya
+PASS	avitakkaavicāra
+FAIL	upekkhāsahagata	论舍受俱/经舍无量两义
+PASS	itthindriya
+PASS	kāyakamma
+PASS	saṃsāra
+PASS	samudayasacca
+PASS	micchādiṭṭhi
+PASS	saddhamma
+PASS	arūpāvacara
+PASS	ghānindriya
+FAIL	dhammavinaya	亦作「如法调伏」，与法与律异
+PASS	musāvāda
+PASS	brahmaloka
+PASS	sotāpattiphala
+FAIL	jātaka	「所生者」/本生经/九分教多义
+PASS	anupasampanna
+FAIL	yogi	混入 yoga/payoga 同形；译名不一
+FAIL	paṭipatti	普通「行为/做法」
+PASS	manasikāra
+PASS	kāmaguṇa
+PASS	asaṅkhata
+PASS	purejātapaccaya
+PASS	anāgāmi
+PASS	anāgāmī
+FAIL	sīlavā	普通形容「有德的人」
+PASS	diṭṭhānusaya
+PASS	suññata
+PASS	upāsikā
+FAIL	diṭṭhigata	译名邪见与「见趣」不符
+FAIL	pamāda	普通「疏忽/大意」
+PASS	uddhaccasahagata
+PASS	ghānāyatana
+PASS	cetovimutti
+PASS	kaṭattārūpa
+PASS	maggasacca
+PASS	arūpadhātu
+PASS	saññākkhandha
+FAIL	karuṇā	普通「怜悯」
+PASS	vicikicchāsahagata
+PASS	uddhacca
+PASS	pakatūpanissaya
+PASS	sammāsamādhi
+PASS	anidassanaappaṭigha
+PASS	byāpāda
+FAIL	bhāvetabba	动词形式，普通「应培育」
+PASS	arahattamagga
+PASS	pañcavokāra
+PASS	pāramī
+PASS	naāsevana
+PASS	vacīsaṅkhāra
+PASS	bhavaṅga
+PASS	asekkha
+PASS	āvajjana
+PASS	veramaṇī
+PASS	avikkhepa
+PASS	pītisahagata
+PASS	titthiya
+FAIL	cittasaṅkhāra	经/论/缘起中各义不同
+PASS	sāsava
+PASS	sukhasahagata
+PASS	vacīkamma
+PASS	methuna
+PASS	kammavācā
+PASS	iriyāpatha
+PASS	apariyāpanna
+PASS	anupādinnupādāniya
+PASS	kāyaviññāṇa
+FAIL	satimā	普通形容「有念的」
+PASS	upādinnupādāniya
+PASS	sakadāgāmī
+PASS	duccarita
+PASS	phalasamāpatti
+FAIL	sekkhā	律中「有学认定家」异义
+PASS	aññātāvindriya
+PASS	āvajjanā
+FAIL	cittuppāda	律中普通「起念/念头」
+FAIL	appanā	安止定/寻的异名两义
+PASS	hatthapāsa
+PASS	kusalākusala
+PASS	tāvatiṃsa
+PASS	ārammaṇādhipati
+PASS	dibbacakkhu
+PASS	adinnādāna
+PASS	kāmacchanda
+FAIL	jhāyī	同形 jhāyati 燃烧；泛指禅思者
+PASS	suddhāvāsa
+PASS	nevasaññānāsaññāyatana
+PASS	mānatta
+PASS	sukkavissaṭṭhi
+PASS	titthiyā
+PASS	savitakka
+PASS	vitakkavicāra
+PASS	virati
+PASS	āhārapaccaya
+PASS	avitakka
+PASS	saddhivihārika
+PASS	sahajātādhipati
+PASS	adinnādānā
+PASS	āpodhātu
+PASS	niyyānika
+FAIL	nekkhamma	离欲/出家两义
+PASS	dukkhanirodhagāminī
+PASS	chandarāga
+PASS	sammappadhāna
+PASS	pacchājātapaccaya
+FAIL	appamāda	普通「谨慎/认真」
+PASS	āsavavippayutta
+PASS	upādārūpa
+PASS	akusala mūla
+PASS	akusalamūla
+PASS	saṅghāṭi
+FAIL	vinipāta	普通「毁坏/灾祸」
+PASS	dukkhasamudaya
+PASS	yogāvacara
+PASS	aññamaññapaccaya
+PASS	vipākadhammadhamma
+PASS	anidassana
+PASS	pāṭihāriya
+PASS	cetopariyañāṇa
+PASS	paṭiccasamuppāda
+PASS	samādhindriya
+PASS	ākiñcaññāyatana
+PASS	maggādhipati
+PASS	vipallāsa
+PASS	dukkhanirodha
+PASS	pubbenivāsa
+PASS	sammukhāvinaya
+PASS	āsevanapaccaya
+PASS	sammāsaṅkappa
+PASS	indriyapaccaya
+FAIL	abhijjhā	业道贪求/念处泛贪两义
+PASS	kāyāyatana
+PASS	sārammaṇa
+PASS	phoṭṭhabbāyatana
+PASS	āsavasampayutta
+PASS	amoha
+PASS	sotāyatana
+PASS	avijjāpaccaya
+PASS	sotāpattimagga
+PASS	gahaṭṭha
+PASS	punabbhava
+PASS	anārammaṇa
+FAIL	abhinivesa	律注中指观的「着手」
+FAIL	sekha	律注含善凡夫，与释义不符
+FAIL	upādinna	律中指有执受的活体部分
+PASS	manokamma
+PASS	apacayagāmī
+PASS	parittārammaṇa
+PASS	opapātika
+PASS	kāmabhava
+FAIL	pītisukha	普通「欢喜快乐」
+PASS	sammāvāyāma
+PASS	sammāsati
+PASS	sappaṭigha
+PASS	manoviññāṇadhātu
+PASS	kammavipāka
+PASS	naadhipatipaccaya
+PASS	ākāsānañcāyatana
+PASS	alobha
+PASS	dukkhakkhandha
+PASS	satisambojjhaṅga
+PASS	bhikkhunisaṅgha
+PASS	lokadhātu
+PASS	manodhātu
+PASS	abhijjhādomanassa
+PASS	kusalattika
+PASS	apacayagāmi
+PASS	sucarita
+PASS	pariyatti
+PASS	maggaṅga
+PASS	dhammakathika
+PASS	kāmarāga
+FAIL	kalyāṇamitta	普通「好朋友」义
+PASS	rūpārammaṇa
+PASS	dandhābhiññā
+PASS	anupādinnaanupādāniya
+PASS	sāvajja
+PASS	ācayagāmī
+PASS	asura
+PASS	paññāvimutti
+PASS	viññāṇañcāyatana
+PASS	vāyodhātu
+FAIL	duppañña	普通「愚笨的」
+PASS	cittacetasika
+FAIL	macchariya	普通「吝啬」
+PASS	maggārammaṇa
+PASS	sotadhātu
+PASS	vipariṇāmadhamma
+FAIL	viveka	普通「分离/区别」
+PASS	uttarimanussadhamma
+PASS	ācayagāmi
+PASS	saññojana
+PASS	parinibbāna
+PASS	domanassindriya
+PASS	paṭivedha
+PASS	chaḷabhiñña

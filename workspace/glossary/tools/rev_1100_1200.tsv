@@ -1,0 +1,132 @@
+KEEP	paripucchā
+ROW	dubbhāsita	3	律	恶说	律中七类罪之一，以不当言语（戏辱、讥嘲等）所犯的轻罪。
+ROW	dubbhāsita	3	非术语	恶说、说得不好的话	经论中与 subhāsita 相对，泛指说得不好、不善的言语时不是术语。
+VINAYA	dubbhāsita	律藏中也有引经的普通义（subhāsitā no dubbhāsitā），建议律藏表加一行非术语“恶说的话”。
+KEEP	sattāhakālika
+KEEP	rasāyatana
+ROW	navakamma	2	律	营事	律中指为僧团建造、修缮精舍等工程，及相应的营事委任。
+ROW	navakamma	2	经	新业	经中与 purāṇakamma（旧业）相对，指现在以身语意所造的业（SN 35.146）。
+KEEP	bhavapaccaya
+KEEP	bhavāsava
+ROW	diṭṭhisampanna	2	经论	见具足者	指具道见的须陀洹以上圣者，如“见具足者不可能故意杀生”。
+ROW	diṭṭhisampanna	2	人施设	正见具足者	《人施设论》中指具“有施、有祭……”业自性正见的人，不限圣者。
+ROW	nikkhepa	3	论注	概说、开示	论与注释中指法义的提出、开示，如 suttanikkhepa（经的缘起）、nikkhepakaṇḍa（概说品）。
+ROW	nikkhepa	3	非术语	放置、放下	泛指放下、舍置（如放下僧伽梨、舍弃身体）时不是术语。
+KEEP	cittekaggatā
+ROW	jappā	3	-	渴求	论与《义释》中作贪爱的异名（jappā nāma vuccati taṇhā）。
+ROW	jappā	3	非术语	低语、念诵	动词 jappeti（低语、生起慢）、jappa（吠陀诵文、言语）等普通用法时不是术语。
+KEEP	sampajānamusā
+KEEP	ārāmika
+KEEP	indriyasaṃvara
+ROW	āyūhana	3	论	造作	论注中指趋向未来结生的造业、积集（āyatiṃ paṭisandhihetubhūtaṃ kammaṃ）。
+ROW	āyūhana	3	非术语	努力	日常指努力、奋进（如 anāyūhaṃ 不奋力）时不是术语。
+KEEP	sakkāya
+ROW	kāyasakkhī	3	-	身证者	七圣者之一，以身触证八解脱、以慧见而部分漏尽者。
+ROW	kāyasakkhī	3	非术语	亲证者、见证人	泛指亲身作证、见证（如 mātaraṃ kāyasakkhiṃ katvā）时不是术语。
+VAR	kāyasakkhī	kāyasakkhi (syā. ka.)
+KEEP	majjhekalyāṇa
+KEEP	abhinibbatti
+KEEP	iddhividhañāṇa
+KEEP	asekha
+VAR	asekha	na asekhena (ka.)
+KEEP	domanassasahagata
+KEEP	nānattasaññā
+KEEP	avijjānīvaraṇa
+KEEP	appamaññā
+ROW	asaññī	2	有情	无想者	指生于无想有情天的众生（asaññasatta）。
+ROW	asaññī	2	见	无想	邪见中主张“我死后无想”的八种无想论（asaññīvāda）。
+KEEP	ratticcheda
+KEEP	taṇhāpaccaya
+KEEP	ucchedadiṭṭhi
+KEEP	sammasana
+ROW	akiriya	4	律	不作	律中犯罪方式之一：因不作应作之事而犯（如不作余食法、不决意衣）。
+ROW	akiriya	4	经	无作	经中 akiriyavāda 无作论（否认业果），及佛说“我说不作身恶行……”。
+ROW	akiriya	4	非术语	不作、不为	论注中作 virati 的释词（kiriyāpacchindana）等泛指不作时不是术语。
+KEEP	anussati
+KEEP	kāyindriyā
+KEEP	paccakkhāya
+KEEP	paṇḍara
+KEEP	santhava
+VAR	santhava	sandhavo (ka.)
+ROW	saññāvimokkha	2	律	由想得脱	律中罪的分类：无违犯之想即不犯的罪（与 nosaññāvimokkha 相对）。
+ROW	saññāvimokkha	2	经	想解脱	《无碍解道》《小义释》中指观智从颠倒想中解脱，或七种想定。
+KEEP	dhammavicaya
+KEEP	upapattibhava
+KEEP	jivhāviññāṇa
+KEEP	sammādiṭṭhika
+KEEP	sassatadiṭṭhi
+ROW	avīci	3	-	无间地狱	最苦的大地狱，造五无间业等投生处。
+ROW	avīci	3	非术语	无间断的	泛指无间隙、相续不断（avīci manusambandho、avīcī ti aviraḷaṃ）时不是术语。
+KEEP	nāmarūpapaccaya
+ROW	anussāvana	2	律	宣告	甘马中提案之后的宣告（唱说），白四甘马有三次宣告。
+ROW	anussāvana	2	破僧	游说	破僧五因之一：以出身、多闻等宣说游说比库，使其分党。
+VINAYA	anussāvana	律藏表只有“宣告”一义，但律中破僧五因的 anussāvana 是“游说”，建议加一行 tag=破僧。
+KEEP	vassikasāṭika
+KEEP	avinipātadhamma
+KEEP	manosamphassa
+KEEP	saṅkhāranirodha
+KEEP	vijjācaraṇasampanna
+KEEP	sattu
+KEEP	chaṭṭhāyatana
+KEEP	parāmāsavippayutta
+KEEP	sattanikāya
+KEEP	pītisambojjhaṅga
+KEEP	dhammārammaṇa
+KEEP	pāvacana
+KEEP	bhattagga
+KEEP	gandhāyatana
+ROW	paṭighasaññā	1	-	有对想	根与境相撞所生的五识相应想（色想至触想），入空无边处时灭没。
+KEEP	navanīta
+VAR	navanīta	nonītaṃ (sī.)
+KEEP	bhūtagāma
+KEEP	saññāvedayitanirodha
+KEEP	theyyasaṃvāsaka
+ROW	antavā	1	-	有边	见解中说我或世界有边际（有限），如 antavā loko、antavā diṭṭhi。
+KEEP	niruttipaṭisambhidā
+KEEP	ubhatobhāgavimutta
+KEEP	ayonisomanasikāra
+ROW	cuṇṇa	0	非术语	粉末	泛指各种粉末（澡粉、药粉、香粉、碎屑）。
+VINAYA	cuṇṇa	律藏表只“澡豆”一义，但律中 cuṇṇa 泛指药粉、染粉、叶粉等，建议加一行非术语“粉末”。
+KEEP	ālopa
+KEEP	micchāsaṅkappa
+ROW	vihesā	4	经论	恼害	伤害众生，与悲相对，论中“以手、土块、杖等恼害众生”。
+ROW	vihesā	4	律	恼乱	律中以沉默、异语等恼乱僧团（vihesaka，巴吉帝亚），或学处引起的困扰。
+ROW	vihesā	4	非术语	疲劳、困扰	泛指身心劳累、困扰（如 kāyakilamatho vihesā）时不是术语。
+KEEP	abhibhāyatana
+ROW	ānantariya	4	经论律	无间业	杀母、杀父等五种必于来世立即受报的重业及其造作者。
+ROW	ānantariya	4	经	无间定	紧接生果的道定（ānantarika samādhi）。
+ROW	ānantariya	4	非术语	紧接的	作普通词指紧随其后时不是术语。
+KEEP	kilesasampayutta
+KEEP	upasampadāpekkha
+KEEP	adhimutti
+ROW	abhisaṅkhāra	3	-	行作	造作业的意志，如福行、非福行、不动行三行。
+ROW	abhisaṅkhāra	3	非术语	加工、推动力	泛指加工调制（如种子浸蜜、精制食物）、运动惯性等时不是术语。
+ROW	anārambha	4	律	无害处	比库拟建住处的地点无虫蚁等、无妨碍。
+ROW	anārambha	4	经	无造作	《经集》中 anārambhe vimuttino，指涅槃。
+ROW	anārambha	4	非术语	不发起、不作为	泛指不着手做事（varameva anārambho durārambhato）时不是术语。
+KEEP	abhisamparāya
+KEEP	diṭṭhippatta
+ROW	nimantana	3	律	请食	受邀赴食，与指定食、签食等并列的施食方式；头陀行者不受。
+ROW	nimantana	3	非术语	邀请	泛指邀请时不是术语。
+KEEP	rūpūpapatti
+KEEP	saddhāvimutta
+VAR	saddhāvimutta	saddhādhimutto (syā.)
+KEEP	sammāpaṭipanna
+KEEP	arūpasaññī
+KEEP	pañcavokārabhava
+KEEP	leḍḍupāta
+KEEP	sāmaṇerī
+ROW	sampasādana	3	-	内净	第二禅的 ajjhattaṃ sampasādanaṃ，注释以信释之。
+ROW	sampasādana	3	非术语	净信、令人信乐	泛指生信、使人信乐（如 sampasādane）时不是术语。
+KEEP	sappurisadhamma
+KEEP	gāmasīmā
+KEEP	uppādī
+ROW	vicaya	2	论	简择	慧的异名（paññā pajānanā vicayo pavicayo）。
+ROW	vicaya	2	导论	简择理趣	《导论》《藏释》十六理趣（hāra）之一，对问答的简择。
+KEEP	cittassekaggatā
+VAR	cittassekaggatā	cittassekaggaṃ (sī.)
+KEEP	yāmakālika
+KEEP	āneñjappatta
+KEEP	gedha
+ROW	paṭibhānapaṭisambhidā	1	-	辩无碍解	四无碍解之一，对其余三无碍解之智的智（ñāṇesu ñāṇaṃ）。
+KEEP	saññāmanasikāra

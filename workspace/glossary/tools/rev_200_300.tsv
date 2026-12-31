@@ -1,0 +1,143 @@
+ROW	okāsa	3	律	许可	律中请求发言、指责前“请给予许可”（karotu okāsaṃ）的许可。
+ROW	okāsa	3	非术语	处所/机会	泛指空间、处所、时机（如三十二身分“从处所”、paṭicchanne okāse）时不是术语。
+VINAYA	okāsa	律藏表只一行「许可」，但律注中更多指处所（paṭicchanne okāse、okāsato）与时机，建议加非术语行「处所/机会」。
+ROW	māra	3	经论	魔	魔罗天子及五魔（烦恼魔、蕴魔、行作魔、死魔、天子魔）。
+ROW	māra	3	非术语	杀	词形混入 māreti/mārehi（杀、令死）等动词，非本词术语义。
+KEEP	pahātabbahetuka
+ROW	sampatti	3	论	成就	趣、时、依、加行四成就及“作用成就”等法义语境。
+ROW	sampatti	3	非术语	圆满/到达	泛指成功、圆满时不是术语；词形另混入 sampatta（已到达）。
+KEEP	kāmāvacara
+ROW	kicca	4	论	作用	心路中心的十四种作用，及特相-作用等法义语境。
+ROW	kicca	4	律	事务	kiccādhikaraṇa（事诤）中指僧团的甘马事务。
+ROW	kicca	4	非术语	应做之事	日常指事务、职责、应作的事时不是术语。
+KEEP	rasa
+ROW	vatta	3	律	义务	比库应行的义务、行仪（如亲教师义务、弟子义务）。
+ROW	vatta	3	非术语	说者/转起	词形多混入 vattā（说者）、vattati（转起）等，非本词术语义；“三轮转”是 vaṭṭa，不属本词。
+ROW	duggati	3	经论	恶趣	四恶道，苦的去处。
+ROW	duggati	3	非术语	贫困者	词形混入 duggata（贫困、去恶趣者，与 sugata 对举），非本词术语义。
+KEEP	ākāra
+KEEP	mānānusaya
+KEEP	māsa
+ROW	channa	4	律	覆藏的	律中指犯罪后隐瞒的（覆藏罪），与 vivaṭa（开显的）对。
+ROW	channa	4	人名	阐那	人名，佛陀的御者车匿，出家后受梵罚。
+ROW	channa	4	非术语	六/覆盖的	最常见为 cha 的属格“六（之）”，或泛指覆盖、遮蔽时不是术语。
+KEEP	saṅghādisesa
+KEEP	lokuttara
+KEEP	anuttara
+KEEP	dūra
+KEEP	paṭisandhi
+KEEP	sāmaṇera
+ROW	sota	4	论	耳	耳净色、耳处、耳根。
+ROW	sota	4	经	流	入流之流（圣道）；亦指爱、见等烦恼之流。
+ROW	sota	4	非术语	耳朵/水流/听者	泛指耳朵、河流，或 sotar（听者）的同形词形时不是术语。
+KEEP	paccuppanna
+KEEP	uposatha
+KEEP	gandha
+KEEP	pabbajjā
+KEEP	samudaya
+KEEP	paṭipanna
+KEEP	khattiya
+ROW	samāpatti	3	论	等至	色界、无色界八等至及果等至、灭尽等至。
+ROW	samāpatti	3	非术语	进入/具足	“akusalānaṃ dhammānaṃ samāpatti”等泛指陷入、具足时不是术语。
+KEEP	paṇīta
+KEEP	ārāma
+ROW	kammaṭṭhāna	3	禅修	业处	修习止观的所缘、方法。
+ROW	kammaṭṭhāna	3	非术语	职业/事业	泛指农、商等职业、事业时不是术语。
+KEEP	sammādiṭṭhi
+KEEP	sampayuttaka
+ROW	sahetuka	3	论	有因	与贪瞋痴或无贪无瞋无痴等因相应的法（有因双）。
+ROW	sahetuka	3	非术语	有理由的/具宿缘的	泛指有理由、有根据，或律注中指具道果宿缘、可教化者（bhabba）时不是术语。
+ROW	paritta	4	论	小	三界法中的小法，即欲界法；所缘三法中的小所缘。
+ROW	paritta	4	经律	护卫经	作诵念护佑之经（如 āṭānāṭiyaparitta），“parittaṃ bhaṇati”。
+ROW	paritta	4	非术语	少	泛指少量、微小时不是术语。
+KEEP	vicikicchānusaya
+KEEP	hīna
+KEEP	dukkhassanta
+ROW	āyatana	3	经论	处	十二处（六内处、六外处），及无色界空无边处等。
+ROW	āyatana	3	非术语	场所/来源	泛指场所、会合处、来源（如 titthāyatana 外道处）时不是术语。
+ROW	vijjā	3	经论	明	三明、八明，及与无明相对的智。
+ROW	vijjā	3	非术语	学问/咒术	指世俗学问、咒术时不是术语；词形另混入 vijjati（存在）。
+KEEP	bojjhaṅga
+KEEP	atthipaccaya
+KEEP	bāhira
+KEEP	khaya
+KEEP	ariyasāvaka
+ROW	sugata	3	经	善逝	佛的十号之一。
+ROW	sugata	3	非术语	善趣者/富裕的	与 duggata 对举，泛指去善趣者、富裕者时不是术语。
+KEEP	adhivacana
+KEEP	rūpakkhandha
+KEEP	saṃyojana
+KEEP	rūpāyatana
+KEEP	samatha
+KEEP	anantarapaccaya
+KEEP	upādāna
+KEEP	arūpa
+KEEP	lābha
+KEEP	nissaya
+KEEP	iddhi
+ROW	addhā	3	论	时	过去、现在、未来三时。
+ROW	addhā	3	非术语	的确/时间/路途	作副词“确实”，或泛指时间；词形另混入 addhāna（路途、远行）时不是术语。
+ROW	kiriya	4	论	唯作	阿拉汉不造业的唯作心。
+ROW	kiriya	4	律	由作	十七特征中由作而犯（作罪），如掘地、行淫。
+ROW	kiriya	4	非术语	行为	泛指动作、行为时不是术语。
+VINAYA	kiriya	律藏表 kiriya 作「由做」，kiriyā 作「由作」，用字不一，建议统一为「由作」，并都加非术语行「行为」。
+KEEP	āvāsa
+KEEP	yakkha
+ROW	purejāta	3	论	前生	前生缘、前生依处等《发趣论》语境。
+ROW	purejāta	3	非术语	先生的	泛指先出生、年长的时不是术语。
+ROW	upekkhā	4	受	舍受	不苦不乐受。
+ROW	upekkhā	4	心所	舍	中舍性；舍觉支、舍梵住、观舍等。
+ROW	upekkhā	4	非术语	漠视	泛指不在乎、旁观时不是术语。
+ROW	kiriyā	4	论	唯作	阿拉汉不造业的唯作心（同 kiriya）。
+ROW	kiriyā	4	律	由作	十七特征中由作而犯的罪，如行淫、偷盗。
+ROW	kiriyā	4	非术语	动作/行为	泛指动作、行为，语法中指动词所表动作时不是术语。
+VINAYA	kiriyā	律藏表只一行「由作」，但律注中常泛指动作、行为（如 karaṇaṃ kiriyā），建议加非术语行「动作/行为」。
+ROW	ahetuka	3	论	无因	不与任何因相应的法、无因心。
+ROW	ahetuka	3	非术语	无原因的	泛指没有原因（如“非无因的杀生”）或无因论时不是术语。
+ROW	adhikaraṇa	3	律	诤事	四种诤事（诤论、教诫、罪、事诤）。
+ROW	adhikaraṇa	3	非术语	所依/场合	论注、语法中指所依处、依格义或事项时不是术语。
+KEEP	anuseti
+ROW	sīmā	3	律	界限	僧团结界作甘马处的界限。
+ROW	sīmā	3	非术语	边界/范围	经中泛指界限、范围（如四界限）时不是术语。
+VINAYA	sīmā	律藏表只一行「界限」，但经注中也泛指界限、范围，建议加非术语行「边界/范围」。
+KEEP	vana
+KEEP	devamanussa
+KEEP	lobha
+KEEP	asaññasatta
+KEEP	jīvitindriya
+KEEP	vimutti
+ROW	gaṇa	3	律	众	律中指不成僧的比库群（与 saṅgha 对），如别众食、众中忏罪。
+ROW	gaṇa	3	非术语	群/团体	泛指团体、会众、学派（如 suttantikagaṇa）时不是术语。
+VINAYA	gaṇa	律藏表一行同时写了术语义与泛指义，建议拆出非术语行「群/团体」。
+KEEP	rūpāvacara
+ROW	kammaṭṭhānā	3	禅修	业处	同 kammaṭṭhāna，修习止观的所缘、方法。
+ROW	kammaṭṭhānā	3	非术语	职业/事业	泛指职业、事业时不是术语。
+KEEP	bodhi
+ROW	upajjhāya	1		亲教师	为弟子授出家与达上并负教导之责的比库；与律藏表统一译名。
+KEEP	anatta
+KEEP	nahetupaccaya
+KEEP	anattā
+ROW	ajānanta	3	律	不知者	律中“anāpatti ajānantassa”，不知情而作，不犯。
+ROW	ajānanta	3	非术语	不知道的	泛指不知道、不了解时不是术语。
+VINAYA	ajānanta	律藏表只一行无 tag，但经论及律注中多泛指“不知道”，建议加 tag=律 并加非术语行「不知道的」。
+KEEP	manindriya
+KEEP	savitakkasavicāra
+KEEP	sugati
+KEEP	sagga
+KEEP	adhipatipaccaya
+KEEP	domanassa
+KEEP	pasāda
+KEEP	adukkhamasukha
+ROW	muti	3	论	觉	所觉（muta），由鼻舌身触而知的香、味、触。
+ROW	muti	3	非术语	看法/思量	泛指看法、思量时不是术语；词形另大量混入 musā（虚妄）。
+KEEP	suñña
+KEEP	nīvaraṇa
+VAR	nīvaraṇa	nīvaraṇāni (syā.)【对 nīvaraṇā】
+KEEP	adukkhamasukhā
+KEEP	avijjānusaya
+ROW	paṭisambhidā	2	经论	无碍解	义、法、词、辩四无碍解。
+ROW	paṭisambhidā	2	书名	《无碍解道》	paṭisambhidāyaṃ 等指《无碍解道》（Paṭisambhidāmagga）一书。
+KEEP	mettā
+KEEP	satipaṭṭhāna
+ROW	vāra	3	论	分	《发趣论》《双论》等的“分”（章节、轮次段落）。
+ROW	vāra	3	非术语	次/轮	泛指次数、轮值时不是术语；词形另混入 vāreti（阻止）。

@@ -1,0 +1,143 @@
+ROW	hattha	3	律	肘	律中作长度单位，指肘至中指尖的长度（如衣量、房量）。
+ROW	hattha	3	非术语	手	泛指手、手掌、手指时不是术语，三藏中最常见。
+VINAYA	hattha	律藏表只一行「肘尺｜臂」，但律中更多指手（如 sakalaṃ hatthaṃ 指手指、hatthena 用手），建议加非术语行「手」。
+KEEP	vata
+VAR	vata	vattañca (syā.)
+KEEP	dosa
+ROW	maraṇa	3	经论	死	缘起支「老死」、苦谛等法义中，指一期生命中命根断绝。
+ROW	maraṇa	3	非术语	死亡	叙事中泛指死亡、去世时不是术语。
+KEEP	anicca
+KEEP	taṇhā
+KEEP	diṭṭha
+ROW	ceta	3	经论	心	心的异名，见于 cetovimutti、cetopariya 及 cetasā（以心）等法义语境。
+ROW	ceta	3	非术语	思量	词形混入 ceteti（思量、意图）等动词形式，非本词术语义。
+KEEP	suta
+ROW	vaṇṇa	4	论	颜色	论中指色处、颜色（如三十二身分观的“从颜色”）。
+ROW	vaṇṇa	4	语法	字母	语法、诵读中指字母、音节。
+ROW	vaṇṇa	4	非术语	称赞/容色/种姓	泛指称赞、容貌、种姓（如律中“说称赞”）时不是术语。
+KEEP	anāpatti
+KEEP	atīta
+ROW	pāda	4	度量	巴达	货币单位（四分之一咖哈巴纳），盗戒中满一巴达犯巴拉基咖。
+ROW	pāda	4	偈颂	句	偈颂的一句。
+ROW	pāda	4	经论	足	iddhipāda（神足）等中作“基础、所依”义。
+ROW	pāda	4	非术语	脚	日常指脚（如礼足、洗足）时不是术语。
+VINAYA	pāda	律藏表只一行「巴达」，但律中常见“礼足、洗足”等脚义，建议加非术语行「脚」。
+KEEP	gāma
+KEEP	ācariya
+VINAYA	ācariya	律藏表只一行「老师」无 tag，但律注中 ācariya 也泛指注释者、一般师长（如 ācariyena likhitaṃ），建议分出依止阿阇梨与非术语两行，并与论藏表「阿阇梨」统一译名。
+ROW	sampayutta	3	论	相应	论中指心心所同生同灭、同所缘同依处的相应法。
+ROW	sampayutta	3	非术语	具有、结合	泛指具有、结合时不是术语。
+KEEP	cittasamuṭṭhāna
+ROW	āsava	3	经论	漏	欲漏、有漏、见漏、无明漏等，漏尽、诸漏解脱语境。
+ROW	āsava	3	非术语	流出物/酒	指脓汁等流出物或酒类时不是术语。
+KEEP	arahatta
+KEEP	samādhi
+KEEP	sammāsambuddha
+KEEP	puñña
+KEEP	āhāra
+KEEP	rāga
+KEEP	atītā
+KEEP	aññamañña
+ROW	asati	3	论	失念	论中失念（muṭṭhassacca）的同义词，指无念。
+ROW	asati	3	非术语	不在时/无意中	作 asant 的处格“没有时”，或律中 asatiyā“无意中、不经意”时不是术语。
+ROW	kappa	4	时间	劫	极长时间单位（大劫、阿僧祇劫、寿劫）。
+ROW	kappa	4	律学	净法	使物品成为可用的作法。
+ROW	kappa	4	经	妄分别	爱分别、见分别（taṇhākappa、diṭṭhikappa）。
+ROW	kappa	4	非术语	适合/如同	作“适合的”“如同”或 kappeti“维持、安排”时不是术语。
+KEEP	sarīra
+KEEP	pahātabba
+KEEP	bhūmi
+KEEP	vipassanā
+KEEP	saddhā
+KEEP	jīvita
+KEEP	bhāvanā
+ROW	moha	2	经论	痴	三不善根之一，无明的同义词。
+ROW	moha	2	律	佯痴	律中指佯装不知戒条（mohāropana 加痴甘马所针对）。
+KEEP	phassa
+KEEP	ārammaṇapaccaya
+KEEP	pabbajita
+KEEP	upādā
+KEEP	pārājika
+ROW	mūla	4	论	根	六根本（贪瞋痴、无贪无瞋无痴）及“根本”义。
+ROW	mūla	4	律	本	律中诤事之根、举罪之根，及 mūlāya paṭikassanā（本日治）的“回到起始”。
+ROW	mūla	4	非术语	根/本钱	泛指树根、本钱、价钱时不是术语。
+KEEP	nirodha
+KEEP	mahābhūta
+KEEP	desanā
+KEEP	bhikkhusaṅgha
+KEEP	paṭipadā
+KEEP	sikkhāpada
+KEEP	anāgata
+KEEP	gahapati
+KEEP	vassa
+VINAYA	vassa	律藏表只一行「雨安居」，但律中 vassa 也指戒腊（受戒年数）和雨、年，建议加「戒腊」与非术语行。
+ROW	sāvaka	3	经论	弟子	佛的声闻弟子（普通弟子、大弟子、上首弟子）。
+ROW	sāvaka	3	非术语	听者、外道门徒	泛指听者、外道门徒时不是术语。
+ROW	nimitta	4	禅修	相	遍作相、取相、似相等禅修所缘相，及观智中的行相。
+ROW	nimitta	4	律学	界标	结界的界相。
+ROW	nimitta	4	律	根（性器）	律中淫戒、故出精等处指男女根。
+ROW	nimitta	4	非术语	征兆/原因	日常指征兆、标记、暗示、原因时不是术语。
+ROW	sahajāta	3	论	俱生	论中指同时生起的法、俱生缘。
+ROW	sahajāta	3	非术语	同时出生的	泛指同时出生的时不是术语。
+KEEP	ajjhatta
+KEEP	ākāsa
+KEEP	cetanā
+KEEP	kula
+KEEP	avijjā
+ROW	pahāna	3	经论	断	五断（镇伏断、彼分断、正断等）、四正勤之断等。
+ROW	pahāna	3	非术语	舍弃、放弃	泛指舍弃、放弃（如律中舍学）时不是术语。
+KEEP	pāpa
+KEEP	aggi
+KEEP	vinaya
+ROW	saraṇa	4	经	皈依	三皈依，以三宝为皈依处。
+ROW	saraṇa	4	论	有诤	有诤法（与 araṇa 相对），指贪瞋痴等不善法。
+ROW	saraṇa	4	非术语	庇护/忆念	泛指庇护所、依靠，或作 sarati“忆念”义时不是术语。
+KEEP	kāmarāgānusaya
+ROW	khaṇa	4	论	刹那	生、住、灭三刹那，心识刹那。
+ROW	khaṇa	4	经	机缘	八难以外的第九机缘（佛出世时），“ekova khaṇo ca samayo ca”。
+ROW	khaṇa	4	非术语	片刻/时机	日常指片刻、时机时不是术语。
+KEEP	nibbatti
+KEEP	senāsana
+KEEP	vitakka
+ROW	bāla	4	经	愚人	与贤者相对的愚者。
+ROW	bāla	4	论	愚法	论中 bālā dhammā，指无惭、无愧及一切不善法。
+ROW	bāla	4	非术语	幼童	指孩童时不是术语。
+KEEP	dhana
+KEEP	paṭighānusaya
+KEEP	nicca
+KEEP	bhūta
+KEEP	upāsaka
+KEEP	pīti
+KEEP	chanda
+ROW	māna	3	经论	慢	十结、七随眠之一，“我胜、我等、我劣”的心之高举。
+ROW	māna	3	非术语	尊敬	指尊敬、敬重（sammāna），或混入 mānasā（意）等词形时不是术语。
+KEEP	uppāda
+KEEP	lakkhaṇa
+KEEP	niraya
+KEEP	brahmacariya
+KEEP	abhiññā
+KEEP	piṇḍa
+KEEP	dhammadesanā
+KEEP	bala
+KEEP	paṭisandhikkhaṇa
+KEEP	arañña
+KEEP	cakkhundriya
+KEEP	garu
+ROW	vasā	3	经论	脂膏	三十二身分之一（溶解的脂）；律中作药用的动物油脂。
+ROW	vasā	3	非术语	控制/自在	词形大量混入 vasa（控制、自在，如 vasaṃ gacchati）、vasati（住）等，非本词术语义。
+VINAYA	vasā	律藏表只一行「脂」，但律中命中多为 vasa（控制）、vasati（住）等同形词，建议加非术语行。
+ROW	bhojana	3	律	正食	律中五种正食（饭、麨、糕饼、鱼、肉），与足食、非时食等学处相关。
+ROW	bhojana	3	非术语	食物	泛指饮食（如“饮食知量”）时不是术语。
+VINAYA	bhojana	律藏表只一行「正食」，但律中 bhojana 也泛指一切可食之物，建议加非术语行「食物」。
+ROW	aparanta	4	时际	后际	未来时分（与 pubbanta 前际相对）。
+ROW	aparanta	4	地名	阿波兰多	地名，西方地区。
+ROW	aparanta	4	非术语	另一端	律注中指物体的另一端、后端时不是术语。
+KEEP	bahiddhā
+ROW	sikkhā	3	经论	学	戒、定、慧三学，及比库学等。
+ROW	sikkhā	3	非术语	学习、训练	泛指学习、训练时不是术语。
+KEEP	anantara
+ROW	saṅgahita	3	论	所摄	论中蕴处界摄法，被某类法所摄。
+ROW	saṅgahita	3	非术语	包含、善待	泛指包含、善待时不是术语。
+KEEP	cakkhāyatana
+KEEP	puthujjana
+KEEP	upanissayapaccaya

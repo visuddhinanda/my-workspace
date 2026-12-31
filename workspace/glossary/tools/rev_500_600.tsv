@@ -1,0 +1,126 @@
+KEEP	āvajjana
+KEEP	nibbuta
+KEEP	veramaṇī
+KEEP	arati
+ROW	viggaha	4	语法	分解	注疏中对复合词、派生词所作的拆解说明（…ti viggaho）。
+ROW	viggaha	4	律	断人命学处	律注中 viggaha 为 manussaviggaha（第三巴拉基咖，断人命学处）的简称。
+ROW	viggaha	4	非术语	争执；身形	经律注释中与 kalaha、vivāda 并列指争执，或泛指身体、形体时不是术语。
+ROW	gotrabhu	2	法义	种姓	道、果、禅那之前超越凡夫（或欲界）种姓的心、智或其人，见论藏、无碍解道、清净道论。
+ROW	gotrabhu	2	贬称	名义沙门	gotrabhuno：仅持沙门之名、披袈裟而无戒者（未来比库之贬称），见经律注释。
+KEEP	upajjhā
+KEEP	avikkhepa
+KEEP	rukkhamūla
+KEEP	tela
+KEEP	antevāsika
+KEEP	pītisahagata
+KEEP	titthiya
+ROW	upakkilesa	3	法义	随烦恼	染污心的烦恼（如十六心随烦恼、十观染、入出息念十八随烦恼）。
+ROW	upakkilesa	3	非术语	污染	泛指使物不明净者，如日月四染（云、雾、烟尘、罗睺）时不是术语。
+KEEP	mañca
+ROW	cittasaṅkhāra	1		心行	身口心三行之一；入出息念及经中指想与受，双论等论书泛指心所生的心所，缘起中指意思。
+KEEP	yāna
+VAR	maccha	maccheva → macchova (sī.)
+KEEP	maccha
+KEEP	sāsava
+KEEP	seyyā
+VINAYA	seyyā	律藏表只有「卧具」一行，但律中 seyyā 也指睡卧本身（kāyappasāraṇa，如同宿学处 sahaseyyā），宜分「卧具 / 睡卧」两行或加注。
+KEEP	cuti
+KEEP	sukhasahagata
+ROW	vacīkamma	1		语业	身语意三业之一，经由语门所作的业；律注中也指以言语完成的行为或犯戒方式。
+KEEP	javana
+KEEP	dāsa
+ROW	āsevana	3	论	重复	二十四缘之重复缘（āsevanapaccaya），速行等前心反复熏习后心。
+ROW	āsevana	3	非术语	亲近、从事	泛指亲近、从事、初修（āsevanā bhāvanā bahulīkamma）时不是术语。
+KEEP	methuna
+KEEP	khādanīya
+KEEP	sādiyati
+ROW	mānasa	4	心	心意	心的异名（mano eva mānasaṃ），论及注疏中指心。
+ROW	mānasa	4	贪	意缚	「antalikkhacaro pāso … mānaso」中指与心相应的贪。
+ROW	mānasa	4	果位	阿拉汉果	「appattamānasa 未达意」中指阿拉汉果（注释：mānasa = rāga, citta, arahatta）。
+ROW	mānasa	4	非术语	心思、意图	泛指心思、念头时不是术语。
+KEEP	parikamma
+KEEP	vuṭṭhāna
+KEEP	aññāṇa
+KEEP	pokkharaṇī
+KEEP	kammavācā
+KEEP	ajjhattikā
+KEEP	iriyāpatha
+KEEP	katattā
+ROW	vajja	3	法义	罪	应受呵责的过失：经论中指烦恼、恶行、诸行，律中指世间罪/制定罪及所犯之罪。
+ROW	vajja	3	非术语	应说、应避、乐器	作动词形（应说、应避）或指乐器时不是术语。
+KEEP	apariyāpanna
+ROW	anupādinnupādāniya	1		非执受取所缘	论母「执受取所缘三法」之一：非业生（非执受）而为取所缘的世间法。
+KEEP	sakkāra
+KEEP	kāyaviññāṇa
+KEEP	lohita
+KEEP	satimā
+KEEP	upādinnupādāniya
+KEEP	sakadāgāmī
+KEEP	duccarita
+KEEP	loma
+KEEP	teja
+KEEP	chatta
+KEEP	phalasamāpatti
+ROW	sekkhā	1		有学	七种有学圣者（预流道至阿拉汉道者）；论中指有学法（四道及下三果）。
+KEEP	aññātāvindriya
+KEEP	byatta
+VINAYA	byatta	律藏表只有「聪明者」一行无 tag，但 byatta 在经律中也是普通形容词「聪明的」，在律中才有「通晓两部巴帝摩卡等」的资格义，宜加 tag 区分。
+KEEP	āvajjanā
+KEEP	cittuppāda
+KEEP	ghāna
+ROW	obhāsa	4	禅修	光明	十种观染之首的光明（vipassanobhāsa），或禅修所现的光。
+ROW	obhāsa	4	邪命	暗示	为求资具而作的暗示言谈（paccayapaṭisaṃyuttakathā），律及欺诈（kuhanā）解释中与 nimittakamma 并列。
+ROW	obhāsa	4	非术语	光亮	泛指光、照耀时不是术语。
+KEEP	appanā
+KEEP	hatthapāsa
+KEEP	kusalākusala
+KEEP	tāvatiṃsa
+ROW	vedayita	3	法义	所受	受的异名，经论中指受（如 cakkhusamphassapaccayā uppajjati vedayitaṃ）。
+ROW	vedayita	3	非术语	感受到的	作过去分词泛指被感受时不是术语。
+KEEP	ārammaṇādhipati
+KEEP	dibbacakkhu
+ROW	akappiya	4	律学	不允许	不净、不合比库受用的物品或行为。
+ROW	akappiya	4	经	不妄分别	经集「kappaṃ neti akappiyo」：不落入爱、见二种妄分别（kappa）者。
+ROW	akappiya	4	非术语	不合适	泛指不恰当时不是术语。
+KEEP	adinnādāna
+ROW	nivesanā	3	经	执着	贪、见的执着（taṇhānivesanā、diṭṭhinivesanā），见经集与义释。
+ROW	nivesanā	3	非术语	住宅、居所	泛指住宅、居所时不是术语。
+KEEP	appiccha
+KEEP	kāmacchanda
+ROW	anavajja	3	法义	无罪	善法、无过失的（如 anavajjasukhavipāka），经论中与 sāvajja 相对。
+ROW	anavajja	3	非术语	无过失的	泛指无过失的时不是术语。
+KEEP	jhāyī
+ROW	saṅgati	3	法义	和合	根、境、识三事和合（tiṇṇaṃ saṅgati phasso）。
+ROW	saṅgati	3	非术语	相遇、聚会	泛指相遇、聚会时不是术语。
+ROW	potthaka	0	非术语	麻布；书册	粗麻或树皮纤维织成的布；后期注疏中也指写本、书册（potthakesu）。
+VINAYA	potthaka	律藏表只有「粗麻布」一行，但注疏中常见 potthakesu「诸写本中」的书册义，宜加一行或注明。
+KEEP	tapa
+KEEP	suddhāvāsa
+KEEP	nevasaññānāsaññāyatana
+KEEP	mānatta
+KEEP	santuṭṭha
+ROW	samanantara	3	论	等无间	二十四缘之等无间缘（samanantarapaccaya）。
+ROW	samanantara	3	非术语	紧接着	泛指紧接着、随即时不是术语。
+ROW	vibhaṅga	4	论	分别论	论藏第二部《分别论》（注疏引 vibha.）。
+ROW	vibhaṅga	4	律	经分别	律藏的比库/比库尼分别，或学处下的分别解说部分。
+ROW	vibhaṅga	4	非术语	分析	泛指分开、分析时不是术语。
+ROW	titthiyā	1		外道	佛教以外的宗教者（aññatitthiya），同 titthiya。
+KEEP	sukkavissaṭṭhi
+KEEP	savitakka
+KEEP	vitakkavicāra
+KEEP	āhārapaccaya
+KEEP	virati
+KEEP	pacchābhatta
+KEEP	avitakka
+KEEP	saddhivihārika
+KEEP	sahajātādhipati
+KEEP	adinnādānā
+KEEP	āpodhātu
+ROW	vipatti	3	法义	失坏	戒、行、见、命等的失坏，律中为四失坏，经中指近事的戒与活命失坏。
+ROW	vipatti	3	非术语	不幸、失败	泛指不幸、失败、衰损时不是术语。
+KEEP	niyyānika
+KEEP	veyyākaraṇa
+ROW	adinna	3	法义	不与之物	不与取戒中所说的他人所有、未经给予之物。
+ROW	adinna	3	非术语	未给予的	泛指未给予的时不是术语。
+KEEP	nandī
+KEEP	nekkhamma

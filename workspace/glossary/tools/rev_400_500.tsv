@@ -1,0 +1,133 @@
+KEEP	gocara
+KEEP	saddhamma
+KEEP	arūpāvacara
+KEEP	vicāra
+KEEP	ghānindriya
+KEEP	dhammavinaya
+ROW	vuṭṭhāti	4	律学	出罪	律中指比库依法行别住、马那达等后从罪中出离、恢复清净（āpattito vuṭṭhāti）。
+ROW	vuṭṭhāti	4	禅修	出定	从禅那、灭尽定、果定等出起，或道心从所缘出起（vuṭṭhānagāminī）。
+ROW	vuṭṭhāti	4	非术语	起身/散去	泛指从座起身、集会散去、病愈、分娩（gabbho vuṭṭhāti）时不是术语。
+VINAYA	vuṭṭhāti	律藏表只一行「出罪」，但律注中 parisā vuṭṭhāti（集会散去）、gabbho vuṭṭhāti（分娩）、从座起身等普通义常见，建议加非术语行「起身/散去」。
+KEEP	iddhipāda
+KEEP	mahaggata
+KEEP	musāvāda
+ROW	sassata	3	经论	常	常见、常论语境中指我与世间常恒不变（sassato loko、sassatavāda）。
+ROW	sassata	3	非术语	永恒的	泛指永恒、长久时不是术语。
+KEEP	brahmaloka
+KEEP	sotāpattiphala
+ROW	jātaka	1		本生	九分教之一；佛陀前生故事，亦指《本生经》（apaṇṇakajātaka 等）。
+ROW	pallaṅka	4	禅修	跏趺坐	pallaṅkaṃ ābhujitvā 结跏趺坐的坐姿。
+ROW	pallaṅka	4	律学	躺椅	律中高广大床之一，脚上雕有猛兽像的坐卧具（āsandi pallaṅko…）。
+ROW	pallaṅka	4	非术语	座位	泛指座位、宝座（如菩提座、ekapallaṅka 同一座上）时不是术语。
+VINAYA	pallaṅka	律藏表无此词；律中 pallaṅka 是高广大床之一（脚雕兽像），建议加律学行「躺椅」。
+KEEP	anupasampanna
+KEEP	yogi
+ROW	arūpī	2	论	无色	非色法、无色众生、执无色为我（arūpino dhammā、arūpī attā）。
+ROW	arūpī	2	律	非金钱物	律中同形词 arūpiya，指金银钱币以外之物（rūpiyena arūpiyaṃ cetāpeti）。
+ROW	paṭiññā	4	律学	自言	律中依当事人自承而判罪、灭诤（paṭiññātakaraṇa）。
+ROW	paṭiññā	4	论	主张	论辩中立论者所立的宗、论点（paṭiññā hīnā 宗义失坏）。
+ROW	paṭiññā	4	非术语	承诺/自称	泛指承诺、答应、自称（paṭiññāya bhikkhu 自称比库）时不是术语。
+KEEP	paṭipatti
+VINAYA	antarāya	律藏表只一行「难」，但律中 antarāyaṃ karoti（妨碍他人得衣）等泛指障碍、妨碍，建议加非术语行「障碍」。
+ROW	peta	3	经	饿鬼	恶趣之一，饿鬼界众生（pettivisaya）。
+ROW	peta	3	非术语	亡者	指已死者、亡灵时不是术语；《法集论》cakkhuṃ petaṃ 的 petaṃ 是 pi etaṃ 连声，不属此词。
+KEEP	manasikāra
+KEEP	kappiya
+KEEP	kāmaguṇa
+KEEP	asaṅkhata
+KEEP	vaya
+KEEP	purejātapaccaya
+ROW	cetasikā	3	论	心所	与心相应生起的心所法（cetasikā dhammā：受、想、行蕴）。
+ROW	cetasikā	3	非术语	心的	作形容词指心理上的（cetasikaṃ sukhaṃ 心乐）时不是术语。
+KEEP	anāgāmi
+KEEP	anāgāmī
+KEEP	sīlavā
+KEEP	diṭṭhānusaya
+KEEP	suññata
+KEEP	upāsikā
+KEEP	diṭṭhigata
+VINAYA	nidāna	律藏表只一行「来源」，但律中 nidāna 也指巴帝摩卡的序（nidānuddesa），经论中泛指因、原因，建议加「序」行与非术语行「原因」。
+KEEP	āloka
+ROW	santāna	3	论	相续	心、色、蕴的相续流（ekasmiṃ santāne、attano santāne）。
+ROW	santāna	3	非术语	连续/延续	泛指连续、延续时不是术语；律中 santānaka（蛛网）同形不属此词。
+ROW	sappi	3	律学	熟酥	律中七日药之一，比库病时可贮存七日。
+ROW	sappi	3	非术语	酥油	泛指酥油时不是术语；同形的 sappa（蛇）、sappāya（适宜）不属此词。
+KEEP	pamāda
+ROW	saṅkhata	3	论	有为	由缘和合所造作的有为法（saṅkhatā dhammā、saṅkhatalakkhaṇa）。
+ROW	saṅkhata	3	非术语	调制的	律注中指用佐料调制的食物（sabbasambhārasaṅkhata）等普通义时不是术语。
+KEEP	uddhaccasahagata
+KEEP	ghānāyatana
+ROW	paṭiggaṇhāti	3	律学	受	比库如法受取食物、物品（未经受取不得食）。
+ROW	paṭiggaṇhāti	3	非术语	接受	泛指接受、领受，或 accayaṃ paṭiggaṇhātu（接受悔过、宽恕）时不是术语。
+KEEP	ñatti
+ROW	abhikkanta	3	威仪	前进	四威仪、正知中向前行（abhikkante paṭikkante）。
+ROW	abhikkanta	3	非术语	殊胜/已过	作赞叹（abhikkantaṃ bho gotama）、形容殊妙，或 abhikkantāya rattiyā（夜已深）时不是术语。
+KEEP	kukkucca
+KEEP	cetovimutti
+KEEP	kaṭattārūpa
+ROW	vasī	3	禅修	自在	五自在（转向、入定、住定、出定、省察）。
+ROW	vasī	3	非术语	住/受控	作 vasati 过去式（vasi 住了、vassaṃ vasimhā）或泛指受控、服从时不是术语。
+KEEP	maggasacca
+KEEP	soka
+KEEP	phoṭṭhabba
+KEEP	arūpadhātu
+KEEP	saññākkhandha
+ROW	subha	4	禅修	净	净相、净想、净解脱（subhanti adhimutto、asubhe subhaṃ）。
+ROW	subha	4	天界	净天	第三禅天众（少净、无量净、遍净天）。
+ROW	subha	4	非术语	美好	泛指美丽、善好，或作人名（须婆学童）时不是术语。
+KEEP	cārikā
+VINAYA	paṭicchanna	律藏表只一行「覆藏（罪）」，但律中 paṭicchanna okāsa/āsana 指屏蔽处（不定法、比库尼学处），且泛指被覆盖的，建议加律学行「屏处」与非术语行。
+ROW	upacāra	4	论	近行	近行速行、近行定（appanaṃ upecca carati）。
+ROW	upacāra	4	律学	近处	律中指寺院、村落、房舍周边的一定范围（gāmūpacāra、十二肘内）。
+ROW	upacāra	4	非术语	转用/邻近	注释中指转义用法（kāraṇe kāriyūpacāra）、言辞方式或泛指邻近时不是术语。
+KEEP	karuṇā
+KEEP	vicikicchāsahagata
+KEEP	uddhacca
+KEEP	cakka
+KEEP	dussīla
+KEEP	pakatūpanissaya
+ROW	rūpī	2	论	有色	有色法、有色众生、执有色为我（rūpino dhammā、rūpī attā）。
+ROW	rūpī	2	律	金钱	律中同形词 rūpiya，指金银钱币（rūpiyaṃ nāma satthuvaṇṇo kahāpaṇo）。
+ROW	sappurisa	3	经	善士	经中指佛、辟支佛、圣弟子等具善法者（sappurisasaṃseva）。
+ROW	sappurisa	3	非术语	好人	泛指好人或作呼语（sādhu sappurisa）时不是术语。
+KEEP	iṭṭha
+KEEP	sammāsamādhi
+KEEP	udāna
+KEEP	anidassanaappaṭigha
+KEEP	adhiṭṭhāna
+KEEP	pariññā
+KEEP	byāpāda
+KEEP	bhāvetabba
+VINAYA	codanā	律藏表只一行「举罪」，但律中衣价学处的 codanā 指向执事人催索（attho me cīvarena），注释中又泛指质难、问难，建议加「催索」行与非术语行「质难」。
+KEEP	parivāra
+KEEP	arahattamagga
+KEEP	yāgu
+KEEP	aniyata
+KEEP	khanti
+KEEP	niyata
+KEEP	pañcavokāra
+ROW	aṭṭhi	3	禅修	骨	身至念三十二身分之一；骨想、骨锁。
+ROW	aṭṭhi	3	非术语	骨头	日常指骨头时不是术语；aṭṭheva（=aṭṭha eva 八）等同形不属此词。
+KEEP	pāramī
+VINAYA	abbhantara	律藏表只一行「阿邦塔那」，但律中 abbhantara 多作「内部、之内」（abbhantare），建议加非术语行「内部」。
+KEEP	parikkhāra
+ROW	atthaṅgama	3	经论	灭没	诸法、受、想的灭没（paṭighasaññānaṃ atthaṅgamā、dukkhassa atthaṅgamo）。
+ROW	atthaṅgama	3	非术语	日落/消失	指日落（sūriyassa atthaṅgamā）或泛指消失时不是术语。
+KEEP	naāsevana
+KEEP	vacīsaṅkhāra
+ROW	garuka	4	论	重业	最先成熟的业（garukaṃ āsannaṃ āciṇṇaṃ kaṭattā）。
+ROW	garuka	4	律学	重罪	律中指巴拉基咖、桑咖地谢沙等重罪（garukāpatti）或重物（garubhaṇḍa）。
+ROW	garuka	4	非术语	重的/尊重	泛指沉重、重要，或 garukato（受尊重）时不是术语。
+VINAYA	garuka	律藏表无此词；律中 garuka 指重罪（桑咖地谢沙、巴拉基咖）及重物，建议加律学行「重罪」。
+KEEP	bhavaṅga
+ROW	metti	3	论	慈	无瞋的同义词（metti mettāyanā mettāyitattaṃ）。
+ROW	metti	3	非术语	友谊	指朋友情谊（mettiṃ bhindati 破坏友谊）时不是术语。
+ROW	gaṇanā	4	论	计数	《发趣论》的计数章、计数法（gaṇanavāra）。
+ROW	gaṇanā	4	禅修	数息	入出息念修习八阶段之首（gaṇanā、anubandhanā、phusanā…）。
+ROW	gaṇanā	4	非术语	计算	泛指算数、计算时不是术语。
+KEEP	sukhumā
+KEEP	vigata
+KEEP	ananta
+KEEP	asekkha
+ROW	mutti	3	经	解脱	同 vimutti，从烦恼、轮回中解脱。
+ROW	mutti	3	非术语	释放	泛指释放时不是术语；同形的 muttaṃ（尿）、muttā（珍珠）不属此词。

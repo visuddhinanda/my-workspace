@@ -1,0 +1,138 @@
+KEEP	gilānabhatta
+KEEP	paṭhamakappika
+KEEP	rāgasalla
+KEEP	sotaviññāṇadhātu
+KEEP	cittānupassanā
+KEEP	parittābha
+KEEP	rūpa loka
+KEEP	kiṇṇa
+VINAYA	kiṇṇa	kiṇṇa 本义为酿酒用的酒曲/酒母（surāya bīja），律中以之涂针防锈，宜改译'酒曲'而非'针油'；另有'散布'（subhakiṇṇā 等释词）的普通义
+KEEP	lahukāpatti
+KEEP	nikhādana
+KEEP	pañcavagga
+VINAYA	pañcavagga	经中另有'五品'义（如中部根本五十经分五品），非僧团人数，宜加非律义一行
+KEEP	pāsaka
+VINAYA	pāsaka	经注与本生中另指掷骰游戏用的骰子，律藏表只有'衣钮环'
+KEEP	samaṇakappa
+KEEP	abbhokāsika
+KEEP	antānantikā
+ROW	anuvicāra	3	论	随伺	法集论'寻伺'释中 vicāra 的同义词（cāro vicāro anuvicāro upavicāro）
+ROW	anuvicāra	3	非术语	随思惟；反复思察	经中动词 anuvicāreti，如'随寻、随伺、以意随观'所闻之法
+KEEP	āsavanirodha
+KEEP	nānādhimuttikatā
+ROW	palāsā	3	论	恼害（争胜）	论藏列为烦恼（paḷāsa），释作与人争胜、自视同等（yugaggāha）
+ROW	palāsā	3	非术语	叶；波罗奢树	经注、律注中指树叶，或波罗奢树（及其树神）
+VAR	palāsā	paḷāso ↔ palāsāyanā palāsāyitattaṃ (syā.)
+KEEP	paññāratana
+KEEP	sammādiṭṭhikammasamādāna
+VAR	sammādiṭṭhikammasamādāna	长部此处 idaṃ padaṃ sī. pī. potthakesu natthi（sī. pī. 本缺此词）
+ROW	sudassā	3	经论	善现天	净居天第三层的天众及其天界
+ROW	sudassā	3	非术语	易见	形容词，如法句'他人过失易见'（sudassaṃ vajjaṃ）
+KEEP	devatānussati
+KEEP	paṭicchādana
+VINAYA	paṭicchādana	律中另有普通义'遮盖物；遮蔽'（如以衣遮覆身体、屋舍覆盖），论中又为谄（māyā）的同义词，律藏表只一行'覆藏罪'
+KEEP	satthakamma
+KEEP	aguttadvāra
+VAR	aguttadvāra	aguttadvāro → aguttadvāro aguttadvāroti (ka.)
+KEEP	aguttadvāratā
+KEEP	ālasya
+KEEP	anavasesappahāna
+KEEP	anekadhātu
+VAR	anekadhātu	anekadhātu nānādhātulokaṃ ↔ anekadhātuṃ nānādhātuṃ lokaṃ (syā.)
+KEEP	chandiddhipāda
+KEEP	dosaggi
+KEEP	ekaccasassatika
+ROW	maññita	3	经论	思量（妄执）	经论中指以爱、慢、见作'我、我所'的妄执，如'思量是病、是痈、是箭'、九种思量
+ROW	maññita	3	非术语	被认为的	过去分词，'被认为是……'，如'被认为是大事'
+VAR	maññita	maññitaṃ → maññitaṃ hi (sī.)
+KEEP	nandīrāga
+VAR	nandīrāga	nandirāgo (sī.)
+KEEP	sakkatta
+ROW	samphusanā	3	论	触（等触）	论藏'触'的释词之一（phasso phusanā samphusanā），指心与所缘相会
+ROW	samphusanā	3	非术语	接触；碰触	律注中指身体、根门的实际碰触，如'男子不可碰触出家女'
+KEEP	sīlabyasana
+KEEP	sudassī
+ROW	udarāvadehaka	0	非术语	填满肚腹；饱食	'yāvadatthaṃ udarāvadehakaṃ bhuñjitvā'，吃到肚子装满，五心缚中描写贪着睡乐者
+KEEP	vipariṇāmaññathābhāva
+KEEP	yoganiya
+KEEP	cīvararajju
+KEEP	ekasamuṭṭhāna
+VINAYA	ekasamuṭṭhāna	论藏及经注中另指只由一种原因（如心）等起的色法（身表、语表），不限于罪的等起
+KEEP	ovaṭṭika
+VINAYA	ovaṭṭika	经注中另有'腰间衣褶（裹物用）'义，如把钱袋裹入 ovaṭṭikā 中携带，律藏两行未涵盖
+KEEP	sabbatthapaññatti
+KEEP	ācamanakumbhī
+ROW	anurodha	3	论	随顺（贪）	法集论'贪'的同义词之一，指对所缘的贪着随顺
+ROW	anurodha	3	非术语	顺从；依照；偏袒	与 virodha（违逆）相对的顺意、偏袒，或'依照……'（anurodhena）
+ROW	dhammacchanda	2	论	法欲（善法欲）	义注释为自性欲（sabhāvacchanda），即欲作之欲，区别于爱欲、见欲
+ROW	dhammacchanda	2	六欲	法欲	相应部六欲（色欲……法欲）之一，指对法所缘的欲求
+KEEP	ghānaviññāṇadhātu
+KEEP	kulamacchariya
+KEEP	kusalamūlapaccaya
+KEEP	momūhatta
+VAR	momūhatta	momuhattā (sī.)
+ROW	pahāsa	4	论	欢喜	法集论'喜'（pīti）的同义词之一，指欢喜踊跃的状态
+ROW	pahāsa	4	地狱名	嬉笑地狱	相应部所说'嬉笑'地狱（Pahāsa niraya），义注说即无间地狱的一部分
+ROW	pahāsa	4	非术语	欢笑	一般的欢笑、喜笑
+ROW	pariyeṭṭhi	3	论	遍求	论藏'求'的同义词（eṭṭhi gaveṭṭhi pariyeṭṭhi），复注又以'遍求'指渴爱
+ROW	pariyeṭṭhi	3	非术语	寻求；探求	一般的寻求，如'如法遍求资具'、'探求教法之义'
+KEEP	sikkhādubbalya
+ROW	yugaggāha	3	论	争胜	论藏'恼害'（paḷāsa）的释词，指与人平起平坐、争胜
+ROW	yugaggāha	3	非术语	并肩；彼此	律注中'并肩同行而说'（samameva gacchato yugaggāhaṃ kathetuṃ），义同 aññamaññaṃ
+KEEP	aṃsabaddhaka
+VINAYA	aṃsabaddhaka	律注中亦指眼药袋等的肩带，不限于钵袋，宜泛译'肩带'
+VAR	aṃsabaddhaka	aṃsavaṭṭakaṃ (sī.), aṃsabandhanaṃ (ka.)
+KEEP	cīvarakāla
+KEEP	gorasa
+KEEP	pakkhahata
+VAR	pakkhahata	pakkhapāto（pācityādiyojanā 记'tipi pāṭho'，判为误读）
+KEEP	brahmatta
+KEEP	byāpatti
+KEEP	jivhādhātu
+KEEP	jivhāviññāṇadhātu
+KEEP	khaṇḍicca
+KEEP	kujjhanā
+KEEP	kusacīra
+KEEP	lābhamacchariya
+KEEP	nekkhammadhātu
+KEEP	sabbatthagāminī
+ROW	vinibandha	3	经论	心缚	五心缚（pañca cetaso vinibandhā）：于欲、身、色未离贪等；义注亦以'系缚'释慢的执着
+ROW	vinibandha	3	非术语	束缚；系缚	一般的系缚、捆绑，如'系缚于有'、系在身上的腰带
+ROW	pārisuddhipadhāniyaṅga	1		遍净勤支	增支部说四遍净勤支，十上经说九遍净勤支（戒清净、心清净、见清净等）
+KEEP	atthasādhaka
+VINAYA	atthasādhaka	经注中多为普通义'成就利益的、达成目的的'（如成就义利之句、喻），律藏表宜加非术语行
+KEEP	avissajjiya
+KEEP	cīvaradānasamaya
+KEEP	dubbaṇṇakaraṇa
+VINAYA	dubbaṇṇakaraṇa	经中另有普通义'使容色变坏的'（如火的五过患之一），律藏表只有'坏色'
+ROW	ajjhupekkhitā	3	论	善旁观者	施事名词：舍觉支中'于定心善加旁观'（sādhukaṃ ajjhupekkhitā hoti）
+ROW	ajjhupekkhitā	3	非术语	被忽视的	过去分词阴性，'被置之不理'
+ROW	pasādapaccaya	2	缘起	净信缘	论藏缘起分别中'以净信为缘而有胜解'（pasādapaccayā adhimokkho）
+ROW	pasādapaccaya	2	净色	净色缘	复注中以眼等净色为缘（与所缘缘对举）
+ROW	paṭisotagāmī	4	人	逆流者	人施设论四种人之一，不随欲流、不造恶业而行梵行者
+ROW	paṭisotagāmī	4	法	逆流	形容佛法'逆流、微妙、甚深'，逆于常乐我净之流
+ROW	paṭisotagāmī	4	非术语	逆流而行的	实指逆水上行，如逆流而上的船
+KEEP	vebhabyā
+KEEP	bhojjayāgu
+KEEP	catuvagga
+KEEP	pāvāra
+KEEP	sikkhāsammuti
+KEEP	upasampadākamma
+KEEP	adhiccasamuppannika
+KEEP	assādadiṭṭhi
+KEEP	gahapatimahāsālakula
+KEEP	kammārāmatā
+KEEP	kammāvaraṇa
+KEEP	khandhapaññatti
+KEEP	mohaggi
+KEEP	mohamūla
+ROW	paccayattha	3	论	缘义	作为缘（助成）的意义，如'缘义即资助义'、ārammaṇa 一词的缘义
+ROW	paccayattha	3	非术语	为资具故	paccaya（资具）+ atthaṃ，如'不为资具而谈说'、'不为资具而贪求'
+ROW	passambhanā	3	论	轻安	论藏'轻安'的释词，指身、心热恼的平息
+ROW	passambhanā	3	非术语	平息；止息	律注中泛指平息、失效，如前一次坐卧处分配的止息
+KEEP	passasukha
+KEEP	antarāmuttaka
+VINAYA	antarāmuttaka	律注所释是坐卧处分配的一种（中间分配：大自恣翌日等两个入安居日以外时段的分配），不是'自恣后仍留住的比库'，宜改译释
+KEEP	aññāṇatā
+KEEP	candanikā
+VINAYA	candanikā	经注、论注中指村口的污水坑/粪坑（asucikalalakūpa），律藏表只有'浴池'

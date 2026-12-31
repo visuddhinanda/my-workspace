@@ -1,0 +1,114 @@
+KEEP	upekkhādhātu
+KEEP	vedanāhetuka
+KEEP	alajjipuggala
+KEEP	aḍḍhamaṇḍala
+KEEP	aṭṭāna
+VAR	aṭṭāna	aṭṭhāne (sī. syā.)
+KEEP	cocapāna
+KEEP	culla
+VINAYA	culla	律藏表单行"灶"无 tag，但经藏中 culla 常作 cūḷa（小）的异读/同形词（如 Cūḷahaṃsajātaka 标题），宜加注同形异词或补"非术语/小"一行
+KEEP	dīghadasa
+VAR	dīghadasa	dīgharassāni (syā.)
+KEEP	ekabhaṇḍapañcaka
+KEEP	jambupāna
+KEEP	kaṇṇacchinna
+KEEP	kaṇṇamalaharaṇī
+KEEP	lohakaṭāha
+KEEP	mocapāna
+KEEP	nāsacchinna
+KEEP	satavalika
+KEEP	tilakakka
+KEEP	udakaniddhamana
+KEEP	vaccapādukā
+KEEP	vīsatimaṭṭha
+VAR	vīsatimaṭṭha	vīsatimaṭṭaṃ (sī.)
+KEEP	yāgubhājaka
+KEEP	yāvadatthacīvara
+KEEP	ārāmikinī
+KEEP	ādevanā
+KEEP	ākiñcaññāyatanakusala
+KEEP	anulomapaccanīyagaṇanā
+KEEP	bahiddhādhamma
+KEEP	itthitta
+VAR	itthitta	itthicittaṃ (syā.)
+KEEP	kuppadhamma
+KEEP	nevasaññānāsaññāyatanakiriya
+ROW	oṇatuṇṇata	3	论	从低至高者	四种人之一：今卑而后高者，见《人施设论》与增支部四集
+ROW	oṇatuṇṇata	3	非术语	高低不平处	指地面凹凸不平，如义注偈"na cāpi oṇatuṇṇate"（不在高低不平处）
+KEEP	paccanīyagaṇana
+KEEP	pariyonāha
+KEEP	phassapañcama
+KEEP	piṇḍapātikatta
+KEEP	rūpamissaka
+ROW	suddhaka	4	论	纯（不混合）	《发趣论》中与"混色/混无色"相对的纯粹门，不与色法等混合
+ROW	suddhaka	4	律	单纯（罪）	律中指单犯某罪而未夹杂他罪，如单纯僧残、单纯巴吉帝亚（不含舍堕）
+ROW	suddhaka	4	非术语	纯粹、单独、仅此	一般语境的"仅……而已、纯的、清净的"
+ROW	usmāgata	3	论	暖性	火界定义中的同义词之一（tejo tejogataṃ usmā usmāgataṃ），指已成暖之性
+ROW	usmāgata	3	非术语	发热、炽热	一般叙述中的"变热的、炽热的"，如本生故事
+KEEP	vacīsañcetanā
+KEEP	aḷacchinna
+VINAYA	aḷacchinna	律藏表单行"截脚拇指者"无 tag，但本生义注有 aḷacchinno kakkaṭako（螯被截断的螃蟹），aḷa 为蟹螯，属普通义，宜补"非术语"行
+KEEP	aṭṭhavācikūpasampadā
+KEEP	chavakuṭikā
+KEEP	daṇḍasammuti
+KEEP	dhuvanhāna
+KEEP	galagaṇḍī
+KEEP	hatthābharaṇa
+KEEP	jantāgharasālā
+KEEP	jantāgharavatta
+KEEP	kaṇḍaracchinna
+KEEP	khamāpanā
+KEEP	pārājikuddesa
+KEEP	sekkhasammuti
+KEEP	sālūkapāna
+KEEP	vaccaghaṭa
+KEEP	vallikā
+KEEP	vatthusampatti
+VINAYA	vatthusampatti	律藏表单行"对象圆满（甘马五圆满之一）"，但经论义注中另指布施的"施田/受者圆满"（如 dakkhiṇāvisuddhi 四支、vimānavatthu 义注），宜分 律/经论 两义
+KEEP	ñatticatutthakammūpasampadā
+KEEP	cittappassaddhi
+VAR	cittappassaddhi	cittapassaddhi（CST 正文；cittappassaddhi 为 syā. ka. 读法）
+KEEP	dukkhappabhava
+KEEP	dvālopika
+KEEP	gandhavicāra
+KEEP	gandhavitakka
+KEEP	gottamada
+KEEP	issāyanā
+KEEP	kaṇṭakāpassaya
+KEEP	kukkuccanīvaraṇa
+ROW	loluppāyanā	1		贪求	贪（lobha）同义词表中的一词，指贪求之相状
+ROW	loluppāyitatta	1		贪求性	贪（lobha）同义词表中的一词，指具贪求者的状态
+KEEP	māratta
+KEEP	muditāyitatta
+KEEP	phoṭṭhabbavicāra
+KEEP	phoṭṭhabbavitakka
+KEEP	pihanā
+KEEP	rasavicāra
+KEEP	rasavitakka
+KEEP	rūpāvacaradhamma
+KEEP	saddavicāra
+KEEP	saddavitakka
+KEEP	sallīyanā
+KEEP	sañjananī
+KEEP	sārammaṇadhamma
+KEEP	sattāgārika
+KEEP	sattālopika
+ROW	tandiyanā	1		倦怠	懒惰（tandī）同义词表中的一词，指倦怠之相状
+KEEP	taṇhāsamudda
+ROW	ubbilāvita	3	论	踊跃	注释书分析喜（pīti）时用语，指心因喜而上涌踊跃
+ROW	ubbilāvita	3	非术语	欢喜踊跃的	经中形容人欢喜得意，如 ānandino sumanā ubbilāvitā
+KEEP	vālakambala
+KEEP	anumatikappa
+KEEP	aṅgulicchinna
+KEEP	corivuṭṭhāpanasamuṭṭhāna
+KEEP	dūtenūpasampadā
+KEEP	gihinivattha
+KEEP	gāmantarakappa
+KEEP	hatthapallatthikā
+KEEP	hatthisoṇḍaka
+VINAYA	hatthisoṇḍaka	律藏表单行"象鼻着"无 tag，但经藏义注中 hatthisoṇḍakā 是一种鸟名（与天鹅、鹤并列），宜加同形异词说明或补"非术语"行
+KEEP	kapisīsaka
+KEEP	kaṭākaṭa
+KEEP	parikkhāracoḷaka
+KEEP	pattapariyanta
+KEEP	pubbapayogapañcaka

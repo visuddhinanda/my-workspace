@@ -1,0 +1,121 @@
+KEEP	pāparogī
+KEEP	sikkāsammuti
+KEEP	udapānasālā
+KEEP	ummattakasammuti
+KEEP	uttarapāsaka
+KEEP	ācamanapādukā
+KEEP	āvāsakappa
+KEEP	arukūpamacitta
+KEEP	asambhinnavatthuka
+KEEP	domanassaṭṭhāniya
+ROW	dūsitatta	3	论	瞋害性	论藏瞋（dosa）异名串中 dussitatta 的 syā. 异读形，作瞋的异名
+ROW	dūsitatta	3	非术语	被污染之故	律注、经注中多为 dūsita 的从格「因被污染/被玷污」，如种子起即被染污、比库尼被玷污
+VAR	dūsitatta	dussitattaṃ（底本；dūsitattaṃ 为 syā. 异读，见 vibha./pu.pa. 瞋异名串）
+ROW	garukārammaṇa	3	论	重所缘	《发趣论》所缘增上缘中被尊重、作为增上而缘取的所缘
+ROW	garukārammaṇa	3	非术语	应尊重的对象	经注中指应敬重而不可侵犯的对象，如母、姊妹、女儿
+KEEP	indriyapaññatti
+KEEP	jappitatta
+KEEP	kesamassulocaka
+KEEP	kesamassulocanānuyogamanuyutta
+ROW	kukkuccāyanā	3	论	恶作	论经中恶作（kukkucca）定义的异名串，指追悔的状态
+ROW	kukkuccāyanā	3	非术语	疑虑	律复注中指对某语、某事是否如法心生顾虑、不敢行
+KEEP	muditāyanā
+KEEP	nāmarūpahetuka
+KEEP	niṭṭhuriyakamma
+KEEP	pajappā
+KEEP	parisasārajjabhaya
+ROW	pariyogāḷha	0	非术语	已深入了知的	「以已知、已见、已得、已证、已深入之法」套语中的过去分词，义注释为深入四谛而住，非慧的异名
+KEEP	purisakutta
+KEEP	sampatthanā
+KEEP	satipaṭṭhānasampayutta
+KEEP	sukaṭadukkaṭa
+VAR	sukaṭadukkaṭa	sukatadukkaṭānaṃ（底本；sukaṭadukkaṭānaṃ 为 sī. syā. kaṃ. pī. 异读）
+KEEP	udakabhaya
+ROW	usumagata	1		暖性	火界（tejodhātu）定义的异名串，指具热性的状态
+ROW	usūyanā	1		嫉妒	嫉（issā）定义的异名串，指不能忍受他人成就
+VAR	usūyanā	ussuyanā（ka.）
+KEEP	vaṇṇamada
+KEEP	kaṭattākamma
+ROW	pāguññatā	3	论	练达性	论中心所名：身练达性、心练达性，令身心熟练无病
+ROW	pāguññatā	3	非术语	熟练	经注中泛指对念等的纯熟，如「因念熟练故为具念」
+KEEP	upacchedaka kamma
+KEEP	antimavatthuajjhāpannaka
+KEEP	aḍḍhakusi
+KEEP	bhittikhila
+KEEP	gharadinnakābādha
+KEEP	ghaṭikaṭāha
+KEEP	khandharajana
+KEEP	saṃvidhāvahāra
+KEEP	tunna
+KEEP	vikaṇṇa
+VINAYA	vikaṇṇa	现行「补衣｜缝补破损的衣服」不符：义注释为缝衣时僧伽梨一角过长、衣角参差（visamo kaṇṇo），佛许割除，建议改为「衣角参差」
+KEEP	asambhinnārammaṇa
+ROW	avajjasaññitā	1		无罪想	恶作（kukkucca）定义中「于有罪作无罪想」，现行「有罪想」意反
+KEEP	cittasamaṅgī
+KEEP	dhātupaññatti
+KEEP	dukkhadhātu
+KEEP	kāyaduccaritasamaṅgī
+KEEP	kiriyasamāpatti
+KEEP	majjanā
+ASK	māyāvita	与 māyāvitā 词形、例句完全重复，非独立词干，疑为误立词条，建议删除或重定向到 māyāvitā
+ROW	māyāvitā	1		诳性	诳（māyā）定义的异名串，指作恶后加以掩藏的欺诳状态
+KEEP	niyyānikadhamma
+ROW	paligedha	1		遍贪	贪（lobha）定义的异名串，义注释为遍于一切处的贪求；现行「系缚」不贴切
+VAR	paligedha	paḷigedho（sī.）
+KEEP	phalapaccavekkhaṇā
+ROW	pharusāvāca	2	恶行	粗恶语	名词，四非圣语、十不善业道之一，指伤人的粗暴言语
+ROW	pharusāvāca	2	人	说粗恶语者	形容词，修饰人，如「说粗恶语的众生」
+VAR	pharusāvāca	pharusavāco（底本；pharusāvāco 为 sī. 异读，pu.pa.）
+KEEP	purejātavatthuka
+KEEP	purisākappa
+KEEP	saccapaññatti
+KEEP	sāmantajappā
+KEEP	taṇhāgaddula
+KEEP	upādādhamma
+KEEP	vicikicchāsaññojana
+KEEP	yasamada
+ROW	yathākammupaga	2	众生	随业往生者	经中天眼智套语「知众生随业而趣」，修饰众生
+ROW	yathākammupaga	2	智名	随业趣智	《入阿毗达摩论》等列举的智名，知众生由何业而趣何处之智，属天眼智眷属
+KEEP	upatthambhaka kamma
+KEEP	akaṭayūsa
+KEEP	andhamūgabadhira
+KEEP	asamānāsanika
+KEEP	bhaṇḍaparikappa
+KEEP	bidalaka
+VINAYA	bidalaka	义注、复注皆释为把席垫边缘按卡提那框尺寸折起成双层（duguṇakaraṇa），非「竹撑/竹条」，建议改译「折双边」并改解释
+KEEP	khajjabhājaka
+KEEP	madhupāna
+VINAYA	madhupāna	律中八浆底本作 madhūkapāna（摩头迦浆），madhupāna 仅为异读；经部义注中 madhupāna 是「蜜饮」譬喻普通义，建议加非术语行或改以 madhūkapāna 立条
+VAR	madhupāna	madhūkapānaṃ（底本；madhupānaṃ 为 sī. syā. 异读）
+KEEP	mūgabadhira
+KEEP	mūlarajana
+KEEP	nimittasampatti
+KEEP	nisadapotaka
+KEEP	nāsanantikā
+VINAYA	nāsanantikā	解释有误：nāsanantikā 是做衣时衣遗失或被烧（naṭṭhaṃ vā daḍḍhaṃ vā）而卡提那特权终止，不是「离开住处不打算返回」（那是 pakkamanantikā）
+KEEP	ottharaka
+KEEP	pañhābyākaraṇūpasampadā
+KEEP	paṇāmanā
+VINAYA	paṇāmanā	经部义注中 paṇāmana 为「礼敬、俯身」或「献出」普通义，律藏表仅一行无 tag，建议加非术语行
+KEEP	satthalūkha
+KEEP	siṅgiloṇakappa
+KEEP	sāmaggiuposatha
+KEEP	ukkāsika
+VINAYA	ukkāsika	mūlasikkhā「vinā ukkāsikaṃ vise」中为「咳声示意」（入厕前先咳嗽），与「搓澡布」义不同，建议分两行加 tag
+KEEP	ādiyana
+VINAYA	ādiyana	例句仅见经部注释的普通义「取、执取」（取杖、取火、受持法），律藏表宜加非术语行
+KEEP	āraññikavatta
+ROW	anuppabandhanā	3	论	随结	恨（upanāha）定义的异名串，指前后忿怒相续连结；现行「贪的异名」有误
+ROW	anuppabandhanā	3	非术语	相续不断	复注中描述伺（vicāra）时，指心于所缘不间断地转起
+KEEP	bāhirārammaṇa
+KEEP	bhavadiṭṭhisahagata
+KEEP	dhammānudhammapaṭipanna
+VAR	dhammānudhammapaṭipanna	dhammānudhammappaṭipanno（pu.pa. 底本及 ka.）
+KEEP	domanassadhātu
+KEEP	kāyakasāva
+KEEP	kukkuccāyitatta
+KEEP	maggapaccavekkhaṇā
+KEEP	manokasāva
+KEEP	micchattaniyatādhipati
+KEEP	paccanīyānulomagaṇana
+KEEP	paṇḍakagocara

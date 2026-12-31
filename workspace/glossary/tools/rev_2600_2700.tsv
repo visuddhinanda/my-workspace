@@ -1,0 +1,110 @@
+KEEP	sāsavadhamma
+ROW	ṭhānāṭhānakosalla	1		处非处善巧	知道何者可能（处）、何者不可能（非处）的善巧智，见于发趣论等的智类列举。
+KEEP	somanassūpavicāra
+KEEP	adinnādānasamuṭṭhāna
+KEEP	anuvivaṭṭa
+KEEP	anvādhika
+KEEP	cūḷasuddhanta
+KEEP	lohabhāṇaka
+KEEP	mahāsuddhanta
+KEEP	napuṃsakapaṇḍaka
+KEEP	pattaggāhāpaka
+KEEP	paṭhamakathina
+KEEP	saddhivihārinī
+KEEP	tirīṭaka
+KEEP	vehāsakuṭī
+KEEP	vāḷakambala
+KEEP	ālambanabāha
+KEEP	āsittapaṇḍaka
+KEEP	abhayūparata
+KEEP	ākāsānañcāyatanakusala
+KEEP	amaravitakka
+KEEP	arūpāvacarasamāpatti
+KEEP	āyatanapaññatti
+KEEP	byādhibhaya
+KEEP	chandasampayuttaka
+KEEP	kilesadhamma
+KEEP	kummaggasevanā
+KEEP	pītisampayutta
+KEEP	saṅkitti
+KEEP	taṇhānadī
+KEEP	vitakkasahagata
+KEEP	yogasampayutta
+KEEP	addhānasamuṭṭhāna
+KEEP	cakkabheda
+KEEP	hatthapādacchinna
+KEEP	kaṇṇasuttaka
+KEEP	nānābhaṇḍapañcaka
+KEEP	pakkhikabhatta
+VINAYA	pakkhikabhatta	译名可去 ⚠；释义宜改为"每半月中固定一日供养的饭食"，注释（vimativinodanī）明确区别于伍波萨他日食，不宜写成"斋日（初五、初八）"。
+KEEP	phalabhājaka
+KEEP	pādacchinna
+KEEP	samaṇabhattasamaya
+KEEP	sammutisaṅgha
+KEEP	sāmaṇerapesaka
+KEEP	tāḷacchidda
+KEEP	ahamasmīti
+KEEP	anulomagaṇanā
+KEEP	ātāpanaparitāpanānuyogamanuyutta
+KEEP	bhantatta
+KEEP	bhavacchanda
+VAR	bhavacchanda	bhavachando（正文）, bhavacchando (sī. syā.)
+KEEP	bhavajjhosāna
+ROW	cetanābhabba	1		思能者	《人施设论》人类之一：得定而非随意得，若勤加思念入定则不退失，否则可能退失。
+KEEP	chandasamādhipadhānasaṅkhāra
+KEEP	dhammappasanna
+KEEP	dvāgārika
+KEEP	eṭṭhi
+KEEP	ghosappasanna
+KEEP	madhubhāṇī
+VAR	madhubhāṇī	mudubhāṇī（注释、复注所记异读 "mudubhāṇītipi pāṭho"）
+ROW	micchāmāna	1		邪慢	七种慢之一：依恶业处、恶工巧、恶明处、恶学问、恶辩才、恶戒禁、恶见而起的慢（《分别论》）。
+KEEP	nibbānogadhagāmī
+ROW	pamajjitatta	1		放逸性	"放逸"定义中的同义词之一（pamādo pamajjanā pamajjitattaṃ），见于《分别论》及经注引文。
+KEEP	paññāvāhī
+KEEP	sahasākāra
+VAR	sahasākāra	sāhasākārā (sī. syā. pī.)
+KEEP	samanantaraniruddha
+KEEP	sotadhātuvisuddhi
+KEEP	upadhivipatti
+KEEP	uppannārammaṇa
+KEEP	vedanāsampayutta
+KEEP	vimuttiñāṇadassanasampadā
+KEEP	abbhokāsikaṅga
+KEEP	ekāsanikaṅga
+ROW	ujukatā	3	论	正直性	论藏身正直性、心正直性（kāyujukatā / cittujukatā）两种美心所的定义用语。
+ROW	ujukatā	3	非术语	正直；弄直	经中泛指品德的正直、坦诚；律注中"ujukatāya"为"（把干渠）弄直"的同形普通用法。
+KEEP	ananuññātasamuṭṭhāna
+KEEP	appaṭicchannamānatta
+KEEP	bhūtārocanasamuṭṭhāna
+KEEP	dhammadesanāsamuṭṭhāna
+KEEP	kaṇṇanāsacchinna
+KEEP	kuruvindakasuttī
+KEEP	kāyūra
+VINAYA	kāyūra	本生注释释 kāyūra 为颈饰（gīvāya piḷandhana），与律藏表"戴在肘部以上的臂环"冲突，释义宜注明有颈饰/臂饰两说。
+KEEP	maḷorikā
+KEEP	okāsaparikappa
+KEEP	pakāsanīyakamma
+VINAYA	pakāsanīyakamma	增支部注中游方者萨拉巴"作 pakāsanīyakamma"指公开宣扬（诋毁），为非术语普通义，律藏表宜加普通义行或注明仅律中为僧团甘马。
+KEEP	paṭicchādanīya
+KEEP	phalakhādanīya
+KEEP	pārisuddhihāraka
+KEEP	rajanadoṇī
+KEEP	theyyāvahārapañcaka
+KEEP	udakakoṭṭhaka
+VINAYA	udakakoṭṭhaka	经注中指树根周围的蓄水圈（ālavāla）或盛水处，属普通义；律中术语义为盛热水供蒸浴的槽池，宜分律/非术语两行。
+KEEP	āviñchanarajju
+KEEP	ādevitatta
+ASK	āsavapariyād āna	词头含空格，应为 āsavapariyādāna；内容（漏尽）无需改，请修正词头。
+ROW	cātummahābhūtika	1		四大所成	形容身体由四大种构成（"此四大所成之身"），"所造"（upādā）易与所造色混淆。
+VAR	cātummahābhūtika	cātumahābhūtika（正文）, cātummahābhūtika (sī. syā. pī.)
+ROW	dovacassāya	1		难调教	"恶口性"（dovacassatā）定义中的同义词之一：受同梵行者如法劝告时难以调教（《法集论》《分别论》）。
+KEEP	kāyappassaddhi
+VAR	kāyappassaddhi	kāyapassaddhi（正文）, kāyappassaddhi (syā. ka.)
+KEEP	maccharāyanā
+ROW	paccavekkhaṇāñāṇa	1		省察智	证道果后（十九种）或出定后回顾省察的智；律注以之释"解脱知见"。
+KEEP	paridevitatta
+KEEP	parittabhūmaka
+KEEP	pupphabhāṇī
+KEEP	sukhadhātu
+KEEP	unnahanā

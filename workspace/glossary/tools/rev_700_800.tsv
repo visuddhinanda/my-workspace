@@ -1,0 +1,136 @@
+KEEP	dukkhakkhandha
+ROW	tiracchānagata	2	经论	畜生	经论中指畜生道众生，即一般动物。
+ROW	tiracchānagata	2	律	非人众生	律中作为受具足戒的障碍，指人类以外一切众生，上至帝释天王，龙、金翅鸟等皆属之。
+ROW	satthusāsana	2	经论	大师教法	佛陀的教法，义注常释为九分教或三藏。
+ROW	satthusāsana	2	律	大师教诫	灭诤语境中与「法、律」并列，义注释为白具足与宣告具足，即如法作甘马。
+ROW	vāyāma	3	经论	精进	精进心所，正精进、四正勤等修行语境。
+ROW	vāyāma	3	非术语	努力	泛指为某事用力、加功（如律中为达目的而作的努力、搓洗时用力）。
+KEEP	satisambojjhaṅga
+ROW	parivāsa	4	律	别住	犯桑咖地谢沙而覆藏者，按覆藏日数受别住。
+ROW	parivāsa	4	外道	试住	外道欲出家受达上，须先受四个月试住。
+ROW	parivāsa	4	论	熏习	阿毗达摩注疏中指前心对后心的反复熏习，如道不能熏习异类的果。
+ROW	parivāsa	4	非术语	隔宿	指把食物、咒语等存放过夜、久置。
+KEEP	lokadhātu
+KEEP	manodhātu
+KEEP	bhikkhunisaṅgha
+KEEP	abhijjhādomanassa
+KEEP	kusalattika
+KEEP	pīṭha
+KEEP	apacayagāmi
+ROW	ñāya	3	经	正理	「圣正理」（ariya ñāya），义注释为八圣道或缘起。
+ROW	ñāya	3	非术语	方法/道理	泛指方法、道理、修习次第时不是术语。
+KEEP	nissita
+KEEP	sucarita
+ROW	saññī	3	论	有想	有想众生、有想论（saññīvāda）中指具有想者。
+ROW	saññī	3	非术语	作…想	律中「…想」句式（如于别众作别众想），指认为、以为。
+KEEP	pariyatti
+KEEP	maggaṅga
+ROW	andha	4	论	盲者	人施设三种人（盲者、一眼者、二眼者）之一，缺乏获取财富与辨别善恶的慧眼。
+ROW	andha	4	律学	生盲者	律中指天生失明者，属不得出家受达上的人之一。
+ROW	andha	4	非术语	盲/黑暗	泛指失明或黑暗时不是术语。
+KEEP	pāmojja
+KEEP	mala
+KEEP	paṇidhi
+KEEP	saṃvāsa
+VINAYA	saṃvāsa	律藏表仅一行无 tag，但律中盗住者语境的 saṃvāsa 指比库身份待遇（戒腊、受礼等），经中又常作普通义「同住」，建议补非术语行。
+KEEP	māyā
+KEEP	dhammakathika
+KEEP	kāmarāga
+KEEP	kalyāṇamitta
+ROW	vidhā	4	论	慢类	三慢类：我胜、我等、我劣之慢。
+ROW	vidhā	4	衣	腰带扣	律中腰带两端的扣钩（vidha），比库可用，但材质有限制。
+ROW	vidhā	4	非术语	种类/方式	泛指部分、种类、形态时不是术语。
+KEEP	rūpārammaṇa
+ROW	sandhi	4	语法	连音	语法中的连音。
+ROW	sandhi	4	论	连结	缘起轮中的三连结（因果连结、果因连结、因果连结），亦作结生之略。
+ROW	sandhi	4	非术语	接合处/墙缝	指房屋墙缝（盗贼穿墙处）、街角、关节或交情等。
+KEEP	āsaya
+KEEP	dandhābhiññā
+KEEP	anupādinnaanupādāniya
+KEEP	ācayagāmī
+KEEP	sāvajja
+KEEP	asura
+KEEP	paññāvimutti
+KEEP	viññāṇañcāyatana
+ROW	phāsuvihāra	3	经律	安乐住	修行上的安乐住，义注释为初生的止观。
+ROW	phāsuvihāra	3	非术语	安乐/安适	问候起居安适或身体舒适时不是术语。
+KEEP	vāyodhātu
+ROW	niyāma	4	论	定法	业、种子、时节、心、法五定法。
+ROW	niyāma	4	经	决定	「入决定」（niyāmaṃ okkamati），指正性决定，即圣道。
+ROW	niyāma	4	非术语	方式/规律	泛指方式、规则、确定时不是术语。
+KEEP	sammuti
+KEEP	duppañña
+KEEP	cittacetasika
+KEEP	macchariya
+KEEP	maggārammaṇa
+KEEP	sotadhātu
+KEEP	vipariṇāmadhamma
+ROW	sahadhammika	2	同修	同法者	指同一教法中出家修学者（五众或七众）。
+ROW	sahadhammika	2	律	如法的	律中「如法被说」，指依佛所制学处而说的。
+KEEP	caraṇa
+KEEP	pīta
+KEEP	susāna
+KEEP	viveka
+KEEP	uttarimanussadhamma
+KEEP	ācayagāmi
+ROW	paṭigha	2	心所	瞋恚	瞋心所的异名，十结、七随眠之一；律中「勿生瞋」亦此义。
+ROW	paṭigha	2	色法	有对	指根与境相撞击、障碍，如有对想、有对色。
+KEEP	saññojana
+KEEP	sobhana
+KEEP	parinibbāna
+KEEP	domanassindriya
+KEEP	paṭivedha
+KEEP	chaḷabhiñña
+KEEP	satindriya
+ROW	appaṭigha	3	论	无对	论中指不与根境相撞击的色法与名法（无对色、无对法）。
+ROW	appaṭigha	3	非术语	无碍/无抵触	经中形容修行者于四方无碍、不因怖畏而退避时不是术语。
+KEEP	upekkhaka
+KEEP	anantarūpanissaya
+KEEP	sakkāyadiṭṭhi
+KEEP	chaḷabhiñño
+KEEP	aññindriya
+KEEP	anuppāda
+ROW	catutthajjhāna	1		第四禅	色界四禅之第四，舍念清净、不苦不乐。
+KEEP	saḷāyatana
+KEEP	anupādinna
+ROW	āghāta	1		嫌恨	瞋的一种，经论所说九种（或十种）嫌恨事中对人结恨。
+KEEP	yoni
+KEEP	muta
+ROW	neyya	4	经	所引导者	四种人之一，需经诵读、询问、亲近善友才能渐次证法。
+ROW	neyya	4	释经	未了义	需引申解释才能理解的义（neyyattha），与了义（nīta）相对。
+ROW	neyya	4	非术语	应被引导	泛指应被带走、引导时不是术语。
+KEEP	paṭisaṅkhā
+ROW	saṇṭhāna	3	论	形色	论及禅修中的形状，如依形状观身分、形色施设。
+ROW	saṇṭhāna	3	非术语	形状/休息处	泛指外形，或指城门旁的歇脚处、根源时不是术语。
+KEEP	āpattādhikaraṇa
+VINAYA	āpattādhikaraṇa	现行解释「为确定罪名而起的议论」不确，律藏定义罪诤即五罪聚/七罪聚本身，建议改释。
+KEEP	phassapaccaya
+KEEP	issā
+KEEP	sacchikātabba
+KEEP	duggata
+KEEP	lajjī
+ROW	sañjāti	3	论	等生	缘起「生」支的释词之一，义注释为诸处具足的生。
+ROW	sañjāti	3	非术语	生起/生处	泛指出生、生起或生起之处时不是术语。
+KEEP	acittaka
+ROW	dhammadhātu	2	十八界	法界	十八界之一，含受想行蕴、法处所摄色与无为界。
+ROW	dhammadhātu	2	法性	法性	指诸法自性，义注或释为四谛。
+ROW	dhammadhātu	2	佛智	一切知智	义注中「善通达法界」指佛的一切知智。
+ROW	pariggaha	4	经	执取	以爱、见执为己有（爱执取、见执取）。
+ROW	pariggaha	4	禅修	把握	观禅中把握名色、缘等（名色把握、缘把握）。
+ROW	pariggaha	4	非术语	所有物	泛指财产、所有物或妻室时不是术语。
+KEEP	sabbaññutā
+ROW	āmisa	4	经	财	与法相对的物质利养、五欲（财施、财供养）。
+ROW	āmisa	4	律	食	律中指可食之物，尤指时分食，与非食（nirāmisa）相对。
+ROW	āmisa	4	非术语	肉/诱饵	日常指肉、食物、诱饵时不是术语。
+KEEP	paṭiccasamuppanna
+ROW	saṅkappa	3	经论	思惟	即寻；正思惟、邪思惟、欲思惟等。
+ROW	saṅkappa	3	非术语	意图、念头	泛指意图、念头、愿望时不是术语。
+KEEP	bāhanta
+ROW	nirutti	4	论	词	四无碍解中词无碍解所缘的言说，及名称的同义词。
+ROW	nirutti	4	释经	词源释义	义注、导论中对词的语源解释（nibbacana）。
+ROW	nirutti	4	非术语	语言	泛指方言、语言（如摩揭陀语）时不是术语。
+KEEP	sammāvācā
+KEEP	santhata
+VINAYA	santhata	律中另有「铺开的/遮覆的」之义（如巴拉基咖「santhatāya asanthatassa」指有无遮覆），律藏表只一行敷具，建议补非术语行。
+KEEP	alābha
+KEEP	pariveṇa

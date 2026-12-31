@@ -1,0 +1,119 @@
+KEEP	surāmerayamajjapamādaṭṭhāna
+ROW	ākāsa dhātu	3	经论	空界	六界之一、色法之一，指诸大种之间未被触及的空隙。
+ROW	ākāsa dhātu	3	非术语	虚空、天空	偈颂与义注中泛指天空（如 ākāsadhātuyā gacchaṃ 行于空中）。
+ROW	parakkama	3	经论	勇猛	论中精进的同义词列（nikkamo parakkamo uyyāmo…）及经中修行的勇猛精进。
+ROW	parakkama	3	非术语	努力、致力	动词形式及一般语境泛指努力着手某事（如 saṅghabhedāya parakkamasi）。
+KEEP	upādānapaccaya
+KEEP	guḷa
+VINAYA	guḷa	经论注中另有“球”义（guḷakīḷā、guḷaṃ khipati），宜加 tag=非术语 行。
+KEEP	rajana
+KEEP	ācāra
+ROW	maññanā	3	经论	思量	以爱、慢、见妄执“我、我所”的思量；论中又列为慢的同义词。
+ROW	maññanā	3	非术语	以为、认为	复注中泛指某人的看法、揣想（如 kassaci maññanaṃ nivārento）。
+ROW	sauttara	3	论	有上	论母中与“无上”相对的有上法，指三界法。
+ROW	sauttara	3	非术语	连同《上抉择》	律藏复注中 sauttaraṃ vinayavinicchayaṃ 指连同《上抉择》的《律抉择》。
+ROW	tatiyajjhāna	1	-	第三禅	四种色界禅中的第三禅，离喜而有乐、舍、念、正知。
+KEEP	upapattikkhaṇa
+KEEP	yathākammūpagañāṇa
+KEEP	dukkhindriya
+KEEP	sīlabbata
+KEEP	saparikkamana
+VINAYA	saparikkamana	增支部十集 saparikkamano dhammo 意为“有回避之道”，与律中“有绕行处”不同，宜分 tag。
+KEEP	assaddhiya
+KEEP	esanā
+KEEP	kāmāvacarakusala
+KEEP	sukhindriya
+KEEP	antaravāsaka
+KEEP	bhujissa
+VINAYA	bhujissa	经注中多作戒的形容“使人自在的”（bhujissāni sīlāni）或喻离烦恼之自由，宜加经论行或非术语行。
+KEEP	jantāghara
+KEEP	ekodibhāva
+KEEP	apalokanakamma
+KEEP	ajjhattabahiddha
+KEEP	asmīti
+KEEP	cetosamphassaja
+KEEP	haraṇa
+VINAYA	haraṇa	多数用例是普通义“携带、拿走、除去”，盗心带走只是律中一用法，宜加 tag=非术语 行。
+KEEP	pātimokkhasaṃvara
+KEEP	atimāna
+KEEP	kāyasucarita
+KEEP	samādhibala
+KEEP	uposathadivasa
+KEEP	sahagata
+KEEP	sakadāgāmimagga
+KEEP	samādhisambojjhaṅga
+KEEP	passaddhisambojjhaṅga
+ROW	sammatta	3	经论	正性	八正性/十正性（正见至正定、正智、正解脱）及“正性决定”。
+ROW	sammatta	3	非术语	迷醉、沉迷	同形异词（< sammajjati），复注解为 mucchita，如 sammattā 迷醉者。
+KEEP	ukkhitta
+KEEP	vacīsucarita
+KEEP	uddhaṃsota
+VAR	uddhaṃsota	uddhaṃsotā vimuccatīti (sī. pī.)
+KEEP	bhaṇḍāgārika
+VINAYA	bhaṇḍāgārika	经论注中多指国王的司库或喻阿难为“法的守库者”，宜加 tag=非术语 行。
+KEEP	gāmūpacāra
+VINAYA	gāmūpacāra	经注中多为普通义“村落附近”，律中才有投土块所及的界限义，宜加 tag=非术语 行。
+ROW	chandāgati	1	-	欲不应行	因贪爱偏私而做不应做的事，四不应行之一。
+KEEP	dukkhānupassanā
+KEEP	virāganissita
+KEEP	appicchatā
+KEEP	saññāvimokkhā
+VINAYA	saññāvimokkhā	经（《经集》《小义释》）中 saññāvimokkha 指七种想等至“想解脱”，与律中“由想得脱”不同，宜分 tag。
+KEEP	bhāvanāmaya
+KEEP	mattaññū
+KEEP	kāṇa
+KEEP	cakkhusamphassaja
+KEEP	puññābhisaṅkhāra
+KEEP	ajjhattabahiddhā
+KEEP	ganthaniya
+KEEP	iddhividha
+KEEP	vayadhamma
+KEEP	pubbakicca
+VINAYA	pubbakicca	本生注中指“先前的恩惠”，论注中指入灭尽定前的四种前作事，宜分 tag 或加非术语行。
+KEEP	guttadvāra
+KEEP	gaṇabhojana
+KEEP	udakukkhepa
+KEEP	dānamaya
+KEEP	avandiya
+KEEP	cakkhuviññāṇadhātu
+KEEP	dukkhassantakara
+KEEP	navippayuttapaccaya
+KEEP	pañcaviññāṇa
+KEEP	pharusavācā
+KEEP	diṭṭhupādāna
+KEEP	yiṭṭha
+KEEP	asesavirāganirodha
+KEEP	nirodhanissita
+KEEP	pajja
+VINAYA	pajja	经中另有“道路”义（pajjena katena attanā），并有同形动词 pajjanti，宜加 tag=非术语 行。
+KEEP	agocara
+KEEP	kosalla
+KEEP	parāmāsasampayutta
+KEEP	pariyuṭṭhāna
+KEEP	mūlāyapaṭikassana
+KEEP	manosucarita
+KEEP	saddhābala
+KEEP	bhaṇḍadeyya
+KEEP	kavāṭa
+KEEP	medhā
+KEEP	ālapanā
+KEEP	ātappa
+KEEP	daṇḍakamma
+VINAYA	daṇḍakamma	经注中也泛指世俗的处罚、带罚物赔罪（daṇḍakammaṃ āharati），律表解释只说沙马内拉，宜加 tag=非术语 行。
+KEEP	samaṇuddesa
+VAR	samaṇuddesa	ārāmiko vā ghaṭṭessati samaṇuddeso vā (ka. sī. pī.)
+KEEP	sikkhāpaccakkhāna
+ROW	pāli	4	圣典	巴利	三藏圣典原文，与义注相对。
+ROW	pāli	4	语言	巴利语	语言义：巴利语。
+ROW	pāli	4	非术语	行列、线	泛指行列、线、堤岸时不是术语；同形动词 pāleti（护持）与人名 (U)pāli 不属此词。
+KEEP	paṭikkanta
+KEEP	pesuñña
+KEEP	paccattharaṇa
+KEEP	saṅghabhedaka
+KEEP	agatigamana
+KEEP	naāsevanapaccaya
+KEEP	vihiṃsāvitakka
+KEEP	tikkhindriya
+KEEP	ābhassara
+ROW	mūlapada	1	-	根句	《导论》十八根句、缘起支的根本句及《发趣论》起首的根本句。
+KEEP	navipākapaccaya

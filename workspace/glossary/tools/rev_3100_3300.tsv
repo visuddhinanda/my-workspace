@@ -1,0 +1,243 @@
+KEEP	guṇaka
+KEEP	kulūpikā
+KEEP	moghasuttaka
+KEEP	osāraka
+KEEP	pakuṭṭa
+VAR	pakuṭṭa	pakuḍḍaṃ (sī.)
+KEEP	parisadosa
+VINAYA	parisadosa	经义注中 parisadoso 为普通义"会众（眷属）的过失/丑事"，律藏表宜加非术语行。
+KEEP	pañcapatika
+VINAYA	pañcapatika	例句均为本生"有五夫之女"（pañcapatikā），律中"画饰"义应为 pañcapaṭika，词头拼写疑误，宜改词头并另立普通义。
+KEEP	pānīyasālā
+KEEP	romanthana
+KEEP	sambhāraseda
+KEEP	uddosita
+VAR	uddosita	udositaṃ（底本）, uddositaṃ (sī. syā.)
+KEEP	vaṇatela
+KEEP	ñattikittana
+KEEP	āmisakhāra
+KEEP	ārāmikapesaka
+KEEP	āviñchanachidda
+KEEP	anidassanasappaṭighamūlaka
+ROW	anulomasahajātasadisa	1		同顺俱生	发趣论略说标记，指此处依顺分俱生段同样展开、无差别。
+KEEP	asammusanatā
+KEEP	asātarūpa
+KEEP	aticchatā
+KEEP	avitakkavicāramattamūlaka
+KEEP	jhānasampayuttaka
+ROW	kathinatā	3	论	硬性	论中指地界的坚硬特相，或分别论中心不柔软（amaddava）的同义词。
+ROW	kathinatā	3	非术语	坚硬	注疏中泛指食物等物体的坚硬、粗硬。
+VAR	kathinatā	kaṭhinatā（底本）, kathinatā (syā. ka.)
+KEEP	kelanā
+KEEP	kusalasamāpatti
+KEEP	lālapa
+VAR	lālapa	lālappo lālappanā（底本）, lālapo lālapanā (syā.)；lālapanti 另有 sallapanti (sī.)
+ROW	lāpanā	0	非术语	言谈；令说	经义注中指言说或令愚人说"我的"等，与邪命之 lapanā（谄谀）无关。
+ASK	lena	词形展开无任何例句，无法依语料复核现行类 3 划分。
+KEEP	maggahetukādhipati
+KEEP	majjitatta
+KEEP	manussalokagāminī
+KEEP	mohakasāva
+KEEP	nahetudhamma
+KEEP	nevasaññināsaññivāda
+ROW	nikkhittapada	1		所列之句	发趣论略说中指前面已列出的各句，依之分别、展开。
+KEEP	pākaṭindriya
+KEEP	pariyāpannadhamma
+ROW	paṭippassambhitatta	1		安息性	法集论、分别论中身/心轻安及轻安觉支的同义词之一，指止息状态。
+VAR	paṭippassambhitatta	paṭipassambhitattaṃ（底本）, paṭippassambhitattaṃ (sī. syā.)
+KEEP	pītivippayutta
+KEEP	sammusanatā
+KEEP	saṅkilesa
+KEEP	sukhāvedanā
+KEEP	tiṭṭhabhadantika
+KEEP	tividharūpasaṅgaha
+KEEP	uṇṇāma
+VAR	uṇṇāma	unnāmo/unnamo（底本）, uṇṇāmo (syā. ka.)
+KEEP	agghasamodhānaparivāsa
+KEEP	akappiyasamādāna
+KEEP	apesi
+VINAYA	apesi	经中 apesi 多为动词 apeti 的过去式"离去"（同形异词），律藏表宜注明。
+KEEP	añjanithavikā
+KEEP	ehibhikkhuupasampadā
+KEEP	ganthika
+VINAYA	ganthika	经中另有"诵习经典的比库"（ganthika）与"编结物"义；律中义注作 gaṇṭhika（钮），宜注同形或拼写。
+VAR	ganthika	bandhikā（底本）, vandikā (sī.), ganthikā (syā.), sandikā (pī.)；gaṇṭhika（pācityādiyojanā）
+KEEP	goghaṃsikā
+KEEP	iriyāpathavikopana
+VINAYA	iriyāpathavikopana	经中（如威仪等首者）指"改变威仪/姿势"，非律中"劫持"义，宜加区分。
+KEEP	jālavātapāna
+KEEP	loṇasakkharikā
+VINAYA	loṇasakkharikā	义注释 loṇasakkharikāya chindituṃ 为"以剃刀割"，宜改"盐晶状小刀/割刀"，非"粒盐"。
+KEEP	mukhapuñchanacoḷaka
+VAR	mukhapuñchanacoḷaka	mukhapuñchanacolaṃ (syā.), mukhapuñjanacoḷaṃ (ka.)
+KEEP	paṭiggahathavikā
+KEEP	phaṇaka
+KEEP	pāsakaphalaka
+KEEP	rajanakolamba
+KEEP	satthakadaṇḍa
+KEEP	sedakamma
+KEEP	vatthuaparāmasana
+KEEP	vedikāvātapāna
+VINAYA	vedikāvātapāna	义注释为"形如塔之栏楯的窗"，解释"形如通风孔"宜改。
+KEEP	ñattidosa
+KEEP	adukkhamasukhasahagata
+KEEP	anāsavadhamma
+ROW	aniyatadhamma	2	论母	不定法	论母三法及论事中指非邪性/正性决定、趣向未定之法。
+ROW	aniyatadhamma	2	心所	不定法	论中指不固定与某类心相应的心所（如嫉、悭、恶作、慢等）。
+ROW	aniyatadhamma	2	律	不定法	律中二不定法，比库与女人独坐等、罪名待定的学处类别。
+ROW	anusandhanatā	1		随结合	分别论中伺（vicāra）的同义词之一，指心持续连结于所缘。
+KEEP	āsabhaṇṭhāna
+KEEP	asaññivāda
+KEEP	asekkhādhipati
+KEEP	dukkhā vedanā
+KEEP	jarāmaraṇamokkha
+KEEP	kammanīya
+KEEP	kāyavisama
+KEEP	kumbhilabhaya
+KEEP	macchariyasaññojana
+KEEP	maggārammaṇādhipati
+KEEP	makkhiyanā
+VAR	makkhiyanā	makkhāyanā（底本）, makkhiyanā (sī. ka.), makkhīyanā (sī.)
+KEEP	naāsevanamūlaka
+ROW	niyatadhamma	2	论母	决定法	论母三法及论事中指邪性决定、正性决定等趣向已定之法。
+ROW	niyatadhamma	2	心所	定法	论中指固定与某类心相应的心所（相对于不定心所）。
+KEEP	paraparitāpanānuyoga
+KEEP	paṭhamaghaṭana
+KEEP	paṭhavīdhātu
+VAR	paṭhavīdhātu	pathavīdhātu（底本）, paṭhavīdhātu (sī. syā. kaṃ. pī.)
+KEEP	paṭiccanaya
+ROW	pharusavācatā	1		粗恶语性	分别论释"不和颜"（asākhalya）的同义词之一，指说粗恶语的状态。
+KEEP	sampayuttādhipati
+ROW	sārambhanā	1		争胜	分别论中"争胜"（sārambha）的同义词之一。
+KEEP	sekkhādhipati
+ROW	sukatadukkata	1		善行恶行	义注释为善与不善（业），见"善恶业之果报"句。
+VAR	sukatadukkata	sugataduggate（底本）, sukatadukkate (pī.)；义注引作 sukatadukkaṭa
+KEEP	sukhasahagatādhipati
+KEEP	thīnamiddhanīvaraṇa
+VAR	thīnamiddhanīvaraṇa	thinamiddhanīvaraṇaṃ（底本）, thīnamiddhanīvaraṇaṃ (syā.)
+KEEP	thīyanā
+VAR	thīyanā	thiyanā（底本）, thīyanā (sī. syā.)
+KEEP	vacīvisama
+KEEP	vicārasampayutta
+KEEP	vipākabyākata
+KEEP	vipākadhammadhammādhipati
+KEEP	vipākādhipati
+KEEP	viriyindriya
+VAR	viriyindriya	vīriyindriyaṃ（底本）, viriyindriyaṃ (sī. syā.)
+KEEP	bhojane mattaññutā
+ASK	garuka kamma	律注（vinayālaṅkāra）中 garukakamma 与 lahukakamma 对举，似指律中重的处置/罪，与经论"重业"不同，是否拆为类 2 需确认。
+KEEP	aḍḍhapallaṅka
+KEEP	cīvaracetāpana
+VAR	cīvaracetāpana	cīvaracetāpannaṃ（底本）, cīvaracetāpanaṃ (syā.)
+KEEP	cīvarakuṭikā
+KEEP	daṇḍasikkā
+KEEP	dussacālinī
+KEEP	gaṇapavāraṇā
+KEEP	karakaṭaka
+KEEP	khurasipāṭikā
+KEEP	makasakuṭikā
+KEEP	paghana
+VINAYA	paghana	义注释为寺门两侧伸墙、出入时脚踏之处（门廊），解释"连接各走廊的通道"宜改。
+KEEP	parimaṇḍalapārupana
+KEEP	pattakuṇḍolikā
+VINAYA	pattakuṇḍolikā	义注释为广口盆状的器物（钵托），非"钵囊"，宜改。
+KEEP	phalabhesajja
+KEEP	piṭṭhamadda
+VINAYA	piṭṭhamadda	义注释为 piṭṭhakhali（面糊），用于粉刷墙面，宜改"面糊"；经中另有"抹面糊"普通义。
+VAR	piṭṭhamadda	piṭṭhamaṇḍena（底本）, piṭṭhamaddena (sī. syā. pī.)
+KEEP	puggalaaparāmasana
+KEEP	saṅghaaparāmasana
+KEEP	sāmaggipavāraṇādivasa
+KEEP	sāvajjapaññatti
+KEEP	timaṇḍalapaṭicchādana
+KEEP	ñattiaparāmasana
+KEEP	āṇāpātimokkhuddesa
+KEEP	adhigatasaññitā
+ROW	adūsanā	3	论	不瞋	法集论中无瞋（adosa）的同义词之一（异读形）。
+ROW	adūsanā	3	非术语	不败坏	律注中指不损坏、不使失效。
+VAR	adūsanā	adussanā（底本）, adūsanā (syā.)
+ROW	adūsitatta	3	论	不瞋状态	法集论中无瞋（adosa）的同义词之一（异读形）。
+ROW	adūsitatta	3	非术语	未被污损	律注中指（种子等）未被损坏、未受污染。
+VAR	adūsitatta	adussitattaṃ（底本）, adūsitattaṃ (syā.)
+KEEP	ajjhattikadhamma
+KEEP	anavaññattimada
+KEEP	anidassanaappaṭighādhipati
+KEEP	aniyatādhipati
+KEEP	aniyatamicchādiṭṭhi
+ROW	arūpapañhā	1		无色问	发趣论略说中指只涉及名法（无色法）的问句，非指无色界。
+KEEP	āsavadhamma
+KEEP	āsiṃsitatta
+VAR	āsiṃsitatta	āsisitattaṃ/āsīsitattaṃ（底本）, āsiṃsitattaṃ (sī. syā.)
+KEEP	āvaraṇiya
+KEEP	avisāhatamānasatā
+VAR	avisāhatamānasatā	avisāhaṭamānasatā（底本）, avisāhatamānasatā (syā. ka.)
+KEEP	catuttha jhāna
+KEEP	chandagamana
+KEEP	cittasampayuttadhamma
+KEEP	dutiyaghaṭanā
+KEEP	dutiyajhāna
+KEEP	ghaṭanārammaṇa
+ROW	hetusampayuttadhamma	1		因相应法	论中指与无贪等因相应之法。
+KEEP	makkhiyitatta
+VAR	makkhiyitatta	makkhāyitattaṃ（底本）, makkhiyitattaṃ (sī. ka.), makkhīyitattaṃ (sī.)
+KEEP	manovisama
+KEEP	missakapañhā
+KEEP	nādhipatimūlaka
+ASK	panīta	语料无命中，疑为 paṇīta 的误拼，建议删除或改为重定向。
+KEEP	paññāsāmaññagata
+ROW	pāramanuppatta	1		达彼岸	分别论释"度疑"：已达疑之彼岸（无疑）。
+KEEP	paranimmitavasavattī deva
+KEEP	paṭhamaghaṭanānaya
+KEEP	paṭhamajjhānapaccavekkhaṇā
+KEEP	paṭiccagaṇana
+KEEP	paṭiccavārapaccanīya
+KEEP	paṭisārambha
+ROW	paṭisārambhanā	1		相争	分别论中"争胜"（sārambha）的同义词之一，指反过来争胜的方式。
+ROW	paṭisārambhitatta	1		相争性	分别论中"争胜"（sārambha）的同义词之一，指相争的状态。
+KEEP	samādhisāmaññagata
+KEEP	sammatideva
+VAR	sammatideva	sammutidevā（底本）, sammatidevā (syā.)
+KEEP	sattakkhattuṃparama
+KEEP	sekkhamūlaka
+ROW	sovacassāya	1		易受教	法集论、人施设论中"易受教性"（sovacassatā）的同义词之一。
+ROW	sovacassiya	1		易受教性	法集论、人施设论中"易受教性"（sovacassatā）的同义词之一。
+KEEP	tatiyajhāna
+ROW	thīyitatta	1		昏沉性	分别论中"昏沉"（thīna）及"心退缩"的同义词之一。
+VAR	thīyitatta	thiyitattaṃ（底本）, thīyitattaṃ (sī. syā.)
+KEEP	thullakumārīgocara
+VAR	thullakumārīgocara	thūlakumārīgocaro (syā. ka.)
+KEEP	viriyabala
+VAR	viriyabala	vīriyabalaṃ（底本）, viriyabalaṃ (sī. syā. kaṃ. pī.)
+KEEP	vitakkasampayutta
+KEEP	vitakkavippayutta
+ASK	sarana	语料无命中，疑为 saraṇa 的误拼，建议删除或改为重定向。
+KEEP	vipassanūpakkilesa
+KEEP	bhesajjathavikā
+KEEP	cakkavaṭṭaka
+VINAYA	cakkavaṭṭaka	与 karakaṭaka 同译"辘轳"，宜区分（如"转轮汲水器"）。
+KEEP	eḷakapādakapīṭha
+KEEP	hammiyagabbha
+KEEP	kukkusa
+KEEP	nillekhajantāghara
+KEEP	nissayapaṭipassaddhi
+KEEP	nāḷikāgabbha
+VINAYA	nāḷikāgabbha	义注释为长为宽二三倍的长形房，解释"面积较大"宜改。
+KEEP	ovādappaṭiggahaṇūpasampadā
+KEEP	passāvakumbhī
+KEEP	pavāraṇādāna
+KEEP	pādakhīlābādha
+KEEP	pānīyasarāvaka
+KEEP	rajanaghaṭa
+KEEP	salākavātapāna
+KEEP	sammukhavikappanā
+KEEP	senāsanagāhāpaka
+KEEP	sīmā samūhana
+KEEP	uposathikabhatta
+KEEP	vassukkaḍḍhanā
+KEEP	vījanī
+KEEP	ñattiṭṭhapaka
+KEEP	abbhūtadhamma
+KEEP	ābhassara deva
+KEEP	abhinihāra
+KEEP	ācayagāminaya
+KEEP	adhisīlapaññā

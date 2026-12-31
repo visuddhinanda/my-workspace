@@ -1,0 +1,124 @@
+KEEP	manoduccarita
+KEEP	passaddhi
+KEEP	chadana
+VINAYA	chadana	律藏表只一行无 tag，但经论中 chadana 多为「遮盖/遮蔽」（贪、见、烦恼等五遮盖，taṇhā 异名），另有「伪装」义；建议加 tag：律=屋顶，经论=遮盖，非术语=覆盖物/伪装
+ROW	paṭinissagga	3	经论	舍遣	四谛灭谛定义（cāgo paṭinissaggo mutti anālayo）、安般「随观舍遣」等处，指舍弃烦恼、投入涅槃（遍舍舍遣/跃入舍遣）
+ROW	paṭinissagga	3	非术语	舍弃	律中劝谏「为舍弃该事」（tassa vatthussa paṭinissaggāya）等泛指放弃某事、某见时
+KEEP	upacaya
+ROW	akuppa	4	经论	不动	「不动心解脱」（akuppā me vimutti）等，指阿拉汉果或道果不为烦恼所动
+ROW	akuppa	4	律	不可推翻	律中「以不可推翻、应得其位的白四甘马」（akuppena ṭhānārahena），指事、白、唱说、界、众具足而如法有效的甘马
+ROW	akuppa	4	非术语	不动摇	泛指不动、不变、不发怒时
+KEEP	piṇḍapātika
+ROW	sampadā	3	经	具足	成套法数中的具足：亲属、财富、健康、戒、见五具足，或信、戒、闻、舍、慧具足等
+ROW	sampadā	3	非术语	成就/圆满	泛指成就、圆满、具有时；注意词形 sampadāna（语法「为格」）、动词 sampadanti 为同形异词，不属本词
+KEEP	dantakaṭṭha
+KEEP	acetasika
+KEEP	kāmupādāna
+KEEP	napurejātapaccaya
+KEEP	sarāga
+KEEP	dhutaṅga
+KEEP	saṅgīti
+VINAYA	saṅgīti	律藏表只一行无 tag，但另有非术语用法：合唱/音乐（apadāna）、律注中「总合、汇总」（受具时日分等合说）；建议分出 非术语 行，并加经名 Saṅgītisutta 行
+KEEP	anabhirati
+KEEP	dutiyajjhāna
+KEEP	kiñcana
+KEEP	sudda
+KEEP	khaṇḍasīmā
+KEEP	āhārasamuṭṭhāna
+KEEP	āsavakkhaya
+KEEP	aniccānupassanā
+KEEP	nindā
+KEEP	pāpiccha
+KEEP	sīlasampadā
+KEEP	avijjāsava
+KEEP	kalāpa
+KEEP	avicāra
+KEEP	upādāniya
+KEEP	āraññaka
+VINAYA	āraññaka	律藏表只「林野住者」一义，但律中 āraññaka senāsana 指「林野住处」（至少五百弓外，pāci. 573），āraññakesu 亦指林野地；建议分为 人=林野住者、处=林野住处 两行
+KEEP	kāmataṇhā
+KEEP	bhavataṇha
+KEEP	upādānavippayutta
+KEEP	yāvakālika
+KEEP	saddāyatana
+KEEP	tadekaṭṭha
+KEEP	vāsī
+VINAYA	vāsī	律藏表只「小斧」一义，词形中 vāsino/vāsito 多为 -vāsin「住者」、vāsita「熏」的同形异词；建议加 非术语 行注明，并考虑小斧是否需作术语
+KEEP	avigatapaccaya
+KEEP	sakadāgāmiphala
+VAR	sakadāgāmiphala	sakidāgāmiphalaṃ (syā.)
+KEEP	vivekaja
+KEEP	paṃsukūlika
+KEEP	saṅghakamma
+KEEP	paccanīyānuloma
+KEEP	amūḷhavinaya
+KEEP	kiccādhikaraṇa
+KEEP	vessa
+KEEP	sattāvāsa
+KEEP	anulomapaccanīya
+KEEP	kāyabandhana
+ROW	ayasa	3	经论	无名誉	八世间法之一（lābho alābho yaso ayaso…），经律论注释通用
+ROW	ayasa	3	非术语	恶名/铁	泛指没名声、背后受毁时；另 ayasā/ayasaṃ 常为 aya「铁」的同形形式（铁皮覆盖、黑铁），不属本词
+KEEP	rūpajīvitindriya
+KEEP	pāṭidesanīya
+KEEP	abyāpajja
+VAR	abyāpajja	abyāpajjhena (sī. syā.)
+ROW	sampayoga	3	论	相应	论及注释中心与心所的相应（sampayogato 等），现行行缺 tag，补为「论」
+ROW	sampayoga	3	非术语	结合/会合	经中「与不可爱者会合是苦」（appiyehi sampayogo）、男女交合、身体接触等泛指结合时
+ROW	sātarūpa	3	经论	可悦色	四谛定型句「世间可爱色、可悦色」（piyarūpaṃ sātarūpaṃ），指爱生起、灭去处的可意法；现行行缺 tag，补为「经论」
+ROW	sātarūpa	3	非术语	可悦的	泛指令人愉悦的性质（如 sātarūpena=以可悦之相、欲乐）时
+KEEP	sasaṅkhāra
+KEEP	sotaviññāṇa
+KEEP	kappiyakāraka
+KEEP	paṇṇattivajja
+KEEP	dhammavicayasambojjhaṅga
+KEEP	ukkhittaka
+VINAYA	ukkhittaka	律藏表只「被举者」一义，但众学法 ukkhittakāya（撩起衣服入俗家）为另一律学用法；建议加 律=撩衣 行，并加非术语=抛起
+KEEP	vātapāna
+KEEP	sanidassana
+KEEP	sārāga
+KEEP	sammattaniyata
+KEEP	ājīva
+KEEP	ariyapuggala
+KEEP	guhā
+KEEP	pasārita
+ROW	paṭippassaddhi	4	经论	安息	烦恼、诸行的止息（如「三行的安息」）及果为烦恼安息断，经论注释通用
+ROW	paṭippassaddhi	4	律	解除	律中甘马处罚的解除、罪的止息（如 pāpiyabhāvato paṭippassambhanaṃ）
+ROW	paṭippassaddhi	4	非术语	中止	泛指某事中止、平息，如「行程中止」（gamane paṭippassaddhe）
+VAR	paṭippassaddhi	paṭipassaddhi ↔ paṭippassaddhi (sī. syā.)
+KEEP	appītika
+KEEP	paññābala
+KEEP	satisampajañña
+KEEP	maṇḍala
+VINAYA	maṇḍala	律藏表只「衣块」一义，但律中 maṇḍala 亦指屋顶椽上的木构件，经论中多指圆轮、圈、场地（月轮、打谷场、遍处圆盘、辩论场）；建议加 非术语 行
+KEEP	pātimokkhuddesa
+VINAYA	pātimokkhuddesa	律藏表译名「巴蒂摩卡诵」与规定的「巴帝摩卡」不一致，建议改为「巴帝摩卡诵」
+KEEP	abyāpāda
+KEEP	samādhikkhandha
+KEEP	anuvādādhikaraṇa
+KEEP	kambala
+KEEP	sativinaya
+VINAYA	sativinaya	律藏表译名「忆念毗尼」与同表「不痴维那亚」用字不一致，解释中「阿罗汉」应作「阿拉汉」；建议统一为「忆念维那亚」
+KEEP	vinayakamma
+KEEP	cittavippayutta
+KEEP	samanantarapaccaya
+KEEP	vivekanissita
+KEEP	chaḷabhiññā
+KEEP	dhuranikkhepa
+VINAYA	dhuranikkhepa	律藏表只盗戒义，但经注中多为「放弃努力/放弃担子」（禅修中不放弃等），比库尼巴吉帝亚中指放弃所承诺之事；建议加 非术语=放弃努力 行，盗戒行另述
+KEEP	upanāha
+KEEP	atikkantamānusaka
+VAR	atikkantamānusaka	atikkantamānussakena (ka.)
+KEEP	tathāgatappavedita
+KEEP	baddhasīmā
+KEEP	dhammapaṭisambhidā
+KEEP	sukhavipāka
+KEEP	maggasamaṅgī
+ROW	pariyesanā	3	经论	求	九爱根法「缘爱有求」（taṇhaṃ paṭicca pariyesanā）、圣求/非圣求、邪求正求等；现行行缺 tag，补为「经论」
+ROW	pariyesanā	3	非术语	寻找	泛指寻找、搜求时
+KEEP	phāṇita
+KEEP	saññojanavippayutta
+ROW	uccheda	3	经论	断灭	断见、断灭论中「有情的断灭」（sato sattassa ucchedaṃ）；现行行缺 tag，补为「经论」
+ROW	uccheda	3	非术语	切断、断绝	泛指切断、断除（如断除障碍、以道断除烦恼）时
+KEEP	ojā
+KEEP	kusalacitta

@@ -1,0 +1,129 @@
+KEEP	kolaṅkola
+KEEP	manodhātusamphassaja
+KEEP	muṭṭhasacca
+VAR	muṭṭhasacca	muṭṭhasacce (sī. syā. kaṃ. pī.)
+KEEP	nevasaññānāsaññāyatanakusala
+ROW	onāha	1		覆盖	论中睡眠（middha）定义词之一（onāho pariyonāho antosamorodho），指名身如云覆空般被覆盖、沉滞；经注引此定义时同义。
+KEEP	paccavekkhaṇanimitta
+ROW	paṭhavī	3	经论	地	地界（四大之一）、地遍、地想等修习与法义分析中的「地」。
+ROW	paṭhavī	3	非术语	大地	泛指土地、地面（如落地、大地震动、地上画线）时不是术语。
+VAR	paṭhavī	底本 pathavī/pathaviyā/pathaviṃ，异读 paṭhavī、paṭhaviyā、paṭhaviṃ (sī. syā. kaṃ. pī.)
+ROW	paṭippassambhanā	3	论	安息	论中轻安（passaddhi）定义词之一（passaddhi paṭippassaddhi passambhanā paṭippassambhanā）。
+ROW	paṭippassambhanā	3	非术语	止息	注释书中泛指烦恼、加行等的平息，或律注中依止、别住等的解除终止时不是术语。
+VAR	paṭippassambhanā	底本 paṭipassambhanā，异读 paṭippassambhanā (sī. syā.)
+KEEP	somanassaṭṭhāniya
+ROW	thambhanā	4	身表	撑持	论中身表（kāyaviññatti）定义词之一（kāyassa thambhanā），指心生风界使身体挺立、撑持的状态。
+ROW	thambhanā	4	烦恼	顽固	论中顽固（thambha）定义词之一（thambho thambhanā thambhitattaṃ），指心如充气皮囊般僵硬、不肯敬礼。
+ROW	thambhanā	4	非术语	支撑	泛指支撑、撑住（如 vitthambhana）时不是术语。
+ROW	ullapanā	3	邪命	高抬言	论与经注中邪命（谄谈）诸相之一，指抬高施主身份（「大长者、大施主」）而说的奉承话。
+ROW	ullapanā	3	非术语	宣说、称扬	泛指高声说出、宣称（如 abhūtullapanā 妄称上人法、宣说正法）或悲喜高呼时不是术语。
+KEEP	vimuttisampadā
+KEEP	manopavicāra
+KEEP	andhabadhira
+KEEP	antopakka
+KEEP	guḷodaka
+KEEP	kārabhedaka
+KEEP	lambī
+KEEP	namataka
+KEEP	pattarasa
+KEEP	paṭaggi
+VINAYA	paṭaggi	现行「火堂｜集中保管火种之处」与例句不符：律注释为 paṭipakkhabhūto aggi，即野火逼近时为自保而放的反向之火，建议改为「逆火｜为阻挡逼近的野火而预先放的反向之火，律中允许比库放此火自护」。
+KEEP	phaṇahatthaka
+KEEP	saraṇagamanūpasampadā
+KEEP	sāhatthikapañcaka
+VINAYA	sāhatthikapañcaka	解释中五事有误：例句为亲手（sāhatthika）、命令（āṇattika）、抛出（nissaggiya）、达成目的（atthasādhaka）、放弃努力（dhuranikkhepa），无「谋划」「遮盖」，建议据此改正。
+KEEP	āvasathacīvara
+KEEP	ḍāka
+VAR	ḍāka	sākaṃ (sī.)
+KEEP	ahetukavipāka
+KEEP	avakujjapañña
+KEEP	āyakosalla
+KEEP	bhayūparata
+KEEP	cittahetuka
+KEEP	dhammavicāra
+ROW	dūsanā	3	论	瞋害	仅见于论中瞋（dosa）定义 doso dussanā dussitattaṃ 的 syā. 本异读，作 dussanā 的同义词。
+ROW	dūsanā	3	非术语	败坏、污损	泛指污损、败坏（如 kuladūsana 污家、maggadūsī 败坏道者）或论辩中的驳斥时不是术语。
+VAR	dūsanā	底本 dussanā dussitattaṃ，异读 dūsanā dūsitattaṃ (syā.)
+KEEP	dvicakkhu
+KEEP	gandhasañcetanā
+KEEP	kaṅkhāyanā
+KEEP	niṭṭhuriya
+KEEP	olīnavuttitā
+KEEP	rasasañcetanā
+ASK	rāya	三藏例句 0 处，词形 rāyo/rāya 均未命中，无法据语料确认是否为 rāga 的异形，建议核实来源或删除。
+KEEP	saddasañcetanā
+ROW	sallapanā	3	邪命	款谈	论与经注中邪命（谄谈）诸相之一，指乘施主不安时予以安慰、殷勤交谈以求利养（suṭṭhu lapanā）。
+ROW	sallapanā	3	非术语	交谈	泛指交谈、对话（如律中比库尼在男子伸手可及处与之交谈、独处时交谈方便）时不是术语。
+KEEP	sampadosa
+KEEP	taṇhāsampayutta
+KEEP	uññā
+KEEP	upadhisampatti
+ROW	verambhavāta	1		高空风	论中风界列举之一，经注中亦见，指一由旬以上高空中吹的大风（Verambha 风），鸟、仙人飞入即被吹散。
+KEEP	yogavippayutta
+KEEP	maraṇānussati
+KEEP	gerukaparikamma
+KEEP	gīveyyaka
+VINAYA	gīveyyaka	律藏表只有「颈贴」一行，但经中（及律注引经）gīveyyaka 指颈饰、项链（gīvālaṅkāra），建议加非术语行「颈饰」。
+VAR	gīveyyaka	底本 gīveyyake，异读 gīveyyakena (ka.)、gīveyyakāya (?)；底本 gīveyyakāya，异读 gīveyyakena (syā. kaṃ. ka.)
+KEEP	jarādubbala
+KEEP	kalābuka
+KEEP	kusapāta
+KEEP	madhugoḷaka
+KEEP	opakkamikapaṇḍaka
+KEEP	padasodhammasamuṭṭhāna
+KEEP	samānāsanika
+KEEP	tikabhojana
+KEEP	ubhayatthenaka
+KEEP	vāraka
+VINAYA	vāraka	律注均释 vārako ti ghaṭo（壶、罐），金属/陶制的盛水器，非汲水桶，建议译名改为「水罐」。
+KEEP	ajjhattikavatthukā
+KEEP	ārambhaja
+VAR	ārambhaja	ārabbhajā (pī. ka.), ārabhajā (syā. kaṃ.)
+KEEP	arūpasahagata
+KEEP	avadaññutā
+KEEP	hīnattika
+KEEP	itthākappa
+KEEP	kālavipatti
+ROW	pacalāyikā	3	论	打瞌睡	论中睡眠（middha）定义词之一（middhaṃ soppaṃ pacalāyikā），指眼皮等摇动欲睡之相。
+ROW	pacalāyikā	3	非术语	打盹	经注中泛指打盹、瞌睡（如释 niddā、pacalāyanta）时不是术语。
+KEEP	paṭiccattha
+KEEP	sammiñjita
+VAR	sammiñjita	底本 samiñjitaṃ/samiñjite/samiñjitena，异读 sammiñjitaṃ (sī. syā. kaṃ. pī.)、sammiñjite (sī. syā.)、sammiñjitena (sī. syā. kaṃ.)
+KEEP	saṅkhārasampayutta
+ROW	socitatta	1		忧愁性	经论中愁（soka）定义词之一（soko socanā socitattaṃ antosoko），指为亲属损失等苦法所触者的忧愁状态。
+KEEP	taṇhāhetuka
+KEEP	uppannavatthuka
+KEEP	bhedānuvattaka
+KEEP	cīvarasaṅkamanīya
+VINAYA	cīvarasaṅkamanīya	例句（比库尼分别、义注）确认义为「应归还之衣」：擅用他尼五衣之一而须归还，译名可去掉 ⚠ 标记。
+KEEP	giraggasamajjā
+KEEP	lohavāraka
+KEEP	miḍḍhi
+VAR	miḍḍhi	mīḍhanti (sī.), miḍhinti (syā.)
+KEEP	muddikapāna
+KEEP	natthukamma
+KEEP	natthukaraṇī
+KEEP	sañcarittasamuṭṭhāna
+KEEP	sūkarantaka
+VINAYA	sūkarantaka	现行「猪尾腰带｜形如猪尾」与例句不符：注释为 sūkarassa antaṃ viya，即如猪肠般中空、形似钥匙套的带子，建议改为「猪肠腰带｜中空如猪肠（钥匙套状）的腰带，比库可用」。
+KEEP	vīsativagga
+KEEP	akusalamūlapaccaya
+KEEP	alubbhitatta
+ASK	aṅgana	烦恼秽的正确拼写为 aṅgaṇa（ṇ）；本词形 aṅgana 在语料中只命中「lakkhaṇaṃ aṅganaṃ ñāpana」（标记、显示义）与 aṅganā（女人），疑为 aṅgaṇa 误录，请确认是否改词头。
+KEEP	avijjādhātu
+KEEP	cittādhipati
+ROW	dukkata	4	律	恶作	律中罪类之一（同 dukkaṭa），如「idaṃ tayā dukkataṃ」指所犯恶作罪。
+ROW	dukkata	4	经	恶行	经中与 sukata 相对的善恶业之恶业（sukataṃ dukkataṃ kammaṃ、akataṃ dukkataṃ seyyo）。
+ROW	dukkata	4	非术语	做坏了	泛指事情做得不好、做错（如律注「dukkataṃ ida」指涂抹不当、做坏了的衣物）时不是术语。
+VAR	dukkata	底本 dukkaṭaṃ，异读 dukkataṃ (sī. pī.)
+KEEP	gativipatti
+KEEP	kaṅkhāyitatta
+KEEP	kaṇṭakāpassayika
+ROW	paṭhamagamana	3	论	第一遍	发趣论略说中「yathā paṭhamagamanaṃ」，指照前面第一遍（第一种列举方式）类推。
+ROW	paṭhamagamana	3	非术语	初次前往	经律注中指初次前往某地（如佛成道后初次回迦毗罗卫）时不是术语。
+KEEP	phassahetuka
+ROW	sahabhū	2	论	俱有	论中指与心俱生俱灭的法（cittasahabhuno：心所及身语表）。
+ROW	sahabhū	2	天名	俱有天	《大集会经》偈中前来集会的一类天众名（Sahabhū devā，如火焰般炽燃）。
+KEEP	sampakopa
+ROW	samullapanā	3	邪命	极高抬言	论与经注中邪命（谄谈）诸相之一，指再三从各方面抬高施主而说的奉承话。
+ROW	samullapanā	3	非术语	交谈	泛指交谈、闲谈（如「samullapanaṃ phāsu」交谈方便、ālāpasallapana）时不是术语。

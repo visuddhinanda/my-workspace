@@ -1,0 +1,138 @@
+ROW	tulā	0	非术语	秤；横梁；桔槔	秤、衡量（经论注中 tulaṃ 释为"可衡量的"），律中亦指屋梁、汲水杠杆，均为器物普通词。
+VINAYA	tulā	律藏表单行无 tag 只作桔槔，但律注中 tulā 又指屋梁、秤，均为普通器物，建议加 tag 律学或标非术语并补其他义。
+KEEP	jhānaṅga
+KEEP	upādānasampayutta
+KEEP	bahiddhārammaṇa
+KEEP	vacīduccarita
+KEEP	virodha
+KEEP	micchattaniyata
+ROW	anāvāsa	3	律	非住处	律中指非为居住而建的处所（塔堂、菩提树堂、工棚等），有不得同屋而住、伍波萨他日不得往等规定。
+ROW	anāvāsa	3	非术语	不宜居住处	经注中指因故不再适合出家人居住的地方时不是术语。
+VINAYA	anāvāsa	律藏表释为"不适合比库居住的处所"与律注不符（律注：anāvāso nāma cetiyagharaṃ… navakammasālādiko），且缺经中普通义，建议改释义、加 tag 律学并补非术语行。
+VAR	anāvāsa	avāsāya → anāvāsāya (sī. syā.)
+KEEP	sīlavipatti
+KEEP	tajjanīyakamma
+KEEP	āvaraṇa
+KEEP	pisuṇā
+KEEP	sampajānakārī
+KEEP	maggahetuka
+ROW	pārivāsika	4	律学	别住比库	正为桑咖地谢沙罪受别住的比库。
+ROW	pārivāsika	4	外道	试住者	正受四个月试住的原外道出家人。
+ROW	pārivāsika	4	非术语	隔夜的	经注中释 ābhidosika 为"隔夜、过一夜而变馊的"（食物）时不是术语。
+VINAYA	pārivāsika	律藏表两行均为术语，缺"隔夜的"普通义，建议补非术语行。
+KEEP	abbhokāsa
+KEEP	anottappa
+KEEP	kāmāsava
+KEEP	utusamuṭṭhāna
+ROW	vīmaṃsā	3	经论	观	四神足、四增上之一，阿毗达摩释为慧（paññā）。
+ROW	vīmaṃsā	3	非术语	考察、审察	泛指考察、审察（如律注"对所作之事的审察"）时不是术语。
+KEEP	vivādādhikaraṇa
+ROW	ābhoga	3	论	转向	作意的异名，心对所缘的转向、倾注（ābhujana）。
+ROW	ābhoga	3	非术语	心念、留意	泛指心中念想（如律中心念"我受持此钵"）、留意时不是术语。
+ROW	sambādha	3	律	隐处	律中指腋下、大小便处等身体隐处，涉及剃毛、治疗规定。
+ROW	sambādha	3	非术语	拥挤、狭窄	经中泛指拥挤、障碍（如"在家拥挤"、五欲为拥挤）时不是术语。
+KEEP	jātarūpa
+KEEP	ukkhepanīyakamma
+ROW	latā	3	论	蔓	爱（taṇhā）的异名，取缠绕义。
+ROW	latā	3	非术语	藤、蔓草	指实际的藤蔓植物（律中砍伐藤蔓、天女名等）时不是术语。
+KEEP	manomaya
+KEEP	paccavekkhaṇā
+KEEP	somanassasahagata
+KEEP	anāgāmimagga
+KEEP	kāsāya
+KEEP	khippābhiññā
+KEEP	mahaggatārammaṇa
+KEEP	upajjhāyā
+KEEP	assutavā
+KEEP	nikanti
+KEEP	paccekasambuddha
+VAR	paccekasambuddha	paccekabuddho (ka. sī. pī.)
+ROW	sāmisa	2	律	含食的	律中指含有食物（āmisa）的，如含食之口、与食物混合的油药等。
+ROW	sāmisa	2	经论	有染的	经论中指与五欲、烦恼相关的（有染之乐、有染之喜、有染解脱），与 nirāmisa（离染）相对。
+ROW	sūci	0	非术语	针	缝衣针等普通器物；同形动词 sūceti（指示、显示）常见，不是该词用法。
+VINAYA	sūci	律藏表单行无 tag，针是普通器物，所述只是用法规定，建议加 tag 律学或标非术语。
+ROW	dhammavādī	3	律	如法说者	律中诤事、破僧等场合主张如法一方的比库，与 adhammavādī 相对。
+ROW	dhammavādī	3	非术语	说法语者	经中正语描述（时语者、实语者、义语者、法语者）中泛指依法而说时不是术语。
+KEEP	jātipaccaya
+ROW	parāmaṭṭha	3	论	所执取	论母执取（parāmāsa）二法中"被执取的法"，即一切有漏法。
+ROW	parāmaṭṭha	3	非术语	触摸、提及	parāmasati 的过去分词，泛指被触摸、被抓住、被提到（如律中"提到某人"）时不是术语。
+ROW	vikkhepa	3	论	散乱	掉举的异名，心于诸所缘散乱不住。
+ROW	vikkhepa	3	非术语	抛掷、搪塞	泛指抛散、推托（如 amarāvikkhepa 的"搪塞诡辩"）时不是术语。
+ROW	paṭiggaha	4	器具	唾壶	盛漱口水、残食的容器，比库可用。
+ROW	paṭiggaha	4	衣	顶针	缝衣时套指的顶针。
+ROW	paṭiggaha	4	律学	受（罪）	律中九种甘马相之一，受他人出罪告白（āpattipaṭiggaha）。
+ROW	paṭiggaha	4	非术语	受者、接受	泛指接受者（如"供养的受者"）、接受时不是术语。
+VINAYA	paṭiggaha	律藏表只有唾壶、顶针两行，缺甘马相中的"受"及普通义"受者、接受"，建议补行。
+KEEP	vedanāpaccaya
+KEEP	rūpabhava
+KEEP	pajānanā
+KEEP	asappurisa
+KEEP	savicāra
+KEEP	cuticitta
+ROW	ukkuṭika	4	苦行	蹲踞者	外道苦行之一，常蹲不坐（ukkuṭikappadhāna）。
+ROW	ukkuṭika	4	律	踮脚行	众学法所禁：踮着脚尖或只以脚跟着地走入俗家（ukkuṭikāya）。
+ROW	ukkuṭika	4	非术语	蹲坐	泛指蹲坐（如蹲坐合掌请求原谅）时不是术语。
+KEEP	vippaṭisāra
+KEEP	ajjhattārammaṇa
+KEEP	kosajja
+ROW	pārisuddhi	3	律	清净	律中指不能出席伍波萨他的比库托人向僧团表明自身清净（与清净）。
+ROW	pārisuddhi	3	非术语	清净	经论中泛指清净、纯净（如舍念清净、遍净戒、修观次第中的"清净"即果）时不是律中术语。
+VINAYA	pārisuddhi	律藏表单行无 tag，经论与律注中也有一般"清净"义，建议加 tag 律学并补非术语行。
+KEEP	nīvaraṇasampayutta
+KEEP	anāgataṃsañāṇa
+KEEP	kiriyābyākata
+KEEP	pañcupādānakkhandha
+VAR	pañcupādānakkhandha	pañcupādānakkhandhāpi (ka.)
+KEEP	adhimokkha
+ROW	pabbajā	3	经律	出家	pabbajjā 的短读（多见偈颂），指从在家到无家。
+ROW	pabbajā	3	非术语	灯芯草；出家（动词）	同形词常见：pabbaja 为一种草（律中与 muñja 并举），pabbajanti/pabbajāhi 为动词 pabbajati 的变形，不是该名词用法。
+KEEP	kāmavitakka
+ROW	yāvajīvika	3	律	尽形寿药	律中四种时药之一：酥油蜜糖等以外、可终身储存服用的药物。
+ROW	yāvajīvika	3	非术语	终身的	经注中泛指终生持续（如"终身布施"）时不是术语。
+KEEP	anācāra
+ROW	assāsa	3	经论	入息	入出息念的"入息"（经注释为入鼻之风；律注反释为出息）。
+ROW	assāsa	3	非术语	安慰、依靠	泛指安慰、依怙（如"以最上的安慰"指道果）时不是术语。
+KEEP	anupaññatti
+KEEP	lokavidū
+KEEP	sampayuttapaccaya
+KEEP	kammabhava
+KEEP	upāyāsa
+KEEP	antarāyika
+KEEP	kāyasaṃsagga
+ROW	nisīdana	3	律学	坐具	比库坐时铺垫的布，九种衣物之一，有尺寸、受持规定（经注中亦指坐用的皮块）。
+ROW	nisīdana	3	非术语	坐、坐下	nisīdati 的动名词，泛指坐下的动作、坐处时不是术语。
+VINAYA	nisīdana	律藏表只有坐具一行，nisīdana 也常作动名词"坐下"，建议补非术语行。
+KEEP	āyuppamāṇa
+KEEP	sotindriya
+KEEP	ārati
+KEEP	kalyāṇadhamma
+KEEP	aniyyānika
+KEEP	cakkhusamphassa
+KEEP	middha
+KEEP	yoniso manasikāra
+KEEP	dhammānupassī
+ROW	vipākadhammadhammā	1		异熟法法	论母三法之一：具有产生异熟之性的法，即四地的善与不善。
+ROW	pākāra	0	非术语	围墙	城墙、住处的围墙（砖、石、木三种），普通词；律中只有建造规定。
+VINAYA	pākāra	律藏表单行无 tag，围墙是普通词，所述只是用法规定，建议加 tag 律学或标非术语。
+KEEP	anāgatārammaṇa
+KEEP	orambhāgiya
+KEEP	arūpabhava
+KEEP	nakammapaccaya
+KEEP	saññojanasampayutta
+ROW	vivaṭṭa	4	经论	还灭	出离轮回（vaṭṭa）之法，即涅槃、出世间，与轮转（vaṭṭa）相对。
+ROW	vivaṭṭa	4	劫	成劫	劫的四阿僧祇之一，世界坏灭后重新成立的阶段，与坏劫（saṃvaṭṭa）相对。
+ROW	vivaṭṭa	4	律	中条	衣的中条，大圆与小圆缝合后居中的一块。
+ROW	vivaṭṭa	4	非术语	展开、揭开	泛指展开、去除覆盖（vivaṭṭetvā）时不是术语。
+VINAYA	vivaṭṭa	律藏表只有"中条"一行，律注中也有"成劫"（saṃvaṭṭo… vivaṭṭo）及还灭义，建议补行或加 tag 区分。
+KEEP	cakkhudhātu
+KEEP	cittasahabhū
+ROW	tusita	3	天名	兜率天	欲界第四层天及其天众。
+ROW	tusita	3	非术语	满足的、欢喜的	tussati 的过去分词，泛指心满意足（如"已满足者"）时不是术语。
+KEEP	jhānapaccaya
+KEEP	samodhānaparivāsa
+KEEP	ahetukapaṭisandhikkhaṇa
+KEEP	asaṃvara
+KEEP	maggapaccaya
+KEEP	lokavajja
+ROW	vavatthāna	3	禅修	确定	观禅中的名色确定、四十业处中的四界确定（catudhātuvavatthāna）。
+ROW	vavatthāna	3	非术语	区分、限定	泛指区分、界定、确定（paricchedo, nicchayo）时不是术语。

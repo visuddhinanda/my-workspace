@@ -1,0 +1,236 @@
+KEEP	papañcārāmatā
+ROW	phalavipāka	0	非术语	果报	泛指业所成熟的果报，经中偈颂与义注叙事用语，非论藏专门术语。
+KEEP	pisuṇāvācā
+KEEP	sammājīva
+KEEP	sīlabbataparāmāsakāyagantha
+KEEP	somanassadhātu
+KEEP	tāvatiṃsadeva
+KEEP	udakalekhūpama
+ROW	ujucittatā	3	论	心僵直	《分别论》顽固(thambha)、不柔软(amaddava)定义中的同义词，指心刚硬不屈（非美心所 cittujukatā）。
+ROW	ujucittatā	3	非术语	心地正直	法句经义注、本生义注故事中指为人坦率、不曲折。
+KEEP	vacīkasāva
+KEEP	vajirūpamacitta
+KEEP	vijjūpamacitta
+KEEP	viññāṇañcāyatanavipāka
+KEEP	domanassupavicāra
+ROW	vivatta	3	经论	还灭	复注中释为离轮回之处，即涅槃（同 vivaṭṭa）。
+ROW	vivatta	3	非术语	翻滚	偈颂中为动词 vivattati（翻滚、转离）的变形，如 ucchaṅge me vivattanti。
+KEEP	akatamallaka
+KEEP	akkanāḷa
+VINAYA	akkanāḷa	自说经义注中指阿迦草茎本身（akkanāḷāni chinditvā），宜加非术语行“阿迦草茎”。
+KEEP	anatirittabhojana
+KEEP	andhamūga
+KEEP	aññavādakasikkhāpada
+KEEP	bhikkhugatika
+KEEP	bhikkhumānatta
+KEEP	caturassaka
+VINAYA	caturassaka	譬喻经中作形容词“四方的”（pallaṅkā caturassakā），宜加非术语行。
+KEEP	kasāvabhesajja
+KEEP	kaṇṭhasuttaka
+KEEP	ovādapātimokkhuddesa
+VINAYA	ovādapātimokkhuddesa	译名“巴蒂摩卡”宜按风格统一为“教诫巴帝摩卡诵”。
+KEEP	passāvadoṇikā
+KEEP	sukkavissaṭṭhisikkhāpada
+KEEP	sāṭiyaggāhāpaka
+VINAYA	sāṭiyaggāhāpaka	义注释为雨浴衣(vassikasāṭikā)分配人，译名“受衣人”宜改为“雨浴衣分配人”。
+KEEP	thullakumārī
+KEEP	udukkhalika
+VINAYA	udukkhalika	譬喻经义注中有同形异词（以臼舂食的苦行者），宜加一行区分。
+KEEP	vāṭa
+VAR	vāṭa	vaṭe, veḷuvaṭaṃ, kaṇḍakavaṭaṃ (syā.)
+KEEP	ācamanasarāvaka
+ROW	aññāna	3	论	无知	同 aññāṇa，指不知、愚痴。
+ROW	aññāna	3	非术语	其他的	例句多为 añña（其他）的复数 aññāni 连读（aññāneva）或属格复数 aññānaṃ。
+KEEP	antaggāhikādiṭṭhi
+KEEP	antavādiṭṭhi
+KEEP	appamāṇādhipati
+KEEP	āsevanamūlaka
+KEEP	āsiṃsanā
+VAR	āsiṃsanā	正文作 āsīsanā/āsisanā，āsiṃsanā 为异读 (sī. syā.)
+KEEP	bhavamucchā
+KEEP	bhavanandī
+KEEP	bhavapariḷāha
+KEEP	bhavarāgapariyuṭṭhāna
+KEEP	bhogamada
+KEEP	cetanāsampayuttaka
+KEEP	cittavipariyesa
+KEEP	dassanattika
+KEEP	dosakasāva
+ROW	dutiyagamana	3	论	第二遍	《发趣论》、相应部略说中指依前例推演的第二轮/第二种方式。
+ROW	dutiyagamana	3	非术语	第二次前往	义注叙事中指再次前去。
+ROW	gaṇanavāra	1		计数分	《发趣论》及《无碍解道》等论典中计数各项的章节。
+KEEP	mahaggatādhipati
+KEEP	mānapariyuṭṭhāna
+ROW	nevasaññānāsaññāyatanakiriyā	1		非想非非想处唯作	阿拉汉的非想非非想处唯作心，《发趣论》中作所缘、无间缘的一方。
+KEEP	nevasaññānāsaññāyatanavipāka
+ROW	nevasekkhānāsekkha	1		非有学非无学	三分法之一，指凡夫及世间法、凡夫之慧，既非有学亦非无学。
+VAR	nevasekkhānāsekkha	nevasekkhanāsekkha（正文）, nevasekhānāsekho (sī.), nevasekkhānāsekkho (syā. ka.)
+KEEP	nīvaraṇadhamma
+KEEP	pānāgāragocara
+KEEP	parapariggaha
+KEEP	pāripūrimada
+KEEP	paṭibhāṇa
+VAR	paṭibhāṇa	正文多作 paṭibhāna，paṭibhāṇa 为异读 (sī. syā. ka.)
+KEEP	purisamala
+KEEP	rāgakasāva
+ROW	saggaloka	1		天界	善趣中的天界，泛指诸天所住世界。
+ROW	sāmantajappita	1		迂回说	诡诈(kuhanā)之一：拐弯抹角借他事暗示自己的成就以求供养。
+KEEP	saṃsaggārāmatā
+KEEP	saññāvipariyesa
+KEEP	savitakkasavicāramūlaka
+KEEP	sayaṅkata
+KEEP	sutamada
+ROW	tandimanakatā	1		倦怠	《分别论》懒惰(tandī)定义中的同义词，指心被懒惰所压。
+KEEP	viparāmosa
+KEEP	abhabbāgamana
+KEEP	pāṇātipātā veramaṇī
+KEEP	paricchinnākāsa
+KEEP	acchakañji
+VINAYA	acchakañji	acchakañjiya 为清稀米汤，宜译“清米汤”而非“白粥”。
+KEEP	anukkhepa
+KEEP	anumodanavatta
+KEEP	aḍḍhaduka
+VAR	aḍḍhaduka	aḍḍhurakaṃ (sī.), aḍḍharukaṃ (syā.)
+KEEP	aṭṭha garudhamma
+KEEP	aṭṭhagarudhamma
+KEEP	bhaṅgodaka
+KEEP	catukaṇṇaka
+KEEP	gandhabbahatthaka
+KEEP	ganthapātimokkha
+VINAYA	ganthapātimokkha	译名“巴蒂摩卡”宜统一为“典籍巴帝摩卡”。
+KEEP	golomika
+KEEP	kammavācāsampatti
+VINAYA	kammavācāsampatti	译名“甘马语”宜按风格改为“甘马语成就”。
+KEEP	kukkuccappakatatā
+KEEP	kākuḍḍepaka
+KEEP	macchavāḷaka
+KEEP	mahallaka vihāra
+KEEP	passāvapādukā
+KEEP	phalarajana
+KEEP	pādaghaṃsanī
+KEEP	samuṭṭhānavidhi
+KEEP	saritaka
+KEEP	suttalūkha
+VINAYA	suttalūkha	经注中为袈裟三种粗糙之一（线粗糙），与律中“以线作补缀”不同，宜分两行。
+KEEP	sīlapātimokkha
+VINAYA	sīlapātimokkha	译名“巴蒂摩卡”宜统一为“戒巴帝摩卡”。
+KEEP	titthiyadhaja
+VINAYA	titthiyadhaja	外道标帜不限衣服，注释亦指外道所住陶屋等，解释宜放宽。
+KEEP	vikalaka
+KEEP	vikāsika
+KEEP	ñattisampatti
+KEEP	āpattisabhāga
+KEEP	aniyyānikadhamma
+ROW	anulomapada	1		顺句	《发趣论》等论典中顺（正）门的各句项，用于计数与略说。
+ROW	asampajaññatā	1		不正知性	《分别论》小事分中痴的表现之一，指缺乏正知。
+KEEP	bhavadiṭṭhisannissita
+KEEP	bhesajjaparikkhāra
+KEEP	devalokagāminī
+KEEP	dosamūlaka
+ROW	dovacassiya	1		难调教	难调教性(dovacassatā)定义中的同义词，受如法劝告时不受教。
+KEEP	hatthāvalekhana
+VAR	hatthāvalekhana	正文作 hatthāpalekhano，hatthāvalekhano 为异读 (syā. kaṃ.)
+KEEP	issāyitatta
+ROW	kakkhaḷiya	1		粗硬性	顽固(thambha)、不柔软定义中的同义词，指人心态刚硬。
+VAR	kakkhaḷiya	vibh 892 sāṭheyya 定义正文 kakkaratā kakkariyaṃ，kakkhaḷatā kakkhaḷiyaṃ 为异读 (syā.)
+KEEP	khandhadhātu
+KEEP	lābhamada
+KEEP	mānasaṅga
+KEEP	manodhātusamphassa
+KEEP	manoduccaritasamaṅgī
+KEEP	manosucaritasamaṅgī
+ROW	moghapucchaka	1		空问	《界论》中所问皆无可答的一类问法（第八法门）。
+ROW	omaññitatta	1		卑慢性	卑慢(omāna)定义中的同义词之一。
+ROW	parikkhatatā	3	论	狡诈	谄(sāṭheyya)、矫饰(siṅga)定义中的同义词，指刻意修饰的狡猾。
+ROW	parikkhatatā	3	非术语	造作性	复注中指所缘被造作、施设的状态。
+KEEP	parivāramada
+KEEP	pattasaññitā
+KEEP	piṇḍapātikamada
+KEEP	rattaññumada
+ROW	sampavaṅkatā	1		倾向	恶友性/善友性定义中的同义词，指心倾向、亲近某人；律注中亦指一再倾向于诽谤。
+KEEP	samunnahanā
+KEEP	sappaccayadhamma
+KEEP	sīlamada
+ROW	siṅgāratā	1		轻佻	矫饰(siṅga)定义中的同义词之一，指卖弄风姿。
+KEEP	sippamada
+KEEP	uṇṇatuṇṇa
+ROW	uṇṇatuṇṇata	1		从高至高者	四种人之一：今生高贵、未来亦高贵者（同 uṇṇatuṇṇa）。
+KEEP	viññāṇañcāyatanakusala
+KEEP	viriyārambha
+VAR	viriyārambha	正文作 vīriyārambha，viriyārambha 为异读 (sī. syā. kaṃ. pī.), vīriyārabbha (ka.)
+KEEP	kammāyūhana
+KEEP	upapīḷaka kamma
+KEEP	antimavatthuajjhāpannapubba
+KEEP	dakkhiṇeyyasaṅgha
+KEEP	dantakāsāva
+KEEP	daṇḍasatthaka
+KEEP	ikkāsa
+KEEP	kasāvodaka
+KEEP	kuṭikārāpatti
+KEEP	mahāseda
+KEEP	mukhacuṇṇa
+KEEP	onaddhamañca
+KEEP	parisāsampatti
+KEEP	pattamāḷaka
+KEEP	pattarajana
+KEEP	pattathavikā
+KEEP	paññattividhi
+KEEP	puppharajana
+KEEP	rajanakumbhī
+KEEP	sapadānacārikā
+KEEP	tacarajana
+KEEP	uddhalomī
+VAR	uddhalomī	uddalomī（义注主读）, undalomiṃ (ka.), uddalomiṃ (ka.)
+KEEP	vajjanīyapuggala
+KEEP	vinandhanarajju
+KEEP	āvesanavitthaka
+KEEP	āvāpaka
+KEEP	ākāsānañcāyatanakiriya
+VAR	ākāsānañcāyatanakiriya	paṭṭhāna 70-81 正文作 ākāsānañcāyatanaṃ，本形为异读 (syā.)
+KEEP	ākiñcaññāyatanakiriya
+KEEP	anidassanaappaṭighamūlaka
+KEEP	appaccayadhamma
+KEEP	ārohamada
+KEEP	āyūhanī
+VAR	āyūhanī	āyūhinī（dhs、mahāni 正文，āyūhanī 为异读 sī. syā.）, āyūhinī (ka.)
+KEEP	bhabbāgamana
+KEEP	bhavarāgasaññojana
+KEEP	dosasaṅga
+KEEP	garukāramada
+KEEP	iddhimada
+KEEP	iriyāpathamada
+KEEP	jhānamada
+KEEP	kāmadhātupaṭisaṃyutta
+KEEP	khandhanānatta
+KEEP	kusalādhipati
+KEEP	makkhāyitatta
+VAR	makkhāyitatta	makkhiyitattaṃ (sī. ka.), makkhīyitattaṃ (sī.)
+ROW	mānasaññojana	1		慢结	诸结之一，经、论皆列。
+KEEP	manodhātusamaṅgī
+KEEP	muggasūpatā
+VAR	muggasūpatā	muggasūpyatā（正文）, muggasuppatā (sī.), muggasūpatā (syā.)
+ROW	muṭṭhasati	1		失念者	念已忘失的人，与具念者相对。
+VAR	muṭṭhasati	正文作 muṭṭhassati，muṭṭhasati 为异读 (sī. syā. pī.)
+KEEP	nānākhaṇika
+VAR	nānākhaṇika	正文作 nānākkhaṇika，nānākhaṇikā 为异读 (syā. ka.)
+KEEP	napurejātamūlaka
+KEEP	obhāsakamma
+KEEP	paññakkhandha
+KEEP	purekkhāramada
+KEEP	sahajātattha
+KEEP	saññivāda
+ROW	snehagata	3	论	湿性	水界定义中的同义词，指黏合的湿润性。
+ROW	snehagata	3	非术语	水分	经中指池中被风日蒸干的湿气。
+VAR	snehagata	正文作 sinehagata，snehagataṃ 为异读 (syā.)
+KEEP	upekkhāyanā
+ROW	upekkhāyitatta	1		舍性	舍无量(upekkhā)定义中的同义词之一。
+ROW	usūyitatta	1		嫉妒性	嫉(issā)定义中的同义词之一。
+ROW	vijambhikā	1		欠伸	惛沉睡眠的食之一，指身体伸展、打呵欠的倦态。
+VAR	vijambhikā	正文作 vijambhitā，vijambhikā 为异读 (sī. syā. kaṃ. pī.)
+KEEP	viññāṇañcāyatanakiriya
+KEEP	adhiṭṭhānauposatha
+VINAYA	adhiṭṭhānauposatha	译名“伍波萨它”宜统一为“决意伍波萨他”。
+KEEP	aṭṭhapadaka
+VINAYA	aṭṭhapadaka	律中另有“aṅge vijjhitvā aṭṭhapadakaṃ veṭhetuṃ”（床架上八目式缠绳）一义，宜补一行。
+KEEP	cuṇṇacālinī
+KEEP	daṇḍakathālaka

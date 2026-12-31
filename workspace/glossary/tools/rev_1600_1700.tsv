@@ -1,0 +1,116 @@
+ROW	upādi	3	涅槃	余依	有余依/无余依涅槃语境，指业烦恼所取的残余五蕴（异熟蕴及业生色）
+ROW	upādi	3	非术语	执取	同形的 upādiyati 动词变位（upādiyanti 等），义为执取、紧抓，常见于取（upādāna）的词源解释
+VINAYA	sopāna	例句中只是楼梯、台阶的普通义（律中只有允许砖、石、木三种阶梯的规定），建议律藏表改标非术语
+KEEP	tiracchānavijjā
+VAR	tiracchānavijjā	tiracchānavijjaṃ (ka.)
+KEEP	titthiyapakkantaka
+ROW	hiriya	3		惭	hiri 的变格（hiriyā、hiriyaṃ），与 ottappa 并列，指因自重而羞于作恶的心所
+ROW	hiriya	3	非术语	羞惭	同形动词 hiriyati（hiriyanti 等），泛指感到羞耻、厌恶
+KEEP	manopadosa
+VINAYA	attādāna	例句（pāci. 398 及诸注）中 attādāna 指比库为净化教法而亲自提起、用来举罪他人的诤事，并不是诵巴帝摩卡前的自我坦白；建议改译名和释义（如「自取诤事/亲自举罪」）
+KEEP	bhikkhusammuti
+VINAYA	khoma	经、论里的 khome 多是 kho ime 的连声（tayo khome、cha khome），属于同形异词，律藏表建议注明，免得误标为「麻布」
+KEEP	ubhatobyañjanaka
+KEEP	abrahmacārī
+KEEP	mohakkhaya
+KEEP	phoṭṭhabbārammaṇa
+KEEP	dhammānupassanā
+KEEP	koseyya
+KEEP	sugatavidatthi
+ROW	ṭhānāraha	1		具备条件	释具足戒定义「ñatticatutthena kammena akuppena ṭhānārahena」，指甘马白与宣告无缺、次第不乱，合乎教法而能成立；论藏注释中也只用于这一义
+KEEP	diṭṭhigatavippayutta
+KEEP	kāmāvacaradeva
+KEEP	upahaccaparinibbāyī
+ROW	vibhūsanā	3	省思/戒条	庄严	饮食省思「na davāya na madāya na maṇḍanāya na vibhūsanāya」以及八戒、十戒的装饰支，指以香、涂料、肤色等美化身体，和 maṇḍana（装饰）并列
+ROW	vibhūsanā	3	非术语	装饰	一般的装饰、打扮
+KEEP	samānasaṃvāsa
+KEEP	akkhanti
+ROW	pavicaya	3		简择	慧的异名（paññā pajānanā vicayo pavicayo），也见于择法觉支，指对法的简择
+ROW	pavicaya	3	非术语	考察	一般的考察、详述，如 Sn「lakkhaṇānaṃ pavicayaṃ」（诸相的详情）
+KEEP	upapattideva
+KEEP	vibhavadiṭṭhi
+KEEP	vibhava diṭṭhi
+KEEP	hammiya
+VINAYA	kuṭhārī	例句多是普通的斧头（地狱刑具、恶语之喻等），律中只是列为重物，建议律藏表改标非术语
+VAR	kuṭhārī	kudhārīhi (sabbattha，见 kathāvatthu 引文)
+KEEP	saṅgharāji
+KEEP	suddhantaparivāsa
+KEEP	ubbāhika
+KEEP	arūparāga
+KEEP	cetosamatha
+KEEP	kāyasamphassa
+KEEP	naaññamaññapaccaya
+KEEP	ñatticatutthakamma
+KEEP	paridevanā
+KEEP	mahāpavāraṇā
+KEEP	guttadvāratā
+VINAYA	bhikkhunovādaka	译名「比库尼教诫者」不合译名风格，建议改为「比库尼教诫者」
+KEEP	āsandi
+KEEP	ejā
+KEEP	visuddhideva
+KEEP	cittakkhaṇa
+VINAYA	añjana	经注中另有装饰用眼影（alaṅkārañjana）和一般涂抹义（telañjana），建议律藏表在「眼药」之外加非术语行
+ROW	catusamuṭṭhāna	2	律	四重等起	律中指由身、身语、身心、语心四种等起途径而犯的罪（学处的等起分类）
+ROW	catusamuṭṭhāna	2	论	四等起	论与经注中指由业、心、时节、食四因生起的色法
+VINAYA	catusamuṭṭhāna	律藏表只有一行「四重等起（罪）」，但论、经注中常见「四等起色」（业、心、时节、食），建议加 tag 区分
+KEEP	okkhittacakkhu
+KEEP	ṭhānācāvana
+KEEP	abhijjhākāyagantha
+KEEP	āsavasamudaya
+ROW	avakkanti	2	入胎	入胎	「gabbhassa avakkanti」等，指识（结生）进入母胎
+ROW	avakkanti	2	趣入	趣入	「niyāmāvakkanti」「ariyadhammassa avakkanti」「nāmarūpassa avakkanti」，指趣入正性决定、圣法，或名色的降生出现
+KEEP	cetokhila
+ROW	ekāgārika	3		一家食者	头陀/苦行语境，指只在一家乞食，得到即回的人（与 ekālopika 等并列）
+ROW	ekāgārika	3	非术语	洗劫一家	盗贼语境「ekāgārikaṃ karoti」，指围住一户人家抢劫
+KEEP	maggasampayutta
+KEEP	mahicchatā
+KEEP	manosañcetanā
+ROW	pavattinī	3	律	亲教师尼	比库尼律中指为某比库尼授达上的女亲教师（upajjhāyā）
+ROW	pavattinī	3	非术语	流畅	一般义，指连续不断、通行无碍，如言谈、教法流畅不断
+KEEP	dhātukathā
+KEEP	ekavokārabhava
+KEEP	paññāsampadā
+KEEP	sikkhāsājīvasamāpanna
+KEEP	sambojjhaṅga
+VINAYA	badhira	经、论中多为普通义「聋者」（本生故事、根缺者等），律藏表建议加非术语行，律学行只用于不得出家、受达上的语境
+ROW	samādhikusala	1		定善巧	四种禅修者之分（SN 34 禅定相应），指善于辨别定本身（如各禅支）的人，与等至善巧、住立善巧等并列
+KEEP	samāpattikusala
+ROW	vossagga	4	舍遣	舍遣	Paṭis 和 Vbh-a 所说的舍遣舍（pariccāga-vossagga），以彼分、断等方式舍弃烦恼
+ROW	vossagga	4	趋入	趋入	趋入舍（pakkhandana-vossagga），指心趋入涅槃，常见于「vossaggapariṇāmi」
+ROW	vossagga	4	非术语	放任	「cittassa vossaggo」（放逸的定义），指心不受念约束而任其流荡
+KEEP	gharūpacāra
+VINAYA	iṇāyika	经注中多为普通义，而且常指债主（如「iṇāyikehi codiyamāno」），建议律藏表加非术语行；律学义只用于不得出家的负债者
+KEEP	pitughātaka
+KEEP	sāvajjānavajja
+KEEP	manodvārāvajjana
+VINAYA	aggisālā	经注中常指婆罗门、苦行者的事火堂（aggihuttasālā），和寺院火堂不同，建议律藏表加 tag 区分
+VINAYA	agyāgāra	例句（Mahāvagga 优楼频螺迦叶、Māgandiya 经）都指结发外道、婆罗门的事火堂（aggihomasālā），并不是寺院火堂，建议改译名为「事火堂」，不再「同 aggisālā」
+KEEP	passāvamagga
+KEEP	pāṭipadika
+VINAYA	sannidhikāraka	经中「sannidhikārakaṃ kāme paribhuñjituṃ」是贮藏受用欲乐的一般义，不限于食物，建议律藏表加非术语行；术语义「残宿食」只用于律中食物学处
+KEEP	aḍḍhayoga
+KEEP	icchāpakata
+KEEP	kuhanā
+KEEP	meda
+KEEP	uddhaccanīvaraṇa
+ROW	uṇṇati	3		高举	慢的同义词（māno maññanā … unnati unnāmo），指以自己为胜而心高举
+ROW	uṇṇati	3	非术语	高处	一般义，指隆起、高地（uṇṇata）；同形异词 uṇṇā（羊毛）、uṇṇata（额饰）也常见
+VAR	uṇṇati	unnati（主读）/ uṇṇati uṇṇāmo (syā. ka.)；Sn「uṇṇatī [unnatī (?)]」
+KEEP	anuvijjaka
+KEEP	bhattuddesaka
+KEEP	kappiyabhūmi
+VINAYA	kudāla	例句里只是普通的锄头（也作慧之喻），律中只是列为重物，建议律藏表改标非术语
+KEEP	pubbantāparanta
+KEEP	suvaca
+ROW	unnaḷa	1		骄傲	形容高举空慢的人（uggatanaḷa，像中空的芦苇翘起），常和 uddhata、capala 并列
+VINAYA	pātimokkhuddesaka	译名「诵巴蒂摩卡者」和译名风格「巴帝摩卡」不一致，建议改为「诵巴帝摩卡者」
+KEEP	ajjhupekkhanā
+KEEP	asampajañña
+KEEP	jivhāsamphassa
+KEEP	pāpicchā
+KEEP	samādhisampanna
+ROW	sukhasamphassa	3	论	乐触	论中指能引生乐受的可意触所缘（地、火、风三大）
+ROW	sukhasamphassa	3	非术语	触感舒适	形容衣物、卧具等摸起来柔软舒适
+KEEP	titthiyasāvaka
+KEEP	accekacīvara
+VINAYA	ghaṭika	例句中 ghaṭikā 多指以长棍击短棍的游戏（律中的污家游戏）或建筑上的横木/门闩，论中又指时间单位，看不到「小瓶」义，建议改译名并加 tag 区分

@@ -1,0 +1,128 @@
+ROW	dukkhanirodhagāminī	1		趣苦灭	四圣谛第四「趣苦灭之道」(dukkhanirodhagāminī paṭipadā) 的修饰语，即八支圣道。
+ROW	ogha	3	经论	暴流	经与论（如法集论 oghā 组）中指欲、有、见、无明四暴流。
+ROW	ogha	3	非术语	洪水	指河水、洪水（如律中洪水漫过结界）时不是术语。
+KEEP	kammavāca
+KEEP	uposathakamma
+VINAYA	uposathakamma	律藏表译名「伍波萨他业」与论藏表及译名风格不一致，建议统一为「伍波萨他甘马」。
+KEEP	chandarāga
+KEEP	sammappadhāna
+KEEP	adhigama
+ROW	vodāna	2	经论	净化	与 saṃkilesa（杂染）相对，指禅定等的胜进分、清净之法（经、导论、分别论）。
+ROW	vodāna	2	发趣	清净心	发趣论及其注中指第二、三、四道之前的种姓位心（相当于 gotrabhū）。
+KEEP	pacchājātapaccaya
+KEEP	appamāda
+ROW	paṭibala	3	律	有能	甘马宣告定型句「byattena bhikkhunā paṭibalena」（聪明有能的比库）中，指有能力主持甘马者。
+ROW	paṭibala	3	非术语	有能力的	泛指有能力、能胜任（如 paṭibalā atthamaññātuṃ）时不是术语。
+VINAYA	paṭibala	律藏表只一行无 tag，但律注中也大量用作普通形容词「能胜任的」，建议注明仅限甘马定型句为术语。
+KEEP	āsavavippayutta
+KEEP	upādārūpa
+KEEP	āpa
+KEEP	akusala mūla
+KEEP	akusalamūla
+KEEP	vinipāta
+KEEP	saṅghāṭi
+KEEP	pavārita
+VINAYA	pavārita	律中还有「受请（已被施主邀请可索取）」义，如 ñātakānaṃ pavāritānaṃ、appavārita，建议律藏表加此一行。
+ROW	puma	4	语法	阳性	语法、词汇书中（如 pume ācariyādimhi）指阳性词。
+ROW	puma	4	论	男性	论书色法列举中与 itthī 并列，指男性（男根/男性状态）。
+ROW	puma	4	非术语	男人	泛指男人、男子（如 na pumā na itthī）时不是术语。
+VAR	puma	pumā (sī. syā.)，对 pumo
+ROW	aruṇa	3	律	明相	律中天亮前东方的曙光，作为计算日数、夜数（覆藏、别住、离衣宿等）的界限。
+ROW	aruṇa	3	非术语	黎明、曙光	经中叙事泛指天亮（uddhaste aruṇe）或作人名时不是术语。
+ROW	ādikammika	2	律	始作者	律中最初违犯而导致制戒的人（如须提那），不犯。
+ROW	ādikammika	2	禅修	初学者	禅修语境中指初修业处、初修神通的行者。
+VINAYA	ādikammika	律藏表译名「始作俑者」带贬义成语色彩，建议改为「始作者」，与其解释一致。
+KEEP	viññatti
+KEEP	dukkhasamudaya
+VAR	dukkhasamudaya	dukkhasamudayo (syā.)
+KEEP	asubha
+KEEP	pāna
+KEEP	yogāvacara
+ROW	bhaṅga	4	论	坏灭	论与观智语境指法的坏灭、灭刹那（uppāda-ṭhiti-bhaṅga，bhaṅgānupassanā）。
+ROW	bhaṅga	4	律	麻布	律中六种衣料之一（khoma…sāṇa bhaṅga），以诸种纤维混织的布。
+ROW	bhaṅga	4	非术语	破坏	泛指破裂、毁坏时不是术语。
+VINAYA	bhaṅga	律藏表只有「麻布」一行，但律注中也常见坏灭义（如 āsavānaṃ khaṇanirodha），建议加坏灭义一行。
+KEEP	aññamaññapaccaya
+ROW	kuṭī	3	律	小屋	律中比库自建住处（kuṭikāra 学处），须经僧团指定地点、限尺寸。
+ROW	kuṭī	3	非术语	茅屋	经中泛指茅屋、住处，或喻身体（kuṭī ti attabhāvo）时不是术语。
+ROW	paññavā	0	非术语	有慧者	形容词「具慧的」，随语境指观慧、业自性慧等，不是术语。
+KEEP	vipākadhammadhamma
+ROW	piyarūpa	3	经论	可爱的	定型句「loke piyarūpaṃ sātarūpaṃ」中，指世间可爱可意之法（rūpa 义为性质，非色法）。
+ROW	piyarūpa	3	非术语	可爱的事物	泛指可爱的事物时不是术语。
+KEEP	anidassana
+KEEP	caṅkama
+ROW	pañcindriya	2	修行	五根	三十七菩提分中信、精进、念、定、慧五根。
+ROW	pañcindriya	2	论	五种根	论中数目用法，指某处所现起的五个根（如眼等五根、投生刹那的五根）。
+KEEP	paṭisevati
+KEEP	hiri
+KEEP	pāṭihāriya
+KEEP	cetopariyañāṇa
+KEEP	paṭiccasamuppāda
+KEEP	samādhindriya
+KEEP	ākiñcaññāyatana
+ROW	kalaha	3	律	斗诤	bhaṇḍana–kalaha–viggaha–vivāda 序列中，指动手动口的争斗（律注：hatthaparāmāsādi）。
+ROW	kalaha	3	非术语	争吵	泛指争吵、吵架时不是术语。
+KEEP	maggādhipati
+VAR	maggādhipati	maggādhipatyadesayi (sī.)，对 maggādhipatī adesayi
+KEEP	vipallāsa
+KEEP	dukkhanirodha
+VAR	dukkhanirodha	dukkhanirodho (syā.)
+KEEP	pubbenivāsa
+KEEP	sammukhāvinaya
+KEEP	āsevanapaccaya
+KEEP	vikāla
+KEEP	parāmāsa
+KEEP	utu
+KEEP	pattakalla
+KEEP	sammāsaṅkappa
+KEEP	cāga
+KEEP	indriyapaccaya
+KEEP	pasaṃsā
+KEEP	abhijjhā
+KEEP	yāma
+KEEP	kāyāyatana
+KEEP	sārammaṇa
+KEEP	phoṭṭhabbāyatana
+ROW	surā	3	戒学	谷酒	五戒、律学处 surāmeraya 中，指米粉、饼、饭等酿成的酒，与 meraya（花果酒）相对。
+ROW	surā	3	非术语	酒	泛指酒时不是术语；另有同形 surā（天神，sura 复数）。
+KEEP	āsavasampayutta
+KEEP	amoha
+KEEP	sotāyatana
+KEEP	avijjāpaccaya
+KEEP	ussāha
+KEEP	sotāpattimagga
+KEEP	gahaṭṭha
+KEEP	sīhanāda
+KEEP	punabbhava
+ROW	vāya	3	论	风	vāyo 指风界（四界之一）。
+ROW	vāya	3	非术语	风	泛指风、吹时不是术语；词形常混入同形异词 vāyasa（乌鸦）、vāyaṃ（=vā ayaṃ）。
+KEEP	anārammaṇa
+KEEP	abhinivesa
+KEEP	sekha
+KEEP	upādinna
+VAR	upādinna	ākāsagataṃ upādinnaṃ (sī. pī.)
+KEEP	gotrabhū
+KEEP	aniṭṭha
+KEEP	manokamma
+KEEP	thambha
+ROW	apacayagāmī	1		趣灭散	与 ācayagāmī 相对，指趣向灭散（涅槃）的法，即四出世间道。
+KEEP	parittārammaṇa
+KEEP	ummattaka
+KEEP	maccu
+KEEP	opapātika
+KEEP	sappāya
+KEEP	kāmabhava
+KEEP	pītisukha
+KEEP	sammāvāyāma
+ROW	kopa	3	论	怒	瞋的异名，较弱的瞋（dubbalakodha）。
+ROW	kopa	3	非术语	生气	泛指生气时不是术语；动词 kopeti（如律中 kammaṃ kopeti 使甘马无效）另为别义。
+KEEP	sammāsati
+ROW	sabhāga	4	律	同分	律中 sabhāgāpatti 等，指同类（同事由）的罪。
+ROW	sabhāga	4	论	同类	界论等以 sabhāga/visabhāga 论摄与不摄，指特相相同。
+ROW	sabhāga	4	非术语	相投的、适宜的	泛指志同道合、亲近或适宜时不是术语。
+KEEP	sappaṭigha
+KEEP	manoviññāṇadhātu
+KEEP	ākāsānañcāyatana
+KEEP	kammavipāka
+KEEP	naadhipatipaccaya
+KEEP	alobha

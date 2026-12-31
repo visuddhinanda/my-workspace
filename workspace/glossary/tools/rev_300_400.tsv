@@ -1,0 +1,125 @@
+KEEP	adhipati
+KEEP	agāra
+KEEP	anuppanna
+KEEP	lokiya
+ROW	majjhima	4	律学	中座	受达上满五年未满十年的比库（therā/majjhimā/navā 中的“中”）。
+ROW	majjhima	4	论	中	《法集论》下·中·胜三法中的中法，及业、心、欲等的下中胜分别。
+ROW	majjhima	4	非术语	中间/中等	泛指中间、中等时不是术语；majjhimā paṭipadā（中道）、majjhimadesa（中国）、经名《中部》另见复合词。
+VINAYA	majjhima	律藏表只一行「中座比库」，但律及律注中多作“中国（majjhime janapade）”“中道”“中等”等普通义，建议加非术语行。
+KEEP	thullaccaya
+KEEP	anāsava
+ROW	mātu gāma	3	律	女人	律中学处所指的人女（触女、粗恶语、同宿等学处的对象）。
+ROW	mātu gāma	3	非术语	妇女	泛指妇女、女众时不是术语。
+KEEP	avitakkavicāramatta
+KEEP	pāsāda
+KEEP	sahajātapaccaya
+KEEP	jarāmaraṇa
+KEEP	piṇḍapāta
+KEEP	āpanna
+KEEP	vimokkha
+ROW	byañjana	3	教法	文句	与义（attha）相对的文字、语句，见于经律注释（padabyañjana、byañjanaṃ sameti）及论中名称同义词。
+ROW	byañjana	3	非术语	菜肴/特征	指配饭的菜肴（sūpabyañjana）、身相特征时不是术语。
+ROW	mutta	3	禅修	尿	三十二身分之一，身至念与界作意中。
+ROW	mutta	3	非术语	已解脱/珍珠	作过去分词“已解脱、已放开”，或指珍珠（muttā，十宝之一）、人名时不是术语。
+ROW	anuloma	4	心路	随顺	观智后、种姓前的随顺心、随顺智。
+ROW	anuloma	4	发趣	顺	《发趣论》及缘起的顺（anuloma）、逆（paccanīya/paṭiloma）次第。
+ROW	anuloma	4	非术语	顺向	泛指顺着、随顺、合宜时不是术语；律注中 anulomo 指《附随》亦属书名用法。
+ROW	cetasika	3	论	心所	与心相应、依心而生的法（受、想、行蕴）。
+ROW	cetasika	3	非术语	心的	作形容词“心上的”，与 kāyika（身的）相对，如 cetasikaṃ sukhaṃ 时不是术语。
+KEEP	ariyamagga
+KEEP	cakkavatti
+VAR	cakkavatti	cakkavatti (sī. syā.)，底本 cakkavattī
+KEEP	vippayutta
+ROW	pāṇa	3	戒	有情	杀生、不杀生学处所说的生命体，世俗为有情、胜义为命根。
+ROW	pāṇa	3	非术语	生命/呼吸	泛指生命、气息（如 pāṇehi upetaṃ 尽形寿）时不是术语。
+KEEP	pāṇātipāta
+KEEP	gantha
+KEEP	anuññāta
+KEEP	appamāṇa
+KEEP	vāta
+ROW	kammapaccaya	3	论	业缘	二十四缘之一，《发趣论》及其注释中。
+ROW	kammapaccaya	3	非术语	由业之故	经注中作 kammapaccayā“因业的缘故”时不是术语。
+KEEP	paribbājaka
+ROW	saṅkhā	3	论	名称	《法集论》施设二法中名称的同义词（saṅkhā samaññā paññatti）。
+ROW	saṅkhā	3	非术语	计数/部分	泛指计数、部分、称为（saṅkhaṃ gacchati）时不是术语；词形混入 saṅkha（海螺）、saṅkhata（有为）、saṅkhāya（省察后）。
+KEEP	dhammāyatana
+KEEP	nāmarūpa
+KEEP	jarā
+KEEP	pātimokkha
+KEEP	devī
+KEEP	abhiññeyya
+KEEP	anusaya
+KEEP	vicikicchā
+KEEP	sotāpanna
+KEEP	icchā
+KEEP	dukkhasacca
+KEEP	sampajāna
+KEEP	saddhindriya
+KEEP	bahussuta
+ASK	bhavissanti	本词主要是动词“将会有”（普通词）；论义“我将有”出自《分别论》爱行 itthaṃ bhavissanti，实为 bhavissaṃ+iti 连声，是否改类0或改词头为 bhavissaṃ，请定。
+KEEP	vippayuttapaccaya
+KEEP	saṃvara
+KEEP	paññindriya
+ROW	kāmadhātu	2	三界	欲界	欲、色、无色三界中的欲界（从无间地狱至他化自在天）。
+ROW	kāmadhātu	2	六界	欲界（欲寻）	《分别论》欲界·恚界·害界与出离界等六界中，指与欲相应的寻（kāmavitakko kāmadhātu）。
+KEEP	ovāda
+ROW	sekkha	1		有学	四道及前三果的圣者及其法，尚须修学者，与无学（asekkha）相对。
+KEEP	paṭijānāti
+KEEP	virāga
+KEEP	purisindriya
+KEEP	bandhana
+ROW	saṃsaṭṭha	4	论	相杂	心与心所如乳水相杂；《发趣论》相杂分（saṃsaṭṭhavāra）。
+ROW	saṃsaṭṭha	4	律	亲近交往	比库尼学处中与在家人或比库以不随顺的身语行为亲近交往（saṃsaṭṭhā viharati）。
+ROW	saṃsaṭṭha	4	非术语	混合	泛指混合、掺杂（如药与油相混）时不是术语。
+KEEP	maṃsa
+ROW	kāyasaṅkhāra	2	经	身行（入出息）	经中三行及安般念“令身行平息”所说的入出息。
+ROW	kāyasaṅkhāra	2	论	身行（身思）	《分别论》缘起中“无明缘行”的身行，即身思（kāyasañcetanā）。
+ROW	rūpadhātu	2	三界	色界	欲、色、无色三界中的色界（梵众天至色究竟天）。
+ROW	rūpadhātu	2	十八界	色界（所见色）	十八界中与眼界、眼识界相对的色所缘。
+ROW	uttara	3	论	上	有上（sauttara）、无上（anuttara）法中的“上”，指更胜者。
+ROW	uttara	3	非术语	上/北方/后	泛指上方、北方、后文、更胜时不是术语；亦多作人名（郁多罗、郁多罗近事女）及书名《上抉择》。
+KEEP	somanassa
+KEEP	kodha
+KEEP	pacchājāta
+KEEP	yoga
+KEEP	ukkhipati
+KEEP	somanassindriya
+KEEP	upasampanna
+KEEP	pavāraṇā
+VINAYA	pavāraṇā	律中 pavāraṇā 除安居后的自恣外，另有“邀请（catumāsapaccayapavāraṇā 四月资具邀请）”与“满足、拒食（pavārita）”义，建议分行；tag「自恣邀请」不能区分语境。
+KEEP	jivhā
+KEEP	samagga
+KEEP	upekkhindriya
+KEEP	asaṅgahita
+KEEP	manāyatana
+KEEP	amata
+KEEP	pavāraṇa
+KEEP	bhavarāgānusaya
+KEEP	jīva
+ROW	avitakkaavicāra	1		无寻无伺	四禅法第二禅以上（五禅法第三禅以上）、无色定及双五识等无寻无伺的法。
+KEEP	paramattha
+KEEP	ajjhattika
+KEEP	hadaya
+ROW	uddesa	4	律	诵	诵巴帝摩卡（五种诵）、诵习经文，及破僧五事中的“诵”。
+ROW	uddesa	4	经论	总说	与详说（niddesa）、分别（vibhaṅga）相对的纲要、略说，如论母（mātikā）。
+ROW	uddesa	4	非术语	指示/指定	泛指指示、指定（如 uddesabhatta 指定食）时不是术语。
+VINAYA	uddesa	律藏表只一行「总说」，但律中 uddesa 主要指诵巴帝摩卡与诵习，建议分「诵」「总说」两行。
+ROW	samuṭṭhāna	4	论	等起	色的四种生因：业、心、时节、食。
+ROW	samuṭṭhāna	4	律	等起	罪由身、语、心三门生起的条件（六等起、十三等起），及诤事、止诤的等起。
+ROW	samuṭṭhāna	4	非术语	生起/缘起	泛指生起、说法缘由（desanāsamuṭṭhāna）时不是术语。
+KEEP	kaṅkhā
+ROW	upekkhāsahagata	1		舍俱	与舍俱行：论中指与舍受相应的心；经中“以舍俱心遍满一方”指舍无量。
+KEEP	kesa
+KEEP	upasampadā
+KEEP	upasampada
+KEEP	itthindriya
+KEEP	padhāna
+KEEP	kāyakamma
+KEEP	saṃsāra
+KEEP	patthanā
+KEEP	samudayasacca
+KEEP	āyu
+KEEP	micchādiṭṭhi
+KEEP	apāya
+KEEP	bhesajja
+KEEP	daṇḍa

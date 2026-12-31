@@ -22,7 +22,7 @@ saññojanavippayutta 由 saññojana（结，又作 saṃyojana）与 vippayutt
 
 在[[dhammasaṅgaṇīpāḷi]]的结组中，“与结不相应”还与其他二法组合。论母列出：“*saṃyojanavippayuttā dhammā*”（与结不相应的法）{{para|id=73-124|title=dhammasaṅgaṇīpāḷi 124|style=reference}}，以及“*saṃyojanavippayuttā kho pana dhammā saṃyojaniyāpi*”（而与结不相应的法，〔有的〕也是结所缘的）。{{para|id=73-129|title=dhammasaṅgaṇīpāḷi 129|style=reference}}[[anuṭīkā]]解释结组中各组二法的推导方式。{{para|id=175-164|title=anuṭīkā 164|style=reference}}
 
-**与结不相应而为结所缘。** “*Katame dhammā saṃyojanavippayuttā saṃyojaniyā ? Tehi dhammehi ye dhammā vippayuttā sāsavā kusalākusalābyākatā dhammā kāmāvacarā , rūpāvacarā , arūpāvacarā*”（什么是与结不相应而为[[saññojaniya]]的法？与那些法不相应的、有漏的善、不善、无记法，欲界、色界、无色界的……）{{para|id=73-1918|title=dhammasaṅgaṇīpāḷi 1918|style=reference}}；《义注品》作：“*Uddhaccasahagato moho , tīsu bhūmīsu kusalaṃ , tīsu bhūmīsu vipāko , tīsu bhūmīsu kiriyābyākataṃ , sabbañca rūpaṃ*”（与掉举俱的痴，三地的善，三地的果报，三地的唯作无记，一切色）。{{para|id=73-2296|title=dhammasaṅgaṇīpāḷi 2296|style=reference}}
+**与结不相应而为结所缘。** “*Katame dhammā saṃyojanavippayuttā saṃyojaniyā ? Tehi dhammehi ye dhammā vippayuttā sāsavā kusalākusalābyākatā dhammā kāmāvacarā , rūpāvacarā , arūpāvacarā*”（什么是与结不相应而为[[saṃyojaniya]]的法？与那些法不相应的、有漏的善、不善、无记法，欲界、色界、无色界的……）{{para|id=73-1918|title=dhammasaṅgaṇīpāḷi 1918|style=reference}}；《义注品》作：“*Uddhaccasahagato moho , tīsu bhūmīsu kusalaṃ , tīsu bhūmīsu vipāko , tīsu bhūmīsu kiriyābyākataṃ , sabbañca rūpaṃ*”（与掉举俱的痴，三地的善，三地的果报，三地的唯作无记，一切色）。{{para|id=73-2296|title=dhammasaṅgaṇīpāḷi 2296|style=reference}}
 
 **与结不相应而非结所缘。** “*Katame dhammā saṃyojanavippayuttā asaṃyojaniyā ? Apariyāpannā maggā ca , maggaphalāni ca , asaṅkhatā ca dhātu*”（什么是与结不相应而非结所缘的法？不系属〔三界〕的诸道、道果与无为界）{{para|id=73-1919|title=dhammasaṅgaṇīpāḷi 1919|style=reference}}；《义注品》作：“*Cattāro maggā apariyāpannā , cattāri ca sāmaññaphalāni , nibbānañca*”（四种不系属的道、四沙门果与涅槃）。{{para|id=73-2297|title=dhammasaṅgaṇīpāḷi 2297|style=reference}}
 
@@ -56,7 +56,7 @@ saññojanavippayutta 由 saññojana（结，又作 saṃyojana）与 vippayutt
 
 - [[saṃyojana]]
 - [[saññojanasampayutta]]
-- [[saññojaniya]]
+- [[saṃyojaniya]]
 - [[uddhaccasahagata]]
 - [[vippayutta]]
 

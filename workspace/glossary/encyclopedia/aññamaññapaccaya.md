@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 《发趣论》的《缘分别》列出三类：“*Aññamaññapaccayoti – cattāro khandhā arūpino aññamaññapaccayena paccayo. Cattāro mahābhūtā aññamaññapaccayena paccayo. Okkantikkhaṇe nāmarūpaṃ aññamaññapaccayena paccayo*”（相互缘：四无色蕴以相互缘为缘；四大种以相互缘为缘；入胎刹那的名色以相互缘为缘）。{{para|id=81-34|title=paṭṭhānapāḷi 34|style=reference}}《发趣论义注》据此说：“*So arūpakkhandhādivasena tividho hoti*”（它按无色蕴等分为三种）。{{para|id=98-1925|title=paṭṭhānappakaraṇa-aṭṭhakathā 1925|style=reference}}
 
-《入阿毗达摩论》列举能作相互缘的法与俱生缘相同：“*Sahajātapaccayoti cittacetasikā, mahābhūtā ceva hadayavatthu ca. Tathā aññamaññapaccayopi*”（俱生缘是心与心所、大种以及心所依处；相互缘也是这样）。{{para|id=177-4711|title=abhidhammāvatāro 4711|style=reference}}
+《阿毗达摩入门》列举能作相互缘的法与俱生缘相同：“*Sahajātapaccayoti cittacetasikā, mahābhūtā ceva hadayavatthu ca. Tathā aññamaññapaccayopi*”（俱生缘是心与心所、大种以及心所依处；相互缘也是这样）。{{para|id=177-4711|title=abhidhammāvatāro 4711|style=reference}}
 
 ## 与俱生缘的分别
 

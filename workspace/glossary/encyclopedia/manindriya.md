@@ -28,7 +28,7 @@ manindriya 由 mano（意）与 indriya（根）组成，是持业释复合词�
 
 ## 经中的六根
 
-[[saṃyuttanikāyapāḷi]]《根相应》的《清净经》列出六根：“*Chayimāni, bhikkhave, indriyāni. Katamāni cha? Cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ, manindriyaṃ*”（诸比库，有这六根。哪六种？眼根、耳根、鼻根、舌根、身根、意根）。{{para|id=171-1227|title=saṃyuttanikāyapāḷi 1227|style=reference}}
+[[saṃyuttanikāyapāḷi]]《根相应》的《纯经（Suddhakasuttaṃ）》列出六根：“*Chayimāni, bhikkhave, indriyāni. Katamāni cha? Cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ, manindriyaṃ*”（诸比库，有这六根。哪六种？眼根、耳根、鼻根、舌根、身根、意根）。{{para|id=171-1227|title=saṃyuttanikāyapāḷi 1227|style=reference}}
 
 如实了知六根，是证果的条件。《预流者经》说：“*Yato kho, bhikkhave, ariyasāvako imesaṃ channaṃ indriyānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṃ pajānāti – ayaṃ vuccati, bhikkhave, ariyasāvako sotāpanno*”（诸比库，当圣弟子如实了知这六根的集起、灭没、味、患与出离，这称为预流的圣弟子）。{{para|id=171-1229|title=saṃyuttanikāyapāḷi 1229|style=reference}}《阿拉汉经》则说如实知后“*anupādāvimutto hoti*”（无取著而解脱），名为阿拉汉。{{para|id=171-1231|title=saṃyuttanikāyapāḷi 1231|style=reference}}《有学经》说无学比库了知六根将完全灭尽：“*imāni kho cha indriyāni sabbena sabbaṃ sabbathā sabbaṃ aparisesaṃ nirujjhissanti, aññāni ca cha indriyāni na kuhiñci kismiñci uppajjissantī*”（这六根将全部、一切方式、无余地灭去，其他的六根也不会在任何地方生起）。{{para|id=171-1368|title=saṃyuttanikāyapāḷi 1368|style=reference}}
 

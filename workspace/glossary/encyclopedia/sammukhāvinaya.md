@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sammukhāvinaya 由 sammukhā（当面、现前）与 vinaya（调伏、平息）组成。[[kaṅkhāvitaraṇī]]解释：“*Adhikaraṇassa sammukhā vinayanato sammukhāvinayo*”（因为在现前平息诤事，所以名现前毗尼）。{{para|id=212-2044|title=kaṅkhāvitaraṇī 2044|style=reference}}[[līnatthappakāsanā]]所说全同，并说：“*Ayan ti ayaṃ yathāvuttā catubbidhā sammukhatā sammukhāvinayo nāma*”（“这”：即上述四种现前，名为现前毗尼）。{{para|id=187-964|title=līnatthappakāsanā 964|style=reference}}[[pācityādiyojanā]]则从“应给予”的角度解释：“*Saṅghadhammavinayapuggalasammukhānaṃ dātabbo vinayo sammukhāvinayo*”（在僧、法、律、人现前时所应给予的调伏，是现前毗尼）。{{para|id=202-1990|title=pācityādiyojanā 1990|style=reference}}
+sammukhāvinaya 由 sammukhā（当面、现前）与 vinaya（调伏、平息）组成。[[kaṅkhāvitaraṇī-abhinavaṭīkā]]解释：“*Adhikaraṇassa sammukhā vinayanato sammukhāvinayo*”（因为在现前平息诤事，所以名现前毗尼）。{{para|id=212-2044|title=kaṅkhāvitaraṇī 2044|style=reference}}[[līnatthappakāsanā]]所说全同，并说：“*Ayan ti ayaṃ yathāvuttā catubbidhā sammukhatā sammukhāvinayo nāma*”（“这”：即上述四种现前，名为现前毗尼）。{{para|id=187-964|title=līnatthappakāsanā 964|style=reference}}[[pācityādiyojanā]]则从“应给予”的角度解释：“*Saṅghadhammavinayapuggalasammukhānaṃ dātabbo vinayo sammukhāvinayo*”（在僧、法、律、人现前时所应给予的调伏，是现前毗尼）。{{para|id=202-1990|title=pācityādiyojanā 1990|style=reference}}
 
 ## 四种现前
 
@@ -28,7 +28,7 @@ sammukhāvinaya 由 sammukhā（当面、现前）与 vinaya（调伏、平息�
 
 **教诫诤事。** “*Anuvādādhikaraṇaṃ catūhi samathehi sammati – sammukhāvinayena ca, sativinayena ca, amūḷhavinayena ca, tassapāpiyasikāya ca*”（教诫诤事以四种灭诤平息：现前毗尼、忆念毗尼、不痴维那亚、觅罪相）。{{para|id=216-1151|title=vinayapitaka 1151|style=reference}}
 
-**罪诤。** “*Āpattādhikaraṇaṃ tīhi samathehi sammati – sammukhāvinayena ca, paṭiññātakaraṇena ca, tiṇavatthārakena ca*”（罪诤以三种灭诤平息：现前毗尼、自言治、如草覆地）。{{para|id=216-1174|title=vinayapitaka 1174|style=reference}}[[kaṅkhāvitaraṇī]]说，罪诤不能只靠现前毗尼平息：“*Sammukhāvinayeneva vūpasamo natthi paṭiññāya, tathārūpāya khantiyā vā vinā avūpasamanato*”（只以现前毗尼没有平息，因为没有自认，或没有那样的容忍，就不能平息）。{{para|id=212-2058|title=kaṅkhāvitaraṇī 2058|style=reference}}
+**罪诤。** “*Āpattādhikaraṇaṃ tīhi samathehi sammati – sammukhāvinayena ca, paṭiññātakaraṇena ca, tiṇavatthārakena ca*”（罪诤以三种灭诤平息：现前毗尼、自言治、如草覆地）。{{para|id=216-1174|title=vinayapitaka 1174|style=reference}}[[kaṅkhāvitaraṇī-abhinavaṭīkā]]说，罪诤不能只靠现前毗尼平息：“*Sammukhāvinayeneva vūpasamo natthi paṭiññāya, tathārūpāya khantiyā vā vinā avūpasamanato*”（只以现前毗尼没有平息，因为没有自认，或没有那样的容忍，就不能平息）。{{para|id=212-2058|title=kaṅkhāvitaraṇī 2058|style=reference}}
 
 **事诤。** “*Kiccādhikaraṇaṃ ekena samathena sammati – sammukhāvinayenā*”（事诤以一种灭诤平息：现前毗尼）。{{para|id=216-1196|title=vinayapitaka 1196|style=reference}}
 

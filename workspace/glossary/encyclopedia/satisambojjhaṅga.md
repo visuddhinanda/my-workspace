@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[vibhaṅga-aṭṭhakathā]]解释这一复合词：“*pasattho sundaro ca bojjhaṅgo sambojjhaṅgo, satiyeva sambojjhaṅgo satisambojjhaṅgo*”（受称赞的、美好的觉支，是“等觉支”；念本身就是等觉支，所以是“念觉支”）。{{para|id=97-1450|title=vibhaṅga-aṭṭhakathā 1450|style=reference}}[[sāratthappakāsinī]]所说全同{{para|id=137-130|title=sāratthappakāsinī 130|style=reference}}，[[sumaṅgalavilāsinī]]亦作“*satiyeva sambojjhaṅgo satisambojjhaṅgoti*”（念本身就是等觉支，所以是念觉支）。{{para|id=104-469|title=sumaṅgalavilāsinī 469|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]另给一解：“*Satiyeva sundaro bojjhaṅgo, sundarassa vā bodhissa, sundarāya vā bodhiyā aṅgoti satisambojjhaṅgo*”（念本身就是美好的觉支，或者是美好的觉者、美好的觉悟的支分，所以是念觉支）。{{para|id=178-1609|title=abhidhammatthavibhāvinīṭīkā 1609|style=reference}}
 
-[[papañcasūdanī]]先释“念”：“*Tattha satisambojjhaṅge tāva saraṇaṭṭhena sati. Sā panesā upaṭṭhānalakkhaṇā, apilāpanalakkhaṇā vā*”（其中，在念觉支中，先说以忆念之义为念；它以现起为相，或以不漂浮为相），并引《弥兰王问》以库吏清点王库为喻；又说它“*Apilāpanarasā*”（以不漂浮为作用）、“*Asammosarasā vā*”（或以不忘失为作用）、“*Gocarābhimukhabhāvapaccupaṭṭhānā*”（以面向境界为现状）。{{para|id=130-474|title=papañcasūdanī 474|style=reference}}
+[[papañcasūdanī]]先释“念”：“*Tattha satisambojjhaṅge tāva saraṇaṭṭhena sati. Sā panesā upaṭṭhānalakkhaṇā, apilāpanalakkhaṇā vā*”（其中，在念觉支中，先说以忆念之义为念；它以现起为相，或以不漂浮为相），并引《弥兰陀问经》以库吏清点王库为喻；又说它“*Apilāpanarasā*”（以不漂浮为作用）、“*Asammosarasā vā*”（或以不忘失为作用）、“*Gocarābhimukhabhāvapaccupaṭṭhānā*”（以面向境界为现状）。{{para|id=130-474|title=papañcasūdanī 474|style=reference}}
 
 ## 七觉支中居首
 

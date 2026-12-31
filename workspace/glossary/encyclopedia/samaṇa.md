@@ -1,12 +1,12 @@
 ---
 word: samaṇa
 meaning: 沙门
-summary: 沙门（samaṇa）指出家修行者，在古印度泛指婆罗门以外的出家游方者，佛陀本人也被外人称为“沙门乔达摩”。佛典以“止息恶法”解释此名：剃发并不成为沙门，止息大小一切恶法才称为沙门。经中又说，只有在具八圣道的法律中才有第一至第四沙门，即入流、一来、不还、阿拉汉四种圣者。律中，比库犯[[pārājika]]就“不是沙门、不是释子”。
+summary: 沙门（samaṇa）是对修行者的称呼，经中列为对断尽烦恼的比库的称号之一，佛陀本人也被外人称为“沙门乔达摩”。佛典以“止息恶法”解释此名：剃发并不成为沙门，止息大小一切恶法才称为沙门。经中又说，只有在具八圣道的法律中才有第一至第四沙门，即入流、一来、不还、阿拉汉四种圣者。律中，比库犯[[pārājika]]就“不是沙门、不是释子”。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-沙门（samaṇa）指出家修行者。古印度宗教中，“沙门”与“婆罗门”（brāhmaṇa）常常并称（samaṇabrāhmaṇa），沙门指离家游方、修习苦行或禅定的出家人，佛陀及其弟子也属其中。佛典以“止息恶法”（samita-pāpa）为此名的真义，并以四果圣者为真正的沙门。
+沙门（samaṇa）是对修行者的称呼。[[majjhimanikāyapāḷi]]把它列为对断尽烦恼的比库的称号之一：“*Kathañca, bhikkhave, bhikkhu samaṇo hoti?*”（诸比库，比库怎样是沙门？）{{para|id=164-1400|title=majjhimanikāyapāḷi 1400|style=reference}}外人也以此称呼佛陀，如韦兰迦婆罗门所闻的“*samaṇo khalu bho gotamo*”（尊者，沙门乔达摩……）。{{para|id=138-512|title=samantapāsādikā 512|style=reference}}佛典以“止息恶法”（samitapāpa）为此名的真义：“*Samitattā hi pāpānaṃ, “samaṇo” ti pavuccati*”（因为止息了诸恶，所以称为“沙门”）{{para|id=156-862|title=dhammapadapāḷi 862|style=reference}}，并以四果圣者为真正的沙门：“*Idheva, bhikkhave, samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo*”（诸比库，唯此处有〔第一〕沙门，此处有第二、第三、第四沙门）。{{para|id=87-1801|title=catukkanipātapāḷi 1801|style=reference}}
 
 {{toc}}
 

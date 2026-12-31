@@ -1,59 +1,89 @@
 ---
 word: saṅghādisesa
 meaning: 桑咖地谢沙
-summary: 桑咖地谢沙（saṅghādisesa）是七罪聚的第二聚，[[garukāpatti]]中仅次于[[pārājika]]的一类。犯者可以出罪，但从[[parivāsa]]、[[mānatta]]到出罪的每一步都必须由[[saṅgha]]来作，所以叫“桑咖地谢沙”。[[bhikkhu]]有十三条，[[bhikkhunī]]有十七条。
+summary: 桑咖地谢沙（saṅghādisesa）是比库、比库尼的一类罪，也是巴帝摩卡中这一类学处的名称：比库十三条，比库尼十七条。律藏说，之所以称为桑咖地谢沙，是因为只有僧团才能为犯者作别住、退回本日、马那达与出罪，众人或一人都不能作；义注据此把名称解释为“出罪的开头与其余都需要僧团”。比库尼的桑咖地谢沙不行别住，只行马那达。这类学处分为“初犯即成”与“三谏乃成”两种；律藏所说的“粗罪”（duṭṭhulla）在若干学处中专指桑咖地谢沙。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+桑咖地谢沙（saṅghādisesa）是比库、比库尼的一类罪，也是巴帝摩卡中这一类学处的名称。律藏在第一条桑咖地谢沙学处中说：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo. Tena vuccati – ‘saṅghādiseso’ti. Tasseva āpattinikāyassa nāmakammaṃ adhivacanaṃ. Tenapi vuccati – ‘saṅghādiseso’ti*”（“桑咖地谢沙”：只有僧团为此罪给予[[parivāsa]]（别住）、退回本日、给予[[mānatta]]（马那达）、令其[[abbhāna]]（出罪），不是众人，也不是一人，所以称为桑咖地谢沙；这也是这一类罪的名称、称呼，所以也称为桑咖地谢沙）。{{para|id=213-813|title=vinayapitaka 813|style=reference}}
+
 {{toc}}
 
 ## 词源与定义
 
-根本律[[suttavibhaṅga]]定义：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo*”（“桑咖地谢沙”：唯有[[saṅgha]]为这一罪给予[[parivāsa]]、退回原本、给予[[mānatta]]、出罪；不是几位[[bhikkhu]]，也不是一个人）。({{para|id=213-813|style=reference}})
+**律藏的解释。** 律藏对比库的十三条学处都作同一解释，第一条与第十三条全文写出{{para|id=213-813|title=vinayapitaka 813|style=reference}}{{para|id=213-1832|title=vinayapitaka 1832|style=reference}}，其余各条以“*Saṅghādisesoti … pe … tenapi vuccati saṅghādisesoti*”（“桑咖地谢沙”……所以也称为桑咖地谢沙）略去。{{para|id=213-1057|title=vinayapitaka 1057|style=reference}}{{para|id=213-1185|title=vinayapitaka 1185|style=reference}}{{para|id=213-1244|title=vinayapitaka 1244|style=reference}}{{para|id=213-1286|title=vinayapitaka 1286|style=reference}}{{para|id=213-1513|title=vinayapitaka 1513|style=reference}}{{para|id=213-1588|title=vinayapitaka 1588|style=reference}}{{para|id=213-1636|title=vinayapitaka 1636|style=reference}}{{para|id=213-1710|title=vinayapitaka 1710|style=reference}}{{para|id=213-1742|title=vinayapitaka 1742|style=reference}}{{para|id=213-1767|title=vinayapitaka 1767|style=reference}}{{para|id=213-1791|title=vinayapitaka 1791|style=reference}}比库尼分别的解释少了别住：“*Saṅghādisesan ti saṅghova tassā āpattiyā mānattaṃ deti mūlāya paṭikassati abbheti, na sambahulā na ekā bhikkhunī*”（“桑咖地谢沙”：只有僧团为此罪给予马那达、退回本日、令其出罪，不是众比库尼，也不是一位比库尼）{{para|id=214-2286|title=(VN)Bhikkhunīvibhaṅgo 2286|style=reference}}{{para|id=214-2482|title=(VN)Bhikkhunīvibhaṅgo 2482|style=reference}}；其余各条亦以略文表示。{{para|id=214-2308|title=(VN)Bhikkhunīvibhaṅgo 2308|style=reference}}{{para|id=214-2334|title=(VN)Bhikkhunīvibhaṅgo 2334|style=reference}}{{para|id=214-2352|title=(VN)Bhikkhunīvibhaṅgo 2352|style=reference}}{{para|id=214-2370|title=(VN)Bhikkhunīvibhaṅgo 2370|style=reference}}{{para|id=214-2384|title=(VN)Bhikkhunīvibhaṅgo 2384|style=reference}}{{para|id=214-2405|title=(VN)Bhikkhunīvibhaṅgo 2405|style=reference}}{{para|id=214-2429|title=(VN)Bhikkhunīvibhaṅgo 2429|style=reference}}{{para|id=214-2455|title=(VN)Bhikkhunīvibhaṅgo 2455|style=reference}}
 
-[[kaṅkhāvitaraṇī]]先说明它是罪聚的名称：“*Saṅghādisesoti yā aññatra supinantā sañcetanikā sukkavissaṭṭhi, ayaṃ saṅghādiseso nāma āpattinikāyoti attho*”（“桑咖地谢沙”：除梦中以外故意泄精，这叫桑咖地谢沙罪聚）。({{para|id=207-1374|style=reference}})再解释字义：“*Vacanattho panettha saṅgho ādimhi ceva sese ca icchitabbo assāti saṅghādiseso*”（字义是：在开始和其余〔阶段〕都需要[[saṅgha]]，所以叫桑咖地谢沙）。({{para|id=207-1374|style=reference}})具体是：“*imaṃ āpattiṃ āpajjitvā vuṭṭhātukāmassa yaṃ taṃ āpattivuṭṭhānaṃ, tassa ādimhi ceva parivāsadānatthāya, ādito sese majjhe mānattadānatthāya mūlāya paṭikassanena vā saha mānattadānatthāya, avasāne abbhānatthāya ca saṅgho icchitabbo, na hettha ekampi kammaṃ vinā saṅghena sakkā kātuṃ*”（犯此罪而想出罪的人，其出罪在开始时为给予[[parivāsa]]，在开始之后其余的中段为给予[[mānatta]]或连同退回原本给予[[mānatta]]，在最后为出罪，都需要[[saṅgha]]；这里没有一个甘马可以离开[[saṅgha]]来作）。({{para|id=207-1374|style=reference}})[[parivāra-aṭṭhakathā]]的解释与此全同。({{para|id=142-253|style=reference}})
+**“开头与其余需要僧团”。** 《度疑》在《泄精学处释》中说：“*Vacanattho panettha saṅgho ādimhi ceva sese ca icchitabbo assāti saṅghādiseso. Kiṃ vuttaṃ hoti – imaṃ āpattiṃ āpajjitvā vuṭṭhātukāmassa yaṃ taṃ āpattivuṭṭhānaṃ, tassa ādimhi ceva parivāsadānatthāya, ādito sese majjhe mānattadānatthāya mūlāya paṭikassanena vā saha mānattadānatthāya, avasāne abbhānatthāya ca saṅgho icchitabbo, na hettha ekampi kammaṃ vinā saṅghena sakkā kātuṃ*”（这里的字义是：其开头与其余都需要僧团，所以是桑咖地谢沙。这是说：犯了此罪而想出罪的人，其出罪在开头为了给别住、在开头之后其余的中间为了给马那达或连同退回本日给马那达、在最后为了出罪，都需要僧团；这里没有一件甘马能离开僧团而作）。{{para|id=207-1374|title=kaṅkhāvitaraṇī 1374|style=reference}}《一切善见律注》对《附随》的解释所说相同。{{para|id=142-253|title=samantapāsādikā 253|style=reference}}《巴吉帝亚等文法解（Pācityādiyojanā）》说这是“轻解”，另有“重解”：“*ādi ca seso ca ādisesā, saṅgho ādisesesu assā icchitabboti saṅghādisesoti*”（开头与其余是 ādisesa；在开头与其余中需要僧团，所以是桑咖地谢沙）。{{para|id=202-2641|title=pācityādiyojanā 2641|style=reference}}
 
-## 条数与两类
+**罪的类名。** 《一切善见律注》说：“*Saṅghādisesoti imassa āpattinikāyassa nāmaṃ*”（“桑咖地谢沙”是这一类罪的名称）{{para|id=138-2045|title=samantapāsādikā 2045|style=reference}}；《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》同样说，并解释“*Āpattinikāyoti āpattisamūho. Kiñcāpi ayaṃ ekāva āpatti*”（“罪类”即罪的集合，虽然这〔泄精〕只是一条罪）。{{para|id=212-1024|title=kaṅkhāvitaraṇī 1024|style=reference}}《度疑》说：“*Saṅghādisesoti yā aññatra supinantā sañcetanikā sukkavissaṭṭhi, ayaṃ saṅghādiseso nāma āpattinikāyoti attho*”（“桑咖地谢沙”：除了梦中，故意的泄精，这名为桑咖地谢沙这一类罪）。{{para|id=207-1374|title=kaṅkhāvitaraṇī 1374|style=reference}}《精义明灯》在《别住论释》中说，“桑咖地谢沙”既是名称也是罪：“*tena tena vītikkamena āpannassa āpattinikāyassa nāmappakāsanato nāmañceva hoti āpattisabhāgattā āpatti ca*”（因显示由各种违犯所犯的罪类的名称，所以是名称；因与罪同类，所以也是罪）。{{para|id=206-1794|title=sāratthadīpanī-ṭīkā 1794|style=reference}}《度疑新复注》也说“*nāmañceva āpatti cā*”（既是名称也是罪）。{{para|id=212-1136|title=kaṅkhāvitaraṇī 1136|style=reference}}
 
-[[bhikkhupātimokkha]]说：“*Uddiṭṭhā kho āyasmanto terasa saṅghādisesā dhammā nava paṭhamāpattikā, cattāro yāvatatiyakā*”（诸尊者，十三桑咖地谢沙法已诵出，九条是初犯即成，四条是至第三次〔劝谏〕而成）。({{para|id=207-61|style=reference}})
+## 条数
 
-[[kaṅkhāvitaraṇī]]解释这两类：“*paṭhamaṃ āpatti etesanti paṭhamāpattikā, paṭhamaṃ vītikkamanakkhaṇeyeva āpajjitabbāti attho*”（这些〔学处〕的罪在最初，所以叫初犯即成，意思是在最初违越的刹那就犯）；“*evaṃ yāvatatiye samanubhāsanakamme hontīti yāvatatiyakāti veditabbā*”（在第三次劝谏甘马时才成立，所以应知叫至第三次）。({{para|id=207-1427|style=reference}})
+**比库十三条。** 《度疑》解释桑咖地谢沙篇的诵文：“*Terasāti gaṇanaparicchedo. Saṅghādisesāti evaṃnāmakā. Dhammāti āpattiyo*”（“十三”是数目的界定；“桑咖地谢沙”是这样的名称；“法”指罪）。{{para|id=207-1372|title=kaṅkhāvitaraṇī 1372|style=reference}}
 
-[[bhikkhunī]]有十七条：“*Uddiṭṭhā kho ayyāyo sattarasa saṅghādisesā dhammāti bhikkhū ārabbha paññattā sādhāraṇā satta, asādhāraṇā dasāti evaṃ sattarasa*”（“诸尊尼，十七桑咖地谢沙法已诵出”：因[[bhikkhu]]而制定、〔与[[bhikkhunī]]〕共通的七条，不共的十条，合为十七条）。({{para|id=207-2241|style=reference}})
+**比库尼十七条。** 《一切善见律注》说：“*Uddiṭṭhā kho ayyāyo sattarasa saṅghādisesāti ettha channaṃ paṭhamāpattikānaṃ anantarā sañcarittaṃ, dve duṭṭhadosāti imāni tīṇi sikkhāpadāni mahāvibhaṅgato pakkhipitvā nava paṭhamāpattikā, catunnaṃ yāvatatiyakānaṃ anantarā mahāvibhaṅgatopi cattāro yāvatatiyake pakkhipitvā aṭṭha yāvatatiyakā veditabbā*”（“诸尊姊，已诵出十七条桑咖地谢沙”：在六条初犯即成的之后，从大分别加入媒介与两条瞋恚〔谤〕这三条学处，成为九条初犯即成；在四条三谏乃成的之后，也从大分别加入四条三谏乃成的，应知为八条三谏乃成）。{{para|id=139-1031|title=samantapāsādikā 1031|style=reference}}《度疑》说这十七条是“*bhikkhū ārabbha paññattā sādhāraṇā satta, asādhāraṇā dasāti evaṃ sattarasa*”（因比库而制、〔与比库〕共通的七条，不共的十条，共十七条）。{{para|id=207-2241|title=kaṅkhāvitaraṇī 2241|style=reference}}
 
-## 出罪的程序
+**两众合计。** 《精义明灯》解释《附随》的“二十三条桑咖地谢沙”：“*Tevīsati saṅghādisesāti bhikkhunīnaṃ āgatāni dasa, bhikkhūnaṃ terasāti tevīsati*”（二十三条桑咖地谢沙：比库尼〔分别〕中所出的十条，比库的十三条，共二十三条）。{{para|id=206-2302|title=sāratthadīpanī-ṭīkā 2302|style=reference}}《一切善见律注》说比库不与比库尼共通的有六条：“*bhikkhunīhi asādhāraṇesu cha saṅghādisesāti vissaṭṭhi, kāyasaṃsaggo, duṭṭhullaṃ, attakāma, kuṭi, vihāroti*”（与比库尼不共的六条桑咖地谢沙：泄精、身触、粗语、自欲〔供养〕、小屋、精舍）{{para|id=142-234|title=samantapāsādikā 234|style=reference}}；《后抉择复注（Uttaravinicchaya-ṭīkā）》说比库尼不共的是“*Ādito chāti ussayavādikādayo cha saṅghādisesā*”（开头的六条，即诉讼者等六条桑咖地谢沙）。{{para|id=201-4992|title=uttaravinicchaya-ṭīkā 4992|style=reference}}
 
-[[bhikkhupātimokkha]]规定了出罪的三个步骤：“*Yesaṃ bhikkhu aññataraṃ vā aññataraṃ vā āpajjitvā yāvatīhaṃ jānaṃ paṭicchādeti, tāvatīhaṃ tena bhikkhunā akāmā parivatthabbaṃ*”（[[bhikkhu]]犯了其中任何一条，知而覆藏多少天，就必须不情愿地行[[parivāsa]]多少天）；“*Parivutthaparivāsena bhikkhunā uttari chārattaṃ bhikkhumānattāya paṭipajjitabbaṃ, ciṇṇamānatto bhikkhu yattha siyā vīsatigaṇo bhikkhusaṅgho, tattha so bhikkhu abbhetabbo*”（行完[[parivāsa]]的[[bhikkhu]]，还要再行六夜[[bhikkhu]][[mānatta]]；行完[[mānatta]]的[[bhikkhu]]，在有二十人[[bhikkhu]][[saṅgha]]的地方，应为他出罪）。({{para|id=207-61|style=reference}})
+## 初犯即成与三谏乃成
 
-**覆藏与别住。**[[kaṅkhāvitaraṇī]]说明何时算覆藏：“*āpattisaññīyeva hutvā ‘‘na dāni naṃ kassaci ārocessāmī’’ti evaṃ chādetukāmova dhuraṃ nikkhipitvā aruṇaṃ uṭṭhāpeti, channā hoti āpatti*”（知道是罪，心想“现在不告诉任何人”，有意隐瞒而放弃责任，到明相出现，罪就成了覆藏）。({{para|id=207-1427|style=reference}})别住有三种：“*Tattha paṭicchannaparivāso suddhantaparivāso samodhānaparivāso cāti tividho parivāso*”（[[parivāsa]]有三种：覆藏[[parivāsa]]、清净边际[[parivāsa]]、合并[[parivāsa]]）。({{para|id=207-1428|style=reference}})
+比库尼分别的学处结句分两种。初犯即成的，如第三条：“*ayampi bhikkhunī paṭhamāpattikaṃ dhammaṃ āpannā nissāraṇīyaṃ saṅghādisesan*”（这位比库尼也犯了初犯即成、应被驱出的桑咖地谢沙法）{{para|id=214-2292|title=(VN)Bhikkhunīvibhaṅgo 2292|style=reference}}，其余各条同{{para|id=214-2314|title=(VN)Bhikkhunīvibhaṅgo 2314|style=reference}}{{para|id=214-2317|title=(VN)Bhikkhunīvibhaṅgo 2317|style=reference}}{{para|id=214-2321|title=(VN)Bhikkhunīvibhaṅgo 2321|style=reference}}{{para|id=214-2340|title=(VN)Bhikkhunīvibhaṅgo 2340|style=reference}}{{para|id=214-2359|title=(VN)Bhikkhunīvibhaṅgo 2359|style=reference}}{{para|id=214-2378|title=(VN)Bhikkhunīvibhaṅgo 2378|style=reference}}{{para|id=214-2324|title=(VN)Bhikkhunīvibhaṅgo 2324|style=reference}}；三谏乃成的，如第八条：“*yāvatatiyakaṃ dhammaṃ āpannā nissāraṇīyaṃ saṅghādisesan*”（犯了三谏乃成、应被驱出的桑咖地谢沙法）{{para|id=214-2412|title=(VN)Bhikkhunīvibhaṅgo 2412|style=reference}}{{para|id=214-2436|title=(VN)Bhikkhunīvibhaṅgo 2436|style=reference}}。
 
-**马那达。**“*Uttari chārattan ti parivāsato uttari cha rattiyo*”（“再六夜”，是别住之后再六夜）。({{para|id=207-1432|style=reference}})马那达分两种：“*Tattha yassa appaṭicchannāpatti hoti, tassa parivāsaṃ adatvā mānattameva dātabbaṃ, idaṃ appaṭicchannamānattaṃ*”（罪未覆藏的，不给别住，只给马那达，这是未覆藏马那达）；“*Yassa paṭicchannā hoti, tassa parivāsapariyosāne dātabbaṃ mānattaṃ paṭicchannamānattan ti vuccati*”（罪已覆藏的，在[[parivāsa]]结束时给的[[mānatta]]，叫覆藏[[mānatta]]）。({{para|id=207-1432|style=reference}})
+比库的三谏乃成学处以“*no ce paṭinissajjeyya, saṅghādiseso*”（若不舍弃，〔犯〕桑咖地谢沙）结尾。{{para|id=213-1726|title=vinayapitaka 1726|style=reference}}{{para|id=213-1778|title=vinayapitaka 1778|style=reference}}《度疑》在《破僧学处释》中说：“*No ce paṭinissajjeyya, saṅghādisesoti ettha samanubhāsanakammapariyosāne appaṭinissajjantassa saṅghādiseso*”（“若不舍弃，桑咖地谢沙”：在劝谏甘马结束时仍不舍弃的人，犯桑咖地谢沙）。{{para|id=207-1411|title=kaṅkhāvitaraṇī 1411|style=reference}}
 
-**出罪。**“*Yattha siyā vīsatigaṇoti ettha vīsatisaṅgho gaṇo assāti vīsatigaṇo*”（“有二十人众之处”：其众是二十人的僧团，叫二十人众）。({{para|id=207-1432|style=reference}})人数不足而出罪的，不算出罪，作的比库也有过失：“*Te ca bhikkhū gārayhāti ye ūnabhāvaṃ ñatvā abbhenti, te bhikkhū ca garahitabbā, sātisārā sadosā dukkaṭaṃ āpajjantīti attho*”（“那些[[bhikkhu]]应受呵责”：明知人数不足而出罪的[[bhikkhu]]应受呵责，有过、有失，犯[[dukkaṭa]]）。({{para|id=207-1432|style=reference}})
+## 各学处的成立
 
-甘马文的写法，[[kaṅkhāvitaraṇī]]说可以按事、类、名、罪任一种来称说：“*Idañhi parivāsādivinayakammaṃ vatthuvasena gottavasena nāmavasena āpattivasena ca kātuṃ vaṭṭatiyeva*”（[[parivāsa]]等戒律甘马，按事、类、名、罪来作都可以）。({{para|id=207-1429|style=reference}})
+律藏各学处的条文都以“桑咖地谢沙”结尾，例如：“*Sañcetanikā sukkavissaṭṭhi aññatra supinantā saṅghādiseso*”（除了梦中，故意泄精，桑咖地谢沙）{{para|id=213-808|title=vinayapitaka 808|style=reference}}；身触学处“*aññatarassa vā aṅgassa parāmasanaṃ, saṅghādiseso*”（或触摸任何肢体，桑咖地谢沙）{{para|id=213-1034|title=vinayapitaka 1034|style=reference}}；其余如粗语{{para|id=213-1176|title=vinayapitaka 1176|style=reference}}、自欲供养{{para|id=213-1228|title=vinayapitaka 1228|style=reference}}、媒介{{para|id=213-1274|title=vinayapitaka 1274|style=reference}}{{para|id=213-1278|title=vinayapitaka 1278|style=reference}}、精舍{{para|id=213-1566|title=vinayapitaka 1566|style=reference}}、瞋恚谤{{para|id=213-1622|title=vinayapitaka 1622|style=reference}}{{para|id=213-1679|title=vinayapitaka 1679|style=reference}}。《一切善见律注》记载，世尊最初所制的泄精学处没有“除了梦中”一语，后来才补制：“*tanikā sukkavissaṭṭhi aññatra supinantā saṅghādiseso’ti sānupaññattikaṃ sikkhāpadaṃ paññāpesi*”（制定了带随制的学处：“除了梦中，故意泄精，桑咖地谢沙”）。{{para|id=138-2036|title=samantapāsādikā 2036|style=reference}}
 
-## 比库尼的马那达
+注释书解释各条何时成立：
 
-[[bhikkhunī]]不行[[parivāsa]]，只行半月[[mānatta]]：“*Ubhatosaṅghe pakkhamānattaṃ caritabban ti bhikkhuniyā hi āpattiṃ chādentiyāpi parivāso nāma natthi, chādanapaccayāpi na dukkaṭaṃ āpajjati, tasmā chādetvāpi achādetvāpi ekaṃ pakkhamānattameva caritabbaṃ*”（“应在两部[[saṅgha]]中行半月[[mānatta]]”：[[bhikkhunī]]即使覆藏罪，也没有[[parivāsa]]，也不因覆藏而犯[[dukkaṭa]]；所以覆藏与否，都只行一次半月[[mānatta]]）。({{para|id=207-2241|style=reference}})
+- 泄精：“*Āpatti saṅghādisesassāti imehi tīhi aṅgehi assa puggalassa saṅghādiseso nāma āpattinikāyo hotīti attho*”（“犯桑咖地谢沙”：以这三个条件，这人就有名为桑咖地谢沙的罪类）。{{para|id=138-2058|title=samantapāsādikā 2058|style=reference}}{{para|id=138-2057|title=samantapāsādikā 2057|style=reference}}
+- 粗语：“*Imehi tīhi ghaṭiteyeva saṅghādisesoti ‘sikharaṇī’tiādīhi tīhiyeva padehi avaṇṇabhaṇane ghaṭiteyeva saṅghādiseso*”（只有与这三〔词〕相关才是桑咖地谢沙：只有以“突出者”等三个词来毁谤时才是桑咖地谢沙）。{{para|id=205-1214|title=sāratthadīpanī-ṭīkā 1214|style=reference}}《度疑》所说相同。{{para|id=207-1382|title=kaṅkhāvitaraṇī 1382|style=reference}}
+- 自欲供养：“*Methunupasaṃhitena saṅghādisesoti … methunadhammapaṭisaṃyutteneva vacanena yo bhāseyya, tassa saṅghādiseso*”（“以与淫相关〔之语〕，桑咖地谢沙”：以与淫法相关的话来说的人，犯桑咖地谢沙）。{{para|id=138-2189|title=samantapāsādikā 2189|style=reference}}{{para|id=207-1386|title=kaṅkhāvitaraṇī 1386|style=reference}}
+- 小屋：门框或窗框安设之前墙泥已完成的，“*Paṭhamameva saṅghādisesoti lepakiccassa niṭṭhitattā dvārabaddhaṃ vā vātapānaṃ vā ṭhapanato pubbeyeva saṅghādiseso*”（“最初就是桑咖地谢沙”：因为抹泥工作已完成，在安设门框或窗框之前就犯桑咖地谢沙）。{{para|id=205-1256|title=sāratthadīpanī-ṭīkā 1256|style=reference}}{{para|id=210-828|title=vimativinodanī-ṭīkā 828|style=reference}}律藏说同时犯“*Āpatti dvinnaṃ saṅghādisesena*”（两条桑咖地谢沙）等，《一切善见律注》释为“*dvīhi saṅghādisesehi saddhiṃ dvinnaṃ dukkaṭānan*”（两条桑咖地谢沙连同两条恶作）。{{para|id=138-2281|title=samantapāsādikā 2281|style=reference}}{{para|id=205-1258|title=sāratthadīpanī-ṭīkā 1258|style=reference}}《律抉择复注（Vinayavinicchaya-ṭīkā）》也解释“两条桑咖地谢沙”。{{para|id=201-816|title=vinayavinicchaya-ṭīkā 816|style=reference}}
+- 瞋恚谤：“*Bhikkhuno bhikkhusmiṃ saṅghādisesoti bhikkhuṃ amūlakena antimavatthunā anuddhaṃsentassa bhikkhuno saṅghādisesoti attho*”（“比库对比库，桑咖地谢沙”：比库以无根据的最后事〔巴拉基咖〕诽谤比库，犯桑咖地谢沙）。{{para|id=205-1285|title=sāratthadīpanī-ṭīkā 1285|style=reference}}{{para|id=205-1291|title=sāratthadīpanī-ṭīkā 1291|style=reference}}《度疑新复注》说：“*Anuddhaṃsitakkhaṇeyeva saṅghādiseso*”（在诽谤的那一刹那就是桑咖地谢沙）。{{para|id=212-1078|title=kaṅkhāvitaraṇī 1078|style=reference}}
 
-## 在罪的区分中的位置
+## 与其他学处的关系
 
-同一种妄语，依目的不同分属不同罪聚，桑咖地谢沙位于[[pārājika]]之下、[[pācittiya]]之上：“*uttarimanussadhammārocanatthaṃ musā bhaṇantassa pārājikaṃ, amūlakena pārājikena anuddhaṃsanatthaṃ saṅghādiseso, saṅghādisesena anuddhaṃsanatthaṃ pācittiyaṃ*”（为宣称上人法而说妄语，犯[[pārājika]]；为以无根[[pārājika]]诽谤，犯桑咖地谢沙；为以桑咖地谢沙诽谤，犯[[pācittiya]]）。({{para|id=207-1598|style=reference}})
+**无根谤。** 以无根据的桑咖地谢沙诽谤比库的，犯巴吉帝亚：“*Yo pana bhikkhu bhikkhuṃ amūlakena saṅghādisesena anuddhaṃseyya, pācittiyan*”（任何比库以无根据的桑咖地谢沙诽谤比库，巴吉帝亚）{{para|id=214-1402|title=vinayapitaka 1402|style=reference}}；律藏释“*Saṅghādisesenāti terasannaṃ aññatarena*”（“以桑咖地谢沙”：以十三条中的某一条）。{{para|id=214-1406|title=vinayapitaka 1406|style=reference}}《律抉择复注》所说全同。{{para|id=201-2326|title=vinayavinicchaya-ṭīkā 2326|style=reference}}《金刚觉》说对未受达上者不能以此诽谤，“*Na hi anupasampannassa saṅghādisesāpatti nāma atthi*”（因为未受达上者没有桑咖地谢沙罪）。{{para|id=209-1324|title=vajirabuddhi-ṭīkā 1324|style=reference}}
+
+**粗罪。** 律藏说“粗罪”是“*cattāri ca pārājikāni terasa ca saṅghādisesā*”（四巴拉基咖与十三桑咖地谢沙），《一切善见律注》说在“告知粗罪”学处中，“*pārājikāni duṭṭhullasaddatthadassanatthaṃ vuttāni, saṅghādisesaṃ pana idha adhippetan*”（说巴拉基咖是为了显示“粗”字的意义，这里所指的却是桑咖地谢沙）。{{para|id=139-79|title=samantapāsādikā 79|style=reference}}《度疑新复注》说：“*duṭṭhullanti saṅghādisesaṃ adhippetan*”（“粗罪”指桑咖地谢沙）。{{para|id=212-1783|title=kaṅkhāvitaraṇī 1783|style=reference}}《律抉择复注》说明理由。{{para|id=201-2238|title=vinayavinicchaya-ṭīkā 2238|style=reference}}
+
+**不定法。** 律藏第一不定法说，比库应依三法之一处置：“*pārājikena vā saṅghādisesena vā pācittiyena vā*”（以巴拉基咖、桑咖地谢沙或巴吉帝亚）{{para|id=213-1855|title=vinayapitaka 1855|style=reference}}；第二不定法只有“*saṅghādisesena vā pācittiyena vā*”（以桑咖地谢沙或巴吉帝亚）。{{para|id=213-1881|title=vinayapitaka 1881|style=reference}}《度疑古复注（Kaṅkhāvitaraṇī-purāṇaṭīkā）》说第二不定法中的桑咖地谢沙是“*kāyasaṃsaggaduṭṭhullobhāsanena*”（以身触或粗语〔所成的〕）{{para|id=212-235|title=kaṅkhāvitaraṇī 235|style=reference}}，《度疑新复注》所说相同。{{para|id=212-1176|title=kaṅkhāvitaraṇī 1176|style=reference}}
+
+**多条桑咖地谢沙的出罪。** 律藏说比库“*sambahulā saṅghādisesā āpattiyo āpajjati*”（犯多条桑咖地谢沙罪）时的别住方法，《精义明灯》{{para|id=206-1812|title=sāratthadīpanī-ṭīkā 1812|style=reference}}与《金刚觉》{{para|id=209-2250|title=vajirabuddhi-ṭīkā 2250|style=reference}}解释其文法，《一切善见律注》说这部分文义易懂。{{para|id=141-171|title=samantapāsādikā 171|style=reference}}《律庄严复注（Vinayālaṅkāra-ṭīkā）》解释别住时要在“*sabhāgasaṅghādisesaṃ anāpannassa santike*”（未犯同类桑咖地谢沙的人面前）〔告白〕。{{para|id=211-1717|title=vinayālaṅkāra-ṭīkā 1717|style=reference}}
+
+**轻重。** 《增支部三集复注（Tikanipāta-ṭīkā）》说学处的“小与次小”是相对的：“*tatrāpi saṅghādisesaṃ khuddakan*”（在那里桑咖地谢沙也是小的）。{{para|id=182-831|title=tikanipāta-ṭīkā 831|style=reference}}
+
+## 各书的其他释义
+
+以下是工作集中其余 19 处黑体释义的出处：
+
+- 《一切善见律注》：Vinītavatthuvaṇṇanā{{para|id=138-1155|title=samantapāsādikā 1155|style=reference}}；(1) Avippavāsapañhāvaṇṇanā{{para|id=142-484|title=samantapāsādikā 484|style=reference}}；(3) Pācittiyādipañhāvaṇṇanā{{para|id=142-510|title=samantapāsādikā 510|style=reference}}。
+- 《律抉择复注》：Saṅghādisesakathāvaṇṇanā{{para|id=201-876|title=vinayavinicchaya-ṭīkā 876|style=reference}}；Pācittiyakathāvaṇṇanā{{para|id=201-1531|title=vinayavinicchaya-ṭīkā 1531|style=reference}}。
+- 《后抉择复注》：Catuvipattikathāvaṇṇanā{{para|id=201-4576|title=uttaravinicchaya-ṭīkā 4576|style=reference}}；Sedamocanakathāvaṇṇanā{{para|id=201-4953|title=uttaravinicchaya-ṭīkā 4953|style=reference}}。
+- 《精义明灯》：Ekūnasattatidvisatacatukkakathāvaṇṇanā{{para|id=205-341|title=sāratthadīpanī-ṭīkā 341|style=reference}}；1. Sukkavissaṭṭhisikkhāpadavaṇṇanā{{para|id=205-1184|title=sāratthadīpanī-ṭīkā 1184|style=reference}}；2. Kāyasaṃsaggasikkhāpadavaṇṇanā{{para|id=205-1195|title=sāratthadīpanī-ṭīkā 1195|style=reference}}；10. Paṭhamasaṅghabhedasikkhāpadavaṇṇanā{{para|id=205-1328|title=sāratthadīpanī-ṭīkā 1328|style=reference}}。
+- 《度疑》：1. Ussayavādikāsikkhāpadavaṇṇanā{{para|id=207-2191|title=kaṅkhāvitaraṇī 2191|style=reference}}。
+- 《金刚觉》：Padabhājanīyavaṇṇanā{{para|id=209-681|title=vajirabuddhi-ṭīkā 681|style=reference}}；3. Tatiyasaṅghādisesasikkhāpadavaṇṇanā{{para|id=209-1474|title=vajirabuddhi-ṭīkā 1474|style=reference}}。
+- 《除疑》：Ekūnasattatidvisatacatukkakathāvaṇṇanā{{para|id=210-405|title=vimativinodanī-ṭīkā 405|style=reference}}；10. Paṭhamasaṅghabhedasikkhāpadavaṇṇanā{{para|id=210-898|title=vimativinodanī-ṭīkā 898|style=reference}}。
+- 《度疑古复注》：1. Ussayavādikāsikkhāpadavaṇṇanā{{para|id=212-597|title=kaṅkhāvitaraṇī 597|style=reference}}。
+- 《度疑新复注》：3. Ekagāmantaragamanasikkhāpadavaṇṇanā{{para|id=212-2118|title=kaṅkhāvitaraṇī 2118|style=reference}}。
+- 《律藏·经分别》：1. Sukkavissaṭṭhisikkhāpadaṃ{{para|id=213-805|title=vinayapitaka 805|style=reference}}。
 
 {{ref}}
 
 ## 相关条目
 
-- [[āpatti@十七特征]]
 - [[pārājika]]
+- [[thullaccaya]]
+- [[pācittiya]]
 - [[parivāsa]]
 - [[mānatta]]
 - [[abbhāna]]
-- [[paṭicchanna]]
-- [[mūlāyapaṭikassana]]
-- [[garukāpatti]]
+- [[aniyata]]
+- [[duṭṭhulla]]
+- [[pātimokkha]]
 
 # 分类标签
 

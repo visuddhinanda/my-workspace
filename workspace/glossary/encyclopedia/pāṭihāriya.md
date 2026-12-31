@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 律藏的禁制
 
-律藏《小事犍度》记载，宾头卢（[[piṇḍola]]）尊者为了一只木钵在在家人面前展示神通，佛陀呵责后制戒：“*na, bhikkhave, gihīnaṃ uttarimanussadhammaṃ iddhipāṭihāriyaṃ dassetabbaṃ. Yo dasseyya, āpatti dukkaṭassa*”（诸比库，不应向在家人展示上人法的神通神变；展示者，犯恶作）。{{para|id=216-1243|title=vinayapitaka 1243|style=reference}}《显扬心义复注》说明这里禁止的是变化神通：“*Vikubbaniddhiyā pāṭihāriyaṃ paṭikkhittan ti ettha vikubbaniddhi nāma ‘ so pakativaṇṇaṃ vijahitvā kumārakavaṇṇaṃ vā dasseti nāgavaṇṇaṃ vā, vividhampi senābyūhaṃ dassetī ’ ti evamāgatā pakativaṇṇavijahanavikāravasena pavattā iddhi*”（“以变化神通示现神变被禁止”：变化神通，就是如“他舍弃本来的形貌，显现童子形或龙形，或显现种种军阵”所说，以舍弃本来形貌而变化的方式运作的神通）。{{para|id=206-1862|title=sāratthadīpanī-ṭīkā 1862|style=reference}}
+律藏《小事犍度》记载，宾头卢（[[piṇḍola]]）尊者为了一只木钵在在家人面前展示神通，佛陀呵责后制戒：“*na, bhikkhave, gihīnaṃ uttarimanussadhammaṃ iddhipāṭihāriyaṃ dassetabbaṃ. Yo dasseyya, āpatti dukkaṭassa*”（诸比库，不应向在家人展示上人法的神通神变；展示者，犯恶作）。{{para|id=216-1243|title=vinayapitaka 1243|style=reference}}《精义明灯》说明这里禁止的是变化神通：“*Vikubbaniddhiyā pāṭihāriyaṃ paṭikkhittan ti ettha vikubbaniddhi nāma ‘ so pakativaṇṇaṃ vijahitvā kumārakavaṇṇaṃ vā dasseti nāgavaṇṇaṃ vā, vividhampi senābyūhaṃ dassetī ’ ti evamāgatā pakativaṇṇavijahanavikāravasena pavattā iddhi*”（“以变化神通示现神变被禁止”：变化神通，就是如“他舍弃本来的形貌，显现童子形或龙形，或显现种种军阵”所说，以舍弃本来形貌而变化的方式运作的神通）。{{para|id=206-1862|title=sāratthadīpanī-ṭīkā 1862|style=reference}}
 
 ## 佛陀的神变
 

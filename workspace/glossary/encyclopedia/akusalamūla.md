@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 《如是语义注》进一步把“根”解释为原因：“*akusalānaṃ hetupaccayapabhavajanakasamuṭṭhāpakanibbattakaṭṭhena mūlāni cāti akusalamūlāni, akusaladhammānaṃ kāraṇānīti attho*”（以作为诸不善的因、缘、源、生者、等起者、产生者之义而为根，所以是不善根，意思是不善法的原因）；并说：“*akusalamūlānīti akusalānaṃ suppatiṭṭhitabhāvasādhanāni, kāraṇānīti vuttaṃ hoti*”（不善根，是成就诸不善稳固住立的东西，即是说原因）。{{para|id=124-876|title=itivuttaka-aṭṭhakathā 876|style=reference}}
 
-《破斥犹豫（中部义注）》说明贪何以称为“根”：“*lobho sayañca akusalo sāvajjadukkhavipākaṭṭhena, imesañca pāṇātipātādīnaṃ akusalānaṃ kesañci sampayuttappabhāvakaṭṭhena kesañci upanissayapaccayaṭṭhena mūlanti akusalamūlaṃ*”（贪自身以有罪、有苦异熟之义而是不善；对这些杀生等不善，对某些以相应而为其源，对某些以亲依止缘之义而为根，所以是不善根）；又说：“*Dosamohānaṃ akusalamūlabhāvepi eseva nayo*”（瞋与痴之为不善根，也是同样的道理）。{{para|id=130-959|title=papañcasūdanī 959|style=reference}}《三集复注（Tikanipāta-ṭīkā）》所说相同：“*sayañca akusalānīti sāvajjadukkhavipākaṭṭhenāti āha ‘ akusalānaṃ mūlāni, akusalāni ca tāni mūlānī ’ ti*”（它们自身以有罪、有苦异熟之义而是不善，所以说“诸不善的根，既是不善又是根”）。{{para|id=182-751|title=tikanipāta-ṭīkā 751|style=reference}}
+《破斥犹疑（中部义注）》说明贪何以称为“根”：“*lobho sayañca akusalo sāvajjadukkhavipākaṭṭhena, imesañca pāṇātipātādīnaṃ akusalānaṃ kesañci sampayuttappabhāvakaṭṭhena kesañci upanissayapaccayaṭṭhena mūlanti akusalamūlaṃ*”（贪自身以有罪、有苦异熟之义而是不善；对这些杀生等不善，对某些以相应而为其源，对某些以亲依止缘之义而为根，所以是不善根）；又说：“*Dosamohānaṃ akusalamūlabhāvepi eseva nayo*”（瞋与痴之为不善根，也是同样的道理）。{{para|id=130-959|title=papañcasūdanī 959|style=reference}}《三集复注（Tikanipāta-ṭīkā）》所说相同：“*sayañca akusalānīti sāvajjadukkhavipākaṭṭhenāti āha ‘ akusalānaṃ mūlāni, akusalāni ca tāni mūlānī ’ ti*”（它们自身以有罪、有苦异熟之义而是不善，所以说“诸不善的根，既是不善又是根”）。{{para|id=182-751|title=tikanipāta-ṭīkā 751|style=reference}}
 
 ## 经中的三不善根
 

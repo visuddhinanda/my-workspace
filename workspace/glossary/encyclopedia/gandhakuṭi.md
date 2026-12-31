@@ -6,13 +6,13 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-香室（gandhakuṭi，又作 gandhakuṭī）是佛陀所住的房舍。《名义灯》说：“*Jinassa vāsabhavana, mitthī gandhakuṭi*”（胜者的住所，阴性，名为香室）。{{para|id=21-720|title=abhidhānappadīpikā 720|style=reference}}
+香室（gandhakuṭi，又作 gandhakuṭī）是佛陀所住的房舍。《名词灯明》说：“*Jinassa vāsabhavana, mitthī gandhakuṭi*”（胜者的住所，阴性，名为香室）。{{para|id=21-720|title=abhidhānappadīpikā 720|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-gandhakuṭi 由 gandha（香）与 kuṭi（小屋、房舍）组成。《名义灯复注（Abhidhānappadīpikāṭīkā）》解释：“*Jinassa vāsabhūtaṃ bhavanaṃ gandhakuṭi nāma, dibbagandhehi paribhāvitā kuṭi gandhakuṭi*”（胜者居住的房舍名为香室；以天香熏染的房舍，就是香室）。{{para|id=9-612|title=abhidhānappadīpikāṭīkā 612|style=reference}}[[sādhuvilāsinī]]则说熏染它的是四种香：“*Catujjātikena gandhena paribhāvitā kuṭī gandhakuṭī. Tassā pariveṇaṃ tathā*”（以四种香熏染的房舍是香室；它的庭院也同样〔称为香室庭院〕）。{{para|id=188-627|title=sādhuvilāsinī 627|style=reference}}
+gandhakuṭi 由 gandha（香）与 kuṭi（小屋、房舍）组成。《名词灯明复注（Abhidhānappadīpikāṭīkā）》解释：“*Jinassa vāsabhūtaṃ bhavanaṃ gandhakuṭi nāma, dibbagandhehi paribhāvitā kuṭi gandhakuṭi*”（胜者居住的房舍名为香室；以天香熏染的房舍，就是香室）。{{para|id=9-612|title=abhidhānappadīpikāṭīkā 612|style=reference}}[[sādhuvilāsinī]]则说熏染它的是四种香：“*Catujjātikena gandhena paribhāvitā kuṭī gandhakuṭī. Tassā pariveṇaṃ tathā*”（以四种香熏染的房舍是香室；它的庭院也同样〔称为香室庭院〕）。{{para|id=188-627|title=sādhuvilāsinī 627|style=reference}}
 
 香室庭院（gandhakuṭipariveṇa）指香室外围的院落。[[sādhuvilāsinī]]解释：“*Gandhakuṭipariveṇeti gandhakuṭiyā pariveṇe, gandhakuṭito bahi pariveṇabbhantareti attho*”（“在香室庭院”：在香室的庭院，意思是香室之外、庭院之内）。{{para|id=189-863|title=sādhuvilāsinī 863|style=reference}}
 

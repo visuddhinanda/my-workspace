@@ -16,7 +16,7 @@ cakkaratana 由 cakka（轮）与 ratana（宝）组成。[[sumaṅgalavilāsin�
 
 注释书以轮宝为例说明“宝”的几层意思：“*Cakkaratanassa ca nibbattakālato paṭṭhāya aññaṃ devaṭṭhānaṃ nāma na hoti, sabbe gandhapupphādīhi tasseva pūjañca abhivādanādīni ca karontīti cittīkataṭṭhena ratanaṃ*”（从轮宝出现之时起，就再没有别的神祠，一切人都以香、花等只供养它、礼敬它，所以因受尊崇而是宝）；又因无价、无比、难得一见（因为转轮王只出现在有佛出世的劫中）、只为殊胜之人所受用而是宝，“*Yathā cakkaratanaṃ, evaṃ sesānipī*”（轮宝如此，其余诸宝也如此）。{{para|id=104-127|title=sumaṅgalavilāsinī 127|style=reference}}[[sāratthappakāsinī]]所说全同。{{para|id=137-213|title=sāratthappakāsinī 213|style=reference}}
 
-《名义灯复注（Abhidhānappadīpikāṭīkā）》列举 cakka 一词的多种意思，其中一义即轮宝，例句是：“*Pitarā pavattitaṃ cakkaṃ anuvattetī*”（随转父亲所转之轮）。{{para|id=9-2091|title=abhidhānappadīpikāṭīkā 2091|style=reference}}
+《名词灯明复注（Abhidhānappadīpikāṭīkā）》列举 cakka 一词的多种意思，其中一义即轮宝，例句是：“*Pitarā pavattitaṃ cakkaṃ anuvattetī*”（随转父亲所转之轮）。{{para|id=9-2091|title=abhidhānappadīpikāṭīkā 2091|style=reference}}
 
 ## 轮宝的出现
 
@@ -32,7 +32,7 @@ cakkaratana 由 cakka（轮）与 ratana（宝）组成。[[sumaṅgalavilāsin�
 
 ## 轮宝与转轮王的身份
 
-注释书说，转轮王的身份以轮宝转动为准。《增支部复注》说：“*Kittāvatā panāyaṃ cakkavattī nāma hoti? Ekaṅguladvaṅgulamattampi cakkaratanaṃ ākāsaṃ abbhuggantvā pavattati*”（他要到什么程度才名为转轮王？轮宝即使只升空一指、两指而转动〔即是〕），“*Yassa pavattisamakālameva, so rājā cakkavattī nāma hoti*”（轮宝转动的同时，那位王就名为转轮王）。{{para|id=182-365|title=tikanipāta-ṭīkā 365|style=reference}}[[sādhuvilāsinī]]也说这是“转轮王”一词的主要含义：“*Idameva hi padhānaṃ cakkaratanassa pavattanamantarena cakkavattibhāvānāpattito*”（这才是主要的，因为没有轮宝的转动就不成为转轮王）。{{para|id=189-628|title=sādhuvilāsinī 628|style=reference}}《名义灯复注》解释 cakkavattī 时，第一义也是：“*Puññopanītena cakkaratanena vattate*”（以福德带来的轮宝而转）。{{para|id=9-931|title=abhidhānappadīpikāṭīkā 931|style=reference}}
+注释书说，转轮王的身份以轮宝转动为准。《增支部复注》说：“*Kittāvatā panāyaṃ cakkavattī nāma hoti? Ekaṅguladvaṅgulamattampi cakkaratanaṃ ākāsaṃ abbhuggantvā pavattati*”（他要到什么程度才名为转轮王？轮宝即使只升空一指、两指而转动〔即是〕），“*Yassa pavattisamakālameva, so rājā cakkavattī nāma hoti*”（轮宝转动的同时，那位王就名为转轮王）。{{para|id=182-365|title=tikanipāta-ṭīkā 365|style=reference}}[[sādhuvilāsinī]]也说这是“转轮王”一词的主要含义：“*Idameva hi padhānaṃ cakkaratanassa pavattanamantarena cakkavattibhāvānāpattito*”（这才是主要的，因为没有轮宝的转动就不成为转轮王）。{{para|id=189-628|title=sādhuvilāsinī 628|style=reference}}《名词灯明复注》解释 cakkavattī 时，第一义也是：“*Puññopanītena cakkaratanena vattate*”（以福德带来的轮宝而转）。{{para|id=9-931|title=abhidhānappadīpikāṭīkā 931|style=reference}}
 
 七宝之中，轮宝的作用是开疆。[[sumaṅgalavilāsinī]]说：“*ayaṃ cakkavattirājā cakkaratanena ajitaṃ jināti, hatthiassaratanehi vijite yathāsukhaṃ anucarati, pariṇāyakaratanena vijitamanurakkhati, avasesehi upabhogasukhamanubhavati*”（这位转轮王以轮宝征服未征服之地，以象宝、马宝在已征服之地随意巡行，以将军宝守护已征服之地，以其余诸宝享受受用之乐）。{{para|id=103-1060|title=sumaṅgalavilāsinī 1060|style=reference}}《如是语义注》所说相同。{{para|id=124-352|title=itivuttaka-aṭṭhakathā 352|style=reference}}
 
@@ -48,7 +48,7 @@ cakkaratana 由 cakka（轮）与 ratana（宝）组成。[[sumaṅgalavilāsin�
 
 [[sumaṅgalavilāsinī]]讲述曼达多王（Mandhātā）的故事：王想去天界，便向轮宝洒水，轮宝连同四军升到空中，降在两个天界之间，王独自前往三十三天（[[tāvatiṃsa]]），帝释分给他一半王位。{{para|id=104-286|title=sumaṅgalavilāsinī 286|style=reference}}
 
-《弥兰王问》以轮宝比喻佛陀的一切知：“*Yathā, mahārāja, cakkavattī rājā yadā cakkaratanaṃ sarati ‘upetu me cakkaratanan’ti, sarite cakkaratanaṃ upeti, evameva kho, mahārāja, tathāgato āvajjetvā āvajjetvā yadicchakaṃ jānātī*”（大王，正如转轮王何时忆念轮宝，想“愿我的轮宝到来”，忆念时轮宝就来；同样，如来随所转向，就知道他想知道的）。{{para|id=152-719|title=milindapañhapāḷi 719|style=reference}}同书又记载，弥兰陀王（[[milinda]]）问菩萨出家第七天若有天轮宝出现，他会不会回头；那先（[[nāgasena]]）答：那是天神为诱惑而说的妄语，即使出现，菩萨也不会回头。{{para|id=152-1486|title=milindapañhapāḷi 1486|style=reference}}
+《弥兰陀问经》以轮宝比喻佛陀的一切知：“*Yathā, mahārāja, cakkavattī rājā yadā cakkaratanaṃ sarati ‘upetu me cakkaratanan’ti, sarite cakkaratanaṃ upeti, evameva kho, mahārāja, tathāgato āvajjetvā āvajjetvā yadicchakaṃ jānātī*”（大王，正如转轮王何时忆念轮宝，想“愿我的轮宝到来”，忆念时轮宝就来；同样，如来随所转向，就知道他想知道的）。{{para|id=152-719|title=milindapañhapāḷi 719|style=reference}}同书又记载，弥兰陀王（[[milinda]]）问菩萨出家第七天若有天轮宝出现，他会不会回头；那先（[[nāgasena]]）答：那是天神为诱惑而说的妄语，即使出现，菩萨也不会回头。{{para|id=152-1486|title=milindapañhapāḷi 1486|style=reference}}
 
 {{ref}}
 

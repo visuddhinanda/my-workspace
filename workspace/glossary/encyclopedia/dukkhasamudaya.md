@@ -24,13 +24,13 @@ content_type: markdown-e2
 
 《吉祥悦意（长部义注）》说明苦与苦集的分界：“*taṇhaṃ ṭhapetvā avasesā tebhummakā dhammā idaṃ dukkhanti byākataṃ. Tasseva dukkhassa pabhāvikā janikā taṇhā dukkhasamudayoti byākataṃ*”（除渴爱以外，其余三地的法被说为“这是苦”；令此苦产生、生起的渴爱被说为“苦集”）。{{para|id=105-395|title=sumaṅgalavilāsinī 395|style=reference}}
 
-《显扬真义（相应部义注）》解释“喜集故苦集”：“*Nandisamudayā dukkhasamudayoti taṇhāya samodhānena pañcakkhandhadukkhassa samodhānaṃ hoti*”（“由喜集而有苦集”：由于渴爱的会合，而有五蕴之苦的会合）。{{para|id=136-124|title=sāratthappakāsinī 124|style=reference}}
+《显扬心髓（相应部义注）》解释“喜集故苦集”：“*Nandisamudayā dukkhasamudayoti taṇhāya samodhānena pañcakkhandhadukkhassa samodhānaṃ hoti*”（“由喜集而有苦集”：由于渴爱的会合，而有五蕴之苦的会合）。{{para|id=136-124|title=sāratthappakāsinī 124|style=reference}}
 
 ## 应断
 
 初转法轮以三转说苦集圣谛：“*Taṃ kho panidaṃ dukkhasamudayaṃ ariyasaccaṃ pahātabbanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi*”（诸比库，“这苦集圣谛应当断除”，对于以前未曾听闻的法，我生起了眼）；“*Taṃ kho panidaṃ dukkhasamudayaṃ ariyasaccaṃ pahīnanti*”（“这苦集圣谛已经断除”）。{{para|id=215-138|title=vinayapitaka 138|style=reference}}与之对照，苦圣谛是“*pariññeyyanti*”（应遍知）。{{para|id=215-137|title=vinayapitaka 137|style=reference}}苦灭则是“*yo tassā yeva taṇhāya asesavirāganirodho, cāgo, paṭinissaggo, mutti, anālayo*”（就是这渴爱的无余离贪、灭、舍、弃、解脱、无执着）。{{para|id=215-136|title=vinayapitaka 136|style=reference}}
 
-《显扬真义》在《牛主经释》中说，经中“见苦者也见苦集”的说法是就一时通达而言：“*Yo, bhikkhave, dukkhaṃ passati, dukkhasamudayampi so passatītiādi ekapaṭivedhavasena vuttaṃ*”（“诸比库，见苦者，也见苦集”等，是就一时通达而说的）。{{para|id=137-905|title=sāratthappakāsinī 905|style=reference}}
+《显扬心髓》在《牛主经释》中说，经中“见苦者也见苦集”的说法是就一时通达而言：“*Yo, bhikkhave, dukkhaṃ passati, dukkhasamudayampi so passatītiādi ekapaṭivedhavasena vuttaṃ*”（“诸比库，见苦者，也见苦集”等，是就一时通达而说的）。{{para|id=137-905|title=sāratthappakāsinī 905|style=reference}}
 
 ## 《分别论》论分别中的范围
 

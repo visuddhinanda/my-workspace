@@ -1,12 +1,12 @@
 ---
 word: cittasamuṭṭhāna
 meaning: 心等起
-summary: 心等起（cittasamuṭṭhāna）意为“以心为等起者”，即由心生起的法。[[dhammasaṅgaṇīpāḷi]]在“大中间二法”中立“心等起法／非心等起法”一对，心等起法包括受、想、行三蕴，以及身表、语表等由心所生的色；心本身、其余色法与无为界则不是心等起。用于色法时，“心等起色”即后世所说的心生色（cittaja rūpa），与业、时节、食并为色法的四种等起之一。
+summary: 心等起（cittasamuṭṭhāna）意为“以心为等起者”，即以心为等起因的诸法。[[dhammasaṅgaṇīpāḷi]]在“大中间二法”中立“心等起法／非心等起法”一对，心等起法包括受、想、行三蕴，以及身表、语表等由心所生的色；心本身、其余色法与无为界则不是心等起。用于色法时，[[visuddhimagga]]在说明心生色（cittaja）的生起时讲心等起色，并与业生、食生、时节生三类并列分说。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-心等起（cittasamuṭṭhāna）是阿毗达摩术语，指以心为等起因（samuṭṭhāna）而生起的法。在[[dhammasaṅgaṇīpāḷi]]的二法论母中，它与“非心等起”相对，所涵盖的既有与心相应的受、想、行三蕴，也有由心所生的色法；单就色法而言，则称“心等起色”（cittasamuṭṭhānarūpa），即心生色（cittaja）。它是色法四种等起（[[kamma]]、[[citta]]、[[utu]]、[[āhāra]]）之一，在[[paṭṭhāna]]的缘的分析中经常出现。
+心等起（cittasamuṭṭhāna）是阿毗达摩术语，指以心为等起（samuṭṭhāna）的诸法：“*Cittaṃ samuṭṭhānaṃ etesanti cittasamuṭṭhānā*”（以心为等起的，是心等起）。{{para|id=96-885|title=dhammasaṅgaṇī-aṭṭhakathā 885|style=reference}}在[[dhammasaṅgaṇīpāḷi]]的二法论母中，它与“非心等起”相对，所涵盖的既有受、想、行三蕴，也有身表、语表等心生的色：“*Vedanākkhandho, saññākkhandho, saṅkhārakkhandho; kāyaviññatti vacīviññatti*”（受蕴、想蕴、行蕴，身表、语表）。{{para|id=73-1990|title=dhammasaṅgaṇīpāḷi 1990|style=reference}}单就色法而言，称“心等起色”（cittasamuṭṭhānarūpa）；[[visuddhimagga]]讲完心等起色后总结说：“*Evaṃ cittajarūpassa nibbatti passitabbā*”（应如是见心生色的生起）{{para|id=65-1513|title=visuddhimagga 1513|style=reference}}，并把色的生起按业（[[kamma]]）、心（[[citta]]）、食（[[āhāra]]）、时节（[[utu]]）四类分说：“*Tattha kammaṃ, kammasamuṭṭhānaṃ*”（其中，业、业等起……）{{para|id=65-1508|title=visuddhimagga 1508|style=reference}}“*Cittajesupi cittaṃ, cittasamuṭṭhānaṃ*”（于心生诸色中，也有心、心等起……）{{para|id=65-1509|title=visuddhimagga 1509|style=reference}}“*Āhārajesupi āhāro, āhārasamuṭṭhānaṃ*”（于食生诸色中，也有食、食等起……）{{para|id=65-1514|title=visuddhimagga 1514|style=reference}}“*Utujesupi utu, utusamuṭṭhānaṃ*”（于时节生诸色中，也有时节、时节等起……）。{{para|id=65-1515|title=visuddhimagga 1515|style=reference}}此词在[[paṭṭhāna]]注释对各缘的分析中经常出现（见下文“在发趣论中的运用”）。
 
 {{toc}}
 

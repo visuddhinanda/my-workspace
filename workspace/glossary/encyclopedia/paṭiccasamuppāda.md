@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-《显扬真义（相应部义注）》在《缘起经释》中说：“*paṭiccasamuppādan ti paccayākāraṃ. Paccayākāro hi aññamaññaṃ paṭicca sahite dhamme uppādeti. Tasmā paṭiccasamuppādoti vuccati*”（“缘起”：缘的行相。缘的行相彼此相依而令诸法一同生起，所以称为缘起）。{{para|id=134-20|title=sāratthappakāsinī 20|style=reference}}《摄义显扬复注》说：“*paccayasāmaggiṃ paṭicca samaṃ gantvā phalānaṃ uppādo etasmāti paṭiccasamuppādo, paccayākāro*”（诸果依缘和合、平等地生起，由此而有，所以是缘起，即缘的行相）。{{para|id=178-1642|title=abhidhammatthavibhāvinīṭīkā 1642|style=reference}}
+《显扬心髓（相应部义注）》在《缘起经释》中说：“*paṭiccasamuppādan ti paccayākāraṃ. Paccayākāro hi aññamaññaṃ paṭicca sahite dhamme uppādeti. Tasmā paṭiccasamuppādoti vuccati*”（“缘起”：缘的行相。缘的行相彼此相依而令诸法一同生起，所以称为缘起）。{{para|id=134-20|title=sāratthappakāsinī 20|style=reference}}《摄义显扬复注》说：“*paccayasāmaggiṃ paṭicca samaṃ gantvā phalānaṃ uppādo etasmāti paṭiccasamuppādo, paccayākāro*”（诸果依缘和合、平等地生起，由此而有，所以是缘起，即缘的行相）。{{para|id=178-1642|title=abhidhammatthavibhāvinīṭīkā 1642|style=reference}}
 
 《清净道论大复注》逐字解释：“*paccetumarahatīti paṭicco. Yo hi naṃ pacceti abhisameti, tassa accantameva dukkhavūpasamāya saṃvattati. Sammā, saha ca uppādetīti samuppādo*”（值得了知，所以是 paṭicca；因为谁了知、现观它，它就导向彻底的苦寂止。正确地、一同地令生起，所以是 samuppāda）；并说：“*Paccayadhammo hi attano phalaṃ uppādento sampuṇṇameva uppādeti, na vikalaṃ. Ye ca dhamme uppādeti, te sabbe saheva uppādeti, na ekekaṃ*”（缘法令自己的果生起时，令其完整地生起，不残缺；它令哪些法生起，就令它们全部一同生起，不是一个一个地）。{{para|id=67-793|title=visuddhimagga-mahāṭīkā 793|style=reference}}
 
@@ -45,6 +45,8 @@ content_type: markdown-e2
 ## 缘起是否无为
 
 《论事》的《缘起论》驳斥缘起是无为（asaṅkhata）的主张。论主问：“*Paṭiccasamuppādo asaṅkhatoti? Āmantā. Avijjā asaṅkhatāti? Na hevaṃ vattabbe*”（缘起是无为吗？——是的。无明是无为吗？——不应这样说）。{{para|id=77-1796|title=kathāvatthupāḷi 1796|style=reference}}对方引《缘经》“法住性、法决定性、此缘性”为据：“*Iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā – ayaṃ vuccati, bhikkhave, paṭiccasamuppādo*”（诸比库，这其中的如性、不虚妄性、不变异性、此缘性，诸比库，这称为缘起）。{{para|id=77-1797|title=kathāvatthupāḷi 1797|style=reference}}
+
+本词条基于前 119 / 共 358 条命中撰写（`wikipali search --lemma paṭiccasamuppāda` 共 358 条；工作集为按 rank 前 60 条、黑体命中 39 条、根本典籍命中 59 条，去重后 119 段，正文引用其中 16 段）。
 
 {{ref}}
 

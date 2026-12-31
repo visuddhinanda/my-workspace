@@ -1,12 +1,12 @@
 ---
 word: yogāvacara
 meaning: 修行者
-summary: 修行者（yogāvacara）是注释文献和《弥兰王问》中对修习止观者的通称。《无碍解道义注》解释为“行于止的瑜伽或观的瑜伽之中的人”；复注把初学者称为“初作者修行者”，又说从生起生灭智起，修行者就处在正觉之道上。《清净道论》以此称呼修习业处的人，说明其所缘、方法与功德；《弥兰王问》常以“瑜伽士修行者”（yogī yogāvacaro）并称，讲修行者应当具备的条件。注释也区分善巧与不善巧的修行者：后者在观的十种随烦恼前动摇，前者以慧观察它们而不执着。
+summary: 修行者（yogāvacara）是注释文献和《弥兰陀问经》中对修习止观者的通称。《无碍解道义注》解释为“行于止的瑜伽或观的瑜伽之中的人”；复注把初学者称为“初作者修行者”，又说从生起生灭智起，修行者就处在正觉之道上。《清净道论》以此称呼修习业处的人，说明其所缘、方法与功德；《弥兰陀问经》常以“瑜伽士修行者”（yogī yogāvacaro）并称，讲修行者应当具备的条件。注释也区分善巧与不善巧的修行者：后者在观的十种随烦恼前动摇，前者以慧观察它们而不执着。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-修行者（yogāvacara）指致力于修习止（[[samatha]]）与观（[[vipassanā]]）的人。这个词主要见于注释书、复注、《清净道论》和《弥兰王问》，常与 yogī（瑜伽士）连用。
+修行者（yogāvacara）指致力于修习止（[[samatha]]）与观（[[vipassanā]]）的人。这个词主要见于注释书、复注、《清净道论》和《弥兰陀问经》，常与 yogī（瑜伽士）连用。
 
 {{toc}}
 
@@ -26,9 +26,9 @@ content_type: markdown-e2
 
 《身至念论》以猎人驱猴为喻：“*Makkaṭo viya cittaṃ. Luddo viya yogāvacaro*”（心如猴子，修行者如猎人），说明修行者如何在三十二部分中次第作意，直到心住于一处。{{para|id=64-1524|title=visuddhimagga 1524|style=reference}}
 
-## 《弥兰王问》中的修行者
+## 《弥兰陀问经》中的修行者
 
-《弥兰王问》是 yogāvacara 一词出现最多的文献，常作“瑜伽士修行者”（yoginā yogāvacarena）。在《戒相问》中，那先长老说戒是一切善法的住处：“*sīle patiṭṭhito kho, mahārāja, yogāvacaro sīlaṃ nissāya sīle patiṭṭhāya pañcindriyāni bhāveti saddhindriyaṃ vīriyindriyaṃ satindriyaṃ samādhindriyaṃ paññindriyanti*”（大王，住立于戒的修行者，依戒、立于戒，修习五根：信根、精进根、念根、定根、慧根），并以种子依大地而生长为喻。{{para|id=152-159|title=milindapañhapāḷi 159|style=reference}}
+《弥兰陀问经》是 yogāvacara 一词出现最多的文献，常作“瑜伽士修行者”（yoginā yogāvacarena）。在《戒相问》中，那先长老说戒是一切善法的住处：“*sīle patiṭṭhito kho, mahārāja, yogāvacaro sīlaṃ nissāya sīle patiṭṭhāya pañcindriyāni bhāveti saddhindriyaṃ vīriyindriyaṃ satindriyaṃ samādhindriyaṃ paññindriyanti*”（大王，住立于戒的修行者，依戒、立于戒，修习五根：信根、精进根、念根、定根、慧根），并以种子依大地而生长为喻。{{para|id=152-159|title=milindapañhapāḷi 159|style=reference}}
 
 《射手支问》以射手专注箭靶为喻：“*evameva kho, mahārāja, yoginā yogāvacarena imasmiṃ kāye upāsitabbaṃ. Kathaṃ mahārāja yoginā yogāvacarena imasmiṃ kāye upāsitabbaṃ? Aniccato upāsitabbaṃ, dukkhato upāsitabbaṃ, anattato upāsitabbaṃ*”（大王，同样，瑜伽士修行者应当专注于此身。大王，瑜伽士修行者应当如何专注于此身？应当以无常、以苦、以无我来专注）。{{para|id=152-2464|title=milindapañhapāḷi 2464|style=reference}}
 

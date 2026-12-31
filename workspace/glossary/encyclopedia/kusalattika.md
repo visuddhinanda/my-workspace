@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 注释书常以善三法来判别某法的性质。[[visuddhimagga]]在《头陀支杂论（Dhutaṅgapakiṇṇakakathā）》中列出“*Kusalattikato ceva, dhutādīnaṃ vibhāgato*”（依善三法，依头陀等的分别）等判别门{{para|id=64-628|title=visuddhimagga 628|style=reference}}，并说：“*Tattha kusalattikatoti sabbāneva hi dhutaṅgāni sekkhaputhujjanakhīṇāsavānaṃ vasena siyā kusalāni, siyā abyākatāni, natthi dhutaṅgaṃ akusalanti*”（其中“依善三法”：一切[[dhutaṅga]]，依有学、凡夫与漏尽者而言，或是善，或是无记，没有不善的头陀支）。{{para|id=64-631|title=visuddhimagga 631|style=reference}}
 
-律学中也以善三法判别罪。[[kaṅkhāvitaraṇī-abhinavaṭīkā]]说，提到善三法，是为了防止误以为不作而犯的罪在善三法之外：“*Yaṃ panettha akiriyalakkhaṇaṃ kammaṃ, taṃ kusalattikavinimuttaṃ siyāti aniṭṭhappasaṅganivāraṇappayojanaṃ kusalattika ggahaṇaṃ*”（此中不作之相的业，会被以为在善三法之外，提到善三法的目的就是防止这种不当的推论）。{{para|id=212-86|title=kaṅkhāvitaraṇī 86|style=reference}}
+律学中也以善三法判别罪。[[kaṅkhāvitaraṇī-purāṇaṭīkā]]说，提到善三法，是为了防止误以为不作而犯的罪在善三法之外：“*Yaṃ panettha akiriyalakkhaṇaṃ kammaṃ, taṃ kusalattikavinimuttaṃ siyāti aniṭṭhappasaṅganivāraṇappayojanaṃ kusalattika ggahaṇaṃ*”（此中不作之相的业，会被以为在善三法之外，提到善三法的目的就是防止这种不当的推论）。{{para|id=212-86|title=kaṅkhāvitaraṇī 86|style=reference}}
 
 ## 与受三法的交涉
 

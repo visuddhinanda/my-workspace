@@ -22,11 +22,11 @@ content_type: markdown-e2
 
 ### 包括畜生
 
-[[kaṅkhāvitaraṇī]]在打人学处的注释中说：“*Anupasampanneti gahaṭṭhe vā pabbajite vā itthiyā vā purise vā antamaso tiracchānagatepi*”（“对未受达上者”：在家人或出家人、女人或男人，下至畜生）；又说若以贪染心打女人，则犯桑咖地谢沙。{{para|id=212-1828|title=kaṅkhāvitaraṇī 1828|style=reference}}
+[[kaṅkhāvitaraṇī-abhinavaṭīkā]]在打人学处的注释中说：“*Anupasampanneti gahaṭṭhe vā pabbajite vā itthiyā vā purise vā antamaso tiracchānagatepi*”（“对未受达上者”：在家人或出家人、女人或男人，下至畜生）；又说若以贪染心打女人，则犯桑咖地谢沙。{{para|id=212-1828|title=kaṅkhāvitaraṇī 1828|style=reference}}
 
 ### 专指沙马内拉
 
-在另一些学处中，注释书把它收窄为沙马内拉。[[samantapāsādikā]]在故意〔令生疑悔〕学处的注释中说：“*Anupasampannassāti sāmaṇerassa*”（“对未受达上者”即对沙马内拉）。{{para|id=139-715|title=samantapāsādikā 715|style=reference}}[[kaṅkhāvitaraṇī]]在遣去学处的注释中也说：“*Anupasampanneti sāmaṇere. Sova idha anupasampannoti adhippetoti vadanti*”（“对未受达上者”即对沙马内拉；他们说，这里所指的未受达上者就是他）。{{para|id=212-1703|title=kaṅkhāvitaraṇī 1703|style=reference}}
+在另一些学处中，注释书把它收窄为沙马内拉。[[samantapāsādikā]]在故意〔令生疑悔〕学处的注释中说：“*Anupasampannassāti sāmaṇerassa*”（“对未受达上者”即对沙马内拉）。{{para|id=139-715|title=samantapāsādikā 715|style=reference}}[[kaṅkhāvitaraṇī-abhinavaṭīkā]]在遣去学处的注释中也说：“*Anupasampanneti sāmaṇere. Sova idha anupasampannoti adhippetoti vadanti*”（“对未受达上者”即对沙马内拉；他们说，这里所指的未受达上者就是他）。{{para|id=212-1703|title=kaṅkhāvitaraṇī 1703|style=reference}}
 
 ### 出家而未受达上者
 

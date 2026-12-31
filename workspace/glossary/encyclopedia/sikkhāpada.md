@@ -1,12 +1,12 @@
 ---
 word: sikkhāpada
 meaning: 学处
-summary: 学处（sikkhāpada）意为“所应学之处”“学的一部分”，注释书又解释为“证得增上戒、心、慧三学的方法”。广义指一切戒条，包括在家人的五学处、沙马内拉的十学处；狭义指比库、比库尼《巴帝摩卡》中七灭诤以外诵出的各条。佛陀在苏迪那事件后首次为比库制定学处，并说明依十种利益而制。
+summary: 学处（sikkhāpada）意为“所应学之处”“学的一部分”，注释书又解释为“证得增上戒、心、慧三学的方法”。经中五戒称为“五学处”，沙马内拉的十戒也称“十学处”；律中主要指《巴帝摩卡》所含、每半月诵出的戒条。佛陀在苏迪那事件后首次为比库制定学处，并说明依十种利益而制。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-学处（sikkhāpada）是佛教戒律的基本单位，即一条条应当学习、遵守的规定。在经中，它可以指在家人所受的五学处；在律中，它指佛陀因事制定、半月诵出的比库、比库尼戒条。注释书把“学处”解释为“学的一部分”或“趋入三学的方法”，所以持守学处被视为三学（[[sikkhā]]）的基础。
+学处（sikkhāpada）指一条条应当学习的规定。注释书把它解释为“学的一部分”或“证得三学的方法”：“*Sikkhitabbaṃ padaṃ sikkhāpadaṃ, sikkhākoṭṭhāsoti attho*”（应学之处是学处，意思是学的一部分）。{{para|id=105-885|title=sumaṅgalavilāsinī 885|style=reference}}在经中，五戒称为“*Pañca sikkhāpadāni*”（五学处）{{para|id=95-1478|title=dīghanikāyapāḷi 1478|style=reference}}；在律中，它主要指[[pātimokkha]]所含的戒条：“*pātimokkhapariyāpannesu sikkhāpadesu*”（于巴帝摩卡所含的学处中）。{{para|id=213-1780|title=vinayapitaka 1780|style=reference}}这些学处每半月诵出，经中说它们全都汇入三学（[[sikkhā]]）：“*Tisso imā, bhikkhave, sikkhā yatthetaṃ sabbaṃ samodhānaṃ gacchati*”（诸比库，有三学，这一切都汇入其中）。{{para|id=86-895|title=tikanipātapāḷi 895|style=reference}}
 
 {{toc}}
 
@@ -26,7 +26,7 @@ sikkhāpada 由 sikkhā（学）与 pada（处、部分、方法）组成。[[sa
 
 在律中，“学处”主要指[[pātimokkha]]所含、半月诵出的戒条。[[pārājikapāḷi]]的词句分别说：“*Uddesapariyāpannesu sikkhāpadesūti pātimokkhapariyāpannesu sikkhāpadesu*”（“于诵出所含的学处中”，即于巴帝摩卡所含的学处中）。{{para|id=213-1780|title=vinayapitaka 1780|style=reference}}[[vajirabuddhi-ṭīkā]]注“学处”时说：“*Sikkhāpadan ti sauddesasikkhāpadaṃ, ekaccaṃ anuddesasikkhāpadañca labbhati*”（学处，指有诵出的学处，也包括某些不诵出的学处）。{{para|id=209-383|title=vajirabuddhi-ṭīkā 383|style=reference}}
 
-[[aṅguttaranikāya]]《三集》说当时半月诵出的学处约有一百五十条，而它们全都摄入三学：“*Sādhikamidaṃ, bhikkhave, diyaḍḍhasikkhāpadasataṃ anvaddhamāsaṃ uddesaṃ āgacchati, yattha attakāmā kulaputtā sikkhanti. Tisso imā, bhikkhave, sikkhā yatthetaṃ sabbaṃ samodhānaṃ gacchati*”（诸比库，这一百五十余条学处每半月诵出，爱护自己的善男子在其中学习；诸比库，有三学，这一切都汇入其中）。{{para|id=86-895|title=tikanipātapāḷi 895|style=reference}}[[manorathapūraṇī]]说明这个数目：“*Diyaḍḍhasikkhāpadasatan ti paṇṇāsādhikaṃ sikkhāpadasataṃ. Tasmiṃ samaye paññattāni sikkhāpadāneva sandhāyetaṃ vuttaṃ*”（一百五十学处，即一百又五十条学处；这是指当时已制定的学处而说）。{{para|id=100-824|title=manorathapūraṇī 824|style=reference}}《弥兰王问》复注（[[milidaṭīkā]]）另有一说：“*Diyaḍḍhasikkhāpadasatanti pañcasattati sekhiye apanevā sesānaṃ vasena diyaḍḍhasikkhāpadasataṃ veditabbanti*”（一百五十学处，应知是除去七十五条众学以后其余的数目）。{{para|id=46-1160|title=milidaṭīkā 1160|style=reference}}
+[[aṅguttaranikāya]]《三集》说当时半月诵出的学处约有一百五十条，而它们全都摄入三学：“*Sādhikamidaṃ, bhikkhave, diyaḍḍhasikkhāpadasataṃ anvaddhamāsaṃ uddesaṃ āgacchati, yattha attakāmā kulaputtā sikkhanti. Tisso imā, bhikkhave, sikkhā yatthetaṃ sabbaṃ samodhānaṃ gacchati*”（诸比库，这一百五十余条学处每半月诵出，爱护自己的善男子在其中学习；诸比库，有三学，这一切都汇入其中）。{{para|id=86-895|title=tikanipātapāḷi 895|style=reference}}[[manorathapūraṇī]]说明这个数目：“*Diyaḍḍhasikkhāpadasatan ti paṇṇāsādhikaṃ sikkhāpadasataṃ. Tasmiṃ samaye paññattāni sikkhāpadāneva sandhāyetaṃ vuttaṃ*”（一百五十学处，即一百又五十条学处；这是指当时已制定的学处而说）。{{para|id=100-824|title=manorathapūraṇī 824|style=reference}}《弥兰陀问经》复注（[[milidaṭīkā]]）另有一说：“*Diyaḍḍhasikkhāpadasatanti pañcasattati sekhiye apanevā sesānaṃ vasena diyaḍḍhasikkhāpadasataṃ veditabbanti*”（一百五十学处，应知是除去七十五条众学以后其余的数目）。{{para|id=46-1160|title=milidaṭīkā 1160|style=reference}}
 
 ## 制定学处的缘由
 

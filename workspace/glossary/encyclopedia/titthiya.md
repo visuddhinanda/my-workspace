@@ -36,7 +36,7 @@ titthiya 由 tittha（渡口、津渡）加后缀 -iya 构成，意为“属于�
 
 受了达上的比库改投外道，称为[[titthiyapakkantaka]]。[[mahāvaggapāḷi@律藏]]规定：“*Titthiyapakkantako, bhikkhave, anupasampanno na upasampādetabbo, upasampanno nāsetabboti*”（诸比库，投奔外道者，未受达上的不应授达上，已受达上的应予驱出）。{{para|id=215-622|title=vinayapitaka 622|style=reference}}[[samantapāsādikā]]解释其词义与成立时点：“*titthiyesu pakkanto paviṭṭhoti titthiyapakkantako. So na kevalaṃ na upasampādetabbo, atha kho na pabbājetabbopi*”（投向、进入外道之中，所以名为投奔外道者；对他不但不应授达上，也不应让他出家）；“*Tesaṃ liṅge ādinnamatte titthiyapakkantako hoti*”（一取外道的标志，就成为投奔外道者）。{{para|id=140-308|title=samantapāsādikā 308|style=reference}}
 
-《疑惑度脱新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》补充：只有已受达上的比库才会成为投奔外道者，沙马内拉带着本身的标志去外道处，仍可再出家、受达上；因衣被夺而穿草衣，或因怕国王等而取外道标志的，没有接受其主张，不算投奔外道：“*Acchinnacīvaro pana kusacīrādīni nivāsento, rājabhayādīhi vā titthiyaliṅgaṃ gaṇhanto laddhiyā abhāvena neva titthiyapakkantako hoti*”（衣被夺而穿草衣等的，或因怕国王等而取外道标志的，因为没有〔接受其〕主张，不成为投奔外道者）。{{para|id=212-853|title=kaṅkhāvitaraṇī 853|style=reference}}
+《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》补充：只有已受达上的比库才会成为投奔外道者，沙马内拉带着本身的标志去外道处，仍可再出家、受达上；因衣被夺而穿草衣，或因怕国王等而取外道标志的，没有接受其主张，不算投奔外道：“*Acchinnacīvaro pana kusacīrādīni nivāsento, rājabhayādīhi vā titthiyaliṅgaṃ gaṇhanto laddhiyā abhāvena neva titthiyapakkantako hoti*”（衣被夺而穿草衣等的，或因怕国王等而取外道标志的，因为没有〔接受其〕主张，不成为投奔外道者）。{{para|id=212-853|title=kaṅkhāvitaraṇī 853|style=reference}}
 
 ### “像外道一样”
 

@@ -50,7 +50,7 @@ vipākapaccaya 由 vipāka（异熟）与 paccaya（缘）组成。[[abhidhammam
 
 [[paṭṭhānappakaraṇa-aṭṭhakathā]]说一个异熟缘同时可具备其他十四种缘的身份：“*Vipākapaccayo vipākapaccayattaṃ avijahantova hetuadhipatisahajātaaññamaññanissayakammaāhāraindriyajhānamaggasampayuttavippayuttaatthiavigatānaṃ vasena aparehipi cuddasahākārehi anekapaccayabhāvaṃ gacchati*”（异熟缘不舍异熟缘性，又依因、增上、俱生、相互、依止、业、食、根、禅、道、相应、不相应、有、不离，以另外十四种方式成为多缘）。{{para|id=98-2094|title=paṭṭhānappakaraṇa-aṭṭhakathā 2094|style=reference}}
 
-在计数分中，异熟缘与数数修习缘互相排斥。[[paṭṭhānappakaraṇa-aṭṭhakathā]]说：“*Savipāko pana āsevanaṃ na labhati*”（具异熟〔缘〕的不得数数修习〔缘〕），所以二十三缘根本有“具数数修习”与“具异熟”两种。{{para|id=98-2255|title=paṭṭhānappakaraṇa-aṭṭhakathā 2255|style=reference}}
+在计数分中，异熟缘与重复缘互相排斥。[[paṭṭhānappakaraṇa-aṭṭhakathā]]说：“*Savipāko pana āsevanaṃ na labhati*”（具异熟〔缘〕的不得数数修习〔缘〕），所以二十三缘根本有“具数数修习”与“具异熟”两种。{{para|id=98-2255|title=paṭṭhānappakaraṇa-aṭṭhakathā 2255|style=reference}}
 
 [[visuddhimagga]]在名色缘六处的说明中，以有无异熟缘区分异熟名与非异熟名：“*vipākanāmaṃ vipākassa chaṭṭhāyatanassa avakaṃsato sattadhā paccayo hoti. Avipākaṃ pana avipākassa chaṭṭhassa avakaṃsatova tato vipākapaccayaṃ apanetvā chadhā paccayo hoti*”（异熟名为异熟的第六处，最少以七种方式为缘；非异熟名为非异熟的第六处，最少以去掉异熟缘的六种方式为缘）。{{para|id=65-1133|title=visuddhimagga 1133|style=reference}}《相应部因缘品复注》（[[līnatthappakāsanā]]）所说同。{{para|id=196-108|title=līnatthappakāsanā 108|style=reference}}
 

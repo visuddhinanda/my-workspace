@@ -132,6 +132,8 @@ content_type: markdown-e2
 
 《相应部·林相应》。一位瓦吉子比库住在韦萨离的林中，听到城中通宵节庆的乐声，感伤而说偈。{{para|id=167-2944|title=saṃyuttanikāyapāḷi 2944|style=reference}}
 
+工作集共 63 部相关经文（经藏根本典籍中的 88 条命中按经聚合），此处列出 16 部。
+
 {{ref}}
 
 ## 相关条目

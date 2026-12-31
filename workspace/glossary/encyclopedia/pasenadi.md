@@ -254,4 +254,4 @@ content_type: markdown-e2
 
 {{category|人物}} {{category|在家人}} {{category|国王}}
 
-本词条基于 lemma 检索全部 201 条命中与 pasenadikosala 复合词形 24 条命中撰写；另据《法句义注》《破斥犹豫》补检了长迦罗衍那与国王去世的记载。
+本词条基于 lemma 检索全部 201 条命中与 pasenadikosala 复合词形 24 条命中撰写；另据《法句义注》《破斥犹疑》补检了长迦罗衍那与国王去世的记载。

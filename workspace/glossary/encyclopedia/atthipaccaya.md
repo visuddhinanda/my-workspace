@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-存在缘（atthipaccaya）是阿毗达摩[[paṭṭhāna]]所说二十四缘中的第二十一缘。作为缘的法以“现在存在”（paccuppanna）的状态，支持同样存在的缘所生法；缘法一旦不在，这种资助也就不成立。它与第二十二缘[[natthipaccaya]]（非有缘）相对，与第二十四缘[[avigatapaccaya]]（不离去缘）所指相同。
+存在缘（atthipaccaya）是阿毗达摩[[paṭṭhāna]]所说二十四缘中的第二十一缘。作为缘的法以“现在存在”（paccuppanna）的状态，支持同样存在的缘所生法；缘法一旦不在，这种资助也就不成立。它与第二十二缘[[natthipaccaya]]（不存在缘）相对，与第二十四缘[[avigatapaccaya]]（不离去缘）所指相同。
 
 {{toc}}
 
@@ -34,9 +34,9 @@ atthi 意为“有、存在”，paccaya 意为“缘”。[[visuddhimagga]]在�
 
 ## 与其他缘的关系
 
-[[abhidhammāvatāro]]概括存在缘的范围，并说明它与几个缘的同异：“*Atthipaccayoti jīvitindriyakabaḷīkāraāhāraārammaṇapurejātāni ceva nissayapaccaye vuttadhammāpi ca. Natthipaccayoti anantarapaccayova. Tathā vigatapaccayo ca. Avigatapaccayoti atthipaccayova*”（存在缘是命根、段食、所缘前生，以及依止缘中所说诸法；非有缘就是无间缘，离去缘也是如此；不离去缘就是存在缘）。{{para|id=177-4715|title=abhidhammāvatāro 4715|style=reference}}
+[[abhidhammāvatāro]]概括存在缘的范围，并说明它与几个缘的同异：“*Atthipaccayoti jīvitindriyakabaḷīkāraāhāraārammaṇapurejātāni ceva nissayapaccaye vuttadhammāpi ca. Natthipaccayoti anantarapaccayova. Tathā vigatapaccayo ca. Avigatapaccayoti atthipaccayova*”（存在缘是命根、段食、所缘前生，以及依止缘中所说诸法；不存在缘就是无间缘，离去缘也是如此；不离去缘就是存在缘）。{{para|id=177-4715|title=abhidhammāvatāro 4715|style=reference}}
 
-与非有缘的对比，[[abhidhammatthavibhāvinīṭīkā]]说非有缘是“*anantaraniruddhā cittacetasikā*”（无间已灭的心与心所），它以让出位置来资助后心。{{para|id=178-1672|title=abhidhammatthavibhāvinīṭīkā 1672|style=reference}}[[anuṭīkā]]说两者正相对立：“*Vigatāvigatapaccayā viya hi aññamaññaṃ ujupaccanīkabhāvena ṭhitā natthiatthipaccayā*”（非有缘与存在缘，如同离去缘与不离去缘，彼此直接相反）。{{para|id=176-1272|title=anuṭīkā 1272|style=reference}}
+与不存在缘的对比，[[abhidhammatthavibhāvinīṭīkā]]说不存在缘是“*anantaraniruddhā cittacetasikā*”（无间已灭的心与心所），它以让出位置来资助后心。{{para|id=178-1672|title=abhidhammatthavibhāvinīṭīkā 1672|style=reference}}[[anuṭīkā]]说两者正相对立：“*Vigatāvigatapaccayā viya hi aññamaññaṃ ujupaccanīkabhāvena ṭhitā natthiatthipaccayā*”（不存在缘与存在缘，如同离去缘与不离去缘，彼此直接相反）。{{para|id=176-1272|title=anuṭīkā 1272|style=reference}}
 
 ## 涅槃不是存在缘
 

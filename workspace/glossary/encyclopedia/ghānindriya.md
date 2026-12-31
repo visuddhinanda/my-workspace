@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 [[majjhimanikāyapāḷi]]的《大毗陀罗经（Mahāvedallasuttaṃ）》中有问答说五根各有不同的境界：“*Pañcimāni, āvuso, indriyāni nānāvisayāni nānāgocarāni, na aññamaññassa gocaravisayaṃ paccanubhonti, seyyathidaṃ – cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ*”（贤友，这五根境界各异、行处各异，不互相领受彼此的行处与境界，即眼根、耳根、鼻根、舌根、身根）。{{para|id=164-1530|title=majjhimanikāyapāḷi 1530|style=reference}}[[saṃyuttanikāyapāḷi]]的《温那巴婆罗门经（Uṇṇābhabrāhmaṇasuttaṃ）》中，婆罗门以同样的话问佛陀。{{para|id=171-1309|title=saṃyuttanikāyapāḷi 1309|style=reference}}
 
-《根相应》的《清净经（Suddhakasuttaṃ）》则列六根：“*Chayimāni, bhikkhave, indriyāni. Katamāni cha? Cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ, manindriyaṃ*”（比库们，有这六根。哪六？眼根、耳根、鼻根、舌根、身根、意根）。{{para|id=171-1227|title=saṃyuttanikāyapāḷi 1227|style=reference}}同品的《第二沙门婆罗门经》说，不了知鼻根及其集、灭、趣灭之道的沙门婆罗门，不能称为真正的沙门婆罗门：“*sotindriyaṃ … pe … ghānindriyaṃ … pe … jivhindriyaṃ … pe … kāyindriyaṃ … pe … manindriyaṃ nappajānanti*”（不了知耳根……鼻根……舌根……身根……意根）。{{para|id=171-1237|title=saṃyuttanikāyapāḷi 1237|style=reference}}
+《根相应》的《纯经（Suddhakasuttaṃ）》则列六根：“*Chayimāni, bhikkhave, indriyāni. Katamāni cha? Cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ, manindriyaṃ*”（比库们，有这六根。哪六？眼根、耳根、鼻根、舌根、身根、意根）。{{para|id=171-1227|title=saṃyuttanikāyapāḷi 1227|style=reference}}同品的《第二沙门婆罗门经》说，不了知鼻根及其集、灭、趣灭之道的沙门婆罗门，不能称为真正的沙门婆罗门：“*sotindriyaṃ … pe … ghānindriyaṃ … pe … jivhindriyaṃ … pe … kāyindriyaṃ … pe … manindriyaṃ nappajānanti*”（不了知耳根……鼻根……舌根……身根……意根）。{{para|id=171-1237|title=saṃyuttanikāyapāḷi 1237|style=reference}}
 
 ### 守护鼻根
 

@@ -27,3 +27,12 @@ These are the scripts and intermediate data behind the glossary tables: the four
   - `user_review_log.tsv`, `variant_*.tsv`, `strict_*.tsv`: earlier review and variant decisions.
   - `review871_resolved.tsv`: how the 179 issues found while writing the 871 entries were resolved.
   - `enc_name_fixes.tsv`: name changes still to be made in encyclopedia text.
+
+## Term marking (trial)
+
+| File | What it does |
+|---|---|
+| `export_case_ending.py` | Exports the case-ending table and the sandhi table from mint's `CaseEnding.php` into `case_ending.tsv` and `case_union.tsv`. The first line of each file records the mint commit it came from. |
+| `pali_forms.py` | Shared module. Generates inflected forms (same algorithm as `/v2/case`) and reads the local CST index. |
+| `build_form_index.py` | Builds the reverse index `term_forms.tsv` (form → main headword, class, tag) from the master table. Rows with class 0 or tag 非术语 are left out. Headwords with no form in the corpus are listed in `term_forms_missing.txt`. |
+| `term_candidates.py` | Takes the Pali text of an encyclopedia entry's `{{para}}` citations and lists the term candidates it contains, as exact, enclitic-stripped and compound matches. The Pali text is cached in `para_cache/`, which git ignores. |

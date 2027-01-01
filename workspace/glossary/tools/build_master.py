@@ -108,7 +108,7 @@ def ov(w,R):
         if f=='moveto': continue
         if f=='addrow': R.append(v.split('|')); continue
         for r in R:
-            if t=='*' or r[1]==t: r[FI[f]]=v
+            if (t=='*' or r[1]==t) and r[0]!='DEL': r[FI[f]]=v
     return [tuple(r) for r in R if r[0]!='DEL']
 out=[(fr,w,ov(w,R),src,stt) for fr,w,R,src,stt in out]
 MV={a:v for a,L in OV.items() for t,f,v in L if f=='moveto'}

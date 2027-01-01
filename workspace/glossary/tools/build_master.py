@@ -1,3 +1,6 @@
+import sys as _s
+if '--force' not in _s.argv:
+    _s.exit('已存档：2027-01-01 起总表 master-terms.md 是唯一工作表，请用 master_edit.py 直接改。重跑会覆盖直接修改（--force 强制）。')
 import json,glob,re,unicodedata,collections,os
 S='/home/ubuntu/workspace/my-workspace/workspace/glossary/tools/'
 G='/home/ubuntu/workspace/my-workspace/workspace/glossary/'

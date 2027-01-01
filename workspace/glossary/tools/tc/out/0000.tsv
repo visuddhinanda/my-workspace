@@ -1,0 +1,12 @@
+ROW	sa	0	非术语		他；自己的	作普通词时为代词「他、那」(=so)，或「自己的」(=sva)。	样本多为版本/书名缩写 saṃ.ni.、dha.sa. 的同形命中，应忽略；14-843 sa ve muni、40-661 sa kho so bālo 均为代词「他」，现行仅「自己的」不全
+KEEP	kati	样本几乎全为同形异词：版本缩写 ka./kaṃ.、双论问句编号 (ka)；75-191 katihi asaṅgahitā、217-1760 katihi samathehi 为疑问词「多少」，非术语
+KEEP	vutta	187-779 tena vuttaṃ、205-1227 等均为 vacati 过去分词「已说」，非术语
+KEEP	panta	164-113、82-943 pantāni senāsanāni 偏远住处；另有同形 panti「行列」(205-1363、16-2942) 混入，非术语
+KEEP	uppajjati	120-1259 vedanā uppajjati、72-111 dhammo uppajjati hetupaccayā 等均为动词「生起」，非术语
+KEEP	aya	样本几乎全为代词 ayaṃ「这」(118-1277、129-6572) 同形；9-810 ayo 铁、176-1381 aya 作「去」义；非术语
+KEEP	kanta	170-629 iṭṭhā kantā manāpā 可爱的；11-1904 作呼格「爱人」；21-3426 kanti 光辉为同形异词；非术语
+KEEP	sabba	151-1554 sabbe sattā、166-205 sabbaṃ rūpaṃ 等均为「一切」，非术语
+KEEP	atha	107-3782 atha kho、17-2235 atha vā 等均为连词「然后/或者」，非术语
+ROW	citta	4			心	经论通用，指心、心识；论中分八十九/一百二十一心。	74-1384 cittaṃ paggaṇhāti；42-31 cittaṃ adantaṃ；78-4704 论中心刹那；经律论皆为术语义，占绝大多数，按主义项规则去 tag
+ROW	citta	4	人名		质多	人名，主要指质多居士（Citto gahapati），亦指质多象舍利弗。	170-1735、216-200、122-1506 citto gahapati；89-574 citto hatthisāriputto；同名不同人译名同，不拆行
+ROW	citta	4	非术语		缤纷	作形容词指斑斓、多彩、种种时不是术语。	沿用现行；另 21-2758、9-192 citta 亦为月名（制怛罗月），极少见

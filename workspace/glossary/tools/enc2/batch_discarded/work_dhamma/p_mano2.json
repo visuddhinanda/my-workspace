@@ -1,0 +1,152 @@
+{
+  "count": 10000,
+  "rows": [
+    {
+      "book": 64,
+      "paragraph": 139,
+      "score": 41.397427,
+      "paliTitle": "13. Catukkesu paṭhamacatukke –",
+      "bold": [
+        "pātimokkhasaṃvarasīlaṃ",
+        "indriyasaṃvarasīlaṃ",
+        "ājīvapārisuddhisīlaṃ",
+        "paccayasannissitasīlaṃ"
+      ],
+      "highlight": "Sotena saddaṃ sutvā … pe … ghānena gandhaṃ ghāyitvā … pe … jivhāya rasaṃ sāyitvā … pe … kāyena phoṭṭhabbaṃ phusitvā … pe … <mark>manasā</mark> <mark>dhammaṃ</mark> <mark>viññāya</mark> na <mark>nimittaggāhī</mark> … pe … manindriye saṃvaraṃ āpajjatī’’ti",
+      "text": null
+    },
+    {
+      "book": 17,
+      "paragraph": 1681,
+      "score": 22.040667,
+      "paliTitle": "3. Kārakakaṇḍa",
+      "bold": [],
+      "highlight": "Yathā – hatthena kammaṃ karoti, cakkhunā rūpaṃ passati, <mark>manasā</mark> <mark>dhammaṃ</mark> <mark>viññāya</mark>. Dattena vīhayo lunāti, agginā kuṭiṃ jhāpeti.",
+      "text": null
+    },
+    {
+      "book": 39,
+      "paragraph": 135,
+      "score": 19.437393,
+      "paliTitle": "Titthiayūvāda",
+      "bold": [],
+      "highlight": "Vissajjanā – idha mahārāja bhikkhu cakkhunā rūpaṃ disvā na <mark>nimittaggāhī</mark> <mark>hoti</mark> nanubyañjanaggāhī, yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ",
+      "text": null
+    },
+    {
+      "book": 66,
+      "paragraph": 112,
+      "score": 19.411575,
+      "paliTitle": "Sīlappabhedakathāvaṇṇanā",
+      "bold": [
+        "soti",
+        "cakkhunāti",
+        "rūpaṃ",
+        "kuhanā",
+        "lapanā",
+        "nemittikatā",
+        "nippesikatā",
+        "ādi",
+        "paṭisaṅkhānaparisuddho"
+      ],
+      "highlight": "Disvā na <mark>nimittaggāhī</mark> <mark>hoti</mark> nānubyañjanaggāhīti saṃvarassa upāyaṃ dasseti. Yatvādhikaraṇa … pe … anvāssaveyyunti saṃvarassa paṭipakkhaṃ tattha ādīnavaṃ dasseti.",
+      "text": null
+    },
+    {
+      "book": 66,
+      "paragraph": 1455,
+      "score": 19.409788,
+      "paliTitle": "Nevasaññānāsaññāyatanakathāvaṇṇanā",
+      "bold": [
+        "sutte"
+      ],
+      "highlight": "Tathā hi ‘‘pāṇātipātaṃ pahāya pāṇātipātā paṭivirato’’tiādinā (dī. ni. 1. 8, 194) sīlasaṃvaro, ‘‘cakkhunā rūpaṃ disvā na <mark>nimittaggāhī</mark> <mark>hoti</mark> nānubyañjanaggāhī’’tiādinā (dī. ni. 1. 213; ma. ni. 1. 411, 421",
+      "text": null
+    },
+    {
+      "book": 47,
+      "paragraph": 497,
+      "score": 10.535002,
+      "paliTitle": "Padamañjarī ",
+      "bold": [],
+      "highlight": "<mark>Manasā</mark> <mark>dhammaṃ</mark> vijānāti yogāvacaro",
+      "text": null
+    },
+    {
+      "book": 19,
+      "paragraph": 1049,
+      "score": 10.50453,
+      "paliTitle": "16. Kattukaraṇesu tatiyā",
+      "bold": [],
+      "highlight": "Karaṇe-taṃ pana duvidhaṃ ajjhattikabāhiravasena, yathā hatthena kammaṃ karoti, cakkhunā rūpaṃ passati, <mark>manasā</mark> <mark>dhammaṃ</mark> viññāyati. Dattena vihayo lunāti, agginā kuṭiṃ jhāpeti.",
+      "text": null
+    },
+    {
+      "book": 22,
+      "paragraph": 1997,
+      "score": 10.503554,
+      "paliTitle": "Tatiyāvibhattirāsi",
+      "bold": [
+        "ajjhattikaṃ"
+      ],
+      "highlight": "Tattha kattuno aṅgabhūtaṃ karaṇaṃ ajjhattikaṃ nāma, puriso cakkhunā rūpaṃ passati, <mark>manasā</mark> <mark>dhammaṃ</mark> vijānāti, hatthena kammaṃ karoti, pādena maggaṃ gacchati, rukkho phalabhārena oṇamati.",
+      "text": null
+    },
+    {
+      "book": 67,
+      "paragraph": 599,
+      "score": 10.060959,
+      "paliTitle": "Indriyavitthārakathāvaṇṇanā",
+      "bold": [
+        "kiccaṃ",
+        "attākārānuvattāpanaṃ",
+        "vasāvattāpanaṃ",
+        "anuvidhānaṃ"
+      ],
+      "highlight": "Pubbaṅgamabhāvena manindriyassa vasāvattāpanaṃ <mark>hoti</mark>, na aññesaṃ. Taṃsampayuttānipi hi indriyāni tabbaseneva hutvā attano attano indriyakiccaṃ sādhenti cetasikabhāvato, na tesaṃ vasena <mark>manindriyaṃ</mark>.",
+      "text": null
+    },
+    {
+      "book": 23,
+      "paragraph": 1245,
+      "score": 10.059932,
+      "paliTitle": "Samuccaya saṅgaha paramatthadīpanī",
+      "bold": [],
+      "highlight": "Nāmakāye attagāhadaḷhattaṃ tabbimuttica imassa apariññāya pariññāyaca hotīti dīpetuṃ nāmindriyesu <mark>manindriyaṃ</mark> ādito vuttaṃ. Soca arūpī attā imesaṃ vasena saṃkiliṭṭho vipphanditoca <mark>hoti</mark>.",
+      "text": null
+    },
+    {
+      "book": 19,
+      "paragraph": 2422,
+      "score": 8.922351,
+      "paliTitle": "88. Pye sissā",
+      "bold": [],
+      "highlight": "Paṭṭhāya, viceyya, <mark>viññāya</mark> vijānitvā, samāseti kiṃ, patvā. Kvacā + samāsepi bahulādhikārā, lataṃ dantehi chindiya. Tathā bhuñjitvā.",
+      "text": null
+    },
+    {
+      "book": 11,
+      "paragraph": 1105,
+      "score": 8.909862,
+      "paliTitle": "115.",
+      "bold": [
+        "dose",
+        "pariharitu",
+        "varo",
+        "eso",
+        "satthantarānusaraṇena",
+        "kato",
+        "imaṃ",
+        "adhikappasādā",
+        "viññāya",
+        "yasobhilāsī",
+        "dose",
+        "paraṃ",
+        "parihareyya",
+        "añña"
+      ],
+      "highlight": "Ettha pubbaddhena dosaparihāraparicchedassa pasatthabhāvo dassito, aparaddhena sissajanānusāsanaṃ dassitaṃ <mark>hoti</mark>.",
+      "text": null
+    }
+  ]
+}

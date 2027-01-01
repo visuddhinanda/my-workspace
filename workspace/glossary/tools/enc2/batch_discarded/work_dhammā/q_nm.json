@@ -1,0 +1,53 @@
+{
+  "count": 1031,
+  "rows": [
+    {
+      "book": 137,
+      "paragraph": 702,
+      "rank": 2784060,
+      "paliTitle": "3. Sutanusuttavaṇṇanā",
+      "path": [
+        {
+          "book": 155,
+          "paragraph": 155,
+          "title": "sāratthappakāsinī",
+          "level": 0
+        },
+        {
+          "book": 137,
+          "paragraph": 3,
+          "title": "(SN) Mahāvagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 137,
+          "paragraph": 696,
+          "title": "8. Anuruddhasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 137,
+          "paragraph": 697,
+          "title": "1. Rahogatavaggo",
+          "level": 3
+        },
+        {
+          "book": 137,
+          "paragraph": 700,
+          "title": "3. Sutanusuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 702,
+          "title": "saṃ.ni.aṭṭha.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/137-700/read#702",
+      "highlight": "‘‘Katame <mark>dhammā</mark> hīnā? Dvādasa akusalacittuppādā, ime <mark>dhammā</mark> hīnā. Katame <mark>dhammā</mark> majjhimā? Tīsu bhūmīsu kusalaṃ, tīsu bhūmīsu vipāko, tīsu bhūmīsu kiriyābyākataṃ sabbañca rūpaṃ, ime <mark>dhammā</mark> majjhimā. Katame <mark>dhammā</mark> paṇītā? Cattāro maggā apariyāpannā, cattāri ca sāmaññaphalāni nibbānañca, ime <mark>dhammā</mark> paṇītā’’ti (dha. sa. 1423-1425)."
+    }
+  ]
+}

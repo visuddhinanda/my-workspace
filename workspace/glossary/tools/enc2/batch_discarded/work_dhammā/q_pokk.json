@@ -1,0 +1,47 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 94,
+      "paragraph": 706,
+      "rank": 4040,
+      "paliTitle": "Dhammapāsādapokkharaṇī",
+      "path": [
+        {
+          "book": 100,
+          "paragraph": 100,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 94,
+          "paragraph": 3,
+          "title": "(DN) Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 94,
+          "paragraph": 663,
+          "title": "4. Mahāsudassanasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 94,
+          "paragraph": 692,
+          "title": "Dhammapāsādapokkharaṇī",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 706,
+          "title": "dī.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/94-692/read#706",
+      "highlight": "259. ‘‘Atha kho, ānanda, rañño mahāsudassanassa etadahosi – ‘yaṃnūnāhaṃ dhammassa pāsādassa purato dhammaṃ nāma <mark>pokkharaṇiṃ</mark> māpeyya’nti. Māpesi kho, ānanda, rājā mahāsudassano dhammassa pāsādassa purato dhammaṃ nāma <mark>pokkharaṇiṃ</mark>. Dhammā, ānanda, <mark>pokkharaṇī</mark> puratthimena pacchimena ca yojanaṃ āyāmena ahosi, uttarena dakkhiṇena ca aḍḍhayojanaṃ vitthārena. Dhammā, ānanda, <mark>pokkharaṇī</mark> catunnaṃ vaṇṇānaṃ iṭṭhakāhi citā ahosi – ekā iṭṭhakā sovaṇṇamayā, ekā rūpiyamayā, ekā veḷuriyamayā, ekā phalikamayā."
+    }
+  ]
+}

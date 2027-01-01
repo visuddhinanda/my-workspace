@@ -3,6 +3,7 @@
 T=$(cd "$(dirname "$0")" && pwd); G=$(dirname "$T"); W=$T/enc2; mkdir -p $W/log
 w="$1"
 grep -q -P "^$w\t" $W/status.tsv 2>/dev/null && exit 0
+mkdir -p $W/lock; mkdir "$W/lock/$w" 2>/dev/null || exit 0   # 认领：多 worker 不重复写同一词
 ROWS=$(grep -P "^\| \d+ \| \Q$w\E \|" $G/master-terms.md)
 export T; P=$(python3 - "$w" "$ROWS" <<'PY'
 import sys

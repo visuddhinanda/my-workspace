@@ -1,0 +1,13 @@
+KEEP	hetu	用户已审；70-94、69-3632、73-1861 论中因（根）、72-2968 hetuyā 为因缘略称；213-29 taṃ kissa hetu、40-503 mātāpitūnaṃ hetu 为「原因、为了」普通义，与现行两行一致
+ROW	rāja			rājā		词干形，见 rājā	样本 111-536、126-579 rājānaṃ、112-4080 呼格 rāja 均为 rājā 的变格，国王；rājā 已由用户定为术语「国王」，本词头与之重复且现行「非术语」冲突，改为重定向
+ROW	rājā	2	夜叉		罗阇夜叉	俱毗罗的使者	用户已审，译名与 tag 照旧；用户已把原「非术语」行改为术语「国王」主义项，表中已无非术语行，类 3 与行结构不符，应为类 2（交用户确认）
+ROW	rājā	2			国王	国王	62-554、136-224 udeno rājā、215-1609 bimbisāro、152-95 milindo rājā 均为国王，占绝大多数；照抄用户决定
+KEEP	saṅgha	214-3308 suṇātu me ayye saṅgho、212-1390 羯磨僧团；216-1862 三宝之僧；97-2225 八双圣者僧团；均为僧团义，类 1 合适
+KEEP	kāya	用户已审；91-415 kāyassa bhedā、60-428 肉身；74-1750 kāyo = 想行识蕴 名身（论）；121-392 hatthikāya 等群聚义；与现行三行一致
+KEEP	magga	用户已审；171-203 八圣道、67-1771 道心（主义项）；201-268 vaccamaggādi 律中行淫之道；214-614、166-1422 道路普通义；与现行一致
+ROW	thera	1			长老	受达上满十年的比库；注释书中亦作对比库的尊称。	212-810 dasavassā therā 律学定义；122-1545、107-2256、143-10850 作比库尊称，译名同为长老，不构成歧义；现行类 2 只有一行且带 tag，改类 1、tag 空；128-3391 apa.thera 为书名缩写同形
+ROW	samaya	0	非术语		时	作普通词时义为时、时候（一时、那时）；亦作集会、宗义。	170-1802 ekaṃ samayaṃ 一时、213-505 tena kho pana samayena 那时、73-811 tasmiṃ samaye 论中「于彼时」均为「时」；91-326 khaṇo ca samayo 时机；188-133 samayaṃ avilomento 宗义；「时机」只涵盖少数用法，改译名「时」并补解释
+KEEP	viharati	164-313 vedanānupassī viharati、150-2345 jhānaṃ upasampajja viharati 安住；168-885 sāvatthiyaṃ viharati 住；74-1876 论释 iriyati vattati…；均为动词「住」，非术语
+ROW	sadda	4			词	注释书、语法书中指某个词、语词（如 ādi-saddena「以『等』字」）。	样本 20 条中约 16 条为此义：212-1683、201-2662 ādi-saddena，201-455 pi-saddo，185-146 samaya-saddassa，17-381 语法；占绝大多数，按主义项规则去 tag（原 tag 语法）
+ROW	sadda	4	论		声	声所缘。	177-2216、96-2092 sotapaṭihananalakkhaṇo saddo 声所缘；173-1994 saddaṃ ārammaṇaṃ
+ROW	sadda	4	非术语		声音	泛指声响时不是术语；kittisadda 指名声。	109-938 saddaṃ sutvā、177-3573 听到声音；210-140 kittisaddo 名声

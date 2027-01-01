@@ -6,3 +6,8 @@ enc2/log/
 enc_work/
 STOP
 pipeline.log
+tc/kwic.jsonl
+tc/in/
+tc/log/
+tc/lock/
+tc/STOP

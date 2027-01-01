@@ -1,0 +1,221 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 77,
+      "paragraph": 1809,
+      "rank": 2020,
+      "paliTitle": "(55) 3. Saccakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1777,
+          "title": "6. Chaṭṭhavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1803,
+          "title": "(55) 3. Saccakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 325,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1809,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1803/read#1809",
+      "highlight": "454. Na vattabbaṃ – ‘‘cattāri saccāni asaṅkhatānī’’ti? Āmantā. Nanu vuttaṃ bhagavatā – ‘‘cattārimāni, bhikkhave, <mark>tathāni</mark> avitathāni anaññathāni! Katamāni cattāri? ‘Idaṃ dukkha’nti, bhikkhave, tathametaṃ avitathametaṃ anaññathametaṃ…pe… ‘ayaṃ dukkhasamudayo’ti…pe… ‘ayaṃ dukkhanirodho’ti…pe… ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti tathametaṃ avitathametaṃ anaññathametaṃ. Imāni kho, bhikkhave, cattāri <mark>tathāni</mark> avitathāni anaññathānī’’ti [saṃ. ni. 5.1090]. Attheva suttantoti? Āmantā. Tena hi cattāri saccāni asaṅkhatānīti."
+    },
+    {
+      "book": 151,
+      "paragraph": 1419,
+      "rank": 2020,
+      "paliTitle": "2. Saccakathā",
+      "path": [
+        {
+          "book": 170,
+          "paragraph": 170,
+          "title": "paṭisambhidāmaggapāḷi",
+          "level": 0
+        },
+        {
+          "book": 151,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 151,
+          "paragraph": 1361,
+          "title": "2. Yuganaddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 151,
+          "paragraph": 1418,
+          "title": "2. Saccakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 283,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 104,
+          "title": "Paṭis I"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 449,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1419,
+          "title": "paṭi.ma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/151-1418/read#1419",
+      "highlight": "8. Purimanidānaṃ. ‘‘Cattārimāni, bhikkhave [saṃ. ni. 5.1090], <mark>tathāni</mark> avitathāni anaññathāni. Katamāni cattāri? ‘Idaṃ dukkha’nti, bhikkhave, tathametaṃ avitathametaṃ anaññathametaṃ; ‘ayaṃ dukkhasamudayo’ti tathametaṃ avitathametaṃ anaññathametaṃ, ‘ayaṃ dukkhanirodho’ti tathametaṃ avitathametaṃ anaññathametaṃ, ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti tathametaṃ avitathametaṃ anaññathametaṃ. Imāni kho, bhikkhave, cattāri <mark>tathāni</mark> avitathāni anaññathāni’’."
+    },
+    {
+      "book": 171,
+      "paragraph": 2526,
+      "rank": 2020,
+      "paliTitle": "10. Tathasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 2430,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 2473,
+          "title": "2. Dhammacakkappavattanavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 2525,
+          "title": "10. Tathasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 5,
+          "page": 540,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 431,
+          "title": "Sn V"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2526,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-2525/read#2526",
+      "highlight": "1090. ‘‘Cattārimāni, bhikkhave, <mark>tathāni</mark> avitathāni anaññathāni. Katamāni cattāri? ‘Idaṃ dukkha’nti, bhikkhave, tathametaṃ avitathametaṃ anaññathametaṃ; ‘ayaṃ dukkhasamudayo’ti tathametaṃ avitathametaṃ anaññathametaṃ; ‘ayaṃ dukkhanirodho’ti tathametaṃ avitathametaṃ anaññathametaṃ; ‘ayaṃ  dukkhanirodhagāminī paṭipadā’ti tathametaṃ avitathametaṃ anaññathametaṃ – imāni kho, bhikkhave, cattāri <mark>tathāni</mark> avitathāni anaññathāni."
+    },
+    {
+      "book": 171,
+      "paragraph": 2570,
+      "rank": 1010,
+      "paliTitle": "7. Tathasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 2430,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 2532,
+          "title": "3. Koṭigāmavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 2569,
+          "title": "7. Tathasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2570,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-2569/read#2570",
+      "highlight": "1097. ‘‘Cattārimāni, bhikkhave, ariyasaccāni. Katamāni cattāri? Dukkhaṃ ariyasaccaṃ, dukkhasamudayaṃ ariyasaccaṃ, dukkhanirodhaṃ ariyasaccaṃ, dukkhanirodhagāminī paṭipadā ariyasaccaṃ – imāni kho, bhikkhave, cattāri ariyasaccāni <mark>tathāni</mark> avitathāni anaññathāni; tasmā ‘ariyasaccānī’ti vuccanti."
+    }
+  ]
+}

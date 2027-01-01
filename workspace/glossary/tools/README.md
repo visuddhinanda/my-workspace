@@ -2,7 +2,13 @@
 
 These are the scripts and intermediate data behind the glossary tables: the four tables, the common table and the master table `master-terms.md`. Everything in this directory used to sit in a temporary scratchpad and was moved here on 2026-12-31.
 
-## Main scripts
+## 2027-01-01 起：总表是唯一工作表
+
+- 以后只在 `../master-terms.md` 上工作、修改。原四表（律藏、佛学、论藏、专名）和 `out/`、`master_overrides.tsv`、`build_master.py` 都只是存档。
+- 改总表用 `master_edit.py edits.tsv`（格式同原 overrides：`巴利 / tag匹配 / 字段 / 新值 / 依据`，另有字段 `status`），每条修改记入 `master_edit_log.tsv`。
+- `build_master.py` 已加保护，不带 `--force` 不会运行；重跑会覆盖对总表的直接修改。
+
+## Main scripts (archived build)
 
 | Script | What it does |
 |---|---|

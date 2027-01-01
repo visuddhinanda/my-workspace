@@ -1,0 +1,629 @@
+{
+  "count": 75,
+  "rows": [
+    {
+      "book": 96,
+      "paragraph": 985,
+      "rank": 231010,
+      "paliTitle": "",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 831,
+          "title": "1. Cittuppādakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 898,
+          "title": "Kāmāvacarakusalapadabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 899,
+          "title": "",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 72,
+          "title": "DhsA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 985,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-899/read#985",
+      "highlight": "Tattha catusamuṭṭhānaṃ atītānāgatapaccuppannaṃ rūpameva <b>rūpārammaṇaṃ</b>. Dvisamuṭṭhāno atītānāgatapaccuppanno saddova <b>saddārammaṇaṃ</b>. Catusamuṭṭhāno atītānāgatapaccuppanno gandhova <b>gandhārammaṇaṃ</b>. Catusamuṭṭhāno atītānāgatapaccuppanno rasova <b>rasārammaṇaṃ</b>. Catusamuṭṭhānaṃ atītānāgatapaccuppannaṃ phoṭṭhabbameva <b>phoṭṭhabbārammaṇaṃ</b>. Ekasamuṭṭhānā dvisamuṭṭhānā tisamuṭṭhānā catusamuṭṭhānā nakutocisamuṭṭhānā atītānāgatapaccuppannā cittacetasikā, tathā navattabbā ca, vuttāvasesā cittagocarasaṅkhātā dhammāyeva <b><mark>dhammārammaṇaṃ</mark></b>. Ye  pana anāpāthagatā rūpādayopi dhammārammaṇamicceva vadanti te iminā suttena paṭikkhipitabbā. Vuttañhetaṃ –"
+    },
+    {
+      "book": 178,
+      "paragraph": 1155,
+      "rank": 231010,
+      "paliTitle": "Ālambaṇasaṅgahavaṇṇanā",
+      "path": [
+        {
+          "book": 210,
+          "paragraph": 210,
+          "title": "abhidhammatthavibhāvinīṭīkā",
+          "level": 0
+        },
+        {
+          "book": 178,
+          "paragraph": 875,
+          "title": "Abhidhammatthavibhāvinīṭīkā",
+          "level": 1
+        },
+        {
+          "book": 178,
+          "paragraph": 1119,
+          "title": "3. Pakiṇṇakaparicchedavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 178,
+          "paragraph": 1154,
+          "title": "Ālambaṇasaṅgahavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1155,
+          "title": "abhidhammatthavibhāvinī.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/178-1154/read#1155",
+      "highlight": "48. Ārammaṇānaṃ sarūpato, vibhāgato, taṃvisayacittato ca saṅgaho <b>ālambaṇasaṅgaho</b>. Vaṇṇavikāraṃ āpajjamānaṃ rūpayati hadayaṅgatabhāvaṃ pakāsetīti rūpaṃ, tadeva dubbalapurisena daṇḍādi viya cittacetasikehi ālambīyati, tāni vā āgantvā ettha ramantīti ārammaṇanti <b>rūpārammaṇaṃ</b>. Saddīyatīti saddo, soyeva ārammaṇanti <b>saddārammaṇaṃ</b>. Gandhayati attano vatthuṃ sūceti ‘‘idamettha atthī’’ti pesuññaṃ karontaṃ viya hotīti gandho, soyeva ārammaṇaṃ <b>gandhārammaṇaṃ</b>. Rasanti taṃ sattā assādentīti raso, soyeva ārammaṇaṃ <b>rasārammaṇaṃ</b>. Phusīyatīti phoṭṭhabbaṃ, tadeva ārammaṇaṃ <b>phoṭṭhabbārammaṇaṃ</b>. Dhammoyeva ārammaṇaṃ <b><mark>dhammārammaṇaṃ</mark></b>."
+    },
+    {
+      "book": 180,
+      "paragraph": 1341,
+      "rank": 231010,
+      "paliTitle": "Kusalapadattho",
+      "path": [
+        {
+          "book": 214,
+          "paragraph": 214,
+          "title": "mohavicchedanī",
+          "level": 0
+        },
+        {
+          "book": 180,
+          "paragraph": 1221,
+          "title": "Mohavicchedanī",
+          "level": 1
+        },
+        {
+          "book": 180,
+          "paragraph": 1246,
+          "title": "1. Dhammasaṅgaṇīmātikā",
+          "level": 2
+        },
+        {
+          "book": 180,
+          "paragraph": 1247,
+          "title": "Tikapadatthavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 180,
+          "paragraph": 1269,
+          "title": "Kusalapadattho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 29,
+          "title": "mohavicchedanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1341,
+          "title": "mohavicchedanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/180-1269/read#1341",
+      "highlight": "Ettha  ca <b>phoṭṭhabba</b>nti āpodhātuvajjitabhūtattayaṃ, <b><mark>dhammārammaṇa</mark></b>nti pañcārammaṇāni vajjetvā avasesā rūpārūpapaññattiyo veditabbā, sesaṃ tādisameva. Keci panettha ‘‘cakkhuviññāṇādīnamāpāthagatāni etānārammaṇāni rūpārammaṇādivohāraṃ labhanti, anāpāthagatāni pana atītānāgatadūrasukhumādibhedabhinnāni dhammārammaṇānevā’’ti vadanti, taṃ na yuttaṃ dibbacakkhādīnaṃ rūpārammaṇatādivacanato."
+    },
+    {
+      "book": 23,
+      "paragraph": 609,
+      "rank": 24010,
+      "paliTitle": "Pakiṇṇaka saṅgaha paramatthadīpanī",
+      "path": [
+        {
+          "book": 28,
+          "paragraph": 28,
+          "title": "paramatthadīpanī",
+          "level": 0
+        },
+        {
+          "book": 23,
+          "paragraph": 2,
+          "title": "Paramatthadīpanī",
+          "level": 1
+        },
+        {
+          "book": 23,
+          "paragraph": 530,
+          "title": "Pakiṇṇaka saṅgaha paramatthadīpanī",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 135,
+          "title": "paramatthadīpanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 609,
+          "title": "paramatthadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/23-530/read#609",
+      "highlight": "Visuṃ siddhāni hi etāni padānīti. <b>Rūpamevā</b>ti vaṇṇāyatanameva. Pañcārammaṇavimuttaṃ yaṃkiñci dhammajātaṃ vijjamānaṃpiavijjamānaṃpi bhūtaṃpi abhūtaṃpi dhammārammaṇameva. Taṃ pana sabhāga koṭṭhāsato saṅgayhamānaṃ chabbidhaṃ hotīti vuttaṃ <b><mark>dhammārammaṇaṃ</mark> pana.La. Chadhā saṅgayhatī</b>ti. <b>Tatthā</b>ti tesu rūpādīsu chasu. Cakkhudvāre ghaṭṭayamāna rūpānusāreneva uppannāni cakkhudvārikacittāni aññāni ārammaṇāni ālambituṃ nalabhanti. Rūpānipi ghaṭṭanarahitāni atītānāgatāni ālambituṃ nalabhantīti vuttaṃ <b>cakkhudvārikacittānaṃ sabbesaṃpi rūpameva ārammaṇaṃ. Tañha paccuppanna</b>nti. <b>Sotadvārikā dīsupi esevanayo</b>. Tattha taṃ taṃ kāraṇaṃ paṭicca uppannaṃ paccuppannaṃ. Vattamānanti attho. <b>Chabbidhaṃpī</b>ti rūpādivasena chabbidhaṃpi. Atikkantabhāvaṃ itaṃ gataṃ  pavattanti <b>atītaṃ</b>. Āgacchati āgacchitthāti āgataṃ. Paccuppannaṃ, atītañca. Na āgatanti <b>anāgataṃ</b>. Uppādajātikā saṅkhatadhammāeva tīsu kālesu anupatanti. Tasmā uppādarahitā asaṅkhatabhūtā nibbānapaññattiyo kālavimuttaṃnāmāti veditabbā."
+    },
+    {
+      "book": 172,
+      "paragraph": 252,
+      "rank": 5330,
+      "paliTitle": "Kammapathasaṃsandanakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 191,
+          "paragraph": 191,
+          "title": "mūlaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 172,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇī-mūlaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 172,
+          "paragraph": 88,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 172,
+          "paragraph": 165,
+          "title": "Kāmāvacarakusalapadabhājanīyavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 172,
+          "paragraph": 204,
+          "title": "Kāmāvacarakusalaṃ",
+          "level": 4
+        },
+        {
+          "book": 172,
+          "paragraph": 244,
+          "title": "Kammapathasaṃsandanakathāvaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 81,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 252,
+          "title": "dha.sa.mūlaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/172-244/read#252",
+      "highlight": "<b>Ayaṃ yojanā</b>ti ‘‘rūpārammaṇaṃ vā…pe… <mark>dhammārammaṇaṃ</mark> vā’’ti etena saha ‘‘yaṃ yaṃ vā panā’’ti etassa ayaṃ sambandhoti attho. Ko panāyaṃ sambandhoti? Yena vacanāni aññamaññaṃ sambajjhanti, taṃ pubbāparavacane payojanaṃ sambandho. Idha ca sabbārammaṇatādidassanaṃ ‘‘rūpārammaṇaṃ vā…pe… <mark>dhammārammaṇaṃ</mark> vā’’ti etassa anantaraṃ ‘‘yaṃ yaṃ vā panā’’ti etassa vacane payojanaṃ yojanā daṭṭhabbaṃ. Tattha <b>‘‘rūpārammaṇaṃ vā…pe… <mark>dhammārammaṇaṃ</mark> vā ārabbhā’’</b>ti ettakena  āpannaṃ dosaṃ dassetvā tannivattanavasena ‘‘yaṃ yaṃ vā panā’’ti etassa payojanaṃ dassetuṃ <b>‘‘heṭṭhā’’</b>tiādimāha. Dutiye atthavikappe ‘‘yaṃ yaṃ vāpanā’’ti etena appadhānampi rūpādiṃ ākaḍḍhati. Na hi padhānassa cittassa attanoyeva ārammaṇabhāvo atthīti. <b>Heṭṭhā vuttanayenā</b>ti sabbārammaṇatādinayena. ‘‘Heṭṭhā gahitameva gahitanti vatvā tassa vacane payojanaṃ dassetuṃ ‘rūpaṃ vā…pe… idaṃ vā idaṃ vā ārabbhā’ti kathetuṃ idaṃ vutta’’nti vuttaṃ. Tattha <b>idaṃ vā idaṃ vā</b>ti etaṃ sabbārammaṇatādiṃ sandhāya kathitanti veditabbaṃ."
+    },
+    {
+      "book": 179,
+      "paragraph": 1528,
+      "rank": 3030,
+      "paliTitle": "Ārammaṇavibhāganiddesavaṇṇanā",
+      "path": [
+        {
+          "book": 212,
+          "paragraph": 212,
+          "title": "abhidhammāvatāra-abhinavaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 179,
+          "paragraph": 872,
+          "title": "Abhidhammāvatāra-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 179,
+          "paragraph": 1513,
+          "title": "(Dutiyo bhāgo)",
+          "level": 2
+        },
+        {
+          "book": 179,
+          "paragraph": 1514,
+          "title": "6. Chaṭṭho paricchedo",
+          "level": 3
+        },
+        {
+          "book": 179,
+          "paragraph": 1515,
+          "title": "Ārammaṇavibhāganiddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 5,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1528,
+          "title": "abhidhammāvatāra.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/179-1515/read#1528",
+      "highlight": "301-2. Evaṃ cha ārammaṇāni sarūpato, pavattippabhedato ca dassetvā idāni tesu abhayagirivāsīnaṃ kiñci vippaṭipattiṃ dassetvā taṃ paṭikkhipituṃ <b>‘‘khaṇavatthuparittattā’’</b>tiādi vuttaṃ. Tattha <b>khaṇavatthuparittattā</b>ti khaṇassa ceva vatthuno ca parittattā. Ye rūpādayoti sambandho. <b>Yesa</b>nti yesaṃ ācariyānaṃ laddhi. <b>Yesa</b>nti vā dhammārammaṇena saha sambandhībhāvato, vuttaṃ vavatthāpakattā ca. Te hi <mark>dhammārammaṇaṃ</mark> vavatthāpento attanā saha taṃ sambandhenti, tasmā dhammārammaṇena saha sambandhībhāvāpekkhāya ‘‘yesa’’nti sāmivacananti. Iminā pana idaṃ vuttaṃ hoti – ye rūpādayo pañca ārammaṇā santattaayoguḷe patitajalabindu viya parittakkhaṇikā, dibbacakkhunā asakkuṇeyyaggahaṇā paramāṇu viya parittavatthukā, tato ca sakasakaviññāṇānaṃ āpāthaṃ  na gacchanti, kevalaṃ pana manoviññāṇasseva gocarā, te <mark>dhammārammaṇaṃ</mark> nāmāti yesaṃ laddhi, te yesaṃ vā <mark>dhammārammaṇaṃ</mark> nāmāti. Eteneva ca atītānāgatabhāvena atidūraaccāsannabhāvena, kuṭṭādiantaritābhāvena ca āpāthaṃ anāgacchantānampi rūpādīnaṃ saṅgaho kato hotīti. Evaṃladdhikā pana te –"
+    },
+    {
+      "book": 179,
+      "paragraph": 1537,
+      "rank": 3030,
+      "paliTitle": "Ārammaṇavibhāganiddesavaṇṇanā",
+      "path": [
+        {
+          "book": 212,
+          "paragraph": 212,
+          "title": "abhidhammāvatāra-abhinavaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 179,
+          "paragraph": 872,
+          "title": "Abhidhammāvatāra-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 179,
+          "paragraph": 1513,
+          "title": "(Dutiyo bhāgo)",
+          "level": 2
+        },
+        {
+          "book": 179,
+          "paragraph": 1514,
+          "title": "6. Chaṭṭho paricchedo",
+          "level": 3
+        },
+        {
+          "book": 179,
+          "paragraph": 1515,
+          "title": "Ārammaṇavibhāganiddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1537,
+          "title": "abhidhammāvatāra.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/179-1515/read#1537",
+      "highlight": "Vuttaṃ. Kiñca anāpāthagatānaṃ dhammārammaṇatte sabbaññutaññāṇaṃ rūpādiārammaṇaṃ na hotīti āpajjatīti. <b>Evaṃ satī</b>ti yadi kadāci rūpādiārammaṇaṃ hutvā kadāci <mark>dhammārammaṇaṃ</mark> hoti, kadāci <mark>dhammārammaṇaṃ</mark> hutvā kadāci rūpādiārammaṇaṃ hoti, tadā tesaṃ rūpādiārammaṇānaṃ niyamopi kathaṃ bhave ‘‘idaṃ rūpādiārammaṇaṃ, idaṃ <mark>dhammārammaṇa</mark>’’nti niyamo na bhaveyya, ārammaṇasaṅkaro bhaveyyāti attho."
+    },
+    {
+      "book": 96,
+      "paragraph": 1017,
+      "rank": 2020,
+      "paliTitle": "",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 831,
+          "title": "1. Cittuppādakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 898,
+          "title": "Kāmāvacarakusalapadabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 899,
+          "title": "",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 122,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1017,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-899/read#1017",
+      "highlight": "Dhammārammaṇe  cha ajjhattikāni āyatanāni, tīṇi lakkhaṇāni, tayo arūpino khandhā, pannarasa sukhumarūpāni, nibbānapaññattīti ime dhammāyatane pariyāpannā ca, apariyāpannā ca, dhammā <mark>dhammārammaṇaṃ</mark> nāma. Imasmiṃ pana ṭhāne etesaṃ vasena yojanaṃ akatvā ojadānapānadānajīvitadānavasena kātabbā. Ojādīsu hi rajanīyaṃ <mark>dhammārammaṇaṃ</mark> ārammaṇaṃ katvā heṭṭhā vuttanayeneva tīhi niyamehetaṃ kusalaṃ uppajjati."
+    },
+    {
+      "book": 96,
+      "paragraph": 1149,
+      "rank": 2020,
+      "paliTitle": "Kammapathasaṃsandanakathā",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 831,
+          "title": "1. Cittuppādakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 898,
+          "title": "Kāmāvacarakusalapadabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 1024,
+          "title": "Kāmāvacarakusalaṃ dvārakathā",
+          "level": 4
+        },
+        {
+          "book": 96,
+          "paragraph": 1142,
+          "title": "Kammapathasaṃsandanakathā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 153,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 107,
+          "title": "DhsA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1149,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-1142/read#1149",
+      "highlight": "Ayaṃ pana aparā – rūpaṃ ārammaṇaṃ etassāti rūpārammaṇaṃ…pe… dhammo ārammaṇaṃ etassāti  <mark>dhammārammaṇaṃ</mark>. Iti rūpārammaṇaṃ vā…pe… <mark>dhammārammaṇaṃ</mark> vā cittaṃ uppannaṃ hotīti vatvā puna ‘yaṃ yaṃ vā panārabbhā’ti āha. Tassattho – etesu rūpādīsu heṭṭhā vuttanayeneva yaṃ vā taṃ vā pana ārabbha uppannaṃ hotīti. <b>Mahāaṭṭhakathāyaṃ</b> pana yevāpanake abhinavaṃ natthi, heṭṭhā gahitameva gahita’nti vatvā ‘rūpaṃ vā ārabbha…pe… dhammaṃ vā ārabbha, idaṃ vā idaṃ vā ārabbhāti kathetuṃ idaṃ vutta’nti ettakameva āgataṃ."
+    },
+    {
+      "book": 97,
+      "paragraph": 164,
+      "rank": 2020,
+      "paliTitle": "2. Abhidhammabhājanīyavaṇṇanā",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 5,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 140,
+          "title": "2. Abhidhammabhājanīyavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 164,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-140/read#164",
+      "highlight": "Manodvāre pana dhammārammaṇe āpāthagate eko evaṃ pariggahaṃ paṭṭhapeti – ‘etaṃ <mark>dhammārammaṇaṃ</mark> kiṃ nissita’nti? ‘Vatthunissita’nti. ‘Vatthu kiṃ nissita’nti? ‘Mahābhūtāni nissita’nti. So cattāri mahābhūtāni upādārūpañca rūpanti pariggaṇhāti, tadārammaṇe dhamme arūpanti pariggaṇhāti. Tato sappaccayaṃ nāmarūpaṃ pariggaṇhitvā tīṇi lakkhaṇāni āropetvā vipassanāpaṭipāṭiyā saṅkhāre sammasitvā arahattaṃ pāpuṇāti. Tattha sabbāpi parikammavedanā kāmāvacarā, aṭṭhasamāpattivedanā rūpāvacarārūpāvacarā, maggaphalavedanā lokuttarāti evaṃ <mark>dhammārammaṇaṃ</mark> sammasitvā nibbattitāti ayaṃ vedanā manosamphassapaccayā nāma jātā. Evaṃ <b>‘bhāvanāvasena’</b> labbhanti. Yā panetā sabbesampi catuvīsatividhādīnaṃ vārānaṃ pariyosānesu cakkhusamphassajā vedanā…pe… manosamphassajā vedanāti cha cha vedanā vuttā, tā sampayuttapaccayavasena vuttāti."
+    },
+    {
+      "book": 172,
+      "paragraph": 203,
+      "rank": 2020,
+      "paliTitle": "",
+      "path": [
+        {
+          "book": 191,
+          "paragraph": 191,
+          "title": "mūlaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 172,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇī-mūlaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 172,
+          "paragraph": 88,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 172,
+          "paragraph": 165,
+          "title": "Kāmāvacarakusalapadabhājanīyavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 172,
+          "paragraph": 166,
+          "title": "",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 68,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 203,
+          "title": "dha.sa.mūlaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/172-166/read#203",
+      "highlight": "<b>Paribhogaraso</b> paribhogapaccayaṃ pītisomanassaṃ. Ayaṃ pana rasasamānatāvasena gahaṇaṃ upādāya rasārammaṇanti vutto, na sabhāvato. Sabhāvena pana gahaṇaṃ upādāya pītisomanassaṃ dhammārammaṇameva hotīti ‘‘sukhā vedanā <mark>dhammārammaṇa</mark>’’nti vuttaṃ. <b>Ārammaṇameva nibaddha</b>nti rūpārammaṇaṃ…pe… <mark>dhammārammaṇanti</mark> evaṃ niyametvā vuttaṃ. <b>Kammassa anibaddhattā</b>ti kammassa aniyatattā. Yathā hi rūpādīsu ekārammaṇaṃ cittaṃ anaññārammaṇaṃ hoti, na evaṃ kāyadvārādīsu ekadvārikakammaṃ aññasmiṃ dvāre nuppajjati, tasmā kammassa dvāraniyamarahitattā dvārampi kammaniyamarahitanti idha ārammaṇaṃ viya niyametvā na vuttaṃ. <b>Vinā ārammaṇena anuppajjanato</b>ti etassapi cattho ‘‘yathā kāyakammādīsu ekaṃ kammaṃ tena dvārena vinā aññasmiṃ  dvāre carati, na evaṃ rūpādīsu ekārammaṇaṃ cittaṃ tenārammaṇena vinā ārammaṇantare uppajjatī’’ti veditabbo. Na hi yathā vacīdvāre uppajjamānampi ‘‘kāyakamma’’nti vuccati, evaṃ saddārammaṇe uppajjamānaṃ ‘‘rūpārammaṇa’’nti vuccati."
+    },
+    {
+      "book": 180,
+      "paragraph": 1343,
+      "rank": 2020,
+      "paliTitle": "Kusalapadattho",
+      "path": [
+        {
+          "book": 214,
+          "paragraph": 214,
+          "title": "mohavicchedanī",
+          "level": 0
+        },
+        {
+          "book": 180,
+          "paragraph": 1221,
+          "title": "Mohavicchedanī",
+          "level": 1
+        },
+        {
+          "book": 180,
+          "paragraph": 1246,
+          "title": "1. Dhammasaṅgaṇīmātikā",
+          "level": 2
+        },
+        {
+          "book": 180,
+          "paragraph": 1247,
+          "title": "Tikapadatthavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 180,
+          "paragraph": 1269,
+          "title": "Kusalapadattho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 30,
+          "title": "mohavicchedanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1343,
+          "title": "mohavicchedanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/180-1269/read#1343",
+      "highlight": "Athāpi  pañcahi dvārehi agahitapubbāni buddharūpādīni, dibbarūpādīni ca pañcārammaṇāni savanavasena sallakkhetvā javanakkhaṇe vā aparabhāge sutavaseneva anussaritvā vā pasādaṃ, kammaphalasaddhādiṃ, lobhādiñca uppādentassāpi manodvāre āpāthamāgacchanti. Abhiññānaṃ pana suddhamanodvāre eva, tasmā evaṃ pañcadvāre, manodvāre, suddhamanodvāre ca āpāthagatāni atītādibhedabhinnāni sabbānipi pañcārammaṇāni kadācipi <mark>dhammārammaṇaṃ</mark> na honti, taditarā nāmarūpapaññattiyo <mark>dhammārammaṇanti</mark> gahetabbaṃ. Nanu cetāni iṭṭhakantamanāpāni ārammaṇāni lobhassa vatthu, kathamettha kusalaṃ uppajjatīti? Niyamādikāraṇato. Cittaṃ hi ‘‘kusalameva mayā kattabba’’nti pubbe niyamitavasena sabbattha akusalappavattiṃ nivattetvā kusale pariṇāmanavasena ca abhiṇhaṃ āsevitakusalasamudācāravasena ca sappurisūpanissayādiupanissayavasena ca yonisoābhujitavasena cāti imehi kāraṇehi kusalaṃ hutvā uppajjatīti veditabbaṃ. Evamimesu chasu ārammaṇesu uppajjanato paccekaṃ chabbidhāni honti. Ārammaṇavavatthānakathā."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "count": 1754,
+  "rows": [
+    {
+      "book": 150,
+      "paragraph": 1007,
+      "rank": 236330,
+      "paliTitle": "22.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 912,
+          "title": "4. Mettagūmāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 1003,
+          "title": "22.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 86,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1007,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1003/read#1007",
+      "highlight": "<b>Kittayissāmi te dhamma</b>nti. <b>Dhamma</b>nti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ, cattāro satipaṭṭhāne, cattāro sammappadhāne, cattāro iddhipāde, pañcindriyāni, pañca balāni, satta bojjhaṅge, ariyaṃ aṭṭhaṅgikaṃ maggaṃ, nibbānañca, nibbānagāminiñca paṭipadaṃ kittayissāmi ācikkhissāmi desessāmi paññapessāmi paṭṭhapessāmi vivarissāmi vibhajissāmi uttānīkarissāmi pakāsissāmīti – kittayissāmi te <mark>dhammaṃ</mark>. <b>Mettagū</b>ti bhagavā taṃ brāhmaṇaṃ nāmena ālapati."
+    }
+  ]
+}

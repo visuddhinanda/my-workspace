@@ -1,12 +1,12 @@
 ---
 word: saṅghādisesa
 meaning: 桑咖地谢沙
-summary: 桑咖地谢沙（saṅghādisesa）是[[bhikkhu]]、[[bhikkhunī]]的一类[[āpatti]]，也是巴帝摩卡中这一类[[sikkhāpada]]的名称：[[bhikkhu]]十三条，[[bhikkhunī]]十七条。律藏说，之所以称为桑咖地谢沙，是因为只有[[saṅgha]]才能为犯者作[[parivāsa@律学]]、[[mūlāyapaṭikassana]]、[[mānatta]]与出罪，众人或一人都不能作；义注据此把名称解释为“出罪的开头与其余都需要[[saṅgha]]”。[[bhikkhunī]]的[[saṅghādisesa]]不行[[parivāsa@律学]]，只行[[mānatta]]。这类[[sikkhāpada]]分为“初犯即成”与“三谏乃成”两种；律藏所说的“粗罪”（duṭṭhulla）在若干[[sikkhāpada]]中专指[[saṅghādisesa]]。
+summary: 桑咖地谢沙（saṅghādisesa）是[[bhikkhu]]、[[bhikkhunī]]的一类[[āpatti]]，也是巴帝摩卡中这一类[[sikkhāpada]]的名称：[[bhikkhu]]十三条，[[bhikkhunī]]十七条。律藏说，之所以称为桑咖地谢沙，是因为只有[[saṅgha]]才能为犯者作[[parivāsa]]、[[mūlāyapaṭikassana]]、[[mānatta]]与出罪，众人或一人都不能作；义注据此把名称解释为“出罪的开头与其余都需要[[saṅgha]]”。[[bhikkhunī]]的[[saṅghādisesa]]不行[[parivāsa]]，只行[[mānatta]]。这类[[sikkhāpada]]分为“初犯即成”与“三谏乃成”两种；律藏所说的“粗罪”（duṭṭhulla）在若干[[sikkhāpada]]中专指[[saṅghādisesa]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-桑咖地谢沙（saṅghādisesa）是[[bhikkhu]]、[[bhikkhunī]]的一类[[āpatti]]，也是巴帝摩卡中这一类[[sikkhāpada]]的名称。律藏在第一条[[saṅghādisesa]][[sikkhāpada]]中说：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo. Tena vuccati – ‘saṅghādiseso’ti. Tasseva āpattinikāyassa nāmakammaṃ adhivacanaṃ. Tenapi vuccati – ‘saṅghādiseso’ti*”（“桑咖地谢沙”：只有[[saṅgha]]为此[[āpatti]]给予[[parivāsa@律学]]（别住）、[[mūlāyapaṭikassana]]、给予[[mānatta]]（马那达）、令其[[abbhāna@律学]]（出罪），不是众人，也不是一人，所以称为桑咖地谢沙；这也是这一类[[āpatti]]的名称、称呼，所以也称为桑咖地谢沙）。{{para|id=213-813|title=vinayapitaka 813|style=reference}}
+桑咖地谢沙（saṅghādisesa）是[[bhikkhu]]、[[bhikkhunī]]的一类[[āpatti]]，也是巴帝摩卡中这一类[[sikkhāpada]]的名称。律藏在第一条[[saṅghādisesa]][[sikkhāpada]]中说：“*Saṅghādisesoti saṅghova tassā āpattiyā parivāsaṃ deti, mūlāya paṭikassati, mānattaṃ deti, abbheti; na sambahulā, na ekapuggalo. Tena vuccati – ‘saṅghādiseso’ti. Tasseva āpattinikāyassa nāmakammaṃ adhivacanaṃ. Tenapi vuccati – ‘saṅghādiseso’ti*”（“桑咖地谢沙”：只有[[saṅgha]]为此[[āpatti]]给予[[parivāsa]]（别住）、[[mūlāyapaṭikassana]]、给予[[mānatta]]（马那达）、令其[[abbhāna]]（出罪），不是众人，也不是一人，所以称为桑咖地谢沙；这也是这一类[[āpatti]]的名称、称呼，所以也称为桑咖地谢沙）。{{para|id=213-813|title=vinayapitaka 813|style=reference}}
 
 {{toc}}
 

@@ -96,8 +96,8 @@ content_type: markdown-e2
 
 - [[konāgamana]]
 - [[kassapa@佛]]
-- [[gotama@佛]]
-- [[vessabhū@佛]]
+- [[gotama]]
+- [[vessabhū]]
 - [[sañjīva@弟子]]
 - [[vidhura@其他]]
 - [[buddhija]]

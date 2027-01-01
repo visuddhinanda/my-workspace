@@ -22,6 +22,7 @@ A row with tag 非术语 describes the word's ordinary-language use. **Every row
 - Narratives about people, places and heavenly realms may be told in descriptive Chinese, but each event still needs its citation. For persons and Buddhas, check the Khuddaka books (Buddhavaṃsa, Apadāna, Thera-/Therīgāthā and their commentaries) for a chapter on them, and state whether one exists.
 - Chinese names come from the glossary: `grep -P '^\| \d+ \| WORD \|' ../master-terms.md`. Book names follow the glossary; in prose, write a book as a term mark with its full title, e.g. `[[vibhaṅgapāḷi]]`.
 - Mark other terms as `[[headword]]`, or as `[[headword@tag]]` when the headword has two or more term senses. Use only headwords and tags that exist in master-terms. When unsure, leave the word unmarked.
+- **Rows with an empty tag.** A term row whose tag is empty is the dominant default sense: write it as `[[w]]`, without a tag. Only the other senses take `[[w@tag]]`.
 - Use the user's style: 比库、比库尼、甘马、伍波萨他、巴帝摩卡、阿拉汉、沙马内拉、巴拉基咖、桑咖地谢沙、沙瓦提、韦萨离、拘萨罗、巴谢那地、沙利子、摩嘎喇那.
 - When there are many hits and you used only part of them, end the entry with 「本词条基于前 N / 共 M 条命中撰写」.
 - Call the wikipali CLI one call at a time, with `sleep 2` after each call. Never make parallel calls or tight loops.

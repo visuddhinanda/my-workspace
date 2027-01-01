@@ -1,7 +1,7 @@
 ---
 word: ratticcheda
 meaning: 夜断
-summary: 夜断（ratticcheda）是律学用语，指别住比库或行马那达者所计夜数的中断。律藏《小品》中佛陀答伍巴离尊者：[[pārivāsika@律学]]有三种夜断——共住、离住、不告知；[[mānattacārika]]有四种，另加“在不足众中行”。义注说三者中任何一种都会造成夜断，并常与[[vattabheda]]的恶作对举：知而犯者两者都有，不知者只有夜断。此外，律注书也把雨安居中以[[sattāhakaraṇīya]]外出、在界外过明相称为夜断，与[[vassaccheda]]相区别。
+summary: 夜断（ratticcheda）是律学用语，指别住比库或行马那达者所计夜数的中断。律藏《小品》中佛陀答伍巴离尊者：[[pārivāsika]]有三种夜断——共住、离住、不告知；[[mānattacārika]]有四种，另加“在不足众中行”。义注说三者中任何一种都会造成夜断，并常与[[vattabheda]]的恶作对举：知而犯者两者都有，不知者只有夜断。此外，律注书也把雨安居中以[[sattāhakaraṇīya]]外出、在界外过明相称为夜断，与[[vassaccheda]]相区别。
 quality: draft
 content_type: markdown-e2
 ---
@@ -64,8 +64,8 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[parivāsa@律学]]
-- [[pārivāsika@律学]]
+- [[parivāsa]]
+- [[pārivāsika]]
 - [[mānatta]]
 - [[mānattacārika]]
 - [[vattabheda]]

@@ -70,7 +70,7 @@ maggasamaṅgī 由 magga（道）与 samaṅgī（具足的）组成。[[puggal
 - [[paṭipannaka]]
 - [[sekkha]]
 - [[ṭhitakappī]]
-- [[magga@经论]]
+- [[magga]]
 - [[anusaya]]
 
 # 分类标签

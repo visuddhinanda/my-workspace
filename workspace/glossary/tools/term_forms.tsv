@@ -57,14 +57,14 @@ abbhānakammañca	abbhānakamma	1		1
 abbhānakammaṃ	abbhānakamma	1		17
 abbhānakamme	abbhānakamma	1		3
 abbhānakammena	abbhānakamma	1		1
+abbhānassa	abbhāna	2		3
 abbhānassa	abbhāna	2	受戒	3
-abbhānassa	abbhāna	2	律学	3
+abbhānato	abbhāna	2		1
 abbhānato	abbhāna	2	受戒	1
-abbhānato	abbhāna	2	律学	1
+abbhānañca	abbhāna	2		3
 abbhānañca	abbhāna	2	受戒	3
-abbhānañca	abbhāna	2	律学	3
+abbhānaṃ	abbhāna	2		114
 abbhānaṃ	abbhāna	2	受戒	114
-abbhānaṃ	abbhāna	2	律学	114
 abbhānārahameva	abbhānāraha	1		1
 abbhānārahassa	abbhānāraha	1		5
 abbhānārahaṃ	abbhānāraha	1		12
@@ -105,10 +105,10 @@ abhibhāyatanānaṃ	abhibhāyatana	1		20
 abhibhāyatanāni	abhibhāyatana	1		43
 abhibhāyatanānī	abhibhāyatana	1		4
 abhibhāyatanānīti	abhibhāyatana	1		6
+abhidhamma	abhidhamma	2		10
 abhidhamma	abhidhamma	2	注疏	10
-abhidhamma	abhidhamma	2	论藏	10
+abhidhammameva	abhidhamma	2		2
 abhidhammameva	abhidhamma	2	注疏	2
-abhidhammameva	abhidhamma	2	论藏	2
 abhidhammapiṭaka	abhidhammapiṭaka	1		1
 abhidhammapiṭakampi	abhidhammapiṭaka	1		2
 abhidhammapiṭakanti	abhidhammapiṭaka	1		20
@@ -118,16 +118,16 @@ abhidhammapiṭakaṃ	abhidhammapiṭaka	1		88
 abhidhammapiṭake	abhidhammapiṭaka	1		137
 abhidhammapiṭaketi	abhidhammapiṭaka	1		2
 abhidhammapiṭakeva	abhidhammapiṭaka	1		1
+abhidhammasmiṃ	abhidhamma	2		3
 abhidhammasmiṃ	abhidhamma	2	注疏	3
-abhidhammasmiṃ	abhidhamma	2	论藏	3
+abhidhammassa	abhidhamma	2		32
 abhidhammassa	abhidhamma	2	注疏	32
-abhidhammassa	abhidhamma	2	论藏	32
+abhidhammassā	abhidhamma	2		5
 abhidhammassā	abhidhamma	2	注疏	5
-abhidhammassā	abhidhamma	2	论藏	5
+abhidhammassāti	abhidhamma	2		1
 abhidhammassāti	abhidhamma	2	注疏	1
-abhidhammassāti	abhidhamma	2	论藏	1
+abhidhammato	abhidhamma	2		3
 abhidhammato	abhidhamma	2	注疏	3
-abhidhammato	abhidhamma	2	论藏	3
 abhidhammattha	abhidhammattha	3	专名	16
 abhidhammatthavikāsiniyaṃ	abhidhammatthavikāsinī	1		2
 abhidhammatthavikāsiniyā	abhidhammatthavikāsinī	1		25
@@ -139,30 +139,30 @@ abhidhammattho	abhidhammattha	3	专名	1
 abhidhammatthā	abhidhammattha	3	专名	10
 abhidhammatthānaṃ	abhidhammattha	3	专名	4
 abhidhammatthāti	abhidhammattha	3	专名	2
+abhidhammañca	abhidhamma	2		4
 abhidhammañca	abhidhamma	2	注疏	4
-abhidhammañca	abhidhamma	2	论藏	4
+abhidhammañhi	abhidhamma	2		1
 abhidhammañhi	abhidhamma	2	注疏	1
-abhidhammañhi	abhidhamma	2	论藏	1
+abhidhammaṃ	abhidhamma	2		91
 abhidhammaṃ	abhidhamma	2	注疏	91
-abhidhammaṃ	abhidhamma	2	论藏	91
+abhidhamme	abhidhamma	2		415
 abhidhamme	abhidhamma	2	注疏	415
-abhidhamme	abhidhamma	2	论藏	415
+abhidhammena	abhidhamma	2		4
 abhidhammena	abhidhamma	2	注疏	4
-abhidhammena	abhidhamma	2	论藏	4
+abhidhammenā	abhidhamma	2		2
 abhidhammenā	abhidhamma	2	注疏	2
-abhidhammenā	abhidhamma	2	论藏	2
+abhidhammepi	abhidhamma	2		19
 abhidhammepi	abhidhamma	2	注疏	19
-abhidhammepi	abhidhamma	2	论藏	19
+abhidhammeti	abhidhamma	2		19
 abhidhammeti	abhidhamma	2	注疏	19
-abhidhammeti	abhidhamma	2	论藏	19
+abhidhammo	abhidhamma	2		89
 abhidhammo	abhidhamma	2	注疏	89
-abhidhammo	abhidhamma	2	论藏	89
+abhidhammopi	abhidhamma	2		1
 abhidhammopi	abhidhamma	2	注疏	1
-abhidhammopi	abhidhamma	2	论藏	1
+abhidhammoti	abhidhamma	2		13
 abhidhammoti	abhidhamma	2	注疏	13
-abhidhammoti	abhidhamma	2	论藏	13
+abhidhammā	abhidhamma	2		7
 abhidhammā	abhidhamma	2	注疏	7
-abhidhammā	abhidhamma	2	论藏	7
 abhidhammāvatārassa	abhidhammāvatāra	1		4
 abhidhammāvatāraṃ	abhidhammāvatāra	1		8
 abhidhammāvatāre	abhidhammāvatāra	1		25
@@ -374,70 +374,70 @@ abrahmacārissa	abrahmacārī	1		6
 abrahmacāriṃ	abrahmacārī	1		8
 abrahmacārī	abrahmacārī	1		58
 abrahmacārīti	abrahmacārī	1		2
-abyākata	abyākata	2	伦理	11
+abyākata	abyākata	2		11
 abyākata	abyākata	2	未答问题	11
-abyākatameva	abyākata	2	伦理	12
+abyākatameva	abyākata	2		12
 abyākatameva	abyākata	2	未答问题	12
-abyākatampi	abyākata	2	伦理	5
+abyākatampi	abyākata	2		5
 abyākatampi	abyākata	2	未答问题	5
-abyākatanti	abyākata	2	伦理	62
+abyākatanti	abyākata	2		62
 abyākatanti	abyākata	2	未答问题	62
 abyākatasaṃyutta	abyākatasaṃyutta	1		1
 abyākatasaṃyuttassa	abyākatasaṃyutta	1		1
 abyākatasaṃyuttaṃ	abyākatasaṃyutta	1		5
 abyākatasaṃyutte	abyākatasaṃyutta	1		1
-abyākatassa	abyākata	2	伦理	485
+abyākatassa	abyākata	2		485
 abyākatassa	abyākata	2	未答问题	485
-abyākatasseva	abyākata	2	伦理	3
+abyākatasseva	abyākata	2		3
 abyākatasseva	abyākata	2	未答问题	3
-abyākatassā	abyākata	2	伦理	13
+abyākatassā	abyākata	2		13
 abyākatassā	abyākata	2	未答问题	13
-abyākatassāpi	abyākata	2	伦理	4
+abyākatassāpi	abyākata	2		4
 abyākatassāpi	abyākata	2	未答问题	4
-abyākatassāti	abyākata	2	伦理	12
+abyākatassāti	abyākata	2		12
 abyākatassāti	abyākata	2	未答问题	12
-abyākatato	abyākata	2	伦理	19
+abyākatato	abyākata	2		19
 abyākatato	abyākata	2	未答问题	19
 abyākatavaggo	abyākatavagga	1		5
-abyākatañca	abyākata	2	伦理	216
+abyākatañca	abyākata	2		216
 abyākatañca	abyākata	2	未答问题	216
-abyākatañhi	abyākata	2	伦理	2
+abyākatañhi	abyākata	2		2
 abyākatañhi	abyākata	2	未答问题	2
-abyākataṃ	abyākata	2	伦理	1051
+abyākataṃ	abyākata	2		1051
 abyākataṃ	abyākata	2	未答问题	1051
-abyākate	abyākata	2	伦理	15
+abyākate	abyākata	2		15
 abyākate	abyākata	2	未答问题	15
-abyākatehi	abyākata	2	伦理	9
+abyākatehi	abyākata	2		9
 abyākatehi	abyākata	2	未答问题	9
-abyākatehīti	abyākata	2	伦理	1
+abyākatehīti	abyākata	2		1
 abyākatehīti	abyākata	2	未答问题	1
-abyākatena	abyākata	2	伦理	47
+abyākatena	abyākata	2		47
 abyākatena	abyākata	2	未答问题	47
-abyākatesu	abyākata	2	伦理	11
+abyākatesu	abyākata	2		11
 abyākatesu	abyākata	2	未答问题	11
-abyākatesupi	abyākata	2	伦理	1
+abyākatesupi	abyākata	2		1
 abyākatesupi	abyākata	2	未答问题	1
-abyākato	abyākata	2	伦理	1484
+abyākato	abyākata	2		1484
 abyākato	abyākata	2	未答问题	1484
-abyākatopi	abyākata	2	伦理	11
+abyākatopi	abyākata	2		11
 abyākatopi	abyākata	2	未答问题	11
-abyākatoti	abyākata	2	伦理	29
+abyākatoti	abyākata	2		29
 abyākatoti	abyākata	2	未答问题	29
-abyākatā	abyākata	2	伦理	1402
+abyākatā	abyākata	2		1402
 abyākatā	abyākata	2	未答问题	1402
-abyākatānanti	abyākata	2	伦理	1
+abyākatānanti	abyākata	2		1
 abyākatānanti	abyākata	2	未答问题	1
-abyākatānañca	abyākata	2	伦理	2
+abyākatānañca	abyākata	2		2
 abyākatānañca	abyākata	2	未答问题	2
-abyākatānaṃ	abyākata	2	伦理	45
+abyākatānaṃ	abyākata	2		45
 abyākatānaṃ	abyākata	2	未答问题	45
-abyākatāni	abyākata	2	伦理	10
+abyākatāni	abyākata	2		10
 abyākatāni	abyākata	2	未答问题	10
-abyākatāpi	abyākata	2	伦理	5
+abyākatāpi	abyākata	2		5
 abyākatāpi	abyākata	2	未答问题	5
-abyākatāti	abyākata	2	伦理	47
+abyākatāti	abyākata	2		47
 abyākatāti	abyākata	2	未答问题	47
-abyākatāya	abyākata	2	伦理	7
+abyākatāya	abyākata	2		7
 abyākatāya	abyākata	2	未答问题	7
 abyāpajja	abyāpajja	1		2
 abyāpajjassa	abyāpajja	1		1
@@ -566,17 +566,17 @@ acinteyyāya	acinteyya	3	经	1
 aciravatassa	aciravata	1		4
 aciravataṃ	aciravata	1		4
 aciravatena	aciravata	1		1
+aciravatiyaṃ	aciravatī	2		10
 aciravatiyaṃ	aciravatī	2	其他	10
-aciravatiyaṃ	aciravatī	2	河流	10
+aciravatiyā	aciravatī	2		37
 aciravatiyā	aciravatī	2	其他	37
-aciravatiyā	aciravatī	2	河流	37
+aciravatiṃ	aciravatī	2		8
 aciravatiṃ	aciravatī	2	其他	8
-aciravatiṃ	aciravatī	2	河流	8
 aciravato	aciravata	1		6
+aciravatī	aciravatī	2		58
 aciravatī	aciravatī	2	其他	58
-aciravatī	aciravatī	2	河流	58
+aciravatīti	aciravatī	2		2
 aciravatīti	aciravatī	2	其他	2
-aciravatīti	aciravatī	2	河流	2
 acittaka	acittaka	2	十七特征	2
 acittakameva	acittaka	2	十七特征	3
 acittakampi	acittaka	2	十七特征	2
@@ -606,41 +606,41 @@ addhavaggassa	addhavagga	1		1
 addhavaggo	addhavagga	1		5
 addhānasamuṭṭhānaṃ	addhānasamuṭṭhāna	1		14
 addhānasamuṭṭhānā	addhānasamuṭṭhāna	1		1
-adhamma	adhamma	4	法义	11
+adhamma	adhamma	4		11
 adhammacariyaṃ	adhammacariyā	1		1
 adhammacariyā	adhammacariyā	1		17
 adhammacariyāti	adhammacariyā	1		1
 adhammacariyāya	adhammacariyā	1		8
 adhammacariyāyaṃ	adhammacariyā	1		1
-adhammameva	adhamma	4	法义	2
-adhammampi	adhamma	4	法义	2
-adhammanti	adhamma	4	法义	4
+adhammameva	adhamma	4		2
+adhammampi	adhamma	4		2
+adhammanti	adhamma	4		4
 adhammarāgassa	adhammarāga	1		1
 adhammarāgassāti	adhammarāga	1		1
 adhammarāgaṃ	adhammarāga	1		1
 adhammarāgo	adhammarāga	1		14
 adhammarāgoti	adhammarāga	1		4
-adhammassa	adhamma	4	法义	7
-adhammasseva	adhamma	4	法义	1
-adhammassā	adhamma	4	法义	2
-adhammassāpi	adhamma	4	法义	1
-adhammato	adhamma	4	法义	5
-adhammatoti	adhamma	4	法义	1
-adhammañca	adhamma	4	法义	20
-adhammaṃ	adhamma	4	法义	225
-adhamme	adhamma	4	法义	42
-adhammena	adhamma	4	法义	507
-adhammeneva	adhamma	4	法义	1
-adhammenā	adhamma	4	法义	6
-adhammenāti	adhamma	4	法义	10
-adhammepi	adhamma	4	法义	2
-adhammesu	adhamma	4	法义	2
-adhammeti	adhamma	4	法义	2
-adhammo	adhamma	4	法义	307
-adhammoti	adhamma	4	法义	91
-adhammova	adhamma	4	法义	1
-adhammā	adhamma	4	法义	25
-adhammāti	adhamma	4	法义	2
+adhammassa	adhamma	4		7
+adhammasseva	adhamma	4		1
+adhammassā	adhamma	4		2
+adhammassāpi	adhamma	4		1
+adhammato	adhamma	4		5
+adhammatoti	adhamma	4		1
+adhammañca	adhamma	4		20
+adhammaṃ	adhamma	4		225
+adhamme	adhamma	4		42
+adhammena	adhamma	4		507
+adhammeneva	adhamma	4		1
+adhammenā	adhamma	4		6
+adhammenāti	adhamma	4		10
+adhammepi	adhamma	4		2
+adhammesu	adhamma	4		2
+adhammeti	adhamma	4		2
+adhammo	adhamma	4		307
+adhammoti	adhamma	4		91
+adhammova	adhamma	4		1
+adhammā	adhamma	4		25
+adhammāti	adhamma	4		2
 adhiccasamuppannanti	adhiccasamuppanna	2	名	6
 adhiccasamuppannanti	adhiccasamuppanna	2	见	6
 adhiccasamuppannaṃ	adhiccasamuppanna	2	名	80
@@ -1399,36 +1399,36 @@ akaniṭṭheti	akaniṭṭha	1		1
 akaniṭṭhā	akaniṭṭha	1		21
 akaniṭṭhānaṃ	akaniṭṭha	1		13
 akaniṭṭhāti	akaniṭṭha	1		3
-akappiya	akappiya	4	律学	1
-akappiyameva	akappiya	4	律学	15
-akappiyampi	akappiya	4	律学	17
-akappiyanti	akappiya	4	律学	17
+akappiya	akappiya	4		1
+akappiyameva	akappiya	4		15
+akappiyampi	akappiya	4		17
+akappiyanti	akappiya	4		17
 akappiyasaññitā	akappiyasaññitā	1		15
 akappiyasaññitāti	akappiyasaññitā	1		2
 akappiyasaññitāya	akappiyasaññitā	1		13
-akappiyassa	akappiya	4	律学	5
-akappiyassāpi	akappiya	4	律学	1
-akappiyañca	akappiya	4	律学	19
-akappiyañhi	akappiya	4	律学	1
-akappiyaṃ	akappiya	4	律学	336
-akappiye	akappiya	4	律学	92
-akappiyena	akappiya	4	律学	17
-akappiyeneva	akappiya	4	律学	1
-akappiyenāti	akappiya	4	律学	3
-akappiyesu	akappiya	4	律学	2
-akappiyesū	akappiya	4	律学	1
-akappiyesūti	akappiya	4	律学	1
-akappiyeti	akappiya	4	律学	1
-akappiyeva	akappiya	4	律学	3
-akappiyo	akappiya	4	律学	30
-akappiyoti	akappiya	4	律学	6
-akappiyova	akappiya	4	律学	1
-akappiyā	akappiya	4	律学	28
-akappiyānaṃ	akappiya	4	律学	1
-akappiyāni	akappiya	4	律学	11
-akappiyānīti	akappiya	4	律学	5
-akappiyāti	akappiya	4	律学	5
-akappiyāya	akappiya	4	律学	2
+akappiyassa	akappiya	4		5
+akappiyassāpi	akappiya	4		1
+akappiyañca	akappiya	4		19
+akappiyañhi	akappiya	4		1
+akappiyaṃ	akappiya	4		336
+akappiye	akappiya	4		92
+akappiyena	akappiya	4		17
+akappiyeneva	akappiya	4		1
+akappiyenāti	akappiya	4		3
+akappiyesu	akappiya	4		2
+akappiyesū	akappiya	4		1
+akappiyesūti	akappiya	4		1
+akappiyeti	akappiya	4		1
+akappiyeva	akappiya	4		3
+akappiyo	akappiya	4		30
+akappiyoti	akappiya	4		6
+akappiyova	akappiya	4		1
+akappiyā	akappiya	4		28
+akappiyānaṃ	akappiya	4		1
+akappiyāni	akappiya	4		11
+akappiyānīti	akappiya	4		5
+akappiyāti	akappiya	4		5
+akappiyāya	akappiya	4		2
 akatamallakaṃ	akatamallaka	1		8
 akathaṃkathissa	akathaṃkathī	1		2
 akathaṃkathiṃ	akathaṃkathī	1		8
@@ -2316,29 +2316,29 @@ anojāya	anojā	2	其他	1
 anojāya	anojā	2	王后	1
 anoma	anoma	2	其他	1
 anoma	anoma	2	城名	1
-anomadassi	anomadassī	2	佛	4
+anomadassi	anomadassī	2		4
 anomadassi	anomadassī	2	其他	4
-anomadassimhi	anomadassī	2	佛	1
+anomadassimhi	anomadassī	2		1
 anomadassimhi	anomadassī	2	其他	1
-anomadassino	anomadassī	2	佛	1
+anomadassino	anomadassī	2		1
 anomadassino	anomadassī	2	其他	1
-anomadassinā	anomadassī	2	佛	1
+anomadassinā	anomadassī	2		1
 anomadassinā	anomadassī	2	其他	1
-anomadassissa	anomadassī	2	佛	58
+anomadassissa	anomadassī	2		58
 anomadassissa	anomadassī	2	其他	58
-anomadassissāpi	anomadassī	2	佛	1
+anomadassissāpi	anomadassī	2		1
 anomadassissāpi	anomadassī	2	其他	1
-anomadassissāti	anomadassī	2	佛	1
+anomadassissāti	anomadassī	2		1
 anomadassissāti	anomadassī	2	其他	1
-anomadassisu	anomadassī	2	佛	3
+anomadassisu	anomadassī	2		3
 anomadassisu	anomadassī	2	其他	3
-anomadassisūti	anomadassī	2	佛	1
+anomadassisūti	anomadassī	2		1
 anomadassisūti	anomadassī	2	其他	1
-anomadassiṃ	anomadassī	2	佛	3
+anomadassiṃ	anomadassī	2		3
 anomadassiṃ	anomadassī	2	其他	3
-anomadassī	anomadassī	2	佛	74
+anomadassī	anomadassī	2		74
 anomadassī	anomadassī	2	其他	74
-anomadassīti	anomadassī	2	佛	1
+anomadassīti	anomadassī	2		1
 anomadassīti	anomadassī	2	其他	1
 anomassa	anoma	2	其他	4
 anomassa	anoma	2	城名	4
@@ -2829,23 +2829,23 @@ anurakkhaṇābhabbo	anurakkhaṇābhabba	1		6
 anurakkhaṇābhabboti	anurakkhaṇābhabba	1		2
 anurakkhaṇābhabbova	anurakkhaṇābhabba	1		2
 anurakkhaṇābhabbā	anurakkhaṇābhabba	1		1
-anuruddha	anuruddha	4	长老	110
-anuruddhanti	anuruddha	4	长老	1
-anuruddhassa	anuruddha	4	长老	55
-anuruddhassā	anuruddha	4	长老	1
+anuruddha	anuruddha	4		110
+anuruddhanti	anuruddha	4		1
+anuruddhassa	anuruddha	4		55
+anuruddhassā	anuruddha	4		1
 anuruddhasutta	anuruddhasutta	1		2
 anuruddhasuttaṃ	anuruddhasutta	1		8
 anuruddhasutte	anuruddhasutta	1		1
-anuruddhañca	anuruddha	4	长老	2
-anuruddhaṃ	anuruddha	4	长老	69
-anuruddhe	anuruddha	4	长老	1
-anuruddhena	anuruddha	4	长老	23
-anuruddho	anuruddha	4	长老	261
-anuruddhopi	anuruddha	4	长老	1
-anuruddhoti	anuruddha	4	长老	7
-anuruddhova	anuruddha	4	长老	7
-anuruddhā	anuruddha	4	长老	157
-anuruddhāti	anuruddha	4	长老	5
+anuruddhañca	anuruddha	4		2
+anuruddhaṃ	anuruddha	4		69
+anuruddhe	anuruddha	4		1
+anuruddhena	anuruddha	4		23
+anuruddho	anuruddha	4		261
+anuruddhopi	anuruddha	4		1
+anuruddhoti	anuruddha	4		7
+anuruddhova	anuruddha	4		7
+anuruddhā	anuruddha	4		157
+anuruddhāti	anuruddha	4		5
 anurādha	anurādha	2	其他	29
 anurādha	anurādha	2	长老	29
 anurādhapurassa	anurādhapura	1		28
@@ -3290,32 +3290,32 @@ aparagoyānepi	aparagoyāna	1		1
 aparagoyāno	aparagoyāna	1		3
 aparagoyānoti	aparagoyāna	1		1
 aparagoyānānaṃ	aparagoyāna	1		2
+aparanta	aparanta	4		2
 aparanta	aparanta	4	地名	2
-aparanta	aparanta	4	时际	2
 aparantakaṃ	aparantaka	1		3
 aparantake	aparantaka	1		2
+aparantameva	aparanta	4		1
 aparantameva	aparanta	4	地名	1
-aparantameva	aparanta	4	时际	1
 aparantapaṃ	aparantapa	1		4
 aparantapo	aparantapa	1		23
+aparantassa	aparanta	4		2
 aparantassa	aparanta	4	地名	2
-aparantassa	aparanta	4	时际	2
+aparantassāti	aparanta	4		1
 aparantassāti	aparanta	4	地名	1
-aparantassāti	aparanta	4	时际	1
+aparantato	aparanta	4		1
 aparantato	aparanta	4	地名	1
-aparantato	aparanta	4	时际	1
+aparantañca	aparanta	4		1
 aparantañca	aparanta	4	地名	1
-aparantañca	aparanta	4	时际	1
+aparantaṃ	aparanta	4		52
 aparantaṃ	aparanta	4	地名	52
-aparantaṃ	aparanta	4	时际	52
+aparantena	aparanta	4		1
 aparantena	aparanta	4	地名	1
-aparantena	aparanta	4	时际	1
+aparanti	aparanta	4		4
 aparanti	aparanta	4	地名	4
-aparanti	aparanta	4	时际	4
+aparanto	aparanta	4		12
 aparanto	aparanta	4	地名	12
-aparanto	aparanta	4	时际	12
+aparantoti	aparanta	4		3
 aparantoti	aparanta	4	地名	3
-aparantoti	aparanta	4	时际	3
 aparantānudiṭṭhi	aparantānudiṭṭhi	1		15
 aparantānudiṭṭhino	aparantānudiṭṭhi	1		13
 aparantānudiṭṭhiyo	aparantānudiṭṭhi	1		2
@@ -4006,41 +4006,41 @@ ariyasāvakāti	ariyasāvaka	1		1
 ariyasāvakāyeva	ariyasāvaka	1		1
 ariyato	ariya	3	经	1
 ariyavaṃsa	ariyavaṃsa	1		1
+ariyavaṃsa	ariyavaṃsa	2		1
 ariyavaṃsa	ariyavaṃsa	2	典籍	1
-ariyavaṃsa	ariyavaṃsa	2	法义	1
 ariyavaṃsassa	ariyavaṃsa	1		5
+ariyavaṃsassa	ariyavaṃsa	2		5
 ariyavaṃsassa	ariyavaṃsa	2	典籍	5
-ariyavaṃsassa	ariyavaṃsa	2	法义	5
 ariyavaṃsaṃ	ariyavaṃsa	1		29
+ariyavaṃsaṃ	ariyavaṃsa	2		29
 ariyavaṃsaṃ	ariyavaṃsa	2	典籍	29
-ariyavaṃsaṃ	ariyavaṃsa	2	法义	29
 ariyavaṃse	ariyavaṃsa	1		30
+ariyavaṃse	ariyavaṃsa	2		30
 ariyavaṃse	ariyavaṃsa	2	典籍	30
-ariyavaṃse	ariyavaṃsa	2	法义	30
 ariyavaṃsehi	ariyavaṃsa	1		1
+ariyavaṃsehi	ariyavaṃsa	2		1
 ariyavaṃsehi	ariyavaṃsa	2	典籍	1
-ariyavaṃsehi	ariyavaṃsa	2	法义	1
 ariyavaṃsena	ariyavaṃsa	1		2
+ariyavaṃsena	ariyavaṃsa	2		2
 ariyavaṃsena	ariyavaṃsa	2	典籍	2
-ariyavaṃsena	ariyavaṃsa	2	法义	2
 ariyavaṃsesu	ariyavaṃsa	1		3
+ariyavaṃsesu	ariyavaṃsa	2		3
 ariyavaṃsesu	ariyavaṃsa	2	典籍	3
-ariyavaṃsesu	ariyavaṃsa	2	法义	3
 ariyavaṃseti	ariyavaṃsa	1		1
+ariyavaṃseti	ariyavaṃsa	2		1
 ariyavaṃseti	ariyavaṃsa	2	典籍	1
-ariyavaṃseti	ariyavaṃsa	2	法义	1
 ariyavaṃso	ariyavaṃsa	1		19
+ariyavaṃso	ariyavaṃsa	2		19
 ariyavaṃso	ariyavaṃsa	2	典籍	19
-ariyavaṃso	ariyavaṃsa	2	法义	19
 ariyavaṃsoti	ariyavaṃsa	1		2
+ariyavaṃsoti	ariyavaṃsa	2		2
 ariyavaṃsoti	ariyavaṃsa	2	典籍	2
-ariyavaṃsoti	ariyavaṃsa	2	法义	2
 ariyavaṃsā	ariyavaṃsa	1		38
+ariyavaṃsā	ariyavaṃsa	2		38
 ariyavaṃsā	ariyavaṃsa	2	典籍	38
-ariyavaṃsā	ariyavaṃsa	2	法义	38
 ariyavaṃsāti	ariyavaṃsa	1		7
+ariyavaṃsāti	ariyavaṃsa	2		7
 ariyavaṃsāti	ariyavaṃsa	2	典籍	7
-ariyavaṃsāti	ariyavaṃsa	2	法义	7
 ariyavihārassa	ariyavihāra	1		5
 ariyavihāraṃ	ariyavihāra	1		1
 ariyavihāre	ariyavihāra	1		5
@@ -4231,36 +4231,36 @@ arūpesveva	arūpa	1		1
 arūpesū	arūpa	1		3
 arūpesūti	arūpa	1		6
 arūpeti	arūpa	1		1
+arūpi	arūpī	2		1
 arūpi	arūpī	2	律	1
-arūpi	arūpī	2	论	1
+arūpino	arūpī	2		397
 arūpino	arūpī	2	律	397
-arūpino	arūpī	2	论	397
+arūpinopi	arūpī	2		7
 arūpinopi	arūpī	2	律	7
-arūpinopi	arūpī	2	论	7
+arūpinī	arūpī	2		1
 arūpinī	arūpī	2	律	1
-arūpinī	arūpī	2	论	1
+arūpissa	arūpī	2		36
 arūpissa	arūpī	2	律	36
-arūpissa	arūpī	2	论	36
+arūpisu	arūpī	2		10
 arūpisu	arūpī	2	律	10
-arūpisu	arūpī	2	论	10
+arūpisū	arūpī	2		1
 arūpisū	arūpī	2	律	1
-arūpisū	arūpī	2	论	1
+arūpiyameva	arūpī	2		1
 arūpiyameva	arūpī	2	律	1
-arūpiyameva	arūpī	2	论	1
+arūpiyanti	arūpī	2		4
 arūpiyanti	arūpī	2	律	4
-arūpiyanti	arūpī	2	论	4
+arūpiyañca	arūpī	2		3
 arūpiyañca	arūpī	2	律	3
-arūpiyañca	arūpī	2	论	3
+arūpiyaṃ	arūpī	2		24
 arūpiyaṃ	arūpī	2	律	24
-arūpiyaṃ	arūpī	2	论	24
+arūpiye	arūpī	2		29
 arūpiye	arūpī	2	律	29
-arūpiye	arūpī	2	论	29
+arūpiyeti	arūpī	2		1
 arūpiyeti	arūpī	2	律	1
-arūpiyeti	arūpī	2	论	1
+arūpiñca	arūpī	2		15
 arūpiñca	arūpī	2	律	15
-arūpiñca	arūpī	2	论	15
+arūpiṃ	arūpī	2		80
 arūpiṃ	arūpī	2	律	80
-arūpiṃ	arūpī	2	论	80
 arūpo	arūpa	1		32
 arūpoti	arūpa	1		1
 arūpā	arūpa	1		71
@@ -4299,22 +4299,22 @@ arūpāvacarāpi	arūpāvacara	1		1
 arūpāvacarāti	arūpāvacara	1		6
 arūpāvacarāya	arūpāvacara	1		1
 arūpāyeva	arūpa	1		1
+arūpī	arūpī	2		186
 arūpī	arūpī	2	律	186
-arūpī	arūpī	2	论	186
+arūpīhi	arūpī	2		2
 arūpīhi	arūpī	2	律	2
-arūpīhi	arūpī	2	论	2
+arūpīnañca	arūpī	2		4
 arūpīnañca	arūpī	2	律	4
-arūpīnañca	arūpī	2	论	4
+arūpīnañhi	arūpī	2		1
 arūpīnañhi	arūpī	2	律	1
-arūpīnañhi	arūpī	2	论	1
+arūpīnaṃ	arūpī	2		94
 arūpīnaṃ	arūpī	2	律	94
-arūpīnaṃ	arūpī	2	论	94
+arūpīsu	arūpī	2		8
 arūpīsu	arūpī	2	律	8
-arūpīsu	arūpī	2	论	8
+arūpīsūti	arūpī	2		1
 arūpīsūti	arūpī	2	律	1
-arūpīsūti	arūpī	2	论	1
+arūpīti	arūpī	2		22
 arūpīti	arūpī	2	律	22
-arūpīti	arūpī	2	论	22
 arūpūpapatti	arūpūpapatti	1		1
 arūpūpapattiyā	arūpūpapatti	1		24
 arūpūpapattiyāti	arūpūpapatti	1		1
@@ -5026,31 +5026,31 @@ attesu	atta	3	经	6
 attesū	atta	3	经	1
 atteti	atta	3	经	1
 atteti	attā	3	经	1
-atthadassi	atthadassī	2	佛	6
+atthadassi	atthadassī	2		6
 atthadassi	atthadassī	2	其他	6
-atthadassimhi	atthadassī	2	佛	7
+atthadassimhi	atthadassī	2		7
 atthadassimhi	atthadassī	2	其他	7
-atthadassinaṃ	atthadassī	2	佛	6
+atthadassinaṃ	atthadassī	2		6
 atthadassinaṃ	atthadassī	2	其他	6
-atthadassino	atthadassī	2	佛	2
+atthadassino	atthadassī	2		2
 atthadassino	atthadassī	2	其他	2
-atthadassinā	atthadassī	2	佛	2
+atthadassinā	atthadassī	2		2
 atthadassinā	atthadassī	2	其他	2
-atthadassinī	atthadassī	2	佛	5
+atthadassinī	atthadassī	2		5
 atthadassinī	atthadassī	2	其他	5
-atthadassinīti	atthadassī	2	佛	1
+atthadassinīti	atthadassī	2		1
 atthadassinīti	atthadassī	2	其他	1
-atthadassissa	atthadassī	2	佛	43
+atthadassissa	atthadassī	2		43
 atthadassissa	atthadassī	2	其他	43
-atthadassissāti	atthadassī	2	佛	1
+atthadassissāti	atthadassī	2		1
 atthadassissāti	atthadassī	2	其他	1
-atthadassiñca	atthadassī	2	佛	1
+atthadassiñca	atthadassī	2		1
 atthadassiñca	atthadassī	2	其他	1
-atthadassiṃ	atthadassī	2	佛	10
+atthadassiṃ	atthadassī	2		10
 atthadassiṃ	atthadassī	2	其他	10
-atthadassī	atthadassī	2	佛	90
+atthadassī	atthadassī	2		90
 atthadassī	atthadassī	2	其他	90
-atthadassībhi	atthadassī	2	佛	2
+atthadassībhi	atthadassī	2		2
 atthadassībhi	atthadassī	2	其他	2
 atthapaṭisambhidaṃ	atthapaṭisambhidā	1		1
 atthapaṭisambhide	atthapaṭisambhidā	1		23
@@ -7244,91 +7244,91 @@ brahmabhūtā	brahmabhūta	3	经论	7
 brahmabhūtānaṃ	brahmabhūta	3	经论	9
 brahmabhūtāti	brahmabhūta	3	经论	2
 brahmacakkaṃ	brahmacakka	1		102
+brahmacariya	brahmacariya	2		12
 brahmacariya	brahmacariya	2	不淫	12
-brahmacariya	brahmacariya	2	修道	12
+brahmacariyameva	brahmacariya	2		3
 brahmacariyameva	brahmacariya	2	不淫	3
-brahmacariyameva	brahmacariya	2	修道	3
+brahmacariyamhā	brahmacariya	2		2
 brahmacariyamhā	brahmacariya	2	不淫	2
-brahmacariyamhā	brahmacariya	2	修道	2
+brahmacariyamhāti	brahmacariya	2		2
 brahmacariyamhāti	brahmacariya	2	不淫	2
-brahmacariyamhāti	brahmacariya	2	修道	2
+brahmacariyampi	brahmacariya	2		1
 brahmacariyampi	brahmacariya	2	不淫	1
-brahmacariyampi	brahmacariya	2	修道	1
+brahmacariyanti	brahmacariya	2		40
 brahmacariyanti	brahmacariya	2	不淫	40
-brahmacariyanti	brahmacariya	2	修道	40
+brahmacariyasmiṃ	brahmacariya	2		5
 brahmacariyasmiṃ	brahmacariya	2	不淫	5
-brahmacariyasmiṃ	brahmacariya	2	修道	5
+brahmacariyassa	brahmacariya	2		128
 brahmacariyassa	brahmacariya	2	不淫	128
-brahmacariyassa	brahmacariya	2	修道	128
+brahmacariyassā	brahmacariya	2		3
 brahmacariyassā	brahmacariya	2	不淫	3
-brahmacariyassā	brahmacariya	2	修道	3
+brahmacariyassāti	brahmacariya	2		9
 brahmacariyassāti	brahmacariya	2	不淫	9
-brahmacariyassāti	brahmacariya	2	修道	9
+brahmacariyañca	brahmacariya	2		18
 brahmacariyañca	brahmacariya	2	不淫	18
-brahmacariyañca	brahmacariya	2	修道	18
+brahmacariyañhi	brahmacariya	2		1
 brahmacariyañhi	brahmacariya	2	不淫	1
-brahmacariyañhi	brahmacariya	2	修道	1
+brahmacariyaṃ	brahmacariya	2		1764
 brahmacariyaṃ	brahmacariya	2	不淫	1764
-brahmacariyaṃ	brahmacariya	2	修道	1764
+brahmacariye	brahmacariya	2		25
 brahmacariye	brahmacariya	2	不淫	25
-brahmacariye	brahmacariya	2	修道	25
+brahmacariyena	brahmacariya	2		119
 brahmacariyena	brahmacariya	2	不淫	119
-brahmacariyena	brahmacariya	2	修道	119
+brahmacariyenā	brahmacariya	2		4
 brahmacariyenā	brahmacariya	2	不淫	4
-brahmacariyenā	brahmacariya	2	修道	4
+brahmacariyenāti	brahmacariya	2		11
 brahmacariyenāti	brahmacariya	2	不淫	11
-brahmacariyenāti	brahmacariya	2	修道	11
 brahmacariyesanaṃ	brahmacariyesanā	1		4
 brahmacariyesanā	brahmacariyesanā	1		53
 brahmacariyesanāti	brahmacariyesanā	1		9
 brahmacariyesanāya	brahmacariyesanā	1		7
+brahmacariyeti	brahmacariya	2		3
 brahmacariyeti	brahmacariya	2	不淫	3
-brahmacariyeti	brahmacariya	2	修道	3
+brahmacariyo	brahmacariya	2		3
 brahmacariyo	brahmacariya	2	不淫	3
-brahmacariyo	brahmacariya	2	修道	3
+brahmacariyā	brahmacariya	2		42
 brahmacariyā	brahmacariya	2	不淫	42
-brahmacariyā	brahmacariya	2	修道	42
+brahmacariyānaṃ	brahmacariya	2		1
 brahmacariyānaṃ	brahmacariya	2	不淫	1
-brahmacariyānaṃ	brahmacariya	2	修道	1
+brahmacariyāni	brahmacariya	2		6
 brahmacariyāni	brahmacariya	2	不淫	6
-brahmacariyāni	brahmacariya	2	修道	6
 brahmacariyānuggaho	brahmacariyānuggaha	1		1
 brahmacariyānuggahāya	brahmacariyānuggaha	1		30
 brahmacariyānuggahāyāti	brahmacariyānuggaha	1		7
+brahmacariyānīti	brahmacariya	2		1
 brahmacariyānīti	brahmacariya	2	不淫	1
-brahmacariyānīti	brahmacariya	2	修道	1
+brahmacariyāti	brahmacariya	2		1
 brahmacariyāti	brahmacariya	2	不淫	1
-brahmacariyāti	brahmacariya	2	修道	1
 brahmacāripaṭiññassa	brahmacāripaṭiñña	1		6
 brahmacāripaṭiññaṃ	brahmacāripaṭiñña	1		6
 brahmacāripaṭiñño	brahmacāripaṭiñña	1		28
 brahmacāripaṭiññoti	brahmacāripaṭiñña	1		7
+brahmadatta	brahmadatta	2		21
 brahmadatta	brahmadatta	2	其他	21
-brahmadatta	brahmadatta	2	国王	21
+brahmadattassa	brahmadatta	2		87
 brahmadattassa	brahmadatta	2	其他	87
-brahmadattassa	brahmadatta	2	国王	87
+brahmadattañca	brahmadatta	2		10
 brahmadattañca	brahmadatta	2	其他	10
-brahmadattañca	brahmadatta	2	国王	10
+brahmadattaṃ	brahmadatta	2		28
 brahmadattaṃ	brahmadatta	2	其他	28
-brahmadattaṃ	brahmadatta	2	国王	28
+brahmadatte	brahmadatta	2		403
 brahmadatte	brahmadatta	2	其他	403
-brahmadatte	brahmadatta	2	国王	403
+brahmadattena	brahmadatta	2		30
 brahmadattena	brahmadatta	2	其他	30
-brahmadattena	brahmadatta	2	国王	30
+brahmadatto	brahmadatta	2		126
 brahmadatto	brahmadatta	2	其他	126
-brahmadatto	brahmadatta	2	国王	126
+brahmadattopi	brahmadatta	2		2
 brahmadattopi	brahmadatta	2	其他	2
-brahmadattopi	brahmadatta	2	国王	2
+brahmadattoti	brahmadatta	2		5
 brahmadattoti	brahmadatta	2	其他	5
-brahmadattoti	brahmadatta	2	国王	5
+brahmadattova	brahmadatta	2		2
 brahmadattova	brahmadatta	2	其他	2
-brahmadattova	brahmadatta	2	国王	2
+brahmadattā	brahmadatta	2		9
 brahmadattā	brahmadatta	2	其他	9
-brahmadattā	brahmadatta	2	国王	9
+brahmadattānaṃ	brahmadatta	2		1
 brahmadattānaṃ	brahmadatta	2	其他	1
-brahmadattānaṃ	brahmadatta	2	国王	1
+brahmadattāti	brahmadatta	2		8
 brahmadattāti	brahmadatta	2	其他	8
-brahmadattāti	brahmadatta	2	国王	8
 brahmadaṇḍassa	brahmadaṇḍa	1		12
 brahmadaṇḍañca	brahmadaṇḍa	1		1
 brahmadaṇḍaṃ	brahmadaṇḍa	1		15
@@ -7436,7 +7436,7 @@ brahmāyusuttassa	brahmāyusutta	1		2
 brahmāyusuttaṃ	brahmāyusutta	1		4
 brahmāyusutte	brahmāyusutta	1		20
 brahmāyuṃ	brahmāyu	1		9
-brāhmaṇa	brāhmaṇa	2	社会	2066
+brāhmaṇa	brāhmaṇa	2		2066
 brāhmaṇa	brāhmaṇa	2	经	2066
 brāhmaṇamahāsālakulassa	brāhmaṇamahāsālakula	1		1
 brāhmaṇamahāsālakulaṃ	brāhmaṇamahāsālakula	1		2
@@ -7453,29 +7453,29 @@ brāhmaṇamahāsāloti	brāhmaṇamahāsāla	1		2
 brāhmaṇamahāsālā	brāhmaṇamahāsāla	1		42
 brāhmaṇamahāsālānaṃ	brāhmaṇamahāsāla	1		41
 brāhmaṇamahāsālāti	brāhmaṇamahāsāla	1		1
-brāhmaṇameva	brāhmaṇa	2	社会	1
+brāhmaṇameva	brāhmaṇa	2		1
 brāhmaṇameva	brāhmaṇa	2	经	1
-brāhmaṇamhi	brāhmaṇa	2	社会	5
+brāhmaṇamhi	brāhmaṇa	2		5
 brāhmaṇamhi	brāhmaṇa	2	经	5
-brāhmaṇamhāti	brāhmaṇa	2	社会	2
+brāhmaṇamhāti	brāhmaṇa	2		2
 brāhmaṇamhāti	brāhmaṇa	2	经	2
-brāhmaṇampi	brāhmaṇa	2	社会	2
+brāhmaṇampi	brāhmaṇa	2		2
 brāhmaṇampi	brāhmaṇa	2	经	2
-brāhmaṇanti	brāhmaṇa	2	社会	5
+brāhmaṇanti	brāhmaṇa	2		5
 brāhmaṇanti	brāhmaṇa	2	经	5
 brāhmaṇasaṃyutta	brāhmaṇasaṃyutta	1		1
 brāhmaṇasaṃyuttassa	brāhmaṇasaṃyutta	1		1
 brāhmaṇasaṃyuttaṃ	brāhmaṇasaṃyutta	1		4
 brāhmaṇasaṃyutte	brāhmaṇasaṃyutta	1		4
-brāhmaṇassa	brāhmaṇa	2	社会	1005
+brāhmaṇassa	brāhmaṇa	2		1005
 brāhmaṇassa	brāhmaṇa	2	经	1005
-brāhmaṇasseva	brāhmaṇa	2	社会	10
+brāhmaṇasseva	brāhmaṇa	2		10
 brāhmaṇasseva	brāhmaṇa	2	经	10
-brāhmaṇassā	brāhmaṇa	2	社会	7
+brāhmaṇassā	brāhmaṇa	2		7
 brāhmaṇassā	brāhmaṇa	2	经	7
-brāhmaṇassāti	brāhmaṇa	2	社会	12
+brāhmaṇassāti	brāhmaṇa	2		12
 brāhmaṇassāti	brāhmaṇa	2	经	12
-brāhmaṇato	brāhmaṇa	2	社会	1
+brāhmaṇato	brāhmaṇa	2		1
 brāhmaṇato	brāhmaṇa	2	经	1
 brāhmaṇavagga	brāhmaṇavagga	2	中部	1
 brāhmaṇavagga	brāhmaṇavagga	2	其他	1
@@ -7485,59 +7485,59 @@ brāhmaṇavagge	brāhmaṇavagga	2	中部	15
 brāhmaṇavagge	brāhmaṇavagga	2	其他	15
 brāhmaṇavaggo	brāhmaṇavagga	2	中部	23
 brāhmaṇavaggo	brāhmaṇavagga	2	其他	23
-brāhmaṇañca	brāhmaṇa	2	社会	4
+brāhmaṇañca	brāhmaṇa	2		4
 brāhmaṇañca	brāhmaṇa	2	经	4
-brāhmaṇaṃ	brāhmaṇa	2	社会	882
+brāhmaṇaṃ	brāhmaṇa	2		882
 brāhmaṇaṃ	brāhmaṇa	2	经	882
-brāhmaṇe	brāhmaṇa	2	社会	315
+brāhmaṇe	brāhmaṇa	2		315
 brāhmaṇe	brāhmaṇa	2	经	315
-brāhmaṇebhi	brāhmaṇa	2	社会	2
+brāhmaṇebhi	brāhmaṇa	2		2
 brāhmaṇebhi	brāhmaṇa	2	经	2
-brāhmaṇehi	brāhmaṇa	2	社会	125
+brāhmaṇehi	brāhmaṇa	2		125
 brāhmaṇehi	brāhmaṇa	2	经	125
-brāhmaṇehī	brāhmaṇa	2	社会	3
+brāhmaṇehī	brāhmaṇa	2		3
 brāhmaṇehī	brāhmaṇa	2	经	3
-brāhmaṇena	brāhmaṇa	2	社会	254
+brāhmaṇena	brāhmaṇa	2		254
 brāhmaṇena	brāhmaṇa	2	经	254
-brāhmaṇeneva	brāhmaṇa	2	社会	1
+brāhmaṇeneva	brāhmaṇa	2		1
 brāhmaṇeneva	brāhmaṇa	2	经	1
-brāhmaṇenā	brāhmaṇa	2	社会	2
+brāhmaṇenā	brāhmaṇa	2		2
 brāhmaṇenā	brāhmaṇa	2	经	2
-brāhmaṇenāti	brāhmaṇa	2	社会	3
+brāhmaṇenāti	brāhmaṇa	2		3
 brāhmaṇenāti	brāhmaṇa	2	经	3
-brāhmaṇepi	brāhmaṇa	2	社会	3
+brāhmaṇepi	brāhmaṇa	2		3
 brāhmaṇepi	brāhmaṇa	2	经	3
-brāhmaṇesu	brāhmaṇa	2	社会	106
+brāhmaṇesu	brāhmaṇa	2		106
 brāhmaṇesu	brāhmaṇa	2	经	106
-brāhmaṇesupi	brāhmaṇa	2	社会	1
+brāhmaṇesupi	brāhmaṇa	2		1
 brāhmaṇesupi	brāhmaṇa	2	经	1
-brāhmaṇesū	brāhmaṇa	2	社会	1
+brāhmaṇesū	brāhmaṇa	2		1
 brāhmaṇesū	brāhmaṇa	2	经	1
-brāhmaṇesūti	brāhmaṇa	2	社会	4
+brāhmaṇesūti	brāhmaṇa	2		4
 brāhmaṇesūti	brāhmaṇa	2	经	4
-brāhmaṇeti	brāhmaṇa	2	社会	7
+brāhmaṇeti	brāhmaṇa	2		7
 brāhmaṇeti	brāhmaṇa	2	经	7
-brāhmaṇo	brāhmaṇa	2	社会	3090
+brāhmaṇo	brāhmaṇa	2		3090
 brāhmaṇo	brāhmaṇa	2	经	3090
-brāhmaṇopi	brāhmaṇa	2	社会	57
+brāhmaṇopi	brāhmaṇa	2		57
 brāhmaṇopi	brāhmaṇa	2	经	57
-brāhmaṇoti	brāhmaṇa	2	社会	101
+brāhmaṇoti	brāhmaṇa	2		101
 brāhmaṇoti	brāhmaṇa	2	经	101
-brāhmaṇova	brāhmaṇa	2	社会	77
+brāhmaṇova	brāhmaṇa	2		77
 brāhmaṇova	brāhmaṇa	2	经	77
-brāhmaṇā	brāhmaṇa	2	社会	1427
+brāhmaṇā	brāhmaṇa	2		1427
 brāhmaṇā	brāhmaṇa	2	经	1427
-brāhmaṇānampi	brāhmaṇa	2	社会	5
+brāhmaṇānampi	brāhmaṇa	2		5
 brāhmaṇānampi	brāhmaṇa	2	经	5
-brāhmaṇānañca	brāhmaṇa	2	社会	14
+brāhmaṇānañca	brāhmaṇa	2		14
 brāhmaṇānañca	brāhmaṇa	2	经	14
-brāhmaṇānañhi	brāhmaṇa	2	社会	2
+brāhmaṇānañhi	brāhmaṇa	2		2
 brāhmaṇānañhi	brāhmaṇa	2	经	2
-brāhmaṇānaṃ	brāhmaṇa	2	社会	442
+brāhmaṇānaṃ	brāhmaṇa	2		442
 brāhmaṇānaṃ	brāhmaṇa	2	经	442
-brāhmaṇāpi	brāhmaṇa	2	社会	24
+brāhmaṇāpi	brāhmaṇa	2		24
 brāhmaṇāpi	brāhmaṇa	2	经	24
-brāhmaṇāti	brāhmaṇa	2	社会	86
+brāhmaṇāti	brāhmaṇa	2		86
 brāhmaṇāti	brāhmaṇa	2	经	86
 buddha	buddha	1		71
 buddhadatte	buddhadatta	2	其他	1
@@ -7818,72 +7818,72 @@ bāhirāya	bāhira	3	论	19
 bāhitikasutta	bāhitikasutta	1		1
 bāhitikasuttaṃ	bāhitikasutta	1		4
 bāhitikasutte	bāhitikasutta	1		7
+bāhiya	bāhiya	2		86
 bāhiya	bāhiya	2	其他	86
-bāhiya	bāhiya	2	长老	86
+bāhiyameva	bāhiya	2		1
 bāhiyameva	bāhiya	2	其他	1
-bāhiyameva	bāhiya	2	长老	1
+bāhiyassa	bāhiya	2		31
 bāhiyassa	bāhiya	2	其他	31
-bāhiyassa	bāhiya	2	长老	31
+bāhiyaṃ	bāhiya	2		16
 bāhiyaṃ	bāhiya	2	其他	16
-bāhiyaṃ	bāhiya	2	长老	16
+bāhiye	bāhiya	2		1
 bāhiye	bāhiya	2	其他	1
-bāhiye	bāhiya	2	长老	1
+bāhiyenāti	bāhiya	2		1
 bāhiyenāti	bāhiya	2	其他	1
-bāhiyenāti	bāhiya	2	长老	1
+bāhiyo	bāhiya	2		83
 bāhiyo	bāhiya	2	其他	83
-bāhiyo	bāhiya	2	长老	83
+bāhiyoti	bāhiya	2		2
 bāhiyoti	bāhiya	2	其他	2
-bāhiyoti	bāhiya	2	长老	2
+bāhiyā	bāhiya	2		11
 bāhiyā	bāhiya	2	其他	11
-bāhiyā	bāhiya	2	长老	11
+bāhiyāti	bāhiya	2		2
 bāhiyāti	bāhiya	2	其他	2
-bāhiyāti	bāhiya	2	长老	2
 bāhuraggi	bāhuraggi	1		5
 bākulasutta	bākulasutta	1		1
 bākulasuttaṃ	bākulasutta	1		6
-bāla	bāla	4	经	20
-bālameva	bāla	4	经	2
-bālampi	bāla	4	经	3
+bāla	bāla	4		20
+bālameva	bāla	4		2
+bālampi	bāla	4		3
 bālapaṇḍitasutta	bālapaṇḍitasutta	1		1
 bālapaṇḍitasuttato	bālapaṇḍitasutta	1		1
 bālapaṇḍitasuttaṃ	bālapaṇḍitasutta	1		5
 bālapaṇḍitasutte	bālapaṇḍitasutta	1		1
 bālapaṇḍitasuttepi	bālapaṇḍitasutta	1		1
 bālapaṇḍitasuttā	bālapaṇḍitasutta	1		1
-bālassa	bāla	4	经	239
-bālasseva	bāla	4	经	3
-bālassā	bāla	4	经	1
-bālassāpi	bāla	4	经	1
-bālassāti	bāla	4	经	7
-bālato	bāla	4	经	33
-bālañca	bāla	4	经	1
-bālaṃ	bāla	4	经	146
-bāle	bāla	4	经	116
-bālebhi	bāla	4	经	2
-bālehi	bāla	4	经	37
-bālehīti	bāla	4	经	3
-bālena	bāla	4	经	49
-bālenā	bāla	4	经	5
-bālesu	bāla	4	经	9
-bālesūti	bāla	4	经	1
-bāleti	bāla	4	经	1
-bālo	bāla	4	经	912
-bālopi	bāla	4	经	4
-bāloti	bāla	4	经	80
-bālova	bāla	4	经	14
-bālā	bāla	4	经	432
-bālānanti	bāla	4	经	2
-bālānañca	bāla	4	经	2
-bālānañhi	bāla	4	经	1
-bālānaṃ	bāla	4	经	144
-bālāpi	bāla	4	经	4
-bālāti	bāla	4	经	26
+bālassa	bāla	4		239
+bālasseva	bāla	4		3
+bālassā	bāla	4		1
+bālassāpi	bāla	4		1
+bālassāti	bāla	4		7
+bālato	bāla	4		33
+bālañca	bāla	4		1
+bālaṃ	bāla	4		146
+bāle	bāla	4		116
+bālebhi	bāla	4		2
+bālehi	bāla	4		37
+bālehīti	bāla	4		3
+bālena	bāla	4		49
+bālenā	bāla	4		5
+bālesu	bāla	4		9
+bālesūti	bāla	4		1
+bāleti	bāla	4		1
+bālo	bāla	4		912
+bālopi	bāla	4		4
+bāloti	bāla	4		80
+bālova	bāla	4		14
+bālā	bāla	4		432
+bālānanti	bāla	4		2
+bālānañca	bāla	4		2
+bālānañhi	bāla	4		1
+bālānaṃ	bāla	4		144
+bālāpi	bāla	4		4
+bālāti	bāla	4		26
 bālāvatāra	bālāvatāra	1		3
 bālāvatārassa	bālāvatāra	1		1
 bālāvatāraṃ	bālāvatāra	1		1
 bālāvatāro	bālāvatāra	1		2
-bālāya	bāla	4	经	7
-bālāyeva	bāla	4	经	2
+bālāya	bāla	4		7
+bālāyeva	bāla	4		2
 bārāṇasi	bārāṇasī	1		2
 bārāṇasimeva	bārāṇasī	1		17
 bārāṇasimhi	bārāṇasī	1		2
@@ -8580,52 +8580,52 @@ cetasovinibandho	cetasovinibandha	1		16
 cetasovinibandhā	cetasovinibandha	1		36
 cetasovinibandhānaṃ	cetasovinibandha	1		6
 cetasovinibandhāti	cetasovinibandha	1		3
+cetiya	cetiya	2		27
 cetiya	cetiya	2	国名	27
-cetiya	cetiya	2	塔庙	27
 cetiyagiri	cetiyagiri	1		2
 cetiyagirimeva	cetiyagiri	1		8
 cetiyagirimhi	cetiyagiri	1		12
 cetiyagiriṃ	cetiyagiri	1		9
+cetiyameva	cetiya	2		1
 cetiyameva	cetiya	2	国名	1
-cetiyameva	cetiya	2	塔庙	1
+cetiyamhi	cetiya	2		6
 cetiyamhi	cetiya	2	国名	6
-cetiyamhi	cetiya	2	塔庙	6
+cetiyamhā	cetiya	2		4
 cetiyamhā	cetiya	2	国名	4
-cetiyamhā	cetiya	2	塔庙	4
+cetiyamhīti	cetiya	2		1
 cetiyamhīti	cetiya	2	国名	1
-cetiyamhīti	cetiya	2	塔庙	1
+cetiyanti	cetiya	2		5
 cetiyanti	cetiya	2	国名	5
-cetiyanti	cetiya	2	塔庙	5
 cetiyapabbataṃ	cetiyapabbata	1		5
 cetiyapabbate	cetiyapabbata	1		32
 cetiyapabbato	cetiyapabbata	1		2
 cetiyapabbatā	cetiyapabbata	1		2
+cetiyassa	cetiya	2		269
 cetiyassa	cetiya	2	国名	269
-cetiyassa	cetiya	2	塔庙	269
+cetiyasseva	cetiya	2		10
 cetiyasseva	cetiya	2	国名	10
-cetiyasseva	cetiya	2	塔庙	10
+cetiyassā	cetiya	2		1
 cetiyassā	cetiya	2	国名	1
-cetiyassā	cetiya	2	塔庙	1
+cetiyassāti	cetiya	2		1
 cetiyassāti	cetiya	2	国名	1
-cetiyassāti	cetiya	2	塔庙	1
+cetiyato	cetiya	2		1
 cetiyato	cetiya	2	国名	1
-cetiyato	cetiya	2	塔庙	1
+cetiyañca	cetiya	2		19
 cetiyañca	cetiya	2	国名	19
-cetiyañca	cetiya	2	塔庙	19
+cetiyaṃ	cetiya	2		520
 cetiyaṃ	cetiya	2	国名	520
-cetiyaṃ	cetiya	2	塔庙	520
+cetiyehi	cetiya	2		1
 cetiyehi	cetiya	2	国名	1
-cetiyehi	cetiya	2	塔庙	1
+cetiyesu	cetiya	2		10
 cetiyesu	cetiya	2	国名	10
-cetiyesu	cetiya	2	塔庙	10
+cetiyo	cetiya	2		12
 cetiyo	cetiya	2	国名	12
-cetiyo	cetiya	2	塔庙	12
+cetiyāni	cetiya	2		24
 cetiyāni	cetiya	2	国名	24
-cetiyāni	cetiya	2	塔庙	24
+cetiyānī	cetiya	2		3
 cetiyānī	cetiya	2	国名	3
-cetiyānī	cetiya	2	塔庙	3
+cetiyānīti	cetiya	2		5
 cetiyānīti	cetiya	2	国名	5
-cetiyānīti	cetiya	2	塔庙	5
 cetokhilasutta	cetokhilasutta	1		1
 cetokhilasuttaṃ	cetokhilasutta	1		7
 cetokhilasutte	cetokhilasutta	1		3
@@ -9968,27 +9968,27 @@ daṇḍasammuti	daṇḍasammuti	1		2
 daṇḍasammutiyā	daṇḍasammuti	1		3
 daṇḍasammutiṃ	daṇḍasammuti	1		7
 daṇḍasatthakaṃ	daṇḍasatthaka	1		6
-desana	desanā	4	说法	2
-desanato	desanā	4	说法	11
-desanatopi	desanā	4	说法	1
-desanaṃ	desanā	4	说法	709
-desane	desanā	4	说法	1
-desanā	desanā	4	说法	1171
-desanāhi	desanā	4	说法	15
-desanānaṃ	desanā	4	说法	8
-desanāpi	desanā	4	说法	25
-desanāsu	desanā	4	说法	7
-desanāti	desanā	4	说法	89
-desanāto	desanā	4	说法	2
-desanātopi	desanā	4	说法	1
-desanāya	desanā	4	说法	751
-desanāyameva	desanā	4	说法	1
-desanāyampi	desanā	4	说法	2
-desanāyanti	desanā	4	说法	3
-desanāyañca	desanā	4	说法	5
-desanāyaṃ	desanā	4	说法	38
-desanāyeva	desanā	4	说法	2
-desanāyāti	desanā	4	说法	12
+desana	desanā	3	律	2
+desanato	desanā	3	律	11
+desanatopi	desanā	3	律	1
+desanaṃ	desanā	3	律	709
+desane	desanā	3	律	1
+desanā	desanā	3	律	1171
+desanāhi	desanā	3	律	15
+desanānaṃ	desanā	3	律	8
+desanāpi	desanā	3	律	25
+desanāsu	desanā	3	律	7
+desanāti	desanā	3	律	89
+desanāto	desanā	3	律	2
+desanātopi	desanā	3	律	1
+desanāya	desanā	3	律	751
+desanāyameva	desanā	3	律	1
+desanāyampi	desanā	3	律	2
+desanāyanti	desanā	3	律	3
+desanāyañca	desanā	3	律	5
+desanāyaṃ	desanā	3	律	38
+desanāyeva	desanā	3	律	2
+desanāyāti	desanā	3	律	12
 deva	deva	4	称呼	1646
 deva	deva	4	经	1646
 devadaha	devadaha	2	其他	1
@@ -10116,14 +10116,14 @@ devamhi	deva	4	称呼	2
 devamhi	deva	4	经	2
 devampi	deva	4	称呼	2
 devampi	deva	4	经	2
-devampi	devā	2	众生	2
+devampi	devā	2		2
 devampi	devā	2	其他	2
 devanti	deva	4	称呼	12
 devanti	deva	4	经	12
-devanti	devā	2	众生	12
+devanti	devā	2		12
 devanti	devā	2	其他	12
+devaputta	devaputta	2		18
 devaputta	devaputta	2	专名	18
-devaputta	devaputta	2	经	18
 devaputtamārampi	devaputtamāra	1		1
 devaputtamārassa	devaputtamāra	1		10
 devaputtamārassā	devaputtamāra	1		1
@@ -10135,69 +10135,69 @@ devaputtamārena	devaputtamāra	1		2
 devaputtamāro	devaputtamāra	1		15
 devaputtamāropi	devaputtamāra	1		6
 devaputtamāroti	devaputtamāra	1		1
+devaputtanti	devaputta	2		3
 devaputtanti	devaputta	2	专名	3
-devaputtanti	devaputta	2	经	3
 devaputtasaṃyutta	devaputtasaṃyutta	1		1
 devaputtasaṃyuttassa	devaputtasaṃyutta	1		1
 devaputtasaṃyuttaṃ	devaputtasaṃyutta	1		4
 devaputtasaṃyutte	devaputtasaṃyutta	1		2
+devaputtassa	devaputta	2		52
 devaputtassa	devaputta	2	专名	52
-devaputtassa	devaputta	2	经	52
+devaputtassāti	devaputta	2		1
 devaputtassāti	devaputta	2	专名	1
-devaputtassāti	devaputta	2	经	1
+devaputtaṃ	devaputta	2		95
 devaputtaṃ	devaputta	2	专名	95
-devaputtaṃ	devaputta	2	经	95
+devaputte	devaputta	2		30
 devaputte	devaputta	2	专名	30
-devaputte	devaputta	2	经	30
+devaputtehi	devaputta	2		11
 devaputtehi	devaputta	2	专名	11
-devaputtehi	devaputta	2	经	11
+devaputtena	devaputta	2		35
 devaputtena	devaputta	2	专名	35
-devaputtena	devaputta	2	经	35
+devaputtesu	devaputta	2		3
 devaputtesu	devaputta	2	专名	3
-devaputtesu	devaputta	2	经	3
+devaputto	devaputta	2		573
 devaputto	devaputta	2	专名	573
-devaputto	devaputta	2	经	573
+devaputtopi	devaputta	2		9
 devaputtopi	devaputta	2	专名	9
-devaputtopi	devaputta	2	经	9
+devaputtoti	devaputta	2		15
 devaputtoti	devaputta	2	专名	15
-devaputtoti	devaputta	2	经	15
+devaputtova	devaputta	2		4
 devaputtova	devaputta	2	专名	4
-devaputtova	devaputta	2	经	4
+devaputtā	devaputta	2		93
 devaputtā	devaputta	2	专名	93
-devaputtā	devaputta	2	经	93
+devaputtānaṃ	devaputta	2		35
 devaputtānaṃ	devaputta	2	专名	35
-devaputtānaṃ	devaputta	2	经	35
+devaputtāpi	devaputta	2		1
 devaputtāpi	devaputta	2	专名	1
-devaputtāpi	devaputta	2	经	1
+devaputtāti	devaputta	2		5
 devaputtāti	devaputta	2	专名	5
-devaputtāti	devaputta	2	经	5
-devarāja	devarāja	2	其他	43
+devarāja	devarāja	2		43
 devarāja	devarāja	2	将军	43
-devarājassa	devarāja	2	其他	49
+devarājassa	devarāja	2		49
 devarājassa	devarāja	2	将军	49
-devarājassāti	devarāja	2	其他	1
+devarājassāti	devarāja	2		1
 devarājassāti	devarāja	2	将军	1
-devarājatopi	devarāja	2	其他	2
+devarājatopi	devarāja	2		2
 devarājatopi	devarāja	2	将军	2
-devarājaṃ	devarāja	2	其他	7
+devarājaṃ	devarāja	2		7
 devarājaṃ	devarāja	2	将军	7
-devarāje	devarāja	2	其他	4
+devarāje	devarāja	2		4
 devarāje	devarāja	2	将军	4
-devarājehi	devarāja	2	其他	1
+devarājehi	devarāja	2		1
 devarājehi	devarāja	2	将军	1
-devarājena	devarāja	2	其他	17
+devarājena	devarāja	2		17
 devarājena	devarāja	2	将军	17
-devarājesu	devarāja	2	其他	1
+devarājesu	devarāja	2		1
 devarājesu	devarāja	2	将军	1
-devarājo	devarāja	2	其他	3
+devarājo	devarāja	2		3
 devarājo	devarāja	2	将军	3
-devarājā	devarāja	2	其他	349
+devarājā	devarāja	2		349
 devarājā	devarāja	2	将军	349
-devarājānaṃ	devarāja	2	其他	51
+devarājānaṃ	devarāja	2		51
 devarājānaṃ	devarāja	2	将军	51
-devarājāpi	devarāja	2	其他	3
+devarājāpi	devarāja	2		3
 devarājāpi	devarāja	2	将军	3
-devarājāti	devarāja	2	其他	5
+devarājāti	devarāja	2		5
 devarājāti	devarāja	2	将军	5
 devasi	deva	4	称呼	1
 devasi	deva	4	经	1
@@ -10211,11 +10211,11 @@ devassāti	deva	4	称呼	2
 devassāti	deva	4	经	2
 devato	deva	4	称呼	9
 devato	deva	4	经	9
-devato	devā	2	众生	9
+devato	devā	2		9
 devato	devā	2	其他	9
 devatoti	deva	4	称呼	1
 devatoti	deva	4	经	1
-devatoti	devā	2	众生	1
+devatoti	devā	2		1
 devatoti	devā	2	其他	1
 devatānussati	devatānussati	1		24
 devatānussatiyaṃ	devatānussati	1		2
@@ -10231,11 +10231,11 @@ devaññataro	devaññatara	1		61
 devaññataroti	devaññatara	1		5
 devaṃ	deva	4	称呼	77
 devaṃ	deva	4	经	77
-devaṃ	devā	2	众生	77
+devaṃ	devā	2		77
 devaṃ	devā	2	其他	77
 deve	deva	4	称呼	574
 deve	deva	4	经	574
-deve	devā	2	众生	574
+deve	devā	2		574
 deve	devā	2	其他	574
 devehi	deva	4	称呼	179
 devehi	deva	4	经	179
@@ -10249,7 +10249,7 @@ devenāti	deva	4	称呼	4
 devenāti	deva	4	经	4
 devepi	deva	4	称呼	4
 devepi	deva	4	经	4
-devepi	devā	2	众生	4
+devepi	devā	2		4
 devepi	devā	2	其他	4
 devesu	deva	4	称呼	449
 devesu	deva	4	经	449
@@ -10261,11 +10261,11 @@ devesūti	deva	4	称呼	10
 devesūti	deva	4	经	10
 deveti	deva	4	称呼	20
 deveti	deva	4	经	20
-deveti	devā	2	众生	20
+deveti	devā	2		20
 deveti	devā	2	其他	20
 deveva	deva	4	称呼	1
 deveva	deva	4	经	1
-deveva	devā	2	众生	1
+deveva	devā	2		1
 deveva	devā	2	其他	1
 devilassa	devila	1		2
 devilaṃ	devila	1		1
@@ -10278,42 +10278,42 @@ devoti	deva	4	称呼	77
 devoti	deva	4	经	77
 devova	deva	4	称呼	3
 devova	deva	4	经	3
-devā	devā	2	众生	2099
+devā	devā	2		2099
 devā	devā	2	其他	2099
 devānameva	deva	4	称呼	3
 devānameva	deva	4	经	3
-devānameva	devā	2	众生	3
+devānameva	devā	2		3
 devānameva	devā	2	其他	3
 devānampi	deva	4	称呼	10
 devānampi	deva	4	经	10
-devānampi	devā	2	众生	10
+devānampi	devā	2		10
 devānampi	devā	2	其他	10
 devānampiyatissa	devānampiyatissa	1		9
 devānampiyatissassa	devānampiyatissa	1		5
 devānampiyatisso	devānampiyatissa	1		6
 devānanti	deva	4	称呼	6
 devānanti	deva	4	经	6
-devānanti	devā	2	众生	6
+devānanti	devā	2		6
 devānanti	devā	2	其他	6
 devānañca	deva	4	称呼	28
 devānañca	deva	4	经	28
-devānañca	devā	2	众生	28
+devānañca	devā	2		28
 devānañca	devā	2	其他	28
 devānañhi	deva	4	称呼	11
 devānañhi	deva	4	经	11
-devānañhi	devā	2	众生	11
+devānañhi	devā	2		11
 devānañhi	devā	2	其他	11
 devānaṃ	deva	4	称呼	1209
 devānaṃ	deva	4	经	1209
-devānaṃ	devā	2	众生	1209
+devānaṃ	devā	2		1209
 devānaṃ	devā	2	其他	1209
 devāpi	deva	4	称呼	87
 devāpi	deva	4	经	87
-devāpi	devā	2	众生	87
+devāpi	devā	2		87
 devāpi	devā	2	其他	87
 devāti	deva	4	称呼	200
 devāti	deva	4	经	200
-devāti	devā	2	众生	200
+devāti	devā	2		200
 devāti	devā	2	其他	200
 devātidevassa	devātideva	1	-	8
 devātidevaṃ	devātideva	1	-	15
@@ -10322,7 +10322,7 @@ devātidevena	devātideva	1	-	51
 devātidevo	devātideva	1	-	26
 devāyeva	deva	4	称呼	2
 devāyeva	deva	4	经	2
-devāyeva	devā	2	众生	2
+devāyeva	devā	2		2
 devāyeva	devā	2	其他	2
 deḍḍubhakañca	deḍḍubhakaṃ	1		1
 deḍḍubhakaṃ	deḍḍubhakaṃ	1		12
@@ -10670,30 +10670,30 @@ dhammaseno	dhammasena	2	人名	15
 dhammaseno	dhammasena	2	其他	15
 dhammasenā	dhammasena	2	人名	2
 dhammasenā	dhammasena	2	其他	2
+dhammasenāpati	dhammasenāpati	2		153
 dhammasenāpati	dhammasenāpati	2	其他	153
-dhammasenāpati	dhammasenāpati	2	称号	153
+dhammasenāpatimhi	dhammasenāpati	2		4
 dhammasenāpatimhi	dhammasenāpati	2	其他	4
-dhammasenāpatimhi	dhammasenāpati	2	称号	4
+dhammasenāpatino	dhammasenāpati	2		35
 dhammasenāpatino	dhammasenāpati	2	其他	35
-dhammasenāpatino	dhammasenāpati	2	称号	35
+dhammasenāpatinopi	dhammasenāpati	2		2
 dhammasenāpatinopi	dhammasenāpati	2	其他	2
-dhammasenāpatinopi	dhammasenāpati	2	称号	2
+dhammasenāpatinā	dhammasenāpati	2		126
 dhammasenāpatinā	dhammasenāpati	2	其他	126
-dhammasenāpatinā	dhammasenāpati	2	称号	126
+dhammasenāpatināpi	dhammasenāpati	2		6
 dhammasenāpatināpi	dhammasenāpati	2	其他	6
-dhammasenāpatināpi	dhammasenāpati	2	称号	6
+dhammasenāpatināti	dhammasenāpati	2		1
 dhammasenāpatināti	dhammasenāpati	2	其他	1
-dhammasenāpatināti	dhammasenāpati	2	称号	1
+dhammasenāpatissa	dhammasenāpati	2		50
 dhammasenāpatissa	dhammasenāpati	2	其他	50
-dhammasenāpatissa	dhammasenāpati	2	称号	50
+dhammasenāpatiñca	dhammasenāpati	2		5
 dhammasenāpatiñca	dhammasenāpati	2	其他	5
-dhammasenāpatiñca	dhammasenāpati	2	称号	5
+dhammasenāpatiṃ	dhammasenāpati	2		38
 dhammasenāpatiṃ	dhammasenāpati	2	其他	38
-dhammasenāpatiṃ	dhammasenāpati	2	称号	38
+dhammasenāpatī	dhammasenāpati	2		8
 dhammasenāpatī	dhammasenāpati	2	其他	8
-dhammasenāpatī	dhammasenāpati	2	称号	8
+dhammasenāpatīti	dhammasenāpati	2		1
 dhammasenāpatīti	dhammasenāpati	2	其他	1
-dhammasenāpatīti	dhammasenāpati	2	称号	1
 dhammasenāya	dhammasena	2	人名	1
 dhammasenāya	dhammasena	2	其他	1
 dhammasmiṃ	dhamma	4	教法	3
@@ -11583,22 +11583,22 @@ diṭṭhisampadā	diṭṭhisampadā	1		35
 diṭṭhisampadāti	diṭṭhisampadā	1		4
 diṭṭhisampadāya	diṭṭhisampadā	1		3
 diṭṭhisampadāyaṃ	diṭṭhisampadā	1		1
+diṭṭhisampannassa	diṭṭhisampanna	2		37
 diṭṭhisampannassa	diṭṭhisampanna	2	人施设	37
-diṭṭhisampannassa	diṭṭhisampanna	2	经论	37
+diṭṭhisampannassāti	diṭṭhisampanna	2		1
 diṭṭhisampannassāti	diṭṭhisampanna	2	人施设	1
-diṭṭhisampannassāti	diṭṭhisampanna	2	经论	1
+diṭṭhisampannaṃ	diṭṭhisampanna	2		15
 diṭṭhisampannaṃ	diṭṭhisampanna	2	人施设	15
-diṭṭhisampannaṃ	diṭṭhisampanna	2	经论	15
+diṭṭhisampanno	diṭṭhisampanna	2		134
 diṭṭhisampanno	diṭṭhisampanna	2	人施设	134
-diṭṭhisampanno	diṭṭhisampanna	2	经论	134
+diṭṭhisampannoti	diṭṭhisampanna	2		10
 diṭṭhisampannoti	diṭṭhisampanna	2	人施设	10
-diṭṭhisampannoti	diṭṭhisampanna	2	经论	10
+diṭṭhisampannā	diṭṭhisampanna	2		5
 diṭṭhisampannā	diṭṭhisampanna	2	人施设	5
-diṭṭhisampannā	diṭṭhisampanna	2	经论	5
+diṭṭhisampannānaṃ	diṭṭhisampanna	2		12
 diṭṭhisampannānaṃ	diṭṭhisampanna	2	人施设	12
-diṭṭhisampannānaṃ	diṭṭhisampanna	2	经论	12
+diṭṭhisampannāti	diṭṭhisampanna	2		1
 diṭṭhisampannāti	diṭṭhisampanna	2	人施设	1
-diṭṭhisampannāti	diṭṭhisampanna	2	经论	1
 diṭṭhisaññojanassa	diṭṭhisaññojana	1		2
 diṭṭhisaññojanaṃ	diṭṭhisaññojana	1		28
 diṭṭhisaññojanena	diṭṭhisaññojana	1		3
@@ -12545,25 +12545,25 @@ dīpavaṃsatopi	dīpavaṃsa	1		1
 dīpavaṃsaṃ	dīpavaṃsa	1		2
 dīpavaṃse	dīpavaṃsa	1		13
 dīpavaṃso	dīpavaṃsa	1		3
-dīpaṅkara	dīpaṅkara	2	佛	8
+dīpaṅkara	dīpaṅkara	2		8
 dīpaṅkara	dīpaṅkara	2	论师	8
-dīpaṅkarassa	dīpaṅkara	2	佛	69
+dīpaṅkarassa	dīpaṅkara	2		69
 dīpaṅkarassa	dīpaṅkara	2	论师	69
-dīpaṅkarato	dīpaṅkara	2	佛	8
+dīpaṅkarato	dīpaṅkara	2		8
 dīpaṅkarato	dīpaṅkara	2	论师	8
-dīpaṅkarañhi	dīpaṅkara	2	佛	1
+dīpaṅkarañhi	dīpaṅkara	2		1
 dīpaṅkarañhi	dīpaṅkara	2	论师	1
-dīpaṅkaraṃ	dīpaṅkara	2	佛	16
+dīpaṅkaraṃ	dīpaṅkara	2		16
 dīpaṅkaraṃ	dīpaṅkara	2	论师	16
-dīpaṅkare	dīpaṅkara	2	佛	6
+dīpaṅkare	dīpaṅkara	2		6
 dīpaṅkare	dīpaṅkara	2	论师	6
-dīpaṅkaro	dīpaṅkara	2	佛	103
+dīpaṅkaro	dīpaṅkara	2		103
 dīpaṅkaro	dīpaṅkara	2	论师	103
-dīpaṅkaropi	dīpaṅkara	2	佛	5
+dīpaṅkaropi	dīpaṅkara	2		5
 dīpaṅkaropi	dīpaṅkara	2	论师	5
-dīpaṅkaroti	dīpaṅkara	2	佛	7
+dīpaṅkaroti	dīpaṅkara	2		7
 dīpaṅkaroti	dīpaṅkara	2	论师	7
-dīpaṅkarā	dīpaṅkara	2	佛	1
+dīpaṅkarā	dīpaṅkara	2		1
 dīpaṅkarā	dīpaṅkara	2	论师	1
 dīpāyana	dīpāyana	1		3
 dīpāyanassa	dīpāyana	1		2
@@ -12856,8 +12856,8 @@ gamikavattesu	gamikavatta	1		1
 gamikavattāni	gamikavatta	1		1
 gamīti	gati	3	经	7
 gandha	gandha	3	论	30
+gandhabba	gandhabba	2		5
 gandhabba	gandhabba	2	人名	5
-gandhabba	gandhabba	2	天众	5
 gandhabbahatthakena	gandhabbahatthaka	1		4
 gandhabbahatthakenāti	gandhabbahatthaka	1		1
 gandhabbahatthako	gandhabbahatthaka	1		1
@@ -12865,41 +12865,41 @@ gandhabbahatthakoti	gandhabbahatthaka	1		1
 gandhabbakāyike	gandhabbakāyikā	1		1
 gandhabbakāyikā	gandhabbakāyikā	1		4
 gandhabbakāyikānaṃ	gandhabbakāyikā	1		5
+gandhabbassa	gandhabba	2		4
 gandhabbassa	gandhabba	2	人名	4
-gandhabbassa	gandhabba	2	天众	4
+gandhabbato	gandhabba	2		1
 gandhabbato	gandhabba	2	人名	1
-gandhabbato	gandhabba	2	天众	1
 gandhabbato	gandhabbā	1		1
+gandhabbaṃ	gandhabba	2		26
 gandhabbaṃ	gandhabba	2	人名	26
-gandhabbaṃ	gandhabba	2	天众	26
 gandhabbaṃ	gandhabbā	1		26
+gandhabbe	gandhabba	2		10
 gandhabbe	gandhabba	2	人名	10
-gandhabbe	gandhabba	2	天众	10
 gandhabbe	gandhabbā	1		10
+gandhabbehi	gandhabba	2		2
 gandhabbehi	gandhabba	2	人名	2
-gandhabbehi	gandhabba	2	天众	2
+gandhabbenāpi	gandhabba	2		1
 gandhabbenāpi	gandhabba	2	人名	1
-gandhabbenāpi	gandhabba	2	天众	1
+gandhabbesu	gandhabba	2		1
 gandhabbesu	gandhabba	2	人名	1
-gandhabbesu	gandhabba	2	天众	1
+gandhabbo	gandhabba	2		115
 gandhabbo	gandhabba	2	人名	115
-gandhabbo	gandhabba	2	天众	115
+gandhabbopi	gandhabba	2		1
 gandhabbopi	gandhabba	2	人名	1
-gandhabbopi	gandhabba	2	天众	1
+gandhabboti	gandhabba	2		9
 gandhabboti	gandhabba	2	人名	9
-gandhabboti	gandhabba	2	天众	9
 gandhabbā	gandhabbā	1		93
+gandhabbānañca	gandhabba	2		1
 gandhabbānañca	gandhabba	2	人名	1
-gandhabbānañca	gandhabba	2	天众	1
 gandhabbānañca	gandhabbā	1		1
+gandhabbānaṃ	gandhabba	2		13
 gandhabbānaṃ	gandhabba	2	人名	13
-gandhabbānaṃ	gandhabba	2	天众	13
 gandhabbānaṃ	gandhabbā	1		13
+gandhabbāpi	gandhabba	2		1
 gandhabbāpi	gandhabba	2	人名	1
-gandhabbāpi	gandhabba	2	天众	1
 gandhabbāpi	gandhabbā	1		1
+gandhabbāti	gandhabba	2		7
 gandhabbāti	gandhabba	2	人名	7
-gandhabbāti	gandhabba	2	天众	7
 gandhabbāti	gandhabbā	1		7
 gandhadhātu	gandhadhātu	1		46
 gandhadhātuñca	gandhadhātu	1		1
@@ -13107,10 +13107,10 @@ gaṅgamāla	gaṅgamāla	1		5
 gaṅgamālañca	gaṅgamāla	1		1
 gaṅgamālaṃ	gaṅgamāla	1		2
 gaṅgamālo	gaṅgamāla	1		2
+gaṅgaṃ	gaṅgā	2		100
 gaṅgaṃ	gaṅgā	2	其他	100
-gaṅgaṃ	gaṅgā	2	河流	100
+gaṅge	gaṅgā	2		1
 gaṅge	gaṅgā	2	其他	1
-gaṅge	gaṅgā	2	河流	1
 gaṅgeyya	gaṅgeyya	2	其他	1
 gaṅgeyya	gaṅgeyya	2	形容词	1
 gaṅgeyyassa	gaṅgeyya	2	其他	8
@@ -13129,28 +13129,28 @@ gaṅgeyyā	gaṅgeyya	2	其他	2
 gaṅgeyyā	gaṅgeyya	2	形容词	2
 gaṅgeyyānaṃ	gaṅgeyya	2	其他	8
 gaṅgeyyānaṃ	gaṅgeyya	2	形容词	8
+gaṅgā	gaṅgā	2		196
 gaṅgā	gaṅgā	2	其他	196
-gaṅgā	gaṅgā	2	河流	196
+gaṅgāhi	gaṅgā	2		1
 gaṅgāhi	gaṅgā	2	其他	1
-gaṅgāhi	gaṅgā	2	河流	1
+gaṅgānaṃ	gaṅgā	2		8
 gaṅgānaṃ	gaṅgā	2	其他	8
-gaṅgānaṃ	gaṅgā	2	河流	8
+gaṅgāsu	gaṅgā	2		2
 gaṅgāsu	gaṅgā	2	其他	2
-gaṅgāsu	gaṅgā	2	河流	2
+gaṅgāti	gaṅgā	2		4
 gaṅgāti	gaṅgā	2	其他	4
-gaṅgāti	gaṅgā	2	河流	4
+gaṅgāto	gaṅgā	2		4
 gaṅgāto	gaṅgā	2	其他	4
-gaṅgāto	gaṅgā	2	河流	4
+gaṅgāya	gaṅgā	2		355
 gaṅgāya	gaṅgā	2	其他	355
-gaṅgāya	gaṅgā	2	河流	355
+gaṅgāyameva	gaṅgā	2		1
 gaṅgāyameva	gaṅgā	2	其他	1
-gaṅgāyameva	gaṅgā	2	河流	1
+gaṅgāyaṃ	gaṅgā	2		45
 gaṅgāyaṃ	gaṅgā	2	其他	45
-gaṅgāyaṃ	gaṅgā	2	河流	45
+gaṅgāyeva	gaṅgā	2		1
 gaṅgāyeva	gaṅgā	2	其他	1
-gaṅgāyeva	gaṅgā	2	河流	1
+gaṅgāyāti	gaṅgā	2		2
 gaṅgāyāti	gaṅgā	2	其他	2
-gaṅgāyāti	gaṅgā	2	河流	2
 gaṇa	gaṇa	2	律学	62
 gaṇabhojana	gaṇabhojana	1		2
 gaṇabhojanameva	gaṇabhojana	1		2
@@ -13512,7 +13512,7 @@ gosiṅgasālavanadāyeti	gosiṅgasālavanadāya	2	其他	3
 gosiṅgasālavanadāyeti	gosiṅgasālavanadāya	2	林名	3
 gosiṅgasālavanadāyo	gosiṅgasālavanadāya	2	其他	7
 gosiṅgasālavanadāyo	gosiṅgasālavanadāya	2	林名	7
-gotama	gotama	2	佛	1387
+gotama	gotama	2		1387
 gotama	gotama	2	族姓	1387
 gotamadvāraṃ	gotamadvāra	1		10
 gotamakacetiyanti	gotamakacetiya	1		1
@@ -13530,33 +13530,33 @@ gotamako	gotamaka	2	其他	1
 gotamako	gotamaka	2	外道	1
 gotamakā	gotamaka	2	其他	2
 gotamakā	gotamaka	2	外道	2
-gotamanti	gotama	2	佛	5
+gotamanti	gotama	2		5
 gotamanti	gotama	2	族姓	5
 gotamanti	gotamā	1		5
-gotamassa	gotama	2	佛	708
+gotamassa	gotama	2		708
 gotamassa	gotama	2	族姓	708
-gotamasseva	gotama	2	佛	3
+gotamasseva	gotama	2		3
 gotamasseva	gotama	2	族姓	3
-gotamassā	gotama	2	佛	6
+gotamassā	gotama	2		6
 gotamassā	gotama	2	族姓	6
-gotamassāti	gotama	2	佛	12
+gotamassāti	gotama	2		12
 gotamassāti	gotama	2	族姓	12
 gotamatitthaṃ	gotamatittha	1		5
-gotamaṃ	gotama	2	佛	579
+gotamaṃ	gotama	2		579
 gotamaṃ	gotama	2	族姓	579
 gotamaṃ	gotamā	1		579
-gotame	gotama	2	佛	44
+gotame	gotama	2		44
 gotame	gotama	2	族姓	44
 gotame	gotamā	1		44
-gotamena	gotama	2	佛	193
+gotamena	gotama	2		193
 gotamena	gotama	2	族姓	193
-gotameneva	gotama	2	佛	3
+gotameneva	gotama	2		3
 gotameneva	gotama	2	族姓	3
-gotamenā	gotama	2	佛	9
+gotamenā	gotama	2		9
 gotamenā	gotama	2	族姓	9
-gotamenāti	gotama	2	佛	3
+gotamenāti	gotama	2		3
 gotamenāti	gotama	2	族姓	3
-gotameti	gotama	2	佛	2
+gotameti	gotama	2		2
 gotameti	gotama	2	族姓	2
 gotameti	gotamā	1		2
 gotami	gotamī	2	佛姨母	87
@@ -13569,112 +13569,112 @@ gotamiyāti	gotamī	2	佛姨母	1
 gotamiyāti	gotamī	2	其他	1
 gotamiṃ	gotamī	2	佛姨母	24
 gotamiṃ	gotamī	2	其他	24
-gotamo	gotama	2	佛	1831
+gotamo	gotama	2		1831
 gotamo	gotama	2	族姓	1831
-gotamopi	gotama	2	佛	7
+gotamopi	gotama	2		7
 gotamopi	gotama	2	族姓	7
-gotamoti	gotama	2	佛	47
+gotamoti	gotama	2		47
 gotamoti	gotama	2	族姓	47
-gotamova	gotama	2	佛	2
+gotamova	gotama	2		2
 gotamova	gotama	2	族姓	2
 gotamā	gotamā	1		129
-gotamāti	gotama	2	佛	51
+gotamāti	gotama	2		51
 gotamāti	gotama	2	族姓	51
 gotamāti	gotamā	1		51
 gotamī	gotamī	2	佛姨母	152
 gotamī	gotamī	2	其他	152
 gotamīti	gotamī	2	佛姨母	14
 gotamīti	gotamī	2	其他	14
-gotrabhu	gotrabhu	2	法义	261
+gotrabhu	gotrabhu	2		261
 gotrabhu	gotrabhu	2	贬称	261
-gotrabhumhi	gotrabhu	2	法义	2
+gotrabhumhi	gotrabhu	2		2
 gotrabhumhi	gotrabhu	2	贬称	2
+gotrabhumhi	gotrabhū	2		2
 gotrabhumhi	gotrabhū	2	经	2
-gotrabhumhi	gotrabhū	2	论	2
-gotrabhumhā	gotrabhu	2	法义	1
+gotrabhumhā	gotrabhu	2		1
 gotrabhumhā	gotrabhu	2	贬称	1
+gotrabhumhā	gotrabhū	2		1
 gotrabhumhā	gotrabhū	2	经	1
-gotrabhumhā	gotrabhū	2	论	1
-gotrabhuno	gotrabhu	2	法义	29
+gotrabhuno	gotrabhu	2		29
 gotrabhuno	gotrabhu	2	贬称	29
+gotrabhuno	gotrabhū	2		29
 gotrabhuno	gotrabhū	2	经	29
-gotrabhuno	gotrabhū	2	论	29
-gotrabhunoti	gotrabhu	2	法义	2
+gotrabhunoti	gotrabhu	2		2
 gotrabhunoti	gotrabhu	2	贬称	2
+gotrabhunoti	gotrabhū	2		2
 gotrabhunoti	gotrabhū	2	经	2
-gotrabhunoti	gotrabhū	2	论	2
-gotrabhunā	gotrabhu	2	法义	21
+gotrabhunā	gotrabhu	2		21
 gotrabhunā	gotrabhu	2	贬称	21
+gotrabhunā	gotrabhū	2		21
 gotrabhunā	gotrabhū	2	经	21
-gotrabhunā	gotrabhū	2	论	21
-gotrabhunāpi	gotrabhu	2	法义	2
+gotrabhunāpi	gotrabhu	2		2
 gotrabhunāpi	gotrabhu	2	贬称	2
+gotrabhunāpi	gotrabhū	2		2
 gotrabhunāpi	gotrabhū	2	经	2
-gotrabhunāpi	gotrabhū	2	论	2
-gotrabhupi	gotrabhu	2	法义	2
+gotrabhupi	gotrabhu	2		2
 gotrabhupi	gotrabhu	2	贬称	2
+gotrabhupi	gotrabhū	2		2
 gotrabhupi	gotrabhū	2	经	2
-gotrabhupi	gotrabhū	2	论	2
-gotrabhusmiṃ	gotrabhu	2	法义	2
+gotrabhusmiṃ	gotrabhu	2		2
 gotrabhusmiṃ	gotrabhu	2	贬称	2
+gotrabhusmiṃ	gotrabhū	2		2
 gotrabhusmiṃ	gotrabhū	2	经	2
-gotrabhusmiṃ	gotrabhū	2	论	2
-gotrabhusmā	gotrabhu	2	法义	1
+gotrabhusmā	gotrabhu	2		1
 gotrabhusmā	gotrabhu	2	贬称	1
+gotrabhusmā	gotrabhū	2		1
 gotrabhusmā	gotrabhū	2	经	1
-gotrabhusmā	gotrabhū	2	论	1
-gotrabhussa	gotrabhu	2	法义	209
+gotrabhussa	gotrabhu	2		209
 gotrabhussa	gotrabhu	2	贬称	209
+gotrabhussa	gotrabhū	2		209
 gotrabhussa	gotrabhū	2	经	209
-gotrabhussa	gotrabhū	2	论	209
-gotrabhussā	gotrabhu	2	法义	2
+gotrabhussā	gotrabhu	2		2
 gotrabhussā	gotrabhu	2	贬称	2
+gotrabhussā	gotrabhū	2		2
 gotrabhussā	gotrabhū	2	经	2
-gotrabhussā	gotrabhū	2	论	2
-gotrabhuto	gotrabhu	2	法义	14
+gotrabhuto	gotrabhu	2		14
 gotrabhuto	gotrabhu	2	贬称	14
+gotrabhuto	gotrabhū	2		14
 gotrabhuto	gotrabhū	2	经	14
-gotrabhuto	gotrabhū	2	论	14
-gotrabhutoti	gotrabhu	2	法义	1
+gotrabhutoti	gotrabhu	2		1
 gotrabhutoti	gotrabhu	2	贬称	1
+gotrabhutoti	gotrabhū	2		1
 gotrabhutoti	gotrabhū	2	经	1
-gotrabhutoti	gotrabhū	2	论	1
-gotrabhuñca	gotrabhu	2	法义	1
+gotrabhuñca	gotrabhu	2		1
 gotrabhuñca	gotrabhu	2	贬称	1
+gotrabhuñca	gotrabhū	2		1
 gotrabhuñca	gotrabhū	2	经	1
-gotrabhuñca	gotrabhū	2	论	1
-gotrabhuṃ	gotrabhu	2	法义	59
+gotrabhuṃ	gotrabhu	2		59
 gotrabhuṃ	gotrabhu	2	贬称	59
+gotrabhuṃ	gotrabhū	2		59
 gotrabhuṃ	gotrabhū	2	经	59
-gotrabhuṃ	gotrabhū	2	论	59
+gotrabhū	gotrabhū	2		77
 gotrabhū	gotrabhū	2	经	77
-gotrabhū	gotrabhū	2	论	77
-gotrabhūbhi	gotrabhu	2	法义	2
+gotrabhūbhi	gotrabhu	2		2
 gotrabhūbhi	gotrabhu	2	贬称	2
+gotrabhūbhi	gotrabhū	2		2
 gotrabhūbhi	gotrabhū	2	经	2
-gotrabhūbhi	gotrabhū	2	论	2
-gotrabhūhi	gotrabhu	2	法义	2
+gotrabhūhi	gotrabhu	2		2
 gotrabhūhi	gotrabhu	2	贬称	2
+gotrabhūhi	gotrabhū	2		2
 gotrabhūhi	gotrabhū	2	经	2
-gotrabhūhi	gotrabhū	2	论	2
-gotrabhūnampi	gotrabhu	2	法义	1
+gotrabhūnampi	gotrabhu	2		1
 gotrabhūnampi	gotrabhu	2	贬称	1
+gotrabhūnampi	gotrabhū	2		1
 gotrabhūnampi	gotrabhū	2	经	1
-gotrabhūnampi	gotrabhū	2	论	1
-gotrabhūnaṃ	gotrabhu	2	法义	4
+gotrabhūnaṃ	gotrabhu	2		4
 gotrabhūnaṃ	gotrabhu	2	贬称	4
+gotrabhūnaṃ	gotrabhū	2		4
 gotrabhūnaṃ	gotrabhū	2	经	4
-gotrabhūnaṃ	gotrabhū	2	论	4
-gotrabhūni	gotrabhu	2	法义	13
+gotrabhūni	gotrabhu	2		13
 gotrabhūni	gotrabhu	2	贬称	13
-gotrabhūsu	gotrabhu	2	法义	1
+gotrabhūsu	gotrabhu	2		1
 gotrabhūsu	gotrabhu	2	贬称	1
+gotrabhūsu	gotrabhū	2		1
 gotrabhūsu	gotrabhū	2	经	1
-gotrabhūsu	gotrabhū	2	论	1
-gotrabhūti	gotrabhu	2	法义	32
+gotrabhūti	gotrabhu	2		32
 gotrabhūti	gotrabhu	2	贬称	32
+gotrabhūti	gotrabhū	2		32
 gotrabhūti	gotrabhū	2	经	32
-gotrabhūti	gotrabhū	2	论	32
 gottamado	gottamada	1		11
 govinda	govinda	1		19
 govindameva	govinda	1		1
@@ -14101,34 +14101,34 @@ hiriottappehi	hiriottappa	1		1
 hiriottappesu	hiriottappa	1		1
 hiriottappānaṃ	hiriottappa	1		2
 hiriottappāni	hiriottappa	1		1
+hiriyanaṃ	hirī	2		1
 hiriyanaṃ	hirī	2	天女	1
-hiriyanaṃ	hirī	2	法义	1
 hiriyā	hiri	1		60
 hiriyā	hiriya	3		60
+hiriyā	hirī	2		60
 hiriyā	hirī	2	天女	60
-hiriyā	hirī	2	法义	60
 hiriyāpi	hiri	1		3
 hiriyāpi	hiriya	3		3
+hiriyāpi	hirī	2		3
 hiriyāpi	hirī	2	天女	3
-hiriyāpi	hirī	2	法义	3
 hiriyāti	hiri	1		1
 hiriyāti	hiriya	3		1
+hiriyāti	hirī	2		1
 hiriyāti	hirī	2	天女	1
-hiriyāti	hirī	2	法义	1
 hiriñca	hiri	1		7
+hiriñca	hirī	2		7
 hiriñca	hirī	2	天女	7
-hiriñca	hirī	2	法义	7
 hiriṃ	hiri	1		57
+hiriṃ	hirī	2		57
 hiriṃ	hirī	2	天女	57
-hiriṃ	hirī	2	法义	57
+hirī	hirī	2		324
 hirī	hirī	2	天女	324
-hirī	hirī	2	法义	324
 hirīpi	hiri	1		3
+hirīpi	hirī	2		3
 hirīpi	hirī	2	天女	3
-hirīpi	hirī	2	法义	3
 hirīti	hiri	1		8
+hirīti	hirī	2		8
 hirīti	hirī	2	天女	8
-hirīti	hirī	2	法义	8
 hāliddakāni	hāliddakāni	1		4
 hāliddakānīti	hāliddakāni	1		1
 hārita	hārita	4	其他	1
@@ -14288,8 +14288,8 @@ illisato	illisa	1		1
 illisaṃ	illisa	1		2
 illiso	illisa	1		5
 illisopi	illisa	1		1
+inda	inda	4		11
 inda	inda	4	其他	11
-inda	inda	4	天王	11
 indaka	indaka	2	其他	1
 indaka	indaka	2	夜叉	1
 indakassa	indaka	2	其他	4
@@ -14307,8 +14307,8 @@ indakopi	indaka	2	夜叉	1
 indakūṭanti	indakūṭa	1		1
 indakūṭe	indakūṭa	1		3
 indakūṭo	indakūṭa	1		1
+indanti	inda	4		2
 indanti	inda	4	其他	2
-indanti	inda	4	天王	2
 indapattaṃ	indapatta	1		3
 indapatte	indapatta	1		2
 indapatto	indapatta	1		1
@@ -14316,32 +14316,32 @@ indasamānagottassa	indasamānagotta	1		1
 indasamānagottañca	indasamānagotta	1		1
 indasamānagottaṃ	indasamānagotta	1		5
 indasamānagotto	indasamānagotta	1		3
+indassa	inda	4		28
 indassa	inda	4	其他	28
-indassa	inda	4	天王	28
+indassāti	inda	4		1
 indassāti	inda	4	其他	1
-indassāti	inda	4	天王	1
 indasālaguhaṃ	indasālaguhā	1		3
 indasālaguhā	indasālaguhā	1		6
 indasālaguhāya	indasālaguhā	1		1
 indasālaguhāyaṃ	indasālaguhā	1		22
+indaṃ	inda	4		23
 indaṃ	inda	4	其他	23
-indaṃ	inda	4	天王	23
+inde	inda	4		2
 inde	inda	4	其他	2
-inde	inda	4	天王	2
+indehi	inda	4		1
 indehi	inda	4	其他	1
-indehi	inda	4	天王	1
+indena	inda	4		17
 indena	inda	4	其他	17
-indena	inda	4	天王	17
+indenāti	inda	4		1
 indenāti	inda	4	其他	1
-indenāti	inda	4	天王	1
+indo	inda	4		102
 indo	inda	4	其他	102
-indo	inda	4	天王	102
+indopi	inda	4		1
 indopi	inda	4	其他	1
-indopi	inda	4	天王	1
+indoti	inda	4		19
 indoti	inda	4	其他	19
-indoti	inda	4	天王	19
+indova	inda	4		8
 indova	inda	4	其他	8
-indova	inda	4	天王	8
 indriya	indriya	1		46
 indriyabhāvanāsuttaṃ	indriyabhāvanāsutta	1		6
 indriyabhāvanāsutte	indriyabhāvanāsutta	1		1
@@ -14422,12 +14422,12 @@ indriyāni	indriya	1		715
 indriyānī	indriya	1		25
 indriyānīti	indriya	1		34
 indriyāti	indriya	1		2
+indā	inda	4		6
 indā	inda	4	其他	6
-indā	inda	4	天王	6
+indānaṃ	inda	4		5
 indānaṃ	inda	4	其他	5
-indānaṃ	inda	4	天王	5
+indānī	inda	4		1
 indānī	inda	4	其他	1
-indānī	inda	4	天王	1
 irandati	irandatī	1		1
 irandatī	irandatī	1		4
 iriyāpatha	iriyāpatha	1		8
@@ -14479,18 +14479,18 @@ isigilisuttaṃ	isigilisutta	1		4
 isigiliṃ	isigili	1		1
 isigilī	isigili	1		1
 isigilīti	isigili	1		2
+isipatana	isipatana	2		1
 isipatana	isipatana	2	其他	1
-isipatana	isipatana	2	地名	1
+isipatanameva	isipatana	2		4
 isipatanameva	isipatana	2	其他	4
-isipatanameva	isipatana	2	地名	4
+isipatananti	isipatana	2		3
 isipatananti	isipatana	2	其他	3
-isipatananti	isipatana	2	地名	3
+isipatanaṃ	isipatana	2		50
 isipatanaṃ	isipatana	2	其他	50
-isipatanaṃ	isipatana	2	地名	50
+isipatane	isipatana	2		142
 isipatane	isipatana	2	其他	142
-isipatane	isipatana	2	地名	142
+isipataneti	isipatana	2		2
 isipataneti	isipatana	2	其他	2
-isipataneti	isipatana	2	地名	2
 issa	issā	1		41
 issanti	issā	1		13
 issaranimmānahetu	issaranimmānahetu	1		17
@@ -14848,60 +14848,60 @@ jayaseno	jayasena	2	王子	43
 jayavāpīti	abhayavāpi	1		1
 jaṅgheyyakampi	jaṅgheyyaka	1		2
 jaṅgheyyakaṃ	jaṅgheyyaka	1		4
+jaṭila	jaṭila	2		4
 jaṭila	jaṭila	2	其他	4
-jaṭila	jaṭila	2	外道	4
+jaṭilassa	jaṭila	2		84
 jaṭilassa	jaṭila	2	其他	84
-jaṭilassa	jaṭila	2	外道	84
+jaṭilaṃ	jaṭila	2		55
 jaṭilaṃ	jaṭila	2	其他	55
-jaṭilaṃ	jaṭila	2	外道	55
+jaṭile	jaṭila	2		15
 jaṭile	jaṭila	2	其他	15
-jaṭile	jaṭila	2	外道	15
+jaṭilehi	jaṭila	2		3
 jaṭilehi	jaṭila	2	其他	3
-jaṭilehi	jaṭila	2	外道	3
+jaṭilena	jaṭila	2		2
 jaṭilena	jaṭila	2	其他	2
-jaṭilena	jaṭila	2	外道	2
+jaṭilesu	jaṭila	2		5
 jaṭilesu	jaṭila	2	其他	5
-jaṭilesu	jaṭila	2	外道	5
+jaṭilo	jaṭila	2		134
 jaṭilo	jaṭila	2	其他	134
-jaṭilo	jaṭila	2	外道	134
+jaṭiloti	jaṭila	2		9
 jaṭiloti	jaṭila	2	其他	9
-jaṭiloti	jaṭila	2	外道	9
+jaṭilā	jaṭila	2		68
 jaṭilā	jaṭila	2	其他	68
-jaṭilā	jaṭila	2	外道	68
+jaṭilānaṃ	jaṭila	2		25
 jaṭilānaṃ	jaṭila	2	其他	25
-jaṭilānaṃ	jaṭila	2	外道	25
+jaṭilāpi	jaṭila	2		1
 jaṭilāpi	jaṭila	2	其他	1
-jaṭilāpi	jaṭila	2	外道	1
+jaṭilāti	jaṭila	2		4
 jaṭilāti	jaṭila	2	其他	4
-jaṭilāti	jaṭila	2	外道	4
 jento	jenta	2	村名	5
 jento	jenta	2	长老	5
 jentoti	jenta	2	村名	1
 jentoti	jenta	2	长老	1
 jetassa	jeta	2	其他	32
 jetassa	jeta	2	王子	32
+jetavana	jetavana	2		3
 jetavana	jetavana	2	其他	3
-jetavana	jetavana	2	园林	3
+jetavanameva	jetavana	2		16
 jetavanameva	jetavana	2	其他	16
-jetavanameva	jetavana	2	园林	16
+jetavananti	jetavana	2		10
 jetavananti	jetavana	2	其他	10
-jetavananti	jetavana	2	园林	10
+jetavanassa	jetavana	2		30
 jetavanassa	jetavana	2	其他	30
-jetavanassa	jetavana	2	园林	30
+jetavanato	jetavana	2		12
 jetavanato	jetavana	2	其他	12
-jetavanato	jetavana	2	园林	12
+jetavanañca	jetavana	2		1
 jetavanañca	jetavana	2	其他	1
-jetavanañca	jetavana	2	园林	1
+jetavanaṃ	jetavana	2		310
 jetavanaṃ	jetavana	2	其他	310
-jetavanaṃ	jetavana	2	园林	310
+jetavane	jetavana	2		1514
 jetavane	jetavana	2	其他	1514
-jetavane	jetavana	2	园林	1514
+jetavanepi	jetavana	2		2
 jetavanepi	jetavana	2	其他	2
-jetavanepi	jetavana	2	园林	2
+jetavaneti	jetavana	2		8
 jetavaneti	jetavana	2	其他	8
-jetavaneti	jetavana	2	园林	8
+jetavanā	jetavana	2		14
 jetavanā	jetavana	2	其他	14
-jetavanā	jetavana	2	园林	14
 jetañca	jeta	2	其他	1
 jetañca	jeta	2	王子	1
 jetaṃ	jeta	2	其他	1
@@ -15090,30 +15090,30 @@ jotikā	jotika	2	其他	3
 jotikā	jotika	2	财官	3
 jotiparāyanena	jotiparāyana	1		4
 jotiparāyano	jotiparāyana	1		21
+jotipāla	jotipāla	2		18
 jotipāla	jotipāla	2	其他	18
-jotipāla	jotipāla	2	菩萨	18
+jotipālamhi	jotipāla	2		3
 jotipālamhi	jotipāla	2	其他	3
-jotipālamhi	jotipāla	2	菩萨	3
+jotipālassa	jotipāla	2		11
 jotipālassa	jotipāla	2	其他	11
-jotipālassa	jotipāla	2	菩萨	11
+jotipālasseva	jotipāla	2		2
 jotipālasseva	jotipāla	2	其他	2
-jotipālasseva	jotipāla	2	菩萨	2
+jotipālañca	jotipāla	2		1
 jotipālañca	jotipāla	2	其他	1
-jotipālañca	jotipāla	2	菩萨	1
+jotipālaṃ	jotipāla	2		19
 jotipālaṃ	jotipāla	2	其他	19
-jotipālaṃ	jotipāla	2	菩萨	19
+jotipāle	jotipāla	2		1
 jotipāle	jotipāla	2	其他	1
-jotipāle	jotipāla	2	菩萨	1
+jotipālena	jotipāla	2		7
 jotipālena	jotipāla	2	其他	7
-jotipālena	jotipāla	2	菩萨	7
+jotipālo	jotipāla	2		67
 jotipālo	jotipāla	2	其他	67
-jotipālo	jotipāla	2	菩萨	67
+jotipālopi	jotipāla	2		1
 jotipālopi	jotipāla	2	其他	1
-jotipālopi	jotipāla	2	菩萨	1
+jotipāloti	jotipāla	2		4
 jotipāloti	jotipāla	2	其他	4
-jotipāloti	jotipāla	2	菩萨	4
+jotipālā	jotipāla	2		1
 jotipālā	jotipāla	2	其他	1
-jotipālā	jotipāla	2	菩萨	1
 jotivananti	jotivana	1		1
 jotivanaṃ	jotivana	1		2
 jotivane	jotivana	1		2
@@ -15211,48 +15211,48 @@ jātiyāvane	jātiyāvana	1		7
 jātiyāvaneti	jātiyāvana	1		1
 jīraṇatā	jīraṇatā	1		25
 jīraṇatāti	jīraṇatā	1		12
+jīvaka	jīvaka	2		74
 jīvaka	jīvaka	2	其他	74
-jīvaka	jīvaka	2	医师	74
 jīvakambavanaṃ	jīvakambavana	1		16
 jīvakambavane	jīvakambavana	1		20
 jīvakambavaneti	jīvakambavana	1		2
+jīvakameva	jīvaka	2		1
 jīvakameva	jīvaka	2	其他	1
-jīvakameva	jīvaka	2	医师	1
+jīvakassa	jīvaka	2		74
 jīvakassa	jīvaka	2	其他	74
-jīvakassa	jīvaka	2	医师	74
+jīvakasseva	jīvaka	2		2
 jīvakasseva	jīvaka	2	其他	2
-jīvakasseva	jīvaka	2	医师	2
 jīvakasutta	jīvakasutta	1		1
 jīvakasuttaṃ	jīvakasutta	1		5
 jīvakasutte	jīvakasutta	1		3
+jīvakato	jīvaka	2		1
 jīvakato	jīvaka	2	其他	1
-jīvakato	jīvaka	2	医师	1
+jīvakañca	jīvaka	2		3
 jīvakañca	jīvaka	2	其他	3
-jīvakañca	jīvaka	2	医师	3
+jīvakaṃ	jīvaka	2		49
 jīvakaṃ	jīvaka	2	其他	49
-jīvakaṃ	jīvaka	2	医师	49
+jīvake	jīvaka	2		2
 jīvake	jīvaka	2	其他	2
-jīvake	jīvaka	2	医师	2
+jīvakena	jīvaka	2		6
 jīvakena	jīvaka	2	其他	6
-jīvakena	jīvaka	2	医师	6
+jīvakenā	jīvaka	2		2
 jīvakenā	jīvaka	2	其他	2
-jīvakenā	jīvaka	2	医师	2
+jīvakenāpi	jīvaka	2		1
 jīvakenāpi	jīvaka	2	其他	1
-jīvakenāpi	jīvaka	2	医师	1
+jīvakepi	jīvaka	2		1
 jīvakepi	jīvaka	2	其他	1
-jīvakepi	jīvaka	2	医师	1
+jīvako	jīvaka	2		175
 jīvako	jīvaka	2	其他	175
-jīvako	jīvaka	2	医师	175
+jīvakopi	jīvaka	2		12
 jīvakopi	jīvaka	2	其他	12
-jīvakopi	jīvaka	2	医师	12
+jīvakoti	jīvaka	2		3
 jīvakoti	jīvaka	2	其他	3
-jīvakoti	jīvaka	2	医师	3
+jīvakā	jīvaka	2		14
 jīvakā	jīvaka	2	其他	14
-jīvakā	jīvaka	2	医师	14
+jīvakāpi	jīvaka	2		1
 jīvakāpi	jīvaka	2	其他	1
-jīvakāpi	jīvaka	2	医师	1
+jīvakāti	jīvaka	2		4
 jīvakāti	jīvaka	2	其他	4
-jīvakāti	jīvaka	2	医师	4
 jīvitamadaṃ	jīvitamada	1		1
 jīvitamado	jīvitamada	1		16
 jīvitamadoti	jīvitamada	1		2
@@ -16494,22 +16494,22 @@ kevaṭṭasuttassa	kevaṭṭasutta	1		1
 kevaṭṭasuttaṃ	kevaṭṭasutta	1		8
 kevaṭṭasutte	kevaṭṭasutta	1		3
 kevaṭṭasuttena	kevaṭṭasutta	1		1
+keṇiya	keṇiya	2		18
 keṇiya	keṇiya	2	其他	18
-keṇiya	keṇiya	2	结发外道	18
+keṇiyameva	keṇiya	2		1
 keṇiyameva	keṇiya	2	其他	1
-keṇiyameva	keṇiya	2	结发外道	1
+keṇiyassa	keṇiya	2		23
 keṇiyassa	keṇiya	2	其他	23
-keṇiyassa	keṇiya	2	结发外道	23
+keṇiyaṃ	keṇiya	2		19
 keṇiyaṃ	keṇiya	2	其他	19
-keṇiyaṃ	keṇiya	2	结发外道	19
+keṇiyo	keṇiya	2		44
 keṇiyo	keṇiya	2	其他	44
-keṇiyo	keṇiya	2	结发外道	44
+keṇiyoti	keṇiya	2		4
 keṇiyoti	keṇiya	2	其他	4
-keṇiyoti	keṇiya	2	结发外道	4
+keṇiyā	keṇiya	2		19
 keṇiyā	keṇiya	2	其他	19
-keṇiyā	keṇiya	2	结发外道	19
+keṇiyāti	keṇiya	2		1
 keṇiyāti	keṇiya	2	其他	1
-keṇiyāti	keṇiya	2	结发外道	1
 khadiravaniya	khadiravaniya	2	长老	1
 khadiravaniya	khadiravaniya	2	鸟	1
 khadiravaniyarevatassa	khadiravaniyarevata	1		2
@@ -16601,20 +16601,20 @@ khandhasantānaṃ	khandhasantāna	1		33
 khandhasantāne	khandhasantāna	1		12
 khandhasantāno	khandhasantāna	1		27
 khandhasantānoti	khandhasantāna	1		1
+khandhasaṅgahato	khandhasaṅgaha	2		3
 khandhasaṅgahato	khandhasaṅgaha	2	律	3
-khandhasaṅgahato	khandhasaṅgaha	2	论	3
+khandhasaṅgahaṃ	khandhasaṅgaha	2		3
 khandhasaṅgahaṃ	khandhasaṅgaha	2	律	3
-khandhasaṅgahaṃ	khandhasaṅgaha	2	论	3
+khandhasaṅgahe	khandhasaṅgaha	2		1
 khandhasaṅgahe	khandhasaṅgaha	2	律	1
-khandhasaṅgahe	khandhasaṅgaha	2	论	1
+khandhasaṅgahena	khandhasaṅgaha	2		129
 khandhasaṅgahena	khandhasaṅgaha	2	律	129
-khandhasaṅgahena	khandhasaṅgaha	2	论	129
+khandhasaṅgaheneva	khandhasaṅgaha	2		2
 khandhasaṅgaheneva	khandhasaṅgaha	2	律	2
-khandhasaṅgaheneva	khandhasaṅgaha	2	论	2
+khandhasaṅgahenā	khandhasaṅgaha	2		2
 khandhasaṅgahenā	khandhasaṅgaha	2	律	2
-khandhasaṅgahenā	khandhasaṅgaha	2	论	2
+khandhasaṅgaho	khandhasaṅgaha	2		3
 khandhasaṅgaho	khandhasaṅgaha	2	律	3
-khandhasaṅgaho	khandhasaṅgaha	2	论	3
 khandhassa	khandha	3	论	76
 khandhassāti	khandha	3	论	1
 khandhato	khandha	3	论	129
@@ -17381,26 +17381,26 @@ kokanadoti	kokanada	2	其他	4
 kokanadoti	kokanada	2	宫殿	4
 kokanadā	kokanadā	2	其他	4
 kokanadā	kokanadā	2	天女	4
+kokālika	kokālika	2		36
 kokālika	kokālika	2	其他	36
-kokālika	kokālika	2	恶比库	36
+kokālikassa	kokālika	2		17
 kokālikassa	kokālika	2	其他	17
-kokālikassa	kokālika	2	恶比库	17
+kokālikassā	kokālika	2		2
 kokālikassā	kokālika	2	其他	2
-kokālikassā	kokālika	2	恶比库	2
+kokālikañhi	kokālika	2		1
 kokālikañhi	kokālika	2	其他	1
-kokālikañhi	kokālika	2	恶比库	1
+kokālikaṃ	kokālika	2		33
 kokālikaṃ	kokālika	2	其他	33
-kokālikaṃ	kokālika	2	恶比库	33
+kokālike	kokālika	2		1
 kokālike	kokālika	2	其他	1
-kokālike	kokālika	2	恶比库	1
+kokālikena	kokālika	2		5
 kokālikena	kokālika	2	其他	5
-kokālikena	kokālika	2	恶比库	5
+kokāliko	kokālika	2		119
 kokāliko	kokālika	2	其他	119
-kokāliko	kokālika	2	恶比库	119
+kokālikopi	kokālika	2		3
 kokālikopi	kokālika	2	其他	3
-kokālikopi	kokālika	2	恶比库	3
+kokālikoti	kokālika	2		2
 kokālikoti	kokālika	2	其他	2
-kokālikoti	kokālika	2	恶比库	2
 kolaṅkolassa	kolaṅkola	1		1
 kolaṅkolo	kolaṅkola	1		17
 kolaṅkoloti	kolaṅkola	1		1
@@ -17490,34 +17490,34 @@ kosalasaṃyuttassa	kosalasaṃyutta	1		1
 kosalasaṃyuttaṃ	kosalasaṃyutta	1		4
 kosalasaṃyutte	kosalasaṃyutta	1		5
 kosalasaṃyuttepi	kosalasaṃyutta	1		1
+kosalassa	kosala	2		80
 kosalassa	kosala	2	公主	80
-kosalassa	kosala	2	国名	80
+kosalaṃ	kosala	2		58
 kosalaṃ	kosala	2	公主	58
-kosalaṃ	kosala	2	国名	58
 kosalaṃ	kosalā	1		58
+kosale	kosala	2		9
 kosale	kosala	2	公主	9
-kosale	kosala	2	国名	9
 kosale	kosalā	1		9
+kosalehi	kosala	2		4
 kosalehi	kosala	2	公主	4
-kosalehi	kosala	2	国名	4
+kosalena	kosala	2		25
 kosalena	kosala	2	公主	25
-kosalena	kosala	2	国名	25
+kosalesu	kosala	2		154
 kosalesu	kosala	2	公主	154
-kosalesu	kosala	2	国名	154
+kosalesū	kosala	2		1
 kosalesū	kosala	2	公主	1
-kosalesū	kosala	2	国名	1
+kosalesūti	kosala	2		11
 kosalesūti	kosala	2	公主	11
-kosalesūti	kosala	2	国名	11
+kosalo	kosala	2		275
 kosalo	kosala	2	公主	275
-kosalo	kosala	2	国名	275
+kosaloti	kosala	2		1
 kosaloti	kosala	2	公主	1
-kosaloti	kosala	2	国名	1
 kosalā	kosalā	1		26
+kosalānaṃ	kosala	2		44
 kosalānaṃ	kosala	2	公主	44
-kosalānaṃ	kosala	2	国名	44
 kosalānaṃ	kosalā	1		44
+kosalāti	kosala	2		12
 kosalāti	kosala	2	公主	12
-kosalāti	kosala	2	国名	12
 kosalāti	kosalā	1		12
 kosambakassa	kosambaka	2	其他	1
 kosambakassa	kosambaka	2	国王	1
@@ -17634,32 +17634,32 @@ koṭigāmo	koṭigāma	1		6
 koṭigāmoti	koṭigāma	1		2
 koṭisanthāre	koṭisanthāra	1		1
 koṭisanthārena	koṭisanthāra	1		7
+koṭṭhakanti	koṭṭhaka	2		1
 koṭṭhakanti	koṭṭhaka	2	仓储	1
-koṭṭhakanti	koṭṭhaka	2	建筑	1
+koṭṭhakassa	koṭṭhaka	2		6
 koṭṭhakassa	koṭṭhaka	2	仓储	6
-koṭṭhakassa	koṭṭhaka	2	建筑	6
+koṭṭhakato	koṭṭhaka	2		1
 koṭṭhakato	koṭṭhaka	2	仓储	1
-koṭṭhakato	koṭṭhaka	2	建筑	1
+koṭṭhakañca	koṭṭhaka	2		1
 koṭṭhakañca	koṭṭhaka	2	仓储	1
-koṭṭhakañca	koṭṭhaka	2	建筑	1
+koṭṭhakaṃ	koṭṭhaka	2		27
 koṭṭhakaṃ	koṭṭhaka	2	仓储	27
-koṭṭhakaṃ	koṭṭhaka	2	建筑	27
+koṭṭhake	koṭṭhaka	2		47
 koṭṭhake	koṭṭhaka	2	仓储	47
-koṭṭhake	koṭṭhaka	2	建筑	47
+koṭṭhakena	koṭṭhaka	2		1
 koṭṭhakena	koṭṭhaka	2	仓储	1
-koṭṭhakena	koṭṭhaka	2	建筑	1
+koṭṭhakesu	koṭṭhaka	2		1
 koṭṭhakesu	koṭṭhaka	2	仓储	1
-koṭṭhakesu	koṭṭhaka	2	建筑	1
+koṭṭhaketi	koṭṭhaka	2		2
 koṭṭhaketi	koṭṭhaka	2	仓储	2
-koṭṭhaketi	koṭṭhaka	2	建筑	2
+koṭṭhako	koṭṭhaka	2		52
 koṭṭhako	koṭṭhaka	2	仓储	52
-koṭṭhako	koṭṭhaka	2	建筑	52
+koṭṭhakoti	koṭṭhaka	2		5
 koṭṭhakoti	koṭṭhaka	2	仓储	5
-koṭṭhakoti	koṭṭhaka	2	建筑	5
+koṭṭhakā	koṭṭhaka	2		3
 koṭṭhakā	koṭṭhaka	2	仓储	3
-koṭṭhakā	koṭṭhaka	2	建筑	3
+koṭṭhakānīti	koṭṭhaka	2		3
 koṭṭhakānīti	koṭṭhaka	2	仓储	3
-koṭṭhakānīti	koṭṭhaka	2	建筑	3
 kriyacittaṃ	kriyacitta	1		1
 kriyacitte	kriyacitta	1		4
 kriyacittesu	kriyacitta	1		3
@@ -18335,7 +18335,7 @@ kālāvakañca	kālāvaka	1		3
 kālāvakaṃ	kālāvaka	1		2
 kālāvako	kālāvaka	1		1
 kālāvakānaṃ	kālāvaka	1		2
-kāma	kāma	4	论	57
+kāma	kāma	4		57
 kāmabhava	kāmabhava	1		1
 kāmabhavasmiñhi	kāmabhava	1		1
 kāmabhavasmiṃ	kāmabhava	1		1
@@ -18384,9 +18384,9 @@ kāmacchandopi	kāmacchanda	1		3
 kāmacchandoti	kāmacchanda	1		16
 kāmacchandova	kāmacchanda	1		2
 kāmacchandānaṃ	kāmacchanda	1		11
-kāmadhātu	kāmadhātu	2	三界	105
+kāmadhātu	kāmadhātu	2		105
 kāmadhātu	kāmadhātu	2	六界	105
-kāmadhātumhi	kāmadhātu	2	三界	4
+kāmadhātumhi	kāmadhātu	2		4
 kāmadhātumhi	kāmadhātu	2	六界	4
 kāmadhātupariyāpannaṃ	kāmadhātupariyāpanna	1		3
 kāmadhātupariyāpanno	kāmadhātupariyāpanna	1		8
@@ -18395,27 +18395,27 @@ kāmadhātupariyāpannā	kāmadhātupariyāpanna	1		28
 kāmadhātupariyāpannāti	kāmadhātupariyāpanna	1		2
 kāmadhātupariyāpannāya	kāmadhātupariyāpanna	1		1
 kāmadhātupaṭisaṃyutto	kāmadhātupaṭisaṃyutta	1		5
-kāmadhātuto	kāmadhātu	2	三界	7
+kāmadhātuto	kāmadhātu	2		7
 kāmadhātuto	kāmadhātu	2	六界	7
-kāmadhātutova	kāmadhātu	2	三界	1
+kāmadhātutova	kāmadhātu	2		1
 kāmadhātutova	kāmadhātu	2	六界	1
-kāmadhātuyanti	kāmadhātu	2	三界	1
+kāmadhātuyanti	kāmadhātu	2		1
 kāmadhātuyanti	kāmadhātu	2	六界	1
-kāmadhātuyaṃ	kāmadhātu	2	三界	37
+kāmadhātuyaṃ	kāmadhātu	2		37
 kāmadhātuyaṃ	kāmadhātu	2	六界	37
-kāmadhātuyo	kāmadhātu	2	三界	1
+kāmadhātuyo	kāmadhātu	2		1
 kāmadhātuyo	kāmadhātu	2	六界	1
-kāmadhātuyā	kāmadhātu	2	三界	800
+kāmadhātuyā	kāmadhātu	2		800
 kāmadhātuyā	kāmadhātu	2	六界	800
-kāmadhātuyāti	kāmadhātu	2	三界	1
+kāmadhātuyāti	kāmadhātu	2		1
 kāmadhātuyāti	kāmadhātu	2	六界	1
-kāmadhātuṃ	kāmadhātu	2	三界	134
+kāmadhātuṃ	kāmadhātu	2		134
 kāmadhātuṃ	kāmadhātu	2	六界	134
-kāmadhātū	kāmadhātu	2	三界	15
+kāmadhātū	kāmadhātu	2		15
 kāmadhātū	kāmadhātu	2	六界	15
-kāmadhātūhi	kāmadhātu	2	三界	1
+kāmadhātūhi	kāmadhātu	2		1
 kāmadhātūhi	kāmadhātu	2	六界	1
-kāmadhātūti	kāmadhātu	2	三界	19
+kāmadhātūti	kāmadhātu	2		19
 kāmadhātūti	kāmadhātu	2	六界	19
 kāmaguṇa	kāmaguṇa	1		2
 kāmaguṇassa	kāmaguṇa	1		2
@@ -18448,8 +18448,8 @@ kāmalokesu	kāmaloka	1		1
 kāmaloketi	kāmaloka	1		1
 kāmaloko	kāmaloka	1		2
 kāmalokā	kāmaloka	1		1
-kāmameva	kāma	4	论	2
-kāmanti	kāma	4	论	1
+kāmameva	kāma	4		2
+kāmanti	kāma	4		1
 kāmapaṭisaṃyuttato	kāmapaṭisaṃyutta	1		1
 kāmapaṭisaṃyuttena	kāmapaṭisaṃyutta	1		1
 kāmapaṭisaṃyuttesu	kāmapaṭisaṃyutta	1		3
@@ -18514,18 +18514,18 @@ kāmasaññāsū	kāmasaññā	1		2
 kāmasaññāti	kāmasaññā	1		7
 kāmasaññāya	kāmasaññā	1		29
 kāmasaññāyāti	kāmasaññā	1		3
-kāmasmiñhi	kāma	4	论	1
-kāmasmiṃ	kāma	4	论	1
-kāmassa	kāma	4	论	20
-kāmasseva	kāma	4	论	1
+kāmasmiñhi	kāma	4		1
+kāmasmiṃ	kāma	4		1
+kāmassa	kāma	4		20
+kāmasseva	kāma	4		1
 kāmasukhallikānuyogassa	kāmasukhallikānuyoga	1		5
 kāmasukhallikānuyogañca	kāmasukhallikānuyoga	1		1
 kāmasukhallikānuyogaṃ	kāmasukhallikānuyoga	1		13
 kāmasukhallikānuyoge	kāmasukhallikānuyoga	1		1
 kāmasukhallikānuyogo	kāmasukhallikānuyoga	1		28
 kāmasukhallikānuyogoti	kāmasukhallikānuyoga	1		7
-kāmasā	kāma	4	论	9
-kāmasāti	kāma	4	论	3
+kāmasā	kāma	4		9
+kāmasāti	kāma	4		3
 kāmataṇhaṃ	kāmataṇhā	1		10
 kāmataṇhā	kāmataṇhā	1		171
 kāmataṇhāhi	kāmataṇhā	1		6
@@ -18533,8 +18533,8 @@ kāmataṇhāpi	kāmataṇhā	1		3
 kāmataṇhāti	kāmataṇhā	1		9
 kāmataṇhāya	kāmataṇhā	1		47
 kāmataṇhāyāti	kāmataṇhā	1		1
-kāmato	kāma	4	论	63
-kāmatoti	kāma	4	论	7
+kāmato	kāma	4		63
+kāmatoti	kāma	4		7
 kāmavitakka	kāmavitakka	1		3
 kāmavitakkampi	kāmavitakka	1		4
 kāmavitakkanti	kāmavitakka	1		2
@@ -18550,21 +18550,21 @@ kāmavitakkā	kāmavitakka	1		5
 kāmavitakkānaṃ	kāmavitakka	1		6
 kāmavitakkāti	kāmavitakka	1		1
 kāmavitakkāya	kāmavitakka	1		2
-kāmañca	kāma	4	论	68
-kāmañhi	kāma	4	论	6
-kāmaṃ	kāma	4	论	853
-kāme	kāma	4	论	933
-kāmehi	kāma	4	论	816
-kāmehī	kāma	4	论	45
-kāmehīti	kāma	4	论	32
-kāmena	kāma	4	论	80
-kāmenā	kāma	4	论	1
-kāmenāti	kāma	4	论	1
+kāmañca	kāma	4		68
+kāmañhi	kāma	4		6
+kāmaṃ	kāma	4		853
+kāme	kāma	4		933
+kāmehi	kāma	4		816
+kāmehī	kāma	4		45
+kāmehīti	kāma	4		32
+kāmena	kāma	4		80
+kāmenā	kāma	4		1
+kāmenāti	kāma	4		1
 kāmesanaṃ	kāmesanā	1		2
 kāmesanā	kāmesanā	1		61
 kāmesanāti	kāmesanā	1		5
 kāmesanāya	kāmesanā	1		1
-kāmesu	kāma	4	论	842
+kāmesu	kāma	4		842
 kāmesumicchācārassa	kāmesumicchācāra	1		13
 kāmesumicchācāraṃ	kāmesumicchācāra	1		31
 kāmesumicchācāre	kāmesumicchācāra	1		17
@@ -18573,14 +18573,14 @@ kāmesumicchācāro	kāmesumicchācāra	1		53
 kāmesumicchācāropi	kāmesumicchācāra	1		1
 kāmesumicchācāroti	kāmesumicchācāra	1		6
 kāmesumicchācārā	kāmesumicchācāra	1		200
-kāmesveva	kāma	4	论	3
-kāmesū	kāma	4	论	9
-kāmesūti	kāma	4	论	45
-kāmeti	kāma	4	论	68
-kāmeva	kāma	4	论	5
-kāmo	kāma	4	论	304
-kāmoti	kāma	4	论	20
-kāmova	kāma	4	论	2
+kāmesveva	kāma	4		3
+kāmesū	kāma	4		9
+kāmesūti	kāma	4		45
+kāmeti	kāma	4		68
+kāmeva	kāma	4		5
+kāmo	kāma	4		304
+kāmoti	kāma	4		20
+kāmova	kāma	4		2
 kāmupādāna	kāmupādāna	1		1
 kāmupādānanti	kāmupādāna	1		10
 kāmupādānassa	kāmupādāna	1		37
@@ -18593,14 +18593,14 @@ kāmupādānaṃ	kāmupādāna	1		170
 kāmupādāne	kāmupādāna	1		7
 kāmupādānena	kāmupādāna	1		9
 kāmupādānā	kāmupādāna	1		8
-kāmā	kāma	4	论	955
-kāmānameva	kāma	4	论	54
-kāmānanti	kāma	4	论	1
-kāmānañca	kāma	4	论	12
-kāmānaṃ	kāma	4	论	392
-kāmāni	kāma	4	论	61
-kāmānīti	kāma	4	论	4
-kāmāpi	kāma	4	论	10
+kāmā	kāma	4		955
+kāmānameva	kāma	4		54
+kāmānanti	kāma	4		1
+kāmānañca	kāma	4		12
+kāmānaṃ	kāma	4		392
+kāmāni	kāma	4		61
+kāmānīti	kāma	4		4
+kāmāpi	kāma	4		10
 kāmāsavassa	kāmāsava	1		8
 kāmāsavato	kāmāsava	1		5
 kāmāsavañca	kāmāsava	1		11
@@ -18615,7 +18615,7 @@ kāmāsavoti	kāmāsava	1		14
 kāmāsavā	kāmāsava	1		12
 kāmāsavāpi	kāmāsava	1		49
 kāmāsavāti	kāmāsava	1		5
-kāmāti	kāma	4	论	89
+kāmāti	kāma	4		89
 kāmāvacara	kāmāvacara	1		35
 kāmāvacaradevato	kāmāvacaradeva	1		1
 kāmāvacaradeve	kāmāvacaradeva	1		5
@@ -18694,7 +18694,7 @@ kāmāvacarāpi	kāmāvacara	1		1
 kāmāvacarāti	kāmāvacara	1		9
 kāmāvacarāya	kāmāvacara	1		3
 kāmāvacarāyeva	kāmāvacara	1		1
-kāmāyeva	kāma	4	论	1
+kāmāyeva	kāma	4		1
 kārabhedakaṃ	kārabhedaka	1		6
 kārabhedako	kārabhedaka	1		10
 kārabhedakoti	kārabhedaka	1		3
@@ -18708,69 +18708,69 @@ kārāyanassa	kārāyana	1		3
 kārāyanaṃ	kārāyana	1		3
 kārāyanena	kārāyana	1		1
 kārāyano	kārāyana	1		4
+kāsassa	kāsi	2		2
 kāsassa	kāsi	2	其他	2
-kāsassa	kāsi	2	国名	2
+kāse	kāsi	2		7
 kāse	kāsi	2	其他	7
-kāse	kāsi	2	国名	7
+kāseti	kāsi	2		1
 kāseti	kāsi	2	其他	1
-kāseti	kāsi	2	国名	1
+kāsi	kāsi	2		107
 kāsi	kāsi	2	其他	107
-kāsi	kāsi	2	国名	107
 kāsigāmaṃ	kāsigāma	1		4
 kāsigāme	kāsigāma	1		8
 kāsigāmeti	kāsigāma	1		1
 kāsigāmo	kāsigāma	1		2
+kāsinaṃ	kāsi	2		11
 kāsinaṃ	kāsi	2	其他	11
-kāsinaṃ	kāsi	2	国名	11
+kāsinā	kāsi	2		1
 kāsinā	kāsi	2	其他	1
-kāsinā	kāsi	2	国名	1
 kāsipuraṃ	kāsipura	1		8
+kāsissa	kāsi	2		6
 kāsissa	kāsi	2	其他	6
-kāsissa	kāsi	2	国名	6
+kāsissāti	kāsi	2		1
 kāsissāti	kāsi	2	其他	1
-kāsissāti	kāsi	2	国名	1
+kāsisu	kāsi	2		4
 kāsisu	kāsi	2	其他	4
-kāsisu	kāsi	2	国名	4
+kāsisūti	kāsi	2		1
 kāsisūti	kāsi	2	其他	1
-kāsisūti	kāsi	2	国名	1
 kāsiyo	kāsiyo	3	专名	15
+kāsiyoti	kāsi	2		1
 kāsiyoti	kāsi	2	其他	1
-kāsiyoti	kāsi	2	国名	1
 kāsiyoti	kāsiyo	3	专名	1
+kāsiyā	kāsi	2		3
 kāsiyā	kāsi	2	其他	3
-kāsiyā	kāsi	2	国名	3
 kāsiyā	kāsiyo	3	专名	3
+kāsiṃ	kāsi	2		3
 kāsiṃ	kāsi	2	其他	3
-kāsiṃ	kāsi	2	国名	3
+kāsu	kāsi	2		24
 kāsu	kāsi	2	其他	24
-kāsu	kāsi	2	国名	24
 kāsāya	kāsāya	1		3
+kāsāyameva	kāsi	2		1
 kāsāyameva	kāsi	2	其他	1
-kāsāyameva	kāsi	2	国名	1
 kāsāyameva	kāsāya	1		1
+kāsāyaṃ	kāsi	2		12
 kāsāyaṃ	kāsi	2	其他	12
-kāsāyaṃ	kāsi	2	国名	12
 kāsāyaṃ	kāsāya	1		12
 kāsāye	kāsāya	1		16
 kāsāyena	kāsāya	1		1
 kāsāyāni	kāsāya	1		253
 kāsāyānīti	kāsāya	1		5
+kāsī	kāsi	2		21
 kāsī	kāsi	2	其他	21
-kāsī	kāsi	2	国名	21
+kāsībhi	kāsi	2		5
 kāsībhi	kāsi	2	其他	5
-kāsībhi	kāsi	2	国名	5
+kāsīhi	kāsi	2		10
 kāsīhi	kāsi	2	其他	10
-kāsīhi	kāsi	2	国名	10
+kāsīnaṃ	kāsi	2		44
 kāsīnaṃ	kāsi	2	其他	44
-kāsīnaṃ	kāsi	2	国名	44
+kāsīsu	kāsi	2		39
 kāsīsu	kāsi	2	其他	39
-kāsīsu	kāsi	2	国名	39
+kāsīsūti	kāsi	2		2
 kāsīsūti	kāsi	2	其他	2
-kāsīsūti	kāsi	2	国名	2
+kāsīti	kāsi	2		5
 kāsīti	kāsi	2	其他	5
-kāsīti	kāsi	2	国名	5
+kāsūti	kāsi	2		2
 kāsūti	kāsi	2	其他	2
-kāsūti	kāsi	2	国名	2
 kātiyāna	kātiyāna	2	其他	9
 kātiyāna	kātiyāna	2	夜叉	9
 kātiyānaṃ	kātiyāna	2	其他	2
@@ -18795,8 +18795,8 @@ kātiyānīpi	kātiyānī	2	其他	2
 kātiyānīpi	kātiyānī	2	女居士	2
 kātiyānīti	kātiyānī	2	其他	1
 kātiyānīti	kātiyānī	2	女居士	1
+kāya	kāya	4		384
 kāya	kāya	4	论	384
-kāya	kāya	4	身	384
 kāyabandhanampi	kāyabandhana	1		13
 kāyabandhanassa	kāyabandhana	1		29
 kāyabandhanassāti	kāyabandhana	1		1
@@ -18878,19 +18878,19 @@ kāyakasāvaṃ	kāyakasāva	1		1
 kāyakasāvo	kāyakasāva	1		6
 kāyakasāvānaṃ	kāyakasāva	1		1
 kāyalahutā	kāyalahutā	1		36
+kāyameva	kāya	4		5
 kāyameva	kāya	4	论	5
-kāyameva	kāya	4	身	5
+kāyamhi	kāya	4		21
 kāyamhi	kāya	4	论	21
-kāyamhi	kāya	4	身	21
+kāyamhā	kāya	4		7
 kāyamhā	kāya	4	论	7
-kāyamhā	kāya	4	身	7
+kāyamhīti	kāya	4		6
 kāyamhīti	kāya	4	论	6
-kāyamhīti	kāya	4	身	6
+kāyampi	kāya	4		23
 kāyampi	kāya	4	论	23
-kāyampi	kāya	4	身	23
 kāyamudutā	kāyamudutā	1		27
+kāyanti	kāya	4		6
 kāyanti	kāya	4	论	6
-kāyanti	kāya	4	身	6
 kāyaparihārikaṃ	kāyaparihārika	1		17
 kāyaparihārikena	kāyaparihārika	1		33
 kāyaparihārikenāti	kāyaparihārika	1		5
@@ -18954,58 +18954,58 @@ kāyasaṃsaggo	kāyasaṃsagga	1		40
 kāyasaṃsaggopi	kāyasaṃsagga	1		1
 kāyasaṃsaggoti	kāyasaṃsagga	1		9
 kāyasaṃsaggova	kāyasaṃsagga	1		3
-kāyasaṅkhāra	kāyasaṅkhāra	2	经	1
+kāyasaṅkhāra	kāyasaṅkhāra	2		1
 kāyasaṅkhāra	kāyasaṅkhāra	2	论	1
-kāyasaṅkhāranti	kāyasaṅkhāra	2	经	2
+kāyasaṅkhāranti	kāyasaṅkhāra	2		2
 kāyasaṅkhāranti	kāyasaṅkhāra	2	论	2
-kāyasaṅkhārassa	kāyasaṅkhāra	2	经	20
+kāyasaṅkhārassa	kāyasaṅkhāra	2		20
 kāyasaṅkhārassa	kāyasaṅkhāra	2	论	20
-kāyasaṅkhārañca	kāyasaṅkhāra	2	经	9
+kāyasaṅkhārañca	kāyasaṅkhāra	2		9
 kāyasaṅkhārañca	kāyasaṅkhāra	2	论	9
-kāyasaṅkhāraṃ	kāyasaṅkhāra	2	经	171
+kāyasaṅkhāraṃ	kāyasaṅkhāra	2		171
 kāyasaṅkhāraṃ	kāyasaṅkhāra	2	论	171
-kāyasaṅkhāre	kāyasaṅkhāra	2	经	23
+kāyasaṅkhāre	kāyasaṅkhāra	2		23
 kāyasaṅkhāre	kāyasaṅkhāra	2	论	23
-kāyasaṅkhārehi	kāyasaṅkhāra	2	经	12
+kāyasaṅkhārehi	kāyasaṅkhāra	2		12
 kāyasaṅkhārehi	kāyasaṅkhāra	2	论	12
-kāyasaṅkhārehīti	kāyasaṅkhāra	2	经	2
+kāyasaṅkhārehīti	kāyasaṅkhāra	2		2
 kāyasaṅkhārehīti	kāyasaṅkhāra	2	论	2
-kāyasaṅkhārena	kāyasaṅkhāra	2	经	5
+kāyasaṅkhārena	kāyasaṅkhāra	2		5
 kāyasaṅkhārena	kāyasaṅkhāra	2	论	5
-kāyasaṅkhāresu	kāyasaṅkhāra	2	经	1
+kāyasaṅkhāresu	kāyasaṅkhāra	2		1
 kāyasaṅkhāresu	kāyasaṅkhāra	2	论	1
-kāyasaṅkhāreti	kāyasaṅkhāra	2	经	1
+kāyasaṅkhāreti	kāyasaṅkhāra	2		1
 kāyasaṅkhāreti	kāyasaṅkhāra	2	论	1
-kāyasaṅkhāro	kāyasaṅkhāra	2	经	744
+kāyasaṅkhāro	kāyasaṅkhāra	2		744
 kāyasaṅkhāro	kāyasaṅkhāra	2	论	744
-kāyasaṅkhāropi	kāyasaṅkhāra	2	经	4
+kāyasaṅkhāropi	kāyasaṅkhāra	2		4
 kāyasaṅkhāropi	kāyasaṅkhāra	2	论	4
-kāyasaṅkhāroti	kāyasaṅkhāra	2	经	36
+kāyasaṅkhāroti	kāyasaṅkhāra	2		36
 kāyasaṅkhāroti	kāyasaṅkhāra	2	论	36
-kāyasaṅkhārova	kāyasaṅkhāra	2	经	2
+kāyasaṅkhārova	kāyasaṅkhāra	2		2
 kāyasaṅkhārova	kāyasaṅkhāra	2	论	2
-kāyasaṅkhārā	kāyasaṅkhāra	2	经	42
+kāyasaṅkhārā	kāyasaṅkhāra	2		42
 kāyasaṅkhārā	kāyasaṅkhāra	2	论	42
-kāyasaṅkhārānaṃ	kāyasaṅkhāra	2	经	5
+kāyasaṅkhārānaṃ	kāyasaṅkhāra	2		5
 kāyasaṅkhārānaṃ	kāyasaṅkhāra	2	论	5
-kāyasaṅkhārāti	kāyasaṅkhāra	2	经	5
+kāyasaṅkhārāti	kāyasaṅkhāra	2		5
 kāyasaṅkhārāti	kāyasaṅkhāra	2	论	5
+kāyasmimpi	kāya	4		6
 kāyasmimpi	kāya	4	论	6
-kāyasmimpi	kāya	4	身	6
+kāyasmiṃ	kāya	4		106
 kāyasmiṃ	kāya	4	论	106
-kāyasmiṃ	kāya	4	身	106
+kāyasmā	kāya	4		8
 kāyasmā	kāya	4	论	8
-kāyasmā	kāya	4	身	8
+kāyassa	kāya	4		2494
 kāyassa	kāya	4	论	2494
-kāyassa	kāya	4	身	2494
+kāyasseva	kāya	4		7
 kāyasseva	kāya	4	论	7
-kāyasseva	kāya	4	身	7
+kāyassā	kāya	4		14
 kāyassā	kāya	4	论	14
-kāyassā	kāya	4	身	14
+kāyassāpi	kāya	4		5
 kāyassāpi	kāya	4	论	5
-kāyassāpi	kāya	4	身	5
+kāyassāti	kāya	4		21
 kāyassāti	kāya	4	论	21
-kāyassāti	kāya	4	身	21
 kāyasucaritameva	kāyasucarita	1		1
 kāyasucaritampi	kāyasucarita	1		2
 kāyasucaritanti	kāyasucarita	1		1
@@ -19015,14 +19015,14 @@ kāyasucaritaṃ	kāyasucarita	1		93
 kāyasucarite	kāyasucarita	1		5
 kāyasucaritena	kāyasucarita	1		53
 kāyasucaritāni	kāyasucarita	1		5
+kāyato	kāya	4		506
 kāyato	kāya	4	论	506
-kāyato	kāya	4	身	506
+kāyatopi	kāya	4		6
 kāyatopi	kāya	4	论	6
-kāyatopi	kāya	4	身	6
+kāyatoti	kāya	4		4
 kāyatoti	kāya	4	论	4
-kāyatoti	kāya	4	身	4
+kāyatova	kāya	4		1
 kāyatova	kāya	4	论	1
-kāyatova	kāya	4	身	1
 kāyaviññatti	kāyaviññatti	1		118
 kāyaviññattiyañhi	kāyaviññatti	1		1
 kāyaviññattiyaṃ	kāyaviññatti	1		8
@@ -19054,36 +19054,36 @@ kāyaviññāṇe	kāyaviññāṇa	1		13
 kāyaviññāṇena	kāyaviññāṇa	1		7
 kāyaviññāṇepi	kāyaviññāṇa	1		1
 kāyaviññāṇāni	kāyaviññāṇa	1		1
+kāyañca	kāya	4		58
 kāyañca	kāya	4	论	58
-kāyañca	kāya	4	身	58
+kāyañhi	kāya	4		1
 kāyañhi	kāya	4	论	1
-kāyañhi	kāya	4	身	1
+kāyaṃ	kāya	4		1492
 kāyaṃ	kāya	4	论	1492
-kāyaṃ	kāya	4	身	1492
+kāye	kāya	4		1384
 kāye	kāya	4	论	1384
-kāye	kāya	4	身	1384
+kāyehi	kāya	4		2
 kāyehi	kāya	4	论	2
-kāyehi	kāya	4	身	2
+kāyena	kāya	4		2182
 kāyena	kāya	4	论	2182
-kāyena	kāya	4	身	2182
+kāyeneva	kāya	4		13
 kāyeneva	kāya	4	论	13
-kāyeneva	kāya	4	身	13
+kāyenā	kāya	4		15
 kāyenā	kāya	4	论	15
-kāyenā	kāya	4	身	15
+kāyenāpi	kāya	4		1
 kāyenāpi	kāya	4	论	1
-kāyenāpi	kāya	4	身	1
+kāyenāti	kāya	4		50
 kāyenāti	kāya	4	论	50
-kāyenāti	kāya	4	身	50
+kāyepi	kāya	4		15
 kāyepi	kāya	4	论	15
-kāyepi	kāya	4	身	15
+kāyesu	kāya	4		24
 kāyesu	kāya	4	论	24
-kāyesu	kāya	4	身	24
+kāyesūti	kāya	4		1
 kāyesūti	kāya	4	论	1
-kāyesūti	kāya	4	身	1
+kāyeti	kāya	4		51
 kāyeti	kāya	4	论	51
-kāyeti	kāya	4	身	51
+kāyeva	kāya	4		2
 kāyeva	kāya	4	论	2
-kāyeva	kāya	4	身	2
 kāyikadukkha	kāyikadukkha	1		3
 kāyikadukkhampi	kāyikadukkha	1		1
 kāyikadukkhassa	kāyikadukkha	1		15
@@ -19110,20 +19110,20 @@ kāyindriyaṃ	kāyindriya	1		163
 kāyindriye	kāyindriya	1		2
 kāyindriyena	kāyindriya	1		4
 kāyindriyeneva	kāyindriya	1		1
+kāyo	kāya	4		1804
 kāyo	kāya	4	论	1804
-kāyo	kāya	4	身	1804
+kāyopi	kāya	4		136
 kāyopi	kāya	4	论	136
-kāyopi	kāya	4	身	136
+kāyoti	kāya	4		169
 kāyoti	kāya	4	论	169
-kāyoti	kāya	4	身	169
+kāyova	kāya	4		16
 kāyova	kāya	4	论	16
-kāyova	kāya	4	身	16
+kāyā	kāya	4		220
 kāyā	kāya	4	论	220
-kāyā	kāya	4	身	220
+kāyānaṃ	kāya	4		36
 kāyānaṃ	kāya	4	论	36
-kāyānaṃ	kāya	4	身	36
+kāyāni	kāya	4		2
 kāyāni	kāya	4	论	2
-kāyāni	kāya	4	身	2
 kāyānupassanaṃ	kāyānupassanā	1		28
 kāyānupassanā	kāyānupassanā	1		64
 kāyānupassanāpi	kāyānupassanā	1		2
@@ -19136,8 +19136,8 @@ kāyānupassino	kāyānupassī	1		18
 kāyānupassissa	kāyānupassī	1		1
 kāyānupassī	kāyānupassī	1		297
 kāyānupassīti	kāyānupassī	1		26
+kāyāti	kāya	4		19
 kāyāti	kāya	4	论	19
-kāyāti	kāya	4	身	19
 kāyāyatana	kāyāyatana	1		1
 kāyāyatanameva	kāyāyatana	1		1
 kāyāyatanampi	kāyāyatana	1		1
@@ -19877,7 +19877,7 @@ magadho	magadha	1		1
 magadhā	magadha	1		24
 magadhānaṃ	magadha	1		36
 magadhāti	magadha	1		3
-magga	magga	4	经论	52
+magga	magga	4		52
 maggahetukassa	maggahetuka	1		32
 maggahetukañca	maggahetuka	1		12
 maggahetukaṃ	maggahetuka	1		44
@@ -19892,11 +19892,11 @@ maggahetukāti	maggahetuka	1		1
 maggakathaṃ	maggakathā	1		4
 maggakathā	maggakathā	1		16
 maggakathāya	maggakathā	1		1
-maggameva	magga	4	经论	15
-maggamhi	magga	4	经论	8
-maggamhā	magga	4	经论	2
-maggampi	magga	4	经论	24
-magganti	magga	4	经论	26
+maggameva	magga	4		15
+maggamhi	magga	4		8
+maggamhā	magga	4		2
+maggampi	magga	4		24
+magganti	magga	4		26
 maggapaccavekkhaṇaṃ	maggapaccavekkhaṇā	1		5
 maggapaccavekkhaṇā	maggapaccavekkhaṇā	1		2
 maggapaccavekkhaṇāya	maggapaccavekkhaṇā	1		1
@@ -19979,21 +19979,21 @@ maggasampayuttāti	maggasampayutta	1		2
 maggasampayuttāya	maggasampayutta	1		3
 maggasaṃyuttaṃ	maggasaṃyutta	1		9
 maggasaṃyutte	maggasaṃyutta	1		1
-maggasmiṃ	magga	4	经论	4
-maggassa	magga	4	经论	1212
-maggasseva	magga	4	经论	6
-maggassā	magga	4	经论	13
-maggassāpi	magga	4	经论	6
-maggassāti	magga	4	经论	21
-maggasī	magga	4	经论	2
-maggasīti	magga	4	经论	1
-maggato	magga	4	经论	52
-maggatopi	magga	4	经论	2
+maggasmiṃ	magga	4		4
+maggassa	magga	4		1212
+maggasseva	magga	4		6
+maggassā	magga	4		13
+maggassāpi	magga	4		6
+maggassāti	magga	4		21
+maggasī	magga	4		2
+maggasīti	magga	4		1
+maggato	magga	4		52
+maggatopi	magga	4		2
 maggavagge	maggavagga	1		3
 maggavaggena	maggavagga	1		1
 maggavaggo	maggavagga	1		3
-maggañca	magga	4	经论	54
-maggaṃ	magga	4	经论	2982
+maggañca	magga	4		54
+maggaṃ	magga	4		2982
 maggaṅga	maggaṅga	1		7
 maggaṅganti	maggaṅga	1		5
 maggaṅgassa	maggaṅga	1		3
@@ -20010,23 +20010,23 @@ maggaṅgāni	maggaṅga	1		124
 maggaṅgānī	maggaṅga	1		7
 maggaṅgānīti	maggaṅga	1		5
 maggaṅgāti	maggaṅga	1		1
-magge	magga	4	经论	1017
-maggehi	magga	4	经论	131
-maggehī	magga	4	经论	2
-maggehīti	magga	4	经论	4
-maggena	magga	4	经论	986
-maggeneva	magga	4	经论	66
-maggenā	magga	4	经论	12
-maggenāti	magga	4	经论	30
-maggepi	magga	4	经论	5
-maggesu	magga	4	经论	165
-maggesūti	magga	4	经论	3
-maggeti	magga	4	经论	18
-maggo	magga	4	经论	3176
-maggopi	magga	4	经论	47
-maggoti	magga	4	经论	232
-maggova	magga	4	经论	14
-maggā	magga	4	经论	678
+magge	magga	4		1017
+maggehi	magga	4		131
+maggehī	magga	4		2
+maggehīti	magga	4		4
+maggena	magga	4		986
+maggeneva	magga	4		66
+maggenā	magga	4		12
+maggenāti	magga	4		30
+maggepi	magga	4		5
+maggesu	magga	4		165
+maggesūti	magga	4		3
+maggeti	magga	4		18
+maggo	magga	4		3176
+maggopi	magga	4		47
+maggoti	magga	4		232
+maggova	magga	4		14
+maggā	magga	4		678
 maggādhipanti	maggādhipati	1		1
 maggādhipati	maggādhipati	1		184
 maggādhipatino	maggādhipati	1		56
@@ -20049,9 +20049,9 @@ maggāmaggañāṇadassanavisuddhiyā	maggāmaggañāṇadassanavisuddhi	1		1
 maggāmaggañāṇadassanavisuddhiṃ	maggāmaggañāṇadassanavisuddhi	1		3
 maggāmaggañāṇadassanavisuddhī	maggāmaggañāṇadassanavisuddhi	1		1
 maggāmaggañāṇadassanavisuddhīti	maggāmaggañāṇadassanavisuddhi	1		6
-maggānañca	magga	4	经论	3
-maggānaṃ	magga	4	经论	168
-maggāni	magga	4	经论	9
+maggānañca	magga	4		3
+maggānaṃ	magga	4		168
+maggāni	magga	4		9
 maggārammaṇameva	maggārammaṇa	1		1
 maggārammaṇanti	maggārammaṇa	1		4
 maggārammaṇassa	maggārammaṇa	1		81
@@ -20066,8 +20066,8 @@ maggārammaṇānaṃ	maggārammaṇa	1		7
 maggārammaṇāni	maggārammaṇa	1		6
 maggārammaṇāti	maggārammaṇa	1		1
 maggārammaṇāyeva	maggārammaṇa	1		2
-maggāti	magga	4	经论	9
-maggāyeva	magga	4	经论	1
+maggāti	magga	4		9
+maggāyeva	magga	4		1
 magha	magha	2	人	3
 magha	magha	2	星宿	3
 maghadeva	maghadeva	1		3
@@ -20214,34 +20214,34 @@ mahābhūtānīti	mahābhūta	1		12
 mahābhūtāpi	mahābhūta	1		3
 mahābhūtāti	mahābhūta	1		13
 mahābhūtāyeva	mahābhūta	1		1
+mahābodhi	mahābodhi	2		70
 mahābodhi	mahābodhi	2	其他	70
-mahābodhi	mahābodhi	2	菩提树	70
+mahābodhimeva	mahābodhi	2		3
 mahābodhimeva	mahābodhi	2	其他	3
-mahābodhimeva	mahābodhi	2	菩提树	3
+mahābodhimhi	mahābodhi	2		3
 mahābodhimhi	mahābodhi	2	其他	3
-mahābodhimhi	mahābodhi	2	菩提树	3
+mahābodhimhīti	mahābodhi	2		1
 mahābodhimhīti	mahābodhi	2	其他	1
-mahābodhimhīti	mahābodhi	2	菩提树	1
+mahābodhinti	mahābodhi	2		1
 mahābodhinti	mahābodhi	2	其他	1
-mahābodhinti	mahābodhi	2	菩提树	1
+mahābodhinā	mahābodhi	2		11
 mahābodhinā	mahābodhi	2	其他	11
-mahābodhinā	mahābodhi	2	菩提树	11
+mahābodhissa	mahābodhi	2		12
 mahābodhissa	mahābodhi	2	其他	12
-mahābodhissa	mahābodhi	2	菩提树	12
+mahābodhito	mahābodhi	2		5
 mahābodhito	mahābodhi	2	其他	5
-mahābodhito	mahābodhi	2	菩提树	5
+mahābodhiyaṃ	mahābodhi	2		4
 mahābodhiyaṃ	mahābodhi	2	其他	4
-mahābodhiyaṃ	mahābodhi	2	菩提树	4
+mahābodhiyā	mahābodhi	2		14
 mahābodhiyā	mahābodhi	2	其他	14
-mahābodhiyā	mahābodhi	2	菩提树	14
+mahābodhiñca	mahābodhi	2		8
 mahābodhiñca	mahābodhi	2	其他	8
-mahābodhiñca	mahābodhi	2	菩提树	8
+mahābodhiṃ	mahābodhi	2		115
 mahābodhiṃ	mahābodhi	2	其他	115
-mahābodhiṃ	mahābodhi	2	菩提树	115
+mahābodhī	mahābodhi	2		6
 mahābodhī	mahābodhi	2	其他	6
-mahābodhī	mahābodhi	2	菩提树	6
+mahābodhīti	mahābodhi	2		3
 mahābodhīti	mahābodhi	2	其他	3
-mahābodhīti	mahābodhi	2	菩提树	3
 mahābrahma	mahābrahmā	3	专名	1
 mahābrahmatopi	mahābrahmā	3	专名	3
 mahābrahmaṃ	mahābrahmā	3	专名	7
@@ -20363,21 +20363,21 @@ mahālatāpasādhanassa	mahālatāpasādhana	1		3
 mahālatāpasādhanassāti	mahālatāpasādhana	1		1
 mahālatāpasādhanaṃ	mahālatāpasādhana	1		12
 mahālatāpasādhanena	mahālatāpasādhana	1		2
+mahāli	mahāli	2		141
 mahāli	mahāli	2	其他	141
-mahāli	mahāli	2	离差维	141
+mahālinā	mahāli	2		1
 mahālinā	mahāli	2	其他	1
-mahālinā	mahāli	2	离差维	1
+mahālissa	mahāli	2		2
 mahālissa	mahāli	2	其他	2
-mahālissa	mahāli	2	离差维	2
 mahālisutta	mahālisutta	1		1
 mahālisuttaṃ	mahālisutta	1		9
 mahālisutte	mahālisutta	1		1
+mahāliṃ	mahāli	2		1
 mahāliṃ	mahāli	2	其他	1
-mahāliṃ	mahāli	2	离差维	1
+mahālī	mahāli	2		1
 mahālī	mahāli	2	其他	1
-mahālī	mahāli	2	离差维	1
+mahālīti	mahāli	2		3
 mahālīti	mahāli	2	其他	3
-mahālīti	mahāli	2	离差维	3
 mahāmahinda	mahāmahinda	1		2
 mahāmahindena	mahāmahinda	1		6
 mahāmahindo	mahāmahinda	1		2
@@ -20689,22 +20689,22 @@ mahāvaggoti	mahāvagga	2	其他	8
 mahāvaggoti	mahāvagga	2	律藏	8
 mahāvaggā	mahāvagga	2	其他	1
 mahāvaggā	mahāvagga	2	律藏	1
+mahāvanameva	mahāvana	4		2
 mahāvanameva	mahāvana	4	迦毗罗卫	2
-mahāvanameva	mahāvana	4	韦萨离	2
+mahāvananti	mahāvana	4		2
 mahāvananti	mahāvana	4	迦毗罗卫	2
-mahāvananti	mahāvana	4	韦萨离	2
+mahāvanasmiṃ	mahāvana	4		2
 mahāvanasmiṃ	mahāvana	4	迦毗罗卫	2
-mahāvanasmiṃ	mahāvana	4	韦萨离	2
+mahāvanassa	mahāvana	4		2
 mahāvanassa	mahāvana	4	迦毗罗卫	2
-mahāvanassa	mahāvana	4	韦萨离	2
+mahāvanato	mahāvana	4		2
 mahāvanato	mahāvana	4	迦毗罗卫	2
-mahāvanato	mahāvana	4	韦萨离	2
+mahāvanaṃ	mahāvana	4		131
 mahāvanaṃ	mahāvana	4	迦毗罗卫	131
-mahāvanaṃ	mahāvana	4	韦萨离	131
+mahāvane	mahāvana	4		164
 mahāvane	mahāvana	4	迦毗罗卫	164
-mahāvane	mahāvana	4	韦萨离	164
+mahāvaneti	mahāvana	4		6
 mahāvaneti	mahāvana	4	迦毗罗卫	6
-mahāvaneti	mahāvana	4	韦萨离	6
 mahāvaṃsa	mahāvaṃsa	1		1
 mahāvaṃsameva	mahāvaṃsa	1		1
 mahāvaṃsato	mahāvaṃsa	1		2
@@ -21922,45 +21922,45 @@ moggaliyā	moggalī	1		4
 moggallassa	moggalla	1		1
 moggallassā	moggalla	1		1
 moggallo	moggalla	1		4
+moggallāna	moggallāna	2		349
 moggallāna	moggallāna	2	其他	349
-moggallāna	moggallāna	2	长老	349
 moggallānasaṃyutta	moggallānasaṃyutta	1		1
 moggallānasaṃyuttaṃ	moggallānasaṃyutta	1		4
 moggallānasaṃyutte	moggallānasaṃyutta	1		3
+moggallānassa	moggallāna	2		20
 moggallānassa	moggallāna	2	其他	20
-moggallānassa	moggallāna	2	长老	20
 moggallānassa	moggallāni	1		20
+moggallānassā	moggallāna	2		7
 moggallānassā	moggallāna	2	其他	7
-moggallānassā	moggallāna	2	长老	7
 moggallānassā	moggallāni	1		7
+moggallānassāpi	moggallāna	2		1
 moggallānassāpi	moggallāna	2	其他	1
-moggallānassāpi	moggallāna	2	长老	1
 moggallānassāpi	moggallāni	1		1
 moggallānañca	moggalla	1		1
+moggallānañca	moggallāna	2		1
 moggallānañca	moggallāna	2	其他	1
-moggallānañca	moggallāna	2	长老	1
 moggallānaṃ	moggalla	1		18
+moggallānaṃ	moggallāna	2		18
 moggallānaṃ	moggallāna	2	其他	18
-moggallānaṃ	moggallāna	2	长老	18
+moggallāne	moggallāna	2		30
 moggallāne	moggallāna	2	其他	30
-moggallāne	moggallāna	2	长老	30
 moggallāne	moggallāni	1		30
+moggallānena	moggallāna	2		61
 moggallānena	moggallāna	2	其他	61
-moggallānena	moggallāna	2	长老	61
+moggallānenā	moggallāna	2		1
 moggallānenā	moggallāna	2	其他	1
-moggallānenā	moggallāna	2	长老	1
+moggallānenāti	moggallāna	2		1
 moggallānenāti	moggallāna	2	其他	1
-moggallānenāti	moggallāna	2	长老	1
+moggallāno	moggallāna	2		154
 moggallāno	moggallāna	2	其他	154
-moggallāno	moggallāna	2	长老	154
+moggallānopi	moggallāna	2		2
 moggallānopi	moggallāna	2	其他	2
-moggallānopi	moggallāna	2	长老	2
+moggallānoti	moggallāna	2		7
 moggallānoti	moggallāna	2	其他	7
-moggallānoti	moggallāna	2	长老	7
+moggallānova	moggallāna	2		1
 moggallānova	moggallāna	2	其他	1
-moggallānova	moggallāna	2	长老	1
+moggallānā	moggallāna	2		15
 moggallānā	moggallāna	2	其他	15
-moggallānā	moggallāna	2	长老	15
 moggallānī	moggalla	1		2
 moggallānī	moggallāni	1		2
 moghapucchakena	moghapucchaka	1		4
@@ -21974,8 +21974,8 @@ mogharājānaṃ	mogharāja	1		2
 mogharājāti	mogharāja	1		13
 moghasuttakanti	moghasuttaka	1		1
 moghasuttakaṃ	moghasuttaka	1		4
+moha	moha	2		12
 moha	moha	2	律	12
-moha	moha	2	经论	12
 mohacaritassa	mohacarita	1		43
 mohacaritassāti	mohacarita	1		1
 mohacarito	mohacarita	1		39
@@ -21994,8 +21994,8 @@ mohakkhayo	mohakkhaya	1		49
 mohakkhayoti	mohakkhaya	1		15
 mohakkhayā	mohakkhaya	1		9
 mohakkhayāti	mohakkhaya	1		1
+mohampi	moha	2		1
 mohampi	moha	2	律	1
-mohampi	moha	2	经论	1
 mohamūla	mohamūla	1		4
 mohamūlampi	mohamūla	1		1
 mohamūlanti	mohamūla	1		1
@@ -22011,8 +22011,8 @@ mohamūlāni	mohamūla	1		6
 mohamūlānīti	mohamūla	1		2
 mohamūlāpi	mohamūla	1		1
 mohamūlāti	mohamūla	1		1
+mohanti	moha	2		4
 mohanti	moha	2	律	4
-mohanti	moha	2	经论	4
 mohasallassa	mohasalla	1		3
 mohasallaṃ	mohasalla	1		14
 mohasallena	mohasalla	1		5
@@ -22020,60 +22020,60 @@ mohasallenāti	mohasalla	1		1
 mohasallo	mohasalla	1		8
 mohasaṅgaṃ	mohasaṅga	1		1
 mohasaṅgo	mohasaṅga	1		4
+mohasmiṃ	moha	2		2
 mohasmiṃ	moha	2	律	2
-mohasmiṃ	moha	2	经论	2
+mohassa	moha	2		394
 mohassa	moha	2	律	394
-mohassa	moha	2	经论	394
+mohasseva	moha	2		5
 mohasseva	moha	2	律	5
-mohasseva	moha	2	经论	5
+mohassā	moha	2		1
 mohassā	moha	2	律	1
-mohassā	moha	2	经论	1
+mohassāpi	moha	2		1
 mohassāpi	moha	2	律	1
-mohassāpi	moha	2	经论	1
+mohato	moha	2		6
 mohato	moha	2	律	6
-mohato	moha	2	经论	6
 mohavicchedaniyā	mohavicchedanī	1		9
 mohavicchedaniṃ	mohavicchedanī	1		2
 mohavicchedanī	mohavicchedanī	1		4
+mohañca	moha	2		137
 mohañca	moha	2	律	137
-mohañca	moha	2	经论	137
+mohaṃ	moha	2		339
 mohaṃ	moha	2	律	339
-mohaṃ	moha	2	经论	339
+mohe	moha	2		49
 mohe	moha	2	律	49
-mohe	moha	2	经论	49
+mohena	moha	2		163
 mohena	moha	2	律	163
-mohena	moha	2	经论	163
+moheneva	moha	2		5
 moheneva	moha	2	律	5
-moheneva	moha	2	经论	5
+mohenā	moha	2		3
 mohenā	moha	2	律	3
-mohenā	moha	2	经论	3
+mohenāti	moha	2		8
 mohenāti	moha	2	律	8
-mohenāti	moha	2	经论	8
+mohesu	moha	2		1
 mohesu	moha	2	律	1
-mohesu	moha	2	经论	1
+moheti	moha	2		18
 moheti	moha	2	律	18
-moheti	moha	2	经论	18
+moho	moha	2		1532
 moho	moha	2	律	1532
-moho	moha	2	经论	1532
+mohopi	moha	2		8
 mohopi	moha	2	律	8
-mohopi	moha	2	经论	8
+mohoti	moha	2		35
 mohoti	moha	2	律	35
-mohoti	moha	2	经论	35
+mohova	moha	2		2
 mohova	moha	2	律	2
-mohova	moha	2	经论	2
+mohā	moha	2		180
 mohā	moha	2	律	180
-mohā	moha	2	经论	180
 mohāgati	mohāgati	1		3
 mohāgatiyā	mohāgati	1		4
 mohāgatiṃ	mohāgati	1		119
+mohānaṃ	moha	2		1
 mohānaṃ	moha	2	律	1
-mohānaṃ	moha	2	经论	1
+mohāpi	moha	2		4
 mohāpi	moha	2	律	4
-mohāpi	moha	2	经论	4
+mohāti	moha	2		3
 mohāti	moha	2	律	3
-mohāti	moha	2	经论	3
+mohāya	moha	2		25
 mohāya	moha	2	律	25
-mohāya	moha	2	经论	25
 momūha	momūha	1		3
 momūhassa	momūha	1		1
 momūhato	momūha	1		1
@@ -24130,26 +24130,26 @@ nāgamahāvihāre	nāgamahāvihāra	1		4
 nāgasamāla	nāgasamālā	1		5
 nāgasamālaṃ	nāgasamālā	1		2
 nāgasamālā	nāgasamālā	1		6
+nāgasena	nāgasena	2		746
 nāgasena	nāgasena	2	其他	746
-nāgasena	nāgasena	2	长老	746
+nāgasenassa	nāgasena	2		18
 nāgasenassa	nāgasena	2	其他	18
-nāgasenassa	nāgasena	2	长老	18
+nāgasenaṃ	nāgasena	2		58
 nāgasenaṃ	nāgasena	2	其他	58
-nāgasenaṃ	nāgasena	2	长老	58
+nāgasene	nāgasena	2		1
 nāgasene	nāgasena	2	其他	1
-nāgasene	nāgasena	2	长老	1
+nāgasenena	nāgasena	2		12
 nāgasenena	nāgasena	2	其他	12
-nāgasenena	nāgasena	2	长老	12
+nāgaseno	nāgasena	2		101
 nāgaseno	nāgasena	2	其他	101
-nāgaseno	nāgasena	2	长老	101
+nāgasenoti	nāgasena	2		3
 nāgasenoti	nāgasena	2	其他	3
-nāgasenoti	nāgasena	2	长老	3
+nāgasenā	nāgasena	2		86
 nāgasenā	nāgasena	2	其他	86
-nāgasenā	nāgasena	2	长老	86
+nāgasenāti	nāgasena	2		1
 nāgasenāti	nāgasena	2	其他	1
-nāgasenāti	nāgasena	2	长老	1
+nāgasenāya	nāgasena	2		2
 nāgasenāya	nāgasena	2	其他	2
-nāgasenāya	nāgasena	2	长老	2
 nāgita	nāgita	2	其他	66
 nāgita	nāgita	2	长老	66
 nāgitassa	nāgita	2	其他	2
@@ -24832,20 +24832,20 @@ pabbājanīyakammañca	pabbājanīyakamma	1		1
 pabbājanīyakammaṃ	pabbājanīyakamma	1		131
 pabbājanīyakamme	pabbājanīyakamma	1		5
 pabbājanīyakammena	pabbājanīyakamma	1		2
+pabhāvati	pabhāvatī	2		32
 pabhāvati	pabhāvatī	2	佛母	32
-pabhāvati	pabhāvatī	2	其他	32
+pabhāvatinti	pabhāvatī	2		1
 pabhāvatinti	pabhāvatī	2	佛母	1
-pabhāvatinti	pabhāvatī	2	其他	1
+pabhāvatiyā	pabhāvatī	2		24
 pabhāvatiyā	pabhāvatī	2	佛母	24
-pabhāvatiyā	pabhāvatī	2	其他	24
+pabhāvatiñca	pabhāvatī	2		3
 pabhāvatiñca	pabhāvatī	2	佛母	3
-pabhāvatiñca	pabhāvatī	2	其他	3
+pabhāvatiṃ	pabhāvatī	2		34
 pabhāvatiṃ	pabhāvatī	2	佛母	34
-pabhāvatiṃ	pabhāvatī	2	其他	34
+pabhāvatī	pabhāvatī	2		61
 pabhāvatī	pabhāvatī	2	佛母	61
-pabhāvatī	pabhāvatī	2	其他	61
+pabhāvatīti	pabhāvatī	2		1
 pabhāvatīti	pabhāvatī	2	佛母	1
-pabhāvatīti	pabhāvatī	2	其他	1
 pacalāyikañca	pacalāyikā	3	论	2
 pacalāyikā	pacalāyikā	3	论	13
 pacalāyikānaṃ	pacalāyikā	3	论	1
@@ -25251,31 +25251,31 @@ padumavatīpi	padumavatī	2	其他	2
 padumavatīpi	padumavatī	2	辟支佛母	2
 padumiyo	padumā	2	其他	1
 padumiyo	padumā	2	女护法	1
-padumuttara	padumuttara	2	佛	2
+padumuttara	padumuttara	2		2
 padumuttara	padumuttara	2	其他	2
-padumuttarassa	padumuttara	2	佛	241
+padumuttarassa	padumuttara	2		241
 padumuttarassa	padumuttara	2	其他	241
-padumuttarasseva	padumuttara	2	佛	1
+padumuttarasseva	padumuttara	2		1
 padumuttarasseva	padumuttara	2	其他	1
-padumuttarassāpi	padumuttara	2	佛	1
+padumuttarassāpi	padumuttara	2		1
 padumuttarassāpi	padumuttara	2	其他	1
-padumuttarassāti	padumuttara	2	佛	1
+padumuttarassāti	padumuttara	2		1
 padumuttarassāti	padumuttara	2	其他	1
-padumuttarato	padumuttara	2	佛	1
+padumuttarato	padumuttara	2		1
 padumuttarato	padumuttara	2	其他	1
-padumuttaraṃ	padumuttara	2	佛	30
+padumuttaraṃ	padumuttara	2		30
 padumuttaraṃ	padumuttara	2	其他	30
-padumuttare	padumuttara	2	佛	11
+padumuttare	padumuttara	2		11
 padumuttare	padumuttara	2	其他	11
-padumuttarena	padumuttara	2	佛	1
+padumuttarena	padumuttara	2		1
 padumuttarena	padumuttara	2	其他	1
-padumuttaro	padumuttara	2	佛	271
+padumuttaro	padumuttara	2		271
 padumuttaro	padumuttara	2	其他	271
-padumuttaropi	padumuttara	2	佛	2
+padumuttaropi	padumuttara	2		2
 padumuttaropi	padumuttara	2	其他	2
-padumuttaroti	padumuttara	2	佛	2
+padumuttaroti	padumuttara	2		2
 padumuttaroti	padumuttara	2	其他	2
-padumuttarā	padumuttara	2	佛	1
+padumuttarā	padumuttara	2		1
 padumuttarā	padumuttara	2	其他	1
 padumā	padumā	2	其他	53
 padumā	padumā	2	女护法	53
@@ -26090,32 +26090,32 @@ parivārāni	parivāra	3	律学	13
 parivārāti	parivāra	3	律学	5
 parivārāya	parivāra	3	律学	5
 parivārāyāti	parivāra	3	律学	1
+parivāsanti	parivāsa	2		1
 parivāsanti	parivāsa	2	外道	1
-parivāsanti	parivāsa	2	律学	1
+parivāsassa	parivāsa	2		5
 parivāsassa	parivāsa	2	外道	5
-parivāsassa	parivāsa	2	律学	5
+parivāsassāti	parivāsa	2		1
 parivāsassāti	parivāsa	2	外道	1
-parivāsassāti	parivāsa	2	律学	1
+parivāsato	parivāsa	2		5
 parivāsato	parivāsa	2	外道	5
-parivāsato	parivāsa	2	律学	5
+parivāsañca	parivāsa	2		3
 parivāsañca	parivāsa	2	外道	3
-parivāsañca	parivāsa	2	律学	3
+parivāsaṃ	parivāsa	2		221
 parivāsaṃ	parivāsa	2	外道	221
-parivāsaṃ	parivāsa	2	律学	221
+parivāse	parivāsa	2		22
 parivāse	parivāsa	2	外道	22
-parivāse	parivāsa	2	律学	22
+parivāsesu	parivāsa	2		7
 parivāsesu	parivāsa	2	外道	7
-parivāsesu	parivāsa	2	律学	7
+parivāso	parivāsa	2		170
 parivāso	parivāsa	2	外道	170
-parivāso	parivāsa	2	律学	170
+parivāsopi	parivāsa	2		2
 parivāsopi	parivāsa	2	外道	2
-parivāsopi	parivāsa	2	律学	2
+parivāsoti	parivāsa	2		4
 parivāsoti	parivāsa	2	外道	4
-parivāsoti	parivāsa	2	律学	4
+parivāsā	parivāsa	2		7
 parivāsā	parivāsa	2	外道	7
-parivāsā	parivāsa	2	律学	7
+parivāsānaṃ	parivāsa	2		1
 parivāsānaṃ	parivāsa	2	外道	1
-parivāsānaṃ	parivāsa	2	律学	1
 pariyattameva	pariyatti	1		1
 pariyattanti	pariyatti	1		9
 pariyattassa	pariyatti	1		1
@@ -26761,21 +26761,21 @@ pañcaṅgikavaggo	pañcaṅgikavagga	1		5
 pañcikā	pañcikā	1		10
 pañcikāya	pañcikā	1		4
 pañcikāyaṃ	pañcikā	1		3
-pañcindriyaṃ	pañcindriya	2	修行	2
+pañcindriyaṃ	pañcindriya	2		2
 pañcindriyaṃ	pañcindriya	2	论	2
-pañcindriyehi	pañcindriya	2	修行	4
+pañcindriyehi	pañcindriya	2		4
 pañcindriyehi	pañcindriya	2	论	4
-pañcindriyesu	pañcindriya	2	修行	3
+pañcindriyesu	pañcindriya	2		3
 pañcindriyesu	pañcindriya	2	论	3
-pañcindriyā	pañcindriya	2	修行	9
+pañcindriyā	pañcindriya	2		9
 pañcindriyā	pañcindriya	2	论	9
-pañcindriyānaṃ	pañcindriya	2	修行	12
+pañcindriyānaṃ	pañcindriya	2		12
 pañcindriyānaṃ	pañcindriya	2	论	12
-pañcindriyāni	pañcindriya	2	修行	456
+pañcindriyāni	pañcindriya	2		456
 pañcindriyāni	pañcindriya	2	论	456
-pañcindriyānī	pañcindriya	2	修行	17
+pañcindriyānī	pañcindriya	2		17
 pañcindriyānī	pañcindriya	2	论	17
-pañcindriyānīti	pañcindriya	2	修行	18
+pañcindriyānīti	pañcindriya	2		18
 pañcindriyānīti	pañcindriya	2	论	18
 pañcupādānakkhandhe	pañcupādānakkhandha	1		47
 pañcupādānakkhandhepi	pañcupādānakkhandha	1		1
@@ -27364,15 +27364,15 @@ paṭiggahāpi	paṭiggaha	2	器具	4
 paṭiggahāpi	paṭiggaha	2	衣	4
 paṭiggahāti	paṭiggaha	2	器具	1
 paṭiggahāti	paṭiggaha	2	衣	1
-paṭigha	paṭigha	2	心所	6
+paṭigha	paṭigha	2		6
 paṭigha	paṭigha	2	色法	6
-paṭighameva	paṭigha	2	心所	1
+paṭighameva	paṭigha	2		1
 paṭighameva	paṭigha	2	色法	1
-paṭighamhā	paṭigha	2	心所	2
+paṭighamhā	paṭigha	2		2
 paṭighamhā	paṭigha	2	色法	2
-paṭighampi	paṭigha	2	心所	9
+paṭighampi	paṭigha	2		9
 paṭighampi	paṭigha	2	色法	9
-paṭighanti	paṭigha	2	心所	3
+paṭighanti	paṭigha	2		3
 paṭighanti	paṭigha	2	色法	3
 paṭighasampayutta	paṭighasampayutta	1		1
 paṭighasampayuttassa	paṭighasampayutta	1		2
@@ -27383,57 +27383,57 @@ paṭighasampayuttā	paṭighasampayutta	1		7
 paṭighasampayuttānaṃ	paṭighasampayutta	1		2
 paṭighasampayuttāni	paṭighasampayutta	1		2
 paṭighasampayuttānīti	paṭighasampayutta	1		1
+paṭighasaññaṃ	paṭighasaññā	2		10
 paṭighasaññaṃ	paṭighasaññā	2	瞋	10
-paṭighasaññaṃ	paṭighasaññā	2	论	10
 paṭighasaññojanassa	paṭighasaññojana	1		4
 paṭighasaññojanaṃ	paṭighasaññojana	1		14
 paṭighasaññojanā	paṭighasaññojana	1		18
 paṭighasaññojanāti	paṭighasaññojana	1		2
+paṭighasaññā	paṭighasaññā	2		41
 paṭighasaññā	paṭighasaññā	2	瞋	41
-paṭighasaññā	paṭighasaññā	2	论	41
+paṭighasaññānaṃ	paṭighasaññā	2		107
 paṭighasaññānaṃ	paṭighasaññā	2	瞋	107
-paṭighasaññānaṃ	paṭighasaññā	2	论	107
+paṭighasaññāpi	paṭighasaññā	2		1
 paṭighasaññāpi	paṭighasaññā	2	瞋	1
-paṭighasaññāpi	paṭighasaññā	2	论	1
+paṭighasaññāti	paṭighasaññā	2		7
 paṭighasaññāti	paṭighasaññā	2	瞋	7
-paṭighasaññāti	paṭighasaññā	2	论	7
+paṭighasaññāya	paṭighasaññā	2		18
 paṭighasaññāya	paṭighasaññā	2	瞋	18
-paṭighasaññāya	paṭighasaññā	2	论	18
+paṭighasaññāyo	paṭighasaññā	2		7
 paṭighasaññāyo	paṭighasaññā	2	瞋	7
-paṭighasaññāyo	paṭighasaññā	2	论	7
+paṭighasaññāyāti	paṭighasaññā	2		2
 paṭighasaññāyāti	paṭighasaññā	2	瞋	2
-paṭighasaññāyāti	paṭighasaññā	2	论	2
-paṭighassa	paṭigha	2	心所	48
+paṭighassa	paṭigha	2		48
 paṭighassa	paṭigha	2	色法	48
-paṭighato	paṭigha	2	心所	2
+paṭighato	paṭigha	2		2
 paṭighato	paṭigha	2	色法	2
-paṭighañca	paṭigha	2	心所	47
+paṭighañca	paṭigha	2		47
 paṭighañca	paṭigha	2	色法	47
-paṭighaṃ	paṭigha	2	心所	134
+paṭighaṃ	paṭigha	2		134
 paṭighaṃ	paṭigha	2	色法	134
-paṭighe	paṭigha	2	心所	13
+paṭighe	paṭigha	2		13
 paṭighe	paṭigha	2	色法	13
-paṭighena	paṭigha	2	心所	20
+paṭighena	paṭigha	2		20
 paṭighena	paṭigha	2	色法	20
-paṭigheneva	paṭigha	2	心所	3
+paṭigheneva	paṭigha	2		3
 paṭigheneva	paṭigha	2	色法	3
-paṭighenāti	paṭigha	2	心所	6
+paṭighenāti	paṭigha	2		6
 paṭighenāti	paṭigha	2	色法	6
-paṭighepi	paṭigha	2	心所	1
+paṭighepi	paṭigha	2		1
 paṭighepi	paṭigha	2	色法	1
-paṭigheti	paṭigha	2	心所	1
+paṭigheti	paṭigha	2		1
 paṭigheti	paṭigha	2	色法	1
-paṭigho	paṭigha	2	心所	95
+paṭigho	paṭigha	2		95
 paṭigho	paṭigha	2	色法	95
-paṭighopi	paṭigha	2	心所	5
+paṭighopi	paṭigha	2		5
 paṭighopi	paṭigha	2	色法	5
-paṭighoti	paṭigha	2	心所	7
+paṭighoti	paṭigha	2		7
 paṭighoti	paṭigha	2	色法	7
-paṭighova	paṭigha	2	心所	2
+paṭighova	paṭigha	2		2
 paṭighova	paṭigha	2	色法	2
-paṭighā	paṭigha	2	心所	6
+paṭighā	paṭigha	2		6
 paṭighā	paṭigha	2	色法	6
-paṭighānaṃ	paṭigha	2	心所	1
+paṭighānaṃ	paṭigha	2		1
 paṭighānaṃ	paṭigha	2	色法	1
 paṭighānusayanti	paṭighānusaya	1		2
 paṭighānusayassa	paṭighānusaya	1		16
@@ -27576,18 +27576,18 @@ paṭippassaddhī	paṭippassaddhi	4	律	2
 paṭippassaddhī	paṭippassaddhi	4	经论	2
 paṭippassaddhīti	paṭippassaddhi	4	律	6
 paṭippassaddhīti	paṭippassaddhi	4	经论	6
+paṭisambhidañca	paṭisambhidā	2		2
 paṭisambhidañca	paṭisambhidā	2	书名	2
-paṭisambhidañca	paṭisambhidā	2	经论	2
+paṭisambhidaṃ	paṭisambhidā	2		1
 paṭisambhidaṃ	paṭisambhidā	2	书名	1
-paṭisambhidaṃ	paṭisambhidā	2	经论	1
+paṭisambhidā	paṭisambhidā	2		930
 paṭisambhidā	paṭisambhidā	2	书名	930
-paṭisambhidā	paṭisambhidā	2	经论	930
+paṭisambhidāhi	paṭisambhidā	2		204
 paṭisambhidāhi	paṭisambhidā	2	书名	204
-paṭisambhidāhi	paṭisambhidā	2	经论	204
+paṭisambhidāhī	paṭisambhidā	2		4
 paṭisambhidāhī	paṭisambhidā	2	书名	4
-paṭisambhidāhī	paṭisambhidā	2	经论	4
+paṭisambhidāhīti	paṭisambhidā	2		4
 paṭisambhidāhīti	paṭisambhidā	2	书名	4
-paṭisambhidāhīti	paṭisambhidā	2	经论	4
 paṭisambhidākathā	paṭisambhidākathā	1		7
 paṭisambhidākathāya	paṭisambhidākathā	1		1
 paṭisambhidākathāyaṃ	paṭisambhidākathā	1		1
@@ -27597,30 +27597,30 @@ paṭisambhidāmaggatova	paṭisambhidāmagga	1		2
 paṭisambhidāmagge	paṭisambhidāmagga	1		86
 paṭisambhidāmaggepi	paṭisambhidāmagga	1		1
 paṭisambhidāmaggo	paṭisambhidāmagga	1		8
+paṭisambhidānaṃ	paṭisambhidā	2		40
 paṭisambhidānaṃ	paṭisambhidā	2	书名	40
-paṭisambhidānaṃ	paṭisambhidā	2	经论	40
+paṭisambhidāsu	paṭisambhidā	2		17
 paṭisambhidāsu	paṭisambhidā	2	书名	17
-paṭisambhidāsu	paṭisambhidā	2	经论	17
+paṭisambhidāti	paṭisambhidā	2		26
 paṭisambhidāti	paṭisambhidā	2	书名	26
-paṭisambhidāti	paṭisambhidā	2	经论	26
+paṭisambhidāto	paṭisambhidā	2		3
 paṭisambhidāto	paṭisambhidā	2	书名	3
-paṭisambhidāto	paṭisambhidā	2	经论	3
+paṭisambhidāya	paṭisambhidā	2		7
 paṭisambhidāya	paṭisambhidā	2	书名	7
-paṭisambhidāya	paṭisambhidā	2	经论	7
+paṭisambhidāyampi	paṭisambhidā	2		1
 paṭisambhidāyampi	paṭisambhidā	2	书名	1
-paṭisambhidāyampi	paṭisambhidā	2	经论	1
+paṭisambhidāyanti	paṭisambhidā	2		1
 paṭisambhidāyanti	paṭisambhidā	2	书名	1
-paṭisambhidāyanti	paṭisambhidā	2	经论	1
+paṭisambhidāyañca	paṭisambhidā	2		1
 paṭisambhidāyañca	paṭisambhidā	2	书名	1
-paṭisambhidāyañca	paṭisambhidā	2	经论	1
+paṭisambhidāyañhi	paṭisambhidā	2		1
 paṭisambhidāyañhi	paṭisambhidā	2	书名	1
-paṭisambhidāyañhi	paṭisambhidā	2	经论	1
+paṭisambhidāyaṃ	paṭisambhidā	2		95
 paṭisambhidāyaṃ	paṭisambhidā	2	书名	95
-paṭisambhidāyaṃ	paṭisambhidā	2	经论	95
+paṭisambhidāyo	paṭisambhidā	2		22
 paṭisambhidāyo	paṭisambhidā	2	书名	22
-paṭisambhidāyo	paṭisambhidā	2	经论	22
+paṭisambhidāyoti	paṭisambhidā	2		1
 paṭisambhidāyoti	paṭisambhidā	2	书名	1
-paṭisambhidāyoti	paṭisambhidā	2	经论	1
 paṭisandhi	paṭisandhi	1		384
 paṭisandhihi	paṭisandhi	1		1
 paṭisandhikassa	paṭisandhika	1		2
@@ -28056,7 +28056,7 @@ phoṭṭhabbāyatanañca	phoṭṭhabbāyatana	1		57
 phoṭṭhabbāyatanaṃ	phoṭṭhabbāyatana	1		396
 phoṭṭhabbāyatane	phoṭṭhabbāyatana	1		2
 phoṭṭhabbāyatanena	phoṭṭhabbāyatana	1		4
-phussa	phussa	2	佛	139
+phussa	phussa	2		139
 phussa	phussa	2	其他	139
 phussadevassa	phussadeva	2	其他	4
 phussadevassa	phussadeva	2	弟子	4
@@ -28071,21 +28071,21 @@ phussadevoti	phussadeva	2	弟子	1
 phussadevā	phussadeva	2	其他	1
 phussadevā	phussadeva	2	弟子	1
 phussamittā	phussamittā	1		6
-phussassa	phussa	2	佛	31
+phussassa	phussa	2		31
 phussassa	phussa	2	其他	31
-phussasseva	phussa	2	佛	1
+phussasseva	phussa	2		1
 phussasseva	phussa	2	其他	1
-phussassāpi	phussa	2	佛	4
+phussassāpi	phussa	2		4
 phussassāpi	phussa	2	其他	4
-phussaṃ	phussa	2	佛	8
+phussaṃ	phussa	2		8
 phussaṃ	phussa	2	其他	8
-phussehi	phussa	2	佛	1
+phussehi	phussa	2		1
 phussehi	phussa	2	其他	1
-phussena	phussa	2	佛	10
+phussena	phussa	2		10
 phussena	phussa	2	其他	10
-phusso	phussa	2	佛	94
+phusso	phussa	2		94
 phusso	phussa	2	其他	94
-phussoti	phussa	2	佛	14
+phussoti	phussa	2		14
 phussoti	phussa	2	其他	14
 phārusakapānanti	phārusakapāna	1		3
 phārusakapānañca	phārusakapāna	1		1
@@ -28136,25 +28136,25 @@ pitughātakova	pitughātaka	1		3
 pitughātakā	pitughātaka	1		4
 pitughātakānaṃ	pitughātaka	1		2
 pitughātakāpi	pitughātaka	1		2
-piyadassi	piyadassī	2	佛	8
+piyadassi	piyadassī	2		8
 piyadassi	piyadassī	2	其他	8
-piyadassimhi	piyadassī	2	佛	2
+piyadassimhi	piyadassī	2		2
 piyadassimhi	piyadassī	2	其他	2
-piyadassino	piyadassī	2	佛	4
+piyadassino	piyadassī	2		4
 piyadassino	piyadassī	2	其他	4
-piyadassinā	piyadassī	2	佛	2
+piyadassinā	piyadassī	2		2
 piyadassinā	piyadassī	2	其他	2
-piyadassissa	piyadassī	2	佛	24
+piyadassissa	piyadassī	2		24
 piyadassissa	piyadassī	2	其他	24
-piyadassissā	piyadassī	2	佛	1
+piyadassissā	piyadassī	2		1
 piyadassissā	piyadassī	2	其他	1
-piyadassissāpi	piyadassī	2	佛	1
+piyadassissāpi	piyadassī	2		1
 piyadassissāpi	piyadassī	2	其他	1
-piyadassiñca	piyadassī	2	佛	1
+piyadassiñca	piyadassī	2		1
 piyadassiñca	piyadassī	2	其他	1
-piyadassiṃ	piyadassī	2	佛	10
+piyadassiṃ	piyadassī	2		10
 piyadassiṃ	piyadassī	2	其他	10
-piyadassī	piyadassī	2	佛	66
+piyadassī	piyadassī	2		66
 piyadassī	piyadassī	2	其他	66
 piyajātikasutta	piyajātikasutta	1		1
 piyajātikasuttaṃ	piyajātikasutta	1		4
@@ -28377,33 +28377,33 @@ pottikasseva	pottika	1		1
 pottikaṃ	pottika	1		2
 pottiko	pottika	1		10
 pottikopi	pottika	1		1
+poṭṭhapāda	poṭṭhapāda	2		117
 poṭṭhapāda	poṭṭhapāda	2	其他	117
-poṭṭhapāda	poṭṭhapāda	2	游方者	117
+poṭṭhapādamhi	poṭṭhapāda	2		1
 poṭṭhapādamhi	poṭṭhapāda	2	其他	1
-poṭṭhapādamhi	poṭṭhapāda	2	游方者	1
+poṭṭhapādassa	poṭṭhapāda	2		5
 poṭṭhapādassa	poṭṭhapāda	2	其他	5
-poṭṭhapādassa	poṭṭhapāda	2	游方者	5
 poṭṭhapādasutta	poṭṭhapādasutta	1		2
 poṭṭhapādasuttaṃ	poṭṭhapādasutta	1		6
 poṭṭhapādasutte	poṭṭhapādasutta	1		8
+poṭṭhapādañca	poṭṭhapāda	2		1
 poṭṭhapādañca	poṭṭhapāda	2	其他	1
-poṭṭhapādañca	poṭṭhapāda	2	游方者	1
+poṭṭhapādaṃ	poṭṭhapāda	2		7
 poṭṭhapādaṃ	poṭṭhapāda	2	其他	7
-poṭṭhapādaṃ	poṭṭhapāda	2	游方者	7
+poṭṭhapādena	poṭṭhapāda	2		1
 poṭṭhapādena	poṭṭhapāda	2	其他	1
-poṭṭhapādena	poṭṭhapāda	2	游方者	1
+poṭṭhapādo	poṭṭhapāda	2		43
 poṭṭhapādo	poṭṭhapāda	2	其他	43
-poṭṭhapādo	poṭṭhapāda	2	游方者	43
+poṭṭhapādopi	poṭṭhapāda	2		1
 poṭṭhapādopi	poṭṭhapāda	2	其他	1
-poṭṭhapādopi	poṭṭhapāda	2	游方者	1
+poṭṭhapādoti	poṭṭhapāda	2		3
 poṭṭhapādoti	poṭṭhapāda	2	其他	3
-poṭṭhapādoti	poṭṭhapāda	2	游方者	3
+poṭṭhapādova	poṭṭhapāda	2		3
 poṭṭhapādova	poṭṭhapāda	2	其他	3
-poṭṭhapādova	poṭṭhapāda	2	游方者	3
+poṭṭhapādā	poṭṭhapāda	2		9
 poṭṭhapādā	poṭṭhapāda	2	其他	9
-poṭṭhapādā	poṭṭhapāda	2	游方者	9
+poṭṭhapādāti	poṭṭhapāda	2		4
 poṭṭhapādāti	poṭṭhapāda	2	其他	4
-poṭṭhapādāti	poṭṭhapāda	2	游方者	4
 poṭṭhilaṃ	poṭṭhila	1		2
 poṭṭhilo	poṭṭhila	1		4
 poṭṭhiloti	poṭṭhila	1		1
@@ -29266,32 +29266,32 @@ pārisuddhiyāti	pārisuddhi	1		1
 pārisuddhiṃ	pārisuddhi	1		121
 pārisuddhī	pārisuddhi	1		5
 pārisuddhīti	pārisuddhi	1		11
+pārivāsikassa	pārivāsika	2		40
 pārivāsikassa	pārivāsika	2	外道	40
-pārivāsikassa	pārivāsika	2	律学	40
+pārivāsikasseva	pārivāsika	2		3
 pārivāsikasseva	pārivāsika	2	外道	3
-pārivāsikasseva	pārivāsika	2	律学	3
+pārivāsikaṃ	pārivāsika	2		19
 pārivāsikaṃ	pārivāsika	2	外道	19
-pārivāsikaṃ	pārivāsika	2	律学	19
+pārivāsike	pārivāsika	2		7
 pārivāsike	pārivāsika	2	外道	7
-pārivāsike	pārivāsika	2	律学	7
+pārivāsikehi	pārivāsika	2		1
 pārivāsikehi	pārivāsika	2	外道	1
-pārivāsikehi	pārivāsika	2	律学	1
+pārivāsikena	pārivāsika	2		122
 pārivāsikena	pārivāsika	2	外道	122
-pārivāsikena	pārivāsika	2	律学	122
+pārivāsikesu	pārivāsika	2		5
 pārivāsikesu	pārivāsika	2	外道	5
-pārivāsikesu	pārivāsika	2	律学	5
+pārivāsiko	pārivāsika	2		43
 pārivāsiko	pārivāsika	2	外道	43
-pārivāsiko	pārivāsika	2	律学	43
+pārivāsikopi	pārivāsika	2		2
 pārivāsikopi	pārivāsika	2	外道	2
-pārivāsikopi	pārivāsika	2	律学	2
+pārivāsikoti	pārivāsika	2		2
 pārivāsikoti	pārivāsika	2	外道	2
-pārivāsikoti	pārivāsika	2	律学	2
+pārivāsikā	pārivāsika	2		26
 pārivāsikā	pārivāsika	2	外道	26
-pārivāsikā	pārivāsika	2	律学	26
+pārivāsikānaṃ	pārivāsika	2		25
 pārivāsikānaṃ	pārivāsika	2	外道	25
-pārivāsikānaṃ	pārivāsika	2	律学	25
+pārivāsikāti	pārivāsika	2		4
 pārivāsikāti	pārivāsika	2	外道	4
-pārivāsikāti	pārivāsika	2	律学	4
 pārājika	pārājika	1		53
 pārājikakaṇḍa	pārājikakaṇḍa	1		13
 pārājikakaṇḍassa	pārājikakaṇḍa	1		2
@@ -29667,37 +29667,37 @@ pāṭaligāmiyavaggo	pāṭaligāmiyavagga	1		3
 pāṭaligāmiyavaggoti	pāṭaligāmiyavagga	1		1
 pāṭaligāmo	pāṭaligāma	1		9
 pāṭaligāmoti	pāṭaligāma	1		2
-pāṭaliputta	pāṭaliputta	2	城	6
+pāṭaliputta	pāṭaliputta	2		6
 pāṭaliputta	pāṭaliputta	2	游方者	6
-pāṭaliputtameva	pāṭaliputta	2	城	2
+pāṭaliputtameva	pāṭaliputta	2		2
 pāṭaliputtameva	pāṭaliputta	2	游方者	2
-pāṭaliputtamhi	pāṭaliputta	2	城	4
+pāṭaliputtamhi	pāṭaliputta	2		4
 pāṭaliputtamhi	pāṭaliputta	2	游方者	4
-pāṭaliputtamhā	pāṭaliputta	2	城	2
+pāṭaliputtamhā	pāṭaliputta	2		2
 pāṭaliputtamhā	pāṭaliputta	2	游方者	2
-pāṭaliputtamhīti	pāṭaliputta	2	城	1
+pāṭaliputtamhīti	pāṭaliputta	2		1
 pāṭaliputtamhīti	pāṭaliputta	2	游方者	1
-pāṭaliputtasmiṃ	pāṭaliputta	2	城	2
+pāṭaliputtasmiṃ	pāṭaliputta	2		2
 pāṭaliputtasmiṃ	pāṭaliputta	2	游方者	2
-pāṭaliputtasmā	pāṭaliputta	2	城	5
+pāṭaliputtasmā	pāṭaliputta	2		5
 pāṭaliputtasmā	pāṭaliputta	2	游方者	5
-pāṭaliputtasmāti	pāṭaliputta	2	城	1
+pāṭaliputtasmāti	pāṭaliputta	2		1
 pāṭaliputtasmāti	pāṭaliputta	2	游方者	1
-pāṭaliputtassa	pāṭaliputta	2	城	12
+pāṭaliputtassa	pāṭaliputta	2		12
 pāṭaliputtassa	pāṭaliputta	2	游方者	12
-pāṭaliputtassāti	pāṭaliputta	2	城	1
+pāṭaliputtassāti	pāṭaliputta	2		1
 pāṭaliputtassāti	pāṭaliputta	2	游方者	1
-pāṭaliputtato	pāṭaliputta	2	城	12
+pāṭaliputtato	pāṭaliputta	2		12
 pāṭaliputtato	pāṭaliputta	2	游方者	12
-pāṭaliputtaṃ	pāṭaliputta	2	城	33
+pāṭaliputtaṃ	pāṭaliputta	2		33
 pāṭaliputtaṃ	pāṭaliputta	2	游方者	33
-pāṭaliputte	pāṭaliputta	2	城	33
+pāṭaliputte	pāṭaliputta	2		33
 pāṭaliputte	pāṭaliputta	2	游方者	33
-pāṭaliputtena	pāṭaliputta	2	城	1
+pāṭaliputtena	pāṭaliputta	2		1
 pāṭaliputtena	pāṭaliputta	2	游方者	1
-pāṭaliputto	pāṭaliputta	2	城	1
+pāṭaliputto	pāṭaliputta	2		1
 pāṭaliputto	pāṭaliputta	2	游方者	1
-pāṭaliputtā	pāṭaliputta	2	城	2
+pāṭaliputtā	pāṭaliputta	2		2
 pāṭaliputtā	pāṭaliputta	2	游方者	2
 pāṭidesanīya	pāṭidesanīya	1		1
 pāṭidesanīyameva	pāṭidesanīya	1		4
@@ -30006,25 +30006,25 @@ rattūparataṃ	rattūparata	1		1
 rattūparate	rattūparata	1		1
 rattūparato	rattūparata	1		34
 rattūparatā	rattūparata	1		10
+raṭṭhapāla	raṭṭhapāla	2		100
 raṭṭhapāla	raṭṭhapāla	2	其他	100
-raṭṭhapāla	raṭṭhapāla	2	长老	100
+raṭṭhapālassa	raṭṭhapāla	2		49
 raṭṭhapālassa	raṭṭhapāla	2	其他	49
-raṭṭhapālassa	raṭṭhapāla	2	长老	49
 raṭṭhapālasutta	raṭṭhapālasutta	1		1
 raṭṭhapālasuttaṃ	raṭṭhapālasutta	1		5
 raṭṭhapālasutte	raṭṭhapālasutta	1		8
+raṭṭhapālaṃ	raṭṭhapāla	2		31
 raṭṭhapālaṃ	raṭṭhapāla	2	其他	31
-raṭṭhapālaṃ	raṭṭhapāla	2	长老	31
+raṭṭhapāle	raṭṭhapāla	2		2
 raṭṭhapāle	raṭṭhapāla	2	其他	2
-raṭṭhapāle	raṭṭhapāla	2	长老	2
+raṭṭhapālena	raṭṭhapāla	2		1
 raṭṭhapālena	raṭṭhapāla	2	其他	1
-raṭṭhapālena	raṭṭhapāla	2	长老	1
+raṭṭhapālo	raṭṭhapāla	2		96
 raṭṭhapālo	raṭṭhapāla	2	其他	96
-raṭṭhapālo	raṭṭhapāla	2	长老	96
+raṭṭhapālopi	raṭṭhapāla	2		1
 raṭṭhapālopi	raṭṭhapāla	2	其他	1
-raṭṭhapālopi	raṭṭhapāla	2	长老	1
+raṭṭhapāloti	raṭṭhapāla	2		11
 raṭṭhapāloti	raṭṭhapāla	2	其他	11
-raṭṭhapāloti	raṭṭhapāla	2	长老	11
 revata	revata	2	佛	12
 revata	revata	2	其他	12
 revatassa	revata	2	佛	30
@@ -30268,8 +30268,8 @@ rāgāpi	rāga	3	经论	1
 rāgāti	rāga	3	经论	8
 rāgāya	rāga	3	经论	1
 rāhu	rāhu	1		87
+rāhula	rāhula	2		233
 rāhula	rāhula	2	其他	233
-rāhula	rāhula	2	长老	233
 rāhulabhaddassa	rāhulabhadda	1		11
 rāhulabhaddassāpi	rāhulabhadda	1		1
 rāhulabhaddaṃ	rāhulabhadda	1		3
@@ -30277,38 +30277,38 @@ rāhulabhadde	rāhulabhadda	1		1
 rāhulabhaddo	rāhulabhadda	1		16
 rāhulabhaddopi	rāhulabhadda	1		4
 rāhulabhaddoti	rāhulabhadda	1		7
+rāhulampi	rāhula	2		3
 rāhulampi	rāhula	2	其他	3
-rāhulampi	rāhula	2	长老	3
 rāhulamātā	rāhulamātā	1		70
 rāhulamātāpi	rāhulamātā	1		7
 rāhulamātāti	rāhulamātā	1		1
 rāhulamātāya	rāhulamātā	1		5
+rāhulassa	rāhula	2		25
 rāhulassa	rāhula	2	其他	25
-rāhulassa	rāhula	2	长老	25
+rāhulasseva	rāhula	2		1
 rāhulasseva	rāhula	2	其他	1
-rāhulasseva	rāhula	2	长老	1
+rāhulañca	rāhula	2		1
 rāhulañca	rāhula	2	其他	1
-rāhulañca	rāhula	2	长老	1
+rāhulaṃ	rāhula	2		58
 rāhulaṃ	rāhula	2	其他	58
-rāhulaṃ	rāhula	2	长老	58
+rāhule	rāhula	2		14
 rāhule	rāhula	2	其他	14
-rāhule	rāhula	2	长老	14
+rāhulena	rāhula	2		7
 rāhulena	rāhula	2	其他	7
-rāhulena	rāhula	2	长老	7
+rāhuleti	rāhula	2		2
 rāhuleti	rāhula	2	其他	2
-rāhuleti	rāhula	2	长老	2
+rāhulo	rāhula	2		142
 rāhulo	rāhula	2	其他	142
-rāhulo	rāhula	2	长老	142
+rāhulopi	rāhula	2		2
 rāhulopi	rāhula	2	其他	2
-rāhulopi	rāhula	2	长老	2
+rāhuloti	rāhula	2		9
 rāhuloti	rāhula	2	其他	9
-rāhuloti	rāhula	2	长老	9
+rāhulā	rāhula	2		4
 rāhulā	rāhula	2	其他	4
-rāhulā	rāhula	2	长老	4
+rāhulānaṃ	rāhula	2		1
 rāhulānaṃ	rāhula	2	其他	1
-rāhulānaṃ	rāhula	2	长老	1
+rāhulāti	rāhula	2		2
 rāhulāti	rāhula	2	其他	2
-rāhulāti	rāhula	2	长老	2
 rāhuno	rāhu	1		7
 rāhunā	rāhu	1		12
 rāhussa	rāhu	1		3
@@ -30353,8 +30353,8 @@ rājakārāme	rājakārāma	1		4
 rājakārāmeti	rājakārāma	1		1
 rājakārāmo	rājakārāma	1		3
 rājakārāmoti	rājakārāma	1		1
-rājiyo	rājā	3	国王	26
-rājiyoti	rājā	3	国王	2
+rājiyo	rājā	3		26
+rājiyoti	rājā	3		2
 rājovādañca	rājovāda	2	其他	1
 rājovādañca	rājovāda	2	本生	1
 rājovādaṃ	rājovāda	2	其他	5
@@ -30365,14 +30365,14 @@ rājovādeti	rājovāda	2	其他	1
 rājovādeti	rājovāda	2	本生	1
 rājovādo	rājovāda	2	其他	2
 rājovādo	rājovāda	2	本生	2
-rājā	rājā	3	国王	8963
-rājābhi	rājā	3	国王	1
-rājānameva	rājā	3	国王	11
-rājānampi	rājā	3	国王	14
-rājānañca	rājā	3	国王	20
-rājānaṃ	rājā	3	国王	1523
-rājāpi	rājā	3	国王	250
-rājāti	rājā	3	国王	103
+rājā	rājā	3		8963
+rājābhi	rājā	3		1
+rājānameva	rājā	3		11
+rājānampi	rājā	3		14
+rājānañca	rājā	3		20
+rājānaṃ	rājā	3		1523
+rājāpi	rājā	3		250
+rājāti	rājā	3		103
 rājāyatana	rājāyatana	1		1
 rājāyatanacetiyaṃ	rājāyatanacetiya	1		7
 rājāyatanassa	rājāyatana	1		3
@@ -30382,9 +30382,9 @@ rājāyatanaṃ	rājāyatana	1		12
 rājāyatane	rājāyatana	1		8
 rājāyataneti	rājāyatana	1		1
 rājāyatanā	rājāyatana	1		2
-rājāyaṃ	rājā	3	国王	3
-rājāyeva	rājā	3	国王	5
-rāma	rāma	4	其他	11
+rājāyaṃ	rājā	3		3
+rājāyeva	rājā	3		5
+rāma	rāma	4		11
 rāmagāmamhi	rāmagāma	1		4
 rāmagāmaṃ	rāmagāma	1		3
 rāmagāme	rāmagāma	1		14
@@ -30397,13 +30397,13 @@ rāmaputtena	rāmaputta	1		1
 rāmaputteti	rāmaputta	1		1
 rāmaputto	rāmaputta	1		49
 rāmaputtopi	rāmaputta	1		1
-rāmassa	rāma	4	其他	4
-rāmasseva	rāma	4	其他	16
-rāmaṃ	rāma	4	其他	9
-rāmena	rāma	4	其他	2
-rāmesu	rāma	4	其他	1
-rāmo	rāma	4	其他	67
-rāmoti	rāma	4	其他	1
+rāmassa	rāma	4		4
+rāmasseva	rāma	4		16
+rāmaṃ	rāma	4		9
+rāmena	rāma	4		2
+rāmesu	rāma	4		1
+rāmo	rāma	4		67
+rāmoti	rāma	4		1
 rāya	rāya	1		5
 rāyaṃ	rāya	1		2
 rāyo	rāya	1		11
@@ -31615,15 +31615,15 @@ sakaṇṇajappakaṃ	sakaṇṇajappaka	1		2
 sakaṇṇajappake	sakaṇṇajappaka	1		2
 sakaṇṇajappako	sakaṇṇajappaka	1		9
 sakaṇṇajappakoti	sakaṇṇajappaka	1		1
-sakka	sakka	4	天帝	165
+sakka	sakka	4		165
 sakka	sakka	4	释迦族	165
 sakkadattiyampi	sakkadattiya	1		1
 sakkadattiyaṃ	sakkadattiya	1		9
 sakkadattiye	sakkadattiya	1		7
 sakkadattiyo	sakkadattiya	1		3
-sakkameva	sakka	4	天帝	1
+sakkameva	sakka	4		1
 sakkameva	sakka	4	释迦族	1
-sakkanti	sakka	4	天帝	3
+sakkanti	sakka	4		3
 sakkanti	sakka	4	释迦族	3
 sakkapañhasutta	sakkapañhasutta	1		1
 sakkapañhasuttaṃ	sakkapañhasutta	1		5
@@ -31631,44 +31631,44 @@ sakkapañhasutte	sakkapañhasutta	1		6
 sakkasenāpati	sakkasenāpati	1		2
 sakkasenāpatiṃ	sakkasenāpati	1		2
 sakkasenāpatī	sakkasenāpati	1		1
-sakkasi	sakka	4	天帝	2
+sakkasi	sakka	4		2
 sakkasi	sakka	4	释迦族	2
-sakkassa	sakka	4	天帝	441
+sakkassa	sakka	4		441
 sakkassa	sakka	4	释迦族	441
-sakkasseva	sakka	4	天帝	14
+sakkasseva	sakka	4		14
 sakkasseva	sakka	4	释迦族	14
-sakkassāpi	sakka	4	天帝	1
+sakkassāpi	sakka	4		1
 sakkassāpi	sakka	4	释迦族	1
-sakkassāti	sakka	4	天帝	1
+sakkassāti	sakka	4		1
 sakkassāti	sakka	4	释迦族	1
-sakkasī	sakka	4	天帝	1
+sakkasī	sakka	4		1
 sakkasī	sakka	4	释迦族	1
 sakkattato	sakkatta	1		1
 sakkattaṃ	sakkatta	1		37
 sakkattā	sakkatta	1		5
-sakkañca	sakka	4	天帝	7
+sakkañca	sakka	4		7
 sakkañca	sakka	4	释迦族	7
-sakkaṃ	sakka	4	天帝	239
+sakkaṃ	sakka	4		239
 sakkaṃ	sakka	4	释迦族	239
-sakkena	sakka	4	天帝	139
+sakkena	sakka	4		139
 sakkena	sakka	4	释迦族	139
-sakkenā	sakka	4	天帝	1
+sakkenā	sakka	4		1
 sakkenā	sakka	4	释迦族	1
-sakkenāpi	sakka	4	天帝	1
+sakkenāpi	sakka	4		1
 sakkenāpi	sakka	4	释迦族	1
-sakkesu	sakka	4	天帝	121
+sakkesu	sakka	4		121
 sakkesu	sakka	4	释迦族	121
-sakkesū	sakka	4	天帝	1
+sakkesū	sakka	4		1
 sakkesū	sakka	4	释迦族	1
-sakkesūti	sakka	4	天帝	5
+sakkesūti	sakka	4		5
 sakkesūti	sakka	4	释迦族	5
-sakko	sakka	4	天帝	1514
+sakko	sakka	4		1514
 sakko	sakka	4	释迦族	1514
-sakkopi	sakka	4	天帝	71
+sakkopi	sakka	4		71
 sakkopi	sakka	4	释迦族	71
-sakkoti	sakka	4	天帝	1853
+sakkoti	sakka	4		1853
 sakkoti	sakka	4	释迦族	1853
-sakkova	sakka	4	天帝	12
+sakkova	sakka	4		12
 sakkova	sakka	4	释迦族	12
 sakkāya	sakkāya	1		5
 sakkāyadiṭṭhi	sakkāyadiṭṭhi	1		231
@@ -31734,7 +31734,7 @@ sallekhasutta	sallekhasutta	1		1
 sallekhasuttaṃ	sallekhasutta	1		4
 sallekhasutte	sallekhasutta	1		7
 sallīyanā	sallīyanā	1		11
-salāka	salāka	2	律学	1
+salāka	salāka	2		1
 salāka	salāka	2	衣	1
 salākabhattampi	salākabhatta	1		4
 salākabhattassa	salākabhatta	1		1
@@ -31766,27 +31766,27 @@ salākaggāhāpake	salākaggāhāpaka	1		3
 salākaggāhāpakena	salākaggāhāpaka	1		6
 salākaggāhāpakenāti	salākaggāhāpaka	1		1
 salākaggāhāpako	salākaggāhāpaka	1		5
-salākanti	salāka	2	律学	1
+salākanti	salāka	2		1
 salākanti	salāka	2	衣	1
-salākassa	salāka	2	律学	1
+salākassa	salāka	2		1
 salākassa	salāka	2	衣	1
-salākañca	salāka	2	律学	2
+salākañca	salāka	2		2
 salākañca	salāka	2	衣	2
-salākaṃ	salāka	2	律学	194
+salākaṃ	salāka	2		194
 salākaṃ	salāka	2	衣	194
-salākena	salāka	2	律学	2
+salākena	salāka	2		2
 salākena	salāka	2	衣	2
-salākā	salāka	2	律学	87
+salākā	salāka	2		87
 salākā	salāka	2	衣	87
-salākāpi	salāka	2	律学	2
+salākāpi	salāka	2		2
 salākāpi	salāka	2	衣	2
-salākāti	salāka	2	律学	4
+salākāti	salāka	2		4
 salākāti	salāka	2	衣	4
-salākāya	salāka	2	律学	34
+salākāya	salāka	2		34
 salākāya	salāka	2	衣	34
-salākāyeva	salāka	2	律学	1
+salākāyeva	salāka	2		1
 salākāyeva	salāka	2	衣	1
-salākāyāti	salāka	2	律学	1
+salākāyāti	salāka	2		1
 salākāyāti	salāka	2	衣	1
 sama	sati	3	经论	29
 samacittavagga	samacittavagga	1		1
@@ -33147,24 +33147,24 @@ sarassatiṃ	sarassatī	2	其他	4
 sarassatiṃ	sarassatī	2	河名	4
 sarassatī	sarassatī	2	其他	10
 sarassatī	sarassatī	2	河名	10
-saraṇa	saraṇa	4	经	17
+saraṇa	saraṇa	4		17
 saraṇa	saraṇa	4	论	17
 saraṇagamanūpasampadaṃ	saraṇagamanūpasampadā	1		2
 saraṇagamanūpasampadā	saraṇagamanūpasampadā	1		13
 saraṇagamanūpasampadāti	saraṇagamanūpasampadā	1		1
 saraṇagamanūpasampadāya	saraṇagamanūpasampadā	1		3
-saraṇameva	saraṇa	4	经	2
+saraṇameva	saraṇa	4		2
 saraṇameva	saraṇa	4	论	2
-saraṇanti	saraṇa	4	经	45
+saraṇanti	saraṇa	4		45
 saraṇanti	saraṇa	4	论	45
-saraṇassa	saraṇa	4	经	50
+saraṇassa	saraṇa	4		50
 saraṇassa	saraṇa	4	论	50
-saraṇasseva	saraṇa	4	经	1
+saraṇasseva	saraṇa	4		1
 saraṇasseva	saraṇa	4	论	1
-saraṇassāti	saraṇa	4	经	2
+saraṇassāti	saraṇa	4		2
 saraṇassāti	saraṇa	4	论	2
 saraṇataṃ	saraṇatā	1		1
-saraṇato	saraṇa	4	经	48
+saraṇato	saraṇa	4		48
 saraṇato	saraṇa	4	论	48
 saraṇattaya	saraṇattaya	1		1
 saraṇattayañhi	saraṇattaya	1		2
@@ -33172,9 +33172,9 @@ saraṇattayaṃ	saraṇattaya	1		13
 saraṇattaye	saraṇattaya	1		5
 saraṇatā	saraṇatā	1		27
 saraṇatāti	saraṇatā	1		4
-saraṇañca	saraṇa	4	经	28
+saraṇañca	saraṇa	4		28
 saraṇañca	saraṇa	4	论	28
-saraṇaṃ	saraṇa	4	经	1622
+saraṇaṃ	saraṇa	4		1622
 saraṇaṃ	saraṇa	4	论	1622
 saraṇaṅkara	saraṇaṅkara	2	佛	1
 saraṇaṅkara	saraṇaṅkara	2	其他	1
@@ -33182,39 +33182,39 @@ saraṇaṅkaro	saraṇaṅkara	2	佛	15
 saraṇaṅkaro	saraṇaṅkara	2	其他	15
 saraṇaṅkaroti	saraṇaṅkara	2	佛	1
 saraṇaṅkaroti	saraṇaṅkara	2	其他	1
-saraṇe	saraṇa	4	经	25
+saraṇe	saraṇa	4		25
 saraṇe	saraṇa	4	论	25
-saraṇehi	saraṇa	4	经	6
+saraṇehi	saraṇa	4		6
 saraṇehi	saraṇa	4	论	6
-saraṇena	saraṇa	4	经	6
+saraṇena	saraṇa	4		6
 saraṇena	saraṇa	4	论	6
-saraṇenāti	saraṇa	4	经	2
+saraṇenāti	saraṇa	4		2
 saraṇenāti	saraṇa	4	论	2
-saraṇesu	saraṇa	4	经	165
+saraṇesu	saraṇa	4		165
 saraṇesu	saraṇa	4	论	165
-saraṇesū	saraṇa	4	经	2
+saraṇesū	saraṇa	4		2
 saraṇesū	saraṇa	4	论	2
-saraṇesūti	saraṇa	4	经	1
+saraṇesūti	saraṇa	4		1
 saraṇesūti	saraṇa	4	论	1
-saraṇo	saraṇa	4	经	227
+saraṇo	saraṇa	4		227
 saraṇo	saraṇa	4	论	227
-saraṇopi	saraṇa	4	经	1
+saraṇopi	saraṇa	4		1
 saraṇopi	saraṇa	4	论	1
-saraṇoti	saraṇa	4	经	9
+saraṇoti	saraṇa	4		9
 saraṇoti	saraṇa	4	论	9
-saraṇā	saraṇa	4	经	62
+saraṇā	saraṇa	4		62
 saraṇā	saraṇa	4	论	62
-saraṇānampi	saraṇa	4	经	2
+saraṇānampi	saraṇa	4		2
 saraṇānampi	saraṇa	4	论	2
-saraṇānaṃ	saraṇa	4	经	5
+saraṇānaṃ	saraṇa	4		5
 saraṇānaṃ	saraṇa	4	论	5
-saraṇāni	saraṇa	4	经	95
+saraṇāni	saraṇa	4		95
 saraṇāni	saraṇa	4	论	95
-saraṇānīti	saraṇa	4	经	1
+saraṇānīti	saraṇa	4		1
 saraṇānīti	saraṇa	4	论	1
-saraṇāti	saraṇa	4	经	1
+saraṇāti	saraṇa	4		1
 saraṇāti	saraṇa	4	论	1
-saraṇāya	saraṇa	4	经	2
+saraṇāya	saraṇa	4		2
 saraṇāya	saraṇa	4	论	2
 sare	sati	3	经论	460
 sarepi	sati	3	经论	2
@@ -33236,14 +33236,14 @@ sarāgā	sarāga	1		11
 sarāgānaṃ	sarāga	1		2
 sarāgāya	sarāga	1		35
 sarāgāyāti	sarāga	1		5
+sasaṅkhāra	sasaṅkhāra	2		1
 sasaṅkhāra	sasaṅkhāra	2	经	1
-sasaṅkhāra	sasaṅkhāra	2	论	1
+sasaṅkhārameva	sasaṅkhāra	2		2
 sasaṅkhārameva	sasaṅkhāra	2	经	2
-sasaṅkhārameva	sasaṅkhāra	2	论	2
+sasaṅkhārampi	sasaṅkhāra	2		4
 sasaṅkhārampi	sasaṅkhāra	2	经	4
-sasaṅkhārampi	sasaṅkhāra	2	论	4
+sasaṅkhāranti	sasaṅkhāra	2		10
 sasaṅkhāranti	sasaṅkhāra	2	经	10
-sasaṅkhāranti	sasaṅkhāra	2	论	10
 sasaṅkhāraparinibbāyino	sasaṅkhāraparinibbāyī	1		7
 sasaṅkhāraparinibbāyinopi	sasaṅkhāraparinibbāyī	1		2
 sasaṅkhāraparinibbāyinā	sasaṅkhāraparinibbāyī	1		2
@@ -33251,32 +33251,32 @@ sasaṅkhāraparinibbāyissa	sasaṅkhāraparinibbāyī	1		7
 sasaṅkhāraparinibbāyissāti	sasaṅkhāraparinibbāyī	1		1
 sasaṅkhāraparinibbāyī	sasaṅkhāraparinibbāyī	1		69
 sasaṅkhāraparinibbāyīti	sasaṅkhāraparinibbāyī	1		3
+sasaṅkhārassa	sasaṅkhāra	2		3
 sasaṅkhārassa	sasaṅkhāra	2	经	3
-sasaṅkhārassa	sasaṅkhāra	2	论	3
+sasaṅkhārañca	sasaṅkhāra	2		4
 sasaṅkhārañca	sasaṅkhāra	2	经	4
-sasaṅkhārañca	sasaṅkhāra	2	论	4
+sasaṅkhāraṃ	sasaṅkhāra	2		30
 sasaṅkhāraṃ	sasaṅkhāra	2	经	30
-sasaṅkhāraṃ	sasaṅkhāra	2	论	30
+sasaṅkhāre	sasaṅkhāra	2		3
 sasaṅkhāre	sasaṅkhāra	2	经	3
-sasaṅkhāre	sasaṅkhāra	2	论	3
+sasaṅkhārena	sasaṅkhāra	2		149
 sasaṅkhārena	sasaṅkhāra	2	经	149
-sasaṅkhārena	sasaṅkhāra	2	论	149
+sasaṅkhārenā	sasaṅkhāra	2		3
 sasaṅkhārenā	sasaṅkhāra	2	经	3
-sasaṅkhārenā	sasaṅkhāra	2	论	3
+sasaṅkhārenāti	sasaṅkhāra	2		6
 sasaṅkhārenāti	sasaṅkhāra	2	经	6
-sasaṅkhārenāti	sasaṅkhāra	2	论	6
+sasaṅkhāresu	sasaṅkhāra	2		4
 sasaṅkhāresu	sasaṅkhāra	2	经	4
-sasaṅkhāresu	sasaṅkhāra	2	论	4
 sasaṅkhārikacittanti	sasaṅkhārikacitta	1		1
 sasaṅkhārikacittena	sasaṅkhārikacitta	1		1
 sasaṅkhārikacittenāpi	sasaṅkhārikacitta	1		1
 sasaṅkhārikacittesu	sasaṅkhārikacitta	1		3
+sasaṅkhāro	sasaṅkhāra	2		8
 sasaṅkhāro	sasaṅkhāra	2	经	8
-sasaṅkhāro	sasaṅkhāra	2	论	8
+sasaṅkhāroti	sasaṅkhāra	2		5
 sasaṅkhāroti	sasaṅkhāra	2	经	5
-sasaṅkhāroti	sasaṅkhāra	2	论	5
+sasaṅkhārā	sasaṅkhāra	2		3
 sasaṅkhārā	sasaṅkhāra	2	经	3
-sasaṅkhārā	sasaṅkhāra	2	论	3
 sasiṃ	sati	3	经论	1
 sassanti	sati	3	经论	2
 sassata	sassata	3	经论	3
@@ -33542,10 +33542,10 @@ sattassāpi	satta	3	经	1
 sattassāti	satta	3	经	14
 sattasīti	satta	3	经	1
 sattato	satta	3	经	7
+sattavo	sattu	2		21
 sattavo	sattu	2	器具	21
-sattavo	sattu	2	饮食	21
+sattavoti	sattu	2		1
 sattavoti	sattu	2	器具	1
-sattavoti	sattu	2	饮食	1
 sattaṃ	satta	3	经	156
 satte	satta	3	经	1064
 sattehi	satta	3	经	98
@@ -33627,8 +33627,8 @@ satto	satta	3	经	1047
 sattopi	satta	3	经	11
 sattoti	satta	3	经	113
 sattova	satta	3	经	2
+sattu	sattu	2		96
 sattu	sattu	2	器具	96
-sattu	sattu	2	饮食	96
 sattubhastajātaka	sattubhastajātaka	1		2
 sattubhastajātakaṃ	sattubhastajātaka	1		2
 sattubhastajātake	sattubhastajātaka	1		3
@@ -33646,28 +33646,28 @@ sattuko	sattuka	2	其他	10
 sattuko	sattuka	2	强盗	10
 sattukā	sattuka	2	其他	3
 sattukā	sattuka	2	强盗	3
+sattumhi	sattu	2		2
 sattumhi	sattu	2	器具	2
-sattumhi	sattu	2	饮食	2
+sattuno	sattu	2		8
 sattuno	sattu	2	器具	8
-sattuno	sattu	2	饮食	8
+sattunopi	sattu	2		2
 sattunopi	sattu	2	器具	2
-sattunopi	sattu	2	饮食	2
+sattunova	sattu	2		1
 sattunova	sattu	2	器具	1
-sattunova	sattu	2	饮食	1
+sattunā	sattu	2		7
 sattunā	sattu	2	器具	7
-sattunā	sattu	2	饮食	7
+sattupi	sattu	2		1
 sattupi	sattu	2	器具	1
-sattupi	sattu	2	饮食	1
+sattuyo	sattu	2		3
 sattuyo	sattu	2	器具	3
-sattuyo	sattu	2	饮食	3
+sattuyā	sattu	2		1
 sattuyā	sattu	2	器具	1
-sattuyā	sattu	2	饮食	1
+sattuyāpi	sattu	2		1
 sattuyāpi	sattu	2	器具	1
-sattuyāpi	sattu	2	饮食	1
+sattuyāti	sattu	2		1
 sattuyāti	sattu	2	器具	1
-sattuyāti	sattu	2	饮食	1
+sattuṃ	sattu	2		33
 sattuṃ	sattu	2	器具	33
-sattuṃ	sattu	2	饮食	33
 sattā	satta	3	经	3556
 sattāgāriko	sattāgārika	1		10
 sattāgārikā	sattāgārika	1		1
@@ -33724,16 +33724,16 @@ sattāvāsova	sattāvāsa	1		4
 sattāvāsā	sattāvāsa	1		47
 sattāvāsāti	sattāvāsa	1		12
 sattāya	satta	3	经	10
+sattū	sattu	2		2
 sattū	sattu	2	器具	2
-sattū	sattu	2	饮食	2
+sattūhi	sattu	2		4
 sattūhi	sattu	2	器具	4
-sattūhi	sattu	2	饮食	4
+sattūnaṃ	sattu	2		9
 sattūnaṃ	sattu	2	器具	9
-sattūnaṃ	sattu	2	饮食	9
+sattūni	sattu	2		1
 sattūni	sattu	2	器具	1
-sattūni	sattu	2	饮食	1
+sattūti	sattu	2		5
 sattūti	sattu	2	器具	5
-sattūti	sattu	2	饮食	5
 satullapakāyikā	satullapakāyikā	1		8
 satullapakāyikāti	satullapakāyikā	1		1
 satyaṃ	sati	3	经论	1
@@ -34966,17 +34966,17 @@ senakā	senaka	2	其他	12
 senakā	senaka	2	大臣	12
 senakāti	senaka	2	其他	3
 senakāti	senaka	2	大臣	3
-seniya	seniya	2	其他	23
+seniya	seniya	2		23
 seniya	seniya	2	裸形者	23
-seniyassa	seniya	2	其他	44
+seniyassa	seniya	2		44
 seniyassa	seniya	2	裸形者	44
-seniyaṃ	seniya	2	其他	23
+seniyaṃ	seniya	2		23
 seniyaṃ	seniya	2	裸形者	23
-seniyena	seniya	2	其他	16
+seniyena	seniya	2		16
 seniyena	seniya	2	裸形者	16
-seniyo	seniya	2	其他	151
+seniyo	seniya	2		151
 seniyo	seniya	2	裸形者	151
-seniyoti	seniya	2	其他	5
+seniyoti	seniya	2		5
 seniyoti	seniya	2	裸形者	5
 senāsana	senāsana	1		8
 senāsanaggāhameva	senāsanaggāha	1		1
@@ -35350,39 +35350,39 @@ sirivaḍḍhāti	sirivaḍḍhā	1		2
 sirivaḍḍhāya	sirivaḍḍha	2	其他	1
 sirivaḍḍhāya	sirivaḍḍha	2	殿名	1
 sirivaḍḍhāya	sirivaḍḍhā	1		1
-sivayo	sivi	2	其他	69
+sivayo	sivi	2		69
 sivayo	sivi	2	国王	69
-sivayoti	sivi	2	其他	1
+sivayoti	sivi	2		1
 sivayoti	sivi	2	国王	1
-sivi	sivi	2	其他	17
+sivi	sivi	2		17
 sivi	sivi	2	国王	17
 sivijātakaṃ	sivijātaka	1		2
 sivijātake	sivijātaka	1		4
-sivinaṃ	sivi	2	其他	4
+sivinaṃ	sivi	2		4
 sivinaṃ	sivi	2	国王	4
 siviraṭṭhassa	siviraṭṭha	1		1
 siviraṭṭhato	siviraṭṭha	1		1
 siviraṭṭhaṃ	siviraṭṭha	1		1
 siviraṭṭhe	siviraṭṭha	1		18
-sivissa	sivi	2	其他	2
+sivissa	sivi	2		2
 sivissa	sivi	2	国王	2
-siviṃ	sivi	2	其他	1
+siviṃ	sivi	2		1
 siviṃ	sivi	2	国王	1
-sivu	sivi	2	其他	6
+sivu	sivi	2		6
 sivu	sivi	2	国王	6
-sivāyaṃ	sivi	2	其他	1
+sivāyaṃ	sivi	2		1
 sivāyaṃ	sivi	2	国王	1
-sivī	sivi	2	其他	7
+sivī	sivi	2		7
 sivī	sivi	2	国王	7
-sivīhi	sivi	2	其他	9
+sivīhi	sivi	2		9
 sivīhi	sivi	2	国王	9
-sivīnañca	sivi	2	其他	6
+sivīnañca	sivi	2		6
 sivīnañca	sivi	2	国王	6
-sivīnaṃ	sivi	2	其他	113
+sivīnaṃ	sivi	2		113
 sivīnaṃ	sivi	2	国王	113
-sivīsu	sivi	2	其他	1
+sivīsu	sivi	2		1
 sivīsu	sivi	2	国王	1
-sivīti	sivi	2	其他	3
+sivīti	sivi	2		3
 sivīti	sivi	2	国王	3
 siṃsapāvanaṃ	siṃsapāvana	2	其他	8
 siṃsapāvanaṃ	siṃsapāvana	2	阿拉维	8
@@ -36105,27 +36105,27 @@ sudhammāyaṃ	sudhammā	2	其他	32
 sudhammāyaṃ	sudhammā	2	女弟子	32
 sudhaññakaṃ	sudhaññavatī	1		1
 sudhaññavatī	sudhaññavatī	1		5
+sudinna	sudinna	2		68
 sudinna	sudinna	2	佛父	68
-sudinna	sudinna	2	其他	68
 sudinnabhāṇavāraṃ	sudinnabhāṇavāra	1		2
 sudinnabhāṇavāre	sudinnabhāṇavāra	1		1
 sudinnabhāṇavāro	sudinnabhāṇavāra	1		2
+sudinnameva	sudinna	2		4
 sudinnameva	sudinna	2	佛父	4
-sudinnameva	sudinna	2	其他	4
+sudinnanti	sudinna	2		2
 sudinnanti	sudinna	2	佛父	2
-sudinnanti	sudinna	2	其他	2
+sudinnassa	sudinna	2		88
 sudinnassa	sudinna	2	佛父	88
-sudinnassa	sudinna	2	其他	88
+sudinnaṃ	sudinna	2		95
 sudinnaṃ	sudinna	2	佛父	95
-sudinnaṃ	sudinna	2	其他	95
+sudinne	sudinna	2		1
 sudinne	sudinna	2	佛父	1
-sudinne	sudinna	2	其他	1
+sudinnena	sudinna	2		4
 sudinnena	sudinna	2	佛父	4
-sudinnena	sudinna	2	其他	4
+sudinno	sudinna	2		95
 sudinno	sudinna	2	佛父	95
-sudinno	sudinna	2	其他	95
+sudinnā	sudinna	2		4
 sudinnā	sudinna	2	佛父	4
-sudinnā	sudinna	2	其他	4
 sugata	sugata	3	经	77
 sugatamhi	sugata	3	经	3
 sugatamhā	sugata	3	经	3
@@ -37191,12 +37191,12 @@ sāratthadīpanī	sāratthadīpanī	1		8
 sāratthappakāsiniyā	sāratthappakāsinī	1		48
 sāratthappakāsiniṃ	sāratthappakāsinī	1		2
 sāratthappakāsinī	sāratthappakāsinī	1		3
+sāriputta	sāriputta	2		1402
 sāriputta	sāriputta	2	其他	1402
-sāriputta	sāriputta	2	长老	1402
+sāriputtameva	sāriputta	2		3
 sāriputtameva	sāriputta	2	其他	3
-sāriputtameva	sāriputta	2	长老	3
+sāriputtamhi	sāriputta	2		2
 sāriputtamhi	sāriputta	2	其他	2
-sāriputtamhi	sāriputta	2	长老	2
 sāriputtamoggallāna	sāriputtamoggallānā	1		2
 sāriputtamoggallānaṃ	sāriputtamoggallānā	1		8
 sāriputtamoggallāne	sāriputtamoggallānā	1		31
@@ -37207,40 +37207,40 @@ sāriputtamoggallānānampi	sāriputtamoggallānā	1		1
 sāriputtamoggallānānaṃ	sāriputtamoggallānā	1		8
 sāriputtamoggallānāpi	sāriputtamoggallānā	1		3
 sāriputtamoggallānāti	sāriputtamoggallānā	1		3
+sāriputtanti	sāriputta	2		1
 sāriputtanti	sāriputta	2	其他	1
-sāriputtanti	sāriputta	2	长老	1
 sāriputtasaṃyutta	sāriputtasaṃyutta	1		1
 sāriputtasaṃyuttassa	sāriputtasaṃyutta	1		1
 sāriputtasaṃyuttaṃ	sāriputtasaṃyutta	1		4
 sāriputtasaṃyutte	sāriputtasaṃyutta	1		1
+sāriputtassa	sāriputta	2		244
 sāriputtassa	sāriputta	2	其他	244
-sāriputtassa	sāriputta	2	长老	244
+sāriputtassā	sāriputta	2		4
 sāriputtassā	sāriputta	2	其他	4
-sāriputtassā	sāriputta	2	长老	4
+sāriputtassāti	sāriputta	2		1
 sāriputtassāti	sāriputta	2	其他	1
-sāriputtassāti	sāriputta	2	长老	1
+sāriputtato	sāriputta	2		3
 sāriputtato	sāriputta	2	其他	3
-sāriputtato	sāriputta	2	长老	3
+sāriputtaṃ	sāriputta	2		224
 sāriputtaṃ	sāriputta	2	其他	224
-sāriputtaṃ	sāriputta	2	长老	224
+sāriputte	sāriputta	2		8
 sāriputte	sāriputta	2	其他	8
-sāriputte	sāriputta	2	长老	8
+sāriputtena	sāriputta	2		74
 sāriputtena	sāriputta	2	其他	74
-sāriputtena	sāriputta	2	长老	74
+sāriputtenā	sāriputta	2		1
 sāriputtenā	sāriputta	2	其他	1
-sāriputtenā	sāriputta	2	长老	1
+sāriputto	sāriputta	2		1075
 sāriputto	sāriputta	2	其他	1075
-sāriputto	sāriputta	2	长老	1075
+sāriputtopi	sāriputta	2		4
 sāriputtopi	sāriputta	2	其他	4
-sāriputtopi	sāriputta	2	长老	4
+sāriputtoti	sāriputta	2		31
 sāriputtoti	sāriputta	2	其他	31
-sāriputtoti	sāriputta	2	长老	31
+sāriputtova	sāriputta	2		18
 sāriputtova	sāriputta	2	其他	18
-sāriputtova	sāriputta	2	长老	18
+sāriputtā	sāriputta	2		54
 sāriputtā	sāriputta	2	其他	54
-sāriputtā	sāriputta	2	长老	54
+sāriputtāti	sāriputta	2		20
 sāriputtāti	sāriputta	2	其他	20
-sāriputtāti	sāriputta	2	长老	20
 sārāgassa	sārāga	1		1
 sārāgaṃ	sārāga	1		1
 sārāge	sārāga	1		5
@@ -38023,7 +38023,7 @@ tathataṃ	tathatā	1		1
 tathatā	tathatā	1		17
 tathatāti	tathatā	1		7
 tathatāya	tathatā	1		2
-tathāgata	tathāgata	2	佛号	11
+tathāgata	tathāgata	2		11
 tathāgata	tathāgata	2	有情	11
 tathāgatabalanti	tathāgatabala	1		6
 tathāgatabalañca	tathāgatabala	1		1
@@ -38035,13 +38035,13 @@ tathāgatabalānaṃ	tathāgatabala	1		12
 tathāgatabalāni	tathāgatabala	1		31
 tathāgatabalānī	tathāgatabala	1		10
 tathāgatabalānīti	tathāgatabala	1		8
-tathāgatamhi	tathāgata	2	佛号	1
+tathāgatamhi	tathāgata	2		1
 tathāgatamhi	tathāgata	2	有情	1
-tathāgatamhā	tathāgata	2	佛号	1
+tathāgatamhā	tathāgata	2		1
 tathāgatamhā	tathāgata	2	有情	1
-tathāgatampi	tathāgata	2	佛号	3
+tathāgatampi	tathāgata	2		3
 tathāgatampi	tathāgata	2	有情	3
-tathāgatanti	tathāgata	2	佛号	4
+tathāgatanti	tathāgata	2		4
 tathāgatanti	tathāgata	2	有情	4
 tathāgatappaveditassa	tathāgatappavedita	1		9
 tathāgatappaveditaṃ	tathāgatappavedita	1		58
@@ -38050,53 +38050,53 @@ tathāgatappavediteti	tathāgatappavedita	1		1
 tathāgatappavedito	tathāgatappavedita	1		11
 tathāgatappaveditā	tathāgatappavedita	1		20
 tathāgatappaveditāti	tathāgatappavedita	1		4
-tathāgatassa	tathāgata	2	佛号	1737
+tathāgatassa	tathāgata	2		1737
 tathāgatassa	tathāgata	2	有情	1737
-tathāgatasseva	tathāgata	2	佛号	44
+tathāgatasseva	tathāgata	2		44
 tathāgatasseva	tathāgata	2	有情	44
-tathāgatassā	tathāgata	2	佛号	38
+tathāgatassā	tathāgata	2		38
 tathāgatassā	tathāgata	2	有情	38
-tathāgatassāpi	tathāgata	2	佛号	6
+tathāgatassāpi	tathāgata	2		6
 tathāgatassāpi	tathāgata	2	有情	6
-tathāgatassāti	tathāgata	2	佛号	31
+tathāgatassāti	tathāgata	2		31
 tathāgatassāti	tathāgata	2	有情	31
-tathāgatato	tathāgata	2	佛号	7
+tathāgatato	tathāgata	2		7
 tathāgatato	tathāgata	2	有情	7
-tathāgatatopi	tathāgata	2	佛号	1
+tathāgatatopi	tathāgata	2		1
 tathāgatatopi	tathāgata	2	有情	1
-tathāgatañca	tathāgata	2	佛号	3
+tathāgatañca	tathāgata	2		3
 tathāgatañca	tathāgata	2	有情	3
-tathāgatañhi	tathāgata	2	佛号	1
+tathāgatañhi	tathāgata	2		1
 tathāgatañhi	tathāgata	2	有情	1
-tathāgataṃ	tathāgata	2	佛号	655
+tathāgataṃ	tathāgata	2		655
 tathāgataṃ	tathāgata	2	有情	655
-tathāgate	tathāgata	2	佛号	332
+tathāgate	tathāgata	2		332
 tathāgate	tathāgata	2	有情	332
-tathāgatehi	tathāgata	2	佛号	9
+tathāgatehi	tathāgata	2		9
 tathāgatehi	tathāgata	2	有情	9
-tathāgatesu	tathāgata	2	佛号	9
+tathāgatesu	tathāgata	2		9
 tathāgatesu	tathāgata	2	有情	9
-tathāgateti	tathāgata	2	佛号	2
+tathāgateti	tathāgata	2		2
 tathāgateti	tathāgata	2	有情	2
-tathāgato	tathāgata	2	佛号	3177
+tathāgato	tathāgata	2		3177
 tathāgato	tathāgata	2	有情	3177
-tathāgatopi	tathāgata	2	佛号	26
+tathāgatopi	tathāgata	2		26
 tathāgatopi	tathāgata	2	有情	26
-tathāgatoti	tathāgata	2	佛号	204
+tathāgatoti	tathāgata	2		204
 tathāgatoti	tathāgata	2	有情	204
-tathāgatova	tathāgata	2	佛号	40
+tathāgatova	tathāgata	2		40
 tathāgatova	tathāgata	2	有情	40
-tathāgatā	tathāgata	2	佛号	264
+tathāgatā	tathāgata	2		264
 tathāgatā	tathāgata	2	有情	264
-tathāgatānanti	tathāgata	2	佛号	2
+tathāgatānanti	tathāgata	2		2
 tathāgatānanti	tathāgata	2	有情	2
-tathāgatānañhi	tathāgata	2	佛号	4
+tathāgatānañhi	tathāgata	2		4
 tathāgatānañhi	tathāgata	2	有情	4
-tathāgatānaṃ	tathāgata	2	佛号	147
+tathāgatānaṃ	tathāgata	2		147
 tathāgatānaṃ	tathāgata	2	有情	147
-tathāgatāpi	tathāgata	2	佛号	1
+tathāgatāpi	tathāgata	2		1
 tathāgatāpi	tathāgata	2	有情	1
-tathāgatāti	tathāgata	2	佛号	12
+tathāgatāti	tathāgata	2		12
 tathāgatāti	tathāgata	2	有情	12
 tatiyajjhānampi	tatiyajjhāna	1	-	2
 tatiyajjhānassa	tatiyajjhāna	1	-	6
@@ -39784,18 +39784,18 @@ upakārī	upakārī	2	其他	2
 upakārī	upakārī	2	城名	2
 upakārīsu	upakārī	2	其他	3
 upakārīsu	upakārī	2	城名	3
+upananda	upananda	2		31
 upananda	upananda	2	其他	31
-upananda	upananda	2	长老	31
+upanandassa	upananda	2		37
 upanandassa	upananda	2	其他	37
-upanandassa	upananda	2	长老	37
+upanandaṃ	upananda	2		93
 upanandaṃ	upananda	2	其他	93
-upanandaṃ	upananda	2	长老	93
+upanandena	upananda	2		7
 upanandena	upananda	2	其他	7
-upanandena	upananda	2	长老	7
+upanando	upananda	2		143
 upanando	upananda	2	其他	143
-upanando	upananda	2	长老	143
+upanandāti	upananda	2		1
 upanandāti	upananda	2	其他	1
-upanandāti	upananda	2	长老	1
 upanayhanā	upanayhanā	1		5
 upanayhitattaṃ	upanayhitatta	1		5
 upanissayapaccaya	upanissayapaccaya	1		1
@@ -40236,20 +40236,20 @@ uposathāpi	uposatha	1		1
 uposathāpi	uposathā	1		1
 uposathāti	uposatha	1		10
 uposathāti	uposathā	1		10
+uppalavaṇṇaṃ	uppalavaṇṇa	2		5
 uppalavaṇṇaṃ	uppalavaṇṇa	2	天神	5
-uppalavaṇṇaṃ	uppalavaṇṇa	2	比库尼	5
+uppalavaṇṇaṃ	uppalavaṇṇā	2		5
 uppalavaṇṇaṃ	uppalavaṇṇā	2	其他	5
-uppalavaṇṇaṃ	uppalavaṇṇā	2	长老尼	5
+uppalavaṇṇā	uppalavaṇṇā	2		111
 uppalavaṇṇā	uppalavaṇṇā	2	其他	111
-uppalavaṇṇā	uppalavaṇṇā	2	长老尼	111
+uppalavaṇṇāti	uppalavaṇṇa	2		5
 uppalavaṇṇāti	uppalavaṇṇa	2	天神	5
-uppalavaṇṇāti	uppalavaṇṇa	2	比库尼	5
+uppalavaṇṇāti	uppalavaṇṇā	2		5
 uppalavaṇṇāti	uppalavaṇṇā	2	其他	5
-uppalavaṇṇāti	uppalavaṇṇā	2	长老尼	5
+uppalavaṇṇāya	uppalavaṇṇa	2		17
 uppalavaṇṇāya	uppalavaṇṇa	2	天神	17
-uppalavaṇṇāya	uppalavaṇṇa	2	比库尼	17
+uppalavaṇṇāya	uppalavaṇṇā	2		17
 uppalavaṇṇāya	uppalavaṇṇā	2	其他	17
-uppalavaṇṇāya	uppalavaṇṇā	2	长老尼	17
 uppannattikaṃ	uppannattika	1		6
 uppannattike	uppannattika	1		19
 uppannattiko	uppannattika	1		1
@@ -40445,30 +40445,30 @@ upāhanāpi	upāhana	1		3
 upāhanāti	upāhana	1		5
 upāhanāya	upāhana	1		8
 upāhanāyeva	upāhana	1		2
+upāli	upāli	2		780
 upāli	upāli	2	其他	780
-upāli	upāli	2	长老	780
 upāligāthā	upāligāthā	1		1
 upāligāthāsu	upāligāthā	1		4
 upāligāthāsūti	upāligāthā	1		2
+upālinā	upāli	2		15
 upālinā	upāli	2	其他	15
-upālinā	upāli	2	长老	15
 upālipañcakaṃ	upālipañcaka	1		5
 upālipañcake	upālipañcaka	1		4
 upālipañcakesu	upālipañcaka	1		1
+upālissa	upāli	2		59
 upālissa	upāli	2	其他	59
-upālissa	upāli	2	长老	59
+upālissāti	upāli	2		1
 upālissāti	upāli	2	其他	1
-upālissāti	upāli	2	长老	1
 upālisutta	upālisutta	1		1
 upālisuttaṃ	upālisutta	1		6
 upālisutte	upālisutta	1		5
 upālisuttā	upālisutta	1		1
+upāliṃ	upāli	2		59
 upāliṃ	upāli	2	其他	59
-upāliṃ	upāli	2	长老	59
+upālī	upāli	2		14
 upālī	upāli	2	其他	14
-upālī	upāli	2	长老	14
+upālīti	upāli	2		3
 upālīti	upāli	2	其他	3
-upālīti	upāli	2	长老	3
 upāsaka	upāsaka	1		178
 upāsakameva	upāsaka	1		1
 upāsakampi	upāsaka	1		2
@@ -40565,30 +40565,30 @@ uruvelakappaṃ	uruvelakappa	1		4
 uruvelakappe	uruvelakappa	1		6
 uruvelameva	uruvela	2	其他	1
 uruvelameva	uruvela	2	结发外道	1
+uruvelameva	uruvelā	2		1
 uruvelameva	uruvelā	2	其他	1
-uruvelameva	uruvelā	2	地名	1
 uruvelañca	uruvela	2	其他	1
 uruvelañca	uruvela	2	结发外道	1
+uruvelañca	uruvelā	2		1
 uruvelañca	uruvelā	2	其他	1
-uruvelañca	uruvelā	2	地名	1
 uruvelaṃ	uruvela	2	其他	36
 uruvelaṃ	uruvela	2	结发外道	36
+uruvelaṃ	uruvelā	2		36
 uruvelaṃ	uruvelā	2	其他	36
-uruvelaṃ	uruvelā	2	地名	36
+uruvelā	uruvelā	2		17
 uruvelā	uruvelā	2	其他	17
-uruvelā	uruvelā	2	地名	17
 uruvelāti	uruvela	2	其他	12
 uruvelāti	uruvela	2	结发外道	12
+uruvelāti	uruvelā	2		12
 uruvelāti	uruvelā	2	其他	12
-uruvelāti	uruvelā	2	地名	12
 uruvelāya	uruvela	2	其他	5
 uruvelāya	uruvela	2	结发外道	5
+uruvelāya	uruvelā	2		5
 uruvelāya	uruvelā	2	其他	5
-uruvelāya	uruvelā	2	地名	5
+uruvelāyanti	uruvelā	2		2
 uruvelāyanti	uruvelā	2	其他	2
-uruvelāyanti	uruvelā	2	地名	2
+uruvelāyaṃ	uruvelā	2		69
 uruvelāyaṃ	uruvelā	2	其他	69
-uruvelāyaṃ	uruvelā	2	地名	69
 usabhamukhanti	usabhamukha	1		5
 usmañca	usmā	1		2
 usmaṃ	usmā	1		7
@@ -40937,18 +40937,18 @@ vajirapāṇi	vajirapāṇi	1		13
 vajirapāṇiṃ	vajirapāṇi	1		3
 vajirapāṇī	vajirapāṇi	1		3
 vajiriyā	vajirī	1		2
+vajirā	vajirā	2		11
 vajirā	vajirā	2	其他	11
-vajirā	vajirā	2	长老尼	11
 vajirāvudhaṃ	vajirāvudha	2	帝释别名	5
 vajirāvudhaṃ	vajirāvudha	2	武器	5
 vajirāvudho	vajirāvudha	2	帝释别名	4
 vajirāvudho	vajirāvudha	2	武器	4
+vajirāya	vajirā	2		9
 vajirāya	vajirā	2	其他	9
-vajirāya	vajirā	2	长老尼	9
+vajirāyanti	vajirā	2		1
 vajirāyanti	vajirā	2	其他	1
-vajirāyanti	vajirā	2	长老尼	1
+vajirāyaṃ	vajirā	2		1
 vajirāyaṃ	vajirā	2	其他	1
-vajirāyaṃ	vajirā	2	长老尼	1
 vajirī	vajirī	1		2
 vajirīti	vajirī	1		1
 vajirūpamacitto	vajirūpamacitta	1		6
@@ -41014,20 +41014,20 @@ vajoti	vaja	1		5
 vajā	vaja	1		7
 vajāti	vaja	1		2
 vakka	vakka	1		9
+vakkale	vakkali	2		5
 vakkale	vakkali	2	其他	5
-vakkale	vakkali	2	长老	5
+vakkali	vakkali	2		113
 vakkali	vakkali	2	其他	113
-vakkali	vakkali	2	长老	113
+vakkalinā	vakkali	2		1
 vakkalinā	vakkali	2	其他	1
-vakkalinā	vakkali	2	长老	1
+vakkalissa	vakkali	2		7
 vakkalissa	vakkali	2	其他	7
-vakkalissa	vakkali	2	长老	7
+vakkaliṃ	vakkali	2		9
 vakkaliṃ	vakkali	2	其他	9
-vakkaliṃ	vakkali	2	长老	9
+vakkalī	vakkali	2		18
 vakkalī	vakkali	2	其他	18
-vakkalī	vakkali	2	长老	18
+vakkalīti	vakkali	2		6
 vakkalīti	vakkali	2	其他	6
-vakkalīti	vakkali	2	长老	6
 vakkampi	vakka	1		1
 vakkanti	vakka	1		1
 vakkassa	vakka	1		3
@@ -41567,7 +41567,7 @@ vedayitā	vedayita	3	法义	2
 vedayitānaṃ	vedayita	3	法义	10
 vedayitāni	vedayita	3	法义	23
 vedayitānīti	vedayita	3	法义	1
-vedeha	vedeha	4	国王	28
+vedeha	vedeha	4		28
 vedehamuni	vedehamuni	1		3
 vedehamunino	vedehamuni	1		2
 vedehamuninoti	vedehamuni	1		1
@@ -41575,19 +41575,19 @@ vedehamuninā	vedehamuni	1		3
 vedehamuniṃ	vedehamuni	1		2
 vedehamunī	vedehamuni	1		5
 vedehamunīti	vedehamuni	1		1
-vedehassa	vedeha	4	国王	38
-vedehassāti	vedeha	4	国王	1
-vedehañca	vedeha	4	国王	2
+vedehassa	vedeha	4		38
+vedehassāti	vedeha	4		1
+vedehañca	vedeha	4		2
 vedehañca	vedehā	2	人	2
 vedehañca	vedehā	2	王	2
-vedehaṃ	vedeha	4	国王	42
+vedehaṃ	vedeha	4		42
 vedehaṃ	vedehā	2	人	42
 vedehaṃ	vedehā	2	王	42
-vedehe	vedeha	4	国王	4
+vedehe	vedeha	4		4
 vedehe	vedehā	2	人	4
 vedehe	vedehā	2	王	4
-vedehena	vedeha	4	国王	11
-vedehenāti	vedeha	4	国王	1
+vedehena	vedeha	4		11
+vedehenāti	vedeha	4		1
 vedehikā	vedehikā	3	女居士	16
 vedehikāti	vedehikā	3	女居士	1
 vedehikāya	vedehikā	3	女居士	3
@@ -41598,9 +41598,9 @@ vedehiputtena	vedehiputta	1		14
 vedehiputtenāti	vedehiputta	1		2
 vedehiputto	vedehiputta	1		79
 vedehiputtoti	vedehiputta	1		2
-vedeho	vedeha	4	国王	82
-vedehopi	vedeha	4	国王	1
-vedehāti	vedeha	4	国王	1
+vedeho	vedeha	4		82
+vedehopi	vedeha	4		1
+vedehāti	vedeha	4		1
 vedehāti	vedehā	2	人	1
 vedehāti	vedehā	2	王	1
 vehapphaladevesu	vehapphala	1		1
@@ -41674,44 +41674,44 @@ verambhavātopi	verambhavāta	1		1
 verambhavātā	verambhavāta	1		9
 verambhavātāpi	verambhavāta	1		1
 verambhavātāti	verambhavāta	1		3
-verañja	verañjā	2	城	1
+verañja	verañjā	2		1
 verañja	verañjā	2	婆罗门	1
 verañjakasutta	verañjakasutta	1		1
 verañjakasuttaṃ	verañjakasutta	1		4
 verañjake	verañjakā	1		2
 verañjakā	verañjakā	1		8
 verañjakāti	verañjakā	1		1
-verañjassa	verañjā	2	城	5
+verañjassa	verañjā	2		5
 verañjassa	verañjā	2	婆罗门	5
-verañjañhi	verañjā	2	城	1
+verañjañhi	verañjā	2		1
 verañjañhi	verañjā	2	婆罗门	1
-verañjaṃ	verañjā	2	城	22
+verañjaṃ	verañjā	2		22
 verañjaṃ	verañjā	2	婆罗门	22
-verañje	verañjā	2	城	1
+verañje	verañjā	2		1
 verañje	verañjā	2	婆罗门	1
-verañjena	verañjā	2	城	2
+verañjena	verañjā	2		2
 verañjena	verañjā	2	婆罗门	2
-verañjo	verañjā	2	城	35
+verañjo	verañjā	2		35
 verañjo	verañjā	2	婆罗门	35
-verañjoti	verañjā	2	城	1
+verañjoti	verañjā	2		1
 verañjoti	verañjā	2	婆罗门	1
-verañjā	verañjā	2	城	14
+verañjā	verañjā	2		14
 verañjā	verañjā	2	婆罗门	14
-verañjāpi	verañjā	2	城	1
+verañjāpi	verañjā	2		1
 verañjāpi	verañjā	2	婆罗门	1
-verañjāti	verañjā	2	城	3
+verañjāti	verañjā	2		3
 verañjāti	verañjā	2	婆罗门	3
-verañjāya	verañjā	2	城	2
+verañjāya	verañjā	2		2
 verañjāya	verañjā	2	婆罗门	2
-verañjāyameva	verañjā	2	城	2
+verañjāyameva	verañjā	2		2
 verañjāyameva	verañjā	2	婆罗门	2
-verañjāyampi	verañjā	2	城	2
+verañjāyampi	verañjā	2		2
 verañjāyampi	verañjā	2	婆罗门	2
-verañjāyanti	verañjā	2	城	2
+verañjāyanti	verañjā	2		2
 verañjāyanti	verañjā	2	婆罗门	2
-verañjāyañca	verañjā	2	城	1
+verañjāyañca	verañjā	2		1
 verañjāyañca	verañjā	2	婆罗门	1
-verañjāyaṃ	verañjā	2	城	82
+verañjāyaṃ	verañjā	2		82
 verañjāyaṃ	verañjā	2	婆罗门	82
 verocana	verocana	2	其他	1
 verocana	verocana	2	阿修罗	1
@@ -41728,17 +41728,17 @@ verocanoti	verocana	2	阿修罗	1
 vesiyāgocare	vesiyāgocara	1		1
 vesiyāgocaro	vesiyāgocara	1		26
 vessa	vessa	1		1
-vessabhumhi	vessabhū	2	佛	7
+vessabhumhi	vessabhū	2		7
 vessabhumhi	vessabhū	2	其他	7
-vessabhunā	vessabhū	2	佛	4
+vessabhunā	vessabhū	2		4
 vessabhunā	vessabhū	2	其他	4
-vessabhussa	vessabhū	2	佛	59
+vessabhussa	vessabhū	2		59
 vessabhussa	vessabhū	2	其他	59
-vessabhuṃ	vessabhū	2	佛	10
+vessabhuṃ	vessabhū	2		10
 vessabhuṃ	vessabhū	2	其他	10
-vessabhū	vessabhū	2	佛	82
+vessabhū	vessabhū	2		82
 vessabhū	vessabhū	2	其他	82
-vessabhūti	vessabhū	2	佛	5
+vessabhūti	vessabhū	2		5
 vessabhūti	vessabhū	2	其他	5
 vessantarajātakaṃ	vessantarajātaka	1		20
 vessantarajātake	vessantarajātaka	1		8
@@ -42138,33 +42138,33 @@ vijanavāte	vijanavāta	1		1
 vijanavātesu	vijanavāta	1		1
 vijanavātāni	vijanavāta	1		27
 vijanavātānīti	vijanavāta	1		4
+vijaya	vijaya	4		3
 vijaya	vijaya	4	其他	3
-vijaya	vijaya	4	国王	3
+vijayampi	vijaya	4		2
 vijayampi	vijaya	4	其他	2
-vijayampi	vijaya	4	国王	2
+vijayanti	vijaya	4		3
 vijayanti	vijaya	4	其他	3
-vijayanti	vijaya	4	国王	3
 vijayapurato	vijayapura	1		1
 vijayapuraṃ	vijayapura	1		3
 vijayapure	vijayapura	1		4
+vijayassa	vijaya	4		14
 vijayassa	vijaya	4	其他	14
-vijayassa	vijaya	4	国王	14
+vijayato	vijaya	4		1
 vijayato	vijaya	4	其他	1
-vijayato	vijaya	4	国王	1
+vijayañca	vijaya	4		2
 vijayañca	vijaya	4	其他	2
-vijayañca	vijaya	4	国王	2
+vijayaṃ	vijaya	4		10
 vijayaṃ	vijaya	4	其他	10
-vijayaṃ	vijaya	4	国王	10
+vijaye	vijaya	4		4
 vijaye	vijaya	4	其他	4
-vijaye	vijaya	4	国王	4
+vijayena	vijaya	4		3
 vijayena	vijaya	4	其他	3
-vijayena	vijaya	4	国王	3
+vijayo	vijaya	4		71
 vijayo	vijaya	4	其他	71
-vijayo	vijaya	4	国王	71
+vijayā	vijaya	4		15
 vijayā	vijaya	4	其他	15
-vijayā	vijaya	4	国王	15
+vijayāya	vijaya	4		4
 vijayāya	vijaya	4	其他	4
-vijayāya	vijaya	4	国王	4
 vijitamitto	jitamitta	1		1
 vijitasenaṃ	vijitasena	2	佛子	1
 vijitasenaṃ	vijitasena	2	其他	1
@@ -43253,60 +43253,60 @@ vuttodayaṃ	vuttodaya	1		4
 vuttodaye	vuttodaya	1		25
 vuṭṭhā	vuṭṭhāti	2	律学	13
 vuṭṭhāhi	vuṭṭhāti	2	律学	3
+vuṭṭhāna	vuṭṭhāna	4		12
 vuṭṭhāna	vuṭṭhāna	4	律学	12
-vuṭṭhāna	vuṭṭhāna	4	论	12
+vuṭṭhānameva	vuṭṭhāna	4		3
 vuṭṭhānameva	vuṭṭhāna	4	律学	3
-vuṭṭhānameva	vuṭṭhāna	4	论	3
+vuṭṭhānampi	vuṭṭhāna	4		26
 vuṭṭhānampi	vuṭṭhāna	4	律学	26
-vuṭṭhānampi	vuṭṭhāna	4	论	26
+vuṭṭhānanti	vuṭṭhāna	4		22
 vuṭṭhānanti	vuṭṭhāna	4	律学	22
-vuṭṭhānanti	vuṭṭhāna	4	论	22
 vuṭṭhānasammuti	vuṭṭhānasammuti	1		11
 vuṭṭhānasammutiyā	vuṭṭhānasammuti	1		3
 vuṭṭhānasammutiṃ	vuṭṭhānasammuti	1		19
 vuṭṭhānasammutī	vuṭṭhānasammuti	1		1
+vuṭṭhānassa	vuṭṭhāna	4		176
 vuṭṭhānassa	vuṭṭhāna	4	律学	176
-vuṭṭhānassa	vuṭṭhāna	4	论	176
+vuṭṭhānassāpi	vuṭṭhāna	4		2
 vuṭṭhānassāpi	vuṭṭhāna	4	律学	2
-vuṭṭhānassāpi	vuṭṭhāna	4	论	2
+vuṭṭhānassāti	vuṭṭhāna	4		8
 vuṭṭhānassāti	vuṭṭhāna	4	律学	8
-vuṭṭhānassāti	vuṭṭhāna	4	论	8
+vuṭṭhānato	vuṭṭhāna	4		8
 vuṭṭhānato	vuṭṭhāna	4	律学	8
-vuṭṭhānato	vuṭṭhāna	4	论	8
+vuṭṭhānañca	vuṭṭhāna	4		11
 vuṭṭhānañca	vuṭṭhāna	4	律学	11
-vuṭṭhānañca	vuṭṭhāna	4	论	11
+vuṭṭhānaṃ	vuṭṭhāna	4		362
 vuṭṭhānaṃ	vuṭṭhāna	4	律学	362
-vuṭṭhānaṃ	vuṭṭhāna	4	论	362
+vuṭṭhāne	vuṭṭhāna	4		20
 vuṭṭhāne	vuṭṭhāna	4	律学	20
-vuṭṭhāne	vuṭṭhāna	4	论	20
+vuṭṭhānena	vuṭṭhāna	4		5
 vuṭṭhānena	vuṭṭhāna	4	律学	5
-vuṭṭhānena	vuṭṭhāna	4	论	5
+vuṭṭhāneneva	vuṭṭhāna	4		1
 vuṭṭhāneneva	vuṭṭhāna	4	律学	1
-vuṭṭhāneneva	vuṭṭhāna	4	论	1
+vuṭṭhānenā	vuṭṭhāna	4		2
 vuṭṭhānenā	vuṭṭhāna	4	律学	2
-vuṭṭhānenā	vuṭṭhāna	4	论	2
+vuṭṭhānenāti	vuṭṭhāna	4		2
 vuṭṭhānenāti	vuṭṭhāna	4	律学	2
-vuṭṭhānenāti	vuṭṭhāna	4	论	2
+vuṭṭhānepi	vuṭṭhāna	4		4
 vuṭṭhānepi	vuṭṭhāna	4	律学	4
-vuṭṭhānepi	vuṭṭhāna	4	论	4
+vuṭṭhānesu	vuṭṭhāna	4		1
 vuṭṭhānesu	vuṭṭhāna	4	律学	1
-vuṭṭhānesu	vuṭṭhāna	4	论	1
+vuṭṭhānesupi	vuṭṭhāna	4		1
 vuṭṭhānesupi	vuṭṭhāna	4	律学	1
-vuṭṭhānesupi	vuṭṭhāna	4	论	1
+vuṭṭhāneti	vuṭṭhāna	4		2
 vuṭṭhāneti	vuṭṭhāna	4	律学	2
-vuṭṭhāneti	vuṭṭhāna	4	论	2
+vuṭṭhāno	vuṭṭhāna	4		5
 vuṭṭhāno	vuṭṭhāna	4	律学	5
-vuṭṭhāno	vuṭṭhāna	4	论	5
+vuṭṭhānā	vuṭṭhāna	4		5
 vuṭṭhānā	vuṭṭhāna	4	律学	5
-vuṭṭhānā	vuṭṭhāna	4	论	5
+vuṭṭhānānaṃ	vuṭṭhāna	4		4
 vuṭṭhānānaṃ	vuṭṭhāna	4	律学	4
-vuṭṭhānānaṃ	vuṭṭhāna	4	论	4
+vuṭṭhānāni	vuṭṭhāna	4		2
 vuṭṭhānāni	vuṭṭhāna	4	律学	2
-vuṭṭhānāni	vuṭṭhāna	4	论	2
+vuṭṭhānāya	vuṭṭhāna	4		3
 vuṭṭhānāya	vuṭṭhāna	4	律学	3
-vuṭṭhānāya	vuṭṭhāna	4	论	3
+vuṭṭhānāyāti	vuṭṭhāna	4		1
 vuṭṭhānāyāti	vuṭṭhāna	4	律学	1
-vuṭṭhānāyāti	vuṭṭhāna	4	论	1
 vuṭṭhāpanasammuti	vuṭṭhāpanasammuti	1		5
 vuṭṭhāpanasammutiyā	vuṭṭhāpanasammuti	1		4
 vuṭṭhāpanasammutiṃ	vuṭṭhāpanasammuti	1		12
@@ -43419,34 +43419,34 @@ vāsavo	vāsava	1		51
 vāsavoti	vāsava	1		5
 vāsavā	vāsava	1		7
 vāsavāti	vāsava	1		4
+vāseṭṭha	vāseṭṭha	2		275
 vāseṭṭha	vāseṭṭha	2	侍者	275
-vāseṭṭha	vāseṭṭha	2	其他	275
+vāseṭṭhameva	vāseṭṭha	2		1
 vāseṭṭhameva	vāseṭṭha	2	侍者	1
-vāseṭṭhameva	vāseṭṭha	2	其他	1
+vāseṭṭhassa	vāseṭṭha	2		13
 vāseṭṭhassa	vāseṭṭha	2	侍者	13
-vāseṭṭhassa	vāseṭṭha	2	其他	13
+vāseṭṭhassā	vāseṭṭha	2		1
 vāseṭṭhassā	vāseṭṭha	2	侍者	1
-vāseṭṭhassā	vāseṭṭha	2	其他	1
 vāseṭṭhasutta	vāseṭṭhasutta	1		2
 vāseṭṭhasuttaṃ	vāseṭṭhasutta	1		10
+vāseṭṭhaṃ	vāseṭṭha	2		10
 vāseṭṭhaṃ	vāseṭṭha	2	侍者	10
-vāseṭṭhaṃ	vāseṭṭha	2	其他	10
+vāseṭṭhena	vāseṭṭha	2		2
 vāseṭṭhena	vāseṭṭha	2	侍者	2
-vāseṭṭhena	vāseṭṭha	2	其他	2
 vāseṭṭhi	vāseṭṭhī	2	其他	7
 vāseṭṭhi	vāseṭṭhī	2	婆罗门女	7
 vāseṭṭhiyā	vāseṭṭhī	2	其他	1
 vāseṭṭhiyā	vāseṭṭhī	2	婆罗门女	1
+vāseṭṭho	vāseṭṭha	2		60
 vāseṭṭho	vāseṭṭha	2	侍者	60
-vāseṭṭho	vāseṭṭha	2	其他	60
+vāseṭṭhoti	vāseṭṭha	2		2
 vāseṭṭhoti	vāseṭṭha	2	侍者	2
-vāseṭṭhoti	vāseṭṭha	2	其他	2
+vāseṭṭhā	vāseṭṭha	2		24
 vāseṭṭhā	vāseṭṭha	2	侍者	24
-vāseṭṭhā	vāseṭṭha	2	其他	24
+vāseṭṭhānaṃ	vāseṭṭha	2		1
 vāseṭṭhānaṃ	vāseṭṭha	2	侍者	1
-vāseṭṭhānaṃ	vāseṭṭha	2	其他	1
+vāseṭṭhāti	vāseṭṭha	2		3
 vāseṭṭhāti	vāseṭṭha	2	侍者	3
-vāseṭṭhāti	vāseṭṭha	2	其他	3
 vāseṭṭhī	vāseṭṭhī	2	其他	3
 vāseṭṭhī	vāseṭṭhī	2	婆罗门女	3
 vāseṭṭhīti	vāseṭṭhī	2	其他	1
@@ -44437,37 +44437,37 @@ yāvakālikāti	yāvakālika	1		1
 āhārāpi	āhāra	3	论	1
 āhārāti	āhāra	3	论	30
 ājīva	ājīva	3	经	1
+ājīvaka	ājīvaka	2		2
 ājīvaka	ājīvaka	2	人名	2
-ājīvaka	ājīvaka	2	外道	2
+ājīvakassa	ājīvaka	2		21
 ājīvakassa	ājīvaka	2	人名	21
-ājīvakassa	ājīvaka	2	外道	21
+ājīvakaṃ	ājīvaka	2		32
 ājīvakaṃ	ājīvaka	2	人名	32
-ājīvakaṃ	ājīvaka	2	外道	32
 ājīvakaṃ	ājīvakā	1		32
+ājīvake	ājīvaka	2		2
 ājīvake	ājīvaka	2	人名	2
-ājīvake	ājīvaka	2	外道	2
 ājīvake	ājīvakā	1		2
+ājīvakena	ājīvaka	2		6
 ājīvakena	ājīvaka	2	人名	6
-ājīvakena	ājīvaka	2	外道	6
+ājīvakesu	ājīvaka	2		4
 ājīvakesu	ājīvaka	2	人名	4
-ājīvakesu	ājīvaka	2	外道	4
+ājīvako	ājīvaka	2		63
 ājīvako	ājīvaka	2	人名	63
-ājīvako	ājīvaka	2	外道	63
+ājīvakopi	ājīvaka	2		1
 ājīvakopi	ājīvaka	2	人名	1
-ājīvakopi	ājīvaka	2	外道	1
+ājīvakoti	ājīvaka	2		4
 ājīvakoti	ājīvaka	2	人名	4
-ājīvakoti	ājīvaka	2	外道	4
+ājīvakova	ājīvaka	2		1
 ājīvakova	ājīvaka	2	人名	1
-ājīvakova	ājīvaka	2	外道	1
 ājīvakā	ājīvakā	1		41
+ājīvakānañhi	ājīvaka	2		1
 ājīvakānañhi	ājīvaka	2	人名	1
-ājīvakānañhi	ājīvaka	2	外道	1
 ājīvakānañhi	ājīvakā	1		1
+ājīvakānaṃ	ājīvaka	2		19
 ājīvakānaṃ	ājīvaka	2	人名	19
-ājīvakānaṃ	ājīvaka	2	外道	19
 ājīvakānaṃ	ājīvakā	1		19
+ājīvakāti	ājīvaka	2		2
 ājīvakāti	ājīvaka	2	人名	2
-ājīvakāti	ājīvaka	2	外道	2
 ājīvakāti	ājīvakā	1		2
 ājīvampi	ājīva	3	经	2
 ājīvanti	ājīva	3	经	10
@@ -44671,57 +44671,57 @@ yāvakālikāti	yāvakālika	1		1
 ānake	ānaka	1		2
 ānako	ānaka	1		7
 ānakoti	ānaka	1		2
+ānanda	ānanda	2		2773
 ānanda	ānanda	2	其他	2773
 ānanda	ānanda	2	经名	2773
-ānanda	ānanda	2	长老	2773
 ānandakumāraṃ	ānandakumāra	1		1
 ānandakumāre	ānandakumāra	1		1
 ānandakumāro	ānandakumāra	1		3
+ānandampi	ānanda	2		1
 ānandampi	ānanda	2	其他	1
 ānandampi	ānanda	2	经名	1
-ānandampi	ānanda	2	长老	1
+ānandanti	ānanda	2		4
 ānandanti	ānanda	2	其他	4
 ānandanti	ānanda	2	经名	4
-ānandanti	ānanda	2	长老	4
+ānandassa	ānanda	2		177
 ānandassa	ānanda	2	其他	177
 ānandassa	ānanda	2	经名	177
-ānandassa	ānanda	2	长老	177
+ānandassā	ānanda	2		1
 ānandassā	ānanda	2	其他	1
 ānandassā	ānanda	2	经名	1
-ānandassā	ānanda	2	长老	1
+ānandassāti	ānanda	2		3
 ānandassāti	ānanda	2	其他	3
 ānandassāti	ānanda	2	经名	3
-ānandassāti	ānanda	2	长老	3
+ānandaṃ	ānanda	2		479
 ānandaṃ	ānanda	2	其他	479
 ānandaṃ	ānanda	2	经名	479
-ānandaṃ	ānanda	2	长老	479
+ānandehi	ānanda	2		1
 ānandehi	ānanda	2	其他	1
 ānandehi	ānanda	2	经名	1
-ānandehi	ānanda	2	长老	1
+ānandena	ānanda	2		119
 ānandena	ānanda	2	其他	119
 ānandena	ānanda	2	经名	119
-ānandena	ānanda	2	长老	119
+ānandeneva	ānanda	2		2
 ānandeneva	ānanda	2	其他	2
 ānandeneva	ānanda	2	经名	2
-ānandeneva	ānanda	2	长老	2
+ānandenā	ānanda	2		1
 ānandenā	ānanda	2	其他	1
 ānandenā	ānanda	2	经名	1
-ānandenā	ānanda	2	长老	1
+ānandenāti	ānanda	2		2
 ānandenāti	ānanda	2	其他	2
 ānandenāti	ānanda	2	经名	2
-ānandenāti	ānanda	2	长老	2
+ānando	ānanda	2		1436
 ānando	ānanda	2	其他	1436
 ānando	ānanda	2	经名	1436
-ānando	ānanda	2	长老	1436
+ānandopi	ānanda	2		4
 ānandopi	ānanda	2	其他	4
 ānandopi	ānanda	2	经名	4
-ānandopi	ānanda	2	长老	4
+ānandoti	ānanda	2		22
 ānandoti	ānanda	2	其他	22
 ānandoti	ānanda	2	经名	22
-ānandoti	ānanda	2	长老	22
+ānandova	ānanda	2		3
 ānandova	ānanda	2	其他	3
 ānandova	ānanda	2	经名	3
-ānandova	ānanda	2	长老	3
 ānantarikassa	ānantarika	4	经论	1
 ānantarikassāpi	ānantarika	4	经论	1
 ānantarikassāti	ānantarika	4	经论	2
@@ -44735,23 +44735,23 @@ yāvakālikāti	yāvakālika	1		1
 ānantarikāni	ānantarika	4	经论	9
 ānantarikānīti	ānantarika	4	经论	2
 ānantarikāti	ānantarika	4	经论	3
-ānantariya	ānantariya	4	经论律	5
-ānantariyameva	ānantariya	4	经论律	2
-ānantariyampi	ānantariya	4	经论律	3
-ānantariyanti	ānantariya	4	经论律	2
-ānantariyassa	ānantariya	4	经论律	11
-ānantariyañca	ānantariya	4	经论律	9
-ānantariyaṃ	ānantariya	4	经论律	96
-ānantariye	ānantariya	4	经论律	1
-ānantariyena	ānantariya	4	经论律	15
-ānantariyenāti	ānantariya	4	经论律	2
-ānantariyesu	ānantariya	4	经论律	8
-ānantariyo	ānantariya	4	经论律	7
-ānantariyā	ānantariya	4	经论律	4
-ānantariyānameva	ānantariya	4	经论律	1
-ānantariyānaṃ	ānantariya	4	经论律	9
-ānantariyāni	ānantariya	4	经论律	12
-ānantariyāti	ānantariya	4	经论律	2
+ānantariya	ānantariya	4		5
+ānantariyameva	ānantariya	4		2
+ānantariyampi	ānantariya	4		3
+ānantariyanti	ānantariya	4		2
+ānantariyassa	ānantariya	4		11
+ānantariyañca	ānantariya	4		9
+ānantariyaṃ	ānantariya	4		96
+ānantariye	ānantariya	4		1
+ānantariyena	ānantariya	4		15
+ānantariyenāti	ānantariya	4		2
+ānantariyesu	ānantariya	4		8
+ānantariyo	ānantariya	4		7
+ānantariyā	ānantariya	4		4
+ānantariyānameva	ānantariya	4		1
+ānantariyānaṃ	ānantariya	4		9
+ānantariyāni	ānantariya	4		12
+ānantariyāti	ānantariya	4		2
 āneñjappattanti	āneñjappatta	1		3
 āneñjappattaṃ	āneñjappatta	1		40
 āneñjappatte	āneñjappatta	1		127
@@ -44994,27 +44994,27 @@ yāvakālikāti	yāvakālika	1		1
 āraññakānī	āraññaka	1		1
 āraññakānīti	āraññaka	1		2
 āraññakāti	āraññaka	1		1
-āraññika	āraññika	4	头陀	1
-āraññikassa	āraññika	4	头陀	43
-āraññikasseva	āraññika	4	头陀	1
-āraññikassāti	āraññika	4	头陀	1
+āraññika	āraññika	4		1
+āraññikassa	āraññika	4		43
+āraññikasseva	āraññika	4		1
+āraññikassāti	āraññika	4		1
 āraññikavatta	āraññikavatta	1		1
 āraññikavattaṃ	āraññikavatta	1		4
 āraññikavatte	āraññikavatta	1		4
-āraññikaṃ	āraññika	4	头陀	23
+āraññikaṃ	āraññika	4		23
 āraññikaṅgampi	āraññikaṅga	1		1
 āraññikaṅgaṃ	āraññikaṅga	1		35
 āraññikaṅge	āraññikaṅga	1		1
-āraññikehi	āraññika	4	头陀	2
-āraññikena	āraññika	4	头陀	36
-āraññikeneva	āraññika	4	头陀	1
-āraññikenāpi	āraññika	4	头陀	1
-āraññikesu	āraññika	4	头陀	2
-āraññiko	āraññika	4	头陀	155
-āraññikoti	āraññika	4	头陀	10
-āraññikā	āraññika	4	头陀	48
-āraññikānaṃ	āraññika	4	头陀	9
-āraññikāti	āraññika	4	头陀	4
+āraññikehi	āraññika	4		2
+āraññikena	āraññika	4		36
+āraññikeneva	āraññika	4		1
+āraññikenāpi	āraññika	4		1
+āraññikesu	āraññika	4		2
+āraññiko	āraññika	4		155
+āraññikoti	āraññika	4		10
+āraññikā	āraññika	4		48
+āraññikānaṃ	āraññika	4		9
+āraññikāti	āraññika	4		4
 ārogyamado	ārogyamada	1		17
 ārogyamadoti	ārogyamada	1		1
 ārogyamadā	ārogyamada	1		1

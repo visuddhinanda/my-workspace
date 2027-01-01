@@ -24,3 +24,37 @@ def load_index(need=None):
         for r in csv.reader(open(f,encoding='utf-8')):
             if len(r)>5 and (need is None or r[1] in need): idx[r[1]]=int(r[3])
     return idx
+
+def common_prefix(a,b):
+    n=0
+    for x,y in zip(a,b):
+        if x!=y: break
+        n+=1
+    return n
+
+def load_dist_forms(path):
+    """dist.jsonl → ({词: [词形]}, {词形: {认领它的词}})"""
+    import json,collections
+    df={}; own=collections.defaultdict(set)
+    for l in open(path,encoding='utf-8'):
+        d=json.loads(l); w=norm(d['word']); fs=[norm(x) for x in d.get('forms') or []]
+        df[w]=fs
+        for f in fs: own[f].add(w)
+    return df,own
+
+def word_forms(w,df,own,terms):
+    """词 w 的词形集合（用于匹配/抽样）。
+    - 词形须与 w 共享前缀 ≥ max(2, len(w)-2)（排除代词类整体替换与别的词的变格，如 santati→santo）。
+    - 去掉被别的词认领、且更可能属于那个词的形式：该形式就是那个词的词头，
+      或那个词不是术语且与该形式的公共前缀不短于 w 的。别的术语同形则保留（由 tag 区分）。"""
+    F={f for f in set(cands(w))|set(df.get(w,[])) if common_prefix(f,w)>=max(2,len(w)-2)}|{w}
+    out=set()
+    for f in F:
+        if f!=w:
+            bad=False
+            for w2 in own.get(f,()):
+                if w2==w: continue
+                if f==w2 or (w2 not in terms and common_prefix(f,w2)>=common_prefix(f,w)): bad=True; break
+            if bad: continue
+        out.add(f)
+    return out

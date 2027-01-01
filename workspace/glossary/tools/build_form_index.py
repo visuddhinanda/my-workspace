@@ -16,6 +16,18 @@ for l in open(G+'/master-terms.md',encoding='utf-8'):
     elif cat in ('','0') or tag=='非术语': continue
     elif int(p[7] or 0)<MINF: continue
     else: heads[w].add((w,cat,tag))
+# 同形词筛选（auto_match_decisions.tsv）：EXCLUDE/ASK 的词不进自动匹配；AUTO 只留所列 tag
+DEC={}
+if os.path.exists(D+'/auto_match_decisions.tsv'):
+    for l in open(D+'/auto_match_decisions.tsv',encoding='utf-8'):
+        x=l.rstrip('\n').split('\t')
+        if len(x)>=4: DEC[norm(x[0])]=(x[1],set(t.strip() for t in x[3].split(',')) if x[1]=='AUTO' else None)
+for w in list(heads):
+    if w in DEC:
+        d,keep=DEC[w]
+        if d!='AUTO': del heads[w]; continue
+        heads[w]={(m,c,t) for m,c,t in heads[w] if not c or (t if t!='-' else '') in keep or t in keep}
+        if not heads[w]: del heads[w]
 # 重定向补上主词头的类与 tag
 main={}
 for w,S in heads.items():
@@ -28,19 +40,9 @@ for w,S in heads.items():
         if c: out.add((m,c,t))
         else: out|={(m,c2,t2) for c2,t2 in main.get(m,{('','')})}
     H[w]=out
-dist_forms={}
-dp=G+'/snapshots/dist.jsonl'
-if os.path.exists(dp):
-    for l in open(dp,encoding='utf-8'):
-        d=json.loads(l); dist_forms[norm(d['word'])]=[norm(x) for x in d.get('forms') or []]
-def cp(a,b):
-    n=0
-    for x,y in zip(a,b):
-        if x!=y: break
-        n+=1
-    return n
-# 本地生成的词形须与词头共享足够前缀（排除代词类整体替换，如 anta→eva）；dist（wikipali forms）的照收
-forms={w:{f for f in cands(w) if cp(f,w)>=max(2,(len(w)+1)//2)}|set(dist_forms.get(w,[])) for w in H}
+from pali_forms import load_dist_forms,word_forms
+dist_forms,own=load_dist_forms(G+'/snapshots/dist.jsonl')
+forms={w:word_forms(w,dist_forms,own,set(H)) for w in H}
 idx=load_index(set().union(*forms.values()))
 rows=collections.defaultdict(set); src=collections.Counter()
 for w,F in forms.items():

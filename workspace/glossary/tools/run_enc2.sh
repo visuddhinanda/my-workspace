@@ -11,7 +11,7 @@ print(t.replace('{WORD}',sys.argv[1]).replace('{ROWS}',sys.argv[2]))
 PY
 )
 before=$(ls $G/encyclopedia | wc -l); start=$(date +%s)
-(cd $T && timeout 3000 claude -p "$P" --permission-mode bypassPermissions > "$W/log/$w.out" 2>&1); rc=$?
+(cd $T && timeout 3000 claude -p "$P" --model claude-opus-5-5 --permission-mode bypassPermissions > "$W/log/$w.out" 2>&1); rc=$?
 dur=$(( $(date +%s) - start )); after=$(ls $G/encyclopedia | wc -l)
 nv=$(grep -c -P "^\Q$w\E\t" $T/enc_verdicts.tsv 2>/dev/null)
 echo "$w	rc=$rc	${dur}s	files+$((after-before))	verdicts=$nv	$(date '+%F %T')" >> $W/status.tsv

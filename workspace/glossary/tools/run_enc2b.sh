@@ -17,7 +17,7 @@ print(t.replace('{N}',str(len(rows))).replace('{WORDLIST}',lst))
 PY
 )
 tag=$(date +%m%d%H%M); start=$(date +%s)
-(cd $T && timeout 14400 claude -p "$P" --permission-mode bypassPermissions > "$W/log/batch_$tag.out" 2>&1); rc=$?
+(cd $T && timeout 14400 claude -p "$P" --model claude-opus-5-5 --permission-mode bypassPermissions > "$W/log/batch_$tag.out" 2>&1); rc=$?
 dur=$(( $(date +%s) - start ))
 for w in "${todo[@]}"; do
   nf=$(ls $G/encyclopedia | grep -c -P "^\Q$w\E(@.*)?\.md$"); nv=$(grep -c -P "^\Q$w\E\t" $T/enc_verdicts.tsv 2>/dev/null)

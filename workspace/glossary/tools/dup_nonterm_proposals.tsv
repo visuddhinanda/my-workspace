@@ -1,0 +1,85 @@
+word	decision	proposed_change	evidence
+aggi	REAL	改非术语行 #488：中文→「火、火焰」；简要解释→「作普通词时指日常的火、祭火，非三火之喻时不是术语」（类别：3 不变（本项不改类））	140-458 āvāse vā aggi uṭṭhahati, ayaṃ aggantarāyo；17-3703 ahavīti huto aggiṃ（祭火）。10 例样本多为日常之火，三火义少
+dūra	REAL	改非术语行 #628：中文→「远处、遥远」；简要解释→「作普通词时指空间距离远，不在远色分类中时不是术语」（类别：3 不变（本项不改类））	99-1547 theraṃ dūratova disvā；208-677 sace dūraṃ gato。术语义仅见 dūre rūpa（远色）类语境
+vāta	REAL	改非术语行 #903：中文→「风、风病」；简要解释→「作普通词时指自然之风或体内风（风病），非风界时不是术语」（类别：3 不变（本项不改类））	213-29 tāni vāto na vikirati；110-2833 sarīre vātā vijjhanti（风病）
+sīha	REAL	改非术语行 #931：中文→「狮子（兽）」；简要解释→「作普通词时指狮子这种兽或喻勇猛，不是人名」。另建议其他行 #930 中文「狮子」改音译「西哈」，真正撞车的是这一行（类别：4 不变（本项不改类））	149-2650 sīhā byagghā dīpī acchā；125-1583 asukasmiṃ padese sīho saddamakāsi；人名：215-1731 sīho senāpati
+vigata	REAL	改非术语行 #1332：中文→「已离去的、消失的」；简要解释→「作普通词时指已离开、已消失，非离去缘时不是术语」（类别：3 不变（本项不改类））	139-403 vikāle ti vigate kāle；108-287 nabhā ca abbhā vigatā samantā；术语：69-2100 vigate cha, avigate terasa
+uttamā	REAL	改非术语行 #1344：中文→「最高的、最胜的」；简要解释→「作普通词时为 uttama 的阴性/复数形容词，不指人名」。另建议其他行 #1343 中文「最上」改音译「乌答玛」（类别：4 不变（本项不改类））	191-1603 caturo ariyasaccā padā seṭṭhā uttamā；113-1003 methunakāmarati nāma uttamā rati；人名：106-667 uttamāya theriyā gāthā
+uttamā	UNSURE	uttama（1241，类 0 普通词）是同一形容词的阳性。若按"同一词"合并：uttamā 重定向 uttama，uttama 承接长老尼/其他/非术语三行，uttama 类 0→4。不建议：长老尼 Uttamā 是阴性专名，不是 uttama 的拼写变体（类别：待定）	样本 10 例中 8 例是形容词 uttamā（如 191-1603），可见它常作 uttama 的变格；但专名只以阴性出现（106-667）
+paribbājakā	MERGE	删 #1626、#1627；该词改为重定向行：类/tag/中文空，重定向→paribbājaka，简要解释「复数形，见 paribbājaka」。paribbājaka（1229）类 1 不变，无需加行（类别：3→重定向（paribbājaka 仍为 1））	170-1944 aññatitthiyā paribbājakā āyasmantaṃ anurādhaṃ；168-172 aññatitthiyānaṃ paribbājakānaṃ ārāmo。10 例全是外道游方者，非术语行与术语同义（DUP），且 paribbājakā 只是 paribbājaka 的复数
+kaṇha	REAL	改非术语行 #1638：中文→「黑色的、黑（不善）的」；简要解释→「作普通词时指黑色或黑业黑法，不指人名」。另建议其他行 #1637 中文「黑」改音译「甘哈」；样本 16-2859 māro, namuci, kaṇho 显示另有"魔罗别名"义，表中未收（类别：4 不变（本项不改类））	87-1785 kammaṃ kaṇhaṃ kaṇhavipākaṃ；105-185 kaṇhā ti pakatikāḷakā
+āpa	REAL	改非术语行 #1692：中文→「水；（词根）到达」；简要解释→「作普通词时指日常的水或词根 āpa（到达），非水界时不是术语」（类别：3 不变（本项不改类））	178-1337 agginābhassarā heṭṭhā, āpena subhakiṇhato；19-2191 āpa= pāpuṇane；术语：83-199 na āpasmiṃ āposaññī
+āpa	MERGE	主词条 āpa（549）。把 āpā #3105（专名·水天：大会经诸天一类）移入 āpa 作术语行；删 āpā #3106（非术语「水」与 āpa 非术语行重复）；āpā 改为重定向行→āpa（「复数形，见 āpa」）。āpa 含 论·水界 / 专名·水天 / 非术语 三行（类别：3→4（āpā 3→重定向））	192-217 āpo ca devā pathavī（水天）；15-1331 so āpo, te āpā（āpā 即 āpa/āpo 复数）。需确认"水天"是否值得单列术语
+vāya	REAL	改非术语行 #1852：中文→「吹（vāyati）」；简要解释→「作普通词时指风吹动（vāyati 诸形）或 vā ayaṃ 连音，非风界时不是术语」（类别：3 不变（本项不改类））	215-430 dakkhiṇā sarajā vātā vāyanti；129-4486 kassa vāyaṃ payogo（=vā ayaṃ）；术语：104-1498 vāyo viññattiṃ janeti
+siri	REAL	改非术语行 #1937：中文→「光辉、荣华、福运」；简要解释→「作普通词时指光彩、威荣、福运，不指宫殿或吉祥天女」（类别：4 不变（本项不改类））	112-2356 mahatiyā siriyā padaṭṭhānaṃ；108-2759 siriyā ti buddhasiriyā。样本以普通义为主
+siri	MERGE	主词条 siri（447 > sirī 411）。sirī #2075（女神·吉祥天女）移入 siri；sirī #2076 其他 并入 siri #1936；sirī #2077 删（与 siri #1937 重复）；sirī 改为重定向行→siri（「异体拼写，见 siri」）（类别：4 不变（sirī 4→重定向））	112-2329 sirī ca lakkhī cā ti … ahamevaṃnāmā（女神用 sirī）；16-3264 sīlena siriyā（普通义，两形通用）。siri/sirī 是同一词 i/ī 两写
+sirī	MERGE	同 siri 条：#2075 移入 siri，#2076 并入 #1936，#2077 删；本词改为重定向→siri（类别：4→重定向）	35-1413 sirī ca kāya-devatā；148-10411 sirī jahati dummedhaṃ；与 siri 同词
+abhaya	REAL	改非术语行 #2170：中文→「无怖畏、安稳」；简要解释→「作普通词时指无畏、安全（如 abhayaṃ deti），不指人名」（类别：4 不变（本项不改类））	155-851 bhikkhuno abhayaṃ deti；133-1434 bhayaṃ vā abhayaṃ vā；人名：215-2042 abhayo rājakumāro
+abhaya	UNSURE	abhayā（261：无畏长老尼＋阴性形容词）。阴性专名与阳性人名不是同一人，不建议合并；若仍合并则 abhayā 重定向 abhaya，abhaya 加"长老尼"行，类 4 不变（类别：待定）	abhayā 是另一人（Abhayā Therī），只在普通义上是同一形容词
+vimati	REAL	改非术语行 #2414：中文→「拿不准、犹豫」；简要解释→「作普通词时指对具体事拿不准（如律中疑是否犯），非疑的异名时不是术语」。边界：若视"拿不准"与"疑"同义，可改按 DUP 处理（3→1）（类别：3 不变（本项不改类））	194-742 kiṃ nu kho mayā imassa dinnaṃ hoti vā na vā ti vimatiṃ anuppādetvā；术语：16-164 kaṅkhā kaṅkhāyanā … vimati vicikicchā
+visattikā	DUP	删非术语行 #2429；类 3→1（所有行同步）（类别：3→1）	150-1451 visattikā vuccati taṇhā；159-1145 tarathetaṃ visattikaṃ。10 例全是爱（taṇhā）的异名或其词源解释，无普通"执着"用例
+saṅga	REAL	改非术语行 #2482：中文→「律摄（缩略）；着（词根释义）」；简要解释→「作普通词时见于引注缩略 vi. saṅga.（律摄）及词根释义 saṅge，不是五着」。普通"执着"义其实就是术语义；真正不同的是缩略与词根释义（类别：3 不变（本项不改类））	212-758 vi. saṅga. aṭṭha.158；9-773 laga saṅge；术语：114-1820 saṅgo yassa na vijjati
+rahogata	REAL	改非术语行 #2765：中文→「独自在静处」；简要解释→「作普通词时指某人独处静处，不指相应部品名」。另建议其他行 #2764「独处」核实是否真有同名专名（类别：4 不变（本项不改类））	213-25 sāriputtassa rahogatassa paṭisallīnassa；133-719 thero kira rahogato cintesi。10 例全为普通义
+mahāvihāra	REAL	改非术语行 #2929：中文→「大精舍（泛称）」；简要解释→「作普通词时泛指大寺院（如祇园大精舍），不指阿努拉德普勒大寺」（类别：3 不变（本项不改类））	46-790 jetavane mahāvihāre；138-2965 asukasmiṃ nāma mahāvihāre saṅghassa dethā；专名：68-7 anurādhapure mahāvihāre kato
+subhadda	REAL	改非术语行 #2939：中文→「极贤善的」；简要解释→「作普通词时为形容词（极吉祥、贤善），如佛的称号，不指人名」。普通用例极少，若用户认为可忽略则改按 DUP：删 #2939，4→2（类别：4 不变（本项不改类））	8-1768 samantabhaddo subhaddo, buddhaṃ taṃ paṇamāmyahaṃ；语料 306 例绝大多数是人名（94-573 subhaddaṃ paribbājakaṃ）
+subhadda	UNSURE	subhaddā（141，类 2：女弟子/其他）是阴性专名，与 subhadda（男）不是同一人，不建议合并（类别：待定）	94-721 subhaddāya deviyā（女）vs 94-573 subhaddaṃ paribbājakaṃ（男）
+sudassana	REAL	改非术语行 #2979：中文→「好看的、悦目的」；简要解释→「作普通词时为形容词（易见、悦目），不指人名、山名」（类别：4 不变（本项不改类））	16-2896 muttaṃ muttaṃ sudassanaṃ, vande bodhivaraṃ；专名：96-1990 karavīko sudassano（山）、109-937 jeṭṭhaputto sudassano
+sudassana	UNSURE	sudassanā（102，类 2：佛母/其他）是阴性专名，不同人，不建议合并（类别：待定）	sudassanā 为义见佛之母，与 sudassana 诸人无关
+sujātā	REAL	改非术语行 #2986：中文→「出身好的（阴性）」；简要解释→「作普通词时为 sujāta 的阴性/复数形容词，不指人名」（类别：4 不变（本项不改类））	147-3238 itthīnaṃ sujātānaṃ kuladhītānaṃ；185-754 upanissayasampannā sujātā eva honti, na dujjātā；人名：1-354 dhītarāya sujātāya
+sujātā	UNSURE	sujāta（480，类 4：苏阇多佛/其他/非术语）是阳性专名，不同人；但两者非术语行是同一形容词。不建议合并专名；可考虑只让两条非术语行措辞一致（类别：待定）	人名不同：苏阇多佛（阳）vs 善生女（阴）
+sudhamma	DUP	删非术语行 #3104；类 4→2（所有行同步）（类别：4→2）	216-201 āyasmā sudhammo cittaṃ gahapatiṃ；147-8317 sudhammaṃ tāvatiṃsañca（善法堂）。语料 217 例无"好法"普通义（sudhammatā 是另一词）
+sudhamma	UNSURE	sudhammā（182，类 2：女弟子/其他·善法堂）。善法堂 Sudhammā 与比库 Sudhamma 非同一对象，不建议合并（类别：待定）	147-8317 sudhammaṃ（善法堂，阴性）vs 216-201 sudhammo（比库）
+uppala	REAL	改非术语行 #3297：中文→「睡莲花」；简要解释→「作普通词时指睡莲这种花，不指辟支佛等人名」。另建议其他行 #3296「青莲」改音译「乌巴拉」（类别：4 不变（本项不改类））	94-169 uppalāni vā padumāni vā puṇḍarīkāni vā udake jātāni；143-11432 uppalaṃ padumaṃ vāpi
+uppala	UNSURE	uppalā（108，类 3：女护法乌巴拉）。阴性专名，不同人，不建议合并；uppalā 的非术语行 #4291 同样是"睡莲"，可与 uppala 一并改（类别：待定）	216-2611 ropetvā uppalāya ca（人名，阴性）
+suppatiṭṭhita	REAL	改非术语行 #3332：中文→「稳固的、善安住的」；简要解释→「作普通词时为形容词（善安立、稳固），不指渡口或人名」（类别：4 不变（本项不改类））	65-919 thirā honti suppatiṭṭhitā；161-90 dakkhiṇā dinnā saṅghamhi suppatiṭṭhitā
+mahānadī	REAL	改非术语行 #3378：中文→「大江（泛指）」；简要解释→「作普通词时泛指大河（如五大河），不指优陀耶二世筑坝之河」。专名行 #3377 在样本中未见，建议核实或改音译（类别：3 不变（本项不改类））	87-1207 kunnadiyo paripūrā mahānadiyo paripūrenti；21-2247 imā mahānadī pañca。10 例全是泛指
+vasavattī	REAL	改非术语行 #3402：中文→「有自在力的、掌控者」；简要解释→「作普通词时指能自在掌控者（形容词），不指魔王或天子」（类别：4 不变（本项不改类））	103-407 tathāgato abhibhū … vasavattī；130-2831 vasavattī ti sabbajanaṃ vase vatteti；专名：93-943 yena vasavattī devaputto
+sasa	REAL	改非术语行 #3639：中文→「兔子（动物）」；简要解释→「作普通词时指兔子这种动物，不指菩萨兔王」（类别：3 不变（本项不改类））	148-6586 gaṇheyya suṇo sasaṃ；107-3654 sasā siṅgālā nakulā；菩萨：1-603 saso, sasapaṇḍito
+mahāniraya	DUP	删非术语行 #3849；类 3→1（所有行同步）（类别：3→1）	111-2095 aṭṭhasu mahānirayesu soḷasasu ussadanirayesu；164-1738 tasmiṃ mahāniraye apacciṃ。"大地狱"本身就是宇宙论术语，无另一普通义
+pubbārāma	DUP	删非术语行 #4218；类 4→2（所有行同步）（类别：4→2）	125-2137 pubbārāme ti sāvatthinagarassa puratthimadisāyaṃ ārāme；63-12860 pubbārāmañca kāresi（锡兰同名寺，归"其他"行）。语料 114 例全是专名
+rakkhasa	DUP	删非术语行 #4384；类 3→2（所有行同步）。类 2 是合并后结果（见 MERGE 行）；不合并则为 3→1（类别：3→2）	143-6840 tatthajo rakkhaso āsiṃ, ghorarūpo；117-2305 ko gandhabbo vā rakkhaso vā nāgo vā。"罗刹鬼"是鬼类术语义，不是普通词
+rakkhasa	MERGE	主词条 rakkhasa（102 > rakkhasā 63）。rakkhasā #5234（鬼类·罗刹：一类夜行恶鬼）移入 rakkhasa；rakkhasa 保留 大臣 #4383 ＋ 鬼类 两行，删 #4384；rakkhasā 改为重定向→rakkhasa（类别：3→2）	57-209 rakkhaso agato raññā saddhiṃ sallapatī（大臣）；129-4556 tantigāhā ca rakkhasā（鬼类）
+koñca	REAL	改非术语行 #4693：中文→「鹭鸟；象鸣」；简要解释→「作普通词时指鹭类鸟或 koñcaṃ nadati（象鸣），不指宫殿、人名」。另建议其他行 #4692「苍鹭」改音译「孔查」（类别：4 不变（本项不改类））	17-833 mayūra sakunaṇḍaja koñca haṃsā；117-6152 koñcaṃ nadati mātaṅgo；人名：106-4156 koñcassa nāma rañño dhītā
+koñca	MERGE	主词条 koñca（86 > koñcā 69）。koñcā #5072（专名·苍鹭宫：燃灯佛在家时宫殿）移入 koñca——若核实与 #4691（宫殿·三宫之一）同指，则合为一行；koñcā #5073（非术语）删，其"koñcanāda 象鸣"并入 koñca 非术语行；koñcā 改为重定向→koñca（类别：4 不变（koñcā 3→重定向））	129-4562 haṃsā koñcā mayūrā ca（koñcā 即 koñca 复数）。两条宫殿释义未能在本地语料确证是否同一宫
+rājinī	REAL	改非术语行 #5085：中文→「王后（通称）；rājan 处格」；简要解释→「作普通词时指一般王后或 rājan 单数处格 rājini，不指具体人」。建议核实术语行 #5083/#5084 是否真是专名；若只是称呼，整词应改类 0（类别：4 不变（本项不改类））	16-398 rājinī uparī devī, mahesī（同义词表）；12-275 smimhi raññe rājini（处格）。10 例无专名用例
+rakkhasā	MERGE	删 #5234（移至 rakkhasa）、#5235（DUP）；本词改为重定向行：重定向→rakkhasa，简要解释「复数形，见 rakkhasa」（类别：3→重定向）	16-2440 khīṇāsave ca rakkhase；114-2154 nippothayantā anuvicaranti rakkhasā。10 例全是罗刹鬼，非术语行与鬼类行同义
+mahāsarā	REAL	改非术语行 #5345：中文→「大池、大湖泊（泛指）」；简要解释→「作普通词时泛指大湖，不特指雪山七大湖」。另建议术语行 #5344 中文改「七大湖」（类别：3 不变（本项不改类））	109-1641 taṃ mahāsaraṃ pūresi；107-3122 tasmiṃ mahāsare；术语：21-2240 ete satta mahāsarā
+vasabha	REAL	改非术语行 #5472：中文→「公牛（千牛之首）」；简要解释→「作普通词时指领千头牛的公牛，不指国王等人名」。另建议国王行 #5470 中文「牛王」改音译「瓦萨巴王」（类别：4 不变（本项不改类））	100-1019 gavasahassajeṭṭhako vasabho；107-3245 gavasatassa jeṭṭhako vasabho；人名：63-8352 vasabho nāma mātulaṃ
+yasodhara	REAL	改非术语行 #5693：中文→「具名望者」；简要解释→「作普通词时为形容词（持有名望），如佛的称号，不指人名」。普通用例仅 1–2 处，若可忽略则改 DUP：删 #5693，4→2（类别：4 不变（本项不改类））	8-1691 yasassī ca yasodharo；人名：128-1676 rājā āsiṃ yasodharo
+yasodhara	UNSURE	yasodharā（45，类 2：佛妃/其他）。阴性专名，不同人，不建议合并（类别：待定）	51-250 niddāyantiṃ yasodharaṃ（佛妃）vs 128-1676 rājā āsiṃ yasodharo（国王）
+sītavana	REAL	改非术语行 #5826：中文→「清凉林」；简要解释→「作普通词时指阴凉之林（注释释为 sīte vane），不指王舍城寒林」。原解释"冢间、尸林"其实是专名寒林的性质，应移回专名行（类别：3 不变（本项不改类））	129-2136 sītavane ti chāyūdakasampattiyā sīte vane；专名：136-85 sītavane ti evaṃnāmake susānavane
+sahassanetta	DUP	删非术语行 #5864；类 3→1（所有行同步）（类别：3→1）	122-82 sahassanetto devindo；107-755 sahassanetto sirasā paṭiggahi … vāsavo。10 例全指帝释
+ummagga	REAL	改非术语行 #5875：中文→「歧路；地道」；简要解释→「作普通词时指岔路、邪道或地道，不指河段名」（类别：3 不变（本项不改类））	170-1225 ummaggo ca kummaggo ca；133-1049 ummaggaṃ āruyha；100-1555 ummaggo ti ummujjanaṃ, paññāgamanaṃ
+māgha	DUP	删非术语行 #6129；类 4→2（所有行同步）。保留仙人/青年/月份三行（类别：4→2）	159-1656 atha kho māgho māṇavo；182-501 māghassā ti māghamāsassa。月份义已有术语行 #6128，非术语行重复（且样本另见 133-513 帝释别名 Māgha）
+mahāpaduma	REAL	改非术语行 #6731：中文→「大莲花」；简要解释→「作普通词时指大朵莲花，不指辟支佛等人名」。另建议其他行 #6730 中文改音译（类别：4 不变（本项不改类））	122-1254 cakkamattaṃ mahāpadumaṃ uṭṭhahissati；110-1570 ekaṃ mahāpadumaṃ uggantvā；人名：108-2375 mahāpadumo munivasabho
+nāgavana	REAL	改非术语行 #6961：中文→「野象林」；简要解释→「作普通词时指野象出没的林，不指乌嘎居士的园林」（类别：3 不变（本项不改类））	164-1005 nāgavaniko nāgavanaṃ paviseyya；166-622 āraññakā nāgā yadidaṃ nāgavanaṃ；专名：102-108 seṭṭhino nāgavanaṃ nāma uyyānaṃ
+sahassakkha	DUP	删非术语行 #7209；类 3→1（所有行同步）（类别：3→1）	16-753 sahassaṃ atthānaṃ muhuttena cinteti, tasmā sahassakkho；113-3102 sohaṃ sakko sahassakkho。全部指帝释
+tapovana	REAL	改非术语行 #7609：中文→「修行林（泛称）」；简要解释→「作普通词时泛指苦行者修行的林野，不指阿努拉德普勒精舍群」（类别：3 不变（本项不改类））	106-2105 tapovane aggihuttaṃ paricaranto；195-1299 bhikkhūnañca vasanaṭṭhānabhūtaṃ tapovanaṃ
+supatta	REAL	改非术语行 #7825：中文→「羽翼丰满的」；简要解释→「作普通词时为形容词（翅膀好），不指乌鸦王或马名」。样本另见马名 Supatta（107-3416），其他行宜写明（类别：4 不变（本项不改类））	148-4910 supattaṃ thāmasampannaṃ [pakkhasampannaṃ]；专名：111-2812 supatto nāma kākarājā、107-3416 supattaṃ assaṃ
+uyyānadvāra	REAL	改非术语行 #7837：中文→「园林门口」；简要解释→「作普通词时指园林的大门，不指补罗提补罗城门」。专名行 #7836 样本未见，建议核实（类别：3 不变（本项不改类））	125-281 uyyānadvāre veḷugumbamūle aṭṭhaṃsu；112-3397 uyyānadvāre … ambarukkhaṃ disvā。10 例全是泛指
+tālavana	REAL	改非术语行 #7957：中文→「多罗树林（泛称）」；简要解释→「作普通词时泛指多罗树林，不指专名林」（类别：3 不变（本项不改类））	97-1150 tālavane dvattiṃsatālā；94-704 sabbasovaṇṇamayaṃ tālavanaṃ
+lokapaññatti	REAL	改非术语行 #8168：中文→「世间称谓」；简要解释→「作普通词时指世俗的安立、称谓，不指同名论著」（类别：3 不变（本项不改类））	93-846 lokavohārā lokapaññattiyo；170-228 loko vā assa lokapaññatti vā；书名：61-33 lokapaññatti pakaraṇaṃ
+maṅgalapokkharaṇī	REAL	改非术语行 #8317：中文→「典礼浴池（泛称）」；简要解释→「作普通词时指王家园林的典礼浴池，不指特定池」（类别：3 不变（本项不改类））	108-3934 maṅgalapokkharaṇiyaṃ nhatvā；132-6 sakyarājūnaṃ maṅgalapokkharaṇī ahosi
+pūtimaṃsa	REAL	改非术语行 #8342：中文→「烂肉」；简要解释→「作普通词时指腐烂的肉，不指豺名」（类别：3 不变（本项不改类））	201-3294 satthena phāletvā pūtimaṃsañca lohitañca nīharitvā；豺名：112-4766 pūtimaṃso nāma siṅgālo
+mahāpariveṇa	REAL	改非术语行 #8613：中文→「大院落（泛指）」；简要解释→「作普通词时指大庭院或大僧房区，不指祇陀林寺建筑」（类别：3 不变（本项不改类））	205-405 mahāpariveṇaṃ hotī ti mahantaṃ aṅgaṇaṃ hoti；99-1008 gabbhasahassapaṭimaṇḍitaṃ mahāpariveṇaṃ kāresi
+pañcamaka	REAL	改非术语行 #8645：中文→「第五个（序数）」；简要解释→「作普通词时为序数"第五"，不指王子名」（类别：3 不变（本项不改类））	37-345 pañcasu sakadāgāmīsu pañcamako；143-4810 ito pañcamake kappe。10 例无人名
+pūtimukha	REAL	改非术语行 #8659：中文→「腐口蛇；口臭」；简要解释→「作普通词时指腐口毒蛇（四毒蛇之一）或口臭，不指该饿鬼」。"四毒蛇"中的腐口蛇可能值得另列术语行（类别：3 不变（本项不改类））	136-313 kaṭṭhamukho, pūtimukho, aggimukho, satthamukho ti ime cattāro；113-6298 dummukho pūtimukho
+mahāsāmi	REAL	改非术语行 #8786：中文→「大尊主（敬称）」；简要解释→「作普通词时为对高僧、尊者的敬称，不指达布拉」。样本 61-31 另见同名复注书 Mahāsāmi，表中未收（类别：4 不变（本项不改类））	8-95 mahānātho mahāsāmī；203-2365 sāriputtaṃ mahāsāmiṃ
+rattapāṇi	DUP	删非术语行 #8814；类 3→1（所有行同步）（类别：3→1）	165-198 yena rattapāṇi rajakaputto tenupasaṅkama。语料共 10 例，全是这位染工
+vaddhana	REAL	改非术语行 #9071：中文→「增进、增长（名词）」；简要解释→「作普通词时指增长、增进，不指毗舍浮佛宫殿」（类别：4 不变（本项不改类））	128-3382 sutaṃ paññāya vaddhanaṃ；16-922 vaddha vaddhane
+suhanu	DUP	删非术语行 #9242；类 3→1（所有行同步）（类别：3→1）	111-145 suhanu nāma kūṭaasso；148-914 soṇena suhanū saha。语料 15 例全在 Suhanu 本生，指这匹马
+satarasa	DUP	删非术语行 #9464；类 3→1（所有行同步）。另：它实为食物通名而非专名，建议 tag「专名」改「食物」；若用户认为不算术语，则反过来删术语行，类→0（类别：3→1）	128-2330 anekarasatāya satarasan ti vuccati, nānārasabhojanaṃ；122-2360 satarasabhojanaṃ datvā。两行同指"百味食"
+ahipeta	DUP	删非术语行 #9539；类 3→1（所有行同步）。建议术语行 tag「专名」改「鬼类」（类别：3→1）	122-1457 ahissa viya seso attabhāvo, ahipeto nāmesa；122-1456 aññataraṃ ahipetaṃ。是一类饿鬼，专名行与非术语行同义
+caturaṅgabala	REAL	改非术语行 #9875：中文→「四兵（象马车步）」；简要解释→「作普通词时指象马车步四种兵力，不指缅甸大臣」（类别：3 不变（本项不改类））	188-1169 yuddhatthaṃ caturaṅgabalāya senāya；人名：62-561 caturaṅgabalo nāma mahāamacco
+devagāma	REAL	改非术语行 #9891：中文→「天神的村落」；简要解释→「作普通词时泛指天神所居之村，不指斯里兰卡村名」。专名行 #9890 语料无例，建议核实（类别：3 不变（本项不改类））	189-478 aññasmā devagāmā aññaṃ devagāmaṃ, devatānaṃ vā…；语料 6 例全为泛指
+mahāpabbata	REAL	改非术语行 #9980：中文→「巨山」；简要解释→「作普通词时泛指大山，不指埃拉拉御象」（类别：4 不变（本项不改类））	166-618 gāmassa vā nigamassa vā avidūre mahāpabbato；象名：63-5806 eḷārarājā sannaddho, mahāpabbata hatthinaṃ
+kulavaḍḍhaka	DUP	删非术语行 #10319；类 3→1（所有行同步）（类别：3→1）	214-59 kulavaḍḍhakosī ti bhaṇati, āpatti … pācittiyassa。语料 7 例全在律中骂人名单，无"兴家者"普通用例
+mahāratha	REAL	改非术语行 #10349：中文→「大战车；大车士」；简要解释→「作普通词时指大战车或大武士，不指国王名」（类别：4 不变（本项不改类））	126-2884 tavāyaṃ mahāratho, samantato yojanasattamāyato；125-1470 mahārathesu khattiyesu
+mahāsāgara	REAL	改非术语行 #10357：中文→「大洋（泛指）」；简要解释→「作普通词时泛指大海，不指北秣菟罗王」（类别：4 不变（本项不改类））	107-1698 mahāsamuddaṃ mahāsāgaraṃ appeti；国王：113-731 mahāsāgaro nāma rājā
+loharūpa	REAL	改非术语行 #10745：中文→「金属像（泛指）」；简要解释→「作普通词时指金属铸像，不指阿努拉德普勒佛像」（类别：3 不变（本项不改类））	（本地语料）138-2144 kaṭṭharūpampi dantarūpampi ayarūpampi loharūpampi；专名：63-12413 loharūpassa pādāsi
+kanakapabbata	REAL	改非术语行 #11180：中文→「金色之山（比喻）」；简要解释→「作普通词时指金山，多作比喻，不指僧伽施附近的山」（类别：3 不变（本项不改类））	（本地语料）131-425 vijjulatāparikkhitto kanakapabbato viya；108-2003 yojanappamāṇe kanakapabbate nisinno
+bhikkhādāyaka	REAL	改非术语行 #11583：中文→「施食人（泛称）」；简要解释→「作普通词时泛指施食者，不指该王舍城人」（类别：3 不变（本项不改类））	（本地语料）99-758 evaṃ bhikkhādāyakānaṃ mahapphalaṃ bhavissati；专名：160-2635 bhikkhādāyakavimānavatthu
+manohāra	REAL	改非术语行 #11855：中文→「迷人的、夺意的」；简要解释→「作普通词时为形容词（夺人心意），不指同名复注」（类别：3 不变（本项不改类））	（本地语料）8-2312 ativiya manohārī；书名：61-34 manohārañca tividhaṃ pakaraṇaṃ
+vaddhamāna	REAL	改非术语行 #12153：中文→「正在增长的」；简要解释→「作普通词时为现在分词（增长中），不指长老名」（类别：4 不变（本项不改类））	（本地语料）23-761 jhānajavanāni anukkamena vaddhamānāni；111-2110 aparāparaṃ vaddhamānassa
+anurāja	REAL	改非术语行 #12294：中文→「储君、次王」；简要解释→「作普通词时为 uparāja 的同义称谓，不指苏难陀王之子」（类别：3 不变（本项不改类））	（本地语料）16-396 muddhābhisitto anurājā, uparājā ti；人名：108-1872 anurājakumāro nāma
+candasuriya	REAL	改非术语行 #12402：中文→「太阳与月亮」；简要解释→「作普通词时指日月两天体，不指大财天之友」（类别：3 不变（本项不改类））	（本地语料）36-617 candasuriyāva pākaṭā ahosi；143-48 candasūrehi [candasuriyehi]

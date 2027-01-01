@@ -518,3 +518,11 @@ saññojaniya	*	moveto	saṃyojaniya	用户确认：词频高者作主词头（2
 ti	*	cat	DEL	用户确认删除：专名表垃圾行
 na	*	cat	DEL	用户确认删除：专名表垃圾行
 tassa	*	cat	DEL	用户确认删除：专名表垃圾行
+rājā	非术语	tag	国王	用户确认国王为术语
+rājā	国王	ex	国王	用户确认国王为术语
+bījagāma	非术语	ex	律中与 bhūtagāma 对举的五种种子类	用户确认为术语
+bījagāma	非术语	tag	律学	用户确认为术语
+kālikā	非术语	zh	时药	用户确认为术语
+kālikā	非术语	ex	律中的四种时药：时分、夜分、七日、尽形寿	用户确认为术语
+kālikā	非术语	tag	律学	用户确认为术语
+kālikā	*	addrow	3|非术语||待时的|「有时限的、需时日的」（sandiṭṭhikaṃ hitvā kālikaṃ）时不是术语	用户确认

@@ -2,7 +2,7 @@
 """为一篇百科生成术语候选清单：取出全部 {{para}} 引文的巴利原文，用反查表 term_forms.tsv 匹配术语。
 用法：python3 term_candidates.py <词条.md> [--cache 目录]
 巴利原文经 wikipali get 一次取多段（每次最多 20 段，调用后 sleep 2），缓存到 --cache（默认 tools/para_cache/）。
-输出 markdown 到 stdout：精确命中 / 去附语命中 / 复合词命中，各附出处段。"""
+输出 markdown 到 stdout：精确命中 / 去附语命中。复合词不拆：表中没有的复合词放弃，各附出处段。"""
 import os,re,sys,json,subprocess,time,collections,unicodedata
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from pali_forms import norm
@@ -35,26 +35,12 @@ for l in open(G+'/master-terms.md',encoding='utf-8'):
     if not re.match(r'^\| \d+ \|',l): continue
     p=[x.strip() for x in l.strip().strip('|').split('|')]
     if not p[4] and p[2] not in ('','0') and p[3]!='非术语': info[norm(p[1])].append((p[3],p[5],p[6]))
-TH={m for v in F.values() for m,_,_ in v}
-stems={}
-for m in TH:
-    s=re.sub(r'[aāiīuūo]$|aṃ$','',m)
-    if len(s)>=4: stems.setdefault(s,m)
-from pali_forms import load_index
-WORDS=None
-SL=sorted({len(s) for s in stems},reverse=True)
 ENC=['ti','pi','ca','va','eva','hi','api','iti']
 def strip(w):
     for e in ENC:
         if w.endswith(e) and len(w)>len(e)+2:
             yield w[:-len(e)]
             if w[:-len(e)].endswith(('ā','ī','ū')): yield w[:-len(e)-1]+{'ā':'a','ī':'i','ū':'u'}[w[-len(e)-1]]
-_toks=set()
-for b,p in ids:
-    fp=f'{cache}/{b}-{p}.txt'
-    if os.path.exists(fp): _toks|=set(re.findall(r"[a-zāīūṃṅñṭḍṇḷ]+",unicodedata.normalize('NFC',open(fp,encoding='utf-8').read().lower())))
-_pre={t[:i] for t in _toks for i in range(3,len(t))}
-WORDS={w for w in load_index(_pre) if len(w)>=3}
 hit=collections.defaultdict(lambda:{'kind':set(),'paras':set(),'forms':set()})
 for b,p in ids:
     fp=f'{cache}/{b}-{p}.txt'
@@ -67,14 +53,6 @@ for b,p in ids:
                 for m,_,_ in F.get(c,[]):
                     h=hit[m]; h['kind'].add(k); h['paras'].add(f'{b}-{p}'); h['forms'].add(tok); found=True
             if found: break
-        if found or len(tok)<8: continue
-        i=0; ok_end=-1
-        while i<len(tok)-3:
-            for L in SL:
-                s=tok[i:i+L]
-                if len(s)==L and s in stems and s!=tok and (i==0 or tok[:i] in WORDS or ok_end==i):
-                    m=stems[s]; h=hit[m]; h['kind'].add('复合'); h['paras'].add(f'{b}-{p}'); h['forms'].add(tok); ok_end=i+L; i+=L-1; break
-            i+=1
 print(f'# 术语候选：{os.path.basename(md)}\n\n引文 {len(ids)} 段，命中主词头 {len(hit)} 个。\n')
 print('| 主词头 | 匹配 | 义项（tag：中文｜解释） | 引文词形 | 出处段 |\n|---|---|---|---|---|')
 for m in sorted(hit,key=lambda m:(-len(hit[m]['paras']),m)):

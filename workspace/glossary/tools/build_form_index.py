@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """由总表 master-terms.md 生成反查表 term_forms.tsv：词形 → 词头、类、tag。
 词形来源：dist.jsonl 中的 forms（wikipali forms）∪ 本地语尾表生成；只保留 CST 语料中实际出现的形式。
-类 0 与 tag「非术语」的行不收；重定向行指向主词头。"""
+类 0、tag「非术语」、词频 <5 的行不收；重定向行指向主词头。"""
 import os,re,json,collections,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from pali_forms import cands,load_index,norm
 D=os.path.dirname(os.path.abspath(__file__)); G=os.path.dirname(D)
+MINF=5   # 词频低于此的词头不收
 heads=collections.defaultdict(set)   # 词头 -> {(主词头, 类, tag)}
 for l in open(G+'/master-terms.md',encoding='utf-8'):
     if not re.match(r'^\| \d+ \|',l): continue
@@ -13,6 +14,7 @@ for l in open(G+'/master-terms.md',encoding='utf-8'):
     w,cat,tag,red=norm(p[1]),p[2],p[3],p[4]
     if red: heads[w].add((norm(red),'',''))     # 重定向：类、tag 取主词头的
     elif cat in ('','0') or tag=='非术语': continue
+    elif int(p[7] or 0)<MINF: continue
     else: heads[w].add((w,cat,tag))
 # 重定向补上主词头的类与 tag
 main={}

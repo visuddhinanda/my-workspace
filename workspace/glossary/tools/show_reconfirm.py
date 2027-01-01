@@ -11,7 +11,7 @@ redo=set(open(C+'/../tc_redo/queue.txt',encoding='utf-8').read().split('\n')) if
 shown=0
 fmt=lambda s:'\n'.join('  - '+x.strip() for x in s.split('‖'))
 for i,(k,p) in enumerate(L,1):
-    if i<a or shown>=cnt or str(i) in done or p[1] in redo: continue
+    if i<a or shown>=cnt or str(i) in done or p[1] in redo or p[1].replace('-','') in redo or '-' in p[1]: continue
     shown+=1
     if k=='改':
         print(f'**{i}. {p[1]}**\n- 现行：\n{fmt(p[2])}\n- 建议：\n{fmt(p[3])}\n- 依据：{p[4] if len(p)>4 else ""}\n')

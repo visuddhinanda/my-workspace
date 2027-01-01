@@ -182,3 +182,5 @@
 0874	bhima	语料无此词：11 个样本全是 abhimata 连写切分（18-493、18-645、18-753 等）和 abhimānī（63-14315 tato'bhimānī senānī），search bhimo/bhimaṃ/bhimassa/bhimā/bhime 0 条；「天乐师或乐器」无据，非 bhīma（仙人/可怖）。建议删除本条
 0876	bodhitissa-vihāra	语料中无此词：bodhitissavihāraṃ/bodhitissavihāre/bodhitissaṃ/bodhitisso/bodhitissa 词形检索 0 条；--lemma bodhitissa 只展开为 bodhissa、bodhinti 等（菩提、菩提王子），无精舍用例；解释「见 Bodhitissa」指向的词头总表也没有。疑为 DPPN 来源的语料外词头，建议删除？
 0876	brahmana	唯一用例 127-947（饿鬼事义注）「brahmacintitan ti brāhmaṇānamatthāya brahmanā cintitaṃ」：brahmanā 是 brahman（梵天）的具格「由梵天所想」，与同句 brāhmaṇānaṃ 对照，不是 brāhmaṇa（婆罗门）的异体。现行「婆罗门，同 brāhmaṇa」错误。总表无 brahmā/brahman 词头可做重定向：删除本词头，还是改重定向到新建的 brahmā（梵天）？
+0886	ganthākarapariveṇa	连字符拼写语料无（--lemma 0 条）；连写 ganthākarapariveṇaṃ 见 63-13511「Ganthākarapariveṇaṃ, mahāmeghavane akā」（大云林中所建僧院），总表无连写主词头。建议词头改为 ganthākarapariveṇa（类 1，著述僧院，大寺内僧院，相传觉音著书处），本行改重定向——需新建主词头，请确认
+0887	gavaccha	语料中无此人名：gavaccho/gavacchassa/gavacchaṃ 等均 0 命中；唯一命中 18-182（目犍连语法注）gavacchanti 是 go→gava + acchanti 的语法例。上座偈中的长老名为 cūḷavaccha/mahāvaccha。建议删除本词头，请确认

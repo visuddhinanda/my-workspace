@@ -1,1 +1,8 @@
 para_cache/
+termmark/bak/
+termmark/cand/
+termmark/log/*.out*
+enc2/log/
+enc_work/
+STOP
+pipeline.log

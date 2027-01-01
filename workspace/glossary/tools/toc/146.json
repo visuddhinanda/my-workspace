@@ -1,0 +1,1862 @@
+[
+  {
+    "book": 146,
+    "para": 3,
+    "level": 1,
+    "title": "Cariyāpiṭakapāḷi",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "จริยาปิฎก ขอนอบน้อมพระผู้มีพระภาคอรหันตสัมมาสัมพุทธเจ้าพระองค์นั้น"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 1197,
+    "chars": 38914,
+    "parent": null,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 4,
+    "level": 2,
+    "title": "1. Akittivaggo",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "1. දාන පාරමිතාව"
+      },
+      {
+        "lang": "en",
+        "title": "๑. อกิตติวรรค หมวดว่าด้วยอกิตติดาบสเป็นต้น ๑. การบำเพ็ญทานบารมี ๑."
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 463,
+    "chars": 15041,
+    "parent": 3,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 5,
+    "level": 4,
+    "title": "1. Akitticariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อกิตติจริยา ว่าด้วยจริยาของอกิตติดาบส"
+      },
+      {
+        "lang": "en",
+        "title": "1. අකීර්ති චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၁-အကိတ္တိစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 32,
+    "chars": 994,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 37,
+    "level": 4,
+    "title": "2. Saṅkhacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. สังขพราหมณจริยา ว่าด้วยจริยาของสังขพราหมณ์"
+      },
+      {
+        "lang": "en",
+        "title": "2. සඞ්ඛ චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Saṅkhabrāhmaṇacariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၂-သင်္ခစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 29,
+    "chars": 968,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 66,
+    "level": 4,
+    "title": "3. Kururājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. กุรุธรรมจริยา ว่าด้วยพระจริยาของพระเจ้าธนัญชัยกุรุราช"
+      },
+      {
+        "lang": "en",
+        "title": "Kururājacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "3. කුරුධම්ම චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၃- ကုရုရာဇစရိယ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 26,
+    "chars": 860,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 92,
+    "level": 4,
+    "title": "4. Mahāsudassanacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "4. මහාසුදස්සන චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Mahāsudassanacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "มหาสุทัสสนจริยา ว่าด้วยพระจริยาของพระเจ้าจักรพรรดิทรงพระนามว่ามหาสุทัสสนะ"
+      },
+      {
+        "lang": "my",
+        "title": "၄-မဟာသုဒဿနစရိယ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 30,
+    "chars": 945,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 122,
+    "level": 4,
+    "title": "5. Mahāgovindacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "5. මහාගෝවින්‍ද චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Mahāgovindacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "๕. มหาโควินทจริยา ว่าด้วยจริยาของมหาโควินทพราหมณ์"
+      },
+      {
+        "lang": "my",
+        "title": "၅-မဟာဂေါဝိန္ဒစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 11,
+    "chars": 363,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 133,
+    "level": 4,
+    "title": "6. Nimirājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๖. เนมิราชจิยา ว่าด้วยจริยาวัตรของพระเจ้าเนมิราช"
+      },
+      {
+        "lang": "en",
+        "title": "๖. เนมิราชจริยา ว่าด้วยพระจริยาของพระเจ้าเนมิราช"
+      },
+      {
+        "lang": "en",
+        "title": "6. නිමිරාජ චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၆-နိမိရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 17,
+    "chars": 506,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 150,
+    "level": 4,
+    "title": "7. Candakumāracariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๗. จันทกุมารจริยา"
+      },
+      {
+        "lang": "en",
+        "title": "7. චන්‍දකුමාර චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၇-စန္ဒကုမာရစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 20,
+    "chars": 653,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 170,
+    "level": 4,
+    "title": "8. Sivirājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Sivirājacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "8. සිවිරාජ චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၈-သိဝိရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 50,
+    "chars": 1567,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 220,
+    "level": 4,
+    "title": "9. Vessantaracariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๙. เวสสันตรจริยา ว่าด้วยพระจริยาของพระเวสสันดร"
+      },
+      {
+        "lang": "en",
+        "title": "Vessantaracariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၉-ဝေဿန္တရစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 177,
+    "chars": 5776,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 397,
+    "level": 4,
+    "title": "10. Sasapaṇḍitacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "10. සසපණ්ඩිත චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Sasapaṇḍitacariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၁၀- သသပဏ္ဍိတစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 70,
+    "chars": 2395,
+    "parent": 4,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 4,
+        "title": "1. Akittivaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 467,
+    "level": 2,
+    "title": "2. Hatthināgavaggo",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "หัตถินาควรรค หมวดว่าด้วยพญาช้างเป็นต้น"
+      },
+      {
+        "lang": "en",
+        "title": "2. ශීල පාරමිතාව"
+      },
+      {
+        "lang": "my",
+        "title": "၂= ဟတ္ထိနာဂဝဂ္ဂေါ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 304,
+    "chars": 9684,
+    "parent": 3,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 468,
+    "level": 4,
+    "title": "1. Mātuposakacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "1. මාතුපෝසක චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "๒. การบำเพ็ญศีลบารมี ๑. มาตุโปสกจริยา ว่าด้วยจริยาของพญาช้างตัวเลี้ยงมารดา"
+      },
+      {
+        "lang": "my",
+        "title": "၁= မာတုပေါသကစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 32,
+    "chars": 1025,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 500,
+    "level": 4,
+    "title": "2. Bhūridattacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. ภูริทัตตจริยา ว่าด้วยจริยาของภูริทัตตนาคราช"
+      },
+      {
+        "lang": "en",
+        "title": "Bhūridattacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "2. භූරිදත්ත චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၂= ဘူရိဒတ္တစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 29,
+    "chars": 931,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 529,
+    "level": 4,
+    "title": "3. Campeyyanāgacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "จัมเปยยจริยา ว่าด้วยจริยาของจัมเปยยกนาคราช"
+      },
+      {
+        "lang": "en",
+        "title": "Campeyyanāgacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "3. චම්පෙය්‍යානාග චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၃= စမ္ပေယျနာဂစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 20,
+    "chars": 624,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 549,
+    "level": 4,
+    "title": "4. Cūḷabodhicariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "4. චූළබෝධි චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "๔. จูฬโพธิจริยา ว่าด้วยจริยาของจูฬโพธิปริพาชก อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "Cūḷabodhicariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၄= စူဠဗောဓိစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 35,
+    "chars": 1097,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 584,
+    "level": 4,
+    "title": "5. Mahiṃsarājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "5. මහිසරාජ චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "๕. มหิสราชจริยา ว่าด้วยจริยาของพญากระบือ"
+      },
+      {
+        "lang": "my",
+        "title": "၅= မဟိံသရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 35,
+    "chars": 1130,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 619,
+    "level": 4,
+    "title": "6. Rururājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๖. รุรุราชจริยา ว่าด้วยจริยาของพญาเนื้อชื่อรุรุ"
+      },
+      {
+        "lang": "en",
+        "title": "6. රුරුමිගරාජ චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Rurumigarājacariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၆= ရုရုရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 39,
+    "chars": 1245,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 658,
+    "level": 4,
+    "title": "7. Mātaṅgacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๗. มาตังคจริยา ว่าด้วยจริยาของชฎิลชื่อมาตังคะ อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "Mātaṅgacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "7. මාතඞ්ග චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၇= မာတင်္ဂစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 20,
+    "chars": 607,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 678,
+    "level": 4,
+    "title": "8. Dhammadevaputtacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ธัมมเทวปุตตจริยา ว่าด้วยจริยาของธรรมเทพบุตร"
+      },
+      {
+        "lang": "en",
+        "title": "Dhammadevaputtacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "8. ධම්මදේවපුත්ත චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၈= ဓမ္မဒေဝပုတ္တစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 26,
+    "chars": 812,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 704,
+    "level": 4,
+    "title": "9. Alīnasattucariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ชยทิสจริยา ว่าด้วยพระจริยาของพระเจ้าชัยทิศ"
+      },
+      {
+        "lang": "en",
+        "title": "9. අලීනසත්ත චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Alīnasattucariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၉= ဇယဒိသစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 35,
+    "chars": 1169,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 739,
+    "level": 4,
+    "title": "10. Saṅkhapālacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "10. සඞ්ඛපාල චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Saṅkhapālacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "สังขปาลจริยา ว่าด้วยจริยาของสังขปาลนาคราช อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "my",
+        "title": "၁၀= သင်္ခပါလစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 32,
+    "chars": 1026,
+    "parent": 467,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 467,
+        "title": "2. Hatthināgavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 771,
+    "level": 2,
+    "title": "3. Yudhañjayavaggo",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. ยุธัญชยวรรค หมวดว่าด้วยกุมารนามว่ายุธัญชัยเป็นต้น ๓. การบำเพ็ญบารมีมีเนกขัมมะเป็นต้น"
+      },
+      {
+        "lang": "en",
+        "title": "3. නෛෂ්ක්‍රම්‍ය පාරමිතාව"
+      },
+      {
+        "lang": "my",
+        "title": "၃= ယုဓဉ္ဇယဝဂ္ဂေါ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 429,
+    "chars": 14173,
+    "parent": 3,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 772,
+    "level": 4,
+    "title": "1. Yudhañjayacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. ยุธัญชยจริยา ว่าด้วยพระจริยาของพระยุธัญชัยกุมาร ในกาลที่เราเป็นพระราชโอรสนามว่ายุธัญชัย"
+      },
+      {
+        "lang": "en",
+        "title": "1. යුධඤ්ජය චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Yudhañjayacariyāvaṇṇanā"
+      },
+      {
+        "lang": "my",
+        "title": "၁= ယုဓဉ္ဇယစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 20,
+    "chars": 616,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 792,
+    "level": 4,
+    "title": "2. Somanassacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. โสมนัสสจริยา ว่าด้วยพระจริยาของพระโสมนัสสกุมาร อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "2. සෝමනස්ස චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၂= သောမနဿစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 53,
+    "chars": 1684,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 845,
+    "level": 4,
+    "title": "3. Ayogharacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อโยฆรจริยา ว่าด้วยพระจริยาของพระอโยฆรราชกุมาร อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "Ayogharacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "3. අයොඝර චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၃= အယောဃရစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 32,
+    "chars": 1018,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 877,
+    "level": 4,
+    "title": "4. Bhisacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ภิงสจริยา ว่าด้วยจริยาของภิงสพราหมณ์"
+      },
+      {
+        "lang": "en",
+        "title": "4. භිස චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၄= ဘိသစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 26,
+    "chars": 832,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 903,
+    "level": 4,
+    "title": "5. Soṇapaṇḍitacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "5. සෝණපණ්ඩිත චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "โสณนันทปัณฑิตจริยา ว่าด้วยจริยาของโสณนันทบัณฑิต"
+      },
+      {
+        "lang": "my",
+        "title": "၅= သောဏပဏ္ဍိတစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 20,
+    "chars": 626,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 923,
+    "level": 4,
+    "title": "6. Temiyacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Temiyacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "๖. มูคปักขจริยา ว่าด้วยพระจริยาของพระมูคปักขกุมาร อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "4. අධිෂ්ඨාන පාරමිතාව6. තේමිය පණ්ඩිත චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၆= တေမိယစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 60,
+    "chars": 1983,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 983,
+    "level": 4,
+    "title": "7. Kapirājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๗. กปิลราชจริยา ว่าด้วยจริยาของพญาวานร"
+      },
+      {
+        "lang": "en",
+        "title": "5. සත්‍ය පාරමිතාව7. කපිරාජ චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၇= ကပိရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 14,
+    "chars": 423,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 997,
+    "level": 4,
+    "title": "8. Saccatāpasacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๘. สัจจสวหยปัณฑิตจริยา ว่าด้วยจริยาของดาบสผู้เป็นบัณฑิตชื่อว่าสัจจะ"
+      },
+      {
+        "lang": "en",
+        "title": "๘. สัจจสวหยปัณฑิตจริยา ว่าด้วยจริยาวัตรของสัจจดาบส"
+      },
+      {
+        "lang": "en",
+        "title": "Aṭṭhame tāpaso saccasavhayoti saccasaddena avhātabbo saccanāmako tāpaso yadā yasmiṃ kāle homi , tadā .\nSaccena lokaṃ pālesin ti attano avisaṃvādibhāvena sattalokaṃ jambudīpe tattha tattha sattanikāyaṃ pāpato nānāvidhā anatthato ca rakkhiṃ .\nSamaggaṃ janam"
+      },
+      {
+        "lang": "my",
+        "title": "၈= သစ္စသဝှယပဏ္ဍိတစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 5,
+    "chars": 145,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1002,
+    "level": 4,
+    "title": "9. Vaṭṭapotakacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "วัฏฏกโปตกจริยา ว่าด้วยจริยาของลูกนกคุ่ม"
+      },
+      {
+        "lang": "en",
+        "title": "9. වට්ටපෝතක චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၉= ဝဋ္ဋပေါတကစရိယာ"
+      },
+      {
+        "lang": "zh",
+        "title": "第九　鶉雛所行"
+      },
+      {
+        "lang": "zh",
+        "title": "鵪鶉護衛經"
+      },
+      {
+        "lang": "zh",
+        "title": "鹌鹑所行"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 36,
+    "chars": 1153,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1038,
+    "level": 4,
+    "title": "10. Maccharājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "10. මත්ස්‍යරාජ චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "มัจฉราชจริยา ว่าด้วยจริยาของพญาปลา"
+      },
+      {
+        "lang": "my",
+        "title": "၁၀= မစ္ဆရာဇစရိယာ"
+      },
+      {
+        "lang": "zh",
+        "title": "10.鱼王所行"
+      },
+      {
+        "lang": "zh",
+        "title": "第十　魚王所行"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 31,
+    "chars": 997,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1069,
+    "level": 4,
+    "title": "11. Kaṇhadīpāyanacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "11. කණ්හදීපායන චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Kaṇhadīpāyanacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "๑๑. กัณหทีปายนจริยา ว่าด้วยจริยาของกัณหทีปายนดาบส อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "my",
+        "title": "၁၁= ကဏှဒီပါယနစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 42,
+    "chars": 1390,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1111,
+    "level": 4,
+    "title": "12. Sutasomacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑๒. สุตโสมจริยา ว่าด้วยจริยาของพระเจ้าสุตโสม อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "Mahāsutasomacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "12. සුතසෝම චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၁၂= သုတသောမစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 21,
+    "chars": 672,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1132,
+    "level": 4,
+    "title": "13. Suvaṇṇasāmacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Suvaṇṇasāmacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "๑๓. สุวัณณสามจริยา ว่าด้วยจริยาของพระสุวรรณสามดาบส"
+      },
+      {
+        "lang": "en",
+        "title": "6. මෛත්‍රී පාරමිතාව13. සුවණ්ණසාම චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၁၃= သုဝဏ္ဏသာမစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 11,
+    "chars": 329,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1143,
+    "level": 4,
+    "title": "14. Ekarājacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑๔. เอกราชจริยา ว่าด้วยพระจริยาของพระเจ้าเอกราช อีกเรื่องหนึ่ง"
+      },
+      {
+        "lang": "en",
+        "title": "Ekarājacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "14. ඒකරාජ චරියාව"
+      },
+      {
+        "lang": "my",
+        "title": "၁၄= ဧကရာဇစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 18,
+    "chars": 585,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 146,
+    "para": 1161,
+    "level": 4,
+    "title": "15. Mahālomahaṃsacariyā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "7. උපෙක්ඛා පාරමිතාව15. මහාලෝමහංස චරියාව"
+      },
+      {
+        "lang": "en",
+        "title": "Mahālomahaṃsacariyāvaṇṇanā"
+      },
+      {
+        "lang": "en",
+        "title": "มหาโลมหังสจริยา ว่าด้วยจริยาของมหาโลมหังสบัณฑิต"
+      },
+      {
+        "lang": "my",
+        "title": "၁၅= မဟာလောမဟံသစရိယာ"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 39,
+    "chars": 1702,
+    "parent": 771,
+    "prev": null,
+    "next": null,
+    "path": [
+      {
+        "book": 165,
+        "para": 165,
+        "title": "cariyāpiṭakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 146,
+        "para": 3,
+        "title": "Cariyāpiṭakapāḷi",
+        "level": 1
+      },
+      {
+        "book": 146,
+        "para": 771,
+        "title": "3. Yudhañjayavaggo",
+        "level": 2
+      }
+    ]
+  }
+]

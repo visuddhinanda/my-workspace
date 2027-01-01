@@ -1,0 +1,13 @@
+ROW	vaṇṇārohavagga	1			色容品	本生五集第二品	112-1603 本生义注五集第2品；148-3270 本生经巴利五集第2品；原解释「本生义注之品」不全且未标集
+KEEP	vaṭaṃsikā	108-2035 sumanassa bhagavato…vaṭaṃsikā nāmassa mahesī；145-1206 佛史须摩那佛之妻
+KEEP	vaṭuka	63-7938/7941 大史 vaṭuko damiḷo，阿努拉与之共治；63-7947 被毒杀
+ROW	vedikāvātapāna	1			栏楯窗	律许三种窗之一，形如塔之栏楯	216-1527 佛许三种窗 vedikāvātapānaṃ/jāla/salāka；141-293 cetiye vedikāsadisaṃ；202-2094 vedikāya kataṃ vātapānaṃ；原解释「形如通风孔」与语料不符
+ROW	velāmikā	0	非术语		混血女	作普通词时指刹帝利与婆罗门通婚所生之女	94-731/169-668 khattiyānī vā velāmikā vā，为侍奉大善见王之女的种类，非人名；135-331 义注释为刹帝利与婆罗门混血女；143-13741 仅为 celāpikā 的异读(pī.)；语料无专名用法，删「专名」行
+VAR	velāmikā	velāmikānī（ka. sī. pī.），velāmikā（saṃ. ni.），见 94-731
+ROW	venī			veṇī			语料仅 88-1296~1302（增支五集 Doṇa 经）作 veniṃ/venimpi，指 veṇa 种姓之女，异读 veṇiṃ（sī. syā. kaṃ. pī.）；其余处（148-5218 普提曼萨本生之雌豺、213-1042 发辫、147-1927 种姓女）均拼 veṇī；故 venī 为 veṇī 之异拼
+VAR	venī	veṇiṃ（sī. syā. kaṃ. pī.），见 88-1296
+ASK	venī	总表无 veṇī 词头，venī 改重定向后需新建 veṇī：建议类4——专名「维尼」普提曼萨本生之雌豺（148-5218、112-4774；现行 tag「豺」可沿用）；种姓「编竹种姓女」（88-1296 Doṇa经、147-1927 Kusa本生 veṇī tvamasi caṇḍālī、127-1759）；非术语「发辫」（213-1042 触女戒 veṇī nāma suddhakesā…、138-2104、89-91 veṇiṃ olikhituṃ）。是否新建、种姓义是否算术语请定
+KEEP	veḷudvāra	171-2064 相应部 veḷudvāraṃ nāma kosalānaṃ brāhmaṇagāmo；137-782 义注：村门有竹丛故名；41-1193 同
+ROW	veṭhadīpaka	1			维塔岛	分得佛舍利建塔之婆罗门聚落	53-218/56-152 veṭhadīpake brāhmaṇo 遣使求舍利；53-240/145-3234 eko ca veṭhadīpake（塔）；语料均为地名（及其婆罗门），无「其他」同名者，两行合并；另 veṭhadīpa（词频2）宜作本词重定向
+KEEP	vibhavadiṭṭhisannissita	74-2477/151-635 bhavadiṭṭhisannissitā vā…vibhavadiṭṭhisannissitā vā；120-1429 义注 vibhavo = uccheda，与「依断见」相符
+KEEP	vibhaṅgavagga	166-833/1242 中部后分第4品（全书第14品）；132-711 义注、194-568 复注同

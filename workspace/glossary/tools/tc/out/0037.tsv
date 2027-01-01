@@ -1,0 +1,14 @@
+KEEP	dūra	用户已审；74-18/73-1410 远色(论)；82-890、122-804 dūratova 远处(普通)，现行两行与语料一致
+KEEP	bhindati	213-231 破堤；214-357 破种子；69-499 saṅghaṃ bhindati 破僧（术语在 saṅghabheda，本动词普通）
+KEEP	cora	213-2010、215-538、91-921 均普通义盗贼
+ROW	dīgha	4	将军		长迦罗衍那	经中 dīgha kārāyana（dīghaṃ kārāyanaṃ）作巴谢那地王大将名号时。	165-1138 dīghaṃ kārāyanaṃ；131-1057 班度拉之甥
+ROW	dīgha	4	语法		长音	语法书中指长元音（与 rassa 短音相对）。	新义项：19-2030 dīgho sarassā；48-331 yo lope dīgho；12-417 dīghe；17-3339 dīghato；藏外 799 多为此义
+ROW	dīgha	4	其他		迪伽	其他以 dīgha 为名号者，如夜叉 dīgho parajano。	164-1119 dīgho parajano yakkho；原行解释过泛，改写
+ROW	dīgha	4	非术语		长	作普通词时指长的、长久的（dīghaṃ assasati、dīgho addhā）；偶指长部。	171-1935 入出息长；168-876 dīghena addhunā；211-2095 长鼻毛；188-148 dīghassa āgamavarassa=长部
+KEEP	sota	用户已审；96-2067/177-2187 耳净色(论)；187-872、176-160 ariyasoto 圣道之流、150-680 渴爱等五流(经)；170-1194 河流、206-1979 sotā 听者(普通)，三行与语料一致
+KEEP	kumāra	86-246、113-3119、67-813 均少年/王子普通义；216-1599 jetassa kumārassa 王子
+ROW	itthiya				itthī			样本全部是 itthī 的变格（itthiyā/itthiyo/itthiyaṃ：213-1199、122-2382、14-2202），无独立词 itthiya；长老名语料作 iṭṭiya（217-13、138-385 Iṭṭiyo，异读 iṭṭhiyo sī.），总表已有 iṭṭiya 条，专名行应归 iṭṭiya
+VAR	itthiya	长老名 iṭṭiya 异读 iṭṭhiyo（sī.，217-13）
+KEEP	paccuppanna	73-1814、74-11 现在法/现在色(论)；96-2439 khaṇa/santati/addhā 三种现在；203-3027 paccuppannena yāpento 当下所得(普通)
+KEEP	uposatha	211-1064、212-803 僧团伍波萨他；86-760、100-759、113-3712 在家八支斋戒亦作伍波萨他，译名同；113-1308 人名 uposatha 音译亦同，不拆行（简要解释偏长，可另行压缩）
+KEEP	vinicchaya	138-2492、208-158 注释中「判定、抉择」；208-947、120-133 作法庭裁决，均普通词；书名另有全称条

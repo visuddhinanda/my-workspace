@@ -1,0 +1,15 @@
+ROW	dīpaṅkara	2			燃灯佛	二十四佛中第一佛，授记菩萨	109-43、110-469、145-356 燃灯佛（用户已审，照抄）
+ROW	dīpaṅkara	2	论师		迪邦咖拉长老	达米拉国长老，即《色成就》作者佛喜本人	用户已审行，解释有误：17-4051~4054《色成就》跋「…ānandatheravhayavaragurūnaṃ…sisso dīpaṅkarākhyo damiḷavasumatī… soyaṃ buddhappiyavho yati imaṃ rūpasiddhiṃ akāsi」，迪邦咖拉是阿难长老的弟子、即作者佛喜自己，不是作者之师。另：dīpaṅkaroti(7) 多为 dīpaṃ karoti「作洲」，同形异词
+ROW	samanantara-paccaya			samanantarapaccaya		连字符拼写，见 samanantarapaccaya	--lemma 0 条；连写 samanantarapaccayo 174 段（65-923、98-1922、178-1662），同 anantara-paccaya 等处理为重定向
+KEEP	ajāta	77-706 未来色 ajātaṃ abhūtaṃ；67-707 涅槃 ajātaṃ abhūtaṃ（形容）；201-1541 ajātā pathavī 律中未成地；均按字面「未生」，与 jāta 同为非术语
+KEEP	pariyāpuṇāti	87-1504 dhammaṃ pariyāpuṇāti 学习经教；166-970 学习诵读；93-598 vaṇṇe pariyāpuṇāmi 通晓；普通动词
+ROW	sambhūta	3	人名		桑布达	吉达本生中阿难前世；亦指沙那瓦西等同名长老	113-4034「sambhūtapaṇḍito ānando ahosi, cittapaṇḍito pana ahameva」——桑布达是阿难前世，吉达才是菩萨，原解释「菩萨前世」错；216-2762/63-684 sambhūto sāṇavāsī 第二结集长老；128-475 寒林住桑布达长老。同名不同人译名相同，合并为一行，tag 用人名
+ROW	sambhūta	3	非术语		生起的	作普通词时义为由…而生、生起的	41-271 hetuṃ paṭicca sambhūtaṃ；22-3041 tato sambhūtaṃ；97-2249 mātāpettike sambhūto 普通分词，占绝大多数
+ROW	kakkhaḷa	0	非术语		粗硬	作普通词时义为坚硬，或（人、毒等）粗暴、凶狠	111-93、122-437、110-1340 kakkhaḷo pharuso 粗暴凶狠（占多数）；166-1146 kakkhaḷaṃ kharigataṃ、23-997 地界坚硬（术语义由 kakkhaḷatta 承担）；118-145 毒 dāruṇaṃ kakkhaḷaṃ；补充解释
+ROW	upanāha	3	经论		恨	随烦恼之一，怀恨、结怨不舍	74-2646 pubbakālaṃ kodho aparakālaṃ upanāho；164-192 cittassa upakkileso；85-298 kodho ca upanāho ca
+ROW	upanāha	3	非术语		敷裹	作普通词时指敷药包扎，如律注治脚肿	缺失义项：140-342、208-438（律注 sīpadī 象皮腿）「upanāhaṃ bandhitvā udakaāvāṭe pavesetvā」敷裹包扎；209-1962 同
+ROW	kalyāṇi	3	专名		卡利亚尼	斯里兰卡地名及河流，有大塔与精舍	用户已审（仅自动匹配 EXCLUDE），此处只改专名行内容：语料所指是地区/河流而非仅精舍——62-289 kalyāṇiyaṃ nāma nadiyaṃ 河；97-1395 kalyāṇiyaṃ mahācetiyaṃ 大塔；63-195/63-3583 龙王所居；63-4881 kalyāṇiyaṃ narindo tisso 地区之王；56-324；中文与 kalyāṇī 表行「卡利亚尼」统一。另：本词与 kalyāṇī 条重复，可考虑并为重定向
+ROW	kalyāṇi	3	非术语		美好的、善女	kalyāṇa/kalyāṇī 普通形容词「美好、善」	148-494 kalyāṇimeva muñceyya；148-10278、94-1150 呼格 kalyāṇi 美人（照抄）
+ROW	rādha	1			喇特	佛弟子喇特长老；亦本生鹦鹉等同名者	169-929/169-939 相应部喇特相应 āyasmā rādho（绝大多数）；111-807 本生鹦鹉 rādho（菩萨，弟为 poṭṭhapāda）；同名不同人译名相同，不拆行。另 17-1759、50-343 语法书动词根 rādha（hiṃsāsaṃrādhesu），同形异词
+ROW	seda	3	禅修		汗	三十二身分之一，身念住、界作意中	116-264/265、97-1201 kesalomakūpavivarehi paggharati 作意汗；77-2138 水界诸分 sedo；与 kesa、loma、lohita、mutta（语料已核）同例
+ROW	seda	3	非术语		汗	作普通词时泛指出汗，如 kacchehi sedā muccanti	164-1237、115-2783、67-1105 kacchehi sedā muccanti；208-387 食乳粥出汗

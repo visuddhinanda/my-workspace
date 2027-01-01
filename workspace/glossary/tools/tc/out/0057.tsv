@@ -1,0 +1,11 @@
+KEEP	ovāda	律中专指比库尼教诫（207-792 ovādāya vā saṃvāsāya；202-187 ovādaṃ yācituṃ；210-2944）；经注中泛指佛陀/菩萨的教导（212-795 buddhānaṃ sāsanaṃ ovādo；111-154；181-599 tīhi ovādehi），「教诫」通用，现行解释已覆盖
+KEEP	bhinna	样本皆「破、碎、分裂」形容词（131-759 akkhi bhinnaṃ；148-6821 kaṭṭhāni bhinnāni；215-2607 bhinno bhikkhusaṅgho 僧团已破仍是普通分词，术语为 saṅghabheda）
+ASK	bhiyya	本地 CST 语料 bhiyya 仅 2 处（14-1937/1938 语法书引帕尼尼文，疑截断），词频 1123 实为副词 bhiyyo「更多」（21-3122 bhiyyo bahutaratthe；173-248；107-1875）。专名行「比耶，帕杜马佛的主要在家护法」在检索中未找到出处（搜 bhiyyo/bhiyyā + upaṭṭhakā/aggupaṭṭhākā、padumuttarassa 均无），无法核实。问：①词头是否改为 bhiyyo（bhiyya 作重定向）；②专名行是否保留（需查佛种姓经帕杜马佛章原文）
+KEEP	oḷārika	论中与 sukhuma 对举为粗/细法（73-1275 rūpaṃ atthi oḷārikaṃ atthi sukhumaṃ；166-203 五蕴 oḷārikaṃ vā sukhumaṃ vā；97-63）；普通义粗大（107-765 oḷārikaṃ āhāraṃ；171-2610 oḷārikā pāṇā）
+KEEP	parama	皆「最上、至高」形容词（122-2909 nibbānaṃ paramaṃ；128-2795 paramaṃ santiṃ；166-775）；179-1623「parama. vi.」为书名缩写（Paramatthavinicchaya），非本词用法
+ROW	sudanta	3	专名		善调	长老名，库玛子之友，出家前住韦卢干达城（长老偈注）	128-1114 Sudantotissa nāmaṃ ahosi（Kumāputtasahāya 长老本名）；原解释「见 Sudatta（11）」无语境，改写
+ROW	sudanta	3	非术语		善调伏的	作普通词时指（象马、根、心）善调伏的	165-1156 hatthidammā sudantā；170-467 phassāyatanaṃ sudantaṃ；150-902 attā sudanto；词形混入 sudaṃ 虚词（107-1085 sudanti nipāto），非本词
+KEEP	paṭijānāti	用户已审；样本律中「自称/自认」（215-2244 ukkhittako paṭijānāti；140-581；142-118 kāyena paṭijānāti），经论中「宣称、自许」（164-457 āsabhaṃ ṭhānaṃ paṭijānāti；88-740；98-1069 论敌承认），与现行两行相符，无明确问题
+KEEP	virāga	样本几乎全为教理义离贪/离欲（171-1039 nibbidāya virāgāya；149-2371 taṇhakkhayo virāgo nirodho；151-1924 五种离贪；173-2125 virāganti arahattaṃ）；第三禅 pītiyā virāgā 亦为离（96-1437）；普通义「褪色」样本少见，保留
+KEEP	upanissāya	皆独立式「依靠、依止」：发趣论亲依止缘例句（70-961 saddhaṃ upanissāya dānaṃ deti；69-1241）及「住某地附近」（99-1144 sāvatthiṃ upanissāya；114-225）；术语为名词 upanissaya，本词作普通词
+KEEP	aṅgati	样本多为 aṅga 各格同形（152-2126 aṅgaṃ gahetabbaṃ；66-168），不算本词；147-7672 rājā aṅgati 为大那拉达迦叶本生之毗提诃王，与现行行一致；13-3106 aṅgati 为语法书动词（aṅgāro 词源），偶见

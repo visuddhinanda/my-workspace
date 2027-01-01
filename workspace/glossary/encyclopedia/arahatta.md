@@ -1,12 +1,12 @@
 ---
 word: arahatta
 meaning: 阿拉汉果位
-summary: 阿拉汉果位（arahatta）即“阿拉汉的状态”，是四沙门果中最高的一果，又称“最上果”（aggaphala）。[[saṃyuttanikāyapāḷi]]以贪尽、瞋尽、痴尽定义它，并说八支圣道是证得它的道路。经中列出须先断除的种种法，把“向阿拉汉果位者”（arahattāya paṭipanno）与已证的[[arahant]]分为两种圣者；注释书又以“完全的解脱”“了知”（aññā）等语指称它。
+summary: 阿拉汉果位（arahatta）即“阿拉汉的状态”，是四沙门果中最高的一果，又称“最上果”（aggaphala）。[[saṃyuttanikāyapāḷi]]以贪尽、瞋尽、痴尽定义它，并说八支圣道是证得它的道路。经中列出须先断除的种种法，把“向阿拉汉果位者”（arahattāya paṭipanno）与已证的[[arahanta]]分为两种圣者；注释书又以“完全的解脱”“了知”（aññā）等语指称它。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-阿拉汉果位（arahatta）指成为[[arahant]]的状态，是佛教修行所证的最高果位。它在四沙门果（预流、一来、不还、阿拉汉）中居末位，所以称为“最上果”（aggaphala）；证得此果者断尽一切烦恼，不再受后有。经中常说“证悟阿拉汉果位”（arahattaṃ sacchikātuṃ）、“达到阿拉汉果位”（arahattaṃ pāpuṇāti），注释书则以“道”与“果”区分向此果而行的阶段与已证的阶段。
+阿拉汉果位（arahatta）指成为[[arahanta]]的状态，是佛教修行所证的最高果位。它在四沙门果（预流、一来、不还、阿拉汉）中居末位，所以称为“最上果”（aggaphala）；证得此果者断尽一切烦恼，不再受后有。经中常说“证悟阿拉汉果位”（arahattaṃ sacchikātuṃ）、“达到阿拉汉果位”（arahattaṃ pāpuṇāti），注释书则以“道”与“果”区分向此果而行的阶段与已证的阶段。
 
 {{toc}}
 
@@ -18,9 +18,9 @@ arahatta 是 arahant（阿拉汉）加表示抽象性质的后缀 -tta 所成。
 
 ## 最上果
 
-[[nettippakaraṇapāḷi]]列梵行的四种果时，以阿拉汉果位为最上：“*brahmacariyassa phalaṃ cattāri sāmaññaphalāni sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaṃ aggaphalaṃ*”（梵行之果是四沙门果：预流果、一来果、不还果、阿拉汉果位——最上果）。{{para|id=153-408|title=nettippakaraṇapāḷi 408|style=reference}}[[aṅguttaranikāya]]也称之为“最上法”：“*abhabbo aggaṃ dhammaṃ arahattaṃ sacchikātuṃ*”（不能证悟最上法——阿拉汉果位）。{{para|id=89-742|title=chakkanipātapāḷi 742|style=reference}}律注亦以同语解释：[[vimativinodanī-ṭīkā]]说：“*Arahatteti aggaphale*”（“于阿拉汉果位”，即于最上果）。{{para|id=210-691|title=vimativinodanī-ṭīkā 691|style=reference}}
+[[nettippakaraṇapāḷi]]列梵行的四种果时，以阿拉汉果位为最上：“*brahmacariyassa phalaṃ cattāri sāmaññaphalāni sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaṃ aggaphalaṃ*”（梵行之果是四沙门果：预流果、一来果、不还果、阿拉汉果位——最上果）。{{para|id=153-408|title=nettippakaraṇapāḷi 408|style=reference}}[[aṅguttaranikāya]]也称之为“最上法”：“*abhabbo aggaṃ dhammaṃ arahattaṃ sacchikātuṃ*”（不能证悟最上法——阿拉汉果位）。{{para|id=89-742|title=chakkanipātapāḷi 742|style=reference}}律注亦以同语解释：[[vimativinodanīṭīkā]]说：“*Arahatteti aggaphale*”（“于阿拉汉果位”，即于最上果）。{{para|id=210-691|title=vimativinodanī-ṭīkā 691|style=reference}}
 
-注释书又把它称为“了知”（aññā）。[[līnatthappakāsanā]]说：“*Aññassa ayanti aññā, arahattaphalaṃ*”（属于了知者的，是 aññā，即阿拉汉果）。{{para|id=196-763|title=līnatthappakāsanā 763|style=reference}}[[vimativinodanī-ṭīkā]]说明“了知”本指最上道，借用于其果：“*tadupacārena pana tapphalampīti āha “ aññaṃ byākariṃsūti arahattaṃ byākariṃsū ” ti*”（依其转喻，也指其果，所以说“宣说了知，即宣说阿拉汉果位”）。{{para|id=210-691|title=vimativinodanī-ṭīkā 691|style=reference}}
+注释书又把它称为“了知”（aññā）。[[līnatthappakāsanā]]说：“*Aññassa ayanti aññā, arahattaphalaṃ*”（属于了知者的，是 aññā，即阿拉汉果）。{{para|id=196-763|title=līnatthappakāsanā 763|style=reference}}[[vimativinodanīṭīkā]]说明“了知”本指最上道，借用于其果：“*tadupacārena pana tapphalampīti āha “ aññaṃ byākariṃsūti arahattaṃ byākariṃsū ” ti*”（依其转喻，也指其果，所以说“宣说了知，即宣说阿拉汉果位”）。{{para|id=210-691|title=vimativinodanī-ṭīkā 691|style=reference}}
 
 [[līnatthappakāsanā]]还说明为何称它为“解脱”：“*Vimutti vuccati arahattaṃ sabbaso kilesehi paṭippassaddhivimuttīti katvā*”（解脱是指阿拉汉果位，因为它是从烦恼完全止息的解脱）。{{para|id=187-929|title=līnatthappakāsanā 929|style=reference}}[[milindapañhapāḷi]]以珍宝为喻，称之为世尊的“解脱宝”：“*Vimuttiratanaṃ kho, mahārāja, arahattaṃ vuccati*”（大王，解脱宝就是指阿拉汉果位）。{{para|id=152-1671|title=milindapañhapāḷi 1671|style=reference}}
 
@@ -34,7 +34,7 @@ arahatta 是 arahant（阿拉汉）加表示抽象性质的后缀 -tta 所成。
 
 经中把趋向此果的人与已证者分开。[[aṅguttaranikāya]]《九集》列九种人：“*Arahā, arahattāya paṭipanno, anāgāmī, anāgāmiphalasacchikiriyāya paṭipanno*”（阿拉汉、向阿拉汉果位者、不还者、向证不还果者……）。{{para|id=92-84|title=navakanipātapāḷi 84|style=reference}}[[manorathapūraṇī]]解释“向阿拉汉果位者”：“*Arahattāya paṭipannoti arahattamaggasamaṅgiṃ dasseti*”（“向阿拉汉果位者”，是指具足阿拉汉道的人）。{{para|id=100-414|title=manorathapūraṇī 414|style=reference}}
 
-阿拉汉道断除上分结。[[kathāvatthu-aṭṭhakathā]]记论事中反驳“以见道即住于阿拉汉果位”之说的理由：“*Arahatte saṇṭhātīti puṭṭho dassanamaggena uddhambhāgiyānaṃ pahānābhāvato paṭikkhipati*”（被问到“是否住于阿拉汉果位”时，因见道不断上分结，所以否认）。{{para|id=98-760|title=kathāvatthu-aṭṭhakathā 760|style=reference}}
+阿拉汉道断除上分结。[[kathāvatthuaṭṭhakathā]]记论事中反驳“以见道即住于阿拉汉果位”之说的理由：“*Arahatte saṇṭhātīti puṭṭho dassanamaggena uddhambhāgiyānaṃ pahānābhāvato paṭikkhipati*”（被问到“是否住于阿拉汉果位”时，因见道不断上分结，所以否认）。{{para|id=98-760|title=kathāvatthu-aṭṭhakathā 760|style=reference}}
 
 ## 证得者之间无差别
 
@@ -52,7 +52,7 @@ arahatta 是 arahant（阿拉汉）加表示抽象性质的后缀 -tta 所成。
 
 ## 相关条目
 
-- [[arahant]]
+- [[arahanta]]
 - [[arahattamagga]]
 - [[arahattaphala]]
 - [[aññā]]

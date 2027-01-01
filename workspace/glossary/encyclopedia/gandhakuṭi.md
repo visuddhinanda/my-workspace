@@ -40,7 +40,7 @@ gandhakuṭi 由 gandha（香）与 kuṭi（小屋、房舍）组成。《名�
 
 佛般涅槃后，[[ānanda]]回到揭德林，仍像佛陀在世时一样侍奉香室。[[sumaṅgalavilāsinī]]记载：“*jetavanaṃ pavisitvā dasabalena vasitagandhakuṭiṃ vanditvā dvāraṃ vivaritvā mañcapīṭhaṃ nīharitvā papphoṭetvā gandhakuṭiṃ sammajjitvā*”（进入揭德林，礼敬十力住过的香室，打开门，搬出床椅抖拂，打扫香室），做了佛陀在世时应做的一切义务，并在每个时节哭着说：“*nanu bhagavā, ayaṃ tumhākaṃ nhānakālo*”（世尊，这不正是您沐浴的时候吗）。{{para|id=103-69|title=sumaṅgalavilāsinī 69|style=reference}}
 
-复注解释为什么要先礼敬香室：[[sāratthadīpanī-ṭīkā]]说：“*Gandhakuṭiyā dvāraṃ vivaritvāti paribhogacetiyabhāvato gandhakuṭiṃ vanditvā gandhakuṭiyā dvāraṃ vivarīti veditabbaṃ*”（“打开香室的门”，应理解为：因为〔香室〕是受用支提，所以先礼敬香室，再打开香室的门）。{{para|id=204-220|title=sāratthadīpanī-ṭīkā 220|style=reference}}[[sādhuvilāsinī]]引此说并同意{{para|id=188-247|title=sādhuvilāsinī 247|style=reference}}；《显隐义复注》也说：“*Gandhakuṭiṃ vanditvā paribhogacetiyabhāvatoti adhippāyo*”（礼敬香室，意思是因为它是受用支提）。{{para|id=185-86|title=līnatthappakāsanā 86|style=reference}}
+复注解释为什么要先礼敬香室：[[sāratthadīpanīṭīkā]]说：“*Gandhakuṭiyā dvāraṃ vivaritvāti paribhogacetiyabhāvato gandhakuṭiṃ vanditvā gandhakuṭiyā dvāraṃ vivarīti veditabbaṃ*”（“打开香室的门”，应理解为：因为〔香室〕是受用支提，所以先礼敬香室，再打开香室的门）。{{para|id=204-220|title=sāratthadīpanī-ṭīkā 220|style=reference}}[[sādhuvilāsinī]]引此说并同意{{para|id=188-247|title=sādhuvilāsinī 247|style=reference}}；《显隐义复注》也说：“*Gandhakuṭiṃ vanditvā paribhogacetiyabhāvatoti adhippāyo*”（礼敬香室，意思是因为它是受用支提）。{{para|id=185-86|title=līnatthappakāsanā 86|style=reference}}
 
 ## 建造与供养
 

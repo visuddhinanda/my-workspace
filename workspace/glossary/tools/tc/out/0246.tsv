@@ -1,0 +1,13 @@
+KEEP	bhajitabba	86-138、42-351 sevitabbo bhajitabbo payirupāsitabbo 应亲近；164-1641 bhajitabbe dhamme；皆普通动词
+KEEP	chaḍḍenti	122-256 kacavaraṃ chaḍḍenti 丢垃圾；201-2549、139-1128 律中丢弃残食/秽物的犯戒判定，仍为普通动词
+KEEP	dukkhadhamma	151-213 aññataraññatarena dukkhadhammena phuṭṭhassa 遭某苦事；169-933 rūpaṃ dukkhadhammo 具苦之法；104-1630 释为 vadhabandhādi 苦因；均普通复合词
+KEEP	hetuphala	103-155、138-170 atthoti hetuphalaṃ（无碍解）；204-885 缘起 hetuphalassa sambandha；120-814 因果；单一术语义
+KEEP	kataññū	86-1071、76-275 kataññū katavedī 知恩报恩者；107-3709 aññehi kataguṇaṃ jānāti；单一义
+ROW	kaṇḍaka	3	专名		犍陟	悉达多太子出家所乘之马（Kanthaka）	107-749 tāta kaṇḍaka 太子骑马出城；126-3550 kaṇḍako assarājā sahajo；108-3962 死后生为天子；原解释「见 Kantaka」不可用，改写
+ROW	kaṇḍaka	3	非术语		刺	作普通词时义为荆刺，喻障碍（如声为初禅之刺）、烦恼	1-784 khāṇu vā kaṇḍako vā 树桩荆刺；98-1478 saddo kaṇḍako（禅之刺）；118-1008 kaṇḍako=kilesā；214-1308 为 kaṇṭaka（沙马内拉名）之异读
+VAR	kaṇḍaka	kaṇṭakassa → kaṇḍakassa（syā. ka.），见 214-1308
+KEEP	kummagga	74-2858 kummaggo=micchādiṭṭhi…micchāsamādhi 八邪道；73-894 diṭṭhi 同义词 kummaggo micchāpatho；101-719 kummaggo ti micchāmaggo；单一义
+KEEP	rakkhasa	用户已审：样本 50 处皆为罗刹鬼（107-3121 食人血肉；57-207 rattakkho nāmāhaṃ rakkhaso；67-1489 dakarakkhaso），未见大臣义，但未能证明大臣行有误，按用户决定保留
+ROW	samata	0	非术语		平等	作普通词时义为平衡、均等（如诸根平衡）；samatena 另为「依己意」	215-1466、104-1590 indriyānaṃ samataṃ 诸根平衡；97-2271 samato upanidhāya 以相等比较；11-1265 诗学 samatā；105-133 samatenā ti attano matiyā（sa-mata 同形）；检索 45 段无名为 Samata 的人，原「人名 萨曼嘎（见 Samanga）」行无语料依据，删
+ROW	sudassanā	3	人名		善见	过去佛阿答达西之母，又勒瓦达佛、毗婆尸佛之妃名	145-2117、108-2987 sudassanā nāma janikā atthadassissa；145-1295、108-2140 勒瓦达佛之妃；145-2546 毗婆尸佛之妃（又名 Sutanū，108-3285）；同名不同人译名同，合为一行
+ROW	sudassanā	3	非术语		好看的	作普通词时为 sudassana（好看、美观）阴性或复数形容词	86-780 cando ca suriyo ca ubho sudassanā；160-2487 女众 sumukhā sudassanā；147-360 dantā tava sudassanā；143-8660 mahāsindhu sudassanā

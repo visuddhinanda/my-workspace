@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在解释论母“大中间二法”（Mahantaraduka）时说：“*Mahantaradukesu ārammaṇaṃ aggahetvā appavattito saha ārammaṇenāti sārammaṇā. Natthi etesaṃ ārammaṇanti anārammaṇā*”（在大中间二法中，因为不取所缘就不能转起，与所缘俱，所以名有所缘；它们没有所缘，所以名无所缘）。{{para|id=96-885|title=dhammasaṅgaṇī-aṭṭhakathā 885|style=reference}}[[mohavicchedanī]]所说相同，并指出所指：“*Natthi ārammaṇametesanti anārammaṇā, rūpanibbānāni*”（它们没有所缘，所以名无所缘，即色与涅槃）。{{para|id=180-1657|title=mohavicchedanī 1657|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在解释论母“大中间二法”（Mahantaraduka）时说：“*Mahantaradukesu ārammaṇaṃ aggahetvā appavattito saha ārammaṇenāti sārammaṇā. Natthi etesaṃ ārammaṇanti anārammaṇā*”（在大中间二法中，因为不取所缘就不能转起，与所缘俱，所以名有所缘；它们没有所缘，所以名无所缘）。{{para|id=96-885|title=dhammasaṅgaṇī-aṭṭhakathā 885|style=reference}}[[mohavicchedanī]]所说相同，并指出所指：“*Natthi ārammaṇametesanti anārammaṇā, rūpanibbānāni*”（它们没有所缘，所以名无所缘，即色与涅槃）。{{para|id=180-1657|title=mohavicchedanī 1657|style=reference}}
 
 ## 论中的界定
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 《法心分别》的“有所缘无所缘分”汇总诸门：“*Sattindriyā anārammaṇā. Cuddasindriyā sārammaṇā. Jīvitindriyaṃ siyā sārammaṇaṃ, siyā anārammaṇaṃ. Nava hetū sārammaṇā. Kabaḷīkāro āhāro anārammaṇo. Tayo āhārā sārammaṇā*”（七根无所缘；十四根有所缘；命根或有所缘，或无所缘；九因有所缘；段食无所缘；三食有所缘）。{{para|id=74-3359|title=vibhaṅgapāḷi 3359|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]说明七根所指，以及命根为何不列入：“*sattindriyā anārammaṇāti cakkhusotaghānajivhākāyaitthipurisindriyāni sandhāya vuttaṃ. Jīvitindriyaṃ pana arūpamissakattā idha anābhaṭṭhaṃ*”（“七根无所缘”是就眼、耳、鼻、舌、身、女、男根而说；命根（[[jīvitindriya]]）因为混有非色的部分，这里没有列入）。{{para|id=97-574|title=vibhaṅga-aṭṭhakathā 574|style=reference}}[[mūlaṭīkā]]解释：“*Idha anābhaṭṭhan ti ekantānārammaṇattena bhāsitaṃ*”（“这里没有列入”，是说没有作为纯粹无所缘者而说）。{{para|id=173-323|title=mūlaṭīkā 323|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说明七根所指，以及命根为何不列入：“*sattindriyā anārammaṇāti cakkhusotaghānajivhākāyaitthipurisindriyāni sandhāya vuttaṃ. Jīvitindriyaṃ pana arūpamissakattā idha anābhaṭṭhaṃ*”（“七根无所缘”是就眼、耳、鼻、舌、身、女、男根而说；命根（[[jīvitindriya]]）因为混有非色的部分，这里没有列入）。{{para|id=97-574|title=vibhaṅga-aṭṭhakathā 574|style=reference}}[[mūlaṭīkā]]解释：“*Idha anābhaṭṭhan ti ekantānārammaṇattena bhāsitaṃ*”（“这里没有列入”，是说没有作为纯粹无所缘者而说）。{{para|id=173-323|title=mūlaṭīkā 323|style=reference}}
 
 ## 在发趣中
 
@@ -32,13 +32,13 @@ content_type: markdown-e2
 
 ## 论事中的争论
 
-[[kathāvatthupāḷi]]有多篇破斥把有所缘的法说成无所缘的主张。《随眠无所缘论》中，论主以随眠所属的行蕴来质问：“*Kāmarāgānusayo anārammaṇoti? Āmantā. Katamakkhandhapariyāpannoti? Saṅkhārakkhandhapariyāpannoti. Saṅkhārakkhandho anārammaṇoti? Na hevaṃ vattabbe*”（“欲贪随眠是无所缘的吗？”“是的。”“它属于哪一蕴？”“属于行蕴。”“行蕴是无所缘的吗？”“不应这样说。”）。{{para|id=77-2222|title=kathāvatthupāḷi 2222|style=reference}}[[kathāvatthu-aṭṭhakathā]]说持此说者是案达罗派与部分北道派：“*yesaṃ anusayā nāma cittavippayuttā ahetukā abyākatā, teneva ca anārammaṇāti laddhi, seyyathāpi andhakānañceva ekaccānañca uttarāpathakānaṃ*”（有些人主张随眠与心不相应、无因、无记，因此是无所缘的，如案达罗派与部分北道派）。{{para|id=98-1150|title=kathāvatthu-aṭṭhakathā 1150|style=reference}}
+[[kathāvatthupāḷi]]有多篇破斥把有所缘的法说成无所缘的主张。《随眠无所缘论》中，论主以随眠所属的行蕴来质问：“*Kāmarāgānusayo anārammaṇoti? Āmantā. Katamakkhandhapariyāpannoti? Saṅkhārakkhandhapariyāpannoti. Saṅkhārakkhandho anārammaṇoti? Na hevaṃ vattabbe*”（“欲贪随眠是无所缘的吗？”“是的。”“它属于哪一蕴？”“属于行蕴。”“行蕴是无所缘的吗？”“不应这样说。”）。{{para|id=77-2222|title=kathāvatthupāḷi 2222|style=reference}}[[kathāvatthuaṭṭhakathā]]说持此说者是案达罗派与部分北道派：“*yesaṃ anusayā nāma cittavippayuttā ahetukā abyākatā, teneva ca anārammaṇāti laddhi, seyyathāpi andhakānañceva ekaccānañca uttarāpathakānaṃ*”（有些人主张随眠与心不相应、无因、无记，因此是无所缘的，如案达罗派与部分北道派）。{{para|id=98-1150|title=kathāvatthu-aṭṭhakathā 1150|style=reference}}
 
 《智无所缘论》以同样的方法质问：“*Ñāṇaṃ anārammaṇanti? Āmantā. Katamakkhandhapariyāpannanti? Saṅkhārakkhandhapariyāpannanti. Saṅkhārakkhandho anārammaṇoti? Na hevaṃ vattabbe*”（“智是无所缘的吗？”“是的。”“它属于哪一蕴？”“属于行蕴。”“行蕴是无所缘的吗？”“不应这样说。”）。{{para|id=77-2234|title=kathāvatthupāḷi 2234|style=reference}}《过去未来所缘论》则指出自相矛盾：“*Atītārammaṇaṃ cittaṃ anārammaṇanti? Āmantā. Nanu atītārammaṇanti? Āmantā. Hañci atītārammaṇaṃ, no ca vata re vattabbe – “ atītārammaṇaṃ cittaṃ anārammaṇan ” ti*”（“以过去为所缘的心是无所缘的吗？”“是的。”“它不是以过去为所缘吗？”“是的。”“如果以过去为所缘，就不应说‘以过去为所缘的心是无所缘’。”）。{{para|id=77-2240|title=kathāvatthupāḷi 2240|style=reference}}
 
 《善论》中，论主以涅槃界无所缘、而诸善心所有所缘来作对照：“*Nibbānadhātu kusalā anārammaṇā, natthi tāya āvaṭṭanā … pe … paṇidhīti? Āmantā. Alobho kusalo anārammaṇo, natthi tassa āvaṭṭanā … pe … paṇidhīti? Na hevaṃ vattabbe*”（“涅槃界是善且无所缘，它没有转向……愿求吗？”“是的。”“无贪是善且无所缘，它没有转向……愿求吗？”“不应这样说。”）。{{para|id=77-3201|title=kathāvatthupāḷi 3201|style=reference}}
 
-反之，对“色有所缘”之说，[[kathāvatthu-aṭṭhakathā]]指出色只在“有缘”的意义上可称有所缘：“*Tattha rūpaṃ sappaccayaṭṭhena sārammaṇaṃ nāma hoti, na aññaṃ ārammaṇaṃ karotīti ārammaṇapaccayavasena*”（其中，色在“有缘”的意义上可称有所缘，但不以他法为所缘，即不是在所缘缘的意义上）。{{para|id=98-1147|title=kathāvatthu-aṭṭhakathā 1147|style=reference}}
+反之，对“色有所缘”之说，[[kathāvatthuaṭṭhakathā]]指出色只在“有缘”的意义上可称有所缘：“*Tattha rūpaṃ sappaccayaṭṭhena sārammaṇaṃ nāma hoti, na aññaṃ ārammaṇaṃ karotīti ārammaṇapaccayavasena*”（其中，色在“有缘”的意义上可称有所缘，但不以他法为所缘，即不是在所缘缘的意义上）。{{para|id=98-1147|title=kathāvatthu-aṭṭhakathā 1147|style=reference}}
 
 {{ref}}
 

@@ -16,7 +16,7 @@ nirodhasacca 由 nirodha（灭）与 sacca（谛）组成。《礼敬复注（Na
 
 [[mohavicchedanī]]说：“*nibbānaṃ nirodhasaccaṃ nāma*”（涅槃名为灭谛）。{{para|id=180-1830|title=mohavicchedanī 1830|style=reference}}[[paramatthavinicchayo]]说：“*Nirodhasacca nibbānaṃ, ekantaṃ amataṃ padaṃ*”（灭谛是涅槃，纯粹的不死之境）。{{para|id=177-13984|title=paramatthavinicchayo 13984|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]解释《分别论》灭谛分别为何说“那贪爱的”灭，而不说“那苦的”灭：“*yasmā samudayanirodheneva dukkhaṃ nirujjhati no aññathā*”（因为只有集灭了，苦才灭，此外无他）。{{para|id=97-504|title=vibhaṅga-aṭṭhakathā 504|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释《分别论》灭谛分别为何说“那贪爱的”灭，而不说“那苦的”灭：“*yasmā samudayanirodheneva dukkhaṃ nirujjhati no aññathā*”（因为只有集灭了，苦才灭，此外无他）。{{para|id=97-504|title=vibhaṅga-aṭṭhakathā 504|style=reference}}
 
 ## 相、作用与现起
 
@@ -24,7 +24,7 @@ nirodhasacca 由 nirodha（灭）与 sacca（谛）组成。《礼敬复注（Na
 
 ## 譬喻
 
-[[visuddhimagga]]说：“*bhāro viya hi dukkhasaccaṃ daṭṭhabbaṃ, bhārādānamiva samudayasaccaṃ, bhāranikkhepanamiva nirodhasaccaṃ, bhāranikkhepanupāyo viya maggasaccaṃ*”（苦谛应视如重担，集谛如担起重担，灭谛如放下重担，道谛如放下重担的方法），又说：“*rogavūpasamo viya nirodhasaccaṃ*”（灭谛如病愈）、“*subhikkhamiva nirodhasaccaṃ*”（灭谛如丰年）。{{para|id=65-794|title=visuddhimagga 794|style=reference}}[[vibhaṅga-aṭṭhakathā]]{{para|id=97-349|title=vibhaṅga-aṭṭhakathā 349|style=reference}}、[[paṭisambhidāmagga-aṭṭhakathā]]{{para|id=120-807|title=paṭisambhidāmagga-aṭṭhakathā 807|style=reference}}所说相同。
+[[visuddhimagga]]说：“*bhāro viya hi dukkhasaccaṃ daṭṭhabbaṃ, bhārādānamiva samudayasaccaṃ, bhāranikkhepanamiva nirodhasaccaṃ, bhāranikkhepanupāyo viya maggasaccaṃ*”（苦谛应视如重担，集谛如担起重担，灭谛如放下重担，道谛如放下重担的方法），又说：“*rogavūpasamo viya nirodhasaccaṃ*”（灭谛如病愈）、“*subhikkhamiva nirodhasaccaṃ*”（灭谛如丰年）。{{para|id=65-794|title=visuddhimagga 794|style=reference}}[[vibhaṅgaaṭṭhakathā]]{{para|id=97-349|title=vibhaṅga-aṭṭhakathā 349|style=reference}}、[[paṭisambhidāmaggaaṭṭhakathā]]{{para|id=120-807|title=paṭisambhidāmagga-aṭṭhakathā 807|style=reference}}所说相同。
 
 ## 《分别论》的判别
 
@@ -36,7 +36,7 @@ nirodhasacca 由 nirodha（灭）与 sacca（谛）组成。《礼敬复注（Na
 
 [[vibhaṅgapāḷi]]说四谛各有应作之事，灭谛是：“*Nirodhasaccaṃ abhiññeyyaṃ pariññeyyaṃ na pahātabbaṃ na bhāvetabbaṃ sacchikātabbaṃ*”（灭谛应证知、应遍知，不应断，不应修，应作证）。{{para|id=74-3347|title=vibhaṅgapāḷi 3347|style=reference}}
 
-[[udāna-aṭṭhakathā]]说灭谛是以作证现观而通达的：“*tañca nirodhasaccaṃ sacchikiriyābhisamayavasena abhisamentena visayato kiccato ca ārammaṇato ca ārammaṇappaṭivedhena asammohappaṭivedhena ca paṭividdhaṃ*”（那灭谛，由以作证现观而现观者，从境界与作用、所缘两方面，以所缘通达与无痴通达而通达）。{{para|id=123-1506|title=udāna-aṭṭhakathā 1506|style=reference}}[[līnatthappakāsanā]]说，四谛中三谛是就作用而通达，“*Ekan ti nirodhasaccaṃ. Ārammaṇavasenāti ārammaṇakaraṇavasenapi asammuyhanakiccavasenapi tattha paṭivedho labbhateva*”（“一谛”即灭谛；“就所缘”：对它既有作为所缘的通达，也有无痴作用的通达）。{{para|id=187-870|title=līnatthappakāsanā 870|style=reference}}
+[[udānaaṭṭhakathā]]说灭谛是以作证现观而通达的：“*tañca nirodhasaccaṃ sacchikiriyābhisamayavasena abhisamentena visayato kiccato ca ārammaṇato ca ārammaṇappaṭivedhena asammohappaṭivedhena ca paṭividdhaṃ*”（那灭谛，由以作证现观而现观者，从境界与作用、所缘两方面，以所缘通达与无痴通达而通达）。{{para|id=123-1506|title=udāna-aṭṭhakathā 1506|style=reference}}[[līnatthappakāsanā]]说，四谛中三谛是就作用而通达，“*Ekan ti nirodhasaccaṃ. Ārammaṇavasenāti ārammaṇakaraṇavasenapi asammuyhanakiccavasenapi tattha paṭivedho labbhateva*”（“一谛”即灭谛；“就所缘”：对它既有作为所缘的通达，也有无痴作用的通达）。{{para|id=187-870|title=līnatthappakāsanā 870|style=reference}}
 
 ## 观智中的显现
 
@@ -48,7 +48,7 @@ nirodhasacca 由 nirodha（灭）与 sacca（谛）组成。《礼敬复注（Na
 
 ## 《论事》的辨析
 
-[[kathāvatthupāḷi]]《灭论（Nirodhakathā）》问：“*Dve nirodhāti? Āmantā. Dve dukkhanirodhāti? Na hevaṃ vattabbe…pe… dve nirodhasaccānīti?*”（有两种灭吗？是的。有两种苦灭吗？不应这样说……有两种灭谛吗？）{{para|id=77-1226|title=kathāvatthupāḷi 1226|style=reference}}，并推出“*dve nibbānānīti? Na hevaṃ vattabbe*”（有两种涅槃吗？不应这样说）。{{para|id=77-1227|title=kathāvatthupāḷi 1227|style=reference}}[[kathāvatthu-aṭṭhakathā]]说，这是针对“*yesaṃ appaṭisaṅkhānirodhañca paṭisaṅkhānirodhañca dvepi ekato katvā nirodhasaccanti laddhi, seyyathāpi etarahi mahisāsakānañceva andhakānañca*”（把非择灭与择灭两者合为灭谛的见解，如现今的[[mahisāsaka]]与案达罗派（Andhaka））。{{para|id=98-862|title=kathāvatthu-aṭṭhakathā 862|style=reference}}
+[[kathāvatthupāḷi]]《灭论（Nirodhakathā）》问：“*Dve nirodhāti? Āmantā. Dve dukkhanirodhāti? Na hevaṃ vattabbe…pe… dve nirodhasaccānīti?*”（有两种灭吗？是的。有两种苦灭吗？不应这样说……有两种灭谛吗？）{{para|id=77-1226|title=kathāvatthupāḷi 1226|style=reference}}，并推出“*dve nibbānānīti? Na hevaṃ vattabbe*”（有两种涅槃吗？不应这样说）。{{para|id=77-1227|title=kathāvatthupāḷi 1227|style=reference}}[[kathāvatthuaṭṭhakathā]]说，这是针对“*yesaṃ appaṭisaṅkhānirodhañca paṭisaṅkhānirodhañca dvepi ekato katvā nirodhasaccanti laddhi, seyyathāpi etarahi mahisāsakānañceva andhakānañca*”（把非择灭与择灭两者合为灭谛的见解，如现今的[[mahisāsaka]]与案达罗派（Andhaka））。{{para|id=98-862|title=kathāvatthu-aṭṭhakathā 862|style=reference}}
 
 同书《谛论（Saccakathā）》中，论者以“*Nirodhasaccaṃ asaṅkhataṃ, nirodho asaṅkhatoti? Āmantā*”（灭谛是无为，灭是无为吗？是的）为对照，诘问对方苦谛、集谛、道谛是否也是无为。{{para|id=77-1807|title=kathāvatthupāḷi 1807|style=reference}}
 

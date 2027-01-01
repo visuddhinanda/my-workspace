@@ -1,0 +1,14 @@
+KEEP	dhaja	样本皆为旗、幢（143-148 竖旗；107-2588 旗供养），74-2547 作慢之同义语、181-1160 paññādhajo 均为比喻，普通词
+ROW	nāla	0	非术语		茎	作普通词时义为茎、管；语料多为同形 nālaṃ(na alaṃ 不能)	样本全为 nālaṃ=na+alaṃ（168-456、207-284）；舍利弗故乡作 nālakagāma（170-1530、171-952、137-444），检索 nālagāma 无结果，现行「那拉村」行无语料支持，删
+ROW	nālā	1			那拉村	婆罗门村，佛陀第十一年雨安居处	100-140 ekādasamaṃ nālāyaṃ brāhmaṇagāme；本地样本全为同形 nālaṃ(na alaṃ)；「其他/那拉」行无语料，删
+ROW	pārivāsika	4			别住比库	正为桑咖地谢沙罪受别住的比库，失清净比库诸权利，有同宿、离宿、不告白三种中断夜。	主义项照用户审定保留；问题：表缺普通义。证据：181-669 Ābhidosikanti pārivāsikaṃ ekarattātikkantaṃ（隔夜腐败食），pārivāsikabhattaṃ 隔夜饭多处（hiyyo pakkaṃ pārivāsikabhattaṃ），故类 2→4，补非术语行
+ROW	pārivāsika	4	外道		试住者	正受四个月试住的原外道出家人。	照用户审定保留
+ROW	pārivāsika	4	非术语		隔夜的	作普通词时指隔夜的（食物），如 pārivāsikabhatta 隔夜饭	181-669 ābhidosika=pārivāsikaṃ ekarattātikkantaṃ；pārivāsikabhattaṃ 见法句/增支义注故事（hiyyo pakkaṃ）
+ROW	sitā	0	非术语		微笑	作普通词时 sita 义为微笑（sitaṃ karoti）、依附的、白色	样本皆为 sitaṃ 微笑（122-3791、40-425）、gehasita 依附（201-2620）、白（21-3463）；十车王本生之悉多拼作 sītā（148-6142、113-1209、188-1115），「公主/悉多」行应移到新词头 sītā（表中尚无，请用户定），本词头无专名用法
+ROW	siṅgāla	3	专名		辛嘎拉	王舍城居士子，佛为说《教授辛嘎拉经》	「花城四大商人之一」无语料支持；问答集 rājagahe siṅgālaṃ gahapatiputtaṃ ārabbha bhāsitaṃ（长部 31 经）；余样本皆为豺（111-125、148-3628）
+ROW	siṅgāla	3	非术语		豺	作普通词时义为豺、野干，本生故事中极常见	111-125、148-1981、134-795 jarasiṅgālo
+VAR	siṅgāla	sigāla（sī. syā. pī.）
+KEEP	abbhokāsa	164-1385、76-512 头陀露地住处列举 abbhokāsaṃ；123-304、157-565 泛指露天；171-2058 abbhokāso pabbajjā 比喻，两行均有据
+ROW	utu-samuṭṭhāna				utusamuṭṭhāna			连字符拼写语料 0 条；语料作 utusamuṭṭhāna（236+ 处），改重定向
+ROW	utusamuṭṭhāna	1			时节等起	阿毗达摩四等起之一，由时节（冷热）生起的色	96-2181 ututo samuṭṭhitaṃ suddhaṭṭhakaṃ utusamuṭṭhānaṃ；65-1092；70-5186 巴他那；182-113 经注指应时节而生的雨，同义；原释「温度生色」改写更清楚
+KEEP	vīmaṃsā	74-1462 神足分别之观（=慧）；104-935 vīmaṃsāsamādhi；174-1323 观增上；91-736 tatrupāyāya vīmaṃsāya、138-382 一般审察，两行有据

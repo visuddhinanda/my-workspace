@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释词义并说明其所在：“*Suṇātīti sotaṃ. Taṃ sasambhārasotabilassa anto tanutambalomācite aṅgulivedhakasaṇṭhāne padese sotaviññāṇādīnaṃ yathārahaṃ vatthudvārabhāvaṃ sādhayamānaṃ tiṭṭhati*”（能听，所以名耳；它住在具资粮的耳孔之内、细赤毛环绕、形如指环之处，随其所宜成就耳识等的依处与门的作用）。{{para|id=120-340|title=paṭisambhidāmagga-aṭṭhakathā 340|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释词义并说明其所在：“*Suṇātīti sotaṃ. Taṃ sasambhārasotabilassa anto tanutambalomācite aṅgulivedhakasaṇṭhāne padese sotaviññāṇādīnaṃ yathārahaṃ vatthudvārabhāvaṃ sādhayamānaṃ tiṭṭhati*”（能听，所以名耳；它住在具资粮的耳孔之内、细赤毛环绕、形如指环之处，随其所宜成就耳识等的依处与门的作用）。{{para|id=120-340|title=paṭisambhidāmagga-aṭṭhakathā 340|style=reference}}
 
 [[abhidhammamātikāpāḷi]]所列的双论论母以“耳”与“耳处”互释：“*Sotaṃ sotāyatanaṃ, sotāyatanaṃ sotaṃ*”（耳是耳处，耳处是耳）。{{para|id=180-417|title=abhidhammamātikāpāḷi 417|style=reference}}
 
@@ -22,13 +22,13 @@ content_type: markdown-e2
 
 [[dhammasaṅgaṇīpāḷi]]《色分》的所造分别以同样的句式定义{{para|id=73-1330|title=dhammasaṅgaṇīpāḷi 1330|style=reference}}，又以“撞击”的句式重说：“*yamhi sotamhi anidassanamhi sappaṭighamhi saddo anidassano sappaṭigho paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā*”（不可见有对的声曾撞击、正撞击、将撞击或可能撞击于此不可见有对的耳）。{{para|id=73-1331|title=dhammasaṅgaṇīpāḷi 1331|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明耳处的异名比眼处少两个：“*‘ Nettaṃpetaṃ, nayanaṃpetan ’ ti imassa ca padadvayassa abhāvā dvādasa dvādasa nāmāni honti*”（因为没有“这是眼目、这是导”两个词，所以〔耳、鼻、舌、身处〕各有十二个名称）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明耳处的异名比眼处少两个：“*‘ Nettaṃpetaṃ, nayanaṃpetan ’ ti imassa ca padadvayassa abhāvā dvādasa dvādasa nāmāni honti*”（因为没有“这是眼目、这是导”两个词，所以〔耳、鼻、舌、身处〕各有十二个名称）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}
 
 ## 特相、作用、现起、近因
 
-[[visuddhimagga]]《色蕴论》给出耳的四相：“*Saddābhighātārahabhūtappasādalakkhaṇaṃ, sotukāmatānidānakammasamuṭṭhānabhūtappasādalakkhaṇaṃ vā sotaṃ, saddesu āviñchanarasaṃ, sotaviññāṇassa ādhārabhāvapaccupaṭṭhānaṃ, sotukāmatānidānakammajabhūtapadaṭṭhānaṃ*”（耳以适于声音撞击的大种净色为特相，或以由想听的欲为因的业所生大种的净色为特相；以牵引到诸声上为作用；以作为耳识的基础为现起；以由想听的欲为因的业生大种为近因）。{{para|id=65-325|title=visuddhimagga 325|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同。{{para|id=96-2067|title=dhammasaṅgaṇī-aṭṭhakathā 2067|style=reference}}
+[[visuddhimagga]]《色蕴论》给出耳的四相：“*Saddābhighātārahabhūtappasādalakkhaṇaṃ, sotukāmatānidānakammasamuṭṭhānabhūtappasādalakkhaṇaṃ vā sotaṃ, saddesu āviñchanarasaṃ, sotaviññāṇassa ādhārabhāvapaccupaṭṭhānaṃ, sotukāmatānidānakammajabhūtapadaṭṭhānaṃ*”（耳以适于声音撞击的大种净色为特相，或以由想听的欲为因的业所生大种的净色为特相；以牵引到诸声上为作用；以作为耳识的基础为现起；以由想听的欲为因的业生大种为近因）。{{para|id=65-325|title=visuddhimagga 325|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同。{{para|id=96-2067|title=dhammasaṅgaṇī-aṭṭhakathā 2067|style=reference}}
 
-[[abhidhammāvatāra-abhinavaṭīkā]]指出耳识的生起还依赖耳孔的空间：“*Ākāsanissayenāti kaṇṇacchiddasaṅkhātaākāsanissayena. Teneva hi aṭṭhakathāyaṃ “ na hi pihitakaṇṇacchiddassa sotaviññāṇaṃ pavattatī ” ti vuttaṃ*”（“以空为依”，即以称为耳孔的空为依；所以义注说：“耳孔被堵住的人，耳识不生起”）。{{para|id=179-1683|title=abhidhammāvatāra-abhinavaṭīkā 1683|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]指出耳识的生起还依赖耳孔的空间：“*Ākāsanissayenāti kaṇṇacchiddasaṅkhātaākāsanissayena. Teneva hi aṭṭhakathāyaṃ “ na hi pihitakaṇṇacchiddassa sotaviññāṇaṃ pavattatī ” ti vuttaṃ*”（“以空为依”，即以称为耳孔的空为依；所以义注说：“耳孔被堵住的人，耳识不生起”）。{{para|id=179-1683|title=abhidhammāvatāra-abhinavaṭīkā 1683|style=reference}}
 
 ## 经中的六内处
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 [[paṭṭhānapāḷi]]的《缘分别》说耳处以前生缘（[[purejātapaccaya]]）资助耳识：“*Sotāyatanaṃ sotaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（耳处以前生缘为耳识界及其相应法之缘）。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}
 
-[[dhātukathā-aṭṭhakathā]]说明耳处在蕴、处、界中的摄属与眼处相同：“*cakkhāyatanaṃ ekena khandhenāti ekena rūpakkhandheneva, ekena cakkhāyataneneva ekāya cakkhudhātuyāva saṅgahitanti veditabbaṃ. Sotāyatanā dīsupi imināva nayena saṅgahāsaṅgaho veditabbo*”（眼处由一蕴即色蕴、一处即眼处、一界即眼界所摄；耳处等的摄与不摄也应依此理解）。{{para|id=98-28|title=dhātukathā-aṭṭhakathā 28|style=reference}}
+[[dhātukathāaṭṭhakathā]]说明耳处在蕴、处、界中的摄属与眼处相同：“*cakkhāyatanaṃ ekena khandhenāti ekena rūpakkhandheneva, ekena cakkhāyataneneva ekāya cakkhudhātuyāva saṅgahitanti veditabbaṃ. Sotāyatanā dīsupi imināva nayena saṅgahāsaṅgaho veditabbo*”（眼处由一蕴即色蕴、一处即眼处、一界即眼界所摄；耳处等的摄与不摄也应依此理解）。{{para|id=98-28|title=dhātukathā-aṭṭhakathā 28|style=reference}}
 
 ## 论事中的争论
 

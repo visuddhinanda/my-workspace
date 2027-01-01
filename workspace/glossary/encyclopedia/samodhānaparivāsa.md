@@ -1,7 +1,7 @@
 ---
 word: samodhānaparivāsa
 meaning: 合并别住
-summary: 合并别住（samodhānaparivāsa）是[[parivāsa]]的一种，指把若干条[[saṅghādisesa]]罪合并起来授予的别住。律藏《附随》列有覆藏别住、不覆藏别住、清净边际别住、合并别住四种别住。注释书说合并别住有三种：[[odhānasamodhāna]]（行别住或马那达期间又犯而覆藏，先[[mūlāyapaṭikassanā]]，作废已行的日数，再把新罪并入原罪的日数重新授予）；[[agghasamodhāna]]（多条罪覆藏日数不等，按覆藏最久者的日数一并授予）；[[missakasamodhāna]]（把不同学处的罪合在一起授予）。律藏《集犍度》以伍达夷比库为例，规定了包含合并与价值合并的甘马文；此外还讨论了合并别住授予如法与不如法时比库是否清净。
+summary: 合并别住（samodhānaparivāsa）是[[parivāsa]]的一种，指把若干条[[saṅghādisesa]]罪合并起来授予的别住。律藏《附随》列有覆藏别住、不覆藏别住、清净边际别住、合并别住四种别住。注释书说合并别住有三种：[[odhānasamodhāna]]（行别住或马那达期间又犯而覆藏，先[[mūlāyapaṭikassana]]，作废已行的日数，再把新罪并入原罪的日数重新授予）；[[agghasamodhāna]]（多条罪覆藏日数不等，按覆藏最久者的日数一并授予）；[[missakasamodhāna]]（把不同学处的罪合在一起授予）。律藏《集犍度》以伍达夷比库为例，规定了包含合并与价值合并的甘马文；此外还讨论了合并别住授予如法与不如法时比库是否清净。
 quality: draft
 content_type: markdown-e2
 ---
@@ -64,7 +64,7 @@ samodhāna 意为“合并、聚合”。《律庄严复注（Vinayālaṅkāra-
 - [[odhānasamodhāna]]
 - [[agghasamodhāna]]
 - [[missakasamodhāna]]
-- [[mūlāyapaṭikassanā]]
+- [[mūlāyapaṭikassana]]
 - [[suddhantaparivāsa]]
 - [[mānatta]]
 

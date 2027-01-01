@@ -1,12 +1,12 @@
 ---
 word: attha@消歧义
 meaning: 义
-summary: attha 是多义词。[[suttanipāta-aṭṭhakathā]]说它用于圣典文句、需要、增长、财富、利益、原因等义；语法书[[saddanīti]]说它作[[nibbāna]]讲时是中性，作所指、财富、原因、目的、止息、意图等讲时是阳性；[[abhidhānappadīpikā]]又列出事物、损失、西山等义。其中成为术语的有两项：与作为[[hetu@论]]的法相对、作为[[atthapaṭisambhidā]]对象的“义”；以及分为自利、利他、俱利等的“利益”。作“需要”“为了”、注释中的“意思是”、财富、事务、案件讲时是普通用法；atthaṃ（没落）是同形的另一个词。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}{{para|id=65-302|title=visuddhimagga 302|style=reference}}{{para|id=175-60|title=anuṭīkā 60|style=reference}}
+summary: attha 是多义词。[[suttanipātaaṭṭhakathā]]说它用于圣典文句、需要、增长、财富、利益、原因等义；语法书[[saddanīti]]说它作[[nibbāna]]讲时是中性，作所指、财富、原因、目的、止息、意图等讲时是阳性；[[abhidhānappadīpikā]]又列出事物、损失、西山等义。其中成为术语的有两项：与作为[[hetu@论]]的法相对、作为[[atthapaṭisambhidā]]对象的“义”；以及分为自利、利他、俱利等的“利益”。作“需要”“为了”、注释中的“意思是”、财富、事务、案件讲时是普通用法；atthaṃ（没落）是同形的另一个词。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}{{para|id=65-302|title=visuddhimagga 302|style=reference}}{{para|id=175-60|title=anuṭīkā 60|style=reference}}
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-attha 是多义词，注释书和语法书多次列举它的用法。[[suttanipāta-aṭṭhakathā]]注《阿罗婆迦经（Āḷavakasutta）》时说：“*Ayañhi atthasaddo ‘‘sātthaṃ sabyañjanan’’ti evamādīsu pāṭhatthe vattati. ‘‘Attho me, gahapati, hiraññasuvaṇṇenā’’tiādīsu kiccatthe ‘‘hoti sīlavataṃ attho’’tiādīsu vuḍḍhimhi. ‘‘Bahujano bhajate atthahetū’’tiādīsu dhane. ‘‘Ubhinnamatthaṃ caratī’’tiādīsu hite. ‘‘Atthe jāte ca paṇḍitan’’tiādīsu kāraṇe*”（这个 attha 一词，在“具义、具文”等处用于文句之义；在“居士，我需要金银”等处用于所需；在“持戒者有增长”等处用于增长；在“众人为财而亲近”等处用于财富；在“他为两者的利益而行”等处用于利益；在“事情发生时〔需要〕智者”等处用于原因），并说该经的 attha 取“原因”义：“*Idha pana kāraṇe*”（这里则用于原因）。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}[[saddanīti]]的《词鬘（Padamālā）》从词性区分：“*Attha saddo nibbānavacano napuṃsakaliṅgo, abhidheyyadhanakāraṇapayojananivatyābhisandhānādivacano pana pulliṅgo*”（attha 一词表示[[nibbāna]]时是中性；表示所指、财富、原因、目的、止息、意图等时是阳性）。{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}[[abhidhānappadīpikā]]的同形多义词部分列出：“*Attho payojane saddā, bhidheyye vuddhiyaṃ dhane*”（attha 用于目的、词所指的意义、增长、财富）{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}，“*Vatthumhi kāraṇe nāse, hite pacchimapabbate*”（事物、原因、损失、利益、西山）。{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}
+attha 是多义词，注释书和语法书多次列举它的用法。[[suttanipātaaṭṭhakathā]]注《阿罗婆迦经（Āḷavakasutta）》时说：“*Ayañhi atthasaddo ‘‘sātthaṃ sabyañjanan’’ti evamādīsu pāṭhatthe vattati. ‘‘Attho me, gahapati, hiraññasuvaṇṇenā’’tiādīsu kiccatthe ‘‘hoti sīlavataṃ attho’’tiādīsu vuḍḍhimhi. ‘‘Bahujano bhajate atthahetū’’tiādīsu dhane. ‘‘Ubhinnamatthaṃ caratī’’tiādīsu hite. ‘‘Atthe jāte ca paṇḍitan’’tiādīsu kāraṇe*”（这个 attha 一词，在“具义、具文”等处用于文句之义；在“居士，我需要金银”等处用于所需；在“持戒者有增长”等处用于增长；在“众人为财而亲近”等处用于财富；在“他为两者的利益而行”等处用于利益；在“事情发生时〔需要〕智者”等处用于原因），并说该经的 attha 取“原因”义：“*Idha pana kāraṇe*”（这里则用于原因）。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}[[saddanīti]]的《词鬘（Padamālā）》从词性区分：“*Attha saddo nibbānavacano napuṃsakaliṅgo, abhidheyyadhanakāraṇapayojananivatyābhisandhānādivacano pana pulliṅgo*”（attha 一词表示[[nibbāna]]时是中性；表示所指、财富、原因、目的、止息、意图等时是阳性）。{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}[[abhidhānappadīpikā]]的同形多义词部分列出：“*Attho payojane saddā, bhidheyye vuddhiyaṃ dhane*”（attha 用于目的、词所指的意义、增长、财富）{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}，“*Vatthumhi kāraṇe nāse, hite pacchimapabbate*”（事物、原因、损失、利益、西山）。{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}
 
 {{toc}}
 
@@ -32,11 +32,11 @@ attha 是多义词，注释书和语法书多次列举它的用法。[[suttanip�
 
 ### 注释中的“意思是”
 
-注释书以“……ti attho”说明前文的意思，例如[[vajirabuddhi-ṭīkā]]：“*Nissīman ti vihāre baddhasīmato aññaṃ abaddhasīmaṃ, gāmasīmādinti attho*”（“界外”：意思是寺院已结界以外的未结界，即[[gāmasīmā]]等）；同段又说：“*Atthatoti pāḷiatthato*”（“从义”：从巴利的义）。{{para|id=209-1093|title=vajirabuddhi-ṭīkā 1093|style=reference}}
+注释书以“……ti attho”说明前文的意思，例如[[vajirabuddhiṭīkā]]：“*Nissīman ti vihāre baddhasīmato aññaṃ abaddhasīmaṃ, gāmasīmādinti attho*”（“界外”：意思是寺院已结界以外的未结界，即[[gāmasīmā]]等）；同段又说：“*Atthatoti pāḷiatthato*”（“从义”：从巴利的义）。{{para|id=209-1093|title=vajirabuddhi-ṭīkā 1093|style=reference}}
 
 ### 财富、事务、案件
 
-[[līnatthappakāsanā]]解释偈中的 atthā：“*Atthāti dhanāni*”（“atthā”是财富），又说：“*Atha vā atthāti kiccāni*”（或者“atthā”是事务）。{{para|id=187-544|title=līnatthappakāsanā 544|style=reference}}[[dhammapada-aṭṭhakathā]]解释国王断案：“*Atthan ti otiṇṇaṃ vinicchitabbaṃ atthaṃ*”（“attha”：呈上来有待裁决的案件）。{{para|id=122-3558|title=dhammapada-aṭṭhakathā 3558|style=reference}}
+[[līnatthappakāsanā]]解释偈中的 atthā：“*Atthāti dhanāni*”（“atthā”是财富），又说：“*Atha vā atthāti kiccāni*”（或者“atthā”是事务）。{{para|id=187-544|title=līnatthappakāsanā 544|style=reference}}[[dhammapadaaṭṭhakathā]]解释国王断案：“*Atthan ti otiṇṇaṃ vinicchitabbaṃ atthaṃ*”（“attha”：呈上来有待裁决的案件）。{{para|id=122-3558|title=dhammapada-aṭṭhakathā 3558|style=reference}}
 
 ### 没落（同形异词）
 

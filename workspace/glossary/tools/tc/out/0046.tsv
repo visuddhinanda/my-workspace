@@ -1,0 +1,12 @@
+KEEP	kaṅkhati	样本均为怀疑义普通动词：66-124 kaṅkhaṃ vitarati；189-248 satthari kaṅkhati；191-1518 作「期待」义（kālaṃ kaṅkhati）亦普通词
+ROW	bodhi	2			菩提	觉悟，四道智或一切知智（主义项）。	1-716 sabbaññutañāṇe ariyamagge ca；98-953 四道智与一切知智；77-1579 bodhiyā buddho；觉悟义占绝大多数，按主义项不带 tag 规则去掉 tag「觉悟」
+ROW	bodhi	2	树		菩提树	佛陀成道处的毕钵罗树；诸佛各有其菩提树。	108-3812 nigrodharukkho bodhi；210-213 abujjhi etthāti rukkho bodhi；216-1322/165-942 另有菩提王子（bodhi rājakumāra），译名同为菩提，不另立行
+KEEP	upajjhāya	208-693/215-401/201-3204 均为律中亲教师；128-4051 喻指佛陀为亲教师、189-1035 外道之师，仍属同义
+KEEP	mahā	样本全为形容词「大」（88-1495 mahā bhikkhusaṅgho；98-386）及 maha 节庆/供养（94-647 thūpañca mahañca）；「比库」行样本未见，证据不足不删
+KEEP	seṭṭha	样本均为「最胜、最上」普通形容词：104-1391 virāgo seṭṭho dhammānaṃ；133-181 dvipadānaṃ rājā seṭṭho
+ROW	ajānanta	3	律		不知者	律中不犯条款：不知情而作者不犯。	214-1909/214-1788 anāpatti asañcicca assatiyā ajānantassa；138-1134 ajānanto nāma yo mahāniddaṃ okkanto；现行类1不符：经、注大量普通用法
+ROW	ajānanta	3	非术语		不知道	作普通词时义为不知道、不了解。	102-758 guṇāguṇaṃ ajānanto；111-812 pavattiṃ ajānanto；130-926 lekhaṃ vācetuṃ ajānantā
+KEEP	sugati	95-313/170-1614 sugatiṃ saggaṃ lokaṃ；138-725 sugatiggahaṇena manussagatipi saṅgayhati；sugata（善逝）形混入（161-1624、209-1372），非本词
+KEEP	sagga	94-556 sugatiṃ saggaṃ lokaṃ；138-725 saggaggahaṇena devagatiyeva；100-1260 sagge upapatti
+ROW	adhipati-paccaya			adhipatipaccaya		带连字符异体拼写，见 adhipatipaccaya	--lemma 搜索 0 条；语料作 adhipatipaccaya（总表已有，用户已审）；同 atthi-paccaya、upanissaya-paccaya 先例改重定向
+KEEP	parisuddha	样本均为「清净」普通形容词：165-278 parisuddhaṃ brahmacariyaṃ；99-1575 parisuddho me ājīvo；214-3686 kaccittha parisuddhā 布萨问清净亦普通用法

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 maggasacca 由 magga（道）与 sacca（谛）组成。[[visuddhimagga]]解释经中的长称：“*Catutthasaccaṃ pana yasmā etaṃ dukkhanirodhaṃ gacchati ārammaṇavasena tadabhimukhabhūtattā, paṭipadā ca hoti dukkhanirodhappattiyā. Tasmā dukkhanirodhagāminī paṭipadāti vuccati*”（第四谛，因为它以所缘的方式面向苦灭而趋向苦灭，又是证得苦灭的行道，所以称为“导向苦灭之道”）。{{para|id=65-619|title=visuddhimagga 619|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]解释“道”与“圣”：“*Ariyoti taṃtaṃmaggavajjhehi kilesehi ārakattā ariyabhāvakarattā ariyaphalapaṭilābhakarattā ca ariyo*”（圣：因为远离各道所断的烦恼，因为使人成为圣者，因为使人获得圣果，所以是圣）；“*Nibbānatthikehi maggīyati, nibbānaṃ vā maggati, kilese vā mārento gacchatīti maggo*”（为求涅槃者所寻求，或寻求涅槃，或杀灭烦恼而行，所以是道）。同段说明八支之外别无道体：“*Svāyaṃ caturaṅgikā viya senā, pañcaṅgikaṃ viya tūriyaṃ aṅgamattameva hoti, aṅgavinimutto natthi*”（这道就像四支军、五支乐那样，只是诸支而已，离开诸支就没有〔道〕）。{{para|id=97-514|title=vibhaṅga-aṭṭhakathā 514|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释“道”与“圣”：“*Ariyoti taṃtaṃmaggavajjhehi kilesehi ārakattā ariyabhāvakarattā ariyaphalapaṭilābhakarattā ca ariyo*”（圣：因为远离各道所断的烦恼，因为使人成为圣者，因为使人获得圣果，所以是圣）；“*Nibbānatthikehi maggīyati, nibbānaṃ vā maggati, kilese vā mārento gacchatīti maggo*”（为求涅槃者所寻求，或寻求涅槃，或杀灭烦恼而行，所以是道）。同段说明八支之外别无道体：“*Svāyaṃ caturaṅgikā viya senā, pañcaṅgikaṃ viya tūriyaṃ aṅgamattameva hoti, aṅgavinimutto natthi*”（这道就像四支军、五支乐那样，只是诸支而已，离开诸支就没有〔道〕）。{{para|id=97-514|title=vibhaṅga-aṭṭhakathā 514|style=reference}}
 
 ## 经分别与论分别的两种界定
 

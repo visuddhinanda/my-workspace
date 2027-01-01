@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ### 第九次雨安居
 
-[[buddhavaṃsa-aṭṭhakathā]]列举世尊成道后前二十年的雨安居处：“*Aṭṭhamaṃ bhaggesu saṃsumāragiriṃ upanissāya bhesakaḷāvane. Navamaṃ kosambiyaṃ. Dasamaṃ pālileyyakavanasaṇḍe*”（第八次在跋嘎国苏孙马拉山附近的贝萨咖拉林，第九次在高赏比，第十次在巴利雷亚林）。{{para|id=108-41|title=buddhavaṃsa-aṭṭhakathā 41|style=reference}}
+[[buddhavaṃsaaṭṭhakathā]]列举世尊成道后前二十年的雨安居处：“*Aṭṭhamaṃ bhaggesu saṃsumāragiriṃ upanissāya bhesakaḷāvane. Navamaṃ kosambiyaṃ. Dasamaṃ pālileyyakavanasaṇḍe*”（第八次在跋嘎国苏孙马拉山附近的贝萨咖拉林，第九次在高赏比，第十次在巴利雷亚林）。{{para|id=108-41|title=buddhavaṃsa-aṭṭhakathā 41|style=reference}}
 
 ### 高赏比诤事
 

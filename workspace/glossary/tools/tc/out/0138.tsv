@@ -1,0 +1,12 @@
+KEEP	siddhattha	佛名与乔达摩俗名两义并存且都常见：143-8491、107-646、63-28、107-2150 悉塔特佛；15-997、51-610、131-1008、107-777 乔达摩太子俗名；普通义「目的已成」极少（仅 24-163 siddhatthāya），不另立行
+ROW	te-vijja			tevijja			带连字符拆写形，--lemma 0 条；语料作 tevijja（335 处，见 93-1005、129-6451），总表已有主词头 tevijja，两行内容重复，改为重定向
+KEEP	tevijja	两义都常见、须分行：93-1005、93-1052、106-3233、189-1283 婆罗门三吠陀者；129-6451、107-2217、76-210 puggalapaññatti、37-75 佛教三明者；124-1496/1509 两义对举
+ASK	kilesa-kāma	连字符拼写语料无（--lemma 0 条），语料作 kilesakāma（--lemma 224 段：149-11 katame kilesakāmā? chando kāmo rāgo kāmo…；118-86 与 vatthukāma 对举；179-1042），现行「烦恼欲／主观的欲」正确。总表无 kilesakāma 主词头，ROW 无法改名：建议词头改为 kilesakāma（类1 烦恼欲），或新建 kilesakāma 后本行改重定向（同 ariya-sacca 先例）
+ROW	pāsa	0	非术语		网罗	作普通词时义为套索、罗网；喻魔罗之网（mārapāsa）等。	20 条样本全是捕兽套索／绳套（110-1183、129-3458、138-1573 盗戒 pāsa、147-2341、126-2210 自缢绳套）；加查 pāso/pāsā/pāsaṃ 30 条仍全是套索、魔之罗网（mārapāso）、kesapāsa 发髻，未见任何地名用法，「南印度地名巴萨」行无语料依据，删去；102-9、16-3004 pāseti 为动词
+KEEP	saṃvuta	普通过去分词「防护、关闭」：121-1027 pātimokkhasaṃvarena saṃvuto、118-1807 dvārasaṃvaraṇena pihito、64-165 城门关闭、17-1493 pidhāne saṃvutaṃ；术语性在 saṃvara 一词，本词作普通词即可
+ROW	sāgara	3	人名		沙嘎拉	人名，如须弥陀佛侍者、阿塔达西佛之父王等。	人名：145-2116、110-565 sobhaṇa 城 sāgaro khattiyo／rājā pitā（阿塔达西佛之父）；190-22 sāgara 王诸子掘海传说；现行「侍者」「其他」两行译名同为沙嘎拉，按「同名不同人、译名相同不拆行」合并为一行
+ROW	sāgara	3	非术语		海	作普通词时义为大海；亦喻广大（如 nayasāgara 理趣之海）。	13-2968 samuddo = sāgaro、121-954、82-474 mahāsamuddaṃ sāgaraṃ、143-784、152-6；175-35 jalasāgara/nayasāgara 比喻
+KEEP	vitthārita	普通过去分词「已详说」，注释书指引语：111-1146、130-2541、129-6544 visuddhimagge vitthāritā、100-141 heṭṭhā vitthāritameva
+KEEP	āraññika	用户已审；语料与三行一致：130-2347 samādiṇṇaaraññadhutaṅgo、131-744、165-464 林野住头陀者；210-2944 āraññiko = catutthapāṭidesanīyaṃ 林野学处；111-2317、119-420 araññe nivāsaṃ 林居仙人／动物
+ROW	usabha	3	度量		乌萨巴	长度单位，合二十杖（yaṭṭhi）；八十乌萨巴为一牛呼。	漏收的度量义：185-777、189-252、192-1144 usabhaṃ nāma vīsati yaṭṭhiyo, gāvutaṃ nāma asīti usabhā；97-1582 分别论注度量表 yaṭṭhi-usabha-gāvuta-yojana；100-1190、122-1116 usabhamatta；仿 hattha、abbhantara 度量单位立术语行；198-55 异说 28 肘
+ROW	usabha	3	非术语		公牛	作普通词时义为公牛、牛王；亦喻佛陀等人中最胜者。	97-1817、125-182 gavasatajeṭṭho usabho 牛群之首；113-3130、111-1445 公牛；156-1360、143-849 usabhaṃ pavaraṃ vīraṃ 喻佛

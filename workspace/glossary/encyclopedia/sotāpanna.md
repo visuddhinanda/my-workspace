@@ -14,13 +14,13 @@ content_type: markdown-e2
 
 sotāpanna 由 sota（流）与 āpanna（已入、已达）组成，意为“入流者”。所入之“流”，[[saṃyuttanikāyapāḷi]]《预流相应》的《第二舍利弗经》有明确答问：“*Ayameva hi, bhante, ariyo aṭṭhaṅgiko maggo soto, seyyathidaṃ – sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhī*”（尊者，这八支圣道就是流，即正见、正思惟、正语、正业、正命、正精进、正念、正定）。{{para|id=171-2042|title=saṃyuttanikāyapāḷi 2042|style=reference}}同经接着定义入流者：“*Yo hi, bhante, iminā ariyena aṭṭhaṅgikena maggena samannāgato ayaṃ vuccati sotāpanno*”（尊者，成就这八支圣道的人，称为入流者）。{{para|id=171-2043|title=saṃyuttanikāyapāḷi 2043|style=reference}}
 
-注释书的解释一致。[[udāna-aṭṭhakathā]]说：“*Sotāpannoti maggasaṅkhātaṃ sotaṃ āpajjitvā pāpuṇitvā ṭhito, sotāpattiphalaṭṭhoti attho*”（“入流者”：已进入、到达称为道的流而住立者，意思是住于入流果者）。{{para|id=123-1210|title=udāna-aṭṭhakathā 1210|style=reference}}[[mohavicchedanī]]解释道何以称“流”，并区分两种用法：“*Sotāpannoti nibbānasamuddaninnatāya sotasaṅkhātassa maggassa paṭhamasamaṅgī vuccati, idha pana phalaṭṭho adhippeto*”（因为倾向涅槃之海，道被称为流；“入流者”本指初次具足此道的人，但这里指住于果者）。{{para|id=180-2356|title=mohavicchedanī 2356|style=reference}}[[puggalapaññatti-aṭṭhakathā]]亦说：“*sototi ariyamaggo, tena samannāgato sotāpanno nāma*”（流就是圣道，具足它的名为入流者）。{{para|id=98-248|title=puggalapaññatti-aṭṭhakathā 248|style=reference}}
+注释书的解释一致。[[udānaaṭṭhakathā]]说：“*Sotāpannoti maggasaṅkhātaṃ sotaṃ āpajjitvā pāpuṇitvā ṭhito, sotāpattiphalaṭṭhoti attho*”（“入流者”：已进入、到达称为道的流而住立者，意思是住于入流果者）。{{para|id=123-1210|title=udāna-aṭṭhakathā 1210|style=reference}}[[mohavicchedanī]]解释道何以称“流”，并区分两种用法：“*Sotāpannoti nibbānasamuddaninnatāya sotasaṅkhātassa maggassa paṭhamasamaṅgī vuccati, idha pana phalaṭṭho adhippeto*”（因为倾向涅槃之海，道被称为流；“入流者”本指初次具足此道的人，但这里指住于果者）。{{para|id=180-2356|title=mohavicchedanī 2356|style=reference}}[[puggalapaññattiaṭṭhakathā]]亦说：“*sototi ariyamaggo, tena samannāgato sotāpanno nāma*”（流就是圣道，具足它的名为入流者）。{{para|id=98-248|title=puggalapaññatti-aṭṭhakathā 248|style=reference}}
 
 ## 入流者的标准套语
 
 经中描述入流者的套语是：“*tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpanno hoti avinipātadhammo niyato sambodhiparāyaṇo*”（因三结尽灭而成为入流者，不堕恶趣、决定、以正觉为归趣）。[[aṅguttaranikāya]]《四集·沙门经》把这样的比库称为“第一种沙门”。{{para|id=87-1802|title=catukkanipātapāḷi 1802|style=reference}}
 
-三结的内容，[[mahāniddesa-aṭṭhakathā]]解释为：“*Sakkāyadiṭṭhiyāti vīsativatthukāya sakkāyadiṭṭhiyā. Vicikicchāyāti aṭṭhasu ṭhānesu kaṅkhāya. Sīlabbataparāmāsāti “ sīlena suddhi, vatena suddhī ” ti parāmasitvā uppajjanakadiṭṭhi*”（有身见，即二十事的有身见；疑，即对八处的疑惑；戒禁取，即执取“以戒得清净、以禁得清净”而生起的见）。{{para|id=118-386|title=mahāniddesa-aṭṭhakathā 386|style=reference}}
+三结的内容，[[mahāniddesaaṭṭhakathā]]解释为：“*Sakkāyadiṭṭhiyāti vīsativatthukāya sakkāyadiṭṭhiyā. Vicikicchāyāti aṭṭhasu ṭhānesu kaṅkhāya. Sīlabbataparāmāsāti “ sīlena suddhi, vatena suddhī ” ti parāmasitvā uppajjanakadiṭṭhi*”（有身见，即二十事的有身见；疑，即对八处的疑惑；戒禁取，即执取“以戒得清净、以禁得清净”而生起的见）。{{para|id=118-386|title=mahāniddesa-aṭṭhakathā 386|style=reference}}
 
 [[abhidhammatthasaṅgaho]]在《补特伽罗分别》中总括说：“*sotāpattimaggaṃ bhāvetvā diṭṭhivicikicchāpahānena pahīnāpāyagamano sattakkhattuparamo sotāpanno nāma hoti*”（修习入流道，因断除见与疑而断除了趣向恶趣，最多七次〔受生〕，名为入流者）。{{para|id=178-847|title=abhidhammatthasaṅgaho 847|style=reference}}
 
@@ -46,7 +46,7 @@ sotāpanna 由 sota（流）与 āpanna（已入、已达）组成，意为“�
 
 ## 所断烦恼
 
-入流道所断，不止三结。[[mahāniddesa-aṭṭhakathā]]说明与见、疑“同处”而一并断除的烦恼：“*Apāyagamanīyā hi kilesā yāva sotāpattimaggena na pahīyanti, tāva diṭṭhivicikicchāhi saha ekasmiṃ puggale ṭhitāti pahānekaṭṭhā*”（导向恶趣的烦恼，在入流道未断除之前，与见、疑同处于一人之中，所以是断同处）；所以“*diṭṭhānusayavicikicchānusayehi saha apāyagamanīyā sabbakilesā pahānekaṭṭhavasena pahīyanti*”（导向恶趣的一切烦恼，与见随眠、疑随眠一起，以断同处的方式被断除）。{{para|id=118-386|title=mahāniddesa-aṭṭhakathā 386|style=reference}}[[abhidhammāvatāro]]也说：“*diṭṭhivicikicchānusayā paṭhamañāṇavajjhā*”（见随眠、疑随眠由第一道智断）。{{para|id=177-4629|title=abhidhammāvatāro 4629|style=reference}}
+入流道所断，不止三结。[[mahāniddesaaṭṭhakathā]]说明与见、疑“同处”而一并断除的烦恼：“*Apāyagamanīyā hi kilesā yāva sotāpattimaggena na pahīyanti, tāva diṭṭhivicikicchāhi saha ekasmiṃ puggale ṭhitāti pahānekaṭṭhā*”（导向恶趣的烦恼，在入流道未断除之前，与见、疑同处于一人之中，所以是断同处）；所以“*diṭṭhānusayavicikicchānusayehi saha apāyagamanīyā sabbakilesā pahānekaṭṭhavasena pahīyanti*”（导向恶趣的一切烦恼，与见随眠、疑随眠一起，以断同处的方式被断除）。{{para|id=118-386|title=mahāniddesa-aṭṭhakathā 386|style=reference}}[[abhidhammāvatāro]]也说：“*diṭṭhivicikicchānusayā paṭhamañāṇavajjhā*”（见随眠、疑随眠由第一道智断）。{{para|id=177-4629|title=abhidhammāvatāro 4629|style=reference}}
 
 [[milindapañhapāḷi]]以竹竿为喻，说入流者的心在三处轻快、在更高的地上滞重：“*ye te, mahārāja, sotāpannā pihitāpāyā diṭṭhippattā viññātasatthusāsanā, tesaṃ taṃ cittaṃ tīsu ṭhānesu lahukaṃ uppajjati lahukaṃ pavattati. Uparibhūmīsu garukaṃ uppajjati dandhaṃ pavattati*”（大王，那些关闭了恶趣、达到见、了知导师教法的入流者，他们的心在三处轻快地生起、轻快地转起，在更高的地上则滞重地生起、迟缓地转起）；原因是“*Tīsu ṭhānesu cittassa parisuddhattā upari kilesānaṃ appahīnattā*”（在三处心已清净，上面的烦恼还未断）。{{para|id=152-708|title=milindapañhapāḷi 708|style=reference}}
 

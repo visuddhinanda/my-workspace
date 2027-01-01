@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 六人之中各有首领。[[papañcasūdanī]]称阿说示、富那婆修为六群中的“两位众师”（gaṇācariyā）{{para|id=131-583|title=papañcasūdanī 583|style=reference}}；[[samantapāsādikā]]称弥多利、浮摩是“*chabbaggiyānaṃ aggapurisā*”（六群的上首）。{{para|id=138-2317|title=samantapāsādikā 2317|style=reference}}
 
-他们出现的时间，[[vajirabuddhi-ṭīkā]]说：“*vīsativassaṃ atikkamitvā chabbaggiyā uppannā*”（六群是〔佛成道〕二十年以后才出现的）。{{para|id=209-2307|title=vajirabuddhi-ṭīkā 2307|style=reference}}
+他们出现的时间，[[vajirabuddhiṭīkā]]说：“*vīsativassaṃ atikkamitvā chabbaggiyā uppannā*”（六群是〔佛成道〕二十年以后才出现的）。{{para|id=209-2307|title=vajirabuddhi-ṭīkā 2307|style=reference}}
 
 ## 律藏中的事迹
 
@@ -74,7 +74,7 @@ content_type: markdown-e2
 
 ### 莎伽陀尊者的故事
 
-[[ekakanipāta-ṭīkā]]记载，憍赏弥的近事男问比库们喜欢什么，六群比库说是“鸽足色的清酒”，于是家家准备了这种酒，莎伽陀尊者乞食时逐家饮用，出城时醉倒在城门。{{para|id=181-747|title=ekakanipāta-ṭīkā 747|style=reference}}
+[[ekakanipātaṭīkā]]记载，憍赏弥的近事男问比库们喜欢什么，六群比库说是“鸽足色的清酒”，于是家家准备了这种酒，莎伽陀尊者乞食时逐家饮用，出城时醉倒在城门。{{para|id=181-747|title=ekakanipāta-ṭīkā 747|style=reference}}
 
 ## 小部中的记载
 

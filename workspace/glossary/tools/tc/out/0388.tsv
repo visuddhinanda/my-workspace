@@ -1,0 +1,11 @@
+KEEP	sucittā	108-3491、108-3549、145-2726 毗舍浮佛之妻 Sucittā（子 Suppabuddha）；45-178/104-55 名录中亦作人名；156-493、133-641（suvaṇṇarajatādīhi suṭṭhu cittitā）、148-5432 等为「装饰精美的」普通义；现行两行与语料一致
+ROW	sumitta	3	人名		须弥达	过去悉达多佛的上首弟子；另有同名长老、国王等	145-2283、108-3099、96-738 悉达多佛二上首弟子 Sambala 与 Sumitta；204-562 长老 Sumitta（Tissa 之弟）；63-1726、63-2016 锡兰王族；143-6193 刹帝利。同名异人译名相同，不拆行；现行「邪命外道／为莲华上佛施草座」在语料中查无（检索 sumittena/ājīvakena 均无），删去
+ROW	sumitta	3	非术语		良友	作普通词时指善友、好朋友（=kalyāṇamitta）	102-722 kalyāṇamitteti sumitte；1-901 kalyāṇo, sumitto；27-828 sumitto sādhumānuso；116-87 sumitto viya buddho
+KEEP	tacapariyanta	74-1320、171-1654、164-297 等「uddhaṃ pādatalā adho kesamatthakā tacapariyantaṃ」身至念套语，形容词「以皮为边」；66-1063 taco pariyanto assāti；普通词
+ROW	tinduka	0	非术语		柿树	作普通词时指柿树（乌木类），亦指其果	样本与 --lemma 检索 30 余处全为树名/果名：189-1114 tinduko nāma kāḷakkhandharukkho；21-1850 辞书；147-10439 等 tindukāni piyālāni；143-7340 phalinaṃ tindukaṃ。现行「守谷人／为憍陈如佛施草座」查无（检索 tinduko/tindukassa/tindukena 及 yavapālaka 各佛施草者均无 Tinduka），删去专名行，改类 0
+ROW	ubhatolohitakūpadhāna	1			两端红枕床	头、足两端置红枕的床座，属高广大床，比库不应用	100-507、130-1619 sīsūpadhānañca pādūpadhānañcāti pallaṅkassa ubhato ṭhapita（头枕足枕两端皆红）；140-620 etaṃ na kappati；215-1516、208-1597 dhāreyya āpatti dukkaṭassa；209-2095 仅红花色不可、袈裟色可。原解释「铺单与枕头全为红色」与注释不符，改写
+KEEP	upekkhanā	用户已审；74-1557、149-2856 upekkhā upekkhanā ajjhupekkhanā 舍的异名；176-232 anuyuñjitabbassa upekkhanaṃ、66-155 普通义「置之不理」；与现行两行一致
+KEEP	uṭṭhānasaññā	74-1650、82-511、87-405 sato sampajāno uṭṭhānasaññaṃ manasi karitvā；100-393 ettakaṃ ṭhānaṃ gate cande uṭṭhahissāmīti uṭṭhānakālaparicchedikā saññā；卧时作起想，与现行一致
+ASK	vijjā-caraṇa	带连字符的词头在语料中 0 条，为拼写错误；语料实作 vijjācaraṇa（检索 17 段：87-1381 vijjācaraṇena antakaro、103-1120 vijjācaraṇaṃ pucchanto、14-2143 vijjā ca caraṇañca vijjācaraṇaṃ）。表中无 vijjācaraṇa 词头（只有 vijjācaraṇasampanna 明行足），无法直接改重定向。建议把本词头改名为 vijjācaraṇa（类 1，明行，「明与行，佛十号明行足所具」），或新建 vijjācaraṇa 后本行改为重定向，请定
+KEEP	vuṭṭhānasammuti	214-3308、214-3309 sikkhamānā saṅghaṃ vuṭṭhānasammutiṃ yācati…deti（ñattidutiya）；214-3347 gihigatā、214-3410 kumāribhūtā 同；201-3037 upasampadato paṭhamaṃ ñattidutiyāya kammavācāya dātabbā；与现行解释一致
+KEEP	yapanā	73-409、77-2158、149-199 全在 āyu ṭhiti yapanā yāpanā iriyanā… 命根同义词列中，138-659 yapanaṃ yāpanaṃ 维持；普通词义「维持」可用

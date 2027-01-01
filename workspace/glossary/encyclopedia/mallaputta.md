@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身末罗（[[malla@人名]]）族的称号。注释书解释为末罗王之子：[[udāna-aṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
+末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身末罗（[[malla@人名]]）族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
 
 {{toc}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ## 世尊前生故事中的末罗子
 
-《譬喻》的《佛譬喻》列举佛陀前生恶业的余报，其中一偈说：“*Nibbuddhe vattamānamhi , mallaputtaṃ niheṭhayiṃ*”（在角力进行时，我伤害了一名末罗子）。{{para|id=143-11218|title=therāpadānapāḷi 11218|style=reference}}[[apadāna-aṭṭhakathā]]{{para|id=107-1078|title=apadāna-aṭṭhakathā 1078|style=reference}}与[[dasakanipāta-ṭīkā]]{{para|id=184-665|title=dasakanipāta-ṭīkā 665|style=reference}}引此偈。[[dasakanipāta-ṭīkā]]解释佛陀晚年背痛的业因：“*ayameva bhagavā bodhisattabhūto atītajātiyaṃ mallaputto hutvā pāpajanasevī ayonisomanasikārabahulo carati . So ekadivasaṃ nibbuddhe vattamāne ekaṃ mallaputtaṃ gahetvā gāḷhataraṃ nippīḷesi*”（这位世尊在过去生为菩萨时，是一名末罗子，亲近恶人、多不如理作意；有一天在角力时，他抓住另一名末罗子用力挤压），因此业，成佛后也受此苦。{{para|id=184-602|title=dasakanipāta-ṭīkā 602|style=reference}}这里前后两个“末罗子”都是泛称，不指特定的人。
+《譬喻》的《佛譬喻》列举佛陀前生恶业的余报，其中一偈说：“*Nibbuddhe vattamānamhi , mallaputtaṃ niheṭhayiṃ*”（在角力进行时，我伤害了一名末罗子）。{{para|id=143-11218|title=therāpadānapāḷi 11218|style=reference}}[[apadānaaṭṭhakathā]]{{para|id=107-1078|title=apadāna-aṭṭhakathā 1078|style=reference}}与[[dasakanipātaṭīkā]]{{para|id=184-665|title=dasakanipāta-ṭīkā 665|style=reference}}引此偈。[[dasakanipātaṭīkā]]解释佛陀晚年背痛的业因：“*ayameva bhagavā bodhisattabhūto atītajātiyaṃ mallaputto hutvā pāpajanasevī ayonisomanasikārabahulo carati . So ekadivasaṃ nibbuddhe vattamāne ekaṃ mallaputtaṃ gahetvā gāḷhataraṃ nippīḷesi*”（这位世尊在过去生为菩萨时，是一名末罗子，亲近恶人、多不如理作意；有一天在角力时，他抓住另一名末罗子用力挤压），因此业，成佛后也受此苦。{{para|id=184-602|title=dasakanipāta-ṭīkā 602|style=reference}}这里前后两个“末罗子”都是泛称，不指特定的人。
 
 ## 复数泛称
 

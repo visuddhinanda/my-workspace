@@ -1,0 +1,18 @@
+ASK	appanā-samādhi	词头带连字符，语料里无此拼写（lemma 搜索 0 条）；实际写作 appanāsamādhi（58 段，如 64-849 upacārasamādhi ca appanāsamādhi ca；138-1755 paṭilābhabhūmī appanāsamādhi）。总表无 appanāsamādhi 主词头，照惯例改重定向会丢主行。建议把词头改为 appanāsamādhi（类 1、安止定，解释可改为「达到禅那（安止）的定，与近行定相对」），原连字符形作重定向；是否这样改？
+ROW	chaddanta	2			六牙象	象种名（十种象之一）；多指六牙象王，菩萨前世。	113-5730 chaddanto nāma nāgarājā；123-1554 象王；1-262/130-1569 dasannaṃ chaddantānaṃ 象种；9-1038 chabbaṇṇadantatāya chaddanto；64-1820 六牙象王受箭；未见作林名
+ROW	chaddanta	2	湖名		六牙湖	雪山七大湖之一，六牙象王栖处附近。	9-1847 tassa nivāsanaṭṭhānasamīpattā chaddanto, saro；114-4137/135-437 七湖名单；53-259 chaddantadahato；原「林名 六牙林」语料未见，改为湖名
+ROW	ekarāja	3	人名		独王	人名：波罗奈独王（菩萨前世）、花城独王等，同名多人。	146-1145/109-1794 ekarājāti vissuto 菩萨；117-853/117-1186 ekarājā pupphavatīyā 骞陀诃罗本生；109-413 ekarājassa atrajo；同名不同人译名同，合并原「菩萨」「其他」两行
+ROW	ekarāja	3	非术语		独一之王	作普通词时指统一天下的独尊之王，或喻称太阳。	111-174/148-928 cakkhumā ekarājā harissavaṇṇo 指太阳；109-1405/148-7457 ekarājā pathaviṃ vijetvā 一统之王
+ROW	kusi	1			长接边	律：袈裟上纵横贯穿衣片间的长条（与 anuvāta 同类的长贴条）。	211-2156/140-787 kusī ti āyāmato ca vitthārato ca anuvātādīnaṃ dīghapaṭṭānaṃ；201-1066 cīvaramajjhe dīghapattaṃ；9-831 maggānaṃ majjhagatavatthakhaṇḍaṃ——在衣中间而非最外缘，改解释；kuse/kusassa 多为 kusa（草签、拘舍王），kusito 为 kusīta，皆同形异词
+ROW	madda	3	专名		摩陀罗	国名（摩陀罗国）及其国王、人民。	117-2625 maddā ti maddarāja；144-7911 rañño maddassa dhītā；114-2293 maddassa niketa；147-1894 dhītaraṃ madda；原译「韵律名或末罗国」误（末罗是 Malla），改音译
+ROW	madda	3	非术语		碾压	作普通词时为 maddati 碾压、践踏、制伏诸形（maddanti 等）。	9-1261 dhaññāni maddanti；114-2601 chindanti maddanti；118-202 kilesā maddanti；16-817 madda maddane
+VAR	madda	147-1894 dhītaraṃ madda：mama（sī.）、maddo（pī.）
+ROW	paribhaṇḍa	4	衣		横贴边	律：缝于衣上以加固的贴边布条（anuvāta paribhaṇḍa）。	215-2184/211-2159/216-1270 anuvātaṃ paribhaṇḍaṃ āropetuṃ；140-797 anuvātañceva paribhaṇḍañca
+ROW	paribhaṇḍa	4	建筑		墙沿	房屋外墙脚为加固而筑的薄护墙、外台基；亦指须弥山四周层台。	206-1863/211-2048 gehassa bahi kuṭṭapādassa thirabhāvatthaṃ katā tanukamittikā；141-568 paribhaṇḍanti bahijagati；195-1606/67-230 须弥山 paribhaṇḍā；补充解释
+ROW	paribhaṇḍa	4	非术语		涂抹	作普通词时指用泥、牛粪或香料涂抹地面墙面（paribhaṇḍaṃ karoti）。	192-1916 paribhaṇḍaṃ katvā ti bahalatanumattikālepehi limpetvā；194-743 haritagomayena upalimpitvā；53-213/108-915 catujātigandhena paribhaṇḍaṃ；211-2002 此义常见，原表缺，补一行，类 2→4
+ROW	purisaliṅga	2			男相	男性的身体标志；律中论比库尼转男相等。	73-1363 purisaliṅgaṃ purisanimittaṃ；213-147 bhikkhuniyā purisaliṅgaṃ pātubhūtaṃ；96-2104 purisaliṅgaṃ uttamaṃ
+ROW	purisaliṅga	2	语法		阳性	语法书中指名词的阳性。	121-291 idaṃ itthiliṅgaṃ, idaṃ purisaliṅgaṃ, idaṃ napuṃsakaliṅgaṃ 语法性别；原表缺此义，补
+KEEP	samannāhāra	97-1848 āvajjanasseva nāmāni…samannāharaṇato samannāhāro；77-2114 āvaṭṭanā ābhogo samannāhāro manasikāro；77-3410 tajjo samannāhāro；用法一致
+ROW	samaṅgī	0	非术语		具足	作普通词时义为具有、具足、与…共处（如 X-samaṅgī）。	107-3327 kāmaguṇehi samaṅgī；24-351 cakkhādīhi samaṅgīnaṃ puggalaṃ；117-1422 samaṅginī sāmikena；作人名仅见 145-1383 须毗陀佛妃名的 sī. 异读，正文作 maṇilā、义注作 makhilā（108-2233），故删「佛妻」行，类 3→0
+VAR	samaṅgī	145-1383 须毗陀佛之妃：maṇilā（正文）、makhilā（aṭṭha.）、samaṅgī（sī.）、makilā（syā. kaṃ.）
+KEEP	sammajjanī	141-539/208-292/122-2654 扫帚；布萨前行偈 sammajjanī padīpo ca（202-1432 释为 sammajjanakaraṇaṃ 扫地）仍属同义

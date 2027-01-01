@@ -1,0 +1,13 @@
+KEEP	bhikkhumānatta	207-61 巴帝摩卡僧残结语 bhikkhumānattāya 六夜；207-1432 分覆藏/不覆藏两种；212-224 转性后再受；全部为律中马那达义
+ROW	bhummattharaṇa	1				地敷	铺在地面的敷具（毯、布等），律中住处用具之一。	216-2029/2031 住处行法中取出、晒、铺回地敷；103-489 引小品297 棉褥拆剩作地敷；111-121 旧敷布改作地敷；53-438 贵重毛毯作地敷；语料未见「茅草或芦苇编成」之说，改解释
+ROW	buddhadāsa	1				佛陀达萨	斯里兰卡国王（大史）；故事集中另有同名在家人。	63-9289/9515 国王在位二十九年；62-197/198 buddhadāsa 王；36-1064 rasavāhinī 皈依佛的在家人；同名不同人译名相同，按规则不拆行，并为一行去 tag
+KEEP	buddhija	94-23 长部大本经 咖古三塔佛侍者；108-3634/145-2817 buddhavaṃsa 同；96-750、107-629、110-589 义注列咖古三塔佛侍者
+ROW	cakkavattisutta	1				转轮王经	长部第26经；增支部3集14经、相应部46相应42经同名。	95-191/105-111 长部第26经；86-60 增支部3集第4经（rathakāravagga）；171-600 相应部觉支相应转轮王品第2经；182-369 复注引长部本经；同名异经译名相同不拆行，补说明
+KEEP	candanaṅgalika	167-1450/1456 相应部五王经中的近事男；133-700 义注「tassa upāsakassa nāmaṃ」；195-838 因生于 candanaṅgala 村得名
+ROW	caturassaka	3	律			方须	律中指修成四方形的胡须式样，比库不得如此。	216-1355 小品275 禁 caturassakaṃ kārāpenti；141-269 义注「caturassakanti catukoṇaṃ」（非「两撮胡须」，改解释）；211-2038 复注同
+ROW	caturassaka	3	非术语			四方的	作普通词时指四方形的（宫殿、床座等）。	21-715 pāsādo caturassako；143-11820 pallaṅkā caturassakā
+ROW	cetaputtā	1				支提子人	支提国人；毗山多拉本生中守路者等。	117-4448/147-9801 毗山多拉对支提人说 cetaputtā suṇātha me；117-4509 受派守路的 cetaputta；117-4733/147-10050 婆罗门对其呼 cetaputta；143-13775 列于来访诸族中
+VAR	cetaputtā	143-13775 前一词 gehikā 异读 rohitā（sī.）、bāhikā（pī.）
+ROW	channa-vagga					channavagga			语料无连字符拼写；170-360/460 saṃ.ni.4 「Channavaggo navamo」；136-109、198-118、41-941 均作 channavagga；改为重定向，主词头 channavagga
+ROW	channavagga	1				阐陀品	相应部六处相应第九品。	170-360 9. Channavaggo；170-460 Channavaggo navamo；136-150 义注同；原表仅有连字符词头 channa-vagga，主词头需新建
+KEEP	chijjantu	17-3104、19-2043 语法书列变位；76-447/165-16 rukkhā chijjantu yūpatthāya；105-601 ḍayhantu vā chijjantu vā；全为 chindati 被动命令式普通用法

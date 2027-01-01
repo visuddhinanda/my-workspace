@@ -1,0 +1,16 @@
+ROW	momūha	3	论			极痴	论藏指两种痴根心（momūhacitta），唯以痴为根，无贪瞋	23-1391 paṭighadvaya momūhadvaya；25-24 dve momūhacittuppāde；177-5353 momūhā ekahetukā；178-932 mūlantaravirahato momūhāni（论藏术语义：痴根心）
+ROW	momūha	3	非术语			极愚痴	作普通词时形容人极其愚钝迷惑，常作 mando momūho	76-497/88-975 mando momūho hoti；103-571 atisammūḷho；188-1344 mohamūha 省 ha；133-887 momūhā viya carasi
+KEEP	mātughātaka	样本一致：201-3295/215-626 不得受具足，77-3240 五无间之一，208-469 界定杀生母者；现行行无误
+ASK	paṭisaṅkhāna-bala	语料无带连字符写法（--lemma 0 条），实际拼写为 paṭisaṅkhānabala（38 段：85-36 二力 paṭisaṅkhānabalañca bhāvanābalañca；87-1230 四力之一；151-1728 六十八力之一；73-2157 定义为慧）。总表无 paṭisaṅkhānabala 词头（bhāvanā-bala 同样带连字符）。是否把词头改为 paṭisaṅkhānabala（连字符形式做重定向）？另解释可补「二力、四力之一，以慧省察而不为恶所动；100-39 注 paccavekkhaṇabala」，译名省察力可沿用
+KEEP	sampha	样本几乎全为 samphaṃ palapati / samphappalāpa（无益语），24-259 niratthakavacana；130-1055 samphassā 为 samphassa 混入，忽略；非术语无误
+KEEP	vivaranti	94-415/74-1751 ācikkhanti desenti…vivaranti vibhajanti 开显；132-704 mukhaṃ vivaranti 张开；191-1437 āpattiṃ vivarati 揭露罪；均普通动词
+KEEP	chijjanti	139-127 tiṇāni chijjanti 草被割；185-395 mammāni chijjanti；140-734 palibodhā chijjanti 障碍断除；均普通动词
+ROW	jambuka	4	长老			瞻部格长老	王舍城富家子，曾修裸行食粪五十五年，后遇佛证阿拉汉	122-1445 jambukājīvaka 裸行者；122-1448 ayyo jambuko；162-1382 Jambukattheragāthā；162-1500 jambuko…thero
+ROW	jambuka	4	其他			瞻部格	三鸟本生（Tesakuṇa）中国王所养鹦鹉名，与 vessantara、kuṇḍalinī 为兄妹	114-120 tāta jambuka…tava bhātaraṃ kosiyagottaṃ vessantaraṃ bhaginiñca kuṇḍaliniṃ；147-85 vadehi jambuka balānaṃ balamuttamaṃ
+ROW	jambuka	4	非术语			豺	作普通词时指豺（野干），本生中多见；复数 jambukā 亦作树名	21-2030 siṅgālo jambuko kotthu 同义；148-3517 siṅgāla bāla…jambuka；112-918 jambuko nāgena hato；147-10585/15-2088 jambukā rukkhā 树（原表缺此普通义，且豺义占多数）
+KEEP	khattiyamahāsāla	133-638 mahāsārappattā khattiyā；104-709 界定财富数量；95-1584/74-3301 三大富族之一；现行行无误
+ROW	khañja	3	律学			跛者	跛脚之人，不应为其授达上；若已授则戒体成就，但亲教师、老师犯恶作。	215-649 na khañjo pabbājetabbo；201-3235 律注界定 khañja；208-435 na khañjo（原为类 2 仅一行，类别不符，改类 3 并补普通义）
+ROW	khañja	3	非术语			跛	作普通词时指一足或两足跛行，见卑贱相、本生等	87-881/76-425 kāṇo vā kuṇī vā khañjo vā；98-365 ekapādakhañjo vā ubhayapādakhañjo；110-2159 khañjā ti kuṇṭhapādā；111-583 assabandho khañjo ahosi
+ROW	maddava	3	国王			马达瓦王	本生中波罗奈王（叶本生），沙竭罗城亦有同名国王	112-3083 maddavarañño（波罗奈）；148-4184 evaṃ jānāhi maddava；107-1260/125-258 sāgalanagare maddavo nāma rājā。原「其他」行所指亦为国王、译名相同，按规则不拆行，并入本行
+ROW	maddava	3	非术语			柔和	作普通词时义为柔软、温和；词典中偶指一种鼓	73-2144 mudutā maddavatā akakkhaḷatā；112-2893 ajjavaṃ maddavaṃ tapaṃ；88-1389 ajjavena…maddavena；18-744 maddavo mudaṅgo 鼓
+VAR	maddava	māgadha（sī. syā. pī.）于 148-4176 evaṃ jānāhi maddava

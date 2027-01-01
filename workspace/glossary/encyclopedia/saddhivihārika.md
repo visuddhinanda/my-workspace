@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[vinayālaṅkāra-ṭīkā]]在《共住弟子义务释（Saddhivihārikavattakathāvaṇṇanā）》中以问答界定：“*ko saddhivihārikoti upasampanno vā hotu sāmaṇero vā, yo upajjhaṃ gaṇhāti, so saddhivihāriko nāma. Kenaṭṭhena saddhivihārikoti upajjhāyena saddhiṃ vihāro etassa atthīti saddhivihārikoti atthena*”（谁是共住弟子？无论是已达上者还是[[sāmaṇera]]，凡取亲教师的，名为共住弟子。依什么意义称为共住弟子？依“他与亲教师有共住”这一意义而称共住弟子）。{{para|id=211-1199|title=vinayālaṅkāra-ṭīkā 1199|style=reference}}
+[[vinayālaṅkāraṭīkā]]在《共住弟子义务释（Saddhivihārikavattakathāvaṇṇanā）》中以问答界定：“*ko saddhivihārikoti upasampanno vā hotu sāmaṇero vā, yo upajjhaṃ gaṇhāti, so saddhivihāriko nāma. Kenaṭṭhena saddhivihārikoti upajjhāyena saddhiṃ vihāro etassa atthīti saddhivihārikoti atthena*”（谁是共住弟子？无论是已达上者还是[[sāmaṇera]]，凡取亲教师的，名为共住弟子。依什么意义称为共住弟子？依“他与亲教师有共住”这一意义而称共住弟子）。{{para|id=211-1199|title=vinayālaṅkāra-ṭīkā 1199|style=reference}}
 
 ## 师徒如父子
 

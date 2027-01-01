@@ -1,0 +1,13 @@
+KEEP	jeṭṭha	普通形容词「最年长、最上」：88-912 长子；63-15451 兄长；181-832 最上座；107-1770 lokajeṭṭha 世间最胜；无固定术语义
+ROW	kusa	4	菩萨		古沙王	甘蔗王之子，古沙本生中的菩萨	114-2582/114-2591/114-2618 古沙王（本生）
+ROW	kusa	4	律		签	律中分衣物时抽签用的签条（kusapāta）	208-757 kuso pātetabbo 抽签分衣；211-1628/207-1351 kusaṃ pātetvā；210-582 kuse uddhaṭe；vinaya-terms 有 kusapāta 抽签分物
+ROW	kusa	4	非术语		吉祥草	作普通词时指吉祥草、茅草；文法书中多为动词词根	113-1355 kusova 草尖；120-849/191-114 kusala 词源（吉祥草、智）；13-2681/14-2860 文法词根 kusa
+KEEP	nakha	97-1169/120-347 三十二身分之爪；216-1352 剪指甲（普通义）；209-2314 pāsādassa nakho 楼阁底部（少见，属普通引申）；59-1578 nakho 为 na kho 同形
+KEEP	sārambha	213-1505 律造房「有障难」(蚁蛇栖处)；74-2557/118-226 论中烦恼「激进」(karaṇuttariya)；87-424 sārambhaṃ yaññaṃ 有杀生作为（普通义）
+ASK	vela	人名行「维拉（婆萨巴之友）」在语料中未见：本地 20 样本全是 velā 时分/界限（64-726 时候；216-2287 海岸不越；205-56 学处界限）；--lemma vela 242 段及 velo/velassa/velaṃ 检索均无人名用法。是否删去人名行、改为类 0 非术语（时、界限）？还是该人名另有出处（如僧伽罗史籍）需保留？
+KEEP	avera	慈心定型句「无怨」：164-197 averena abyāpajjena；151-1523 sabbe ... averā；97-1722 舍弃嗔而无怨；均普通形容词，无专门术语义
+ROW	coda	3	律		举罪	律中依罪举发比库（尼），与 codanā 同	词形全为动词 codeti 等：213-1711 pārājikena codeti；215-2383 codeti saṅgho vā；217-2567 kāyena vācāya codeti；与 codanā「举罪」一致。原「朱罗」行无依据：coda/codā 检索 0 条，朱罗国拼作 coḷa/cola（总表另有 coḷā、cola），删去
+ROW	coda	3	非术语		诘难	作普通词时指催促、责备；注释书中常指设问反驳	99-1046 婆罗门妻催促婆罗门；172-60/192-1500 注释书设问反驳（codeti）；102-635 敦促长老
+ROW	dussanta	0	非术语		衣角	作普通词时指布边、衣角（dussa+anta）；亦为 dussati 现在分词「瞋恨」	120-2415/99-1546 paṇṇaṃ/kahāpaṇe dussante bandhitvā 系于衣角；195-1450 dussantanti dasantaṃ；97-170 dussantassa 瞋恨者；101-187 败坏。专名「豆扇多」语料无：dussanto/dussantassa/dussantaṃ 检索全为上述两义，删去
+ROW	kaccāna	1			咖吒那	迦旃延族姓，指摩诃咖吒那长老及同姓诸人	165-782/166-671 对长老称呼 kaccāna；215-1677 belaṭṭha kaccāna；99-717 gottavasena kaccāno。两行译名同为咖吒那，按「同名不同人、译名相同不拆行」合为一行
+ASK	kāmesu-micchācāra	语料不带连字符：kāmesumicchācāro/ā/aṃ 检索 209 段（205-86 kāmesumicchācārā veramaṇī），连字符形 0 条，总表也无 kāmesumicchācāra 词头。词头是否改为 kāmesumicchācāra（连字符形作重定向或删去）？类 1「欲邪行」本身无问题

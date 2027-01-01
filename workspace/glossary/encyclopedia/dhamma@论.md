@@ -1,12 +1,12 @@
 ---
 word: dhamma@论
 meaning: 法
-summary: 作“诸法”讲的 dhamma，是论藏和经藏里数量最多的用法。[[dhammasaṅgaṇī-aṭṭhakathā]]定义说：持有各自的自性，或被诸缘所持，所以叫 dhamma；又说“那时有诸法”等处的 dhamma 用于“非有情、非命者”之义。[[papañcasūdanī]]说“[[kusala@论]]法”等处的 dhamma 用于自性，持有各自的相所以叫 dhamma。[[dhammasaṅgaṇīpāḷi]]以“哪些法是……”的问答逐类分别诸法；经中也用它指缘起各支等被列举的事物，如[[jarāmaraṇa]]等是[[paṭiccasamuppanna]]法。
+summary: 作“诸法”讲的 dhamma，是论藏和经藏里数量最多的用法。[[dhammasaṅgaṇīaṭṭhakathā]]定义说：持有各自的自性，或被诸缘所持，所以叫 dhamma；又说“那时有诸法”等处的 dhamma 用于“非有情、非命者”之义。[[papañcasūdanī]]说“[[kusala@论]]法”等处的 dhamma 用于自性，持有各自的相所以叫 dhamma。[[dhammasaṅgaṇīpāḷi]]以“哪些法是……”的问答逐类分别诸法；经中也用它指缘起各支等被列举的事物，如[[jarāmaraṇa]]等是[[paṭiccasamuppanna]]法。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-法（dhamma）作“诸法”讲时，指各自持有自性、没有有情或命者可得的事物，多用复数 dhammā，是[[abhidhamma]]分别的对象。[[dhammasaṅgaṇī-aṭṭhakathā]]解释论母“[[kusala@论]]法、[[akusala@论]]法、[[abyākata]]法”的“法”字时说：“*Attano pana sabhāvaṃ dhārentīti dhammā. Dhāriyanti vā paccayehi, dhārīyanti vā yathāsabhāvatoti dhammā*”（持有各自的自性，所以叫 dhammā；或者被诸缘所持，或者依其自性被持，所以叫 dhammā）。{{para|id=96-846|title=dhammasaṅgaṇī-aṭṭhakathā 846|style=reference}}
+法（dhamma）作“诸法”讲时，指各自持有自性、没有有情或命者可得的事物，多用复数 dhammā，是[[abhidhamma]]分别的对象。[[dhammasaṅgaṇīaṭṭhakathā]]解释论母“[[kusala@论]]法、[[akusala@论]]法、[[abyākata]]法”的“法”字时说：“*Attano pana sabhāvaṃ dhārentīti dhammā. Dhāriyanti vā paccayehi, dhārīyanti vā yathāsabhāvatoti dhammā*”（持有各自的自性，所以叫 dhammā；或者被诸缘所持，或者依其自性被持，所以叫 dhammā）。{{para|id=96-846|title=dhammasaṅgaṇī-aṭṭhakathā 846|style=reference}}
 
 {{toc}}
 
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 非有情、非命者
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]列出 dhamma 一词的几种用法后，指出论母所取的一义：“*‘dhammesu dhammānupassī viharatī’tiādīsu nissattanijjīvatāyaṃ. Svāyamidhāpi nissattanijjīvatāyameva vaṭṭati*”（在“于诸法随观法而住”等处，用于非有情、非命者之义。这个词在这里也正是用于非有情、非命者之义）。{{para|id=96-845|title=dhammasaṅgaṇī-aṭṭhakathā 845|style=reference}}[[sumaṅgalavilāsinī]]举同类的例句：“*‘Tasmiṃ kho pana samaye dhammā honti, khandhā hontī’tiādīsu nissatte*”（在“那时有诸法，有诸[[khandha@论]]”等处，用于非有情）。{{para|id=103-521|title=sumaṅgalavilāsinī 521|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]列出 dhamma 一词的几种用法后，指出论母所取的一义：“*‘dhammesu dhammānupassī viharatī’tiādīsu nissattanijjīvatāyaṃ. Svāyamidhāpi nissattanijjīvatāyameva vaṭṭati*”（在“于诸法随观法而住”等处，用于非有情、非命者之义。这个词在这里也正是用于非有情、非命者之义）。{{para|id=96-845|title=dhammasaṅgaṇī-aṭṭhakathā 845|style=reference}}[[sumaṅgalavilāsinī]]举同类的例句：“*‘Tasmiṃ kho pana samaye dhammā honti, khandhā hontī’tiādīsu nissatte*”（在“那时有诸法，有诸[[khandha@论]]”等处，用于非有情）。{{para|id=103-521|title=sumaṅgalavilāsinī 521|style=reference}}
 
 ### 自性
 

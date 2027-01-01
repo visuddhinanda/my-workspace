@@ -1,0 +1,13 @@
+ROW	dhammagaṇārāma	1			法众园	索毗达佛时法众于梅卡拉城所建大寺	108-2207 Puna mekhalānagare dhammagaṇo dhammagaṇārāmaṃ… kāretvā：建者为法众（dhammagaṇa），非乌嘎达王（乌嘎达所建为sunanda寺）
+ROW	dhammajātaka			dhammadevaputtajātaka	法本生		148-5987 dhammadevaputtajātakaṃ [dhammajātakaṃ (sī. pī.)]：仅为章节标题异读，主词头 dhammadevaputtajātaka 已在表
+VAR	dhammajātaka	dhammajātakaṃ（sī. pī.）为 dhammadevaputtajātakaṃ 的异读
+KEEP	dhammasavaniya	143-10174 āyasmā dhammasavaniyo thero，长老名，唯一一处
+KEEP	dhammasoṇḍa	36-86 Dhammasoṇḍo narādhipo；36-40 菩萨生为波罗奈王子，名 dhammasoṇḍa，后称 dhammasoṇḍaka(36-40,36-97)
+ROW	dhammasāla-vihāra	1			法堂精舍	耶咜罗帝须王所建的精舍	56-284 yaṭālatissa 王所建：dhammasālavihāraṃ mahādhammasālavihāraṃ selābhayavihāraṃ；语料拼写为 dhammasālavihāra（无连字符），建议词头改为 dhammasālavihāra
+KEEP	dhammikasīlāmegha	63-12477/12479 mahindo nāma khattiyo… so dhammikasīlāmegho，摩哂陀王的称号
+ROW	dhammābhinandī	0	非术语		喜于法所缘的	作普通词时，指对法所缘（心所缘）的喜好，形容渴爱	104-1638 rūpābhinandinī…dhammābhinandinīti：修饰 taṇhā 的普通复合词；lemma 检索仅此 1 处，无作者/专名用法，删去专名行
+KEEP	dhanavāpī	63-10452 Pattapasāṇavāpiñca, dhanavāpiṃ garitaraṃ：大史第41章目犍连二世所建池
+ROW	dhavajālikā			vaṭajālikā	瓦嗒伽利咖精舍		91-90 正文 vaṭajālikāyaṃ [dhavajālikāyaṃ (sī.), vaṭṭajālikāyaṃ (syā.)]；91-91/92/93、102-24 皆作 vaṭajālikā（义注：位于榕树林 vaṭavana 故名）。主词头 vaṭajālikā 表中尚无，需新增（中文 瓦嗒伽利咖精舍，解释：商凯亚山上、乌达拉长老所住精舍）
+VAR	dhavajālikā	dhavajālikāyaṃ（sī.）、vaṭṭajālikāyaṃ（syā.）为 vaṭajālikāyaṃ 的异读
+ROW	dhonasākhajātaka			venasākhajātaka	多纳萨卡本生		148-3127 Venasākhajātakaṃ [dhonasākhajātakaṃ (ka. sī. pī.)]：CST 正文作 venasākhajātaka（表中已有），本词为异读
+VAR	dhonasākhajātaka	dhonasākhajātakaṃ（ka. sī. pī.）为 venasākhajātakaṃ 的异读

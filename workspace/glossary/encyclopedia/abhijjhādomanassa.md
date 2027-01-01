@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### “调伏”与“世间”
 
-[[sumaṅgalavilāsinī]]说这句话显示[[satipaṭṭhāna]]的“断支”：“*idāni pahānaṅgaṃ dassetuṃ vineyya loke abhijjhādomanassan ti vuttaṃ. Tattha vineyyāti tadaṅgavinayena vā vikkhambhanavinayena vā vinayitvā*”（现在为了显示断支，说“调伏[[loka]]的[[abhijjhādomanassa]]”。其中“调伏”：以彼分调伏或以镇伏调伏而调伏）；“*Loketi tasmiññeva kāye. Kāyo hi idha lujjanapalujjanaṭṭhena lokoti adhippeto*”（“[[loka]]”：就是在那个[[kāya]]中；这里以崩坏、坏灭之义，把[[kāya]]称为[[loka]]）。至于《分别论》何以又说五[[upādānakkhandha]]是[[loka]]，义注解释：“*Yasmā panassa na kāyamatteyeva abhijjhādomanassaṃ pahīyati, vedanādīsupi pahīyatiyeva. Tasmā pañcapi upādānakkhandhā lokoti vibhaṅge vuttaṃ*”（因为他的[[abhijjhādomanassa]]不只在[[kāya]]上断除，在[[vedanā]]等上也断除，所以《分别论》说五[[upādānakkhandha]]也是[[loka]]）。{{para|id=104-1460|title=sumaṅgalavilāsinī 1460|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]所说全同。{{para|id=121-401|title=nettippakaraṇa-aṭṭhakathā 401|style=reference}}同书随后照录《分别论》的释文。{{para|id=104-1464|title=sumaṅgalavilāsinī 1464|style=reference}}
+[[sumaṅgalavilāsinī]]说这句话显示[[satipaṭṭhāna]]的“断支”：“*idāni pahānaṅgaṃ dassetuṃ vineyya loke abhijjhādomanassan ti vuttaṃ. Tattha vineyyāti tadaṅgavinayena vā vikkhambhanavinayena vā vinayitvā*”（现在为了显示断支，说“调伏[[loka]]的[[abhijjhādomanassa]]”。其中“调伏”：以彼分调伏或以镇伏调伏而调伏）；“*Loketi tasmiññeva kāye. Kāyo hi idha lujjanapalujjanaṭṭhena lokoti adhippeto*”（“[[loka]]”：就是在那个[[kāya]]中；这里以崩坏、坏灭之义，把[[kāya]]称为[[loka]]）。至于《分别论》何以又说五[[upādānakkhandha]]是[[loka]]，义注解释：“*Yasmā panassa na kāyamatteyeva abhijjhādomanassaṃ pahīyati, vedanādīsupi pahīyatiyeva. Tasmā pañcapi upādānakkhandhā lokoti vibhaṅge vuttaṃ*”（因为他的[[abhijjhādomanassa]]不只在[[kāya]]上断除，在[[vedanā]]等上也断除，所以《分别论》说五[[upādānakkhandha]]也是[[loka]]）。{{para|id=104-1460|title=sumaṅgalavilāsinī 1460|style=reference}}[[nettippakaraṇaaṭṭhakathā]]所说全同。{{para|id=121-401|title=nettippakaraṇa-aṭṭhakathā 401|style=reference}}同书随后照录《分别论》的释文。{{para|id=104-1464|title=sumaṅgalavilāsinī 1464|style=reference}}
 
 ### 以二法摄诸盖
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ### 对应于定根
 
-[[nettippakaraṇapāḷi]]把[[satipaṭṭhāna]]句的各部分配于四[[indriya]]：“*‘Ātāpī’ti vīriyindriyaṃ, ‘sampajāno’ti paññindriyaṃ, ‘satimā’ti satindriyaṃ, ‘vineyya loke abhijjhādomanassan’ti samādhindriyaṃ*”（“热诚”是精进根，“[[sampajāna]]”是[[paññindriya]]，“[[satimā]]”是[[satindriya]]，“调伏[[loka]]的[[abhijjhādomanassa]]”是[[samādhindriya]]）。{{para|id=153-306|title=nettippakaraṇapāḷi 306|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]说明理由：“*abhijjhādomanassānaṃ samatho ujupaṭipakkhoti abhijjhādomanassavinayo vuccamāno samādhindriyaṃ dīpetī*”（止是[[abhijjhādomanassa]]的正对治，所以说调伏[[abhijjhādomanassa]]，就显示[[samādhindriya]]）。{{para|id=121-401|title=nettippakaraṇa-aṭṭhakathā 401|style=reference}}
+[[nettippakaraṇapāḷi]]把[[satipaṭṭhāna]]句的各部分配于四[[indriya]]：“*‘Ātāpī’ti vīriyindriyaṃ, ‘sampajāno’ti paññindriyaṃ, ‘satimā’ti satindriyaṃ, ‘vineyya loke abhijjhādomanassan’ti samādhindriyaṃ*”（“热诚”是精进根，“[[sampajāna]]”是[[paññindriya]]，“[[satimā]]”是[[satindriya]]，“调伏[[loka]]的[[abhijjhādomanassa]]”是[[samādhindriya]]）。{{para|id=153-306|title=nettippakaraṇapāḷi 306|style=reference}}[[nettippakaraṇaaṭṭhakathā]]说明理由：“*abhijjhādomanassānaṃ samatho ujupaṭipakkhoti abhijjhādomanassavinayo vuccamāno samādhindriyaṃ dīpetī*”（止是[[abhijjhādomanassa]]的正对治，所以说调伏[[abhijjhādomanassa]]，就显示[[samādhindriya]]）。{{para|id=121-401|title=nettippakaraṇa-aṭṭhakathā 401|style=reference}}
 
 ## 入出息念中的贪忧之断
 

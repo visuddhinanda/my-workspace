@@ -1,0 +1,12 @@
+ROW	vijayabāhu	1			维阇耶巴忽	斯里兰卡国王名（同名诸王）	57-343 维阇耶摩罗王之子；58-1640、63-14389、63-15159 皆国王；同名不同人译名相同，不拆行
+ROW	vimalabuddhi	1			无垢觉	语法论师名，著《口灯》等	61-27、61-55 著 mukhamattadīpanī；61-35 另有新无垢觉，译名相同不拆行
+ROW	vimaticchedanī	3	专名		断疑	迦叶师所著律藏复注书名	61-28、61-55 迦叶师所著书，列于 mohavicchedanī 后（为律注疏，非阿毗达摩注释）
+ROW	vimaticchedanī	3	非术语		断疑的	作普通词时指断除疑惑的（论说）	192-68、195-65 vimaticchedanī kathā 断疑之论
+ROW	vipallāsakathā	1			颠倒论	无碍解道大品第八章	151-1306 在 151-1576 virāgakathā（双品第五）之前，属第一品大品；120-2032 接业论之后
+ROW	vippaṭikūlaggāhitā	0	非术语		执持反对	作普通词时指逆执不顺，恶口性的同义词	73-2129、74-2571 dovacassatā 同义词列；97-2123 释为 ananulomaggāhitā
+KEEP	virāgakathā	120-2142、151-1576 无碍解道双品第五章
+KEEP	vissasena	111-2219、111-2234 波罗奈王；148-1947 本生偈
+KEEP	visuddhajanavilāsinī	107-924 等 譬喻经义注结尾题名
+ASK	viḍūḍabha	CST 正文主拼写为 viṭaṭūbha（搜索 19 段：165-1098、165-1162 中部；122-1026 法句义注；113-1407 本生义注），viḍūḍabha 仅为异读（165-1098 sī. syā. kaṃ. pī.）与 16-3313 语法书举例。按规则应以 viṭaṭūbha 为主词头、viḍūḍabha 改重定向，但总表尚无 viṭaṭūbha 行；是否新建 viṭaṭūbha（类1，毗琉璃，巴谢那地王之子、后为憍萨罗王）并将本词改为重定向？
+VAR	viḍūḍabha	viṭaṭūbho 异读 viḍūḍabho（sī. syā. kaṃ. pī.）；viṭaṭubho（syā. ka.）
+ROW	vāmagotta	1			瓦马种	本生中王子名，与须罗同为王子异母兄弟	117-882、147-6980 sūrañca vāmagottañca；117-883 与贤军、须罗同为月王子异母兄弟；117-1478 本生对应

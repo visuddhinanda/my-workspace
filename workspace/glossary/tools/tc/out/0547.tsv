@@ -1,0 +1,13 @@
+KEEP	mocapāna	140-687 anaṭṭhikehi kadaliphalehi katapānaṃ；215-1756 八种浆之一；208-326 属夜分时药
+KEEP	moriya	94-645 毕钵罗林孔雀族求舍利；127-2820 moriyarājūnaṃ 指法阿育王；63-767 大史孔雀族王统
+ROW	moriyā			moriya				moriyā 为 moriya 复数主格（词形 moriyā/moriyānaṃ 同属一词），与 moriya 重复；94-645、56-178
+KEEP	munika	110-1392 munikaṃ nāma sūkaraṃ；110-1396 本生故事中的猪；148-173 本生名录
+ROW	nagaraka	1			那嘎拉咖	释迦族市镇；大史中另指斯里兰卡同名地	检索 11 处全为专名，无「小城」普通义：166-532、171-11 sakyānaṃ nigamo；165-1138 波斯匿王所到；63-2267 大史 nagarake 近 kāsapabbata（同名异地，译名相同不拆）；删非术语行，改类 1、去 tag
+VAR	nagaraka	nāgarakaṃ (sī.)；sakkaraṃ (syā. ka.)（171-11）
+ROW	nisabhā	1			尼沙巴宫	帝须佛在家时三座宫殿之一	145-2354 guhāsela nārisaya nisabhā tayo pāsādā（145-2350 khemaka 城、janasandha 王＝帝须佛）；其余命中 nisabhaṃ/nisabhe 属 nisabha（牛王、山名、上首弟子，见 nisabha 条），无阴性「牛王」用法，删非术语行
+VAR	nisabhā	kumudo nāḷiyo padumo (ka.)（145-2354）
+KEEP	nisevanā	73-2130 sevanā nisevanā saṃsevanā 同义词串；96-2357 balavasevanā；均为普通词
+ROW	nāgasamālā	1			那嘎萨马拉	苏阇多佛上首女弟子；另为佛陀侍从比库名	96-730、145-1961 苏阇多佛 aggasāvikā；157-914 āyasmā nāgasamālo 作佛陀 pacchāsamaṇa，164-502 lomahaṃsanapariyāya（同名异人，译名相同不拆，补解释）
+ROW	nārāyana	2	神		那罗延	毗湿奴之名，见于辞书、诗文	9-72 辞书毗湿奴异名列；59-3773 nārāyano 诗；201-4257 accutassa nārāyanassa
+ROW	nārāyana	2	金刚		金刚	注释 nārāyanasaṅghātabala（那罗延力）时释为金刚	原「其他」行无内容，语料实为金刚义：1-262、184-511、192-1347、196-161、206-1075 nārāyanaṃ, vajiraṃ；两义用例数相当，均带 tag
+ROW	nāsacchinna	1			截鼻者	被割鼻者，律中不得令其出家；已出家则成立	215-649 na nāsacchinno pabbājetabbo；201-3307 appatto osāraṇaṃ…sosārito；140-337 定义鼻被割之处；原解释「授达上」措辞有误，改正

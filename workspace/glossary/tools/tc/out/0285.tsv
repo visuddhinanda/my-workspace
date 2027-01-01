@@ -1,0 +1,16 @@
+KEEP	durabhisambhava	样本皆作「难成办、难达到」普通形容词：82-920 难住的林野住处；111-1494 难成的家居；159-2408 难行的寂默
+KEEP	hemavata	用户已审；159-575/99-800 雪山夜叉（Hemavata 夜叉）；160-1640、126-920 雪山所生象；113-4564 雪山河。与现行两行一致
+KEEP	ijjhanā	皆作「成就、成功」普通动名词：74-1492 iddhi samiddhi ijjhanā；65-54 业之成就；204-1450 由精进而成
+ROW	kumbhaṇḍa	4			鸠槃荼	四大王天中南方增长天王（Virūḷhaka）所统领的一类非人	用户仅审过自动匹配(EXCLUDE)；语料主用法缺此义：95-1195/94-1022 kumbhaṇḍānaṃ adhipati Virūḷha；95-1277 与夜叉、乾闼婆、龙并列；122-820、67-106 守护天城；23-779 释为 dānavarakkhasā
+ROW	kumbhaṇḍa	4	尼干陀		孔班达	斯里兰卡般度迦婆耶王为其建庵的尼干陀	沿用现行；63-2486 Kubhaṇḍassa nigaṇṭhassa（CST 作 kubhaṇḍa，拼写待核）
+ROW	kumbhaṇḍa	4	非术语		冬瓜	作普通词时指瓜类果实，或喻瓶状之物	115-2777 如以车载冬瓜；9-1497 salāṭūni kumbhaṇḍāni；140-341 喉瘤如瓜；213-777 kumbhaṇḍaṃ purisaṃ（瓮卵人）
+VAR	kumbhaṇḍa	kubhaṇḍa（mahāvaṃsa 63-2486 尼干陀名）
+ROW	nandamātā	1			难德母	优婆夷名，韦卢甘达迦的难德母与乌多罗难德母	两行译名相同、同名异人不拆行；85-234 veḷukaṇḍakiyā nandamātā 优婆夷上首；99-1320、108-1058 uttarā nandamātā 禅修第一；90-349 诵 pārāyana
+ROW	nāsanā	3	律		灭摈	驱逐犯重之沙马内拉或比库尼，有灭形相、灭共住、灭以杖罚三种	138-2330 tisso nāsanā liṅga/saṃvāsa/daṇḍakamma；202-1242；201-4651 nāsitakasāmaṇera
+ROW	nāsanā	3	非术语		毁坏	作普通词时义为毁灭、破坏；另 nāsanā 常为 na āsanā 连声	21-1338 māraṇaṃ…nāsanañca 同义词；141-22 nāsanaṃ vināsanaṃ；124-1298 yāva nāsanā；215-1990 迦絺那舍的 nāsana(ntika)；204-1312 na āsanā 连声（同形异词）
+KEEP	parabhaṇḍa	皆「他人财物」：134-574 盗取二支 parabhaṇḍaṃ attano pariṇāmanañca；130-849 对他人财物的不正贪；138-1528 律中取他物
+KEEP	santhambhati	皆「站稳、振作」普通动词：88-939/76-499 saṃsīdati visīdati na santhambhati；125-2109 santhambhassu
+ROW	sañjaya	1			山吒亚	人名，多人同名：韦山达拉之父尸毗王、梵授王园丁、苦行者等	同名不同人译名相同，不拆行；117-3520/147-11101 尸毗王 sañjaya（韦山达拉之父，样本最多）；110-1173 园丁；108-3020 苦行者；165-1162 婆罗门；159-1744 belaṭṭhaputta 异读
+VAR	sañjaya	sañcaya/sañjayo（sī. syā. kaṃ. pī.）见 159-1744、148-9814、143-840
+ROW	vappa	3	人名		婆颇	人名：五比库之一的婆颇长老，或释迦族尼干陀弟子婆颇	原「长老/其他」两行译名相同，合并；129-6587 五比库之一；100-1580 佛陀叔父释迦王；102-64 尼干陀上首施主
+ROW	vappa	3	非术语		堤	作普通词时指堤岸、田埂（筑堤作田）	37-187、208-607 vāpiṃ vā khaṇanti vappaṃ vā karonti；9-598 vappaṃ…parikhāmattikaṃ；21-3692 vappo taṭe

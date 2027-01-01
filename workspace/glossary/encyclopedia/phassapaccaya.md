@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[nettippakaraṇa-ṭīkā]]解释这个复合词：“*Phasso paccayo etissāti phassapaccayā, taṃbhāvo phassapaccayatā*”（触是它的缘，所以名“触缘的”；其性质名“触缘性”）。{{para|id=190-284|title=nettippakaraṇa-ṭīkā 284|style=reference}}
+[[nettippakaraṇaṭīkā]]解释这个复合词：“*Phasso paccayo etissāti phassapaccayā, taṃbhāvo phassapaccayatā*”（触是它的缘，所以名“触缘的”；其性质名“触缘性”）。{{para|id=190-284|title=nettippakaraṇa-ṭīkā 284|style=reference}}
 
 [[līnatthappakāsanā]]解释《蜜丸经》（Madhupiṇḍikasutta）时说明触如何作为受的缘：“*Sahajātādivasenāti cakkhuviññāṇasampayuttāya sahajātaaññamaññādivasena, anantarāya anantarādivasena, itarāya upanissayavasena paccayabhāvato phassapaccayā phassakāraṇā vedanā uppajjati*”（“以俱生等方式”：对与眼识相应的〔受〕以俱生、相互等方式，对紧接其后的〔受〕以无间等方式，对其余的〔受〕以亲依止的方式作为缘，所以以触为缘、以触为因而生起受）。{{para|id=192-1499|title=līnatthappakāsanā 1499|style=reference}}
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 在互相四法中，触不但是缘，也以其他支为缘。[[vibhaṅgapāḷi]]说：“*chaṭṭhāyatanapaccayā phasso, phassapaccayāpi chaṭṭhāyatanaṃ; phassapaccayā vedanā, vedanāpaccayāpi phasso*”（以第六处为缘而有触，以触为缘也有第六处；以触为缘而有受，以受为缘也有触）。{{para|id=74-951|title=vibhaṅgapāḷi 951|style=reference}}{{para|id=74-952|title=vibhaṅgapāḷi 952|style=reference}}{{para|id=74-953|title=vibhaṅgapāḷi 953|style=reference}}{{para|id=74-954|title=vibhaṅgapāḷi 954|style=reference}}{{para|id=74-1072|title=vibhaṅgapāḷi 1072|style=reference}}{{para|id=74-1094|title=vibhaṅgapāḷi 1094|style=reference}}{{para|id=74-1105|title=vibhaṅgapāḷi 1105|style=reference}}{{para|id=74-1119|title=vibhaṅgapāḷi 1119|style=reference}}{{para|id=74-1216|title=vibhaṅgapāḷi 1216|style=reference}}并界定：“*Tattha katamaṃ phassapaccayāpi chaṭṭhāyatanaṃ? Yaṃ cittaṃ mano mānasaṃ … tajjāmanoviññāṇadhātu*”（其中，什么是“以触为缘也有第六处”？即心、意、意所……相应的意识界）{{para|id=74-1083|title=vibhaṅgapāḷi 1083|style=reference}}；“*Tattha katamaṃ phassapaccayāpi nāmaṃ? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho*”（什么是“以触为缘也有名”？受蕴、想蕴、行蕴、识蕴）。{{para|id=74-1104|title=vibhaṅgapāḷi 1104|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]指出，触缘名的界定中虽未明说除去触，但依前文应除去触，并说：“*Yadeva hi nāmaṃ phassassa paccayo, phassopi tasseva paccayoti*”（凡是作为触之缘的名，触也正是它的缘）。{{para|id=97-1059|title=vibhaṅga-aṭṭhakathā 1059|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]指出，触缘名的界定中虽未明说除去触，但依前文应除去触，并说：“*Yadeva hi nāmaṃ phassassa paccayo, phassopi tasseva paccayoti*”（凡是作为触之缘的名，触也正是它的缘）。{{para|id=97-1059|title=vibhaṅga-aṭṭhakathā 1059|style=reference}}
 
 ## 诸见与苦乐之说皆以触为缘
 
@@ -50,7 +50,7 @@ content_type: markdown-e2
 
 ## 二种随观经中的用法
 
-[[suttanipāta-aṭṭhakathā]]解释《二种随观经》（Dvayatānupassanāsutta）第六轮的“以触为缘”：“*Chaṭṭhavāre phassapaccayāti abhisaṅkhāraviññāṇasampayuttaphassapaccayāti attho*”（第六轮的“以触为缘”，意思是以与造作识相应的触为缘）。{{para|id=125-2153|title=suttanipāta-aṭṭhakathā 2153|style=reference}}
+[[suttanipātaaṭṭhakathā]]解释《二种随观经》（Dvayatānupassanāsutta）第六轮的“以触为缘”：“*Chaṭṭhavāre phassapaccayāti abhisaṅkhāraviññāṇasampayuttaphassapaccayāti attho*”（第六轮的“以触为缘”，意思是以与造作识相应的触为缘）。{{para|id=125-2153|title=suttanipāta-aṭṭhakathā 2153|style=reference}}
 
 {{ref}}
 

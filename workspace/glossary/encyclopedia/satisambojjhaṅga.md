@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[vibhaṅga-aṭṭhakathā]]解释这一复合词：“*pasattho sundaro ca bojjhaṅgo sambojjhaṅgo, satiyeva sambojjhaṅgo satisambojjhaṅgo*”（受称赞的、美好的觉支，是“等觉支”；念本身就是等觉支，所以是“念觉支”）。{{para|id=97-1450|title=vibhaṅga-aṭṭhakathā 1450|style=reference}}[[sāratthappakāsinī]]所说全同{{para|id=137-130|title=sāratthappakāsinī 130|style=reference}}，[[sumaṅgalavilāsinī]]亦作“*satiyeva sambojjhaṅgo satisambojjhaṅgoti*”（念本身就是等觉支，所以是念觉支）。{{para|id=104-469|title=sumaṅgalavilāsinī 469|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]另给一解：“*Satiyeva sundaro bojjhaṅgo, sundarassa vā bodhissa, sundarāya vā bodhiyā aṅgoti satisambojjhaṅgo*”（念本身就是美好的觉支，或者是美好的觉者、美好的觉悟的支分，所以是念觉支）。{{para|id=178-1609|title=abhidhammatthavibhāvinīṭīkā 1609|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释这一复合词：“*pasattho sundaro ca bojjhaṅgo sambojjhaṅgo, satiyeva sambojjhaṅgo satisambojjhaṅgo*”（受称赞的、美好的觉支，是“等觉支”；念本身就是等觉支，所以是“念觉支”）。{{para|id=97-1450|title=vibhaṅga-aṭṭhakathā 1450|style=reference}}[[sāratthappakāsinī]]所说全同{{para|id=137-130|title=sāratthappakāsinī 130|style=reference}}，[[sumaṅgalavilāsinī]]亦作“*satiyeva sambojjhaṅgo satisambojjhaṅgoti*”（念本身就是等觉支，所以是念觉支）。{{para|id=104-469|title=sumaṅgalavilāsinī 469|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]另给一解：“*Satiyeva sundaro bojjhaṅgo, sundarassa vā bodhissa, sundarāya vā bodhiyā aṅgoti satisambojjhaṅgo*”（念本身就是美好的觉支，或者是美好的觉者、美好的觉悟的支分，所以是念觉支）。{{para|id=178-1609|title=abhidhammatthavibhāvinīṭīkā 1609|style=reference}}
 
 [[papañcasūdanī]]先释“念”：“*Tattha satisambojjhaṅge tāva saraṇaṭṭhena sati. Sā panesā upaṭṭhānalakkhaṇā, apilāpanalakkhaṇā vā*”（其中，在念觉支中，先说以忆念之义为念；它以现起为相，或以不漂浮为相），并引《弥兰陀问经》以库吏清点王库为喻；又说它“*Apilāpanarasā*”（以不漂浮为作用）、“*Asammosarasā vā*”（或以不忘失为作用）、“*Gocarābhimukhabhāvapaccupaṭṭhānā*”（以面向境界为现状）。{{para|id=130-474|title=papañcasūdanī 474|style=reference}}
 
 ## 七觉支中居首
 
-[[vibhaṅga-aṭṭhakathā]]列出七觉支各自的相，念觉支是“*upaṭṭhānalakkhaṇo satisambojjhaṅgo*”（念觉支以现起为相）；并说明它为什么列在第一：“*Tesu ‘satiñca khvāhaṃ, bhikkhave, sabbatthikaṃ vadāmī’ti vacanato sabbesaṃ bojjhaṅgānaṃ upakārakattā satisambojjhaṅgo paṭhamaṃ vutto*”（其中，依“诸比库，我说念是处处都需要的”这句话，因为它对一切觉支都有助益，所以念觉支最先说）。{{para|id=97-1450|title=vibhaṅga-aṭṭhakathā 1450|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]列出七觉支各自的相，念觉支是“*upaṭṭhānalakkhaṇo satisambojjhaṅgo*”（念觉支以现起为相）；并说明它为什么列在第一：“*Tesu ‘satiñca khvāhaṃ, bhikkhave, sabbatthikaṃ vadāmī’ti vacanato sabbesaṃ bojjhaṅgānaṃ upakārakattā satisambojjhaṅgo paṭhamaṃ vutto*”（其中，依“诸比库，我说念是处处都需要的”这句话，因为它对一切觉支都有助益，所以念觉支最先说）。{{para|id=97-1450|title=vibhaṅga-aṭṭhakathā 1450|style=reference}}
 
 [[paṭisambhidāmaggapāḷi]]的《醍醐论（Maṇḍapeyyakathā）》以“醍醐”与“渣滓”对举七觉支，念觉支的对立面是放逸：“*Upaṭṭhānamaṇḍo satisambojjhaṅgā, pamādo kasaṭo; pamādaṃ kasaṭaṃ chaḍḍetvā satisambojjhaṅgassa upaṭṭhānamaṇḍaṃ pivatīti – maṇḍapeyyaṃ*”（现起的醍醐是念觉支，放逸是渣滓；舍弃放逸的渣滓而饮念觉支现起的醍醐，所以是“可饮的醍醐”）。{{para|id=151-1342|title=paṭisambhidāmaggapāḷi 1342|style=reference}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]的《觉支分别（Bojjhaṅgavibhaṅga）》对念觉支作了三种界定。
 
-经分别（Suttantabhājanīya）第一种说法：“*Tattha katamo satisambojjhaṅgo? Idha bhikkhu satimā hoti paramena satinepakkena samannāgato, cirakatampi cirabhāsitampi saritā hoti anussaritā – ayaṃ vuccati ‘satisambojjhaṅgo’*”（其中，什么是念觉支？在此，比库具念，具足最上的念与明智，能忆念、随念久远以前所作、所说——这称为念觉支）。{{para|id=74-1523|title=vibhaṅgapāḷi 1523|style=reference}}[[vibhaṅga-aṭṭhakathā]]解释“久远所作”是“*attano vā parassa vā kāyena cirakataṃ vattaṃ vā kasiṇamaṇḍalaṃ vā kasiṇaparikammaṃ vā*”（自己或他人以身久远以前所作的义务、遍处圆盘或遍处遍作），并说这里所称的念觉支是“*evaṃ uppannā sesabojjhaṅgasamuṭṭhāpikā vipassanāsampayuttā sati*”（如此生起、能引发其余觉支、与[[vipassanā]]相应的念）。{{para|id=97-1454|title=vibhaṅga-aṭṭhakathā 1454|style=reference}}
+经分别（Suttantabhājanīya）第一种说法：“*Tattha katamo satisambojjhaṅgo? Idha bhikkhu satimā hoti paramena satinepakkena samannāgato, cirakatampi cirabhāsitampi saritā hoti anussaritā – ayaṃ vuccati ‘satisambojjhaṅgo’*”（其中，什么是念觉支？在此，比库具念，具足最上的念与明智，能忆念、随念久远以前所作、所说——这称为念觉支）。{{para|id=74-1523|title=vibhaṅgapāḷi 1523|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释“久远所作”是“*attano vā parassa vā kāyena cirakataṃ vattaṃ vā kasiṇamaṇḍalaṃ vā kasiṇaparikammaṃ vā*”（自己或他人以身久远以前所作的义务、遍处圆盘或遍处遍作），并说这里所称的念觉支是“*evaṃ uppannā sesabojjhaṅgasamuṭṭhāpikā vipassanāsampayuttā sati*”（如此生起、能引发其余觉支、与[[vipassanā]]相应的念）。{{para|id=97-1454|title=vibhaṅga-aṭṭhakathā 1454|style=reference}}
 
 经分别第二种说法分内、外：“*Atthi ajjhattaṃ dhammesu sati, atthi bahiddhā dhammesu sati. Yadapi ajjhattaṃ dhammesu sati tadapi satisambojjhaṅgo abhiññāya sambodhāya nibbānāya saṃvattati*”（有对内诸法的念，有对外诸法的念。对内诸法的念，也是念觉支，导向证智、正觉、[[nibbāna]]）。{{para|id=74-1531|title=vibhaṅgapāḷi 1531|style=reference}}
 

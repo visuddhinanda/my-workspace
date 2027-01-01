@@ -18,11 +18,11 @@ jhāna 一词，注释书从两个动词解释：jhāyati（审虑、凝视）�
 
 ## 两种禅那
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《初禅》释中区分两种禅那：“*Jhānan ti duvidhaṃ jhānaṃ – ārammaṇūpanijjhānaṃ lakkhaṇūpanijjhānanti*”（禅那有两种：所缘审虑与相审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}八等至属于前者：“*Tattha aṭṭha samāpattiyo pathavikasiṇādiārammaṇaṃ upanijjhāyantīti ārammaṇūpanijjhānanti saṅkhyaṃ gatā*”（其中，八等至因为凝视地遍等所缘，被称为所缘审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}观、道、果属于后者：“*Vipassanāmaggaphalāni pana lakkhaṇūpanijjhānaṃ nāma*”（观、道、果名为相审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《初禅》释中区分两种禅那：“*Jhānan ti duvidhaṃ jhānaṃ – ārammaṇūpanijjhānaṃ lakkhaṇūpanijjhānanti*”（禅那有两种：所缘审虑与相审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}八等至属于前者：“*Tattha aṭṭha samāpattiyo pathavikasiṇādiārammaṇaṃ upanijjhāyantīti ārammaṇūpanijjhānanti saṅkhyaṃ gatā*”（其中，八等至因为凝视地遍等所缘，被称为所缘审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}观、道、果属于后者：“*Vipassanāmaggaphalāni pana lakkhaṇūpanijjhānaṃ nāma*”（观、道、果名为相审虑）。{{para|id=96-1420|title=dhammasaṅgaṇī-aṭṭhakathā 1420|style=reference}}
 
 [[samantapāsādikā]]说明三者各审虑什么：“*Ettha hi vipassanā aniccalakkhaṇādīni upanijjhāyati, vipassanāya upanijjhāyanakiccaṃ pana maggena sijjhatīti maggo lakkhaṇūpanijjhānanti vuccati. Phalaṃ pana nirodhassa tathalakkhaṇaṃ upanijjhāyatīti lakkhaṇūpanijjhānanti vuccati*”（观审虑无常相等；观的审虑作用由道完成，所以道称为相审虑；果审虑灭的真实相，所以称为相审虑）。{{para|id=138-657|title=samantapāsādikā 657|style=reference}}并指出一般说禅那时所指的是前者：“*Imasmiṃ panatthe ārammaṇūpanijjhānameva jhānanti adhippetaṃ*”（在这里，所指的禅那只是所缘审虑）。{{para|id=138-657|title=samantapāsādikā 657|style=reference}}
 
-[[dhammapada-aṭṭhakathā]]解释“专注于禅那者”（jhānapasuta）时，把两种都包括在内：“*ye jhānapasutāti lakkhaṇūpanijjhānaṃ ārammaṇūpanijjhānanti imesu dvīsu jhānesu āvajjanasamāpajjanaadhiṭṭhānavuṭṭhānapaccavekkhaṇehi yuttappayuttā*”（“专注于禅那者”：在相审虑与所缘审虑这两种禅那中，以转向、入定、住定、出定、省察而勤勉修习的人）。{{para|id=122-2860|title=dhammapada-aṭṭhakathā 2860|style=reference}}
+[[dhammapadaaṭṭhakathā]]解释“专注于禅那者”（jhānapasuta）时，把两种都包括在内：“*ye jhānapasutāti lakkhaṇūpanijjhānaṃ ārammaṇūpanijjhānanti imesu dvīsu jhānesu āvajjanasamāpajjanaadhiṭṭhānavuṭṭhānapaccavekkhaṇehi yuttappayuttā*”（“专注于禅那者”：在相审虑与所缘审虑这两种禅那中，以转向、入定、住定、出定、省察而勤勉修习的人）。{{para|id=122-2860|title=dhammapada-aṭṭhakathā 2860|style=reference}}
 
 ## 四禅
 

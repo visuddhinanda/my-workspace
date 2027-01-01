@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 anupādinnaanupādāniya 由 anupādinna（非执受的）与 anupādāniya（非取所缘的）组成；[[dhammasaṅgaṇīpāḷi]]多拼作 anupādiṇṇaanupādāniya，其三法论母列为：“*anupādiṇṇaanupādāniyā dhammā*”（〔丙〕非执受非取所缘的法）。{{para|id=73-17|title=dhammasaṅgaṇīpāḷi 17|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]先解释执受与取所缘：“*ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā*”（由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘），再说其余两项依此加否定来理解：“*Iti iminā nayena sesapadadvayepi paṭisedhasahito attho veditabbo*”（依此方式，其余两语也应连同否定来理解其义）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}所以非执受非取所缘就是：既不由业执受为果报，也不是取的所缘。
+[[dhammasaṅgaṇīaṭṭhakathā]]先解释执受与取所缘：“*ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā*”（由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘），再说其余两项依此加否定来理解：“*Iti iminā nayena sesapadadvayepi paṭisedhasahito attho veditabbo*”（依此方式，其余两语也应连同否定来理解其义）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}所以非执受非取所缘就是：既不由业执受为果报，也不是取的所缘。
 
 ## 《法集论》的界定
 

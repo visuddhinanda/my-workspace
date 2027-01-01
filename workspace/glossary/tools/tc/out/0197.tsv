@@ -1,0 +1,12 @@
+KEEP	evaṃnāma	93-355、74-2507 宿住随念套语「如是名」；135-74 tisso dattotiādināmo；普通词
+ROW	pacceka-bodhi			paccekabodhi	独觉菩提	连字符拼写，同 paccekabodhi。	lemma 搜索 0 条，语料只作 paccekabodhi（150 段：103-845、97-1606 paccekabodhiṃ sacchikaroti；107-1094）
+ASK	pacceka-bodhi	总表无主词头 paccekabodhi；语料 150 段（103-845、185-780、107-1094 辟支佛的觉悟），建议新增 paccekabodhi 类1「独觉菩提」，本行改重定向。是否添加？
+KEEP	sahagata	96-980 论 somanassasahagata 俱行；74-1873 karuṇāya sahagataṃ 俱；179-147 balena sahagataṃ 泛指伴随
+ROW	samādhi-sambojjhaṅga			samādhisambojjhaṅga	定觉支	连字符拼写，同 samādhisambojjhaṅga。	lemma 搜索 0 条；语料只作 samādhisambojjhaṅga（总表已有主词头，用户已审）；仿 upekkhā-sambojjhaṅga 处理
+KEEP	ummujjati	214-1063 律 浮出水面；90-90 喻「浮起（于善法）」；101-813 uṭṭhahati；普通词
+KEEP	vibhajitabba	74-70、69-617 论 应分别；207-1467 应分配；普通词
+ROW	ṭhānaso	0	非术语		即时	作普通词时义为当下、立即；与 hetuso 连用时义为依处（缘）。	121-626、198-355 taṅkhaṇe eva 即时；64-1598 ṭhānaso antaradhāpeti；164-451、153-660 kammasamādānānaṃ ṭhānaso hetuso，173-1656 ṭhānaṃ nāma paccayo
+KEEP	nikāmalābhī	90-708 四禅 nikāmalābhī akicchalābhī；182-701 yathicchitalābhī；普通词
+ROW	passaddhi-sambojjhaṅga			passaddhisambojjhaṅga	轻安觉支	连字符拼写，同 passaddhisambojjhaṅga。	lemma 搜索 0 条；语料只作 passaddhisambojjhaṅga（总表已有主词头，用户已审）；仿 upekkhā-sambojjhaṅga 处理
+ROW	rādhā	3	专名		罗陀	巴杜马佛上首女弟子，与苏拉达并称。	145-1573、108-2409、108-2417 Padumabuddhavaṃsa rādhā ca surādhā ca aggasāvikā；rādhaṃ/rādhe（169-903 罗陀长老、111-808、209-1917）属阳性 rādha，已有词头「喇特」，故删「长老同译」
+ROW	rādhā	3	非术语		成就	作普通词时为语法书中 ā 结尾阴性名词例词。	15-2009、17-237、19-583、22-765 kathā niddā sudhā rādhā 阴性例词列表，非词根

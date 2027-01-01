@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 名称
 
-[[sāratthappakāsinī]]注《转法轮经》时只说“*bārāṇasiyan ti evaṃnāmake nagare*”（“在波罗奈”：在名为此的城中）。{{para|id=137-882|title=sāratthappakāsinī 882|style=reference}}[[apadāna-aṭṭhakathā]]则给出两种词源解释：一说古时有十二群仙人从雪山、香醉山飞来，在此降落进入，“*ettha gacchanti otaranti pavisantīti bārāṇasī*”（他们到此、降落、进入，所以名波罗奈）；一说这是无数正自觉者为转法轮而降临的城，“*liṅgavipallāsaṃ katvā itthiliṅgavasena bārāṇasīti vuccati*”（转换词性，以阴性称为 bārāṇasī）。{{para|id=107-3493|title=apadāna-aṭṭhakathā 3493|style=reference}}这些是注释家的语源说明。
+[[sāratthappakāsinī]]注《转法轮经》时只说“*bārāṇasiyan ti evaṃnāmake nagare*”（“在波罗奈”：在名为此的城中）。{{para|id=137-882|title=sāratthappakāsinī 882|style=reference}}[[apadānaaṭṭhakathā]]则给出两种词源解释：一说古时有十二群仙人从雪山、香醉山飞来，在此降落进入，“*ettha gacchanti otaranti pavisantīti bārāṇasī*”（他们到此、降落、进入，所以名波罗奈）；一说这是无数正自觉者为转法轮而降临的城，“*liṅgavipallāsaṃ katvā itthiliṅgavasena bārāṇasīti vuccati*”（转换词性，以阴性称为 bārāṇasī）。{{para|id=107-3493|title=apadāna-aṭṭhakathā 3493|style=reference}}这些是注释家的语源说明。
 
 ### 迦尸国的都城
 

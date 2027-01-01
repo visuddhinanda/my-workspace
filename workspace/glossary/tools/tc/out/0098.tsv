@@ -1,0 +1,13 @@
+KEEP	gāvī	普通词母牛，样本全为普通义：157-502 母牛触杀；166-1327 屠牛者杀牛；15-2125 go 词形变化
+ROW	uposathakamma	2			持布萨	在家人于布萨日受持八支斋戒，常与布施、持戒并列。	97-2302 aṭṭhaṅgasamannāgataṃ uposathaṃ upavasitvā；81-1463、152-1515 dānaṃ deti sīlaṃ samādiyati uposathakammaṃ karoti；论部 261 处多此义
+ROW	uposathakamma	2	律		布萨业	伍波萨他时僧团所作的诵巴帝摩卡等甘马。	215-818 四种 uposathakamma（adhammena vaggaṃ 等）；206-1365 kammappattā；142-167
+KEEP	chandarāga	样本一律为贪欲义：169-834 chandarāgo pahātabbo；74-2947 cha chandarāgā gehasitā；102-347 dubbalarāgo ca balavarāgo
+KEEP	sammappadhāna	一律为四正勤：74-1384 cattāro sammappadhānā；74-1410 vīriyārambho；171-1463
+KEEP	adhigama	用户已审；样本多为 anadhigatassa adhigamāya 证得（88-647）、adhigamo=maggaphalāni（181-477），亦有 aggissa adhigamāya 普通获得（166-645），与现行两行相符
+KEEP	appasanna	律中套语 appasannānaṃ pasādāya 占绝大多数（213-2011、43-119），普通形容词不信的
+ROW	rakkha	3	人名		拉卡	人名，如波罗迦摩巴忽一世的将军拉卡。	同名者译名相同不拆行，并「将军」「其他」两行；搜索 rakkho 等在已索引语料中未见人名用例，保留原释义人名行
+ROW	rakkha	3	非术语		守护	作普通词时义为守护、保护、护卫。	157-195 rakkhā susaṃvihitā；95-1160 āṭānāṭiyaṃ rakkhaṃ 护卫经咒；63-10829 nagaraṃ rakkha
+KEEP	vodāna	两义都有且都不算压倒多数：经论 74-2271 saṃkilesaṃ vodānaṃ vuṭṭhānaṃ、153-684 nīvaraṇapārisuddhi；发趣 69-839 anulomaṃ vodānassa、71-327 gotrabhuṃ vodānaṃ paccavekkhanti；沿用现行两行
+KEEP	abhūta	普通词不真实/未曾有：213-541 asantaṃ abhūtaṃ uttarimanussadhammaṃ；88-1132 abhūtena codito；74-56 ajātaṃ abhūtaṃ 未生
+ROW	dasanna	0	非术语		十	作普通词时是 dasa（十）的属格复数 dasannaṃ。	样本 20 条全为 dasannaṃ=十之：97-153 dasannaṃ kiriyānaṃ；1-784 dasannaṃ pāramīnaṃ；206-1075；国名应拼 Dasaṇṇa（ṇṇ），dasanna 仅见 147-7849 dassanesu 的异读，故删专名行；如需收国名请另立 dasaṇṇa 词头（总表现无，请用户决定）
+VAR	dasanna	dasaṇṇesu（sī. pī.）；dasannesu（syā.）：147-7849 dassanesu 的异读

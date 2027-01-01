@@ -1,7 +1,7 @@
 ---
 word: mānattāraha
 meaning: 应与马那达者
-summary: 应与马那达者（mānattāraha）是犯[[saṅghādisesa]]、处于应由[[saṅgha]]给予[[mānatta]]阶段的比库。复注说，犯未覆藏的桑咖地谢沙者就是应与马那达者；义注说，未覆藏者仅因犯罪本身即成为应与马那达者，不必先行[[parivāsa]]，覆藏者则在别住期满后成为应与马那达者。律藏《小品》为应与马那达者制定义务：不得接受常住比库的礼敬等，犯者[[dukkaṭa]]；律注说其义务与[[pārivāsika]]相同。应与马那达者在十种不应礼敬者之列；期间若又犯罪，须作[[mūlāyapaṭikassanā]]。比库尼犯重法而应与马那达时，比库可以[[sattāhakaraṇīya]]前往。
+summary: 应与马那达者（mānattāraha）是犯[[saṅghādisesa]]、处于应由[[saṅgha]]给予[[mānatta]]阶段的比库。复注说，犯未覆藏的桑咖地谢沙者就是应与马那达者；义注说，未覆藏者仅因犯罪本身即成为应与马那达者，不必先行[[parivāsa]]，覆藏者则在别住期满后成为应与马那达者。律藏《小品》为应与马那达者制定义务：不得接受常住比库的礼敬等，犯者[[dukkaṭa]]；律注说其义务与[[pārivāsika]]相同。应与马那达者在十种不应礼敬者之列；期间若又犯罪，须作[[mūlāyapaṭikassana]]。比库尼犯重法而应与马那达时，比库可以[[sattāhakaraṇīya]]前往。
 quality: draft
 content_type: markdown-e2
 ---
@@ -46,7 +46,7 @@ mānattāraha 由 mānatta（[[mānatta]]）与 araha（应得、值得）组成
 
 ## 中间罪与退回原本
 
-应与马那达者若又犯罪，须作[[mūlāyapaṭikassanā]]。律藏《集犍度》记载伍达夷比库的事：“*Sohaṃ parivutthaparivāso mānattāraho antarā ekaṃ āpattiṃ āpajjiṃ sañcetanikaṃ sukkavissaṭṭhiṃ appaṭicchannaṃ*”（我住完别住、应与马那达时，中间又犯了一次故意泄精之罪，没有覆藏），佛陀令僧团把他退回原本。{{para|id=216-678|title=vinayapitaka 678|style=reference}}
+应与马那达者若又犯罪，须作[[mūlāyapaṭikassana]]。律藏《集犍度》记载伍达夷比库的事：“*Sohaṃ parivutthaparivāso mānattāraho antarā ekaṃ āpattiṃ āpajjiṃ sañcetanikaṃ sukkavissaṭṭhiṃ appaṭicchannaṃ*”（我住完别住、应与马那达时，中间又犯了一次故意泄精之罪，没有覆藏），佛陀令僧团把他退回原本。{{para|id=216-678|title=vinayapitaka 678|style=reference}}
 
 《一切善见律注·小品注》说，在别住、应与马那达、行马那达、应出罪各阶段犯罪而覆藏的，都要退回原本，已住的日子全部作废：“*Saṭṭhivassāni parivasitvā mānattāraho hutvāpi hi ekadivasaṃ antarāpattiṃ paṭicchādetvā punapi saṭṭhivassāni parivāsāraho hoti*”（即使别住了六十年而成为应与马那达者，若覆藏一天中间罪，仍要再别住六十年）。{{para|id=141-121|title=samantapāsādikā 121|style=reference}}《律抉择复注》引述此语。{{para|id=201-1011|title=vinayavinicchaya-ṭīkā 1011|style=reference}}同书又说，律藏先示别住中的中间罪，“*puna mānattārahassa antarāpattiṃ dassetvā mūlāyapaṭikassanaṃ vuttaṃ , tasmimpi kate parivutthadivasā makkhitāva honti*”（再示应与马那达者的中间罪，说了退回原本；作了退回原本，已住的日子也就作废）。{{para|id=141-149|title=samantapāsādikā 149|style=reference}}
 
@@ -76,7 +76,7 @@ mānattāraha 由 mānatta（[[mānatta]]）与 araha（应得、值得）组成
 - [[mānattacārika]]
 - [[abbhānāraha]]
 - [[mūlāyapaṭikassanāraha]]
-- [[mūlāyapaṭikassanā]]
+- [[mūlāyapaṭikassana]]
 - [[saṅghādisesa]]
 
 本词条基于前 60 / 共 107 段命中撰写。

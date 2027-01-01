@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 [[saṃyuttanikāyapāḷi]]《分别经》在解说缘起支时，以六识身界定“识”：“*Katamañca, bhikkhave, viññāṇaṃ? Chayime, bhikkhave, viññāṇakāyā – cakkhuviññāṇaṃ, sotaviññāṇaṃ, ghānaviññāṇaṃ, jivhāviññāṇaṃ, kāyaviññāṇaṃ, manoviññāṇaṃ*”（诸比库，什么是识？诸比库，有这六识身：眼识、耳识、鼻识、舌识、身识、意识）。{{para|id=168-22|title=saṃyuttanikāyapāḷi 22|style=reference}}
 
-注释书说明，在缘起“行缘识”的语境中，意识指异熟心：“*Dvipañcaviññāṇavajjassa tebhūmakavipākacittassetaṃ adhivacanaṃ*”（这是除双五识以外的三地异熟心的名称）。{{para|id=130-1065|title=papañcasūdanī 1065|style=reference}}[[mahāniddesa-aṭṭhakathā]]列出其细目：“*Manoviññāṇaṃ pana dve vipākamanodhātuyo, tisso ahetukavipākamanoviññāṇadhātuyo, aṭṭha sahetukavipākacittāni, pañca rūpāvacaravipākacittāni, cattāri arūpāvacaravipākacittānīti bāvīsatividhaṃ*”（意识则有二十二种：两种异熟意界、三种无因异熟意识界、八种有因异熟心、五种色界异熟心、四种无色界异熟心）。{{para|id=118-822|title=mahāniddesa-aṭṭhakathā 822|style=reference}}
+注释书说明，在缘起“行缘识”的语境中，意识指异熟心：“*Dvipañcaviññāṇavajjassa tebhūmakavipākacittassetaṃ adhivacanaṃ*”（这是除双五识以外的三地异熟心的名称）。{{para|id=130-1065|title=papañcasūdanī 1065|style=reference}}[[mahāniddesaaṭṭhakathā]]列出其细目：“*Manoviññāṇaṃ pana dve vipākamanodhātuyo, tisso ahetukavipākamanoviññāṇadhātuyo, aṭṭha sahetukavipākacittāni, pañca rūpāvacaravipākacittāni, cattāri arūpāvacaravipākacittānīti bāvīsatividhaṃ*”（意识则有二十二种：两种异熟意界、三种无因异熟意识界、八种有因异熟心、五种色界异熟心、四种无色界异熟心）。{{para|id=118-822|title=mahāniddesa-aṭṭhakathā 822|style=reference}}
 
 [[kathāvatthupāḷi]]《摄论》说意识归入识蕴（[[viññāṇakkhandha]]）：“*Cakkhuviññāṇaṃ … pe … manoviññāṇaṃ katamakkhandhagaṇanaṃ gacchatīti? Viññāṇakkhandhagaṇanaṃ gacchatīti*”（眼识……意识归入哪一蕴之数？归入识蕴之数）。{{para|id=77-1880|title=kathāvatthupāḷi 1880|style=reference}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 [[papañcasūdanī]]解释《蜜丸经》（Madhupiṇḍikasutta）“缘意与法而生意识”时说：“*Chaṭṭhadvāre pana manan ti bhavaṅgacittaṃ. Dhammeti tebhūmakadhammārammaṇaṃ. Manoviññāṇan ti āvajjanaṃ vā javanaṃ vā*”（在第六门中，“意”是有分心，“法”是三地法所缘，“意识”是转向或速行）。{{para|id=130-1779|title=papañcasūdanī 1779|style=reference}}[[līnatthappakāsanā]]解释两种说法的来由：“*Uppattidvārakathāyaṃ cakkhuviññāṇādi viya āvajjanampi dvārapakkhikamevāti vuttaṃ “ manoviññāṇanti āvajjanaṃ vā ” ti. Paccayakathāyaṃ pana āvajjanaṃ gahitanti “ javanaṃ vā ” ti vuttaṃ*”（在生起之门的说法中，如眼识等一样，转向也属于门的一方，所以说“意识是转向”；在缘的说法中，转向已被〔意〕摄取，所以说“或速行”）。{{para|id=192-1501|title=līnatthappakāsanā 1501|style=reference}}
 
-[[mūlaṭīkā]]指出，在“意识”一语中，“意”可以指门，或指与门相伴的心依处（hadayavatthu）：“*Manoviññāṇan ti ettha dvāraṃ vatthūti vuttaṃ, dvārena vā taṃsahāyabhūtaṃ hadayavatthu vuttaṃ*”（在“意识”这里，说门为依处，或以门表示与之相伴的心依处）。{{para|id=172-196|title=mūlaṭīkā 196|style=reference}}[[visuddhimagga-mahāṭīkā]]解释《法集论》色品为什么没有说心依处：“*Yathā hi cakkhuviññāṇādīni ekantato cakkhādinissayāni, na evaṃ manoviññāṇaṃ ekantena hadayavatthunissayaṃ*”（眼识等一定依于眼等，意识却不一定依于心依处）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
+[[mūlaṭīkā]]指出，在“意识”一语中，“意”可以指门，或指与门相伴的心依处（hadayavatthu）：“*Manoviññāṇan ti ettha dvāraṃ vatthūti vuttaṃ, dvārena vā taṃsahāyabhūtaṃ hadayavatthu vuttaṃ*”（在“意识”这里，说门为依处，或以门表示与之相伴的心依处）。{{para|id=172-196|title=mūlaṭīkā 196|style=reference}}[[visuddhimaggamahāṭīkā]]解释《法集论》色品为什么没有说心依处：“*Yathā hi cakkhuviññāṇādīni ekantato cakkhādinissayāni, na evaṃ manoviññāṇaṃ ekantena hadayavatthunissayaṃ*”（眼识等一定依于眼等，意识却不一定依于心依处）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
 
 ## 与五识的区别
 

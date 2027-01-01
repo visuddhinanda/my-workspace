@@ -1,0 +1,15 @@
+ROW	vippayogo	3			不相应	论藏界论等：法与法不相应（不俱起），与 sampayoga 相对	98-15 界论 catūhi vippayogo；174-17/180-153 不相应；仅补语境说明
+ROW	vippayogo	3	非术语		分离	作普通词时指别离，如「爱别离苦」piyehi vippayogo	94-1419/74-707 piyehi vippayogo dukkho；11-2736 男女别离
+KEEP	yobbana	164-501 bhadrena yobbanena 青春；88-481 yobbanamado；均普通词
+ROW	ariya-vaṃsa			ariyavaṃsa	圣种	连字符写法，见 ariyavaṃsa	lemma 搜索 0 条；语料作 ariyavaṃsa（139 处）
+ROW	ariyavaṃsa	2	典籍		圣种经	讲说《圣种经》（增支4.28）的开示	（用户已审，改释义待再确认）现行「圣者生平汇编之书」语料无据：66-263 ariyavaṃso=ariyavaṃsasutta 相应（a.ni.4.28）；100-561、183-701、104-443 ariyavaṃsaṃ katheti 指说此经；缅甸书另有 ariyavaṃsālaṅkāra 条
+ROW	ariyavaṃsa	2			圣种	四圣种，衣食住知足与乐修断	99-471 cattāro ariyavaṃsā；95-1418 porāṇe aggaññe ariyavaṃse ṭhito；118-1805
+ROW	dīghāvu	3	人名		迪伽育	律大品迪帝提王之子；亦指优婆塞、阿林达马王子等同名者	同名异人译名相同不拆行：215-2622 dīghītissa kosalarañño putto（律 80 处）；171-2032 dīghāvu upāsako（相应55.3）；114-1912 索纳卡本生王子
+ROW	dīghāvu	3	非术语		长寿者	作普通词时为呼格敬称「长寿者」，见本生偈	148-9999/64-1833 tvañca kho nāma dīghāvu；114-127 amaccabalañca dīghāvu（称王）；22-375 dīghāvu=dīghāyu
+ROW	godha	0	非术语		巨蜥	作普通词时指巨蜥；释迦族人 Godhā 见 godhā 条	（用户已审 EXCLUDE，改动待再确认）现行专名行「果达达／见 Godatta」不符：171-2148 人名作 godhā sakko（ā 语干，godhaṃ 为其宾格）；样本余皆巨蜥 148-2687 ehi godha、103-509、112-406
+ASK	kusala-vipāka	lemma 搜索 0 条，应改重定向到 kusalavipāka（语料 109 段，善异熟，176-1203、67-499），但总表无 kusalavipāka 主行；是否新建主行（类1 善异熟）并把本条改为重定向？另 176-1432 kusalavipākā 为「善与异熟」并列复合
+KEEP	paricāreti	94-107/93-264 pañcahi kāmaguṇehi…paricāreti 享受五欲；192-278 indriyāni cāreti；164-1632 侍奉义少见，普通词
+ROW	sodhana	4	导论		净化理趣	导论十六理趣之一（sodhano hāro），审察句、问、始是否清净	（用户已审 EXCLUDE，补义项待再确认）153-82 hāro so sodhano nāma；153-554、155-891 tattha katamo sodhano hāro；121-100、191-909；沿用 adhiṭṭhāna/vicaya 的「导论」tag 与「理趣」译法
+ROW	sodhana	4	人名		索达那	咖毕拉之兄	沿用现行；样本未见
+ROW	sodhana	4	非术语		清净	作普通词时义为净化、清除（如清理精舍、界场）	201-3203 精舍 sodhanaṃ；211-923 sīmā 清理；1-630 pudhātu sodhane；193-160 cittassa sodhane
+KEEP	tila	166-479 ime tilā；208-334 tile paṭiggahetvā 榨油；均芝麻，普通词

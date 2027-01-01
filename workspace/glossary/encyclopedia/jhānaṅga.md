@@ -6,29 +6,29 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-禅支（jhānaṅga）是构成[[jhāna]]的诸支分。[[paṭṭhānappakaraṇa-aṭṭhakathā]]在《禅那缘释（Jhānapaccayaniddesavaṇṇanā）》中界定：“*jhānaṅgānīti dvipañcaviññāṇavajjesu sesacittesu uppannāni vitakkavicārapītisomanassadomanassupekkhācittekaggatāsaṅkhātāni satta aṅgāni*”（禅支：在除双五识以外的其余心中生起的、称为[[vitakka]]、[[vicāra]]、[[pīti]]、[[somanassa]]、[[domanassa]]、舍、[[cittekaggatā]]的七支）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}
+禅支（jhānaṅga）是构成[[jhāna]]的诸支分。[[paṭṭhānappakaraṇaaṭṭhakathā]]在《禅那缘释（Jhānapaccayaniddesavaṇṇanā）》中界定：“*jhānaṅgānīti dvipañcaviññāṇavajjesu sesacittesu uppannāni vitakkavicārapītisomanassadomanassupekkhācittekaggatāsaṅkhātāni satta aṅgāni*”（禅支：在除双五识以外的其余心中生起的、称为[[vitakka]]、[[vicāra]]、[[pīti]]、[[somanassa]]、[[domanassa]]、舍、[[cittekaggatā]]的七支）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-[[abhidhammatthavibhāvinī-ṭīkā]]解释复合词：“*Ārammaṇaṃ upagantvā cintanasaṅkhātena upanijjhāyanaṭṭhena yathārahaṃ paccanīkadhammajhāpanaṭṭhena ca jhānāni ca tāni aṅgāni ca samuditānaṃ avayavabhāvena aṅgīyanti ñāyantīti jhānaṅgāni*”（以接近所缘而思虑、即审虑的意义，以及随其所应烧除对立法的意义，它们是“禅”；又作为整体的组成部分而被认知，所以是“支”；既是禅又是支，所以是禅支）。复注接着说：“*Avayavavinimuttassa ca samudāyassa abhāvepi senaṅgarathaṅgādayo viya visuṃ visuṃ aṅgabhāvena vuccanti ekato hutvā jhānabhāvena*”（虽然离开组成部分并没有整体，但如同军队的各支、车的各部分一样，它们分别地被称为“支”，合在一起则被称为“禅”）；并指出“*Domanassañcettha akusalajhānaṅgaṃ, sesāni kusalākusalābyākatajhānaṅgāni*”（其中忧是不善的禅支，其余是善、不善、无记的禅支）。{{para|id=178-1588|title=abhidhammatthavibhāvinīṭīkā 1588|style=reference}}
+[[abhidhammatthavibhāvinīṭīkā]]解释复合词：“*Ārammaṇaṃ upagantvā cintanasaṅkhātena upanijjhāyanaṭṭhena yathārahaṃ paccanīkadhammajhāpanaṭṭhena ca jhānāni ca tāni aṅgāni ca samuditānaṃ avayavabhāvena aṅgīyanti ñāyantīti jhānaṅgāni*”（以接近所缘而思虑、即审虑的意义，以及随其所应烧除对立法的意义，它们是“禅”；又作为整体的组成部分而被认知，所以是“支”；既是禅又是支，所以是禅支）。复注接着说：“*Avayavavinimuttassa ca samudāyassa abhāvepi senaṅgarathaṅgādayo viya visuṃ visuṃ aṅgabhāvena vuccanti ekato hutvā jhānabhāvena*”（虽然离开组成部分并没有整体，但如同军队的各支、车的各部分一样，它们分别地被称为“支”，合在一起则被称为“禅”）；并指出“*Domanassañcettha akusalajhānaṅgaṃ, sesāni kusalākusalābyākatajhānaṅgāni*”（其中忧是不善的禅支，其余是善、不善、无记的禅支）。{{para|id=178-1588|title=abhidhammatthavibhāvinīṭīkā 1588|style=reference}}
 
 ## 七禅支与双五识
 
 [[visuddhimagga]]在《发趣缘论（Paṭṭhānapaccayakathā）》中说：“*Upanijjhāyanaṭṭhena upakārakāni ṭhapetvā dvipañcaviññāṇe sukhadukkhavedanādvayaṃ sabbānipi kusalādibhedāni satta jhānaṅgāni jhānapaccayo*”（以审虑的意义而作助益者——除双五识中的乐、苦二受以外，一切善等差别的七禅支——是禅那缘）。{{para|id=65-939|title=visuddhimagga 939|style=reference}}[[mohavicchedanī]]的说法略有不同，把双五识中的三受与一境性都除外：“*ṭhapetvā dvipañcaviññāṇesu vedanāttayaṃ, ekaggatañca sesāni kusalādibhedāni satta jhānaṅgāni jhānapaccayo*”（除双五识中的三受与一境性以外，其余善等差别的七禅支是禅那缘）。{{para|id=180-2625|title=mohavicchedanī 2625|style=reference}}
 
-为什么双五识中的受不算禅支？[[paṭṭhānappakaraṇa-aṭṭhakathā]]说：“*Pañcannaṃ pana viññāṇakāyānaṃ abhinipātamattattā tesu vijjamānānipi upekkhāsukhadukkhāni upanijjhānākārassa abhāvato jhānaṅgānīti na uddhaṭāni*”（五识身只是触击〔所缘〕而已，所以其中虽有舍、乐、苦，但因为没有审虑之相，不被列为禅支）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}[[abhidhammatthavibhāvinī-ṭīkā]]补充理由：“*Vitakkapacchimakaṃ hi jhānaṅgan*”（禅支以寻为后〔即至少要有寻相应的心才有禅支〕），并以同样的句式说明“*Vīriyapacchimakaṃ balan*”（力以精进为后）、“*Hetupacchimakaṃ maggaṅgan*”（道支以因为后）。{{para|id=178-1596|title=abhidhammatthavibhāvinīṭīkā 1596|style=reference}}
+为什么双五识中的受不算禅支？[[paṭṭhānappakaraṇaaṭṭhakathā]]说：“*Pañcannaṃ pana viññāṇakāyānaṃ abhinipātamattattā tesu vijjamānānipi upekkhāsukhadukkhāni upanijjhānākārassa abhāvato jhānaṅgānīti na uddhaṭāni*”（五识身只是触击〔所缘〕而已，所以其中虽有舍、乐、苦，但因为没有审虑之相，不被列为禅支）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]补充理由：“*Vitakkapacchimakaṃ hi jhānaṅgan*”（禅支以寻为后〔即至少要有寻相应的心才有禅支〕），并以同样的句式说明“*Vīriyapacchimakaṃ balan*”（力以精进为后）、“*Hetupacchimakaṃ maggaṅgan*”（道支以因为后）。{{para|id=178-1596|title=abhidhammatthavibhāvinīṭīkā 1596|style=reference}}
 
-[[paṭṭhānapakaraṇa-mūlaṭīkā]]解释为什么注释书列“悦、忧”而不只说“乐、苦”：作禅支的乐与苦只是心上的悦与忧，“*sukhadukkhasaṅkhātāni pana somanassadomanassabhūtāneva jhānaṅgāni, na kāyikasukhadukkhabhūtānī*”（称为乐与苦的禅支，只是作为悦与忧的那些，而不是作为身乐、身苦的那些）。{{para|id=174-1174|title=mūlaṭīkā 1174|style=reference}}
+[[paṭṭhānapakaraṇamūlaṭīkā]]解释为什么注释书列“悦、忧”而不只说“乐、苦”：作禅支的乐与苦只是心上的悦与忧，“*sukhadukkhasaṅkhātāni pana somanassadomanassabhūtāneva jhānaṅgāni, na kāyikasukhadukkhabhūtānī*”（称为乐与苦的禅支，只是作为悦与忧的那些，而不是作为身乐、身苦的那些）。{{para|id=174-1174|title=mūlaṭīkā 1174|style=reference}}
 
-[[abhidhammāvatāra-abhinavaṭīkā]]说色界心依禅支相应的差别分为五种：“*katthaci pañca jhānaṅgāni, katthaci cattāri, katthaci tīṇi, katthaci dve, katthaci aparāni dveti evaṃ jhānaṅgānaṃ sampayogabhedato*”（有的有五禅支，有的有四，有的有三，有的有二，有的另有二——如此依禅支相应的差别）。{{para|id=179-1097|title=abhidhammāvatāra-abhinavaṭīkā 1097|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]说色界心依禅支相应的差别分为五种：“*katthaci pañca jhānaṅgāni, katthaci cattāri, katthaci tīṇi, katthaci dve, katthaci aparāni dveti evaṃ jhānaṅgānaṃ sampayogabhedato*”（有的有五禅支，有的有四，有的有三，有的有二，有的另有二——如此依禅支相应的差别）。{{para|id=179-1097|title=abhidhammāvatāra-abhinavaṭīkā 1097|style=reference}}
 
 ## 禅支与五盖
 
 [[visuddhimagga]]在《初禅论》中说：“*Nīvaraṇāni hi jhānaṅgapaccanīkāni, tesaṃ jhānaṅgāneva paṭipakkhāni viddhaṃsakāni vighātakānīti vuttaṃ hoti. Tathā hi samādhi kāmacchandassa paṭipakkho, pīti byāpādassa, vitakko thinamiddhassa, sukhaṃ uddhaccakukkuccassa, vicāro vicikicchāyāti peṭake vuttaṃ*”（意思是：诸[[nīvaraṇa]]与禅支对立，而禅支正是它们的对治者、破坏者、摧毁者。如《藏释》所说：定对治[[kāmacchanda]]，喜对治[[byāpāda]]，寻对治昏沉睡眠，乐对治[[uddhaccakukkucca]]，伺对治[[vicikicchā]]）。{{para|id=64-934|title=visuddhimagga 934|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]解释禅支在似相上依次生起：寻安置心，伺在似相上随转，由证得殊胜而生喜，由喜而有轻安，由轻安而有乐，由乐而有一境性，“*Iti jhānaṅgāni pātubhavantīti evaṃ etāni vitakkādīni jhānaṅgāni tasmiṃyeva nimitte uppajjanti*”（“如此禅支显现”：这些寻等禅支就这样在那同一个相上生起）。{{para|id=66-695|title=visuddhimagga-mahāṭīkā 695|style=reference}}
+[[visuddhimaggamahāṭīkā]]解释禅支在似相上依次生起：寻安置心，伺在似相上随转，由证得殊胜而生喜，由喜而有轻安，由轻安而有乐，由乐而有一境性，“*Iti jhānaṅgāni pātubhavantīti evaṃ etāni vitakkādīni jhānaṅgāni tasmiṃyeva nimitte uppajjanti*”（“如此禅支显现”：这些寻等禅支就这样在那同一个相上生起）。{{para|id=66-695|title=visuddhimagga-mahāṭīkā 695|style=reference}}
 
 ## 禅修中的禅支
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 《发趣论》说：“*Abyākato dhammo abyākatassa dhammassa jhānapaccayena paccayo – vipākābyākatāni kiriyābyākatāni jhānaṅgāni sampayuttakānaṃ khandhānaṃ cittasamuṭṭhānānañca rūpānaṃ jhānapaccayena paccayo. Paṭisandhikkhaṇe vipākābyākatāni jhānaṅgāni sampayuttakānaṃ khandhānaṃ kaṭattā ca rūpānaṃ jhānapaccayena paccayo*”（无记法以禅那缘为无记法之缘——异熟无记、唯作无记的禅支以禅那缘为相应诸蕴与心生色之缘；在结生刹那，异熟无记的禅支以禅那缘为相应诸蕴与业生色之缘）。{{para|id=81-1546|title=paṭṭhānapāḷi 1546|style=reference}}
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]说禅那缘虽依七禅支而立，又可依种类分为善、不善、异熟、唯作四种，依地再分为四，合计“*ekadhā, catudhā, tidhāti dvādasadhā bhijjatī*”（一种、四种、三种，如此分为十二种）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]说禅那缘虽依七禅支而立，又可依种类分为善、不善、异熟、唯作四种，依地再分为四，合计“*ekadhā, catudhā, tidhāti dvādasadhā bhijjatī*”（一种、四种、三种，如此分为十二种）。{{para|id=98-2050|title=paṭṭhānappakaraṇa-aṭṭhakathā 2050|style=reference}}
 
 {{ref}}
 

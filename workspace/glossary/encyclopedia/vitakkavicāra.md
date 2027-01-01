@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-vitakkavicāra 是 vitakka（寻）与 vicāra（伺）组成的并列复合词，常作复数 vitakkavicārā。[[visuddhimagga]]解释第二禅的定义语时说：“*vitakkavicārānaṃ vūpasamāti vitakkassa ca vicārassa cāti imesaṃ dvinnaṃ vūpasamā samatikkamā, dutiyajjhānakkhaṇe apātubhāvāti vuttaṃ hoti*”（“寻伺寂止故”，是说寻与伺这两者寂止、超越，在第二禅的刹那不显现）。{{para|id=64-990|title=visuddhimagga 990|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同。{{para|id=96-1426|title=dhammasaṅgaṇī-aṭṭhakathā 1426|style=reference}}
+vitakkavicāra 是 vitakka（寻）与 vicāra（伺）组成的并列复合词，常作复数 vitakkavicārā。[[visuddhimagga]]解释第二禅的定义语时说：“*vitakkavicārānaṃ vūpasamāti vitakkassa ca vicārassa cāti imesaṃ dvinnaṃ vūpasamā samatikkamā, dutiyajjhānakkhaṇe apātubhāvāti vuttaṃ hoti*”（“寻伺寂止故”，是说寻与伺这两者寂止、超越，在第二禅的刹那不显现）。{{para|id=64-990|title=visuddhimagga 990|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同。{{para|id=96-1426|title=dhammasaṅgaṇī-aṭṭhakathā 1426|style=reference}}
 
-复注有时只提“寻”而兼摄“伺”。[[navakanipāta-ṭīkā]]说：“*Vitakkaggahaṇeneva taṃsahacarito vicāropi gahito. Tenevettha bahuvacananiddeso katoti āha “ vitakkesūti vitakkavicāresū ” ti*”（只举寻，与它同行的伺也就包括在内了，所以这里用复数，〔义注〕说“诸寻，即诸寻伺”）。{{para|id=184-455|title=navakanipāta-ṭīkā 455|style=reference}}
+复注有时只提“寻”而兼摄“伺”。[[navakanipātaṭīkā]]说：“*Vitakkaggahaṇeneva taṃsahacarito vicāropi gahito. Tenevettha bahuvacananiddeso katoti āha “ vitakkesūti vitakkavicāresū ” ti*”（只举寻，与它同行的伺也就包括在内了，所以这里用复数，〔义注〕说“诸寻，即诸寻伺”）。{{para|id=184-455|title=navakanipāta-ṭīkā 455|style=reference}}
 
 ## 禅那中的寻伺
 
@@ -38,19 +38,19 @@ vitakkavicāra 是 vitakka（寻）与 vicāra（伺）组成的并列复合词�
 
 ### 四分法与五分法
 
-寻伺在禅支中可以合为一项，也可以分为两项，由此有四分法与五分法。[[abhidhammāvatāra-abhinavaṭīkā]]说五分法是：“*Dvidhā pana katvānāti vitakkavicārānaṃ visuṃ visuṃ pahānaṅgavasena gaṇanato dvidhā katvā*”（“分为二”，即把寻与伺按各自所断的支分别计算，分为两步）；并说佛陀依听众的意乐而说：对只觉得寻粗的人，说四支的无寻唯伺第二禅（五分法）；对觉得寻伺都粗的人，说三支的无寻无伺第二禅（四分法）。{{para|id=179-2240|title=abhidhammāvatāra-abhinavaṭīkā 2240|style=reference}}[[anuṭīkā]]指出经中虽只分四禅，但“*“ savitakkasavicāro samādhī ” tiādinā samādhittayāpadesena pañcakanayassa labbhamānattā*”（由于以“有寻有伺定”等三种定的说法，五分法也可以得到），所以经中也可以找出五分法。{{para|id=175-351|title=anuṭīkā 351|style=reference}}
+寻伺在禅支中可以合为一项，也可以分为两项，由此有四分法与五分法。[[abhidhammāvatāraabhinavaṭīkā]]说五分法是：“*Dvidhā pana katvānāti vitakkavicārānaṃ visuṃ visuṃ pahānaṅgavasena gaṇanato dvidhā katvā*”（“分为二”，即把寻与伺按各自所断的支分别计算，分为两步）；并说佛陀依听众的意乐而说：对只觉得寻粗的人，说四支的无寻唯伺第二禅（五分法）；对觉得寻伺都粗的人，说三支的无寻无伺第二禅（四分法）。{{para|id=179-2240|title=abhidhammāvatāra-abhinavaṭīkā 2240|style=reference}}[[anuṭīkā]]指出经中虽只分四禅，但“*“ savitakkasavicāro samādhī ” tiādinā samādhittayāpadesena pañcakanayassa labbhamānattā*”（由于以“有寻有伺定”等三种定的说法，五分法也可以得到），所以经中也可以找出五分法。{{para|id=175-351|title=anuṭīkā 351|style=reference}}
 
 ## 寻伺是语行
 
 [[majjhimanikāyapāḷi]]的《有明小经（Cūḷavedallasutta）》中，法授尼（[[dhammadinnā]]）答维沙卡（[[visākha]]）说三行：“*Assāsapassāsā kho, āvuso visākha, kāyasaṅkhāro, vitakkavicārā vacīsaṅkhāro, saññā ca vedanā ca cittasaṅkhāro*”（维沙卡贤友，入出息是身行，寻伺是语行，想与受是心行）。{{para|id=164-1589|title=majjhimanikāyapāḷi 1589|style=reference}}理由是：“*Pubbe kho, āvuso visākha, vitakketvā vicāretvā pacchā vācaṃ bhindati, tasmā vitakkavicārā vacīsaṅkhāro*”（维沙卡贤友，先寻、先伺，然后才发语，所以寻伺是语行）。{{para|id=164-1591|title=majjhimanikāyapāḷi 1591|style=reference}}
 
-[[yamakappakaraṇa-aṭṭhakathā]]据此解释“语行”的构词：“*saṅkharotīti saṅkhāro. Kiṃ saṅkharoti? Vaciṃ. Vaciyā saṅkhāroti vacīsaṅkhāro. Vacībhedasamuṭṭhāpakassa vitakkavicāradvayassetaṃ nāmaṃ*”（造作，所以是行。造作什么？语言。语言的行，所以是语行。这是令发语的寻、伺二者的名称）；也因为寻伺另作语行，心行的范围要说“*ṭhapetvā vitakkavicāre*”（除了寻伺）。{{para|id=98-1748|title=yamakappakaraṇa-aṭṭhakathā 1748|style=reference}}[[visuddhimagga-mahāṭīkā]]说，寻伺作为语行，在第二禅中寂止，入出息在第四禅中寂止，想与受在灭尽定中寂止。{{para|id=67-1785|title=visuddhimagga-mahāṭīkā 1785|style=reference}}
+[[yamakappakaraṇaaṭṭhakathā]]据此解释“语行”的构词：“*saṅkharotīti saṅkhāro. Kiṃ saṅkharoti? Vaciṃ. Vaciyā saṅkhāroti vacīsaṅkhāro. Vacībhedasamuṭṭhāpakassa vitakkavicāradvayassetaṃ nāmaṃ*”（造作，所以是行。造作什么？语言。语言的行，所以是语行。这是令发语的寻、伺二者的名称）；也因为寻伺另作语行，心行的范围要说“*ṭhapetvā vitakkavicāre*”（除了寻伺）。{{para|id=98-1748|title=yamakappakaraṇa-aṭṭhakathā 1748|style=reference}}[[visuddhimaggamahāṭīkā]]说，寻伺作为语行，在第二禅中寂止，入出息在第四禅中寂止，想与受在灭尽定中寂止。{{para|id=67-1785|title=visuddhimagga-mahāṭīkā 1785|style=reference}}
 
 [[kathāvatthupāḷi]]的《语表论（Vacībhedakathā）》中，主张入定者能发语的一方即以此为据反问：“*Nanu vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – “ paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā ” ti?*”（世尊不是说寻伺是语行，又说“入初禅者有寻伺”吗？）{{para|id=77-1099|title=kathāvatthupāḷi 1099|style=reference}}
 
 ## 《双论》中的寻伺
 
-[[yamakapāḷi]]的《行双论（Saṅkhārayamaka）》以有无寻伺区分心行与语行的生起：“*Vinā vitakkavicārehi cittassa uppādakkhaṇe tesaṃ cittasaṅkhāro uppajjati, no ca tesaṃ vacīsaṅkhāro uppajjati. Vitakkavicārānaṃ uppādakkhaṇe tesaṃ cittasaṅkhāro ca uppajjati vacīsaṅkhāro ca uppajjati*”（在无寻伺之心生起的刹那，他们的心行生起，语行不生起；在寻伺生起的刹那，他们的心行生起，语行也生起）。{{para|id=79-162|title=yamakapāḷi 162|style=reference}}[[yamakappakaraṇa-aṭṭhakathā]]说明：“*vinā vitakkavicārehīti dutiyatatiyajjhānavasena vuttaṃ*”（“无寻伺”，是就第二禅、第三禅说的）。{{para|id=98-1755|title=yamakappakaraṇa-aṭṭhakathā 1755|style=reference}}
+[[yamakapāḷi]]的《行双论（Saṅkhārayamaka）》以有无寻伺区分心行与语行的生起：“*Vinā vitakkavicārehi cittassa uppādakkhaṇe tesaṃ cittasaṅkhāro uppajjati, no ca tesaṃ vacīsaṅkhāro uppajjati. Vitakkavicārānaṃ uppādakkhaṇe tesaṃ cittasaṅkhāro ca uppajjati vacīsaṅkhāro ca uppajjati*”（在无寻伺之心生起的刹那，他们的心行生起，语行不生起；在寻伺生起的刹那，他们的心行生起，语行也生起）。{{para|id=79-162|title=yamakapāḷi 162|style=reference}}[[yamakappakaraṇaaṭṭhakathā]]说明：“*vinā vitakkavicārehīti dutiyatatiyajjhānavasena vuttaṃ*”（“无寻伺”，是就第二禅、第三禅说的）。{{para|id=98-1755|title=yamakappakaraṇa-aṭṭhakathā 1755|style=reference}}
 
 ## 外道的质疑
 

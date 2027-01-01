@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]在《根分别》的论分别中界定：“*Tattha katamaṃ rūpajīvitindriyaṃ ? Yo tesaṃ rūpīnaṃ dhammānaṃ āyu ṭhiti yapanā yāpanā iriyanā vattanā pālanā jīvitaṃ jīvitindriyaṃ – idaṃ vuccati ‘‘ rūpajīvitindriyaṃ ’’*”（其中什么是色命根？凡那些色法的寿、住、维持、存续、活动、转起、守护、命、命根——这称为色命根）。{{para|id=74-842|title=vibhaṅgapāḷi 842|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]先解释命根一词，再分两种：“*Jīvanti tena taṃsahajātā dhammāti jīvitaṃ , tadeva anupālanalakkhaṇe indaṭṭhaṃ kāretīti jīvitindriyaṃ . Taṃ rūpajīvitindriyaṃ arūpajīvitindriyanti duvidhaṃ*”（与之俱生的诸法以它而活，所以名“命”；它在守护的特相上行使主宰的作用，所以名“命根”。它分为色命根与名命根两种）；并说明两者的范围：“*Sabbakammajarūpasahajaṃ sahajarūpānupālanaṃ rūpajīvitindriyaṃ , sabbacittasahajaṃ sahajaarūpānupālanaṃ arūpajīvitindriyaṃ*”（与一切业生色俱生、守护俱生之色的，是色命根；与一切心俱生、守护俱生之非色的，是名命根）。{{para|id=120-380|title=paṭisambhidāmagga-aṭṭhakathā 380|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]先解释命根一词，再分两种：“*Jīvanti tena taṃsahajātā dhammāti jīvitaṃ , tadeva anupālanalakkhaṇe indaṭṭhaṃ kāretīti jīvitindriyaṃ . Taṃ rūpajīvitindriyaṃ arūpajīvitindriyanti duvidhaṃ*”（与之俱生的诸法以它而活，所以名“命”；它在守护的特相上行使主宰的作用，所以名“命根”。它分为色命根与名命根两种）；并说明两者的范围：“*Sabbakammajarūpasahajaṃ sahajarūpānupālanaṃ rūpajīvitindriyaṃ , sabbacittasahajaṃ sahajaarūpānupālanaṃ arūpajīvitindriyaṃ*”（与一切业生色俱生、守护俱生之色的，是色命根；与一切心俱生、守护俱生之非色的，是名命根）。{{para|id=120-380|title=paṭisambhidāmagga-aṭṭhakathā 380|style=reference}}
 
 [[abhidhammāvatāra]]的新复注说明，命根的特相用“不相离”而不用“相应”来表述，正是为了把色命根包括进来：“*‘‘ Sampayuttānan ’’ ti hi vuccamāne rūpadhammānaṃ sampayogābhāvato rūpajīvitindriyassa saṅgaho na siyā*”（若说“相应诸法”，因为色法没有相应，色命根就不能被包括）；“*‘‘ Avinibhuttānan ’’ ti pana vuttattā yāni avinibbhogarūpāni rūpajīvitindriyena saddhiṃ avinibhuttāni avisaṃsaṭṭhāni*”（但因为说的是“不相离诸法”，〔所以包括了〕那些与色命根不相离、不分开的不离色）。{{para|id=179-1323|title=abhidhammāvatāra-abhinavaṭīkā 1323|style=reference}}
 
@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 [[līnatthappakāsanā]]解释同经灭尽定一段时，以覆盖的炭火比喻色命根：“*Pihitaaṅgārā viya rūpajīvitindriyaṃ usmāmattatāya anobhāsanato*”（色命根如同覆盖的炭火，因为只有温热而不发光）；又说“*Rūpajīvitindriyapaccayāti indriyapaccayabhūtā*”（“以色命根为缘”：即作为根缘的）。{{para|id=192-2211|title=līnatthappakāsanā 2211|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释“三种命行”时说：“*Tayo jīvitasaṅkhārāti āyu ca usmā ca viññāṇañca . Āyūti rūpajīvitindriyaṃ arūpajīvitindriyañca*”（三种命行：寿、暖、识。寿即色命根与名命根）；并指出色命根对俱生之色只是方便说的俱生缘：“*rūpajīvitindriyaṃ sahajātarūpānaṃ pariyāyena sahajātapaccayo hotīti veditabbaṃ*”（应知色命根以方便说〔而非直接〕作为俱生之色的俱生缘）。{{para|id=120-2012|title=paṭisambhidāmagga-aṭṭhakathā 2012|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释“三种命行”时说：“*Tayo jīvitasaṅkhārāti āyu ca usmā ca viññāṇañca . Āyūti rūpajīvitindriyaṃ arūpajīvitindriyañca*”（三种命行：寿、暖、识。寿即色命根与名命根）；并指出色命根对俱生之色只是方便说的俱生缘：“*rūpajīvitindriyaṃ sahajātarūpānaṃ pariyāyena sahajātapaccayo hotīti veditabbaṃ*”（应知色命根以方便说〔而非直接〕作为俱生之色的俱生缘）。{{para|id=120-2012|title=paṭisambhidāmagga-aṭṭhakathā 2012|style=reference}}
 
 [[visuddhimagga]]的大复注在《死随念论释》中比较色命根与心的刹那：“*parittako rūpajīvitindriyassa so khaṇo vutto , cittassa pana ativiya parittataro , yassa upamāpi natthi*”（所说色命根的刹那是短暂的，而心的刹那更加短暂，甚至无可比喻）。{{para|id=66-1051|title=visuddhimagga-mahāṭīkā 1051|style=reference}}
 
@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 [[samantapāsādikā]]解释第三[[pārājika]]时说，杀生所能加害的只有色命根：“*Tattha duvidhaṃ jīvitindriyaṃ – rūpajīvitindriyaṃ , arūpajīvitindriyañca . Tesu arūpajīvitindriye upakkamo natthi , taṃ voropetuṃ na sakkā . Rūpajīvitindriye pana atthi , taṃ voropetuṃ sakkā . Taṃ pana voropento arūpajīvitindriyampi voropeti*”（其中命根有两种：色命根与名命根。对名命根没有加害的手段，不能断除它；对色命根则有，能断除它。而断除色命根时，也断除了名命根）。{{para|id=138-1791|title=samantapāsādikā 1791|style=reference}}
 
-[[vajirabuddhi-ṭīkā]]讨论挖陷阱杀人的情形时，引《发趣论》邪性决定三法的文句，说明杀害之思以色命根为所缘：“*rūpajīvitindriyaṃ mātughātikammassa pitughātikammassa arahantaghātikammassa ruhiruppādakammassa ārammaṇapaccayena paccayo*”（色命根以所缘缘资助杀母业、杀父业、杀阿拉汉业、出佛身血业）。{{para|id=209-585|title=vajirabuddhi-ṭīkā 585|style=reference}}
+[[vajirabuddhiṭīkā]]讨论挖陷阱杀人的情形时，引《发趣论》邪性决定三法的文句，说明杀害之思以色命根为所缘：“*rūpajīvitindriyaṃ mātughātikammassa pitughātikammassa arahantaghātikammassa ruhiruppādakammassa ārammaṇapaccayena paccayo*”（色命根以所缘缘资助杀母业、杀父业、杀阿拉汉业、出佛身血业）。{{para|id=209-585|title=vajirabuddhi-ṭīkā 585|style=reference}}
 
 ## 《论事》的论辩
 

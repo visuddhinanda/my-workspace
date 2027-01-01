@@ -5,7 +5,7 @@
 - ASK → tc/ask.tsv；VAR → tc/variants.tsv；格式不合格 → tc/invalid.tsv（不落表）。
 - 处理过的词状态列加「语料已核」。已处理的批次记在 tc/applied_batches.txt，不重复处理。"""
 import sys, os, re, glob, datetime, unicodedata, fcntl
-T = os.path.dirname(os.path.abspath(__file__)); C = T + '/tc'
+T = os.path.dirname(os.path.abspath(__file__)); C = T + '/' + os.environ.get('TC_DIR', 'tc')
 sys.path.insert(0, T); import master_edit as M
 N = lambda s: unicodedata.normalize('NFC', s.strip())
 dry = '--dry' in sys.argv
@@ -49,14 +49,23 @@ for fn in sorted(glob.glob(C + '/out/*.tsv')):
     for l in open(fn, encoding='utf-8'):
         p = l.rstrip('\n').split('\t')
         if len(p) < 2: continue
-        k, w = p[0], N(p[1])
-        if k == 'ROW' and len(p) >= 7: res.setdefault(w, {'rows': []})['rows'].append([x.strip() for x in p[2:7]] + [p[7] if len(p) > 7 else ''])
+        k, w = p[0], N(p[1]).replace('-', '')  # 词头一律不要连字符
+        if k == 'ROW' and len(p) == 9 and p[4] == '': del p[4]  # LLM 多写了一个空列
+        if k == 'ROW' and len(p) >= 7: res.setdefault(w, {'rows': []})['rows'].append([x.strip().replace('-', '') if j == 2 else x.strip() for j, x in enumerate(p[2:7])] + [p[7] if len(p) > 7 else ''])
         elif k == 'KEEP': res.setdefault(w, {'rows': []})['keep'] = p[2] if len(p) > 2 else ''
         elif k == 'ASK': log['ask'].append(f'{no}\t{w}\t' + '\t'.join(p[2:]) + '\n'); res.setdefault(w, {'rows': []})['ask'] = 1
         elif k == 'VAR': log['variants'].append(f'{no}\t{w}\t' + '\t'.join(p[2:]) + '\n')
-    for w, d in res.items():
+    for w, d in sorted(res.items(), key=lambda x: x[0] not in by):  # 新词头放最后，先落重定向
         old = by.get(w)
-        if old is None: log['invalid'].append(f'{no}\t{w}\t总表无此词\n'); continue
+        if old is None:
+            src = [r for r in rows if r[4] == w]  # 新主词头：原词已改为重定向到它
+            if not src or not d['rows'] or check(w, d['rows']):
+                log['invalid'].append(f'{no}\t{w}\t总表无此词\n'); continue
+            s0 = src[0]; i = rows.index(s0) + 1
+            ins = [['', w] + list(x[:5]) + s0[7:10] + ['语料已核'] for x in d['rows']]
+            rows[i:i] = ins; by[w] = ins
+            log['applied'].append(f'{no}\t{w}\t(新词头，原 {s0[1]})\t' + ' ‖ '.join('/'.join(x[:5]) for x in d['rows']) + '\n')
+            continue
         new = d['rows']
         oldk = [(r[2], r[3], r[4], r[5], r[6]) for r in old]
         newk = [tuple(r[:5]) for r in new]
@@ -70,6 +79,11 @@ for fn in sorted(glob.glob(C + '/out/*.tsv')):
             if err: log['invalid'].append(f'{no}\t{w}\t{err}\t{o}\t{n}\t{ev}\n'); continue
             if w in reviewed: log['reconfirm'].append(f'{no}\t{w}\t{o}\t{n}\t{ev}\n'); continue
             i = rows.index(old[0]); base = old[0]
+            tg = new[0][2] if len(new) == 1 and new[0][2] else ''
+            if tg and tg.split('@')[0] not in by and tg not in res and not all(r[4] for r in old):
+                # 改成重定向但没给新词头的行：原行搬到新词头下（状态未核），避免悬空重定向
+                mv = [['', tg] + r[2:7] + r[7:10] + ['未核'] for r in old if not r[4]]
+                rows[i:i] = mv; by[tg] = mv; i += len(mv)
             for r in old: rows.remove(r)
             ins = [['', w] + list(x) + base[7:10] + [base[10]] for x in newk]
             rows[i:i] = ins; by[w] = ins

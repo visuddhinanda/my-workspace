@@ -1,0 +1,12 @@
+KEEP	cīvarahetu	86-328 na cīvarahetu pabbajito；158-1075 cīvarahetu taṇhā uppajjati；214-569 cīvarahetu ovadati 律中亦为普通短语「为衣故」
+KEEP	cīvarakkhandhaka	43-1239、140-737 章名「8. cīvarakkhandhaka」；138-2537 cīvarakkhandhake jīvakavatthusmiṃ；全为律大品衣犍度
+KEEP	devatānussati	64-1374 清净道论天随念；89-43 增支天随念；178-766 摄论十随念之一
+KEEP	dīghīti	215-2619~2627 律大品 dīghīti kosalarājā，被 brahmadatta kāsirājā 夺国；123-935、135-261 注释引其故事
+ROW	esikā	3	国名		埃西咖国	长老尼偈 esikānaṃ uṇṇatasmiṃ 指埃西咖国	126-2049/160-1744 esikānaṃ uṇṇatasmiṃ nagaravare，注释释 esikāraṭṭhassa
+ROW	esikā	3	非术语		门柱	作普通词时指城门石柱、界柱（esikatthambha），亦喻信、渴爱之深固	104-820 esikatthambho；90-579 七城防具之一；128-5187 saddhā te esikā；118-336 喻 vaṭṭamūlikā taṇhā
+KEEP	nānādhimuttikatā	74-2473 分别论如来十力第五；164-454 中部；77-1252 论事；97-1829 hīnādīhi adhimuttīhi nānādhimuttikabhāvaṃ
+ASK	nīla-kasiṇa	连字符拼写语料 0 条（--lemma 无结果）；正字 nīlakasiṇa 命中 41 段（64-1061 清净道论青遍论；64-771 十遍列举；23-1446 paramatthadīpanī；103-347 长部注）。总表无 nīlakasiṇa 主词头。建议词头改为 nīlakasiṇa（类 1，青遍，十遍之一），nīla-kasiṇa 改为重定向；与 odāta-/vāyo-kasiṇa 等同类问题一并处理
+ROW	palāsā			palāsa	恼害	复数形，见 palāsa	词形 palāsaṃ/palāse 居多，palāsā 仅 2 次；99-1610 makkhaṃ palāsaṃ 烦恼义、9-1524/187-425 叶义均已由 palāsa 两行覆盖
+KEEP	paññāratana	73-406 dhammasaṅgaṇī 慧根同义词 paññāratanaṃ；96-1327 paññāva ratanaṃ；152-1668 milinda bhagavato paññāratanaṃ
+ROW	paṭicchādana	3	律		覆藏	律中指隐瞒所犯之罪；论释谄（māyā）时亦指掩饰恶行。	209-1285 saṃkiliṭṭhena cittena paṭicchādane vinā āpattiyā asambhavato；201-2239 paṭicchādanahetuka 覆藏粗罪；74-2654、180-2172 māyā 掩饰恶行
+ROW	paṭicchādana	3	非术语		覆盖	作普通词时指遮盖、覆盖（以汤菜盖饭、以衣盖身、无明遮蔽真谛等）。	139-912 sūpabyañjanena paṭicchādane；212-1962 衣覆身；139-59 屋顶遮盖；130-1072 aññāṇaṃ paṭicchādanato 遮蔽谛

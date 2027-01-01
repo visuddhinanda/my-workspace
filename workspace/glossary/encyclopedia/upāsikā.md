@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 定义
 
-[[pārājikapāḷi]]在《第一不定学处》的句释中界定：“*Upāsikā nāma buddhaṃ saraṇaṃ gatā, dhammaṃ saraṇaṃ gatā, saṅghaṃ saraṇaṃ gatā*”（近事女：已皈依佛、皈依法、皈依僧的女子）。{{para|id=213-1865|title=vinayapitaka 1865|style=reference}}[[vimānavatthu-aṭṭhakathā]]也以皈依为近事女的标志：“*Upāsikāti saraṇagamanena upāsikālakkhaṇe ṭhitā*”（近事女：以皈依而立于近事女之相者）。{{para|id=126-513|title=vimānavatthu-aṭṭhakathā 513|style=reference}}
+[[pārājikapāḷi]]在《第一不定学处》的句释中界定：“*Upāsikā nāma buddhaṃ saraṇaṃ gatā, dhammaṃ saraṇaṃ gatā, saṅghaṃ saraṇaṃ gatā*”（近事女：已皈依佛、皈依法、皈依僧的女子）。{{para|id=213-1865|title=vinayapitaka 1865|style=reference}}[[vimānavatthuaṭṭhakathā]]也以皈依为近事女的标志：“*Upāsikāti saraṇagamanena upāsikālakkhaṇe ṭhitā*”（近事女：以皈依而立于近事女之相者）。{{para|id=126-513|title=vimānavatthu-aṭṭhakathā 513|style=reference}}
 
 ## 最初的近事女
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 近事女的基本戒行是五戒。[[aṅguttaranikāya]]《五集》说：“*Pañcahi, bhikkhave, dhammehi samannāgatā upāsikā yathābhataṃ nikkhittā evaṃ sagge. Katamehi pañcahi? Pāṇātipātā paṭiviratā hoti, adinnādānā paṭiviratā hoti, kāmesumicchācārā paṭiviratā hoti, musāvādā paṭiviratā hoti, surāmerayamajjapamādaṭṭhānā paṭiviratā hoti*”（诸比库，具足五法的近事女，如被带来放下一般〔生于〕天界。哪五法？远离杀生，远离不与取，远离欲邪行，远离妄语，远离谷酒、果酒等致放逸的酒）。{{para|id=88-1604|title=pañcakanipātapāḷi 1604|style=reference}}
 
-近事女在伍波萨他日到寺院听法。[[papañcasūdanī]]解释“寺院中的近事女”：“*Upāsikā nāma āsanapūjādikaraṇatthaṃ vā uposathadivase vā dhammassavanatthaṃ sannipatitā*”（近事女：为了布置座位、供养等，或在伍波萨他日为了听法而聚集〔于寺院〕的女子）。{{para|id=130-769|title=papañcasūdanī 769|style=reference}}[[dhammapada-aṭṭhakathā]]记载，佛陀住东园时，曾因维沙卡等近事女守持伍波萨他而说法：“*imaṃ dhammadesanaṃ satthā pubbārāme viharanto visākhādīnaṃ upāsikānaṃ uposathakammaṃ ārabbha kathesi*”（导师住东园时，因维沙卡等近事女的伍波萨他行而说此法）。{{para|id=122-2257|title=dhammapada-aṭṭhakathā 2257|style=reference}}
+近事女在伍波萨他日到寺院听法。[[papañcasūdanī]]解释“寺院中的近事女”：“*Upāsikā nāma āsanapūjādikaraṇatthaṃ vā uposathadivase vā dhammassavanatthaṃ sannipatitā*”（近事女：为了布置座位、供养等，或在伍波萨他日为了听法而聚集〔于寺院〕的女子）。{{para|id=130-769|title=papañcasūdanī 769|style=reference}}[[dhammapadaaṭṭhakathā]]记载，佛陀住东园时，曾因维沙卡等近事女守持伍波萨他而说法：“*imaṃ dhammadesanaṃ satthā pubbārāme viharanto visākhādīnaṃ upāsikānaṃ uposathakammaṃ ārabbha kathesi*”（导师住东园时，因维沙卡等近事女的伍波萨他行而说此法）。{{para|id=122-2257|title=dhammapada-aṭṭhakathā 2257|style=reference}}
 
 近事女也能证得圣果。[[dīghanikāyapāḷi]]《大般涅槃经》中，佛陀在那提迦告诉阿难达，近事女善生女已证入流果：“*Sujātā, ānanda, upāsikā tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpannā avinipātadhammā niyatā sambodhiparāyaṇā*”（阿难达，近事女善生女由三结尽灭而成为入流者，不堕恶趣，决定，以正觉为归趣）。{{para|id=94-387|title=dīghanikāyapāḷi 387|style=reference}}
 

@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的 m 是连声音。[[itivuttaka-aṭṭhakathā]]说：“*Na dukkhā na sukhāti adukkhamasukhā, makāro padasandhivasena vutto*”（既非苦也非乐，所以是不苦不乐；m 字是为词的连接而说）。{{para|id=124-895|title=itivuttaka-aṭṭhakathā 895|style=reference}}[[mohavicchedanī]]说明它就是舍：“*Na dukkhā na sukhāti adukkhamasukhā, upekkhāyetaṃ adhivacanaṃ*”（既非苦也非乐，所以是不苦不乐，这是[[upekkhā@受]]的同义词）。{{para|id=180-1538|title=mohavicchedanī 1538|style=reference}}
+adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的 m 是连声音。[[itivuttakaaṭṭhakathā]]说：“*Na dukkhā na sukhāti adukkhamasukhā, makāro padasandhivasena vutto*”（既非苦也非乐，所以是不苦不乐；m 字是为词的连接而说）。{{para|id=124-895|title=itivuttaka-aṭṭhakathā 895|style=reference}}[[mohavicchedanī]]说明它就是舍：“*Na dukkhā na sukhāti adukkhamasukhā, upekkhāyetaṃ adhivacanaṃ*”（既非苦也非乐，所以是不苦不乐，这是[[upekkhā@受]]的同义词）。{{para|id=180-1538|title=mohavicchedanī 1538|style=reference}}
 
 [[visuddhimagga]]在《第四禅论》中强调它是独立的第三种受：“*Adukkhamasukhan ti dukkhābhāvena adukkhaṃ. Sukhābhāvena asukhaṃ. Etenettha dukkhasukhapaṭipakkhabhūtaṃ tatiyavedanaṃ dīpeti, na dukkhasukhābhāvamattaṃ*”（“不苦不乐”：因为没有苦，所以不苦；因为没有乐，所以不乐。这里以此显示与苦、乐相对的第三种[[vedanā]]，而不只是苦乐的不存在）；并给出四门界定：“*Sā iṭṭhāniṭṭhaviparītānubhavanalakkhaṇā, majjhattarasā, avibhūtapaccupaṭṭhānā, sukhadukkhanirodhapadaṭṭhānāti veditabbā*”（应知它以感受与可意、不可意相异者为特相，以中性为作用，以不显著为现起，以苦乐之灭为近因）。{{para|id=64-1036|title=visuddhimagga 1036|style=reference}}
 
@@ -24,7 +24,7 @@ adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的
 
 ## 显著与不显著
 
-[[itivuttaka-aṭṭhakathā]]比较三[[vedanā]]的特相：“*Tāsu iṭṭhānubhavanalakkhaṇā sukhā, aniṭṭhānubhavanalakkhaṇā dukkhā, ubhayaviparītānubhavanalakkhaṇā adukkhamasukhā. Tasmā sukhadukkhavedanānaṃ uppatti pākaṭā, na adukkhamasukhāya*”（其中，乐受以感受可意为特相，[[dukkha@受]]以感受不可意为特相，[[adukkhamasukha]][[vedanā]]以感受与两者相异者为特相。所以乐受、[[dukkha@受]]的生起显著，[[adukkhamasukha]][[vedanā]]则不显著）。{{para|id=124-895|title=itivuttaka-aṭṭhakathā 895|style=reference}}
+[[itivuttakaaṭṭhakathā]]比较三[[vedanā]]的特相：“*Tāsu iṭṭhānubhavanalakkhaṇā sukhā, aniṭṭhānubhavanalakkhaṇā dukkhā, ubhayaviparītānubhavanalakkhaṇā adukkhamasukhā. Tasmā sukhadukkhavedanānaṃ uppatti pākaṭā, na adukkhamasukhāya*”（其中，乐受以感受可意为特相，[[dukkha@受]]以感受不可意为特相，[[adukkhamasukha]][[vedanā]]以感受与两者相异者为特相。所以乐受、[[dukkha@受]]的生起显著，[[adukkhamasukha]][[vedanā]]则不显著）。{{para|id=124-895|title=itivuttaka-aṭṭhakathā 895|style=reference}}
 
 ## 与无明随眠
 
@@ -36,7 +36,7 @@ adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的
 
 同相应的《应见经》说三[[vedanā]]各有其观察方式：“*Sukhā, bhikkhave, vedanā dukkhato daṭṭhabbā, dukkhā vedanā sallato daṭṭhabbā, adukkhamasukhā vedanā aniccato daṭṭhabbā*”（诸[[bhikkhu]]，乐受应视为[[dukkha@谛]]，[[dukkha@受]]应视为箭，[[adukkhamasukha]][[vedanā]]应视为[[anicca]]）。{{para|id=170-1289|title=saṃyuttanikāyapāḷi 1289|style=reference}}经末偈颂说：“*Adukkhamasukhaṃ santaṃ, addakkhi naṃ aniccato*”（[[adukkhamasukha]]虽寂静，他视之为[[anicca]]）。{{para|id=170-1291|title=saṃyuttanikāyapāḷi 1291|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]注受随观时，又把[[adukkhamasukha]]分为有味、无味两类：“*sāmisā adukkhamasukhā nāma cha gehasitaupekkhāvedanā; nirāmisā adukkhamasukhā nāma cha nekkhammassitaupekkhāvedanā*”（[[sāmisa@经论]]的[[adukkhamasukha]]是六种依家的舍受，无味的[[adukkhamasukha]]是六种依出离的舍受）。{{para|id=97-1279|title=vibhaṅga-aṭṭhakathā 1279|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]注受随观时，又把[[adukkhamasukha]]分为有味、无味两类：“*sāmisā adukkhamasukhā nāma cha gehasitaupekkhāvedanā; nirāmisā adukkhamasukhā nāma cha nekkhammassitaupekkhāvedanā*”（[[sāmisa@经论]]的[[adukkhamasukha]]是六种依家的舍受，无味的[[adukkhamasukha]]是六种依出离的舍受）。{{para|id=97-1279|title=vibhaṅga-aṭṭhakathā 1279|style=reference}}
 
 ## 第四禅的受
 

@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-vacīsucarita 由 vacī（语）与 sucarita（善行）组成，意为“以语所行的善”。[[mahāniddesa-aṭṭhakathā]]解释“具足四种语善行”：“*Catūhi vacīsucaritehīti “musāvādaṃ pahāyā”tiādinā nayena vuttehi catūhi vācāhi yuttehi suṭṭhu caritehi*”（“以四种语善行”，即以“舍弃妄语”等方式所说的、与四种语相应的、行得好的〔行为〕）。{{para|id=118-1747|title=mahāniddesa-aṭṭhakathā 1747|style=reference}}
+vacīsucarita 由 vacī（语）与 sucarita（善行）组成，意为“以语所行的善”。[[mahāniddesaaṭṭhakathā]]解释“具足四种语善行”：“*Catūhi vacīsucaritehīti “musāvādaṃ pahāyā”tiādinā nayena vuttehi catūhi vācāhi yuttehi suṭṭhu caritehi*”（“以四种语善行”，即以“舍弃妄语”等方式所说的、与四种语相应的、行得好的〔行为〕）。{{para|id=118-1747|title=mahāniddesa-aṭṭhakathā 1747|style=reference}}
 
 **四种。** [[catukkanipātapāḷi]]的《善行经》（Sucaritasutta）列出：“*Cattārimāni, bhikkhave, vacīsucaritāni. Katamāni cattāri? Saccavācā, apisuṇā vācā, saṇhā vācā, mantabhāsā – imāni kho, bhikkhave, cattāri vacīsucaritānī*”（诸比库，有这四种语善行。哪四种？真实语、不离间语、柔和语、思虑后说的语——诸比库，这就是四种语善行）。{{para|id=87-1211|title=catukkanipātapāḷi 1211|style=reference}}《恶行经》（Duccaritasutta）先列四种语恶行（妄语、离间语、粗恶语、[[samphappalāpa]]），再列四种语善行，最后一种作“*mantavācā*”（思虑之语）。{{para|id=87-1729|title=catukkanipātapāḷi 1729|style=reference}}[[peṭakopadesapāḷi]]以此为语业的所依：“*Cattārimāni ca vacīsucaritāni idaṃ vācākammādhiṭṭhānaṃ*”（这四种语善行，是语业的所依）。{{para|id=155-572|title=peṭakopadesapāḷi 572|style=reference}}
 
 ## 学处论与业道论
 
-[[sumaṅgalavilāsinī]]释《等诵经》（Saṅgītisutta）三法，分两种说法。就学处而言：“*Vacīdvāre paññattasikkhāpadassa vītikkamo vacīduccaritaṃ, avītikkamo vacīsucaritaṃ*”（违犯在语门所制定的学处是语恶行，不违犯是语善行）——这是“学处论”。就业道而言：“*Musāvādādīhi viramantassa catasso cetanāpi viratiyopi vacīsucaritaṃ*”（离妄语等者所生起的四种[[cetanā]]与[[virati]]，是语善行）——这是“业道论”。{{para|id=105-683|title=sumaṅgalavilāsinī 683|style=reference}}[[itivuttaka-aṭṭhakathā]]释《善行经》所说全同。{{para|id=124-1027|title=itivuttaka-aṭṭhakathā 1027|style=reference}}
+[[sumaṅgalavilāsinī]]释《等诵经》（Saṅgītisutta）三法，分两种说法。就学处而言：“*Vacīdvāre paññattasikkhāpadassa vītikkamo vacīduccaritaṃ, avītikkamo vacīsucaritaṃ*”（违犯在语门所制定的学处是语恶行，不违犯是语善行）——这是“学处论”。就业道而言：“*Musāvādādīhi viramantassa catasso cetanāpi viratiyopi vacīsucaritaṃ*”（离妄语等者所生起的四种[[cetanā]]与[[virati]]，是语善行）——这是“业道论”。{{para|id=105-683|title=sumaṅgalavilāsinī 683|style=reference}}[[itivuttakaaṭṭhakathā]]释《善行经》所说全同。{{para|id=124-1027|title=itivuttaka-aṭṭhakathā 1027|style=reference}}
 
 [[līnatthappakāsanā]]补充说，持戒属身善行是因为它以不作身的违犯而转起，“*Eseva nayo vacīsucarite*”（语善行也是同样的道理）。{{para|id=187-707|title=līnatthappakāsanā 707|style=reference}}
 

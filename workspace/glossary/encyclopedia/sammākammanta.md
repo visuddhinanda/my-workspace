@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Sundaro pasattho vā kammanto sammākammanto. Micchākammantasamucchedikāya pāṇātipātādiviratiyā etaṃ nāmaṃ*”（美好的或受称赞的业，是正业；这是断除邪业的、对杀生等之离的名称）。{{para|id=96-1653|title=dhammasaṅgaṇī-aṭṭhakathā 1653|style=reference}}[[paramatthadīpanī]]作：“*Sammā karonti etenāti sammākammaṃ, tadeva sammā kammanto suttanto vanantoviya*”（以它正确地作为，所以是正业，它就是“正业”〔kammanta〕，如 suttanta、vananta〔之加 -anta〕）。{{para|id=23-489|title=paramatthadīpanī 489|style=reference}}[[līnatthappakāsanā]]亦作：“*Sammā karoti etenāti sammākammaṃ, tadeva sammākammanto*”（以它正确地作为，所以是正业，它就是正业）。{{para|id=192-638|title=līnatthappakāsanā 638|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Sundaro pasattho vā kammanto sammākammanto. Micchākammantasamucchedikāya pāṇātipātādiviratiyā etaṃ nāmaṃ*”（美好的或受称赞的业，是正业；这是断除邪业的、对杀生等之离的名称）。{{para|id=96-1653|title=dhammasaṅgaṇī-aṭṭhakathā 1653|style=reference}}[[paramatthadīpanī]]作：“*Sammā karonti etenāti sammākammaṃ, tadeva sammā kammanto suttanto vanantoviya*”（以它正确地作为，所以是正业，它就是“正业”〔kammanta〕，如 suttanta、vananta〔之加 -anta〕）。{{para|id=23-489|title=paramatthadīpanī 489|style=reference}}[[līnatthappakāsanā]]亦作：“*Sammā karoti etenāti sammākammaṃ, tadeva sammākammanto*”（以它正确地作为，所以是正业，它就是正业）。{{para|id=192-638|title=līnatthappakāsanā 638|style=reference}}
 
 [[paramatthadīpanī]]又区分三种正业：“*Sammākammanto pi tividho kriyā, cetanā, virati vasena*”（正业也有三种：就动作、就思、就离而说），其中：“*Yā pana pāṇātipātā veramaṇādīni sikkhāpadāni samādi yantassavā adhiṭṭhahantassavā sampattaṃ vatthuṃ avītikkamantassavā pāpaviramaṇākārena cittassa pavatti. Ayaṃ virati sammākammanto nāma*”（受持、决意离杀生等学处，或不违犯当前的事境时，心以离恶的方式转起，这名为“离”的正业）。{{para|id=23-489|title=paramatthadīpanī 489|style=reference}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ## 相、味、现起
 
-[[visuddhimagga]]说：“*Tathā viramato taṃsampayuttāva micchākammantasamucchedikā pāṇātipātādivirati sammākammanto nāma. So samuṭṭhāpanalakkhaṇo, viramaṇaraso, micchākammantappahānapaccupaṭṭhāno*”（如此离者，与之相应的、断除邪业的、对杀生等的离，名为正业；它以等起为相，以离为作用，以断邪业为现起）。{{para|id=65-786|title=visuddhimagga 786|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说相同。{{para|id=96-1653|title=dhammasaṅgaṇī-aṭṭhakathā 1653|style=reference}}各部义注列举八道支的相时说：“*Sammā samuṭṭhānalakkhaṇo sammākammanto*”（正业以正确地等起为相）。{{para|id=130-549|title=papañcasūdanī 549|style=reference}}[[vibhaṅga-aṭṭhakathā]]作“*Sammā samuṭṭhāpanalakkhaṇo sammākammanto*”。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
+[[visuddhimagga]]说：“*Tathā viramato taṃsampayuttāva micchākammantasamucchedikā pāṇātipātādivirati sammākammanto nāma. So samuṭṭhāpanalakkhaṇo, viramaṇaraso, micchākammantappahānapaccupaṭṭhāno*”（如此离者，与之相应的、断除邪业的、对杀生等的离，名为正业；它以等起为相，以离为作用，以断邪业为现起）。{{para|id=65-786|title=visuddhimagga 786|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说相同。{{para|id=96-1653|title=dhammasaṅgaṇī-aṭṭhakathā 1653|style=reference}}各部义注列举八道支的相时说：“*Sammā samuṭṭhānalakkhaṇo sammākammanto*”（正业以正确地等起为相）。{{para|id=130-549|title=papañcasūdanī 549|style=reference}}[[vibhaṅgaaṭṭhakathā]]作“*Sammā samuṭṭhāpanalakkhaṇo sammākammanto*”。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
 
 “等起”的含义，[[līnatthappakāsanā]]解释：“*Yathā kāyikā kiriyā kiñci kattabbaṃ samuṭṭhāpeti, sayañca samuṭṭhahanaṃ ghaṭanaṃ hoti, tathā sammākammantasaṅkhātā viratipīti sammāsamuṭṭhānalakkhaṇo sammākammanto*”（如同身体的动作发起某件应作之事，自身也是发起、努力，称为正业的离也是如此，所以正业以正确地等起为相）。{{para|id=192-638|title=līnatthappakāsanā 638|style=reference}}
 
@@ -40,13 +40,13 @@ content_type: markdown-e2
 
 ## 世间与出世间
 
-[[vibhaṅga-aṭṭhakathā]]说，在世间阶段，三种离由不同的心分别生起；在道刹那则合为一个：“*yasmā aññeneva cittena pāṇātipātā viramati, aññena adinnādānā, aññena kāmesumicchācārā, tasmā tissopetā veramaṇiyo pubbabhāge nānā; maggakkhaṇe pana micchākammantasaṅkhātāya tividhāya akusaladussīlyacetanāya padacchedato anuppattisādhanavasena maggaṅgaṃ pūrayamānā ekāva sammākammantasaṅkhātā akusalaveramaṇī uppajjati*”（因为以不同的心离杀生、离偷盗、离欲邪行，所以这三种离在前分时各不相同；但在道刹那，由于切断称为邪业的三种不善恶戒之思、使之不再生起，圆满道支的、称为正业的离不善，只有一个生起）。{{para|id=97-534|title=vibhaṅga-aṭṭhakathā 534|style=reference}}[[sumaṅgalavilāsinī]]所说相同。{{para|id=104-1649|title=sumaṅgalavilāsinī 1649|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说，在世间阶段，三种离由不同的心分别生起；在道刹那则合为一个：“*yasmā aññeneva cittena pāṇātipātā viramati, aññena adinnādānā, aññena kāmesumicchācārā, tasmā tissopetā veramaṇiyo pubbabhāge nānā; maggakkhaṇe pana micchākammantasaṅkhātāya tividhāya akusaladussīlyacetanāya padacchedato anuppattisādhanavasena maggaṅgaṃ pūrayamānā ekāva sammākammantasaṅkhātā akusalaveramaṇī uppajjati*”（因为以不同的心离杀生、离偷盗、离欲邪行，所以这三种离在前分时各不相同；但在道刹那，由于切断称为邪业的三种不善恶戒之思、使之不再生起，圆满道支的、称为正业的离不善，只有一个生起）。{{para|id=97-534|title=vibhaṅga-aṭṭhakathā 534|style=reference}}[[sumaṅgalavilāsinī]]所说相同。{{para|id=104-1649|title=sumaṅgalavilāsinī 1649|style=reference}}
 
 [[paṭisambhidāmaggapāḷi]]说道的果中也有正业：“*Samuṭṭhānaṭṭhena sammākammanto micchākammantā vuṭṭhāti, tadanuvattakakilesehi ca khandhehi ca vuṭṭhāti, bahiddhā ca sabbanimittehi vuṭṭhāti. Taṃpayogappaṭippassaddhattā uppajjati sammākammanto. Maggassetaṃ phalaṃ*”（以等起义，正业从邪业出离，从随之而起的烦恼与诸蕴出离，也从外在的一切相出离；由于那加行止息而生起正业，这是道的果）。{{para|id=151-405|title=paṭisambhidāmaggapāḷi 405|style=reference}}
 
 ### 五支道与八支道
 
-论藏有“那时有五支道”的说法。[[vibhaṅga-aṭṭhakathā]]解释这是为了显示五个“作者支”的额外作用：“*Yasmiṃ samaye micchākammantaṃ pajahati, sammākammantaṃ pūreti, tasmiṃ samaye sammāvācāsammāājīvā natthi. Imāni pañca kārāpakaṅgāneva micchākammantaṃ pajahanti; sammākammanto pana sayaṃ virativasena pūreti*”（在断邪业、圆满正业之时，没有正语与正命；正是这五个作者支断除邪业，正业则以离的方式自行圆满），并说：“*Lokuttaramaggo pana aṭṭhaṅgikova hoti, pañcaṅgiko nāma natthi*”（出世间道则只是八支的，没有所谓五支的）。{{para|id=97-1492|title=vibhaṅga-aṭṭhakathā 1492|style=reference}}
+论藏有“那时有五支道”的说法。[[vibhaṅgaaṭṭhakathā]]解释这是为了显示五个“作者支”的额外作用：“*Yasmiṃ samaye micchākammantaṃ pajahati, sammākammantaṃ pūreti, tasmiṃ samaye sammāvācāsammāājīvā natthi. Imāni pañca kārāpakaṅgāneva micchākammantaṃ pajahanti; sammākammanto pana sayaṃ virativasena pūreti*”（在断邪业、圆满正业之时，没有正语与正命；正是这五个作者支断除邪业，正业则以离的方式自行圆满），并说：“*Lokuttaramaggo pana aṭṭhaṅgikova hoti, pañcaṅgiko nāma natthi*”（出世间道则只是八支的，没有所谓五支的）。{{para|id=97-1492|title=vibhaṅga-aṭṭhakathā 1492|style=reference}}
 
 [[sāratthappakāsinī]]补充说世间道刹那时离并不固定出现：“*Lokiyamaggakkhaṇe ca pañceva honti, virati pana aniyatā. Tasmā ‘ chaaṅgiko ’ ti avatvā ‘ pañcaṅgiko ’ tveva vuttaṃ*”（在世间道刹那只有五支，离则不定；所以不说“六支”，只说“五支”）。{{para|id=137-11|title=sāratthappakāsinī 11|style=reference}}[[līnatthappakāsanā]]所释相同。{{para|id=199-11|title=līnatthappakāsanā 11|style=reference}}
 

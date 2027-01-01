@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 又如：“*Dasāyatanā anārammaṇā. Manāyatanaṃ sārammaṇaṃ. Dhammāyatanaṃ siyā sārammaṇaṃ, siyā anārammaṇaṃ*”（十处无所缘；意处有所缘；法处或有所缘，或无所缘）；“*Ekādasāyatanā acetasikā. Dhammāyatanaṃ siyā cetasikaṃ, siyā acetasikaṃ*”（十一处非心所；法处或是心所，或非心所）。{{para|id=74-593|title=vibhaṅgapāḷi 593|style=reference}}“*Ekādasāyatanā na hetū. Dhammāyatanaṃ siyā hetu, siyā na hetu*”（十一处非因；法处或是因，或非因）。{{para|id=74-586|title=vibhaṅgapāḷi 586|style=reference}}
 
-[[yamakapāḷi]]的《处双论》以法处结束十二处的列举：“*Dhammāyatanaṃ āyatanañceva dhammāyatanañca. Avasesā āyatanā na dhammāyatanaṃ*”（法处既是处，又是法处；其余诸处不是法处）。{{para|id=78-1738|title=yamakapāḷi 1738|style=reference}}[[yamakappakaraṇa-aṭṭhakathā]]说明排列次第：“*paṭhamaṃ paṭipāṭiyā ajjhattarūpāyatanāni vuttāni. Pacchā bāhirarūpāyatanāni. Pariyosāne manāyatanadhammāyatanāni*”（先依次说内色处，后说外色处，最后说意处与法处）。{{para|id=98-1713|title=yamakappakaraṇa-aṭṭhakathā 1713|style=reference}}
+[[yamakapāḷi]]的《处双论》以法处结束十二处的列举：“*Dhammāyatanaṃ āyatanañceva dhammāyatanañca. Avasesā āyatanā na dhammāyatanaṃ*”（法处既是处，又是法处；其余诸处不是法处）。{{para|id=78-1738|title=yamakapāḷi 1738|style=reference}}[[yamakappakaraṇaaṭṭhakathā]]说明排列次第：“*paṭhamaṃ paṭipāṭiyā ajjhattarūpāyatanāni vuttāni. Pacchā bāhirarūpāyatanāni. Pariyosāne manāyatanadhammāyatanāni*”（先依次说内色处，后说外色处，最后说意处与法处）。{{para|id=98-1713|title=yamakappakaraṇa-aṭṭhakathā 1713|style=reference}}
 
 ## 经注中的运用
 

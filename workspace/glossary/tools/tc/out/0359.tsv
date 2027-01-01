@@ -1,0 +1,13 @@
+KEEP	aṅguttarāpa	165-69 aṅguttarāpesu viharati āpaṇaṃ nāma nigamo；131-122 鸯伽国中摩希河北水边地区；均为地名，译名合适
+KEEP	bahujanakanta	73-2147、166-33 等皆为「porī bahujanakantā」语句描述，普通词
+KEEP	bahujanamanāpa	166-301、217-2866 等与 bahujanakanta 并列的描述语，普通词
+KEEP	brahmatta	84-275 yaṃ puriso brahmattaṃ kāreyya；99-1406 brahmattanti mahābrahmattaṃ；149-356 与 sakkatta、māratta 并列，梵天位
+ROW	brāhmaṇavagga	1			婆罗门品	经中多处同名品名（中部、增支、法句等）	165-1170 中部第五品；100-585、183-333 增支；122-5211 法句第26品；同名品译名相同，按规则不拆行
+KEEP	byāpatti	73-1838、74-2702、149-1180 全在瞋的同义词串「cittassa byāpatti…dussitattaṃ byāpatti」；96-1817 释为 pakatibhāvavijahana；仅 113-1324 一处作普通义「（船）失事」，过少不另立行
+KEEP	bījagāmabhūtagāmasamārambha	82-936、164-1017 小戒「so bījagāmabhūtagāmasamārambhā paṭivirato hoti」；100-1608 释为五种种子与青草树木的伤害
+ROW	campaka	3	城名		瞻波咖城	帕杜摩佛出生的城市	110-547、108-2409 padumassa bhagavato campakaṃ nāma nagaraṃ（现行解释误作阿达达西佛）；现行「其他」行无语料依据，并入非术语行
+ROW	campaka	3	非术语		瞻波迦树	作普通词时指瞻波迦树或其花；阿达达西佛菩提树即此树	96-371、107-1487 campaka 树；53-350 campaka pupphāni；145-2135、108-2993 bodhi… campakoti pavuccati
+VAR	campaka	143-1953 cammako（正文），campako（sī.），cambako（syā.）
+KEEP	cetiyapabbata	63-3821、99-302、64-157 锡兰支提山（阿努拉德普勒附近）；138-442 古名 devakūṭa；地名，沿用现行译名
+ROW	cittakūṭa	2			质多峰	雪山五峰之一，环绕阿耨达池；辟支佛、鹅王所居	102-93 环绕阿耨达池五峰；144-1726 辟支佛住 cittakūṭe；113-1964 鹅王所居；占绝大多数，按规则主义项 tag 留空
+ROW	cittakūṭa	2	门楼		质多峰门楼	三十三天天城南门楼	193-623 cittakūṭanti devanagarassa dakkhiṇadisāya dvārakoṭṭhakaṃ

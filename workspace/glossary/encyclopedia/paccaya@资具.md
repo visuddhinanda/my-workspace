@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 [[samantapāsādikā]]在《罗陀婆罗门事（Rādhabrāhmaṇavatthu）》的注释中解释“四依”：“*Cattāro nissayeti cattāro paccaye. Yasmā cattāro paccaye nissāya attabhāvo pavattati, tasmā te nissayāti vuccanti*”（“四依”就是四资具；因为依靠四资具，自身得以延续，所以称为依）。{{para|id=140-151|title=samantapāsādikā 151|style=reference}}可见“四依”（[[nissaya@资具]]）与“四资具”所指相同。
 
-四资具中的第四项[[gilānapaccaya]]，[[visuddhimagga]]另有解释：“*Gilānapaccayabhesajjaparikkhāran ti ettha rogassa paṭiayanaṭṭhena paccayo, paccanīkagamanaṭṭhenāti attho. Yassa kassaci sappāyassetaṃ adhivacanaṃ*”（“病者资具药品”：这里，以对治疾病之义为 paccaya，意思是趋向〔疾病的〕对立面。这是任何适宜之物的名称）。{{para|id=64-200|title=visuddhimagga 200|style=reference}}[[petavatthu-aṭṭhakathā]]注释偈中单说的 paccaya 时，也解为这一项：“*Paccayan ti gilānapaccayaṃ*”（“资具”：病者资具），随后又把所施之物总称为“*cīvarādikaṃ paccayajātaṃ*”（[[cīvara]]等种种资具）。{{para|id=127-1477|title=petavatthu-aṭṭhakathā 1477|style=reference}}
+四资具中的第四项[[gilānapaccaya]]，[[visuddhimagga]]另有解释：“*Gilānapaccayabhesajjaparikkhāran ti ettha rogassa paṭiayanaṭṭhena paccayo, paccanīkagamanaṭṭhenāti attho. Yassa kassaci sappāyassetaṃ adhivacanaṃ*”（“病者资具药品”：这里，以对治疾病之义为 paccaya，意思是趋向〔疾病的〕对立面。这是任何适宜之物的名称）。{{para|id=64-200|title=visuddhimagga 200|style=reference}}[[petavatthuaṭṭhakathā]]注释偈中单说的 paccaya 时，也解为这一项：“*Paccayan ti gilānapaccayaṃ*”（“资具”：病者资具），随后又把所施之物总称为“*cīvarādikaṃ paccayajātaṃ*”（[[cīvara]]等种种资具）。{{para|id=127-1477|title=petavatthu-aṭṭhakathā 1477|style=reference}}
 
 ## 受用资具
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 [[parivārapāḷi]]的偈颂说：“*Nimantito paccayehi, senāvasanuyyodhikaṃ*”（受资具的邀请〔学处〕，住军中、观演习〔诸学处〕）。{{para|id=217-311|title=vinayapitaka 311|style=reference}}[[samantapāsādikā]]记载，阿育王在阿育园大施之后，“*saṅghaṃ catūhi paccayehi pavāretvā imaṃ pañhaṃ pucchi*”（以四资具向[[saṅgha]]作供养邀请，然后问了这个问题）。{{para|id=138-279|title=samantapāsādikā 279|style=reference}}
 
-[[itivuttaka-aṭṭhakathā]]解释在家与出家相互依存：“*Sāgārā hi anagārānaṃ dhammadānasannissitā, anagārā ca sāgārānaṃ paccayadānasannissitā*”（在家人依靠出家人的法施，出家人依靠在家人的资具布施）。{{para|id=124-1605|title=itivuttaka-aṭṭhakathā 1605|style=reference}}
+[[itivuttakaaṭṭhakathā]]解释在家与出家相互依存：“*Sāgārā hi anagārānaṃ dhammadānasannissitā, anagārā ca sāgārānaṃ paccayadānasannissitā*”（在家人依靠出家人的法施，出家人依靠在家人的资具布施）。{{para|id=124-1605|title=itivuttaka-aṭṭhakathā 1605|style=reference}}
 
 {{ref}}
 

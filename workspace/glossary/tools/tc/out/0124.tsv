@@ -1,0 +1,12 @@
+KEEP	samatikkama	171-880/89-210 sokaparidevānaṃ samatikkamāya 超越；151-1154 rūpasaññānaṃ samatikkamā；166-60 pītiyā samatikkamā；200-10891 律颂 pācitti samatikkame 越过——皆一般"超越"义，非术语
+KEEP	upekkhaka	171-57/164-1248 upekkhako satimā sukhavihārī 第三禅者；95-1758 六支舍 upekkhako viharati；185-228 对众生平舍；23-729 upekkhakā 指舍俱心（形容词用法），同属"具舍"义，一义
+ROW	sakkāya-diṭṭhi			sakkāyadiṭṭhi		连字符写法，见 sakkāyadiṭṭhi	--lemma 0 条，语料无连字符写法；总表已有主词头 sakkāyadiṭṭhi（用户已审·百科已写，经 132/论 95），本行为重复，改重定向
+KEEP	purohita	110-2963 rājā purohitaṃ āha、61-38 candapajjotassa rañño purohito、112-2116 本生"purohito pana ahameva" ——皆王室祭司（国师）职称，非专名、非教义术语
+KEEP	anuppāda	73-2182/153-231 anuppāde ñāṇaṃ 无生智、199-572 anuppādo khemaṃ（涅槃）为术语"不生"；164-336/130-1386 āyatiṃ anuppādo 烦恼未来不生；166-1197 正勤 anuppādāya、67-807 uppādā vā anuppādā vā tathāgatānaṃ 为一般"未生起"，现行两行可涵盖
+ROW	nevasekkhanāsekkha	1			非有学非无学	论母三法之一：世间善不善无记、色与涅槃；指人时为凡夫	73-2216 Dhs 界定 nevasekkhanāsekkhā＝三地善、不善、三地异熟、唯作、色、涅槃；69-2289 等发趣大量用作法的分类；64-121 清净道戒分类；121-528 nevasekkhanāsekkho jhāyī＝得禅凡夫。现行解释"凡夫"只合少数人称用法，改写
+KEEP	ṭhapetabba	ṭhapeti 的义务分词："应放置/应安立"。216-563 uposatho ṭhapetabbo 遮布萨、211-1084 ñatti ṭhapetabbā 立白，律中技术义属 ṭhapeti/ṭhapana 词条；64-1690 cittaṃ ṭhapetabbaṃ、215-381 yathāṭhāne ṭhapetabbaṃ 一般义，本词维持非术语
+ROW	pamatta	0	非术语		放逸	作普通词时义为放逸的、懈怠的	样本 20 条全是形容词"放逸的"（122-679 ye pamattā yathā matā、95-999 pamattaṃ rakkhanti、133-1335 rājūpabhogena pamatto）；--lemma 343 段前 30 条、"pamattā nāma"、"pamatta kappe"、"pannarase kappe" 检索均未见名为 Pamatta 的国王，"十五劫前八王"无语料支持，删去专名行
+ROW	rūpa-kāya	1			色身	与名身相对的物质身体；身念住所观之身；亦指佛三十二相之身	--lemma rūpa-kāya 0 条，语料写作 rūpakāya（rūpakāyo 等 234 段）：151-940 dve kāyā nāmakāyo ca rūpakāyo ca；130-1191 kāyeti rūpakāye 身念住；191-746 rūpakāyo rūpakkhandho；66-1035 佛三十二相 rūpakāyo。现行解释"色蕴"过窄，改写
+ASK	rūpa-kāya	词头拼写：语料无 rūpa-kāya，应作 rūpakāya（234 段），总表无 rūpakāya 主词头；tc_apply 不能新建词头，请确认把本行词头改名为 rūpakāya（nāma-kāya 同样情况，应作 nāmakāya，151-940）
+ROW	udaya	3	人名		优陀耶	人名：舍卫城婆罗门、波罗延学童、锡兰王等同名者	150-1978 bhadrāvudho udayo ca 波罗延十六学童、159-3822 iccāyasmā udayo；63-13632 udayo yuvarājā 锡兰王；同名不同人、译名相同，按规则不拆行，原"婆罗门""其他"两行合并；术语义只一个，类 4→3
+ROW	udaya	3	非术语		生起	作普通词时义为升起、生起（日出、生灭之生）	171-184 sūriyassa udayato 日出；151-288 vedanākkhandhassa udayaṃ passanto 生灭随观之"生"；1-351 udeti uggacchatīti udayo；样本多数为此义

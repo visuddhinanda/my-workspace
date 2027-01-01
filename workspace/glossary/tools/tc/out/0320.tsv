@@ -1,0 +1,13 @@
+ROW	suppiyā	3	专名		须比亚	人名：女居士须比亚、婆罗门之女等，及古时人众之称	215-1641、215-1643 须比亚女居士（割股肉）；103-1088 五女之一；102-270 女居士名录；168-936、196-664 迦叶佛时人众称 suppiyā（同译，不拆行）
+ROW	suppiyā	3	非术语		很可爱的	作普通词时为 suppiya 阴性，义为极可爱、亲爱的	106-1975、144-7919 tassāhaṃ suppiyā āsiṃ 我为他所爱；148-8946、113-4871 mātā yathā suppiyaṃ ekaputtaṃ 如母爱独子；原「居民名/其他」两行同译须比亚，按规则不拆，另补普通义
+KEEP	sākuṇika	165-15、89-539 与屠羊者等并列的捕鸟者；112-489、204-588 本生捕鸟人；全为普通义
+KEEP	sāratthappakāsinī	137-1010 觉音所作相应部义注；195-1600 等 sāratthappakāsiniyā saṃyuttanikāya-aṭṭhakathāya 卷尾题，唯一所指
+KEEP	tamonuda	143-9825/9826 九十一劫前名 Tamonuda 的转轮王；150-596、159-3930 tamonudo buddho、160-1388 太阳等为「除暗者」形容词义
+ROW	todeyya	1			兜提耶	人名：舍卫城附近大富婆罗门，及波婆梨弟子	103-1417、132-746 都提村之主婆罗门；159-2060 婆罗门大家名录；182-620、150-1461 波婆梨十六弟子之一。不同人同译兜提耶，按规则不拆行，原「婆罗门/其他」两行合并为类 1
+ROW	vanamūlaphalāhāra	0	非术语		以林中根果为食者	作普通词时描述仙人苦行者以林中根、果维生	112-878、114-2009、117-10 本生中出家仙人以林中根果为食；164-483、165-14 苦行列举 vanamūlaphalāhāro yāpeti；均为字面描述性复合词，非固定术语
+ROW	vijanavāta	1			无人迹	经律论描述寂静住处的定型语：无人往来的气息	95-122、90-433、216-1598 appanigghosaṃ vijanavātaṃ 定型句；105-67 注 antosañcārino janassa vātena vigatavātāni；74-1664 论释；原解释改写以合语料（修饰住处，非住处本身）
+ROW	vokāra	4	论		蕴	一蕴有、四蕴有、五蕴有（ekavokāra 等）释词中，指蕴的散布、混杂	204-949、65-1217、118-164、173-476 eko vokāro assa bhavassāti ekavokārabhavo
+ROW	vokāra	4	语法		vo 字	义注解说虚词 vo、语法书规则中称 vokāra，指 vo 字	140-705、140-93 律注 voti nipātamattaṃ vokāro；12-340、17-1108 语法 lato vokāro ca；补充语法书用例
+ROW	vokāra	4	非术语		差别；混杂	作普通词时指名称差别，或泛指混杂、散乱	159-2121、131-1273 brāhmaṇo khattiyo 之差别；138-1645 anekākāravokāra 混杂；121-586、191-1041 nānārammaṇesu vokāro
+ASK	vāyo-kasiṇa	连字符拼写语料无（--lemma vāyo-kasiṇa 0 条）；正字 vāyokasiṇa 命中 45 段（23-1446 摄论、66-412 清净道论大疏、184-546 vāyokasiṇe parikammaṃ），term_forms 已收 vāyokasiṇa。但总表无 vāyokasiṇa 主词头，直接改重定向会丢失「风遍」行。建议：把本行词头改为 vāyokasiṇa（类 1，风遍，十遍之一），再加 vāyo-kasiṇa→vāyokasiṇa 重定向；tejo-kasiṇa 同样问题。需确认操作方式
+KEEP	ākāsānañcāyatanūpaga	97-2313 ākāsānañcāyatanaṃ upagatā；86-1077 投生空无边处天；90-281 第五识住；唯一义

@@ -42,7 +42,7 @@ saṅkhārakkhandha 由 saṅkhāra（行）与 khandha（蕴、聚）组成。[
 
 ## 芭蕉之喻
 
-[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴：“*Marīcikūpamā saññā, saṅkhārā kadalūpamā*”（想如阳焰，行如芭蕉）。{{para|id=169-650|title=saṃyuttanikāyapāḷi 650|style=reference}}[[vibhaṅga-aṭṭhakathā]]引此偈{{para|id=97-128|title=vibhaṅga-aṭṭhakathā 128|style=reference}}，并解释行为何如芭蕉：“*Saṅkhārāpi asārakaṭṭhena ‘ kadalikkhandhasadisā ’. Tathā agayhupagaṭṭhena*”（行以无实质之义如芭蕉干，也以不可执取之义〔如芭蕉干〕）；“*Yathā ca kadalikkhandho bahuvaṭṭisamodhāno hoti, evaṃ saṅkhārakkhandhopi bahudhammasamodhāno*”（如芭蕉干由许多层叶鞘合成，行蕴也由许多法合成）；“*evameva saṅkhārakkhandhopi aññadeva phassassa lakkhaṇaṃ, aññaṃ cetanādīnaṃ. Samodhānetvā pana saṅkhārakkhandhotveva vuccatīti*”（同样，行蕴中触的特相是一种，思等的特相又是另一种；合起来才称为行蕴）。{{para|id=97-134|title=vibhaṅga-aṭṭhakathā 134|style=reference}}
+[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴：“*Marīcikūpamā saññā, saṅkhārā kadalūpamā*”（想如阳焰，行如芭蕉）。{{para|id=169-650|title=saṃyuttanikāyapāḷi 650|style=reference}}[[vibhaṅgaaṭṭhakathā]]引此偈{{para|id=97-128|title=vibhaṅga-aṭṭhakathā 128|style=reference}}，并解释行为何如芭蕉：“*Saṅkhārāpi asārakaṭṭhena ‘ kadalikkhandhasadisā ’. Tathā agayhupagaṭṭhena*”（行以无实质之义如芭蕉干，也以不可执取之义〔如芭蕉干〕）；“*Yathā ca kadalikkhandho bahuvaṭṭisamodhāno hoti, evaṃ saṅkhārakkhandhopi bahudhammasamodhāno*”（如芭蕉干由许多层叶鞘合成，行蕴也由许多法合成）；“*evameva saṅkhārakkhandhopi aññadeva phassassa lakkhaṇaṃ, aññaṃ cetanādīnaṃ. Samodhānetvā pana saṅkhārakkhandhotveva vuccatīti*”（同样，行蕴中触的特相是一种，思等的特相又是另一种；合起来才称为行蕴）。{{para|id=97-134|title=vibhaṅga-aṭṭhakathā 134|style=reference}}
 
 ## 在修观中的行蕴
 

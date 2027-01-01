@@ -1,0 +1,13 @@
+ROW	nāgamuṇḍā	1			那嘎蒙达	释迦族摩诃那摩之婢，瓦萨巴刹帝利女之母	110-1045、113-1405 皆为摩诃那摩之婢、瓦萨巴刹帝利女之母；全语料仅此 2 处，无「同名长老尼」证据，删；现行 tag「-」应为空
+KEEP	nāgapaliveṭhana	107-1256、125-254 往香醉山须越过的七山之一
+KEEP	nāgapetavatthu	161-250、161-288 饿鬼事第 11 篇篇名
+ROW	nālikera	0	非术语		椰子	作普通词时义为椰子（通行拼写 nāḷikera）	21-1989 棕榈类列举 nālikerā；56-323 食物中的椰子；13-1979 语法例词 nālikero（apacca 派生）；语料无岛名用法，删「岛名」行。通行拼写 nāḷikera 约 35 段（139-485 椰子；114-324/147-215 那利基拉王，表中作 nāḷikīra），nāḷikera 尚不在表，建议补入后本词改重定向
+VAR	nālikera	nāḷikera（通行拼写，约 35 段，如 139-485、138-1286）；王名 nāḷikero / nāḷikīro（sī. syā. pī.，147-215）
+ASK	nāma-sutta	连字符写法在语料 0 命中；合写 nāmasutta 见 167-725（相应部天神相应第 61 经「名经」）及 14-286（迦旃延文法「名章」结语，非经名）。表中无 nāmasutta：是否新增 nāmasutta（类 1，名经）并把 nāma-sutta 改为重定向？（同类如 sela-sutta→selasutta）
+KEEP	nāmasiddhijātaka	148-542、148-546 本生第 97「名成本生」篇名
+ROW	nārivāhana	0	非术语		女乘	作普通词时指以女子驾的车乘，如毗沙门天所乘	125-1639 毗沙门天乘十二由旬之 nārivāhana 来见难陀母；145-1756 nārivāhano 仅为 naravāhano（宫名）的 syā. kaṃ. 异读；全语料仅 2 处，无「苏阇多之子」人名证据，「其他」行为残缺释义，均删
+VAR	nārivāhana	nārivāhano 为 naravāhano 的异读（syā. kaṃ.，145-1756）
+ROW	nāḷikāgabbha	1			长形房	律中许可的三种房之一，长为宽的二三倍	216-1552 许可三种房 sivikā/nāḷikā/hammiya；141-302 注「vitthārato diguṇatiguṇāyāmo dīghagabbho」，是长形而非面积大，改解释
+KEEP	nāṭaputtiyā	187-356、194-81「nāṭaputtassa ime」，即若提子的弟子们
+KEEP	oparakkhī	147-7286 月王子诸妻之一；正文作 uparikkhī，oparakkhī 仅见于 sī./pī. 异读；uparikkhī 不在表，暂保留
+VAR	oparakkhī	正文 uparikkhī；oparakkhī（sī. pī.，147-7286）

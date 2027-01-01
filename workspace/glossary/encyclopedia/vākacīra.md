@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 vākacīra 由 vāka（树皮、纤维）与 cīra（布条、衣）组成。注释书的定义有三种说法。
 
-**苦行者的树皮衣。**《一切善见律注》（[[samantapāsādikā]]）在第一巴拉基咖的《事例》中解释：“*Vākacīraṃ nāma tāpasānaṃ vakkalaṃ*”（树皮衣，是苦行者的树皮〔衣〕）。{{para|id=138-1155|title=samantapāsādikā 1155|style=reference}}《戒训精要古复注》（Khuddasikkhā-purāṇaṭīkā）所说全同{{para|id=203-1747|title=khuddasikkhā 1747|style=reference}}，《律庄严复注》（[[vinayālaṅkāra-ṭīkā]]）亦同。{{para|id=211-2153|title=vinayālaṅkāra-ṭīkā 2153|style=reference}}《戒训精要新复注》（Khuddasikkhā-abhinavaṭīkā）补充其做法：“*Tathā vākena ganthetvā kataṃ vākacīraṃ, tāpasānaṃ vakkalaṃ*”（同样，以树皮编结而成的是树皮衣，即苦行者的树皮〔衣〕）。{{para|id=203-2487|title=khuddasikkhā 2487|style=reference}}
+**苦行者的树皮衣。**《一切善见律注》（[[samantapāsādikā]]）在第一巴拉基咖的《事例》中解释：“*Vākacīraṃ nāma tāpasānaṃ vakkalaṃ*”（树皮衣，是苦行者的树皮〔衣〕）。{{para|id=138-1155|title=samantapāsādikā 1155|style=reference}}《戒训精要古复注》（Khuddasikkhā-purāṇaṭīkā）所说全同{{para|id=203-1747|title=khuddasikkhā 1747|style=reference}}，《律庄严复注》（[[vinayālaṅkāraṭīkā]]）亦同。{{para|id=211-2153|title=vinayālaṅkāra-ṭīkā 2153|style=reference}}《戒训精要新复注》（Khuddasikkhā-abhinavaṭīkā）补充其做法：“*Tathā vākena ganthetvā kataṃ vākacīraṃ, tāpasānaṃ vakkalaṃ*”（同样，以树皮编结而成的是树皮衣，即苦行者的树皮〔衣〕）。{{para|id=203-2487|title=khuddasikkhā 2487|style=reference}}
 
 **以纤维制成的衣。**《心义宝函》（[[sāratthamañjūsā]]）说：“*Akkavākādīhi vākehi katacīvaraṃ vākacīraṃ*”（以牛角瓜纤维等纤维制成的衣，是树皮衣）。{{para|id=182-1258|title=catukkanipāta-ṭīkā 1258|style=reference}}《长部复注》（[[līnatthappakāsanā]]）作：“*Potakīvākādīhi vākehi katacīvaraṃ vākacīraṃ*”（以 potakī 纤维等纤维制成的衣，是树皮衣）。{{para|id=187-822|title=līnatthappakāsanā 822|style=reference}}
 

@@ -34,7 +34,7 @@ sādhāraṇapaññatti 由 sādhāraṇa（共通的）与 paññatti（[[pañ�
 
 ## 比库尼分别只详述非共通制定
 
-《金刚觉复注》（[[vajirabuddhi-ṭīkā]]）在《比库尼分别》注中，引律中“八巴拉基咖”之说与《附随》的“*sādhāraṇapaññatti ubhatopaññattī*”（共通制定、两方制定），说明世尊到比库尼分别时，就在比库所起的事件上为比库尼立下共通的学处，并完整地作了解说；“*Saṅgītikārakehi pana asādhāraṇapaññattiyoyeva idha vitthāritāti veditabbā*”（但应知结集者在这里只详述了非共通制定）。{{para|id=209-1452|title=vajirabuddhi-ṭīkā 1452|style=reference}}
+《金刚觉复注》（[[vajirabuddhiṭīkā]]）在《比库尼分别》注中，引律中“八巴拉基咖”之说与《附随》的“*sādhāraṇapaññatti ubhatopaññattī*”（共通制定、两方制定），说明世尊到比库尼分别时，就在比库所起的事件上为比库尼立下共通的学处，并完整地作了解说；“*Saṅgītikārakehi pana asādhāraṇapaññattiyoyeva idha vitthāritāti veditabbā*”（但应知结集者在这里只详述了非共通制定）。{{para|id=209-1452|title=vajirabuddhi-ṭīkā 1452|style=reference}}
 
 《度疑》解说比库尼巴帝摩卡时也说：“*yasmā sabbāneva asādhāraṇapaññattiyo honti , tasmā ito paṭṭhāya santiṃ anupaññattiṃ vatvā sādhāraṇapaññattīti vā asādhāraṇapaññattīti vā na vakkhāma*”（因为〔这里的学处〕全是非共通制定，所以从这里起，只说已有的补充条款，不再说是共通制定或非共通制定）。{{para|id=207-2170|title=kaṅkhāvitaraṇī 2170|style=reference}}
 

@@ -1,0 +1,15 @@
+ROW	pallaṅka	4			结跏趺坐	两足交叠的坐姿（pallaṅkaṃ ābhujitvā）；比库尼不得结跏趺坐，病时可半跏坐。	主义项去 tag：约六成用例为结跏趺坐 151-913、171-1934 pallaṅkaṃ ābhujitvā，167-1913、112-2715 pallaṅkena nisīdi；138-1675 释为 samantato ūrubaddhāsana
+ROW	pallaṅka	4	卧具		高广雕饰座	律中不如法的高广座，脚上雕兽形（āsandi pallaṅko）。	214-3092 pallaṅko nāma āharimehi vāḷehi kato；214-3088 比库尼用 āsandi/pallaṅka；208-1597 uccāsayanamahāsayana 列举；202-1554
+ROW	pallaṅka	4	非术语		宝座	作普通词时指故事中的座椅、宝座（如菩提座、王座）。	104-194 cuddasahatthaṃ pallaṅkaṃ paññapetvā；132-872 象背上设座；128-2461 sattaratana pallaṅko；147-9669 pallaṅkesu sayitvāna；96-111 imasmiṃ pallaṅke nisinnena
+KEEP	bhāga	普通词「部分、份」：130-1788 dve bhāge katvā；208-792 bhāgo dātabbo 分得的份；66-1563 aṭṭhamo bhāgo；ubhatobhāgavimutta 为复合词另立
+KEEP	yogi	修行者义一致：65-28、99-1570、120-127、152-2052 yoginā yogāvacarena；词形 yoge 多为同形异词 yoga（语法「结合」18-440、律「加行」200-10633、201-4447），不算本词
+KEEP	upāli	用户已审；律中持律者伍巴离长老占绝大多数（217-2842 等 upāli 呼格、216-2694 结集问律），另有 215-559 少年伍巴离、居士伍巴离。注：「其他」行译名同为伍巴离，按「同名不同人译名相同不拆行」规则可考虑并为一行类1，请用户酌定
+KEEP	arūpī	用户已审；73-552、73-1873 arūpino dhammā 无色法，93-792、95-464 arūpī attā，152-1160 无色众生；律 213-2275、138-2804 arūpiye rūpiyasaññī 为 arūpiya 非金钱物，与现行两行一致
+KEEP	paṭiññā	用户已审；律 214-2156 paṭiññāya kāretabbaṃ、201-3741 paṭiññātakaraṇa 自言；论 98-999 pucchā sakavādissa, paṭiññā itarassa、179-641 paṭiññā hīnā 主张；非术语 107-762、112-2039 paṭiññaṃ gaṇhi 承诺，210-435 自称
+KEEP	paṭipatti	行持/实践义一致：67-67 paṭipatti ca pariyattimūlikā、105-325 pariyatti/paṭipatti/paṭivedha 三种、206-1874 paṭipattiṃ pūretuṃ、98-2363
+ROW	sundara	4	城名		孙陀罗城	拘那含佛、迦叶佛于其城门现双神变之城。	108-3661 拘那含佛 sundaranagaradvāre yamakapāṭihāriyaṃ；108-3757 迦叶佛 sundaranagaradvāre 现双神变
+ROW	sundara	4	其他		孙陀罗	作人名：王舍城美貌比库、辟支佛等同名者。	138-1175 sundaro nāma rājagahe kuladārako pabbajito（第一波罗夷事）；166-410 Isigili 辟支佛名录 sundaro
+ROW	sundara	4	非术语		美好	作普通词时义为美好、善妙，注释中常用来释 su-、sammā-、kalyāṇa 等。	样本绝大多数为形容词：14-3189、131-1297 sundaraṃ ṭhānaṃ gato（释 sugata）；206-2046 释 sammappadhāna；96-1653、97-1450
+ASK	dasa-bala	连字符拼写语料无（--lemma dasa-bala 0 条），语料写作 dasabala（--lemma dasabala 703 段：14-2183 dasa balāni yassa so dasabalo bhagavā、206-1072、9-38），义为十力者＝佛陀，现行译名正确。总表无 dasabala 主词头，ROW 无法改名：建议把本词头改名为 dasabala（类1、十力者），或新建 dasabala 后本行改重定向
+ROW	antarāya	3	律		难	律中十种难缘（王难、贼难等），可据此略诵巴帝摩卡、离开住处等。	201-3427、201-3363 rājantarāyādi dasavidho；201-3365 sati antarāye saṃkhittena pātimokkhaṃ；215-1011、216-527 aññatra antarāyā；139-1253 dasavidhe antarāye
+ROW	antarāya	3	非术语		障碍	作普通词时泛指障碍、危险、妨害（如命难、道果之障）。	130-1590 maggaphalānaṃ antarāyo；115-46 jīvitassa vā antarāyo；112-373、122-1947、107-2228 故事中的危险、阻碍；188-115 释 sattasantānassa antare eti

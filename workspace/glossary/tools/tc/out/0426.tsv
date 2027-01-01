@@ -1,0 +1,14 @@
+ROW	pāragaṅgā	1			恒河彼岸	恒河对岸之地；常见于夜叉“抓脚扔过恒河”的威吓语	原解释“流放之地”与语料不符：167-3142、45-337 夜叉威胁 pādesu gahetvā pāragaṅgāya khipissāmi；53-449、127-1710 指恒河对岸的地区、村落；111-2136 佛陀渡至恒河对岸
+KEEP	pārikā	115-1179 猎人之女名 pārikā；115-1183、152-780 萨马之母、杜咕拉之妻；全部样本同指一人
+ROW	revatī	2			瑞瓦蒂	女子名，多指难提亚之妻（天宫事、法句义注），余同名者同译	126-2358/2368 难提亚之妻；122-3198 同事；137-453 长老女护持者（同名同译不拆行）；原“其他”行按同名同译规则并入；主义项去 tag
+ROW	revatī	2	星宿		奎宿	二十七星宿之一，见于语法书	16-579 …uttarabhaddapadaṃ revatī cāti sattavīsati nakkhattāni；9-163 词源释义
+VAR	revatī	revata（126-2378 偈中作 revataṃ，义注：Revatātipi tassā nāmameva）
+KEEP	ruru	用户已审；语料与现行一致：13-3136、21-2046、147-8281 一种鹿（非术语）；109-1038、113-2424、152-1087 鹿王鲁鲁本生（救摩诃达那咖）；146-765 本生名录
+ROW	sahubbhāra	1			同时撤除	卡提那失效八种之一：出界拟返，回来正逢僧团出卡提那而随众失效	原解释“后改变主意”有误：212-1209 sāpekkhova bahi gantvā kathinuddhāraṃ sambhuṇantassa；201-3594 puna āgantvā antarubbhāraṃ sambhuṇāti；211-1536 vihāre bhikkhūhi saha katattā sahubbhāro
+VAR	sahubbhāra	saubbhāra（ka.）
+ROW	samaggārāma	0	非术语		乐和合	作普通词时指乐于和合（离两舌者之德），ārāma 非寺院	76-454、82-933 等离两舌定型句 samaggārāmo samaggarato；100-1605 samaggo ārāmo assāti
+ROW	samaṇapaduma	1			红莲沙门	四种沙门之一；人施设论指一来者，增支各经另指不还者或阿拉汉	原解释只写一来者不全：76-484、105-876 一来者；87-898、100-1341 不还者；87-890、100-1337 具八解脱之阿拉汉
+KEEP	sambulā	113-6434 索提犀那王子之后；113-6572 tadā sambulā mallikā ahosi；148-10504 本生名录，同一人
+ROW	sammaṭṭha	0	非术语		已清扫	作普通词时指（地面等）已清扫、擦亮；论藏复注 sammaṭṭhāna 为同形异词	原译“混合”与语料不符：214-1135 pariveṇampi sammaṭṭhaṃ；139-222 扫地；163-976 kañcanassa phalakaṃva sammaṭṭhaṃ 擦亮金板；177-2859、179-2178 sammaṭṭhānaṃ（yattha pahaṭo samati）另一词
+ROW	subha-saññā				subhasaññā	净想	拼写异体，见 subhasaññā	语料无连字符形；lemma subhasaññā 26 段（121-108、155-31、191-117）
+ROW	subhasaññā	1			净想	四颠倒之一：于不净执为净之想	121-108 asubhe subhanti pavattā saññā subhasaññā；191-117；155-31 与 sukhasaññā 等并列；总表原无此词头，由 subha-saññā 转来

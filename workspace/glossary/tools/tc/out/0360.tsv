@@ -1,0 +1,13 @@
+ROW	cīvaradānasamaya	1			施衣时	施衣之时：未展卡提那为雨季末月，已展则五个月；可受衣施、开缘别众食等	214-718、208-1459 定义「anatthate kathine vassānassa pacchimo māso, atthate kathine pañca māsā」；214-698 别众食开缘、214-958 访家开缘；原解释「同衣时」改为依语料的定义
+ASK	devaputta-māra	连字符拼写语料无（lemma 0 条）；语料写作连写 devaputtamāra（devaputtamāro/-assa 共 22 段：66-883、188-95、181-108 天子魔，五魔之一）。总表无 devaputtamāra 词头，tc_apply 不能新建词头，无法改重定向。建议把本词头改名为 devaputtamāra（类 1，天子魔，五魔之一，他化自在天之魔天子）
+ROW	dubbaṇṇakaraṇa	3	律		坏色	新衣须以青、泥、黑三者之一作坏色点，不作而用犯巴吉帝亚	214-1144 tiṇṇaṃ dubbaṇṇakaraṇānaṃ… nīlaṃ vā kaddamaṃ vā kāḷasāmaṃ vā；139-592、212-1759 指点净（kappabindu），非全衣染色；原解释「补贴旧布」不合语料；88-1444 火之过患 dubbaṇṇakaraṇo 使人变丑为普通词
+ROW	dubbaṇṇakaraṇa	3	非术语		使变丑	作普通词时指令容色变坏，如火之过患	88-1444 aggismiṃ ādīnavā: acakkhusso, dubbaṇṇakaraṇo
+KEEP	jivhādhātu	74-645 Vibhaṅga 舌界定义；74-635、166-344 十八界列举；均为术语，单义
+KEEP	jivhāviññāṇadhātu	74-647 Vibhaṅga 舌识界定义；81-41 Paṭṭhāna；153-674、166-344 十八界；术语单义
+ROW	kañcana	3	宫殿		甘詹那宫	须弥陀佛在家时三宫殿之一	108-2648 sumedho… sucandana-kañcana-sirivaḍḍhananāmakā tayo pāsādā；「其他」同名者检索 --lemma 与各词形均未见，删去
+ROW	kañcana	3	非术语		黄金	作普通词时义为黄金；辞书中亦作树名（=koviḷāra）	9-1323、16-956 黄金异名；89-306 muttaṃ selāva kañcanaṃ；9-1510 koviḷāro tu kañcano；165-1064 为 kiñci naṃ 的可疑异读
+ASK	kaṅkhā-vitaraṇa-visuddhi	连字符拼写语料无（lemma 0 条）；语料写作连写 kaṅkhāvitaraṇavisuddhi（含 -iṃ/-iyā 共 32 段：65-1396 Visuddhimagga 第 19 品、178-821 Abhidhammatthasaṅgaha、187-1109），义为七清净第四「度疑清净」，现行译名与解释无误。总表无连写词头，tc_apply 不能新建，无法改重定向。建议把本词头改名为 kaṅkhāvitaraṇavisuddhi（类 1，度疑清净）
+KEEP	khaṇḍicca	73-1373、74-699 jarā 定义中 khaṇḍiccaṃ pāliccaṃ valittacatā；186-75 dantānaṃ khaṇḍitabhāvo；104-1626 齿渐变色脱落；术语单义
+ROW	koliyadhītā	1			拘利族女	苏巴瓦萨的称号，拘利王女	类 1 tag 应空（原为「-」）；123-435 koliyadhītāti koliyarājaputtī；157-163 Udāna、84-251 paṇītadāyikānaṃ 第一，皆指 Suppavāsā
+VAR	koliyadhītā	koḷiyadhītā（syā. pī.）
+KEEP	kujjhanā	73-1899、74-1676 瞋的同义列举 kodho kujjhanā kujjhitattaṃ；96-2277 kujjhanākāro；111-1226、130-1365 日常生气亦即忿，与 kodha 类 1 一致

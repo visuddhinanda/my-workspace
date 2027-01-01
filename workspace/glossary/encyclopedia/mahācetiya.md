@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大塔（mahācetiya），史书中多作 mahāthūpa，是铜鍱洲（[[tambapaṇṇi]]）阿努拉德城（[[anurādhapura]]）[[mahāvihāra]]的大舍利塔。《善妙义复注（Sādhuvilāsinī）》说：“*Mahācetiyaṅgaṇeti duṭṭhagāmaṇiraññā katassa hemamālīnāmakassa mahācetiyassa aṅgaṇe*”（“在大塔庭院”，即在[[duṭṭhagāmaṇī]]王所造、名为金鬘的大塔的庭院）。{{para|id=189-276|title=sādhuvilāsinī 276|style=reference}}
+大塔（mahācetiya），史书中多作 mahāthūpa，是铜鍱洲（[[tambapaṇṇī]]）阿努拉德城（[[anurādhapura]]）[[mahāvihāra]]的大舍利塔。《善妙义复注（Sādhuvilāsinī）》说：“*Mahācetiyaṅgaṇeti duṭṭhagāmaṇiraññā katassa hemamālīnāmakassa mahācetiyassa aṅgaṇe*”（“在大塔庭院”，即在[[duṭṭhagāmaṇī]]王所造、名为金鬘的大塔的庭院）。{{para|id=189-276|title=sādhuvilāsinī 276|style=reference}}
 
 {{toc}}
 
@@ -102,7 +102,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-[[anurādhapura]]、[[mahāvihāra]]、[[thūpārāma]]、[[duṭṭhagāmaṇī]]、[[mahābodhi]]、[[mahinda]]、[[rāmagāma]]、[[tambapaṇṇi]]
+[[anurādhapura]]、[[mahāvihāra]]、[[thūpārāma]]、[[duṭṭhagāmaṇī]]、[[mahābodhi]]、[[mahinda]]、[[rāmagāma]]、[[tambapaṇṇī]]
 
 # 分类标签
 

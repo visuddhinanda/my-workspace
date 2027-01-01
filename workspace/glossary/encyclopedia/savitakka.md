@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释寻三法时说：“*sampayogavasena vattamānena saha vitakkena savitakkā*”（以相应的方式与现起的寻同在，所以是有寻）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释寻三法时说：“*sampayogavasena vattamānena saha vitakkena savitakkā*”（以相应的方式与现起的寻同在，所以是有寻）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}
 
 **寻是什么。** [[samantapāsādikā]]在《初禅论》中解释初禅的“有寻有伺”：“*vitakkanaṃ vitakko, ūhananti vuttaṃ hoti. Svāyaṃ ārammaṇe cittassa abhiniropanalakkhaṇo, āhananapariyāhananaraso*”（思寻为寻，即是说“推度”；它以把心安置于所缘为相，以击打、遍击为作用）。同段以钟为喻：“*oḷārikaṭṭhena ghaṇṭābhighātasaddo viya cetaso paṭhamābhinipāto vitakko, sukhumaṭṭhena anuravo viya anuppabandho vicāro*”（以粗的意义，如敲钟的声音，心最初的投入是寻；以细的意义，如余音，持续的随转是伺），并说：“*iminā ca vitakkena iminā ca vicārena saha vattati rukkho viya pupphena ca phalena cāti idaṃ jhānaṃ ‘savitakkaṃ savicāran’ti vuccati*”（这禅与此寻、此伺同在，就像树有花有果，所以称为“有寻有伺”）。{{para|id=138-654|title=samantapāsādikā 654|style=reference}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 **对比库的教导。** [[aṭṭhakanipātapāḷi]]《简略经》中，佛陀教一位比库在修好以慈等为基础的定之后，“*imaṃ samādhiṃ savitakkampi savicāraṃ bhāveyyāsi, avitakkampi vicāramattaṃ bhāveyyāsi, avitakkampi avicāraṃ bhāveyyāsi*”（把这定修成有寻有伺的，修成无寻唯伺的，修成无寻无伺的）。{{para|id=91-805|title=aṭṭhakanipātapāḷi 805|style=reference}}
 
-**禅间之定的争论。** [[kathāvatthu-aṭṭhakathā]]的《禅间论》解释，论主以三种定发问，是为了诘问对方：“*tiṇṇampi samādhīnaṃ samādhibhāve samāne avitakko vicāramattova samādhi jhānantariko, na itaroti ko ettha visesahetū*”（三种定同样都是定，为什么只有无寻唯伺定是“禅间”，其他的不是，这有什么特别的理由？）。{{para|id=98-1474|title=kathāvatthu-aṭṭhakathā 1474|style=reference}}
+**禅间之定的争论。** [[kathāvatthuaṭṭhakathā]]的《禅间论》解释，论主以三种定发问，是为了诘问对方：“*tiṇṇampi samādhīnaṃ samādhibhāve samāne avitakko vicāramattova samādhi jhānantariko, na itaroti ko ettha visesahetū*”（三种定同样都是定，为什么只有无寻唯伺定是“禅间”，其他的不是，这有什么特别的理由？）。{{para|id=98-1474|title=kathāvatthu-aṭṭhakathā 1474|style=reference}}
 
 {{ref}}
 

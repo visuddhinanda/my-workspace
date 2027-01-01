@@ -1,0 +1,12 @@
+KEEP	adukkhamasukhasahagata	74-2423、151-202 不苦不乐俱想作意（第四禅）；120-548 义注释为舍受
+KEEP	aggibrahmā	138-284、138-290、129-2139 阿育王外甥、僧伽蜜多之夫，随帝须王子出家
+ROW	aggisama	0	非术语		如火的	作普通词时义为如火的（aggisamā jālā 火焰）	语料仅 3 处全为普通义：147-4657、115-949 bhesmā aggisamā jālā；115-955 义注释为大火；lemma 与 aggisamo 等词形检索均无人名/王名用法，现行专名行（花塔长老前世之王）无语料依据，删去
+ROW	agāḷha	0	非术语		不紧的	作普通词时指松弛、不用力（如松持学处、发音松）	182-864 sithilaṃ agāḷhaṃ gaṇhanti 松持（学处）；202-2888 agāḷhena vacīpayogena…sithilaṃ 松音；182-1012 agāḷhā paṭipadā 实为 āgāḷhā（沉溺欲乐之行）的写法，非本义；原译「不急迫」与语料不符
+ASK	ahicchatta	语料 3 处全是「蘑菇」义：200-3216、201-1617 pupphitaṃ ahicchattaṃ（开花的蘑菇）；202-95 ahiṃ chādetīti ahicchattaṃ（蘑菇）。lemma 检索只展开 ahicchattaṃ，没有龙王用法。现行「阿希加达龙王」行在 CST 语料中找不到依据（可能出自语料外的史书）；要删去龙王行、改成类 0 只留「蘑菇」吗？
+KEEP	ahogaṅgā	216-2759 三处 ahogaṅge pabbate（三明长老 Sambhūta 所住、第二结集前比库集会之山），同段另有 ahogaṅgo pabbato；语料中为阳性 ahogaṅga，词头 ahogaṅgā 可留意
+ROW	ajacca	0	非术语		出身低者	作普通词时指非良家出身的人	115-1734、147-5249 jātimantaṃ ajaccañca 良家与非良家出身者；148-2393 专名 Ajacca 只是 sujacco 的 pī. 异读（Dujjacco ca sujacco ca 名单），正文为 Sujacca，专名行删去
+VAR	ajacca	ajacco（pī.）→ 正文 sujacco（148-2393）
+KEEP	akaniṭṭhadeva	97-48、118-81 akaniṭṭhadevānaṃ 色究竟天诸天；73-2084 akaniṭṭhadeve 为 sī. ka. 异读
+VAR	akaniṭṭhadeva	akaniṭṭhadeve（sī. ka.）→ 正文 akaniṭṭhe deve（73-2084）
+KEEP	alasandā	152-1623 sakayavana…alasandepi 等地名并列；152-1806 海船所至 vaṅgaṃ takkolaṃ…alasandaṃ；城名无误
+KEEP	amaddavatā	74-2679 amudutā amaddavatā kakkhaḷiyaṃ（硬性同义词）；97-2181 amaddavākāro；192-649 thambha 以不柔和为现起

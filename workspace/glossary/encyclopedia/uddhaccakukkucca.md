@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 **念处中的了知。** 《长部·大念处经》说：“*Santaṃ vā ajjhattaṃ uddhaccakukkuccaṃ ‘ atthi me ajjhattaṃ uddhaccakukkuccan ’ ti pajānāti , asantaṃ vā ajjhattaṃ uddhaccakukkuccaṃ ‘ natthi me ajjhattaṃ uddhaccakukkuccan ’ ti pajānāti*”（内有掉举恶作时，了知“我内有掉举恶作”；内无掉举恶作时，了知“我内无掉举恶作”）{{para|id=94-1388|title=dīghanikāyapāḷi 1388|style=reference}}，并了知它如何生起、如何断除、如何不再生起。《中部·念处经》{{para|id=164-323|title=majjhimanikāyapāḷi 323|style=reference}}与《增支部·三集·第二清净经》所说同此。{{para|id=86-1108|title=tikanipātapāḷi 1108|style=reference}}
 
-**以不散乱舍断。** 《自说义注》说过去诸佛“*avikkhepena uddhaccakukkuccaṃ*”（以[[avikkhepa]]〔舍断〕掉举恶作）。{{para|id=123-452|title=udāna-aṭṭhakathā 452|style=reference}}《藏释》说：“*uddhaccakukkuccaṃ satipaṭṭhānehi nivārayati*”（掉举恶作障碍诸念处）{{para|id=155-814|title=peṭakopadesapāḷi 814|style=reference}}；又说欲欲、瞋恚、掉举恶作障碍止，昏沉睡眠与疑障碍观。{{para|id=155-816|title=peṭakopadesapāḷi 816|style=reference}}[[visuddhimagga-mahāṭīkā]]说：“*avippaṭisārakarasantadhammānuyogavasena uddhaccakukkuccaṃ pahīyatī*”（以修习能令不追悔的寂静之法，掉举恶作得以断除）。{{para|id=66-694|title=visuddhimagga-mahāṭīkā 694|style=reference}}
+**以不散乱舍断。** 《自说义注》说过去诸佛“*avikkhepena uddhaccakukkuccaṃ*”（以[[avikkhepa]]〔舍断〕掉举恶作）。{{para|id=123-452|title=udāna-aṭṭhakathā 452|style=reference}}《藏释》说：“*uddhaccakukkuccaṃ satipaṭṭhānehi nivārayati*”（掉举恶作障碍诸念处）{{para|id=155-814|title=peṭakopadesapāḷi 814|style=reference}}；又说欲欲、瞋恚、掉举恶作障碍止，昏沉睡眠与疑障碍观。{{para|id=155-816|title=peṭakopadesapāḷi 816|style=reference}}[[visuddhimaggamahāṭīkā]]说：“*avippaṭisārakarasantadhammānuyogavasena uddhaccakukkuccaṃ pahīyatī*”（以修习能令不追悔的寂静之法，掉举恶作得以断除）。{{para|id=66-694|title=visuddhimagga-mahāṭīkā 694|style=reference}}
 
 ## 经中的舍断定型句
 

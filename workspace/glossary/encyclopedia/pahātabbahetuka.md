@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-pahātabbahetuka 由 pahātabba（应断的）、hetu（因）与表示“具有”的后缀 -ka 组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释前两句：“*dassanena pahātabbo hetu etesanti dassanena pahātabbahetukā. Dutiyapadepi eseva nayo*”（它们的因应以见断，所以名有见所断因；第二句也是同样的方式）。{{para|id=96-859|title=dhammasaṅgaṇī-aṭṭhakathā 859|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1557|title=mohavicchedanī 1557|style=reference}}
+pahātabbahetuka 由 pahātabba（应断的）、hetu（因）与表示“具有”的后缀 -ka 组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释前两句：“*dassanena pahātabbo hetu etesanti dassanena pahātabbahetukā. Dutiyapadepi eseva nayo*”（它们的因应以见断，所以名有见所断因；第二句也是同样的方式）。{{para|id=96-859|title=dhammasaṅgaṇī-aṭṭhakathā 859|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1557|title=mohavicchedanī 1557|style=reference}}
 
-第三句不能照同样方式拆解。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Tatiyapade neva dassanena na bhāvanāya pahātabbo hetu etesanti evamatthaṃ aggahetvā neva dassanena na bhāvanāya pahātabbo hetu etesaṃ atthīti evamattho gahetabbo*”（第三句不应解为“它们的因非见非修所断”，而应解为“它们有非见非修所断的因”）；理由是：“*Itarathā hi ahetukānaṃ aggahaṇaṃ bhaveyya*”（否则就不能包括无因法），而且会变成只说其因、不说那些法本身。{{para|id=96-859|title=dhammasaṅgaṇī-aṭṭhakathā 859|style=reference}}[[dhammasaṅgaṇī-mūlaṭīkā]]进一步从语法上说明，“应断因”一词应先与“见”“修”各自结合，再整体加上否定：“*te neva dassanena na bhāvanāya pahātabbahetukāti vuccanti*”（那些〔既非有见所断因、也非有修所断因的法〕称为非见非修所断有因）。{{para|id=172-120|title=mūlaṭīkā 120|style=reference}}
+第三句不能照同样方式拆解。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Tatiyapade neva dassanena na bhāvanāya pahātabbo hetu etesanti evamatthaṃ aggahetvā neva dassanena na bhāvanāya pahātabbo hetu etesaṃ atthīti evamattho gahetabbo*”（第三句不应解为“它们的因非见非修所断”，而应解为“它们有非见非修所断的因”）；理由是：“*Itarathā hi ahetukānaṃ aggahaṇaṃ bhaveyya*”（否则就不能包括无因法），而且会变成只说其因、不说那些法本身。{{para|id=96-859|title=dhammasaṅgaṇī-aṭṭhakathā 859|style=reference}}[[dhammasaṅgaṇīmūlaṭīkā]]进一步从语法上说明，“应断因”一词应先与“见”“修”各自结合，再整体加上否定：“*te neva dassanena na bhāvanāya pahātabbahetukāti vuccanti*”（那些〔既非有见所断因、也非有修所断因的法〕称为非见非修所断有因）。{{para|id=172-120|title=mūlaṭīkā 120|style=reference}}
 
 ## 论母中的三句
 
@@ -26,7 +26,7 @@ pahātabbahetuka 由 pahātabba（应断的）、hetu（因）与表示“具有
 
 《三法解说》先问：“*Katame dhammā dassanena pahātabbahetukā? Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso*”（什么是有见所断因的法？三结：有身见、疑、戒禁取）。{{para|id=73-1781|title=dhammasaṅgaṇīpāḷi 1781|style=reference}}解说后结论：“*Tadekaṭṭho lobho, doso, moho – ime dhammā dassanena pahātabbahetū. Tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho … pe … viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā dassanena pahātabbahetukā*”（与之同处的贪、瞋、痴——这些是见所断的因；与之同处的烦恼，与之相应的受蕴……识蕴，由之所起的身业、语业、意业——这些是有见所断因的法）。{{para|id=73-1785|title=dhammasaṅgaṇīpāḷi 1785|style=reference}}
 
-[[dhammasaṅgaṇī-mūlaṭīkā]]说明这里的“因”是复合词的一部分：“*Hetū cevāti pahātabbahetukā ti etasmiṃ samāsapade ekadesena samāsapadatthaṃ vadati*”（“〔这些〕是因”，是以复合词“有应断因”的一部分来说整个复合词的意义）。{{para|id=172-588|title=mūlaṭīkā 588|style=reference}}
+[[dhammasaṅgaṇīmūlaṭīkā]]说明这里的“因”是复合词的一部分：“*Hetū cevāti pahātabbahetukā ti etasmiṃ samāsapade ekadesena samāsapadatthaṃ vadati*”（“〔这些〕是因”，是以复合词“有应断因”的一部分来说整个复合词的意义）。{{para|id=172-588|title=mūlaṭīkā 588|style=reference}}
 
 《义释》（Atthuddhāra）则以心来说：“*Cattāro diṭṭhigatasampayuttacittuppādā, vicikicchāsahagato cittuppādo, etthuppannaṃ mohaṃ ṭhapetvā – ime dhammā dassanena pahātabbahetukā*”（四种见相应心、疑俱心，除去其中所生的痴——这些是有见所断因的法）。{{para|id=73-2208|title=dhammasaṅgaṇīpāḷi 2208|style=reference}}
 

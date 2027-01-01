@@ -1,0 +1,13 @@
+ROW	māyāvī	3	豺		摩耶维	达巴花本生中雄豺之妻（雌豺）名	112-3026 siṅgālo māyāviṃ nāma bhariyaṃ；112-3070 bhuñja māyāvi rohitaṃ；112-3078 siṅgālo upanando ahosi（豺是优波难陀前世，非天赐；摩耶维是豺妻）
+ROW	māyāvī	3	非术语		狡诈者	作普通词时义为有幻术的、狡诈者（掩饰己过）	164-575 saṭho māyāvī；125-591 katapaṭicchādanalakkhaṇāya māyāya；165-156 gotamo māyāvī āvaṭṭaniṃ māyaṃ
+KEEP	pāṭaliputta	157-893 agganagaraṃ bhavissati pāṭaliputtaṃ；171-88 pāṭaliputte viharanti kukkuṭārāme；204-625 pāṭaliputtamhi nagare rājā（城，绝大多数）；77-2153 pāṭaliputtassa paribbājakassa（异读 potaliputtassa，游方者）
+VAR	pāṭaliputta	potaliputtassa（ma. ni. 3.300，游方者义，77-2153）
+KEEP	sarabha	86-576 sarabho nāma paribbājako acirapakkanto（游方者）；147-10337 rohiccā sarabhā migā；113-2529 nunno saro sarabhaṃ hantu；181-576 sarabho araññaṃ pāvisi（鹿，普通词）
+ASK	subha-kiṇha	语料无 subha-kiṇha 拼写（lemma 搜索 0 条）；正确拼写为 subhakiṇha（lemma 搜索 90 段：130-212、101-879、104-399 subhakiṇhā），178-1310 说明由 subhākiṇṇā 变来。总表无 subhakiṇha 词头，仅有 subhakiṇṇā（词频 3，遍净天）。建议：新建主词头 subhakiṇha（类1，遍净天，色界第三禅天最上层天众），subha-kiṇha 与 subhakiṇṇā 改为重定向到它；落表脚本无法新建词头，故请用户处理
+ROW	varuṇa	3	专名		婆楼那	人、天、龙王等专名：水天婆楼那、热瓦多佛上首弟子、阿那摩达西佛侍者、龙王等	同名不同人、译名相同，按规则合并「居士」「其他」两行。113-5643 somo ca rājā varuṇo ca rājā（天王）；96-716 varuṇo ca brahmadevo ca dve aggasāvakā（热瓦多佛上首弟子）；108-2328 varuṇo nāmupaṭṭhāko（侍者）；147-8728 varuṇo nāma nāgo（龙王）；143-4565 varuṇo nāma khattiyo
+ROW	varuṇa	3	非术语		婆楼那树	作普通词时指一种树（鱼木）	9-1515 varuṇo, tittasākopi；200-4221 varuṇo aggimantho ca（药树名）
+KEEP	vāla	107-3416 rañño pana vālo, vālavāhano, puppho…pañceva assā（迦宾那王之马）；189-815 vālā…lomā；171-2663 sattadhā bhinnassa vālassa koṭiyā（毛）；96-515 camarī vālaṃ（尾毛）
+ROW	abhijjhālu	1			贪求者	十不善业道等处：觊觎他人财物、有贪求者	形容词/人称，非抽象名词 abhijjhā，故译名加「者」、解释改写。124-1416 abhijjhālūti parabhaṇḍānaṃ abhijjhāyitā；19-1701 abhijjhā assa atthīti abhijjhālu；165-1330 samphappalāpī abhijjhālu byāpannacitto（业道）；130-912 nīvaraṇavasena
+ASK	adhicitta-sikkhā	语料无 adhicitta-sikkhā 拼写（lemma 搜索 0 条）；正确拼写为 adhicittasikkhā（lemma 搜索 94 段：149-1431 tisso sikkhā – adhisīlasikkhā, adhicittasikkhā, adhipaññāsikkhā；149-193 即四禅，定学）。总表无 adhicittasikkhā 词头。建议：新建主词头 adhicittasikkhā（类1，增上心学，三学之一，即定学），adhicitta-sikkhā 改为重定向；落表脚本无法新建词头，故请用户处理
+KEEP	aparāmaṭṭha	73-1972/180-26 aparāmaṭṭhā dhammā（论母二法：道果涅槃）；166-106/92-224 acchiddāni…aparāmaṭṭhāni（戒德套语）；两义用例数量相当，保留两 tag
+ROW	dhaniya	1			达尼耶	人名：经集中的牧牛人；律中盗王木建屋的陶工子比库	同名不同人、译名相同，按规则合并为一行。159-84 iti dhaniyo gopo；189-540 koraṇḍaseṭṭhiputto gopo；213-191 dhaniyo kumbhakāraputto；217-43 rañño dārūni adinnaṃ ādiyi

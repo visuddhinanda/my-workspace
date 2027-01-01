@@ -1,0 +1,10 @@
+KEEP	vanasaṇḍa	样本全为普通义「林丛」：110-2197 世尊住某林丛；111-2334 狮虎所住；167-2987 林中天神
+KEEP	duṭṭha	普通形容词「瞋怒的、恶的」：97-1410 ratto/duṭṭho/mūḷho 并列；133-230 dosena duṭṭho；205-1288 律 mātikā duṭṭho 释为 kupito，仍属普通词
+KEEP	pīta	两义均见：82-257、94-444 胜处中 pītāni pītavaṇṇāni（禅修黄色）；74-1656 asite pīte 已饮、110-1746 surā pītā、203-3566 sabbapīta 黄色衣，均作普通词
+ROW	tejo-dhātu			tejodhātu		异体拼写，见 tejodhātu	--lemma 0 条，带连字符形式语料不存在；语料形为 tejodhātu（词频 415，已审）；同 āpo-dhātu→āpodhātu 处理
+KEEP	gaṇetabba	普通词「应计算」：69-1431、71-3178 等 Paṭṭhāna「evaṃ gaṇetabbaṃ」计数套语；97-1478 nayā gaṇetabbā
+KEEP	susāna	用户已审（EXCLUDE），语料无反证：130-604 sosānikaṅga 冢间住；74-1630 住处列举；112-4568、113-5565 普通墓地
+KEEP	viveka	绝大多数为术语「远离」：149-744 三远离（身/心/依）；151-1923 五远离；96-1418 vivekaja；少数普通义（64-2111 rasādibhāvena vivekaṃ gacchati 分离、36-309）极少，不另立行
+KEEP	labhi	普通动词「得到」（aor.）：110-958 upasampadaṃ labhi；106-397 samaññaṃ labhi；样本混入 labhe 等同根形
+ASK	nimmita	现行「国王 尼米达王（十九劫前十六位同名王）」语料未找到佐证：20 条样本及搜索 nimmitā,nimmito（140 段）全为「化作、所化」（108-394 世尊所化身 nimmito 与世尊同行；151-1878 神通者所化；206-494 世界为谁所造），搜「nimmito nāma」「nimmitā nāma」均 0 条。问：是否删去国王行（改类 0 所化）？或改为类 3：tag 神通「化身」（神通所化之人，如双神变中所化佛）+ 非术语「所化」
+KEEP	nīca	普通词「低、卑下」：89-549 nīce kule 生于卑贱家；215-429 nīcaṃ katvā 放低；206-979 墙低

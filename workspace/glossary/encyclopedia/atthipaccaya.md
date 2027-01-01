@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-atthi 意为“有、存在”，paccaya 意为“缘”。[[visuddhimagga]]在《发趣缘论》中定义：“*Paccuppannalakkhaṇena atthibhāvena tādisasseva dhammassa upatthambhakattena upakārako dhammo atthipaccayo*”（以具现在相的存在状态，作为同样〔存在〕之法的支持者而起资助作用的法，是存在缘）。{{para|id=65-943|title=visuddhimagga 943|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}与[[mohavicchedanī]]{{para|id=180-2629|title=mohavicchedanī 2629|style=reference}}所说全同。
+atthi 意为“有、存在”，paccaya 意为“缘”。[[visuddhimagga]]在《发趣缘论》中定义：“*Paccuppannalakkhaṇena atthibhāvena tādisasseva dhammassa upatthambhakattena upakārako dhammo atthipaccayo*”（以具现在相的存在状态，作为同样〔存在〕之法的支持者而起资助作用的法，是存在缘）。{{para|id=65-943|title=visuddhimagga 943|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}与[[mohavicchedanī]]{{para|id=180-2629|title=mohavicchedanī 2629|style=reference}}所说全同。
 
-[[abhidhammatthavibhāvinīṭīkā]]说明为何用“支持”（upatthambhaka）来界定：“*Satipi hi janakatte ṭhitiyaṃyeva sātisayo atthipaccayānaṃ byāpāroti upatthambhakatāva tesaṃ gahitā*”（存在缘诸法虽然也有生起的作用，但它们特殊的作用在于〔所生法的〕住时，所以取其支持性）。{{para|id=178-1672|title=abhidhammatthavibhāvinīṭīkā 1672|style=reference}}[[abhidhammāvatāra-abhinavaṭīkā]]所说相同。{{para|id=179-2559|title=abhidhammāvatāra-abhinavaṭīkā 2559|style=reference}}
+[[abhidhammatthavibhāvinīṭīkā]]说明为何用“支持”（upatthambhaka）来界定：“*Satipi hi janakatte ṭhitiyaṃyeva sātisayo atthipaccayānaṃ byāpāroti upatthambhakatāva tesaṃ gahitā*”（存在缘诸法虽然也有生起的作用，但它们特殊的作用在于〔所生法的〕住时，所以取其支持性）。{{para|id=178-1672|title=abhidhammatthavibhāvinīṭīkā 1672|style=reference}}[[abhidhammāvatāraabhinavaṭīkā]]所说相同。{{para|id=179-2559|title=abhidhammāvatāra-abhinavaṭīkā 2559|style=reference}}
 
 [[anuṭīkā]]把存在缘与一般的缘相联系：“*Yasmiṃ sati yaṃ hoti, asati ca na hoti, so tassa paccayoti yadidaṃ samāsato paccayalakkhaṇaṃ*”（此有则彼有、此无则彼无，此即彼之缘，这是缘的简要特相），经中“*imasmiṃ sati idaṃ hoti, imasmiṃ asati idaṃ na hotī*”（此有故彼有，此无故彼无）即指此，而注释是就存在缘来说明它的。{{para|id=176-1272|title=anuṭīkā 1272|style=reference}}
 
@@ -40,7 +40,7 @@ atthi 意为“有、存在”，paccaya 意为“缘”。[[visuddhimagga]]在�
 
 ## 涅槃不是存在缘
 
-涅槃虽然恒常存在，却不列为存在缘。[[anuṭīkā]]说“此有故彼有”的道理“*ayañca nayo nibbāne na labbhati, tasmā nibbānaṃ atthipaccayabhāvena na uddhaṭanti*”（这一理路在涅槃上不成立，所以涅槃没有被列为存在缘）。{{para|id=176-1272|title=anuṭīkā 1272|style=reference}}[[abhidhammāvatāra-abhinavaṭīkā]]说明理由：“*natthi nibbānassa sabbadā bhāvino atthipaccayatā*”（恒时存在的涅槃没有存在缘性），因为存在缘只指那些由“存在”而资助、不存在就不能资助的法。{{para|id=179-2559|title=abhidhammāvatāra-abhinavaṭīkā 2559|style=reference}}
+涅槃虽然恒常存在，却不列为存在缘。[[anuṭīkā]]说“此有故彼有”的道理“*ayañca nayo nibbāne na labbhati, tasmā nibbānaṃ atthipaccayabhāvena na uddhaṭanti*”（这一理路在涅槃上不成立，所以涅槃没有被列为存在缘）。{{para|id=176-1272|title=anuṭīkā 1272|style=reference}}[[abhidhammāvatāraabhinavaṭīkā]]说明理由：“*natthi nibbānassa sabbadā bhāvino atthipaccayatā*”（恒时存在的涅槃没有存在缘性），因为存在缘只指那些由“存在”而资助、不存在就不能资助的法。{{para|id=179-2559|title=abhidhammāvatāra-abhinavaṭīkā 2559|style=reference}}
 
 {{ref}}
 

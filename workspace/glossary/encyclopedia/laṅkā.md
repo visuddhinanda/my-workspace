@@ -1,7 +1,7 @@
 ---
 word: laṅkā
 meaning: 楞伽
-summary: 楞伽（laṅkā）是巴利文献对斯里兰卡岛的称呼，常作复合词“楞伽洲”（laṅkādīpa），与[[tambapaṇṇi]]洲同指一地。《声论》说单用 laṅkā 一词即可指楞伽洲。三藏注释书与斯里兰卡的史书记载：佛陀曾三度来到楞伽，驱走岛上的夜叉；[[asoka]]王把[[mahābodhi]]的南枝送到楞伽；[[mahinda]]长老来岛弘法，此后岛上出家者都被视为随[[mahinda]]出家；佛陀的部分舍利依预言安奉在楞伽洲[[mahāvihāra]]的[[mahācetiya]]。律藏义注的跋文也以“治理全楞伽洲”的国王纪年。
+summary: 楞伽（laṅkā）是巴利文献对斯里兰卡岛的称呼，常作复合词“楞伽洲”（laṅkādīpa），与[[tambapaṇṇī]]洲同指一地。《声论》说单用 laṅkā 一词即可指楞伽洲。三藏注释书与斯里兰卡的史书记载：佛陀曾三度来到楞伽，驱走岛上的夜叉；[[asoka]]王把[[mahābodhi]]的南枝送到楞伽；[[mahinda]]长老来岛弘法，此后岛上出家者都被视为随[[mahinda]]出家；佛陀的部分舍利依预言安奉在楞伽洲[[mahāvihāra]]的[[mahācetiya]]。律藏义注的跋文也以“治理全楞伽洲”的国王纪年。
 quality: draft
 content_type: markdown-e2
 ---
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 《声论》把“楞伽洲”作为同格的名词词组示例变格：“*Laṅkā dīpo, laṅkaṃ dīpaṃ, laṅkāya dīpena*”（楞伽洲〔主格〕、楞伽洲〔宾格〕、以楞伽洲〔具格〕），并说这种用法不适用于[[jambudīpa]]，因为单说 jambū 不能指瞻部洲。{{para|id=15-2415|title=saddanītippakaraṇaṃ (padamālā) 2415|style=reference}}同书举古诗为例：“*Laṅkāya dīpassa sikhāyamāne*”。{{para|id=15-2417|title=saddanītippakaraṇaṃ (padamālā) 2417|style=reference}}
 
-楞伽与[[tambapaṇṇi]]洲（铜鍱洲）是同一地方的两个名称。《精义明灯》（Sāratthadīpanī）的《师承论释》（Ācariyaparamparakathāvaṇṇanā）引古偈说维阇耶王子来到楞伽：“*Laṅkāyaṃ vijayasanāmako kumāro*”（名叫维阇耶的王子在楞伽）{{para|id=204-633|title=sāratthadīpanī-ṭīkā 633|style=reference}}，下句即作“*Otiṇṇo thiramati tambapaṇṇidīpe*”（意志坚定者登上铜鍱洲）。{{para|id=204-634|title=sāratthadīpanī-ṭīkā 634|style=reference}}同书又说：“*Ekaṃ vassaṃ ayaṃ laṅkā-dīpo āsi arājiko*”（这楞伽洲有一年无王）。{{para|id=204-644|title=sāratthadīpanī-ṭīkā 644|style=reference}}《舍利史》（Dhātuvaṃsa）记佛陀预言：“*Mama parinibbānato pacchā tambapaṇṇidīpe sāsanaṃ patiṭṭhahissati*”（我般涅槃后，教法将在铜鍱洲建立），并因此决定“*Tasmā laṅkādīpaṃ gantvā tattha samāpattiṃ samāpajjitvā āgantuṃ vaṭṭatī*”（所以应当前往楞伽洲，在那里入定后再回来）。{{para|id=56-61|title=dhātuvaṃsa 61|style=reference}}
+楞伽与[[tambapaṇṇī]]洲（铜鍱洲）是同一地方的两个名称。《精义明灯》（Sāratthadīpanī）的《师承论释》（Ācariyaparamparakathāvaṇṇanā）引古偈说维阇耶王子来到楞伽：“*Laṅkāyaṃ vijayasanāmako kumāro*”（名叫维阇耶的王子在楞伽）{{para|id=204-633|title=sāratthadīpanī-ṭīkā 633|style=reference}}，下句即作“*Otiṇṇo thiramati tambapaṇṇidīpe*”（意志坚定者登上铜鍱洲）。{{para|id=204-634|title=sāratthadīpanī-ṭīkā 634|style=reference}}同书又说：“*Ekaṃ vassaṃ ayaṃ laṅkā-dīpo āsi arājiko*”（这楞伽洲有一年无王）。{{para|id=204-644|title=sāratthadīpanī-ṭīkā 644|style=reference}}《舍利史》（Dhātuvaṃsa）记佛陀预言：“*Mama parinibbānato pacchā tambapaṇṇidīpe sāsanaṃ patiṭṭhahissati*”（我般涅槃后，教法将在铜鍱洲建立），并因此决定“*Tasmā laṅkādīpaṃ gantvā tattha samāpattiṃ samāpajjitvā āgantuṃ vaṭṭatī*”（所以应当前往楞伽洲，在那里入定后再回来）。{{para|id=56-61|title=dhātuvaṃsa 61|style=reference}}
 
 《大史》（Mahāvaṃsa）说佛陀前来以前，楞伽是夜叉充满的地方：“*Yakkhapuṇṇāya laṅkāya, yakkhā nibbā siyāti ca*”（〔佛陀知道〕应从充满夜叉的楞伽驱出夜叉）{{para|id=63-64|title=mahāvaṃsapāḷi 64|style=reference}}，并说佛陀知道楞伽是教法将要光耀之地：“*Sāsanujjotanaṃ ṭhānaṃ, laṃkā ñātā jinena hi*”（胜者知道楞伽是使教法光耀之地）。{{para|id=63-63|title=mahāvaṃsapāḷi 63|style=reference}}
 
@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[tambapaṇṇi]]
+- [[tambapaṇṇī]]
 - [[mahinda]]
 - [[mahāvihāra]]
 - [[mahācetiya]]

@@ -1,0 +1,13 @@
+KEEP	akovida	73-2013、164-60 ariyadhammassa akovido（不熟知圣法）；217-2607 律中「不通晓」；119-406 释为 akusalo，均普通形容词
+ASK	deva-dūta	连字符拼写语料无（--lemma deva-dūta 0 条）；语料作 devadūta（--lemma devadūta 93 段），但总表无 devadūta 主词头，ROW 无法改名。义为「天使」正确：100-511、131-919 devoti maccu, tassa dūtāti devadūtā（死王之使）；但解释「老、病、死三天使」不全——增支三集天使经（100-516～519）为老、病、死三种，中部天使经（132-685～689、188-571）为幼儿、老、病、受刑者、死者五种，摩伽天王本生（110-1073、131-919）指白发。建议词头改为 devadūta（类1 天使，解释改「死神之使，指老病死等警醒众生的现象」），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+ROW	giri	3	专名		吉利	大史等史书中的尼乾子吉利，及以吉利为名的寺院、宫殿等	原「尼乾子」「其他」两行译名同为吉利，同名不同人/地不拆行，合并为一行专名：63-7807 Girissa…ārāme（大史尼乾子吉利之园）、63-11164 cetiyassa girissa（寺名）、145-2628 Sucandako giri vasabho（式弃佛宫殿名）
+ROW	giri	3	非术语		山	作普通词时义为山，绝大多数用法	9-98/64-1254 assakaṇṇo giri brahā、16-1324 girīti pabbatā、196-646 pañcahi girīhi（王舍城五山）、162-667 nesādakena girinā（山名）
+KEEP	gutti	73-2151 indriyānaṃ gutti gopanā ārakkho（守护诸根）、90-593 abbhantarānaṃ guttiyā（城防守护）、100-366 gopāyanā gutti；样本多混入分词 guttaṃ/gutte，均普通义
+KEEP	medhā	73-799 阿毗达摩慧的同义词列（bhūrī medhā pariṇāyikā）、150-2129 medhā vuccati paññā、108-726 medhāti paññā vuccati；medhanti(129-1888 伤害)、19-1658 medhāya hitaṃ mejjhaṃ 为同形异词，忽略
+ROW	pabhāvatī	2	佛母		巴巴瓦蒂	式弃佛、苏阇多佛之母	解释不全：100-798 aruṇavatinagare aruṇavato rañño pabhāvatiyā mahesiyā（式弃佛之母）、108-2738 sumaṅgalanagare uggatassa rañño…pabhāvatiyā（苏阇多佛之母）；两佛母与古沙王后译名相同，按「同名译名同不拆行」亦可考虑合为类 1 一行，请用户定
+ROW	pabhāvatī	2			巴巴瓦蒂	古沙王的王后	114-2301、114-2448、147-1881 古沙本生，为绝大多数用法（用户已审，照抄）
+ROW	vivaraṇa	0	非术语		开显	作普通词时指开显、解释；注释书常说「某词之解释」	现行译名「开展」与语料不符：66-75、181-965、211-1668 X-assa vivaraṇaṃ（对某语的解释）、166-1174 ācikkhanā desanā…vivaraṇā vibhajanā（开显）、153-369 导论六义句之一、61-36 注释书题名 …vivaraṇaṃ
+ROW	adhammavādi	3	律		说非法者	律中诤事、破僧、行筹等场合主张非法一方的比库，与 dhammavādī 相对	语料明确为律的专门用语而非人名：215-2678 aṭṭhārasahi vatthūhi adhammavādī jānitabbo（十八事判定）、216-1027 行筹 adhammavādī bahutarā、216-2776 adhammavādī pācīnakā bhikkhū、215-2616 aññataro adhammavādī bhikkhu；检索未见以 Adhammavādī 为名的比库，原「人名」行无据，改为「律」行（与总表 dhammavādī 类3 律 如法说者对应）；另词头语料拼作 adhammavādī（长 ī），与 dhammavādī 不一致，建议改名
+ROW	adhammavādi	3	非术语		说非法者	作普通词时泛指说非法的人，如史书中的非法派	62-177 tayo adhammavādino gaṇā、99-1372 经注中一般说法
+ASK	adhisīla-sikkhā	连字符拼写语料无（--lemma adhisīla-sikkhā 0 条）；语料作 adhisīlasikkhā（--lemma 116 段：149-782、149-1431 tisso sikkhā– adhisīlasikkhā adhicittasikkhā adhipaññāsikkhā；118-459），但总表无 adhisīlasikkhā 主词头。现行义「增上戒学，三学之一」正确。建议词头改为 adhisīlasikkhā（类1 增上戒学），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+KEEP	akasiralābhī	90-712、165-54 nikāmalābhī akicchalābhī akasiralābhī（四禅等不费力而得）、86-565 用于床座，184-339 释 vipulalābhī，均普通形容词

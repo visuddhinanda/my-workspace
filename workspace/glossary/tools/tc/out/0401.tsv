@@ -1,0 +1,15 @@
+KEEP	dhurabhatta	141-477 dhurabhatta = niccabhatta，分僧团与个人两种；205-15、100-1143 列于十四/十五种食中；53-270、133-1126 所供常食；现行类1与「常食」符合
+ROW	diṭṭhivisūkāyika	1			见歪曲	邪见同义词串之一，违逆、刺穿正见的邪见	73-883 等为 micchādiṭṭhi 同义词串（diṭṭhigahana…diṭṭhivipphandita）；96-1793、118-594 释为 sammādiṭṭhiyā vinivijjhanaṭṭhena vilomanaṭṭhena（刺穿、违逆正见），与 papañca「戏论」无关，现行「见戏论」易与戏论混淆，改为与现行解释一致的「见歪曲」
+VAR	diṭṭhivisūkāyika	diṭṭhivisūkāyitaṃ (sī.) 见 73-1775；diṭṭhivipphandikaṃ 见 149-250（应为 diṭṭhivipphandita 之异读）
+KEEP	etadaggavagga	99-1224、181-656、84-257 增支部一集第十四品 etadaggavaggo；42-65/42-110/42-162 提及该品所列诸长老、长老尼、近事男、近事女第一；专名类1无歧义
+KEEP	gopanā	73-2151 gutti gopanā ārakkho 同义词串；150-694、100-568、182-564 rakkhana gopanaṃ 守护；9-781 等语法书 gupa gopane 词根释义；全为普通义
+ROW	hatthacchinna	3	律		断手者	律中不得出家的残缺者之一，手于任何部位断皆是	215-649 na hatthacchinno pabbājetabbo；140-337/208-436 手掌、腕、肘任何处断一手或两手；209-1953 已出家者成立、授者犯恶作；201-3307 关于出罪（osāraṇa）；现行解释「受达上」不确，且律文讲的是出家（pabbajjā）
+ROW	hatthacchinna	3	非术语		断手者	作普通词时指手被砍断的人，见论、本生、弥兰	77-224 论事 hatthacchinno hatthacchinnova hoti；152-28 弥兰 ye hatthacchinnā；111-729/148-1226 本生；103-1371 咒术使人如断手
+KEEP	isigili	166-362/166-368 王舍城 isigili 山，五百辟支佛居此而得名；132-353 旧名 vebhāra 另有；138-1218 isigilipasse；专名类1，沿用现行译名
+ROW	kassapagotta	2			迦叶族长老	名为迦叶族的比库：律瞻波犍度、相应部林相应、增支部所载	样本多数为人名：215-2321 瞻波犍度 vāsabhagāma 住比库被举罪；167-2892 SN 林相应 āyasmā kassapagotto；86-932 AN saṅkavā 住比库；43-1270；主义项按规则去 tag
+ROW	kassapagotta	2	族姓		迦叶族	作族姓时指属迦叶姓者，如过去诸佛、婆罗门、外道	132-478 kakusandhādayo kassapagottā；204-1188 ahaṃ kassapagotto（婆罗门种姓慢）；111-2367 kacchapā kassapagottā；117-1550/117-1699 裸形外道迦叶
+KEEP	kañcanaguhā	110-3005、111-30、113-5730（雪山六牙象王住处，十二由旬金窟）、204-1022；100-1199、108-932、136-451 以狮子出金窟譬喻佛出香室；专名类1
+ASK	kaṭhina	拼写与义项错位：CST 中 kaṭhina（ṭh）绝大多数是普通形容词「坚硬、炽烈、严厉」（152-1429 弥兰 sūriyo kaṭhinaṃ tapati；9-2333/21-2346 词典 kaṭhina = kakkhaḷa/daḷha；109-1375、146-889、11-1392），律的「卡提那」在 CST 正文拼作 kathina（th），kaṭhina 只是 sī. syā. 异读（217-2742、216-1269、166-604）。检索 kathinaṃ/kathine/kathinassa 命中 359 段（211-1427、217-2765、208-880 等），远高于 kaṭhina 的 31。总表目前没有 kathina 主词头（只有 kathinasamuṭṭhāna、kathinakkhandhaka 等复合词）。建议：新建 kathina 类1「卡提那」（解释沿用现行，可补本义缝衣木框 141-250 作第二义项），kaṭhina 改为类0 非术语「坚硬」（作普通词时指坚硬、炽烈、严厉）。因涉及新建另一词头，请用户决定
+VAR	kaṭhina	律中 kathina 的异读 kaṭhina (sī. syā.)：217-2742、216-1269 kaṭhinaṃ kaṭhinarajjuṃ；166-604 kaṭhine (sī. syā. kaṃ. pī.)；147-3395 kathinā/kaṭhinā (sī. syā. pī.)
+KEEP	khilajāta	82-76、164-638、92-466 sabrahmacārīsu kupito…āhatacitto khilajāto（五心荒芜之一）；118-710 释为 paṭighakhilaṃ jātaṃ assa；107-1057 叙事中同用；作形容词普通词，术语在 cetokhila，非术语合理
+VAR	khilajāta	88-1037 正文作 khīlajāto，khilajāto 为 (syā. pī.) 异读

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[abhidhammamātikāpāḷi]]所列的三法论母为：“*Atītārammaṇā dhammā, anāgatārammaṇā dhammā, paccuppannārammaṇā dhammā*”（过去所缘法，未来所缘法，现在所缘法）。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释此三法：“*Anantarattike atītaṃ ārammaṇaṃ etesanti atītārammaṇā. Sesapadadvayepi eseva nayo*”（在接下来的三法中，过去是它们的所缘，所以是过去所缘；其余两项也是同样的道理），即现在是它们的所缘，所以是现在所缘。{{para|id=96-869|title=dhammasaṅgaṇī-aṭṭhakathā 869|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释此三法：“*Anantarattike atītaṃ ārammaṇaṃ etesanti atītārammaṇā. Sesapadadvayepi eseva nayo*”（在接下来的三法中，过去是它们的所缘，所以是过去所缘；其余两项也是同样的道理），即现在是它们的所缘，所以是现在所缘。{{para|id=96-869|title=dhammasaṅgaṇī-aṭṭhakathā 869|style=reference}}
 
 ## 论中的界定
 
@@ -28,15 +28,15 @@ content_type: markdown-e2
 
 ### 纯现在所缘的心
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Dvipañcaviññāṇāni, tisso manodhātuyo ca paccuppannesu rūpādīsu pavattito paccuppannārammaṇā nāma*”（双五识与三意界，因为只在现在的色等上转起，所以名为现在所缘）。{{para|id=96-2433|title=dhammasaṅgaṇī-aṭṭhakathā 2433|style=reference}}[[abhidhammāvatāra-purāṇaṭīkā]]也说：“*Viññāṇānaṃ dvipañcannaṃ dvinnaṃ pañcaviññāṇānaṃ, manodhātuttayassa ca terasannaṃ cittānaṃ gocarā rūpādayo pañca dhammā paccuppannāva*”（双五识与三意界这十三种心的境界——色等五法，只是现在的）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Dvipañcaviññāṇāni, tisso manodhātuyo ca paccuppannesu rūpādīsu pavattito paccuppannārammaṇā nāma*”（双五识与三意界，因为只在现在的色等上转起，所以名为现在所缘）。{{para|id=96-2433|title=dhammasaṅgaṇī-aṭṭhakathā 2433|style=reference}}[[abhidhammāvatārapurāṇaṭīkā]]也说：“*Viññāṇānaṃ dvipañcannaṃ dvinnaṃ pañcaviññāṇānaṃ, manodhātuttayassa ca terasannaṃ cittānaṃ gocarā rūpādayo pañca dhammā paccuppannāva*”（双五识与三意界这十三种心的境界——色等五法，只是现在的）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
 
 ### 随作用而定的心
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说八种有因的欲界异熟心依作用而所缘不同：“*Gatinimittaṃ pana ārabbha paṭisandhiggahaṇakāle tato paraṃ bhavaṅgakāle ca paccuppannārammaṇā. Tathā pañcadvāre tadārammaṇavasena pavattiyaṃ*”（但在以趣相为所缘而取结生时，以及其后的有分时，是现在所缘；在五门以彼所缘的方式转起时也是如此）；并说喜俱的无因异熟意识界“*pañcadvāre santīraṇavasena tadārammaṇavasena ca paccuppannārammaṇā hoti*”（在五门以推度与彼所缘的方式是现在所缘）。{{para|id=96-2433|title=dhammasaṅgaṇī-aṭṭhakathā 2433|style=reference}}[[abhidhammāvatāra-abhinavaṭīkā]]所说大致相同，并补充：“*Hasituppādacittaṃ pana khīṇāsavānaṃ pañcadvāre haṭṭhapahaṭṭhākāraṃ kurumānānaṃ paccuppannārammaṇaṃ hoti*”（漏尽者在五门显出欢喜的样子时，生笑心是现在所缘）。{{para|id=179-1548|title=abhidhammāvatāra-abhinavaṭīkā 1548|style=reference}}[[abhidhammāvatāra-purāṇaṭīkā]]说：“*voṭṭhabbaṃ voṭṭhabbanakiccavasena paccuppannārammaṇaṃ, āvajjanakiccavasena tikālārammaṇaṃ*”（确定心就确定作用而言是现在所缘，就转向作用而言是三时所缘）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说八种有因的欲界异熟心依作用而所缘不同：“*Gatinimittaṃ pana ārabbha paṭisandhiggahaṇakāle tato paraṃ bhavaṅgakāle ca paccuppannārammaṇā. Tathā pañcadvāre tadārammaṇavasena pavattiyaṃ*”（但在以趣相为所缘而取结生时，以及其后的有分时，是现在所缘；在五门以彼所缘的方式转起时也是如此）；并说喜俱的无因异熟意识界“*pañcadvāre santīraṇavasena tadārammaṇavasena ca paccuppannārammaṇā hoti*”（在五门以推度与彼所缘的方式是现在所缘）。{{para|id=96-2433|title=dhammasaṅgaṇī-aṭṭhakathā 2433|style=reference}}[[abhidhammāvatāraabhinavaṭīkā]]所说大致相同，并补充：“*Hasituppādacittaṃ pana khīṇāsavānaṃ pañcadvāre haṭṭhapahaṭṭhākāraṃ kurumānānaṃ paccuppannārammaṇaṃ hoti*”（漏尽者在五门显出欢喜的样子时，生笑心是现在所缘）。{{para|id=179-1548|title=abhidhammāvatāra-abhinavaṭīkā 1548|style=reference}}[[abhidhammāvatārapurāṇaṭīkā]]说：“*voṭṭhabbaṃ voṭṭhabbanakiccavasena paccuppannārammaṇaṃ, āvajjanakiccavasena tikālārammaṇaṃ*”（确定心就确定作用而言是现在所缘，就转向作用而言是三时所缘）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
 
 ### 结生与死心
 
-[[anuṭīkā]]解释结生以现在为所缘的情形：死时亲属在五门呈现色等所缘，“*tasmiṃyeva ekacittakkhaṇaṭṭhitike ārammaṇe paṭisandhicittaṃ uppajjatīti paccuppannārammaṇabhāvaṃ paṭisandhiyā vakkhati*”（结生心就在那只剩一个心刹那寿命的所缘上生起，所以说结生是现在所缘）。{{para|id=175-702|title=anuṭīkā 702|style=reference}}[[visuddhimagga-mahāṭīkā]]则说：“*Paccuppannārammaṇaṃ cuticittaṃ nāma natthi paṭisandhiārammaṇe eva pavattanato*”（没有以现在为所缘的死心，因为它只在结生〔心〕的所缘上转起）。{{para|id=67-968|title=visuddhimagga-mahāṭīkā 968|style=reference}}
+[[anuṭīkā]]解释结生以现在为所缘的情形：死时亲属在五门呈现色等所缘，“*tasmiṃyeva ekacittakkhaṇaṭṭhitike ārammaṇe paṭisandhicittaṃ uppajjatīti paccuppannārammaṇabhāvaṃ paṭisandhiyā vakkhati*”（结生心就在那只剩一个心刹那寿命的所缘上生起，所以说结生是现在所缘）。{{para|id=175-702|title=anuṭīkā 702|style=reference}}[[visuddhimaggamahāṭīkā]]则说：“*Paccuppannārammaṇaṃ cuticittaṃ nāma natthi paṭisandhiārammaṇe eva pavattanato*”（没有以现在为所缘的死心，因为它只在结生〔心〕的所缘上转起）。{{para|id=67-968|title=visuddhimagga-mahāṭīkā 968|style=reference}}
 
 ### 根
 
@@ -44,9 +44,9 @@ content_type: markdown-e2
 
 ### 神通与无碍解
 
-[[visuddhimagga-mahāṭīkā]]说神变中的决意心在以现在的色身为所缘时：“*Paccuppannārammaṇaṃ hoti paccuppannassa rūpakāyassa ārammaṇakaraṇato*”（是现在所缘，因为以现在的色身为所缘）。{{para|id=67-233|title=visuddhimagga-mahāṭīkā 233|style=reference}}
+[[visuddhimaggamahāṭīkā]]说神变中的决意心在以现在的色身为所缘时：“*Paccuppannārammaṇaṃ hoti paccuppannassa rūpakāyassa ārammaṇakaraṇato*”（是现在所缘，因为以现在的色身为所缘）。{{para|id=67-233|title=visuddhimagga-mahāṭīkā 233|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]说四无碍解随省察的对象而定，如：“*Atthapaṭisambhidā … paccuppannaṃ paccavekkhantassa paccuppannārammaṇā*”（义无碍解……在省察现在者是现在所缘）；法无碍解、辩无碍解亦然。{{para|id=97-1798|title=vibhaṅga-aṭṭhakathā 1798|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说四无碍解随省察的对象而定，如：“*Atthapaṭisambhidā … paccuppannaṃ paccavekkhantassa paccuppannārammaṇā*”（义无碍解……在省察现在者是现在所缘）；法无碍解、辩无碍解亦然。{{para|id=97-1798|title=vibhaṅga-aṭṭhakathā 1798|style=reference}}
 
 [[paṭṭhānapāḷi]]说他心智可以知道以现在为所缘者的心：“*Paccuppannārammaṇo dhammo paccuppannārammaṇassa dhammassa ārammaṇapaccayena paccayo – cetopariyañāṇena paccuppannārammaṇapaccuppannacittasamaṅgissa cittaṃ jānāti*”（现在所缘法以所缘缘为现在所缘法之缘——以他心智知道具有以现在为所缘之现在心者的心）。{{para|id=69-3641|title=paṭṭhānapāḷi 3641|style=reference}}[[mūlaṭīkā]]讨论他心智是否以现在心为所缘，指出《发趣论》某些段落只提到神变智，似乎他心智不于现在心转起，但又说：“*Saccaṃ kattabbaṃ, nayadassanavasena panetaṃ saṃkhittanti aññāya pāḷiyā viññāyati*”（确实应当〔列出〕，但这是以示其方法的方式而省略了，这从别的经文可知）。{{para|id=172-701|title=mūlaṭīkā 701|style=reference}}
 
@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 [[kathāvatthupāḷi]]《过去未来所缘论》中，论主以现在所缘的心为比照，驳斥“过去所缘、未来所缘的心无所缘”：“*Paccuppannaṃ ārabbha atthi āvaṭṭanā … paṇidhi, paccuppannārammaṇaṃ cittaṃ sārammaṇanti? Āmantā. Atītaṃ ārabbha atthi āvaṭṭanā … paṇidhi, atītārammaṇaṃ cittaṃ sārammaṇanti? Na hevaṃ vattabbe*”（“缘现在而有转向……愿求，现在所缘的心是有所缘的吗？”“是的。”“缘过去而有转向……愿求，过去所缘的心是有所缘的吗？”“不应这样说。”）。{{para|id=77-2244|title=kathāvatthupāḷi 2244|style=reference}}
 
-[[dhātukathā-aṭṭhakathā]]说在界论的相应不相应分析中：“*Paccuppannārammaṇā dayo parittārammaṇasadisāva*”（现在所缘等与小所缘相同）。{{para|id=98-108|title=dhātukathā-aṭṭhakathā 108|style=reference}}
+[[dhātukathāaṭṭhakathā]]说在界论的相应不相应分析中：“*Paccuppannārammaṇā dayo parittārammaṇasadisāva*”（现在所缘等与小所缘相同）。{{para|id=98-108|title=dhātukathā-aṭṭhakathā 108|style=reference}}
 
 ## 发趣论中的分析
 

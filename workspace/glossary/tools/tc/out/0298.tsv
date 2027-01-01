@@ -1,0 +1,12 @@
+ROW	rūpa-rūpa			rūparūpa			带连字符写法语料 0 条；语料作 rūparūpa（65-364 清净道论 nipphannarūpaṃ rūparūpaṃ nāma；178-519 摄阿毗达摩义论），改重定向
+ROW	rūparūpa	1			真实色	阿毗达摩：十八种完成色，具变坏相的真实之色	表中原无此词头，由 rūpa-rūpa 移来；65-364、178-519、98-2019 十八种 rūparūpa；182-1825 等作 dukkhadukkha 式强调复合例，同义
+KEEP	sugambhīra	81-121、98-2204 cha nayā sugambhīrā 甚深；152-827 形容问题甚深；均普通形容词
+ROW	upavādaka	0	非术语		诽谤者	作普通词时指诽谤、辱骂（圣者）的人	施事名词/形容词：118-1466 upavādakā = akkosakā garahakā；151-601 ariyānaṃ upavādakā；译名由「诽谤」改「诽谤者」
+ROW	upavādakā			upavādaka			只是 upavādaka 复数主格（151-601、166-43 ariyānaṃ upavādakā），改重定向到原形
+ROW	vaddha	0	非术语		长大；皮条	作普通词时：语法书中同 vuddha（长大、年长）；注释中指皮条	语料无名为 vaddha 的经（SN22.94 在 CST 作 Pupphasutta，169-631），「增长经」行无据删去；13-2473、19-2350 vaddha=vuddha 长大；201-3507、208-1605 talesu vā vaddhesu 皮条；111-966 vaddhaṃ chinditvā 绳索；110-1283 vaddhā=vaḍḍhitā
+VAR	vaddha	vuḍḍhe/vaddhe（ka.）147-1645；vuddho/vaddho（pī.）147-306；vaṭṭaṃ/vaddhaṃ（pī.）170-1978
+KEEP	vibbhantacitta	86-1073 asamāhito vibbhantacitto；129-4490 = rūpādīsu vikkhittacitto；182-154 = ubbhantacittā；普通描述语
+KEEP	vigatābhijjha	165-22 vigatābhijjhena cetasā；170-1858 vigatābhijjho vigatabyāpādo；97-1668 镇伏而离贪；普通描述语
+KEEP	visaṃsaṭṭha	164-1499 saṃsaṭṭhā udāhu visaṃsaṭṭhā；217-1743 律 诤事与止诤；165-501 āmisehi visaṃsaṭṭho 不杂染；均普通义
+ROW	ambalaṭṭhikā	1			庵婆罗林	园林名：王舍城与那烂陀间王家园林；卡努马达亦有同名园	同名不同地、译名相同，不拆行，原 园林/其他 两行合并为类1：94-338 ambalaṭṭhikāyaṃ viharati rājāgārake（梵网经）；93-547 khāṇumate viharati ambalaṭṭhikāyaṃ（古达旦达经）；131-406 竹林精舍边缘的精舍（中部61）；103-272 得名自门边幼芒果树
+KEEP	asañjāta	169-321 asañjātassa maggassa sañjanetā；73-1813 ajātā abhūtā asañjātā；99-156 = ajāto；普通词「未生」

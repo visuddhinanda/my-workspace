@@ -1,7 +1,7 @@
 ---
 word: mānattacārika
 meaning: 行马那达者
-summary: 行马那达者（mānattacārika）是犯[[saṅghādisesa]]后正在行[[mānatta]]的比库，也作 mānattacārī，比库尼作 mānattacārinī。律藏《小品·别住犍度》为其专立《行马那达者行法》：不得接受本住比库的礼拜等，须每日告知，并有四种夜断——同住、独住、不告知、在不足四人的众中行。僧团人多难以清净行完时可以舍置马那达，之后再重新受持。行马那达期间又犯罪的，须[[mūlāyapaṭikassanā]]，已行的日数作废。律藏把行马那达者列为不应礼者之一。
+summary: 行马那达者（mānattacārika）是犯[[saṅghādisesa]]后正在行[[mānatta]]的比库，也作 mānattacārī，比库尼作 mānattacārinī。律藏《小品·别住犍度》为其专立《行马那达者行法》：不得接受本住比库的礼拜等，须每日告知，并有四种夜断——同住、独住、不告知、在不足四人的众中行。僧团人多难以清净行完时可以舍置马那达，之后再重新受持。行马那达期间又犯罪的，须[[mūlāyapaṭikassana]]，已行的日数作废。律藏把行马那达者列为不应礼者之一。
 quality: draft
 content_type: markdown-e2
 ---

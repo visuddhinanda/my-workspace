@@ -174,7 +174,7 @@ content_type: markdown-e2
 
 #### 夜叉击打经（Yakkhapahārasutta）
 
-沙利子与大[[moggallāna]]住在鸽窟（[[kapotakandara]]），沙利子在月夜新剃发后坐于露地入定。{{para|id=157-392|title=udānapāḷi 392|style=reference}}《无碍解道义注》在《神变论释》中引用此经。{{para|id=120-2362|title=paṭisambhidāmagga-aṭṭhakathā 2362|style=reference}}
+沙利子与大[[moggallāna]]住在鸽窟（[[kapotakandarā]]），沙利子在月夜新剃发后坐于露地入定。{{para|id=157-392|title=udānapāḷi 392|style=reference}}《无碍解道义注》在《神变论释》中引用此经。{{para|id=120-2362|title=paṭisambhidāmagga-aṭṭhakathā 2362|style=reference}}
 
 #### 伍巴赛那经（Upasenasutta）
 
@@ -221,7 +221,7 @@ content_type: markdown-e2
 - [[gijjhakūṭa]]
 - [[tapodārāma]]
 - [[moranivāpa]]
-- [[kapotakandara]]
+- [[kapotakandarā]]
 
 本词条基于前 60 / 共 140 段命中撰写，另补检律藏根本典籍 14 段；律藏中以此地为缘起的学处与事件共 35 段，此处列出 12 段。
 

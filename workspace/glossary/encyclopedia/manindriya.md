@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-manindriya 由 mano（意）与 indriya（根）组成，是持业释复合词。[[dhammasaṅgaṇī-aṭṭhakathā]]在《根聚释》中解释：“*Manatīti mano; vijānātīti attho. Aṭṭhakathācariyā panāhu – nāḷiyā minamāno viya, mahātulāya dhārayamāno viya ca, ārammaṇaṃ minati pajānātīti manoti*”（意谓“思量”，即了知之义。古义疏师则说：如同以量筒量、以大秤称，它衡量、了知所缘，所以名意）；“*Tadeva mananalakkhaṇe indaṭṭhaṃ kāretīti indriyaṃ. Manova indriyaṃ manindriyaṃ. Heṭṭhā vuttacittassevetaṃ vevacanaṃ*”（它在思量的特相上起主宰作用，所以是根。意即是根，名意根。这是前面所说的“心”的同义词）。{{para|id=96-1213|title=dhammasaṅgaṇī-aṭṭhakathā 1213|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说相同。{{para|id=120-379|title=paṭisambhidāmagga-aṭṭhakathā 379|style=reference}}
+manindriya 由 mano（意）与 indriya（根）组成，是持业释复合词。[[dhammasaṅgaṇīaṭṭhakathā]]在《根聚释》中解释：“*Manatīti mano; vijānātīti attho. Aṭṭhakathācariyā panāhu – nāḷiyā minamāno viya, mahātulāya dhārayamāno viya ca, ārammaṇaṃ minati pajānātīti manoti*”（意谓“思量”，即了知之义。古义疏师则说：如同以量筒量、以大秤称，它衡量、了知所缘，所以名意）；“*Tadeva mananalakkhaṇe indaṭṭhaṃ kāretīti indriyaṃ. Manova indriyaṃ manindriyaṃ. Heṭṭhā vuttacittassevetaṃ vevacanaṃ*”（它在思量的特相上起主宰作用，所以是根。意即是根，名意根。这是前面所说的“心”的同义词）。{{para|id=96-1213|title=dhammasaṅgaṇī-aṭṭhakathā 1213|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说相同。{{para|id=120-379|title=paṭisambhidāmagga-aṭṭhakathā 379|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]简要地说：“*Vijānanalakkhaṇe indaṭṭhaṃ kāretīti manindriyaṃ*”（在了知的特相上起主宰作用，所以是意根）。{{para|id=97-557|title=vibhaṅga-aṭṭhakathā 557|style=reference}}[[visuddhimagga-mahāṭīkā]]解释“起主宰作用”的意思：“*cakkhudvārabhāve taṃdvārikehi attano indabhāvaṃ paramissarabhāvaṃ kārayatīti cakkhundriyaṃ. Tañhi te rūpaggahaṇe attānaṃ anuvatteti, te ca taṃ anuvattanti. Sesesupi eseva nayo*”（在眼门的状态中，使那门的〔诸法〕承认它的主宰、最高自在的地位，所以是眼根；因为它在取色时使那些〔法〕随顺自己，它们也随顺它。其余各根也是这样）。{{para|id=67-591|title=visuddhimagga-mahāṭīkā 591|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]简要地说：“*Vijānanalakkhaṇe indaṭṭhaṃ kāretīti manindriyaṃ*”（在了知的特相上起主宰作用，所以是意根）。{{para|id=97-557|title=vibhaṅga-aṭṭhakathā 557|style=reference}}[[visuddhimaggamahāṭīkā]]解释“起主宰作用”的意思：“*cakkhudvārabhāve taṃdvārikehi attano indabhāvaṃ paramissarabhāvaṃ kārayatīti cakkhundriyaṃ. Tañhi te rūpaggahaṇe attānaṃ anuvatteti, te ca taṃ anuvattanti. Sesesupi eseva nayo*”（在眼门的状态中，使那门的〔诸法〕承认它的主宰、最高自在的地位，所以是眼根；因为它在取色时使那些〔法〕随顺自己，它们也随顺它。其余各根也是这样）。{{para|id=67-591|title=visuddhimagga-mahāṭīkā 591|style=reference}}
 
 ## 论中的界定
 

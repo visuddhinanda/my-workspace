@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《背面二法》的注释中说：“*kāme avacarantīti kāmāvacarā rūpe avacarantīti rūpāvacarā. Arūpe avacarantīti arūpāvacarā*”（行于欲者为欲界，行于色者为色界，行于无色者为无色界）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]在《地差别智》的注释中指明此处的“无色”就是无色有：“*Arūpabhavo arūpaṃ, tasmiṃ arūpe avacarantīti arūpāvacarā*”（无色有就是无色；行于此无色中，所以是无色界）。{{para|id=120-1152|title=paṭisambhidāmagga-aṭṭhakathā 1152|style=reference}}同书在《定修所成智》的注释中详释“色界”的语义之后说：“*Arūpāvacaro rūpāvacare vuttanayānusārena veditabbo*”（无色界应依色界所说的方法来理解）。{{para|id=120-977|title=paṭisambhidāmagga-aṭṭhakathā 977|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《背面二法》的注释中说：“*kāme avacarantīti kāmāvacarā rūpe avacarantīti rūpāvacarā. Arūpe avacarantīti arūpāvacarā*”（行于欲者为欲界，行于色者为色界，行于无色者为无色界）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]在《地差别智》的注释中指明此处的“无色”就是无色有：“*Arūpabhavo arūpaṃ, tasmiṃ arūpe avacarantīti arūpāvacarā*”（无色有就是无色；行于此无色中，所以是无色界）。{{para|id=120-1152|title=paṭisambhidāmagga-aṭṭhakathā 1152|style=reference}}同书在《定修所成智》的注释中详释“色界”的语义之后说：“*Arūpāvacaro rūpāvacare vuttanayānusārena veditabbo*”（无色界应依色界所说的方法来理解）。{{para|id=120-977|title=paṭisambhidāmagga-aṭṭhakathā 977|style=reference}}
 
-[[mahāniddesa-aṭṭhakathā]]以“舍离”说明三界的递进：“*Kāmañca rūpañca pahāya arūpe avacaratīti arūpāvacaro, kusalābyākatavasena dvādasārūpāvacaracittasampayutto*”（舍欲与色而行于无色，所以是无色界的，即依善与无记而与十二种无色界心相应者）。{{para|id=118-610|title=mahāniddesa-aṭṭhakathā 610|style=reference}}
+[[mahāniddesaaṭṭhakathā]]以“舍离”说明三界的递进：“*Kāmañca rūpañca pahāya arūpe avacaratīti arūpāvacaro, kusalābyākatavasena dvādasārūpāvacaracittasampayutto*”（舍欲与色而行于无色，所以是无色界的，即依善与无记而与十二种无色界心相应者）。{{para|id=118-610|title=mahāniddesa-aṭṭhakathā 610|style=reference}}
 
 [[paramatthadīpanī]]说明“无色”在这里是地的惯用名，并以有无色法划分：“*rūpārūpasaddā tāsu bhūmīsu niruḷhāti daṭṭhabbā*”（应知“色”“无色”两词是在这些地上的惯用名）；“*Tattha ruppanalakkhaṇaṃ rūpaṃ yattha natthi, sā catubbidhā bhummi arūpabhūmināma*”（其中没有以变坏为相的色的那四种地，名为无色地）。{{para|id=23-141|title=paramatthadīpanī 141|style=reference}}
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 依四无色分四种
 
-[[visuddhimagga]]在《识蕴论》中说：“*Arūpāvacaraṃ catunnaṃ āruppānaṃ yogavasena catubbidhaṃ. Vuttappakārena hi ākāsānañcāyatanajjhānena sampayuttaṃ paṭhamaṃ, viññāṇañcāyatanādīhi dutiyatatiyacatutthāni*”（无色界〔善心〕依与四无色相应而分四种：与空无边处禅相应的是第一，与识无边处等相应的是第二、第三、第四）。{{para|id=65-374|title=visuddhimagga 374|style=reference}}[[visuddhimagga-mahāṭīkā]]解释其所缘与果报：“*Tānimāni bhāvanāmayāneva hutvā yathānupubbaṃ kasiṇugghāṭimākāsaṃ, paṭhamāruppaviññāṇaṃ, natthibhāvaṃ, ākiñcaññāyatananti imāni ālambitvā upekkhāsahagatañāṇasampayuttakusalānantaraṃ uppajjitvā catūsu arūpībrahmalokesu paṭisandhipavattivipākadāyīni*”（这些〔心〕都是修所成的，依次以除去遍相后的虚空、第一无色的识、无所有性、无所有处为所缘，在舍俱智相应善心之后生起，在四无色梵天界给予结生与转起的果报）。{{para|id=67-374|title=visuddhimagga-mahāṭīkā 374|style=reference}}
+[[visuddhimagga]]在《识蕴论》中说：“*Arūpāvacaraṃ catunnaṃ āruppānaṃ yogavasena catubbidhaṃ. Vuttappakārena hi ākāsānañcāyatanajjhānena sampayuttaṃ paṭhamaṃ, viññāṇañcāyatanādīhi dutiyatatiyacatutthāni*”（无色界〔善心〕依与四无色相应而分四种：与空无边处禅相应的是第一，与识无边处等相应的是第二、第三、第四）。{{para|id=65-374|title=visuddhimagga 374|style=reference}}[[visuddhimaggamahāṭīkā]]解释其所缘与果报：“*Tānimāni bhāvanāmayāneva hutvā yathānupubbaṃ kasiṇugghāṭimākāsaṃ, paṭhamāruppaviññāṇaṃ, natthibhāvaṃ, ākiñcaññāyatananti imāni ālambitvā upekkhāsahagatañāṇasampayuttakusalānantaraṃ uppajjitvā catūsu arūpībrahmalokesu paṭisandhipavattivipākadāyīni*”（这些〔心〕都是修所成的，依次以除去遍相后的虚空、第一无色的识、无所有性、无所有处为所缘，在舍俱智相应善心之后生起，在四无色梵天界给予结生与转起的果报）。{{para|id=67-374|title=visuddhimagga-mahāṭīkā 374|style=reference}}
 
 ### 果报与唯作
 
@@ -44,11 +44,11 @@ content_type: markdown-e2
 
 ### 不动行
 
-[[vibhaṅga-aṭṭhakathā]]在缘起支“行”的注释中说，四种无色界善思称为不动行：“*kusalā cetanā arūpāvacarāti catasso arūpāvacarakusalacetanā. Etā hi catasso aniñjanaṭṭhena aniñjanassa ca abhisaṅkharaṇaṭṭhena āneñjābhisaṅkhāroti vuccanti*”（“无色界善思”即四种无色界善思；这四种以不动之义、以造作不动之义，称为不动行）。同段又说明为何只有它们是不动行：“*Catubbidhā pana arūpāvacarakusalacetanā yathā hatthiassādīnaṃ sadisāva chāyā honti, evaṃ attanā sadisaṃ niccalaṃ arūpameva janetīti āneñjābhisaṅkhāroti vuccatīti*”（四种无色界善思，如象、马等的影子与之相似，同样只生起与自己相似的、不动的无色，所以称为不动行）。{{para|id=97-643|title=vibhaṅga-aṭṭhakathā 643|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]在缘起支“行”的注释中说，四种无色界善思称为不动行：“*kusalā cetanā arūpāvacarāti catasso arūpāvacarakusalacetanā. Etā hi catasso aniñjanaṭṭhena aniñjanassa ca abhisaṅkharaṇaṭṭhena āneñjābhisaṅkhāroti vuccanti*”（“无色界善思”即四种无色界善思；这四种以不动之义、以造作不动之义，称为不动行）。同段又说明为何只有它们是不动行：“*Catubbidhā pana arūpāvacarakusalacetanā yathā hatthiassādīnaṃ sadisāva chāyā honti, evaṃ attanā sadisaṃ niccalaṃ arūpameva janetīti āneñjābhisaṅkhāroti vuccatīti*”（四种无色界善思，如象、马等的影子与之相似，同样只生起与自己相似的、不动的无色，所以称为不动行）。{{para|id=97-643|title=vibhaṅga-aṭṭhakathā 643|style=reference}}
 
 ### 广大心与无上心
 
-[[vibhaṅga-aṭṭhakathā]]在《心随观》的注释中把无色界心归入广大心与无上心：“*Mahaggatan ti rūpāvacaraṃ arūpāvacarañca*”（“广大”是色界与无色界〔心〕）；“*Tatrāpi sauttaraṃ rūpāvacaraṃ, anuttaraṃ arūpāvacarameva*”（其中，色界是有上的，无色界才是无上的）。{{para|id=97-1283|title=vibhaṅga-aṭṭhakathā 1283|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]在《心随观》的注释中把无色界心归入广大心与无上心：“*Mahaggatan ti rūpāvacaraṃ arūpāvacarañca*”（“广大”是色界与无色界〔心〕）；“*Tatrāpi sauttaraṃ rūpāvacaraṃ, anuttaraṃ arūpāvacarameva*”（其中，色界是有上的，无色界才是无上的）。{{para|id=97-1283|title=vibhaṅga-aṭṭhakathā 1283|style=reference}}
 
 ### 所缘的次第
 
@@ -56,11 +56,11 @@ content_type: markdown-e2
 
 ## 无色界中的有情与限制
 
-[[vinayavinicchaya-ṭīkā]]说明无色有中不生色法：“*Arūpāvacare arūpabhave caturo āruppe ṭhapetvā aññe chattiṃsa dhammā rūpasamatikkamābhāvā na jāyantīti yojanā*”（应这样连结：在无色界即无色有中，除四无色之外，其余三十六法因已超越色而不生起）。{{para|id=201-4188|title=vinayavinicchaya-ṭīkā 4188|style=reference}}
+[[vinayavinicchayaṭīkā]]说明无色有中不生色法：“*Arūpāvacare arūpabhave caturo āruppe ṭhapetvā aññe chattiṃsa dhammā rūpasamatikkamābhāvā na jāyantīti yojanā*”（应这样连结：在无色界即无色有中，除四无色之外，其余三十六法因已超越色而不生起）。{{para|id=201-4188|title=vinayavinicchaya-ṭīkā 4188|style=reference}}
 
-[[kathāvatthu-aṭṭhakathā]]在《天眼论》的注释中驳斥色界心转为无色界心之说，理由是“*bhāvanāya arūpāvacarakkhaṇe rūpāvacaracittassa abhāvā*”（在修习中无色界〔心〕的刹那没有色界心）。{{para|id=98-903|title=kathāvatthu-aṭṭhakathā 903|style=reference}}
+[[kathāvatthuaṭṭhakathā]]在《天眼论》的注释中驳斥色界心转为无色界心之说，理由是“*bhāvanāya arūpāvacarakkhaṇe rūpāvacaracittassa abhāvā*”（在修习中无色界〔心〕的刹那没有色界心）。{{para|id=98-903|title=kathāvatthu-aṭṭhakathā 903|style=reference}}
 
-[[ekakanipāta-ṭīkā]]说已得授记的菩萨不生于无色界：“*Arūpāvacare paṭisandhi nāma na hotīti bodhisambhārasambharaṇassa anokāsabhāvato vuttaṃ*”（“在无色界不结生”，是因为那里没有积集菩提资粮的机会而说）；所以菩萨“*arūpāvacare anibbattitvā rūpāvacare nibbatti*”（不生于无色界而生于色界）。{{para|id=181-571|title=ekakanipāta-ṭīkā 571|style=reference}}
+[[ekakanipātaṭīkā]]说已得授记的菩萨不生于无色界：“*Arūpāvacare paṭisandhi nāma na hotīti bodhisambhārasambharaṇassa anokāsabhāvato vuttaṃ*”（“在无色界不结生”，是因为那里没有积集菩提资粮的机会而说）；所以菩萨“*arūpāvacare anibbattitvā rūpāvacare nibbatti*”（不生于无色界而生于色界）。{{para|id=181-571|title=ekakanipāta-ṭīkā 571|style=reference}}
 
 {{ref}}
 

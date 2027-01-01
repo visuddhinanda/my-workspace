@@ -1,0 +1,11 @@
+KEEP	tathāgatappavedita	82-707 dhammavinaya修饰语；98-241 如来所证知宣说；语义单一
+ROW	agha	0	非术语		苦；罪恶；虚空	作普通词时指苦难、罪恶，或指虚空（天空）。	65-1756 aghato 苦（观法）；185-875 aghassa ghātā 恶；73-1367 ākāsa 同义 aghaṃ 虚空；87-1118 lokantarikā aghā 黑暗虚空；现行译「空」不全；14-1098 语法 agha=非 gha 属同形
+KEEP	dandha	87-1501 dandho satuppādo；66-335 dandhā abhiññā 迟缓；110-962 愚钝；普通词
+ROW	dhamma-paṭisambhidā			dhammapaṭisambhidā	法无碍解	四无碍解之一。	带连字符拼写语料无（lemma 搜索 0 条）；总表已有 dhammapaṭisambhidā（用户已审）同义同译
+ROW	kokālika	1			拘迦利迦	比库名：天赐同党；或谤二上首弟子堕红莲地狱者。	用户已审（主义项去tag），但两行中文同为「拘迦利迦」，按「同名不同人译名相同不拆行」应合并；且现行解释只写天赐追随者不全：195-1157 注释明言 dve kokālikanāmakā bhikkhū；125-2047/2050 此经者为 turū 比库之弟子、kokālikaraṭṭha 人；82-784、113-2310 谤舍利弗目犍连、生 padumaniraya；216-1902 律中为天赐同党；111-661 等本生中为其前身，同一人
+KEEP	nikati	149-378 māyā…vañcanā nikati 欺诈同义列；113-4524 patirūpakena vañcanā；普通词。样本混入 nikanti（201-4226、184-806）为别词
+KEEP	sukhavipāka	87-591 sovaggiko sukhavipāko；120-2028 kusalaṃ sukhavipākaṃ；105-1082 āyatiṃ sukhavipāko；义单一
+ROW	kāya-gatā-sati			kāyagatāsati	身至念	观身的念。	带连字符拼写语料无（lemma 0 条）；kāyagatāsati 命中 161 段（99-1422、64-1185 kāyagatāsatī 释义）；总表无主词头，另补一行
+ROW	kāyagatāsati	1			身至念	念住于身（发毛等三十二分）的修习。	新补主词头：lemma 命中 161 段；99-1422 kesādikāyakoṭṭhāsanimittārammaṇāya satiyā adhivacanaṃ；201-4177 业处之一
+KEEP	ojā	98-2040 rūpe ojā āhāro nāma、96-2082 八不离色之一 食素（论）；134-316 树吸地味、165-960 天人 dibbaṃ ojaṃ 滋养精华（非术语）；9-557 dhātu oja 同形
+KEEP	pariyesanā	用户已审；94-247 taṇhaṃ paṭicca pariyesanā；104-1333 ariyā/anariyā pariyesanā 经论术语；110-118 puna pariyesanāya 一般寻求 非术语；与现行一致

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 初禅地
 
-[[dhammasaṅgaṇīpāḷi]]以梵天界为色界的下限：“*Katame dhammā rūpāvacarā? Heṭṭhato brahmalokaṃ pariyantaṃ karitvā, uparito akaniṭṭhe deve anto karitvā*”（哪些是色界法？下以梵天界为边际，上至色究竟天在内……）。{{para|id=73-2084|title=dhammasaṅgaṇīpāḷi 2084|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]解释这里的梵天界：“*brahmalokan ti paṭhamajjhānabhūmisaṅkhātaṃ brahmaṭṭhānaṃ*”（“梵天界”是称为初禅地的梵天处）。{{para|id=96-2335|title=dhammasaṅgaṇī-aṭṭhakathā 2335|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-1154|title=paṭisambhidāmagga-aṭṭhakathā 1154|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]以梵天界为色界的下限：“*Katame dhammā rūpāvacarā? Heṭṭhato brahmalokaṃ pariyantaṃ karitvā, uparito akaniṭṭhe deve anto karitvā*”（哪些是色界法？下以梵天界为边际，上至色究竟天在内……）。{{para|id=73-2084|title=dhammasaṅgaṇīpāḷi 2084|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]解释这里的梵天界：“*brahmalokan ti paṭhamajjhānabhūmisaṅkhātaṃ brahmaṭṭhānaṃ*”（“梵天界”是称为初禅地的梵天处）。{{para|id=96-2335|title=dhammasaṅgaṇī-aṭṭhakathā 2335|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-1154|title=paṭisambhidāmagga-aṭṭhakathā 1154|style=reference}}
 
 ### 二十梵天界
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 其他用法
 
-[[dasakanipāta-ṭīkā]]在《拘迦利经》的注释中以梵天界专指净居天：“*Brahmaloketi suddhāvāsaloke*”（“在梵天界”，即在净居天）。{{para|id=184-719|title=dasakanipāta-ṭīkā 719|style=reference}}[[sumaṅgalavilāsinī]]则在《大典尊经》的注释中作一般义解：“*Brahmaloketi seṭṭhaloke*”（“在梵天界”，即在最胜的世界）。{{para|id=104-1046|title=sumaṅgalavilāsinī 1046|style=reference}}在《大会经》的偈中，“梵天界”又可指梵天本身，[[līnatthappakāsanā]]说：“*Sahassaṃ brahmalokānan ti brahmaloko etesanti brahmalokā, brahmāno*”（“千梵天界”：梵天界属于他们，所以称为梵天界，即诸梵天）。{{para|id=186-1030|title=līnatthappakāsanā 1030|style=reference}}
+[[dasakanipātaṭīkā]]在《拘迦利经》的注释中以梵天界专指净居天：“*Brahmaloketi suddhāvāsaloke*”（“在梵天界”，即在净居天）。{{para|id=184-719|title=dasakanipāta-ṭīkā 719|style=reference}}[[sumaṅgalavilāsinī]]则在《大典尊经》的注释中作一般义解：“*Brahmaloketi seṭṭhaloke*”（“在梵天界”，即在最胜的世界）。{{para|id=104-1046|title=sumaṅgalavilāsinī 1046|style=reference}}在《大会经》的偈中，“梵天界”又可指梵天本身，[[līnatthappakāsanā]]说：“*Sahassaṃ brahmalokānan ti brahmaloko etesanti brahmalokā, brahmāno*”（“千梵天界”：梵天界属于他们，所以称为梵天界，即诸梵天）。{{para|id=186-1030|title=līnatthappakāsanā 1030|style=reference}}
 
 ### 距离
 

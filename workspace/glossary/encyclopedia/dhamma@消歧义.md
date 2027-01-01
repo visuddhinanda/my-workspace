@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Dhammasaddo panāyaṃ pariyattihetuguṇanissattanijjīvatādīsu dissati*”（这个 dhamma 一词，见于[[pariyatti]]、因、功德、非有情非命者等义）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}[[papañcasūdanī]]列得更多：“*Dhamma-saddo panāyaṃ pariyatti-sacca-samādhi-paññā-pakati-sabhāvasuññatā-puññāpatti-ñeyyādīsu dissati*”（这个 dhamma 一词，见于[[pariyatti]]、谛、[[samādhi]]、[[paññā]]、本性、自性、空性、[[puñña]]、[[āpatti]]、所知等义）。{{para|id=130-117|title=papañcasūdanī 117|style=reference}}[[sumaṅgalavilāsinī]]列四项：“*Tattha dhammāti guṇe, desanāyaṃ, pariyattiyaṃ, nissatteti evamādīsu dhammasaddo vattati*”（其中“dhammā”：dhamma 一词用于功德、说示、[[pariyatti]]、非有情等义）。{{para|id=103-518|title=sumaṅgalavilāsinī 518|style=reference}}语法书[[saddanīti]]的《词根鬘》汇集各家之说，以偈总结，末句是：“*Visaye ceva nibbāne, dhamma saddo pavattati*”（以及用于境和[[nibbāna]]——dhamma 一词这样使用）。{{para|id=16-2930|title=saddanītippakaraṇaṃ (dhātumālā) 2930|style=reference}}
+dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Dhammasaddo panāyaṃ pariyattihetuguṇanissattanijjīvatādīsu dissati*”（这个 dhamma 一词，见于[[pariyatti]]、因、功德、非有情非命者等义）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}[[papañcasūdanī]]列得更多：“*Dhamma-saddo panāyaṃ pariyatti-sacca-samādhi-paññā-pakati-sabhāvasuññatā-puññāpatti-ñeyyādīsu dissati*”（这个 dhamma 一词，见于[[pariyatti]]、谛、[[samādhi]]、[[paññā]]、本性、自性、空性、[[puñña]]、[[āpatti]]、所知等义）。{{para|id=130-117|title=papañcasūdanī 117|style=reference}}[[sumaṅgalavilāsinī]]列四项：“*Tattha dhammāti guṇe, desanāyaṃ, pariyattiyaṃ, nissatteti evamādīsu dhammasaddo vattati*”（其中“dhammā”：dhamma 一词用于功德、说示、[[pariyatti]]、非有情等义）。{{para|id=103-518|title=sumaṅgalavilāsinī 518|style=reference}}语法书[[saddanīti]]的《词根鬘》汇集各家之说，以偈总结，末句是：“*Visaye ceva nibbāne, dhamma saddo pavattati*”（以及用于境和[[nibbāna]]——dhamma 一词这样使用）。{{para|id=16-2930|title=saddanītippakaraṇaṃ (dhātumālā) 2930|style=reference}}
 
 {{toc}}
 
@@ -18,7 +18,7 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ### [[dhamma@论]]
 
-持有各自自性的诸法，[[abhidhamma]]分别的对象。[[dhammasaṅgaṇī-aṭṭhakathā]]定义：“*Attano pana sabhāvaṃ dhārentīti dhammā*”（持有各自的自性，所以叫 dhammā）。{{para|id=96-846|title=dhammasaṅgaṇī-aṭṭhakathā 846|style=reference}}这是数量最多的用法：论藏根本前 30 条抽样全部属于这一义，经藏根本前 30 条抽样也几乎全部属于这一义（指被列举、被修习或被断除的各种法）。
+持有各自自性的诸法，[[abhidhamma]]分别的对象。[[dhammasaṅgaṇīaṭṭhakathā]]定义：“*Attano pana sabhāvaṃ dhārentīti dhammā*”（持有各自的自性，所以叫 dhammā）。{{para|id=96-846|title=dhammasaṅgaṇī-aṭṭhakathā 846|style=reference}}这是数量最多的用法：论藏根本前 30 条抽样全部属于这一义，经藏根本前 30 条抽样也几乎全部属于这一义（指被列举、被修习或被断除的各种法）。
 
 ### [[dhamma@所缘]]
 
@@ -44,11 +44,11 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ### 习俗、教派的规矩
 
-律复注[[sāratthadīpanī-ṭīkā]]解释媒嫁学处“受法保护的女子”的“法”：“*Dhammoti paṇḍaraṅgaparibbājakādīnaṃ, tesaṃ tesaṃ vā kulānaṃ dhammo*”（“法”：白衣遍行者等的法，或者各个家族的法）。{{para|id=205-1232|title=sāratthadīpanī-ṭīkā 1232|style=reference}}[[pārājikapāḷi]]界定“淫欲法”时，用一串以 dhamma 结尾的词：“*Methunadhammo nāma yo so asaddhammo gāmadhammo vasaladhammo*”（淫欲法，就是那不正之法、村俗之法、贱民之法）。{{para|id=213-90|title=vinayapitaka 90|style=reference}}
+律复注[[sāratthadīpanīṭīkā]]解释媒嫁学处“受法保护的女子”的“法”：“*Dhammoti paṇḍaraṅgaparibbājakādīnaṃ, tesaṃ tesaṃ vā kulānaṃ dhammo*”（“法”：白衣遍行者等的法，或者各个家族的法）。{{para|id=205-1232|title=sāratthadīpanī-ṭīkā 1232|style=reference}}[[pārājikapāḷi]]界定“淫欲法”时，用一串以 dhamma 结尾的词：“*Methunadhammo nāma yo so asaddhammo gāmadhammo vasaladhammo*”（淫欲法，就是那不正之法、村俗之法、贱民之法）。{{para|id=213-90|title=vinayapitaka 90|style=reference}}
 
 ### 如法、事实、原因
 
-[[cūḷavaggapāḷi]]列举如法的驱出甘马的条件，其中有：“*sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti*”（当面而作，依法而作，和合而作）。{{para|id=216-155|title=vinayapitaka 155|style=reference}}律藏根本前 30 条抽样中，这类 dhammena 约占三分之一（11 条）。[[parivārapāḷi]]解释“以法、以律平息[[adhikaraṇa@律学]]”的“法”：“*Yena dhammenāti bhūtena vatthunā*”（“以法”：以真实的事）。{{para|id=217-2713|title=vinayapitaka 2713|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]说它也用于“因”：“*‘Hetumhi ñāṇaṃ dhammapaṭisambhidā’tiādīsu hetumhi*”（在“对因的智是[[dhammapaṭisambhidā]]”等处，用于因）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}
+[[cūḷavaggapāḷi]]列举如法的驱出甘马的条件，其中有：“*sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti*”（当面而作，依法而作，和合而作）。{{para|id=216-155|title=vinayapitaka 155|style=reference}}律藏根本前 30 条抽样中，这类 dhammena 约占三分之一（11 条）。[[parivārapāḷi]]解释“以法、以律平息[[adhikaraṇa@律学]]”的“法”：“*Yena dhammenāti bhūtena vatthunā*”（“以法”：以真实的事）。{{para|id=217-2713|title=vinayapitaka 2713|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]说它也用于“因”：“*‘Hetumhi ñāṇaṃ dhammapaṭisambhidā’tiādīsu hetumhi*”（在“对因的智是[[dhammapaṭisambhidā]]”等处，用于因）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}
 
 本页基于抽样撰写：dhamma 各词形共 82725 词次，取释义段落与经、律、论根本各前 30 条命中中的 20 段。
 

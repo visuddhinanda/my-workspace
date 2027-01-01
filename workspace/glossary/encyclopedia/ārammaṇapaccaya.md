@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ārammaṇa 意为“所缘”。[[paramatthadīpanī]]解释其词义：“*Āramanti cittacetasikā dhammā suṭṭhu ratiṃ anubhavantā viya ajjholambamānā pavattanti etthāti ārammaṇaṃ*”（心与心所法在此仿佛享受欢喜般地攀缘而转起，所以称为所缘）；“*Ārammaṇabhāneva upakārakā chaḷārammaṇadhammā ārammaṇapaccayo*”（以所缘的身份起资助作用的六所缘法，是所缘缘）。{{para|id=23-1360|title=paramatthadīpanī 1360|style=reference}}
 
-[[visuddhimagga]]在《发趣缘论》中定义：“*Tato paresu ārammaṇabhāvena upakārako dhammo ārammaṇapaccayo*”（其次，以所缘的身份起资助作用的法，是所缘缘）。{{para|id=65-920|title=visuddhimagga 920|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]所说全同。{{para|id=98-1920|title=paṭṭhānappakaraṇa-aṭṭhakathā 1920|style=reference}}
+[[visuddhimagga]]在《发趣缘论》中定义：“*Tato paresu ārammaṇabhāvena upakārako dhammo ārammaṇapaccayo*”（其次，以所缘的身份起资助作用的法，是所缘缘）。{{para|id=65-920|title=visuddhimagga 920|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]所说全同。{{para|id=98-1920|title=paṭṭhānappakaraṇa-aṭṭhakathā 1920|style=reference}}
 
 ## 论中的界定
 

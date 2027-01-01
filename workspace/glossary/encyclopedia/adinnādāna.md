@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 [[aṭṭhakanipātapāḷi]]《恶行果报经》说：“*Adinnādānaṃ, bhikkhave, āsevitaṃ bhāvitaṃ bahulīkataṃ nirayasaṃvattanikaṃ tiracchānayonisaṃvattanikaṃ pettivisayasaṃvattanikaṃ. Yo sabbalahuso adinnādānassa vipāko, manussabhūtassa bhogabyasanasaṃvattaniko hoti*”（诸比库，偷盗经常从事、修习、多作，导致地狱、畜生道、饿鬼界；偷盗最轻的果报，是生为人时导致财物损失）。{{para|id=91-453|title=aṭṭhakanipātapāḷi 453|style=reference}}
 
-相对地，[[khuddakapāṭha-aṭṭhakathā]]列举离偷盗的果报：“*Adinnādānā veramaṇiyā mahaddhanatā pahūtadhanadhaññatā anantabhogatā anuppannabhoguppattitā uppannabhogathāvaratā*”（离偷盗〔的果报〕是大富、财谷丰足、财物无尽、未得之财得以生起、已得之财得以稳固），以及财物不与王、贼、水、火、不肖子孙共有等。{{para|id=116-151|title=khuddakapāṭha-aṭṭhakathā 151|style=reference}}
+相对地，[[khuddakapāṭhaaṭṭhakathā]]列举离偷盗的果报：“*Adinnādānā veramaṇiyā mahaddhanatā pahūtadhanadhaññatā anantabhogatā anuppannabhoguppattitā uppannabhogathāvaratā*”（离偷盗〔的果报〕是大富、财谷丰足、财物无尽、未得之财得以生起、已得之财得以稳固），以及财物不与王、贼、水、火、不肖子孙共有等。{{para|id=116-151|title=khuddakapāṭha-aṭṭhakathā 151|style=reference}}
 
 **社会层面。** [[dīghanikāyapāḷi]]《转轮圣王狮子吼经》描述偷盗如何随贫穷蔓延：“*adhanānaṃ dhane ananuppadiyamāne dāliddiyaṃ vepullamagamāsi, dāliddiye vepullaṃ gate adinnādānaṃ vepullamagamāsi, adinnādāne vepullaṃ gate satthaṃ vepullamagamāsi*”（不给贫者财物，贫穷就增多；贫穷增多，偷盗就增多；偷盗增多，刀杖就增多），进而杀生增多，人的寿命与容色随之衰减。{{para|id=95-220|title=dīghanikāyapāḷi 220|style=reference}}
 

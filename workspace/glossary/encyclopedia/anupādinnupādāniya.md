@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-anupādinnupādāniya 由 anupādinna（非执受的）与 upādāniya（取所缘的）组成，论藏原文多拼作 anupādiṇṇupādāniya。[[dhammasaṅgaṇī-aṭṭhakathā]]先解释执受与取所缘：“*ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā*”（由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘），再说其余两项依此加否定理解：“*Iti iminā nayena sesapadadvayepi paṭisedhasahito attho veditabbo*”（依此方式，其余两语也应连同否定来理解其义）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}所以非执受取所缘就是：不由业执受为果报，却是取的所缘。
+anupādinnupādāniya 由 anupādinna（非执受的）与 upādāniya（取所缘的）组成，论藏原文多拼作 anupādiṇṇupādāniya。[[dhammasaṅgaṇīaṭṭhakathā]]先解释执受与取所缘：“*ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā*”（由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘），再说其余两项依此加否定理解：“*Iti iminā nayena sesapadadvayepi paṭisedhasahito attho veditabbo*”（依此方式，其余两语也应连同否定来理解其义）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}所以非执受取所缘就是：不由业执受为果报，却是取的所缘。
 
 [[dhammasaṅgaṇīpāḷi]]的三法论母列为：“*upādiṇṇupādāniyā dhammā*”（执受取所缘的法）{{para|id=73-15|title=dhammasaṅgaṇīpāḷi 15|style=reference}}、“*anupādiṇṇupādāniyā dhammā*”（非执受取所缘的法）{{para|id=73-16|title=dhammasaṅgaṇīpāḷi 16|style=reference}}、“*anupādiṇṇaanupādāniyā dhammā*”（非执受非取所缘的法）。{{para|id=73-17|title=dhammasaṅgaṇīpāḷi 17|style=reference}}
 
@@ -38,7 +38,7 @@ anupādinnupādāniya 由 anupādinna（非执受的）与 upādāniya（取所�
 
 ## 《发趣论》中的非执受取所缘
 
-[[paṭṭhānapāḷi]]的食缘部分说，执受取所缘的法也能作为非执受取所缘之法的缘：“*upādinnupādāniyā āhārā cittasamuṭṭhānānaṃ rūpānaṃ āhārapaccayena paccayo; upādinnupādāniyo kabaḷīkāro āhāro anupādinnupādāniyassa kāyassa āhārapaccayena paccayo*”（执受取所缘的诸食以食缘为心生色之缘；执受取所缘的段食以食缘为非执受取所缘的身之缘）。{{para|id=81-3986|title=paṭṭhānapāḷi 3986|style=reference}}这里的心生色不是业所造，所以属非执受取所缘。[[paṭṭhānappakaraṇa-aṭṭhakathā]]说，段食对执受的业生色身只是支持而不生起，对非执受取所缘的身则也能起生起的作用：“*Anupādinnupādāniyassa kāyassāti ettha pana janakavasenāpi labbhati*”（在“为非执受取所缘的身”这里，则也可以生起的方式〔作为缘〕）。{{para|id=98-2505|title=paṭṭhānappakaraṇa-aṭṭhakathā 2505|style=reference}}
+[[paṭṭhānapāḷi]]的食缘部分说，执受取所缘的法也能作为非执受取所缘之法的缘：“*upādinnupādāniyā āhārā cittasamuṭṭhānānaṃ rūpānaṃ āhārapaccayena paccayo; upādinnupādāniyo kabaḷīkāro āhāro anupādinnupādāniyassa kāyassa āhārapaccayena paccayo*”（执受取所缘的诸食以食缘为心生色之缘；执受取所缘的段食以食缘为非执受取所缘的身之缘）。{{para|id=81-3986|title=paṭṭhānapāḷi 3986|style=reference}}这里的心生色不是业所造，所以属非执受取所缘。[[paṭṭhānappakaraṇaaṭṭhakathā]]说，段食对执受的业生色身只是支持而不生起，对非执受取所缘的身则也能起生起的作用：“*Anupādinnupādāniyassa kāyassāti ettha pana janakavasenāpi labbhati*”（在“为非执受取所缘的身”这里，则也可以生起的方式〔作为缘〕）。{{para|id=98-2505|title=paṭṭhānappakaraṇa-aṭṭhakathā 2505|style=reference}}
 
 {{ref}}
 

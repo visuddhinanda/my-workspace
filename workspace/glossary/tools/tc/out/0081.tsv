@@ -1,0 +1,14 @@
+KEEP	mañca	律中为界定的卧具（214-397 四种床：masāraka 等；207-1670 anupakhajja 学处），经、本生中亦指床（97-1649、122-698），译名同为「床」，不必拆行
+ROW	mātikā	4			本母	与解说相对的纲要；论书开头法目（论母）、律中学处条文皆称	180-1249 法集论母 mātā viyāti mātikā；204-134 律 mātikāti uddeso；188-448 mātikā=学处条文（对 padabhājaniya）；202-2484 mātikāyāti pātimokkhe；194-570 uddesanti mātikaṃ。现行 tag「律藏」+「论母」+「律藏依法与律排列」与语料不符：论、律、经疏通用，故去 tag 改作主义项「本母」（用户仅审定 EXCLUDE，本修改请再确认）
+ROW	mātikā	4	迦絺那		母事	律中迦絺那舍出八事、得衣八事之称	140-719 aṭṭha mātikā kathinubbhārassa, mātikāti mātaro janettiyo；212-1192；201-3606 aṭṭha cīvaruppattimātikā（sīmāya deti 等）
+ROW	mātikā	4	非术语		水渠	作普通词时义为水渠、沟渠	120-140 laṅghitvā mātikāya paratīre；138-1360 āvāṭato…mātikaṃ āropetvā（引水入渠）
+ROW	citta-saṅkhāra			cittasaṅkhāra	心行	连字符写法，见 cittasaṅkhāra	lemma 搜索 0 条；语料只有连写 cittasaṅkhāra（719 处）
+KEEP	cittasaṅkhāra	151-962/965 入出息念 saññā ca vedanā ca；164-1588、170-1719 三行之一；79-86 双论；180-1886 缘起中指意门思；译名统一「心行」
+KEEP	yāna	214/213-223 律界定 yānaṃ nāma vayhaṃ ratho sakaṭaṃ sandamānikā；216-2555 比库尼乘车学处；经中多为车乘（94-404、165-843），译名同为「乘」
+ROW	bhuñjatī	3	专名		布阇蒂	长部中毗沙门天王的侍女（CST 作 bhūjati）	94-1175 bhūjati [bhuñjatī ca (sī. pī.), bhujagī (syā.)] nāma vessavaṇassa mahārājassa paricārikā；CST 正文拼 bhūjati，本形只是异读
+ROW	bhuñjatī	3	非术语		吃	作普通词时为 bhuñjati（吃、受用）的长音形	24-346 yañca bhuñjatī；113-4977 na ca kāmāni bhuñjatī；16-1913 语法书；样本 20 条全为动词
+VAR	bhuñjatī	bhūjati（CST 正文）；bhuñjatī（sī. pī.）；bhujagī（syā.）
+ROW	maccha	0	非术语		鱼	作普通词时义为鱼；律中列为美食之一，须三净	214-848 maccho nāma udako vuccati；207-223 美食 sappi…maccho maṃsaṃ；73-1375 段食；111-2730、122-4266 本生故事。只一义，原类 2 带 tag「律学」不成立；鱼本身不需固定术语译名。十六国之摩差国另见 macchā
+ROW	ātāpeti	0	非术语		折磨	作普通词时义为折磨（自己），常与 paritāpeti 连用	170-1823/1826 tapassī…attānaṃ ātāpeti paritāpeti（苦行）；69-2049、81-1471 发趣 saddhaṃ upanissāya attānaṃ ātāpeti；121-400 ātāpī 释为 kilese ātāpeti。样本中 ātāpena 属名词 ātāpa（热诚），非本词。原译「烧热」为字面义，不合语境
+KEEP	khīṇa	169-112 等 khīṇā jāti；82-800 khīṇā me āsavā；97-1389 pupphāni khīṇāni；均为普通过去分词「已尽」
+KEEP	abhidhamma	用户已审。96-47、180-1248 释名；105-987 abhidhamme abhivinaye 亦释为七论；130-1579 等指论藏。「注疏」行语料样本与检索中未见用例，但证据不足以删除，维持

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[abhidhammamātikāpāḷi]]所列的三法论母为：“*Atītārammaṇā dhammā, anāgatārammaṇā dhammā, paccuppannārammaṇā dhammā*”（过去所缘法，未来所缘法，现在所缘法）。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Anantarattike atītaṃ ārammaṇaṃ etesanti atītārammaṇā. Sesapadadvayepi eseva nayo*”（在接下来的三法中，过去是它们的所缘，所以是过去所缘；其余两项也是同样的道理）。{{para|id=96-869|title=dhammasaṅgaṇī-aṭṭhakathā 869|style=reference}}[[mohavicchedanī]]所释全同。{{para|id=180-1574|title=mohavicchedanī 1574|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Anantarattike atītaṃ ārammaṇaṃ etesanti atītārammaṇā. Sesapadadvayepi eseva nayo*”（在接下来的三法中，过去是它们的所缘，所以是过去所缘；其余两项也是同样的道理）。{{para|id=96-869|title=dhammasaṅgaṇī-aṭṭhakathā 869|style=reference}}[[mohavicchedanī]]所释全同。{{para|id=180-1574|title=mohavicchedanī 1574|style=reference}}
 
 ## 论中的界定
 
@@ -30,21 +30,21 @@ content_type: markdown-e2
 
 ### 神通与禅
 
-[[vibhaṅga-aṭṭhakathā]]逐一说明第四禅的神通：“*Pubbenivāsañāṇacatutthaṃ atītakkhandhānussaraṇakāle atītārammaṇaṃ, nāmagottānussaraṇakāle navattabbārammaṇaṃ*”（宿住智的第四禅，在随念过去诸蕴时是过去所缘，在随念名字与种姓时是不可说所缘）；“*Yathākammūpagañāṇacatutthaṃ atītakammameva ārammaṇaṃ karotīti atītārammaṇaṃ*”（[[yathākammūpagañāṇa]]的第四禅只以过去的业为所缘，所以是过去所缘）；“*Viññāṇañcāyatananevasaññānāsaññāyatanacatutthaṃ atītārammaṇameva*”（识无边处与非想非非想处的第四禅只是过去所缘）。{{para|id=97-1703|title=vibhaṅga-aṭṭhakathā 1703|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]逐一说明第四禅的神通：“*Pubbenivāsañāṇacatutthaṃ atītakkhandhānussaraṇakāle atītārammaṇaṃ, nāmagottānussaraṇakāle navattabbārammaṇaṃ*”（宿住智的第四禅，在随念过去诸蕴时是过去所缘，在随念名字与种姓时是不可说所缘）；“*Yathākammūpagañāṇacatutthaṃ atītakammameva ārammaṇaṃ karotīti atītārammaṇaṃ*”（[[yathākammūpagañāṇa]]的第四禅只以过去的业为所缘，所以是过去所缘）；“*Viññāṇañcāyatananevasaññānāsaññāyatanacatutthaṃ atītārammaṇameva*”（识无边处与非想非非想处的第四禅只是过去所缘）。{{para|id=97-1703|title=vibhaṅga-aṭṭhakathā 1703|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说宿住智在随念名字种姓与省察涅槃之相时是不可说所缘，其余时候只是过去所缘；并区分三种以过去为所缘的智的范围：“*Cetopariyañāṇassa ca sattadivasabbhantarātītaṃ cittameva ārammaṇaṃ … Yathākammupagañāṇassa ca atītacetanāmattamevārammaṇanti*”（他心智的所缘只是七日之内的过去心……随业往生智的所缘只是过去的思）。{{para|id=96-2443|title=dhammasaṅgaṇī-aṭṭhakathā 2443|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说宿住智在随念名字种姓与省察涅槃之相时是不可说所缘，其余时候只是过去所缘；并区分三种以过去为所缘的智的范围：“*Cetopariyañāṇassa ca sattadivasabbhantarātītaṃ cittameva ārammaṇaṃ … Yathākammupagañāṇassa ca atītacetanāmattamevārammaṇanti*”（他心智的所缘只是七日之内的过去心……随业往生智的所缘只是过去的思）。{{para|id=96-2443|title=dhammasaṅgaṇī-aṭṭhakathā 2443|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]说四无碍解也随省察的对象而定，如：“*Atthapaṭisambhidā atītaṃ vipākatthaṃ kiriyatthaṃ paccayasamuppannañca paccavekkhantassa atītārammaṇā*”（义无碍解，在省察过去的异熟义、唯作义与缘生义者是过去所缘）。{{para|id=97-1798|title=vibhaṅga-aṭṭhakathā 1798|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说四无碍解也随省察的对象而定，如：“*Atthapaṭisambhidā atītaṃ vipākatthaṃ kiriyatthaṃ paccayasamuppannañca paccavekkhantassa atītārammaṇā*”（义无碍解，在省察过去的异熟义、唯作义与缘生义者是过去所缘）。{{para|id=97-1798|title=vibhaṅga-aṭṭhakathā 1798|style=reference}}
 
 ### 死心与结生心
 
 [[anuṭīkā]]说明死心的所缘：“*Atītārammaṇā ekādasavidhāti nava kāmāvacarasugaticutiyo, dve viññāṇañcāyatananevasaññānāsaññāyatanaāruppacutiyoti evaṃ atītārammaṇā ekādasavidhā sugaticutiyo*”（“过去所缘的十一种”：九种欲界善趣死心，以及识无边处、非想非非想处两种无色死心，这样有十一种过去所缘的善趣死心）。{{para|id=173-1573|title=anuṭīkā 1573|style=reference}}同书又说欲界结生心有过去所缘与现在所缘两种{{para|id=173-1575|title=anuṭīkā 1575|style=reference}}，从第四无色死殁后再生第四无色时，结生是过去所缘。{{para|id=173-1574|title=anuṭīkā 1574|style=reference}}
 
-[[abhidhammāvatāra-purāṇaṭīkā]]说八大异熟心：“*cutikiccavasena atītārammaṇā, paṭisandhibhavaṅgakiccavasena paccuppannātītārammaṇā*”（就死殁作用而言是过去所缘，就结生、有分作用而言是现在或过去所缘）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
+[[abhidhammāvatārapurāṇaṭīkā]]说八大异熟心：“*cutikiccavasena atītārammaṇā, paṭisandhibhavaṅgakiccavasena paccuppannātītārammaṇā*”（就死殁作用而言是过去所缘，就结生、有分作用而言是现在或过去所缘）。{{para|id=179-445|title=abhidhammāvatāra-purāṇaṭīkā 445|style=reference}}
 
 ## 论事中的辩论
 
-[[kathāvatthupāḷi]]《过去未来所缘论》中，论主驳斥“过去所缘的心无所缘”：“*Atītārammaṇaṃ cittaṃ anārammaṇanti? Āmantā. Nanu atītārammaṇanti? Āmantā. Hañci atītārammaṇaṃ, no ca vata re vattabbe – “ atītārammaṇaṃ cittaṃ anārammaṇan ” ti*”（“过去所缘的心是无所缘的吗？”“是的。”“它不是过去所缘吗？”“是的。”“如果是过去所缘，就不应说‘过去所缘的心是无所缘的’”）。{{para|id=77-2240|title=kathāvatthupāḷi 2240|style=reference}}[[kathāvatthu-aṭṭhakathā]]说这是针对北道派（[[uttarāpathaka]]）的主张：“*yasmā atītānāgatārammaṇaṃ nāma natthi, tasmā tadārammaṇena cittena ārammaṇassa natthitāya anārammaṇena bhavitabbanti atītaṃ anārammaṇanti yesaṃ laddhi, seyyathāpi uttarāpathakānaṃ*”（有人主张：因为过去、未来的所缘并不存在，以之为所缘的心既然所缘不存在，就应是无所缘的，所以过去〔所缘的心〕无所缘——例如北道派）。{{para|id=98-1156|title=kathāvatthu-aṭṭhakathā 1156|style=reference}}
+[[kathāvatthupāḷi]]《过去未来所缘论》中，论主驳斥“过去所缘的心无所缘”：“*Atītārammaṇaṃ cittaṃ anārammaṇanti? Āmantā. Nanu atītārammaṇanti? Āmantā. Hañci atītārammaṇaṃ, no ca vata re vattabbe – “ atītārammaṇaṃ cittaṃ anārammaṇan ” ti*”（“过去所缘的心是无所缘的吗？”“是的。”“它不是过去所缘吗？”“是的。”“如果是过去所缘，就不应说‘过去所缘的心是无所缘的’”）。{{para|id=77-2240|title=kathāvatthupāḷi 2240|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是针对北道派（[[uttarāpathaka]]）的主张：“*yasmā atītānāgatārammaṇaṃ nāma natthi, tasmā tadārammaṇena cittena ārammaṇassa natthitāya anārammaṇena bhavitabbanti atītaṃ anārammaṇanti yesaṃ laddhi, seyyathāpi uttarāpathakānaṃ*”（有人主张：因为过去、未来的所缘并不存在，以之为所缘的心既然所缘不存在，就应是无所缘的，所以过去〔所缘的心〕无所缘——例如北道派）。{{para|id=98-1156|title=kathāvatthu-aṭṭhakathā 1156|style=reference}}
 
 ## 发趣论中的分析
 

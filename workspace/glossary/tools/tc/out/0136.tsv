@@ -1,0 +1,11 @@
+KEEP	ekakkhaṇa	66-380、98-1994、201-3321 均为「同一刹那」普通副词用法，非术语，现行正确
+KEEP	niddisitabba	153-373、155-610、120-55 均为「应说明/应指出」动名形，普通词
+ROW	samenti	0	非术语		结合	作普通词时指相合、会合；另有 sameti「平息」（如平息诤事）同形。	168-766 saṃsandanti samenti 相合；125-146 atthato samenti 义合；139-916、205-1302 adhikaraṇaṃ samenti 平息诤事；100-1287 cittaṃ samenti 令心寂止
+KEEP	takka	73-977、134-516 takko vitakko 寻；132-47、182-1380 推理生见；201-1195 takkaṃ 酪浆；202-886 纺锤；209-602 等 no takko 推测（普通义）。现行两行已覆盖
+ASK	tiracchāna-yoni	拼写带连字符，语料 0 命中；正确词头是 tiracchānayoni（wikipali search 命中 256 段：130-1605、97-2013、178-1304 等五趣之一「畜生胎/畜生道」），总表里没有 tiracchānayoni。建议把本行词头改成 tiracchānayoni（类 1，畜生道，解释「五趣之一，畜生所生的趣处。」）；TSV 格式不能改词头，请用户决定
+ROW	vaja	3	律		牧舍	牧人的临时棚舍；比库可随之度雨安居，迁移不算破安居。	140-544、208-669 vajo gopālakānaṃ nivāsaṭṭhānaṃ，vaje vassaṃ upagantuṃ；203-2828 破安居无犯；14-1982、122-2268、15-2123 叙事中的牛栏是普通义；样本多为动词 vajati「去」的同形词（117-862 vajanti sugatiṃ）
+ROW	vaja	3	非术语		牛栏	作普通词时指牛栏、牧场；vajanti/vaje 多为动词 vajati「去、往」的同形词。	14-1982 vaje gāvo duhanti；174-1067 goṭṭhā vajā；117-862、191-1581 vajanti 去往
+KEEP	bhātā	122-721、205-1026、138-450 均为「兄弟」普通亲属称谓
+KEEP	gīta	93-44 naccaṃ gītaṃ vāditaṃ、42-521、214-2742 均为歌唱/歌曲，普通词；16-331 mantapadaṃ gītaṃ 为「所诵」，也是普通用法
+KEEP	mahaggha	138-2815 贵重钵、116-832 贵重迦尸衣、203-1655 贵重物，普通形容词
+KEEP	nānākaraṇa	140-326、165-251、139-14 均为「差别、不同之处」，普通词

@@ -1,0 +1,13 @@
+KEEP	sabbāsava	74-3341 sabbāsave pariññāya；129-2023 kāmāsavādike sabbepi āsave；阿拉汉偈套语，一义
+KEEP	upaṭṭhitassati	76-271 论藏定义 imāya satiyā samannāgato puggalo upaṭṭhitassati；215-2173 upaṭṭhitassatissa sampajānassa；upaṭṭhitassa 形为 upaṭṭhita+assa 同形异词
+ROW	vijitāvī	3	人名		已战胜者	人名：憍陈如佛时菩萨为转轮王维吉达维，另有同名辟支佛等	108-1740 bodhisatto vijitāvī nāma cakkavattī；189-527 vijitāvī nāma paccekabuddho；同名不同人译名相同，合并原「刹帝利」「其他」两行
+ROW	vijitāvī	3	非术语		胜者	作普通词时义为征服者，多为转轮王称号 cāturanto vijitāvī	95-482、158-174 cakkavattī…cāturanto vijitāvī；124-351 sabbarājāno vijesīti vijitāvī
+KEEP	yava	112-1914 bārāṇasirañño putto yavakumāro（王子义属实）；样本多为大麦：139-372 sāli vīhi yavo；22-299、48-41 语法 yavā sare 中 ya/va 为字母，17-183 亦然；178-1304 yavanti 为动词
+ROW	akkhāyati	0	非术语		被称为	作普通词时义为被称为、被说成、显得（akkhāti 被动）	130-2237、137-86 aggamakkhāyatī = seṭṭhaṃ akkhāyati 被称为最上；164-136 seṭṭhapuriso akkhāyati；64-1027 oḷārikaṃ akkhāyati 显得粗；「显现」不贴切
+ROW	asokā	3	比库尼		无忧比库尼	比库尼名：那提咖去世的比库尼；吉祥佛的上首女弟子	171-2085 asokā nāma bhikkhunī kālaṅkatā（Giñjakāvasatha）；145-1111、108-1924 吉祥佛 sīvalā ca asokā ca aggasāvikā
+ROW	asokā	3	非术语		无忧	作普通词时义为无忧（者）；复数 asokā 常指无忧树	157-927 asokā te virajā；116-772 asokā virajā khemino；143-460、160-1395 asokā 为树花；样本中 asokaṃ 多属 asoka
+KEEP	bhaggā	139-582 bhaggāti janapadassa nāmaṃ；212-1752 bhaggā nāma jānapadino rājakumārā；96-146 phāsukā bhaggā 破碎；111-87 另有人名 Bhagga（音译同，不拆行）
+ROW	kathāvatthu	2			谈论事	十论事（少欲论等）、三论事等谈论的主题	181-617 dasahi kathāvatthūhi appicchakathā santuṭṭhikathā…；130-2055 āyasmā puṇṇo dasa kathāvatthūni；77-2776 tīṇimāni kathāvatthūni；样本中此义占多数
+ROW	kathāvatthu	2	书名		论事	论藏七论第五部	103-120、61-16 abhidhammapiṭaka 七论列举；210-348 kathāvatthuppakaraṇe；180-2528 kathāvatthusmiṃ
+ASK	pahāna-pariññā	拼写有误：语料无连字符形，正确拼写 pahānapariññā（search 命中 89 段：205-54、130-182、124-258 ñātapariññā/tīraṇapariññā/pahānapariññā 三遍知；149-275、150-1404 Katamā pahānapariññā），总表中无 pahānapariññā 词头。建议新建主词头 pahānapariññā（类1，断遍知，三遍知之一：以道断除对所遍知法的欲贪），本行改为重定向到 pahānapariññā，是否同意？
+KEEP	saccavādī	87-1593 saccavādī saccasandho theto；17-2138 saccaṃ vadituṃ sīlamassāti saccavādī；190-738 作佛陀异名 saccavādī jino 仍属普通义

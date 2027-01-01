@@ -1,0 +1,16 @@
+KEEP	upekkhā	三行与语料一致：80-2564 舍受(upekkhāya upapajjanti)；120-770 中舍性；74-1745 upekkhako之舍；109-1900 舍波罗蜜；166-1056 gehasitā upekkhā 近乎漠然
+ROW	kiriyā	4	十七特征		由作	律：由身语造作而犯的罪（对不作而犯）。	139-28/139-284/207-1362 戒条特征 kiriyaṃ；210-448 kiriyā/akiriyā；现行只一行，补论、语法义及非术语行
+ROW	kiriyā	4	论		唯作	阿毗达摩：阿拉汉等的无果报心（唯作心）。	73-1148 ahetukā kiriyā abyākatā；173-876 kiriyānaṃ avipākattā；96-1952 kiriyābyākata；179-399 khīṇāsavassa kiriyā
+ROW	kiriyā	4	语法		动作	语法书中指动词所表的动作。	18-1169/18-1195 kiriyā visesakattu；17-3905 kiriyāyaṃ ṇvu；190-146 ākhyātapade kiriyā
+ROW	kiriyā	4	非术语		作为	作普通词时指做、行为、举动。	82-360/165-145 pāpassa kammassa kiriyāya；128-1498 ayaṃ kiriyā sobheyya；14-3076 kattabbā kiriyā
+KEEP	ahetuka	两行与语料一致：73-1854/73-2250 无因法；65-380 无因果报心；67-967 无因结生；201-4225 na ahetukaṃ 非术语泛指无原因；113-3246 无因论
+ROW	adhikaraṇa	4			诤事	律：僧团须处理的事件，共四种诤事。	216-1068 cattāri adhikaraṇāni；217-1813 等；214-3112 adhikaraṇaṃ vūpasamehi；诤事占绝大多数，按主义项规则去 tag（原 tag 律学）
+ROW	adhikaraṇa	4	语法		所依处	语法：处所格所表的所依、依处义。	125-803 adhikaraṇatthe bhummavacanaṃ；189-54、209-383 同；173-1581 adhikaraṇe bhummaṃ；173-2020 adhikaraṇesu=padatthesu
+ROW	adhikaraṇa	4	非术语		事由	作普通词时指缘由、起因，或诉讼、审判事件。	130-1702 kāme adhikaraṇaṃ katvā（以欲为由）；107-1981 rājā adhikaraṇaṃ deti（审判）；经中 yatvādhikaraṇaṃ 为复合词
+KEEP	anuseti	两行与语料一致：79-851/79-3199 随眠（yamaka 随眠品）；98-1783、121-952 appahīnabhāvena anuseti；134-253 yañca anuseti 泛指潜伏延续
+KEEP	dasama	两行与语料一致：165-43 dasamo gahapati aṭṭhakanāgaro 专名；201-4972/214-876/99-224 等均为序数第十
+ROW	sīmā	3	律学		界限	僧团划定作为甘马处的界限，分结界与不结界两类；结界须白二甘马与界相，最小须容二十一位比库。	208-552 baddhasīmā abaddhasīmā；215-814 sīmāya sīmā na sambhinditabbā；217-3572 atikhuddakaṃ sīmaṃ；现行无非术语行，补之
+ROW	sīmā	3	非术语		边界	作普通词时指地界、界线、分际。	186-117 cakkavāḷapabbataṃ sīmaṃ katvā；187-220 sīmaṃ ṭhapeyyāma 划地界；77-1228 两涅槃间 sīmā vā bhedo；125-1783 sīmā=mariyādā；149-492 四界（烦恼分际）
+KEEP	vattha	样本全为布、衣：149-2584/165-821 kāsāyāni vatthāni；93-465 suddhaṃ vatthaṃ；200-603 nivatthaṃ vatthaṃ；无术语用法
+KEEP	vana	两行与语料一致：149-149/150-671 vanaṃ vanatho（爱的异名）；150-2038 te vanā pahīnā；118-151 vanati bhajatīti vanaṃ；120-1881 jetavana、147-5028 vane 等为树林
+KEEP	hita	样本均为普通义利益：164-1120/86-45 hitāya sukhāya；22-3321 āyuno hitaṃ；无术语用法

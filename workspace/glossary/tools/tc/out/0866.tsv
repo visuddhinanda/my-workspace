@@ -1,0 +1,16 @@
+ROW	amaragiri	1			不死山宫	义见佛在家时三宫之一	145-2120、108-2937 均为义见佛（atthadassī，总表译义见佛）三宫 amaragiri-suragiri-girivāhana 之一；语料仅此义，删笼统「其他」行，改类 1
+ROW	ambacorajātaka			ambajātaka	芒果本生	ambajātaka（第344）的异读（ka. sī. pī.）	148-2971 CST 正文作 ambajātakaṃ，ambacorajātakaṃ 仅为 ka. sī. pī. 异读；总表 ambajātaka 已含第344号同名本生，改重定向
+VAR	ambacorajātaka	ambajātakaṃ 为 CST 正文，ambacorajātakaṃ（ka. sī. pī.）
+ROW	ambasakkhara			ambasakkara	安巴萨卡拉	ambasakkara 的异读（sī. syā.）	161-1696 正文 ambasakkaro，ambasakkharo 仅 sī. syā. 异读；161-1827/1956/2648 及义注 127-2285/2287/2291 均作 ambasakkaro，改重定向，主词头用 ambasakkara
+ROW	ambasakkara	1			安巴萨卡拉	韦萨离的离差维人，饿鬼事人物；义注称离差维王	127-2285 ambasakkaro nāma licchavirājā micchādiṭṭhiko；161-1696、161-1956 licchavi ambasakkaro；161-2648 饿鬼事摄颂
+VAR	ambasakkhara	ambasakkharo（sī. syā.），appasakkaro（ka.）
+ROW	ambattha			ambaṭṭha		ambaṭṭha 的误拼	语料无 ambattha 作专名：唯一命中 111-2561 ambatthāya 为 amba+atthāya「为芒果」；阿摩昼、安巴达咒均拼 ambaṭṭha（--lemma ambaṭṭha 143 段），改重定向，主词头 ambaṭṭha
+ROW	ambaṭṭha	2			阿摩昼	沸伽罗娑罗的弟子，与佛论种姓	93-390、93-394~398、93-456/460 ambaṭṭho māṇavo（长部第3经）；103-1069 义注；主义项 tag 留空
+ROW	ambaṭṭha	2	咒术		安巴达咒	甘哈向仙人学得的咒术	185-998、189-771 ambaṭṭhaṃ nāma vijjaṃ … mantavijjaṃ
+ROW	ambaṭṭha	2	族姓		安巴达族	甘哈后裔的族姓；辞书亦指一种杂种姓	185-998 yato ambaṭṭhā（由此得族名）；93-393 甘哈故事；9-1396 ambaṭṭho vicikicchāvutti（种姓名）
+KEEP	ambavāpi	63-11583 大史 Būkakalle ambavāpiṃ，唯一一处，与现行一致
+KEEP	ambaṅgaṇaṭṭhāna	138-469 rājā … therena saddhiṃ … ambaṅgaṇaṭṭhānaṃ patto，献芒果给长老（摩哂陀），与现行一致
+KEEP	ambaṭṭhakola	53-451 塔史：城南八由旬 ambaṭṭhakola janapada 洞中出银，与现行一致
+KEEP	ambilapassava	63-10635 大史 katvā ambilapassavaṃ，唯一一处，证据不足以改
+KEEP	ambillapadara	63-11164 大史 ambillapadaraṃ … cetiyassa girissa（献支提山），与现行一致
+KEEP	ambilāpika	63-11093 大史第44章（六王章）kassapassa girissāpi āhāraṃ ambilāpikaṃ，与现行一致

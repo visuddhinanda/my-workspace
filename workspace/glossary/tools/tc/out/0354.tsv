@@ -1,0 +1,13 @@
+KEEP	visosita	74-1328 sositā visositā（烦恼被枯竭）；163-196 taṇhā visositā；152-1508 礼物枯萎；均普通动词过去分词，比喻义
+KEEP	vūpasantacitta	74-1630 ajjhattaṃ vūpasantacitto（舍掉掉举恶作）；129-594 注为 upasantamānaso；描述性复合词，非术语
+KEEP	yoganiya	180-22 yoganiyā dhammā, ayoganiyā dhammā（论母轭双）；74-2125 yoganiyā paññā；96-882 如 oghaniya 解；论藏固定术语
+KEEP	ācamanakumbhī	216-1398 无洗净水瓮、瓮未加盖→佛许；130-2312/206-1410 vaccaghaṭa 即此；216-2105 义务中须注水
+ROW	ālasya	0	非术语		懒惰	作普通词时指懒惰、怠惰；论中为 tandī 的同义解释词。	74-2575 tandī…ālasyaṃ（tandī 的释词）；181-326 alasassa bhāvo ālasyaṃ；13-2089、52-999 语法书 ṇya 词缀例词；90-321 ālasye kosajje 并列同义；无独立术语用法，懈怠宜留给 kosajja
+KEEP	amakkhī	82-757 amakkhī hoti makkhavinayassa vaṇṇavādī；164-590 amakkhī apaḷāsī；普通形容词。注意样本大量混入 amakkhita（未被污染，94-51 菩萨出胎）
+ROW	animitta-vimokkha			animittavimokkha			带连字符拼写语料无（--lemma 0 条）；语料作复合词 animittavimokkho：96-1677、204-1207、118-330、128-2344 等 9 段
+ROW	animittavimokkha	1			无相解脱	三解脱之一，以无相观（无常随观）所得的圣道/解脱。	96-1677 aniccānupassanāvasena animittavimokkho；204-1208 aniccato manasikaronto…animittavimokkhaṃ paṭilabhati；118-330 与 appaṇihita/suññata 并列；原表头 animitta-vimokkha 改为重定向到此
+ROW	annabhāra	1			安那巴拉	人名：住孔雀园的著名游方者；又为阿那律前世穷苦的运草人。	87-326、165-646 游方者 annabhāro varadharo sakuludāyī；122-4716、99-666 运草人供养辟支佛；162-3472 annabhāro pure āsiṃ（阿那律长老偈）；同名不同人、译名相同，按规则合并为一行，去掉 游方者/其他 tag
+VAR	annabhāra	annahāro（sī.）
+KEEP	anurodha	73-1922、149-149 rāgo sārāgo anunayo anurodho（贪的同义词，论）；179-2065 anukūlapakkhapāto、18-194 anurodhena「依照」、187-984 与 virodha 相对（普通义）；现行两行与语料一致
+ROW	aṃsabaddhaka	1			钵络带	钵袋等袋子挂在肩上的背带，律许比库持用。	216-1276 anujānāmi aṃsabaddhakaṃ bandhanasuttakaṃ；202-1577 aṃse baddhati anenāti；211-2049 pattatthavikāya aṃsabaddhako；211-2250 亦用于 añjanitthavikā 眼药袋；解释由「挂钵」放宽为钵袋等袋子的肩带
+VAR	aṃsabaddhaka	aṃsavaṭṭakaṃ（sī.）；aṃsabandhanaṃ（ka.）（160-1260）

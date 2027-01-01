@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释词义：“*Na tena sattā muyhanti, sayaṃ vā ārammaṇe na muyhatīti amoho*”（众生以它而不迷惑，或它自身于所缘不迷惑，所以名无痴）；并说明它就是与痴相对的择法：“*yvāyaṃ amoho, so na kevalaṃ mohato añño dhammo, mohassa pana paṭipakkho dhammavicayasaṅkhāto amoho nāma idha adhippeto*”（这无痴不仅是异于痴的〔某个〕法，这里所指的是痴的对治、称为择法的无痴）。{{para|id=120-1408|title=paṭisambhidāmagga-aṭṭhakathā 1408|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释词义：“*Na tena sattā muyhanti, sayaṃ vā ārammaṇe na muyhatīti amoho*”（众生以它而不迷惑，或它自身于所缘不迷惑，所以名无痴）；并说明它就是与痴相对的择法：“*yvāyaṃ amoho, so na kevalaṃ mohato añño dhammo, mohassa pana paṭipakkho dhammavicayasaṅkhāto amoho nāma idha adhippeto*”（这无痴不仅是异于痴的〔某个〕法，这里所指的是痴的对治、称为择法的无痴）。{{para|id=120-1408|title=paṭisambhidāmagga-aṭṭhakathā 1408|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]在初善心的《分句》中以慧的一系列异名界定无痴：“*Katamo tasmiṃ samaye amoho hoti? Yā tasmiṃ samaye paññā pajānanā vicayo pavicayo dhammavicayo … paññā paññindriyaṃ paññābalaṃ … amoho dhammavicayo sammādiṭṭhi amoho kusalamūlaṃ – ayaṃ tasmiṃ samaye amoho hoti*”（什么是那时的无痴？那时的慧、了知、简择、细择、择法……慧、慧根、慧力……无痴、择法、正见、无痴善根——这是那时的无痴）。{{para|id=73-424|title=dhammasaṅgaṇīpāḷi 424|style=reference}}
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]在《善分别》中列三善根，以同样的方式界定无痴，并结之以：“*ayaṃ vuccati “ amoho ”. Ime vuccanti “ kusalamūlā ”*”（这称为“无痴”；这些称为“善根”）。{{para|id=74-1169|title=vibhaṅgapāḷi 1169|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释“善根”一名，并说一切善都不离这三根：“*Kusalāni ca tāni mūlāni ca, kusalānaṃ vā dhammānaṃ hetupaccayapabhavajanakasamuṭṭhānanibbattakaṭṭhena mūlānīti kusalamūlāni*”（既是善又是根，或者在作为诸善法的因缘、来源、生者、等起者、产生者的意义上是根，所以名善根）；“*Ettāvatā yasmā mūlena muttaṃ kusalaṃ nāma natthi, tasmā catubhūmakakusalaṃ tīhi mūlehi pariyādiyitvā dassesi dhammarājā*”（因为没有离开根的善，所以法王以三根统摄而显示四地的善）。{{para|id=96-2193|title=dhammasaṅgaṇī-aṭṭhakathā 2193|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释“善根”一名，并说一切善都不离这三根：“*Kusalāni ca tāni mūlāni ca, kusalānaṃ vā dhammānaṃ hetupaccayapabhavajanakasamuṭṭhānanibbattakaṭṭhena mūlānīti kusalamūlāni*”（既是善又是根，或者在作为诸善法的因缘、来源、生者、等起者、产生者的意义上是根，所以名善根）；“*Ettāvatā yasmā mūlena muttaṃ kusalaṃ nāma natthi, tasmā catubhūmakakusalaṃ tīhi mūlehi pariyādiyitvā dassesi dhammarājā*”（因为没有离开根的善，所以法王以三根统摄而显示四地的善）。{{para|id=96-2193|title=dhammasaṅgaṇī-aṭṭhakathā 2193|style=reference}}
 
 [[paṭṭhānapāḷi]]在因缘中说三善根互为因缘：“*alobhaṃ paṭicca adoso amoho, adosaṃ paṭicca alobho amoho, amohaṃ paṭicca alobho adoso*”（缘无贪而有无瞋、无痴，缘无瞋而有无贪、无痴，缘无痴而有无贪、无瞋）。{{para|id=70-12|title=paṭṭhānapāḷi 12|style=reference}}
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 三善根的分工
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]《根聚释》（Mūlarāsivaṇṇanā）把三善根对照说明。无痴对治不修习，是修习之因：“*amoho kusalesu dhammesu abhāvanāya paṭipakkho. Alobho cettha dānahetu, adoso sīlahetu, amoho bhāvanāhetu*”（无痴是对于善法不修习的对治；其中无贪是布施之因，无瞋是持戒之因，无痴是修习之因）；“*Amohena aviparītaṃ, mūḷhassa viparītaggahaṇato*”（以无痴而不颠倒地执取，因为愚痴者颠倒执取）。{{para|id=96-1234|title=dhammasaṅgaṇī-aṭṭhakathā 1234|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]《根聚释》（Mūlarāsivaṇṇanā）把三善根对照说明。无痴对治不修习，是修习之因：“*amoho kusalesu dhammesu abhāvanāya paṭipakkho. Alobho cettha dānahetu, adoso sīlahetu, amoho bhāvanāhetu*”（无痴是对于善法不修习的对治；其中无贪是布施之因，无瞋是持戒之因，无痴是修习之因）；“*Amohena aviparītaṃ, mūḷhassa viparītaggahaṇato*”（以无痴而不颠倒地执取，因为愚痴者颠倒执取）。{{para|id=96-1234|title=dhammasaṅgaṇī-aṭṭhakathā 1234|style=reference}}
 
 在苦与趣方面：“*Amohena maraṇadukkhaṃ na hoti, sammohamaraṇañhi dukkhaṃ, na cetaṃ amūḷhassa hoti*”（以无痴而无死苦，因为迷惑而死是苦，这不会发生在不迷者身上）{{para|id=96-1236|title=dhammasaṅgaṇī-aṭṭhakathā 1236|style=reference}}；“*Amohena tiracchānayoniyaṃ nibbatti na hoti. Mohena hi niccasammūḷhaṃ tiracchānayoniṃ upapajjanti*”（以无痴不会生于畜生道，因为〔众生〕以痴而投生于恒常迷惑的畜生道）。{{para|id=96-1237|title=dhammasaṅgaṇī-aṭṭhakathā 1237|style=reference}}
 

@@ -1,0 +1,13 @@
+KEEP	matarodanajātaka	148-2561 本生标题；148-2574 结尾题名
+KEEP	mayettikassapāvāsa	63-11099、63-11162 大史中的住所名
+KEEP	maṅgalajātaka	148-487 本生标题；148-491 结尾题名
+KEEP	maṇikuṇḍalajātaka	148-3067 本生标题；148-3083 结尾题名
+KEEP	maṇithūṇavimāna	126-3297 天宫事义注标题；160-2773 结尾题名
+ROW	maṭṭakuṇḍali			maṭṭhakuṇḍalī	光耳环	maṭṭhakuṇḍalī 的版本异读	仅见于异读：148-5659、160-2998 正文作 maṭṭhakuṇḍalī，maṭṭakuṇḍalī 为 (sī. pī.)/(sī.) 异读；正文 maṭṭhakuṇḍalī 14 段（122-112 人名来历、160-3060 天宫名、161-617 饿鬼事）。主词头 maṭṭhakuṇḍalī 总表尚无，需新建（专名：阿丁那布巴咖婆罗门之子；兼作形容词戴光亮耳环的）
+VAR	maṭṭakuṇḍali	maṭṭakuṇḍalī（sī. pī.）为 maṭṭhakuṇḍalī 的异读
+KEEP	medhārāma	53-108、145-1882 须弥陀佛于 medhārāma 般涅槃
+ROW	mejjhārañña			majjhārañña	梅阇林	majjhārañña 的版本异读	正文 majjhārañña 14 段（165-183~186 优波离经四林、152-781 弥兰王问、147-1631 本生），mejjhārañña 仅 148-3983 正文及 165-183 异读 (sī. syā. kaṃ. pī.)；112-2778 同偈作 majjhāraññe。主词头 majjhārañña 总表尚无，需新建（仙人嗔心所毁之林）
+VAR	mejjhārañña	mejjhāraññaṃ（sī. syā. kaṃ. pī.）为 majjhāraññaṃ 异读；majjheraññe（ka.）
+KEEP	methula	107-1097 辟支佛名录 methulo；166-379 仙吞经偈正文 matulo，异读 methulo (sī. syā. kaṃ. pī.)；methulo 2 处多于 matulo 1 处，保留为主词头
+VAR	methula	matulo（CST 缅本正文，166-379）
+KEEP	migapotakajātaka	148-3464 本生标题；148-3486 结尾题名

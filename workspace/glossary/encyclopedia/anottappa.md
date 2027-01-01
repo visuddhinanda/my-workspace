@@ -50,7 +50,7 @@ content_type: markdown-e2
 
 - [[ottappa]]
 - [[ahirika]]
-- [[hiri]]
+- [[hirī]]
 - [[uddhacca]]
 - [[moha]]
 - [[kilesa]]

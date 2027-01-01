@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Micchattattike ‘hitasukhāvahā me bhavissantī’ ti evaṃ āsīsitāpi tathā abhāvato, ‘asubhādīsuyeva subhan’ tiādi viparītappavattito ca micchāsabhāvāti micchattā; vipākadāne sati khandhabhedānantarameva vipākadānato niyatā; micchattā ca te niyatā cāti micchattaniyatā*”（在邪性三法中，它们虽被期望“将为我带来利益安乐”，实际却不然，又以“在不净等中见为净”等方式颠倒地转起，具有虚妄的性质，所以是邪性；若给予果报，就在诸蕴坏灭后立即给果，所以是决定；既是邪性又是决定，所以是邪性决定）。{{para|id=96-865|title=dhammasaṅgaṇī-aṭṭhakathā 865|style=reference}}[[mohavicchedanī]]所释全同。{{para|id=180-1567|title=mohavicchedanī 1567|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Micchattattike ‘hitasukhāvahā me bhavissantī’ ti evaṃ āsīsitāpi tathā abhāvato, ‘asubhādīsuyeva subhan’ tiādi viparītappavattito ca micchāsabhāvāti micchattā; vipākadāne sati khandhabhedānantarameva vipākadānato niyatā; micchattā ca te niyatā cāti micchattaniyatā*”（在邪性三法中，它们虽被期望“将为我带来利益安乐”，实际却不然，又以“在不净等中见为净”等方式颠倒地转起，具有虚妄的性质，所以是邪性；若给予果报，就在诸蕴坏灭后立即给果，所以是决定；既是邪性又是决定，所以是邪性决定）。{{para|id=96-865|title=dhammasaṅgaṇī-aṭṭhakathā 865|style=reference}}[[mohavicchedanī]]所释全同。{{para|id=180-1567|title=mohavicchedanī 1567|style=reference}}
 
-[[sumaṅgalavilāsinī]]在《长部·合诵经》的三聚中说：“*Micchattaniyatoti micchāsabhāvo hutvā niyato. Niyatamicchādiṭṭhiyā saddhiṃ ānantariyakammassetaṃ nāmaṃ*”（邪性决定：具有虚妄的性质而又决定。这是无间业连同决定邪见的名称）。{{para|id=105-705|title=sumaṅgalavilāsinī 705|style=reference}}[[vimativinodanī-ṭīkā]]也说：“*Pañcānantariyaniyatamicchādiṭṭhiyeva micchattaniyatā nāma*”（只有五无间业与决定邪见名为邪性决定）。{{para|id=210-2889|title=vimativinodanī-ṭīkā 2889|style=reference}}
+[[sumaṅgalavilāsinī]]在《长部·合诵经》的三聚中说：“*Micchattaniyatoti micchāsabhāvo hutvā niyato. Niyatamicchādiṭṭhiyā saddhiṃ ānantariyakammassetaṃ nāmaṃ*”（邪性决定：具有虚妄的性质而又决定。这是无间业连同决定邪见的名称）。{{para|id=105-705|title=sumaṅgalavilāsinī 705|style=reference}}[[vimativinodanīṭīkā]]也说：“*Pañcānantariyaniyatamicchādiṭṭhiyeva micchattaniyatā nāma*”（只有五无间业与决定邪见名为邪性决定）。{{para|id=210-2889|title=vimativinodanī-ṭīkā 2889|style=reference}}
 
 《长部·波梨品复注》（Pāthikavaggaṭīkā）解释“邪性”时说，杀母等人在作恶时也是希求利益安乐的，“*Mātughātakādīsu pavattamānāpi hi hitasukhaṃ icchantāva pavattantī*”（即使在杀母等事中转起的〔心〕，也都希求着利益安乐而转起）。复注又解释注释书为何说“若给予果报”：“*Anekesu ānantariyesu katesu yaṃ tattha balavaṃ, taṃ vipaccati, na itarānīti ekantavipākajanakatāya niyatatā na sakkā vattunti ‘vipākadāne satī’ ti vuttaṃ*”（若造了多种无间业，其中最强的那一种成熟，其余不成熟，所以不能说它们一定产生果报，因此说“若给予果报”）。{{para|id=187-730|title=līnatthappakāsanā 730|style=reference}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 同论总结：“*tasmā niyatamicchādiṭṭhi ānantarikā ca maggaphalānaṃ, mahaggatānañca paṭibāhakatāya anantarameva niraye vipākadānato micchattaniyatā ca jātā, cattāro pana maggā sammattaniyatā nāma, sesacittarūpanibbānāni aniyatā nāma*”（所以，决定邪见与诸无间业，由于障碍道果与广大〔心〕，并在〔死后〕立即于地狱给予果报，成为邪性决定；四道名为正性决定；其余的心、色与涅槃名为不定）。{{para|id=180-1568|title=mohavicchedanī 1568|style=reference}}[[mohavicchedanī]]在二法论母中也说：“*Cutiyā vā attano vā pavattiyā anantaraṃ phaladāne niyatattā niyatā, micchattaniyatā, sammattaniyatā ca*”（由于在死后或在自身转起之后立即给果是决定的，所以称为决定，即邪性决定与正性决定）。{{para|id=180-1692|title=mohavicchedanī 1692|style=reference}}
 
-[[paṭṭhānapakaraṇa-mūlaṭīkā]]说邪性决定力量极大：“*Micchattaniyatā appanāsadisā mahābalā vinā adhipatinā nuppajjantī*”（邪性决定如同安止，力量强大，没有增上就不生起），并说它们是业障、烦恼障，障碍生天与证道。{{para|id=174-1120|title=mūlaṭīkā 1120|style=reference}}
+[[paṭṭhānapakaraṇamūlaṭīkā]]说邪性决定力量极大：“*Micchattaniyatā appanāsadisā mahābalā vinā adhipatinā nuppajjantī*”（邪性决定如同安止，力量强大，没有增上就不生起），并说它们是业障、烦恼障，障碍生天与证道。{{para|id=174-1120|title=mūlaṭīkā 1120|style=reference}}
 
 ## 论中的范围
 
@@ -40,13 +40,13 @@ content_type: markdown-e2
 
 《论事》以三聚驳斥“一切法皆决定”的主张：“*Sabbe dhammā niyatāti? Āmantā. Micchattaniyatāti? Na hevaṃ vattabbe … pe … sammattaniyatāti? Na hevaṃ vattabbe*”（一切法都是决定的吗？是的。〔一切法都是〕邪性决定吗？不应这样说……正性决定吗？不应这样说），既然有不定聚，就不应说一切法都是决定的。{{para|id=77-3346|title=kathāvatthupāḷi 3346|style=reference}}同论又问：“*Micchattaniyato sammattaniyāmaṃ okkamati, sammattaniyato micchattaniyāmaṃ okkamatīti? Na hevaṃ vattabbe*”（邪性决定者会进入正性决定，正性决定者会进入邪性决定吗？不应这样说）。{{para|id=77-2584|title=kathāvatthupāḷi 2584|style=reference}}
 
-[[kathāvatthu-aṭṭhakathā]]解释受命去作无间业的人：若以决定的命令受命去作杀母等无间业，由于是以能成就其事的思而造成的，“*micchattaniyato hoti, abhabbo sammattaniyāmaṃ okkamituṃ*”（他是邪性决定者，不可能进入正性决定）；若命令不决定，则不是邪性决定，仍可能进入正性决定。{{para|id=98-1283|title=kathāvatthu-aṭṭhakathā 1283|style=reference}}
+[[kathāvatthuaṭṭhakathā]]解释受命去作无间业的人：若以决定的命令受命去作杀母等无间业，由于是以能成就其事的思而造成的，“*micchattaniyato hoti, abhabbo sammattaniyāmaṃ okkamituṃ*”（他是邪性决定者，不可能进入正性决定）；若命令不决定，则不是邪性决定，仍可能进入正性决定。{{para|id=98-1283|title=kathāvatthu-aṭṭhakathā 1283|style=reference}}
 
 《导论》（Nettippakaraṇa）在分别法的共与不共时说：“*micchattaniyatānaṃ sattānaṃ aniyatānañca sattānaṃ dassanappahātabbā kilesā sādhāraṇā*”（邪性决定的众生与不定的众生，以见所断的烦恼是共通的）。{{para|id=153-416|title=nettippakaraṇapāḷi 416|style=reference}}
 
 ## 《发趣论》中的邪性决定
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]总结邪性三法的缘：“*Micchattattike micchattaniyato sammattaniyatassa, sammattaniyato vā micchattaniyatassa kenaci paccayena paccayo na hoti. Micchattaniyato vā sammattaniyato vā sahajātādhipatirahito nāma natthi*”（在邪性三法中，邪性决定法不以任何缘为正性决定法之缘，正性决定法也不以任何缘为邪性决定法之缘；没有不具俱生增上的邪性决定或正性决定），并说“*micchattaniyataṃ garuṃ katvā na koci dhammo uppajjati*”（没有任何法以邪性决定为所重而生起）。{{para|id=98-2516|title=paṭṭhānappakaraṇa-aṭṭhakathā 2516|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]总结邪性三法的缘：“*Micchattattike micchattaniyato sammattaniyatassa, sammattaniyato vā micchattaniyatassa kenaci paccayena paccayo na hoti. Micchattaniyato vā sammattaniyato vā sahajātādhipatirahito nāma natthi*”（在邪性三法中，邪性决定法不以任何缘为正性决定法之缘，正性决定法也不以任何缘为邪性决定法之缘；没有不具俱生增上的邪性决定或正性决定），并说“*micchattaniyataṃ garuṃ katvā na koci dhammo uppajjati*”（没有任何法以邪性决定为所重而生起）。{{para|id=98-2516|title=paṭṭhānappakaraṇa-aṭṭhakathā 2516|style=reference}}
 
 《发趣论》所缘缘中说：“*ariyā micchattaniyate pahīne kilese paccavekkhanti*”（圣者省察已断的邪性决定烦恼）{{para|id=69-3137|title=paṭṭhānapāḷi 3137|style=reference}}；又说不定法可作邪性决定法的所缘：“*rūpajīvitindriyaṃ mātughātikammassa … pitughātikammassa … arahantaghātikammassa … ruhiruppādakammassa ārammaṇapaccayena paccayo*”（色命根以所缘缘为杀母业……杀父业……杀阿拉汉业……出血业之缘）。{{para|id=69-3140|title=paṭṭhānapāḷi 3140|style=reference}}
 

@@ -1,0 +1,17 @@
+ROW	kāraka	3	语法		造者	语法书中指动作的成就者：业、作者、具、为格、从格、处格六种	17-1629 kārakaṃ chabbidhaṃ kammaṃ kattā karaṇaṃ…；17-2608 kārakamiti kammakattubhāvā；9-2267 kārako kattādisattavidho；语料检索无「咖拉咖村」用法，删专名行
+ROW	kāraka	3	非术语		作者	作普通词时指做某事者、实行者（如奉行教导者、犯过者）	196-132 kammassa kārako；195-424 sammāpaṭipattiyā kattā；210-848 dosassa kārako；130-2777 paṭipanno kārako
+KEEP	samuṭṭhāpeti	普通动词「令生起、引发」；178-547 kammasamuṭṭhānarūpaṃ samuṭṭhāpeti、179-167 rūpāni samuṭṭhāpenti（论中技术用法，但术语在名词 samuṭṭhāna）；196-13 codanaṃ samuṭṭhāpeti；112-1576 vātaṃ samuṭṭhāpesi
+ROW	adinnādānā			adinnādāna	偷盗		adinnādānā 只是 adinnādāna 的从格/复数形（adinnādānā paṭivirato/veramaṇī，94-1494、215-603），主词头 adinnādāna 已有（用户已审），改为重定向
+ROW	āpo-dhātu			āpodhātu	水界		--lemma 检索 0 条，连字符写法语料不存在；语料写 āpodhātu（总表已有，用户已审），改为重定向
+ROW	kaṇha	4	人名		甘哈	人名：安巴德祖先甘哈仙人、拘萨罗公主甘哈、本生中的甘哈等同名者	93-393/93-405 Ambaṭṭha 祖先 kaṇho isi；113-56 Kaṇhajātaka；原「公主」「其他」两行同名同译名，按规则合并；原「其他」行中文「黑」与解释「甘哈仙人」矛盾
+ROW	kaṇha	4	魔罗		黑魔	魔罗的别称，称魔为「黑者」（具黑法）	118-1779 māro…kaṇhakammattā kaṇho；186-514、199-563 kaṇhadhammehi samannāgato kaṇho；192-2380 kaṇha māra；104-1188 mahāseno kaṇho senaṃ apesayī；21-3249 antake kaṇho
+ROW	kaṇha	4	黑天		黑天	本生/饿鬼事中的婆苏提婆（Vāsudeva）甘哈王	21-3249 Vāsudeve…kaṇho；9-67 hari…kaṇho…kesavo；127-918 kaṇhanāmaka mahārāja（Kaṇhapetavatthu）
+ROW	kaṇha	4	非术语		黑	作普通词时指黑色，或黑（不善）的法、业、道	113-63 kaṇhoti kāḷavaṇṇo；165-244 kammaṃ kaṇhaṃ kaṇhavipākaṃ；82-1433 kaṇho maggo；187-186 kaṇhā dhammā；绝大多数样本属此义
+KEEP	upaṭṭhāka	普通词「侍者、护持者」：129-7 bhagavato upaṭṭhāko；122-1759 ñātakā ca upaṭṭhākā ca（护持信众）；115-3593 rañño upaṭṭhākā；语境不同但均作侍奉者，非术语
+ROW	nettī	4	书名		导论	即《导论》（nettippakaraṇa），注疏中引用出处常缩作 netti	样本 20 条中约 17 条为书名引用：191-126 nettīti nettippakaraṇaṃ；191-460 (netti. aṭṭha.9)；125-2393 (netti.5)；121-35、153-9 soḷasahārā nettī
+ROW	nettī	4	夜叉		内帝夜叉	《阿吒曩胝经》所列夜叉首领之一	95-1151 hiri netti [hirī nettī (sī. pī.)] ca mandiyo（夜叉名录），仅此一处
+ROW	nettī	4	非术语		引导	作普通词时义为导引、导引者，常指爱（bhavanetti 有导）	106-145 bhavassa netti nāyikā taṇhā；210-2778 nettiyā taṇhāya sahitā sanettikā；9-1409 水渠义；148-1082、63-15923 nettiṃ 为 nettiṃsa（剑）同形，非本词
+VAR	nettī	netti / nettī（95-1151 sī. pī.；153-9 ka.）
+ROW	vipatti	1			失坏	律中指戒、行、见、命四种失坏；泛指戒、羯磨、趣等的失败	217-801 catunnaṃ vipattīnaṃ… sīlavipattiṃ ācāravipattiṃ；201-4017 kammānaṃ vipattiyā；180-2143 gativipatti…asamiddhi vipatti；96-1537 sinehasambhavo vipatti（慈之失坏）；原解释超 30 字且只写律义，改写；vipateyya（205-152 muddhā vipateyya）为 vipatati 同形，非本词
+KEEP	niyyānika	73-2090 katame dhammā niyyānikā? cattāro maggā；96-1642 vaṭṭato niyyātīti niyyānikaṃ；95-1522 diṭṭhi ariyā niyyānikā；132-871 sāsanaṃ svākkhātaṃ niyyānikaṃ——均为导向出离义，类 1 合适
+KEEP	nānatta	普通词「差别、种种性」：98-2300 paccayuppannesu nānattaṃ atthi；120-1201 kiṃ nānattaṃ；166-1063 upekkhā nānattā nānattasitā；全属一般差别义

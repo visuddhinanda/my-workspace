@@ -1,0 +1,12 @@
+KEEP	cuta	样本 20/20 均为「从某处死没」（106-1230 tato cutā；79-3150 论藏 cutassa 死没者）或「离开原处」（105-125 ṭhānā cutaṃ），过去分词，术语义由 cuti 承担
+ROW	ariya-magga			ariyamagga			--lemma 0 条；带连字符的拆写形，语料只作 ariyamagga；主词头 ariyamagga 已在表（同义 圣道），改重定向
+ROW	vippayutta	3	论		不相应	论藏指法与法不俱生相应（如四蕴与色、涅槃），亦指不相应缘	75-381、75-485 界论 vippayuttā；71-5233、81-1713 发趣 vippayutte 不相应缘；174-1092 vippayuttapaccaya；语境几乎全在论藏，补语境 tag
+ROW	vippayutta	3	非术语		分离的	作普通词时义为离开、脱离（如远离五支、语法说 vi- 表分离）	155-812 pañcaṅgavippayuttaṃ 远离五支；19-942 viyoge-vippayutto；203-2906 释 vippavuttha
+KEEP	visuddhi	用户已审。样本 20 条中约 13 条为引文缩写 visuddhi.卷.段（100-43、96-1512、211-1421 均明指 visuddhimagga），论书行成立；其余为「清净」（89-208 sattānaṃ visuddhiyā；66-544 paṭipadāvisuddhi；201-4140 pañca visuddhiyo=五种布萨）。按规则论书行 tag 宜作「书名」，无语料问题，不改
+KEEP	āraddha	样本均为「已开始/已发起」：注释书 tiādi āraddhaṃ（98-40、192-657）、desanā āraddhā（195-1370）、āraddhaṃ vīriyaṃ 发起精进（102-123）；精进义由复合词承担，普通词
+ASK	ariya-sacca	--lemma 0 条，带连字符的拆写形；语料作 ariyasacca（词频 1261 即该词），但总表无 ariyasacca 主词头。建议词头改为 ariyasacca（类1 圣谛），与 dukkhasacca/samudayasacca 一致；若保留 ariya-sacca 则应改为重定向，但需先建主词头
+KEEP	pāṇa	214-1199 sañcicca pāṇaṃ jīvitā voropeyya、138-1795 pāṇo ti vohārato satto paramatthato jīvitindriyaṃ、86-668 pāṇaṃ hanati：戒/杀生语境为有情；非术语：182-94 pāṇehi upetaṃ 尽形寿、106-3929 自己的性命、9-128 语法书 pāṇa 指气息
+ROW	pacceka-buddha			paccekabuddha			--lemma 0 条；带连字符的拆写形，语料只作 paccekabuddha；主词头 paccekabuddha 已在表（辟支佛），改重定向
+ROW	yasa	3	人名		耶舍	贝拿勒斯长者子耶舍比库，或第二结集的耶舍长老	215-158、107-3740 yaso kulaputto 耶舍善男子；215-165 āyasmā yaso；62-69 āyasmā yaso kākaṇḍakaputto 第二结集；同名不同人译名同，不拆行
+ROW	yasa	3	非术语		名声	作普通词时义为名声、荣耀、权势随从	110-1358 mahantaṃ yasaṃ adāsi；88-306 yasakāmo；147-3947 yaso kitti；9-933 yaso vuccati parivāro
+ROW	janapada	0	非术语		国土	作普通词时指地区、国土，如迦尸憍萨罗等国、中国与边地	样本 20/20 与 --lemma 30 条均为普通名词：138-2298 janapado ti ekassa rañño rajje ekeko koṭṭhāso；99-1476 paccantimā janapadā；41-946 sunāparanto nāma janapado；未见斯里兰卡「阇那巴达」地区用例，删专名行

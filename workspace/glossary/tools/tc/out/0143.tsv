@@ -1,0 +1,12 @@
+KEEP	papañca	用户已审；语料两用一致：120-1511、179-1442 渴慢见等令轮回延滞（戏论）；117-16、134-202「papañcaṃ karoti」拖延、21-2543 繁复；161-922/77-1938 papañca=papā+ca（水亭）同形异词
+KEEP	suciṇṇa	81-1466、69-370 pubbe suciṇṇāni 先前善行；126-3812、161-2049 所善行之梵行；129-312 dhammo suciṇṇo；105-430 =sucarita，皆普通形容词/过去分词
+ROW	vimala	3	人名		维摩罗	人名：耶舍四友之一维摩罗比库；另有同名长老等	182-620 yaso, vimalo, subāhu 耶舍友；128-1331 维摩罗长老因得名；同名不同人译名相同，不再拆「其他」行
+ROW	vimala	3	非术语		无垢	作普通词时义为无垢、清净	113-6013 cando vimalo；111-2680 maṇi vimalo；145-2404 khīṇāsavānaṃ vimalānaṃ
+KEEP	bhiyyobhāva	97-1312、42-193、165-671 bhiyyobhāvāya vepullāya 增长广大；82-289 pasannānaṃ bhiyyobhāvāya；皆普通名词，定型句
+ROW	ekaggatā	1			一境性	心一境性，即定；禅支、遍一切心所之一	20 条样本与缓存全为术语义：151-258 eko samādhi cittassa ekaggatā；21-542 =samatho samādhi；180-1407、179-118 心所；66-712 禅那；未见「专一」普通用法，经中用例亦为术语，tag「论」不确，改类1
+KEEP	paṇḍaka	140-280 五种般达咖；211-842 paṇḍako anupasampanno na upasampādetabbo；213-1076 波罗夷对象；142-117 vatthuvipanno；118-1751 经中亦同义，全为术语
+KEEP	ṭhapanā	138-1719、120-1745 ṭhapanā=appanā 入出息念阶段；82-291 pātimokkhaṭṭhapanā 遮说戒；103-878、193-145、185-1314 放置、安立普通义；三行与语料一致
+ROW	appaccaya	2	论		无缘	无缘的法，即涅槃；或「无因无缘」论中的无缘	73-1865、73-2261 appaccayā=asaṅkhatā dhātu/nibbāna；96-877 释义；169-1025、97-1228 ahetū appaccayā 无因无缘，原解释只说涅槃，补充
+ROW	appaccaya	2	经律		不悦	与瞋恚、不喜连用，表不满、忧恼	166-1005、88-1070 kopañca dosañca appaccayañca pātukaroti；215-843 labhanti āghātaṃ labhanti appaccayaṃ；18-837 语法 a 词缀为同形异词
+ASK	viññāṇa-ṭṭhiti	连字符拼写在语料中 0 条；正确词形 viññāṇaṭṭhiti（viññāṇaṭṭhitiyo 等 138 段），总表无该词头。建议词头改为 viññāṇaṭṭhiti（类1 识住），连字符形删除或作重定向；解释宜改「识所住处，有四识住与七识住」：95-1433 四识住、95-1549 七识住、150-1782 abhisaṅkhāravasena catasso, paṭisandhivasena satta。是否改词头？
+KEEP	evaṃvādī	23-940、165-620 evaṃvādī evaṃdiṭṭhi 持如是说；215-319 evaṃvādī mahāsamaṇo；216-1147 行筹中「主张此说者」；皆普通词

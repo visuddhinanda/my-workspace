@@ -1,0 +1,14 @@
+KEEP	iddhi	术语义神通变化占绝大多数（151-1865 十种神变；65-35 adhiṭṭhānā iddhi；215-2351 律中 iddhiyā vehāse ṭhita）；185-1314 iddhiyā vibhavasampattiyā 兴盛义为普通词，与现行两行一致
+KEEP	addhā	多作副词“确实”（149-16 addhāti ekaṃsavacanaṃ；103-1280）；三时义见 105-702 tayo addhāti tayo kālā、180-1922；addhānaṃ 多为“时间”或 addhāna 路途（74-2770 atītaṃ addhānaṃ；203-2858 路程），与现行一致
+KEEP	paccavekkhati	动词“省察、回顾”（64-2100 dhātuso paccavekkhati；81-3455 jhānā vuṭṭhahitvā jhānaṃ paccavekkhati；88-728），作术语的是名词 paccavekkhaṇa，本词为普通词
+ROW	kiriya	4	论		唯作	阿毗达摩中不生果报的唯作心（与善、不善、异熟并列）	73-2203 kusalato ca vipākato ca kiriyato ca；67-906 kusalo akusalo vipāko kiriyāti；96-1952 kiriyābyākata；现行表缺此义
+ROW	kiriya	4	十七特征		由做	律学十七特征中因作为而犯（作罪），与 akiriya 未做相对	207-1924 siyā kiriyaṃ siyā akiriyaṃ；211-1972；210-418 kiriyato pathavīkhaṇanādi；总表另有 kiriyā 行（由作），宜并为本词重定向并统一译名
+ROW	kiriya	4	非术语		作为/动作	作普通词时指行为、作法，语法书中指动词所表动作	112-4253 tesaṃ kiriyaṃ disvā；132-772 pāpassa kammassa kiriyāya；212-2044 yassā kiriyāya；22-2810、190-146 语法
+ROW	sambhava	3	人名		桑巴瓦	尸弃佛上首弟子（与 abhibhū 并列）等同名人	本地语料 abhibhū ca sambhavo ca dve aggasāvakā（DN14 及注）；另有 sambhavo nāma upaṭṭhāko 等同名者，译名相同不拆行，原“弟子”“其他”两行合并
+ROW	sambhava	3	非术语		生起/可能	作普通词时指产生、起源；注疏中 sambhavato 常作“可能、有”	150-2254 taṇhaṃ dukkhassa sambhavaṃ；179-530 sambhavo pabhavo hetu；203-2399、181-547 sambhavato 可能；20 条样本无专名
+KEEP	sakā	20 条样本全为 saka“自己的”的阴性/变格（118-887 sakāya diṭṭhiyā；125-2368 sakaṃ sakaṃ diṭṭhiṃ）；塞种义在本地语料只见复合词 sakayavana（152 弥兰王问 sakayavanepi cīnavilātepi），未见 sakā 作族名的独立用例，专名行保留待百科再核
+KEEP	āvāsa	律中技术义住处（215-1013 sabhikkhuko āvāso；208-1313 āvāso nāma vasanatthāya katasenāsanaṃ），经中泛指居所（157-535 bhūtānaṃ āvāso；119-462 sattāvāsā），译名“住处”通用，维持类 1
+ROW	yakkha	2			夜叉	一类非人，四大王天俱毗罗所辖	20 条样本几乎全为夜叉（105-624 vessāmitto eko yakkho；147-8356 puṇṇako nāma yakkho；95-1144 yakkhānaṃ mahāyakkhānaṃ），按主义项不带 tag 规则去掉“鬼神”
+ROW	yakkha	2	天神泛称		神灵	注释中泛称受供奉的天神，如称帝释、四大王为 yakkha	126-3719 yakkhassāti devassa, devo hi … yakkhoti vuccati, sakkopi cattāro mahārājāno；少数用法
+ROW	bhūmiya			bhūmi		bhūmi 的变格形（bhūmiyā/bhūmiyaṃ/bhūmiyo），见 bhūmi	20 条样本与 lemma 检索全为 bhūmi 的变格（107-3736 bhūmiyaṃ nisajja；73-854 paṭhamāya bhūmiyā pattiyā；151-1866 catasso bhūmiyo）；本地 CST 检索未见人名 Bhūmiya（无 bhūmiyo nāma/rājā/khattiyo），浮弥耶王行无据应删
+KEEP	purejāta	几乎全为《发趣论》前生缘（70-1927 purejātassa imassa kāyassa；81-1564 purejātaṃ vatthu）；普通义“先生、年长”见 204-1488 purejātassa sahajātassa vā abhāvato sabbesaṃ vuḍḍho，与现行一致

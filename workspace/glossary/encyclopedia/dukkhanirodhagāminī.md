@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-dukkhanirodhagāminī 由 dukkhanirodha（苦灭）与 gāminī（趣向的，阴性）组成，修饰阴性名词 paṭipadā。[[paṭisambhidāmagga-aṭṭhakathā]]解释：“*Dukkhanirodhagāminiyā paṭipadāyāti ettha yasmā ayaṃ etaṃ dukkhanirodhaṃ gacchati ārammaṇakaraṇavasena tadabhimukhībhūtattā, paṭipadā ca hoti dukkhanirodhappattiyā, tasmā dukkhanirodhagāminipaṭipadāti vuccati*”（“趣苦灭之道”：因为它以苦灭为所缘、面向苦灭，所以“趣向”苦灭；又是证得苦灭的道路，所以称为趣苦灭之道）。{{para|id=120-246|title=paṭisambhidāmagga-aṭṭhakathā 246|style=reference}}[[sāratthadīpanī-ṭīkā]]解释《转法轮经》时所说相同。{{para|id=206-935|title=sāratthadīpanī-ṭīkā 935|style=reference}}
+dukkhanirodhagāminī 由 dukkhanirodha（苦灭）与 gāminī（趣向的，阴性）组成，修饰阴性名词 paṭipadā。[[paṭisambhidāmaggaaṭṭhakathā]]解释：“*Dukkhanirodhagāminiyā paṭipadāyāti ettha yasmā ayaṃ etaṃ dukkhanirodhaṃ gacchati ārammaṇakaraṇavasena tadabhimukhībhūtattā, paṭipadā ca hoti dukkhanirodhappattiyā, tasmā dukkhanirodhagāminipaṭipadāti vuccati*”（“趣苦灭之道”：因为它以苦灭为所缘、面向苦灭，所以“趣向”苦灭；又是证得苦灭的道路，所以称为趣苦灭之道）。{{para|id=120-246|title=paṭisambhidāmagga-aṭṭhakathā 246|style=reference}}[[sāratthadīpanīṭīkā]]解释《转法轮经》时所说相同。{{para|id=206-935|title=sāratthadīpanī-ṭīkā 935|style=reference}}
 
 ## 即八支圣道
 

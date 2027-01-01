@@ -1,0 +1,1108 @@
+[
+  {
+    "book": 115,
+    "para": 3,
+    "level": 1,
+    "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 3686,
+    "chars": 520850,
+    "parent": null,
+    "prev": null,
+    "next": 5,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 4,
+    "level": 2,
+    "title": "(Chaṭṭho bhāgo)",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 3685,
+    "chars": 520833,
+    "parent": 3,
+    "prev": null,
+    "next": 5,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 5,
+    "level": 3,
+    "title": "22. Mahānipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อรรถกถามหานิบาต"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3684,
+    "chars": 520818,
+    "parent": 4,
+    "prev": null,
+    "next": 7,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 7,
+    "level": 6,
+    "title": "[538] 1. Mūgapakkhajātakavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "เตมิยชาดก"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 491,
+    "chars": 57454,
+    "parent": 5,
+    "prev": 5,
+    "next": 498,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 498,
+    "level": 6,
+    "title": "[539] 2. Mahājanakajātakavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "มหาชนกชาดก"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 673,
+    "chars": 70815,
+    "parent": 5,
+    "prev": 7,
+    "next": 1171,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 1171,
+    "level": 6,
+    "title": "[540] 3. Suvaṇṇasāmajātakavaṇṇanā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 489,
+    "chars": 49604,
+    "parent": 5,
+    "prev": 498,
+    "next": 1660,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 1660,
+    "level": 6,
+    "title": "[541] 4. Nimijātakavaṇṇanā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 663,
+    "chars": 61175,
+    "parent": 5,
+    "prev": 1171,
+    "next": 2323,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2323,
+    "level": 6,
+    "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อรรถกถามหานิบาต มโหสถชาดก"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 1366,
+    "chars": 281756,
+    "parent": 5,
+    "prev": 1660,
+    "next": 2333,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2333,
+    "level": 7,
+    "title": "Sattadārakapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 22,
+    "chars": 14525,
+    "parent": 2323,
+    "prev": 2323,
+    "next": 2355,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2355,
+    "level": 7,
+    "title": "Gadrabhapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 20,
+    "chars": 14343,
+    "parent": 2323,
+    "prev": 2333,
+    "next": 2375,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2375,
+    "level": 7,
+    "title": "Ekūnavīsatimapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 3247,
+    "parent": 2323,
+    "prev": 2355,
+    "next": 2380,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2380,
+    "level": 7,
+    "title": "Kakaṇṭakapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 2192,
+    "parent": 2323,
+    "prev": 2375,
+    "next": 2390,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2390,
+    "level": 7,
+    "title": "Sirikāḷakaṇṇipañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 13,
+    "chars": 4247,
+    "parent": 2323,
+    "prev": 2380,
+    "next": 2403,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2403,
+    "level": 7,
+    "title": "Meṇḍakapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 45,
+    "chars": 9604,
+    "parent": 2323,
+    "prev": 2390,
+    "next": 2448,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2448,
+    "level": 7,
+    "title": "Sirimantapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 98,
+    "chars": 11656,
+    "parent": 2323,
+    "prev": 2403,
+    "next": 2546,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2546,
+    "level": 7,
+    "title": "Channapathapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 4210,
+    "parent": 2323,
+    "prev": 2448,
+    "next": 2556,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2556,
+    "level": 7,
+    "title": "Amarādevipariyesanā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 6327,
+    "parent": 2323,
+    "prev": 2546,
+    "next": 2564,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2564,
+    "level": 7,
+    "title": "Sabbaratanathenavaṇṇanā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 6103,
+    "parent": 2323,
+    "prev": 2556,
+    "next": 2572,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2572,
+    "level": 7,
+    "title": "Khajjopanakapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 18,
+    "chars": 3328,
+    "parent": 2323,
+    "prev": 2564,
+    "next": 2590,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2590,
+    "level": 7,
+    "title": "Bhūripañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 37,
+    "chars": 6543,
+    "parent": 2323,
+    "prev": 2572,
+    "next": 2627,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2627,
+    "level": 7,
+    "title": "Devatāpañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 19,
+    "chars": 4623,
+    "parent": 2323,
+    "prev": 2590,
+    "next": 2646,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2646,
+    "level": 7,
+    "title": "Pañcapaṇḍitapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 84,
+    "chars": 18922,
+    "parent": 2323,
+    "prev": 2627,
+    "next": 2730,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2730,
+    "level": 7,
+    "title": "Yuddhaparājayakaṇḍaṃ",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 61,
+    "chars": 38762,
+    "parent": 2323,
+    "prev": 2646,
+    "next": 2791,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2791,
+    "level": 7,
+    "title": "Suvakaṇḍaṃ",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 164,
+    "chars": 29898,
+    "parent": 2323,
+    "prev": 2730,
+    "next": 2955,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 2955,
+    "level": 7,
+    "title": "Mahāumaṅgakaṇḍaṃ",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 605,
+    "chars": 70639,
+    "parent": 2323,
+    "prev": 2791,
+    "next": 3560,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  },
+  {
+    "book": 115,
+    "para": 3560,
+    "level": 7,
+    "title": "Dakarakkhasapañho",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 129,
+    "chars": 23612,
+    "parent": 2323,
+    "prev": 2955,
+    "next": null,
+    "path": [
+      {
+        "book": 133,
+        "para": 133,
+        "title": "jātaka-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 115,
+        "para": 3,
+        "title": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 115,
+        "para": 4,
+        "title": "(Chaṭṭho bhāgo)",
+        "level": 2
+      },
+      {
+        "book": 115,
+        "para": 5,
+        "title": "22. Mahānipāto",
+        "level": 3
+      },
+      {
+        "book": 115,
+        "para": 2323,
+        "title": "[542] 5. Umaṅgajātakavaṇṇanā",
+        "level": 6
+      }
+    ]
+  }
+]

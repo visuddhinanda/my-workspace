@@ -1,0 +1,15 @@
+KEEP	kilesa	用户已审；73-2382 十烦恼事；149-1117 诸道所断烦恼；语料均为烦恼义
+KEEP	vipāka	73-1759 善不善法之异熟；144-1575 供养之果报；均为业的异熟/果报
+KEEP	nibbatteti	110-1897 生起神通等至；202-77 生火；普通动词
+KEEP	gahita	186-1210 注释中"被包含/所取"；210-2632 取得；普通分词
+KEEP	kātabba	212-803 应行布萨；141-48 不应作；普通义务分词
+KEEP	indriya	用户已审；180-1871 二十二根；151-1028 五根；76-249 根门守护，均为根义
+ROW	pavattā	3	专名		巴瓦达辟支佛	辟支佛名录中的一位	166-391 伊西吉利经 Satthā pavattā sarabhaṅgo…；132-362 注：ime pañca janā（辟支佛名）
+ROW	pavattā	3	非术语		转起的	作普通词时为 pavatta 的复数/阴性形（转起的），或施动名词「转动者」。	176-721/186-178 转起的法、教说；120-2178 vattā pavattā 转动者（说佛）；改解释注明施动名词用法
+ROW	paññatti	4	十七特征		制戒	学处的制定，有九种：根本制、随制、未起制、一切处制、方分制、共制、不共制、一面制、两面制。	212-909 paññatti/anupaññatti 制与随制；沿用
+ROW	paññatti	4	论		施设	阿毗达摩指名称、概念（对胜义法）；导论中为施设门。	73-2112 saṅkhā samaññā paññatti；177-2636 paññapetabbato；98-181 六施设；192-441/155-713 paññatti hāro；补缺失义项
+ROW	paññatti	4	非术语		制定、安排	作普通词时指制定、敷设；paññattaṃ 等多为「已制定、已敷设」。	214-1682/125-1016 paññatte āsane 敷设好的座；43-715 sāvatthiyaṃ paññattaṃ 已制定；原表仅一行且类 2 不当，改类 4
+ROW	bhāva	4	论		性根	女性根、男性根，色法之一。	沿用；性根（itthibhāva/purisabhāva）为论书色法
+ROW	bhāva	4	语法		无人称态	语法书中指单纯动作义（bhāve），与 kammani、kattari 并列。	17-2705 bhāve ca kammani ca attanopadāni，bhavanaṃ bhāvo…kevalo dhātvattho；22-3609 bhāvasmiṃ kammani ca；17-3649 bhāvakammesu；补缺失义项，类 3→4
+ROW	bhāva	4	非术语		状态/本性	作抽象名词后缀指“……的状态”时不是术语。	192-1253/206-737 tassa bhāvo…；绝大多数样本为此义；bhāveti（修习）为同形异词，不算本词
+KEEP	vācā	82-1278 pisuṇā/pharusā vācā 业道；130-956 两舌；164-553 日常言语；217-414 vācato 从语生起（律等起）属语义；vāceti 为同形异词

@@ -1,0 +1,12 @@
+KEEP	pāragata	159-73 tiṇṇo pāragato；124-748 pāraṃ nibbānaṃ gatoti pāragato；158-1127 lokantagū pāragato；均为证涅槃者（148-6263 为语法助记偈，不计）
+VAR	pāragata	pāraṅgato（CST 正文 87-49、90-88、158-623、76-146；sī. syā. kaṃ. 作 pāragato）
+ROW	pārupanā	3	专名		披衣派	缅甸僧团披双肩一派（对偏袒派），见教史	62-691、62-697 pārupanagaṇe；62-734 pārupanavādo（派系义只见于复合词，单用无此义）；注：语料无阴性 pārupanā，词形全为中性 pārupanaṃ 等，词头宜改 pārupana
+ROW	pārupanā	3	非术语		上衣	作普通词时指披覆之衣、上衣（与下衣 nivāsana 相对）	138-2144 nivāsanaṃ vā pārupanaṃ vā；206-1123 pārupanaṃ saṅghāṭiñca；122-2066 婆罗门夫妇共一件披衣
+KEEP	rattūparata	103-454 rattiyā bhojanaṃ ratti, tato uparatoti rattūparato；76-457、86-761 ekabhattiko rattūparato virato vikālabhojanā
+ASK	rūpa-jjhāna	带连字符的 rūpa-jjhāna 语料中不存在（lemma 搜索 0 条）；正确拼写 rūpajjhāna 共 42 段（96-1526、66-1608 pañcannaṃ rūpajjhānānaṃ、182-705），义为色界禅那。总表无 rūpajjhāna 词头，应用脚本无法新增词头：建议新建 rūpajjhāna（类1，色禅，色界禅那），再把 rūpa-jjhāna 改为重定向 → rūpajjhāna（同 arūpa-jjhāna；另 arūpajjhāna 词头也不存在）
+KEEP	saddadhātu	74-640 tattha katamā saddadhātu；166-344 十八界列举；均为十八界之声界
+ROW	sahassanetta	1				千目	帝释天的称号	用户已审定类1；但类1 按 tag 规则 tag 应空，现行 tag「帝释」只有一行无歧义可区分，建议去掉。语料全指帝释：16-746 sahassanetto maghavā devarājā；114-258 释名；147-3166 sahassanetto tidasānamindo
+KEEP	samathakkhandhaka	206-1814、216-951 「4. samathakkhandhakaṃ」为律小品第四章；142-191、201-5034 引灭诤犍度内容
+KEEP	samaṇakuttaka	138-1646 samaṇakuttakoti samaṇavesadhārako（依寺乞残食者）；205-697 samaṇakiccako；213-378 migalaṇḍika；62-373 等教史中的缅甸假沙门
+ROW	satisammosā				satisammosa			satisammosā 为 satisammosa 的从格/主格复数形（131-533 satisammosāti satisammosena；212-812 sativippavāsato），义同失念；总表已有主词头 satisammosa（词频 91）；律中六种犯因之一（208-1636、139-671）亦即此义
+ROW	saṅgārava	1			桑嘎拉瓦	经中数位同名婆罗门，如中部第100经学童	165-1655 cañcalikappe 学童（中部100）；167-2693 舍卫城水净婆罗门；100-624 王舍城修缮官婆罗门（增支3.60）；同名不同人、译名同，不拆行；原解释只指一人

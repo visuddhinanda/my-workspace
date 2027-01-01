@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 顺逆门
 
-[[paṭṭhānapāḷi]]的“缘顺逆”门以非所缘缘与顺缘配合：“*Siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya hetupaccayā naārammaṇapaccayā*”（缘善法，是否会以因缘、非所缘缘生起善法？）。{{para|id=81-123|title=paṭṭhānapāḷi 123|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]说明这一门的构成：“*‘hetupaccayā naārammaṇapaccayā…pe…hetupaccayā naavigatapaccayā’ti hetupadassa sesesu tevīsatiyā paccayesu ekekena saddhiṃ yojanāvasena hetupadādike ekamūlake tevīsati anulomapaccanīyāni*”（以“因缘、非所缘缘……因缘、非不离去缘”的方式，把因这一项与其余二十三缘一一配合，就以因项等为首的单根〔门〕而言有二十三种顺逆）。{{para|id=98-2211|title=paṭṭhānappakaraṇa-aṭṭhakathā 2211|style=reference}}
+[[paṭṭhānapāḷi]]的“缘顺逆”门以非所缘缘与顺缘配合：“*Siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya hetupaccayā naārammaṇapaccayā*”（缘善法，是否会以因缘、非所缘缘生起善法？）。{{para|id=81-123|title=paṭṭhānapāḷi 123|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]说明这一门的构成：“*‘hetupaccayā naārammaṇapaccayā…pe…hetupaccayā naavigatapaccayā’ti hetupadassa sesesu tevīsatiyā paccayesu ekekena saddhiṃ yojanāvasena hetupadādike ekamūlake tevīsati anulomapaccanīyāni*”（以“因缘、非所缘缘……因缘、非不离去缘”的方式，把因这一项与其余二十三缘一一配合，就以因项等为首的单根〔门〕而言有二十三种顺逆）。{{para|id=98-2211|title=paṭṭhānappakaraṇa-aṭṭhakathā 2211|style=reference}}
 
 ### 逆门的计数
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ### 逆顺门中的增上
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]指出，“非因缘、非所缘缘、增上七”这一计数中，依所缘增上成立的三门要除去：“*kusalo akusalassa; abyākato kusalassa, akusalassāti ime ārammaṇādhipativasena labbhamānā tayo vārā virujjhanti. Kasmā? Naārammaṇapaccayāti vuttattā*”（善对不善，无记对善、对不善——这三门是依所缘增上而得的，在此相违。为什么？因为说了“非所缘缘”）；所以只依俱生增上计为七门，并且“*Tepi nahetupaccayāti vacanato ṭhapetvā vīmaṃsādhipatiṃ sesādhipatīnaṃ vasena*”（这些又因说了“非因缘”，所以是除了观增上以外，依其余增上〔而计〕）。{{para|id=98-2469|title=paṭṭhānappakaraṇa-aṭṭhakathā 2469|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]指出，“非因缘、非所缘缘、增上七”这一计数中，依所缘增上成立的三门要除去：“*kusalo akusalassa; abyākato kusalassa, akusalassāti ime ārammaṇādhipativasena labbhamānā tayo vārā virujjhanti. Kasmā? Naārammaṇapaccayāti vuttattā*”（善对不善，无记对善、对不善——这三门是依所缘增上而得的，在此相违。为什么？因为说了“非所缘缘”）；所以只依俱生增上计为七门，并且“*Tepi nahetupaccayāti vacanato ṭhapetvā vīmaṃsādhipatiṃ sesādhipatīnaṃ vasena*”（这些又因说了“非因缘”，所以是除了观增上以外，依其余增上〔而计〕）。{{para|id=98-2469|title=paṭṭhānappakaraṇa-aṭṭhakathā 2469|style=reference}}
 
 {{ref}}
 

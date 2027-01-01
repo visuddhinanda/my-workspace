@@ -1,0 +1,13 @@
+ROW	sampasādana	3	经论		内净	第二禅定型句 ajjhattaṃ sampasādanaṃ，注释以信释之。	现行术语行 tag 为占位符「-」，改为语境 tag 经论；164-979/88-62/213-17 二禅定型句；64-991、96-1427 注释「sampasādanaṃ vuccati saddhā」
+ROW	sampasādana	3	非术语		净信、令人信乐	泛指生信、使人信乐（如 sampasādane）时不是术语。	189-1331 akāsi sampasādanaṃ（令人信乐）；186-889 sampasādane=sampasādajanane
+ROW	vidhura	3	人名		维杜拉	俱卢王达难阇耶的贤臣（维杜拉本生），亦指拘留孙佛上首弟子。	原「波罗奈国师」有误：117-2420 dhanañcayakorabyo…vidhuraṃ，113-3710 俱卢王对维杜拉语；164-1741/104-33 拘留孙佛上首弟子 vidhura；同名、译名相同，不拆行
+ROW	vidhura	3	非术语		能担重任的	作普通词（形容词）时义为卓越、堪当重任。	86-93 cakkhumā ca hoti vidhuro ca nissayasampanno；100-404 vidhuroti visiṭṭhadhuro uttamadhuro
+KEEP	satthavāha	用户已审；108-3660 拘那含佛之子 satthavāhe nāma；其余为商队主（94-1521、110-2079）及佛陀喻称（210-177、128-671 satthavāho anuttaro，可沿用商主），无明确问题
+KEEP	ucchu	样本均为普通义甘蔗（205-1584、139-486、133-1206 律中时药讨论亦为普通义）；天宫行沿用
+KEEP	uppādī	74-1619、180-6、73-1811 论母「uppādino dhammā」将生法；172-595 uppādī=令生起（普通）；uppādito 等为 uppādeti 分词，同形异词
+KEEP	vicaya	73-419、150-703 慧的异名（paññā pajānanā vicayo）；155-1082、153-189、191-85 导论/藏释 vicayo hāro；两义均多，保留两个 tag
+KEEP	gedha	74-2701、149-2507 gedho vuccati taṇhā，贪的异名；96-2265、88-767 异读中 gedha=密林为罕见同形异词
+VAR	gedha	88-767 rodhaṃ / gedhaṃ（sī.）（a.ni.3.51，密林义）
+KEEP	mahānadī	多为泛指大河（67-177 五大河 gaṅgā yamunā…；171-253）；专名河行沿用
+KEEP	paṅka	112-2128、159-2916 泥；150-2500 paṅko=kāma 之喻、74-2701 贪异名列表亦译泥即可，仍作普通词
+ROW	paṭibhāna-paṭisambhidā			paṭibhānapaṭisambhidā		连字符写法，见 paṭibhānapaṭisambhidā。	语料无连字符形（--lemma 0 条）；paṭibhānapaṭisambhidā 命中 111 段（120-31、65-306、97-1769），总表已有该主词头（用户已审）

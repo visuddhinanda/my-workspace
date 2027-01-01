@@ -1,0 +1,17 @@
+ROW	ajjhohāra	0	非术语		吞咽	作普通词时指吞咽；律中「每吞一口」计犯戒数	217-544、207-2007 ajjhohāre ajjhohāre 每咽一口犯；207-2520 吞食为犯戒支分；巨鱼名实为 ajjhāroha（104-304、21-2218），非本词，删鱼名行
+ROW	chadana	4			屋顶	律中僧舍屋顶覆盖，有草、叶、砖、石板、灰泥五种	205-425 五种屋顶；208-273 sabbacchanna 五覆；140-681 屋顶毁则舍住处
+ROW	chadana	4	经论		覆障	渴爱、邪见、烦恼、恶行、无明五覆障；佛陀「揭开覆障者」	150-2209 pañca chadanāni；131-1093、189-674 vivaṭacchada 七覆障；155-862 与盖、随烦恼并列
+ROW	chadana	4	非术语		覆盖物	作普通词时指遮盖物、伪装（如 chadanaṃ katvā 装模作样）	125-590 Sn89 chadanaṃ katvā 伪装；108-215 树叶覆盖
+ROW	passī	3	专名		巴西辟支佛	《仙吞经》辟支佛名录中的一位	166-389 Passi jahi upadhidukkhamūlaṃ；132-361 passi nāma so paccekabuddho
+ROW	passī	3	非术语		看见者	作普通词时指看见者（…passin）；passi 多为 passati 的过去式「看见了」	107-1998 passino passantassa；99-855、113-2153 passi/passiṃ 过去式
+VAR	passī	passī jahī upadhiṃ dukkhamūlaṃ（sī. syā. kaṃ. pī.，166-389）
+KEEP	ābha	164-1458 ābhānaṃ devānaṃ 光天、130-2591 为少光/无量光/光音天总称；87-1194 四光、167-107 sūriyasamā ābhā 普通义；ābhato（带来）为同形异词
+KEEP	appasadda	166-184、150-2089 住处少声；207-374 众学「低声」；93-380 悄声，均普通形容
+ROW	mahābodhi	2			大菩提树	菩提伽耶佛陀成道之树及移植锡兰的分枝（史传、义注）	用户已审定主义项去 tag；但现行简要解释「见 Bodhirukkha」不能按语境选行，故补解释、译名加「树」以别于正觉义：63-4245、204-730、138-461 菩提树/南枝移植
+ROW	mahābodhi	2	正觉		大菩提	菩萨波罗蜜所趣的无上正等觉	新义项：109-117 sabbaṃ mahābodhiyā pācanaṃ（诸行成熟大菩提）；185-25 abhinīhārato yāva mahābodhi；175-18 sattā mahābodhiṃ payojenti
+ROW	mahābodhi	2	其他		大菩提	《大菩提本生》的游方者（菩萨前生）等同名者	114-1575、114-1745 mahābodhiparibbājako；原解释「菩提王子」语料未见，改写
+KEEP	paṭinissagga	74-727 灭谛 cāgo paṭinissaggo；151-993 二种舍遣；207-595、213-1738 律劝谏 tassa vatthussa paṭinissaggāya 普通义
+KEEP	upacaya	73-1371、74-985 rūpassa upacayo 色积集（论）；180-1498 初生为积集；132-1053 upacayaṃ gacchanti 增长为普通义
+KEEP	akuppa	89-391、170-1729 akuppā cetovimutti 不动；216-920、203-3492 akuppena ṭhānārahena 律；130-2105 释 akuppa
+ROW	ariṭṭha	3	专名		阿利咤	执恶见被举比库、天爱帝须王外甥大臣、辟支佛等同名者	同名不同人且译名同，不拆行（原 比库/大臣/其他 三行合并）：164-750、216-359 gaddhabādhipubba 比库；138-464、53-349 大臣（王外甥）；166-375、191-1369 辟支佛；109-918 龙子
+ROW	ariṭṭha	3	非术语		无灾	作普通词时义为不坏、无患	沿用现行

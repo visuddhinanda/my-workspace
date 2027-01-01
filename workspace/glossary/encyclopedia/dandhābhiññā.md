@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 [[manorathapūraṇī]]注《略说经》：“*sukhapaṭikkhepena dukkhā paṭipajjitabbato paṭipadā etissāti dukkhāpaṭipadā. Asīghappavattitāya garubhāvena dandhā abhiññā etissāti dandhābhiññā*”（以否定“乐”，因须辛苦地实行，它的行道是苦的，所以是苦行道；因进行不快、沉重，它的通达是迟缓的，所以是迟通达）。{{para|id=100-1478|title=manorathapūraṇī 1478|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说在《法集论》中这些词是禅那的名称：“*Dandhā abhiññā assāti dandhābhiññaṃ. Iti dukkhapaṭipadanti vā dandhābhiññanti vā pathavīkasiṇanti vā tīṇipi jhānasseva nāmāni*”（它的通达迟缓，所以是“迟通达”〔的禅那〕。如此，“苦行道的”“迟通达的”“地遍的”，这三者都是禅那的名称）。{{para|id=96-1492|title=dhammasaṅgaṇī-aṭṭhakathā 1492|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说在《法集论》中这些词是禅那的名称：“*Dandhā abhiññā assāti dandhābhiññaṃ. Iti dukkhapaṭipadanti vā dandhābhiññanti vā pathavīkasiṇanti vā tīṇipi jhānasseva nāmāni*”（它的通达迟缓，所以是“迟通达”〔的禅那〕。如此，“苦行道的”“迟通达的”“地遍的”，这三者都是禅那的名称）。{{para|id=96-1492|title=dhammasaṅgaṇī-aṭṭhakathā 1492|style=reference}}
 
 ## 经中的界定
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]的《智分别（Ñāṇavibhaṅga）》把四行道作为四种慧：“*tattha katamā dukkhapaṭipadā dandhābhiññā paññā? Kicchena kasirena samādhiṃ uppādentassa dandhaṃ taṇṭhānaṃ abhijānantassa yā uppajjati paññā pajānanā…pe…amoho dhammavicayo sammādiṭṭhi*”（其中，什么是苦行道迟通达的慧？艰难辛苦地生起定、缓慢地证知那个境地的人，所生起的慧、了知……无痴、择法、正见）{{para|id=74-2426|title=vibhaṅgapāḷi 2426|style=reference}}；乐行道迟通达的慧则是“*Akicchena akasirena samādhiṃ uppādentassa dandhaṃ taṇṭhānaṃ abhijānantassa*”（不艰难、不辛苦地生起定，缓慢地证知那个境地的人〔的慧〕）。{{para|id=74-2428|title=vibhaṅgapāḷi 2428|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]解释“缓慢地证知那个境地”：“*vikkhambhitesu kilesesu vipassanāparivāse ciraṃ vasitvā taṃ lokuttarasamādhisaṅkhātaṃ ṭhānaṃ dandhaṃ saṇikaṃ abhijānantassa paṭivijjhantassa, pāpuṇantassāti attho*”（意思是：烦恼已被镇伏后，在观的修习中久住，才迟缓地、慢慢地证知、通达、到达那个名为出世间定的境地）；所以虽然道时的慧只在一个心刹那生起，“*āgamanavasena dukkhapaṭipadā dandhābhiññā nāmāti vuccati*”（依来路而称为苦行道迟通达）。{{para|id=97-1896|title=vibhaṅga-aṭṭhakathā 1896|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释“缓慢地证知那个境地”：“*vikkhambhitesu kilesesu vipassanāparivāse ciraṃ vasitvā taṃ lokuttarasamādhisaṅkhātaṃ ṭhānaṃ dandhaṃ saṇikaṃ abhijānantassa paṭivijjhantassa, pāpuṇantassāti attho*”（意思是：烦恼已被镇伏后，在观的修习中久住，才迟缓地、慢慢地证知、通达、到达那个名为出世间定的境地）；所以虽然道时的慧只在一个心刹那生起，“*āgamanavasena dukkhapaṭipadā dandhābhiññā nāmāti vuccati*”（依来路而称为苦行道迟通达）。{{para|id=97-1896|title=vibhaṅga-aṭṭhakathā 1896|style=reference}}
 
 ## 优劣的评价
 

@@ -1,0 +1,11 @@
+ASK	citta-saṃyutta	--lemma citta-saṃyutta 0 条，语料无连字符写法；检索 cittasaṃyutta/-ṃ/-e 7 段均连写（170-1676 7. Cittasaṃyuttaṃ、41-1052、136-686、99-1193），即相应部质多相应，现行译名/解释无误。但总表无 cittasaṃyutta 主词头：建议词头改名为 cittasaṃyutta（类1 质多相应），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+KEEP	coranāga	63-7916 vaṭṭagāmaṇino putto coranāgoti vissuto、63-7923 在位十二年；62-219 coranāgassa nāma rañño kāle 饥荒；138-1883/205-1030 律注 coranāgavatthu（求王位时为贼）均同一人，现行正确
+ROW	cīvaralūkha	0	非术语		衣粗劣	作普通词时指衣服粗劣，以粗劣为量者见之生信	76-439/182-1467 cīvaralūkhaṃ vā passitvā pattalūkhaṃ（以粗劣为量者）；130-1454 见世尊衣粗劣；仅改解释为「作普通词时」格式
+KEEP	cūḷasāropamasutta	189-202 majjhimāgame mūlapaṇṇāsake cūḷasāropamasutta (ma.ni.1.312)；164-1074 第10经（第3品）即中部第30经
+KEEP	daṇḍakī	147-218 kisañhi vacchaṃ avakiriya daṇḍakī, ucchinnamūlo sajano saraṭṭho（辱基萨瓦喳仙人致国灭）；147-215、114-2106 同一王
+KEEP	devaputtasaṃyutta	133-504/167-893 2. devaputtasaṃyuttaṃ（相应部第二相应）；195-707 同
+KEEP	dhammacetiyasutta	131-1055 (ma.ni.2.364) dhammacetiyasuttaṃ；165-1137 第9经，即中部第89经
+KEEP	dhammānudhammapaṭipanna	124-1289 dhamma=九出世法，anudhamma=戒清净等前分行；125-1237 bhikkhu…upāsikā dhammānudhammapaṭipanno；98-417 同；现行正确
+VAR	dhammānudhammapaṭipanna	dhammānudhammappaṭipanno（76-479 底本；syā. 作 dhammānudhammapaṭipanno，ka. 同底本）
+ASK	dhātu-vavatthāna	--lemma dhātu-vavatthāna 0 条，语料无连字符写法；语料作 dhātuvavatthāna（8 段）：179-660 Dhātuvavatthānanti catudhātuvavatthānaṃ、66-1522、177-2775 四十业处之一＝四界差别；另 121-710/155-877 Netti 中与 khandha/āyatana/indriyavavatthāna 并列指界的确定。总表无 dhātuvavatthāna、catudhātuvavatthāna 主词头（catu-dhātu-vavatthāna 已重定向到不存在的 catudhātuvavatthāna）。建议：新建 catudhātuvavatthāna（类1 四界差别）后本行改重定向，或本词头改名为 dhātuvavatthāna（类1 界差别）
+ROW	domanassadhātu	1			忧界	乐、苦、喜、忧、舍、无明六界之一，即心的苦受	74-616 sukha/dukkha/somanassa/domanassa/upekkhā/avijjādhātu 六界；74-620 定义为 cetasikaṃ asātaṃ…cetosamphassajā dukkhā vedanā；166-346 同；此六界含无明界，原解释「六受界」不准确，改解释

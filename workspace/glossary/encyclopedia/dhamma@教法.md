@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[itivuttaka-aṭṭhakathā]]解释“皈依法”时给出词义：“*adhigatamagge sacchikatanirodhe yathānusiṭṭhaṃ paṭipajjamāne catūsu apāyesu apatamāne katvā dhāretīti dhammo. So atthato ariyamaggo ceva nibbānañca*”（对已证道、已作证灭、依所教诫而行的人，使他们不堕四[[apāya]]而持住，所以叫 dhamma。从义上说，它就是[[ariyamagga]]和[[nibbāna]]）。{{para|id=124-1084|title=itivuttaka-aṭṭhakathā 1084|style=reference}}
+[[itivuttakaaṭṭhakathā]]解释“皈依法”时给出词义：“*adhigatamagge sacchikatanirodhe yathānusiṭṭhaṃ paṭipajjamāne catūsu apāyesu apatamāne katvā dhāretīti dhammo. So atthato ariyamaggo ceva nibbānañca*”（对已证道、已作证灭、依所教诫而行的人，使他们不堕四[[apāya]]而持住，所以叫 dhamma。从义上说，它就是[[ariyamagga]]和[[nibbāna]]）。{{para|id=124-1084|title=itivuttaka-aṭṭhakathā 1084|style=reference}}
 
 语法书[[saddanīti]]的《词根鬘》在 dhara（持）词根下作同样的解释，并把三藏圣典也称为法：“*Tepiṭako pana pāḷidhammo sakatthaparatthādibhee atthe dhāretīti dhammo*”（三藏的圣典之法持有自利、利他等类的义，所以叫 dhamma）。{{para|id=16-2909|title=saddanītippakaraṇaṃ (dhātumālā) 2909|style=reference}}
 

@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-anatta 由否定前缀 an- 与 attā（我）组成。[[nettippakaraṇa-aṭṭhakathā]]给出两种解析：“*Anattāti natthi etesaṃ attā kārakavedakasabhāvo, sayaṃ vā na attāti anattāti*”（“无我”：它们没有作者、受者性质的我，或者它们本身不是我，所以是无我）。{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}[[kathāvatthu-aṭṭhakathā]]解释为：“*Anattāti attanā jīvena puggalena rahito*”（“无我”：远离我、命者、补特伽罗）。{{para|id=98-700|title=kathāvatthu-aṭṭhakathā 700|style=reference}}
+anatta 由否定前缀 an- 与 attā（我）组成。[[nettippakaraṇaaṭṭhakathā]]给出两种解析：“*Anattāti natthi etesaṃ attā kārakavedakasabhāvo, sayaṃ vā na attāti anattāti*”（“无我”：它们没有作者、受者性质的我，或者它们本身不是我，所以是无我）。{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}[[kathāvatthuaṭṭhakathā]]解释为：“*Anattāti attanā jīvena puggalena rahito*”（“无我”：远离我、命者、补特伽罗）。{{para|id=98-700|title=kathāvatthu-aṭṭhakathā 700|style=reference}}
 
-注释书最常用的定义是“不随自在转”。[[manorathapūraṇī]]说：“*Anattāti avasavattanaṭṭhena anattā*”（“无我”：以不随自在转之义为无我）。{{para|id=100-960|title=manorathapūraṇī 960|style=reference}}[[vibhaṅga-aṭṭhakathā]]展开为四个理由：“*Yasmā vā etaṃ uppannaṃ ṭhitiṃ mā pāpuṇātu, ṭhānappattaṃ mā jiratu, jarappataṃ mā bhijjatūti imesu tīsu ṭhānesu kassaci vasavattibhāvo natthi, suññaṃ tena vasavattanākārena; tasmā suññato, assāmikato, akāmakāriyato, attapaṭikkhepatoti imehi catūhi kāraṇehi anattā*”（或者，因为“已生的不要达到住、已住的不要老、已老的不要坏”，在这三处任何人都不能自在支配，它空于这种自在支配的行相；所以依空、无主、不随欲作、否定自我这四个理由，是无我）。{{para|id=97-194|title=vibhaṅga-aṭṭhakathā 194|style=reference}}[[dhammapada-aṭṭhakathā]]亦说：“*Anattāti “ mā jīyantu mā mīyantū ” ti vase vattetuṃ na sakkāti avasavattanaṭṭhena anattā attasuññā assāmikā anissarāti attho*”（“无我”：不能使它们随意“不要老、不要死”，以不随自在转之义为无我，意思是空于我、无主、不自在）。{{para|id=122-3713|title=dhammapada-aṭṭhakathā 3713|style=reference}}
+注释书最常用的定义是“不随自在转”。[[manorathapūraṇī]]说：“*Anattāti avasavattanaṭṭhena anattā*”（“无我”：以不随自在转之义为无我）。{{para|id=100-960|title=manorathapūraṇī 960|style=reference}}[[vibhaṅgaaṭṭhakathā]]展开为四个理由：“*Yasmā vā etaṃ uppannaṃ ṭhitiṃ mā pāpuṇātu, ṭhānappattaṃ mā jiratu, jarappataṃ mā bhijjatūti imesu tīsu ṭhānesu kassaci vasavattibhāvo natthi, suññaṃ tena vasavattanākārena; tasmā suññato, assāmikato, akāmakāriyato, attapaṭikkhepatoti imehi catūhi kāraṇehi anattā*”（或者，因为“已生的不要达到住、已住的不要老、已老的不要坏”，在这三处任何人都不能自在支配，它空于这种自在支配的行相；所以依空、无主、不随欲作、否定自我这四个理由，是无我）。{{para|id=97-194|title=vibhaṅga-aṭṭhakathā 194|style=reference}}[[dhammapadaaṭṭhakathā]]亦说：“*Anattāti “ mā jīyantu mā mīyantū ” ti vase vattetuṃ na sakkāti avasavattanaṭṭhena anattā attasuññā assāmikā anissarāti attho*”（“无我”：不能使它们随意“不要老、不要死”，以不随自在转之义为无我，意思是空于我、无主、不自在）。{{para|id=122-3713|title=dhammapada-aṭṭhakathā 3713|style=reference}}
 
 [[visuddhimagga]]从“无实质”解释：“*Yathā ca dukkhaṃ, evaṃ sabbampi taṃ anattā asārakaṭṭhena*”（如同苦，这一切也以无实质之义为无我）；“*Asārakaṭṭhenāti “ attā nivāsī kārako vedako sayaṃvasī ” ti evaṃ parikappitassa attasārassa abhāvena*”（“以无实质之义”：因为没有被妄构为“住者、作者、受者、自主者”的我之实质）。{{para|id=65-1491|title=visuddhimagga 1491|style=reference}}
 
@@ -36,15 +36,15 @@ anatta 由否定前缀 an- 与 attā（我）组成。[[nettippakaraṇa-aṭṭ
 
 [[aṅguttaranikāya]]《三集》的《生起经（Uppādāsuttaṃ）》把三相说为常住的法性，其中第三相用“一切法”而不是“一切行”：“*Uppādā vā, bhikkhave, tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā. Sabbe dhammā anattā*”（诸比库，无论如来出世或不出世，此界常住，是法住性、法定性：一切法无我）。{{para|id=86-1194|title=tikanipātapāḷi 1194|style=reference}}[[manorathapūraṇī]]注释说：“*Iti imasmiṃ sutte tīṇi lakkhaṇāni missakāni kathitāni*”（如此，此经中混合宣说了三相）。{{para|id=100-960|title=manorathapūraṇī 960|style=reference}}
 
-“一切法”的范围，注释书说法不一。[[paṭisambhidāmagga-aṭṭhakathā]]说：“*Sabbe dhammāti nibbānampi antokatvā vuttā*”（“一切法”是把[[nibbāna]]也包括在内而说的）。{{para|id=120-274|title=paṭisambhidāmagga-aṭṭhakathā 274|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]则说：“*Sabbe dhammāti sabbe saṅkhatā dhammā*”（“一切法”指一切有为法）{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}；[[dhammapada-aṭṭhakathā]]注《法句》第279偈时说：“*Tattha sabbe dhammāti pañcakkhandhā eva adhippetā*”（此中“一切法”专指五蕴）。{{para|id=122-3713|title=dhammapada-aṭṭhakathā 3713|style=reference}}后两处是就观禅的所缘而言。
+“一切法”的范围，注释书说法不一。[[paṭisambhidāmaggaaṭṭhakathā]]说：“*Sabbe dhammāti nibbānampi antokatvā vuttā*”（“一切法”是把[[nibbāna]]也包括在内而说的）。{{para|id=120-274|title=paṭisambhidāmagga-aṭṭhakathā 274|style=reference}}[[nettippakaraṇaaṭṭhakathā]]则说：“*Sabbe dhammāti sabbe saṅkhatā dhammā*”（“一切法”指一切有为法）{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}；[[dhammapadaaṭṭhakathā]]注《法句》第279偈时说：“*Tattha sabbe dhammāti pañcakkhandhā eva adhippetā*”（此中“一切法”专指五蕴）。{{para|id=122-3713|title=dhammapada-aṭṭhakathā 3713|style=reference}}后两处是就观禅的所缘而言。
 
 ## 无我与无我相
 
-[[vibhaṅga-aṭṭhakathā]]区分法与相：“*Ettha ca aniccaṃ aniccalakkhaṇaṃ, dukkhaṃ dukkhalakkhaṇaṃ, anattā anattalakkhaṇanti ayaṃ vibhāgo veditabbo*”（此中应知这样的区分：无常与无常相，苦与苦相，无我与无我相）；“*“ Yaṃ dukkhaṃ taṃ anattā ” ti pana vacanato tadeva khandhapañcakaṃ anattā. Kasmā? Avasavattanato; avasavattanākāro anattalakkhaṇaṃ*”（依“凡苦者即无我”之语，同一五蕴是无我。为什么？因为不随自在转；不随自在转的行相是无我相）。{{para|id=97-199|title=vibhaṅga-aṭṭhakathā 199|style=reference}}[[visuddhimagga]]在《生灭智论》中所说全同。{{para|id=65-1658|title=visuddhimagga 1658|style=reference}}所以“无我”指的是五蕴、十二处、十八界这些法本身，“无我相”指它们不随自在转的行相。
+[[vibhaṅgaaṭṭhakathā]]区分法与相：“*Ettha ca aniccaṃ aniccalakkhaṇaṃ, dukkhaṃ dukkhalakkhaṇaṃ, anattā anattalakkhaṇanti ayaṃ vibhāgo veditabbo*”（此中应知这样的区分：无常与无常相，苦与苦相，无我与无我相）；“*“ Yaṃ dukkhaṃ taṃ anattā ” ti pana vacanato tadeva khandhapañcakaṃ anattā. Kasmā? Avasavattanato; avasavattanākāro anattalakkhaṇaṃ*”（依“凡苦者即无我”之语，同一五蕴是无我。为什么？因为不随自在转；不随自在转的行相是无我相）。{{para|id=97-199|title=vibhaṅga-aṭṭhakathā 199|style=reference}}[[visuddhimagga]]在《生灭智论》中所说全同。{{para|id=65-1658|title=visuddhimagga 1658|style=reference}}所以“无我”指的是五蕴、十二处、十八界这些法本身，“无我相”指它们不随自在转的行相。
 
 ## 观禅中的无我随观
 
-[[visuddhimagga]]在《审察随观智论》中列出以无我观察的诸行相：“*Parato, rittato, tucchato, suññato, assāmikato, anissarato, avasavattitotiādīhi kāraṇehi anattato passati*”（以他者、空虚、空无、空、无主、不自在、不随自在转等理由，观为无我）。{{para|id=65-1758|title=visuddhimagga 1758|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]说，以无我随观之慧观察，就对五蕴之苦生起厌离，这是通往清净之道：“*yadidaṃ anattānupassanāmukhena sabbasmiṃ vaṭṭasmiṃ nibbindanaṃ vuttaṃ, taṃ visuddhiyā adhigamahetubhāvato upāyo*”（这里所说的以无我随观为门而对一切轮转生起厌离，因为是证得清净的因，所以是方法）。{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}
+[[visuddhimagga]]在《审察随观智论》中列出以无我观察的诸行相：“*Parato, rittato, tucchato, suññato, assāmikato, anissarato, avasavattitotiādīhi kāraṇehi anattato passati*”（以他者、空虚、空无、空、无主、不自在、不随自在转等理由，观为无我）。{{para|id=65-1758|title=visuddhimagga 1758|style=reference}}[[nettippakaraṇaaṭṭhakathā]]说，以无我随观之慧观察，就对五蕴之苦生起厌离，这是通往清净之道：“*yadidaṃ anattānupassanāmukhena sabbasmiṃ vaṭṭasmiṃ nibbindanaṃ vuttaṃ, taṃ visuddhiyā adhigamahetubhāvato upāyo*”（这里所说的以无我随观为门而对一切轮转生起厌离，因为是证得清净的因，所以是方法）。{{para|id=121-214|title=nettippakaraṇa-aṭṭhakathā 214|style=reference}}
 
 以无我随观出离的行者，依其根性证入特定的圣者类型。[[visuddhimagga]]在《行舍智论》中说：“*Yo pana anattato manasikaronto vedabahulo paññindriyaṃ paṭilabhati, so sotāpattimaggakkhaṇe dhammānusārī hoti*”（以无我作意、多有喜悦（vedabahula）而获得慧根者，在预流道刹那成为随法行者）。{{para|id=65-1797|title=visuddhimagga 1797|style=reference}}
 
@@ -55,7 +55,7 @@ anatta 由否定前缀 an- 与 attā（我）组成。[[nettippakaraṇa-aṭṭ
 - [[anicca]]
 - [[dukkha]]
 - [[tilakkhaṇa]]
-- [[attā]]
+- [[atta]]
 - [[anattānupassanā]]
 - [[pañcakkhandha]]
 

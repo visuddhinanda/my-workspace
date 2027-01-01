@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 [[sumaṅgalavilāsinī]]在《等诵经》释三法时解释：“*Sanidassanā dīsu attānaṃ ārabbha pavattena cakkhuviññāṇasaṅkhātena saha nidassanenāti sanidassanaṃ*”（“可见”等中，与缘它而转起的、称为眼识的“见”俱有，所以名为可见）；“*Cakkhupaṭihananasamatthato saha paṭighenāti sappaṭighaṃ . Taṃ atthato rūpāyatanameva*”（因能撞击眼，与对俱有，所以名有对；就实义而言，它只是色处）。{{para|id=105-725|title=sumaṅgalavilāsinī 725|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《色处释》中说：“*Saddhiṃ nidassanena sanidassanaṃ , cakkhuviññāṇena passitabbanti attho*”（与见俱有，名为可见，意思是应以眼识见）。{{para|id=96-2083|title=dhammasaṅgaṇī-aṭṭhakathā 2083|style=reference}}《法集论根本复注》指出，“可见”在论中用中性，是因为所说明的只是色处：“*Vaṇṇanibhāti rūpāyatanameva niddiṭṭhanti tadeva apekkhitvā ‘‘ sanidassanan ’’ ti napuṃsakaniddeso kato*”（“色光”所说明的只是色处，就它而用中性说“可见”）。{{para|id=172-536|title=mūlaṭīkā 536|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《色处释》中说：“*Saddhiṃ nidassanena sanidassanaṃ , cakkhuviññāṇena passitabbanti attho*”（与见俱有，名为可见，意思是应以眼识见）。{{para|id=96-2083|title=dhammasaṅgaṇī-aṭṭhakathā 2083|style=reference}}《法集论根本复注》指出，“可见”在论中用中性，是因为所说明的只是色处：“*Vaṇṇanibhāti rūpāyatanameva niddiṭṭhanti tadeva apekkhitvā ‘‘ sanidassanan ’’ ti napuṃsakaniddeso kato*”（“色光”所说明的只是色处，就它而用中性说“可见”）。{{para|id=172-536|title=mūlaṭīkā 536|style=reference}}
 
 ### “见”即眼识的行境性
 
@@ -48,11 +48,11 @@ content_type: markdown-e2
 
 [[dhammasaṅgaṇīpāḷi]]在色的四法中，把执受与否同可见与否交叉：“*Yaṃ taṃ rūpaṃ upādiṇṇaṃ , taṃ atthi sanidassanaṃ , atthi anidassanaṃ*”（凡执受的色，有可见的，有不可见的）{{para|id=73-1263|title=dhammasaṅgaṇīpāḷi 1263|style=reference}}；“*Yaṃ taṃ rūpaṃ upādiṇṇupādāniyaṃ , taṃ atthi sanidassanaṃ , atthi anidassanaṃ*”（凡执受、所取的色，有可见的，有不可见的）。{{para|id=73-1268|title=dhammasaṅgaṇīpāḷi 1268|style=reference}}其释义说：“*Katamaṃ taṃ rūpaṃ upādiṇṇaṃ sanidassanaṃ ? Kammassa katattā rūpāyatanaṃ*”（什么色是执受的可见？由业所作的色处）{{para|id=73-1642|title=dhammasaṅgaṇīpāḷi 1642|style=reference}}；“*Katamaṃ taṃ rūpaṃ anupādiṇṇaṃ sanidassanaṃ ? Na kammassa katattā rūpāyatanaṃ*”（什么色是非执受的可见？非由业所作的色处）。{{para|id=73-1644|title=dhammasaṅgaṇīpāḷi 1644|style=reference}}执受所取、非执受所取的可见亦同{{para|id=73-1662|title=dhammasaṅgaṇīpāḷi 1662|style=reference}}{{para|id=73-1664|title=dhammasaṅgaṇīpāḷi 1664|style=reference}}；三法中的外可见：“*Katamaṃ taṃ rūpaṃ bāhiraṃ sanidassanaṃ ? Rūpāyatanaṃ*”（什么色是外的可见？色处）。{{para|id=73-1491|title=dhammasaṅgaṇīpāḷi 1491|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释为何“可见二法”不与其他二法组成四法：“*Sanidassanañhi ‘ appaṭighaṃ ’ nāma ,‘ no upādā ’ vā natthīti atthābhāvato yogaṃ na gacchati*”（因为没有“可见而无对”或“可见而非所造”的，所以从意义上不能组合）。{{para|id=96-2038|title=dhammasaṅgaṇī-aṭṭhakathā 2038|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释为何“可见二法”不与其他二法组成四法：“*Sanidassanañhi ‘ appaṭighaṃ ’ nāma ,‘ no upādā ’ vā natthīti atthābhāvato yogaṃ na gacchati*”（因为没有“可见而无对”或“可见而非所造”的，所以从意义上不能组合）。{{para|id=96-2038|title=dhammasaṅgaṇī-aṭṭhakathā 2038|style=reference}}
 
 [[visuddhimagga]]的大复注把“可见三法”与“业生等三法”并举，说可见有对就是色处：“*Sanidassanakammajādīnaṃ tikānan ti sanidassanattikassa , kammajādittikānañca*”（“可见、业生等三法的”：即可见三法与业生等三法的）。{{para|id=67-344|title=visuddhimagga-mahāṭīkā 344|style=reference}}
 
-[[mahāniddesa-aṭṭhakathā]]在解释“被恼害”（ruppana）时引《法集论》：“*Taṃ pana – ‘‘ katamaṃ taṃ rūpaṃ sanidassanaṃ ? Sappaṭighan ’’ ti ādinā nayena abhidhamme vitthāritameva*”（这在阿毗达摩中已以“什么色是可见？有对……”等方式详述）。{{para|id=118-76|title=mahāniddesa-aṭṭhakathā 76|style=reference}}
+[[mahāniddesaaṭṭhakathā]]在解释“被恼害”（ruppana）时引《法集论》：“*Taṃ pana – ‘‘ katamaṃ taṃ rūpaṃ sanidassanaṃ ? Sappaṭighan ’’ ti ādinā nayena abhidhamme vitthāritameva*”（这在阿毗达摩中已以“什么色是可见？有对……”等方式详述）。{{para|id=118-76|title=mahāniddesa-aṭṭhakathā 76|style=reference}}
 
 ## 《发趣论》中的可见法
 
@@ -64,9 +64,9 @@ content_type: markdown-e2
 
 ## 《论事》的论辩
 
-[[kathāvatthupāḷi]]第六品有两章以“可见”为题。其一是“虚空是可见”论。[[kathāvatthu-aṭṭhakathā]]说持此见的是案达派：“*yesaṃ tāḷacchiddādīsu ñāṇappavattiṃ nissāya ‘‘ sabbopi ajaṭākāso sanidassano ’’ ti laddhi , seyyathāpi andhakānaṃ*”（有人依于对钥孔等处〔空隙〕所起的认知，而有“一切未缠结的虚空都是可见”之见，如案达派）。{{para|id=98-1038|title=kathāvatthu-aṭṭhakathā 1038|style=reference}}论中对方的依据是：“*Nanu passati dvinnaṃ rukkhānaṃ antaraṃ , dvinnaṃ thambhānaṃ antaraṃ , tāḷacchiddaṃ vātapānacchiddanti ? Āmantā*”（不是能看见两树之间、两柱之间、钥孔、窗孔吗？是的）。{{para|id=77-1843|title=kathāvatthupāḷi 1843|style=reference}}义注断定这是意门识而非眼识：“*rukkharūpaṃ cakkhunā disvā antare rūpābhāvato ākāsanti manodvāraviññāṇaṃ uppajjati , na cakkhuviññāṇaṃ*”（以眼见树的色之后，因为中间没有色，生起“虚空”的意门识，而不是眼识）。{{para|id=98-1038|title=kathāvatthu-aṭṭhakathā 1038|style=reference}}
+[[kathāvatthupāḷi]]第六品有两章以“可见”为题。其一是“虚空是可见”论。[[kathāvatthuaṭṭhakathā]]说持此见的是案达派：“*yesaṃ tāḷacchiddādīsu ñāṇappavattiṃ nissāya ‘‘ sabbopi ajaṭākāso sanidassano ’’ ti laddhi , seyyathāpi andhakānaṃ*”（有人依于对钥孔等处〔空隙〕所起的认知，而有“一切未缠结的虚空都是可见”之见，如案达派）。{{para|id=98-1038|title=kathāvatthu-aṭṭhakathā 1038|style=reference}}论中对方的依据是：“*Nanu passati dvinnaṃ rukkhānaṃ antaraṃ , dvinnaṃ thambhānaṃ antaraṃ , tāḷacchiddaṃ vātapānacchiddanti ? Āmantā*”（不是能看见两树之间、两柱之间、钥孔、窗孔吗？是的）。{{para|id=77-1843|title=kathāvatthupāḷi 1843|style=reference}}义注断定这是意门识而非眼识：“*rukkharūpaṃ cakkhunā disvā antare rūpābhāvato ākāsanti manodvāraviññāṇaṃ uppajjati , na cakkhuviññāṇaṃ*”（以眼见树的色之后，因为中间没有色，生起“虚空”的意门识，而不是眼识）。{{para|id=98-1038|title=kathāvatthu-aṭṭhakathā 1038|style=reference}}
 
-其二是“地界是可见”等论，一直说到“身业是可见”。论中对方的依据是：“*Nanu passati bhūmiṃ pāsāṇaṃ pabbatanti ? Āmantā*”（不是能看见地、石、山吗？是的）。{{para|id=77-1850|title=kathāvatthupāḷi 1850|style=reference}}[[kathāvatthu-aṭṭhakathā]]说，持此见者是看见石、水、火焰、树木动摇的颜色以及身表时手足等的色，而认为“*pathavīdhātuādayo sanidassanā*”（地界等是可见）的人，“*seyyathāpi andhakānaṃ*”（如案达派）；“*Pathavīdhātu sanidassanāti ādiṃ katvā kāyakammaṃ sanidassanan ti pariyosānakathā niṭṭhitā*”（以“地界是可见”为始、以“身业是可见”为终的论结束）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}[[mohavicchedanī]]在《论事论母》中列举这两章：“*Asaṅkhato ākāsoti ākāsakathā . Ākāso sanidassanotikathā . Pathavīdhātu sanidassanātiādiṃ katvā kāyakammaṃ sanidassanan ti pariyosānakathā*”（虚空无为论；虚空可见论；以地界可见为始、以身业可见为终的论）。{{para|id=180-2444|title=mohavicchedanī 2444|style=reference}}
+其二是“地界是可见”等论，一直说到“身业是可见”。论中对方的依据是：“*Nanu passati bhūmiṃ pāsāṇaṃ pabbatanti ? Āmantā*”（不是能看见地、石、山吗？是的）。{{para|id=77-1850|title=kathāvatthupāḷi 1850|style=reference}}[[kathāvatthuaṭṭhakathā]]说，持此见者是看见石、水、火焰、树木动摇的颜色以及身表时手足等的色，而认为“*pathavīdhātuādayo sanidassanā*”（地界等是可见）的人，“*seyyathāpi andhakānaṃ*”（如案达派）；“*Pathavīdhātu sanidassanāti ādiṃ katvā kāyakammaṃ sanidassanan ti pariyosānakathā niṭṭhitā*”（以“地界是可见”为始、以“身业是可见”为终的论结束）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}[[mohavicchedanī]]在《论事论母》中列举这两章：“*Asaṅkhato ākāsoti ākāsakathā . Ākāso sanidassanotikathā . Pathavīdhātu sanidassanātiādiṃ katvā kāyakammaṃ sanidassanan ti pariyosānakathā*”（虚空无为论；虚空可见论；以地界可见为始、以身业可见为终的论）。{{para|id=180-2444|title=mohavicchedanī 2444|style=reference}}
 
 {{ref}}
 

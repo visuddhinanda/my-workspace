@@ -1,0 +1,16 @@
+KEEP	pāsādika	样本全为普通形容词「端庄、令人生信」：105-552 人 rūpavā pāsādiko；118-1250 女人；39-55 月夜；215-305 威仪；202-1560 释为 pasādajanaka。书名 Samantapāsādikā 另立词头
+ROW	vepulla	3	地名		毗富罗山	王舍城五山之一（vepullo pabbato）。	168-937 相应部毗富罗山经 vepullassa pabbatassa；158-191 如毗富罗山之骨聚；94-1013 vepullassa nivesanaṃ；21-1997 五山名
+ROW	vepulla	3	非术语		广大	作普通词时指增广、广大（vuddhi virūḷhi vepulla、bhiyyobhāvāya vepullāya）。	171-1462、91-26 bhiyyobhāvāya vepullāya；88-43 vuddhiṃ virūḷhiṃ vepullaṃ；95-222 dāliddiye vepullaṃ gate
+VAR	vepulla	vepula（117-2430 Vepulamābhirūhī，诗体）
+KEEP	sakuṇa	样本全为「鸟」：114-3007 捕鸟；99-1371 鸟在塔上遗粪；13-2978 语法例词；148-8652 诗句；无术语义
+KEEP	viññatti	论义「表」：73-1398 kāyaviññatti vacīviññatti；96-1036 身表为身业门；104-1498 vāyo viññattiṃ janeti。律义「求索」：211-318 viññattīti yācanā；201-827 āhara dehīti yācanā；138-2900 非亲里乞求学处。两义各占相当比例，维持现行
+ROW	yañña	0	非术语		祭祀	作普通词时指婆罗门祭祀、献祭，亦喻布施；非专名。	样本全为祭祀：93-640 tividhā yaññasampadā；42-634 杀牛羊之祭；182-1392 assamedha 等五祭；117-993 yaññaṃ yajituṃ。未见人名用法；「阿若憍陈如」为 Aññāsikoṇḍañña，与 yañña 无关，删人名行
+ROW	carī	0	非术语		行；游行	carati 的过去式（诗体长音 carī），行走、游行；非专名。	精确词形仅 5 处，均为动词：148-7685 luddo carī pāsahattho；117-2299 rattiṃ nikkhamma carī；58-1313 na piṇḍāya carī；125-78 atthaṃ me na carī。未见「查利」专名；词频 532 系 cari/cariyā 等词形混入，删专名行
+ROW	asubha	3	禅修		不净	不净观、十不净、四颠倒中的「不净」。	178-765 十不净 uddhumātaka 等；124-1284 asubhā bhāvetabbā；201-4166 dasa asubhā；97-1288 asubhe subhanti 颠倒
+ROW	asubha	3	非术语		不美	泛指丑陋、不好时不是术语。	现行行照抄；样本中未见清楚的非术语例，保留
+ROW	bhaṅga	4			坏灭	心、色刹那生住灭之「灭」；坏灭随观、坏灭智。	23-666 bhañjanaṃ bhaṅgo；178-1207 uppāda-ṭhiti-bhaṅga 刹那；67-1453、120-121 bhaṅgānupassanā；179-2457 saṅkhārānaṃ bhaṅge；论藏占多数，作主义项
+ROW	bhaṅga	4	衣		麻布 ⚠	以大麻纤维织成的粗布，属比库可用作衣料的六种布之一。	203-3523、211-2177 khomaṃ kappāsikaṃ koseyyaṃ kambalaṃ sāṇaṃ bhaṅgaṃ 六种衣；212-1427 六种线；182-1257、202-1694 释为混织或 bhaṅga 树皮所成
+ROW	bhaṅga	4	非术语		破坏；分别	作普通词时指破坏、破裂；《双论》kati bhaṅgā 指须分别者。	117-165 brahmacariyassa bhaṅgo 梵行破；21-3682 bhaṅgo bhede；79-3152 kati anusayā bhaṅgā，180-2556 释为须分别
+ASK	kusala-mūla	语料无连字符拼写（lemma 搜索 0 条），正确拼写为 kusalamūla（242 段：164-241 正见经 katamaṃ kusalamūlaṃ；155-780 alobho kusalamūlaṃ；216-1076 三善根）。总表尚无 kusalamūla 主行。建议仿 akusalamūla：新建 kusalamūla（类 1，善根，无贪、无瞋、无痴），本行改为重定向到 kusalamūla。是否照办？
+ROW	pāna	3	饮食		浆	比库可于午后饮用的饮料，如新榨的果汁，须冷饮不得煮沸。	208-326、211-2319 aṭṭha pānāni 八种浆（ambapāna 等）；118-1535；215-1756 vikāle pānāni sādiyiṃsu；77-3011
+ROW	pāna	3	非术语		饮料；饮	作普通词时指一般饮品（annaṃ pānaṃ）或饮用（surāpāna）。	109-322、87-883 annaṃ pānaṃ vatthaṃ yānaṃ 布施项目；97-1754 surāpānaṃ…pāne；9-1199 pātabbaṃ udakādi。注意与 pāṇa（有情）区别

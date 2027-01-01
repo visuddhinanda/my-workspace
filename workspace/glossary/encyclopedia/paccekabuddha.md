@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[puggalapaññattipāḷi]]定义：“*Katamo ca puggalo paccekasambuddho? Idhekacco puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni abhisambujjhati; na ca tattha sabbaññutaṃ pāpuṇāti, na ca balesu vasībhāvaṃ – ayaṃ vuccati puggalo “ paccekasambuddho ”*”（什么人是辟支佛？在此，某人于以前未曾听闻的法中，自己现证诸谛，但在其中未得一切知性，也未得于诸力的自在——这称为辟支佛）。{{para|id=76-213|title=puggalapaññattipāḷi 213|style=reference}}
 
-[[cūḷaniddesa-aṭṭhakathā]]解释其名：“*paccekabuddhāti taṃ taṃ ārammaṇaṃ pāṭiyekkaṃ catusaccaṃ sayameva buddhā paṭivedhappattāti paccekabuddhā*”（辟支佛：各自依那些所缘，自己觉悟、通达四谛，所以是辟支佛）。{{para|id=119-139|title=cūḷaniddesa-aṭṭhakathā 139|style=reference}}[[apadāna-aṭṭhakathā]]则说：“*Patiekā visuṃ sammāsambuddhato visadisā aññe asādhāraṇabuddhā paccekabuddhā*”（各别的、与正等觉者不同的、另外的、不共的佛，是辟支佛）。{{para|id=107-1432|title=apadāna-aṭṭhakathā 1432|style=reference}}
+[[cūḷaniddesaaṭṭhakathā]]解释其名：“*paccekabuddhāti taṃ taṃ ārammaṇaṃ pāṭiyekkaṃ catusaccaṃ sayameva buddhā paṭivedhappattāti paccekabuddhā*”（辟支佛：各自依那些所缘，自己觉悟、通达四谛，所以是辟支佛）。{{para|id=119-139|title=cūḷaniddesa-aṭṭhakathā 139|style=reference}}[[apadānaaṭṭhakathā]]则说：“*Patiekā visuṃ sammāsambuddhato visadisā aññe asādhāraṇabuddhā paccekabuddhā*”（各别的、与正等觉者不同的、另外的、不共的佛，是辟支佛）。{{para|id=107-1432|title=apadāna-aṭṭhakathā 1432|style=reference}}
 
 ## 两种佛与四种佛
 

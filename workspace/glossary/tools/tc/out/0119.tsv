@@ -1,0 +1,13 @@
+KEEP	rammā	145-2290 Rammā ceva surammā ca…aggupaṭṭhikā 悉达多佛女护法确有；126-1602、110-197、129-5463 等多为「可爱的」形容词（阴性）
+ROW	khuddakā	0	非术语		小的	作普通词时义为小的、微小的（khuddaka 阴性/复数）	20 条样本全为「小」：16-3155 khuddake pāṇe 小生物；212-1382 nāḷi khuddakā；两次检索 khuddakā/khuddakānaṃ 60 条未见部族名用法，「库达咖人」专名行无语料支持，删；200-12754、217-2324 khuddakā 指小戒（波逸提数），属 khuddaka 普通义引申
+KEEP	samuṭṭhita	分词「已生起/所生起」，77-2117 kusalena cittena samuṭṭhitaṃ kāyakammaṃ、201-4626 dvīhi samuṭṭhānehi samuṭṭhitā 等虽在论/律技术语境，仍是普通分词，专门义由 samuṭṭhāna 承担；106-3833 花粉扬起
+KEEP	phusatī	147-9037 phussatī[phusati(sī. pī.)] varavaṇṇābhe 维山达拉之母普沙蒂；其余样本为动词 phusati 触/触证（93-87 cetosamādhiṃ phusati；170-921 vimuttiṃ phusati；180-1883 phusatīti phasso）
+VAR	phusatī	phussatī（147-9037 正文；sī. pī. 作 phusati）
+KEEP	phāsuvihāra	用户已审；语料一致：140-591、202-1523 phāsuvihāro=taruṇasamatho vā taruṇavipassanā（修行义）；216-1320、90-129 问候 balaṃ phāsuvihāraṃ pucchati（普通义）
+ROW	vāyo-dhātu			vāyodhātu	风界		WikiPali --lemma 0 条，带连字符拼写语料不存在；语料形为 vāyodhātu（总表已有主词头，词频 423 同），同 āpo-dhātu→āpodhātu 处理改重定向
+KEEP	pūra	形容词「满的」及动词 pūreti「充满/圆满」：215-1696 gaṅgā nadī pūrā；171-1654 pūraṃ nānappakārassa asucino；122-1359 paṭipattiṃ pūreti；17-4033、16-1242 为字根条目，无术语义
+ROW	viññāta	3	论		所知	见闻觉知（diṭṭha suta muta viññāta）之「知」，指意所识知的对象	与总表 diṭṭha（论 所见）、muta（论 所觉）并列应一致；188-1019、164-761、83-197、169-1022 diṭṭhaṃ sutaṃ mutaṃ viññātaṃ；135-421 avasesāni sattāyatanāni viññātaṃ nāma；96-1170 manena viññātaṃ dhammārammaṇaṃ；214-28 律中 viññātaṃ me 亦属此四项
+ROW	viññāta	3	非术语		已了知	作普通词时义为已了知、被理解	191-151 yatipotehi viññāto；191-362 amhehi ca viññātaṃ；121-853 dhamme viññāte；10-1149 viññātā 知者（施事名词）
+KEEP	niyāma	用户已审；语料一致：19-2413、76-203、86-121 niyāmaṃ okkamati 入决定（圣道）；104-86、96-1874 五种定法；117-77、110-800、99-773 iminā niyāmena 方式（非术语）
+VAR	niyāma	niyamaṃ paṭidhāvantī（sī.）；niyāmaṃ sati dhāvanti（143-11714）
+KEEP	sammuti	24-61、152-893、196-310 世俗/假名（与 paramattha 对）；212-1244、142-590、207-1930、216-2571 僧团甘马选定（bhikkhusammuti、sikkhamānasammuti）；149-1725 sammutiyo 释为 diṭṭhisammutiyo 见解，属世俗义延伸；词形中 sammussati(忘失) 为同形异词，忽略

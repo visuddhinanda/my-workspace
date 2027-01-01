@@ -1,0 +1,11 @@
+KEEP	kesamassulocaka	全部 10 处为苦行列举：76-445、93-719、164-484 kesamassulocakopi hoti，术语义唯一
+KEEP	kesamassulocanānuyogamanuyutta	全部 10 处紧随 kesamassulocako 出现于苦行列举：86-1280、95-129、149-2331
+ROW	khanda	1			塞建陀	天神名，即鸠摩罗天、湿婆之子，持矛	10 处全为天神：16-788 khando nāma eko devo kumāro sattidharo、9-2302 khande harassa putte、132-783 khando seṭṭho；毗婆尸佛上首弟子语料作 khaṇḍa（94-193、104-32、145-2554 Khaṇḍo ca tissanāmo ca），本词头无此用法，删「上首弟子」行（该义应立于 khaṇḍa 下）
+ROW	khandharajana	1			树干染料	律中许可的六种染衣染料之一，取自树干	215-2120 六染 mūlarajanaṃ, khandharajanaṃ, tacarajanaṃ…，树皮另为 tacarajana；khandha 此指树干，140-784/208-37 tuṅgahāro 树干出黄色染料；原译「树皮染料」与 tacarajana 混淆
+ROW	kimbila			kimila			10 处全为异读：88-1382、164-1105、215-2663 正文作 kimilo，kimbilo 仅 sī. syā. kaṃ. pī. 版本异读；「其他」行无实据
+VAR	kimila	kimbilo（sī. syā. kaṃ. pī. ka.）
+KEEP	kukkuccāyanā	73-1951、74-1698、149-1185 恶作定义异名串（论）；210-1356、211-1937 律复注 kukkuccāyanaṃ 指对「idheva bhuñjathā」心生顾虑，作普通词
+KEEP	kukkuṭamitta	122-2142 kukkuṭamittaṃ nāma nesādaṃ（竹林、王舍城），122-2145 与子媳证初果；全部 10 处为同一人
+KEEP	kumārapañha	154-36 khuddakapāṭha 第 4 Kumārapañhā；116-316、116-751、193-231 皆指该章
+KEEP	kusajātaka	147-1755 531 kusajātakaṃ；113-1652 kusajātake kusarañño；125-838 pabhāvatihetu
+KEEP	laṭukikajātaka	148-3194 357 laṭukikajātakaṃ；114-4135、122-261 laṭukikā sakuṇikā hatthināgaṃ ghātesi

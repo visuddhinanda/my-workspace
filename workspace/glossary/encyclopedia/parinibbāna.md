@@ -18,15 +18,15 @@ content_type: markdown-e2
 
 ## 三种般涅槃
 
-注释书多处列出三种般涅槃。[[vibhaṅga-aṭṭhakathā]]说：“*Tīṇi parinibbānāni nāma – kilesaparinibbānaṃ, khandhaparinibbānaṃ, dhātuparinibbānanti. Tattha kilesaparinibbānaṃ bodhipallaṅke ahosi, khandhaparinibbānaṃ kusinārāyaṃ, dhātuparinibbānaṃ anāgate bhavissati*”（有三种般涅槃：烦恼般涅槃、诸蕴般涅槃、舍利般涅槃。其中烦恼般涅槃发生在菩提座上，诸蕴般涅槃在拘尸那罗，舍利般涅槃将在未来发生）。{{para|id=97-1943|title=vibhaṅga-aṭṭhakathā 1943|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=105-330|title=sumaṅgalavilāsinī 330|style=reference}}与[[papañcasūdanī]]{{para|id=132-317|title=papañcasūdanī 317|style=reference}}所说全同。
+注释书多处列出三种般涅槃。[[vibhaṅgaaṭṭhakathā]]说：“*Tīṇi parinibbānāni nāma – kilesaparinibbānaṃ, khandhaparinibbānaṃ, dhātuparinibbānanti. Tattha kilesaparinibbānaṃ bodhipallaṅke ahosi, khandhaparinibbānaṃ kusinārāyaṃ, dhātuparinibbānaṃ anāgate bhavissati*”（有三种般涅槃：烦恼般涅槃、诸蕴般涅槃、舍利般涅槃。其中烦恼般涅槃发生在菩提座上，诸蕴般涅槃在拘尸那罗，舍利般涅槃将在未来发生）。{{para|id=97-1943|title=vibhaṅga-aṭṭhakathā 1943|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=105-330|title=sumaṅgalavilāsinī 330|style=reference}}与[[papañcasūdanī]]{{para|id=132-317|title=papañcasūdanī 317|style=reference}}所说全同。
 
 关于舍利般涅槃，注释书说，教法衰没之时，此铜鍱洲的舍利将聚集到大塔，再经各处聚集到大菩提座：“*Sabbā dhātuyo mahābodhipallaṅke rāsibhūtā suvaṇṇakkhandho viya ekaghanā hutvā chabbaṇṇaraṃsiyo vissajjessanti*”（一切舍利在大菩提座上聚成一堆，如金块般凝为一体，放出六色光芒）。{{para|id=97-1943|title=vibhaṅga-aṭṭhakathā 1943|style=reference}}[[līnatthappakāsanā]]以舍利般涅槃为一位佛陀的“佛土”时限的终点：“*Carimabhave paṭisandhiggahaṇato paṭṭhāya yāva dhātuparinibbānanti*”（从最后一生的结生起，直到舍利般涅槃为止）。{{para|id=187-331|title=līnatthappakāsanā 331|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释“于般涅槃之智”，也兼含烦恼与诸蕴两种：“*arahato kāmacchandādīnaṃ parinibbānaṃ appavattaṃ anupādisesaparinibbānañca paccavekkhantassa tasmiṃ kilesaparinibbāne khandhaparinibbāne ca pavattaṃ ñāṇaṃ*”（阿拉汉省察欲贪等的般涅槃即不再转起，以及无余般涅槃时，对烦恼般涅槃与诸蕴般涅槃所起的智）。{{para|id=120-206|title=paṭisambhidāmagga-aṭṭhakathā 206|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释“于般涅槃之智”，也兼含烦恼与诸蕴两种：“*arahato kāmacchandādīnaṃ parinibbānaṃ appavattaṃ anupādisesaparinibbānañca paccavekkhantassa tasmiṃ kilesaparinibbāne khandhaparinibbāne ca pavattaṃ ñāṇaṃ*”（阿拉汉省察欲贪等的般涅槃即不再转起，以及无余般涅槃时，对烦恼般涅槃与诸蕴般涅槃所起的智）。{{para|id=120-206|title=paṭisambhidāmagga-aṭṭhakathā 206|style=reference}}
 
 ## 无余涅槃界
 
-律注说世尊在双娑罗树间“以无余涅槃界”般涅槃，复注对此作了解释。[[vimativinodanī-ṭīkā]]解释“无余”：“*Upādīyati kammakilesehīti upādi, vipākakkhandhā kaṭattā ca rūpaṃ. Tadeva kammakilesehi sammā appahīnatāya seso, natthi ettha upādisesoti anupādisesā*”（被业与烦恼所执取的叫“依”，即果报诸蕴与业生色；它因业与烦恼未被完全断除而留存，叫“余依”；这里没有余依，所以叫“无余”）。{{para|id=210-44|title=vimativinodanī-ṭīkā 44|style=reference}}[[sāratthadīpanī-ṭīkā]]有同样的解释。{{para|id=204-144|title=sāratthadīpanī-ṭīkā 144|style=reference}}[[mūlaṭīkā]]说：“*Yāya vā nibbānadhātuyā adhigatāya pacchimacittaṃ appaṭisandhikaṃ jātaṃ, sā tassa appaṭisandhivūpasamassa karaṇabhāvena vuttāti*”（或者，因证得此涅槃界，最后心成为不结生者，所以说它是这一不结生之寂止的作具）。{{para|id=174-205|title=mūlaṭīkā 205|style=reference}}
+律注说世尊在双娑罗树间“以无余涅槃界”般涅槃，复注对此作了解释。[[vimativinodanīṭīkā]]解释“无余”：“*Upādīyati kammakilesehīti upādi, vipākakkhandhā kaṭattā ca rūpaṃ. Tadeva kammakilesehi sammā appahīnatāya seso, natthi ettha upādisesoti anupādisesā*”（被业与烦恼所执取的叫“依”，即果报诸蕴与业生色；它因业与烦恼未被完全断除而留存，叫“余依”；这里没有余依，所以叫“无余”）。{{para|id=210-44|title=vimativinodanī-ṭīkā 44|style=reference}}[[sāratthadīpanīṭīkā]]有同样的解释。{{para|id=204-144|title=sāratthadīpanī-ṭīkā 144|style=reference}}[[mūlaṭīkā]]说：“*Yāya vā nibbānadhātuyā adhigatāya pacchimacittaṃ appaṭisandhikaṃ jātaṃ, sā tassa appaṭisandhivūpasamassa karaṇabhāvena vuttāti*”（或者，因证得此涅槃界，最后心成为不结生者，所以说它是这一不结生之寂止的作具）。{{para|id=174-205|title=mūlaṭīkā 205|style=reference}}
 
 ## 世尊的般涅槃
 
@@ -34,11 +34,11 @@ content_type: markdown-e2
 
 经说世尊从第四禅出定后随即般涅槃。[[sumaṅgalavilāsinī]]区分两种“随即”，并说：“*Bhagavā pana jhānaṃ samāpajjitvā jhānā vuṭṭhāya jhānaṅgāni paccavekkhitvā bhavaṅgacittena abyākatena dukkhasaccena parinibbāyi*”（世尊入禅，出禅，省察禅支，然后以有分心——属无记、属苦谛——般涅槃）；而且“*Ye hi keci buddhā vā paccekabuddhā vā ariyasāvakā vā antamaso kunthakipillikaṃ upādāya sabbe bhavaṅgacitteneva abyākatena dukkhasaccena kālaṅkarontīti*”（无论诸佛、辟支佛、圣弟子，下至蚂蚁，都以无记、属苦谛的有分心命终）。{{para|id=104-741|title=sumaṅgalavilāsinī 741|style=reference}}
 
-注释书以般涅槃作为纪年的起点。[[sāratthadīpanī-ṭīkā]]引长部义注说，第一次结集的羯磨是“*tathāgatassa parinibbānato ekavīsatime divase katā*”（在如来般涅槃后第二十一天作的），因为“*Bhagavā hi visākhapuṇṇamāyaṃ paccūsasamaye parinibbuto*”（世尊在维沙卡月满月日的黎明般涅槃）。{{para|id=204-212|title=sāratthadīpanī-ṭīkā 212|style=reference}}[[samantapāsādikā]]说摩哂陀长老“*sammāsambuddhassa parinibbānato dvinnaṃ vassasatānaṃ upari chattiṃsatime vasse imasmiṃ dīpe patiṭṭhahīti veditabbo*”（在正自觉者般涅槃后第二百三十六年来到此岛建立〔教法〕），又说“*Ajātasattussa hi aṭṭhame vasse sammāsambuddho parinibbāyi*”（正自觉者在阿阇世王第八年般涅槃）。{{para|id=138-396|title=samantapāsādikā 396|style=reference}}
+注释书以般涅槃作为纪年的起点。[[sāratthadīpanīṭīkā]]引长部义注说，第一次结集的羯磨是“*tathāgatassa parinibbānato ekavīsatime divase katā*”（在如来般涅槃后第二十一天作的），因为“*Bhagavā hi visākhapuṇṇamāyaṃ paccūsasamaye parinibbuto*”（世尊在维沙卡月满月日的黎明般涅槃）。{{para|id=204-212|title=sāratthadīpanī-ṭīkā 212|style=reference}}[[samantapāsādikā]]说摩哂陀长老“*sammāsambuddhassa parinibbānato dvinnaṃ vassasatānaṃ upari chattiṃsatime vasse imasmiṃ dīpe patiṭṭhahīti veditabbo*”（在正自觉者般涅槃后第二百三十六年来到此岛建立〔教法〕），又说“*Ajātasattussa hi aṭṭhame vasse sammāsambuddho parinibbāyi*”（正自觉者在阿阇世王第八年般涅槃）。{{para|id=138-396|title=samantapāsādikā 396|style=reference}}
 
 ## 弟子的般涅槃
 
-注释书记载，弟子般涅槃前要向导师告辞。[[jātaka-aṭṭhakathā]]说：“*Sāriputtatthero tathāgataṃ jetavane viharantaṃ attano parinibbānaṃ anujānāpetvā gantvā nāḷakagāmake jātovarake parinibbāyi*”（沙利子长老向住在揭德林的如来请准自己般涅槃，回到那拉咖村（nāḷakagāmaka），在出生的房间般涅槃），其后又记大摩嘎喇那长老的般涅槃。{{para|id=114-212|title=jātaka-aṭṭhakathā 212|style=reference}}[[apadāna-aṭṭhakathā]]记阿若憍陈如长老：“*Thero chaddantadahatīre dvādasa vassāni vasitvā upakaṭṭhe parinibbāne satthāraṃ upasaṅkamitvā parinibbānaṃ anujānāpetvā tattheva gantvā parinibbāyīti*”（长老在六牙湖畔住了十二年，般涅槃将近时去见导师，请准般涅槃，再回到那里般涅槃）。{{para|id=107-2078|title=apadāna-aṭṭhakathā 2078|style=reference}}
+注释书记载，弟子般涅槃前要向导师告辞。[[jātakaaṭṭhakathā]]说：“*Sāriputtatthero tathāgataṃ jetavane viharantaṃ attano parinibbānaṃ anujānāpetvā gantvā nāḷakagāmake jātovarake parinibbāyi*”（沙利子长老向住在揭德林的如来请准自己般涅槃，回到那拉咖村（nāḷakagāmaka），在出生的房间般涅槃），其后又记大摩嘎喇那长老的般涅槃。{{para|id=114-212|title=jātaka-aṭṭhakathā 212|style=reference}}[[apadānaaṭṭhakathā]]记阿若憍陈如长老：“*Thero chaddantadahatīre dvādasa vassāni vasitvā upakaṭṭhe parinibbāne satthāraṃ upasaṅkamitvā parinibbānaṃ anujānāpetvā tattheva gantvā parinibbāyīti*”（长老在六牙湖畔住了十二年，般涅槃将近时去见导师，请准般涅槃，再回到那里般涅槃）。{{para|id=107-2078|title=apadāna-aṭṭhakathā 2078|style=reference}}
 
 ## 论事的辩论
 

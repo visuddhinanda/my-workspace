@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ### 小萨迦格经（Cūḷasaccakasuttaṃ）
 
-[[saccaka]]问[[buddha]]如何教导[[sāvaka]]，[[buddha]]答以五蕴[[anicca]]、[[anatta]]：“*Evaṃ kho ahaṃ, aggivessana, sāvake vinemi*”（阿吉韦思那，我就是这样教导[[sāvaka]]的）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}[[saccaka]]问[[bhikkhu]]如何成为[[arahant]]，[[buddha]]答：“*Idha, aggivessana, bhikkhu yaṃ kiñci rūpaṃ … sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti*”（阿吉韦思那，在此，[[bhikkhu]]以正慧如实见一切[[rūpa@论]]“这不是我的，我不是这个，这不是我的[[attā]]”，不执取而解脱）。{{para|id=164-1213|title=majjhimanikāyapāḷi 1213|style=reference}}[[papañcasūdanī]]说，[[buddha]]先让尼干陀立定论点，再以“*tena hi, aggivessanā*”（那么，阿吉韦思那）开始发问。{{para|id=130-2432|title=papañcasūdanī 2432|style=reference}}
+[[saccaka]]问[[buddha]]如何教导[[sāvaka]]，[[buddha]]答以五蕴[[anicca]]、[[anatta]]：“*Evaṃ kho ahaṃ, aggivessana, sāvake vinemi*”（阿吉韦思那，我就是这样教导[[sāvaka]]的）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}[[saccaka]]问[[bhikkhu]]如何成为[[arahanta]]，[[buddha]]答：“*Idha, aggivessana, bhikkhu yaṃ kiñci rūpaṃ … sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti*”（阿吉韦思那，在此，[[bhikkhu]]以正慧如实见一切[[rūpa@论]]“这不是我的，我不是这个，这不是我的[[atta]]”，不执取而解脱）。{{para|id=164-1213|title=majjhimanikāyapāḷi 1213|style=reference}}[[papañcasūdanī]]说，[[buddha]]先让尼干陀立定论点，再以“*tena hi, aggivessanā*”（那么，阿吉韦思那）开始发问。{{para|id=130-2432|title=papañcasūdanī 2432|style=reference}}
 
 ### 大萨迦格经（Mahāsaccakasuttaṃ）
 

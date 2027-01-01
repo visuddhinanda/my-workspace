@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释《法集论》“对诸欲的欲欲”一句：“*Kāmesūti pañcasu kāmaguṇesu. Kāmacchandoti kāmasaṅkhāto chando, na kattukamyatāchando, na dhammacchando*”（“对诸欲”：对五种欲乐；“欲欲”：名为“欲”的欲求，不是想做〔某事〕的欲，也不是〔对善〕法的欲）。{{para|id=96-2284|title=dhammasaṅgaṇī-aṭṭhakathā 2284|style=reference}}[[theragāthā-aṭṭhakathā]]给出两种拆解：“*kāmacchandoti kāmesu chando, kāmo ca so chando cātipi kāmacchando, kāmarāgo*”（欲欲：对诸欲的欲求；或者，它既是欲又是欲求，所以是欲欲，即[[kāmarāga]]）。{{para|id=128-1957|title=theragāthā-aṭṭhakathā 1957|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释《法集论》“对诸欲的欲欲”一句：“*Kāmesūti pañcasu kāmaguṇesu. Kāmacchandoti kāmasaṅkhāto chando, na kattukamyatāchando, na dhammacchando*”（“对诸欲”：对五种欲乐；“欲欲”：名为“欲”的欲求，不是想做〔某事〕的欲，也不是〔对善〕法的欲）。{{para|id=96-2284|title=dhammasaṅgaṇī-aṭṭhakathā 2284|style=reference}}[[theragāthāaṭṭhakathā]]给出两种拆解：“*kāmacchandoti kāmesu chando, kāmo ca so chando cātipi kāmacchando, kāmarāgo*”（欲欲：对诸欲的欲求；或者，它既是欲又是欲求，所以是欲欲，即[[kāmarāga]]）。{{para|id=128-1957|title=theragāthā-aṭṭhakathā 1957|style=reference}}
 
 [[cūḷaniddesapāḷi]]列出它的一串同义词：“*Chandoti yo kāmesu kāmacchando kāmarāgo kāmanandī kāmataṇhā kāmasineho kāmapipāsā kāmapariḷāho kāmamucchā kāmajjhosānaṃ kāmogho kāmayogo kāmupādānaṃ kāmacchandanīvaraṇaṃ*”（欲求：对诸欲的欲欲、欲贪、欲喜、欲爱、欲爱着、欲渴、欲热恼、欲迷醉、欲耽著、欲暴流、欲轭、欲取、欲欲盖）。{{para|id=150-1695|title=cūḷaniddesapāḷi 1695|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]从修行角度界定：“*kāmacchandoti samādhipaṭipakkho kāmarāgo*”（欲欲是与定对立的欲贪）。{{para|id=120-1238|title=paṭisambhidāmagga-aṭṭhakathā 1238|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]从修行角度界定：“*kāmacchandoti samādhipaṭipakkho kāmarāgo*”（欲欲是与定对立的欲贪）。{{para|id=120-1238|title=paṭisambhidāmagga-aṭṭhakathā 1238|style=reference}}
 
 ## 生起与断除的条件
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 注释书对欲欲由哪一道彻底断除有两种说法。[[sumaṅgalavilāsinī]]解释《大譬喻经》中净居天“离欲欲”一句：“*Kāmacchandaṃ virājetvāti anāgāmimaggena mūlasamugghātavasena virājetvā*”（离欲欲：以不来道连根拔除而离）。{{para|id=104-277|title=sumaṅgalavilāsinī 277|style=reference}}[[sāratthappakāsinī]]却说：“*arahattamaggena kāmacchando pahīno hoti, anāgāmimaggena byāpādo*”（欲欲由阿拉汉道断除，瞋恚由不来道断除）。{{para|id=133-752|title=sāratthappakāsinī 752|style=reference}}
 
-[[theragāthā-aṭṭhakathā]]说明后一说的依据：在某些语境中，“欲欲”指包括阿拉汉道才断的贪在内的一切贪，“*Sabbepi hi tebhūmakadhammā kāmanīyaṭṭhena kāmā, tattha pavatto rāgo kāmacchando*”（一切三地之法因可欲而都是欲，对它们转起的贪就是欲欲），所以经中说在无色界也依欲欲盖而生起其他盖。{{para|id=128-1957|title=theragāthā-aṭṭhakathā 1957|style=reference}}
+[[theragāthāaṭṭhakathā]]说明后一说的依据：在某些语境中，“欲欲”指包括阿拉汉道才断的贪在内的一切贪，“*Sabbepi hi tebhūmakadhammā kāmanīyaṭṭhena kāmā, tattha pavatto rāgo kāmacchando*”（一切三地之法因可欲而都是欲，对它们转起的贪就是欲欲），所以经中说在无色界也依欲欲盖而生起其他盖。{{para|id=128-1957|title=theragāthā-aṭṭhakathā 1957|style=reference}}
 
 {{ref}}
 

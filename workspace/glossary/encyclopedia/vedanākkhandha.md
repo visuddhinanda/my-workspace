@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-vedanākkhandha 由 vedanā（受）与 khandha（蕴）组成。[[vibhaṅga-aṭṭhakathā]]说“蕴”在此取“聚”义：“*Svāyamidha rāsito adhippeto*”（这里指的是聚）；并说也可解为“分”，所以“*vedanākkhandhoti vedanārāsi vedanākoṭṭhāsoti*”（受蕴，即受之聚、受之分）。{{para|id=97-15|title=vibhaṅga-aṭṭhakathā 15|style=reference}}[[mohavicchedanī]]也说：“*Rūpañca taṃ khandho cāti rūpakkhandho, rūparāsi rūpakoṭṭhāsoti attho. Vedanākkhandhā dīsupi eseva nayoti*”（它是色又是蕴，所以名色蕴，意思是色之聚、色之分；受蕴等也是同样的方式）。{{para|id=180-1749|title=mohavicchedanī 1749|style=reference}}
+vedanākkhandha 由 vedanā（受）与 khandha（蕴）组成。[[vibhaṅgaaṭṭhakathā]]说“蕴”在此取“聚”义：“*Svāyamidha rāsito adhippeto*”（这里指的是聚）；并说也可解为“分”，所以“*vedanākkhandhoti vedanārāsi vedanākoṭṭhāsoti*”（受蕴，即受之聚、受之分）。{{para|id=97-15|title=vibhaṅga-aṭṭhakathā 15|style=reference}}[[mohavicchedanī]]也说：“*Rūpañca taṃ khandho cāti rūpakkhandho, rūparāsi rūpakoṭṭhāsoti attho. Vedanākkhandhā dīsupi eseva nayoti*”（它是色又是蕴，所以名色蕴，意思是色之聚、色之分；受蕴等也是同样的方式）。{{para|id=180-1749|title=mohavicchedanī 1749|style=reference}}
 
 [[vibhaṅgapāḷi]]《蕴分别》的经分别定义受蕴：“*Tattha katamo vedanākkhandho? Yā kāci vedanā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati vedanākkhandho*”（其中什么是受蕴？凡是任何受，过去、未来、现在，内或外，粗或细，劣或胜，远或近，把它们合为一聚、总摄起来——这称为受蕴）。{{para|id=74-21|title=vibhaṅgapāḷi 21|style=reference}}
 
@@ -22,7 +22,7 @@ vedanākkhandha 由 vedanā（受）与 khandha（蕴）组成。[[vibhaṅga-a�
 
 ### 论中的多种分析
 
-[[vibhaṅgapāḷi]]的论分别以多种方式分析受蕴，从一种开始：“*Tattha katamo vedanākkhandho? Ekavidhena vedanākkhandho – phassasampayutto*”（其中什么是受蕴？以一种而言，受蕴是与触相应的）。{{para|id=74-82|title=vibhaṅgapāḷi 82|style=reference}}依六触来分则有二十四种：“*cakkhusamphassapaccayā vedanākkhandho atthi kusalo, atthi akusalo, atthi abyākato*”（以眼触为缘的受蕴，有善、有不善、有无记），耳、鼻、舌、身、意触亦然，再加眼触所生受等六种，“*Evaṃ catuvīsatividhena vedanākkhandho*”（如是受蕴有二十四种）。{{para|id=74-178|title=vibhaṅgapāḷi 178|style=reference}}[[vibhaṅga-aṭṭhakathā]]说明其中以眼触为缘的善受蕴，应依欲界八种善心理解；不善的依十二种不善心理解；无记的依二十四种心理解。{{para|id=97-151|title=vibhaṅga-aṭṭhakathā 151|style=reference}}
+[[vibhaṅgapāḷi]]的论分别以多种方式分析受蕴，从一种开始：“*Tattha katamo vedanākkhandho? Ekavidhena vedanākkhandho – phassasampayutto*”（其中什么是受蕴？以一种而言，受蕴是与触相应的）。{{para|id=74-82|title=vibhaṅgapāḷi 82|style=reference}}依六触来分则有二十四种：“*cakkhusamphassapaccayā vedanākkhandho atthi kusalo, atthi akusalo, atthi abyākato*”（以眼触为缘的受蕴，有善、有不善、有无记），耳、鼻、舌、身、意触亦然，再加眼触所生受等六种，“*Evaṃ catuvīsatividhena vedanākkhandho*”（如是受蕴有二十四种）。{{para|id=74-178|title=vibhaṅgapāḷi 178|style=reference}}[[vibhaṅgaaṭṭhakathā]]说明其中以眼触为缘的善受蕴，应依欲界八种善心理解；不善的依十二种不善心理解；无记的依二十四种心理解。{{para|id=97-151|title=vibhaṅga-aṭṭhakathā 151|style=reference}}
 
 ### 依种类与自性
 

@@ -1,0 +1,12 @@
+KEEP	taracchā	多数为兽名鬣狗（149-70 sīhā byagghā dīpī acchā taracchā；138-2865 不可食肉）；氏族义有据：63-4291 gopakānaṃ taracchānaṃ kuliṅgānaṃ kulāni；204-771 gopakā rājakammino tathā taracchā
+KEEP	taṇhuppāda	74-2884 cattāro taṇhuppādā（衣、食、住、有无有）；87-108 同；100-1032 taṇhāvatthūni；均为四爱生义
+ASK	thīnamiddha	CST 正文几乎都作 thinamiddha，thīnamiddha 多为异读（74-1343、82-61、88-89 注 sī. syā. pī.），仅 164-322、164-1368、165-22 正文作 thīnamiddha。按词频应以 thinamiddha 为主词头、本条改重定向，但总表无 thinamiddha 行（thīna、vigatathīnamiddha、thīnamiddhanīvaraṇa 亦用长音）。是否新建 thinamiddha 主行并把本条改为重定向，还是统一保留长音拼写？
+VAR	thīnamiddha	thinamiddha（CST 正文）；thīnamiddha（sī. syā. kaṃ. pī.）
+ROW	tikoṭiparisuddha	3	律		三种清净	律中指鱼肉不见、不闻、不疑为己而杀，比库可食	215-1732 anujānāmi tikoṭiparisuddhaṃ macchamaṃsaṃ adiṭṭhaṃ assutaṃ aparisaṅkitaṃ；138-2412；213-1724；原解释「犯恶作」说的是为己所杀肉，非本词义
+ROW	tikoṭiparisuddha	3	非术语		三方面清净	作普通词时指从三方面清净，如身语行、学处	171-2068 kāyasamācāro tikoṭiparisuddho（自离、劝他、赞叹）；125-1664 sikkhāpadampi tikoṭiparisuddhaṃ；136-384 供养
+KEEP	uppaṇḍeti	98-431 uppaṇḍanakathaṃ katheti；184-729 upahasanavasena paribhāsati；53-414、96-1876 嘲笑，均普通动词
+ROW	uttānobhāsa	0	非术语		看似浅	作普通词时指水池或人看起来浅（实际可能深）	87-996 四种水池 gambhīro uttānobhāso；100-1373 acchavippasannamaṇivaṇṇaudako uttānobhāso（水清见底故显浅）；76-395 喻人；「浅影」不合语义，与 gambhīrobhāsa「显得深」对应
+KEEP	vessantarajātaka	147-9034 第 547 本生；107-854 因莲花雨说维山达拉本生；125-30 菩萨至此圆满波罗蜜
+ROW	virocana	0	非术语		照耀	作普通词时义为光辉、照耀；偈颂中多为「照耀的（日月）」	29 处全为照耀义：104-1013 disā bhanti virocanā；111-2001 ālokakaraṇatāya virocanasabhāvā；120-1411 阐明义；两次检索（lemma virocana；virocanā,virocano）未见任何王名，原「国王」行无语料支持，删去；阿修罗王等专名见 verocana
+KEEP	ālokasaññī	74-1689 ayaṃ saññā ālokā hoti vivaṭā parisuddhā；97-1672 日夜见光明之想；五盖离昏沉睡眠定型句
+KEEP	abhejja	86-136 金刚无不可破者；112-1625 sa ve mitto yo abhejjo parehi；138-2212 saṃsaṭṭhā abhejjā hotha；均为普通形容词

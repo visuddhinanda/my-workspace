@@ -1,0 +1,12 @@
+KEEP	anukevaṭṭa	115-2787 大药选善谋婆罗门阿奴盖瓦达；115-2788~2789 诈降周拉尼梵授，皆此一人
+KEEP	anulomapada	69-3898、70-1722、70-2066、70-2436 等均为《发趣论》顺门句数计数
+KEEP	anupadasutta	40-585、132-214 中部注；166-236 中部第111经经题
+ROW	aparanna	0	非术语		后谷	作普通词时指豆类等杂粮，对前谷（稻麦）而言	9-1254、189-906 均为后谷义（muggamāsādi）；本拼写无秃鹫专名用例——秃鹫名见 148-3681 作 apananda，异读 aparaṇṇassa (sī. syā. pī.)，拼 ṇṇ 非 nn，故删专名行；另 aparaṇṇa（ṇṇ）搜索命中 44 段（213-227、138-1397、214-2731 等），远多于 aparanna 6 处
+VAR	aparanna	aparaṇṇa（通行拼写，44 段，如 213-227、138-1397）
+ASK	aparanna	aparaṇṇa（ṇṇ）为通行拼写（44 段 vs aparanna 6 处），总表无 aparaṇṇa 词头。是否新建 aparaṇṇa（类0 非术语 后谷）并把 aparanna 改为重定向？秃鹫名 148-3681 正文作 apananda，aparaṇṇa 仅为 sī. syā. pī. 异读，是否需为 apananda 建专名行？
+ROW	appacintī	1			少思鱼	本生中波罗奈河的三鱼之一，与多思、量思同游	110-2630 bārāṇasinadiyaṃ tayo macchā bahucintī appacintī mitacintī（波罗奈河，非恒河；未言兄弟）；110-2636 多思少思为二老比库前身；148-642 偈
+KEEP	appaṭissati	73-2153、74-2690、105-668 均为 asati（失念）同义词串；96-2394 释为加前缀的 anussati 反义
+KEEP	asaddahanā	193-580、205-22 anokappanaṃ=不信；113-427 国王不信，皆普通义
+KEEP	asamodhāna	74-707、94-1429 爱别离苦定义中「不共处」；184-490 不相聚，皆普通义
+KEEP	asampajaññatā	74-2815~2816《分别论》小事分定义为痴；180-125 论母；155-685 为痴之足处
+KEEP	asoracca	74-2682《分别论》定义为身语违越、一切破戒；74-2517、180-122 论母二法，沿用非术语

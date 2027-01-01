@@ -1,0 +1,11 @@
+ASK	upādinna-rūpa	连字符拼写语料 0 条（--lemma 0 条）；正词形 upādinnarūpa/upādiṇṇarūpa（178-538 kammajaṃ upādinnarūpaṃ；180-1505 navavidhaṃ upādinnarūpaṃ；65-338 upādiṇṇarūpaṃ）。应改为重定向→upādinnarūpa，并新建主词头 upādinnarūpa（类1｜执受色｜阿毗达摩中业所生、为业所执取的色）；但总表无 upādinnarūpa 主词头，按先例（0244 kammajarūpa）新词头会被判「总表无此词」丢失，故请确认是否新建该词头后再改重定向。
+KEEP	upādādhamma	全为论藏用例：75-217、75-510 论母「upādādhammehi」即所造法（所造色）；98-53 upādādhamme 指除触处外的所造色；180-2281 同。类1 所造法无误
+KEEP	uḍḍayhanavelā	76-207、106-4513 等 kappassa ca uḍḍayhanavelā assa 劫被焚烧之时；98-225 jhāyanakālo；197-472 jhāyanavelā。普通词
+KEEP	vajirāvudha	武器义：125-841、133-1346 sakkassa vajirāvudhaṃ；202-1070 indāsanī 即帝释的金刚杵；110-1766 喻用。帝释别名：9-83 vajiraṃ āvudhaṃ yassa vajirāvudho；16-747、21-95 帝释异名列举。两义比例约 6:3，无绝对主义项，保留现行 tag
+VAR	vajirāvudha	vajirāyudha（9-83「vajirāyudho」tipi pāṭho）
+KEEP	valāhakavagga	87-975、100-1367、182-1549「(11)1. valāhakavaggo」增支部四集第十一品；42-682/691 同品（含 balībaddhasutta）
+KEEP	veḷuka	用户审定保留。110-1617 苦行者所养毒蛇因卧竹节中得名 veḷuka；110-1621、148-243 同；110-1709 本生名列举；114-4047 veḷukā=vaṃsabhedakā 竹类，与现行两行一致
+KEEP	vicikicchāsaññojana	95-1558 七结之一；151-705 十结列举；70-2100 paṭṭhāna 疑结缘无明结。疑结无误
+KEEP	vihāradevī	全为史传人名：63-4878 Vihāradevi… mahesī tassa rājino；56-346 迦咖万那帝须王携其出走；56-329 生子（度多伽摩尼）。与现行一致
+ROW	vinayasaṅgīti	1			律结集	律藏结集犍度对第一（五百）、第二（七百）结集的称呼	216-2713 五百比库，称 pañcasatikā（第一结集）；216-2808 七百比库，称 sattasatikā（韦萨离第二结集）；206-2131 以律为主故称律结集。原解释「韦萨离结集之称」不全
+ASK	visānā	语料词形全为 visānaṃ：46-965、152-1651 visa（毒）的复数属格；13-814、19-2044、22-4482 语法书词根 vis 的复数属格（bhuja muca vaca visānaṃ kkhaṅa），非本词头。俱毗罗王都实作 visāṇā（ṇ）：95-1115、95-1251 Kuverassa… visāṇā nāma rājadhānī；105-611、117-2408、125-1636 visāṇāya rājadhāniyā。应新建主词头 visāṇā（类3：专名 毗沙那｜俱毗罗（毗沙门）王都；非术语｜作普通词时…；另 107-1426 释 visāṇā 为 visasadisā āṇā），visānā 改为非术语或删除；总表无 visāṇā 主词头，新词头按先例会被丢弃，请确认处理方式

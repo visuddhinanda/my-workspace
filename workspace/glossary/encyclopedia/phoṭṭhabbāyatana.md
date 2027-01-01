@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[visuddhimagga]]在《处广说》中解释：“*Phusiyatīti phoṭṭhabbaṃ*”（被触，所以名所触）。{{para|id=65-544|title=visuddhimagga 544|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Phusitabbanti phoṭṭhabbaṃ. Phusitvā jānitabbanti attho. Phoṭṭhabbañca taṃ āyatanañcāti phoṭṭhabbāyatanaṃ*”（应被触，所以名所触，意思是应触而知；它是所触，又是处，所以名触处）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[abhidhammāvatāra-purāṇaṭīkā]]则直接指出其内容：“*Phusīyatīti phoṭṭhabbaṃ yaṃ dhammajātaṃ janehi phusīyatīti tasmā phoṭṭhabbaṃ, pathavītejavāyavo*”（被触，所以名所触：凡为人所触的法，所以名所触，即地、火、风）。{{para|id=179-430|title=abhidhammāvatāra-purāṇaṭīkā 430|style=reference}}
+[[visuddhimagga]]在《处广说》中解释：“*Phusiyatīti phoṭṭhabbaṃ*”（被触，所以名所触）。{{para|id=65-544|title=visuddhimagga 544|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Phusitabbanti phoṭṭhabbaṃ. Phusitvā jānitabbanti attho. Phoṭṭhabbañca taṃ āyatanañcāti phoṭṭhabbāyatanaṃ*”（应被触，所以名所触，意思是应触而知；它是所触，又是处，所以名触处）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[abhidhammāvatārapurāṇaṭīkā]]则直接指出其内容：“*Phusīyatīti phoṭṭhabbaṃ yaṃ dhammajātaṃ janehi phusīyatīti tasmā phoṭṭhabbaṃ, pathavītejavāyavo*”（被触，所以名所触：凡为人所触的法，所以名所触，即地、火、风）。{{para|id=179-430|title=abhidhammāvatāra-purāṇaṭīkā 430|style=reference}}
 
 ## 论中的界定
 
@@ -22,19 +22,19 @@ content_type: markdown-e2
 
 ## 三大种：水界不在其内
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明论中为何把触处分为三大种：“*Idāni yasmā tīṇi rūpāni phusitvā jānitabbāni tasmā tāni bhājetvā dassetuṃ katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ? Pathavīdhātūtiādimāha*”（因为有三种色是应触而知的，为了把它们分别显示，所以说“什么是触处的色？地界……”）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[paramatthavinicchayo]]以偈颂说：“*Bhūtattayañca phoṭṭhabbaṃ, āpodhātuvivajjitaṃ*”（所触是三大种，除去水界）。{{para|id=177-12759|title=paramatthavinicchayo 12759|style=reference}}[[mohavicchedanī]]也说：“*phoṭṭhabban ti āpodhātuvajjitabhūtattayaṃ*”（所触是除水界以外的三大种）。{{para|id=180-1341|title=mohavicchedanī 1341|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明论中为何把触处分为三大种：“*Idāni yasmā tīṇi rūpāni phusitvā jānitabbāni tasmā tāni bhājetvā dassetuṃ katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ? Pathavīdhātūtiādimāha*”（因为有三种色是应触而知的，为了把它们分别显示，所以说“什么是触处的色？地界……”）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[paramatthavinicchayo]]以偈颂说：“*Bhūtattayañca phoṭṭhabbaṃ, āpodhātuvivajjitaṃ*”（所触是三大种，除去水界）。{{para|id=177-12759|title=paramatthavinicchayo 12759|style=reference}}[[mohavicchedanī]]也说：“*phoṭṭhabban ti āpodhātuvajjitabhūtattayaṃ*”（所触是除水界以外的三大种）。{{para|id=180-1341|title=mohavicchedanī 1341|style=reference}}
 
 同书给出三大种的特相等：“*kakkhaḷattalakkhaṇā pathavīdhātu, patiṭṭhānarasā, sampaṭicchanapaccupaṭṭhānā. Tejodhātu uṇhattalakkhaṇā, paripācanarasā, maddavānuppadānapaccupaṭṭhānā. Vāyodhātu vitthambhanalakkhaṇā, samudīraṇarasā, abhinīhārapaccupaṭṭhānā*”（地界以坚硬为特相，以支持为作用，以承受为现起；火界以热为特相，以成熟为作用，以供给柔软为现起；风界以支撑为特相，以推动为作用，以引导为现起）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}
 
 ## 诸触感与三大种
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释论中所列的触感：“*Kakkhaḷan ti thaddhaṃ. Mudukan ti athaddhaṃ. Saṇhan ti maṭṭhaṃ. Pharusan ti kharaṃ. Sukhasamphassan ti sukhavedanāpaccayaṃ iṭṭhaphoṭṭhabbaṃ. Dukkhasamphassan ti dukkhavedanāpaccayaṃ aniṭṭhaphoṭṭhabbaṃ. Garukan ti bhāriyaṃ. Lahukan ti abhāriyaṃ*”（硬是坚的，软是不坚的，滑是光滑的，粗是粗糙的；乐触是作为乐受之缘的可意所触，苦触是作为苦受之缘的不可意所触；重是沉的，轻是不沉的）；并说：“*Ettha ca kakkhaḷaṃ mudukaṃ saṇhaṃ pharusaṃ garukaṃ lahukan ti padehi pathavīdhātu eva bhājitā*”（这里以硬、软、滑、粗、重、轻诸语所分别的，只是地界）。{{para|id=96-2136|title=dhammasaṅgaṇī-aṭṭhakathā 2136|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释论中所列的触感：“*Kakkhaḷan ti thaddhaṃ. Mudukan ti athaddhaṃ. Saṇhan ti maṭṭhaṃ. Pharusan ti kharaṃ. Sukhasamphassan ti sukhavedanāpaccayaṃ iṭṭhaphoṭṭhabbaṃ. Dukkhasamphassan ti dukkhavedanāpaccayaṃ aniṭṭhaphoṭṭhabbaṃ. Garukan ti bhāriyaṃ. Lahukan ti abhāriyaṃ*”（硬是坚的，软是不坚的，滑是光滑的，粗是粗糙的；乐触是作为乐受之缘的可意所触，苦触是作为苦受之缘的不可意所触；重是沉的，轻是不沉的）；并说：“*Ettha ca kakkhaḷaṃ mudukaṃ saṇhaṃ pharusaṃ garukaṃ lahukan ti padehi pathavīdhātu eva bhājitā*”（这里以硬、软、滑、粗、重、轻诸语所分别的，只是地界）。{{para|id=96-2136|title=dhammasaṅgaṇī-aṭṭhakathā 2136|style=reference}}
 
 至于乐触、苦触，则通于三大种：“*Sukhasamphassaṃ dukkhasamphassan ti padadvayena pana tīṇipi mahābhūtāni bhājitāni*”（以“乐触、苦触”二语，则分别了三大种）。注释书举例：冷时拿来炭盆烘身，人会说“烘吧，孩子”，这是乐触的火界；热时拿来炭盆，就要说“拿开”，那是苦触。{{para|id=96-2137|title=dhammasaṅgaṇī-aṭṭhakathā 2137|style=reference}}
 
 ## 在发趣论中
 
-[[paṭṭhānapāḷi]]的《缘分别》说触处以前生缘资助身识与意界：“*Phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo. Rūpāyatanaṃ saddāyatanaṃ gandhāyatanaṃ rasāyatanaṃ phoṭṭhabbāyatanaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（触处以前生缘为身识界及其相应法之缘；色处、声处、香处、味处、触处以前生缘为意界及其相应法之缘）。{{para|id=81-42|title=paṭṭhānapāḷi 42|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]在有缘（[[atthipaccaya]]）的说明中也列出：“*phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ atthipaccayena paccayo*”（触处以有缘为身识界及其相应法之缘）。{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}
+[[paṭṭhānapāḷi]]的《缘分别》说触处以前生缘资助身识与意界：“*Phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo. Rūpāyatanaṃ saddāyatanaṃ gandhāyatanaṃ rasāyatanaṃ phoṭṭhabbāyatanaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（触处以前生缘为身识界及其相应法之缘；色处、声处、香处、味处、触处以前生缘为意界及其相应法之缘）。{{para|id=81-42|title=paṭṭhānapāḷi 42|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]在有缘（[[atthipaccaya]]）的说明中也列出：“*phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ atthipaccayena paccayo*”（触处以有缘为身识界及其相应法之缘）。{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}
 
 ## 摄属
 

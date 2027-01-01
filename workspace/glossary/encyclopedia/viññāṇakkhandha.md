@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-viññāṇakkhandha 由 viññāṇa（识）与 khandha（蕴、聚）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Vijānātīti viññāṇaṃ viññāṇameva khandho viññāṇakkhandho. Tassa rāsiādivasena attho veditabbo*”（能识知，所以是识；识即是蕴，所以是识蕴。其义应依聚集等来理解）；并说明一个识也可称为识蕴：“*Idha pana ruḷhito khandho vutto. Rāsaṭṭhena hi viññāṇakkhandhassa ekadeso ekaṃ viññāṇaṃ. Tasmā yathā rukkhassa ekadesaṃ chindanto rukkhaṃ chindatīti vuccati, evameva viññāṇakkhandhassa ekadesabhūtaṃ ekampi viññāṇaṃ ruḷhito viññāṇakkhandhoti vuttaṃ*”（这里是依惯用而说“蕴”。就聚集义而言，一个识是识蕴的一部分；如砍树的一部分也说是“砍树”，同样，作为识蕴一部分的一个识，依惯用也说是识蕴）。{{para|id=96-1307|title=dhammasaṅgaṇī-aṭṭhakathā 1307|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同，并补充：“*koṭṭhāsaṭṭhena viññāṇakoṭṭhāsotipi attho*”（以部分之义，也有“识之部分”的意思）。{{para|id=120-1822|title=paṭisambhidāmagga-aṭṭhakathā 1822|style=reference}}
+viññāṇakkhandha 由 viññāṇa（识）与 khandha（蕴、聚）组成。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Vijānātīti viññāṇaṃ viññāṇameva khandho viññāṇakkhandho. Tassa rāsiādivasena attho veditabbo*”（能识知，所以是识；识即是蕴，所以是识蕴。其义应依聚集等来理解）；并说明一个识也可称为识蕴：“*Idha pana ruḷhito khandho vutto. Rāsaṭṭhena hi viññāṇakkhandhassa ekadeso ekaṃ viññāṇaṃ. Tasmā yathā rukkhassa ekadesaṃ chindanto rukkhaṃ chindatīti vuccati, evameva viññāṇakkhandhassa ekadesabhūtaṃ ekampi viññāṇaṃ ruḷhito viññāṇakkhandhoti vuttaṃ*”（这里是依惯用而说“蕴”。就聚集义而言，一个识是识蕴的一部分；如砍树的一部分也说是“砍树”，同样，作为识蕴一部分的一个识，依惯用也说是识蕴）。{{para|id=96-1307|title=dhammasaṅgaṇī-aṭṭhakathā 1307|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同，并补充：“*koṭṭhāsaṭṭhena viññāṇakoṭṭhāsotipi attho*”（以部分之义，也有“识之部分”的意思）。{{para|id=120-1822|title=paṭisambhidāmagga-aṭṭhakathā 1822|style=reference}}
 
 “识”的词义，[[saṃyuttanikāyapāḷi]]《被食经》说：“*Kiñca, bhikkhave, viññāṇaṃ vadetha? Vijānātīti kho, bhikkhave, tasmā ‘ viññāṇan ’ ti vuccati. Kiñca vijānāti? Ambilampi vijānāti, tittakampi vijānāti, kaṭukampi vijānāti, madhurampi vijānāti*”（诸比库，你们说什么是识？诸比库，能识知，所以称为识。识知什么？识知酸，识知苦，识知辛，识知甜……）。{{para|id=169-457|title=saṃyuttanikāyapāḷi 457|style=reference}}
 
@@ -24,7 +24,7 @@ viññāṇakkhandha 由 viññāṇa（识）与 khandha（蕴、聚）组成�
 
 [[vibhaṅgapāḷi]]的问答分别说明识蕴与心的关系：“*Viññāṇakkhandho cittaṃ. Cattāro khandhā no cittā. Tayo khandhā cetasikā*”（识蕴是心；其余四蕴不是心；三蕴是心所）；“*Viññāṇakkhandho na vattabbo – ‘ cittena sampayutto ’ tipi,‘ cittena vippayutto ’ tipi*”（识蕴不能说“与心相应”，也不能说“与心不相应”）。{{para|id=74-531|title=vibhaṅgapāḷi 531|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]说明五蕴的范围：“*phassādayo dhammā saṅkhārakkhandho, ekūnanavuti cittāni viññāṇakkhandhoti*”（触等诸法是行蕴，八十九心是识蕴）。{{para|id=97-17|title=vibhaṅga-aṭṭhakathā 17|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说明五蕴的范围：“*phassādayo dhammā saṅkhārakkhandho, ekūnanavuti cittāni viññāṇakkhandhoti*”（触等诸法是行蕴，八十九心是识蕴）。{{para|id=97-17|title=vibhaṅga-aṭṭhakathā 17|style=reference}}
 
 ## 识蕴的分类
 
@@ -42,7 +42,7 @@ viññāṇakkhandha 由 viññāṇa（识）与 khandha（蕴、聚）组成�
 
 ## 幻术之喻
 
-[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴，偈中说：“*Pheṇapiṇḍūpamaṃ rūpaṃ, vedanā bubbuḷūpamā*”（色如聚沫，受如水泡）{{para|id=169-649|title=saṃyuttanikāyapāḷi 649|style=reference}}；“*Māyūpamañca viññāṇaṃ, desitādiccabandhunā*”（识如幻术，日种〔佛陀〕如此宣说）。{{para|id=169-651|title=saṃyuttanikāyapāḷi 651|style=reference}}[[vibhaṅga-aṭṭhakathā]]解释识为何如幻术：“*Viññāṇampi asārakaṭṭhena ‘ māyāsadisaṃ ’. Tathā agayhupagaṭṭhena*”（识以无实质之义如幻术，也以不可执取之义〔如幻术〕）；又因为识比幻术更短暂、现起更迅速，“*Aññadeva cāgamanakāle cittaṃ, aññaṃ gamanakālādīsu*”（来时是一个心，去时等又是另一个心）；并说：“*viññāṇaṃ udayabbayadhammato aniccanti daṭṭhabbaṃ*”（识因有生灭之性，应视为无常）。{{para|id=97-135|title=vibhaṅga-aṭṭhakathā 135|style=reference}}
+[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴，偈中说：“*Pheṇapiṇḍūpamaṃ rūpaṃ, vedanā bubbuḷūpamā*”（色如聚沫，受如水泡）{{para|id=169-649|title=saṃyuttanikāyapāḷi 649|style=reference}}；“*Māyūpamañca viññāṇaṃ, desitādiccabandhunā*”（识如幻术，日种〔佛陀〕如此宣说）。{{para|id=169-651|title=saṃyuttanikāyapāḷi 651|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释识为何如幻术：“*Viññāṇampi asārakaṭṭhena ‘ māyāsadisaṃ ’. Tathā agayhupagaṭṭhena*”（识以无实质之义如幻术，也以不可执取之义〔如幻术〕）；又因为识比幻术更短暂、现起更迅速，“*Aññadeva cāgamanakāle cittaṃ, aññaṃ gamanakālādīsu*”（来时是一个心，去时等又是另一个心）；并说：“*viññāṇaṃ udayabbayadhammato aniccanti daṭṭhabbaṃ*”（识因有生灭之性，应视为无常）。{{para|id=97-135|title=vibhaṅga-aṭṭhakathā 135|style=reference}}
 
 ## 在修观中的识蕴
 

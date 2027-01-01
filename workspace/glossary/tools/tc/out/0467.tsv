@@ -1,0 +1,14 @@
+ROW	maggakathā	3	经论		道论	无碍解道第九论、论事各品题名，及次第说中说道之论	151-1322 无碍解道大品第九道论；77-3283、77-2315 论事品名；186-222 次第说天论后说道论；149-1190 说道论（与觉支论、果论并列）
+ROW	maggakathā	3	非术语		谈论路途	作普通词时指谈论所走的道路	122-3675 attano vicaritamaggaṃ ārabbha maggakathaṃ 谈各自走过的路
+ROW	mathurā	1			秣菟罗	北印度古城，经中多拼作 Madhurā，迦旃延曾住此	14-2303、17-2387 文法书 māthuro 例词；14-1913 距僧伽施四由旬；165-921 madhurāyaṃ 异读 mathurāyaṃ(ṭīkā)；经中正拼 madhurā（165-921、85-99、88-1446），总表无 madhurā 词头，暂留本行
+VAR	mathurā	madhurā（经藏通行拼写，165-921 以 mathurāyaṃ 为 ṭīkā 异读）；mādhura（ka.）
+KEEP	maṇikaṇṭha	213-1463 律藏摩尼犍陀龙王向小仙人；138-2253 颈戴如意宝珠故名；111-1837 本生同一故事
+ROW	natthika-diṭṭhi	1			无有见	否认布施、业果、他世的邪见，三种定邪见之一	语料拼写为 natthikadiṭṭhi（无连字符）；125-1129 natthi dinnantiādi 十事邪见；182-1292 natthikadiṭṭhi vipākaṃ paṭibāhati，与无因见、无作见并列；原释「断灭见」不准确（断见为 ucchedadiṭṭhi）
+ASK	natthika-diṭṭhi	语料中只有 natthikadiṭṭhi（19 段，如 125-1129、99-1430、180-2178），无带连字符拼写；总表无 natthikadiṭṭhi 词头，是否将词头改为 natthikadiṭṭhi？
+KEEP	naḷini	用户已审；117-3224 naḷiññaṃ 名为 Naḷinī 的王都、126-3793 毗沙门游乐处；109-877、113-855 莲池；语料词头多作 naḷinī
+VAR	naḷini	naḷinī（语料通行）；naḷiññaṃ（ka.）；nilinaṃ（syā.）
+ROW	nirodhataṇhā	1			灭爱	色爱、无色爱、灭爱三爱之一，与断见俱行的贪	74-2753 ucchedadiṭṭhisahagato rāgo ayaṃ vuccati nirodhataṇhā；95-1360 aparāpi tisso taṇhā；187-717 bhavanirodhe taṇhā
+ROW	nāmasampayutta	1			名相应	论藏缘起分别中，指与名相应的六处、触等	74-1042 nāmapaccayā chaṭṭhāyatanaṃ nāmasampayuttaṃ；74-1053 nāmapaccayā phasso nāmasampayutto；153-538 导论同用
+ROW	paccayapaṭisevanasaṅkhātā	1			受用资具	三种诡诈事之一：受请时假意拒受资具以博信敬	149-1210 tīṇi kuhanavatthūni 之首；64-176 清净道论引大义释；118-1262 cīvarādīhi nimantitassa…paṭikkhipanena；原释「资具依止戒」错；语料 20/21 作 -saṅkhātaṃ
+ROW	parisadūsaka	1			丑陋令众憎者	形貌丑陋、令会众不悦者，不得令出家	215-649 na parisadūsako pabbājetabbo；140-344 attano virūpatāya parisaṃ dūseti；140-345 穿耳的耶槃那人不算；原释「不得受达上」改为出家（律文为 pabbājetabbo）
+KEEP	parisappanā	73-932 疑的同义词 āsappanā parisappanā；96-1825 parisamantato sappatīti；103-419 佛无疑

@@ -28,7 +28,7 @@ content_type: markdown-e2
 - 《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》：“*saṃvaraṇaṃ saṃvaro , kāyavācāhi avītikkamo , pātimokkhameva saṃvaro pātimokkhasaṃvaro , pātimokkhasaṃvarena saṃvuto samannāgato pātimokkhasaṃvarasaṃvuto*”（防护即律仪，即身语的不违犯；巴帝摩卡本身就是律仪；以巴帝摩卡律仪防护、具足者）。{{para|id=212-710|title=kaṅkhāvitaraṇī 710|style=reference}}
 - 《一切善见律注》：“*Pātimokkhasaṃvarena saṃvuto samannāgatoti pātimokkhasaṃvarasaṃvutā e*”（以巴帝摩卡律仪防护、具足者）。{{para|id=139-210|title=samantapāsādikā 210|style=reference}}
 
-也有注释只简释为“具足巴帝摩卡律仪”。《满足希求》：“*pātimokkhasaṃvarasaṃvutoti pātimokkhasaṃvarena samannāgato*”（以巴帝摩卡律仪防护者：具足巴帝摩卡律仪者）{{para|id=100-157|title=manorathapūraṇī 157|style=reference}}；《破斥犹疑》{{para|id=130-803|title=papañcasūdanī 803|style=reference}}、《吉祥悦意》{{para|id=103-821|title=sumaṅgalavilāsinī 821|style=reference}}所说相同；《大义释义注》作“具足巴帝摩卡律仪戒”。{{para|id=118-471|title=mahāniddesa-aṭṭhakathā 471|style=reference}}《满足希求》释《四集·戒经》说：“*pātimokkhasaṃvarasīlena saṃvutā pihitā upetā hutvā viharatha*”（以[[pātimokkha-saṃvara-sīla]]防护、封闭、具足而住）。{{para|id=100-1046|title=manorathapūraṇī 1046|style=reference}}《长部复注》说明“防护”何以可释为“具足”：“*pātimokkhasaṃvarena pihitakāyavacīdvāro , tathābhūto ca yasmā tena saṃvarena upeto nāma hoti , tasmā vuttaṃ ‘‘ pātimokkhasaṃvarena samannāgato ’’ ti*”（以巴帝摩卡律仪封闭身门、语门者；这样的人即名为具有此律仪，所以说“具足巴帝摩卡律仪”）。{{para|id=185-758|title=līnatthappakāsanā 758|style=reference}}
+也有注释只简释为“具足巴帝摩卡律仪”。《满足希求》：“*pātimokkhasaṃvarasaṃvutoti pātimokkhasaṃvarena samannāgato*”（以巴帝摩卡律仪防护者：具足巴帝摩卡律仪者）{{para|id=100-157|title=manorathapūraṇī 157|style=reference}}；《破斥犹疑》{{para|id=130-803|title=papañcasūdanī 803|style=reference}}、《吉祥悦意》{{para|id=103-821|title=sumaṅgalavilāsinī 821|style=reference}}所说相同；《大义释义注》作“具足巴帝摩卡律仪戒”。{{para|id=118-471|title=mahāniddesa-aṭṭhakathā 471|style=reference}}《满足希求》释《四集·戒经》说：“*pātimokkhasaṃvarasīlena saṃvutā pihitā upetā hutvā viharatha*”（以[[pātimokkhasaṃvarasīla]]防护、封闭、具足而住）。{{para|id=100-1046|title=manorathapūraṇī 1046|style=reference}}《长部复注》说明“防护”何以可释为“具足”：“*pātimokkhasaṃvarena pihitakāyavacīdvāro , tathābhūto ca yasmā tena saṃvarena upeto nāma hoti , tasmā vuttaṃ ‘‘ pātimokkhasaṃvarena samannāgato ’’ ti*”（以巴帝摩卡律仪封闭身门、语门者；这样的人即名为具有此律仪，所以说“具足巴帝摩卡律仪”）。{{para|id=185-758|title=līnatthappakāsanā 758|style=reference}}
 
 关于律仪的实体，《如是语义注》说：“*Atthato pana tato tato vītikkamitabbato viratiyo cetanā vā , tena pātimokkhasaṃvarena upeto samannāgato pātimokkhasaṃvarasaṃvutoti vutto*”（就实义而言，〔律仪〕是对各种应避免之违犯的离或思；具有、具足此巴帝摩卡律仪者，称为以巴帝摩卡律仪防护者）{{para|id=124-1471|title=itivuttaka-aṭṭhakathā 1471|style=reference}}；《心义宝函》所说相同，并引《分别论》为证。{{para|id=184-305|title=navakanipāta-ṭīkā 305|style=reference}}《导论释》从“防护”的动作解释：“*pātimokkhasaṃvarena saṃvuto samannāgato hutvā saṃvuṇanato catuiriyāpathesu cārako hoti , iti saṃvuṇanato bhikkhu pātimokkhasaṃvarasaṃvuto nāma*”（以巴帝摩卡律仪防护、具足，由于防护而在四威仪中行动，所以由于防护，比库名为以巴帝摩卡律仪防护者）。{{para|id=191-1584|title=nettivibhāvinī 1584|style=reference}}
 
@@ -85,7 +85,7 @@ content_type: markdown-e2
 
 - [[pātimokkha]]
 - [[pātimokkhasaṃvara]]
-- [[pātimokkha-saṃvara-sīla]]
+- [[pātimokkhasaṃvarasīla]]
 - [[ācāragocarasampanna]]
 - [[indriyasaṃvara]]
 - [[sīlavā]]

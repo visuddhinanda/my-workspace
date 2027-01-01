@@ -1,0 +1,11 @@
+KEEP	nava	92-434 katame nava；70-4683 等发趣论计数 nava；82-120 navāpi bhikkhū 新；均数词「九」/形容词「新」
+KEEP	kāla	212-1656 bhojanassa kālo/vikāla 律中进食时；122-265 kālaṃ katvā 死亡；130-479 kālo bhāvanāya 时机；用户已审，无明显问题
+KEEP	purisa	94-101 purisaṃ jiṇṇaṃ；165-691 cakkhumā puriso；201-3168 purisaṃ pabbājeti 均普通「男人、人」
+ROW	sattha	0	非术语		刀/论书/商队	作普通词时指刀械、论书学问或商队。	213-427、166-124 satthaṃ/satthena 刀；59-237 vedaṅgayutaṃ satthaṃ 论书；140-779 satthaṃ labhitvā、209-2064 sattho atikkamati、208-669 satthe vassaṃ upagantuṃ 商队（现行缺）；129-5343 satthāpi 属 satthā
+KEEP	ṭhapeti	99-1061 ṭhapesi 安置；216-2491、205-1421 ṭhapetvā 除外；216-2330 pātimokkhaṃ ṭhapemi 遮止巴帝摩卡（术语在复合词 pātimokkhaṭhapana），动词本身普通
+KEEP	akusala	73-902 katame dhammā akusalā；74-2726 akusalaṃ kāyakammaṃ；110-1767 akusalaṃ kātuṃ 均「不善」；样本未见「不熟练」义但保留
+ROW	satthā	3	经		大师	佛陀的称号（天人师）。	171-2120 satthā devamanussānaṃ；107-3530、112-4114 satthā 指佛陀（绝大多数）；145-1594 padumo jinavaro satthā 过去佛
+ROW	satthā	3	非术语		老师	泛指老师、外道师时不是术语；同形 satthaṃ/satthe 多属 sattha（刀、商队）。	76-337 tayo satthāro 外道师为普通义；现行中文「老师/刀/论书」中刀、论书是 sattha 的义，不属本词，删去
+KEEP	ñāṇa	74-2405 dukkhe ñāṇaṃ；74-2036 ñāṇesu ñāṇaṃ paṭibhānapaṭisambhidā；205-893 ñāṇanti vipassanāñāṇaṃ；均「智」
+KEEP	pavatteti	164-451 brahmacakkaṃ pavatteti；151-1701 dhammena pavattetīti dhammacakkaṃ；210-2408 kāyakammādiṃ pavattetuṃ 使运行；注意 80-3236、177-1947 等 pavatte 是 pavatta（转起时，对结生）的处格，不属本词
+KEEP	pubba	184-23、204-981 pubbo viya 脓；215-283、217-153 pubbe 先前（占绝大多数）；153-1496 pubbā koṭi 前际

@@ -24,7 +24,7 @@ dukkhasacca 由 dukkha（苦）与 sacca（谛、真实）组成。[[visuddhimag
 
 “论分别”把苦谛的范围扩大到全部世间法。[[vibhaṅgapāḷi]]在论分别中把渴爱以外的一切烦恼和有漏善、不善都归入“苦集”{{para|id=74-801|title=vibhaṅgapāḷi 801|style=reference}}，而“苦”是：“*Tattha katamaṃ dukkhaṃ? Sāsavā kusalākusalānaṃ dhammānaṃ vipākā, ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṃ – idaṃ vuccati “ dukkhaṃ ”*”（其中什么是苦？有漏善、不善法的果报，非善非不善、非业果报的唯作法，以及一切色，这称为“苦”）。{{para|id=74-802|title=vibhaṅgapāḷi 802|style=reference}}
 
-[[mohavicchedanī]]总结说：“*taṇhāvajjitā sabbalokiyadhammā, saṃkilesikavajjitā vā dukkhasaccaṃ nāma*”（除渴爱以外的一切世间法，或除〔论分别所说的〕杂染法以外〔的世间法〕，名为苦谛）；与圣道相应的心、心所及沙门果虽然因“无常即苦”而摄于行苦，但不称为苦圣谛。{{para|id=180-1830|title=mohavicchedanī 1830|style=reference}}[[yamakappakaraṇa-aṭṭhakathā]]解释《双论》中“其余苦谛”一语：“*avasesaṃ dukkhasaccan ti dukkhavedanāya ceva taṇhāya ca vinimuttā tebhūmakadhammā veditabbā*”（“其余苦谛”，应知是除苦受与渴爱以外的三界法）。{{para|id=98-1735|title=yamakappakaraṇa-aṭṭhakathā 1735|style=reference}}
+[[mohavicchedanī]]总结说：“*taṇhāvajjitā sabbalokiyadhammā, saṃkilesikavajjitā vā dukkhasaccaṃ nāma*”（除渴爱以外的一切世间法，或除〔论分别所说的〕杂染法以外〔的世间法〕，名为苦谛）；与圣道相应的心、心所及沙门果虽然因“无常即苦”而摄于行苦，但不称为苦圣谛。{{para|id=180-1830|title=mohavicchedanī 1830|style=reference}}[[yamakappakaraṇaaṭṭhakathā]]解释《双论》中“其余苦谛”一语：“*avasesaṃ dukkhasaccan ti dukkhavedanāya ceva taṇhāya ca vinimuttā tebhūmakadhammā veditabbā*”（“其余苦谛”，应知是除苦受与渴爱以外的三界法）。{{para|id=98-1735|title=yamakappakaraṇa-aṭṭhakathā 1735|style=reference}}
 
 《谛分别》的“问分别”以论母逐项判定苦谛的性质，苦谛在多数门中都是“有的是、有的不是”。如：“*Samudayasaccaṃ akusalaṃ. Maggasaccaṃ kusalaṃ. Nirodhasaccaṃ abyākataṃ. Dukkhasaccaṃ siyā kusalaṃ, siyā akusalaṃ, siyā abyākataṃ*”（集谛是不善，道谛是善，灭谛是无记，苦谛有的是善、有的是不善、有的是无记）{{para|id=74-810|title=vibhaṅgapāḷi 810|style=reference}}；“*Dve saccā sārammaṇā. Nirodhasaccaṃ anārammaṇaṃ. Dukkhasaccaṃ siyā sārammaṇaṃ, siyā anārammaṇaṃ*”（两谛有所缘，灭谛无所缘，苦谛有的有所缘、有的无所缘）。{{para|id=74-822|title=vibhaṅgapāḷi 822|style=reference}}
 
@@ -34,7 +34,7 @@ dukkhasacca 由 dukkha（苦）与 sacca（谛、真实）组成。[[visuddhimag
 
 四谛各有应作之事，苦谛是应遍知的。[[vibhaṅgapāḷi]]说：“*Dukkhasaccaṃ abhiññeyyaṃ pariññeyyaṃ, siyā pahātabbaṃ, na bhāvetabbaṃ, na sacchikātabbaṃ, siyā na pahātabbaṃ*”（苦谛是应证知的、应遍知的，有的应断、有的不应断，不应修，不应作证）。{{para|id=74-3347|title=vibhaṅgapāḷi 3347|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]以渡船为喻，说明道智在一刹那同时通达四谛，其中“*dukkhaṃ pariññābhisamayena abhisameti*”（以遍知现观现观苦）：“*Yathā nāvā apubbaṃ acarimaṃ ekakkhaṇe cattāri kiccāni karoti, orimaṃ tīraṃ pajahati, sotaṃ chindati, bhaṇḍaṃ vahati, pārimaṃ tīraṃ appeti*”（如船不先不后在一刹那完成四事：离此岸、截水流、载货物、抵彼岸）。{{para|id=120-505|title=paṭisambhidāmagga-aṭṭhakathā 505|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]以渡船为喻，说明道智在一刹那同时通达四谛，其中“*dukkhaṃ pariññābhisamayena abhisameti*”（以遍知现观现观苦）：“*Yathā nāvā apubbaṃ acarimaṃ ekakkhaṇe cattāri kiccāni karoti, orimaṃ tīraṃ pajahati, sotaṃ chindati, bhaṇḍaṃ vahati, pārimaṃ tīraṃ appeti*”（如船不先不后在一刹那完成四事：离此岸、截水流、载货物、抵彼岸）。{{para|id=120-505|title=paṭisambhidāmagga-aṭṭhakathā 505|style=reference}}
 
 在修观的次第中，苦谛最先被确定。[[visuddhimagga]]说：“*Diṭṭhivisuddhiyaṃ tāva nāmarūpassa vavatthāpanena dukkhasaccassa vavatthānaṃ kataṃ*”（在见清净中，通过确定名色，就完成了苦谛的确定）。{{para|id=65-1646|title=visuddhimagga 1646|style=reference}}
 
@@ -46,7 +46,7 @@ dukkhasacca 由 dukkha（苦）与 sacca（谛、真实）组成。[[visuddhimag
 
 ## 论事中的争论
 
-[[kathāvatthu-aṭṭhakathā]]记载，对“见苦即见四谛”的主张，上座部承认一时现观，但不许“苦谛即是四谛”：“*Puna dukkhasaccaṃ cattāri saccānīti anuyoge catunnampi nānāsabhāvattā paṭikkhepo tasseva*”（再问“苦谛就是四谛吗”时，因为四谛各有不同自性，〔同一方〕予以否认）。{{para|id=98-851|title=kathāvatthu-aṭṭhakathā 851|style=reference}}
+[[kathāvatthuaṭṭhakathā]]记载，对“见苦即见四谛”的主张，上座部承认一时现观，但不许“苦谛即是四谛”：“*Puna dukkhasaccaṃ cattāri saccānīti anuyoge catunnampi nānāsabhāvattā paṭikkhepo tasseva*”（再问“苦谛就是四谛吗”时，因为四谛各有不同自性，〔同一方〕予以否认）。{{para|id=98-851|title=kathāvatthu-aṭṭhakathā 851|style=reference}}
 
 {{ref}}
 

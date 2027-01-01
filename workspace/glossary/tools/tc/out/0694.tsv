@@ -1,0 +1,14 @@
+ROW	chabbisodhana-sutta			chabbisodhanasutta	六清净经		带连字符拼写语料无（--lemma 0 条）；语料作 chabbisodhanasutta（40-590、132-240、166-251），改为重定向
+ROW	chabbisodhanasutta	1			六清净经	中部第112经，检验证果之说	现行中文为空，由 chabbisodhana-sutta 行补入；132-240 中部义注 evaṃ me sutan ti chabbisodhanasuttaṃ；166-251/268 中部 Chabbisodhanasuttaṃ niṭṭhitaṃ dutiyaṃ
+ROW	chachakkasutta	1			六六经	中部第148经，六内处等六组六法说无我	现行「六個六經」为繁体，改为简体通行名；166-1351/1384 中部 Chachakkasuttaṃ；130-1909、206-960 引此经 aniccavasena anattataṃ dasseti
+KEEP	channāgārikā	98-489、204-463 由跋耆子派（vajjiputtaka）分出的四部之一；180-2384 同列部派名，现行无误
+ROW	chaḷindriya-vagga			chaḷindriyavagga	六根品		连字符拼写语料无（--lemma 0 条）；语料作 chaḷindriyavagga：171-1217「3. Chaḷindriyavaggo」根相应、171-1239、137-558、199-484，改为重定向
+ASK	chaḷindriya-vagga	总表尚无主词头 chaḷindriyavagga（相应部根相应第三品，171-1217/1239、137-558、199-484），chaḷindriya-vagga 已改重定向，是否新建 chaḷindriyavagga 行（类1、六根品）？
+ROW	citta-vīthi			cittavīthi	心路过程		连字符拼写语料无（--lemma 0 条）；语料作 cittavīthi（178-1410 cittavīthiyā anantaraṃ cuticitte、177-10897 cha dvārā cittavīthiyā），改为重定向
+ASK	citta-vīthi	总表尚无主词头 cittavīthi（阿毗达摩注疏中心路，178-1410、177-10897），citta-vīthi 已改重定向，是否新建 cittavīthi 行（类1、心路过程）？
+ROW	cittalatā-vagga			cittalatāvagga	杂色林品		连字符拼写语料无（--lemma 0 条）；语料作 cittalatāvagga：160-518「2. Cittalatāvaggo」天宫事、160-874、126-33、126-763，改为重定向
+ASK	cittalatā-vagga	总表尚无主词头 cittalatāvagga（天宫事第二品，160-518/874、126-33/763），是否新建？另：总表 cittalatāvana 译「姬达蔓林」，本品现译「杂色林品」，品名是否统一为「姬达蔓品」？
+KEEP	ciñcā	46-809 ciñcaṃ māṇavikaṃ ārabbha 即旃遮女（专名）；21-1856、201-2003 tintiṇikā ti ciñcā、9-1780 susirā ciñcā 均为罗望子树（普通词），现行类3两行无误
+KEEP	cuṇṇacālinī	215-1578 律藏 anujānāmi, bhikkhave, cuṇṇacālininti（病比库需筛药粉）；210-2277 cuṇṇaparissāvaniṃ；211-2244，现行无误
+ROW	cāpāla-vagga			cāpālavagga	遮巴拉品		连字符拼写语料无（--lemma 0 条）；语料作 cāpālavagga：171-1547「1. Cāpālavaggo」神足相应、171-1588、137-638、199-550，改为重定向
+ASK	cāpāla-vagga	总表尚无主词头 cāpālavagga（相应部神足相应第一品，171-1547/1588、137-638、199-550），cāpāla-vagga 已改重定向，是否新建 cāpālavagga 行（类1、遮巴拉品，与 cāpāla 遮巴拉塔一致）？

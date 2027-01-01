@@ -1,0 +1,11 @@
+KEEP	kammaññatā	73-1370 色之适业性；25-219 心适业性；84-60 树木柔软堪用（普通义）；207-1374 律注 aṅgajāte kammaññataṃ patte 泛指堪用
+KEEP	pekkha	147-4793、17-1944 看、注视；74-2349 与 khanti/diṭṭhi/ruci 并列之见解；17-1504、24-254 语法书中的 apekkhā（依待），均非术语
+ASK	rājadvāra	样本 20 条全是「王宫门口」普通义（113-1089、138-100、188-259 rājagehadvāre）；现行「城门｜补罗提补罗城门之一」在 --lemma 与词形检索中均未找到对应用例（大史仅 63-3071 rājadvāre mahāsaddaṃ，仍是王宫门）。是否删去城门行、改为类 0 非术语「王宫门」？
+KEEP	upakaṭṭha	215-1813、138-97 upakaṭṭhāya vassūpanāyikāya 临近入雨安居；140-856 upakaṭṭhe kāle 临近中午；204-219 āsannā
+ROW	upatissa	1			伍巴帝思	舍利弗出家前本名；另有同名王、大臣、论师等	107-1450、99-769 舍利弗本名；62-198 王子/王；204-640 大臣；61-32 论师。同名异人译名相同，不拆行，类 2 改类 1
+KEEP	anottappī	88-21、215-497 ahiriko anottappī 描述人；130-913 na ottappantīti；作形容词「无愧者」，法数术语为 anottappa
+ROW	bandhumatī	2			槃头摩帝城	毗婆尸佛出生之城、槃头王的王都	94-37 nagaraṃ rājadhānī；143-10007 nagare bandhumatiyā；94-208 rājadhāniṃ。城名占绝大多数，主义项去 tag
+ROW	bandhumatī	2	人名		槃头摩帝	毗婆尸佛之母（王后）；另有同名妓女	94-220、107-617 bandhumatī nāma mātā；104-81 devī；152-762 gaṇikā（弥兰王问）。原 tag「其他」解释为「见原释义」，按语料改为人名
+KEEP	kammakara	103-1238 ye bhattavetanaṃ gahetvā karonti 受雇者；148-7535 dāse kammakare pesse，普通词
+KEEP	macchera	用户已审；96-2303、177-14522 悭（不善心所，同 macchariya）；195-516 maccheraṃ macchariyanti atthato ekaṃ；语料无问题
+ROW	nissāraṇā	1			摈出	律中僧团以甘马驱出、隔离犯者，与 osāraṇā 相对	207-1928 kaṇṭakasāmaṇerassa nāsanā 摈出；207-1930 upāsakassa pattanikkujjana；215-2361 appatto nissāraṇaṃ；182-317 ñattidutiya 七处之一。只一义，类 2 单行且 tag「律学」无区分作用，改类 1 去 tag；解释里原「举罪、依止、下意」为不同甘马，按语料改写

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[sumaṅgalavilāsinī]]解释复合词：“*Kāmaguṇāti kāmayitabbaṭṭhena kāmā, bandhanaṭṭhena guṇā*”（“欲种”：可欲求，所以是欲；有系缚义，所以是种）。同段列出 guṇa 的四种含义——层（paṭala）、聚（rāsi）、利益（ānisaṃsa）、系缚（bandhana），并说：“*“ Antaṃ antaguṇaṃ kayirā mālāguṇe bahū ” ti ca ettha bandhanaṭṭho guṇaṭṭho. Idhāpi eseva adhippeto*”（在“可以编成许多花鬘”中，guṇa 是系缚义；这里所指的也正是此义）。{{para|id=103-1495|title=sumaṅgalavilāsinī 1495|style=reference}}[[manorathapūraṇī]]的解释相同。{{para|id=101-714|title=manorathapūraṇī 714|style=reference}}
 
-[[sādhuvilāsinī]]则兼取“聚”义：“*Kāmanīyattā kāmā ca te anekāvayavānaṃ samūhabhāvato sattānañca bandhanato guṇā cāti kāmaguṇā*”（因可欲而是欲，因是众多部分的聚合、又系缚众生而是种，所以名为欲种）。{{para|id=188-1381|title=sādhuvilāsinī 1381|style=reference}}注释书也常把 guṇa 解作“部分”，如[[vibhaṅga-aṭṭhakathā]]说：“*pañcahi kāmaguṇehīti manāpiyarūpādīhi pañcahi kāmakoṭṭhāsehi bandhanehi vā*”（“以五欲种”：以可意之色等五种欲的部分，或五种系缚）。{{para|id=97-2231|title=vibhaṅga-aṭṭhakathā 2231|style=reference}}
+[[sādhuvilāsinī]]则兼取“聚”义：“*Kāmanīyattā kāmā ca te anekāvayavānaṃ samūhabhāvato sattānañca bandhanato guṇā cāti kāmaguṇā*”（因可欲而是欲，因是众多部分的聚合、又系缚众生而是种，所以名为欲种）。{{para|id=188-1381|title=sādhuvilāsinī 1381|style=reference}}注释书也常把 guṇa 解作“部分”，如[[vibhaṅgaaṭṭhakathā]]说：“*pañcahi kāmaguṇehīti manāpiyarūpādīhi pañcahi kāmakoṭṭhāsehi bandhanehi vā*”（“以五欲种”：以可意之色等五种欲的部分，或五种系缚）。{{para|id=97-2231|title=vibhaṅga-aṭṭhakathā 2231|style=reference}}
 
 ## 五欲种
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 ### 欲种与欲界
 
-《论事》有《欲种论》，讨论“欲界”是否只指五欲种。[[kathāvatthu-aṭṭhakathā]]说明正论的立场：“*Kāmadhātusaṅkhātakāmabhavūpagameva hi kammaṃ atthi, kāmabhavūpagā eva ca sattā honti. Tattha jāyanti jiyanti miyanti cavanti upapajjanti, na kāmaguṇesū*”（因为只有趋向称为欲界之欲有的业，众生也只是趋向欲有的；他们生、老、死、殁、再生于其中，而不是在欲种之中）。{{para|id=98-1103|title=kathāvatthu-aṭṭhakathā 1103|style=reference}}[[mūlaṭīkā]]指出对方的依据：“*“ Pañcime, bhikkhave, kāmaguṇā ” ti vacanamattaṃ nissāyāti pañceva kāmakoṭṭhāsā “ kāmo ” ti vuttāti kāmadhātū tivacanaṃ na aññassa nāmanti*”（“依‘比库们，有五欲种’这句话”：〔对方认为〕只有五种欲的部分称为欲，所以“欲界”一词不是别的东西的名称）。{{para|id=174-547|title=mūlaṭīkā 547|style=reference}}
+《论事》有《欲种论》，讨论“欲界”是否只指五欲种。[[kathāvatthuaṭṭhakathā]]说明正论的立场：“*Kāmadhātusaṅkhātakāmabhavūpagameva hi kammaṃ atthi, kāmabhavūpagā eva ca sattā honti. Tattha jāyanti jiyanti miyanti cavanti upapajjanti, na kāmaguṇesū*”（因为只有趋向称为欲界之欲有的业，众生也只是趋向欲有的；他们生、老、死、殁、再生于其中，而不是在欲种之中）。{{para|id=98-1103|title=kathāvatthu-aṭṭhakathā 1103|style=reference}}[[mūlaṭīkā]]指出对方的依据：“*“ Pañcime, bhikkhave, kāmaguṇā ” ti vacanamattaṃ nissāyāti pañceva kāmakoṭṭhāsā “ kāmo ” ti vuttāti kāmadhātū tivacanaṃ na aññassa nāmanti*”（“依‘比库们，有五欲种’这句话”：〔对方认为〕只有五种欲的部分称为欲，所以“欲界”一词不是别的东西的名称）。{{para|id=174-547|title=mūlaṭīkā 547|style=reference}}
 
 ## 欲乐及其过患
 
@@ -50,15 +50,15 @@ content_type: markdown-e2
 
 ### 漩涡之喻
 
-[[catukkanipāta-ṭīkā]]解释《波浪怖畏经》中的“漩涡”比喻：“*yathā hi bāhiraṃ udakaṃ otiṇṇo āvaṭṭe nimujjitvā marati, evaṃ imasmiṃ sāsane pabbajito pañcakāmaguṇāvaṭṭe nimujjitvā vibbhamati*”（如同下到外面水中的人沉入漩涡而死，在此教中出家的人沉入五欲种的漩涡而还俗）。{{para|id=182-1590|title=catukkanipāta-ṭīkā 1590|style=reference}}
+[[catukkanipātaṭīkā]]解释《波浪怖畏经》中的“漩涡”比喻：“*yathā hi bāhiraṃ udakaṃ otiṇṇo āvaṭṭe nimujjitvā marati, evaṃ imasmiṃ sāsane pabbajito pañcakāmaguṇāvaṭṭe nimujjitvā vibbhamati*”（如同下到外面水中的人沉入漩涡而死，在此教中出家的人沉入五欲种的漩涡而还俗）。{{para|id=182-1590|title=catukkanipāta-ṭīkā 1590|style=reference}}
 
 ## 人间与天上的欲种
 
-注释书把欲种分为两类。[[sumaṅgalavilāsinī]]在《梵网经》现法涅槃论的注释中说：“*Ettha ca duvidhā kāmaguṇā – mānusakā ceva dibbā ca. Mānusakā mandhātukāmaguṇasadisā daṭṭhabbā, dibbā paranimmitavasavattidevarājassa kāmaguṇasadisāti*”（这里欲种有两种：人间的与天上的。人间的应视如曼陀多王的欲种，天上的应视如他化自在天王的欲种）；有些外道认为具足这样的欲乐就是现法涅槃。{{para|id=103-590|title=sumaṅgalavilāsinī 590|style=reference}}[[vibhaṅga-aṭṭhakathā]]所说全同。{{para|id=97-2231|title=vibhaṅga-aṭṭhakathā 2231|style=reference}}
+注释书把欲种分为两类。[[sumaṅgalavilāsinī]]在《梵网经》现法涅槃论的注释中说：“*Ettha ca duvidhā kāmaguṇā – mānusakā ceva dibbā ca. Mānusakā mandhātukāmaguṇasadisā daṭṭhabbā, dibbā paranimmitavasavattidevarājassa kāmaguṇasadisāti*”（这里欲种有两种：人间的与天上的。人间的应视如曼陀多王的欲种，天上的应视如他化自在天王的欲种）；有些外道认为具足这样的欲乐就是现法涅槃。{{para|id=103-590|title=sumaṅgalavilāsinī 590|style=reference}}[[vibhaṅgaaṭṭhakathā]]所说全同。{{para|id=97-2231|title=vibhaṅga-aṭṭhakathā 2231|style=reference}}
 
 [[sāratthappakāsinī]]解释“天上的五欲种”：“*Pañcahi kāmaguṇehīti manāpiyarūpasaddagandharasaphoṭṭhabbasaṅkhātehi pañcahi kāmabandhanehi kāmakoṭṭhāsehi vā*”（“以五欲种”：以称为可意之色、声、香、味、触的五种欲的系缚，或五种欲的部分）。{{para|id=133-165|title=sāratthappakāsinī 165|style=reference}}
 
-[[suttanipāta-aṭṭhakathā]]在《雪山夜叉经》的注释中说，佛陀答“世间有五欲种，意为第六”，是以五欲种这些行境包摄了五处：“*pañcakāmaguṇasaṅkhātagocaraggahaṇena taggocarāni pañcāyatanāni gahitāneva honti*”（以称为五欲种的行境，就已包摄了以它们为行境的五处）。{{para|id=125-814|title=suttanipāta-aṭṭhakathā 814|style=reference}}
+[[suttanipātaaṭṭhakathā]]在《雪山夜叉经》的注释中说，佛陀答“世间有五欲种，意为第六”，是以五欲种这些行境包摄了五处：“*pañcakāmaguṇasaṅkhātagocaraggahaṇena taggocarāni pañcāyatanāni gahitāneva honti*”（以称为五欲种的行境，就已包摄了以它们为行境的五处）。{{para|id=125-814|title=suttanipāta-aṭṭhakathā 814|style=reference}}
 
 {{ref}}
 

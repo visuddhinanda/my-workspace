@@ -1,0 +1,15 @@
+KEEP	itthālaṅkāra	214-3560 律定义（头颈手足腰饰）；214-3558 比库尼波逸提；90-336 增支女人执取自身女饰，义同
+KEEP	jātimada	74-2514/2547 分别论小事分骄慢之首；180-2160 依出身生起之慢；129-1327 长老偈
+KEEP	kabaḷīkārāhārabhakkha	83-120、88-1111 超越食段食诸天；101-342 注=欲界天；93-790 食段食之我；66-1471 食段食众生
+VAR	kabaḷīkārāhārabhakkha	kabaḷiṃkārabhakkha (sī.), kabaḷīkārabhakkha (syā. kaṃ. pī.), kabaḷiṃkārāhārabhakkha (sī. syā. kaṃ. pī.)
+ROW	kaṇḍula	3	象名		甘杜拉象	杜达嘎马尼的御象，见大史、锡兰史书	53-362、53-390、63-5645、63-5878 杜达嘎马尼乘甘杜拉象；原「其他」行无语料，改为非术语树名；140-784、201-3668、203-225 律中树皮染料除 lodda、kaṇḍula；13-3162 kaṇḍulo=rukkho
+ROW	kaṇḍula	3	非术语		甘杜拉树	作普通词时指一种树（其皮作染料，律中不许用）	140-784、208-37 loddañca kaṇḍulañca ṭhapetvā sabbaṃ tacarajanaṃ vaṭṭati
+KEEP	kheḷamallaka	208-1587 世尊许用唾壶；215-363、216-2055 诸行法中搬出唾壶；202-2121 咳病者置唾壶
+KEEP	korakkhattiya	95-17~22 长部波梨经：乌达拉咖裸形外道，行狗戒，七日后死；105-15 注；110-2370 本生注
+VAR	korakkhattiya	korakhattiya (syā., ka.)
+ROW	lolā	3	女游方者		罗拉	尼乾陀之女，萨迦格之姊	130-2397 四女 saccā、lolā、paṭācārā、ācāravatī；非术语义补「轻浮」：110-672、104-81 buddhamātā nāma lolā surādhuttā na hoti；152-1527 cittaṃ lolaṃ 动摇
+ROW	lolā	3	非术语		贪婪的	作普通词时义为贪婪、轻浮、动摇（阴性），一般不是专名	104-81 lolā surādhuttā 轻浮嗜酒；11-1258 蜂贪花蜜；152-1527、170-817 心动摇
+ROW	mahātaḷāka	0	非术语		大池	作普通词时指大水池、大蓄水池	全部命中（lemma 搜索 8 词形）均为普通义，未见「大池精舍」专名：208-198 施僧大池不得受；99-649 六十大池；37-306 以大池喻三藏；196-315 vāpiyā=mahātaḷākena
+ROW	meru			sineru	须弥山		meru 即 sineru 异名（21-119 sineru meru tidivā... sumeru；106-3938 meruṃ=sinerupabbata）；sineru 词频 293 远高于 meru 29，改重定向
+KEEP	nandirāgasahagata	74-713、151-222 集谛定义；97-500 与喜贪俱行；175-201 tabbhāva 义；nandīrāgasahagata 另 26 处，本形 29 处略多，维持主词头
+VAR	nandirāgasahagata	nandīrāgasahagatā（94-1433 正文、206-925、104-1638 等 26 处；本形在 sī. syā. pī.）

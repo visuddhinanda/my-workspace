@@ -12,15 +12,15 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释“界”字：“*Āpo ca taṃ nissattasuññatasabhāvaṭṭhena dhātu cāti āpodhātu*”（它是水，又以无有情、空的本性之义而是界，所以是水界）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释“界”字：“*Āpo ca taṃ nissattasuññatasabhāvaṭṭhena dhātu cāti āpodhātu*”（它是水，又以无有情、空的本性之义而是界，所以是水界）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}
 
-[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ āpodhātu? Yaṃ āpo āpogataṃ sineho sinehagataṃ bandhanattaṃ rūpassa – idaṃ taṃ rūpaṃ āpodhātu*”（哪种色是水界？凡是水、水性、湿、湿性、色的粘结性——这种色是水界）。{{para|id=73-1384|title=dhammasaṅgaṇīpāḷi 1384|style=reference}}[[vibhaṅga-aṭṭhakathā]]逐词解释：“*Āpo āpogatan tiādīsu ābandhanavasena āpo. Tadeva āposabhāvaṃ gatattā āpogataṃ nāma. Snehavasena sneho. Soyeva snehasabhāvaṃ gatattā snehagataṃ nāma. Bandhanattaṃ rūpassāti avinibbhogarūpassa bandhanabhāvo*”（“水、水性”等：依粘结而称为水；它达到水的本性，所以名为水性；依湿润而称为湿；它达到湿的本性，所以名为湿性；“色的粘结性”，即不可分离之色的粘结状态）。{{para|id=97-251|title=vibhaṅga-aṭṭhakathā 251|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ āpodhātu? Yaṃ āpo āpogataṃ sineho sinehagataṃ bandhanattaṃ rūpassa – idaṃ taṃ rūpaṃ āpodhātu*”（哪种色是水界？凡是水、水性、湿、湿性、色的粘结性——这种色是水界）。{{para|id=73-1384|title=dhammasaṅgaṇīpāḷi 1384|style=reference}}[[vibhaṅgaaṭṭhakathā]]逐词解释：“*Āpo āpogatan tiādīsu ābandhanavasena āpo. Tadeva āposabhāvaṃ gatattā āpogataṃ nāma. Snehavasena sneho. Soyeva snehasabhāvaṃ gatattā snehagataṃ nāma. Bandhanattaṃ rūpassāti avinibbhogarūpassa bandhanabhāvo*”（“水、水性”等：依粘结而称为水；它达到水的本性，所以名为水性；依湿润而称为湿；它达到湿的本性，所以名为湿性；“色的粘结性”，即不可分离之色的粘结状态）。{{para|id=97-251|title=vibhaṅga-aṭṭhakathā 251|style=reference}}
 
 [[manorathapūraṇī]]解释六界时简要地说：“*Āpodhātūti ābandhanadhātu*”（水界即粘结界）。{{para|id=100-654|title=manorathapūraṇī 654|style=reference}}
 
 ## 相、味、现起
 
-[[visuddhimagga]]在《四界差别修习》中说：“*Āpodhātu paggharaṇalakkhaṇā, brūhanarasā, saṅgahapaccupaṭṭhānā*”（水界以流动为相，以增长为作用，以摄持为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
+[[visuddhimagga]]在《四界差别修习》中说：“*Āpodhātu paggharaṇalakkhaṇā, brūhanarasā, saṅgahapaccupaṭṭhānā*”（水界以流动为相，以增长为作用，以摄持为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
 
 [[mūlaṭīkā]]以泥团为喻说明水界的粘结作用：“*Yathā hi yuttappamāṇaṃ udakaṃ paṃsucuṇṇāni ābandhitvā mattikāpiṇḍaṃ katvā ṭhapeti, evaṃ ayopiṇḍiādīsupi tadanurūpapaccayehi tattheva uppannā āpodhātu tathā ābandhitvā ṭhapetīti daṭṭhabbā*”（就像适量的水把土粉粘结成泥团而保持住，应知在铁块等之中，由相应的缘在那里生起的水界也是这样粘结而保持它们）。{{para|id=172-554|title=mūlaṭīkā 554|style=reference}}
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 水界不是内色。[[dhammasaṅgaṇīpāḷi]]说：“*Yaṃ taṃ rūpaṃ ajjhattikaṃ, taṃ na āpodhātu. Yaṃ taṃ rūpaṃ bāhiraṃ, taṃ atthi āpodhātu, atthi na āpodhātu*”（凡是内的色，都不是水界；凡是外的色，有的是水界，有的不是水界）。{{para|id=73-1245|title=dhammasaṅgaṇīpāḷi 1245|style=reference}}
 
-水界是无对的。[[paṭṭhānapāḷi]]说：“*Sappaṭighaṃ dhammaṃ paṭicca appaṭigho dhammo uppajjati hetupaccayā – sappaṭighe mahābhūte paṭicca āpodhātu*”（缘有对法，以因缘生起无对法：缘有对的大种而有水界）。{{para|id=70-1020|title=paṭṭhānapāḷi 1020|style=reference}}因此水界不在触处之中。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Idāni yasmā tīṇi rūpāni phusitvā jānitabbāni tasmā tāni bhājetvā dassetuṃ katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ? Pathavīdhātūtiādimāha*”（因为有三种色是要触了才知道的，为了分开显示它们，〔论〕说“哪种色是触处？地界……”）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]解释原因：“*Āpodhātuyā sukhumabhāvena phusituṃ asakkuṇeyyattā vuttaṃ “ āpodhātu vivajjitaṃ bhūtattayasaṅkhātan ” ti*”（因为水界微细、不能触到，所以说“除水界外，称为三大种的〔触〕”）；并说感到的冷其实是火界：“*Kiñcāpi hi sītatā phusitvā gayhati, sā pana tejoyeva*”（虽然冷是触到而取的，但那只是火〔界〕）。{{para|id=178-1431|title=abhidhammatthavibhāvinīṭīkā 1431|style=reference}}
+水界是无对的。[[paṭṭhānapāḷi]]说：“*Sappaṭighaṃ dhammaṃ paṭicca appaṭigho dhammo uppajjati hetupaccayā – sappaṭighe mahābhūte paṭicca āpodhātu*”（缘有对法，以因缘生起无对法：缘有对的大种而有水界）。{{para|id=70-1020|title=paṭṭhānapāḷi 1020|style=reference}}因此水界不在触处之中。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Idāni yasmā tīṇi rūpāni phusitvā jānitabbāni tasmā tāni bhājetvā dassetuṃ katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ? Pathavīdhātūtiādimāha*”（因为有三种色是要触了才知道的，为了分开显示它们，〔论〕说“哪种色是触处？地界……”）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]解释原因：“*Āpodhātuyā sukhumabhāvena phusituṃ asakkuṇeyyattā vuttaṃ “ āpodhātu vivajjitaṃ bhūtattayasaṅkhātan ” ti*”（因为水界微细、不能触到，所以说“除水界外，称为三大种的〔触〕”）；并说感到的冷其实是火界：“*Kiñcāpi hi sītatā phusitvā gayhati, sā pana tejoyeva*”（虽然冷是触到而取的，但那只是火〔界〕）。{{para|id=178-1431|title=abhidhammatthavibhāvinīṭīkā 1431|style=reference}}
 
 [[kathāvatthupāḷi]]的《地界可见等论（Pathavīdhātu sanidassanātiādikathā）》讨论“水界是可见的”这一主张，主张者的理由是：“*Nanu passati udakanti?*”（不是能看见水吗？）{{para|id=77-1851|title=kathāvatthupāḷi 1851|style=reference}}
 

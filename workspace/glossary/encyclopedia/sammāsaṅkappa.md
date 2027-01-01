@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释词义：“*Sammā saṅkappeti, sammā vā tena saṅkappentīti sammāsaṅkappo*”（正确地思惟，或〔诸法〕以它正确地思惟，所以名正思惟）；又说：“*Abhiniropanaṭṭhena sammāsaṅkappo*”（以投入之义而名正思惟）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅga-aṭṭhakathā]]给出八道支的特相：“*Sammā abhiniropanalakkhaṇo sammāsaṅkappo*”（正思惟以正确地投入为特相）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释词义：“*Sammā saṅkappeti, sammā vā tena saṅkappentīti sammāsaṅkappo*”（正确地思惟，或〔诸法〕以它正确地思惟，所以名正思惟）；又说：“*Abhiniropanaṭṭhena sammāsaṅkappo*”（以投入之义而名正思惟）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅgaaṭṭhakathā]]给出八道支的特相：“*Sammā abhiniropanalakkhaṇo sammāsaṅkappo*”（正思惟以正确地投入为特相）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
 
 [[visuddhimagga]]在《道谛释》中把它放在正见之后说：“*Tathā sampannadiṭṭhino taṃsampayuttaṃ micchāsaṅkappanighātakaṃ cetaso nibbānapadābhiniropanaṃ sammāsaṅkappo. So sammā cittābhiniropanalakkhaṇo, appanāraso, micchāsaṅkappappahānapaccupaṭṭhāno*”（如此具足正见者，与之相应、摧毁邪思惟、使心投入于涅槃境的，是正思惟；它以正确地投入心为特相，以安止为作用，以舍断邪思惟为现起）。{{para|id=65-785|title=visuddhimagga 785|style=reference}}
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 [[saṃyuttanikāyapāḷi]]《分别经》（Vibhaṅgasuttaṃ）说：“*Katamo ca, bhikkhave, sammāsaṅkappo? Yo kho, bhikkhave, nekkhammasaṅkappo, abyāpādasaṅkappo, avihiṃsāsaṅkappo – ayaṃ vuccati, bhikkhave, sammāsaṅkappo*”（诸比库，什么是正思惟？诸比库，出离思惟、无瞋恚思惟、不害思惟，这称为正思惟）。{{para|id=171-51|title=saṃyuttanikāyapāḷi 51|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]解释三者：“*kāmato nissaṭoti nekkhammasaṅkappo. Byāpādato nissaṭoti abyāpādasaṅkappo. Vihiṃsāya nissaṭoti avihiṃsāsaṅkappo*”（从欲出离的，是出离思惟；从瞋恚出离的，是无瞋恚思惟；从加害出离的，是不害思惟）；并说三者各与其对立面相斗：“*nekkhammavitakko kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati*”（出离寻生起时，摧毁、截断欲寻的立足处）。{{para|id=97-529|title=vibhaṅga-aṭṭhakathā 529|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释三者：“*kāmato nissaṭoti nekkhammasaṅkappo. Byāpādato nissaṭoti abyāpādasaṅkappo. Vihiṃsāya nissaṭoti avihiṃsāsaṅkappo*”（从欲出离的，是出离思惟；从瞋恚出离的，是无瞋恚思惟；从加害出离的，是不害思惟）；并说三者各与其对立面相斗：“*nekkhammavitakko kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati*”（出离寻生起时，摧毁、截断欲寻的立足处）。{{para|id=97-529|title=vibhaṅga-aṭṭhakathā 529|style=reference}}
 
 ## 有漏与无漏两种正思惟
 

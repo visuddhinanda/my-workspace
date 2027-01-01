@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 [[dīghanikāyapāḷi]]的《大因缘经》中，世尊以入胎说明识对名色的作用：“*Viññāṇañca hi, ānanda, mātukucchismiṃ na okkamissatha, api nu kho nāmarūpaṃ mātukucchismiṃ samuccissathā ” ti? “ No hetaṃ, bhante*”（阿难，若识不入母胎，名色会在母胎中凝聚吗？“不会，尊者。”）；进一步说，识入胎后若离去，名色就不能成为此生；幼时识若断绝，名色就不能增长、成熟。“*Tasmātihānanda, eseva hetu etaṃ nidānaṃ esa samudayo esa paccayo nāmarūpassa – yadidaṃ viññāṇaṃ*”（所以，阿难，名色的因、因缘、集、缘，就是识）。{{para|id=94-259|title=dīghanikāyapāḷi 259|style=reference}}
 
-[[mahāniddesa-aṭṭhakathā]]按结生时的色聚计算“缘识而有的名色”。例如胎生而无性的众生：“*Abhāvakagabbhaseyyakānaṃ aṇḍajānañca paṭisandhikkhaṇe vatthudasakaṃ kāyadasakanti vīsati rūparūpāni, tayo ca arūpino khandhāti ete tevīsati dhammā “ viññāṇapaccayā nāmarūpan ” ti veditabbā*”（无性的胎生者与卵生者，结生刹那有依处十法聚与身十法聚共二十种色，加上三无色蕴，这二十三法应知为“缘识，名色”）；同段又说无色界众生只有三无色蕴，无想众生只有命根九法聚。{{para|id=118-835|title=mahāniddesa-aṭṭhakathā 835|style=reference}}
+[[mahāniddesaaṭṭhakathā]]按结生时的色聚计算“缘识而有的名色”。例如胎生而无性的众生：“*Abhāvakagabbhaseyyakānaṃ aṇḍajānañca paṭisandhikkhaṇe vatthudasakaṃ kāyadasakanti vīsati rūparūpāni, tayo ca arūpino khandhāti ete tevīsati dhammā “ viññāṇapaccayā nāmarūpan ” ti veditabbā*”（无性的胎生者与卵生者，结生刹那有依处十法聚与身十法聚共二十种色，加上三无色蕴，这二十三法应知为“缘识，名色”）；同段又说无色界众生只有三无色蕴，无想众生只有命根九法聚。{{para|id=118-835|title=mahāniddesa-aṭṭhakathā 835|style=reference}}
 
 [[visuddhimagga]]引圣典所说的“现在五果”：“*idha paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ, pasādo āyatanaṃ, phuṭṭho phasso, vedayitaṃ vedanā*”（此处结生是识，入胎是名色，净色是处，所触是触，所受是受），并解释：“*Okkanti nāmarūpan ti yā gabbhe rūpārūpadhammānaṃ okkanti āgantvā pavisanaṃ viya, idaṃ nāmarūpaṃ*”（“入胎是名色”：在胎中色与非色诸法的进入，犹如到来而进入，这是名色）。{{para|id=65-1274|title=visuddhimagga 1274|style=reference}}
 
@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 在观禅的次第中，分别名色是见清净的内容。[[khuddasikkhā]]的注释说：“*Nāmarūpan ti cittacetasikasaṅkhātaṃ nāmañca aṭṭhavīsatividhaṃ rūpañca. “ Namanalakkhaṇaṃ nāmaṃ, ruppanalakkhaṇaṃ rūpaṃ, nāmarūpato na añño attādiko koci atthī ” ti*”（名色是名为心与心所的名，以及二十八种色。“名以倾向为相，色以变坏为相，除名色之外没有自我等任何东西”）——如此分别名色，即说明了见清净；再分别其缘，即是度疑清净。{{para|id=203-3055|title=khuddasikkhā 3055|style=reference}}
 
-[[suttanipāta-aṭṭhakathā]]解释《阿耆多学童问》，说其中问的是慧、念以及其余名色在何处灭：“*yā cāyaṃ tayā vuttā paññā yā ca sati, yañca tadavasesaṃ nāmarūpaṃ, etaṃ sabbampi kattha nirujjhati*”（你所说的慧、念，以及其余的名色，这一切在何处灭？）。{{para|id=125-2527|title=suttanipāta-aṭṭhakathā 2527|style=reference}}
+[[suttanipātaaṭṭhakathā]]解释《阿耆多学童问》，说其中问的是慧、念以及其余名色在何处灭：“*yā cāyaṃ tayā vuttā paññā yā ca sati, yañca tadavasesaṃ nāmarūpaṃ, etaṃ sabbampi kattha nirujjhati*”（你所说的慧、念，以及其余的名色，这一切在何处灭？）。{{para|id=125-2527|title=suttanipāta-aṭṭhakathā 2527|style=reference}}
 
 {{ref}}
 

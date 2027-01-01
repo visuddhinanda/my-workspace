@@ -6,13 +6,13 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-利益（attha）指福祉与增长，注释书把它分为自利、利他、俱利和现世利益、来世利益、[[paramattha@经]]两组。{{para|id=119-571|title=cūḷaniddesa-aṭṭhakathā 571|style=reference}}[[suttanipāta-aṭṭhakathā]]注《阿罗婆迦经（Āḷavakasutta）》的“佛陀为了我的利益”时说：“*Tattha atthāyāti hitāya, vuḍḍhiyā vā*”（其中“为了利益”：为了福祉，或者为了增长）。{{para|id=125-885|title=suttanipāta-aṭṭhakathā 885|style=reference}}
+利益（attha）指福祉与增长，注释书把它分为自利、利他、俱利和现世利益、来世利益、[[paramattha@经]]两组。{{para|id=119-571|title=cūḷaniddesa-aṭṭhakathā 571|style=reference}}[[suttanipātaaṭṭhakathā]]注《阿罗婆迦经（Āḷavakasutta）》的“佛陀为了我的利益”时说：“*Tattha atthāyāti hitāya, vuḍḍhiyā vā*”（其中“为了利益”：为了福祉，或者为了增长）。{{para|id=125-885|title=suttanipāta-aṭṭhakathā 885|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-[[jātaka-aṭṭhakathā]]解释偈中的 attha：“*Tattha atthoti vuḍḍhi*”（其中“attha”是增长）。{{para|id=112-1779|title=jātaka-aṭṭhakathā 1779|style=reference}}[[līnatthappakāsanā]]注“安住于自他的利益”时说：“*Atthe diṭṭhadhammikasamparāyikādihite patiṭṭhitattā eva dhamme avihiṃsādidhamme patiṭṭhitā*”（正因为安住于现世、来世等利益，所以安住于不害等法），并指出：“*Anuparodhakaran ti etena hitapariyāyoyaṃ attha-saddoti dasseti*”（以“不损害”一词，显示这里的 attha 一词是“利益”的同义词）。{{para|id=195-1377|title=līnatthappakāsanā 1377|style=reference}}[[sādhuvilāsinī]]也说：“*Atthoti hitaṃ, icchitavatthu vā*”（attha 是利益，或所希求的事物）。{{para|id=189-693|title=sādhuvilāsinī 693|style=reference}}
+[[jātakaaṭṭhakathā]]解释偈中的 attha：“*Tattha atthoti vuḍḍhi*”（其中“attha”是增长）。{{para|id=112-1779|title=jātaka-aṭṭhakathā 1779|style=reference}}[[līnatthappakāsanā]]注“安住于自他的利益”时说：“*Atthe diṭṭhadhammikasamparāyikādihite patiṭṭhitattā eva dhamme avihiṃsādidhamme patiṭṭhitā*”（正因为安住于现世、来世等利益，所以安住于不害等法），并指出：“*Anuparodhakaran ti etena hitapariyāyoyaṃ attha-saddoti dasseti*”（以“不损害”一词，显示这里的 attha 一词是“利益”的同义词）。{{para|id=195-1377|title=līnatthappakāsanā 1377|style=reference}}[[sādhuvilāsinī]]也说：“*Atthoti hitaṃ, icchitavatthu vā*”（attha 是利益，或所希求的事物）。{{para|id=189-693|title=sādhuvilāsinī 693|style=reference}}
 
 ### 与“所说之义”的分界
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ## 现世、来世与最高利益
 
-[[cūḷaniddesapāḷi]]解释《犀角经》的“了知诸利益，调伏疑惑”：“*attatthaṃ aññāya paratthaṃ aññāya ubhayatthaṃ aññāya diṭṭhadhammikatthaṃ aññāya samparāyikatthaṃ aññāya paramatthaṃ aññāya*”（了知自利，了知利他，了知俱利，了知现世利益，了知来世利益，了知[[paramattha@经]]）。{{para|id=150-2582|title=cūḷaniddesapāḷi 2582|style=reference}}[[cūḷaniddesa-aṭṭhakathā]]把这些归为两组三种：“*Hāpeti atthan ti diṭṭhadhammikasamparāyikaparamatthavasena tividhaṃ, tathā attatthaparatthaubhayatthavasenāpi tividhaṃ atthaṃ laddhavināsanena aladdhānuppādanenāti dvidhāpi hāpeti vināseti*”（“损害利益”：依现世、来世、[[paramattha@经]]分为三种，同样依自利、利他、俱利也分为三种的利益，以毁坏已得的、不使未得的生起这两种方式来损害、毁坏）。{{para|id=119-571|title=cūḷaniddesa-aṭṭhakathā 571|style=reference}}
+[[cūḷaniddesapāḷi]]解释《犀角经》的“了知诸利益，调伏疑惑”：“*attatthaṃ aññāya paratthaṃ aññāya ubhayatthaṃ aññāya diṭṭhadhammikatthaṃ aññāya samparāyikatthaṃ aññāya paramatthaṃ aññāya*”（了知自利，了知利他，了知俱利，了知现世利益，了知来世利益，了知[[paramattha@经]]）。{{para|id=150-2582|title=cūḷaniddesapāḷi 2582|style=reference}}[[cūḷaniddesaaṭṭhakathā]]把这些归为两组三种：“*Hāpeti atthan ti diṭṭhadhammikasamparāyikaparamatthavasena tividhaṃ, tathā attatthaparatthaubhayatthavasenāpi tividhaṃ atthaṃ laddhavināsanena aladdhānuppādanenāti dvidhāpi hāpeti vināseti*”（“损害利益”：依现世、来世、[[paramattha@经]]分为三种，同样依自利、利他、俱利也分为三种的利益，以毁坏已得的、不使未得的生起这两种方式来损害、毁坏）。{{para|id=119-571|title=cūḷaniddesa-aṭṭhakathā 571|style=reference}}
 
 ## 利益与不利益
 

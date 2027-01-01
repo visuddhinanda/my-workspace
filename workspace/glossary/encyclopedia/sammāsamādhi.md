@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sammāsamādhi 由 sammā（正确地）与 samādhi（定）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释词义：“*Sammā samādhiyati, sammā vā tena samādhiyantīti sammāsamādhi*”（正确地专注，或者人们以它正确地专注，所以是正定）；就作用而言，“*avikkhepanaṭṭhena sammāsamādhīti veditabbo*”（应知以不散乱之义而为正定）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅga-aṭṭhakathā]]逐一给出八道支的特相，最后一支是：“*Sammā samādhānalakkhaṇo sammāsamādhi*”（正定以正确的专注为特相）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
+sammāsamādhi 由 sammā（正确地）与 samādhi（定）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释词义：“*Sammā samādhiyati, sammā vā tena samādhiyantīti sammāsamādhi*”（正确地专注，或者人们以它正确地专注，所以是正定）；就作用而言，“*avikkhepanaṭṭhena sammāsamādhīti veditabbo*”（应知以不散乱之义而为正定）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅgaaṭṭhakathā]]逐一给出八道支的特相，最后一支是：“*Sammā samādhānalakkhaṇo sammāsamādhi*”（正定以正确的专注为特相）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
 
 [[visuddhimagga]]在说明道谛时，按道支依次生起的次第描述正定：“*Evaṃ anuttarāya satiyā saṃrakkhiyamānacittassa taṃsampayuttāva micchāsamādhividdhaṃsikā cittekaggatā sammāsamādhi nāma. So avikkhepalakkhaṇo, samādhānaraso, micchāsamādhippahānapaccupaṭṭhāno*”（如此，心被无上的念所守护者，与之相应、摧破邪定的心一境性，名为正定。它以不散乱为特相，以专注为作用，以断除邪定为现起）。{{para|id=65-787|title=visuddhimagga 787|style=reference}}
 
@@ -20,9 +20,9 @@ sammāsamādhi 由 sammā（正确地）与 samādhi（定）组成。[[dhammasa
 
 [[saṃyuttanikāyapāḷi]]《道相应·分别经》说：“*Katamo ca, bhikkhave, sammāsamādhi? Idha, bhikkhave, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati*”（诸比库，什么是正定？诸比库，在此，比库远离诸欲、远离诸不善法，有寻有伺，由离而生喜乐，具足而住于初禅），以下依次说第二、第三、第四禅，结语：“*ayaṃ vuccati, bhikkhave, sammāsamādhī*”（诸比库，这称为正定）。{{para|id=171-57|title=saṃyuttanikāyapāḷi 57|style=reference}}[[vibhaṅgapāḷi]]《谛分别（Saccavibhaṅga）》的经分别以同样的四禅文句界定正定。{{para|id=74-749|title=vibhaṅgapāḷi 749|style=reference}}
 
-[[sumaṅgalavilāsinī]]解释这段经文时说：“*ayaṃ pubbabhāge lokiyo aparabhāge lokuttaro sammāsamādhīti vuccati*”（这在前分是世间的，在后分是出世间的，称为正定）。{{para|id=104-1658|title=sumaṅgalavilāsinī 1658|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]同样说：“*yā imesu catūsu jhānesu ekaggatā, ayaṃ pubbabhāge lokiyo, aparabhāge lokuttaro sammāsamādhi nāma vuccati*”（在这四禅中的一境性，前分是世间的，后分是出世间的，名为正定）。{{para|id=120-796|title=paṭisambhidāmagga-aṭṭhakathā 796|style=reference}}
+[[sumaṅgalavilāsinī]]解释这段经文时说：“*ayaṃ pubbabhāge lokiyo aparabhāge lokuttaro sammāsamādhīti vuccati*”（这在前分是世间的，在后分是出世间的，称为正定）。{{para|id=104-1658|title=sumaṅgalavilāsinī 1658|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]同样说：“*yā imesu catūsu jhānesu ekaggatā, ayaṃ pubbabhāge lokiyo, aparabhāge lokuttaro sammāsamādhi nāma vuccati*”（在这四禅中的一境性，前分是世间的，后分是出世间的，名为正定）。{{para|id=120-796|title=paṭisambhidāmagga-aṭṭhakathā 796|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]指出四禅在前分与道刹那都有差别：“*Pubbabhāge samāpattivasena nānā, maggakkhaṇe nānāmaggavasena*”（在前分依等至而不同，在道刹那依不同的道而不同）；例如“*Ekassa hi paṭhamamaggo paṭhamajjhāniko hoti*”（某人的初道是初禅的），所以“*Evaṃ cattāropi maggā jhānavasena sadisā vā asadisā vā ekaccasadisā vā honti*”（这样，四道就禅而言，或相同，或不同，或部分相同）。{{para|id=97-538|title=vibhaṅga-aṭṭhakathā 538|style=reference}}[[vibhaṅga-mūlaṭīkā]]补充，正定虽以四禅分说，但一个定不能同时完成四禅之定的作用，所以前分是初禅之定的，道刹那也是初禅之定，第四禅亦然。{{para|id=173-287|title=mūlaṭīkā 287|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]指出四禅在前分与道刹那都有差别：“*Pubbabhāge samāpattivasena nānā, maggakkhaṇe nānāmaggavasena*”（在前分依等至而不同，在道刹那依不同的道而不同）；例如“*Ekassa hi paṭhamamaggo paṭhamajjhāniko hoti*”（某人的初道是初禅的），所以“*Evaṃ cattāropi maggā jhānavasena sadisā vā asadisā vā ekaccasadisā vā honti*”（这样，四道就禅而言，或相同，或不同，或部分相同）。{{para|id=97-538|title=vibhaṅga-aṭṭhakathā 538|style=reference}}[[vibhaṅgamūlaṭīkā]]补充，正定虽以四禅分说，但一个定不能同时完成四禅之定的作用，所以前分是初禅之定的，道刹那也是初禅之定，第四禅亦然。{{para|id=173-287|title=mūlaṭīkā 287|style=reference}}
 
 ## 圣正定：有因、有资具
 

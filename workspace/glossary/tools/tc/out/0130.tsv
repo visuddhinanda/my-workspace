@@ -1,0 +1,14 @@
+KEEP	paṭiladdha	样本均为 paṭilabhati 过去分词「已获得」：77-1168 sotāpattiphala paṭiladdho；64-900 nimitta；151-167 pāmojja；无专门术语义
+ROW	sammodati	0	非术语		和合；寒暄	作普通词时义为和睦、契合、欢喜，亦指互相寒暄问候。	现行「寒暄」只覆盖一义：113-1952、148-6771 sammodatha mā vivadatha 和睦勿争；76-316、182-986 saṃsandati sammodati 契合相应；104-1235 bhagavā sammodati 寒暄；138-619 sammodaṃ 欢喜
+ROW	seta	4	山名		白山	雪山诸山中最胜之山，「Seto himavataṃ seṭṭho」。	检索 seto：jātaka 偈「Seto himavataṃ seṭṭho」山名；现行保留
+ROW	seta	4	其他		塞达	专名：如波斯匿王名为 Seta 的白象等。	89-299 rañño pasenadissa seto nāma nāgo；101-613 setavaṇṇatāya laddhanāmo hatthināgo；原解释「见原释义」无法据以选行，补写
+ROW	seta	4	非术语		白	作普通词时义为白色；sete 另为 sī「卧」之变位，非本词。	样本绝大多数为白色：171-23 seto ratho；97-1191 vaṇṇato setaṃ；149-2566；17-2995 sete 为动词「卧」同形异词
+KEEP	nerayika	样本均为「地狱众生／堕地狱者」：91-97、217-3033 āpāyiko nerayiko；74-3247 nerayikānaṃ 诸趣众生之一；普通派生词，现行非术语可行
+ROW	sacittaka	3	十七特征		有心	律中罪的分类：须有意或知情才成立的罪。	律／注大量用例为罪的特征：139-137、212-525 saññāvimokkhaṃ sacittakaṃ lokavajjaṃ；209-2490 surāpānaṃ sacittakaṃ；207-2676 sacittakāni paṇṇattivajjāni。另有大量非律用法（论 78、经若干）现行无行，故由类 2（仅一行）改类 3 补普通义
+ROW	sacittaka	3	非术语		有心的	作普通词时指具有心的（有情、结生、定等），与无想有情相对。	80-2868、78-1850 sacittakānaṃ upapajjantānaṃ（双论：有心的众生）；179-207 sacittakā paṭisandhi 对 asaññī 的 acittakā；102-421 sacittakā me sā samāpatti；100-1242 sasaññimhi samanake＝sacittake
+ROW	vipāka-paccaya			vipākapaccaya	异熟缘		带连字符拼写语料检索 0 条；总表已有 vipākapaccaya（异熟缘，论 298 次，用户已审），本行为重复，改为重定向
+KEEP	sikkhamānā	律中用例均为在学尼：214-3457 sikkhamānā nāma dve vassāni chasu dhammesu sikkhitasikkhā；214-3294 sikkhāsammuti；207-265 比库尼、在学尼、沙马内拉并列。经注 124-1697 sikkhamānanti paṭipajjamānaṃ 为 sikkhati 现在分词（阳性），属同形，不另立行
+ROW	madhu	3	律学		蜂蜜	律中五种药之一，受持可存七日；亦为美食之一，无病不得乞求。	208-328 sattāhakālikaṃ … telaṃ madhu phāṇitaṃ；214-846 madhu nāma makkhikāmadhu；207-223 paṇītabhojanāni … madhu。现行类 2 仅一行不合规则；经、本生大量普通用法，改类 3 补非术语行
+ROW	madhu	3	非术语		蜂蜜	作普通词时指一般的蜂蜜、甜蜜（含比喻）。	152-313 mukhe madhu paviṭṭhaṃ；112-1718 madhu iti maññamānā；128-2810 upanāmesi madhuṃ；122-1073 蜂采花成蜜；73-1375 段食列举
+KEEP	mudita	用户已审。样本：108-3896、164-1416 mettaṃ karuṇaṃ muditaṃ upekkhaṃ 为四无量之喜（muditā 宾格）；128-196、144-4581 mudito 欢喜的；与现行两行一致
+KEEP	lokuttaradhamma	样本均为九出世间法：119-700 nava lokuttaradhammā；101-368 navavidhaṃ lokuttaradhammaṃ；138-1917 盗出世间法（大盗）

@@ -36,7 +36,7 @@ dubbalīkaraṇa 由 dubbala（羸弱的）与 karaṇa（使成为）组成，�
 
 《法集论义注》以此证明睡眠（[[middha]]）是非色法：“*Apica ‘pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe’ti vacanatopetaṃ arūpaṃ. Na hi rūpaṃ cittupakkileso, na paññāya dubbalīkaraṇaṃ hotīti*”（再者，依“舍断五盖——心的随烦恼、令慧羸弱者”这句话，它也是非色；因为色不会是心的随烦恼，也不会令慧羸弱）。{{para|id=96-2313|title=dhammasaṅgaṇī-aṭṭhakathā 2313|style=reference}}有人反驳说，酒也被称为令慧羸弱，义注回答：酒是因为饮后生起那些染心、令慧羸弱的随烦恼，才以“缘”的方式这样说，而睡眠本身就是心的染污与令慧羸弱者。{{para|id=96-2316|title=dhammasaṅgaṇī-aṭṭhakathā 2316|style=reference}}义注又引《障碍经》等经文作证。{{para|id=96-2320|title=dhammasaṅgaṇī-aṭṭhakathā 2320|style=reference}}
 
-[[udāna-aṭṭhakathā]]说，涅槃“难见”，是因为众生长期修习“*paññāya dubbalīkaraṇehi rāgādikilesehi*”（令慧羸弱的贪等烦恼）。{{para|id=123-1505|title=udāna-aṭṭhakathā 1505|style=reference}}
+[[udānaaṭṭhakathā]]说，涅槃“难见”，是因为众生长期修习“*paññāya dubbalīkaraṇehi rāgādikilesehi*”（令慧羸弱的贪等烦恼）。{{para|id=123-1505|title=udāna-aṭṭhakathā 1505|style=reference}}
 
 ## 修行定型句
 

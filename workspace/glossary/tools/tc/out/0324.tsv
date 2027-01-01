@@ -1,0 +1,11 @@
+ROW	ekūposatha	2			同一布萨	律中界（sīmā）羯磨套语 samānasaṃvāsā ekūposathā，同一界内共同举行伍波萨他。	律中占绝大多数：212-760、211-1014 结界羯磨文 samānasaṃvāsaṃ ekūposathaṃ；37-175 udakukkhepasīmā；208-600 解界羯磨；212-766 eko uposatho etthāti
+ROW	ekūposatha	2	经		一日布萨	经中在家人守持一天的伍波萨他（ekūposathaṃ upavasati）。	160-1148 ekūposathaṃ upavasissaṃ；126-1452 义注释 ekadivasaṃ uposathavāsaṃ；144-10668 Sumedhā ekūposathā；与界内「同一布萨」义不同，需另译
+ROW	gagga	1			嘎嘎	人名：多指律中发狂后得不痴毗尼的嘎嘎比库；亦为氏族姓。	原分「比库/其他」两行但译名同为嘎嘎（「比库」非名字部分），同名不同人译名相同不拆行：215-903、216-1001 gaggo bhikkhu ummattako 不痴毗尼；165-1044 gaggo mantāṇiputto（央掘摩罗之姓）；18-891 gaggavaṃsa 姓氏；148-888 gagga 为 bhagga 异读
+KEEP	gihisaṃsagga	216-74、216-112 羯磨因由 gihisaṃsaṭṭho viharati ananulomikehi gihisaṃsaggehi；88-702、45-470 经中同义；141-10 义注 sahasokitādīhi；全为比库不当与在家人交往，类1无误
+KEEP	idaṃsaccābhinivesa	73-1925 法集论定义「此是真实、余皆虚妄」；180-1635、149-484 四身系之一；105-861 义注 diṭṭhābhiniveso；全为术语
+ROW	mahā-cunda			cunda		异体拼写，见 cunda（长老）	--lemma 0 条，语料写作 mahācunda（连写）：164-214 Sallekhasutta、89-395、166-1288 āyasmā mahācundo；101-639 义注 dhammasenāpatissa kaniṭṭhabhātiko、192-895「cundo 是名，尊称 mahācundo」，即 cunda 长老行（舍利弗之弟）；总表无 mahācunda 词头，建议另加 mahācunda 重定向到 cunda
+KEEP	nepuñña	73-406、149-231、104-1463 慧的同义词列（paṇḍiccaṃ kosallaṃ nepuññaṃ）占绝大多数；22-3156 语法 nipuṇassa bhāvo；128-3805、8-435 nepuñño 形容「精通者」，仍为同义，不另拆
+KEEP	nettippakaraṇa	121-3、190-3 书题 nettippakaraṇa-aṭṭhakathā/-ṭīkā；153-1624 nettippakaraṇaṃ niṭṭhitaṃ；191-35 大迦旃延所造解经方法（十六hāra）之论；全为书名，无同形
+ROW	niyata-micchādiṭṭhi			niyatamicchādiṭṭhi		异体拼写，见 niyatamicchādiṭṭhi	--lemma 0 条；语料连写作 niyatamicchādiṭṭhi（49 处），且两行中文不一致（定邪见/决定邪见），改重定向
+ROW	niyatamicchādiṭṭhi	1			决定邪见	无因、无作、断灭等必定导致堕落的邪见，为邪性决定法、烦恼障。	105-705 niyatamicchādiṭṭhiyā saddhiṃ ānantariyakammassetaṃ nāmaṃ（邪性决定）；98-217、101-757 kilesāvaraṇatāya=niyatamicchādiṭṭhiyā；98-1508 三种（无作、无因、断见）；69-3160 发趣论；原解释「决定的邪见」同义反复，改写
+KEEP	nonatthipaccaya	51 处全在发趣论否定/正否定分（69-221、81-2688 nonatthipaccayā … novigatapaccayā），译名与 natthipaccaya「不存在缘」一致

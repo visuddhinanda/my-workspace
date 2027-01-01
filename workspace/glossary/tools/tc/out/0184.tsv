@@ -1,0 +1,13 @@
+KEEP	nhāru	全是身体部位「腱、筋」：168-1134 皮肉筋骨；97-233 筋缚骨；64-1505 三十二身分；无术语用法
+ROW	puṇṇaka	3	学童		富那咖	巴瓦利弟子学童，问佛；亦指毗杜罗本生的夜叉将军	样本半数是毗杜罗本生中的夜叉将军 Puṇṇaka（117-3232、117-3426 puṇṇako yakkhasenāpati、147-8192、117-2626），与巴瓦利弟子（150-245、150-898、159-3582）同名同译名，不拆行，只补解释；现行解释只提学童，按语境选行会误导。tag 沿用用户审定
+ROW	puṇṇaka	3	非术语		满	作普通词时义为充满的（如满月）；也指一种金饰	8-2093 candimā iva puṇṇako 满月；53-488 puṇṇakaṃ nāma suvaṇṇālaṅkāraṃ 金饰
+ROW	dhātā	3	专名		造物天	与 vidhātā、伐楼那等并举的天神（造物者）	147-6732 dhātā vidhātā varuṇo kuvero 诸天并举；147-1060 dhātā vidhātā casi kāmapālo；144-3774 dhātā dhatā；原解释「因施婆罗门而生天」样本中无据，改为语境描述
+ROW	dhātā	3	非术语		受持的	作普通词时多为 dhāta「受持、熟记」，如 dhātā vacasā paricitā	样本绝大多数是过去分词 dhāta：88-695、212-806、91-38 dhammā … dhātā vacasā paricitā；100-1084 dhātā paguṇā；82-668 dhātānaṃ dhammānaṃ；215-1672、130-517 dhātā suhitā「饱足」；dhātiyo（乳母 dhāti，130-2470、99-790）为同形异词。原「造物者」不符语料主体
+ASK	hadaya-vatthu	语料只有连写 hadayavatthu（检索 120 段：65-346 清净道论 nissayalakkhaṇaṃ hadayavatthu；178-1441；23-1009），带连字符形 0 条；表中无 hadayavatthu 行。按总表惯例（mahā-bhūta→mahābhūta 等）应新建 hadayavatthu（类1，心所依处，意界、意识界所依的色）为主词头，hadaya-vatthu 改为重定向。是否这样改？
+ASK	pariṇāma	名词 pariṇāma 作普通词无误（215-2050、74-608 pariṇāmaṃ gacchati 消化；187-729 变化），可 KEEP。但同词形样本中律的动词 pariṇāmeti 是律术语：把指定给僧团的供养转归自己或他人（43-538 pariṇataṃ attano pariṇāmeti 尼萨耆波逸提；213-2467；214-1476；142-194 转归他塔、僧、人）；另有「回向」（185-268 dānasampattiṃ … pariṇāmeti）与神通「转变身心」（151-1878、65-251）。两张表都没有 pariṇāmeti，是否新增为律术语（建议译「转归」）？
+KEEP	ājīvaka	样本全是邪命外道（214-713、108-163 upakaṃ ājīvakaṃ、101-498 naggaparibbājako、207-1307），与用户审定一致；人名行样本未见，证据不足不动
+KEEP	ananussuta	几乎全是套语 pubbe ananussutesu dhammesu「前所未闻之法」（77-3299、153-472、76-169），普通形容词
+KEEP	asadisa	样本全是普通义「无比」（1-275 asadiso bhagavā；186-115 atulaṃ asadisaṃ；188-995）；王子义确有：111-532、111-545 asadisakumāro 本生；108-2956 asadisaṃ mahādānaṃ 为「无比施」普通用法
+KEEP	mallā	几乎全是末罗族/国：42-490 十六国列举；87-839 upavattane mallānaṃ sālavane；94-633 pāveyyakā mallā；117-2535 passa malle samajjasmiṃ 为力士；143-3822 mallaṃ 为 mālaṃ 异读、113-4567 mallaṃ giriṃ 为山名，均非本词
+ROW	vikkhambhita	3	经论		已镇伏	论、义注中指以禅那或止观暂时镇伏（未断）的烦恼、盖	语料多为专门义，与 pahīna / samucchinna 对举：70-1425、69-3639 pahīne kilese … vikkhambhite kilese paccavekkhanti；151-1783 paṭhamena jhānena nīvaraṇā vikkhambhitā；65-1991 vikkhambhitampi ariyamaggena asamūhata；199-681 vikkhambhitāni … samucchinnāni；表中已有 vikkhambhitakilesa、vikkhambhana-pahāna 为术语
+ROW	vikkhambhita	3	非术语		推开	作普通词时义为推开、远离	119-157 vikkhambhitā ti na santike katā（偈颂注，推开、不使近前）

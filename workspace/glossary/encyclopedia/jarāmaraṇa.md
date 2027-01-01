@@ -40,15 +40,15 @@ content_type: markdown-e2
 
 经中说老死“无常、有为、缘生”。[[visuddhimagga]]引《缘经》：“*Jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ*”（诸比库，老死是无常、有为、缘生、尽法、灭法、离贪法、灭尽法）。{{para|id=65-835|title=visuddhimagga 835|style=reference}}
 
-注释书指出这是引申的说法。[[paṭisambhidāmagga-aṭṭhakathā]]说：“*jarāmaraṇaṃ na aniccaṃ, aniccasabhāvānaṃ pana khandhānaṃ jarāmaraṇattā aniccaṃ nāma jātaṃ*”（老死〔本身〕不是无常，但因为它是无常性诸蕴的老死，所以称为无常）。{{para|id=120-1029|title=paṭisambhidāmagga-aṭṭhakathā 1029|style=reference}}[[līnatthappakāsanā]]说明原因：“*Jarāmaraṇaṃ na aniccaṃ saṅkhārānaṃ vikārabhāvato anipphannattā, tathāpi “ aniccan ” ti pariyāyena vuttaṃ*”（老死不是无常，因为它是诸行的变异，不是成就〔色〕；但仍以引申义说为“无常”）。{{para|id=196-150|title=līnatthappakāsanā 150|style=reference}}
+注释书指出这是引申的说法。[[paṭisambhidāmaggaaṭṭhakathā]]说：“*jarāmaraṇaṃ na aniccaṃ, aniccasabhāvānaṃ pana khandhānaṃ jarāmaraṇattā aniccaṃ nāma jātaṃ*”（老死〔本身〕不是无常，但因为它是无常性诸蕴的老死，所以称为无常）。{{para|id=120-1029|title=paṭisambhidāmagga-aṭṭhakathā 1029|style=reference}}[[līnatthappakāsanā]]说明原因：“*Jarāmaraṇaṃ na aniccaṃ saṅkhārānaṃ vikārabhāvato anipphannattā, tathāpi “ aniccan ” ti pariyāyena vuttaṃ*”（老死不是无常，因为它是诸行的变异，不是成就〔色〕；但仍以引申义说为“无常”）。{{para|id=196-150|title=līnatthappakāsanā 150|style=reference}}
 
 ## 论事中的争论
 
 [[kathāvatthupāḷi]]有《老死论》，破斥“出世间法的老死也是出世间”之说：“*Lokuttarānaṃ dhammānaṃ jarāmaraṇaṃ lokuttaranti? Āmantā. Maggo phalaṃ nibbānaṃ, sotāpattimaggo sotāpattiphalaṃ … pe … bojjhaṅgoti? Na hevaṃ vattabbe*”（出世间法的老死是出世间吗？是的。那么它是道、果、涅槃、入流道、入流果……觉支吗？不应这样说）。{{para|id=77-2785|title=kathāvatthupāḷi 2785|style=reference}}
 
-[[kathāvatthu-aṭṭhakathā]]解释另一论题“老死是果报”，说论敌持此见是因为认为：“*jarāmaraṇena nāma aniṭṭhavipākena bhavitabbanti laddhiyā paṭijānāti*”（他依“老死应是不可意的果报”这一见解而承认）。{{para|id=98-1074|title=kathāvatthu-aṭṭhakathā 1074|style=reference}}
+[[kathāvatthuaṭṭhakathā]]解释另一论题“老死是果报”，说论敌持此见是因为认为：“*jarāmaraṇena nāma aniṭṭhavipākena bhavitabbanti laddhiyā paṭijānāti*”（他依“老死应是不可意的果报”这一见解而承认）。{{para|id=98-1074|title=kathāvatthu-aṭṭhakathā 1074|style=reference}}
 
-[[nettippakaraṇa-aṭṭhakathā]]以阿拉汉为例说明老死与渴爱是不同的法：“*yasmā taṇhāya abhāvepi sati jarāmaraṇaṃ labbhati khīṇāsavasantāne, tasmā aññaṃ jarāmaraṇaṃ aññā taṇhāti*”（因为即使没有渴爱，在漏尽者的相续中仍有老死，所以老死是一回事，渴爱是另一回事）。{{para|id=121-365|title=nettippakaraṇa-aṭṭhakathā 365|style=reference}}
+[[nettippakaraṇaaṭṭhakathā]]以阿拉汉为例说明老死与渴爱是不同的法：“*yasmā taṇhāya abhāvepi sati jarāmaraṇaṃ labbhati khīṇāsavasantāne, tasmā aññaṃ jarāmaraṇaṃ aññā taṇhāti*”（因为即使没有渴爱，在漏尽者的相续中仍有老死，所以老死是一回事，渴爱是另一回事）。{{para|id=121-365|title=nettippakaraṇa-aṭṭhakathā 365|style=reference}}
 
 ## 一切苦的代表
 

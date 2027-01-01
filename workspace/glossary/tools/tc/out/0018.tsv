@@ -1,0 +1,14 @@
+KEEP	dosa	用户已审；瞋：74-2778 rāgo doso moho malaṃ、73-2030 dosa定义、170-1536 三根；非术语过失：174-219、131-640 dosaṃ dassento、201-2170 律注 doso=犯（pācittiya等）亦属「过失」义，无明确问题
+KEEP	maraṇa	用户已审；术语死：74-923/151-212 maraṇa定义、74-972 老死；非术语：109-1091 maraṇā mutto、147-1472；paraṃ maraṇā 套语（168-1097）属叙事死后，无明确问题
+ROW	saccā	3	离差维女		萨加	离差维族尼干陀女	沿用现行；本批检索未直接命中该人名（search saccā/avavādakā/paṭācārā 无果），保留待百科核
+ROW	saccā	3	非术语		真实	作普通词时多为sacca复数（诸谛）或saccaṃ等同形，按sacca处理	原解释「义为谛」与非术语矛盾；74-824 dve saccā saṃkilesikā、135-192 catunnaṃ saccānaṃ 为sacca「谛」复数（sacca有术语行）；110-1818 saccaṃ bhagavā 为「真实」
+KEEP	anicca	样本全为三相「无常」：170-368 niccaṃ vā aniccaṃ vā、69-657 aniccato vipassati、97-199 aniccaṃ=五蕴
+ROW	taṇhā	2			爱	渴爱，缘起支、集谛、三爱（欲爱有爱无有爱）	168-349 vedanāpaccayā taṇhā、120-491 tisso taṇhā、164-1570 ponobbhavikā；绝大多数用法，主义项不带tag
+ROW	taṇhā	2	魔女		渴爱	魔三女之一，与阿拉蒂、拉伽同现	补缺失义项（来源含专名）：167-1928 taṇhā māradhītā bhagavantaṃ gāthāya ajjhabhāsi、110-764 taṇhā arati ragā tisso māradhītaro；tag沿用ragā、ratī行的「魔女」
+KEEP	gahetabba	样本均为动词义「应取、应理解为」：201-800 vuttanti gahetabbaṃ、211-77 vicāretvā gahetabbaṃ、138-2144
+ROW	sata	3	经论		具念	禅那、念住套语中「具念的」（sato sampajāno）	170-1314 kathañca bhikkhu sato hoti、166-40 upekkhako ca viharati sato ca sampajāno、171-1772、191-361 sato satisampanno；与sati（念）、sampajāna（正知者，类3）对应，应为术语
+ROW	sata	3	非术语		百/有念的	作普通词时为数词「百」；sato、sataṃ常为santa属格同形	122-2351 satampi agghati、165-558 satāni、112-3178 satta satāni；148-1109 sataṃ dhammo、146-768 me sato 为santa属格
+KEEP	labbhati	样本均为普通义「得、可得、成立、适用」：217-1723 sativinayo labbhati、211-1299、25-213 paccayā labbhanti
+KEEP	diṭṭha	术语所见：135-421 diṭṭhaṃ=色处、214-14 律 diṭṭhaṃ nāma cakkhunā diṭṭhaṃ、216-2325 见闻疑举罪；非术语：122-817 diṭṭhā devā、113-1971
+ASK	diṭṭha	「diṭṭheva dhamme / diṭṭhe dhamme」（现法，词形diṭṭheva 878次）很常见（110-1510、92-20、165-296、198-219 =imasmiṃyeva attabhāve），总表无 diṭṭhadhamma 词头；是否新增 diṭṭhadhamma（类1，现法）？
+ROW	passa	0	非术语		侧/看	作普通词时为「侧、肋」；passa、passato多为passati命令式、分词	104-667 dakkhiṇena passena、99-1447 dvīsu passesu 为「侧」；162-147 passa dhammasudhammataṃ、170-168 jānato passato 为passati变位；原解释未提同形

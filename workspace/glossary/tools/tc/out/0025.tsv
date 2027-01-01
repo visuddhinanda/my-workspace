@@ -1,0 +1,11 @@
+KEEP	upādā	73-2004 ime dhammā upādā（所造色）；70-5293 upādā/noupādā 论中所造；upādāya(1820) 多为「依于、乃至」普通义；样本大量 upādānaṃ（取）属同形异词，忽略
+KEEP	upari	122-2699 upari paṭaṃ 上面；211-307 upari vakkhamāna 下文将说；205-1104 vīsatimavassato upari 以上；均普通义
+KEEP	pārājika	213-65 pārājiko hoti asaṃvāso；205-321 指学处/罪/人；212-894 sikkhāpadāpattipuggalesu vattati；115-1934 本生注 parājitā 仅偶见普通义，不另立行
+KEEP	mūla	用户已审；74/70 论 mūlaṃ kātabbaṃ、178-1131 根；216-75 mūlāya paṭikassanā、217-2433 诤事之根（律）；28-26 mūlāni kantati、186-690 树根（普通）；与现行一致
+ROW	bheda	0	非术语		破坏	作普通词时指破坏、崩解（kāyassa bhedā 身坏）或分类、差别。	82-1594/170-1617 kāyassa bhedā 身坏；98-26 bhedato 分别；207-2241 bhedāya parakkamati 破僧（术语见复合词 saṅghabheda）；仅补解释
+KEEP	nirodha	168-408 dukkhakkhandhassa nirodho 灭；78-3890 saccā nirodho 灭谛；178-1273 nirodhasamāpatti；66-1051 citte nirodhaṃ bhaṅgaṃ 普通止灭
+ROW	mahā-bhūta			mahābhūta		异体拼写，见 mahābhūta	wikipali --lemma 0 条；语料写作 mahābhūta（总表已有主词头，用户已审）
+KEEP	sikkhati	166-453/151-983 入出息念「…ti sikkhati」训练；90-198 adhisīle sikkhati；149-1257 lābhakamyā sikkhati 普通学习；样本中 sikkhaṃ paccakkhāya 属 sikkhā，另词
+ROW	manu	3	专名		摩奴	劫初最早立世间规范者，人类之祖；或说即大众所立王。	205-51/187-412 manu nāma paṭhamakappiko lokamariyādāya ādibhūto；23-779 manūti mahāsammatarājā；9-648/19-1498 manuno apaccaṃ manusso；原解释「著王法论」语料未见，改
+ROW	manu	3	非术语		人	作普通词时指人、有死者（manū ti macco）。	67-311/172-521 manū ti macco；16-2330 manu bodhane 为语法书词根，同形忽略
+ROW	dinnā	0	非术语		已施	作普通词时为 dinna（已给予）的阴性或复数。	语料 399 处均为「已给予」：140-567 dinnā hoti pavāraṇā；138-1583 rukkhā dinnā；122-1301 乌嘎犀那王的王后名为 dhammadinnā（非 dinnā），现行「王后 迪那」行无语料支持，删；--bold 检索也无人名用例

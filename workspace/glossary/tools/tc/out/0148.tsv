@@ -1,0 +1,13 @@
+ROW	pañcaka	0	非术语		五法	作普通词时指五个一组，如五种盗取、五条布片的衣、五种禅法	样本与 --lemma 检索全是「五个一组」义：138-1274 五种五盗取；209-2141 五条布片；64-677 五禅法；未见名 Pañcaka 的人，删人名行
+ROW	gotamī	1			果德弥	乔达摩族女子称号，多指摩诃波阇波提，也用于翅舍果德弥等	215-2683、91-681 摩诃波阇波提；163-835 翅舍果德弥；两行译名相同，同名不同人不拆行，合并
+ROW	virodha	3	论		违逆	论中列为瞋的异名之一。	73-1923 法集论瞋的同义语；96-1817 virujjhatīti virodho
+ROW	virodha	3	非术语		对立	作普通词时指敌对，或注疏中说文句相违、矛盾。	24-314、189-852、176-1490 与义注/巴利相违；187-418 敌对
+ROW	anāvāsa	3	律		非住处	律中指非为居住而建的场所，如塔殿、厕屋、门楼。	141-59、208-1313 anāvāso nāma cetiyagharaṃ bodhigharaṃ…vaccakuṭi dvārakoṭṭhako；215-1015 布萨日不得去非住处；现行解释「不适合居住」与语料不符
+ROW	anāvāsa	3	非术语		不住	作普通词时指不居住、无人居住。	141-29 anāvāsoti tasmiṃ ṭhāne avasanaṃ（令比库不住）；111-463 gāmo āvāso anāvāso 有人住否
+KEEP	asassata	82-894、170-1689 asassato loko 见；77-726 aniccaṃ adhuvaṃ asassataṃ；均为形容词「不恒常」
+KEEP	sīlavipatti	142-309 dvīhi āpattikkhandhehi；76-253 kāyiko vītikkamo…；217-105 与 ācāravipatti 对举，与现行一致
+KEEP	abhinibbatteti	165-1157 aggiṃ abhinibbatteyya 生火；95-135 lābhasakkārasilokaṃ abhinibbatteti；130-2278 uppādeti
+ROW	lekha	0	非术语		文字	作普通词时指文字、书写、书信，律注中常指伞、法水瓶等上的线纹。	214-49 书写技艺；116-935 送信；138-1233、203-2776 伞/滤水器上的线纹不可；107-1329 画线
+ROW	tuṇhībhāva	0	非术语		沉默	作普通词时指沉默，常见「默然同意」；ariyo tuṇhībhāvo 为圣默然。	99-624 adhivāsesi tuṇhībhāvena；157-308 ariyo vā tuṇhībhāvo；129-2893、186-420 圣默然指入定（术语义在词组，不在本词）
+ROW	āvaraṇa	3	律		遮止（禁门）	律中对犯过的沙马内拉、比库尼所施禁止进入住处的处罚。	201-3267 pavisituṃ adatvā nivāraṇaṃ āvaraṇaṃ nāma；141-621 vihārappavesane nivāraṇaṃ；210-1971 saṅghārāme āvaraṇaṃ；原解释「比库不得共食」无据
+ROW	āvaraṇa	3	非术语		障碍	作普通词时指遮障、阻挡（如无障碍智、堤坝），也用作盖的同义语。	123-526 anāvaraṇañāṇa；125-447 āvaraṇānīti nīvaraṇāneva；186-937 āvaraṇenāti setunā；律外用例占多数

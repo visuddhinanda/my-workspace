@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-samanantara 由前缀 sam-（善、极）与 anantara（无间）组成。[[visuddhimagga]]定义：“*Samanantarabhāvena upakārako dhammo samanantarapaccayo*”（以等无间的方式起资助作用的法，是等无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]所说全同。{{para|id=98-1922|title=paṭṭhānappakaraṇa-aṭṭhakathā 1922|style=reference}}《胜义灯注（Paramatthadīpanī）》说：“*Suṭṭhu anantarabhāvena upakārako dhammo samanantarapaccayo*”（以极无间的方式起资助作用的法，是等无间缘）。{{para|id=23-1360|title=paramatthadīpanī 1360|style=reference}}《摄义显扬复注》说：“*Saṇṭhānābhāvena suṭṭhu anantarapaccayo samanantarapaccayo*”（因为没有形态〔的间隔〕而极为无间的缘，是等无间缘）。{{para|id=178-1662|title=abhidhammatthavibhāvinīṭīkā 1662|style=reference}}
+samanantara 由前缀 sam-（善、极）与 anantara（无间）组成。[[visuddhimagga]]定义：“*Samanantarabhāvena upakārako dhammo samanantarapaccayo*”（以等无间的方式起资助作用的法，是等无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]所说全同。{{para|id=98-1922|title=paṭṭhānappakaraṇa-aṭṭhakathā 1922|style=reference}}《胜义灯注（Paramatthadīpanī）》说：“*Suṭṭhu anantarabhāvena upakārako dhammo samanantarapaccayo*”（以极无间的方式起资助作用的法，是等无间缘）。{{para|id=23-1360|title=paramatthadīpanī 1360|style=reference}}《摄义显扬复注》说：“*Saṇṭhānābhāvena suṭṭhu anantarapaccayo samanantarapaccayo*”（因为没有形态〔的间隔〕而极为无间的缘，是等无间缘）。{{para|id=178-1662|title=abhidhammatthavibhāvinīṭīkā 1662|style=reference}}
 
 《阿毗达摩入门》说明作为缘的法：“*Anantarapaccayoti anantaraniruddhā cittacetasikā dhammā . Tathā samanantarapaccayo pi*”（无间缘，是紧前灭去的心与心所法；等无间缘也是如此）。{{para|id=177-4710|title=abhidhammāvatāro 4710|style=reference}}
 
@@ -24,11 +24,11 @@ samanantara 由前缀 sam-（善、极）与 anantara（无间）组成。[[visu
 
 ## 与无间缘的关系
 
-注释家一致认为两者只是名称不同。[[paṭṭhānappakaraṇa-aṭṭhakathā]]说：“*Yo anantarapaccayo , sveva samanantarapaccayo . Byañjanamattameva hettha nānaṃ , upacayasantatiādīsu viya , adhivacananiruttidukādīsu viya ca , atthato pana nānaṃ natthi*”（凡是无间缘，就是等无间缘；这里只是文字不同，如“积集、相续”等，如“增语、词释”二法等，意义上则没有不同）。{{para|id=98-1923|title=paṭṭhānappakaraṇa-aṭṭhakathā 1923|style=reference}}《断痴论》说：“*Anantarabhāvena upakārako dhammo anantarapaccayo , sova samanantarapaccayo , byañjanamattameva nānaṃ*”（以无间的方式起资助作用的法是无间缘，它也就是等无间缘，只是文字不同），并指出论中对等无间缘的解说“*anantarapaccayaniddesasamako eva*”（与无间缘的解说完全相同）。{{para|id=180-2608|title=mohavicchedanī 2608|style=reference}}《阿毗达摩入门新复注》说：“*ṭhapetvā upasaggamattaṃ na ettha koci viseso . Yo hi anantarapaccayo , sova samanantarapaccayoti*”（除了前缀之外，这里没有任何差别；凡是无间缘，就是等无间缘），佛陀分开宣说，是“*vineyyavasena byañjanatthamattato visesaṃ gahetvā*”（为了所化众生，就文字的意义取其差别）。{{para|id=179-2539|title=abhidhammāvatāra-abhinavaṭīkā 2539|style=reference}}《胜义灯注》也说：“*Imesaṃ dvinnaṃ paccayānaṃ dhammato viseso natthi*”（这两缘在法上没有差别）。{{para|id=23-1360|title=paramatthadīpanī 1360|style=reference}}
+注释家一致认为两者只是名称不同。[[paṭṭhānappakaraṇaaṭṭhakathā]]说：“*Yo anantarapaccayo , sveva samanantarapaccayo . Byañjanamattameva hettha nānaṃ , upacayasantatiādīsu viya , adhivacananiruttidukādīsu viya ca , atthato pana nānaṃ natthi*”（凡是无间缘，就是等无间缘；这里只是文字不同，如“积集、相续”等，如“增语、词释”二法等，意义上则没有不同）。{{para|id=98-1923|title=paṭṭhānappakaraṇa-aṭṭhakathā 1923|style=reference}}《断痴论》说：“*Anantarabhāvena upakārako dhammo anantarapaccayo , sova samanantarapaccayo , byañjanamattameva nānaṃ*”（以无间的方式起资助作用的法是无间缘，它也就是等无间缘，只是文字不同），并指出论中对等无间缘的解说“*anantarapaccayaniddesasamako eva*”（与无间缘的解说完全相同）。{{para|id=180-2608|title=mohavicchedanī 2608|style=reference}}《阿毗达摩入门新复注》说：“*ṭhapetvā upasaggamattaṃ na ettha koci viseso . Yo hi anantarapaccayo , sova samanantarapaccayoti*”（除了前缀之外，这里没有任何差别；凡是无间缘，就是等无间缘），佛陀分开宣说，是“*vineyyavasena byañjanatthamattato visesaṃ gahetvā*”（为了所化众生，就文字的意义取其差别）。{{para|id=179-2539|title=abhidhammāvatāra-abhinavaṭīkā 2539|style=reference}}《胜义灯注》也说：“*Imesaṃ dvinnaṃ paccayānaṃ dhammato viseso natthi*”（这两缘在法上没有差别）。{{para|id=23-1360|title=paramatthadīpanī 1360|style=reference}}
 
 ### 对“时无间”说的驳斥
 
-有古师主张：“*atthānantaratāya anantarapaccayo , kālānantaratāya samanantarapaccayo*”（因义无间而为无间缘，因时无间而为等无间缘）。[[visuddhimagga]]说这与论文“*nirodhā vuṭṭhahantassa nevasaññānāsaññāyatanakusalaṃ phalasamāpattiyā samanantarapaccayena paccayo*”（从灭尽定出定者的非想非非想处善以等无间缘资助果等至）相违；对方辩称灭尽定中是修习力遮止了诸法生起，[[visuddhimagga]]反驳：“*tampi kālānantaratāya abhāvameva sādheti*”（这恰恰证明那里没有时无间），既没有时无间，按对方的主张就不能成立等无间缘。结论是：“*Natthi etesaṃ antaranti hi anantarā . Saṇṭhānābhāvato suṭṭhu anantarāti samanantarā*”（它们之间没有间隔，所以是无间；因为没有形态〔的分界〕而极为无间，所以是等无间）。{{para|id=65-924|title=visuddhimagga 924|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]所说全同。{{para|id=98-1923|title=paṭṭhānappakaraṇa-aṭṭhakathā 1923|style=reference}}
+有古师主张：“*atthānantaratāya anantarapaccayo , kālānantaratāya samanantarapaccayo*”（因义无间而为无间缘，因时无间而为等无间缘）。[[visuddhimagga]]说这与论文“*nirodhā vuṭṭhahantassa nevasaññānāsaññāyatanakusalaṃ phalasamāpattiyā samanantarapaccayena paccayo*”（从灭尽定出定者的非想非非想处善以等无间缘资助果等至）相违；对方辩称灭尽定中是修习力遮止了诸法生起，[[visuddhimagga]]反驳：“*tampi kālānantaratāya abhāvameva sādheti*”（这恰恰证明那里没有时无间），既没有时无间，按对方的主张就不能成立等无间缘。结论是：“*Natthi etesaṃ antaranti hi anantarā . Saṇṭhānābhāvato suṭṭhu anantarāti samanantarā*”（它们之间没有间隔，所以是无间；因为没有形态〔的分界〕而极为无间，所以是等无间）。{{para|id=65-924|title=visuddhimagga 924|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]所说全同。{{para|id=98-1923|title=paṭṭhānappakaraṇa-aṭṭhakathā 1923|style=reference}}
 
 《摄义显扬复注》补充：“*Nevasaññānāsaññāyatanaṃ hi sattāhādikālaṃ niruddhaṃ phalasamāpattiyā samanantarapaccayo , tasmā abhinivesaṃ akatvā byañjanamattatovettha nānākaraṇaṃ paccetabbaṃ , na atthato*”（非想非非想处〔心〕已灭了七天等时间，仍是果等至的等无间缘；所以不要执着，这里的区别应理解为只在文字上，不在意义上）。{{para|id=178-1662|title=abhidhammatthavibhāvinīṭīkā 1662|style=reference}}
 
@@ -36,7 +36,7 @@ samanantara 由前缀 sam-（善、极）与 anantara（无间）组成。[[visu
 
 ## 发趣法的诵读
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释“问答分”的诵读方式时说，论中略去三根等，只列“*adhipatipaccayā , anantarapaccayā , samanantarapaccayā , sahajātapaccayā , aññamaññapaccayāti*”（增上缘、无间缘、等无间缘、俱生缘、相互缘）。{{para|id=98-2184|title=paṭṭhānappakaraṇa-aṭṭhakathā 2184|style=reference}}《根本复注》说这只是列出根本、略去一根等，“*na suddhikadassanaṃ*”（不是单独的展示）。{{para|id=174-1213|title=mūlaṭīkā 1213|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]解释“问答分”的诵读方式时说，论中略去三根等，只列“*adhipatipaccayā , anantarapaccayā , samanantarapaccayā , sahajātapaccayā , aññamaññapaccayāti*”（增上缘、无间缘、等无间缘、俱生缘、相互缘）。{{para|id=98-2184|title=paṭṭhānappakaraṇa-aṭṭhakathā 2184|style=reference}}《根本复注》说这只是列出根本、略去一根等，“*na suddhikadassanaṃ*”（不是单独的展示）。{{para|id=174-1213|title=mūlaṭīkā 1213|style=reference}}
 
 ## 律藏中的用法
 
@@ -56,7 +56,7 @@ samanantara 由前缀 sam-（善、极）与 anantara（无间）组成。[[visu
 - [[paṭṭhāna]]
 - [[nevasaññānāsaññāyatana]]
 - [[phalasamāpatti]]
-- [[nirodha-samāpatti]]
+- [[nirodhasamāpatti]]
 
 # 分类标签
 

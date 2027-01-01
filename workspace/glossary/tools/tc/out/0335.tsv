@@ -1,0 +1,14 @@
+KEEP	uddālaka	用户已审；113-2834/2912 菩萨(国师)之子、后为诈伪比库（专名）；143-13904、126-291 树名 vātaghātaka/rājarukkha（非术语），两行均与语料一致
+ROW	vetaraṇī	2			韦达拉尼河	地狱中的灰汁河（khārodakā nadī），恶人堕入受苦	132-703 tambalohanadī；9-1804 地狱水处；115-1806 janā vetaraṇiṃ patanti；主义项不带 tag，原 tag「地狱河」去掉
+ROW	vetaraṇī	2	人名		韦达拉尼	古代名医，与昙曼达利、波阇并称（本生）	148-9323 Dhammantarī vettaraṇī[vetaraṇī (sī. pī.)] ca bhojo；113-5297 ete evaṃnāmakā vejjā；原「其他/见原释义」落实为医师
+VAR	vetaraṇī	vettaraṇī（医师名，正文读法；vetaraṇī 为 sī. pī. 异读，148-9323）；vettaraṇiṃ（ka.，148-4820 河名）
+KEEP	voropetvā	69-3161、213-377、215-698 等全为 jīvitā voropetvā 夺命，普通词
+KEEP	āgantukavatta	208-843 vassāvāse atthi āgantukavattaṃ；211-1207 āgacchatīti āgantuko, tena vattitabbaṃ；217-3026 律藏 客比库行法
+KEEP	ājīvavipatti	217-1520 四失坏之一；142-13 ājīvahetu paññattāni cha sikkhāpadāni；86-1096 micchāājīvena jīvikaṃ kappeti；术语无歧义
+KEEP	āyāsa	74-928、97-464 upāyāsa 释中之 āyāsa（cittakilamatha）；124-906、109-1352 mahatā āyāsena 费力（非术语）
+KEEP	alīnacitta	111-105/116 Alīnacittakumāra，后为王，alīnacittakumāro ahameva ahosiṃ（菩萨）；150-2685、125-461 形容词不退缩心
+ROW	amuta	0	非术语		未觉的	作普通词时指未经鼻舌身觉知的（见闻觉知之否定）	214-14 amutaṃ nāma na ghānena ghāyitaṃ, na jivhāya sāyitaṃ…；74-2890 amute mutavāditā；与 muta「所觉」对应，原译「不知」错；22-1523 amuto 为代词 amu 的从格，同形异词
+KEEP	avanti	169-65、82-199 avantīsu viharati；198-607 avantiraṭṭhe dakkhiṇāpathe；16-104、24-189 avanti 为动词 av-（rakkhanti）同形，非本词
+ROW	bhikkhunī-vibhaṅga				bhikkhunīvibhaṅga			带连字符拼写语料 0 条；语料作 bhikkhunīvibhaṅga/bhikkhunivibhaṅga（79 段）
+ROW	bhikkhunīvibhaṅga	1			比库尼分别	律藏经分别中比库尼戒部分	138-111 mahāvibhaṅgaṃ…bhikkhunīvibhaṅge aṭṭha sikkhāpadāni；139-965 Samantapāsādikā bhikkhunīvibhaṅge；新立主词头（总表原无此行）
+VAR	bhikkhunīvibhaṅga	bhikkhunivibhaṅga（201-4570、209-381、106-4511 等，短 i 写法）

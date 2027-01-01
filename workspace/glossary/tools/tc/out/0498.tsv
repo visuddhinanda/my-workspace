@@ -1,0 +1,15 @@
+ROW	ānāpānassati	1			入出息念	以呼吸为所缘的念，四十业处之一。	语料词头为 ānāpānassati（命中 93 段）：99-1422、64-1185 入出息为所缘之念；132-395 入出息念经
+ROW	ānāpāna-sati			ānāpānassati				带连字符拼写语料无（lemma 搜索 0 条），改为指向语料词形 ānāpānassati
+KEEP	āyakosalla	74-2358、97-1884 三善巧之一，增益（善法生长）之慧；95-1396、180-92 同列
+ROW	aghagata	0	非术语		虚空中	作普通词时多见于空界定义「aghaṃ aghagataṃ」，指空隙；偈中指苦恼。	73-1367、74-612 空界定义 aghaṃ aghagataṃ；129-518 偈中释为 rāgādayo（苦恼）；译名不变，补解释
+KEEP	ajjhattikavatthukā	74-2088、97-1840 前五识以内处（净色）为依处；153-350 内事之渴爱；109-570 以自身为施物
+KEEP	amittatāpana	用户已审；109-699、117-4515 朱迦迦之妻；128-2248、143-6211 转轮王名；117-6331、187-475 折磨敌人的，与现行一致
+KEEP	anabhinibbatta	74-10、77-702 ajātā…anibbattā anabhinibbattā 未来法同义词串，普通词
+ROW	anabhiratasaññā	1			不乐想	于一切世间不乐想，十想、五想等之一。	anabhiratasaññā 命中 20 段（82-456 十想定义、90-318）多于 anabhiratisaññā 9 段（84-367、99-1588），以前者为主词头
+ROW	anabhiratisaññā			anabhiratasaññā				84-367、99-1588 用此形；82-448、88-531 为（ka.）异读
+ROW	anabhirati-saññā			anabhiratasaññā				带连字符拼写语料无（lemma 搜索 0 条）
+VAR	anabhiratasaññā	anabhiratisaññā（ka.）82-448、88-531；84-367 正文 anabhiratisaññaṃ，异读 anabhiratasaññaṃ（sī. syā. kaṃ. pī.）
+ROW	anavaññattipaṭisaṃyutta	0	非术语		与不受轻视相关	作普通词时修饰寻，指「愿他人不轻视我」的念头。	原译「与名声相关」不合：97-2169、192-563 释为 aho vata maṃ pare na avajāneyyuṃ；124-1205 anavaññatti = 不被他人轻视；74-2641 小事中诸寻之一
+KEEP	anaṭṭhitakiriyatā	74-2553 等懈怠定义词串；97-2085 释为不持续作、时作时辍
+VAR	anaṭṭhitakiriyatā	aniṭṭhitakiriyatā（ka.）150-670
+ROW	anupamā			anupama				样本多为形容词 anupama 阴性变格（123-359、126-1228 无比的）；人名仅 108-1959 阿诺马长者之女 Anupamā，可归 anupama 人名行；长老尼偈作者在 CST 作 Anopamā，已另立 anopamā。现行「长老尼」「其他」行不成立

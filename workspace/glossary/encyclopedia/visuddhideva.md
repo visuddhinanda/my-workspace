@@ -1,7 +1,7 @@
 ---
 word: visuddhideva
 meaning: 清净天
-summary: 清净天（visuddhideva）是三种天（deva）之一，与世俗天（sammutideva）、[[upapattideva]]并列。《分别论》说：“清净天名为[[arahant]]。”《小义释》把如来的弟子阿拉汉、漏尽者与[[paccekabuddha]]都算作清净天；义注、复注多作“清净天名为漏尽者”，也有把佛陀列入的。义注说他们因断尽一切烦恼而清净，是一切天所应供养的，在三种天中最为殊胜。佛陀是三种天的天、超越之天，称为天中天（[[devātideva]]）。义注解释天使（[[devadūta]]）时，也有“清净天的使者”一说。
+summary: 清净天（visuddhideva）是三种天（deva）之一，与世俗天（sammutideva）、[[upapattideva]]并列。《分别论》说：“清净天名为[[arahanta]]。”《小义释》把如来的弟子阿拉汉、漏尽者与[[paccekabuddha]]都算作清净天；义注、复注多作“清净天名为漏尽者”，也有把佛陀列入的。义注说他们因断尽一切烦恼而清净，是一切天所应供养的，在三种天中最为殊胜。佛陀是三种天的天、超越之天，称为天中天（[[devātideva]]）。义注解释天使（[[devadūta]]）时，也有“清净天的使者”一说。
 quality: draft
 content_type: markdown-e2
 ---
@@ -82,7 +82,7 @@ content_type: markdown-e2
 - [[upapattideva]]
 - [[devātideva]]
 - [[devadūta]]
-- [[arahant]]
+- [[arahanta]]
 - [[khīṇāsava]]
 - [[paccekabuddha]]
 

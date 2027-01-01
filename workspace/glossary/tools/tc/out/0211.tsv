@@ -1,0 +1,13 @@
+KEEP	līna	用户已审；129-2513、205-852 līnaṃ cittaṃ 心退缩（觉支语境）；137-138 thinamiddha 定义 līnaṃ līyanā；9-776、17-1604 liṅga 词源 līnaṃ aṅgaṃ 隐藏义，与现行两行一致
+ROW	piṅgiya	1			宾基亚	彼岸道品中跋婆梨的弟子宾基亚长老；另有同名国师。	样本全是彼岸道学童：150-571 piṅgiyo ca mahāisi；159-3878 iccāyasmā piṅgiyo；125-2647 证不还果。国师与学童译名相同，按规则不拆行，改类 1 去 tag
+ROW	rāgacarita	1			贪行者	贪性格者，修业处时按性格分类用。	拼写更正：rāga-carita 语料 0 条；rāgacarito 等命中 88 段：66-383 清净道论大疏 cariyā；178-1733 rāgabahulo puggalo
+ROW	rāga-carita			rāgacarita			连字符拼写语料无，改为重定向
+ASK	saṇhā	现行术语行「长老尼 散哈（斯里兰卡长老尼）」在 CST 样本 143 处与 saṇhātherī 等检索中均未见，全部是形容词「柔细、柔和」：88-1360 saṇhā ca bhāsitā（柔和语）；73-1383 触的 saṇhaṃ；216-140 saṇhā sakhilā。是否删去长老尼行、改类 0 非术语？（该长老尼或仅见于岛史，本地语料未收）
+ROW	vacīviññatti	1			语表	二十八色中的语表色。	拼写更正：vacī-viññatti 语料 0 条；vacīviññatti 命中 105 段：73-1366、73-1456 法集论语表；96-1055 语业门。另 152-1228 弥兰陀王问作「口头求取」，属少见用法
+ROW	vacī-viññatti			vacīviññatti			连字符拼写语料无，改为重定向
+KEEP	vanapattha	164-663 vanapatthaṃ upanissāya viharati；88-634 住处列举 araññaṃ…vanapatthaṃ；130-585 dūrānametaṃ senāsanānaṃ adhivacanaṃ；普通词「林野」
+KEEP	byāpajjati	166-1005 kuppati byāpajjati 瞋怒；150-2635 appiyarūpe byāpajjati；100-1596、183-174 注释作「变坏、失常」，均为普通动词
+KEEP	codiyamāna	91-203 bhikkhūhi āpattiyā codiyamāno 被指控；16-3178 iṇaṃ…codiyamānā 被催债；126-3705 devatāya codiyamāno 被催促；普通分词
+ROW	dhammarakkhita	3	人名		法护	比库名，如派往阿波兰多迦的耶那长老法护；亦作羯磨文中的例名。	人名：152-73 āyasmato dhammarakkhitassa santike；212-863、201-3318 羯磨文例名 ayaṃ dhammarakkhito；53-470 长老名。同名不同人译名相同，不拆行
+ROW	dhammarakkhita	3	非术语		受法守护的	作普通词时义为受法守护的，如十种女人、国土。	213-1296 dhammarakkhitā nāma sahadhammikā rakkhanti；82-1355 十种女人；147-4366 vedehe…dhammarakkhite 国土
+KEEP	veḷuriya	91-243、208-113 muttā maṇi veḷuriyo 宝物列举；166-582 maṇi veḷuriyo subho jātimā 琉璃宝珠；143-35 veḷuriyā bhūmi；普通名词「琉璃」

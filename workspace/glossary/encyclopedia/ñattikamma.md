@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-ñattikamma 由 ñatti（提案，[[ñatti]]）与 kamma（甘马）组成。《律庄严复注》（[[vinayālaṅkāra-ṭīkā]]）解释：“*Ñāpanā ñatti, saṅghassa jānāpanāti attho. Ñattiyā kattabbaṃ kammaṃ ñattikammaṃ, anussāvanaṃ akatvā suddhañattiyāyeva kattabbakammaṃ*”（告知是提案，意思是使僧团知道；以提案而作的甘马是单白甘马，即不作宣告、只以提案而作的甘马）。{{para|id=211-1813|title=vinayālaṅkāra-ṭīkā 1813|style=reference}}《波逸提等文法解（Pācityādiyojanā）》说：“*“Suṇātu me” tiādinā saṅghagaṇapuggale ñāpeti etāyāti ñatti, sāyeva kammaṃ ñattikammaṃ*”（以“请听我说”等使僧团、众、个人知道，所以是提案；提案本身就是甘马，所以是单白甘马）。{{para|id=202-2007|title=pācityādiyojanā 2007|style=reference}}
+ñattikamma 由 ñatti（提案，[[ñatti]]）与 kamma（甘马）组成。《律庄严复注》（[[vinayālaṅkāraṭīkā]]）解释：“*Ñāpanā ñatti, saṅghassa jānāpanāti attho. Ñattiyā kattabbaṃ kammaṃ ñattikammaṃ, anussāvanaṃ akatvā suddhañattiyāyeva kattabbakammaṃ*”（告知是提案，意思是使僧团知道；以提案而作的甘马是单白甘马，即不作宣告、只以提案而作的甘马）。{{para|id=211-1813|title=vinayālaṅkāra-ṭīkā 1813|style=reference}}《波逸提等文法解（Pācityādiyojanā）》说：“*“Suṇātu me” tiādinā saṅghagaṇapuggale ñāpeti etāyāti ñatti, sāyeva kammaṃ ñattikammaṃ*”（以“请听我说”等使僧团、众、个人知道，所以是提案；提案本身就是甘马，所以是单白甘马）。{{para|id=202-2007|title=pācityādiyojanā 2007|style=reference}}
 
 《一切善见律注》（[[samantapāsādikā]]）在《灭诤犍度》的注中定义：“*Ñattikammaṃ nāma vuttanayeneva samaggassa saṅghassa anumatiyā ekāya ñattiyā kattabbakammaṃ*”（单白甘马，是按前述方式，在和合僧同意之下，以一次提案而作的甘马）。{{para|id=141-200|title=samantapāsādikā 200|style=reference}}同书《附随》注{{para|id=142-518|title=samantapāsādikā 518|style=reference}}、《律摄》（[[vinayasaṅgaha]]）{{para|id=208-1340|title=vinayasaṅgaha-aṭṭhakathā 1340|style=reference}}、《律抉择复注》（Vinayavinicchaya-ṭīkā）{{para|id=201-3988|title=vinayavinicchaya-ṭīkā 3988|style=reference}}与《界清净论（Sīmavisodhanī）》{{para|id=37-119|title=sīmavisodhanī 119|style=reference}}所说全同。[[kaṅkhāvitaraṇī]]（《度疑》）作：“*Samaggasseva pana saṅghassa anumatiyā ekāya ñattiyā kattabbaṃ kammaṃ ñattikammaṃ nāma*”（在和合僧同意之下，以一次提案而作的甘马，名为单白甘马）。{{para|id=207-1927|title=kaṅkhāvitaraṇī 1927|style=reference}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 《增支部·二集》的《律略说》说如来依两种利益而制定种种律制，其中包括“*ñattikammaṃ paññattaṃ*”（制定单白甘马）。{{para|id=85-310|title=dukanipātapāḷi 310|style=reference}}《附随》也有同样的列举。{{para|id=217-3589|title=vinayapitaka 3589|style=reference}}
 
-注释书说，四种甘马属于持律者的范围。《一切善见律注》说：“*Yānipi imāni apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammanti cattāri saṅghakammāni, tāni vinayadharāyattāni*”（这求听甘马、单白甘马、白二甘马、白四甘马四种僧团甘马，都依于持律者）。{{para|id=139-687|title=samantapāsādikā 687|style=reference}}《律摄》所说相同。{{para|id=208-1652|title=vinayasaṅgaha-aṭṭhakathā 1652|style=reference}}《一切善见律注》还记载，诸义注在第一巴拉基咖的“比库”一词下，依次列出四种甘马并引犍度与《附随》详加解说。{{para|id=138-1021|title=samantapāsādikā 1021|style=reference}}[[sāratthadīpanī-ṭīkā]]（《精义明灯》）复述了这一说法。{{para|id=204-129|title=sāratthadīpanī-ṭīkā 129|style=reference}}《律抉择复注》{{para|id=201-3987|title=vinayavinicchaya-ṭīkā 3987|style=reference}}与《律摄》{{para|id=208-1327|title=vinayasaṅgaha-aṭṭhakathā 1327|style=reference}}也有同样的列举。
+注释书说，四种甘马属于持律者的范围。《一切善见律注》说：“*Yānipi imāni apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammanti cattāri saṅghakammāni, tāni vinayadharāyattāni*”（这求听甘马、单白甘马、白二甘马、白四甘马四种僧团甘马，都依于持律者）。{{para|id=139-687|title=samantapāsādikā 687|style=reference}}《律摄》所说相同。{{para|id=208-1652|title=vinayasaṅgaha-aṭṭhakathā 1652|style=reference}}《一切善见律注》还记载，诸义注在第一巴拉基咖的“比库”一词下，依次列出四种甘马并引犍度与《附随》详加解说。{{para|id=138-1021|title=samantapāsādikā 1021|style=reference}}[[sāratthadīpanīṭīkā]]（《精义明灯》）复述了这一说法。{{para|id=204-129|title=sāratthadīpanī-ṭīkā 129|style=reference}}《律抉择复注》{{para|id=201-3987|title=vinayavinicchaya-ṭīkā 3987|style=reference}}与《律摄》{{para|id=208-1327|title=vinayasaṅgaha-aṭṭhakathā 1327|style=reference}}也有同样的列举。
 
 ## 九处
 
@@ -43,7 +43,7 @@ content_type: markdown-e2
 - **伍波萨他与自恣**：《律抉择复注》说：“*uposathapavāraṇāvasena ñattiyā ṭhapitattā uposatho, pavāraṇā vāti imāni dve ñattikammāni*”（因为以伍波萨他、自恣的方式立提案，所以伍波萨他与自恣这两种是单白甘马）。{{para|id=201-3997|title=vinayavinicchaya-ṭīkā 3997|style=reference}}
 - **甘马相（kammalakkhaṇa）**：《律抉择复注》说，在如草覆地（[[tiṇavatthāraka]]）中，双方共同的一次提案与其后双方各立的两次提案，因为没有甘马文，在单白甘马中称为“甘马相”。{{para|id=201-4007|title=vinayavinicchaya-ṭīkā 4007|style=reference}}{{para|id=201-4002|title=vinayavinicchaya-ṭīkā 4002|style=reference}}
 
-《律抉择复注》在讲完单白甘马的九处后，转入白二甘马的七处。{{para|id=201-4003|title=vinayavinicchaya-ṭīkā 4003|style=reference}}《律抉择复注》又说讲完求听甘马的五处之后，才开始讲单白甘马的甘马相。{{para|id=201-3994|title=vinayavinicchaya-ṭīkā 3994|style=reference}}《精义明灯》{{para|id=206-2364|title=sāratthadīpanī-ṭīkā 2364|style=reference}}、[[vajirabuddhi-ṭīkā]]（《金刚觉复注》）{{para|id=209-2648|title=vajirabuddhi-ṭīkā 2648|style=reference}}与《律庄严复注》{{para|id=211-1888|title=vinayālaṅkāra-ṭīkā 1888|style=reference}}都把“单白甘马处的差别”解释为单白甘马的诸处的差别。
+《律抉择复注》在讲完单白甘马的九处后，转入白二甘马的七处。{{para|id=201-4003|title=vinayavinicchaya-ṭīkā 4003|style=reference}}《律抉择复注》又说讲完求听甘马的五处之后，才开始讲单白甘马的甘马相。{{para|id=201-3994|title=vinayavinicchaya-ṭīkā 3994|style=reference}}《精义明灯》{{para|id=206-2364|title=sāratthadīpanī-ṭīkā 2364|style=reference}}、[[vajirabuddhiṭīkā]]（《金刚觉复注》）{{para|id=209-2648|title=vajirabuddhi-ṭīkā 2648|style=reference}}与《律庄严复注》{{para|id=211-1888|title=vinayālaṅkāra-ṭīkā 1888|style=reference}}都把“单白甘马处的差别”解释为单白甘马的诸处的差别。
 
 ## 作法的规定
 
@@ -57,7 +57,7 @@ content_type: markdown-e2
 
 律藏《瞻波犍度》列举“非法甘马”时，只按白二、白四甘马说明“减少”提案或宣告、颠倒次序等过失。《一切善见律注》解释为何不提单白甘马：“*Yasmā pana ñattikamme ñattidutiyañatticatutthesu viya hāpanaṃ vā aññathā karaṇaṃ vā natthi, apalokanakammañca sāvetvāva kariyati, tasmā tāni pāḷiyaṃ na dassitāni*”（因为单白甘马不像白二、白四甘马那样有减少或颠倒，求听甘马又是宣读而作，所以圣典没有列出这两种）。{{para|id=140-871|title=samantapāsādikā 871|style=reference}}
 
-[[sāratthadīpanī-ṭīkā]]（《精义明灯》）说明原因：“*ñattikammassa ekāya eva ñattiyā kattabbattā tato hāpanaṃ na sambhavati, anussāvanāya abhāvato pacchā ñattiṭhapanavasena dvīhi ñattīhi karaṇavasena ca aññathā karaṇaṃ natthi*”（单白甘马只以一次提案而作，所以不可能减少；因为没有宣告，所以也没有“事后才立提案”或“以两次提案而作”那样的颠倒）。{{para|id=206-1687|title=sāratthadīpanī-ṭīkā 1687|style=reference}}《除疑》所说相同{{para|id=210-2394|title=vimativinodanī-ṭīkā 2394|style=reference}}，《波逸提等文法解》亦作了相应的解释。{{para|id=202-1796|title=pācityādiyojanā 1796|style=reference}}不过《波逸提等文法解》在《附随·甘马品》的注中又说：“*Ñattikamme paṭhamaṃ kammaṃ katvā pacchā ñattiṭṭhapanampi pacchā ñattiṃ ṭhapetiyeva nāma*”（在单白甘马中，先作甘马、后立提案，也名为“事后才立提案”）。{{para|id=202-2883|title=pācityādiyojanā 2883|style=reference}}
+[[sāratthadīpanīṭīkā]]（《精义明灯》）说明原因：“*ñattikammassa ekāya eva ñattiyā kattabbattā tato hāpanaṃ na sambhavati, anussāvanāya abhāvato pacchā ñattiṭhapanavasena dvīhi ñattīhi karaṇavasena ca aññathā karaṇaṃ natthi*”（单白甘马只以一次提案而作，所以不可能减少；因为没有宣告，所以也没有“事后才立提案”或“以两次提案而作”那样的颠倒）。{{para|id=206-1687|title=sāratthadīpanī-ṭīkā 1687|style=reference}}《除疑》所说相同{{para|id=210-2394|title=vimativinodanī-ṭīkā 2394|style=reference}}，《波逸提等文法解》亦作了相应的解释。{{para|id=202-1796|title=pācityādiyojanā 1796|style=reference}}不过《波逸提等文法解》在《附随·甘马品》的注中又说：“*Ñattikamme paṭhamaṃ kammaṃ katvā pacchā ñattiṭṭhapanampi pacchā ñattiṃ ṭhapetiyeva nāma*”（在单白甘马中，先作甘马、后立提案，也名为“事后才立提案”）。{{para|id=202-2883|title=pācityādiyojanā 2883|style=reference}}
 
 《戒训精要新复注》（Khuddasikkhā-abhinavaṭīkā）在解释非法甘马时，列举经中所说因“减少、颠倒”而成非法的甘马时，也把单白甘马除外：“*hāpanaaññathākaraṇabhāvena ñattikammaṃ ṭhapetvā*”（以减少、颠倒的方式，除了单白甘马）。{{para|id=203-2693|title=khuddasikkhā 2693|style=reference}}
 

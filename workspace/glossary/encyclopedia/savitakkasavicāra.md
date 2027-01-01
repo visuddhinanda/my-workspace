@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《三法论母释》中解释寻三法的三个名称：“*Vitakkattike sampayogavasena vattamānena saha vitakkena savitakkā. Saha vicārena savicārā. Savitakkā ca te savicārā cāti savitakkasavicārā. Ubhayarahitā avitakkaavicārā*”（寻三法中，与以相应方式转起的寻俱，所以是有寻；与伺俱，所以是有伺；既有寻又有伺，所以是有寻有伺；二者都没有的，是无寻无伺）；“*Vitakkavicāresu vicārova mattā, pamāṇaṃ, etesanti vicāramattā*”（在寻、伺之中，只以伺为量、为限度，所以是唯伺）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1549|title=mohavicchedanī 1549|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]就定而言作单数解释：“*Tike savitakko ca so savicāro cāti savitakkasavicāro*”（三法中，它既有寻又有伺，所以是有寻有伺〔定〕）。{{para|id=120-965|title=paṭisambhidāmagga-aṭṭhakathā 965|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《三法论母释》中解释寻三法的三个名称：“*Vitakkattike sampayogavasena vattamānena saha vitakkena savitakkā. Saha vicārena savicārā. Savitakkā ca te savicārā cāti savitakkasavicārā. Ubhayarahitā avitakkaavicārā*”（寻三法中，与以相应方式转起的寻俱，所以是有寻；与伺俱，所以是有伺；既有寻又有伺，所以是有寻有伺；二者都没有的，是无寻无伺）；“*Vitakkavicāresu vicārova mattā, pamāṇaṃ, etesanti vicāramattā*”（在寻、伺之中，只以伺为量、为限度，所以是唯伺）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1549|title=mohavicchedanī 1549|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]就定而言作单数解释：“*Tike savitakko ca so savicāro cāti savitakkasavicāro*”（三法中，它既有寻又有伺，所以是有寻有伺〔定〕）。{{para|id=120-965|title=paṭisambhidāmagga-aṭṭhakathā 965|style=reference}}
 
 ## 有寻有伺法
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ### 三种定
 
-[[sumaṅgalavilāsinī]]解释《合诵经》的三种定：“*Samādhīsu paṭhamajjhānasamādhi savitakkasavicāro. Pañcakanayena dutiyajjhānasamādhi avitakkavicāramatto. Seso avitakkaavicāro*”（诸定中，初禅定是有寻有伺；依五分法，第二禅定是无寻唯伺；其余是无寻无伺）。{{para|id=105-752|title=sumaṅgalavilāsinī 752|style=reference}}[[vibhaṅga-aṭṭhakathā]]说明四分法、五分法都是如此：“*Samādhīsu catukkanayapañcakanayesu paṭhamajjhānasamādhi savitakkasavicāro nāma*”（诸定中，在四分法与五分法里，初禅定都名为有寻有伺）。{{para|id=97-2048|title=vibhaṅga-aṭṭhakathā 2048|style=reference}}
+[[sumaṅgalavilāsinī]]解释《合诵经》的三种定：“*Samādhīsu paṭhamajjhānasamādhi savitakkasavicāro. Pañcakanayena dutiyajjhānasamādhi avitakkavicāramatto. Seso avitakkaavicāro*”（诸定中，初禅定是有寻有伺；依五分法，第二禅定是无寻唯伺；其余是无寻无伺）。{{para|id=105-752|title=sumaṅgalavilāsinī 752|style=reference}}[[vibhaṅgaaṭṭhakathā]]说明四分法、五分法都是如此：“*Samādhīsu catukkanayapañcakanayesu paṭhamajjhānasamādhi savitakkasavicāro nāma*”（诸定中，在四分法与五分法里，初禅定都名为有寻有伺）。{{para|id=97-2048|title=vibhaṅga-aṭṭhakathā 2048|style=reference}}
 
 经中描述初禅的定型句正以有寻有伺为首：“*So vivicceva kāmehi, vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati*”（他离诸欲、离不善法，具足而住于有寻、有伺、离生喜乐的初禅）。{{para|id=93-328|title=dīghanikāyapāḷi 328|style=reference}}
 

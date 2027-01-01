@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-saṃyojana 来自动词 saṃyojeti（结合、系缚）。[[dhammasaṅgaṇī-aṭṭhakathā]]在《结组》中解释：“*yassa saṃvijjanti, taṃ puggalaṃ vaṭṭasmiṃ saṃyojenti bandhantīti saṃyojanā*”（在谁身上存在，就把那个人结缚、系缚在轮回中，所以名为结）；而“*Ārammaṇabhāvaṃ upagantvā saṃyojanasambandhane saṃyojanānaṃ hitāti saṃyojaniyā*”（成为所缘而有助于结的系缚，所以名为顺结法）。{{para|id=96-879|title=dhammasaṅgaṇī-aṭṭhakathā 879|style=reference}}
+saṃyojana 来自动词 saṃyojeti（结合、系缚）。[[dhammasaṅgaṇīaṭṭhakathā]]在《结组》中解释：“*yassa saṃvijjanti, taṃ puggalaṃ vaṭṭasmiṃ saṃyojenti bandhantīti saṃyojanā*”（在谁身上存在，就把那个人结缚、系缚在轮回中，所以名为结）；而“*Ārammaṇabhāvaṃ upagantvā saṃyojanasambandhane saṃyojanānaṃ hitāti saṃyojaniyā*”（成为所缘而有助于结的系缚，所以名为顺结法）。{{para|id=96-879|title=dhammasaṅgaṇī-aṭṭhakathā 879|style=reference}}
 
 [[visuddhimagga]]说明结缚的是什么：“*saṃyojanānīti khandhehi khandhānaṃ phalena kammassa dukkhena vā sattānaṃ saṃyojakattā rūparāgādayo dasa dhammā vuccanti*”（“结”是指色贪等十法，因为它们把〔今世〕诸蕴与〔来世〕诸蕴、把业与果、或把有情与苦结合在一起）。{{para|id=65-1948|title=visuddhimagga 1948|style=reference}}[[papañcasūdanī]]说：“*Tāni hi saṃyojenti khandhagatibhavādīhi khandhagatibhavādayo, kammaṃ vā phalena, tasmā saṃyojanānīti vuccanti, bandhanānīti attho*”（它们把蕴、趣、有等与蕴、趣、有等结合，或把业与果结合，所以称为结，意思是系缚）。{{para|id=130-824|title=papañcasūdanī 824|style=reference}}[[sumaṅgalavilāsinī]]以车为喻：“*Tāni hi vaṭṭadukkhamaye rathe satte saṃyojenti, tasmā saṃyojanānīti vuccanti*”（它们把有情系在轮回之苦所成的车上，所以称为结）。{{para|id=103-1284|title=sumaṅgalavilāsinī 1284|style=reference}}
 
@@ -26,7 +26,7 @@ saṃyojana 来自动词 saṃyojeti（结合、系缚）。[[dhammasaṅgaṇī
 
 [[visuddhimagga]]解释这两个名称：“*rūparāgo arūparāgo māno uddhaccaṃ avijjāti ime pañca uddhaṃnibbattanakakhandhādisaṃyojakattā uddhaṃbhāgiyasaṃyojanāni nāma*”（色贪、无色贪、慢、掉举、无明这五种，因为结缚往生上界的蕴等，所以名上分结）；其余五种“*adhonibbattanakakhandhādisaṃyojakattā adhobhāgiyasaṃyojanāni nāma*”（因为结缚往生下界的蕴等，所以名下分结）。{{para|id=65-1948|title=visuddhimagga 1948|style=reference}}[[abhidhammāvatāro]]所说全同。{{para|id=177-4606|title=abhidhammāvatāro 4606|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]以生动的方式说明下分结：“*yesaṃ sakkāyadiṭṭhiādīni appahīnāni, te bhavaggepi nibbatte etāni ākaḍḍhitvā kāmabhaveyeva pātenti*”（未断有身见等的人，即使生到有顶，这些〔结〕也会把他拉回、使他落到欲界）；又说：“*etāni pañca gacchantaṃ na vārenti, gataṃ pana ānenti. Rūparāgādīnipi pañca gacchantaṃ na vārenti, āgantuṃ pana na denti*”（这五种不阻止人去〔上界〕，却会把去了的人拉回；色贪等五种也不阻止人去，却不让人回来）。{{para|id=97-2222|title=vibhaṅga-aṭṭhakathā 2222|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]以生动的方式说明下分结：“*yesaṃ sakkāyadiṭṭhiādīni appahīnāni, te bhavaggepi nibbatte etāni ākaḍḍhitvā kāmabhaveyeva pātenti*”（未断有身见等的人，即使生到有顶，这些〔结〕也会把他拉回、使他落到欲界）；又说：“*etāni pañca gacchantaṃ na vārenti, gataṃ pana ānenti. Rūparāgādīnipi pañca gacchantaṃ na vārenti, āgantuṃ pana na denti*”（这五种不阻止人去〔上界〕，却会把去了的人拉回；色贪等五种也不阻止人去，却不让人回来）。{{para|id=97-2222|title=vibhaṅga-aṭṭhakathā 2222|style=reference}}
 
 ## 论中的十结
 
@@ -36,7 +36,7 @@ saṃyojana 来自动词 saṃyojeti（结合、系缚）。[[dhammasaṅgaṇī
 
 ### 三结
 
-最先断除的是三结。[[vibhaṅgapāḷi]]说：“*Tattha katamāni tīṇi saṃyojanāni? Sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso*”（其中什么是三结？有身见、疑、戒禁取）。{{para|id=74-2733|title=vibhaṅgapāḷi 2733|style=reference}}断此三结者是[[sotāpanna]]。[[puggalapaññatti-aṭṭhakathā]]在解释凡夫时说：“*Etāni hi phalakkhaṇe pahīnāni nāma honti*”（这些在果的刹那就称为已断）。{{para|id=98-214|title=puggalapaññatti-aṭṭhakathā 214|style=reference}}
+最先断除的是三结。[[vibhaṅgapāḷi]]说：“*Tattha katamāni tīṇi saṃyojanāni? Sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso*”（其中什么是三结？有身见、疑、戒禁取）。{{para|id=74-2733|title=vibhaṅgapāḷi 2733|style=reference}}断此三结者是[[sotāpanna]]。[[puggalapaññattiaṭṭhakathā]]在解释凡夫时说：“*Etāni hi phalakkhaṇe pahīnāni nāma honti*”（这些在果的刹那就称为已断）。{{para|id=98-214|title=puggalapaññatti-aṭṭhakathā 214|style=reference}}
 
 ### 四道所断
 
@@ -48,11 +48,11 @@ saṃyojana 来自动词 saṃyojeti（结合、系缚）。[[dhammasaṅgaṇī
 
 ## 结与渴爱
 
-[[itivuttaka-aṭṭhakathā]]在《渴爱结经注》中说，无明与渴爱都有障盖与结缚的作用，但经中特以无明为盖、以渴爱为结：“*visesena avijjā nibbānasukhaṃ nivāretīti “ nīvaraṇan ” ti vuttā, taṇhā saṃsāradukkhena satte saṃyojetīti “ saṃyojanan ” ti*”（特别地，无明障蔽涅槃之乐，所以称为“盖”；渴爱把有情与轮回之苦结在一起，所以称为“结”）。{{para|id=124-285|title=itivuttaka-aṭṭhakathā 285|style=reference}}
+[[itivuttakaaṭṭhakathā]]在《渴爱结经注》中说，无明与渴爱都有障盖与结缚的作用，但经中特以无明为盖、以渴爱为结：“*visesena avijjā nibbānasukhaṃ nivāretīti “ nīvaraṇan ” ti vuttā, taṇhā saṃsāradukkhena satte saṃyojetīti “ saṃyojanan ” ti*”（特别地，无明障蔽涅槃之乐，所以称为“盖”；渴爱把有情与轮回之苦结在一起，所以称为“结”）。{{para|id=124-285|title=itivuttaka-aṭṭhakathā 285|style=reference}}
 
 [[papañcasūdanī]]在《大摩罗迦经注》中说明结与随眠的关系：“*Anusetīti appahīnatāya anuseti. Anusayamāno saṃyojanaṃ nāma hoti*”（“随眠”：因未断而潜伏；潜伏着的，就名为结）。{{para|id=131-470|title=papañcasūdanī 470|style=reference}}
 
-[[dhammapada-aṭṭhakathā]]解释《法句》“超越一切结”时说：“*Saṃyojanan ti kāmarāgasaṃyojanādikaṃ dasavidhampi sabbasaṃyojanaṃ atikkameyya*”（“结”：应超越欲贪结等全部十种结）。{{para|id=122-3225|title=dhammapada-aṭṭhakathā 3225|style=reference}}
+[[dhammapadaaṭṭhakathā]]解释《法句》“超越一切结”时说：“*Saṃyojanan ti kāmarāgasaṃyojanādikaṃ dasavidhampi sabbasaṃyojanaṃ atikkameyya*”（“结”：应超越欲贪结等全部十种结）。{{para|id=122-3225|title=dhammapada-aṭṭhakathā 3225|style=reference}}
 
 {{ref}}
 

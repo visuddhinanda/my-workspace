@@ -1,7 +1,7 @@
 ---
 word: ñatticatutthakamma
 meaning: 白四甘马
-summary: 白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，由一次提案（[[ñatti]]）加三次宣告（anussāvanā）作成；因提案连同三次宣告共为四，故名“白四”。《律藏·附随》说它用于七处：解罪（[[osāraṇā]]）、摈出（[[nissāraṇā]]）、选定（[[sammuti]]）、给予、制伏、劝谏、甘马相。义注逐一说明：呵责等七种甘马及其解除、[[bhikkhunovādaka]]的选定、[[parivāsa]]与[[mānatta]]的给予、[[mūlāyapaṭikassanā]]、十一种劝谏，以及[[upasampadā]]与[[abbhāna]]。现今比库的[[upasampadā]]即以白四甘马作成，律中“比库”一词的正式定义也以此为准。白四甘马与其他甘马一样，会因事、提案、宣告、界、众五方面而失坏。
+summary: 白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，由一次提案（[[ñatti]]）加三次宣告（anussāvanā）作成；因提案连同三次宣告共为四，故名“白四”。《律藏·附随》说它用于七处：解罪（[[osāraṇā]]）、摈出（[[nissāraṇā]]）、选定（[[sammuti]]）、给予、制伏、劝谏、甘马相。义注逐一说明：呵责等七种甘马及其解除、[[bhikkhunovādaka]]的选定、[[parivāsa]]与[[mānatta]]的给予、[[mūlāyapaṭikassana]]、十一种劝谏，以及[[upasampadā]]与[[abbhāna]]。现今比库的[[upasampadā]]即以白四甘马作成，律中“比库”一词的正式定义也以此为准。白四甘马与其他甘马一样，会因事、提案、宣告、界、众五方面而失坏。
 quality: draft
 content_type: markdown-e2
 ---
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 《律藏·附随》说：“*Ñatticatutthakammaṃ satta ṭhānāni gacchati*”（白四甘马用于七处）{{para|id=217-3581|title=vinayapitaka 3581|style=reference}}，并列出这七处：“*Osāraṇaṃ, nissāraṇaṃ, sammutiṃ, dānaṃ, niggahaṃ, samanubhāsanaṃ, kammalakkhaṇaññeva sattamaṃ – ñatticatutthakammaṃ imāni satta ṭhānāni gacchati*”（解罪、摈出、选定、给予、制伏、劝谏，第七是甘马相，白四甘马用于这七处）。{{para|id=217-3582|title=vinayapitaka 3582|style=reference}}《律摄》转录这两句，并注明“*Ayaṃ tāva pāḷinayo*”（这是圣典的说法）。{{para|id=208-1335|title=vinayasaṅgaha-aṭṭhakathā 1335|style=reference}}{{para|id=208-1339|title=vinayasaṅgaha-aṭṭhakathā 1339|style=reference}}《满足希求》在《增支部·二集》的律省略品中说：“*Ñatticatutthakammaṃ satta ṭhānāni gacchatīti evaṃ sattaṭṭhānikameva ñatticatutthakammaṃ paññattaṃ*”（“白四甘马用于七处”，所以白四甘马被制定为七处的）。{{para|id=100-315|title=manorathapūraṇī 315|style=reference}}
 
-七处的具体内容，《一切善见律注》在《求听甘马论（Apalokanakammakathā）》中说明：“*tajjanīyakammādīnaṃ sattannaṃ kammānaṃ vasena nissāraṇā, tesaṃyeva ca kammānaṃ paṭippassambhanavasena osāraṇā veditabbā. Bhikkhunovādakasammutivasena sammuti veditabbā. Parivāsadānamānattadānavasena dānaṃ veditabbaṃ. Mūlāyapaṭikassanakammavasena niggaho veditabbo*”（应知：摈出依[[tajjanīyakamma]]等七种甘马而说，解罪依这些甘马的解除而说；选定依[[bhikkhunovādaka]]的选定而说；给予依给予别住、给予马那达而说；制伏依[[mūlāyapaṭikassanā]]甘马而说）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}关于劝谏与甘马相，同段说：“*imāsaṃ ekādasannaṃ samanubhāsanānaṃ vasena samanubhāsanā veditabbā. Upasampadākammaabbhānakammavasena pana kammalakkhaṇaṃ veditabbaṃ*”（劝谏依这十一种劝谏而说；甘马相则依[[upasampadā]]甘马与[[abbhāna]]甘马而说）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}十一种劝谏是：“*Ukkhittānuvattikā aṭṭha, yāvatatiyakā ariṭṭho caṇḍakāḷī ca ime te yāvatatiyakā*”（随顺被举者、八种至第三次者、阿利咤、[[caṇḍakāḷī]]，这些就是至第三次者）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}
+七处的具体内容，《一切善见律注》在《求听甘马论（Apalokanakammakathā）》中说明：“*tajjanīyakammādīnaṃ sattannaṃ kammānaṃ vasena nissāraṇā, tesaṃyeva ca kammānaṃ paṭippassambhanavasena osāraṇā veditabbā. Bhikkhunovādakasammutivasena sammuti veditabbā. Parivāsadānamānattadānavasena dānaṃ veditabbaṃ. Mūlāyapaṭikassanakammavasena niggaho veditabbo*”（应知：摈出依[[tajjanīyakamma]]等七种甘马而说，解罪依这些甘马的解除而说；选定依[[bhikkhunovādaka]]的选定而说；给予依给予别住、给予马那达而说；制伏依[[mūlāyapaṭikassana]]甘马而说）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}关于劝谏与甘马相，同段说：“*imāsaṃ ekādasannaṃ samanubhāsanānaṃ vasena samanubhāsanā veditabbā. Upasampadākammaabbhānakammavasena pana kammalakkhaṇaṃ veditabbaṃ*”（劝谏依这十一种劝谏而说；甘马相则依[[upasampadā]]甘马与[[abbhāna]]甘马而说）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}十一种劝谏是：“*Ukkhittānuvattikā aṭṭha, yāvatatiyakā ariṭṭho caṇḍakāḷī ca ime te yāvatatiyakā*”（随顺被举者、八种至第三次者、阿利咤、[[caṇḍakāḷī]]，这些就是至第三次者）。{{para|id=142-592|title=samantapāsādikā 592|style=reference}}
 
 《度疑》{{para|id=207-1931|title=kaṅkhāvitaraṇī 1931|style=reference}}、《律摄》{{para|id=208-1431|title=vinayasaṅgaha-aṭṭhakathā 1431|style=reference}}与《心义宝函（Sāratthamañjūsā）》{{para|id=182-318|title=dukanipāta-ṭīkā 318|style=reference}}所作的说明相同。
 
@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-[[saṅghakamma]]、[[apalokanakamma]]、[[ñattikamma]]、[[ñattidutiyakamma]]、[[kammavācā]]、[[upasampadā]]、[[aṭṭhavācikūpasampadā]]、[[kiccādhikaraṇa]]、[[abbhāna]]、[[mūlāyapaṭikassanā]]
+[[saṅghakamma]]、[[apalokanakamma]]、[[ñattikamma]]、[[ñattidutiyakamma]]、[[kammavācā]]、[[upasampadā]]、[[aṭṭhavācikūpasampadā]]、[[kiccādhikaraṇa]]、[[abbhāna]]、[[mūlāyapaṭikassana]]
 
 # 分类标签
 

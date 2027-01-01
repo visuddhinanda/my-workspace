@@ -1,0 +1,12 @@
+KEEP	bhikkhunī	207-546 yā pana bhikkhunī 学处；214-2172 比库尼定义；41-787、106-1444 经中比库尼；全为受具足戒女出家人，类1与语料一致
+ROW	patta	3			钵	比库、比库尼乞食之钵，八资具之一；须为铁或陶制，分大中小三等，新钵须先受持，物主死、还俗、犯巴拉基咖、舍、施、失、转根时受持失效。	214-2499 钵定义（铁钵、陶钵，三等）；215-381、213-2299 钵
+ROW	patta	3	非术语		已达到	作普通词时为 pāpuṇāti 过去分词「到达、证得」；另有同形词「叶」。	132-235、194-201 arahattaṃ patto 证得阿拉汉果；107-2565 viññutaṃ patto 成年；112-3626 vināsaṃ pattā 遭毁灭；200-4226 patta khādanīya 叶类嚼食；此义频率极高
+KEEP	dutiya	150-2704 dutiyaṃ jhānaṃ 第二禅；91-202 dutiyo purisadoso；208-1279 dutiyampi 第二次；均序数「第二」，普通词
+ROW	dukkaṭa	3	律学		恶作	最轻的罪类，泛指比库不当之行；众学等大量规定犯此，注释书分八种。	214-3676、214-1056 āpatti dukkaṭassa；138-1302 八种恶作；96-2359 五罪聚之一；律中绝大多数用法。原类2仅一行，实为术语+普通义
+ROW	dukkaṭa	3	非术语		恶行	作普通词时指做坏了的事、恶行（duṭṭhu kata），多见于偈颂及其注释。	122-4051 dukkaṭanti sāvajjaṃ…kammaṃ；124-1478 duṭṭhu kataṃ duccaritaṃ；115-1349 lāmakakammaṃ；9-238 duṭṭhu kato dukkaṭo
+KEEP	samannāgata	86-1295、82-1214 dhammehi samannāgato；98-387 lajjāya samannāgato；67-212 samaṅgībhūtā；均「具足、具有」，普通词
+KEEP	vada	200-11627 kathaṃ vada；93-473 evaṃ vadehi；214-568 evaṃ vadeti；均动词「说」，普通词
+KEEP	santika	74-19、73-1411 rūpaṃ santike 近色（论，十一种色蕴分类）；166-197 dūre santike vā 蕴的远近；122-4396、110-1169 ācariyassa/satthu santike 在…身边，普通词；现行两行与语料一致
+ROW	kirāti	0	非术语		据说	作普通词时为小品词 kira（据说、传闻；表不认可）加引号 ti，注释书常用。	语料全为 kira+iti：100-397、110-1178 kirāti anussavanatthe nipāto；201-657、201-1890 arucisūcaka；123-265 anuppatto kirāti；检索 kirāti/kirātiyaṃ/kirāto 未见地名「吉拉帝」，原专名行无据；「散布」是 kirati，非本词；9-1433 kirāto 为山地部族名，另一词
+KEEP	gata	56-82 bhaṇḍagāmaṃ gato；149-845 nibbānaṃ gatassa；120-751 saṅkhyaṃ gatā；74-1630 gate 行走时；均 gacchati 过去分词「去了、达到」，普通词（sugata/tathāgata 另立词头）
+ASK	arahanta	与总表 arahant（类3：专名「阿拉汉」+非术语「值得、应当」）重复，两词头共用同一批词形（arahanto/arahantānaṃ/arahante…），词频 6570 vs 6557。建议二者合一：以 arahanta 为主词头（类1 阿拉汉，tag 空；101-701 sāvakānaṃ arahantānaṃ、127-49 arahantoti khīṇāsavā、118-674 词源解释），arahant 改重定向到 arahanta；arahant 行的「值得」义实为动词 arahati 的同形 arahanti（96-855、173-1195 kāyavohāraṃ arahanti），属同形异词，可在解释中提一句。另 arahant 现 tag「专名」不当（非人名）。请确认主词头取哪个拼写

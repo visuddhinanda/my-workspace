@@ -1,0 +1,12 @@
+KEEP	avidita	普通分词「未被知、未知」：165-489 aññātaṃ adiṭṭhaṃ aviditaṃ；105-746 未知法；123-1647 不为同梵行者所知；无术语用法
+ROW	bhaṇḍika	3	专名		班迪咖长老	通四部尼柯耶的长老，见相应部复注	195-224 catunikāyiko Bhaṇḍikanāmako thero（仅此一处）
+ROW	bhaṇḍika	3	非术语		包裹；工具	作普通词时指包、捆；律中也指蒜球、砍柴器具	122-1145/112-459 用上衣打包；139-1093 dve tayo bhaṇḍike=蒜球（poṭṭalike）；201-3872 daṇḍakaṭṭhacchedanabhaṇḍikā 工具
+ASK	bhisa	现行「国王 比萨王 三劫前国王」找不到语料依据：本地 118 处样本与 wikipali --lemma bhisa（10 词形）、bhiso/bhisassa 检索全是「莲藕、藕根」（109-1425、213-221、215-1633、138-1357），未见名为 Bhisa 的国王。是否删去国王行、改为类 0 非术语「莲藕」？若该王出处另有拼写（如 Bhisasammata 等）请提供
+KEEP	kasāva	用户已审；语料与现行两行一致：74-2786 三浊（rāga/dosa/mohakasāva）；215-1572 涩药；73-1358 涩味；12-773 染色的涩汁（kāsāva 之源）亦属非术语义
+KEEP	rasataṇhā	74-722、149-240 六爱之一；110-1172、109-1706 贪味而被缚，同一义
+KEEP	sammūḷha	85-53 sammūḷho kālaṃ karoti 昏昧而死；161-2239 众生迷惑；普通形容词
+ROW	tiracchāna-kathā			tiracchānakathā			连字符拼写语料 0 条；语料作 tiracchānakathā（--lemma 87 段）
+ROW	tiracchānakathā	1			畜生论	障碍生天与解脱道的世俗闲谈，如王论、贼论	103-493 aniyyānikattā saggamokkhamaggānaṃ tiracchānabhūtā kathā；139-756 律中 tiracchānakatha 说明；137-875 畜生论经
+ROW	vigata-paccaya			vigatapaccaya			连字符拼写语料 0 条；总表已有主词头 vigatapaccaya 离去缘（用户已审）
+KEEP	assamaṇa	215-696 犯淫者 assamaṇo hoti asakyaputtiyo 失沙门性；64-359 非沙门而自称沙门；106-3555 注 na samitapāpā，均同一义
+KEEP	kandara	93-317 住处列举 pabbataṃ kandaraṃ giriguhaṃ；206-1883 水冲开的山间峡谷；普通名词

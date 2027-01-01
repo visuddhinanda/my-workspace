@@ -38,7 +38,7 @@ avijjā 由否定前缀 a- 与 vijjā（明、知）组成。[[visuddhimagga]]�
 
 ## 最大的垢
 
-[[dhammapada-aṭṭhakathā]]注《法句》“无明为最垢”一偈：“*Avijjāti aṭṭhavatthukaṃ aññāṇameva paramaṃ malaṃ*”（无明，即以八事为对象的无知，是最大的垢）。{{para|id=122-3436|title=dhammapada-aṭṭhakathā 3436|style=reference}}
+[[dhammapadaaṭṭhakathā]]注《法句》“无明为最垢”一偈：“*Avijjāti aṭṭhavatthukaṃ aññāṇameva paramaṃ malaṃ*”（无明，即以八事为对象的无知，是最大的垢）。{{para|id=122-3436|title=dhammapada-aṭṭhakathā 3436|style=reference}}
 
 {{ref}}
 

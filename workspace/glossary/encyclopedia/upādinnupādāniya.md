@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 upādinnupādāniya 由 upādinna（执受的）与 upādāniya（取所缘的）组成。论藏原文多拼作 upādiṇṇupādāniya，注释书多作 upādinnupādāniya，两者是同一词的变体。
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在三法论母释中解释：“*Upādinnupādāniyattike ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā. Upādānassa ārammaṇapaccayabhūtānametaṃ adhivacanaṃ*”（在执受取所缘三法中，由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘，这是对作为取的所缘缘之法的称呼）；“*Upādiṇṇā ca te upādāniyā cāti upādiṇṇupādāniyā; sāsavakammanibbattānaṃ rūpārūpadhammānametaṃ adhivacanaṃ*”（既是执受又是取所缘，所以名为执受取所缘；这是对由有漏业所生的色法与非色法的称呼）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}《断痴论（Mohavicchedanī）》所说全同。{{para|id=180-1545|title=mohavicchedanī 1545|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在三法论母释中解释：“*Upādinnupādāniyattike ārammaṇakaraṇavasena taṇhādiṭṭhīhi upetena kammunā ādinnā, phalabhāvena gahitāti upādinnā. Ārammaṇabhāvaṃ upagantvā upādānasambandhena upādānānaṃ hitāti upādāniyā. Upādānassa ārammaṇapaccayabhūtānametaṃ adhivacanaṃ*”（在执受取所缘三法中，由以所缘的方式带着渴爱与见的业所取、作为果报而被执取的，名为执受；成为所缘，因与取相关而有益于诸取的，名为取所缘，这是对作为取的所缘缘之法的称呼）；“*Upādiṇṇā ca te upādāniyā cāti upādiṇṇupādāniyā; sāsavakammanibbattānaṃ rūpārūpadhammānametaṃ adhivacanaṃ*”（既是执受又是取所缘，所以名为执受取所缘；这是对由有漏业所生的色法与非色法的称呼）。{{para|id=96-854|title=dhammasaṅgaṇī-aṭṭhakathā 854|style=reference}}《断痴论（Mohavicchedanī）》所说全同。{{para|id=180-1545|title=mohavicchedanī 1545|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]的三法论母列为：“*upādiṇṇupādāniyā dhammā*”（执受取所缘的法）{{para|id=73-15|title=dhammasaṅgaṇīpāḷi 15|style=reference}}、“*anupādiṇṇupādāniyā dhammā*”（非执受取所缘的法）{{para|id=73-16|title=dhammasaṅgaṇīpāḷi 16|style=reference}}、“*anupādiṇṇaanupādāniyā dhammā*”（非执受非取所缘的法）。{{para|id=73-17|title=dhammasaṅgaṇīpāḷi 17|style=reference}}
 
@@ -42,7 +42,7 @@ upādinnupādāniya 由 upādinna（执受的）与 upādāniya（取所缘的�
 
 [[paṭṭhānapāḷi]]的执受三法部分说明诸缘的作用。例如果报缘：“*vipāko upādinnupādāniyo eko khandho tiṇṇannaṃ khandhānaṃ vipākapaccayena paccayo*”（果报的执受取所缘的一蕴，以果报缘为三蕴之缘）；结生刹那时，也为业所造色之缘。{{para|id=81-3978|title=paṭṭhānapāḷi 3978|style=reference}}
 
-在食缘中：“*Upādinnupādāniyo kabaḷīkāro āhāro upādinnupādāniyassa kāyassa āhārapaccayena paccayo*”（执受取所缘的段食，以食缘为执受取所缘的身之缘）。{{para|id=81-3985|title=paṭṭhānapāḷi 3985|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释，这里的执受段食是业生色中的食素，它只是支持业生色身，不是生起它：“*upādinnupādāniyo kabaḷīkārāhāro nāma kammasamuṭṭhānānaṃ rūpānaṃ abbhantaragatā ojā*”（执受取所缘的段食，就是业生色内部的食素）；“*Rūpajīvitindriyaṃ viya kaṭattārūpānaṃ anupālanaupatthambhanavasena paccayo, na janakavasena*”（它像色命根一样，以维持、支持的方式作为业所造色之缘，而不是以生起的方式）。{{para|id=98-2505|title=paṭṭhānappakaraṇa-aṭṭhakathā 2505|style=reference}}
+在食缘中：“*Upādinnupādāniyo kabaḷīkāro āhāro upādinnupādāniyassa kāyassa āhārapaccayena paccayo*”（执受取所缘的段食，以食缘为执受取所缘的身之缘）。{{para|id=81-3985|title=paṭṭhānapāḷi 3985|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]解释，这里的执受段食是业生色中的食素，它只是支持业生色身，不是生起它：“*upādinnupādāniyo kabaḷīkārāhāro nāma kammasamuṭṭhānānaṃ rūpānaṃ abbhantaragatā ojā*”（执受取所缘的段食，就是业生色内部的食素）；“*Rūpajīvitindriyaṃ viya kaṭattārūpānaṃ anupālanaupatthambhanavasena paccayo, na janakavasena*”（它像色命根一样，以维持、支持的方式作为业所造色之缘，而不是以生起的方式）。{{para|id=98-2505|title=paṭṭhānappakaraṇa-aṭṭhakathā 2505|style=reference}}
 
 {{ref}}
 

@@ -1,0 +1,13 @@
+KEEP	gāma	用户已审；语料与现行一致：214-1551、213-198 律中村落界定（聚落），164-731、161-2271 泛指村庄
+ROW	joti	0	非术语		光	作普通词时指光、光明者，律中 jotiṃ samādaheyya 指燃火；jo/joteti 为别词	207-259、214-1092 燃火戒之火；155-1021、16-594 光明者（人四种）；162-1852 灯火；jo/joteti 同形异词
+ROW	tissa	2	佛		帝思佛	二十四佛中第十七佛	143-14305 tissaṃ lokagganāyakaṃ
+ROW	tissa	2			帝思	人名，多位长老、比库尼、王子等同名；tisso/tissa 多为数词「三」或 iti+assa，非本词	人名占多数，按主义项规则去 tag（原「其他」）：125-1201、130-2035 比库帝思；94-188 祭司子帝思；171-371、217-3140 tisso=三；168-155 tissa=ti assa
+ROW	kappeti	0	非术语		营作	作普通词时指营生、安住、躺卧、修整（发）等；kappe 多为 kappa（劫）	现行「营生」过窄：125-421 jīvikaṃ kappeti 营生；170-1356 vāsaṃ kappenti 居住；109-1828 seyyaṃ kappemi 躺卧；132-662 修整头发；129-5402 等 kappe=劫
+KEEP	ekacca	125-1651、87-1636 ekacco 某些人；211-2133 某些，普通词
+KEEP	vijjati	82-643 netaṃ ṭhānaṃ vijjati；114-1820 存在；vijjaṃ 为 vijjā 同形
+ROW	ācariya	4	律		老师	律中为弟子提供依止、教导的比库，须满十腊（出家、受具、依止、授经四种）	211-1194 dasavassaṃ；208-1609 四种老师；203-2616 依止老师
+ROW	ācariya	4	注释		论师	注释、复注中指注释家或论书作者	173-629 ācariyā ti aṭṭhakathācariyā；175-634 aṭṭhakathāya saṃvaṇṇanakā ācariyā；178-1387 ācariyena sādhito；172-255 revatācariya
+ROW	ācariya	4	非术语		老师	作普通词时指世间技艺、婆罗门等的老师	现行只有律义，语料大量非律用法：185-169、189-1277 婆罗门之师；9-1053 象马驯教师；113-3776 jātaka 老师
+KEEP	saddha	93-929、86-351 saddho 有信的；149-2701 saddhāni kulāni；saddhaṃ/saddhāya 多为 saddhā（信）的形式
+KEEP	pavisati	168-1083 入村乞食；211-997 进入，普通词
+KEEP	pañha	95-1443 四种问题；130-2408 问题，普通词

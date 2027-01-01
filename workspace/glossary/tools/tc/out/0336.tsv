@@ -1,0 +1,13 @@
+ROW	bhojaputta	3	专名		波阇之子	赤马仙人（Rohitassa）自称出身，波阇族之子	87-492、87-503、167-1227 rohitasso nāma isi ahosiṃ bhojaputto；原解释「波阇国居民」过泛，改指本经语境
+ROW	bhojaputta	3	非术语		猎人	作普通词时指猎人（注释释为 luddaputta）	109-1237 bhojaputtā ti luddaputtā；114-680 呼猎人；172-86 bhojaputte ti luddake；64-1847 商卡巴拉本生
+KEEP	brahmacāripaṭiñña	42-347、76-285 定型句 abrahmacārī brahmacāripaṭiñño；136-438 布萨等处自称梵行者；义项单一，现行无误
+ROW	bārāṇasiseṭṭhi	0	非术语		波罗奈长者	作普通词时指本生等故事中的波罗奈富商/长者	语料全为「波罗奈城的长者」泛称（110-1742、111-260、112-2644、122-2350、122-3503 等，多为菩萨前生），未见与 Mahādhana 相关用法；删除「大财」专名行
+KEEP	cittādhipateyya	73-744 四增上之一；96-1725 chanda/vīriya/citta/vīmaṃsādhipateyya；190-576 心增上定；义项单一
+ASK	dibba-vihāra	词头带连字符，语料 0 处；正确拼写 dibbavihāra（33 段：204-835 四住之一、185-653 dibbavihāro mahaggatajjhānāni、66-888 色界禅那、191-1198）。总表尚无 dibbavihāra 行。建议：新建 dibbavihāra | 1 | | | 天住 | 注释中四住之一，指色界禅那；dibba-vihāra 改为重定向→dibbavihāra。需确认可否新建主词头
+ROW	duppasaha	0	非术语		难以胜伏的	作普通词时形容人、军、佛难以被制伏	语料全为形容词：87-470 durāsado duppasaho；108-3122 duppasaho ti durāsado；111-1402 军队；152-35 弥林达王；152-1597 涅槃之德；检索未见名为 Duppasaha 的国王，删除专名行
+VAR	duppasaha	duppasayho（148-1554 底本；sī. pī. ka. 作 duppasaho）
+KEEP	eḷakalomasamuṭṭhāna	139-62、138-2758 kāyato ca kāyacittato ca samuṭṭhāti；205-358 十三等起之一；义项单一
+KEEP	kakkhaḷatta	论：73-1710、74-604 地界 kakkhaḷattaṃ kakkhaḷabhāvo，179-1819 特相；非术语：216-1062、141-194 诤事 kakkhaḷattāya vāḷattāya 粗暴；现行两行与语料一致
+VAR	kakkhaḷatta	kakkhaḷatāya（syā. kaṃ.）
+ROW	kesī			kesi			kesī 为 kesi(n) 的主格/长音拼法，驯马师用例同一人（87-1039 kesiṃ assadammasārathiṃ，87-1042 hanāmi naṃ kesī）；总表已有 kesi 行（葛西，语料已核，兼收同名者）。另有 9-67 魔名、112-1160 仙人 Kesava 的称呼、17-2482 语法例「有发者」，均未见 Kesinī 之义，删除「凯西尼」行
+ROW	kokanadā	1			红莲天女	帕准那（Pajjunna）之女，相应部中礼赞佛陀的天女	167-509、167-511 kokanadā pajjunnassa dhītā；样本中 kokanadaṃ（红莲花 41-141、宫殿 216-1323）属中性 kokanada，已有该词行；删除「其他/红莲」行，改类1；其妹另见 culla-kokanadā

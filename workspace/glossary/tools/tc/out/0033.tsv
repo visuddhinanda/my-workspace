@@ -1,0 +1,12 @@
+KEEP	bala	157-543、73-536 五力/七力；74-2265 如来力；147-1315 兵力、103-203 体力为普通义，与现行两行一致
+ROW	arañña	1			林野	律中指村落及其周边以外之地；经中指远离村落处。	现行解释只讲不与取，过窄：213-200 ṭhapetvā gāmañca gāmūpacārañca avasesaṃ araññaṃ；100-1635/130-2229 经中 araññaṃ rukkhamūlaṃ 另有五百弓定义；216-2022、150-2531 比库住林野。译名不变
+KEEP	garu	203-1693 garuṃ saṅghādisesaṃ、律注 garu saṅghādiseso 为重罪义；69-2034、76-329 garuṃ katvā 尊重/作增上缘所缘，103-238 师长，属非术语行
+KEEP	saṅgaha	用户已审；176-65、120-1295 论中含摄（saṅgahaṃ gacchati）；159-907 ñātakānañca saṅgaho、184-143 摄受帮助，与现行两行一致
+ROW	vasā	3	药		脂	动物油脂；律中开许作药的五种脂，亦为三十二身分之一。	原类2只一行不合规则；211-647、203-2532 律中脂药；116-270、97-1204 三十二身分之 vasā（译名同为脂，不拆行）。样本多为 vasa/vasati 同形
+ROW	vasā	3	非术语		控制/由于	作普通词时多为 vasa 的变格（支配、由于）或 vasati 变形，亦指未调教母牛。	129-5798 vase vatteti 支配；177-4706 paccayadhammānaṃ vasā 由于；99-199 vasāhi 住；125-179 atthi vasā 未调教母牛
+ASK	sambahula	现行「首领 萨巴忽拉（阿马拉城首领）」一行在语料中找不到依据：20 条样本全为「众多」（216-933、153-950、40-587 等）；检索 sambahulo/sambahulassa/sambahulena 仅 59-1037 普通义，检索 sambahulā nāma、sambahulā khattiyā、amaraṃ nāma nagaraṃ 均无专名用法。是否删去专名行、改为类 0 单行「众多」（tag 非术语）？
+ROW	sīsa	0	非术语		头	作普通词时指头部；引申为首要者，也指金属铅。	现行译名「铅」不合语料：20 条样本全为「头」，如 85-9 sīsaṃ chindanti、100-488 sīsaṃ nhatvā、77-2660；铅义罕见
+ROW	bhojana	3	律学		正食	律中五种正食：饭、粥饭、麨、鱼、肉；同 bhojanīya。	原类2仅一行；212-1639、208-391 pañcannaṃ bhojanānaṃ 足食/正食；216-2762 anatirittaṃ bhojanaṃ。普通「食物」义很常见，补非术语行
+ROW	bhojana	3	非术语		食物	作普通词时泛指饮食，如「于食知量」。	74-1649、76-270 bhojane mattaññutā；152-870、99-1308、95-1818 一般食物
+KEEP	upādāya	74-550 catunnaṃ mahābhūtānaṃ upādāya 依于四大（术语在 upādārūpa）；88-321 anukampaṃ upādāya 出于；212-780 antamaso…upādāya 乃至，均普通词
+KEEP	rakkhati	164-1019 rakkhati cakkhundriyaṃ 守护根门；133-567、129-4063 守护，普通词；样本混入 rakkhasa（138-379、117-2305）

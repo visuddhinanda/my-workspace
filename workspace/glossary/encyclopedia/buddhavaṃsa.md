@@ -20,7 +20,7 @@ buddhavaṃsa 由 buddha（佛）与 vaṃsa（族系、传承）组成，在语
 
 《所行藏义注》（Cariyāpiṭaka-aṭṭhakathā）把发大愿的第四种缘说成：未见如来威力、未听闻其法，只是心志高远，想“*ahametaṃ buddhavaṃsaṃ buddhatantiṃ buddhapaveṇiṃ buddhadhammataṃ paripālessāmī*”（我要护持这佛的传承、佛的典规、佛的世系、佛的法性）。{{para|id=109-1935|title=cariyāpiṭaka-aṭṭhakathā 1935|style=reference}}《善妙义复注》（[[sādhuvilāsinī]]）所说全同。{{para|id=188-796|title=sādhuvilāsinī 796|style=reference}}
 
-《分别论义注》说，以“*‘Ahaṃ rattaññū asukaṃ buddhavaṃsaṃ, rājavaṃsaṃ, janapadavaṃsaṃ, gāmavaṃsaṃ, rattindivaparicchedaṃ, nakkhattamuhuttayogaṃ jānāmī’ ti majjanavasena uppanno māno rattaññumado nāma*”（“我是长夜知者，知道某佛的传承、王族的传承、国家的传承、村落的传承、昼夜的区分、星宿与时辰的会合”，以这样的骄傲而生起的慢，名为长夜知者的骄慢）。{{para|id=97-2076|title=vibhaṅga-aṭṭhakathā 2076|style=reference}}《精义明灯》（[[sāratthadīpanī-ṭīkā]]）{{para|id=204-1190|title=sāratthadīpanī-ṭīkā 1190|style=reference}}与《断痴论》（[[mohavicchedanī]]）{{para|id=180-2160|title=mohavicchedanī 2160|style=reference}}所说相同。
+《分别论义注》说，以“*‘Ahaṃ rattaññū asukaṃ buddhavaṃsaṃ, rājavaṃsaṃ, janapadavaṃsaṃ, gāmavaṃsaṃ, rattindivaparicchedaṃ, nakkhattamuhuttayogaṃ jānāmī’ ti majjanavasena uppanno māno rattaññumado nāma*”（“我是长夜知者，知道某佛的传承、王族的传承、国家的传承、村落的传承、昼夜的区分、星宿与时辰的会合”，以这样的骄傲而生起的慢，名为长夜知者的骄慢）。{{para|id=97-2076|title=vibhaṅga-aṭṭhakathā 2076|style=reference}}《精义明灯》（[[sāratthadīpanīṭīkā]]）{{para|id=204-1190|title=sāratthadīpanī-ṭīkā 1190|style=reference}}与《断痴论》（[[mohavicchedanī]]）{{para|id=180-2160|title=mohavicchedanī 2160|style=reference}}所说相同。
 
 《教史灯》（[[sāsanavaṃsappadīpikā]]）记载，阿奴律陀王攻破苏达摩城之后，罗曼那国（Rāmañña）的穆提马城分为六个僧团，其中之一名为“*buddhavaṃso*”（佛种姓派）。{{para|id=62-299|title=sāsanavaṃsappadīpikā 299|style=reference}}
 

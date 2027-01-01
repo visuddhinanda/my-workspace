@@ -1,0 +1,11 @@
+KEEP	pāpadhammatara	76-351、87-1685 "pāpadhammena pāpadhammataro" 补特伽罗分类中的比较级，恶者中更恶者，普通词
+KEEP	ratanagharacetiya	107-806、123-209、130-2135 佛陀观察论藏七日之处，"taṃ ṭhānaṃ ratanagharacetiyaṃ nāma jātaṃ"，与现行一致
+KEEP	rāgasaṅga	74-2914 五执着（rāga/dosa/moha/māna/diṭṭhisaṅga）之首；149-2437 七执着之首；含义单一
+KEEP	rājakārāma	132-1021 巴谢那地王所建、城南；137-794 raññā pasenadikosalena kataṃ；171-2101 sāvatthiyaṃ viharati rājakārāme
+ASK	sa-upādisesa-nibbāna	--lemma 0 条，连字符拼写语料无；语料作 saupādisesā nibbānadhātu（158-400 如是语、153-545 导论、124-802）或连写 saupādisesanibbānadhātu（67-746、173-211、180-1522）、saupādisesanibbāna（123-811），但总表无对应主词头。建议词头改为 saupādisesanibbānadhātu（或 saupādisesanibbāna）类1 有余涅槃界/有余涅槃，本行改重定向；需先定主词头
+KEEP	saccapaññatti	76-6、76-10 人施设论六施设之一"saccānaṃ saccapaññatti"；44-113、96-71、180-160 同
+KEEP	sahadhammā	94-1079、104-1173 "varuṇā sahadhammā ca" 大会经天众；109-979、146-567 "sahadhammā ekasāsanī" 同修（普通义）；130-1496、210-667 sahadhamma(ṃ) 为另一词（同法/学处），不计
+ASK	sahetuka-citta	--lemma 0 条，连字符拼写语料无；语料只有连写 sahetukacittesu（6 段：174-1090、176-1175、180-1592、67-914），均为论藏"有因心"义。总表有 sahetuka（类3 有因）与 sahetukacittasamaṅgī，但无 sahetukacitta 主词头。建议词头改为 sahetukacitta（类1 有因心），或本行改重定向到 sahetuka
+KEEP	sambodhavagga	86-1030、86-1063 增支部九集第一品"sambodhavaggo paṭhamo"；42-520 结集问答 sambodhavagge ruṇṇasutta
+ASK	samuccheda-pahāna	--lemma 0 条，连字符拼写语料无；语料作 samucchedappahāna（约 91 段：65-2040 清净道论、120-501、124-177、181-349 道智断烦恼不再生起），96-2235 作 samucchedapahāna。总表无主词头（仅 samuccheda 正断、pahāna 断）。建议词头改为 samucchedappahāna（类1 正断断，五断之一），本行改重定向；需先建主词头
+VAR	samuccheda-pahāna	samucchedapahāna（96-2235 法集论义注）；正规写作 samucchedappahāna

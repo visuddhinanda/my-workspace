@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[arahant]]
+- [[arahanta]]
 - [[asaṅkhata]]
 - [[nirodha]]
 - [[ariyamagga]]

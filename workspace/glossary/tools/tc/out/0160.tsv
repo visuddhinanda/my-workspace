@@ -1,0 +1,13 @@
+KEEP	sevanti	sevati 现在时复数，样本全为「亲近、从事、习行」普通义：111-300 etaṃ ariyā sevanti；152-816 paṭisallānaṃ sevanti；86-986 sevanti bhajanti
+ROW	arūpa-bhava			arūpabhava		异体拼写，见 arūpabhava	wikipali --lemma 0 条；语料写作 arūpabhava（总表已有主词头，用户已审·百科已写），连字符拼写改重定向
+ROW	rahogata	0	非术语		独处	作普通词时指独自到静处（常与 paṭisallīna 连用）	样本全为普通义：157-73 rahogatassa paṭisallīnassa；165-1051 aṅgulimālo rahogato；111-638 mantayavho rahogatā。品名是 rahogatavagga（170-1338 受相应第二品、171-1763 阿那律相应第一品），另有 rahogatasutta，应归各自词头，不属本词；「其他」行无实据，删
+ROW	vivaṭṭa	4			离轮转	与 vaṭṭa（轮转）相对，指出世间法、涅槃	191-1188 vaṭṭaṃ nāma saṃsāro, vivaṭṭaṃ nibbānaṃ；99-219 vivaṭṭaṃ nāma nava lokuttara；186-1420/97-526 后二谛为 vivaṭṭa；179-2191 vivaṭṭanti nibbānaṃ；此义占多数，主义项无 tag
+ROW	vivaṭṭa	4	劫		成劫	劫的四阿僧祇之三（世界生成期），与 saṃvaṭṭa 相对	65-205/109-81 idaṃ tatiyaṃ asaṅkhyeyyaṃ vivaṭṭo；204-1110 saṃvaṭṭo…vivaṭṭo vivaṭṭaṭṭhāyī；23-793 vaḍḍhamāno kappo vivaṭṭo（参 vivaṭṭakappa 成劫）
+ROW	vivaṭṭa	4	律学		中条	衣的中条（参见cīvara）。	140-787 vivaṭṭanti maṇḍalañca aḍḍhamaṇḍalañca ekato katvā sibbitaṃ majjhimakhaṇḍaṃ；202-1717；9-831 cīvaramajjhagatamaggo
+ROW	vivaṭṭa	4	非术语		退转、揭开	作普通词时指转离、揭去（vivaṭṭeti 的名词/分词用法）	189-674 vivaṭṭetvāti vivaṭṭaṃ katvā vigametvā（揭去覆盖）；120-2069 vivaṭṭatoti nivattantassa
+ROW	cakkhu-dhātu			cakkhudhātu		异体拼写，见 cakkhudhātu	wikipali --lemma 0 条；语料写作 cakkhudhātu（总表已有主词头，用户已审·百科已写），连字符拼写改重定向
+KEEP	seniya	用户已审，语料无明确问题：165-235 acelo seniyo kukkuravatiko（裸形者）；215-532/93-595 rājā māgadho seniyo bimbisāro（主义项，占绝大多数）。115-2967 aṭṭhārasa seniyo 为 seṇi（行会）复数同形，不算本词
+KEEP	abhayā	样本多为 abhaya 普通义（113-3225 abhayañca yo sabbabhūtesu deti；213-1619 disā abhayā）；长老尼为 Thig 专名，现行两行与语料一致。215-2039 abhayaṃ rājakumāraṃ 属阳性 abhaya 词头
+KEEP	sivi	用户已审，语料无明确问题：117-3733 sivayo、147-9123 sivīnaṃ（尸毗国/人，主义项）；117-5667 api sivi putte passesi（呼尸毗王）。9-2507/96-279 sive 为 siva（吉祥）同形，不算本词
+KEEP	tusita	74-3307 tusitānaṃ devānaṃ āyuppamāṇaṃ；89-336 tusitaṃ kāyaṃ upapanno（天名）；131-322 tusitassāti tuṭṭhacittassa（普通义「满足」），两行与语料一致
+ROW	jhāna-paccaya			jhānapaccaya		异体拼写，见 jhānapaccaya	wikipali --lemma 0 条；语料写作 jhānapaccaya（总表已有主词头，论 188/16/25），连字符拼写改重定向

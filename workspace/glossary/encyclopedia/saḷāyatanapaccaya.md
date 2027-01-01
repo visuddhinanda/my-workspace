@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 《中部·爱尽大经》（[[mahātaṇhāsaṅkhayasutta]]）中，佛陀逐支向比库们确认：“*Saḷāyatanapaccayā phassoti iti kho panetaṃ vuttaṃ; saḷāyatanapaccayā nu kho, bhikkhave, phasso, no vā, kathaṃ vā ettha hotī*”（“六处缘触”，这样说过了；诸比库，触是以六处为缘，还是不是？在这里是怎样的？），比库们回答：“*Saḷāyatanapaccayā, bhante, phasso*”（尊者，触以六处为缘）。{{para|id=164-1332|title=majjhimanikāyapāḷi 1332|style=reference}}
 
-《相应部·缘经（Paccayasutta）》说，“六处缘触”等，无论如来出世与否，此界常住，是法住性、法定性。{{para|id=168-136|title=saṃyuttanikāyapāḷi 136|style=reference}}佛陀说，不近两边而以中道说法：“六处缘触”等{{para|id=168-283|title=saṃyuttanikāyapāḷi 283|style=reference}}；对各支的智，也以“*saḷāyatanapaccayā phassoti ñāṇaṃ*”（“六处缘触”之智）的方式列出，见于《相应部·第二智事经（Dutiyañāṇavatthusutta）》{{para|id=168-279|title=saṃyuttanikāyapāḷi 279|style=reference}}、《分别论》{{para|id=74-2450|title=vibhaṅgapāḷi 2450|style=reference}}与[[paṭisambhidāmagga-aṭṭhakathā]]。{{para|id=120-2275|title=paṭisambhidāmagga-aṭṭhakathā 2275|style=reference}}《相应部·高赏比经（Kosambisutta）》中，穆西拉尊者（Musila）说他不依信仰等而自知“六处缘触”等{{para|id=168-518|title=saṃyuttanikāyapāḷi 518|style=reference}}；《须深经（Susimasutta）》中，佛陀问须深（Susima）是否见到“六处缘触”等。{{para|id=168-551|title=saṃyuttanikāyapāḷi 551|style=reference}}
+《相应部·缘经（Paccayasutta）》说，“六处缘触”等，无论如来出世与否，此界常住，是法住性、法定性。{{para|id=168-136|title=saṃyuttanikāyapāḷi 136|style=reference}}佛陀说，不近两边而以中道说法：“六处缘触”等{{para|id=168-283|title=saṃyuttanikāyapāḷi 283|style=reference}}；对各支的智，也以“*saḷāyatanapaccayā phassoti ñāṇaṃ*”（“六处缘触”之智）的方式列出，见于《相应部·第二智事经（Dutiyañāṇavatthusutta）》{{para|id=168-279|title=saṃyuttanikāyapāḷi 279|style=reference}}、《分别论》{{para|id=74-2450|title=vibhaṅgapāḷi 2450|style=reference}}与[[paṭisambhidāmaggaaṭṭhakathā]]。{{para|id=120-2275|title=paṭisambhidāmagga-aṭṭhakathā 2275|style=reference}}《相应部·高赏比经（Kosambisutta）》中，穆西拉尊者（Musila）说他不依信仰等而自知“六处缘触”等{{para|id=168-518|title=saṃyuttanikāyapāḷi 518|style=reference}}；《须深经（Susimasutta）》中，佛陀问须深（Susima）是否见到“六处缘触”等。{{para|id=168-551|title=saṃyuttanikāyapāḷi 551|style=reference}}
 
 《相应部·芦束经（Naḷakalāpīsutta）》中，沙利子（[[sāriputta]]）以两束芦苇互相依靠为喻说名色与识互为缘，接着说“*nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso*”（名色缘六处，六处缘触）。{{para|id=168-515|title=saṃyuttanikāyapāḷi 515|style=reference}}
 
@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 与受的关系
 
-[[visuddhimagga]]解释“触的是触，感受的是受”时说：“*Vedayitaṃ vedanāti yaṃ paṭisandhiviññāṇena vā saḷāyatanapaccayena vā phassena saha uppannaṃ vipākavedayitaṃ, sā vedanāti evamattho veditabbo*”（“感受的是受”，即与结生识或与以六处为缘的触一同生起的异熟感受，是受）。{{para|id=65-1274|title=visuddhimagga 1274|style=reference}}《分别论义注》{{para|id=97-965|title=vibhaṅga-aṭṭhakathā 965|style=reference}}与[[paṭisambhidāmagga-aṭṭhakathā]]{{para|id=120-991|title=paṭisambhidāmagga-aṭṭhakathā 991|style=reference}}所说全同。
+[[visuddhimagga]]解释“触的是触，感受的是受”时说：“*Vedayitaṃ vedanāti yaṃ paṭisandhiviññāṇena vā saḷāyatanapaccayena vā phassena saha uppannaṃ vipākavedayitaṃ, sā vedanāti evamattho veditabbo*”（“感受的是受”，即与结生识或与以六处为缘的触一同生起的异熟感受，是受）。{{para|id=65-1274|title=visuddhimagga 1274|style=reference}}《分别论义注》{{para|id=97-965|title=vibhaṅga-aṭṭhakathā 965|style=reference}}与[[paṭisambhidāmaggaaṭṭhakathā]]{{para|id=120-991|title=paṭisambhidāmagga-aṭṭhakathā 991|style=reference}}所说全同。
 
 [[visuddhimagga]]以疮为喻：“*Gaṇḍapīḷakāghaṭṭanaṃ viya saḷāyatanapaccayā phasso*”（六处缘触好比疮疖被触碰），触缘受则好比触碰的痛苦。{{para|id=65-1284|title=visuddhimagga 1284|style=reference}}《分别论义注》所说全同。{{para|id=97-985|title=vibhaṅga-aṭṭhakathā 985|style=reference}}
 
@@ -78,7 +78,7 @@ content_type: markdown-e2
 
 《大义释》的偈句说：“*Yathā ninnā pavattanti, chandena pariṇāmitā*”（如向低处流去，为欲所转），{{para|id=149-210|title=mahāniddesapāḷi 210|style=reference}}“*Acchinnadhārā vattanti, saḷāyatanapaccayā*”（以六处为缘，相续不断地转起）。{{para|id=149-211|title=mahāniddesapāḷi 211|style=reference}}{{para|id=149-602|title=mahāniddesapāḷi 602|style=reference}}
 
-《大义释义注》与[[paṭisambhidāmagga-aṭṭhakathā]]都以“*Saḷāyatanapaccayā phassoti*”为标题引出对这一句的解释。{{para|id=118-842|title=mahāniddesa-aṭṭhakathā 842|style=reference}}{{para|id=120-1341|title=paṭisambhidāmagga-aṭṭhakathā 1341|style=reference}}
+《大义释义注》与[[paṭisambhidāmaggaaṭṭhakathā]]都以“*Saḷāyatanapaccayā phassoti*”为标题引出对这一句的解释。{{para|id=118-842|title=mahāniddesa-aṭṭhakathā 842|style=reference}}{{para|id=120-1341|title=paṭisambhidāmagga-aṭṭhakathā 1341|style=reference}}
 
 {{ref}}
 

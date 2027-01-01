@@ -14,9 +14,9 @@ content_type: markdown-e2
 
 ### 以身所作的业
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]《身业门论》（Kāyakammadvārakathā）解释这个名称：“*evameva kāyadvārena kataṃ kammampi kāyakammanti dvārena nāmaṃ labhati*”（同样地，经由身门所作的业也依门而得名“身业”）；又说：“*Tattha añño kāyo, aññaṃ kammaṃ, kāyena pana katattā taṃ kāyakammanti vuccati*”（其中身是一回事，业是另一回事，但因为是以身所作，所以称它为身业）。{{para|id=96-1040|title=dhammasaṅgaṇī-aṭṭhakathā 1040|style=reference}}同书引古义注师的偈：“*Kāyena ce kataṃ kammaṃ, kāyakammanti vuccati*”（若是以身所作的业，就称为身业）。{{para|id=96-1041|title=dhammasaṅgaṇī-aṭṭhakathā 1041|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]《身业门论》（Kāyakammadvārakathā）解释这个名称：“*evameva kāyadvārena kataṃ kammampi kāyakammanti dvārena nāmaṃ labhati*”（同样地，经由身门所作的业也依门而得名“身业”）；又说：“*Tattha añño kāyo, aññaṃ kammaṃ, kāyena pana katattā taṃ kāyakammanti vuccati*”（其中身是一回事，业是另一回事，但因为是以身所作，所以称它为身业）。{{para|id=96-1040|title=dhammasaṅgaṇī-aṭṭhakathā 1040|style=reference}}同书引古义注师的偈：“*Kāyena ce kataṃ kammaṃ, kāyakammanti vuccati*”（若是以身所作的业，就称为身业）。{{para|id=96-1041|title=dhammasaṅgaṇī-aṭṭhakathā 1041|style=reference}}
 
-[[mahāniddesa-aṭṭhakathā]]解释“在身业上”一词：“*Kāyakammeti kāyato pavatte, kāyena vā pavatte kāyakamme*”（“在身业上”：在从身转起、或以身转起的身业上）。{{para|id=118-433|title=mahāniddesa-aṭṭhakathā 433|style=reference}}
+[[mahāniddesaaṭṭhakathā]]解释“在身业上”一词：“*Kāyakammeti kāyato pavatte, kāyena vā pavatte kāyakamme*”（“在身业上”：在从身转起、或以身转起的身业上）。{{para|id=118-433|title=mahāniddesa-aṭṭhakathā 433|style=reference}}
 
 ### 身业是思
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ### 门与业的确定
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]提出一个疑问：语业也会在身表中转起，身业也会在语表中转起，门与业如何确定？回答是依“多分”而定：“*Kāyakammameva hi yebhuyyena kāyaviññattiyaṃ pavattati na itarāni, tasmā kāyakammassa yebhuyyena pavattito tassā kāyakammadvārabhāvo siddho*”（因为多半只有身业在身表中转起，其余的不然，所以由于身业多半在此转起，它作为身业门就成立了）；“*Kāyakammaṃ pana kāyadvāramhiyeva bahulaṃ pavattati appaṃ vacīdvāre. Tasmā kāyadvāre bahulaṃ pavattito etassa kāyakammabhāvo siddho*”（而身业多在身门转起，少在语门转起；所以由于多在身门转起，它作为身业就成立了）。{{para|id=96-1052|title=dhammasaṅgaṇī-aṭṭhakathā 1052|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]提出一个疑问：语业也会在身表中转起，身业也会在语表中转起，门与业如何确定？回答是依“多分”而定：“*Kāyakammameva hi yebhuyyena kāyaviññattiyaṃ pavattati na itarāni, tasmā kāyakammassa yebhuyyena pavattito tassā kāyakammadvārabhāvo siddho*”（因为多半只有身业在身表中转起，其余的不然，所以由于身业多半在此转起，它作为身业门就成立了）；“*Kāyakammaṃ pana kāyadvāramhiyeva bahulaṃ pavattati appaṃ vacīdvāre. Tasmā kāyadvāre bahulaṃ pavattito etassa kāyakammabhāvo siddho*”（而身业多在身门转起，少在语门转起；所以由于多在身门转起，它作为身业就成立了）。{{para|id=96-1052|title=dhammasaṅgaṇī-aṭṭhakathā 1052|style=reference}}
 
 ### 从哪些门生起
 
@@ -78,7 +78,7 @@ content_type: markdown-e2
 
 ## 佛陀的身业
 
-[[mahāniddesapāḷi]]说：“*Sabbaṃ kāyakammaṃ buddhassa bhagavato ñāṇānuparivatti, sabbaṃ vacīkammaṃ ñāṇānuparivatti, sabbaṃ manokammaṃ ñāṇānuparivatti*”（[[buddha]][[bhagavā]]的一切身业随[[ñāṇa]]而转，一切[[vacīkamma]]随[[ñāṇa]]而转，一切[[manokamma]]随[[ñāṇa]]而转）。{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}[[nettippakaraṇapāḷi]]作：“*Bhagavato sabbaṃ kāyakammaṃ ñāṇapubbaṅgamaṃ ñāṇānuparivatti*”（[[bhagavā]]的一切身业以[[ñāṇa]]为前导，随[[ñāṇa]]而转）。{{para|id=153-252|title=nettippakaraṇapāḷi 252|style=reference}}[[mahāniddesa-aṭṭhakathā]]解释：“*Ñāṇānuparivattīti ñāṇaṃ anuparivatti, ñāṇavirahitaṃ na hotīti attho*”（“随[[ñāṇa]]而转”：随[[ñāṇa]]而转，意思是不离[[ñāṇa]]）。{{para|id=118-1124|title=mahāniddesa-aṭṭhakathā 1124|style=reference}}
+[[mahāniddesapāḷi]]说：“*Sabbaṃ kāyakammaṃ buddhassa bhagavato ñāṇānuparivatti, sabbaṃ vacīkammaṃ ñāṇānuparivatti, sabbaṃ manokammaṃ ñāṇānuparivatti*”（[[buddha]][[bhagavā]]的一切身业随[[ñāṇa]]而转，一切[[vacīkamma]]随[[ñāṇa]]而转，一切[[manokamma]]随[[ñāṇa]]而转）。{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}[[nettippakaraṇapāḷi]]作：“*Bhagavato sabbaṃ kāyakammaṃ ñāṇapubbaṅgamaṃ ñāṇānuparivatti*”（[[bhagavā]]的一切身业以[[ñāṇa]]为前导，随[[ñāṇa]]而转）。{{para|id=153-252|title=nettippakaraṇapāḷi 252|style=reference}}[[mahāniddesaaṭṭhakathā]]解释：“*Ñāṇānuparivattīti ñāṇaṃ anuparivatti, ñāṇavirahitaṃ na hotīti attho*”（“随[[ñāṇa]]而转”：随[[ñāṇa]]而转，意思是不离[[ñāṇa]]）。{{para|id=118-1124|title=mahāniddesa-aṭṭhakathā 1124|style=reference}}
 
 ## 律中的身业
 
@@ -88,15 +88,15 @@ content_type: markdown-e2
 
 ### 罪的业分类
 
-[[kaṅkhāvitaraṇī]]把业的分类作为判析每条[[sikkhāpada]]的一个项目：“*Sabbā ca kāyakammavacīkammatadubhayavasena tividhā honti. Tattha kāyadvāre āpajjitabbā kāyakamman ti vuccati, vacīdvāre āpajjitabbā vacīkamman ti vuccati, ubhayattha āpajjitabbā kāyakammaṃ vacīkammañcāti, manodvāre āpatti nāma natthi*”（一切[[āpatti]]又依身业、[[vacīkamma]]、两者兼具而分三种。其中，在身门违犯的称为身业，在语门违犯的称为[[vacīkamma]]，在两处违犯的称为身业与[[vacīkamma]]；在意门没有所谓[[āpatti]]）。{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}[[uttaravinicchaya-ṭīkā]]补充诸阿阇梨的说法：“*Manodvāre āpatti nāma natthīti ca idaṃ yebhuyyavasena vuttaṃ*”（“在意门没有所谓[[āpatti]]”这话是就多分而说的）。{{para|id=201-5031|title=uttaravinicchaya-ṭīkā 5031|style=reference}}
+[[kaṅkhāvitaraṇī]]把业的分类作为判析每条[[sikkhāpada]]的一个项目：“*Sabbā ca kāyakammavacīkammatadubhayavasena tividhā honti. Tattha kāyadvāre āpajjitabbā kāyakamman ti vuccati, vacīdvāre āpajjitabbā vacīkamman ti vuccati, ubhayattha āpajjitabbā kāyakammaṃ vacīkammañcāti, manodvāre āpatti nāma natthi*”（一切[[āpatti]]又依身业、[[vacīkamma]]、两者兼具而分三种。其中，在身门违犯的称为身业，在语门违犯的称为[[vacīkamma]]，在两处违犯的称为身业与[[vacīkamma]]；在意门没有所谓[[āpatti]]）。{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}[[uttaravinicchayaṭīkā]]补充诸阿阇梨的说法：“*Manodvāre āpatti nāma natthīti ca idaṃ yebhuyyavasena vuttaṃ*”（“在意门没有所谓[[āpatti]]”这话是就多分而说的）。{{para|id=201-5031|title=uttaravinicchaya-ṭīkā 5031|style=reference}}
 
-[[vimativinodanī-ṭīkā]]说明这一分类同样依“多分”而立：“*Kāyavacīdvārehi āpajjitabbampi kāyakamme vā vacīkamme vā saṅgayhati. Tattha bāhullavuttito adinnādānamusāvādādayo viyā*”（经由身、语两门违犯的，也摄入身业或[[vacīkamma]]，因为多在那里转起，如同[[adinnādāna]]、妄语等）。{{para|id=210-419|title=vimativinodanī-ṭīkā 419|style=reference}}
+[[vimativinodanīṭīkā]]说明这一分类同样依“多分”而立：“*Kāyavacīdvārehi āpajjitabbampi kāyakamme vā vacīkamme vā saṅgayhati. Tattha bāhullavuttito adinnādānamusāvādādayo viyā*”（经由身、语两门违犯的，也摄入身业或[[vacīkamma]]，因为多在那里转起，如同[[adinnādāna]]、妄语等）。{{para|id=210-419|title=vimativinodanī-ṭīkā 419|style=reference}}
 
 ## 《论事》中的判定
 
 ### 身业可见吗
 
-[[kathāvatthupāḷi]]记载一种主张：因为看得见人前进、后退、屈伸，所以“*kāyakammaṃ sanidassanan*”（身业是[[sanidassana]]的）。{{para|id=77-1867|title=kathāvatthupāḷi 1867|style=reference}}[[kathāvatthu-aṭṭhakathā]]说这是[[andhakā@部派]]的主张，他们见到身表时手足等的[[rūpa@所缘]]，便执取地界等是[[sanidassana]]的：“*kāyaviññattikāle hatthapādādirūpañca disvā ‘pathavīdhātuādayo sanidassanā’ti laddhi, seyyathāpi andhakānaṃ*”（见到身表时手足等的色，而有“地界等是[[sanidassana]]的”这种见解，如[[andhakā@部派]]）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}
+[[kathāvatthupāḷi]]记载一种主张：因为看得见人前进、后退、屈伸，所以“*kāyakammaṃ sanidassanan*”（身业是[[sanidassana]]的）。{{para|id=77-1867|title=kathāvatthupāḷi 1867|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是[[andhakā@部派]]的主张，他们见到身表时手足等的[[rūpa@所缘]]，便执取地界等是[[sanidassana]]的：“*kāyaviññattikāle hatthapādādirūpañca disvā ‘pathavīdhātuādayo sanidassanā’ti laddhi, seyyathāpi andhakānaṃ*”（见到身表时手足等的色，而有“地界等是[[sanidassana]]的”这种见解，如[[andhakā@部派]]）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}
 
 ### 色是业吗
 

@@ -1,0 +1,14 @@
+ROW	dhamma-ṭṭhiti-ñāṇa			dhammaṭṭhitiñāṇa	法住智	连字符写法，见 dhammaṭṭhitiñāṇa	--lemma 0 条，语料无连字符写法；作 dhammaṭṭhitiñāṇa 命中 61 段（134-242 paccayākāre ñāṇaṃ、65-1864 Susima 经）；总表已有主词头 dhammaṭṭhitiñāṇa（用户已审），改重定向
+ROW	mukhanimitta	3	禅修		口相	入出息念中指上唇中央、鼻息触及之处。	189-354 mukhanimittaṃ nāma uttaroṭṭhassa vemajjhappadeso；210-625 laddhanāme uttaroṭṭhe；120-1694；179-2192 nāsikagge vā mukhanimitte vā
+ROW	mukhanimitta	3	非术语		面影	作普通词时指镜中、水中所见自己的面容映像。	216-1214 律：不得于镜或水钵照 mukhanimittaṃ；82-406、88-1310 sakaṃ mukhanimittaṃ paccavekkhamāno；179-2193 ādāsatale 喻
+ASK	nicca-saññā	--lemma 0 条，带连字符的拆写形；语料作 niccasaññā（搜 niccasaññā/niccasaññaṃ 命中 88 段：120-527 niccanti saññaṃ；199-315 saṅkhārā niccāti pavattaṃ viparītasaññaṃ；191-117 四颠倒之想），义与现行「常想」一致。总表无 niccasaññā 主词头，ROW 不能改名：建议词头改为 niccasaññā（类1、常想、解释「视诸行为常的颠倒想，无常随观所断」），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+KEEP	passāsa	138-1679 律义注 passāso = anto pavisanavāto（入），并注明经注反之；121-517、118-574 经注 passāso = bahinikkhamana（出）；66-1149 清净道论大疏依律注；两义分行正确
+ASK	pañca-sīla	--lemma 0 条，带连字符的拆写形；语料作 pañcasīla（搜 pañcasīlaṃ/pañcasīlāni/pañcasīla 命中 67 段：130-1495 ariyakantasīlāni nāma pañcasīlāni；1-909 gahaṭṭhānaṃ niccasīlavasena pañcasīlaṃ；107-2360 pañcasīlaṃ samādiyitvā），义与现行「五戒·在家五戒」一致。总表无 pañcasīla 主词头，ROW 不能改名：建议词头改为 pañcasīla（类1、五戒），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+ROW	uppādeyya			uppādeti	令生起	动词 uppādeti 的愿望式，见 uppādeti	样本全为 uppādeti 的愿望式（133-1156 abhiratiṃ uppādeyya、74-2460 lohitaṃ uppādeyya、118-1813 cetanaṃ na uppādeyya），非独立词；总表已有 uppādeti（类0），仿 buddhā→buddha 改重定向
+ROW	aparantā			aparanta	阿波兰多	aparanta 的复数/阴性形，见 aparanta	语料 aparantā 仅 1 处：143-13784 Suraṭṭhā aparantā ca（阿波兰多地方的人，即 aparanta 地名义）；其余样本均为 aparante/aparantaṃ 后际义（74-2703、93-159）或物体后端（138-1349），总表 aparanta 已分「后际/地名/非术语」三行，本词头改重定向
+ROW	datta	3	人名		达达	人名；语法书例句中的泛称人名，亦为菩萨（Bhūridatta）本名、长老名等。	19-1026、19-1015 语法例句 datto gamayati；122-105 datto vā mitto vā 泛称；109-916 Dattoti bodhisattassa nāmaṃ；128-3172 长老 Datta；63-8327 Mahāvaṃsa 守门人 Datta。原 tag「首领·达那毕提首领」语料未见，并入人名行（同名不同人不拆行）
+ROW	datta	3	非术语		镰刀	作普通词时多指镰刀（dattena lunāti）；作「所施」义在圣典中罕用，多用 dinna。	14-1986 dattena vihiṃ lunāti、17-1681 dattena vīhayo lunāti（镰刀）；16-660/16-661 Saddanīti：datta「所施」义不见于佛语，dinna 代之
+ROW	guttā			gutta	古达	gutta 的阴性/复数形，见 gutta	样本为 gutta 的阴性或复数：148-929 tayājja guttā viharemu（受守护）、150-1351 guttā gopitā rakkhitā；106-2574 长老尼 Guttā（总表 gutta 人名行已含「长老尼古达」），本词头改重定向到 gutta
+ROW	osadhī	3			药星	星名（启明星），经中常喻光辉遍照。	【用户已审：主义项去 tag 保留】126-550、160-796 osadhī viya tārakā；127-579、186-14 释为 osadhānaṃ anubalappadāyikā tārakā；107-376。问题：「其他/药/另有同名者，见原释义」行无实义，20 条样本中星名之外只有药草普通义（93-745 osadhīnaṃ、152-1403 osadhi vanappati、21-1953 词典），未见第三义，建议删该行，类改 3
+ROW	osadhī	3	非术语		药草	作普通词时义为药草，一般不是专名	93-745 osadhīnaṃ；152-1403 tiṇa latā … osadhi vanappati；9-1637、21-1953 词典
+VAR	datta	ditto → datto（sī. syā. pī.）见 147-6621

@@ -1,0 +1,2131 @@
+[
+  {
+    "book": 147,
+    "para": 3,
+    "level": 1,
+    "title": "Jātakapāḷi(Dutiyo bhāgo)",
+    "translations": [],
+    "layer": "mula",
+    "paragraphs": 11526,
+    "chars": 453323,
+    "parent": null,
+    "prev": null,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 5,
+    "level": 2,
+    "title": "17. Cattālīsanipāto",
+    "translations": [],
+    "layer": "mula",
+    "paragraphs": 760,
+    "chars": 32251,
+    "parent": 3,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 6,
+    "level": 4,
+    "title": "521. Tesakuṇajātakaṃ (1)",
+    "translations": [],
+    "layer": "mula",
+    "paragraphs": 148,
+    "chars": 5543,
+    "parent": 5,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 5,
+        "title": "17. Cattālīsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 154,
+    "level": 4,
+    "title": "522. Sarabhaṅgajātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. สรภังคชาดก (๕๒๒) ว่าด้วยสรภังคดาบสแก้ปัญหา"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 143,
+    "chars": 6880,
+    "parent": 5,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 5,
+        "title": "17. Cattālīsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 297,
+    "level": 4,
+    "title": "523. Alambusājātakaṃ (3)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. อลัมพุสาชาดก (๕๒๓) ว่าด้วยเทพธิดาอลัมพุสา (พระศาสดาเมื่อจะทรงทำเนื้อความนั้นให้แจ่มแจ้ง จึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 149,
+    "chars": 5604,
+    "parent": 5,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 5,
+        "title": "17. Cattālīsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 446,
+    "level": 4,
+    "title": "524. Saṅkhapālajātakaṃ (4)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๔. สังขปาลชาดก (๕๒๔) ว่าด้วยสังขปาลนาคราช"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 160,
+    "chars": 7684,
+    "parent": 5,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 5,
+        "title": "17. Cattālīsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 606,
+    "level": 4,
+    "title": "525. Cūḷasutasomajātakaṃ (5)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ĀmantayāmiM5.189 nigaman ti idaṃ satthā jetavane viharanto nekkhammapāramiṃ ārabbha kathesi .\nPaccuppannavatthu mahānāradakassapajātaka sadisameva ( jā .2.22.1153 ādayo ).\nAtīte pana bārāṇasī sudassanaṃ nāma nagaraṃ ahosi , tattha brahmadatto nāma rājā aj"
+      },
+      {
+        "lang": "en",
+        "title": "๕. จูฬสุตโสมชาดก (๕๒๕) ว่าด้วยเหตุที่พระเจ้าจูฬสุตโสมออกผนวช"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 159,
+    "chars": 6521,
+    "parent": 5,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 5,
+        "title": "17. Cattālīsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 765,
+    "level": 2,
+    "title": "18. Paṇṇāsanipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พระสุตตันตปิฎก ขุททกนิกาย ชาดก เล่มที่ ๔ ภาคที่ ๑ ขอนอบน้อมแด่พระผู้มีพระภาคอรหันตสัมมาสัมพุทธเจ้าพระองค์นั้น ปัญญาสนิบาตชาดก"
+      },
+      {
+        "lang": "en",
+        "title": "พระสุตตันตปิฎก ขุททกนิกาย ชาดก ภาค ๒ ขอนอบน้อมพระผู้มีพระภาคอรหันตสัมมาสัมพุทธเจ้าพระองค์นั้น ๑๘. ปัญญาสนิบาต"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 568,
+    "chars": 23869,
+    "parent": 3,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 766,
+    "level": 4,
+    "title": "526. Niḷinikājātakaṃ (1)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. นฬินิกาชาดก (๕๒๖) ว่าด้วยพระราชธิดานฬินิกา"
+      },
+      {
+        "lang": "en",
+        "title": "๑. นฬินิกาบาตชาดก ว่าด้วยราชธิดาทำลายตบะของดาบส"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 171,
+    "chars": 8154,
+    "parent": 765,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 765,
+        "title": "18. Paṇṇāsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 937,
+    "level": 4,
+    "title": "527. Ummādantījātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. อุมมาทันตีชาดก (๕๒๗) ว่าด้วยเสนาบดีถวายนางอุมมาทันตีแด่พระราชา"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 199,
+    "chars": 8479,
+    "parent": 765,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 765,
+        "title": "18. Paṇṇāsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1136,
+    "level": 4,
+    "title": "528. Mahābodhijātakaṃ (3)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. มหาโพธิชาดก ว่าด้วยปฏิปทาของผู้นำ"
+      },
+      {
+        "lang": "en",
+        "title": "3. මහාබෝධි ජාතකය"
+      },
+      {
+        "lang": "en",
+        "title": "๓. มหาโพธิชาดก (๕๒๘) ว่าด้วยโพธิกุมารโพธิสัตว์"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 197,
+    "chars": 7219,
+    "parent": 765,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 765,
+        "title": "18. Paṇṇāsanipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1333,
+    "level": 2,
+    "title": "19. Saṭṭhinipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑๙. สัฏฐินิบาต"
+      },
+      {
+        "lang": "en",
+        "title": "19. සට්ඨි නිපාතය"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 421,
+    "chars": 15914,
+    "parent": 3,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1334,
+    "level": 4,
+    "title": "529. Soṇakajātakaṃ (1)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. โสณกชาดก (๕๒๙) ว่าด้วยพระราชาพระราชทานรางวัลแก่ผู้พบโสณกกุมาร"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 212,
+    "chars": 7943,
+    "parent": 1333,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 1333,
+        "title": "19. Saṭṭhinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1546,
+    "level": 4,
+    "title": "530. Saṃkiccajātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. สังกิจจชาดก (๕๓๐) ว่าด้วยสังกิจจฤๅษี (พระศาสดาทรงปรารภพระเจ้าอชาตศัตรูผู้ทำปิตุฆาต จึงตรัสสังกิจจชาดกนี้ว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "2. සඞ්කිච්ච ජාතකය"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 208,
+    "chars": 7955,
+    "parent": 1333,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 1333,
+        "title": "19. Saṭṭhinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1754,
+    "level": 2,
+    "title": "20. Sattatinipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "20. සත්තති නිපාතය"
+      },
+      {
+        "lang": "en",
+        "title": "๒๐. สัตตตินิบาต"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 572,
+    "chars": 21447,
+    "parent": 3,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 1755,
+    "level": 4,
+    "title": "531. Kusajātakaṃ (1)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. กุสชาดก (๕๓๑) ว่าด้วยพระเจ้ากุสะหลงรูปโฉมนางประภาวดี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 279,
+    "chars": 10408,
+    "parent": 1754,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 1754,
+        "title": "20. Sattatinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 2034,
+    "level": 4,
+    "title": "532. Soṇanandajātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. โสณนันทชาดก ว่าด้วยพระราชาไปขอขมาโทษโสณดาบส"
+      },
+      {
+        "lang": "en",
+        "title": "๒. โสณนันทชาดก (๕๓๒) ว่าด้วยโสณนันทดาบส"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 292,
+    "chars": 11022,
+    "parent": 1754,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 1754,
+        "title": "20. Sattatinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 2326,
+    "level": 2,
+    "title": "21. Asītinipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒๑. อสีตินิบาต"
+      },
+      {
+        "lang": "en",
+        "title": "21. අසීති නිපාතය"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 1568,
+    "chars": 79873,
+    "parent": 3,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 2327,
+    "level": 4,
+    "title": "533. Cūḷahaṃsajātakaṃ (1)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. จูฬหังสชาดก (๕๓๓) ว่าด้วยพญาหงส์ติดบ่วง (พญาหงส์โพธิสัตว์เมื่อจะทดลองใจหงส์สุมุขะ จึงกล่าวว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 267,
+    "chars": 9774,
+    "parent": 2326,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 2326,
+        "title": "21. Asītinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 2594,
+    "level": 4,
+    "title": "534. Mahāhaṃsajātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. มหาหังสชาดก (๕๓๔) ว่าด้วยพญาหงส์ติดบ่วง"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 319,
+    "chars": 11738,
+    "parent": 2326,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 2326,
+        "title": "21. Asītinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 2913,
+    "level": 4,
+    "title": "535. Sudhābhojanajātakaṃ (3)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. สุธาโภชนชาดก (๕๓๕) ว่าด้วยอาหารทิพย์"
+      },
+      {
+        "lang": "en",
+        "title": "๓. สุธาโภชนชาดก ว่าด้วยอาหารเป็นทิพย์"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 302,
+    "chars": 14472,
+    "parent": 2326,
+    "prev": 3,
+    "next": 3215,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 2326,
+        "title": "21. Asītinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 3215,
+    "level": 4,
+    "title": "536. Kuṇālajātakaṃ (4)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "4. කුණාල ජාතකය"
+      },
+      {
+        "lang": "en",
+        "title": "Jātakuddānaṃ –\nKedāraṃ candakinnarī , ukkusuddālabhisakaṃ ;\nSuruci pañcuposathaṃ , mahāmorañca tacchakaṃ .\nMahāvāṇija sādhinaṃ , dasabrāhmaṇajātakaṃ ;\nBhikkhāparamparāpi ca , terasāni pakiṇṇake .\nPakiṇṇakanipātavaṇṇanā niṭṭhitā .\n15. Vīsatinipāto"
+      },
+      {
+        "lang": "en",
+        "title": "๔. กุณาลชาดก (๕๓๖) ว่าด้วยนกดุเหว่า"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 296,
+    "chars": 26036,
+    "parent": 2326,
+    "prev": 3,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 2326,
+        "title": "21. Asītinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 3511,
+    "level": 4,
+    "title": "537. Mahāsutasomajātakaṃ (5)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๕. มหาสุตโสมชาดก (๕๓๗) ว่าด้วยพระเจ้ามหาสุตโสมทรงทรมานโจรโปริสาท"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 383,
+    "chars": 17838,
+    "parent": 2326,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 2326,
+        "title": "21. Asītinipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 3894,
+    "level": 2,
+    "title": "22. Mahānipāto",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒๒. มหานิบาต"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 7635,
+    "chars": 279945,
+    "parent": 3,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 3895,
+    "level": 4,
+    "title": "538. Mūgapakkhajātakaṃ (1)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. เตมิยชาดก ๑ (๕๓๘) ว่าด้วยพระเตมีย์โพธิสัตว์ (เทพธิดาผู้เคยเป็นมารดาพระโพธิสัตว์ในอัตภาพหนึ่ง ปลอบพระโพธิสัตว์ให้สบายพระทัยแล้ว จึงกล่าวว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 371,
+    "chars": 13821,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 4266,
+    "level": 4,
+    "title": "539. Mahājanakajātakaṃ (2)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. มหาชนกชาดก (๕๓๙) ว่าด้วยพระมหาชนกทรงบำเพ็ญวิริยบารมี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 547,
+    "chars": 20011,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 4813,
+    "level": 4,
+    "title": "540. Suvaṇṇasāmajātakaṃ (3)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. สุวัณณสามชาดก (๕๔๐) ว่าด้วยสุวรรณสามบำเพ็ญเมตตาบารมี (สุวรรณสามโพธิสัตว์ไม่ทันเห็นพระราชา จึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 380,
+    "chars": 12957,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 5193,
+    "level": 4,
+    "title": "541. Nimijātakaṃ (4)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๔. เนมิราชชาดก (๕๔๑) ว่าด้วยพระเจ้าเนมิทรงบำเพ็ญอธิษฐานบารมี (พระศาสดาเมื่อจะทรงประกาศข้อความนั้น จึงตรัสว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "AccheraṃV6.116M6.119 vata lokasmin ti idaṃ satthā mithilaṃ upanissāya maghadevaambavane viharanto sitapātukammaṃ ārabbha kathesi .\nEkadivasañhi satthā sāyanhasamaye sambahulehi bhikkhūhi saddhiṃ tasmiṃ ambavane cārikaṃ caramāno ekaṃ ramaṇīyaṃ bhūmippadesa"
+      },
+      {
+        "lang": "en",
+        "title": "๔. เนมิราชชาดก ว่าด้วยพระเจ้าเนมิราชทรงบำเพ็ญอธิษฐานบารมี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 558,
+    "chars": 21437,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 5751,
+    "level": 4,
+    "title": "542. Umaṅgajātakaṃ (5)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๕. มโหสธชาดก (๕๔๒) ว่าด้วยพระมโหสธบัณฑิตทรงบำเพ็ญปัญญาบารมี (พระเจ้าวิเทหะทอดพระเนตรเห็นมโหสธบัณฑิตโพธิสัตว์เข้ามาเฝ้า ก็สบายพระทัย เมื่อจะรับสั่งกับมโหสธบัณฑิตโพธิสัตว์ จึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 606,
+    "chars": 22226,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 6357,
+    "level": 4,
+    "title": "543. Bhūridattajātakaṃ (6)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Dakarakkhasapañho\nPañcālacandī videharaññā piyā ahosi manāpā .\nSā dutiye saṃvacchare puttaṃ vijāyi .\nTassa dasame saṃvacchare vedeharājā kālamakāsi .\nBodhisatto tassa chattaṃ ussāpetvā ‘‘ deva , ahaṃ tava ayyakassa cūḷanirañño santikaṃ gamissāmī ’’ ti āpu"
+      },
+      {
+        "lang": "en",
+        "title": "๖. ภูริทัตตชาดก (๕๔๓) ว่าด้วยพระเจ้าภูริทัต (เหล่านาคมาณพเมื่อจะประกาศข้อความนี้ จึงกราบทูลพระราชาว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 602,
+    "chars": 24369,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 6959,
+    "level": 4,
+    "title": "544. Candakumārajātakaṃ (7)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๗. จันทกุมารชาดก (๕๔๔) ว่าด้วยจันทกุมารทรงบำเพ็ญขันติบารมี"
+      },
+      {
+        "lang": "en",
+        "title": "๗. จันทกุมาร พระจันทกุมารทรงบำเพ็ญขันติบารมี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 523,
+    "chars": 21036,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 7482,
+    "level": 4,
+    "title": "545. Mahānāradakassapajātakaṃ (8)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๘. มหานารทกัสสปชาดก (๕๔๕) ว่าด้วยพระมหานารทกัสสปะทรงบำเพ็ญอุเบกขาบารมี (พระศาสดาเมื่อจะทรงประกาศข้อความนั้น จึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 593,
+    "chars": 22206,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8075,
+    "level": 4,
+    "title": "546. Vidhurajātakaṃ (9)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๙. วิธุรชาดก (๕๔๖) ว่าด้วยวิธุรบัณฑิตบำเพ็ญปัญญาบารมี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 1,
+    "chars": 23,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8076,
+    "level": 4,
+    "title": "Dohaḷakaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Catuposathakaṇḍaṃ\nPaṇḍuV7.146M7.151 kisiyāsi dubbalāti idaṃ satthā jetavane viharanto attano paññāpāramiṃ ārabbha kathesi .\nEkadivasañhi bhikkhū dhammasabhāyaṃ kathaṃ samuṭṭhāpesuṃ ‘‘ āvuso , satthā mahāpañño puthupañño gambhīrapañño javanapañño hāsapañño"
+      },
+      {
+        "lang": "en",
+        "title": "โทหฬกัณฑ์ ตอนว่าด้วยความแพ้ท้อง"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 146,
+    "chars": 6427,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8222,
+    "level": 4,
+    "title": "Maṇikaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "มณิกัณฑ์ ตอนว่าด้วยอานุภาพแก้วมณี"
+      },
+      {
+        "lang": "en",
+        "title": "Maṇikaṇḍaṃ\nSoP6.275M7.174 rañño kathaṃ sutvā ‘‘ mahārāja , kiṃ nāma etaṃ vadetha , eko asso assasahassaṃ lakkhaṃ hoti , eko maṇi maṇisahassaṃ lakkhaṃ hoti .\nNa hi sabbe assā ekasadisā , imassa tāva javaṃ passathā ’’ ti vatvā assaṃ abhiruhitvā pākāramattha"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 125,
+    "chars": 4384,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8347,
+    "level": 4,
+    "title": "Akkhakaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Akkhakaṇḍaṃ\nEvaṃP6.280 vatvā puṇṇako ‘‘ mahārāja , ahaṃ tāva jūte parājito imaṃ maṇiratanaṃ dassāmi , tvaṃ pana kiṃ dassasī ’’ ti āha .\n‘‘ Tāta , mama sarīrañca deviñca setacchattañca ṭhapetvā sesaṃ mama santakaṃ suṅkaṃ hotū ’’ ti .\n‘‘ Tena hi , deva , mā"
+      },
+      {
+        "lang": "en",
+        "title": "อักขกัณฑ์ ตอนว่าด้วยการเล่นสะกา"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 48,
+    "chars": 2138,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8395,
+    "level": 4,
+    "title": "Gharāvāsapañhā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Gharāvāsapañhā\nEvañcaM7.188 pana vatvā rājā cintesi ‘‘ paṇḍitaṃ gahetvā māṇavo yathāruci gamissati , tassa gatakālato paṭṭhāya mayhaṃ madhuradhammakathā dullabhā bhavissati , yaṃnūnāhaṃ imaṃ attano ṭhāne ṭhapetvā alaṅkatadhammāsane nisīdapetvā gharāvāsapa"
+      },
+      {
+        "lang": "en",
+        "title": "ฆราวาสปัญหา ปัญหาในการอยู่ครองเรือน"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 71,
+    "chars": 2801,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8466,
+    "level": 4,
+    "title": "Rājavasati",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ราชวสตีธรรม ว่าด้วยธรรมสำหรับผู้อยู่ในราชสำนัก (พระศาสดาเมื่อจะทรงประกาศเนื้อความนั้น จึงตรัสว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "Rājavasatikaṇḍa\nAtha ne paṇḍito puttadhītaro ca ñātayo ca upasaṅkamitvā tuṇhībhūte disvā ‘‘ tātā , mā cintayittha , sabbe saṅkhārā aniccā , yaso nāma vipattipariyosāno , apica tumhākaṃ rājavasatiṃV7.186 nāma yasapaṭilābhakāraṇaṃ kathessāmi , taṃ ekaggacit"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 147,
+    "chars": 5154,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8613,
+    "level": 4,
+    "title": "Antarapeyyālaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Antarapeyyālaṃ\nEvaṃ puttadārañātimittasuhajjādayo anusāsantasseva tassa tayo divasā jātā .\nSo divasassa pāripūriṃ ñatvā pātova nhatvā nānaggarasabhojanaṃ bhuñjitvā ‘‘ rājānaṃ apaloketvā māṇavena saddhiṃ gamissāmī ’’ ti ñātigaṇaparivuto rājanivesanaṃ gantv"
+      },
+      {
+        "lang": "en",
+        "title": "อนันตรเปยยาล ว่าด้วยเนื้อความที่ย่อไว้ในระหว่าง"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 97,
+    "chars": 3523,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8710,
+    "level": 4,
+    "title": "Sādhunaradhammakaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Sādhunaradhammakaṇḍaṃ\nPuṇṇakopi mahāsattaṃ kāḷāgirimatthake ṭhapetvā ‘‘ imasmiṃ jīvamāne mayhaṃ vuḍḍhi nāma natthi , imaṃ māretvā hadayamaṃsaṃ gahetvā nāgabhavanaṃ gantvā vimalāya datvā irandhatiṃ gahetvā devalokaṃ gamissāmī ’’ ti cintesi .\nTamatthaṃ pakā"
+      },
+      {
+        "lang": "en",
+        "title": "สาธุนรธรรมกัณฑ์ ตอนว่าด้วยธรรมของคนดี"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 72,
+    "chars": 3295,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 8782,
+    "level": 4,
+    "title": "Kālāgirikaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กาฬาคิริกัณฑ์ ตอนว่าด้วยภูเขาสีดำ"
+      },
+      {
+        "lang": "en",
+        "title": "Kāḷāgirikaṇḍaṃ\nTe dhamme suṇantoyeva puṇṇako sallakkhesi ‘‘ catūsupi ṭhānesu paṇḍito attano jīvitameva yācati , ayaṃ kho mayhaṃ pubbe asanthutasseva sakkāramakāsi , ahamassa nivesane tīhaṃ mahantaṃ yasaṃ anubhavanto vasiṃ , ahañcimaṃ pāpakammaṃ karonto mā"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 252,
+    "chars": 10650,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9034,
+    "level": 4,
+    "title": "547. Vessantarajātakaṃ (10)",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑๐. เวสสันดรชาดก (๕๔๗) ว่าด้วยพระเจ้าเวสสันดรทรงบำเพ็ญบารมีชาติสุดท้าย"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 1,
+    "chars": 27,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9035,
+    "level": 4,
+    "title": "Dasavarakathā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์ทศพร"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 41,
+    "chars": 1315,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9076,
+    "level": 4,
+    "title": "Hemavantaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์หิมพานต์ (พระศาสดาตรัสเนื้อความนี้ว่า) พระนางผุสดีนั้น จุติจากสวรรค์ชั้นดาวดึงส์นั้นแล้ว มาบังเกิดในตระกูลกษัตริย์ ได้ทรงอยู่ร่วมกับพระเจ้าสัญชัยในกรุงเชตุดร พระนางผุสดีทรงครรภ์ถ้วนทศมาสแล้ว เมื่อทรงทำประทักษิณพระนคร ได้ประสูติเราในท่ามกลางถนนของพวกพ"
+      },
+      {
+        "lang": "en",
+        "title": "Himavantavaṇṇanā"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 239,
+    "chars": 8061,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9315,
+    "level": 4,
+    "title": "Dānakaṇḍaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์ทานกัณฑ์ (พระศาสดาเมื่อจะทรงประกาศเนื้อความนั้น จึงตรัสว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "PhussatīpiM7.264 kho devī ‘‘ puttassa me kaṭukasāsanaṃ gataṃ , kiṃ nu kho karoti , gantvā jānissāmī ’’ ti paṭicchannayoggena gantvā sirigabbhadvāre ṭhitā tesaṃ taṃ sallāpaṃ sutvā kalunaṃ paridevi .\nTamatthaṃ pakāsento satthā āha –"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 400,
+    "chars": 13359,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9715,
+    "level": 4,
+    "title": "Vanapavesanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์วนปเวสน์"
+      },
+      {
+        "lang": "en",
+        "title": "Te paṭipathaṃ āgacchante manusse disvā ‘‘ kuhiṃ vaṅkapabbato ’’ ti pucchanti .\nManussā ‘‘ dūre ’’ ti vadanti .\nTena vuttaṃ –"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 144,
+    "chars": 4735,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 9859,
+    "level": 4,
+    "title": "Jūjakapabbaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์ชูชก (พระศาสดาเมื่อจะทรงประกาศเนื้อความนั้นจึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 204,
+    "chars": 7019,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 10063,
+    "level": 4,
+    "title": "Cūḷavanavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "จูฬวนวัณณนา พรรณนากัณฑ์จุลพน"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 102,
+    "chars": 3483,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 10165,
+    "level": 4,
+    "title": "Mahāvanavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "มหาวนวัณณนา พรรณนากัณฑ์มหาพน"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 247,
+    "chars": 8426,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 10412,
+    "level": 4,
+    "title": "Dārakapabbaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Dārakapabbavaṇṇanā\nJūjakopi accutatāpasena kathitamaggena gacchanto caturassapokkharaṇiṃ patvā cintesi ‘‘ ajja atisāyanho , idāni maddī araññato āgamissati .\nMātugāmo hi nāma dānassa antarāyakaro hoti , sve tassā araññaṃ gatakāle assamaṃ gantvā vessantara"
+      },
+      {
+        "lang": "en",
+        "title": "กัณฑ์กุมาร"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 295,
+    "chars": 9915,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 10707,
+    "level": 4,
+    "title": "Maddīpabbaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พระศาสดาตรัสว่า"
+      },
+      {
+        "lang": "en",
+        "title": "กัณฑ์มัทรี (พระศาสดาเมื่อจะทรงประกาศเนื้อความนั้น จึงตรัสว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "Maddīpabbavaṇṇanā\nYaṃV7.329P6.556 pana taṃ raññā pathaviṃ unnādetvā brāhmaṇassa piyaputtesu dinnesu yāva brahmalokā ekakolāhalaṃ jātaṃ , tenapi bhijjamānahadayā viya himavantavāsino devā tesaṃ brāhmaṇena niyamānānaṃ taṃ vilāpaṃ sutvā mantayiṃsu ‘‘ sace ma"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 266,
+    "chars": 8817,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 10973,
+    "level": 4,
+    "title": "Sakkapabbaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Sakkapabbavaṇṇanā\nEvaṃV7.346M7.354 tesu aññamaññaṃ sammodanīyaṃ kathaṃ kathentesu sakko cintesi ‘‘ ayaṃ vessantaro rājā hiyyo jūjakassa pathaviṃ unnādetvā dārake adāsi , idāni taṃ koci hīnapuriso upasaṅkamitvā sabbalakkhaṇasampannaṃ maddiṃ yācitvā rājānaṃ"
+      },
+      {
+        "lang": "en",
+        "title": "กัณฑ์สักกบรรพ (พระศาสดาเมื่อจะทรงประกาศเนื้อความนั้น จึงตรัสว่า)"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 114,
+    "chars": 3668,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 11087,
+    "level": 4,
+    "title": "Mahārājapabbaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กัณฑ์มหาราช (พระเจ้าสญชัยทอดพระเนตรเห็น ๒ กุมารจึงตรัสว่า)"
+      },
+      {
+        "lang": "en",
+        "title": "พระเจ้าสญชัยตรัสว่า"
+      },
+      {
+        "lang": "en",
+        "title": "Bodhisatto ca maddī ca sammodamānā sakkadattiye assame vasiṃsu .\nJūjakopi kumāre gahetvā saṭṭhiyojanamaggaṃ paṭipajji .\nDevatā kumārānaṃ ārakkhamakaṃsu .\nJūjakopi sūriye atthaṅgate kumāre gacche bandhitvā bhūmiyaṃ nipajjāpetvā sayaṃ caṇḍavāḷamigabhayena r"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 203,
+    "chars": 6913,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 147,
+    "para": 11290,
+    "level": 4,
+    "title": "Chakhattiyakammaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "Chakhattiyakammavaṇṇanā\nJālikumāro mucalindasaratīre khandhāvāraṃ nivāsāpetvā cuddasa rathasahassāni āgatamaggābhimukhāneva ṭhapāpetvā tasmiṃ tasmiṃ padese sīhabyagghadīpiādīsu ārakkhaṃ saṃvidahi .\nHatthiādīnaṃ saddo mahā ahosi .\nAtha mahāsatto taṃ saddaṃ"
+      },
+      {
+        "lang": "en",
+        "title": "กัณฑ์ฉกษัตริย์"
+      }
+    ],
+    "layer": "mula",
+    "paragraphs": 239,
+    "chars": 7735,
+    "parent": 3894,
+    "prev": 3215,
+    "next": null,
+    "path": [
+      {
+        "book": 166,
+        "para": 166,
+        "title": "jātakapāḷi",
+        "level": 0
+      },
+      {
+        "book": 147,
+        "para": 3,
+        "title": "Jātakapāḷi(Dutiyo bhāgo)",
+        "level": 1
+      },
+      {
+        "book": 147,
+        "para": 3894,
+        "title": "22. Mahānipāto",
+        "level": 2
+      }
+    ]
+  }
+]

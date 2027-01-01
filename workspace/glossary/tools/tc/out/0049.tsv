@@ -1,0 +1,11 @@
+KEEP	samaṇabrāhmaṇā	语料以并列复合「沙门与婆罗门」泛称宗教修行者为主：103-530 pabbajjūpagatabhāvena samaṇā, jātiyā brāhmaṇā；93-80 见解诸论者；88-511 布施对象；现行正确
+KEEP	manāpa	全为普通形容词「可意、合意」：149-129 iṭṭhā kantā manāpā；90-9 sabrahmacārīnaṃ piyo ca manāpo；117-1489 piyā manāpā；无术语用法
+ROW	anāsava	1			无漏	离诸漏；论中指道、果、涅槃，经中多指漏尽者。	73-1886 anāsavā=道果无为界；150-1405 四漏已断者为 anāsavā；95-444 anāsavaṃ cetovimuttiṃ；129-3877 katakicco anāsavo 阿拉汉；原解释「非漏所缘」只合论藏，补经中用法
+KEEP	mātugāma	用户已审；样本 217-559 律中同宿/独坐学处对象、90-329 触女，经中 170-1435 泛指女人，与现行两行一致
+KEEP	āyatiṃ	副词「将来」：91-176 āyatiṃ anuppādadhammā；130-630 paccuppannasukho ceva āyatiñca sukhavipāko；无术语用法（178-1616 āyatanti 为 āyatana 解释，同形异词）
+ROW	pāsāda	1			殿楼	楼阁、宫殿；律中列为住处（senāsana）之一。	74-1658 pāsādopi senāsanaṃ；206-1134 pāsādo caturassapāsādo；114-967/115-924 王宫殿楼；原解释超 30 字且「自建工期十二年」语料未见（应为分派新作工期），删
+ROW	sahajāta-paccaya			sahajātapaccaya			连字符拼写语料无（lemma 搜索 0 条），与总表已有 sahajātapaccaya（用户已审）同词，改重定向
+ROW	uttari	0	非术语		更上	作普通词时义为更进、超过、此外。	166-239 atthi uttari nissaraṇaṃ；169-495 uttariṃ pañhaṃ apucchi；205-1646 chārattato uttari；检索 uttarisutta 0 条，「增支部上经」无据，删；样本混入人名 uttara（165-1174 uttarassa māṇavassa、99-1309 amma uttare），非本词；uttarimanussadhamma 另有词条
+ROW	piṇḍapāta	1			钵食	托钵所得饮食，泛指比库所受食物，四资具之一。	214-651 piṇḍapāto nāma pañcannaṃ bhojanānaṃ aññataraṃ；205-1220 yo koci āhāro；149-2834 cīvare piṇḍapāte senāsane 四资具；原解释超 30 字，律中细则（时药、比库尼安排之食）属学处而非词义，精简
+KEEP	āpanna	用户已审；律中 213-745 āpattiṃ āpanno pārājikaṃ，经中 170-1089 anayaṃ āpanno 泛义，与现行两行一致
+VAR	uttari	uttariṃ（sī. syā. pī.）

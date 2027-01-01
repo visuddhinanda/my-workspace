@@ -1,0 +1,13 @@
+ROW	citta-santāna				cittasantāna		连字符拼写，见 cittasantāna	带连字符形式语料检索 0 条；实际词形 cittasantānaṃ/-e/-assa 共 126 段（175-694、23-714、24-366、178-948 等论藏复注），主词头应为 cittasantāna
+ROW	cittasantāna	1			心相续	论藏复注中指心识刹那相续不断之流。	24-366 Santānaṃ=cittasantānaṃ；178-948 五门转向令心相续转入路心；23-714 无间缘；173-1568 有分心相续
+ROW	phusanā	3	禅修		触	入出息念八阶段之一（数、随、触、安置…），指气息触处。	120-1751、205-823 anubandhanāya phusanāya ṭhapanāya；120-1745 phusanā=phuṭṭhaṭṭhānaṃ；66-1185；与总表 gaṇanā/ṭhapanā 禅修行一致
+ROW	phusanā	3	非术语		接触	作普通词时义为接触、触及；亦指证得（paṭilābhaphusanā）。	73-989 phasso phusanā samphusanā（触的同义词）；211-924 枝叶接触；74-1757、97-1428 证得之触
+KEEP	navanīta	215-1753 五种牛乳制品之一；213-2352 七日药 sappi navanītaṃ telaṃ；87-941 乳→酪→生酥→熟酥譬喻；现行无误
+VAR	navanīta	nonītaṃ（sī.）
+ROW	paripantha	0	非术语		危难、障碍	作普通词时义为危难、障碍；paripanthe tiṭṭhati 指拦路劫掠。	151-850 samādhissa paripantho（定的障碍）；111-893 长虫为仙人之害；106-3738 paripantho esa bhayo；170-1860、135-427 paripanthe tiṭṭhato 拦路劫掠；现行「盗匪」只合后一用法且为派生，改译
+KEEP	pādatala	166-479 uddhaṃ pādatalā 身念处；94-59 足底轮相；99-791 足底生毛；均为普通义
+ROW	aññāta	0	非术语		已知；不为人知	作普通词时义为已了知（ā-ñāta），或不为人知（a-ñāta）。	169-180 aññātaṃ sugatā（已了知）；171-1323 已知；94-1310 aññātā viharissāmi、121-913 aññātuñchena、117-2807（不为人知）；专名只见复合词 aññātakoṇḍañña（192-1350、122-352、157-774 异读），单独 aññāta 不作人名，删「阿若」行
+KEEP	aṅkura	127-1102 提婆伽芭诸子中最幼的安古拉、127-1241/1277 好施；122-4481 法句义注天子安古拉（同名同译）；153-604、139-116 芽
+ASK	jitā	样本 20 条全是 jita「已胜、所胜」（153-1503 jitā me pāpakā dhammā、118-871、122-920 等），未见宫殿义；那拉达佛三宫在佛种姓义注 108-2439、108-2507 作 vijito vijitāvī vijitābhirāmo，未检到 Jitā 宫；佛种姓巴利偈原文未检到。是否删「吉达宫」行、改为类 0 非术语「已胜」？
+ROW	antavā	1			有边	见解中说我或世界有边际（有限），如 antavā loko、antavā diṭṭhi。	现行 tag 为「-」，类 1 应为空；73-2121 antavā diṭṭhi；74-2477、165-350 十事无记 antavā loko；74-2666 antavā attā；182-1380 以有限遍相为世界
+KEEP	chambhitatta	162-1007、124-346 bhayaṃ chambhitattaṃ lomahaṃso；166-715/723 心随烦恼之一；149-2080 怖畏同义词；普通词义惊恐

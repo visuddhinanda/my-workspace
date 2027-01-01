@@ -1,0 +1,11 @@
+KEEP	dīgharāji	127-531 摩揭陀 iṭṭhakavatī 与 dīgharāji 两村，多 saṃsāramocaka 邪见者；127-533、127-625 同一故事，3 处全部一致
+KEEP	dīparājā	97-1983 王子被封往 nāgadīpa，so dīparājā nāma ahosi（岛王，专名）；107-3055 dīpānaṃ rājā…candoti attho 指月亮（非术语义）；两行均与语料相符
+ROW	ekabala	0	非术语		一种力；同心合力	作普通词时指单一力量，或众力合一	全部 3 处均为普通词：95-257 nāhaṃ aññaṃ ekabalampi samanupassāmi 与魔力相比的「任何一种力」；105-170 注同；96-1031 sabbeva ekabalā hutvā 众牛合力拉车。lemma 检索仅此 3 处，未见「一力国」/商卡巴拉王的专名用法，专名行无据，删去改为类 0
+KEEP	ekasālā	167-1786 kosalesu viharati ekasālāyaṃ brāhmaṇagāme 专名；99-1275 naḷakārānaṃ kammakaraṇaṭṭhāne ekasālāya、115-2329 dhāvitvā ekasālaṃ pāvisi 为普通「一间屋舍」；两行均与语料相符
+KEEP	gandhabbakāyasaṃyutta	169-1306「10. gandhabbakāyasaṃyuttaṃ」(犍度品第10相应＝相应部第31相应)；169-1320 结尾；135-474 注疏引用
+KEEP	gandhārajātaka	148-4301「406. gandhārajātakaṃ」；148-4323 结尾；211-1167 复注引用
+KEEP	garukakamma	189-1309、204-456 mahaggatassa garukakammassa vipākaṃ paṭibāhitvā 与 lahukakamma 对举；211-1812 akamman ti garukakammaṃ；重业译名、解释相符
+ROW	gaṅgā-sutta				gaṅgāsutta	恒河经		带连字符的拼写语料无（--lemma 0 条）；语料作 gaṅgāsutta（168-887「8. Gaṅgāsuttaṃ」、196-639/641 注疏、41-705/706），改为重定向
+ROW	gaṅgāsutta	1			恒河经	相应部无始相应第8经，于竹园为婆罗门说	168-887 相应部 Anamataggasaṃyutta 第 8 经 Gaṅgāsuttaṃ；41-706 anamataggasaṃyutte gaṅgāsuttaṃ；196-641 Gaṅgāsuttavaṇṇanā
+ROW	gaṇadevaputtā	1			天众天子	结伴共同作福而生天的一群天子	122-1599 村民共作福德，死后生三十三天 gaṇadevaputtā nāma ahesuṃ；193-621 注 gaṇavasena puññaṃ katvā…；131-956 与 soṇadinna 天子并列。原解释「觉音提到的天子群」不准确，改写
+ROW	gaṇapavāraṇā	1			众自恣	二至四位比库举行的自恣；五位以上为僧自恣	142-127 saṅghapavāraṇā / gaṇapavāraṇā / adhiṭṭhānapavāraṇā 三分：一人为心念自恣，故众自恣是二至四人，原解释「四位以下」把一人也包括进去，修正；202-1497、202-1499 saṅgho hutvā…gaṇo hutvā 对举

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### “正性”与“决定”
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《三法论母释》中先解释邪性决定，再说：“*Vuttaviparītena atthena sammāsabhāvāti sammattā ; sammattā ca te niyatā ca anantarameva phaladānenāti sammattaniyatā . Ubhayathāpi na niyatāti aniyatā*”（以与上述相反的意义，是正的自性，所以是“正性”；它们既是正性，又因紧接着给予果报而决定，所以是正性决定。两方面都不决定的，是不定）。{{para|id=96-865|title=dhammasaṅgaṇī-aṭṭhakathā 865|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1567|title=mohavicchedanī 1567|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《三法论母释》中先解释邪性决定，再说：“*Vuttaviparītena atthena sammāsabhāvāti sammattā ; sammattā ca te niyatā ca anantarameva phaladānenāti sammattaniyatā . Ubhayathāpi na niyatāti aniyatā*”（以与上述相反的意义，是正的自性，所以是“正性”；它们既是正性，又因紧接着给予果报而决定，所以是正性决定。两方面都不决定的，是不定）。{{para|id=96-865|title=dhammasaṅgaṇī-aṭṭhakathā 865|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1567|title=mohavicchedanī 1567|style=reference}}
 
 这里所对比的邪性，是“*‘ hitasukhāvahā me bhavissantī ’ ti evaṃ āsīsitāpi tathā abhāvato*”（虽被期望“它们将为我带来利益安乐”，实际却不是那样）。{{para|id=96-865|title=dhammasaṅgaṇī-aṭṭhakathā 865|style=reference}}[[mohavicchedanī]]在二法论母释中统说两种“决定”的意思：“*Cutiyā vā attano vā pavattiyā anantaraṃ phaladāne niyatattā niyatā , micchattaniyatā , sammattaniyatā ca . Tathā aniyatattā aniyatā , sesadhammā*”（因在死亡之后或自身转起之后立即给果是决定的，所以是“决定”，即邪性决定与正性决定；没有这样的决定，是不定，即其余诸法）。{{para|id=180-1692|title=mohavicchedanī 1692|style=reference}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 [[mohavicchedanī]]说：“*cattāro pana maggā sammattaniyatā nāma , sesacittarūpanibbānāni aniyatā nāma*”（四道名为正性决定，其余的心、色、涅槃名为不定）；就心所而言，“*sesakusalābyākatā siyā sammattaniyatā , siyā aniyatā*”（其余善与无记〔心所〕，或是正性决定，或是不定）。{{para|id=180-1568|title=mohavicchedanī 1568|style=reference}}
 
-[[vimativinodanī-ṭīkā]]在《附随》的一法释中也说：“*Pañcānantariyaniyatamicchādiṭṭhiyeva micchattaniyatā nāma . Cattāro maggā sammattaniyatā nāma*”（五无间业与决定的邪见名为邪性决定；四道名为正性决定）。{{para|id=210-2889|title=vimativinodanī-ṭīkā 2889|style=reference}}这是解释[[samantapāsādikā]]的《附随义注》中“决定者”一词：“*Micchattaniyatehi vā sammattaniyatehi vā dhammehi samannāgato niyato , viparīto aniyato*”（具足邪性决定法或正性决定法的，是决定者；相反的是不定者）。{{para|id=142-107|title=samantapāsādikā 107|style=reference}}
+[[vimativinodanīṭīkā]]在《附随》的一法释中也说：“*Pañcānantariyaniyatamicchādiṭṭhiyeva micchattaniyatā nāma . Cattāro maggā sammattaniyatā nāma*”（五无间业与决定的邪见名为邪性决定；四道名为正性决定）。{{para|id=210-2889|title=vimativinodanī-ṭīkā 2889|style=reference}}这是解释[[samantapāsādikā]]的《附随义注》中“决定者”一词：“*Micchattaniyatehi vā sammattaniyatehi vā dhammehi samannāgato niyato , viparīto aniyato*”（具足邪性决定法或正性决定法的，是决定者；相反的是不定者）。{{para|id=142-107|title=samantapāsādikā 107|style=reference}}
 
 ## 三聚
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 [[nettippakaraṇapāḷi]]以三聚说明如来的第二力“通往一切处的道迹之智”：“*tattha yo ca micchattaniyato rāsi yo ca sammattaniyato rāsi ekā paṭipadā tattha tattha gāminī , tattha yo aniyato rāsi , ayaṃ sabbatthagāminī paṭipadā*”（其中，邪性决定聚与正性决定聚，是各自通往一处的道迹；不定聚，是通往一切处的道迹）。{{para|id=153-673|title=nettippakaraṇapāḷi 673|style=reference}}[[peṭakopadesapāḷi]]说得更明白：“*Yesaṃ pana sammattaniyato rāsi , nāyaṃ sabbatthagāminī paṭipadā , nibbānagāminīyevāyaṃ paṭipadā*”（属于正性决定聚的，这不是通往一切处的道迹，只是通往涅槃的道迹）。{{para|id=155-269|title=peṭakopadesapāḷi 269|style=reference}}
 
-[[nettippakaraṇa-aṭṭhakathā]]说，见所断的烦恼只为邪性决定者与不定者所共有：“*Dasanappahātabbā kilesā sādhāraṇā micchattaniyatānaṃ aniyatānaṃ eva ca sambhavato sammattaniyatānaṃ asambhavato ca*”（见所断的烦恼是共通的，因为它们只在邪性决定者与不定者中存在，而在正性决定者中不存在）。{{para|id=121-453|title=nettippakaraṇa-aṭṭhakathā 453|style=reference}}
+[[nettippakaraṇaaṭṭhakathā]]说，见所断的烦恼只为邪性决定者与不定者所共有：“*Dasanappahātabbā kilesā sādhāraṇā micchattaniyatānaṃ aniyatānaṃ eva ca sambhavato sammattaniyatānaṃ asambhavato ca*”（见所断的烦恼是共通的，因为它们只在邪性决定者与不定者中存在，而在正性决定者中不存在）。{{para|id=121-453|title=nettippakaraṇa-aṭṭhakathā 453|style=reference}}
 
 ## 《分别论》的分类
 
@@ -58,7 +58,7 @@ content_type: markdown-e2
 
 ### 两种决定互不为缘
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]总结邪性决定三法：“*Micchattattike micchattaniyato sammattaniyatassa , sammattaniyato vā micchattaniyatassa kenaci paccayena paccayo na hoti . Micchattaniyato vā sammattaniyato vā sahajātādhipatirahito nāma natthi . Sammattaniyate ekantato ārammaṇapurejātaṃ natthi*”（在邪性三法中，邪性决定不以任何缘资助正性决定，正性决定也不资助邪性决定；邪性决定或正性决定，没有不具俱生增上的；正性决定中绝无所缘前生）。{{para|id=98-2516|title=paṭṭhānappakaraṇa-aṭṭhakathā 2516|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]总结邪性决定三法：“*Micchattattike micchattaniyato sammattaniyatassa , sammattaniyato vā micchattaniyatassa kenaci paccayena paccayo na hoti . Micchattaniyato vā sammattaniyato vā sahajātādhipatirahito nāma natthi . Sammattaniyate ekantato ārammaṇapurejātaṃ natthi*”（在邪性三法中，邪性决定不以任何缘资助正性决定，正性决定也不资助邪性决定；邪性决定或正性决定，没有不具俱生增上的；正性决定中绝无所缘前生）。{{para|id=98-2516|title=paṭṭhānappakaraṇa-aṭṭhakathā 2516|style=reference}}
 
 ### 与其他三法、二法的组合
 
@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 ## 《论事》的论辩
 
-[[kathāvatthupāḷi]]的《法论》驳斥“一切法皆决定”的主张：“*Sabbe dhammā niyatāti ? Āmantā . Micchattaniyatāti ? Na hevaṃ vattabbe … pe … sammattaniyatāti ? Na hevaṃ vattabbe*”（一切法都是决定的吗？是的。是邪性决定吗？不应这样说……是正性决定吗？不应这样说）{{para|id=77-3346|title=kathāvatthupāḷi 3346|style=reference}}，并以三聚为据：“*Nanu tayo rāsī vuttā bhagavatā – micchattaniyato rāsi , sammattaniyato rāsi , aniyato rāsīti ? Āmantā*”（世尊不是说过三聚：邪性决定聚、正性决定聚、不定聚吗？是的）。{{para|id=77-3347|title=kathāvatthupāḷi 3347|style=reference}}[[kathāvatthu-aṭṭhakathā]]说持此见者是“*andhakānañceva ekaccānañca uttarāpathakānaṃ*”（案达派及部分北道派），论主的诘难在于：“*Niyatañca nāma micchattaniyataṃ vā siyā sammattaniyataṃ vā , ito añño niyāmo nāma natthīti*”（所谓决定，或是邪性决定，或是正性决定，此外没有别的决定）。{{para|id=98-1558|title=kathāvatthu-aṭṭhakathā 1558|style=reference}}《业论》以同样的方式驳斥“一切业皆决定”：“*Sabbe kammā niyatāti ? Āmantā . Micchattaniyatāti ? Na hevaṃ vattabbe*”（一切业都是决定的吗？是的。是邪性决定吗？不应这样说）。{{para|id=77-3353|title=kathāvatthupāḷi 3353|style=reference}}{{para|id=77-3354|title=kathāvatthupāḷi 3354|style=reference}}{{para|id=77-3355|title=kathāvatthupāḷi 3355|style=reference}}
+[[kathāvatthupāḷi]]的《法论》驳斥“一切法皆决定”的主张：“*Sabbe dhammā niyatāti ? Āmantā . Micchattaniyatāti ? Na hevaṃ vattabbe … pe … sammattaniyatāti ? Na hevaṃ vattabbe*”（一切法都是决定的吗？是的。是邪性决定吗？不应这样说……是正性决定吗？不应这样说）{{para|id=77-3346|title=kathāvatthupāḷi 3346|style=reference}}，并以三聚为据：“*Nanu tayo rāsī vuttā bhagavatā – micchattaniyato rāsi , sammattaniyato rāsi , aniyato rāsīti ? Āmantā*”（世尊不是说过三聚：邪性决定聚、正性决定聚、不定聚吗？是的）。{{para|id=77-3347|title=kathāvatthupāḷi 3347|style=reference}}[[kathāvatthuaṭṭhakathā]]说持此见者是“*andhakānañceva ekaccānañca uttarāpathakānaṃ*”（案达派及部分北道派），论主的诘难在于：“*Niyatañca nāma micchattaniyataṃ vā siyā sammattaniyataṃ vā , ito añño niyāmo nāma natthīti*”（所谓决定，或是邪性决定，或是正性决定，此外没有别的决定）。{{para|id=98-1558|title=kathāvatthu-aṭṭhakathā 1558|style=reference}}《业论》以同样的方式驳斥“一切业皆决定”：“*Sabbe kammā niyatāti ? Āmantā . Micchattaniyatāti ? Na hevaṃ vattabbe*”（一切业都是决定的吗？是的。是邪性决定吗？不应这样说）。{{para|id=77-3353|title=kathāvatthupāḷi 3353|style=reference}}{{para|id=77-3354|title=kathāvatthupāḷi 3354|style=reference}}{{para|id=77-3355|title=kathāvatthupāḷi 3355|style=reference}}
 
 《决定者入决定论》问：“*Micchattaniyato sammattaniyāmaṃ okkamati , sammattaniyato micchattaniyāmaṃ okkamatīti ? Na hevaṃ vattabbe*”（邪性决定者进入正性决定，正性决定者进入邪性决定吗？不应这样说）。{{para|id=77-2584|title=kathāvatthupāḷi 2584|style=reference}}《论事》根本复注解释，这是为了显示：“*yadi niyato niyāmaṃ okkameyya , micchattaniyato sammattaniyāmaṃ , sammattaniyato vā micchattaniyāmaṃ okkameyya , na ca taṃ atthīti*”（如果决定者进入决定，那么邪性决定者就会进入正性决定，或正性决定者进入邪性决定，而这是没有的）。{{para|id=174-674|title=mūlaṭīkā 674|style=reference}}
 

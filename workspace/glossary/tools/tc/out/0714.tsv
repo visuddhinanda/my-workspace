@@ -1,0 +1,12 @@
+KEEP	seggu	111-1151 seggū ti tassā nāmaṃ 菜贩之女名；148-1439 本生偈
+KEEP	senāsanalūkha	76-439、130-1450、182-1467 与 cīvaralūkha/pattalūkha 并列，普通词
+ROW	seyyajātaka	1				胜本生	本生经第282、310号同名本生	148-2103 第282号；148-2456 第310号（异读 sayha）；同名同译不拆行，原解释只合282
+VAR	seyyajātaka	sayhajātakaṃ（sī. syā. pī.，148-2469，指第310号）
+ROW	sirikāḷakaṇṇijātaka	1				吉祥黑耳本生	本生经第192、382号同名本生	148-1216 第192号（111-717 指见大隧道本生）；148-3691 第382号；两者译名相同，不算歧义，合为一行
+KEEP	snehagata	用户已审；74-606、97-251、125-230 水界定义湿性；89-577/578 池中水分被风日蒸干，普通义，与现行两行一致
+ROW	sucindharā	0	非术语			清净者所居的	作普通词时形容山岩清净、为圣者所居	128-636 释为 sucisuddhabhūmibhāga/ariyānaṃ nivāsanaṭṭhāna；162-82、162-3962 偈中形容山岩；lemma 检索全语料无龙女专名义，原专名行无据删去（108-1732 sucindharassa 为男性婆罗门名，另一词）
+ROW	sudhaññavatī	1				善谷城	列瓦达佛的出生城市	96-716、108-2140、145-1287 revata 佛之城，父 vipula；sudhaññaka 为其异读，重定向保留
+VAR	sudhaññavatī	sudhammakaṃ（sī.）、sudhaññakaṃ（syā.）（145-1287）
+KEEP	sudinnabhāṇavāra	213-36/60 律藏须提那诵分起讫；138-942、209-331 注释书对应章末
+KEEP	sunakkhattasutta	166-111/129 中部第105经；40-555、132-130 引述
+KEEP	surādhā	145-1573、108-2409/2417 巴杜马佛二上首女弟子之一；169-404 surādha 为阳性比库名（呼格），另一词

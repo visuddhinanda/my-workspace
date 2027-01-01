@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sukhasahagata 由 sukha（乐）与 sahagata（俱行、同起）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释喜三法时，先以“喜俱”为例：“*Pītittike pītiyā saha ekuppādādibhāvaṃ gatāti pītisahagatā, pītisampayuttāti attho. Sesapadadvayepi eseva nayo*”（在喜三法中，与喜达到同生等的状态，所以是喜俱，意思是与喜相应；其余两语也依此理），所以乐俱就是与乐相应。同段说明这组三法的用意：“*Iti vedanāttikato padadvayameva gahetvā nippītikassa sukhassa sappītikasukhato visesadassanavasena ayaṃ tiko vutto*”（这样，从受三法中只取两语，为了显示无喜之乐与有喜之乐的差别，而说此三法）。{{para|id=96-857|title=dhammasaṅgaṇī-aṭṭhakathā 857|style=reference}}
+sukhasahagata 由 sukha（乐）与 sahagata（俱行、同起）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释喜三法时，先以“喜俱”为例：“*Pītittike pītiyā saha ekuppādādibhāvaṃ gatāti pītisahagatā, pītisampayuttāti attho. Sesapadadvayepi eseva nayo*”（在喜三法中，与喜达到同生等的状态，所以是喜俱，意思是与喜相应；其余两语也依此理），所以乐俱就是与乐相应。同段说明这组三法的用意：“*Iti vedanāttikato padadvayameva gahetvā nippītikassa sukhassa sappītikasukhato visesadassanavasena ayaṃ tiko vutto*”（这样，从受三法中只取两语，为了显示无喜之乐与有喜之乐的差别，而说此三法）。{{para|id=96-857|title=dhammasaṅgaṇī-aṭṭhakathā 857|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]的三法论母列为：“*sukhasahagatā dhammā*”（乐俱的法）。{{para|id=73-25|title=dhammasaṅgaṇīpāḷi 25|style=reference}}
 
@@ -38,7 +38,7 @@ sukhasahagata 由 sukha（乐）与 sahagata（俱行、同起）组成。[[dham
 
 [[visuddhimagga]]在《定的种类》中，以乐俱、舍俱把定分为两种：“*Catutthaduke catukkanaye tīsu pañcakanaye catūsu jhānesu ekaggatā sukhasahagato samādhi. Avasesasmiṃ upekkhāsahagato samādhi. Upacārasamādhi pana siyā sukhasahagato, siyā upekkhāsahagatoti*”（第四组二法中，四法分的前三禅、五法分的前四禅中的一境性，是乐俱定；其余〔一禅〕中的是舍俱定。近行定则有时乐俱，有时舍俱）。{{para|id=64-660|title=visuddhimagga 660|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]解释近行定为什么不定：在异转向的心路中，一切禅的近行定都可能有喜或无喜；在同一转向的心路中，前几禅的近行定必定有喜，其余必定无喜，因为异类受的心不能作重复缘，一条心路中受也不转变：“*Siyā sukhasahagato, siyā upekkhāsahagatoti etthāpi vuttanayeneva attho veditabbo. Tattha pana ‘dukatikajjhānānan’ti vuttaṃ, idha ‘tikacatukkajjhānānan’ti vattabbaṃ*”（“有时乐俱，有时舍俱”这里，意义也应依上述方式理解；只是那里说“二法、三法禅”，这里应说“三法、四法禅”）。{{para|id=66-327|title=visuddhimagga-mahāṭīkā 327|style=reference}}
+[[visuddhimaggamahāṭīkā]]解释近行定为什么不定：在异转向的心路中，一切禅的近行定都可能有喜或无喜；在同一转向的心路中，前几禅的近行定必定有喜，其余必定无喜，因为异类受的心不能作重复缘，一条心路中受也不转变：“*Siyā sukhasahagato, siyā upekkhāsahagatoti etthāpi vuttanayeneva attho veditabbo. Tattha pana ‘dukatikajjhānānan’ti vuttaṃ, idha ‘tikacatukkajjhānānan’ti vattabbaṃ*”（“有时乐俱，有时舍俱”这里，意义也应依上述方式理解；只是那里说“二法、三法禅”，这里应说“三法、四法禅”）。{{para|id=66-327|title=visuddhimagga-mahāṭīkā 327|style=reference}}
 
 ## 《发趣论》中的乐俱
 

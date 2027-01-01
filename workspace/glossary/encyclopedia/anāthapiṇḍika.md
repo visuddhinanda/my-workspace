@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 名号
 
-注释书说，须达多是父母所取的名字，“给孤独”是他因布施而得的称号。[[khuddakapāṭha-aṭṭhakathā]]说：“*sudatto nāma so gahapati mātāpitūhi katanāmavasena, sabbakāmasamiddhitāya tu vigatamalamaccheratāya karuṇādiguṇasamaṅgitāya ca niccakālaṃ anāthānaṃ piṇḍaṃ adāsi, tena anāthapiṇḍikoti saṅkhyaṃ gato*”（这位长者依父母所取的名字叫须达多；因为一切所欲都很富足，又离了悭吝之垢，具足悲等德行，常常把饭团施给无依无靠的人，所以被称为给孤独）。{{para|id=116-526|title=khuddakapāṭha-aṭṭhakathā 526|style=reference}}[[abhidhānappadīpikāṭīkā]]也说：“*Anāthānaṃ piṇḍaṃ dadātīti anāthapiṇḍiko, idamassa kriyānāmaṃ*”（施饭团给无依无靠的人，所以是给孤独，这是他依行为得的名字）。{{para|id=9-1226|title=abhidhānappadīpikāṭīkā 1226|style=reference}}佛陀初见他时，就以本名称呼他“须达多，来吧”。{{para|id=167-3122|title=saṃyuttanikāyapāḷi 3122|style=reference}}
+注释书说，须达多是父母所取的名字，“给孤独”是他因布施而得的称号。[[khuddakapāṭhaaṭṭhakathā]]说：“*sudatto nāma so gahapati mātāpitūhi katanāmavasena, sabbakāmasamiddhitāya tu vigatamalamaccheratāya karuṇādiguṇasamaṅgitāya ca niccakālaṃ anāthānaṃ piṇḍaṃ adāsi, tena anāthapiṇḍikoti saṅkhyaṃ gato*”（这位长者依父母所取的名字叫须达多；因为一切所欲都很富足，又离了悭吝之垢，具足悲等德行，常常把饭团施给无依无靠的人，所以被称为给孤独）。{{para|id=116-526|title=khuddakapāṭha-aṭṭhakathā 526|style=reference}}[[abhidhānappadīpikāṭīkā]]也说：“*Anāthānaṃ piṇḍaṃ dadātīti anāthapiṇḍiko, idamassa kriyānāmaṃ*”（施饭团给无依无靠的人，所以是给孤独，这是他依行为得的名字）。{{para|id=9-1226|title=abhidhānappadīpikāṭīkā 1226|style=reference}}佛陀初见他时，就以本名称呼他“须达多，来吧”。{{para|id=167-3122|title=saṃyuttanikāyapāḷi 3122|style=reference}}
 
 ## 生平
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 给孤独长者是王舍城长者的妹夫。他因事到王舍城，见王舍城长者忙着吩咐仆役准备饭食，不像往常那样放下一切来招呼他，心中纳闷{{para|id=216-1572|title=vinayapitaka 1572|style=reference}}；一问才知道是次日邀请了以佛陀为首的僧团，由此第一次听到“佛陀”之名。{{para|id=216-1573|title=vinayapitaka 1573|style=reference}}他急于见佛，出城门时眼前光明消失、一片黑暗，心生恐惧想要回头，夜叉尸婆迦（Sivaka）隐身发声鼓励他前进。{{para|id=216-1574|title=vinayapitaka 1574|style=reference}}如此三次，黑暗消失、光明出现，恐惧平息。{{para|id=216-1580|title=vinayapitaka 1580|style=reference}}[[saṃyuttanikāyapāḷi]]《须达多经》所记相同，并说他夜里三次起身，以为天已亮{{para|id=167-3105|title=saṃyuttanikāyapāḷi 3105|style=reference}}{{para|id=167-3111|title=saṃyuttanikāyapāḷi 3111|style=reference}}；佛陀那时在寒林（Sītavana）天亮前经行，远远见他走来，便下了经行处坐下，对他说“*ehi sudattā*”（来吧，须达多），长者因佛陀叫出自己的名字而欢喜，五体投地顶礼。{{para|id=167-3122|title=saṃyuttanikāyapāḷi 3122|style=reference}}
 
-佛陀为他依次说施论、戒论、生天论，说欲的过患与出离的利益，见他心已柔软，就宣说苦、集、灭、道四谛，他在座上得法眼。{{para|id=216-1591|title=vinayapitaka 1591|style=reference}}[[apadāna-aṭṭhakathā]]记述，他听法后住于预流果，第二天供养以佛陀为首的僧团，请佛陀到舍卫城。{{para|id=107-870|title=apadāna-aṭṭhakathā 870|style=reference}}
+佛陀为他依次说施论、戒论、生天论，说欲的过患与出离的利益，见他心已柔软，就宣说苦、集、灭、道四谛，他在座上得法眼。{{para|id=216-1591|title=vinayapitaka 1591|style=reference}}[[apadānaaṭṭhakathā]]记述，他听法后住于预流果，第二天供养以佛陀为首的僧团，请佛陀到舍卫城。{{para|id=107-870|title=apadāna-aṭṭhakathā 870|style=reference}}
 
 ### 购置祇园
 
@@ -28,11 +28,11 @@ content_type: markdown-e2
 
 他看中祇陀王子（Jeta）的园林，请求出让。王子说：“*Adeyyo, gahapati, ārāmo api koṭisantharenā*”（长者，这园林就是铺满金钱也不给）。长者说“园林成交了”，两人争执，去请问断事的大臣，大臣判定王子既已开价，园林就算卖出。长者于是用车运出金钱，铺满祇陀林，第一次运出的金钱还不够铺门屋附近的一小块地。{{para|id=216-1599|title=vinayapitaka 1599|style=reference}}祇陀王子心想，这长者肯舍这么多金钱，此事必非寻常，就请长者把剩下那块地让给自己布施；长者想到祇陀王子是有名望的人，这样的人对佛法生信有大利益，就让给了他，王子在那里建了门屋。{{para|id=216-1600|title=vinayapitaka 1600|style=reference}}长者随后在祇陀林中建了精舍、僧房、门屋、讲堂、火堂、净厨、厕所、经行道、井、浴室、莲池与凉亭等。{{para|id=216-1601|title=vinayapitaka 1601|style=reference}}
 
-佛陀游行到舍卫城，住在祇陀林给孤独园。长者请佛陀与比库僧团次日受供{{para|id=216-1628|title=vinayapitaka 1628|style=reference}}，佛陀以偈随喜他所建的精舍。{{para|id=216-1629|title=vinayapitaka 1629|style=reference}}[[apadāna-aṭṭhakathā]]记述，长者问佛陀应如何处置这座精舍，佛陀说：“*Tena hi, gahapati, imaṃ vihāraṃ āgatānāgatassa cātuddisassa bhikkhusaṅghassa patiṭṭhāpehī*”（长者，那就把这座精舍献给已来、未来的四方比库僧团吧），长者便以金瓶注水于佛手中，将祇园精舍献给以佛陀为首的四方僧。{{para|id=107-872|title=apadāna-aṭṭhakathā 872|style=reference}}同书说，他的落成庆典持续了九个月，单在这一座精舍上就舍了五十四俱胝（koṭi）的财物。{{para|id=107-884|title=apadāna-aṭṭhakathā 884|style=reference}}
+佛陀游行到舍卫城，住在祇陀林给孤独园。长者请佛陀与比库僧团次日受供{{para|id=216-1628|title=vinayapitaka 1628|style=reference}}，佛陀以偈随喜他所建的精舍。{{para|id=216-1629|title=vinayapitaka 1629|style=reference}}[[apadānaaṭṭhakathā]]记述，长者问佛陀应如何处置这座精舍，佛陀说：“*Tena hi, gahapati, imaṃ vihāraṃ āgatānāgatassa cātuddisassa bhikkhusaṅghassa patiṭṭhāpehī*”（长者，那就把这座精舍献给已来、未来的四方比库僧团吧），长者便以金瓶注水于佛手中，将祇园精舍献给以佛陀为首的四方僧。{{para|id=107-872|title=apadāna-aṭṭhakathā 872|style=reference}}同书说，他的落成庆典持续了九个月，单在这一座精舍上就舍了五十四俱胝（koṭi）的财物。{{para|id=107-884|title=apadāna-aṭṭhakathā 884|style=reference}}
 
 ### 护持僧团
 
-律藏记载，憍赏弥诤论的比库们要来舍卫城时，给孤独长者去请问佛陀应如何对待他们。{{para|id=215-2684|title=vinayapitaka 2684|style=reference}}他在迦尸国有一个作业村，吩咐那里的人见比库来就供食，[[pācittiyapāḷi]]《宝物学处》的制戒因缘就发生在那里。{{para|id=214-1520|title=vinayapitaka 1520|style=reference}}[[apadāna-aṭṭhakathā]]又记载，目犍连降伏难陀优波难陀龙王的那天，佛陀回来得晚，长者得知是目犍连得胜，便连续七天供养以佛陀为首的五百比库，以表敬意。{{para|id=107-1828|title=apadāna-aṭṭhakathā 1828|style=reference}}
+律藏记载，憍赏弥诤论的比库们要来舍卫城时，给孤独长者去请问佛陀应如何对待他们。{{para|id=215-2684|title=vinayapitaka 2684|style=reference}}他在迦尸国有一个作业村，吩咐那里的人见比库来就供食，[[pācittiyapāḷi]]《宝物学处》的制戒因缘就发生在那里。{{para|id=214-1520|title=vinayapitaka 1520|style=reference}}[[apadānaaṭṭhakathā]]又记载，目犍连降伏难陀优波难陀龙王的那天，佛陀回来得晚，长者得知是目犍连得胜，便连续七天供养以佛陀为首的五百比库，以表敬意。{{para|id=107-1828|title=apadāna-aṭṭhakathā 1828|style=reference}}
 
 ### 病逝与生天
 
@@ -138,17 +138,17 @@ content_type: markdown-e2
 
 [[ekakanipātapāḷi]]《是第一品》中，佛陀把他列为在家男弟子中布施第一：“*Dāyakānaṃ yadidaṃ sudatto gahapati anāthapiṇḍiko*”（在施者之中，就是长者须达多给孤独）。{{para|id=84-235|title=ekakanipātapāḷi 235|style=reference}}
 
-注释书记载他的布施泽及家中仆从。[[theragāthā-aṭṭhakathā]]说，大德陀娑迦（Dāsaka）生于舍卫城，被给孤独长者派去照管精舍，常见佛闻法而生信出家；另一说他是长者家婢之子，长者知道他的品行志向，使他成为自由人，许他出家。{{para|id=128-712|title=theragāthā-aṭṭhakathā 712|style=reference}}[[therīgāthā-aṭṭhakathā]]说，长老尼富那（Puṇṇā）生为给孤独长者家婢之女，听《狮子吼经》证预流，后来调伏了相信水净的婆罗门，受到长者尊重，长者使她成为自由人并允许她出家，她不久证得阿拉汉果。{{para|id=106-3132|title=therīgāthā-aṭṭhakathā 3132|style=reference}}[[theragāthā-aṭṭhakathā]]还记载，须菩提（Subhūti）在长者献精舍那天随长者前往听法，生信出家，后来成为无诤住第一。{{para|id=128-211|title=theragāthā-aṭṭhakathā 211|style=reference}}
+注释书记载他的布施泽及家中仆从。[[theragāthāaṭṭhakathā]]说，大德陀娑迦（Dāsaka）生于舍卫城，被给孤独长者派去照管精舍，常见佛闻法而生信出家；另一说他是长者家婢之子，长者知道他的品行志向，使他成为自由人，许他出家。{{para|id=128-712|title=theragāthā-aṭṭhakathā 712|style=reference}}[[therīgāthāaṭṭhakathā]]说，长老尼富那（Puṇṇā）生为给孤独长者家婢之女，听《狮子吼经》证预流，后来调伏了相信水净的婆罗门，受到长者尊重，长者使她成为自由人并允许她出家，她不久证得阿拉汉果。{{para|id=106-3132|title=therīgāthā-aṭṭhakathā 3132|style=reference}}[[theragāthāaṭṭhakathā]]还记载，须菩提（Subhūti）在长者献精舍那天随长者前往听法，生信出家，后来成为无诤住第一。{{para|id=128-211|title=theragāthā-aṭṭhakathā 211|style=reference}}
 
 ## 小部中的记载
 
 依任务要求查《佛种姓》《譬喻》《长老偈》《长老尼偈》四书：给孤独长者是在家人，**四书正文中未见以他为主角的专章**。须注意，[[buddhavaṃsapāḷi]]中虽有名为须达多（Sudatta）的上首侍者，但出现在苏阇多佛（Sujāta）一章{{para|id=145-1955|title=buddhavaṃsapāḷi 1955|style=reference}}：“*Sudatto ceva citto ca, ahesuṃ aggupaṭṭhakā*”（须达多与质多，是〔苏阇多佛的〕上首侍者）{{para|id=145-1973|title=buddhavaṃsapāḷi 1973|style=reference}}，与本条不是同一人。
 
 各书的义注中则有关于他的记载：
-- [[apadāna-aṭṭhakathā]]《近因缘》叙述他在寒林得预流、献祇园精舍与落成庆典{{para|id=107-870|title=apadāna-aṭṭhakathā 870|style=reference}}{{para|id=107-872|title=apadāna-aṭṭhakathā 872|style=reference}}{{para|id=107-884|title=apadāna-aṭṭhakathā 884|style=reference}}；《大目犍连长老譬喻释》记他为目犍连降龙之事设七日大供。{{para|id=107-1828|title=apadāna-aṭṭhakathā 1828|style=reference}}
-- [[theragāthā-aṭṭhakathā]]的须菩提、陀娑迦两章提到他。{{para|id=128-211|title=theragāthā-aṭṭhakathā 211|style=reference}}{{para|id=128-712|title=theragāthā-aṭṭhakathā 712|style=reference}}
-- [[therīgāthā-aṭṭhakathā]]的富那长老尼章提到她生于长者家。{{para|id=106-3132|title=therīgāthā-aṭṭhakathā 3132|style=reference}}
-- [[buddhavaṃsa-aṭṭhakathā]]只在说明“近因缘”时引了“祇树给孤独园”这一说法处套语。{{para|id=108-52|title=buddhavaṃsa-aṭṭhakathā 52|style=reference}}
+- [[apadānaaṭṭhakathā]]《近因缘》叙述他在寒林得预流、献祇园精舍与落成庆典{{para|id=107-870|title=apadāna-aṭṭhakathā 870|style=reference}}{{para|id=107-872|title=apadāna-aṭṭhakathā 872|style=reference}}{{para|id=107-884|title=apadāna-aṭṭhakathā 884|style=reference}}；《大目犍连长老譬喻释》记他为目犍连降龙之事设七日大供。{{para|id=107-1828|title=apadāna-aṭṭhakathā 1828|style=reference}}
+- [[theragāthāaṭṭhakathā]]的须菩提、陀娑迦两章提到他。{{para|id=128-211|title=theragāthā-aṭṭhakathā 211|style=reference}}{{para|id=128-712|title=theragāthā-aṭṭhakathā 712|style=reference}}
+- [[therīgāthāaṭṭhakathā]]的富那长老尼章提到她生于长者家。{{para|id=106-3132|title=therīgāthā-aṭṭhakathā 3132|style=reference}}
+- [[buddhavaṃsaaṭṭhakathā]]只在说明“近因缘”时引了“祇树给孤独园”这一说法处套语。{{para|id=108-52|title=buddhavaṃsa-aṭṭhakathā 52|style=reference}}
 
 {{ref}}
 

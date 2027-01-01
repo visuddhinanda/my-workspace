@@ -1,0 +1,15 @@
+KEEP	sāriputta	用户已审；样本20条均为佛上首弟子沙利子（92-93、83-35、166-1436等），无反证
+KEEP	ratti	样本均为「夜」普通义（109-1520 tassā rattiyā accayena；127-2163）；13-451 rattaṃ 为 ratta 同形异词
+KEEP	āhāreti	动词「吃、摄食」（165-1362 āhāraṃ āhāreti；164-488）；样本中 āhāre/āhārena 多为 āhāra（食、食缘 69-1791）的同形，不属本词
+KEEP	yutta	样本均为普通义「适当、合理、相应、具有」（207-1285 na ca yuttaṃ；137-884 nakkhattena yutto）
+ROW	aṅga	3	国名		鸯伽	十六大国之一，首都瞻波；复数 aṅgā 亦指其王族、国人	130-2525 aṅgesu=janapada；185-1039 aṅgā=rājakumārā；「其他」行译名同为鸯伽，同名异指不拆行，故并入，术语义只剩一个改类3
+ROW	aṅga	3	非术语		支分	作普通词时义为肢体、支分、要素（禅支、犯戒要件、成就某支）	样本20条均此义：211-1977 犯戒 cattāri aṅgāni；215-496 chahi aṅgehi samannāgata；64-990 禅支；147-6926 身体
+KEEP	asati	样本多为 asant 处格「没有时」（168-51、88-97、201-3365）与律 asatiyā「无意中」（209-437、138-2137），与非术语行一致；论中失念义见 Dhs 失念定义，沿用。另有 asatī 不贞女、67-1628 asati「射」同形，少见
+ROW	kappa	4			劫	极长时间单位（大劫、阿僧祇劫、寿劫）	主义项去 tag（原「时间」）：样本20条约14条为劫，91-852 kappaṃ tiṭṭheyya、37-245 mahākappa、182-1595 āyuppamāṇa
+ROW	kappa	4	律学		净法	律中使物品成为可用的作法、许可惯例	沿用；210/205 律注多处
+ROW	kappa	4	经		妄分别	爱分别、见分别（taṇhākappa、diṭṭhikappa）	149-564、149-1867 dve kappā taṇhākappo diṭṭhikappo
+ROW	kappa	4	吠陀		仪轨论	吠陀六支之一，讲祭祀仪轨	新义项：189-597 kappo byākaraṇaṃ joti-satthaṃ sikkhā nirutti；189-611 yaññakiriyāvidhānaṃ kappo
+ROW	kappa	4	非术语		适合/如同	作“适合的”“如同”“方式”或 kappeti“维持、安排”时不是术语	沿用；138-2930 vikappa 释为 visiṭṭhaṃ kappaṃ adhikavidhānaṃ
+KEEP	sarīra	样本20条均为「身体」普通义（112-1277、130-1838、193-591）；舍利义见长部大般涅槃经 sarīrāni/sarīrapūjā，沿用
+KEEP	pahātabba	论中 dassanena/bhāvanāya pahātabba「见所断、修所断」大量（69-1124、74-421、73-2206 Dhs）为术语；经中 170-1012 chando pahātabbo 泛义「应舍弃」，与现行两行一致
+KEEP	pahīna	样本均为「已断」（149-1332、170-1708、79-2877 anusaya pahīno），作普通过去分词即可，无独立术语义

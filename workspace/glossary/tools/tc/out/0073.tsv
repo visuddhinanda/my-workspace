@@ -1,0 +1,15 @@
+KEEP	rūpī	73-1872 rūpino dhammā 有色；94-262、185-541 rūpī attā 有色我；213-2269、212-360 rūpiyaṃ 律中金钱。两义俱在，有色约占 3/4，与 arūpī 行同一体例，维持现状
+KEEP	sappurisa	119-401 佛、辟支佛、圣弟子称善士；169-92 sappurisānaṃ dassāvī；76-344 人施设善士；107-2398、122-3751 呼语「好人」非术语
+KEEP	iṭṭha	用户已审。178-334、181-646 iṭṭhe ārammaṇe 论中可喜所缘；149-2348 rūpā iṭṭhā kantā 一般义；语料无明显问题
+KEEP	sukhī	107-1666 sattā sukhī hontu；112-4423 sukhī hohi；166-468 sukhino cittaṃ samādhiyati，皆普通形容词「快乐的」
+KEEP	udāna	87-986、74-2015 九分教之一；123-31 pītivegasamuṭṭhāpito udāhāro；157-468 udānaṃ udānesi 感兴语
+KEEP	ātāpī	92-445 kāyānupassī viharati ātāpī sampajāno satimā；166-476 appamattassa ātāpino pahitattassa，固定修饰语，普通形容词
+ROW	adhiṭṭhāna	4	律学		受持	使用衣钵前作意宣告受持；衣钵被盗、送人、移离、比库还俗或命终、作意舍弃、转根、犯巴拉基咖或严重损坏时，受持失效。	原类 2 仅一行，不合体例。203-1746、205-1414 adhiṭṭhānaṃ vijahati 衣之受持；138-2829 dve pattassa adhiṭṭhānā
+ROW	adhiṭṭhāna	4	决意		决意	十波罗蜜之决意；神变前的决意（adhiṭṭhānā iddhi）；独住比库决意伍波萨他。	151-1878 adhiṭṭhānā iddhi；67-76 sataṃ homīti adhiṭṭhānaṃ；201-4772 adhiṭṭhānuposatha
+ROW	adhiṭṭhāna	4	四依处		依处	慧、谛、舍、寂四依处（cattāri adhiṭṭhānāni），亦说为诸波罗蜜所摄。	185-286 saccādhiṭṭhānādi cattāri adhiṭṭhānāni、sabbapāramīnaṃ samūhasaṅgahato；121-793
+ROW	adhiṭṭhāna	4	导论		依处理趣	《导论》《藏释》十六理趣（hāra）之一（adhiṭṭhāno hāro）。	153-578 tattha katamo adhiṭṭhāno hāro；121-514；155-980；181-252。译名仿 vicaya「简择理趣」，新拟，可改
+ROW	adhiṭṭhāna	4	非术语		依处/基础	作普通词时指所依、基础、总说之处或心意决定。	138-2389 ādhāro vatthu adhiṭṭhānaṃ；175-111 sāmaññato adhiṭṭhānaṃ；89-434 adhippāyañca…adhiṭṭhānañca
+KEEP	dīgharatta	82-599、164-744 dīgharattaṃ hitāya sukhāya 副词「长久」；122-2188 dīgharattaṃ niraye paccitvā，均普通词
+KEEP	nirujjhanti	80-824 等双论 abyākatā dhammā nirujjhanti；148-535 uppajjitvā nirujjhanti，动词「灭」普通用法
+ROW	pariññā	2			遍知	对法的彻底了知；分知遍知、度遍知、断遍知三种。	主义项去 tag（原 tag 三遍知）。124-258 tīhi pariññāhi ñāta/tīraṇa/pahānapariññāya；98-1742 三遍知；171-373 abhiññāya pariññāya；169-425 khandhe pariññāya
+ROW	pariññā	2	断离		舍断	义注释为 pahāna、samatikkama 时，如 kāmānaṃ pariññaṃ paññapeti。	98-331 pariññaṃ paññapetīti pahānaṃ samatikkamaṃ paññapeti（释 76-336）；192-1426 pariññanti pah…。原中文「彻知/舍断」混入遍知义，改为舍断；解释原为循环说明

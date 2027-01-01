@@ -1,0 +1,12 @@
+ROW	bhāti	0	非术语		照耀	作普通词时指照耀、显现（√bhā），多见于诗偈。	搜 bhāti 等 81 段皆动词「照耀」：153-1228 na tattha candimā bhāti；126-2894 bhāti dibbati jotati；14-3373 bhāti dibbati。语料无以 Bhāti 为宾比萨勒之父的用例（bhātiya/bhātiyassa 仅 53-523 斯里兰卡 Bhātiya 大王；63-7994 Bhātikābhaya，另立词头），专名行无据删去。样本多为 bhātu（兄弟 bhātar）、bhāsi（说）等同形异词。
+KEEP	gāthā	138-205/103-190/96-221 九分教 gāthā 伽陀；其余绝大多数为「偈颂」普通义：122-4208 imā gāthā abhāsi；128-4485 某长老之偈。现行两行与语料一致。
+KEEP	mana	多为 mano/manasā/manasmiṃ 意：166-1295 manasmiṃ manoviññāṇe；87-880 manasā duccaritaṃ；96-1300 ārammaṇaṃ minamānaṃ jānātīti mano。manasi karoti（作意）为惯用语，仍属同一词义。类 1 合适。
+KEEP	pavatta	多为「发生的、进行的」普通义：66-1168 assāsā…pavattanti；22-2647 语法。论书「转起」义：98-2357 pañcavokāre bhavaṅgavasena pavattānaṃ；173-1917 pavatte caṅkamādīsu；96-2416 paṭisandhibhavaṅgacutivasena。现行行可用。
+KEEP	kāma	用户已审。语料与现行一致：74-1714 chando kāmo 烦恼欲；113-1577 vatthukāma/kilesakāma；178-1005 kāme bhave（欲界）；112-3761 bhīruyā nūna me kāmo 普通爱欲。另有不变词 kāmaṃ「固然、诚然」（195-773、205-391）为同形异词。
+KEEP	sacca	用户已审。语料与现行一致：74-3110 cattāri saccāni 四谛；104-28、180-2085 谛；194-713 paramatthasaccaṃ nibbānaṃ；普通义 111-2109、216-1675 saccaṃ kira…「是真的」；202-2672 hīti saccaṃ 作「确实」。
+KEEP	tiṭṭhati	全为普通动词「站立、住立、持续」：145-107 tiṭṭhanti pañjalīkatā；77-1126 vassasataṃ tiṭṭhati；130-1968 udakaṃ na tiṭṭhati。无术语义。
+KEEP	bho	全为呼格感叹词：86-476 bho gotama；105-538 etha bho；22-1073 语法例句。15-2280 bhā 为同形异词。类 0 合适。
+ROW	sutta	4	九分教			经	九分教之一；泛指佛所说经、经藏。	用户已审，仅补缺义：语法书中 sutta 指语法规则条文，样本清楚出现：22-1531 ‘sakatthe’ti suttena kapaccaye kate；18-978 nanu ca sutte ‘satasahassa…’ti na vuttaṃ；15-1323 亦语法语境。该义与九分教「经」不同，需另行。原两行照抄。
+ROW	sutta	4	语法			规则	语法书中指语法规则条文（如迦旃延文法条目）。	22-1531；18-978。
+ROW	sutta	4	非术语			线/已睡	作普通词时指线，或 supati 过去分词「睡着」。	96-1899 蜘蛛 suttaṃ pasāretvā；125-1517 dīgharattaṃ suttaṃ 睡；215-1247 sutto nāroceti 睡着。
+ROW	buddhā			buddha			buddhā 是 buddha 的复数主格/呼格（及过去分词「已觉知」），非独立词头：142-479、122-2917 nibbānaṃ paramaṃ vadanti buddhā 诸佛；107-609 dve buddhā；123-229 catusaccasambodhena buddhā。样本全是 buddha 各格。检索 buddhāya/buddhāyo 等只见阳性与格（12-231 语法），未见女性人名 Buddhā（菩提王子之妻）用例，专名行无据。改为重定向到 buddha。

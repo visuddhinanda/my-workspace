@@ -1,0 +1,11 @@
+KEEP	aṅgīrasī	94-1140 帝释天歌中呼苏利耶瓦查萨；104-1217 义注释 aṅge rasmiyo，爱称
+KEEP	babbujātaka	148-765 本生第137；122-1657 本生名
+KEEP	belaṭṭhānika	128-2500 沙瓦提婆罗门家出生名贝拉达尼咖；162-640 长老偈
+KEEP	bhaddayānikā	204-463 跋耆子派分出四部之一；98-524 部派名
+KEEP	bharujātaka	148-1405 本生第213；114-109 婆卢王仙人之间
+VAR	bharujātaka	kururātakaṃ（ka.）148-1412
+KEEP	bhojanemattaññutā	40-213、64-759 与守护根门、警寤并列；155-545 饮食知量
+KEEP	bhāvaseṭṭhi	117-1698 义注：名为巴瓦、八十亿财富的财官；147-7649 比阇咖自述前世
+ROW	bhūtapāla	1			布达巴拉	具智遍满神通之例的尊者	语料仅 3 处，皆指同一人：151-1881 布达巴拉尊者的智遍满神通；65-38、120-2360 同；「其他」行无语料依据，合并为类1
+ASK	bodhi-sutta	连字符拼写语料 0 条；语料实为 bodhisutta（bodhisuttaṃ/bodhisutte/bodhisuttāni，3 处），皆指《自说经》菩提品开头三部菩提经（123-56 paṭhamaṃ bodhisuttaṃ；123-146 paṭhamādīni tīṇi bodhisuttāni），内容为佛成道后观缘起，非「七觉支为不衰退法」；语料未见讲七觉支的 bodhisutta。建议词头改为 bodhisutta（若总表无此词头则新建，本行改重定向），释义改为「自说经菩提品首三经，佛成道后观缘起」——需确认现行释义所指经典及总表是否已有 bodhisutta
+KEEP	candadeva	113-732 安达咖文胡十兄弟第三子；127-883、127-1102 兄弟名列

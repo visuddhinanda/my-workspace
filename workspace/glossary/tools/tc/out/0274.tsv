@@ -1,0 +1,16 @@
+KEEP	suvaca	82-105 bhikkhu suvaco hoti（易受劝）；76-267 人施设定义 sovacassatā；127-2443 suvaco=subbaco；义一致，无异义
+ROW	uddiseyya	0	非术语		诵出；指认	作普通词时：律中多为诵出巴帝摩卡；经中指认（别的导师）、指定	209-1990/210-2185 pātimokkhaṃ uddiseyya 诵巴帝摩卡；215-1024 yo uddiseyya dukkaṭa；100-91/166-353 aññaṃ satthāraṃ uddiseyya 指认他师；127-2419 ādiseyya uddiseyya 指定（回向）；现行「会指向」不合律中主用法
+KEEP	unnaḷa	85-111/86-1073 uddhatā unnaḷā capalā；100-908 uggatanaḷo tucchamānaṃ ukkhipitvā；123-905 uggatatucchamānā；义一致
+ROW	vedehā	2			毗提诃王	毗提诃国之王（大隧道本生等，呼格常见）	115-2781/115-3270/147-6201 vedehaṃ 指毗提诃王（与 cūḷani 王对敌）；111-193 vedehanti videharaṭṭhasāmikaṃ；王义占绝大多数，按主义项不带 tag 去掉「王」tag
+ROW	vedehā	2	人		毗提诃人	毗提诃国民（或其国土），少见	147-4366 kadāhaṃ vedehe phīte 指毗提诃国（人）；检索 vedehā/vedehānaṃ/vedehehi 0 处，此义少见，保留带 tag
+ROW	adhimuccana	1			胜解	心于所缘确定、决意；信根、解脱、种种胜解语境亦用	23-440/180-1321 adhimuccanaṃ adhimokkho；67-461 ārammaṇe sanniṭṭhānavasena；183-970 okappanasaddhā…adhimuccanaṃ；191-1062 sattānaṃ adhimuccanānaṃ（种种胜解）；是动作名词，非法数，现行「胜解法」改为「胜解」
+KEEP	ajjhupekkhanā	74-1550/74-1752 upekkhā upekkhanā ajjhupekkhanā 舍的同义词；118-1811 adhikā hutvā ikkhanā；181-1043 如御者旁观；192-1308/67-1180 作「置之不理」亦近旁观义，不另立行
+ROW	ghaṭika	4			门闩	律中门具之一，门上插栓的横木	216-1397/216-1565 门具列 sūcikaṃ ghaṭikaṃ tāḷacchiddaṃ；216-1985/208-704 ghaṭikaṃ ugghāṭetvā kavāṭaṃ paṇāmetvā；206-1864 ghaṭikanti upari yojitaṃ aggaḷaṃ；211-75 ghaṭikā upari yojitā；现行「小瓶」只是普通义
+ROW	ghaṭika	4	游戏		棍击戏	经中游戏名，以长棍击短棍	82-924/93-45 游戏列 vaṅkakaṃ ghaṭikaṃ mokkhacikaṃ；102-634/118-1562 dīghadaṇḍakena rassadaṇḍakaṃ paharaṇakīḷā
+ROW	ghaṭika	4	非术语		小瓶	作普通词时指小罐、小瓶，或木块（ghaṭikaṃ ghaṭikaṃ 段段）	106-4033 ghaṭikañca mallakañca 小罐；210-2549 水车上的小罐；64-1056/66-628 ghaṭikaṃ ghaṭikaṃ katvā=khandhaso 切成段；201-440 ghaṭikānaṃ=dārukhaṇḍānaṃ
+ROW	itthinimitta	2			女阴	律中指女性生殖器（itthiyā aṅgajāta），淫戒等判罪用	9-2444/202-1284 itthinimittaṃ=itthiyā aṅgajātaṃ；138-1119/138-1123/210-389 淫戒判罪；206-1284 byañjana=itthinimitta purisanimitta；律中占多数（律 42/76）
+ROW	itthinimitta	2	论		女相	论中女性四相之一（女根、女相、女态、女行）	73-1362 itthiliṅgaṃ itthinimittaṃ itthikuttaṃ itthākappo；23-1003 同；66-134 外貌特征为 itthinimitta；现行「女相」保留于论义
+ROW	puṇḍarīkā	4	天女		白莲天女	为帝释奏乐的天女	126-801 alambusā missakesī ca, puṇḍarīkāti dāruṇī（天女名）
+ROW	puṇḍarīkā	4	地狱		白莲地狱	经中地狱名（二十白莲=一红莲）；亦作大数名	153-1497 vīsati puṇḍarīkā nirayā, evameko padumo nirayo；17-2571 数列 uppalaṃ kumudaṃ puṇḍarīkaṃ padumaṃ；新补义项
+ROW	puṇḍarīkā	4	非术语		白莲	作普通词时义为白莲，一般不是专名	86-310/88-117/162-2824/9-1688 sitamboje 白莲；122-1275 象名 puṇḍarīka 偶见
+KEEP	pāpicchā	201-4860 pāpicchā nāma asantaguṇasambhāvanicchā；104-459/101-856 asantasambhāvanicchāya samannāgatā；216-1916 pāpicchā sāriputtamoggallānā；作名词、形容词均译恶欲可用

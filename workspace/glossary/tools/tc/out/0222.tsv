@@ -1,0 +1,13 @@
+KEEP	rāma	用户已审；164-927/165-1661 郁陀迦之父罗摩为主；19-273 十车王子罗摩、103-1095 波罗奈王罗摩、108-1688 宫殿名，均译罗摩同名不拆；证据不足改动
+VAR	santhāgāra	sandhāgāra（94-570 正文 sandhāgāre，sī. syā. pī. 作 santhāgāre；192-1991 sandhāgāraṃ）
+KEEP	santhāgāra	125-1016/170-1197 议事堂（释迦、末罗集会堂）；206-1587 大众歇息之堂；普通名词
+KEEP	vasībhāva	99-1021 于八定得自在；76-212 于诸力自在；188-860 attano vasībhāvāya 自主；一般义，不单立术语
+KEEP	vijaya	用户已审；204-637/63-13559 锡兰维阇耶王；117-1489 大臣、167-2004 维阇耶比库尼、51-716 章名「胜」；证据不足改动
+KEEP	akkodhana	112-2355 具忍；166-1006/82-503 不忿怒者；普通形容词
+ASK	bhavaṅga-citta	语料无连字符形，实作复合词 bhavaṅgacitta（lemma 检索 106 段：174-837、181-417 有分心、192-1501 mano=有分心）；释义无误。是否把词头改为 bhavaṅgacitta（总表无此词头，不能直接做重定向）？
+ASK	bodhipakkhiya-dhammā	语料作 bodhipakkhiyā dhammā / bodhipakkhiyadhammā（128 段：65-1918、120-1999 三十七法；121-770 导论另有四十三菩提分法）。是否把词头改为 bodhipakkhiyadhamma（或 bodhipakkhiya）？译名菩提分法无误
+ROW	osāraṇā	4	律学		解罪	僧团为受呵责、驱出、依止、举罪等甘马期满的比库解除处罚，恢复其权利。	107-1971 tajjanīyādikammassa paṭippassaddhi；142-547/207-1930 与 nissāraṇa 对举
+ROW	osāraṇā	4	达上		接纳	僧团接纳某人受达上。	207-1929/208-1394 upasampadāpekkhassa osāraṇā；215-2363 paṇḍako appatto osāraṇaṃ
+ROW	osāraṇā	4	非术语		引出	作普通词时指引出、诵出（经文）或放下。	202-1403/206-1351 suttassa osāraṇā＝诵出经文；209-459 adho osāraṇaṃ 往下移
+KEEP	paṭivirati	73-781/74-761 正语正业定义 ārati virati paṭivirati；185-587 离杀生等；与 virati 同义的离
+ROW	vāditā	0	非术语		器乐	作普通词时多指奏乐（nacca-gīta-vādita）；亦作 -vādin 的抽象名词「说…者」。	98-393/116-162/154-22 naccā gītā vāditā 器乐；97-2214 diṭṭhavāditā、130-2290 vāditāya 自称；原「说为」不准

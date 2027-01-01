@@ -12,23 +12,23 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ tejodhātu? Yaṃ tejo tejogataṃ usmā usmāgataṃ usumaṃ usumagataṃ ajjhattaṃ vā bahiddhā vā upādiṇṇaṃ vā anupādiṇṇaṃ vā – idaṃ taṃ rūpaṃ tejodhātu*”（哪种色是火界？凡是火、火性、暖、暖性、热、热性，无论内的或外的，执受的或非执受的——这种色是火界）。{{para|id=73-1712|title=dhammasaṅgaṇīpāḷi 1712|style=reference}}[[vibhaṅga-aṭṭhakathā]]逐词解释：“*tejanavasena tejo. Tejova tejobhāvaṃ gatattā tejogataṃ. Usmāti uṇhākāro. Usmāva usmābhāvaṃ gatattā usmāgataṃ. Usuman ti caṇḍausumaṃ*”（依烧炙而称为火；火达到火的状态，所以名为火性；暖，是温热的样态；暖达到暖的状态，所以名为暖性；热，是炽烈的热）。{{para|id=97-265|title=vibhaṅga-aṭṭhakathā 265|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ tejodhātu? Yaṃ tejo tejogataṃ usmā usmāgataṃ usumaṃ usumagataṃ ajjhattaṃ vā bahiddhā vā upādiṇṇaṃ vā anupādiṇṇaṃ vā – idaṃ taṃ rūpaṃ tejodhātu*”（哪种色是火界？凡是火、火性、暖、暖性、热、热性，无论内的或外的，执受的或非执受的——这种色是火界）。{{para|id=73-1712|title=dhammasaṅgaṇīpāḷi 1712|style=reference}}[[vibhaṅgaaṭṭhakathā]]逐词解释：“*tejanavasena tejo. Tejova tejobhāvaṃ gatattā tejogataṃ. Usmāti uṇhākāro. Usmāva usmābhāvaṃ gatattā usmāgataṃ. Usuman ti caṇḍausumaṃ*”（依烧炙而称为火；火达到火的状态，所以名为火性；暖，是温热的样态；暖达到暖的状态，所以名为暖性；热，是炽烈的热）。{{para|id=97-265|title=vibhaṅga-aṭṭhakathā 265|style=reference}}
 
 [[sumaṅgalavilāsinī]]解释六界时简要地说：“*Tejodhātūti paripācanadhātu*”（火界即成熟界）。{{para|id=105-919|title=sumaṅgalavilāsinī 919|style=reference}}
 
 ## 相、味、现起
 
-[[visuddhimagga]]在《四界差别修习》中说：“*Tejodhātu uṇhattalakkhaṇā, paripācanarasā, maddavānuppadānapaccupaṭṭhānā*”（火界以热为相，以成熟为作用，以给予柔软为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
+[[visuddhimagga]]在《四界差别修习》中说：“*Tejodhātu uṇhattalakkhaṇā, paripācanarasā, maddavānuppadānapaccupaṭṭhānā*”（火界以热为相，以成熟为作用，以给予柔软为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
 
-[[visuddhimagga]]描述身中的火界与其余三界的关系：“*Asitapītādipācakā cettha usumākārabhūtā uṇhattalakkhaṇā tejodhātu pathavīpatiṭṭhitā āposaṅgahitā vāyovitthambhitā imaṃ kāyaṃ paripāceti, vaṇṇasampattiñcassa āvahati*”（这里，消化所吃所喝等、具暖的形态、以热为相的火界，依地而立，为水所摄，被风支撑，使这个身体成熟，并带来容色的美好）；身体受它成熟，所以不显出腐败。{{para|id=64-2170|title=visuddhimagga 2170|style=reference}}[[visuddhimagga-mahāṭīkā]]解释：“*Usumākārabhūtāti etena kāye pākatikausmāpi gahaṇīsaṅkhātāya tassāyeva tejodhātuyā vasena hotīti dasseti*”（“具暖的形态”，以此显示身中平常的暖也是由称为“消化火”的那火界而有的）。{{para|id=66-1566|title=visuddhimagga-mahāṭīkā 1566|style=reference}}
+[[visuddhimagga]]描述身中的火界与其余三界的关系：“*Asitapītādipācakā cettha usumākārabhūtā uṇhattalakkhaṇā tejodhātu pathavīpatiṭṭhitā āposaṅgahitā vāyovitthambhitā imaṃ kāyaṃ paripāceti, vaṇṇasampattiñcassa āvahati*”（这里，消化所吃所喝等、具暖的形态、以热为相的火界，依地而立，为水所摄，被风支撑，使这个身体成熟，并带来容色的美好）；身体受它成熟，所以不显出腐败。{{para|id=64-2170|title=visuddhimagga 2170|style=reference}}[[visuddhimaggamahāṭīkā]]解释：“*Usumākārabhūtāti etena kāye pākatikausmāpi gahaṇīsaṅkhātāya tassāyeva tejodhātuyā vasena hotīti dasseti*”（“具暖的形态”，以此显示身中平常的暖也是由称为“消化火”的那火界而有的）。{{para|id=66-1566|title=visuddhimagga-mahāṭīkā 1566|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明火界如何作用于其余诸界：“*Tejodhātu hi pathavīdhātuṃ phusitvā jhāpeti. Sā pana na uṇhā hutvā jhāyati. Yadi uṇhā hutvā jhāyeyya uṇhattalakkhaṇā nāma bhaveyya*”（火界触着地界而燃烧它；但地界被燃烧时自身并不成为热的；如果它成为热的而被燃烧，它就会以热为相了）；对水界则不触而使之受热。{{para|id=96-2147|title=dhammasaṅgaṇī-aṭṭhakathā 2147|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明火界如何作用于其余诸界：“*Tejodhātu hi pathavīdhātuṃ phusitvā jhāpeti. Sā pana na uṇhā hutvā jhāyati. Yadi uṇhā hutvā jhāyeyya uṇhattalakkhaṇā nāma bhaveyya*”（火界触着地界而燃烧它；但地界被燃烧时自身并不成为热的；如果它成为热的而被燃烧，它就会以热为相了）；对水界则不触而使之受热。{{para|id=96-2147|title=dhammasaṅgaṇī-aṭṭhakathā 2147|style=reference}}
 
 ## 内火界与外火界
 
 [[vibhaṅgapāḷi]]的《界分别》说：“*Tejodhātudvayaṃ – atthi ajjhattikā, atthi bāhirā*”（火界有二：有内的，有外的）；内火界是：“*seyyathidaṃ – yena ca santappati yena ca jīrīyati yena ca pariḍayhati yena ca asitapītakhāyitasāyitaṃ sammā pariṇāmaṃ gacchati*”（即使身体发热者、使身体衰老者、使身体烧灼者、使所吃所喝所嚼所尝得以正确消化者）。{{para|id=74-608|title=vibhaṅgapāḷi 608|style=reference}}外火界是：“*seyyathidaṃ – kaṭṭhaggi palālaggi tiṇaggi gomayaggi thusaggi saṅkāraggi indaggi aggisantāpo sūriyasantāpo kaṭṭhasannicayasantāpo tiṇasannicayasantāpo dhaññasannicayasantāpo bhaṇḍasannicayasantāpo*”（即柴火、稻草火、草火、牛粪火、糠火、垃圾火、雷火，火的热、日的热，柴堆的热、草堆的热、谷堆的热、货堆的热）。{{para|id=74-609|title=vibhaṅgapāḷi 609|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]逐一解释内火：“*Santappatīti ayaṃ kāyo santappati, ekāhikajarādibhāvena usumajāto hoti. Yena ca jīrīyatīti yena ayaṃ kāyo jīrīyati, indriyavekallataṃ balaparikkhayaṃ valipalitādibhāvañca pāpuṇāti*”（“发热”，即这身体因一日热等而发热；“使衰老”，即这身体由它而衰老，诸根缺损、体力耗尽、生皱纹白发等）；并说：“*Ettha ca purimā tayo tejodhātū catusamuṭṭhānā, pacchimo kammasamuṭṭhānova*”（这里，前三种火界由四种等起而生，最后一种只由业等起）。{{para|id=97-265|title=vibhaṅga-aṭṭhakathā 265|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]逐一解释内火：“*Santappatīti ayaṃ kāyo santappati, ekāhikajarādibhāvena usumajāto hoti. Yena ca jīrīyatīti yena ayaṃ kāyo jīrīyati, indriyavekallataṃ balaparikkhayaṃ valipalitādibhāvañca pāpuṇāti*”（“发热”，即这身体因一日热等而发热；“使衰老”，即这身体由它而衰老，诸根缺损、体力耗尽、生皱纹白发等）；并说：“*Ettha ca purimā tayo tejodhātū catusamuṭṭhānā, pacchimo kammasamuṭṭhānova*”（这里，前三种火界由四种等起而生，最后一种只由业等起）。{{para|id=97-265|title=vibhaṅga-aṭṭhakathā 265|style=reference}}
 
 ## 观火界为无我
 
@@ -40,9 +40,9 @@ content_type: markdown-e2
 
 ## 火界与色的生起
 
-[[visuddhimagga]]解释时节所生之色：“*Tattha utu nāma catusamuṭṭhānā tejodhātu, uṇhautu sītautūti evaṃ panesa duvidho hoti*”（其中，所谓时节，就是由四种等起而生的火界；它有热的时节与冷的时节两种）；时节得到执受之缘、达到住位时，就在身中生起色。{{para|id=65-1515|title=visuddhimagga 1515|style=reference}}[[visuddhimagga-mahāṭīkā]]解释说：“*Kammasamuṭṭhānādivasena catubbidhāyapi tejodhātuyā rūpuppādane samatthabhāvato*”（因为由业等起等四种火界都能生起色），所以说“时节就是四等起的火界”；冷与热只是火界的锐与钝之别。{{para|id=67-1320|title=visuddhimagga-mahāṭīkā 1320|style=reference}}
+[[visuddhimagga]]解释时节所生之色：“*Tattha utu nāma catusamuṭṭhānā tejodhātu, uṇhautu sītautūti evaṃ panesa duvidho hoti*”（其中，所谓时节，就是由四种等起而生的火界；它有热的时节与冷的时节两种）；时节得到执受之缘、达到住位时，就在身中生起色。{{para|id=65-1515|title=visuddhimagga 1515|style=reference}}[[visuddhimaggamahāṭīkā]]解释说：“*Kammasamuṭṭhānādivasena catubbidhāyapi tejodhātuyā rūpuppādane samatthabhāvato*”（因为由业等起等四种火界都能生起色），所以说“时节就是四等起的火界”；冷与热只是火界的锐与钝之别。{{para|id=67-1320|title=visuddhimagga-mahāṭīkā 1320|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释三种“命行”时说：“*Tayo jīvitasaṅkhārāti āyu ca usmā ca viññāṇañca … Usmāti tejodhātu*”（三种命行，即寿、暖、识……暖就是火界），并说火界以相互俱生缘为其余三大种之缘。{{para|id=120-2012|title=paṭisambhidāmagga-aṭṭhakathā 2012|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释三种“命行”时说：“*Tayo jīvitasaṅkhārāti āyu ca usmā ca viññāṇañca … Usmāti tejodhātu*”（三种命行，即寿、暖、识……暖就是火界），并说火界以相互俱生缘为其余三大种之缘。{{para|id=120-2012|title=paṭisambhidāmagga-aṭṭhakathā 2012|style=reference}}
 
 [[visuddhimagga]]说明举步的过程：“*Vāyodhātuyā anugatā tejodhātu uddharaṇassa*”（随顺风界的火界是抬足之缘）。{{para|id=64-2217|title=visuddhimagga 2217|style=reference}}
 

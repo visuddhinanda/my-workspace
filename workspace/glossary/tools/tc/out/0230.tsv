@@ -1,0 +1,10 @@
+KEEP	akaniṭṭha	76-230 净居天次第 avihā→…→akaniṭṭha；100-832、98-262 uddhaṃsoto akaniṭṭhagāmī；180-2233 寿命一万六千劫；样本全为色究竟天
+ROW	hatthaka	1			哈特格	人名：释迦子比库哈特格、阿拉维的哈特格居士等	214-10/207-1598 hatthaka sakyaputta 比库；91-287、86-244 hatthaka āḷavaka 居士（86-1144 死后为天子，同一人）；两人同名同译，按规则不拆行，类 2 改类 1、去 tag；普通义「一把、一束」极少（138-1355 hatthakabaddhāni，184-128 hatthago 读作 hatthako），不单列
+KEEP	kalyāṇī	62-297 kalyāṇiyā nāma nadiyaṃ（斯里兰卡河）、211-993/196-956 kalyāṇiyaṃ sīmā；171-89 kalyāṇī paripucchā、147-384、123-657 janapadakalyāṇī 均「美好的」普通义
+ROW	pārisuddhiuposatha	1			清净伍波萨他	不诵巴帝摩卡、比库彼此或向他人告白清净的伍波萨他	译名「萨它」统一为「萨他」；212-781 pārisuddhi eva uposatho；207-1258 分向他人告白与彼此告白两种；211-1084、208-630 未自恣者在已自恣僧众前行之（非仅不足四人）；203-3474、210-2165 二三位比库彼此告白；208-617 与 suttuddesa、adhiṭṭhānuposatha 并列，原释「又称众伍波萨他」不确
+ROW	abbhuggacchati	0	非术语		传扬	作普通词时指名声传扬，亦指升上空中	94-351、95-1483 kittisaddo abbhuggacchati 名声传扬（绝大多数）；171-1686 vehāsaṃ abbhuggacchati、202-1362 abbhaṃ ākāsaṃ uggacchati 升空；140-297 出迎
+ASK	bhāvanā-bala	连字符拼写语料无（--lemma 0 条）；语料作 bhāvanābala（63 段：85-37 二力之一、73-2158 论母、105-670、96-895 以精进为首修七觉支所生之力），但总表无 bhāvanābala 词头，无法改重定向。建议 moveto bhāvanābala（类 1，修习力，解释「二力之一，修习善法所生之力」）；同批 paṭisaṅkhāna-bala 亦应改为 paṭisaṅkhānabala
+ROW	citta-samuṭṭhāna-rūpa			cittasamuṭṭhānarūpa		连字符写法，见 cittasamuṭṭhānarūpa	--lemma 0 条，语料无连字符写法；总表已有 cittasamuṭṭhānarūpa（心生色，论 108 处，用户已审），本行为重复，改重定向
+KEEP	daḷhadhamma	112-3458、112-3445 daḷhadhamma 波罗奈王（坚法本生）；87-503、168-1309 daḷhadhammā dhanuggahā、133-571 daḷhadhanu 持强弓的普通义
+ROW	eka-bījī			ekabījī		连字符写法，见 ekabījī	--lemma 0 条，语料无连字符写法；总表已有 ekabījī（一种者，用户已审），本行为重复，改重定向
+KEEP	maraṇabhaya	74-2768 Vibhaṅga 三怖之一的定义；92-62 五怖；86-558、149-2080 怖畏列举；本生中一般「怕死」用法同译死怖

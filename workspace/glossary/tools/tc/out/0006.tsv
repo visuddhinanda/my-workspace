@@ -1,0 +1,12 @@
+KEEP	paṭhama	155-913 paṭhamo sotāpanno；77-1093 paṭhamaṃ jhānaṃ；86-399 paṭhamo paṇṇāsako 均序数「第一」
+KEEP	paranta	样本几乎都是 paraṃ+ti（202-1213 paranti sambandho；187-825 na tato paranti「此后」），71-771 parantena 为论中省略标记，均非术语
+ROW	āyasmanta	0	非术语		具寿	作对比库的敬称「具寿」，普通词。	样本 20 条全为敬称（88-1202 āyasmantaṃ sāriputtaṃ；216-1176 suṇantu me āyasmantā）；原「阿耶斯曼达·萨哈萨马拉王将军」行语料无据：sāhasamalla 词频 0，检索 kalyāṇavatī、āyasmanto senāpati 均 0 命中（该将军见于 Cūḷavaṃsa，不在本语料），删该行
+KEEP	ṭhita	167-56 ekamantaṃ ṭhitā；92-309 disāya ṭhito；133-1347 samaṇadhamme ṭhito 均「站立/住于」
+KEEP	ṭhāna	74-2459、165-1622 netaṃ ṭhānaṃ vijjati 处非处之「处」；130-1021、103-1037 处所；170-1514 事项；205-579 ṭhānā cāveti 移离原处，均普通义
+KEEP	hetupaccaya	72-468 uppajjati hetupaccayā、70-4345 hetupaccayena paccayo 二十四缘之因缘；121-536、191-947 hetupaccayānaṃ 种芽等因与缘泛称
+KEEP	vacana	123-1623 bhagavato vacanaṃ；209-849、212-173 …ti vacanato 引证「所说」；均普通词
+KEEP	sakka	用户已审；56-397、110-709 sakko devarājā 帝释为主；43-937、212-1362 sakkesu 释迦族国，216-1827 anuruddho sakko 释迦族人；208-445、130-985 sakkoti 能够
+ROW	sukha	4	受		乐受	三受之乐受；论中与喜受对举时专指身乐受。	170-1367 sukhā vedanā 三受（含心乐）；80-1914 sukhaṃ sukhindriyanti；185-763 kāyikaṃ sukhaṃ；原解释「身乐受」不合经中三受用法
+ROW	sukha	4	禅支		乐	禅支的乐（心所乐，属乐受）。	74-1722 禅支 sukha 释为 cetasikaṃ sātaṃ；166-60 nirāmisaṃ sukhaṃ
+ROW	sukha	4	非术语		快乐/容易	日常指快乐、舒适或“容易”时不是术语。	88-343、95-1503 hitāya sukhāya；170-1820 attānaṃ sukheti；9-1853 语法释词
+KEEP	bhava	用户已审；74-1174、97-919 缘起支「有」、77-2041 arūpabhavo 三有；165-1350 bhavaṃ gotamo 敬称；179-491、23-744 bhavanti 动词

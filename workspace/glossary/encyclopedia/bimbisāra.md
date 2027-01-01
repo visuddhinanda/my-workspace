@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 初见佛陀与献竹林
 
-律藏《大犍度》记载，佛陀成道后，带着一千名原为结发外道的比库来到王舍城，住在杖林（[[laṭṭhivana]]）的善住支提。{{para|id=215-266|title=vinayapitaka 266|style=reference}}宾比萨勒王听说后，“*dvādasanahutehi māgadhikehi brāhmaṇagahapatikehi parivuto yena bhagavā tenupasaṅkami*”（由十二万摩揭陀婆罗门、居士围绕，前往佛陀处）。{{para|id=215-267|title=vinayapitaka 267|style=reference}}众人不知是大沙门随优楼频螺迦叶（[[uruvela]]）修梵行，还是反之；迦叶当众表明自己是佛陀的弟子。佛陀为众人次第说法，“*ekādasanahutānaṃ māgadhikānaṃ brāhmaṇagahapatikānaṃ bimbisārappamukhānaṃ tasmiṃ yeva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi*”（以宾比萨勒为首的十一万摩揭陀婆罗门、居士，就在座上生起了远尘离垢的法眼），“*Ekanahutaṃ upāsakattaṃ paṭivedesi*”（一万人宣告成为近事男）。{{para|id=215-282|title=vinayapitaka 282|style=reference}}
+律藏《大犍度》记载，佛陀成道后，带着一千名原为结发外道的比库来到王舍城，住在杖林（[[laṭṭhivana]]）的善住支提。{{para|id=215-266|title=vinayapitaka 266|style=reference}}宾比萨勒王听说后，“*dvādasanahutehi māgadhikehi brāhmaṇagahapatikehi parivuto yena bhagavā tenupasaṅkami*”（由十二万摩揭陀婆罗门、居士围绕，前往佛陀处）。{{para|id=215-267|title=vinayapitaka 267|style=reference}}众人不知是大沙门随优楼频螺迦叶（[[uruvelā]]）修梵行，还是反之；迦叶当众表明自己是佛陀的弟子。佛陀为众人次第说法，“*ekādasanahutānaṃ māgadhikānaṃ brāhmaṇagahapatikānaṃ bimbisārappamukhānaṃ tasmiṃ yeva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi*”（以宾比萨勒为首的十一万摩揭陀婆罗门、居士，就在座上生起了远尘离垢的法眼），“*Ekanahutaṃ upāsakattaṃ paṭivedesi*”（一万人宣告成为近事男）。{{para|id=215-282|title=vinayapitaka 282|style=reference}}
 
 得法眼后，国王对佛陀说，他少年时有五个愿望，如今都实现了：“*‘aho vata maṃ rajje abhisiñceyyun’ti, ayaṃ kho me, bhante, paṭhamo assāsako ahosi*”（“愿人们为我灌顶为王”，这是我的第一个愿望），其余是愿阿拉汉、正自觉者来到他的国土，愿他亲近世尊，愿世尊为他说法，愿他了解世尊的法。他随即皈依三宝。{{para|id=215-283|title=vinayapitaka 283|style=reference}}
 

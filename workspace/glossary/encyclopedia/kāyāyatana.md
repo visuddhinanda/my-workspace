@@ -20,11 +20,11 @@ content_type: markdown-e2
 
 [[dhammasaṅgaṇīpāḷi]]《色分》的所造分别（Upādābhājanīyaṃ）以同样的句式定义{{para|id=73-1342|title=dhammasaṅgaṇīpāḷi 1342|style=reference}}，又以“撞击”的句式重说：“*yamhi kāyamhi anidassanamhi sappaṭighamhi phoṭṭhabbo anidassano sappaṭigho paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā*”（不可见有对的所触曾撞击、正撞击、将撞击或可能撞击于此不可见有对的身）。{{para|id=73-1343|title=dhammasaṅgaṇīpāḷi 1343|style=reference}}在三法的分别中，身处被归为内色：“*Katamaṃ taṃ rūpaṃ ajjhattikaṃ kāyāyatanaṃ?*”（什么是内的色——身处？）。{{para|id=73-1548|title=dhammasaṅgaṇīpāḷi 1548|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明身处的异名比眼处少两个：“*Nettaṃpetaṃ, nayanaṃpetan ti imassa ca padadvayassa abhāvā dvādasa dvādasa nāmāni honti*”（因为没有“这是眼目、这是导”两个词，所以〔耳、鼻、舌、身处〕各有十二个名称）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明身处的异名比眼处少两个：“*Nettaṃpetaṃ, nayanaṃpetan ti imassa ca padadvayassa abhāvā dvādasa dvādasa nāmāni honti*”（因为没有“这是眼目、这是导”两个词，所以〔耳、鼻、舌、身处〕各有十二个名称）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}
 
 ## 遍布身中
 
-身处与眼、耳、鼻、舌诸处不同，没有特定的位置。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Yāvatā pana imasmiṃ kāye upādiṇṇakarūpaṃ nāma atthi, sabbattha kāyāyatanaṃ, kappāsapaṭale sneho viya*”（这身中凡有执受色之处，处处都有身处，如同棉层中的油）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}[[abhidhammāvatāro]]所说相同。{{para|id=177-2190|title=abhidhammāvatāro 2190|style=reference}}
+身处与眼、耳、鼻、舌诸处不同，没有特定的位置。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Yāvatā pana imasmiṃ kāye upādiṇṇakarūpaṃ nāma atthi, sabbattha kāyāyatanaṃ, kappāsapaṭale sneho viya*”（这身中凡有执受色之处，处处都有身处，如同棉层中的油）。{{para|id=96-2064|title=dhammasaṅgaṇī-aṭṭhakathā 2064|style=reference}}[[abhidhammāvatāro]]所说相同。{{para|id=177-2190|title=abhidhammāvatāro 2190|style=reference}}
 
 注释书接着回答这样是否会使诸色的特相混杂：“*Evaṃ kāyāyatanampi paramatthato neva sabbattha atthi, na ca sabbattha natthi, vivecetuṃ asakkuṇeyyatāyāti. Evamettha na lakkhaṇasammissatā āpajjatīti veditabbā*”（同样，身处在胜义上既非处处都有，也非处处都无，因为不能把它分离出来；应知这里不会导致特相的混杂）。{{para|id=96-2065|title=dhammasaṅgaṇī-aṭṭhakathā 2065|style=reference}}
 
@@ -32,11 +32,11 @@ content_type: markdown-e2
 
 ## 特相、作用、现起、近因
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]给出身的四相：“*Phoṭṭhabbābhighātārahabhūtappasādalakkhaṇo phusitukāmatānidānakammasamuṭṭhānabhūtappasādalakkhaṇo vā kāyo, phoṭṭhabbesu āviñchanaraso, kāyaviññāṇassa ādhārabhāvapaccupaṭṭhāno, phusitukāmatānidānakammajabhūtapadaṭṭhāno*”（身以适于所触撞击的大种净色为特相，或以由想触的欲为因的业所生大种的净色为特相；以牵引到诸所触上为作用；以作为身识的基础为现起；以由想触的欲为因的业生大种为近因）。{{para|id=96-2070|title=dhammasaṅgaṇī-aṭṭhakathā 2070|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]给出身的四相：“*Phoṭṭhabbābhighātārahabhūtappasādalakkhaṇo phusitukāmatānidānakammasamuṭṭhānabhūtappasādalakkhaṇo vā kāyo, phoṭṭhabbesu āviñchanaraso, kāyaviññāṇassa ādhārabhāvapaccupaṭṭhāno, phusitukāmatānidānakammajabhūtapadaṭṭhāno*”（身以适于所触撞击的大种净色为特相，或以由想触的欲为因的业所生大种的净色为特相；以牵引到诸所触上为作用；以作为身识的基础为现起；以由想触的欲为因的业生大种为近因）。{{para|id=96-2070|title=dhammasaṅgaṇī-aṭṭhakathā 2070|style=reference}}
 
 ## 身十法聚
 
-[[vibhaṅga-aṭṭhakathā]]在说到微小的色相续有三个相续首（santatisīsa）时，以身净色为其中一组的核心：“*Kāyapasādo, tassa nissayāni cattāri mahābhūtāni, tannissitā vaṇṇagandharasojā, jīvitanti – idaṃ kāyadasakaṃ nāma*”（身净色、作为其所依的四大种、依于它们的色香味食素，以及命根，这称为身十法聚）。{{para|id=97-88|title=vibhaṅga-aṭṭhakathā 88|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]在说到微小的色相续有三个相续首（santatisīsa）时，以身净色为其中一组的核心：“*Kāyapasādo, tassa nissayāni cattāri mahābhūtāni, tannissitā vaṇṇagandharasojā, jīvitanti – idaṃ kāyadasakaṃ nāma*”（身净色、作为其所依的四大种、依于它们的色香味食素，以及命根，这称为身十法聚）。{{para|id=97-88|title=vibhaṅga-aṭṭhakathā 88|style=reference}}
 
 ## 经中的六内处
 

@@ -1,0 +1,12 @@
+ASK	giriguhā	专名行「山窟宫（毗耶达西佛在家时宫殿）」在语料中查不到：本地 16 处及 WikiPali giriguhaṃ/giriguhā 47 段全是「山洞」（九种远离住处之一，165-385、74-1630、206-1883 定义为两山之间或隧道状洞穴），检索 giriguho/vimalagiriguhā 等也 0 条。DPPN 说毗耶达西佛宫殿名 Giriguha（佛种姓），但本语料无证据。是否删去专名行、改为类 0 非术语「山洞」？
+KEEP	gocaravisaya	164-1530/171-1309/74-2284 固定句「na aññamaññassa gocaravisayaṃ paccanubhonti」，130-2640 释为 gocarabhūtaṃ visayaṃ，单一义，现行无误
+KEEP	maddā	21-638、147-8352、117-2625 Maddā＝摩达（maddarāja）；其余多为 maddanti（碾压/压制，132-279、118-203），现行两行已覆盖；213-449 一处亦非专名
+KEEP	masāragalla	十宝之一，91-234、216-2292、138-2146 宝物列举；184-101 或说「cittaphalika」、67-1357 kabaramaṇi（杂色宝石），作普通名物词，现行可用
+KEEP	nillopa	固定句「sandhiṃ chindati, nillopaṃ harati」（69-860、88-765、165-933），185-701 释为 niravaseso lopo 洗劫，普通词
+KEEP	nāsikagga	74-1668、97-1666「sati upaṭṭhitā nāsikagge vā mukhanimitte vā」，64-1658/120-1678 入息起点，205-812 作系念处；77-1759 等少数一般用法不足以另立行
+KEEP	papañcita	用户已审；74-2538/74-3040 九戏论、170-1242 papañcitametaṃ 为术语义；205-991、210-2146、211-456 注释家「bahu papañcitaṃ」详加铺陈为普通义，与现行两行一致
+ROW	pārājikavatthu	1			巴拉基咖对象	构成巴拉基咖的对象或事由，如可行淫之处、他人财物、四巴拉基咖事	138-1096/138-1104 可行淫之生类与根；138-1350、207-1343 盗取之物；138-2367「catūsu pārājikavatthūsu」诽谤所依之四事、202-2879 antimavatthu＝pārājikavatthu；原解释只举他人财物，不全
+ROW	subhaga	0	非术语		可爱	作普通词时义为可爱、迷人、受人喜爱（多形容女性或林苑）	龙子名实为 Subhoga：117-75 命名「subhogo」、109-918 四子 sudassano datto subhogo ariṭṭho、117-503 等皆作 subhogo，subhago 只是 147-6598 的异读（sī. pī.）；普通义 213-1254「piyā ca subhagā」、204-1102 女性美相、106-1262 呼格 subhage、130-96 subhagavana 释为 sundarasirika，现行「幸运」不贴切，应为可爱；龙子行建议移至 subhoga
+VAR	subhaga	subhago 为 subhogo（龙王子名）之异读（sī. pī.）147-6598
+ROW	udakasāṭikā	3	律		比库尼浴衣	比库尼五衣之一，有尺寸规定；比库的浴衣称 udakasāṭaka	214-2873/214-2875 学处与定义「yāya nivatthā nahāyati」；207-2398、212-1293 比库尼五衣；201-2871 超量浴衣学处
+ROW	udakasāṭikā	3	非术语		浴衣	作普通词时指一般沐浴所围之布，如佛陀、比库沐浴时所穿	130-2087 阿难为佛陀递浴衣、125-511 入浴室前取浴衣、208-609 比库渡河着浴衣行羯磨：非专指比库尼

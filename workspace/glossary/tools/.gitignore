@@ -11,3 +11,6 @@ tc/in/
 tc/log/
 tc/lock/
 tc/STOP
+tc_redo/in/
+tc_redo/log/
+tc_redo/lock/

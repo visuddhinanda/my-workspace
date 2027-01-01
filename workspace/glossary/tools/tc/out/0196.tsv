@@ -1,0 +1,16 @@
+KEEP	ajjhattabahiddha	74-94 蕴分别 ajjhattabahiddho；73-1820 论母「内外法」；104-1490 念处「内外」；论与念处中均为固定术语义
+KEEP	anulomika	151-1998、74-2401 anulomikā khanti 随顺忍；203-85 cattāro anulomikā（随顺巴拉基咖）；90-394 随顺的住处；各处译「随顺的」均可，与 adassana 等同作非术语
+KEEP	appaṭinissagga	216-376、215-2370 pāpikāya diṭṭhiyā appaṭinissagge 举罪羯磨之因；74-2649 普通用法；「不舍弃」通用，与同组 adassana 表中作非术语一致
+KEEP	asmīti	87-1622、74-2627「我是」之执（慢/爱/见）；202-1734 ahameva asmīti 仅作普通「我是」；两行与语料一致
+ROW	haraṇa	3	律		带走	盗取戒中以盗心将物品从原处带离。	124-1133 盗取五支 theyyacittaṃ, upakkamo, tena haraṇaṃ；211-442 因疏忽被带走
+ROW	haraṇa	3	非术语		搬运、除去	作普通词时指携带、搬运、移动或除去。	样本多为普通义：1-619 语法 haraṇe；189-1229 paṭipakkhaharaṇato 除去；192-1149 行步 haraṇaṃ；203-2569 pesuññaharaṇe 传话
+ROW	kāyaviññatti	1			身表	二十八色中的身表色。	拼写更正：kāya-viññatti 语料 0 条，kāyaviññatti 命中 110 段；73-1365 法集论身表；177-2270 入阿毗达摩论
+ROW	kāya-viññatti			kāyaviññatti			连字符拼写语料无，改为重定向
+ROW	amanasikāra	0	非术语		不作意	作普通词时指不注意、不作意。	词头改用原形：amanasikārā 为从格；92-371 nānattasaññānaṃ amanasikārā；94-409 sabbanimittānaṃ amanasikārā；均为普通义
+ROW	amanasikārā			amanasikāra			从格变形，改为重定向到原形
+KEEP	appatissa	95-1512、217-1524 satthari agāravo viharati appatisso；132-99 appatissayo anīcavutti；普通形容词「不恭顺」
+ROW	senaka	3	人名		犀那咖	毗提诃王大臣（大隧道本生）及其他同名者。	115-2353、115-2677 大隧道本生大臣犀那咖；129-160 另一同名者；同名异人译名相同，合为一行（原「大臣」「其他」两行）
+ROW	senaka	3	非术语		鹰	作普通词时指鹰（猛禽名）。	107-1547 kurarā ca pakkhī senakā ca pakkhī；148-5652 kukkuṭo viya senakā；143-13273 鸟名列举
+VAR	senaka	148-4039 kharo ca 异读 senaka（sī.）、sūci ca（syā. ka.）
+ROW	sumedhā	3	人名		须弥陀	须弥陀长老尼（曼达瓦蒂王女），及燃灯佛之母等同名女性。	106-4233、106-4423 长老尼偈须弥陀；96-683 燃灯佛之母；108-1631 佛母；同名异人译名相同，合为一行（原「长老尼」「其他」两行）
+ROW	sumedhā	3	非术语		善慧	作普通词时指慧（sumedhā vuccati paññā）；常混入 sumedha 的变格。	大义释释文 Sumedhā vuccati paññā；17-2475 语法 sumedhā yassa atthi；128-2938 等 sumedhaṃ 为阳性 sumedha 变格，不属本词

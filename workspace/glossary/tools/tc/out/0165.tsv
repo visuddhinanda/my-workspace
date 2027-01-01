@@ -1,0 +1,13 @@
+KEEP	yathārūpa	样本均为关系形容词「如何的/那样的」，与 tathārūpa 对举：166-327、42-634、76-319、213-196；无术语义
+KEEP	asaṃkiliṭṭha	论母duka「杂染/非杂染」：73-2044、73-2387 定义为善与无记法、71-293 发趣；经中形容法（86-545）、律注形容已发露之罪（198-392）亦同义「未被杂染」，一义
+ROW	paṭighāta	0	非术语		抵御	作普通词时义为抵御、防止；亦指撞击、障碍、心之瞋碍	现行「反击」与语料不合：149-2827、89-557 sītassa paṭighātāya 为抵御寒冷；213-30、217-52 āsavānaṃ paṭighātāya 防止诸漏；23-1049 撞击；155-760 cetaso paṭighāto 心之瞋碍（dosa 同义词）；186-14 障碍。9-1953、16-100 为语法书词根释义。未见独立术语义，有对之术语为 paṭigha
+ROW	saparivāra	0	非术语		有眷属	作普通词时义为带随从的、连同眷属	样本全是「连同眷属」：126-2880 rājā saparivāro、107-3490 uruvelakassapaṃ saparivāraṃ、105-425 saparivāraṃ dānaṃ（连同附属物的布施）、175-114 saparivārā cetovimutti。本地全库检索 kapp…saparivār、saparivāro nāma、sattavīsatikappamhi rājā… 均无名为 Saparivāra 的国王（二十七劫前国王为 bhīmaratha 128-1167、siridhara 128-2203、sadatthiya 143-8357）；专名只有 Saparivāriya 长老（143-6315）、Saparivārāsana 长老（143-4080），是另外的词头。删去无据的「国王」行
+ROW	āraññaka	4			林野住者	住林野的比库，与 āraññika 同义	101-377 āraññako hoti、125-715 āraññako bhikkhu、122-1809 te āraññakā bhikkhū、123-947 āraññakadhutaṅgaṃ samādāya vattantassetaṃ nāmaṃ；原解释「阿兰若即此词音译」误，阿兰若音译的是 arañña
+ROW	āraññaka	4	律		林野住处	律中 āraññakaṃ senāsanaṃ，距村至少五百弓的住处	212-102、64-1615、97-1658 āraññakaṃ nāma senāsanaṃ pañcadhanusatikaṃ pacchimaṃ（pārā.654）；217-620 第四悔过法 āraññakesu senāsanesu；129-2538 āraññakāni senāsanāni；173-799 āraññakasikkhāpada
+ROW	āraññaka	4	非术语		林中的	作普通词时指林中的、野生的（如野象）	166-622 āraññako nāgo、147-9238 āraññakaṃ nāgaṃ 野象
+ROW	bhava-taṇhā			bhavataṇhā			连字符拼法，--lemma 检索 0 条，语料无此写法；正式词头 bhavataṇhā 已在表（有爱，用户已审）
+ROW	kāma-taṇhā			kāmataṇhā			连字符拼法，--lemma 检索 0 条，语料无此写法；正式词头 kāmataṇhā 已在表（欲爱，用户已审）
+ROW	uddhata	0	非术语		掉举的	作普通词时义为掉举的、不安的；亦作 uddharati 过去分词「拔出、举起」	98-319 uddhato＝uddhaccena samannāgato、199-249 uddhataṃ cittaṃ、131-576 uddhato capalo；151-653 papātā uddhatā 为「从深渊拔出」（uddharati 过去分词）；术语为 uddhacca，本词不立术语行
+KEEP	ādikalyāṇa	固定句 dhammaṃ deseti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ：86-176、94-205、166-32；注释 64-1313、125-1907、138-614 分释初善，一义
+ROW	java	3	天子		阇瓦天子	卢阇公主前世之夫，接她所落花鬘的天子	147-7876、117-1940 devaputto javo nāma, yo me mālaṃ paṭicchati；117-1952 注 mama sāmiko javo nāma devaputto yo rukkhato patitapatitaṃ mālaṃ paṭicchati（卢阇 Rucā 说其前世丈夫）；原解释「卢阇所见编花鬘」不确
+ROW	java	3	非术语		速度	作普通词时义为速度、迅速；javanti 为速行之动词	96-936 candimasūriyānaṃ javo、166-807 sīghena javena、171-1355 thāmena javena；64-988、65-405 javanāni javanti 为动词 javati（论中速行）；21-164、22-5911 词典

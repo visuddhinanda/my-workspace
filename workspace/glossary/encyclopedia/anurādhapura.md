@@ -1,12 +1,12 @@
 ---
 word: anurādhapura
 meaning: 阿努拉德城
-summary: 阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇi]]，即[[sīhaḷadīpa]]）的王都。《大史》说其名来自大臣阿努拉德所建的村落，又因城在阿努拉德星宿下建立。[[mahinda]]长老由空中降于城东的[[missakapabbata]]，佛法自此传入；[[devānampiyatissa]]王把[[mahābodhi]]迎入城中；佛陀生前曾发愿，令自己的右锁骨舍利在城南三佛塔址安置之日显现双神变。城中的[[mahāvihāra]]是觉音撰《清净道论》之处，其界由摩哂陀长老结定，把整座城包含在内。义注常以此城的[[thūpārāma]]、大寺比照印度的拘尸那罗、[[jetavana]]等地，又以此城为铜鍱洲的“中国”。城中僧俗事迹在律注、《清净道论》、《法句义注》及斯里兰卡史书中屡见。
+summary: 阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇī]]，即[[sīhaḷadīpa]]）的王都。《大史》说其名来自大臣阿努拉德所建的村落，又因城在阿努拉德星宿下建立。[[mahinda]]长老由空中降于城东的[[missakapabbata]]，佛法自此传入；[[devānampiyatissa]]王把[[mahābodhi]]迎入城中；佛陀生前曾发愿，令自己的右锁骨舍利在城南三佛塔址安置之日显现双神变。城中的[[mahāvihāra]]是觉音撰《清净道论》之处，其界由摩哂陀长老结定，把整座城包含在内。义注常以此城的[[thūpārāma]]、大寺比照印度的拘尸那罗、[[jetavana]]等地，又以此城为铜鍱洲的“中国”。城中僧俗事迹在律注、《清净道论》、《法句义注》及斯里兰卡史书中屡见。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇi]]）的王都，有[[mahāvihāra]]，觉音的《清净道论》就在那里写成。《清净道论因缘论（Visuddhimagga-nidānakathā）》说：“*Kattha katoti sīhaḷadīpe anurādhapure mahāvihāre kato*”（〔此论〕在何处所作？在狮子洲阿努拉德城的大寺所作）。{{para|id=68-7|title=visuddhimagga nidānakathā 7|style=reference}}
+阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇī]]）的王都，有[[mahāvihāra]]，觉音的《清净道论》就在那里写成。《清净道论因缘论（Visuddhimagga-nidānakathā）》说：“*Kattha katoti sīhaḷadīpe anurādhapure mahāvihāre kato*”（〔此论〕在何处所作？在狮子洲阿努拉德城的大寺所作）。{{para|id=68-7|title=visuddhimagga nidānakathā 7|style=reference}}
 
 {{toc}}
 
@@ -97,7 +97,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-[[tambapaṇṇi]]、[[sīhaḷadīpa]]、[[mahāvihāra]]、[[thūpārāma]]、[[cetiyapabbata]]、[[missakapabbata]]、[[mahinda]]、[[devānampiyatissa]]、[[mahābodhi]]、[[mahācetiya]]、[[abhayagiri]]
+[[tambapaṇṇī]]、[[sīhaḷadīpa]]、[[mahāvihāra]]、[[thūpārāma]]、[[cetiyapabbata]]、[[missakapabbata]]、[[mahinda]]、[[devānampiyatissa]]、[[mahābodhi]]、[[mahācetiya]]、[[abhayagiri]]
 
 # 分类标签
 

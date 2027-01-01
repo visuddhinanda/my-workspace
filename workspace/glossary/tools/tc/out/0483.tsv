@@ -1,0 +1,14 @@
+KEEP	kāsiyo	114-3625 kāsiraṭṭhavāsino 迦尸人；150-1628 kāsiyā 与 aṅgā magadhā 并列国民；13-2205/140-764 kāsīti sahassaṃ tamagghatīti 值千者；15-2521 为 kāsī 阴性复数词形变化
+VAR	kāsiyo	kāsayo（sī. pī.）148-2109
+KEEP	lambī	138-1172/201-696/205-1110 阴茎长而下垂者，自入口道等犯巴拉基咖；213-151 aññataro bhikkhu lambī hoti；全部律中同一义
+KEEP	mahānāmasikkhāpada	139-453/206-300/212-1670 mahānāmasikkhāpadena kāretabbo；210-1402 即四月资具自恣学处（pāci.303）；202-412/214-982 学处名
+ROW	mahāpatāpa	3	国王		大威	波罗奈王，护法王子之父（提婆达多前身）；亦有同名转轮王	112-1508 bārāṇasiyaṃ mahāpatāpe nāma rajjaṃ kārente；46-810 devadatto mahāpatāpo nāma rājā；128-509 另一同名转轮王，同名同译不拆行（原「其他」行并入）
+ROW	mahāpatāpa	3	非术语		大炽热、大威势	作普通词时形容地狱炽热或威光大	114-339/147-228 kalābuvīciṃ… mahāpatāpaṃ kaṭukaṃ bhayānakaṃ 大炽热；129-188 mahājutinti mahāpatāpaṃ mahātejaṃ
+VAR	mahāpatāpa	mahābhitāpaṃ（pī.）147-228
+KEEP	manasikārapaṭibaddha	74-1642 aṇumattā vajjā … manasikārapaṭibaddhāni；149-964 佛智 āvajjanapaṭibaddhā… manasikārapaṭibaddhā 系于作意；均为普通复合描述
+ASK	mandī	现行专名行「曼迪，波罗迦摩巴忽一世的将军」在语料中查无：lemma 检索 18 段及 mandiṃ/mandinā/mandissa 均无此人。语料用法：112-311 mandiyā=mandībhāvena taruṇatāya 年幼；133-809 mandabhāvena momūhabhāvena 愚痴；121-260 mandiyaṃ vuccati avijjā；15-1767 udake mandī bhavante 水少。唯一专名是夜叉 Mandiya（95-1151/105-624 hiri netti ca mandiyo，阿吒那智经），词头应为 mandiya 而非 mandī。建议：mandī 改类 0 非术语「愚钝、年幼、少」，删将军行（或确认该将军出自语料外的 Cūḷavaṃsa 是否保留）；夜叉 Mandiya 是否另立词头？
+VAR	mandī	hirī nettī（sī. pī.）95-1151
+ROW	manodhātusamphassaja	1			意界触所生	意界触所生的受、想、思（论藏七种/九种分类）	74-88 manodhātusamphassajā vedanā；74-191 …saññā；74-301 …cetanā；97-143 manosamphassajā 分为意界触生与意识界触生；原解释只提受，补想、思
+KEEP	manopavicāra	86-543/166-1051 aṭṭhārasa manopavicārā 十八意近行；132-790 vitakkavicārā, manassa upavicārā；190-504 mano manopavicārānaṃ padaṭṭhānaṃ
+ROW	meghavaṇṇa	0	非术语		云色的	作普通词时形容袈裟、林、月光如云色（深暗/青）	全部 19 处检索均为形容词，无天子专名：103-268/105-634 meghavaṇṇaṃ paṃsukūlaṃ；185-1227 rattameghavaṇṇaṃ；192-1930 meghavaṇṇāyāti nīlābhāya；114-2730 meghavaṇṇaṃ vanaṃ；180-1706 作施设举例；原「云色天子」行语料无据，删
+ROW	migalaṇḍika	1			鹿杖	假沙门，受雇杀众比库（第三巴拉基咖缘起）	138-1646 migalaṇḍikoti tassa nāmaṃ; samaṇakuttakoti samaṇavesadhārako；213-377/378 pattacīvarehi bhaṭo 杀比库；原解释「恶比库」不确，他是穿僧装的假沙门

@@ -1,0 +1,12 @@
+KEEP	avītarāga	20 样本皆普通形容词「未离贪」：66-881 kāme avītarāgo；206-2117 puthujjanā…；130-1670 yo koci avītarāgo
+KEEP	maññanā	73-1900、74-2599 māno maññanā 慢的同义词；130-175 tisso maññanā；192-224 三种思量；202-2745 kassaci maññanaṃ nivārento 作「某人的看法」普通义
+KEEP	pokkharaṇiyā	101-562 pokkharaṇiyānāmake vihāre（萨马村）为专名；其余样本 93-472 gaggarāya pokkharaṇiyā tīre、115-2378 等皆 pokkharaṇī 莲池变格
+KEEP	sauttara	73-2431、73-2094 有上法＝三界法；74-1338 sauttaraṃ cittaṃ；201-5095、200-12330 sauttaraṃ vinayavinicchayaṃ＝连同《上抉择》
+KEEP	ācāra	用户已审；74-1638 kāyiko avītikkamo…ayaṃ vuccati ācāro；100-157 ācāragocarasampanno；113-2041 janapadacārittaṃ 习俗义，与现行两行一致
+KEEP	samappita	样本皆普通词：165-594 pañcahi kāmaguṇehi samappito；148-9936 khuppipāsa samappito；133-165 samappitā＝upetā
+ROW	tatiyajjhāna	1			第三禅	四种色界禅中的第三禅，离喜而有乐、舍、念、正知。	内容不变，仅把 tag「-」改为空（类 1 tag 应空）；56-91 paṭhamajjhānaṃ…tatiyajjhānaṃ；120-1155 sukhacittekaggatā duvaṅgikaṃ tatiyajjhānaṃ
+KEEP	vādita	普通词「器乐、奏乐」：207-691 naccaṃ vā gītaṃ vā vāditaṃ vā；94-613 naccehi gītehi vāditehi；101-613 tāḷitaṃ…vāditaṃ
+ROW	yathākammūpaga-ñāṇa			yathākammūpagañāṇa		连字符拼写，见 yathākammūpagañāṇa	语料只作连写 yathākammūpagañāṇa（120-1396、69-2682、67-249 等 43 段），带连字符形 --lemma 0 条；总表已有 yathākammūpagañāṇa（用户已审），本行改重定向
+ROW	candana	4	天子		旃檀天子	四天王属下天子，见于相应部、大会经。	144-5699 candano devaputto；95-1280 candano kāmaseṭṭho ca（大会经天众）；107-3716 aparo candano devaputto
+ROW	candana	4	其他		旃檀	天子以外同名人物，如长老、王子。	162-1451 candano thero（长老偈）；143-1694、128-5220 tassa rañño ahaṃ putto, candano nāma khattiyo（譬喻）
+ROW	candana	4	非术语		檀香	作普通词时指檀香、檀木（香料、涂香）。	样本多数为此义：86-310 kāsikaṃ candanaṃ；128-3887 candanaṃ anulimpitvā；9-839 haricandanaṃ；113-4604 agaḷuṃ candanañca；现行缺此普通义行，补；类由 2 改 4

@@ -14,9 +14,9 @@ content_type: markdown-e2
 
 ### 五种义
 
-[[visuddhimagga]]接着细分：“*Pabhedato pana yaṃ kiñci paccayasambhūtaṃ, nibbānaṃ, bhāsitattho, vipāko, kiriyāti ime pañca dhammā atthoti veditabbā*”（细分来说，凡是缘所生的、[[nibbāna]]、所说之义、[[vipāka]]、唯作——应知这五法是“义”）；并说：“*Taṃ atthaṃ paccavekkhantassa tasmiṃ atthe pabhedagataṃ ñāṇaṃ atthapaṭisambhidā*”（省察那义的人，对那义的分别之智就是[[atthapaṭisambhidā]]）。{{para|id=65-302|title=visuddhimagga 302|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-32|title=paṭisambhidāmagga-aṭṭhakathā 32|style=reference}}
+[[visuddhimagga]]接着细分：“*Pabhedato pana yaṃ kiñci paccayasambhūtaṃ, nibbānaṃ, bhāsitattho, vipāko, kiriyāti ime pañca dhammā atthoti veditabbā*”（细分来说，凡是缘所生的、[[nibbāna]]、所说之义、[[vipāka]]、唯作——应知这五法是“义”）；并说：“*Taṃ atthaṃ paccavekkhantassa tasmiṃ atthe pabhedagataṃ ñāṇaṃ atthapaṭisambhidā*”（省察那义的人，对那义的分别之智就是[[atthapaṭisambhidā]]）。{{para|id=65-302|title=visuddhimagga 302|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-32|title=paṭisambhidāmagga-aṭṭhakathā 32|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]用了不同的词根解释：“*Tattha atthoti saṅkhepato hetuphalaṃ. Tañhi hetuvasena araṇīyaṃ gantabbaṃ pattabbaṃ, tasmā atthoti vuccati*”（其中，“义”简略地说是[[hetuphala]]。因为它应当依[[hetu@论]]而被趋向、被到达、被获得，所以称为“义”）。{{para|id=97-1770|title=vibhaṅga-aṭṭhakathā 1770|style=reference}}复注[[ekakanipāta-ṭīkā]]所说全同{{para|id=181-555|title=ekakanipāta-ṭīkā 555|style=reference}}，[[catukkanipāta-ṭīkā]]亦同。{{para|id=182-1704|title=catukkanipāta-ṭīkā 1704|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]用了不同的词根解释：“*Tattha atthoti saṅkhepato hetuphalaṃ. Tañhi hetuvasena araṇīyaṃ gantabbaṃ pattabbaṃ, tasmā atthoti vuccati*”（其中，“义”简略地说是[[hetuphala]]。因为它应当依[[hetu@论]]而被趋向、被到达、被获得，所以称为“义”）。{{para|id=97-1770|title=vibhaṅga-aṭṭhakathā 1770|style=reference}}复注[[ekakanipātaṭīkā]]所说全同{{para|id=181-555|title=ekakanipāta-ṭīkā 555|style=reference}}，[[catukkanipātaṭīkā]]亦同。{{para|id=182-1704|title=catukkanipāta-ṭīkā 1704|style=reference}}
 
 ### 与“法”相对
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 义常与文句（[[byañjana@教法]]）并举。[[dīghanikāyapāḷi]]的《清净经（Pāsādikasutta）》说，对于[[buddha]]以证智所说的诸法：“*tattha sabbeheva saṅgamma samāgamma atthena atthaṃ byañjanena byañjanaṃ saṅgāyitabbaṃ na vivaditabbaṃ*”（对此，大家应当集会，以义对义、以文对文共同合诵，不应争论）。{{para|id=95-419|title=dīghanikāyapāḷi 419|style=reference}}[[sumaṅgalavilāsinī]]举例说明什么是把义和文都执取错了：“*Atthañceva micchā gaṇhāti, byañjanāni ca micchā ropetīti ‘‘cattāro satipaṭṭhānā’’ti ettha ārammaṇaṃ ‘‘satipaṭṭhānan’’ti atthaṃ gaṇhāti. ‘‘Satipaṭṭhānānī’’ti byañjanaṃ ropeti*”（“既错取义，又错置文”：在“四[[satipaṭṭhāna]]”这里，把义取为“[[ārammaṇa@论]]是[[satipaṭṭhāna]]”，把文置为“satipaṭṭhānāni”）。{{para|id=105-381|title=sumaṅgalavilāsinī 381|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]解释“义深、法深”等四深时给了两种说法：“*attho nāma tantiattho. Dhammo tanti*”（义是圣典的义，法是圣典），又：“*Atha vā attho nāma hetuphalaṃ. Dhammo hetu*”（或者，义是[[hetuphala]]，法是[[hetu@论]]）。{{para|id=66-964|title=visuddhimagga-mahāṭīkā 964|style=reference}}同书解释缘起的“法”与“义”时也说：“*Hetu, hetuphalāni vā ayamettha hetu dhammo, idamettha hetuphalaṃ atthoti*”（或者是[[hetu@论]]与[[hetuphala]]：这里的[[hetu@论]]是法，这里的[[hetuphala]]是义）。{{para|id=67-807|title=visuddhimagga-mahāṭīkā 807|style=reference}}
+[[visuddhimaggamahāṭīkā]]解释“义深、法深”等四深时给了两种说法：“*attho nāma tantiattho. Dhammo tanti*”（义是圣典的义，法是圣典），又：“*Atha vā attho nāma hetuphalaṃ. Dhammo hetu*”（或者，义是[[hetuphala]]，法是[[hetu@论]]）。{{para|id=66-964|title=visuddhimagga-mahāṭīkā 964|style=reference}}同书解释缘起的“法”与“义”时也说：“*Hetu, hetuphalāni vā ayamettha hetu dhammo, idamettha hetuphalaṃ atthoti*”（或者是[[hetu@论]]与[[hetuphala]]：这里的[[hetu@论]]是法，这里的[[hetuphala]]是义）。{{para|id=67-807|title=visuddhimagga-mahāṭīkā 807|style=reference}}
 
 ## 作涅槃讲
 

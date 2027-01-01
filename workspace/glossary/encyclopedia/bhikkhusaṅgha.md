@@ -16,7 +16,7 @@ bhikkhusaṅgha 是依主释复合词。[[samantapāsādikā]]解释：“*Bhikk
 
 ## 皈依中的比库僧团
 
-经律中的皈依文常以“比库僧团”称僧宝。[[samantapāsādikā]]注毗兰若婆罗门的皈依时说：“*Bhikkhūnaṃ saṅgho bhikkhusaṅgho. Ettāvatā ca brāhmaṇo tīṇi saraṇagamanāni paṭivedesi*”（比库们的僧团是比库僧团。至此，婆罗门宣告了三皈依）。{{para|id=138-754|title=samantapāsādikā 754|style=reference}}[[udāna-aṭṭhakathā]]注麻风病人善觉的皈依，把所皈依的比库僧团解释为圣者之众：“*Bhikkhusaṅghan ti diṭṭhisīlasāmaññena saṃhataṃ aṭṭhaariyapuggalasamūhaṃ*”（比库僧团，是以见、戒相同而结合的八圣者之众）。{{para|id=123-1147|title=udāna-aṭṭhakathā 1147|style=reference}}
+经律中的皈依文常以“比库僧团”称僧宝。[[samantapāsādikā]]注毗兰若婆罗门的皈依时说：“*Bhikkhūnaṃ saṅgho bhikkhusaṅgho. Ettāvatā ca brāhmaṇo tīṇi saraṇagamanāni paṭivedesi*”（比库们的僧团是比库僧团。至此，婆罗门宣告了三皈依）。{{para|id=138-754|title=samantapāsādikā 754|style=reference}}[[udānaaṭṭhakathā]]注麻风病人善觉的皈依，把所皈依的比库僧团解释为圣者之众：“*Bhikkhusaṅghan ti diṭṭhisīlasāmaññena saṃhataṃ aṭṭhaariyapuggalasamūhaṃ*”（比库僧团，是以见、戒相同而结合的八圣者之众）。{{para|id=123-1147|title=udāna-aṭṭhakathā 1147|style=reference}}
 
 ## “大比库僧团”
 
@@ -38,7 +38,7 @@ bhikkhusaṅgha 是依主释复合词。[[samantapāsādikā]]解释：“*Bhikk
 
 比库尼的自恣须在比库僧团前进行。[[cūḷavaggapāḷi]]的《比库尼犍度》规定：“*Na, bhikkhave, bhikkhuniyā attanā pavāretvā bhikkhusaṅgho na pavāretabbo. Yā na pavāreyya, yathādhammo kāretabbo*”（诸比库，比库尼自己自恣后，不可不向比库僧团自恣；不自恣的，应依法处置）。{{para|id=216-2545|title=vinayapitaka 2545|style=reference}}其仪式是由选定的比库尼率比库尼僧团前往比库僧团，说：“*bhikkhunīsaṅgho, ayyā, bhikkhusaṅghaṃ pavāreti – diṭṭhena vā, sutena vā parisaṅkāya vā*”（诸尊者，比库尼僧团以所见、所闻或所疑，向比库僧团请求指正）。{{para|id=216-2552|title=vinayapitaka 2552|style=reference}}
 
-布施时，“比库僧团”一语也有界定作用。[[vinayavinicchaya-ṭīkā]]说：“*“ Bhikkhusaṅghassa ca bhikkhunīnañca tuyhañcā ” ti vutte pana puggalo visuṃ na labhati*”（若说“给比库僧团、比库尼们和你”，那个人不另外得一份）；理由是：“*Bhikkhusaṅgha ggahaṇena gahitattā*”（因为已被“比库僧团”一语包括在内）。{{para|id=201-3636|title=vinayavinicchaya-ṭīkā 3636|style=reference}}
+布施时，“比库僧团”一语也有界定作用。[[vinayavinicchayaṭīkā]]说：“*“ Bhikkhusaṅghassa ca bhikkhunīnañca tuyhañcā ” ti vutte pana puggalo visuṃ na labhati*”（若说“给比库僧团、比库尼们和你”，那个人不另外得一份）；理由是：“*Bhikkhusaṅgha ggahaṇena gahitattā*”（因为已被“比库僧团”一语包括在内）。{{para|id=201-3636|title=vinayavinicchaya-ṭīkā 3636|style=reference}}
 
 ## 比库僧团的分裂
 

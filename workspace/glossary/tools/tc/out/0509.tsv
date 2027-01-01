@@ -1,0 +1,14 @@
+ROW	cintāmaṇī	2			如意宝	传说能满一切愿的宝珠，多用作譬喻	36-1054 赐如意宝；58-197 如意宝满愿；108-4035、122-2353 如如意宝满一切愿；177-2726 戒如如意宝；主义项去 tag；原「其他」tag 与解释不当
+ROW	cintāmaṇī	2	咒术		如意宝咒	能知他人心念的咒术（cintāmaṇikā vijjā）	103-1442、182-648 名为 cintāmaṇī 的咒；112-4527 cintāmaṇi 咒；185-1319 知他人心念
+ROW	cintāmaṇī	2	人名		钦达摩尼	本生故事中某王所爱王妃之名	122-2352 ekaṃ cintāmaṇiṃ nāma piyabhariyaṃ；新增义项
+KEEP	cittādhipati	178-631 四增上之一；70-3993 俱生增上；77-2744 论事
+KEEP	cundī	88-161 纯蒂公主于王舍城竹林迦兰陀园访佛；101-79 频婆娑罗王之女
+KEEP	cāgavā	88-1075、91-287 具舍者，形容词；102-110 cāgasampanno，普通词
+ASK	cāritta-sīla	带连字符的 cāritta-sīla 语料 0 处；正确拼写为 cārittasīla（125-1501、186-614、192-2084 与 vārittasīla 相对，8 段），总表无 cārittasīla 词头。建议把词头改为 cārittasīla（类1 作持戒），本行改为重定向；需人工改词头
+ASK	cātummahārājikā	CST 正文通行拼写为 cātumahārājikā（86-753、89-43、91-414、149-615、151-1610 等正文均作 cātumahārājikā，cātummahārājikā 只见于 sī. syā. 等异读，及 13-2037 语法书）；总表无 cātumahārājikā 词头。建议以 cātumahārājikā 为主词头（类1 四大王天），本词与 cātumahārājikadeva 改为重定向；需人工改词头
+VAR	cātummahārājikā	cātumahārājikā（CST 正文）；cātummahārājikā（sī. syā. kaṃ. pī.）
+ROW	cūḷasuddhanta	1			小清净边际别住	清净边际别住之一：扣除自知清净的期间后行的别住	141-117、203-2452 知自某时起若干时清净者，除去该期间余夜合计而给；与 mahāsuddhanta 相对；解释改清楚
+ROW	darīmukha	3	专名		达利穆卡辟支佛	本生中国师之子，后成辟支佛	112-2121～2123 国师之子名 darīmukha，证辟支佛；112-2169 darīmukhapaccekabuddho；148-3621 本生偈；解释改具体
+ROW	darīmukha	3	非术语		山洞口	作普通词时指山岩裂隙之口	64-766 gambhīre darīmukhe；66-401 pabbatavivare
+KEEP	devamantiya	152-94～133 弥兰陀王的大臣，为王引见那先
+ROW	devatāvagga	1			天众品	增支部六集、七集等多处的品名	89-223、89-681 六集第四、第七品；90-209 第四品；101-586、101-721 义注；同名品译名相同不拆行，删无意义的「其他」行

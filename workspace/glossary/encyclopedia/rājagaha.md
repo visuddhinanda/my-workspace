@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 [[sumaṅgalavilāsinī]]解释城名：“*rājagaheti evaṃnāmake nagare. Tañhi mandhātumahāgovindādīhi pariggahitattā rājagahanti vuccati*”（王舍城：名为此的城；因为曾为曼陀多王、大典尊等所占有，所以称为王舍城）；并说此城只在佛陀出世与转轮王出世时是城市，其余时候荒废，为夜叉所据：“*Taṃ panetaṃ buddhakāle ca cakkavattikāle ca nagaraṃ hoti, sesakāle suññaṃ hoti yakkhapariggahitaṃ*”。{{para|id=103-639|title=sumaṅgalavilāsinī 639|style=reference}}
 
-此城又名 Giribbaja。[[suttanipāta-aṭṭhakathā]]说：“*Giribbajan ti idampi tassa nāmaṃ. Tañhi paṇḍavagijjhakūṭavebhāraisigilivepullanāmakānaṃ pañcannaṃ girīnaṃ majjhe vajo viya ṭhitaṃ, tasmā ‘giribbajan’ti vuccati*”（Giribbaja 也是它的名字；因为它位于般荼婆、耆阇崛、毗婆罗、仙人掘、毗富罗五山之中，如同牛栏，所以称为山围城）；又说它是摩揭陀地方的城：“*Magadhānan ti magadhānaṃ janapadassa nagaranti vuttaṃ hoti*”。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}
+此城又名 Giribbaja。[[suttanipātaaṭṭhakathā]]说：“*Giribbajan ti idampi tassa nāmaṃ. Tañhi paṇḍavagijjhakūṭavebhāraisigilivepullanāmakānaṃ pañcannaṃ girīnaṃ majjhe vajo viya ṭhitaṃ, tasmā ‘giribbajan’ti vuccati*”（Giribbaja 也是它的名字；因为它位于般荼婆、耆阇崛、毗婆罗、仙人掘、毗富罗五山之中，如同牛栏，所以称为山围城）；又说它是摩揭陀地方的城：“*Magadhānan ti magadhānaṃ janapadassa nagaranti vuttaṃ hoti*”。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}
 
 ### 摩揭陀的王都
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ### 菩萨出家后初到王舍城
 
-[[suttanipāta-aṭṭhakathā]]解释《出家经》，说菩萨出家后从阿那摩河岸七日行走三十由旬到王舍城：“*anomānadītīrato tiṃsayojanappamāṇaṃ sattāhena agamā rājagahaṃ buddho*”；他不愿以王子身份向频婆娑罗王求取资具，便从东门入城，挨户乞食。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}
+[[suttanipātaaṭṭhakathā]]解释《出家经》，说菩萨出家后从阿那摩河岸七日行走三十由旬到王舍城：“*anomānadītīrato tiṃsayojanappamāṇaṃ sattāhena agamā rājagahaṃ buddho*”；他不愿以王子身份向频婆娑罗王求取资具，便从东门入城，挨户乞食。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}
 
 ### 频婆娑罗王与竹林的布施
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ### 第一次结集
 
-佛灭后，长老们商议在何处结集法与律：“*rājagahaṃ kho mahāgocaraṃ pahūtasenāsanaṃ, yaṃnūna mayaṃ rājagahe vassaṃ vasantā dhammañca vinayañca saṅgāyeyyāma*”（王舍城乞食处广大、住处众多，我们何不在王舍城安居，结集法与律）。{{para|id=216-2683|title=vinayapitaka 2683|style=reference}}[[saṅgha]]于是以甘马选定五百位比库：“*saṅgho imāni pañca bhikkhusatāni sammanneyya – rājagahe vassaṃ vasantāni dhammañca vinayañca saṅgāyituṃ, na aññehi bhikkhūhi rājagahe vassaṃ vasitabbanti*”（[[saṅgha]]选定这五百位比库在王舍城安居、结集法与律，其他比库不应在王舍城安居）。{{para|id=216-2685|title=vinayapitaka 2685|style=reference}}[[vimativinodanī-ṭīkā]]解释“乞食处广大”：“*Gocaro viyāti gocaro, bhikkhācaraṇaṭṭhānaṃ. So mahanto assāti mahāgocaraṃ, rājagahaṃ*”（如牧场，所以名为 gocara，即乞食之处；它广大，所以王舍城名为乞食处广大）。{{para|id=210-54|title=vimativinodanī-ṭīkā 54|style=reference}}
+佛灭后，长老们商议在何处结集法与律：“*rājagahaṃ kho mahāgocaraṃ pahūtasenāsanaṃ, yaṃnūna mayaṃ rājagahe vassaṃ vasantā dhammañca vinayañca saṅgāyeyyāma*”（王舍城乞食处广大、住处众多，我们何不在王舍城安居，结集法与律）。{{para|id=216-2683|title=vinayapitaka 2683|style=reference}}[[saṅgha]]于是以甘马选定五百位比库：“*saṅgho imāni pañca bhikkhusatāni sammanneyya – rājagahe vassaṃ vasantāni dhammañca vinayañca saṅgāyituṃ, na aññehi bhikkhūhi rājagahe vassaṃ vasitabbanti*”（[[saṅgha]]选定这五百位比库在王舍城安居、结集法与律，其他比库不应在王舍城安居）。{{para|id=216-2685|title=vinayapitaka 2685|style=reference}}[[vimativinodanīṭīkā]]解释“乞食处广大”：“*Gocaro viyāti gocaro, bhikkhācaraṇaṭṭhānaṃ. So mahanto assāti mahāgocaraṃ, rājagahaṃ*”（如牧场，所以名为 gocara，即乞食之处；它广大，所以王舍城名为乞食处广大）。{{para|id=210-54|title=vimativinodanī-ṭīkā 54|style=reference}}
 
 ## 相关经文
 

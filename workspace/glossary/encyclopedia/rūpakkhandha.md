@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-rūpakkhandha 由 rūpa（色）与 khandha（蕴）组成。[[vibhaṅga-aṭṭhakathā]]说“五”是限定数目，“蕴”一词有聚、德、施设、惯用等多义，五蕴的“蕴”取“聚”义：“*Nahi parittakaṃ udakaṃ udakakkhandhoti vuccati, bahukameva vuccati*”（少量的水不称为水聚，大量的才这样称）。{{para|id=97-15|title=vibhaṅga-aṭṭhakathā 15|style=reference}}[[mohavicchedanī]]说：“*Rūpañca taṃ khandho cāti rūpakkhandho, rūparāsi rūpakoṭṭhāsoti attho*”（它是色又是蕴，所以名色蕴，意思是色之聚、色之分）。{{para|id=180-1749|title=mohavicchedanī 1749|style=reference}}
+rūpakkhandha 由 rūpa（色）与 khandha（蕴）组成。[[vibhaṅgaaṭṭhakathā]]说“五”是限定数目，“蕴”一词有聚、德、施设、惯用等多义，五蕴的“蕴”取“聚”义：“*Nahi parittakaṃ udakaṃ udakakkhandhoti vuccati, bahukameva vuccati*”（少量的水不称为水聚，大量的才这样称）。{{para|id=97-15|title=vibhaṅga-aṭṭhakathā 15|style=reference}}[[mohavicchedanī]]说：“*Rūpañca taṃ khandho cāti rūpakkhandho, rūparāsi rūpakoṭṭhāsoti attho*”（它是色又是蕴，所以名色蕴，意思是色之聚、色之分）。{{para|id=180-1749|title=mohavicchedanī 1749|style=reference}}
 
-[[vibhaṅgapāḷi]]《蕴分别》的经分别定义色蕴：“*Tattha katamo rūpakkhandho? Yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati rūpakkhandho*”（其中什么是色蕴？凡是任何色，过去、未来、现在，内或外，粗或细，劣或胜，远或近，把它们合为一聚、总摄起来——这称为色蕴）。{{para|id=74-8|title=vibhaṅgapāḷi 8|style=reference}}[[vibhaṅga-aṭṭhakathā]]解释其中“凡是任何色”一语：“*yaṃ kiñcīti anavasesapariyādānaṃ. Rūpan ti atippasaṅganiyamanaṃ. Evaṃ padadvayenāpi rūpassa anavasesapariggaho kato hoti*”（“凡是任何”是无余的总摄；“色”是防止过宽的限定；以此二词即无余地摄取了色）。{{para|id=97-19|title=vibhaṅga-aṭṭhakathā 19|style=reference}}
+[[vibhaṅgapāḷi]]《蕴分别》的经分别定义色蕴：“*Tattha katamo rūpakkhandho? Yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati rūpakkhandho*”（其中什么是色蕴？凡是任何色，过去、未来、现在，内或外，粗或细，劣或胜，远或近，把它们合为一聚、总摄起来——这称为色蕴）。{{para|id=74-8|title=vibhaṅgapāḷi 8|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释其中“凡是任何色”一语：“*yaṃ kiñcīti anavasesapariyādānaṃ. Rūpan ti atippasaṅganiyamanaṃ. Evaṃ padadvayenāpi rūpassa anavasesapariggaho kato hoti*”（“凡是任何”是无余的总摄；“色”是防止过宽的限定；以此二词即无余地摄取了色）。{{para|id=97-19|title=vibhaṅga-aṭṭhakathā 19|style=reference}}
 
 [[visuddhimagga]]在《色蕴论》中以特相界定：“*Tattha yaṃ kiñci sītādīhi ruppanalakkhaṇaṃ dhammajātaṃ, sabbaṃ taṃ ekato katvā rūpakkhandhoti veditabbaṃ*”（其中，凡是以因冷等而变坏为特相的法，全都合在一起，应知为色蕴）。{{para|id=65-320|title=visuddhimagga 320|style=reference}}[[paramatthadīpanī]]说色蕴是“*Ekasmiṃ ruppana lakkhaṇe rāsiṃ katvā ñāṇena pariggahitā rūpadhammāeva*”（在同一变坏特相中，以智合聚而把握的诸色法）。{{para|id=23-1287|title=paramatthadīpanī 1287|style=reference}}
 
@@ -44,7 +44,7 @@ rūpakkhandha 由 rūpa（色）与 khandha（蕴）组成。[[vibhaṅga-aṭ�
 
 [[paṭisambhidāmaggapāḷi]]的《生灭智论》说观色蕴之生时见五相：“*Avijjāsamudayā rūpasamudayoti – paccayasamudayaṭṭhena rūpakkhandhassa udayaṃ passati*”（因无明集而色集——以缘集之义见色蕴之生），渴爱、业、食亦然，“*Nibbattilakkhaṇaṃ passantopi rūpakkhandhassa udayaṃ passati*”（见生起相也是见色蕴之生）。{{para|id=151-286|title=paṭisambhidāmaggapāḷi 286|style=reference}}
 
-关于诸蕴是否须逐一通达，[[kathāvatthu-aṭṭhakathā]]在《次第现观论注》中记载他宗的主张：“*ekadhamme aniccādito paṭividdhe sabbepi paṭividdhā hontīti laddhiyā paṭiññā paravādissa*”（以“一法被通达为无常等时，一切法都被通达”的见解而立论，这是他宗的主张）；论主的设问是“*Rūpakkhandhe aniccato diṭṭhe*”（当色蕴被见为无常时）……。{{para|id=98-852|title=kathāvatthu-aṭṭhakathā 852|style=reference}}
+关于诸蕴是否须逐一通达，[[kathāvatthuaṭṭhakathā]]在《次第现观论注》中记载他宗的主张：“*ekadhamme aniccādito paṭividdhe sabbepi paṭividdhā hontīti laddhiyā paṭiññā paravādissa*”（以“一法被通达为无常等时，一切法都被通达”的见解而立论，这是他宗的主张）；论主的设问是“*Rūpakkhandhe aniccato diṭṭhe*”（当色蕴被见为无常时）……。{{para|id=98-852|title=kathāvatthu-aṭṭhakathā 852|style=reference}}
 
 {{ref}}
 

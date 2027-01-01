@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[sāratthappakāsinī]]在《分别经注》中解释：“*cakkhuviññāṇan ti cakkhumhi viññāṇaṃ, cakkhuto vā jātaṃ viññāṇanti cakkhuviññāṇaṃ*”（“眼识”：在眼中的识，或从眼生的识，所以名眼识）。{{para|id=134-64|title=sāratthappakāsinī 64|style=reference}}[[vibhaṅga-aṭṭhakathā]]作：“*Cakkhussa viññāṇaṃ cakkhuviññāṇan ti*”（眼的识，名为眼识）。{{para|id=97-287|title=vibhaṅga-aṭṭhakathā 287|style=reference}}
+[[sāratthappakāsinī]]在《分别经注》中解释：“*cakkhuviññāṇan ti cakkhumhi viññāṇaṃ, cakkhuto vā jātaṃ viññāṇanti cakkhuviññāṇaṃ*”（“眼识”：在眼中的识，或从眼生的识，所以名眼识）。{{para|id=134-64|title=sāratthappakāsinī 64|style=reference}}[[vibhaṅgaaṭṭhakathā]]作：“*Cakkhussa viññāṇaṃ cakkhuviññāṇan ti*”（眼的识，名为眼识）。{{para|id=97-287|title=vibhaṅga-aṭṭhakathā 287|style=reference}}
 
 [[visuddhimagga]]在《识蕴论》中给出四种界定：“*Tattha cakkhusannissitarūpavijānanalakkhaṇaṃ cakkhuviññāṇaṃ, rūpamattārammaṇarasaṃ, rūpābhimukhabhāvapaccupaṭṭhānaṃ, rūpārammaṇāya kiriyamanodhātuyā apagamapadaṭṭhānaṃ*”（其中，眼识以依眼了知色为特相，以仅以色为所缘为作用，以面向色的状态为现起，以以色为所缘的唯作意界的离去为近因）。{{para|id=65-382|title=visuddhimagga 382|style=reference}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ## 只是果报
 
-眼识只是果报心。[[vibhaṅga-aṭṭhakathā]]解释缘起支“缘行有识”时说：“*cakkhuviññāṇaṃ kusalavipākaṃ akusalavipākanti duvidhaṃ hoti*”（眼识有善果报、不善果报两种）。{{para|id=97-691|title=vibhaṅga-aṭṭhakathā 691|style=reference}}[[papañcasūdanī]]说：“*Cakkhuviññāṇan ti kusalākusalavipākato dve cakkhuviññāṇāni*”（“眼识”：依善、不善果报而有两种眼识）。{{para|id=132-791|title=papañcasūdanī 791|style=reference}}
+眼识只是果报心。[[vibhaṅgaaṭṭhakathā]]解释缘起支“缘行有识”时说：“*cakkhuviññāṇaṃ kusalavipākaṃ akusalavipākanti duvidhaṃ hoti*”（眼识有善果报、不善果报两种）。{{para|id=97-691|title=vibhaṅga-aṭṭhakathā 691|style=reference}}[[papañcasūdanī]]说：“*Cakkhuviññāṇan ti kusalākusalavipākato dve cakkhuviññāṇāni*”（“眼识”：依善、不善果报而有两种眼识）。{{para|id=132-791|title=papañcasūdanī 791|style=reference}}
 
 [[kathāvatthupāḷi]]驳斥“五识也有善、不善”的主张，理由是眼识只缘色而生，不能缘空性等而生：“*“ Cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇan ” ti – attheva suttantoti? Āmantā*”（“缘眼与色而生眼识”——有这样的经吗？是的）。{{para|id=77-2319|title=kathāvatthupāḷi 2319|style=reference}}
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]说五识彼此不经验对方的境：“*cakkhuviññāṇassa gocaravisayaṃ sotaviññāṇaṃ na paccanubhoti, sotaviññāṇassa gocaravisayampi cakkhuviññāṇaṃ na paccanubhoti*”（耳识不经验眼识的行境，眼识也不经验耳识的行境）{{para|id=74-2284|title=vibhaṅgapāḷi 2284|style=reference}}；也不紧接着彼此生起：“*cakkhuviññāṇassa uppannasamanantarā sotaviññāṇaṃ na uppajjati*”（眼识生起之后，耳识不紧接着生起）。{{para|id=74-2289|title=vibhaṅgapāḷi 2289|style=reference}}
 
-北道派（uttarāpathaka）见舞蹈、歌唱时看与听迅速交替，认为诸识彼此无间生起；[[kathāvatthu-aṭṭhakathā]]说这只表示所缘集合时交替迅速而混杂，并不表示无间缘：“*Naccati gāyatītiādivacanaṃ ārammaṇasamodhāne lahuparivattitāya vokiṇṇabhāvaṃ dīpeti, na anantarapaccayataṃ, tasmā asādhakanti*”（“跳舞、唱歌”等语，显示的是所缘集合时因迅速交替而混杂的状态，不是无间缘，所以不能成立）。{{para|id=98-1320|title=kathāvatthu-aṭṭhakathā 1320|style=reference}}
+北道派（uttarāpathaka）见舞蹈、歌唱时看与听迅速交替，认为诸识彼此无间生起；[[kathāvatthuaṭṭhakathā]]说这只表示所缘集合时交替迅速而混杂，并不表示无间缘：“*Naccati gāyatītiādivacanaṃ ārammaṇasamodhāne lahuparivattitāya vokiṇṇabhāvaṃ dīpeti, na anantarapaccayataṃ, tasmā asādhakanti*”（“跳舞、唱歌”等语，显示的是所缘集合时因迅速交替而混杂的状态，不是无间缘，所以不能成立）。{{para|id=98-1320|title=kathāvatthu-aṭṭhakathā 1320|style=reference}}
 
 眼识与意识的先后，[[milindapañhapāḷi]]记载那先比库答弥兰王：“*Paṭhamaṃ, mahārāja, cakkhuviññāṇaṃ uppajjati, pacchā manoviññāṇan*”（大王，先生起眼识，然后生起意识）。{{para|id=152-320|title=milindapañhapāḷi 320|style=reference}}又说两者在同一处生起：“*Āma, mahārāja, yattha cakkhuviññāṇaṃ uppajjati, tattha manoviññāṇampi uppajjatī*”（是的，大王，眼识在哪里生起，意识也在那里生起）。{{para|id=152-319|title=milindapañhapāḷi 319|style=reference}}
 

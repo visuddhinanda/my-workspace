@@ -1,0 +1,11 @@
+KEEP	devānampiyatissa	53-291 muṭasīva 之后继位为王；53-297 与阿育王为未谋面之友；138-452 阿奴罗王妃出家事，均指斯里兰卡天爱帝须王
+KEEP	dhammadāyādasutta	164-95 中部第3经经题；130-495 义注；138-2778、211-522 律注引 ma.ni.1.29 为证
+ASK	dhammasāmi	现行有「专名 法主佛（未来第四佛）」一行，但语料 19 处（search --lemma 全部）均为佛陀称号：102-47 dhammissaro dhammarājā dhammasāmī tathāgato；179-2026 释名；112-4341 āgametu bhante bhagavā dhammasāmi；209-1862 世尊自为法主。未来佛 Dhammasāmi 一义未见于本语料（Anāgatavaṃsa 类文献不在检索范围内）。是否删去专名行、改为类 0 仅留「法主」非术语行（或把佛陀称号「法主」改作类 1 术语）？
+ROW	dīpāyana	1			黑岛生	本生中的苦行者，即 kaṇhadīpāyana，菩萨前身	109-1652 Bodhisatto tadā dīpāyano nāma，即 kaṇhadīpāyana 简称；113-254~280 与曼荼比耶的故事；148-5493 本生偈；原解释「见 Kanhadīpāyana」拼写有误，改写为说明
+KEEP	hiriyitabba	73-420 等 dhammasaṅgaṇī 定义 hirīyati hiriyitabbena；96-1329、172-308 解作具格用于业格/因格，普通动名词
+KEEP	itibhavābhavahetu	87-108、95-1435 四种渴爱生起之一；97-2211 iti 为示例不变词，复合短语，非独立术语
+KEEP	khalupacchābhattikaṅga	64-430 清净道论释名；64-524 受持法；100-1149 五种与钵食相关头陀支之一；66-314 对应不余食学处
+KEEP	khandharasa	73-1358、74-607 味处列举 mūlaraso khandharaso…；124-1712 等引同一列举，普通词
+KEEP	khettavatthupaṭiggahaṇa	93-286、164-1017 小戒「远离受田地」；210-1049、211-472 律注引为受田地之禁
+ROW	kosiyagotta	1			憍尸迦族人	属憍尸迦姓者，指多位仙人、婆罗门、帝释等	原 tag「-」为误填，类 1 应空；117-4010 indasagotta 释为 kosiyagotta、111-1630 呼帝释为 kosiyagotta；113-2571 婆罗门；117-250 仙人；107-3345 辟支佛；214-47 列为低劣姓之一
+VAR	kosiyagotta	kosika（pī.）147-84 apucchamhāpi kosikaṃ

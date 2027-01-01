@@ -1,0 +1,12 @@
+ROW	sīvaka	1			西瓦咖	人名，如游方者茉利西瓦咖、夜叉西瓦咖、西瓦咖长老	样本所见均为同名人物：170-1391/1392、152-807 游方者（茉利）西瓦咖问受因；89-403 同人问现见法；162-87 西瓦咖长老偈；63-10286 被优波低沙所杀之王西瓦咖；另有助给孤独之夜叉。同名不同人、译名同为「西瓦咖」，按规则不拆行，改类1 tag 空
+ROW	tambapaṇṇi			tambapaṇṇī		异体拼写，见 tambapaṇṇī	本词为阴性 ī 词干 tambapaṇṇī 的词干/复合形（词形 tambapaṇṇiyā、tambapaṇṇiyaṃ、tambapaṇṇimhi 均属 tambapaṇṇī）；总表已有 tambapaṇṇī 两行（词频 45 ≥ 44），内容与本词头完全重复，改重定向。附：样本全是斯里兰卡岛义（217-42 piṭakaṃ tambapaṇṇiyā、53-344、56-66、149-2328、181-10、201-4263 tambapaṇṇiyo 铜鍱洲人），未见「渠」义，主词头校对时宜考虑岛义去 tag
+KEEP	vatthugāthā	用户已审；样本多指经集彼岸道品序偈（90-349、123-75、191-475 cūḷani. vatthugāthā、190-220 chapaññāsa gāthā vatthugāthā），亦有那罗迦经序偈（204-352/354）及律中事由偈（205-369、209-422），与现行两行相符
+KEEP	vīriyādhipateyya	73-744、74-1980 论母 chanda/vīriya/citta/vīmaṃsādhipateyya 四增上；153-236 vīriyādhipateyyā cittekaggatā 精进三摩地；单义术语，现行无误
+KEEP	ācarinī	律中比库尼受具足戒时的女教授师：214-2304、214-3277 gaṇaṃ vā ācariniṃ vā…pariyesati；214-3490 ācariniyā ca āpatti dukkaṭassa；201-3026 kammavācaṃ sāventiyā ācariniyā；单义
+KEEP	āsavanirodha	四谛式 āsava/āsavasamudaya/āsavanirodha/…gāminī paṭipadā（164-276、87-1599、213-20）；89-648 avijjānirodho āsavanirodho；180-2154、97-1834 āsavanirodhaṃ nibbānaṃ；单义术语
+ROW	āsivisa			āsīvisa		异体拼写，见 āsīvisa	样本中 āsiviso 多为版本异读（76-403 āsīvisā[āsivisā(syā.)]、166-127 āsīviso[āsiviso(ka.)]；214-1040 āsiviso[āsīviso(sī. syā.)]），--lemma āsīvisa 命中 169 段（136-317 āsīvisopamasutta 注、9-1789 词典 āsīviso），远多于本拼写 44 处；改为重定向。注意：总表尚无 āsīvisa 主词头，需补一行「0｜非术语｜毒蛇｜作普通词时指毒蛇（喻四大等）」
+VAR	āsivisa	āsivisā（syā.）76-403；āsiviso（ka.）166-127；āsīviso（sī. syā.）214-1040
+KEEP	aguttadvāra	76-249 indriyesu aguttadvāro 人施设定义；88-1137、89-103 indriyesu aguttadvāro bhojane amattaññū 套语；124-434 apihitadvāro；单义，现行无误
+VAR	aguttadvāra	aguttadvāroti（ka.）170-859
+KEEP	aguttadvāratā	73-2149、74-1645 indriyesu aguttadvāratā 定义（nimittaggāhī…）；85-279、89-225 与 bhojane amattaññutā 并列；180-2179 asaṃvaro；单义
+KEEP	ajjuna	用户已审；样本见阿朱那树（129-4540 asanā ajjunā bahū、145-1489 佛的菩提树 ajjuna、112-2436 ajjunaṃ vanaṃ）、阿朱那长老（162-511、162-525 ajjuno isi）、国王（114-345 摩醯娑迦国王 ajjuno、114-2103 kekakādhipo、19-278 katavīriya 之子）；另有般度族阿朱那（117-570、130-1558 射手）与 144-3110 ajjuno nāma sambuddho（异读 ajino syā.）零星用例，证据不足以改动现行行

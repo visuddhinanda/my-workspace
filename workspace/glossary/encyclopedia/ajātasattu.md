@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 名称
 
-[[sumaṅgalavilāsinī]]解释王号中的各词：“*Magadhānaṃ issaroti māgadho. Ajātoyeva rañño sattu bhavissatīti nemittakehi niddiṭṭhoti ajātasattu*”（[[magadha]]人的君主，所以是“摩揭陀王”；占相者预言他尚未出生就将是国王之敌，所以名为“未生怨”）。{{para|id=103-642|title=sumaṅgalavilāsinī 642|style=reference}}[[sāratthadīpanī-ṭīkā]]记载其由来：王后怀他时，生起想喝国王右臂之血的孕欲，国王让医师割臂取血给她喝；占相者听说后预言：“*esa gabbho rañño sattu bhavissati, iminā rājā haññissatī*”（这胎儿将是国王的敌人，国王将被他杀死），所以他名为阿阇世。{{para|id=204-224|title=sāratthadīpanī-ṭīkā 224|style=reference}}
+[[sumaṅgalavilāsinī]]解释王号中的各词：“*Magadhānaṃ issaroti māgadho. Ajātoyeva rañño sattu bhavissatīti nemittakehi niddiṭṭhoti ajātasattu*”（[[magadha]]人的君主，所以是“摩揭陀王”；占相者预言他尚未出生就将是国王之敌，所以名为“未生怨”）。{{para|id=103-642|title=sumaṅgalavilāsinī 642|style=reference}}[[sāratthadīpanīṭīkā]]记载其由来：王后怀他时，生起想喝国王右臂之血的孕欲，国王让医师割臂取血给她喝；占相者听说后预言：“*esa gabbho rañño sattu bhavissati, iminā rājā haññissatī*”（这胎儿将是国王的敌人，国王将被他杀死），所以他名为阿阇世。{{para|id=204-224|title=sāratthadīpanī-ṭīkā 224|style=reference}}
 
 “韦提希子”一称，[[sāratthappakāsinī]]解释为：“*vedehīti paṇḍitādhivacanametaṃ, paṇḍititthiyā puttoti attho*”（韦提希是“贤者”的同义词，意思是贤女之子）。{{para|id=133-707|title=sāratthappakāsinī 707|style=reference}}
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 其他
 
-[[sāratthadīpanī-ṭīkā]]在推算年代时说：“*Tattha ajātasattussa catuvīsatīti parinibbānavassasaṅkhātaṃ aṭṭhamavassaṃ muñcitvā vuttaṃ*”（其中“阿阇世二十四年”，是除去〔他在位第〕八年即[[parinibbāna]]之年而说的）。{{para|id=204-657|title=sāratthadīpanī-ṭīkā 657|style=reference}}
+[[sāratthadīpanīṭīkā]]在推算年代时说：“*Tattha ajātasattussa catuvīsatīti parinibbānavassasaṅkhātaṃ aṭṭhamavassaṃ muñcitvā vuttaṃ*”（其中“阿阇世二十四年”，是除去〔他在位第〕八年即[[parinibbāna]]之年而说的）。{{para|id=204-657|title=sāratthadīpanī-ṭīkā 657|style=reference}}
 
 《中部·小萨迦格经》中，萨迦格承认[[khattiya]]灌顶王在其领土内有生杀之权，举的例子就是“*rañño pasenadissa kosalassa, seyyathāpi vā pana rañño māgadhassa ajātasattussa vedehiputtassa*”（如[[kosala]]王[[pasenadi]]，或[[māgadha]]王[[vedehiputta]]阿阇世）。{{para|id=164-1198|title=majjhimanikāyapāḷi 1198|style=reference}}
 

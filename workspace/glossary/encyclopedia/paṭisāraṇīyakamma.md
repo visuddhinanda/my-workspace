@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 《律抉择复注》界定为白四甘马：“*Paṭisāraṇan ti saddhassa upāsakassa dāyakassa kārakassa saṅghupaṭṭhākassa jātiādīhi akkosavatthūhi akkosakassa bhikkhuno taṃkhamāpanatthāya niggahavasena anuññātaṃ ñatticatutthaṃ paṭisāraṇīyakammañca*”（下意：对以出身等辱骂之事辱骂有信的、作为施主、作为者、护持僧团的近事男的比库，为了使他请求原谅，以惩治的方式所允许的白四下意甘马）。{{para|id=201-3678|title=vinayavinicchaya-ṭīkā 3678|style=reference}}
 
-[[kaṅkhāvitaraṇī-abhinavaṭīkā]]把它列为七种甘马之一：“*Tajjanīyakammādīnaṃ sattannan ti tajjanīyaṃ , niyasaṃ , pabbājanīyaṃ , paṭisāraṇīyaṃ , tividhañca ukkhepanīyanti tajjanīyādīnaṃ sattannaṃ*”（呵责等七种：呵责、依止、驱出、下意与三种举罪，这是呵责等七种）。{{para|id=212-1859|title=kaṅkhāvitaraṇī 1859|style=reference}}
+[[kaṅkhāvitaraṇīabhinavaṭīkā]]把它列为七种甘马之一：“*Tajjanīyakammādīnaṃ sattannan ti tajjanīyaṃ , niyasaṃ , pabbājanīyaṃ , paṭisāraṇīyaṃ , tividhañca ukkhepanīyanti tajjanīyādīnaṃ sattannaṃ*”（呵责等七种：呵责、依止、驱出、下意与三种举罪，这是呵责等七种）。{{para|id=212-1859|title=kaṅkhāvitaraṇī 1859|style=reference}}
 
 ## 制定因缘
 

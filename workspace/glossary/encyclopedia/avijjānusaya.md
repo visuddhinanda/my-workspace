@@ -26,13 +26,13 @@ avijjānusaya 由 avijjā（无明）与 anusaya（随眠）组成。[[mohavicch
 
 但并非一切不苦不乐受都要断除无明随眠。她以第四禅为例：“*bhikkhu sukhassa ca pahānā, dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati. Avijjaṃ tena pajahati, na tattha avijjānusayo anusetī*”（比库断乐、断苦，先前喜忧已灭，具足而住于不苦不乐、舍念清净的第四禅；以此断除无明，在那里无明随眠不随眠）。{{para|id=164-1613|title=majjhimanikāyapāḷi 1613|style=reference}}[[līnatthappakāsanā]]指出，这里说的是镇伏，根除则由圣道：“*sā eva ariyamaggena samucchindīyatīti “ avijjānusayaṃ vikkhambhetvā ” tiādi vuttaṃ*”（同一无明由圣道根除，所以〔注释〕说“镇伏无明随眠”等）。{{para|id=192-2257|title=līnatthappakāsanā 2257|style=reference}}
 
-[[paṭisambhidāmaggapāḷi]]《意乐随眠智解说》则说，无明随着贪、瞋随眠而潜伏于可爱、不可爱的事物中：“*Iti imesu dvīsu dhammesu avijjā anupatitā, tadekaṭṭho māno ca diṭṭhi ca vicikicchā ca daṭṭhabbā*”（如此，在这两种法中，无明随之落入，应知与之同处的还有慢、见与疑）。{{para|id=151-637|title=paṭisambhidāmaggapāḷi 637|style=reference}}[[vibhaṅga-aṭṭhakathā]]解释：“*Avijjānupatitāti kāmarāgapaṭighasampayuttā hutvā ārammaṇakaraṇavasena avijjā anupatitā*”（“无明随之落入”：无明与欲贪、瞋相应，以作所缘的方式随之落入）。{{para|id=97-2034|title=vibhaṅga-aṭṭhakathā 2034|style=reference}}
+[[paṭisambhidāmaggapāḷi]]《意乐随眠智解说》则说，无明随着贪、瞋随眠而潜伏于可爱、不可爱的事物中：“*Iti imesu dvīsu dhammesu avijjā anupatitā, tadekaṭṭho māno ca diṭṭhi ca vicikicchā ca daṭṭhabbā*”（如此，在这两种法中，无明随之落入，应知与之同处的还有慢、见与疑）。{{para|id=151-637|title=paṭisambhidāmaggapāḷi 637|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释：“*Avijjānupatitāti kāmarāgapaṭighasampayuttā hutvā ārammaṇakaraṇavasena avijjā anupatitā*”（“无明随之落入”：无明与欲贪、瞋相应，以作所缘的方式随之落入）。{{para|id=97-2034|title=vibhaṅga-aṭṭhakathā 2034|style=reference}}
 
 ## 随眠之处
 
-[[yamakapāḷi]]《随眠双论·生处分》说：“*Kattha avijjānusayo anuseti? Sabbasakkāyapariyāpannesu dhammesu ettha avijjānusayo anuseti*”（无明随眠于何处随眠？于一切有身所摄的法中，无明随眠在此随眠）。{{para|id=79-831|title=yamakapāḷi 831|style=reference}}[[yamakappakaraṇa-aṭṭhakathā]]解释：“*Avijjānusayo pana sabbesupi tebhūmakadhammesu anuseti*”（无明随眠于一切三界法中随眠）；“*Tassa dvādasasu cittuppādesu sahajātānusayatā veditabbā. Ārammaṇakaraṇavasena pana na kiñci tebhūmakadhammaṃ ārabbha na pavattatīti*”（应知它在十二种心中以俱生方式随眠；就作所缘而言，没有任何三界法是它不能缘取而转起的）。{{para|id=98-1783|title=yamakappakaraṇa-aṭṭhakathā 1783|style=reference}}
+[[yamakapāḷi]]《随眠双论·生处分》说：“*Kattha avijjānusayo anuseti? Sabbasakkāyapariyāpannesu dhammesu ettha avijjānusayo anuseti*”（无明随眠于何处随眠？于一切有身所摄的法中，无明随眠在此随眠）。{{para|id=79-831|title=yamakapāḷi 831|style=reference}}[[yamakappakaraṇaaṭṭhakathā]]解释：“*Avijjānusayo pana sabbesupi tebhūmakadhammesu anuseti*”（无明随眠于一切三界法中随眠）；“*Tassa dvādasasu cittuppādesu sahajātānusayatā veditabbā. Ārammaṇakaraṇavasena pana na kiñci tebhūmakadhammaṃ ārabbha na pavattatīti*”（应知它在十二种心中以俱生方式随眠；就作所缘而言，没有任何三界法是它不能缘取而转起的）。{{para|id=98-1783|title=yamakappakaraṇa-aṭṭhakathā 1783|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]的说法相同：“*Avijjānusayo dvādasasu akusalacittesu sahajātavasena ārammaṇavasena ca*”（无明随眠在十二种不善心中以俱生及所缘方式〔生起〕）；在其余三界法中则只以所缘方式生起。{{para|id=120-1435|title=paṭisambhidāmagga-aṭṭhakathā 1435|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]的说法相同：“*Avijjānusayo dvādasasu akusalacittesu sahajātavasena ārammaṇavasena ca*”（无明随眠在十二种不善心中以俱生及所缘方式〔生起〕）；在其余三界法中则只以所缘方式生起。{{para|id=120-1435|title=paṭisambhidāmagga-aṭṭhakathā 1435|style=reference}}
 
 ## 与痴的关系
 

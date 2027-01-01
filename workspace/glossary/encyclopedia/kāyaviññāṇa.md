@@ -22,7 +22,7 @@ kāyaviññāṇa 由 kāya（身）与 viññāṇa（识）组成。[[dīghani
 
 [[dhammasaṅgaṇīpāḷi]]指明其所依与所缘：“*Katamaṃ taṃ rūpaṃ … kāyaviññāṇassa vatthu? Kāyāyatanaṃ*”（什么色是身识的所依？身处）{{para|id=73-1418|title=dhammasaṅgaṇīpāḷi 1418|style=reference}}；“*Katamaṃ taṃ rūpaṃ … kāyaviññāṇassa ārammaṇaṃ? Phoṭṭhabbāyatanaṃ*”（什么色是身识的所缘？触处）。{{para|id=73-1426|title=dhammasaṅgaṇīpāḷi 1426|style=reference}}《法集论》界定身处时说：“*Yo kāyo catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yaṃ kāyaṃ nissāya phoṭṭhabbaṃ ārabbha … kāyaviññāṇaṃ uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（身是依四大种而有的净色，属于自身，不可见、有对；依此身、缘触，身识曾生、正生、将生或可生）。{{para|id=73-1345|title=dhammasaṅgaṇīpāḷi 1345|style=reference}}
 
-[[visuddhimagga]]在《界的详说》中引古说，列出身识生起的四缘：“*Kāyaphoṭṭhabbapathavīmanasikāre paṭicca uppajjati kāyaviññāṇaṃ*”（缘身、触、地与作意而生身识）。{{para|id=65-580|title=visuddhimagga 580|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]解释“地”一项：“*Asambhinnattā kāyassa, āpāthagatattā phoṭṭhabbānaṃ, pathavisannissitaṃ, manasikārahetukaṃ catūhi paccayehi uppajjati kāyaviññāṇaṃ*”（因身不坏、触进入范围、依于地、以作意为因，以这四缘生起身识），其中“依于地”是指须以身净色所依的地界为缘才能生起。{{para|id=96-1916|title=dhammasaṅgaṇī-aṭṭhakathā 1916|style=reference}}
+[[visuddhimagga]]在《界的详说》中引古说，列出身识生起的四缘：“*Kāyaphoṭṭhabbapathavīmanasikāre paṭicca uppajjati kāyaviññāṇaṃ*”（缘身、触、地与作意而生身识）。{{para|id=65-580|title=visuddhimagga 580|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]解释“地”一项：“*Asambhinnattā kāyassa, āpāthagatattā phoṭṭhabbānaṃ, pathavisannissitaṃ, manasikārahetukaṃ catūhi paccayehi uppajjati kāyaviññāṇaṃ*”（因身不坏、触进入范围、依于地、以作意为因，以这四缘生起身识），其中“依于地”是指须以身净色所依的地界为缘才能生起。{{para|id=96-1916|title=dhammasaṅgaṇī-aṭṭhakathā 1916|style=reference}}
 
 ## 只是果报：乐俱与苦俱
 
@@ -32,13 +32,13 @@ kāyaviññāṇa 由 kāya（身）与 viññāṇa（识）组成。[[dīghani
 
 ### 为什么身识有乐有苦
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释：在眼等四门，是所造色撞击所造色，撞击力不强，像在四块砧上各放一团棉花，再用棉花去打，只是轻触，受停在中性；身门则不同：“*Kāyadvāre pana bahiddhā mahābhūtārammaṇaṃ ajjhattikakāyapasādaṃ ghaṭṭetvā pasādapaccayesu mahābhūtesu paṭihaññati*”（在身门，外在的大种所缘撞击内在的身净色，进而撞击到作为净色之缘的大种），像在砧上放棉花再用铁锤打，锤穿过棉花打到砧上，撞击力强；“*Iṭṭhe ārammaṇe sukhasahagataṃ kāyaviññāṇaṃ uppajjati, aniṭṭhe dukkhasahagataṃ*”（遇可意的所缘，生起乐俱的身识；遇不可意的，生起苦俱的身识）。{{para|id=96-1839|title=dhammasaṅgaṇī-aṭṭhakathā 1839|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释：在眼等四门，是所造色撞击所造色，撞击力不强，像在四块砧上各放一团棉花，再用棉花去打，只是轻触，受停在中性；身门则不同：“*Kāyadvāre pana bahiddhā mahābhūtārammaṇaṃ ajjhattikakāyapasādaṃ ghaṭṭetvā pasādapaccayesu mahābhūtesu paṭihaññati*”（在身门，外在的大种所缘撞击内在的身净色，进而撞击到作为净色之缘的大种），像在砧上放棉花再用铁锤打，锤穿过棉花打到砧上，撞击力强；“*Iṭṭhe ārammaṇe sukhasahagataṃ kāyaviññāṇaṃ uppajjati, aniṭṭhe dukkhasahagataṃ*”（遇可意的所缘，生起乐俱的身识；遇不可意的，生起苦俱的身识）。{{para|id=96-1839|title=dhammasaṅgaṇī-aṭṭhakathā 1839|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]所说相同：“*paṭighaṭṭanānighaṃsassa balavabhāvato kāyaviññāṇaṃ sukhasampayuttaṃ. Upādārūpānaṃyeva ghaṭṭanā dubbalāti cakkhuviññāṇādīni upekkhāsahagatāni*”（因为〔身所依的大种与触之间的〕撞击摩擦力强，身识与乐相应；只是所造色之间的撞击弱，所以眼识等与舍俱起）。{{para|id=67-395|title=visuddhimagga-mahāṭīkā 395|style=reference}}
+[[visuddhimaggamahāṭīkā]]所说相同：“*paṭighaṭṭanānighaṃsassa balavabhāvato kāyaviññāṇaṃ sukhasampayuttaṃ. Upādārūpānaṃyeva ghaṭṭanā dubbalāti cakkhuviññāṇādīni upekkhāsahagatāni*”（因为〔身所依的大种与触之间的〕撞击摩擦力强，身识与乐相应；只是所造色之间的撞击弱，所以眼识等与舍俱起）。{{para|id=67-395|title=visuddhimagga-mahāṭīkā 395|style=reference}}
 
 ## 身识的生起处
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]讨论触的三大种是否同时撞击身净色时说，身识并不同时在全身生起，而是在身净色丰盛、撞击强的地方先生起：“*Yasmiṃ yasmiṃ pana ṭhāne kāyapasādo ussanno hoti, tattha tattha kāyaviññāṇaṃ uppajjati. Yattha yatthāpi paṭighaṭṭananighaṃso balavā hoti tattha tattha paṭhamaṃ uppajjati*”（在身净色丰盛的地方，身识就在那里生起；在撞击摩擦力强的地方，就在那里先生起）。{{para|id=96-2142|title=dhammasaṅgaṇī-aṭṭhakathā 2142|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]讨论触的三大种是否同时撞击身净色时说，身识并不同时在全身生起，而是在身净色丰盛、撞击强的地方先生起：“*Yasmiṃ yasmiṃ pana ṭhāne kāyapasādo ussanno hoti, tattha tattha kāyaviññāṇaṃ uppajjati. Yattha yatthāpi paṭighaṭṭananighaṃso balavā hoti tattha tattha paṭhamaṃ uppajjati*”（在身净色丰盛的地方，身识就在那里生起；在撞击摩擦力强的地方，就在那里先生起）。{{para|id=96-2142|title=dhammasaṅgaṇī-aṭṭhakathā 2142|style=reference}}
 
 ## 身识与意识
 

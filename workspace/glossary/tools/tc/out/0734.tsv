@@ -1,0 +1,14 @@
+KEEP	khurakavāta	74-610、130-188 风界列举中「刀割风」；97-268、192-244 义注释为如剃刀割心之风；普通词
+KEEP	khurājina	38-1411、117-3949、147-9366 苦行者随身物「khurājinaṃ pharasuñca」；普通词
+VAR	khurājina	kharājina（76-447 正文 kharājinaṃ，khurājinaṃ 为 syā. ka. 异读）
+KEEP	khāṇukoṇḍañña	65-42、108-366、151-1882 定遍满神变之长老；122-1987 得名由来
+ASK	kimbilā	4 处全是异读：88-1382、161-1169、170-1194、171-1931 正文均作 kimilāyaṃ，kimbilāyaṃ 仅为 sī. pī./sī. syā. 异读（另 kimmilāyaṃ syā. kaṃ.）。应改为重定向到城名 kimilā，但总表无 kimilā（城）行，只有 kimila（金弥拉长老，且 kimbila 已重定向至 kimila）。是新建 kimilā（类1，金弥拉城，恒河畔城镇）并把 kimbilā 重定向过去，还是并入 kimila 行？
+VAR	kimbilā	kimilā（CST 正文）；kimmilā（syā. kaṃ.）
+ROW	kinnughaṇḍu	1				金努甘杜夜叉	大会经、阿吒那智经所列夜叉名	95-1146、95-1280 阿吒那智经正文作 kinnughaṇḍu；94-1042 大会经正文作 kinnighaṇḍu（kinnughaṇḍu 为 sī. syā. pī. 异读）；104-1155 义注作 kinnighaṇḍu，称「巴利中写作 kinnughaṇḍū」；kinnughaṇḍu 4 处多于 kinnighaṇḍu 3 处，保留为主词头；解释补大会经
+VAR	kinnughaṇḍu	kinnighaṇḍu（94-1042 大会经正文、104-1155 义注）
+KEEP	kodhabhakkha	167-3467/3468 坐帝释座之夜叉；133-1467 义注：帝释所取之名，实为色界梵天
+KEEP	kokilavagga	112-804/1049、148-2767/2911 本生四集第四品品名
+VAR	kokilavagga	kokālikavagga（148-2911，ka.）
+KEEP	koseyyapāvāra	215-2073 佛允许丝质外衣；208-1600、211-2175 律注引用
+KEEP	kosikī	113-5359、148-9374 本生偈「rammaṃ kosikiṃ」；113-5383 义注 kosikiṃ gaṅgaṃ，河名
+ASK	kota	语料 4 处均非专名：57-313「ko taṃ sañjānāti, ko taṃ saddahissati」（谁认得、谁会信）连写成 kotaṃ；36-617「bhante ko te ābādho」（你有何病）连写成 kote；63-11916 大史「ko taṃ nāseyya paṇḍito」。现行「科达（守科达城的达米拉将军）」在本地语料中找不到依据，建议删除本行（或改为非术语说明为 ko+taṃ 连写），请定。

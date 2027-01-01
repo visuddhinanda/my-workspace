@@ -1,0 +1,11 @@
+KEEP	devakatasobbha	165-616 高赏比附近、桑达迦经中阿难往此池；131-701、193-448 释为雨水所成之湖
+ASK	dhammakaraka	语料主读是 dhammakaraṇa（--lemma 共 37 段：216-1282 律藏 anujānāmi dhammakaraṇaṃ、141-489、122-3198 滤水饮用等），dhammakaraka 仅 4 处且多为异读（149-2621 sī.syā.、150-2414 syā.；152-419 正文 dhammakarakena/ka. dhammakaraṇena）。建议以 dhammakaraṇa 为主词头（滤水瓶，类1，去掉 ⚠），dhammakaraka 改重定向→dhammakaraṇa；但总表无 dhammakaraṇa 行，需先新增，是否照办？
+VAR	dhammakaraka	dhammakaraṇaṃ（149-2621 底本；sī. syā. 作 dhammakarakaṃ）；dhammakaraṇepi（150-2414 底本；syā. 作 dhammakarakepi）；dhammakaraṇena（152-419 ka.）；dhamakaraṇaṃ（216-1282 ka.）
+ROW	dhammasattha	1			法典	印度法论/治国律法典籍，缅甸亦编有法典	23-877 dhammasattha-rājasattha 治国典籍；27-7 十四明之一；62-353 长老应王请编法典；原「非术语 法之导师」实为另词 dhammasatthar 的主格 dhammasatthā（8-1378 佛号），非本词，删去
+ROW	dhammasava	1			达摩萨瓦	长老，其父一百二十岁随之出家	tag「-」无意义改空；128-2617 达摩萨瓦长老偈；128-2638 其父 vīsavassasatika（120岁）随子出家；162-641
+ROW	dāṭhāsiva	1			达塔西瓦	《大史》中同名数人：长老、大臣等	同名不同人译名相同，不拆行：63-11542 mahāpañña sīlavanta 长老；63-11062 amacca 大臣；63-11174、63-11645 他人
+ROW	dīghatālā	1			迪伽达拉	本生注中哥达迦拉（Gotakāḷa）之妻	115-2349 gotakāḷa 七年做工娶得妻 dīghatālā；115-2351；原释「果拉迦罗」漏 ta 音，改音译
+ROW	dūtajātaka	1			使者本生	本生第260、478号同名	同名不同本生、译名相同，不拆行：148-1844 第260；148-6865 第478
+KEEP	ehibhikkhuupasampadā	207-1300 八种达上之首；123-330、196-135 缺善来比库达上之缘；202-1057
+ROW	ekaphusita	0	非术语		一滴	作普通词时指一滴（水），语料均作 ekaphusitampi	4/4 皆 ekaphusitampi bahi na… 乳糜一滴不溢（99-1228、107-767、110-723、130-2130）；检索 ekaphusito/ekaphussita 等无「一滴王」，删专名行
+ROW	ekaputtika	0	非术语		只有一子的	作普通词时指只有一个儿子的（女人）	4/4 皆 ekaputtikā itthī/nārī 喻护子（110-3065、116-1153、125-709；22-2628 语法例）；--lemma 检索无「独子王」，删专名行

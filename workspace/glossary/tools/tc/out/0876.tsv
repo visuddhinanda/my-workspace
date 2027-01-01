@@ -1,0 +1,12 @@
+ROW	bimbasundarī	1			频婆孙陀利	罗睺罗母（亚寿塔拉）的别名，见本生结语	115-3679 本生结语「mātā āsi mahāmāyā, amarā bimbasundarī」：前世阿玛拉即今频婆孙陀利，本生结语中此位一般为罗睺罗母；去掉「或即」的存疑措辞
+ASK	bodhitissa-vihāra	语料中无此词：bodhitissavihāraṃ/bodhitissavihāre/bodhitissaṃ/bodhitisso/bodhitissa 词形检索 0 条；--lemma bodhitissa 只展开为 bodhissa、bodhinti 等（菩提、菩提王子），无精舍用例；解释「见 Bodhitissa」指向的词头总表也没有。疑为 DPPN 来源的语料外词头，建议删除？
+ROW	bodhāharakula	1			运菩提族	护送菩提树到斯里兰卡的八族后裔	63-4485 大史「bodhāharakulānīti, tāni tena pavuccare」：随菩提树而来的诸族因此被称为「运菩提族」；bodhi 此处指菩提树，「觉悟家族」误译
+ROW	brahmadeva-sutta			brahmadevasutta			语料写作连写 Brahmadevasuttaṃ（167-2140 相应部梵天相应第三经；133-930、195-1124 义注、复注），带连字符的词头语料不存在，改重定向
+ROW	brahmadevasutta	1			梵天长老经	相应部梵天相应，梵天长老与其母的故事	167-2140 3. Brahmadevasuttaṃ（Brahmasaṃyutta 第一品）；总表原无连写词头，由 brahmadeva-sutta 移来
+ASK	brahmana	唯一用例 127-947（饿鬼事义注）「brahmacintitan ti brāhmaṇānamatthāya brahmanā cintitaṃ」：brahmanā 是 brahman（梵天）的具格「由梵天所想」，与同句 brāhmaṇānaṃ 对照，不是 brāhmaṇa（婆罗门）的异体。现行「婆罗门，同 brāhmaṇa」错误。总表无 brahmā/brahman 词头可做重定向：删除本词头，还是改重定向到新建的 brahmā（梵天）？
+KEEP	budalaviṭṭhi	63-14898 大史（小史）Lokasāsanasaṅgaha 章「akā pañca mahāvāse, tathā budalaviṭṭhiyaṃ」，于该地建五大住处，唯一用例，与现行一致
+ROW	buddha-sutta			buddhasutta			语料写作连写 Buddhasuttaṃ（171-1565），带连字符的词头语料不存在，改重定向；现行「阿拉汉经」有误，见 buddhasutta
+ROW	buddhasutta	1			佛陀经	相应部神足相应，修四神足故如来称正自觉者	171-1565 8. Buddhasuttaṃ（Iddhipādasaṃyutta Cāpālavagga）；171-1566 四神足修习多修故「tathāgato arahaṃ sammāsambuddho ti vuccati」；经题为 Buddha，原「阿拉汉经」误；总表原无此连写词头
+ROW	buddhagāma	0	非术语		佛陀到来	作普通词时＝buddhāgama，佛陀来临	唯一用例 63-197 大史第一章「Buddhagāmamhi paṭhame, sutvā saddhammadesanaṃ; ṭhito saraṇasīlesu」（63-195 卡利亚尼龙王）：即佛陀初次到来时听法，＝buddha-āgama，非村名；语料无「佛陀村」用例（地名只见于 buddhagāmavihāra）
+KEEP	buddhagāmavihāra	63-13143 大史「buddhagāmavihārañca, vihāraṃ mahiyaṅgaṇaṃ」，与摩希扬嘎那寺并列的斯里兰卡精舍，与现行一致
+KEEP	buddhakula	125-2248 经集义注：婆罗门见世尊如母牛见犊，称「putta」，其家称 buddhakulaṃ，与现行一致

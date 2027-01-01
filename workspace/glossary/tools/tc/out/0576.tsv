@@ -1,0 +1,13 @@
+KEEP	rattapāṇi	165-198/199 全为 rattapāṇi rajakaputto 染工（Pāyāsi 类故事），与用户审定一致；注：类1 现行 tag「染工」按规则应空，仅提请留意；165-198 rajataputto 为 rajakaputto 之讹
+ROW	rohiṇeyya	1			卢醯尼耶	人名；本生中婆薮提婆王的大臣（前身阿难），文法书作「卢醯尼之子」例词	113-737、127-884 rohiṇeyyo nāma amacco；113-805 rohiṇeyyo ānando ahosi；14-2259、17-2321、19-1483、22-2909 文法 rohiṇiyā apaccaṃ；两行译名相同，同名不同人不拆行，改类1；Migāra Rohaṇeyya 拼作 rohaṇeyya，非本词
+ROW	romasa	2	山名		罗马萨山	雪山附近的山，譬喻经多见	107-3226、129-342、143-8462、143-10371、144-3442 romaso nāma pabbato；语料无「多毛的」普通用法（romasā/romasaṃ 等检索 0 处），删非术语行，类4→2
+ROW	romasa	2	其他		罗马萨	人名：刹帝利、辟支佛、正觉者、阿修罗等同名者	143-7897 khattiyo；143-8674 sayambhū；143-10435、144-694 sambuddho；143-9011 dānavo
+VAR	romasa	romaso / revato（sī.）143-10435
+KEEP	rosanā	74-627、74-2798 vihiṃsā 定义 hiṃsanā vihiṃsanā rosanā；97-277 rosanā ti ghaṭṭanā；9-507、16-2996 文法 rusa rosane；普通词
+KEEP	rūpāsā	73-1837、74-2701 等 taṇhā 同义列举 rūpāsā saddāsā…；96-2273 rūpe āsā rūpāsā；普通复合词
+KEEP	rūpāvacaradhamma	124-886 rūpāvacaradhammā rūpadhātu；180-1359 rūpāvacaradhammā kusalā 五种；190-373 色界法为欲之出离
+KEEP	saddavicāra	74-724、94-1444 等 taṇhā 生处 rūpavicāro… saddavicāro loke；与 rūpavicāra 色伺一致；175-37 abhidhamma-saddavicāra 为「abhidhamma 一词的考察」，复合词切分不同，不算本词
+KEEP	saddavitakka	74-723、94-1443、151-104 等 rūpavitakko… saddavitakko loke；与 rūpavitakka 色寻一致
+KEEP	sajjhāyamagga	81-3059、81-3681、69-71 等 Paṭṭhāna「依诵读法计数/展开」；66-1067 诵读之道；普通词
+ROW	sallīyanā	1			萎缩	论中昏沉（thina）、心退缩（līnatta）定义用语，紧随 olīyanā	73-1947、74-1685、74-2581、150-1697 olīyanā sallīyanā 恒并列；olīyanā 已译「退缩」，两词同译会在同一句重出，改译「萎缩」以区分
+VAR	sallīyanā	thiyanā thiyitattaṃ / thīyanā thīyitattaṃ（sī. syā.）74-1685；thīnaṃ thīyanā（syā.）150-1697

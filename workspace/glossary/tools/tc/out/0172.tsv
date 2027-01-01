@@ -1,0 +1,14 @@
+ROW	kosiya	4	族姓		憍尸迦族	婆罗门等族姓，亦作该族人的称呼（如吝啬婆罗门憍尸迦、比库憍尸迦）	66-1363 suvā bhuñjanti kosiya 呼族姓婆罗门；147-2966 maccharī kosiyo；164-1265 āyasmato kosiyassa；9-83 kosiyagottatāya
+ROW	kosiya	4	帝释		憍尸迦	帝释的别名（多用于呼格）	16-748 kosiyo devakuñjaro（帝释异名）；114-4092 indassa vākyaṃ… kosiya；126-875、123-753 长老呼帝释
+ROW	kosiya	4	律		蚕丝	律中指蚕丝（如混丝敷具戒 kosiyamissaka）	新增：212-1335 kosiyena appakenāpi missitaṃ kosiyamissakameva；210-1064 kosiyesu… akappiyattā（敷具用料）
+ROW	kosiya	4	非术语		猫头鹰	作普通词时义为猫头鹰，一般不是专名	51-2770 pakkhīpi kosiya kapotaka
+ROW	appamāṇārammaṇā	1			无量所缘	论中所缘三法之一：以无量（出世间）法为所缘	原解释「同上。」无内容，补写；73-1799 appamāṇe dhamme ārabbha；73-2222 四道四果；65-294 缘涅槃的慧
+KEEP	inda	用户已审；样本多为帝释/天帝（118-1110 indena devaraññā＝sakka；114-60 sakko ti indo），111-450 janindo 主宰义合非术语行，无明确问题
+KEEP	pasārita	用户已审；样本为正知中 samiñjite pasārite（94-1355、103-863）与一般伸出手臂（94-699、125-2487 铺开毛毯），与现行两行一致
+KEEP	paṭippassaddhi	120-2439 kilesānaṃ paṭippassaddhiyā 烦恼安息；215-2438 niyassassa kammassa paṭippassaddhiṃ yācati 甘马解除；205-502 āpattīnaṃ paṭippassaddhi 罪止息；133-1113 ābādhe paṭippassaddhe 病愈（非术语），与现行三行一致
+ROW	maṇḍala	3	律学		衣块（长方块）	袈裟衣片上较大的方块，参见“衣”（cīvara）。	187-838 kusibandhanakāle maṇḍalāni yojetvā；201-1066 衣的 kusi/maṇḍala 部件
+ROW	maṇḍala	3	非术语		圆轮	作普通词时指圆形、圆盘（日月轮）、场地、区域、一圈等	原表只有衣块一行而类 2 不符；样本大多为普通义：147-371 pathavimaṇḍale 地面；23-1186 candamaṇḍalassa 月轮；131-508 练马场；204-1640 三种游行区域；66-530 画圆；179-1860 眼的圆面
+ASK	pabhassara	现行「国王 光明王 大迦旃延前世」在语料中找不到依据：20 条样本全为形容词「光明、明净」（165-1335 火 pabhassaro；26-1359 cittaṃ pabhassaraṃ；97-1156 金），--lemma 检索前 30 条及 pabhassaro/pabhassarā 检索也无国王用例。另 99-248、181-416 注释 AN1.49「pabhassaram idaṃ cittaṃ」＝有分心明净，可视为经论术语义「明净」。建议：删除国王行改为类 0「光明」，或改类 3 以「明净（心）」为经论术语行。请定夺
+ROW	pātimokkhuddesa	1			巴帝摩卡诵	诵出巴帝摩卡；比库五种、比库尼四种诵法	译名「巴蒂」改为规范「巴帝」；100-314 bhikkhūnaṃ pañca, bhikkhunīnaṃ cattāro ti nava；212-720 nidānaṃ uddisitvā… paṭhamo pātimokkhuddeso
+ROW	sati-sampajañña			satisampajañña			带连字符拼写语料 0 条；--lemma satisampajañña 命中 189 段（181-1044 sati ca sampajaññañca satisampajaññaṃ），且总表已有 satisampajañña 同义行（用户已审），改为重定向
+KEEP	kambala	138-2545 六种衣料之一；202-2098 uṇṇāmayaṃ kambalaṃ；216-1703 僧团坐卧具毛毯；99-812 铺地毛毯，均合「毛织物」

@@ -50,7 +50,7 @@ samādhikkhandha 由 samādhi（定）与 khandha（蕴、聚）组成。这里�
 
 定蕴也列入五法蕴（戒、定、慧、解脱、解脱知见）。[[sāriputta]]般涅槃后，佛陀问阿难：“*Kiṃ nu kho te , ānanda , sāriputto sīlakkhandhaṃ vā ādāya parinibbuto , samādhikkhandhaṃ vā ādāya parinibbuto*”（阿难，沙利子般涅槃时，带走了你的戒蕴或定蕴吗？）{{para|id=171-956|title=saṃyuttanikāyapāḷi 956|style=reference}}
 
-律藏《大犍度》规定，能授达上、给依止、收沙马内拉的比库须具五支，其中之一是：“*attanā asekkhena samādhikkhandhena samannāgato hoti , paraṃ asekkhe samādhikkhandhe samādapetā*”（自己具足无学的定蕴，也劝导他人于无学的定蕴）。{{para|id=215-478|title=vinayapitaka 478|style=reference}}不具此支者则不应授。{{para|id=215-477|title=vinayapitaka 477|style=reference}}六支的规定中亦然{{para|id=215-495|title=vinayapitaka 495|style=reference}}{{para|id=215-496|title=vinayapitaka 496|style=reference}}；《附随》{{para|id=217-2067|title=vinayapitaka 2067|style=reference}}{{para|id=217-2990|title=vinayapitaka 2990|style=reference}}与[[vinayasaṅgaha-aṭṭhakathā]]的《依止抉择论》{{para|id=208-507|title=vinayasaṅgaha-aṭṭhakathā 507|style=reference}}都有同样的条目。
+律藏《大犍度》规定，能授达上、给依止、收沙马内拉的比库须具五支，其中之一是：“*attanā asekkhena samādhikkhandhena samannāgato hoti , paraṃ asekkhe samādhikkhandhe samādapetā*”（自己具足无学的定蕴，也劝导他人于无学的定蕴）。{{para|id=215-478|title=vinayapitaka 478|style=reference}}不具此支者则不应授。{{para|id=215-477|title=vinayapitaka 477|style=reference}}六支的规定中亦然{{para|id=215-495|title=vinayapitaka 495|style=reference}}{{para|id=215-496|title=vinayapitaka 496|style=reference}}；《附随》{{para|id=217-2067|title=vinayapitaka 2067|style=reference}}{{para|id=217-2990|title=vinayapitaka 2990|style=reference}}与[[vinayasaṅgahaaṭṭhakathā]]的《依止抉择论》{{para|id=208-507|title=vinayasaṅgaha-aṭṭhakathā 507|style=reference}}都有同样的条目。
 
 ## 复注中的其他用法
 

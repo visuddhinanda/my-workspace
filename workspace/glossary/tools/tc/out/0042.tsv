@@ -1,0 +1,16 @@
+KEEP	kassapa	专名，各处皆人名；样本中迦叶佛（106-3135、165-814、77-1631）与大迦叶（138-1015、188-184）、童子迦叶（94-1487）、优楼频螺迦叶（215-252）等并存，现行两行可分辨
+ROW	samatha	2	律学		灭诤	律中平息四种诤事的七种方法（七灭诤）	217-1325、216-1117、207-2149 以灭诤平息诤事
+ROW	samatha	2	经论		止	经论中心一境性、与观并举的禅修（止观之止）	补缺失义项：73-444 samatho samādhindriyaṃ；151-974；130-2818 samathoti ekaggatā；182-268 与 vipassanā 并举
+ROW	anantara-paccaya			anantarapaccaya	无间缘	二十四缘之一	带连字符拼写语料无（lemma 检索 0 条）；语料作 anantarapaccaya（25-43、65-923、98-1922），总表已有该主词头
+KEEP	pakāseti	动词“宣说、显明”，样本均普通用法（111-2129 saccāni pakāsetvā、36-325、158-816），无术语义
+KEEP	upādāna	经论多为四取/缘起支之取（74-918、168-411、73-2375）；律注作燃料义（201-1585、203-2767 upādānaṃ indhanaṃ），现行两行覆盖
+KEEP	arūpa	论中指非色法（98-2068、176-1178）与无色界/无色有（78-1250、123-341 arūpabhavo），汉传“无色”两者通用，一行足够
+ROW	nissaggiya	3	律藏		尼萨耆	律中应舍的对治罪类，常作 nissaggiyaṃ pācittiyaṃ	术语行照旧，仅解释改为按语境：207-628、213-2397、214-3688 tiṃsa nissaggiyā pācittiyā；138-2601 cīvarañca nissaggiyaṃ hoti 亦属此义
+ROW	nissaggiya	3	非术语		投掷的	作普通词时指投掷、抛出，如 nissaggiyena payogena	用户已审，提请再确认：语料中非术语用法是“投掷的”而非“应舍”（203-2548 pātiyamānaṃ nissaggiyena payogena dinnaṃ；214-2197、201-741 nissaggiyena kāyaṃ/nissaggiyaṃ āmasati 以抛掷物触）；“应舍”之义即术语行
+ROW	channā			channa		形容词 channa 的阴性/复数形，见 channa	语料无阐那比库尼（检索 channā/channāya/channāyo 全为“覆盖、覆藏”义：theragā. channā me kuṭikā；律注 channā hoti āpatti 覆藏）；专名行无据，应删；本词多为 channa 的变格；样本大量 channaṃ 是 cha（六）的属格（217-1634 channaṃ āpattisamuṭṭhānānaṃ），属同形异词
+KEEP	lābha	用户已审；91-50、204-981 八世间法之利得；99-297、74-1792 jhānassa lābho 等为获得/所得普通义，两行覆盖
+ROW	nissaya	4	律学		依止	律中新比库依止亲教师或阿阇梨而住；给依止、依止解除	217-2837、216-273 na nissayo dātabbo；208-534 nissayo na paṭippassambhati；140-163 nissayo yācitabbo
+ROW	nissaya	4	资具		四依	律中出家生活所依的四种资具，受具足戒后告知	206-1132 nissīyantīti nissayā, piṇḍiyālopabhojanādikā cattāro paccayā
+ROW	nissaya	4	论		依止缘	论中二十四缘之一，发趣论缘数表常见	补缺失义项（论中最常见）：71-3265、70-5978 nissaye nava；81-4261 hetu-sahajāta-nissaya；177-7404 nissayappaccayo
+ROW	nissaya	4	经		依著	经中渴爱依著、邪见依著两种执取	补缺失义项：149-1296 dve nissayā taṇhānissayo ca diṭṭhinissayo ca；177-12596
+ROW	nissaya	4	非术语		所依	作普通词时指所依靠、依托之处	64-2207 dhātuyo viññāṇavatthu…nissayā honti；191-440 sutena nissayena；24-301

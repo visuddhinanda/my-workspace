@@ -1,0 +1,11 @@
+KEEP	santacitta	132-361 Isigili 经辟支佛名；122-4658/101-683 nibbutacitta 普通义，现行两行与语料一致
+KEEP	vāyu	147-6732 Bhūridatta 本生诸天名录 vāyu 风神；148-5193/5196 Samugga 本生 vāyussa puttena 风神之子（持明者）；其余如 65-181 vāyunā saṃvaṭṭati、152-2117 皆普通义风
+KEEP	cala	语料样本皆普通义（120-2479 calato 无常观、17-2969 词根 cala kampane、106-2208 calā bhūmi）；专名查拉在检索结果中未见（或出自未收的小王统史），证据不足，照旧
+ROW	catu-vokāra-bhava			catuvokārabhava		异体拼写，见 catuvokārabhava	连字符写法语料 0 条；语料作 catuvokārabhava（120-403 释词、77-1457 论事），总表已有该主词头；仿 pañca-vokāra-bhava 改重定向
+KEEP	lasuṇa	214-2649 比库尼食蒜巴吉帝亚；212-621/203-2118 比库无病食之恶作；207-2305 限摩揭陀球蒜
+KEEP	maṇḍana	170-1176 省察套语 na maṇḍanāya；74-2569 cīvaramaṇḍanā 等；188-1126 ūnaṭṭhānapūraṇaṃ，皆普通义
+ROW	pubbārāma	1			东园	沙瓦提东门外鹿母所建园林（鹿母讲堂所在）	【用户已审，建议再确认】语料 83 段逐页查检皆指沙瓦提东园（171-1325、164-1263 鹿母讲堂、123-612 sāvatthiyā pācīnadisābhāge）；未见另一同名地；且两行译名同为东园，按「同名译名相同不拆行」宜合并为类 1 单行
+ROW	puṇṇamukha	3	专名		满面	鸠那罗本生中的杜鹃名；月王子本生亦有同名家主	147-3230/114-4171 puṇṇamukho phussakokilo 鸠那罗本生杜鹃（绝大多数用例）；117-895 月王子本生 gahapatayo…puṇṇamukhaṃ 家主（即原「财官」，独王时）；同名译名相同不拆行
+ROW	puṇṇamukha	3	非术语		满面的	作普通词时形容面容圆满、喜悦	148-4156 disvā puṇṇamukhaṃ patiṃ；114-4173 mukhaparipuṇṇatāya puṇṇamukho 释名
+KEEP	pūtikāya	135-18 kiṃ te vakkali iminā pūtikāyena；74-2569 imassa vā pūtikāyassa；129-2442 sabbaso pūtigandhiko kāyo，对身体的固定贬称，一义
+KEEP	uddharitabba	215-424 āsanaṃ uddharitabbaṃ 收起座位；69-260 mohā uddharitabbā 论藏计数剔除；130-1014 saccāni uddharitabbāni 抽出，皆动词普通义

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 jivhāviññāṇa 由 jivhā（舌）与 viññāṇa（识）组成。经中以生起条件定义它。[[majjhimanikāyapāḷi]]《六六经（Chachakkasutta）》解释“六识身应知”时说：“*Cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṃ , sotañca paṭicca sadde ca uppajjati sotaviññāṇaṃ , ghānañca paṭicca gandhe ca uppajjati ghānaviññāṇaṃ , jivhañca paṭicca rase ca uppajjati jivhāviññāṇaṃ*”（缘眼与色而生眼识，缘耳与声而生耳识，缘鼻与香而生鼻识，缘舌与味而生舌识……）。{{para|id=166-1356|title=majjhimanikāyapāḷi 1356|style=reference}}同经在说明六识无我时，对舌识重复同一公式。{{para|id=166-1379|title=majjhimanikāyapāḷi 1379|style=reference}}《六处分别经》以列举的方式说明：“*Cakkhuviññāṇaṃ sotaviññāṇaṃ ghānaviññāṇaṃ jivhāviññāṇaṃ kāyaviññāṇaṃ manoviññāṇaṃ – cha viññāṇakāyā veditabbā*”（眼识、耳识、鼻识、舌识、身识、意识——六识身应知）。{{para|id=166-1049|title=majjhimanikāyapāḷi 1049|style=reference}}
 
-论书也以六识为数。[[abhidhammatthasaṅgaho]]在《识六法》中说：“*Cakkhuviññāṇaṃ sotaviññāṇaṃ ghānaviññāṇaṃ jivhāviññāṇaṃ kāyaviññāṇaṃ manoviññāṇañceti cha viññāṇāni*”（眼识、耳识、鼻识、舌识、身识、意识，这是六识）。{{para|id=178-300|title=abhidhammatthasaṅgaho 300|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]在《业论》中把前五者合称“五识”：“*cakkhuviññāṇaṃ sotaviññāṇaṃ ghānaviññāṇaṃ jivhāviññāṇaṃ kāyaviññāṇanti imāni pañca viññāṇāni nāma*”（眼识、耳识、鼻识、舌识、身识，这名为五识）。{{para|id=96-1101|title=dhammasaṅgaṇī-aṭṭhakathā 1101|style=reference}}
+论书也以六识为数。[[abhidhammatthasaṅgaho]]在《识六法》中说：“*Cakkhuviññāṇaṃ sotaviññāṇaṃ ghānaviññāṇaṃ jivhāviññāṇaṃ kāyaviññāṇaṃ manoviññāṇañceti cha viññāṇāni*”（眼识、耳识、鼻识、舌识、身识、意识，这是六识）。{{para|id=178-300|title=abhidhammatthasaṅgaho 300|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]在《业论》中把前五者合称“五识”：“*cakkhuviññāṇaṃ sotaviññāṇaṃ ghānaviññāṇaṃ jivhāviññāṇaṃ kāyaviññāṇanti imāni pañca viññāṇāni nāma*”（眼识、耳识、鼻识、舌识、身识，这名为五识）。{{para|id=96-1101|title=dhammasaṅgaṇī-aṭṭhakathā 1101|style=reference}}
 
 ## 生起的条件
 
@@ -26,13 +26,13 @@ jivhāviññāṇa 由 jivhā（舌）与 viññāṇa（识）组成。经中�
 
 ### 义注：四缘
 
-义注把生起条件归纳为四缘。[[dhammasaṅgaṇī-aṭṭhakathā]]在《异熟抉择论》中说：“*Asambhinnattā jivhāya , āpāthagatattā rasānaṃ , āposannissitaṃ , manasikārahetukaṃ catūhi paccayehi uppajjati jivhāviññāṇaṃ , saddhiṃ sampayuttadhammehi*”（由于舌不坏、诸味进入〔感官〕领域、依于水、以作意为因，以这四缘，舌识与相应法一起生起）。所谓“依于水”：“*Sukkhajivhānañhi sukkhakhādanīye jivhāya ṭhapitepi jivhāviññāṇaṃ nuppajjateva*”（舌头干的人，即使把干的嚼食放在舌上，舌识也不会生起）。{{para|id=96-1915|title=dhammasaṅgaṇī-aṭṭhakathā 1915|style=reference}}
+义注把生起条件归纳为四缘。[[dhammasaṅgaṇīaṭṭhakathā]]在《异熟抉择论》中说：“*Asambhinnattā jivhāya , āpāthagatattā rasānaṃ , āposannissitaṃ , manasikārahetukaṃ catūhi paccayehi uppajjati jivhāviññāṇaṃ , saddhiṃ sampayuttadhammehi*”（由于舌不坏、诸味进入〔感官〕领域、依于水、以作意为因，以这四缘，舌识与相应法一起生起）。所谓“依于水”：“*Sukkhajivhānañhi sukkhakhādanīye jivhāya ṭhapitepi jivhāviññāṇaṃ nuppajjateva*”（舌头干的人，即使把干的嚼食放在舌上，舌识也不会生起）。{{para|id=96-1915|title=dhammasaṅgaṇī-aṭṭhakathā 1915|style=reference}}
 
-[[abhidhammāvatāro]]以偈总结：“*Jāyate jivhāviññāṇaṃ , sampayuttehi taṃ saha*”（舌识与相应法一起生起）。{{para|id=177-1703|title=abhidhammāvatāro 1703|style=reference}}其古复注[[abhidhammāvatāra-purāṇaṭīkā]]解释说：“*Etehi pana catūhi paccayehi sametehi sahagatehi samāgamaṃ ekībhāvaṃ āgatehi taṃ jivhāviññāṇaṃ sampayuttehi saha jāyati*”（这四缘会合、同在、聚为一体时，那舌识就与相应法一起生起）。{{para|id=179-520|title=abhidhammāvatāra-purāṇaṭīkā 520|style=reference}}[[visuddhimagga]]在《界详论》中引古说：“*Jivhārasaāpamanasikāre paṭicca uppajjati jivhāviññāṇaṃ*”（缘舌、味、水、作意而生舌识）。{{para|id=65-580|title=visuddhimagga 580|style=reference}}[[paramatthadīpanī]]亦以“*Jivhāya asambhinnatā āposannissayappaṭilābho . Rasānaṃ āpātāgamanaṃ , manasikāroti jivhāviññāṇassa*”（舌不坏、得到水为依、诸味进入领域、作意——这是舌识〔的四缘〕）为说。{{para|id=23-212|title=paramatthadīpanī 212|style=reference}}
+[[abhidhammāvatāro]]以偈总结：“*Jāyate jivhāviññāṇaṃ , sampayuttehi taṃ saha*”（舌识与相应法一起生起）。{{para|id=177-1703|title=abhidhammāvatāro 1703|style=reference}}其古复注[[abhidhammāvatārapurāṇaṭīkā]]解释说：“*Etehi pana catūhi paccayehi sametehi sahagatehi samāgamaṃ ekībhāvaṃ āgatehi taṃ jivhāviññāṇaṃ sampayuttehi saha jāyati*”（这四缘会合、同在、聚为一体时，那舌识就与相应法一起生起）。{{para|id=179-520|title=abhidhammāvatāra-purāṇaṭīkā 520|style=reference}}[[visuddhimagga]]在《界详论》中引古说：“*Jivhārasaāpamanasikāre paṭicca uppajjati jivhāviññāṇaṃ*”（缘舌、味、水、作意而生舌识）。{{para|id=65-580|title=visuddhimagga 580|style=reference}}[[paramatthadīpanī]]亦以“*Jivhāya asambhinnatā āposannissayappaṭilābho . Rasānaṃ āpātāgamanaṃ , manasikāroti jivhāviññāṇassa*”（舌不坏、得到水为依、诸味进入领域、作意——这是舌识〔的四缘〕）为说。{{para|id=23-212|title=paramatthadīpanī 212|style=reference}}
 
 ### 舌与味：所依与所缘
 
-义注在解释舌与味的相等时，都以舌识为参照。[[visuddhimagga]]说舌“*jivhāviññāṇassa ādhārabhāvapaccupaṭṭhānā*”（以作为舌识之所依为现起）{{para|id=65-327|title=visuddhimagga 327|style=reference}}，说味“*Jivhāpaṭihananalakkhaṇo raso , jivhāviññāṇassa visayabhāvaraso , tasseva gocarapaccupaṭṭhāno*”（味以撞击舌为相，以作为舌识的对象为作用，以作为其行境为现起）。{{para|id=65-343|title=visuddhimagga 343|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同。{{para|id=96-2069|title=dhammasaṅgaṇī-aṭṭhakathā 2069|style=reference}}{{para|id=96-2096|title=dhammasaṅgaṇī-aṭṭhakathā 2096|style=reference}}
+义注在解释舌与味的相等时，都以舌识为参照。[[visuddhimagga]]说舌“*jivhāviññāṇassa ādhārabhāvapaccupaṭṭhānā*”（以作为舌识之所依为现起）{{para|id=65-327|title=visuddhimagga 327|style=reference}}，说味“*Jivhāpaṭihananalakkhaṇo raso , jivhāviññāṇassa visayabhāvaraso , tasseva gocarapaccupaṭṭhāno*”（味以撞击舌为相，以作为舌识的对象为作用，以作为其行境为现起）。{{para|id=65-343|title=visuddhimagga 343|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同。{{para|id=96-2069|title=dhammasaṅgaṇī-aṭṭhakathā 2069|style=reference}}{{para|id=96-2096|title=dhammasaṅgaṇī-aṭṭhakathā 2096|style=reference}}
 
 《法集论》在《所造色分别》中定义舌处时，说舌是舌识等生起的依处：“*yaṃ jivhaṃ nissāya rasaṃ ārabbha jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā*”（依于此舌、缘于味，舌触已生、正生、当生）{{para|id=73-1341|title=dhammasaṅgaṇīpāḷi 1341|style=reference}}；定义味处时，列出根味、茎味、皮味、叶味、花味、果味，酸、甜、苦、辣、咸、碱、涩等。{{para|id=73-1361|title=dhammasaṅgaṇīpāḷi 1361|style=reference}}
 
@@ -52,11 +52,11 @@ jivhāviññāṇa 由 jivhā（舌）与 viññāṇa（识）组成。经中�
 
 [[abhidhammatthasaṅgaho]]据此把舌识列入无因心：不善异熟七心中有“*Upekkhāsahagataṃ cakkhuviññāṇaṃ , tathā sotaviññāṇaṃ , ghānaviññāṇaṃ , jivhāviññāṇaṃ*”（舍俱眼识，同样，耳识、鼻识、舌识）{{para|id=178-20|title=abhidhammatthasaṅgaho 20|style=reference}}，善异熟无因八心中也有舌识。{{para|id=178-21|title=abhidhammatthasaṅgaho 21|style=reference}}五识中只有身识分苦俱、乐俱，舌识与眼耳鼻识一样，善、不善异熟都是舍俱。{{para|id=178-20|title=abhidhammatthasaṅgaho 20|style=reference}}{{para|id=178-21|title=abhidhammatthasaṅgaho 21|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]举例说明善异熟的无因心在恶趣中也能生起：大目犍连长老在地狱说法时，“*nirayaggiṃ nibbāpetuṃ devaṃ vassāpetvā pānīyadānakāle jivhāviññāṇaṃ*”（为熄灭地狱之火降雨、施与饮水时〔地狱众生生起〕舌识）。{{para|id=96-1891|title=dhammasaṅgaṇī-aṭṭhakathā 1891|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]举例说明善异熟的无因心在恶趣中也能生起：大目犍连长老在地狱说法时，“*nirayaggiṃ nibbāpetuṃ devaṃ vassāpetvā pānīyadānakāle jivhāviññāṇaṃ*”（为熄灭地狱之火降雨、施与饮水时〔地狱众生生起〕舌识）。{{para|id=96-1891|title=dhammasaṅgaṇī-aṭṭhakathā 1891|style=reference}}
 
 ### 缘起中的识
 
-《分别论》在《缘起分别·经分别》中说明“行缘识”：“*Cakkhuviññāṇaṃ , sotaviññāṇaṃ , ghānaviññāṇaṃ , jivhāviññāṇaṃ , kāyaviññāṇaṃ , manoviññāṇaṃ – idaṃ vuccati ‘‘ saṅkhārapaccayā viññāṇaṃ ’’*”（眼识……意识——这称为“行缘识”）。{{para|id=74-912|title=vibhaṅgapāḷi 912|style=reference}}[[mahāniddesa-aṭṭhakathā]]与[[paṭisambhidāmagga-aṭṭhakathā]]都说这里的五识各分善异熟、不善异熟两种。{{para|id=118-822|title=mahāniddesa-aṭṭhakathā 822|style=reference}}{{para|id=120-1322|title=paṭisambhidāmagga-aṭṭhakathā 1322|style=reference}}
+《分别论》在《缘起分别·经分别》中说明“行缘识”：“*Cakkhuviññāṇaṃ , sotaviññāṇaṃ , ghānaviññāṇaṃ , jivhāviññāṇaṃ , kāyaviññāṇaṃ , manoviññāṇaṃ – idaṃ vuccati ‘‘ saṅkhārapaccayā viññāṇaṃ ’’*”（眼识……意识——这称为“行缘识”）。{{para|id=74-912|title=vibhaṅgapāḷi 912|style=reference}}[[mahāniddesaaṭṭhakathā]]与[[paṭisambhidāmaggaaṭṭhakathā]]都说这里的五识各分善异熟、不善异熟两种。{{para|id=118-822|title=mahāniddesa-aṭṭhakathā 822|style=reference}}{{para|id=120-1322|title=paṭisambhidāmagga-aṭṭhakathā 1322|style=reference}}
 
 ## 五识之间的关系
 

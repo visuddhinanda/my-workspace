@@ -14,9 +14,9 @@ content_type: markdown-e2
 
 [[paramatthadīpanī]]解释“心生起”（cittuppāda）一词时说：“*Iti cittañca citteuppādācāti cittuppādā. Cittacetasikāti vuttaṃ hoti*”（心以及在心中生起者，所以是“心生起”；这是说心与心所）。{{para|id=23-651|title=paramatthadīpanī 651|style=reference}}
 
-[[abhidhammāvatāra-abhinavaṭīkā]]说心与心所属于名：“*Cittacetasikañhi ārammaṇaṃ pati namanato nāmaṃ. Nibbānaṃ pana cittacetasikassa attānaṃ pati nāmanato nāmaṃ*”（心与心所因为倾向所缘，所以称为名；涅槃则因为使心与心所倾向它自己，所以称为名）。{{para|id=179-1526|title=abhidhammāvatāra-abhinavaṭīkā 1526|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]说心与心所属于名：“*Cittacetasikañhi ārammaṇaṃ pati namanato nāmaṃ. Nibbānaṃ pana cittacetasikassa attānaṃ pati nāmanato nāmaṃ*”（心与心所因为倾向所缘，所以称为名；涅槃则因为使心与心所倾向它自己，所以称为名）。{{para|id=179-1526|title=abhidhammāvatāra-abhinavaṭīkā 1526|style=reference}}
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释俱生缘时说，这里的“心与心所”是指“*pavattiyaṃ cattāro khandhā*”（转起时的四〔名〕蕴）。{{para|id=98-1994|title=paṭṭhānappakaraṇa-aṭṭhakathā 1994|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]解释俱生缘时说，这里的“心与心所”是指“*pavattiyaṃ cattāro khandhā*”（转起时的四〔名〕蕴）。{{para|id=98-1994|title=paṭṭhānappakaraṇa-aṭṭhakathā 1994|style=reference}}
 
 ## 论藏原典中的用法
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 《发趣论》中的缘
 
-[[paṭṭhānapāḷi]]的《缘分别》说：“*Natthipaccayoti – samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ natthipaccayena paccayo*”（不存在缘：刚刚灭去的心与心所法，以不存在缘为现起的心与心所法之缘）{{para|id=81-59|title=paṭṭhānapāḷi 59|style=reference}}；离去缘亦同，只是作“*samanantaravigatā*”（刚刚离去的）。{{para|id=81-60|title=paṭṭhānapāḷi 60|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释说，无间缘的说明中具体列出能缘与所缘，“*Idha pana “ samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānan ” ti sabbepi te nirodhuppādavasena sāmaññato dassitā*”（这里则以“刚刚灭去的心与心所法为现起的心与心所法”一语，依灭与生的方式总括地显示它们全部）。{{para|id=98-2075|title=paṭṭhānappakaraṇa-aṭṭhakathā 2075|style=reference}}
+[[paṭṭhānapāḷi]]的《缘分别》说：“*Natthipaccayoti – samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ natthipaccayena paccayo*”（不存在缘：刚刚灭去的心与心所法，以不存在缘为现起的心与心所法之缘）{{para|id=81-59|title=paṭṭhānapāḷi 59|style=reference}}；离去缘亦同，只是作“*samanantaravigatā*”（刚刚离去的）。{{para|id=81-60|title=paṭṭhānapāḷi 60|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]解释说，无间缘的说明中具体列出能缘与所缘，“*Idha pana “ samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānan ” ti sabbepi te nirodhuppādavasena sāmaññato dassitā*”（这里则以“刚刚灭去的心与心所法为现起的心与心所法”一语，依灭与生的方式总括地显示它们全部）。{{para|id=98-2075|title=paṭṭhānappakaraṇa-aṭṭhakathā 2075|style=reference}}
 
 [[kathāvatthupāḷi]]的《色是异熟论》中，他宗以“*Nanu kammassa katattā uppannā cittacetasikā dhammā vipākoti?*”（由业所作而生起的心与心所法不是异熟吗？）为理由，主张业所生的色也是异熟。{{para|id=77-2921|title=kathāvatthupāḷi 2921|style=reference}}
 
@@ -52,9 +52,9 @@ content_type: markdown-e2
 
 [[visuddhimagga]]以心与心所解释定：“*Kimidaṃ samādhānaṃ nāma? Ekārammaṇe cittacetasikānaṃ samaṃ sammā ca ādhānaṃ, ṭhapananti vuttaṃ hoti*”（什么叫“等持”？就是把心与心所平均地、正确地安置、安住在一个所缘上）。{{para|id=64-653|title=visuddhimagga 653|style=reference}}又以它说明中舍性：“*Sā cittacetasikānaṃ samavāhitalakkhaṇā, ūnādhikatānivāraṇarasā*”（它以使心与心所平均运行为相，以防止不足与过度为作用），好比驾驭者平等地看着均速前进的良马。{{para|id=65-452|title=visuddhimagga 452|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]说，定之所以是诸善法的“上首”，是因为它把心与心所聚合在一起，“*sabbagopānasīnaṃ ābandhanato kūṭāgārakaṇṇikā viya*”（如尖顶屋的顶尖把所有椽子连结在一起）。{{para|id=120-446|title=paṭisambhidāmagga-aṭṭhakathā 446|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]说，定之所以是诸善法的“上首”，是因为它把心与心所聚合在一起，“*sabbagopānasīnaṃ ābandhanato kūṭāgārakaṇṇikā viya*”（如尖顶屋的顶尖把所有椽子连结在一起）。{{para|id=120-446|title=paṭisambhidāmagga-aṭṭhakathā 446|style=reference}}
 
-[[itivuttaka-aṭṭhakathā]]解释“处”时说：“*Cakkhādīsu hi taṃtaṃdvāravatthukā cittacetasikā dhammā sakena sakena anubhavanādinā kiccena āyatanti uṭṭhahanti ghaṭanti vāyamanti*”（在眼等之中，以各该门为依处的心与心所法，以各自领受等作用而努力、奋起、勤勉），所以称为处。{{para|id=124-1625|title=itivuttaka-aṭṭhakathā 1625|style=reference}}
+[[itivuttakaaṭṭhakathā]]解释“处”时说：“*Cakkhādīsu hi taṃtaṃdvāravatthukā cittacetasikā dhammā sakena sakena anubhavanādinā kiccena āyatanti uṭṭhahanti ghaṭanti vāyamanti*”（在眼等之中，以各该门为依处的心与心所法，以各自领受等作用而努力、奋起、勤勉），所以称为处。{{para|id=124-1625|title=itivuttaka-aṭṭhakathā 1625|style=reference}}
 
 {{ref}}
 

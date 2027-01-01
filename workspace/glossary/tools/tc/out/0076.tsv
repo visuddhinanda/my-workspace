@@ -1,0 +1,11 @@
+KEEP	vūpasama	88-116 初禅定型句 vitakkavicārānaṃ vūpasamā；212-2058、142-381 诤事平息；124-1683 cetaso vūpasamo——皆普通义「平息」
+KEEP	atthaṅgama	171-1252 诸根集与灭没；95-1616 paṭighasaññānaṃ atthaṅgamā；207-2365、206-346 sūriyassa atthaṅgamā 日落——两行均与语料一致
+KEEP	naāsevana	71-2173、81-2523 等全部为《发趣论》否定缘计数句，用户审定无问题
+ROW	sādhuka	0	非术语		好好地/仔细地	作普通词时，副词 sādhukaṃ，好好地、专心地、妥善地。	86-1204 suṇātha sādhukaṃ manasi karotha 专心作意；97-1160 sādhukaṃ uggahetabbaṃ 好好学取；216-2080 sādhukaṃ dhovitvā 好好洗净——义为「好好地/仔细地」，非「善巧地」
+KEEP	bhikkhati	41-470 dhammena bhikkhaṃ pariyesāmi；样本多为 bhikkhā（施食）宾格 bhikkhaṃ（216-2504、99-1213），均普通义
+ROW	vacī-saṅkhāra			vacīsaṅkhāra			连字符拼写，--lemma 检索 0 条；语料作 vacīsaṅkhāra（783 处）
+ROW	vacīsaṅkhāra	1			语行	经中指寻伺（发语之因）；缘起支中指语门之思。	164-1588、120-1199 vitakkavicārā vacīsaṅkhāro；180-1886 vacīdvāre pavattiyaṃ cetanā vacīsaṅkhāro；205-734 区分两种用法——同一译名，补全解释
+KEEP	sāra	164-1059 sāraṃ/pheggu 心材；164-1096 brahmacariyaṃ etaṃ sāraṃ 精华；样本混入同形动词 sāreti（216-234 提醒，138-1347）与 sārato（以为真实）
+KEEP	garuka	用户已审；216-1167、90-718 garukaṃ āpattiṃ 重罪；178-1347 garukaṃ 重业；73-1380 重（触）、157-292 garukato 受尊重；另见 202-2888 重音节、203-3504 重物价值（五摩沙迦），少量，不足以改动
+ROW	bhavaṅga	2			有分	阿毗达摩心路中维持生命相续的有分心。	97-722 dve bhavaṅgāni, āvajjanaṃ…；130-1279 bhavaṅgaṃ upapattibhavassa aṅgakiccaṃ；179-1629 sahetukaṃ bhavaṅgaṃ
+ROW	bhavaṅga	2	导论		有支	《导论》中 bhavassa aṅga，指招感有的因（业、烦恼）。	153-510 ye saṅkhārā anāsavā no ca bhavaṅgā；191-1151 bhavaṅgā bhavahetū；191-655 kileso bhavassa aṅgaṃ kāraṇaṃ；121-598 upapattibhavassa…——非有分心

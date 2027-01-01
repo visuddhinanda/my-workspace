@@ -1,0 +1,14 @@
+ROW	lajjī	1			有惭者	具惭愧、厌离恶行者；律中与无惭者相对。	91-467、93-865 经中离杀生者「有惭、具悲」非限比库；208-933、211-528 律中与alajjī相对；解释扩大到经
+KEEP	pakka	130-517外：140-686 熟芒果；215-1622 内煮；76-386 熟（喻人）；均普通词
+KEEP	sañjāti	96-1405、120-642 缘起生支释词「sañjāyanaṭṭhena sañjāti」；样本多为sañjānāti(想知)同形异词，不计
+ROW	acittaka	4			无心	律中不需犯意亦可成犯的罪（与有心相对）。	138-1147「vināpi cittena āpajjati, taṃ acittakaṃ」；139-561、207-1709 等起分类；203-3605 十七学处无心；现行类2仅一行且 tag「十七特征」不合，律义为主义项去 tag
+ROW	acittaka	4	论		无心有情	论中指无想有情、入灭定者等无心识者。	78-1855、78-2334 双论 acittakānaṃ upapajjantānaṃ；74-3272 无想天 acittakā pātubhavanti；179-207 无心结生；204-1419 灭尽定 sattāhaṃ acittakā
+ROW	acittaka	4	非术语		无心的	作普通词时指无心思、无意识、不经意。	111-1941 jātaka「acittako nāma tiracchānagato natthi」；151-1897 acittako abhisameti；131-167 尼干陀 acittakaṃ 身罚
+KEEP	abhaya	用户已审；133-987 abhaye=涅槃，103-1262 abhayaṃ deti 普通义；215-2042 无畏王子；204-649 无畏王；208-62 锡兰同名盗贼属「其他」；现行行与语料一致
+ROW	dhamma-dhātu			dhammadhātu	法界	带连字符拼写，语料无。	lemma 搜索 0 条；语料作 dhammadhātu（384 处）
+ROW	dhammadhātu	2			法界	十八界之一，含受想行蕴、法处所摄色与无为界。	74-652 界分别定义；73-465 法集；168-672 十八界列举；样本绝大多数属此义，按主义项不带 tag 规则去「十八界」tag
+ROW	dhammadhātu	2	法性		法性	指诸法自性，义注或释为四谛。	186-70「dhammānaṃ sabhāvo, atthato cattāri ariyasaccāni」；210-712
+ROW	dhammadhātu	2	佛智		一切知智	义注中「善通达法界」指佛的一切知智。	204-1342、209-188、210-211 sabbaññutaññāṇaṃ；22-2189 buddhānaṃ dhammadhātu；另 196-237 指声闻波罗蜜智（少见）
+KEEP	pariggaha	用户已审；74-3036、97-2263 taṇhādiṭṭhivasena 执取；65-1481、173-1780 观禅把握；148-8817、52-632 所有物；与现行三行一致
+KEEP	uṭṭhita	122-2783 树生起；212-2238 起火；128-664 日出；均普通词
+KEEP	nātha	样本多为佛陀称号「依怙」(128-316、36-1816、1-548)，156-1228 attā hi attano nātho 普通义；未见反证

@@ -1,12 +1,12 @@
 ---
 word: paññāvimutta
 meaning: 慧解脱者
-summary: 慧解脱者（paññāvimutta）是七种[[ariyapuggala]]之一，指没有以身触证八[[vimokkha]]、而以慧见〔四谛〕令诸[[āsava]]灭尽的[[arahant]]。《人施设论》与《中部·鸡吒山经》以此界定；义注解作“以慧解脱”，按其所依分为[[sukkhavipassaka]]与依四色界禅之一证[[arahatta]]者共五种，并强调只要得一种无色禅便称[[ubhatobhāgavimutta]]。依《清净道论》，以无我相出离、慧根增上者，初道刹那为[[dhammānusārī]]，中间六处为[[diṭṭhippatta]]，至最上果为慧解脱者。注释书以[[sāriputta]]为慧解脱者的代表，与心解脱的[[moggallāna]]相对。
+summary: 慧解脱者（paññāvimutta）是七种[[ariyapuggala]]之一，指没有以身触证八[[vimokkha]]、而以慧见〔四谛〕令诸[[āsava]]灭尽的[[arahanta]]。《人施设论》与《中部·鸡吒山经》以此界定；义注解作“以慧解脱”，按其所依分为[[sukkhavipassaka]]与依四色界禅之一证[[arahatta]]者共五种，并强调只要得一种无色禅便称[[ubhatobhāgavimutta]]。依《清净道论》，以无我相出离、慧根增上者，初道刹那为[[dhammānusārī]]，中间六处为[[diṭṭhippatta]]，至最上果为慧解脱者。注释书以[[sāriputta]]为慧解脱者的代表，与心解脱的[[moggallāna]]相对。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-慧解脱者（paññāvimutta）是巴利经论所列七种[[ariyapuggala]]之一。《人施设论》界定为：“*Idhekacco puggalo na heva kho aṭṭha vimokkhe kāyena phusitvā viharati ; paññāya cassa disvā āsavā parikkhīṇā honti . Ayaṃ vuccati puggalo ‘‘ paññāvimutto ’’*”（在此，某人并未以身触证八[[vimokkha]]而住，但以慧见〔四谛〕，他的诸[[āsava]]已灭尽。此人称为“慧解脱者”）。{{para|id=76-215|title=puggalapaññattipāḷi 215|style=reference}}注释书把他解释为不依八解脱、单凭慧力解脱的[[arahant]]。{{para|id=104-403|title=sumaṅgalavilāsinī 403|style=reference}}
+慧解脱者（paññāvimutta）是巴利经论所列七种[[ariyapuggala]]之一。《人施设论》界定为：“*Idhekacco puggalo na heva kho aṭṭha vimokkhe kāyena phusitvā viharati ; paññāya cassa disvā āsavā parikkhīṇā honti . Ayaṃ vuccati puggalo ‘‘ paññāvimutto ’’*”（在此，某人并未以身触证八[[vimokkha]]而住，但以慧见〔四谛〕，他的诸[[āsava]]已灭尽。此人称为“慧解脱者”）。{{para|id=76-215|title=puggalapaññattipāḷi 215|style=reference}}注释书把他解释为不依八解脱、单凭慧力解脱的[[arahanta]]。{{para|id=104-403|title=sumaṅgalavilāsinī 403|style=reference}}
 
 {{toc}}
 
@@ -16,7 +16,7 @@ paññāvimutta 由 paññā（慧）与 vimutta（已解脱者）组成。义�
 
 复注强调“唯以慧”的限定义。《心义宝函（Sāratthamañjūsā）》说：“*Paññāvimuttoti visesato paññāya eva vimutto , na tassa adhiṭṭhānabhūtena aṭṭhavimokkhasaṅkhātena sātisayena samādhināti paññāvimutto*”（慧解脱者：特别地唯以慧而解脱，而不是以作为其依处、称为八解脱的殊胜之定〔解脱〕，故为慧解脱者）。{{para|id=183-806|title=sattakanipāta-ṭīkā 806|style=reference}}《中部复注》的鸡吒山经注文字几乎相同。{{para|id=193-368|title=līnatthappakāsanā 368|style=reference}}《导论复注》说：“*Paññāya eva vimutto , na cetovimuttibhūtena sātisayena samādhināpīti paññāvimutto*”（唯以慧解脱，而不也以作为[[cetovimutti]]的殊胜之定〔解脱〕，故为慧解脱者）。{{para|id=190-747|title=nettippakaraṇa-ṭīkā 747|style=reference}}《增支部复注·二集》说：“*Jhānaphassarahitāya sātisayāya paññāya eva vimuttoti paññāvimutto*”（唯以离开禅之触证的殊胜之慧而解脱，故为慧解脱者）。{{para|id=182-163|title=dukanipāta-ṭīkā 163|style=reference}}《长部复注》的《自欢喜经》注又说其“解脱”是彻底的：“*Paññāya visesato muttoti paññāvimutto anavasesato āsavānaṃ parikkhīṇattā*”（以慧特别地解脱，故为慧解脱者，因为诸漏已无余灭尽）。{{para|id=187-300|title=līnatthappakāsanā 300|style=reference}}
 
-有的注释直接点明其所断与所依。《断痴论》说：“*Paññāvimuttoti arahattamaggapaññāya āsavehi vimutto*”（慧解脱者：以[[arahatta]]道之慧从诸漏解脱）。{{para|id=180-2371|title=mohavicchedanī 2371|style=reference}}《导论注》说：“*aṭṭhannaṃ vimokkhānaṃ alābhī arahā paññāvimutto nāma*”（未得八解脱的[[arahant]]，名为慧解脱者）。{{para|id=121-1062|title=nettippakaraṇa-aṭṭhakathā 1062|style=reference}}《导论释（Nettivibhāvinī）》说：“*Paññāya vimuttattā arahattaphalakkhaṇe paññāvimutto arahā*”（因以慧解脱，在阿拉汉果刹那，〔此〕阿拉汉为慧解脱者）。{{para|id=191-1623|title=nettivibhāvinī 1623|style=reference}}
+有的注释直接点明其所断与所依。《断痴论》说：“*Paññāvimuttoti arahattamaggapaññāya āsavehi vimutto*”（慧解脱者：以[[arahatta]]道之慧从诸漏解脱）。{{para|id=180-2371|title=mohavicchedanī 2371|style=reference}}《导论注》说：“*aṭṭhannaṃ vimokkhānaṃ alābhī arahā paññāvimutto nāma*”（未得八解脱的[[arahanta]]，名为慧解脱者）。{{para|id=121-1062|title=nettippakaraṇa-aṭṭhakathā 1062|style=reference}}《导论释（Nettivibhāvinī）》说：“*Paññāya vimuttattā arahattaphalakkhaṇe paññāvimutto arahā*”（因以慧解脱，在阿拉汉果刹那，〔此〕阿拉汉为慧解脱者）。{{para|id=191-1623|title=nettivibhāvinī 1623|style=reference}}
 
 ## 根本典籍中的界定
 

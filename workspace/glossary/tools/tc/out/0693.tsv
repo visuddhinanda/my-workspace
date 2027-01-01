@@ -1,0 +1,16 @@
+ROW	bhāra-sutta			bhārasutta	重担经		带连字符拼写语料无（--lemma 0 条）；语料作 bhārasutta：169-136 相应部蕴相应 Bhāravagga「1. Bhārasuttaṃ」、41-821/822；同 brahmāyu-sutta 处理改重定向
+ASK	bhāra-sutta	总表尚无主词头 bhārasutta（相应部蕴相应重担品第一经，五取蕴为重担；169-136、41-821），bhāra-sutta 已改重定向，是否新建 bhārasutta 行（类1、重担经）？
+ROW	bhūmicāla-vagga			bhūmicālavagga	地动品		带连字符拼写语料无（--lemma 0 条）；语料作 bhūmicālavagga：91-783「(7) 2. Bhūmicālavaggo」、91-872、102-199、184-198；改为重定向
+ASK	bhūmicāla-vagga	总表尚无主词头 bhūmicālavagga（增支部八集第七品，91-783、102-199、184-198），bhūmicāla-vagga 已改重定向，是否新建 bhūmicālavagga 行（类1、地动品）？
+KEEP	bhūridattajātaka	用户已审；62-613、113-1652（jā.2.22.784）、147-6357「543. Bhūridattajātakaṃ」，为大本生第六，现行无误
+ROW	bodhi-vagga			bodhivagga	菩提品		带连字符拼写语料无（--lemma 0 条）；语料作 bodhivagga：157-4「1. Bodhivaggo」、157-92、123-44/57 自说经义注；改为重定向
+ASK	bodhi-vagga	总表尚无主词头 bodhivagga（自说经第一品，157-4、157-92、123-57），bodhi-vagga 已改重定向，是否新建 bodhivagga 行（类1、菩提品）？
+KEEP	buddhaghosuppatti	全部 5 处均指觉音传记：62-214 sāsanavaṃsa、68-82/289/417 清净道论缘起谈其依大史而作，现行无误
+ROW	buddhasaññaka	1			佛想长老	譬喻经中数位同名长老，因对佛生佛想得名	143-4537、143-5589、143-9204、144-1920 均为譬喻经「āyasmā buddhasaññako thero」，系不同偈颂的同名长老；同名不同人而译名相同，按规则不拆行，并为类1、去 tag
+VAR	bāhuraggi	bahudantī（sī.）；bāhudantī（sī. syā.）（167-630、167-1189）
+KEEP	bāhuraggi	106-3471、132-924、167-630、167-1189、206-849 均为「bhaddiyo khaṇḍadevo ca, bāhuraggi ca siṅgiyo」生无烦天而解脱者名录，现行无误
+KEEP	bāverujātaka	148-2883「339. Bāverujātakaṃ」；130-1455、123-1380、189-1120 以乌鸦失利养喻外道失利养，现行无误
+ROW	cakkavatti-vagga			cakkavattivagga	转轮王品		带连字符拼写语料无（--lemma 0 条）；语料作 cakkavattivagga：171-597「5. Cakkavattivaggo」、171-619、137-206、199-211；改为重定向
+ASK	cakkavatti-vagga	总表尚无主词头 cakkavattivagga（相应部觉支相应第五品，171-597、137-206），cakkavatti-vagga 已改重定向，是否新建 cakkavattivagga 行（类1、转轮王品）？
+ROW	candasama	0	非术语		如月的	作普通词时指如月般（多用作譬喻）	专名只见于 143-8056 譬喻经王名 vaṇṇasama 的 syā. 异读（sī. 作 candupama），底本不作人名，不足立专名行；其余 28-16「dātā candasamā nārī」、122-1137「candasamā kira buddhā」、152-1798 头陀支如月、147-7724 ka. 异读，均为普通形容词；candūpama 在总表亦仅非术语行。改为类0
+VAR	candasama	143-8056 vaṇṇasama 的异读 candasama（syā.）、candupama（sī.）；147-7724 candasamamhipi 异读 candasamampi（ka.）

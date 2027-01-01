@@ -1,0 +1,13 @@
+KEEP	mālāgandhavilepana	87-1580、82-1381 布施物列举 annaṃ pānaṃ… mālāgandhavilepanaṃ；165-623 dhārento 涂饰；110-2235 供养用；均为普通名词，非术语
+VAR	mālāgandhavilepana	mālāvilepanaṃ（sī. syā. kaṃ. pī.，93-47）；mālāgandhaṃ vilepanaṃ（syā.，150-822）
+ROW	natthi-paccaya			natthipaccaya	不存在缘		连字符拼写语料无（--lemma 0 条），语料作 natthipaccaya；总表已有主词头 natthipaccaya（用户已审，不存在缘），改重定向（同 atthi-paccaya 先例）
+ROW	nirāsa	0	非术语		无欲；无望	作普通词时多指断尽渴爱、无所希求（常作阿拉汉称述），亦指失望沮丧	150-906 āsā vuccati taṇhā、100-463 nirāso ti nittaṇho、125-1621 以圣道断随眠故无欲；5-784 arahaṃ nirāso；138-1752、64-1689 nirāso visīdeyya 失望沮丧；现行「无希望者」不合主要用法
+KEEP	passaddhakāya	39-143、89-42、152-585 固定句 pītimanassa kāyo passambhati, passaddhakāyo sukhaṃ vedeti；82-19；195-1037 四禅息身轻安；形容「身已轻安者」，由 passaddhi 派生的普通描述语，非术语
+KEEP	piyadassī	用户已审。128-783、145-2073、108-1675、143-13493 均指毗耶达西佛（主义项）；13-2497、52-1417 仅见于语法书词例（悦目者），数量极少，不足以改类
+KEEP	siṅga	74-2565 分别论 yaṃ siṅgaṃ siṅgāratā、97-2120、173-1019 注为 siṅgāra/rāga（论义）；100-1118、124-1610 经注引用同义；111-2493、117-4180、148-6389 兽角（普通义）；193-561 智如角属比喻
+ROW	aparājita	4	辟支佛		阿巴拉吉达	《仙人山经》所列辟支佛名	166-390 Isigilisutta Aparājito mārabalaṃ ajesi；132-361 aparājito tipi ekassa nāmameva；107-1097 辟支佛名录
+ROW	aparājita	4	其他		阿巴拉吉达	《法句经注》结发长老故事中建香室的居士名	122-5109、122-5110 aparājito gahapati 造香室、请兄长老受用
+ROW	aparājita	4	非术语		不败的	作普通词时指未被降伏、不败，多作佛、辟支佛、比库的称述	样本绝大多数为形容词：143-10529 sayambhū aparājito；109-227 kilesamārādīsu kenaci na parājitaṃ；100-1221 sabbakilese jinitvā；106-1803 战胜的帝释；原表缺普通义，类 2→4
+ASK	diṭṭhi-visuddhi	--lemma diṭṭhi-visuddhi 0 条，语料作 diṭṭhivisuddhi（--lemma 97 段：73-2170 法集论 katamā diṭṭhivisuddhi、187-1109 nāmarūpaparicchedo diṭṭhivisuddhi、23-1462 七清净之一），义与现行「见清净」一致；但总表无 diṭṭhivisuddhi 主词头。建议词头改名为 diṭṭhivisuddhi（类1 见清净，七清净第三；经论中另指业自性智等正见的清净，73-2170、105-674），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+ASK	yathā-bhūta-ñāṇa-dassana	--lemma 0 条，语料作 yathābhūtañāṇadassana（--lemma 79 段：65-2036 清净道论十八大观之一 sappaccayanāmarūpapariggaho；101-47、101-647、101-935、204-812 增支部注 依…→如实知见→厌离 次第中释为名色分别智起的幼观）。总表无该主词头。建议词头改名为 yathābhūtañāṇadassana（类1 如实智见；解释改为「缘起次第中继定之后、厌离之前的幼观，亦十八大观之一」），或先建主词头后本行改重定向
+ROW	isigaṇa	0	非术语		仙人众	作普通词时指一群出家仙人（苦行者），多见本生注	样本与检索 60 余段（111-924 tadā isigaṇo buddhaparisā ahosi、113-3009、114-278、99-761、122-2941）均为「仙人众」；未见名为 Isigaṇa 的辟支佛或专名，原「仙众辟支佛」无语料依据，删去，类 3→0

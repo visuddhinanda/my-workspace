@@ -24,7 +24,7 @@ ghānāyatana 由 ghāna（鼻）与 āyatana（处）组成。“鼻”的词�
 
 ## 所在之处
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明鼻净色的位置与作用：“*Ghāyatīti ghānaṃ. Taṃ sasambhāraghānabilassa anto ajappadasaṇṭhāne padese yathāvuttappakāraupakārupatthambhanānupālanaparivāraṃ hutvā ghānaviññāṇādīnaṃ yathārahaṃ vatthudvārabhāvaṃ sādhayamānaṃ tiṭṭhati*”（能嗅，所以名鼻。它在有资具的鼻孔之内、形如山羊蹄的部位，受如前所说〔诸大种的〕扶助、支持与〔命根的〕守护而围绕，随其所应地成就鼻识等的依处与门的作用而住立）。{{para|id=96-2062|title=dhammasaṅgaṇī-aṭṭhakathā 2062|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明鼻净色的位置与作用：“*Ghāyatīti ghānaṃ. Taṃ sasambhāraghānabilassa anto ajappadasaṇṭhāne padese yathāvuttappakāraupakārupatthambhanānupālanaparivāraṃ hutvā ghānaviññāṇādīnaṃ yathārahaṃ vatthudvārabhāvaṃ sādhayamānaṃ tiṭṭhati*”（能嗅，所以名鼻。它在有资具的鼻孔之内、形如山羊蹄的部位，受如前所说〔诸大种的〕扶助、支持与〔命根的〕守护而围绕，随其所应地成就鼻识等的依处与门的作用而住立）。{{para|id=96-2062|title=dhammasaṅgaṇī-aṭṭhakathā 2062|style=reference}}
 
 ## 前生缘
 
@@ -32,11 +32,11 @@ ghānāyatana 由 ghāna（鼻）与 āyatana（处）组成。“鼻”的词�
 
 ## 色界没有鼻处
 
-鼻处只存在于欲界。[[vibhaṅgapāḷi]]《法心分别》说，在色界受生的刹那只有五处显现：“*Rūpadhātuyā upapattikkhaṇe katamāni pañcāyatanāni pātubhavanti? Cakkhāyatanaṃ, rūpāyatanaṃ, sotāyatanaṃ, manāyatanaṃ, dhammāyatanaṃ*”（在色界受生的刹那，显现的是哪五处？眼处、色处、耳处、意处、法处）。{{para|id=74-3262|title=vibhaṅgapāḷi 3262|style=reference}}[[visuddhimagga-mahāṭīkā]]解释香、味为何不算在内：“*rūpāvacarasattānaṃ ghānajivhāyatanābhāvato vijjamānāpi gandharasā āyatanakiccaṃ na karontīti te anāmasitvā pāḷiyaṃ “ pañcāyatanāni pātubhavantī ” ti*”（因为色界有情没有鼻处、舌处，香与味虽然存在，也不起“处”的作用，所以圣典不提它们而说“显现五处”）。{{para|id=67-989|title=visuddhimagga-mahāṭīkā 989|style=reference}}
+鼻处只存在于欲界。[[vibhaṅgapāḷi]]《法心分别》说，在色界受生的刹那只有五处显现：“*Rūpadhātuyā upapattikkhaṇe katamāni pañcāyatanāni pātubhavanti? Cakkhāyatanaṃ, rūpāyatanaṃ, sotāyatanaṃ, manāyatanaṃ, dhammāyatanaṃ*”（在色界受生的刹那，显现的是哪五处？眼处、色处、耳处、意处、法处）。{{para|id=74-3262|title=vibhaṅgapāḷi 3262|style=reference}}[[visuddhimaggamahāṭīkā]]解释香、味为何不算在内：“*rūpāvacarasattānaṃ ghānajivhāyatanābhāvato vijjamānāpi gandharasā āyatanakiccaṃ na karontīti te anāmasitvā pāḷiyaṃ “ pañcāyatanāni pātubhavantī ” ti*”（因为色界有情没有鼻处、舌处，香与味虽然存在，也不起“处”的作用，所以圣典不提它们而说“显现五处”）。{{para|id=67-989|title=visuddhimagga-mahāṭīkā 989|style=reference}}
 
-[[kathāvatthupāḷi]]《色界处论》驳斥认为色界有情具足六处的说法，以归谬的方式问：“*Atthi tattha ghānāyatanaṃ, natthi gandhāyatananti? Āmantā. Atthi tattha cakkhāyatanaṃ, natthi rūpāyatananti? Na hevaṃ vattabbe*”（〔问：〕那里有鼻处而没有香处吗？〔答：〕是的。〔问：〕那么那里有眼处而没有色处吗？〔答：〕不应这样说）。{{para|id=77-2094|title=kathāvatthupāḷi 2094|style=reference}}[[kathāvatthu-aṭṭhakathā]]说明论敌的依据：有人依据“*rūpī manomayo sabbaṅgapaccaṅgī ahīnindriyo*”（有色、意所成、具足一切大小肢体、诸根不缺）这句经，“*brahmakāyikānaṃ ghānādinimittānipi āyatanānevāti kappetvā saḷāyataniko tesaṃ attabhāvoti laddhi, seyyathāpi andhakānañceva sammitiyānañca*”（推想梵众天的鼻等形相也就是处，主张他们的自体具足六处，如案达派与正量部）；论敌承认那里有鼻的形状，却不承认有鼻净色。{{para|id=98-1115|title=kathāvatthu-aṭṭhakathā 1115|style=reference}}
+[[kathāvatthupāḷi]]《色界处论》驳斥认为色界有情具足六处的说法，以归谬的方式问：“*Atthi tattha ghānāyatanaṃ, natthi gandhāyatananti? Āmantā. Atthi tattha cakkhāyatanaṃ, natthi rūpāyatananti? Na hevaṃ vattabbe*”（〔问：〕那里有鼻处而没有香处吗？〔答：〕是的。〔问：〕那么那里有眼处而没有色处吗？〔答：〕不应这样说）。{{para|id=77-2094|title=kathāvatthupāḷi 2094|style=reference}}[[kathāvatthuaṭṭhakathā]]说明论敌的依据：有人依据“*rūpī manomayo sabbaṅgapaccaṅgī ahīnindriyo*”（有色、意所成、具足一切大小肢体、诸根不缺）这句经，“*brahmakāyikānaṃ ghānādinimittānipi āyatanānevāti kappetvā saḷāyataniko tesaṃ attabhāvoti laddhi, seyyathāpi andhakānañceva sammitiyānañca*”（推想梵众天的鼻等形相也就是处，主张他们的自体具足六处，如案达派与正量部）；论敌承认那里有鼻的形状，却不承认有鼻净色。{{para|id=98-1115|title=kathāvatthu-aṭṭhakathā 1115|style=reference}}
 
-在欲界，也有尚未具足鼻处的情况。[[yamakapakaraṇa-mūlaṭīkā]]引《处双论》中“*aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ*”（无鼻而生于欲界者）一语，解释为：“*anuppanneyeva ghānāyatane gabbhaseyyakānaṃ cuti atthīti dīpeti*”（显示胎生者有在鼻处尚未生起时就死去的）。{{para|id=174-932|title=mūlaṭīkā 932|style=reference}}
+在欲界，也有尚未具足鼻处的情况。[[yamakapakaraṇamūlaṭīkā]]引《处双论》中“*aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ*”（无鼻而生于欲界者）一语，解释为：“*anuppanneyeva ghānāyatane gabbhaseyyakānaṃ cuti atthīti dīpeti*”（显示胎生者有在鼻处尚未生起时就死去的）。{{para|id=174-932|title=mūlaṭīkā 932|style=reference}}
 
 {{ref}}
 

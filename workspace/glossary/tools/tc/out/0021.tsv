@@ -1,0 +1,11 @@
+KEEP	sampayutta	论中绝大多数为相应法用法：73-1756 sukhāya vedanāya sampayuttā；71-288 相应缘；118-119 释相应义；经律中多为论式术语引用（205-927），作具有义时非术语，现行两行无误
+KEEP	apara	全为“另一、其他、后”普通义：91-821 aparena samayena；201-2501 apare（其他论师）；65-1410 aparampi；未见术语义
+KEEP	purima	全为“前、先前”普通义：65-2081；71-106 purimā purimā（缘论中“前前”仍是普通词）；216-869 purimasmiñca āpattikkhandhe；未见术语义
+KEEP	dinna	样本全为“已给、所施”普通义：211-1514 saṅghassa dinnaṃ；74-2878 natthi dinnaṃ（邪见“无施”）；人名仅极少（63-7443 Dinnatthero，大史），不足立行
+KEEP	āsava	经论漏义占绝大多数：151-610 四漏；73-2273 cattāro āsavā；88-804 āsavānaṃ khayā；律中亦指漏或祸患（205-97）；流出物/酒义为普通词，现行两行无误
+KEEP	ñatvā	全为“知道后”绝对分词：122-113；128-712；200-5216；未见术语义
+KEEP	kāli	本地样本 20 条全是 kāla 的处格 kāle（同形异词，如 104-24、210-354），非本词用法；lemma 检索同样多为 kāle；真正 kālī 仅见 122-291 susānagopikā kālī nāma（人名，长 ī），证据不足以改动现行专名行，维持
+KEEP	nagara	全为“城、城市”普通义：122-1626 imasmiṃ nagare；210-781 nagaraparikkhārehi；199-401 nagaraṃ viya nibbānaṃ（譬喻）；作专名时均为复合词（如 bandhumatī nagara），不单立
+KEEP	bhāsita	全为“所说、说的话”普通义：94-1273 bhagavato bhāsitaṃ abhinandi；40-25 vatthusmiṃ bhāsitaṃ；82-1475 vācaṃ bhāsitā；未见术语义
+ROW	ānandā	3	人名		阿难达	甘蔗王（Okkāka）五女之一；呼格“ānandā”多指阿难尊者（见 ānanda）	103-1088、125-1578 pañca dhītaro piyā suppiyā ānandā…；样本多为 ānanda 呼格/宾格：138-780 sādhu sādhu ānandā、123-1104 evametaṃ ānandā，需在解释中提示以免误配
+ROW	ānandā	3	非术语		欢喜	作普通词时为 ānanda（喜悦）复数，如“诸喜”	11-2685 sokā ānandā rogā（忧、喜、病）；132-364 cattāro ānandā 为辟支佛名复数，属 ānanda

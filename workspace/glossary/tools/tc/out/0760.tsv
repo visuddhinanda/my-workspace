@@ -1,0 +1,14 @@
+ROW	ambagāma	1			芒果村	佛陀最后游行途经的村落，在象村与阎浮村之间	94-485、56-82 hatthigāma→ambagāma→jambugāma→bhoganagara 路线；两行译名相同，同名不拆行，并为一行；原解释“补罗提补罗附近”与语料不符
+ROW	ambara-ambaravatī			ambaraambaravatī			语料拼写为连写 ambaraambaravatiyo（95-1113、95-1249 阿吒那智经；105-610 义注 “ambaraambaravatiyo nāma” 城名），带连字符形语料 0 见，改为重定向
+ROW	ambaraambaravatī	1			安巴拉安巴拉瓦蒂	《阿吒那智经》所列北俱卢洲的城名	新立主词头（原 ambara-ambaravatī 行迁来）；95-1113、95-1249 Navanavutiyo ambaraambaravatiyo；105-610 义注释为一城名
+KEEP	anavajjapaññatti	142-103 anavajjapaññattī ti paṇṇattivajjā；209-376 与 sāvajjapaññatti 对举；217-1936 律中罪相分类
+ROW	aniyatadhamma	2	论母		不定法	论母三法及论事中指非邪性/正性决定、趣向未定之法。	176-721 论事复注 pattaniyāmānaṃ…aniyatadhammā；180-2451 论事 niyatassa niyāmakathā
+ROW	aniyatadhamma	2	心所		不定法	论中指不固定与某类心相应的心所（如嫉、悭、恶作、慢等）。	178-1084 issāmacchera…kadāci jāyanti；删去“律”行：lemma 检索全部 3 处均在论，律中二不定法作 aniyatā dhammā 分写，已由 aniyata@律学 / aniyatā 覆盖
+ROW	annasaṃsāvaka	1			告食长老	《长老譬喻》中同名长老，以供食善业证阿拉汉	143-3008、143-9552 两篇同名 Annasaṃsāvakattheraapadāna，143-3111 摄颂；同名不同人但译名相同，不拆行，删“其他”行；原解释“四劫前”语料未见，改泛述
+ROW	anomasatta	3	专名		无上有情	称出家时的菩萨（悉达多），见阿诺马河出家事	5-537 anomatīramhi anomasatto；108-63 anomasatto anomāya nadiyā tīre（大出离，成佛前），原“佛陀的称号”不确
+ROW	anomasatta	3	非术语		高尚有情	作普通词时指卓越、高尚的众生	114-4123 anomasattānaṃ kammaṃ（复数泛指）
+KEEP	antarasobbha	53-383 杜达嘎马尼攻达米拉途经处；63-11885 于此建寺；132-1046 讲经处之一
+KEEP	anujjā	117-2777、117-2779 evaṃnāmikā（维杜拉之妻）；147-8450
+VAR	anujjā	anojā（syā. ka.）
+ROW	anumatta			aṇumatta			异体拼写：aṇumatta 常见（aṇumattesu/aṇumattampi 136 段，如 64-154、100-1046），anumatta 仅 3 处（93-864 同一套语 anumattesu vajjesu）；总表暂无 aṇumatta 行，需补一行 0 类非术语“微小”
+KEEP	anusandhanatā	74-1718、74-1729、74-1735 分别论 vicāra 同义词 cittassa anusandhanatā

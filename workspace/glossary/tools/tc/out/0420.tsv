@@ -1,0 +1,13 @@
+ROW	phussadeva	1			弗沙天	人名：法见佛上首弟子；亦为度多伽摩尼王勇士、持律长老等	108-3058、145-2207、96-736 法见佛（父萨拉那王、母须难陀）二上首弟子 padumo ca phussadevo；53-398、63-5830、63-5908 度多伽摩尼王麾下勇士吹螺、坐王后座；217-70 持律传承长老 phussadevo mahākathī。各人同译弗沙天，同名不同人不拆行，类 2 改类 1、tag 去掉
+KEEP	piṇḍola	182-620、41-986 宾头卢跋罗堕阇长老；166-369、107-1097 同名辟支佛；66-1475、158-909「piṇḍolo vicarasi pattapāṇī」及 124-1412 piṇḍāya ulatīti piṇḍolo 乞食者（普通义）；现行两行与语料一致
+KEEP	rājagahaseṭṭhi	99-1321、122-2775、133-1319、206-1898 王舍城财官（与给孤独互为姻亲、檀香钵故事 189-1221）；全为同一称号，类 1 无误
+ROW	sacca-ñāṇa			saccañāṇa		连字符拼写，见 saccañāṇa	wikipali --lemma 0 条；语料写作 saccañāṇa（检索 21 段）：137-887、206-948 四谛如实智名 saccañāṇaṃ（三转之谛智，对 kiccañāṇa 作智、katañāṇa 已作智）；65-788 duvidhaṃ saccañāṇaṃ 随觉智/通达智。总表无 saccañāṇa，需新建主词头（见下行）
+ROW	saccañāṇa	1			谛智	对四圣谛如实的智；三转中与作智、已作智并列	137-887、120-2162、206-948 catūsu saccesu yathābhūtañāṇaṃ saccañāṇaṃ；210-1822 tiparivaṭṭa＝saccañāṇa, kiccañāṇa, katañāṇa；65-788、97-344 二种谛智（随觉智、通达智）；由 sacca-ñāṇa 改拼写新建
+KEEP	samaggakaraṇī	76-454、82-1357 等「samaggakaraṇiṃ vācaṃ bhāsitā」离两舌套语；98-391 yā vācā satte samaggeyeva karoti；188-1107 samagge karoti etāyāti；均为普通形容词「促和合的（语）」
+ROW	sampaggāha	1			高举	慢的同义词，心的自我高举，见慢释词列	--lemma 检索 28 段全部是慢释词列「unnati unnamo dhajo sampaggāho ketukamyatā cittassa」：73-1900、73-2032、74-2547～2627、149-379、149-1240；96-2291 注 ukkhipanaṭṭhena cittaṃ sampaggaṇhāti。精进义只见于复合词 dhurasampaggāha（总表已另立词头），独立 sampaggāha 无精进用例，删「精进」行，类 2 改类 1、tag 去掉
+KEEP	samādhikathā	82-520、92-13、88-704 十论事之一「关于定的谈论」；77-2453/2458 论事品名 Samādhikathā、98-1235 论事注，同译定论；类 1 无误
+KEEP	sappurisatara	87-1639、171-116、76-345「sappurisena sappurisataro」善士中更善士（自行且劝他）；199-67 khīṇāsavo sappurisataro；比较级形容词，现行非术语「更善士」可用
+ROW	sarabhaṅga	1			萨拉班嘎	人名：辟支佛；菩萨前生仙人；亦为长老偈中长老	107-1097、132-362 辟支佛名录；114-277、131-205、112-4163 萨拉班嘎本生菩萨仙人（以箭破箭得名）；162-2122、162-2126 长老偈 sarabhaṅgo thero。同名不同人同译，不拆行；类 2 改类 1、tag 去掉
+ROW	sikhaṇḍi	3	专名		希坎迪	人名：帝释问经摩多梨之子；尸弃佛之兄（异读）	94-1165 sikhaṇḍī nāma mātalissa saṅgāhakassa putto（帝释问经，五髻所恋女子所慕者）；153-1061 导论 sikhiddhe[sikhaṇḍi(sī.)] 王之兄弟，为现行「尸弃佛之兄」依据，仅为异读。补摩多梨之子，同译不拆行
+ROW	sikhaṇḍi	3	非术语		有冠者；孔雀	作普通词时指孔雀，或有顶髻（发髻）者	117-3873、128-4562、162-4090 morā/mayūrassa sikhaṇḍino 孔雀；147-3139 鸟名列；112-2781 sikhaṇḍino＝cūḷāya samannāgatā 有髻者；21-2092 词典 moro … sikhaṇḍino
+VAR	sikhaṇḍi	sikhiddhe（153-1061 底本）/ sikhaṇḍi（sī.）

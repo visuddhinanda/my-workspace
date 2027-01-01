@@ -16,13 +16,13 @@ bhikkhunisaṅgha 由 bhikkhunī（比库尼）与 saṅgha（僧团）组成。
 
 ## 比库尼僧团的住处
 
-[[dhammapada-aṭṭhakathā]]记载，佛陀因比库尼住在林中受恶人侵扰，请巴谢那地王为比库尼僧团在城内建住处：“*tasmā bhikkhunisaṅghassa antonagare vasanaṭṭhānaṃ kātuṃ vaṭṭatī*”（所以应当为比库尼僧团在城内造住处）；王便“*nagarassa ekapasse bhikkhunisaṅghassa vasanaṭṭhānaṃ kārāpesi*”（在城的一侧为比库尼僧团造了住处），“*Tato paṭṭhāya bhikkhuniyo antogāmeyeva vasantīti*”（从此比库尼就住在村落之内）。{{para|id=122-1435|title=dhammapada-aṭṭhakathā 1435|style=reference}}
+[[dhammapadaaṭṭhakathā]]记载，佛陀因比库尼住在林中受恶人侵扰，请巴谢那地王为比库尼僧团在城内建住处：“*tasmā bhikkhunisaṅghassa antonagare vasanaṭṭhānaṃ kātuṃ vaṭṭatī*”（所以应当为比库尼僧团在城内造住处）；王便“*nagarassa ekapasse bhikkhunisaṅghassa vasanaṭṭhānaṃ kārāpesi*”（在城的一侧为比库尼僧团造了住处），“*Tato paṭṭhāya bhikkhuniyo antogāmeyeva vasantīti*”（从此比库尼就住在村落之内）。{{para|id=122-1435|title=dhammapada-aṭṭhakathā 1435|style=reference}}
 
 律中也记载在家人为比库尼僧团建精舍。第一[[pārājika]]的缘起说：“*Tena kho pana samayena sāḷho migāranattā bhikkhunisaṅghassa vihāraṃ kattukāmo hoti*”（那时，弥伽罗之孙萨拉想为比库尼僧团建精舍），于是“*bhikkhunisaṅgho sundarīnandaṃ bhikkhuniṃ sammannitvā sāḷhassa migāranattuno navakammikaṃ adāsi*”（比库尼僧团选定孙达利难达（Sundarīnandā）比库尼，派给弥伽罗之孙萨拉作营事人）。{{para|id=214-2165|title=(VN)Bhikkhunīvibhaṅgo 2165|style=reference}}第一[[saṅghādisesa]]的缘起中，粗难达（Thullanandā）比库尼说一处仓房是“*tumhākaṃ pitunā bhikkhunisaṅghassa dinno*”（你父亲施给比库尼僧团的），官员遂把它判给比库尼僧团。{{para|id=214-2273|title=(VN)Bhikkhunīvibhaṅgo 2273|style=reference}}
 
 ## 达上：两部僧
 
-比库尼的[[upasampadā]]分两步：先在比库尼僧团受，再到比库僧团受。[[cūḷavaggapāḷi]]规定受者到比库僧团前这样请求：“*Ekatoupasampannā bhikkhunisaṅghe, visuddhā; saṅghaṃ, ayyā, upasampadaṃ yācāmi*”（〔我〕已在比库尼僧团一边达上，是清净的；诸贤，我向僧团请求达上）。{{para|id=216-2536|title=vinayapitaka 2536|style=reference}}[[dukanipāta-ṭīkā]]把这称为“两部僧中的达上”：“*Ubhatosaṅghe upasampadā nāma bhikkhuniyā bhikkhunisaṅghato ñatticatutthena, bhikkhusaṅghato ñatticatutthenāti imehi dvīhi kammehi anuññātā aṭṭhavācikūpasampadā*”（两部僧中的达上，是比库尼从比库尼僧团以[[ñatticatutthakamma]]、从比库僧团以白四甘马，以这两个甘马开许的八语达上）。{{para|id=182-307|title=dukanipāta-ṭīkā 307|style=reference}}
+比库尼的[[upasampadā]]分两步：先在比库尼僧团受，再到比库僧团受。[[cūḷavaggapāḷi]]规定受者到比库僧团前这样请求：“*Ekatoupasampannā bhikkhunisaṅghe, visuddhā; saṅghaṃ, ayyā, upasampadaṃ yācāmi*”（〔我〕已在比库尼僧团一边达上，是清净的；诸贤，我向僧团请求达上）。{{para|id=216-2536|title=vinayapitaka 2536|style=reference}}[[dukanipātaṭīkā]]把这称为“两部僧中的达上”：“*Ubhatosaṅghe upasampadā nāma bhikkhuniyā bhikkhunisaṅghato ñatticatutthena, bhikkhusaṅghato ñatticatutthenāti imehi dvīhi kammehi anuññātā aṭṭhavācikūpasampadā*”（两部僧中的达上，是比库尼从比库尼僧团以[[ñatticatutthakamma]]、从比库僧团以白四甘马，以这两个甘马开许的八语达上）。{{para|id=182-307|title=dukanipāta-ṭīkā 307|style=reference}}
 
 ## 与比库僧团的关系
 

@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ## 法所缘
 
-义注所说的[[dhammārammaṇa]]比[[dhammāyatana]]宽。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Dhammārammaṇe cha ajjhattikāni āyatanāni, tīṇi lakkhaṇāni, tayo arūpino khandhā, pannarasa sukhumarūpāni, nibbānapaññattīti ime dhammāyatane pariyāpannā ca, apariyāpannā ca, dhammā dhammārammaṇaṃ nāma*”（关于[[dhammārammaṇa]]：六内处、三相、三无色蕴、十五细色、[[nibbāna]]、概念——这些属于和不属于[[dhammāyatana]]的法，称为[[dhammārammaṇa]]）。{{para|id=96-1017|title=dhammasaṅgaṇī-aṭṭhakathā 1017|style=reference}}
+义注所说的[[dhammārammaṇa]]比[[dhammāyatana]]宽。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Dhammārammaṇe cha ajjhattikāni āyatanāni, tīṇi lakkhaṇāni, tayo arūpino khandhā, pannarasa sukhumarūpāni, nibbānapaññattīti ime dhammāyatane pariyāpannā ca, apariyāpannā ca, dhammā dhammārammaṇaṃ nāma*”（关于[[dhammārammaṇa]]：六内处、三相、三无色蕴、十五细色、[[nibbāna]]、概念——这些属于和不属于[[dhammāyatana]]的法，称为[[dhammārammaṇa]]）。{{para|id=96-1017|title=dhammasaṅgaṇī-aṭṭhakathā 1017|style=reference}}
 
 [[mohavicchedanī]]概括说：“*dhammārammaṇan ti pañcārammaṇāni vajjetvā avasesā rūpārūpapaññattiyo veditabbā*”（“[[dhammārammaṇa]]”：应知是除去五所缘以外，其余的色、非色与概念）；并驳斥“未来到识前的过去、未来、远、细等所缘都只是[[dhammārammaṇa]]”的说法：“*taṃ na yuttaṃ dibbacakkhādīnaṃ rūpārammaṇatādivacanato*”（这不合理，因为经论说天眼等以色为所缘等）。{{para|id=180-1341|title=mohavicchedanī 1341|style=reference}}
 

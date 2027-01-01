@@ -1,0 +1,16 @@
+ASK	kāyappassaddhi	释义「身轻安，美心所之一」无误（73-391、177-264、178-1054、171-634）。但拼写问题：论藏根本 CST 正文作 kāyapassaddhi，kāyappassaddhi 只是 syā./ka. 异读（73-391、74-1535）；wikipali search kāyapassaddhi 命中 38 段，本词仅 13 处（多在相应部 171 与注疏）。按词频应以 kāyapassaddhi 为主词头、本词改重定向；但总表里 kāyapassaddhi 没有主行（只有 kāya-passaddhi 重定向指向它，成了悬空重定向）。是否新增 kāyapassaddhi 主行（类1，身轻安），并把 kāyappassaddhi 改为重定向？
+VAR	kāyappassaddhi	kāyapassaddhi（CST 正文）/ kāyappassaddhi（syā. ka.）
+ROW	lakkhaṇasutta	2			三十二相经	长部第30经，说大人三十二相及其业因	95-469、105-404 长部第7经；1-313、131-1144 dī.ni.3.199 三十二相
+ROW	lakkhaṇasutta	2	增支部		相经	增支部三集第2经，说愚者智者以业为相	86-11 增支部三集愚者品第2经
+ROW	lakkhaṇasutta	2	相应部		勒卡那经	相应部勒卡那相应所收经（勒卡那长老与目犍连）	192-602 引 saṃ.ni.2.218「saṅghāṭipi ādittā」
+KEEP	lohakaṭāha	141-374、207-1941、216-1672 僧团重物（不可分配物）清单中的铜锅；131-679、132-704 大铜锅，义同
+KEEP	maccharāyanā	73-1906、74-2652、149-181 悭的同义词串；96-2303 maccharāyanākāro
+KEEP	maccharāyitatta	73-1906、76-242、149-688 悭的同义词串；96-2303 悭具足者之性
+ROW	mahāpapāta	3	专名		大悬崖	雪山中山名，辟支佛般涅槃处	107-1418、125-487 himavante mahāpapāto nāma pabbato paccekabuddhānaṃ parinibbānaṭṭhānaṃ
+ROW	mahāpapāta	3	非术语		大断崖	作普通词时指大悬崖，常喻生死、恶趣之险	103-737、189-139 mahātaṭā；120-1458 五趣崖；185-1350 地狱崖
+ROW	mejjha	0	非术语		清净的	作普通词时义为清净、纯洁（多见于词典、语法书）	21-2297 mejjhaṃ pūtaṃ pavitto；96-1798 cittasantānaṃ mejjhaṃ…suci；8-1794 佛的称号；专名「梅阇王/国」在 CST 正文作 majjha，mejjha 只是异读（147-1630 majjho[mejjho(ka.)]；165-183 majjhāraññaṃ[mejjhāraññaṃ(sī. syā. kaṃ. pī.)]），不应挂在本词头
+VAR	mejjha	majjho→mejjho（ka.，147-1630）；majjhāraññaṃ→mejjhāraññaṃ（sī. syā. kaṃ. pī.，165-183）
+ROW	meṇḍakapañha	2			两难问	《弥林达问》中的两难问（篇名及其中各问）	152-16 milindapañhaṃ lakkhaṇapañhaṃ meṇḍakapañhaṃ；152-679 meṇḍakapañhā jinabhāsitā；152-1263、46-311、202-34
+ROW	meṇḍakapañha	2	本生		羊问	本生十二集中毗提诃王问诸臣羊犬之交的故事	115-2403、115-2447 dvādasanipāte meṇḍakapañho niṭṭhito
+ROW	migasammata			migasammatā		河名 migasammatā 的变格形，见 migasammatā	所有样本均为河名：109-1773 migasammataṃ nadiṃ；115-1413 migasammate=migasammatānadītīre；147-4864 āgato migasammataṃ；现行「弥嘎，见 Miga」错误
+KEEP	migasammatā	109-1766、115-1181 migasammatā nāma nadī himavantato otaritvā gaṅgaṃ pattā；萨马本生中萨马居处

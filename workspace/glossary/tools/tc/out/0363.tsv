@@ -1,0 +1,13 @@
+KEEP	anantajina	164-968 Upaka 对佛陀说「arahasi anantajino」；130-2153/106-3466 优波咖寻找「无限胜者」；152-713 复数泛指诸佛，亦为佛陀称号，现行可用
+KEEP	bhojjayāgu	201-4606 bhojjayāgu nāma bahalayāgu；188-164 bhuñjitvā pātabbayāgu；211-2311 律禁别处食稠粥，现行无误
+KEEP	catuvagga	209-2135/211-1435 catuvaggo bhikkhusaṅgho 除受具足、自恣、出罪外一切甘马；215-2197 最小僧团；仅 107-918 catuvaggāni 指「四品」为普通用法，极少
+KEEP	chandādhipati	178-631 四增上之一；65-921/98-1977 增上缘释；191-541 欲三摩地，均同一义
+ROW	dhammāsoka	1			法阿育王	即孔雀王朝阿育王，华氏城护法王	全部 38 处命中皆指阿育王：138-245 华氏城法阿育王；63-2570 与天爱帝须并提；63-9861 以之比后王；未见斯里兰卡同名王用例，删该行，类改 1
+KEEP	duddasika	76-424 dubbaṇṇo duddasiko okoṭimako；98-365 vijātamātuyāpi amanāpadassano；138-2012 virūpaṃ duddasikaṃ bībhacchaṃ，均为普通形容词「难看」
+ROW	erāvaṇa	1			伊罗婆那象	帝释天的坐骑象，由同名天子化现；本生中亦有同名王象	122-815/204-1083 帝释之象即 erāvaṇo devaputto；94-1051/159-1300 称 mahānāgo、nāgarājā；117-1240/147-7254 月子王本生中国王之象同名，译名相同不拆行；「其他」行无语料依据（原释义2 指向不明），合并为类 1
+VAR	erāvaṇa	erāvato（21-132 正文作 erāvato，sī. 作 erāvaṇo）
+KEEP	giñjakāvasatha	205-431 giñjakāhi eva kato āvasatho；83-68/89-126 nātike viharati giñjakāvasathe；137-784 iṭṭhakāmaye āvasathe，唯一专名
+ROW	jotika	4			光明财官	王舍城大富财官，五大富豪之一，后出家成阿拉汉	120-2402 rājagahanagare seṭṭhi；122-1107 五 amitabhoga 之一；122-5139 出家后称 āvuso jotika；65-52 福德神变；为主义项，依规则去 tag「财官」
+ROW	jotika	4	其他		觉帝咖	王舍城居士，迪伽午近事男之父（相应部）	171-2032/171-2035 dīghāvu upāsako pitaraṃ jotikaṃ gahapatiṃ；原解释「见原释义」改为具体所指
+ROW	jotika	4	非术语		火	作普通词时指生火、火把，或「照明的、表示的」	202-442 jotissa aggissa karaṇaṃ jotikaṃ（律生火学处 214-1097）；138-1161 jotikañca kattaradaṇḍañca 火把；18-252 vibhattiyo jotikā 表示；143-13285 aggikā jotikā 拜火者；现行缺非术语义，类由 2 改 4
+KEEP	kattikā	125-1940/206-1607 ajja kattikā ajja rohiṇī 昴宿；17-2389 kattikāya puṇṇacandayuttāya yutto māso kattiko；202-1507 pacchimakattikāya、110-3060 kattikaṃ nānubhossati 指咖提咖月（望日节）；两义现行已覆盖（200-11753 kattike 为阳性 kattika，同形）

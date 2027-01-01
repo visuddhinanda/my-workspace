@@ -96,6 +96,6 @@ for i, w in enumerate(words, 1):
                 c = r.get('coord') or f'{r.get("book")}-{r.get("paragraph") or r.get("para")}'
                 out.append(f'- {c}: {clean(r.get("text") or r.get("highlight") or r.get("content") or "")[:220]}')
         if not rs: out.append('（无结果：可能拼写有误或是语料中不存在的词）')
-os.makedirs(T + '/tc/in', exist_ok=True)
-open(f'{T}/tc/in/{no}.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+TD = os.environ.get('TC_DIR', 'tc'); os.makedirs(f'{T}/{TD}/in', exist_ok=True)
+open(f'{T}/{TD}/in/{no}.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print(f'tc/in/{no}.md', len(words))

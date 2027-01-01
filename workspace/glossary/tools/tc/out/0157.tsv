@@ -1,0 +1,10 @@
+KEEP	maddī	117-5842、117-5743、109-674 维山达拉之妻玛蒂（样本绝大多数）；8-88 māracamū maddi、112-4291 gīvaṃ maddi、109-1357 maddiye、109-1515 maddiyā 为 maddati 变形，非术语行已覆盖
+KEEP	silā	113-2513、108-3676 石（坐石）；91-234、208-194 七宝之一 silā 亦即宝石类石；21-686 辞书列城名 silā 属孤例；作普通词即可
+KEEP	vippaṭisārī	88-979、76-489 ārabhati ca vippaṭisārī ca hoti 悔恨；113-1415、183-894 故事中懊悔；均普通用法
+KEEP	appameyya	88-343、171-2294 无量福聚/水聚；152-442 大海不可测；107-540、123-466 佛德无量；普通形容词
+KEEP	pākatika	138-2250、208-73 修复原状；142-452 恢复清净（律）；134-857 普通鹫；皆「原本的、平常的」，普通词
+KEEP	assāsa	138-1679、205-720 律注 assāso=出风、经注反之（解释已述）；151-938、120-1730 入出息念；115-3078、206-1596 paramena assāsena 安慰/依怙，非术语行已覆盖
+ASK	nāma-kāya	连字符写法语料无（--lemma 0 条）；语料作 nāmakāya（--lemma nāmakāya 211 段：151-940 dve kāyā nāmakāyo ca rūpakāyo ca、191-746 nāmakāyo cattāro arūpino khandhā），义「名身」正确；另 205-90 律复注 nāmakāyo padakāyo 指名称集合（名句文之名身）为少数义。总表无 nāmakāya 主词头，ROW 无法改名：建议本词头改名 nāmakāya（类1 名身），或新建后本行改重定向；rūpa-kāya 同样问题
+ROW	paṇidhāya	0	非术语		置立；愿求	作普通词时：ujuṃ kāyaṃ paṇidhāya 端正身体；devanikāyaṃ paṇidhāya 愿求生天	现译「意欲」只覆盖少数：87-1598、171-1878、157-208 ujuṃ kāyaṃ paṇidhāya 端身（最多，180-2016 注 ujuṃ ṭhapetvā）；92-470、164-653 aññataraṃ devanikāyaṃ paṇidhāya brahmacariyaṃ carati 愿求；121-1032、133-485 注 paṇidhāyāti ṭhapetvā；213-741 律 paṇidhāya piṇḍāya carati 有意
+ROW	sampayutta-paccaya			sampayuttapaccaya		连字符写法，见 sampayuttapaccaya	--lemma 0 条，语料无连字符写法；总表已有 sampayuttapaccaya 主词头（用户已审·百科已写），同义同译，本行改重定向
+ROW	vajira	0	非术语		金刚	作普通词时指金刚、金刚石（宝石）或帝释金刚杵；注疏中 vajira. ṭī. 是《金刚觉复注》的缩写	98-305 vajiraṃ viya arahattamaggañāṇaṃ 金刚喻；189-905 七宝之一；12-685 vajirapāṇi 执金刚；211-1947、211-797、188-254 「vajira. ṭī.」为 Vajirabuddhiṭīkā 引文缩写（律 42、他 144 多属此）；41-279 vajiraṃ bhikkhuniṃ 属 vajirā 词头

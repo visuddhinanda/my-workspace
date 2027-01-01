@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ vāyodhātu? Yaṃ vāyo vāyogataṃ thambhitattaṃ rūpassa ajjhattaṃ vā bahiddhā vā upādiṇṇaṃ vā anupādiṇṇaṃ vā – idaṃ taṃ rūpaṃ vāyodhātu*”（哪种色是风界？凡是风、风性、色的支撑性，无论内的或外的，执受的或非执受的——这种色是风界）。{{para|id=73-1713|title=dhammasaṅgaṇīpāḷi 1713|style=reference}}[[vibhaṅga-aṭṭhakathā]]逐词解释：“*vāyanavasena vāyo. Vāyova vāyobhāvaṃ gatattā vāyogataṃ. Thambhitattaṃ rūpassāti avinibbhogarūpassa thambhitabhāvo*”（依吹动而称为风；风达到风的状态，所以名为风性；“色的支撑性”，即不可分离之色的支撑状态）。{{para|id=97-268|title=vibhaṅga-aṭṭhakathā 268|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]的定义是：“*Katamaṃ taṃ rūpaṃ vāyodhātu? Yaṃ vāyo vāyogataṃ thambhitattaṃ rūpassa ajjhattaṃ vā bahiddhā vā upādiṇṇaṃ vā anupādiṇṇaṃ vā – idaṃ taṃ rūpaṃ vāyodhātu*”（哪种色是风界？凡是风、风性、色的支撑性，无论内的或外的，执受的或非执受的——这种色是风界）。{{para|id=73-1713|title=dhammasaṅgaṇīpāḷi 1713|style=reference}}[[vibhaṅgaaṭṭhakathā]]逐词解释：“*vāyanavasena vāyo. Vāyova vāyobhāvaṃ gatattā vāyogataṃ. Thambhitattaṃ rūpassāti avinibbhogarūpassa thambhitabhāvo*”（依吹动而称为风；风达到风的状态，所以名为风性；“色的支撑性”，即不可分离之色的支撑状态）。{{para|id=97-268|title=vibhaṅga-aṭṭhakathā 268|style=reference}}
 
 [[sumaṅgalavilāsinī]]解释六界时简要地说：“*Vāyodhātūti vitthambhanadhātu*”（风界即支撑界）。{{para|id=105-919|title=sumaṅgalavilāsinī 919|style=reference}}
 
 ## 相、味、现起
 
-[[visuddhimagga]]在《四界差别修习》中说：“*Vāyodhātu vitthambhanalakkhaṇā, samudīraṇarasā. Abhinīhārapaccupaṭṭhānā*”（风界以支撑为相，以推动为作用，以引导为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
+[[visuddhimagga]]在《四界差别修习》中说：“*Vāyodhātu vitthambhanalakkhaṇā, samudīraṇarasā. Abhinīhārapaccupaṭṭhānā*”（风界以支撑为相，以推动为作用，以引导为现起）。{{para|id=64-2172|title=visuddhimagga 2172|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同，并说：“*Ekekā cettha sesattayapadaṭṭhānāti veditabbā*”（应知这里每一界都以其余三界为近因）。{{para|id=96-2135|title=dhammasaṅgaṇī-aṭṭhakathā 2135|style=reference}}[[mohavicchedanī]]所说也相同。{{para|id=180-1479|title=mohavicchedanī 1479|style=reference}}
 
 [[visuddhimagga]]描述身中的风界与其余三界的关系：“*Aṅgamaṅgānusaṭā cettha samudīraṇavitthambhanalakkhaṇā vāyodhātu pathavīpatiṭṭhitā āposaṅgahitā tejānupālitā imaṃ kāyaṃ vitthambheti*”（这里，循行于各肢体、以推动与支撑为相的风界，依地而立，为水所摄，受火守护，支撑着这个身体）；身体因它的支撑而不倒，挺直而立，又被另一种风界推动而在行住坐卧中显出表现、屈伸手足。{{para|id=64-2171|title=visuddhimagga 2171|style=reference}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]的《界分别》说：“*Vāyodhātudvayaṃ – atthi ajjhattikā, atthi bāhirā*”（风界有二：有内的，有外的）；内风界是：“*seyyathidaṃ – uddhaṅgamā vātā adhogamā vātā kucchisayā vātā koṭṭhāsayā vātā aṅgamaṅgānusārino vātā satthakavātā khurakavātā uppalakavātā assāso passāso*”（即上行风、下行风、腹中风、肠中风、循行肢体之风、刀风、剃刀风、青莲风、入息、出息）。{{para|id=74-610|title=vibhaṅgapāḷi 610|style=reference}}外风界是：“*seyyathidaṃ – puratthimā vātā pacchimā vātā uttarā vātā dakkhiṇā vātā sarajā vātā arajā vātā sītā vātā uṇhā vātā parittā vātā adhimattā vātā kāḷavātā verambhavātā pakkhavātā supaṇṇavātā tālavaṇṭavātā vidhūpanavātā*”（即东风、西风、北风、南风，有尘风、无尘风，冷风、热风，微风、强风，黑风、高空风、翼风、金翅鸟风、扇风、拂扇风）。{{para|id=74-611|title=vibhaṅgapāḷi 611|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]逐一解释内风：“*Uddhaṅgamā vātāti uggārahikkādi pavattakā uddhaṃ ārohanavātā. Adhogamā vātāti uccārapassāvādinīharaṇakā adho orohanavātā*”（上行风，是引起嗳气、打嗝等、向上升起的风；下行风，是排出大小便等、向下降的风）；“*Aṅgamaṅgānusārino vātāti dhamanijālānusārena sakalasarīre aṅgamaṅgāni anusaṭā samiñjanapasāraṇādinibbattakā vātā*”（循行肢体之风，是沿着脉网遍布全身各肢体、产生屈伸等动作的风）；并说：“*Ettha ca purimā sabbe catusamuṭṭhānā, assāsapassāsā cittasamuṭṭhānāva*”（这里，前面的都由四种等起而生，入出息则只由心等起）。{{para|id=97-268|title=vibhaṅga-aṭṭhakathā 268|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]逐一解释内风：“*Uddhaṅgamā vātāti uggārahikkādi pavattakā uddhaṃ ārohanavātā. Adhogamā vātāti uccārapassāvādinīharaṇakā adho orohanavātā*”（上行风，是引起嗳气、打嗝等、向上升起的风；下行风，是排出大小便等、向下降的风）；“*Aṅgamaṅgānusārino vātāti dhamanijālānusārena sakalasarīre aṅgamaṅgāni anusaṭā samiñjanapasāraṇādinibbattakā vātā*”（循行肢体之风，是沿着脉网遍布全身各肢体、产生屈伸等动作的风）；并说：“*Ettha ca purimā sabbe catusamuṭṭhānā, assāsapassāsā cittasamuṭṭhānāva*”（这里，前面的都由四种等起而生，入出息则只由心等起）。{{para|id=97-268|title=vibhaṅga-aṭṭhakathā 268|style=reference}}
 
 ## 观风界为无我
 
@@ -40,9 +40,9 @@ content_type: markdown-e2
 
 ## 风界与身体的动作
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释身表时说，在一个转向的心路中，第一个速行心所生的风界只能支撑、保持同时生起的色身，不能使它移动；第七个心所生的风界得到前六心所生风界的支持之缘，“*attanā sahajātaṃ rūpakāyaṃ santhambhetuṃ sandhāretuṃ cāletuṃ abhikkamāpetuṃ paṭikkamāpetuṃ ālokāpetuṃ vilokāpetuṃ sammiñjāpetuṃ pasārāpetuṃ sakkoti*”（能支撑、保持、移动同时生起的色身，使它前进、后退、前视、旁视、屈、伸）。{{para|id=96-1030|title=dhammasaṅgaṇī-aṭṭhakathā 1030|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释身表时说，在一个转向的心路中，第一个速行心所生的风界只能支撑、保持同时生起的色身，不能使它移动；第七个心所生的风界得到前六心所生风界的支持之缘，“*attanā sahajātaṃ rūpakāyaṃ santhambhetuṃ sandhāretuṃ cāletuṃ abhikkamāpetuṃ paṭikkamāpetuṃ ālokāpetuṃ vilokāpetuṃ sammiñjāpetuṃ pasārāpetuṃ sakkoti*”（能支撑、保持、移动同时生起的色身，使它前进、后退、前视、旁视、屈、伸）。{{para|id=96-1030|title=dhammasaṅgaṇī-aṭṭhakathā 1030|style=reference}}
 
-[[suttanipāta-aṭṭhakathā]]解释行住坐卧：“*“ carāmī ” ti citte uppajjante taṃsamuṭṭhānā vāyodhātu kāyaṃ pharati, tenassa gantabbadisābhimukho abhinīhāro hoti*”（当“我要走”的心生起时，由它等起的风界遍满身体，身体便被引向要去的方向），住、坐、卧也是这样；此外并没有另一个走或伸展的人。{{para|id=125-916|title=suttanipāta-aṭṭhakathā 916|style=reference}}
+[[suttanipātaaṭṭhakathā]]解释行住坐卧：“*“ carāmī ” ti citte uppajjante taṃsamuṭṭhānā vāyodhātu kāyaṃ pharati, tenassa gantabbadisābhimukho abhinīhāro hoti*”（当“我要走”的心生起时，由它等起的风界遍满身体，身体便被引向要去的方向），住、坐、卧也是这样；此外并没有另一个走或伸展的人。{{para|id=125-916|title=suttanipāta-aṭṭhakathā 916|style=reference}}
 
 [[visuddhimagga]]说明举步的过程：“*Vāyodhātuyā anugatā tejodhātu uddharaṇassa. Tejodhātuyā anugatā vāyodhātu atiharaṇavītiharaṇānaṃ paccayo hotī*”（随顺风界的火界是抬足之缘；随顺火界的风界是前移、侧移之缘）。{{para|id=64-2217|title=visuddhimagga 2217|style=reference}}[[sādhuvilāsinī]]进一步解释：“*Kiriyagatikāya hi vāyodhātuyā atiharaṇavītiharaṇesu sātisayo byāpāro*”（风界具有动作的性质，所以在前移与侧移中作用特别显著）。{{para|id=189-261|title=sādhuvilāsinī 261|style=reference}}
 

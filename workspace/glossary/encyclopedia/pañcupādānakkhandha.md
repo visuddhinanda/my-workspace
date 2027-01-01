@@ -38,7 +38,7 @@ pañcupādānakkhandha 由 pañca（五）、upādāna（[[upādāna]]，取）�
 
 **三种苦。** 《断痴论（Mohavicchedanī）》说：“*tadavasesā pana dukkhadukkhassa vatthubhūtā pañcupādānakkhandhā pariyāyadukkhaṃ nāma*”（其余作为苦苦之依处的五取蕴，名为间接之苦），“*Sabbe pana pañcupādānakkhandhā , sabbasaṅkhatā vā saṅkhāradukkhaṃ nāma*”（一切五取蕴，或一切有为法，名为行苦）。{{para|id=180-1833|title=mohavicchedanī 1833|style=reference}}
 
-**在四谛中。** 《长部复注》说，以道智现见四谛之后，推知“*yathā etarahi pañcupādānakkhandhā dukkhasaccaṃ , evaṃ atītepi anāgatepi pañcupādānakkhandhā dukkhasaccamevāti*”（如现在五取蕴是苦谛，过去、未来的五取蕴也同样是苦谛）。{{para|id=187-867|title=līnatthappakāsanā 867|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]说天与人的五取蕴是苦圣谛{{para|id=121-742|title=nettippakaraṇa-aṭṭhakathā 742|style=reference}}；《导论释》也说某人所依的五取蕴是苦谛。{{para|id=191-1017|title=nettivibhāvinī 1017|style=reference}}
+**在四谛中。** 《长部复注》说，以道智现见四谛之后，推知“*yathā etarahi pañcupādānakkhandhā dukkhasaccaṃ , evaṃ atītepi anāgatepi pañcupādānakkhandhā dukkhasaccamevāti*”（如现在五取蕴是苦谛，过去、未来的五取蕴也同样是苦谛）。{{para|id=187-867|title=līnatthappakāsanā 867|style=reference}}[[nettippakaraṇaaṭṭhakathā]]说天与人的五取蕴是苦圣谛{{para|id=121-742|title=nettippakaraṇa-aṭṭhakathā 742|style=reference}}；《导论释》也说某人所依的五取蕴是苦谛。{{para|id=191-1017|title=nettivibhāvinī 1017|style=reference}}
 
 ## 重担、有身与世间
 
@@ -62,7 +62,7 @@ pañcupādānakkhandha 由 pañca（五）、upādāna（[[upādāna]]，取）�
 
 **佛陀的正觉。** 《相应部·取转经（Upādānaparipavattasutta）》中佛陀说，只要尚未如实证知五取蕴的四转，就不自称证得无上正等正觉。{{para|id=169-282|title=saṃyuttanikāyapāḷi 282|style=reference}}《相应部·伍达夷经》中，伍达夷（[[udāyī]]）说他在空屋中反复观察五取蕴的生灭，如实了知四谛。{{para|id=171-555|title=saṃyuttanikāyapāḷi 555|style=reference}}
 
-**乐著与增长。** 《中部·大六处经》说，贪著而随观乐味的人，“*āyatiṃ pañcupādānakkhandhā upacayaṃ gacchanti*”（未来的五取蕴就会增长）。{{para|id=166-1388|title=majjhimanikāyapāḷi 1388|style=reference}}[[visuddhimagga-mahāṭīkā]]引佛语说明乐味：“*yaṃ , bhikkhave , pañcupādānakkhandhe paṭicca uppajjati sukhaṃ somanassaṃ , ayaṃ vuccati , bhikkhave , pañcupādānakkhandhesu assādo*”（诸比库，缘五取蕴而生起的乐与喜，这称为五取蕴中的乐味）{{para|id=67-428|title=visuddhimagga-mahāṭīkā 428|style=reference}}；《阿毗达摩入门新复注》亦引。{{para|id=179-1306|title=abhidhammāvatāra-abhinavaṭīkā 1306|style=reference}}
+**乐著与增长。** 《中部·大六处经》说，贪著而随观乐味的人，“*āyatiṃ pañcupādānakkhandhā upacayaṃ gacchanti*”（未来的五取蕴就会增长）。{{para|id=166-1388|title=majjhimanikāyapāḷi 1388|style=reference}}[[visuddhimaggamahāṭīkā]]引佛语说明乐味：“*yaṃ , bhikkhave , pañcupādānakkhandhe paṭicca uppajjati sukhaṃ somanassaṃ , ayaṃ vuccati , bhikkhave , pañcupādānakkhandhesu assādo*”（诸比库，缘五取蕴而生起的乐与喜，这称为五取蕴中的乐味）{{para|id=67-428|title=visuddhimagga-mahāṭīkā 428|style=reference}}；《阿毗达摩入门新复注》亦引。{{para|id=179-1306|title=abhidhammāvatāra-abhinavaṭīkā 1306|style=reference}}
 
 ## 五取蕴与名色
 

@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-upekkhindriya 由 upekkhā（舍）与 indriya（根）组成，是持业释。[[paṭisambhidāmagga-aṭṭhakathā]]在《应证知解说释》中解释：“*Sukhadukkhākārapavattiṃ upekkhati majjhattākārasaṇṭhitattā tenākārena pavattatīti upekkhā, majjhattalakkhaṇe indaṭṭhaṃ kāretīti indriyaṃ, upekkhā eva indriyaṃ upekkhindriyaṃ*”（它旁观以乐、苦的方式转起，因为安住于中舍的样态，以那样态转起，所以是舍；在中舍之相上起主宰作用，所以是根；舍本身就是根，名为舍根）。{{para|id=120-386|title=paṭisambhidāmagga-aṭṭhakathā 386|style=reference}}
+upekkhindriya 由 upekkhā（舍）与 indriya（根）组成，是持业释。[[paṭisambhidāmaggaaṭṭhakathā]]在《应证知解说释》中解释：“*Sukhadukkhākārapavattiṃ upekkhati majjhattākārasaṇṭhitattā tenākārena pavattatīti upekkhā, majjhattalakkhaṇe indaṭṭhaṃ kāretīti indriyaṃ, upekkhā eva indriyaṃ upekkhindriyaṃ*”（它旁观以乐、苦的方式转起，因为安住于中舍的样态，以那样态转起，所以是舍；在中舍之相上起主宰作用，所以是根；舍本身就是根，名为舍根）。{{para|id=120-386|title=paṭisambhidāmagga-aṭṭhakathā 386|style=reference}}
 
 [[vibhaṅgapāḷi]]的《根分别》界定：“*Tattha katamaṃ upekkhindriyaṃ? Yaṃ cetasikaṃ neva sātaṃ nāsātaṃ cetosamphassajaṃ adukkhamasukhaṃ vedayitaṃ cetosamphassajā adukkhamasukhā vedanā – idaṃ vuccati “ upekkhindriyaṃ ”*”（其中什么是舍根？心的非适意非不适意，由心触所生的不苦不乐的感受，由心触所生的不苦不乐受——这称为舍根）。{{para|id=74-848|title=vibhaṅgapāḷi 848|style=reference}}[[dhammasaṅgaṇīpāḷi]]在分析舍俱善心时以同样文句界定“那时的舍根”{{para|id=73-567|title=dhammasaṅgaṇīpāḷi 567|style=reference}}，在善果报五识中也是如此。{{para|id=73-952|title=dhammasaṅgaṇīpāḷi 952|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释论中如何从受推出舍根：论在禅支中说“有舍”、在八根中说“有舍根”，而在解说时以否定适意与不适意、乐与苦的方式说不苦不乐受；“*Tassā majjhattalakkhaṇe indattakaraṇavasena upekkhindriyabhāvo veditabbo*”（应知它因在中舍之相上起主宰作用而成为舍根）。{{para|id=96-1373|title=dhammasaṅgaṇī-aṭṭhakathā 1373|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释论中如何从受推出舍根：论在禅支中说“有舍”、在八根中说“有舍根”，而在解说时以否定适意与不适意、乐与苦的方式说不苦不乐受；“*Tassā majjhattalakkhaṇe indattakaraṇavasena upekkhindriyabhāvo veditabbo*”（应知它因在中舍之相上起主宰作用而成为舍根）。{{para|id=96-1373|title=dhammasaṅgaṇī-aṭṭhakathā 1373|style=reference}}
 
 ## 五受根中的舍根
 
@@ -24,7 +24,7 @@ upekkhindriya 由 upekkhā（舍）与 indriya（根）组成，是持业释。[
 
 《第二分别经》把五根归回三受：“*Tatra, bhikkhave, yadidaṃ upekkhindriyaṃ, adukkhamasukhā sā vedanā daṭṭhabbā*”（诸比库，其中舍根，应看作不苦不乐受）。{{para|id=171-1270|title=saṃyuttanikāyapāḷi 1270|style=reference}}
 
-[[itivuttaka-aṭṭhakathā]]说明不苦不乐受为何不分身、心两根：“*Duvidhampi neva sātaṃ nāsātaṃ upekkhindriyanti*”（〔身、心〕两种非适意非不适意，都是舍根）；“*Bhedābhāvato*”（因为没有差别）——乐受、苦受对身与对心的摄益或逼恼方式不同，不苦不乐受则不是这样。{{para|id=124-922|title=itivuttaka-aṭṭhakathā 922|style=reference}}[[nettivibhāvinī]]也说，凡宣说不苦不乐受之处，“*tattha tassaṃ vedanekadesadesanāyaṃ upekkhindriyañca desitaṃ, sabbo paṭiccasamuppādo ca desito*”（在那部分受的教说中，也就宣说了舍根，以及全部缘起）。{{para|id=191-681|title=nettivibhāvinī 681|style=reference}}
+[[itivuttakaaṭṭhakathā]]说明不苦不乐受为何不分身、心两根：“*Duvidhampi neva sātaṃ nāsātaṃ upekkhindriyanti*”（〔身、心〕两种非适意非不适意，都是舍根）；“*Bhedābhāvato*”（因为没有差别）——乐受、苦受对身与对心的摄益或逼恼方式不同，不苦不乐受则不是这样。{{para|id=124-922|title=itivuttaka-aṭṭhakathā 922|style=reference}}[[nettivibhāvinī]]也说，凡宣说不苦不乐受之处，“*tattha tassaṃ vedanekadesadesanāyaṃ upekkhindriyañca desitaṃ, sabbo paṭiccasamuppādo ca desito*”（在那部分受的教说中，也就宣说了舍根，以及全部缘起）。{{para|id=191-681|title=nettivibhāvinī 681|style=reference}}
 
 ## 生起与灭尽
 
@@ -32,13 +32,13 @@ upekkhindriya 由 upekkhā（舍）与 indriya（根）组成，是持业释。[
 
 《逆次第经》依次说五根在何处无余灭尽，舍根排在最后，灭于想受灭：“*Idha, bhikkhave, bhikkhu sabbaso nevasaññānāsaññāyatanaṃ samatikkamma saññāvedayitanirodhaṃ upasampajja viharati, ettha cuppannaṃ upekkhindriyaṃ aparisesaṃ nirujjhati*”（诸比库，在此，比库完全超越非想非非想处，进入并住于想受灭，已生起的舍根在这里无余灭尽）。{{para|id=171-1292|title=saṃyuttanikāyapāḷi 1292|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释第四禅时说，第四禅的受就是舍受：“*Jhānapañcakaindriyaaṭṭhakesu pana upekkhā hoti upekkhindriyaṃ hotīti vuttameva*”（在禅五法与根八法中，则说“有舍”“有舍根”）。{{para|id=96-1471|title=dhammasaṅgaṇī-aṭṭhakathā 1471|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释第四禅时说，第四禅的受就是舍受：“*Jhānapañcakaindriyaaṭṭhakesu pana upekkhā hoti upekkhindriyaṃ hotīti vuttameva*”（在禅五法与根八法中，则说“有舍”“有舍根”）。{{para|id=96-1471|title=dhammasaṅgaṇī-aṭṭhakathā 1471|style=reference}}
 
 ## 所属之地与心
 
 [[visuddhimagga]]在《根广说》中按地分别：“*Manindriyajīvitindriyaupekkhindriyāni saddhāvīriyasatisamādhipaññindriyāni ca catubhūmipariyāpannāni*”（意根、命根、舍根，以及信、精进、念、定、慧根，属于四地）。{{para|id=65-603|title=visuddhimagga 603|style=reference}}[[sāratthappakāsinī]]也说：“*upekkhindriyaṃ catubhūmakaṃ*”（舍根属四地），而乐根、苦根、忧根只属欲界。{{para|id=137-580|title=sāratthappakāsinī 580|style=reference}}
 
-[[abhidhammāvatāra-abhinavaṭīkā]]列举诸心所具的根时说，十五种无因果报心与唯作意界共十六心中，除身识二心与悦俱推度心以外的十三心，是“*avasesaterasacittesu upekkhindriyena saha tīṇī*”（其余十三心，连同舍根共三根）；疑俱心则有精进根、意根、命根与舍根四根。{{para|id=179-1412|title=abhidhammāvatāra-abhinavaṭīkā 1412|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]列举诸心所具的根时说，十五种无因果报心与唯作意界共十六心中，除身识二心与悦俱推度心以外的十三心，是“*avasesaterasacittesu upekkhindriyena saha tīṇī*”（其余十三心，连同舍根共三根）；疑俱心则有精进根、意根、命根与舍根四根。{{para|id=179-1412|title=abhidhammāvatāra-abhinavaṭīkā 1412|style=reference}}
 
 {{ref}}
 

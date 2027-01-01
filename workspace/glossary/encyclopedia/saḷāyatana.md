@@ -34,13 +34,13 @@ content_type: markdown-e2
 
 ## 名色如何为六处之缘
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释“缘名色有六处”中的“色”：“*Idha pana rūpaṃ niyamato cattāri bhūtāni cha vatthūni jīvitindriyanti ekādasavidhaṃ*”（这里的色，确定地说，是四大种、六依处、命根这十一种）。{{para|id=120-1339|title=paṭisambhidāmagga-aṭṭhakathā 1339|style=reference}}[[mahāniddesa-aṭṭhakathā]]所说全同。{{para|id=118-840|title=mahāniddesa-aṭṭhakathā 840|style=reference}}[[visuddhimagga-mahāṭīkā]]解释为何说“确定地”：这是就它们对六处“*sahajātanissayapurejātaindriyādinā saḷāyatanassa pavattamānassa ekantena paccayabhāvaṃ sandhāya vuttaṃ*”（以俱生、依止、前生、根等方式，必定作为转起中的六处之缘）而说的；色处等则不是这样。{{para|id=67-1041|title=visuddhimagga-mahāṭīkā 1041|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释“缘名色有六处”中的“色”：“*Idha pana rūpaṃ niyamato cattāri bhūtāni cha vatthūni jīvitindriyanti ekādasavidhaṃ*”（这里的色，确定地说，是四大种、六依处、命根这十一种）。{{para|id=120-1339|title=paṭisambhidāmagga-aṭṭhakathā 1339|style=reference}}[[mahāniddesaaṭṭhakathā]]所说全同。{{para|id=118-840|title=mahāniddesa-aṭṭhakathā 840|style=reference}}[[visuddhimaggamahāṭīkā]]解释为何说“确定地”：这是就它们对六处“*sahajātanissayapurejātaindriyādinā saḷāyatanassa pavattamānassa ekantena paccayabhāvaṃ sandhāya vuttaṃ*”（以俱生、依止、前生、根等方式，必定作为转起中的六处之缘）而说的；色处等则不是这样。{{para|id=67-1041|title=visuddhimagga-mahāṭīkā 1041|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]解释论分别中的第四种说法：“*yasmā ekacittakkhaṇepi mahābhūtarūpapaccayā cakkhāyatanādīni, hadayarūpapaccayā chaṭṭhāyatanaṃ, nāmapaccayā ca pacchājātasahajātādivasena yathānurūpaṃ sabbānipi pavattanti*”（因为即使在一个心刹那中，眼处等也以大种色为缘，第六处以心色为缘，而且全部都以名为缘，依后生、俱生等方式相应地转起）。{{para|id=97-1056|title=vibhaṅga-aṭṭhakathā 1056|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释论分别中的第四种说法：“*yasmā ekacittakkhaṇepi mahābhūtarūpapaccayā cakkhāyatanādīni, hadayarūpapaccayā chaṭṭhāyatanaṃ, nāmapaccayā ca pacchājātasahajātādivasena yathānurūpaṃ sabbānipi pavattanti*”（因为即使在一个心刹那中，眼处等也以大种色为缘，第六处以心色为缘，而且全部都以名为缘，依后生、俱生等方式相应地转起）。{{para|id=97-1056|title=vibhaṅga-aṭṭhakathā 1056|style=reference}}
 
 ## 论事中的辩论
 
-《论事》中有两场关于六处的辩论。[[kathāvatthu-aṭṭhakathā]]解释《六处论》：大众部认为“*yasmā saḷāyatanaṃ kammassa katattā uppannaṃ, tasmā vipāko ti*”（因为六处是由业已作而生起的，所以是果报）；论主则说“*manāyatanaṃ siyā vipāko. Sesāni kevalaṃ kammasamuṭṭhānāni, na vipāko*”（意处可以是果报；其余的只是业等起，不是果报）。{{para|id=98-1258|title=kathāvatthu-aṭṭhakathā 1258|style=reference}}
+《论事》中有两场关于六处的辩论。[[kathāvatthuaṭṭhakathā]]解释《六处论》：大众部认为“*yasmā saḷāyatanaṃ kammassa katattā uppannaṃ, tasmā vipāko ti*”（因为六处是由业已作而生起的，所以是果报）；论主则说“*manāyatanaṃ siyā vipāko. Sesāni kevalaṃ kammasamuṭṭhānāni, na vipāko*”（意处可以是果报；其余的只是业等起，不是果报）。{{para|id=98-1258|title=kathāvatthu-aṭṭhakathā 1258|style=reference}}
 
 在《六处生起论》中，论主的立场是：“*upapattesiyena paṭisandhicittena saheva opapātikānaṃ saḷāyatanaṃ uppajjati. Gabbhaseyyakānaṃ ajjhattikāyatanesu manāyatanakāyāyatanāneva paṭisandhikkhaṇe uppajjanti. Sesāni cattāri sattasattatirattimhi*”（化生者的六处与寻求投生的结生心同时生起；胎生者的内处中，只有意处与身处在结生刹那生起，其余四处在第七十七夜〔生起〕）；东山住部（Pubbaseliya）则主张六处在结生刹那就像种子般全部生起，论主予以驳斥。{{para|id=98-1317|title=kathāvatthu-aṭṭhakathā 1317|style=reference}}
 

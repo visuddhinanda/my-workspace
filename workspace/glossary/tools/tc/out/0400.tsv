@@ -1,0 +1,13 @@
+ASK	anupādisesa-nibbāna	--lemma 0 条，带连字符的拆写形语料无；语料作连写 anupādisesanibbāna(ṃ/ena)（123-811、133-843、194-819）与 anupādisesanibbānadhātu（178-595、128-469），经中多作 anupādisesā nibbānadhātu。总表无连写主词头。建议词头改为 anupādisesanibbāna（类1 无余涅槃，tag 空）；若保留本行则改为重定向，但需先建主词头
+KEEP	arūpataṇhā	74-2748 arūpadhātupaṭisaṃyutto rāgo；95-1359 三爱之一；118-156 arūpabhave taṇhā；各处同义，类1 无色爱无误
+ROW	asithilaparakkamatā	0	非术语		不松懈	作普通词时指努力不松懈，多见于精进的同义词列举	73-403 等论藏精进同义词串 thāmo dhiti asithilaparakkamatā；118-1558 thiraparakkamo daḷhaparakkamo；104-1073 经注作一般描述；非专门术语，仅补解释
+ROW	assagutta	1			阿萨古达	《弥林达问》中住瓦达尼耶庵的长老，那先曾依止之师	--lemma 共 14 段全在 152（milindapañha）：152-32 天耳闻弥林达语；152-62 住 vattaniya senāsana，那先来礼；152-69 遣那先往华氏城；语料无第二个同名者，「其他」行无据，并为类1单行
+ROW	asuropa	0	非术语		粗鲁	作普通词时指瞋怒时言语粗恶，多见于瞋的同义词列举	73-1923、74-2645、149-1180 瞋/忿同义词串 caṇḍikkaṃ asuropo anattamanatā；118-1210 释为 suropitaṃ vacanaṃ na hoti, duruttaṃ；非术语，仅补解释
+VAR	asuropa	asulopo（syā.）；assuropo（sī. ka.）
+ROW	atirekapatta	1			多余的钵	未受持、未作净施的钵；最多存十日，过期舍堕	213-2302 atirekapatto nāma anadhiṭṭhito avikappito；213-2300 dasāhaparamaṃ…nissaggiyaṃ pācittiyaṃ；207-118、217-169；译名不变，解释按语料改写（与 atirekacīvara 一致）
+ROW	avebhaṅgiya	1			不可分物	僧团园林、住处、床座、重物、用具五类，不得由僧、众或个人分配	216-1676~1680 pañcimāni avebhaṅgiyāni, na vibhajitabbāni saṅghena vā gaṇena vā puggalena vā，分配犯偷兰遮；141-366、203-2102 与 avissajjiya 并举但义为「不可分」（avibhājiya 203-2836），非「不可舍」，原解释「同 avissajjiya」不确
+VAR	avebhaṅgiya	avebhaṅgikāni（ka.）
+KEEP	bhadrāvudha	150-1614、159-3806 巴瓦利弟子 iccāyasmā bhadrāvudho 问佛；150-2198 以信解脱得阿拉汉；129-6587 列于十六学童；语料仅此一人
+ROW	bhoja	3	人名		波阇	为菩萨占相的八婆罗门之一；另有同名医师	110-686、206-832 rāmo dhajo…koṇḍañño ca bhojo 八婆罗门；113-5274/5297 dhammantarī vettaraṇī ca bhojo 为医师（vejjā）；同名不同人译名相同不拆行；「其他：同名国」样本未见
+ROW	bhoja	3	非术语			作普通词时指富贵者（bhogiya）；动词 bhojeti「供食」同形极常见	125-1928 bhojāti bhogiyā；大量命中为 bhojeti/bhojehi（207-1465、22-1910、123-1524），属动词「令食、供食」，非本词
+ROW	cetiyagiri	1			塔寺山	锡兰阿努拉达普拉附近山寺，即 cetiyapabbata，摩哂陀初安居处	138-435、53-316 摩哂陀等 cetiyagirimhi vassaṃ vasiṃsu；209-162、204-783 阿利陀于此出家；99-106 大牙龙王于此建塔；与 cetiyapabbata（塔寺山，语料已核）同地，译名统一为塔寺山

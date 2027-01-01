@@ -1,0 +1,12 @@
+ROW	dakkhiṇadesa	0	非术语		南方	作普通词时指南方地域、南方	27-1341 dakkhiṇadesato vāto 南方吹来的风，为普通义（全语料仅此 1 处，lemma 检索 dakkhiṇadese/-desaṃ 等均无）；「斯里兰卡南方省」专名义语料查无，删去
+ROW	damila			damiḷa	达米拉	damiḷa 的异拼	全语料仅 53-355 damilo 1 处（埃拉罗 Eḷāro）；CST 通行拼写 damiḷa 命中 86 段（53-383、63-127、63-4769 Eḷāro nāma damiḷo 同一事），改重定向
+ROW	damiḷa	1			达米拉	南印度泰米尔人（damiḷabhāsā 泰米尔语）	新增主词头：lemma damiḷa 86 段；53-383、53-390 杜图伽摩尼战达米拉人；63-4769 Eḷāro nāma damiḷo；189-205 damiḷabhāsā
+KEEP	dappuḷapabbata	63-12452 Ambuyyānamhi āvāsaṃ katvā dappuḷapabbataṃ（大史 Pañcarājaka 章），为所建住处名，全语料仅此 1 处，与现行一致
+ROW	dasaratha-rājaputta			dasaratharājaputta	十车王子	dasaratharājaputta 的误拼（带连字符）	带连字符形语料 0 条；117-5536 dasaratharājaputtaṃ rāmaṃ（本生义注，毗输安呾罗本生），改重定向
+ROW	dasaratharājaputta	1			十车王子	罗摩之称，十车王之子	新增主词头：117-5536 yathā dasaratharājaputtaṃ rāmaṃ sītādevī anubbatā，全语料仅此 1 处
+KEEP	daṇḍasena	143-4228~4229 catusattatito kappe daṇḍasenoti vissuto … cakkavattī tadā ahuṃ，七十四劫前转轮王，全语料仅此 1 处
+ROW	devadāniya	1			提婆达尼耶	盗贼名，长部大般涅槃经复注提及	186-682 Devadāniyoti tassa corassa nāmaṃ（长部复注 Buddhasarīrapūjāvaṇṇanā，104-755 义注同节讲大蔓饰 mahālatāpasādhana），全语料仅此 1 处；解释去掉巴利引词改中文
+KEEP	devagajjita	143-7308~7309 chattiṃsamhi ito kappe āseko devagajjito … cakkavattī mahabbalo，三十六劫前转轮王，全语料仅此 1 处
+KEEP	devamalla	63-14327~14328 Makkhakudrusavāsissa sacipassātha kittino suto mahabbalo deva-malloti，吉帝之子，全语料仅此 1 处
+KEEP	devaputtaraṭṭha	205-940 devaputtaraṭṭhe piṇḍapātikatthero（入出息念证死时者列举，斯里兰卡地区名），全语料仅此 1 处
+KEEP	devapāḷi	63-11883 Devapāḷimhi katvāna gīrivhanagaraṃ tathā（大史第 46 章，国王建造处所之地名），全语料仅此 1 处

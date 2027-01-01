@@ -22,9 +22,9 @@ sattu 是多义词。词典[[abhidhānappadīpikā]]的多义品说：“*sattu 
 
 ## 非术语用法：敌人
 
-同形的 sattu 作“敌人”讲时是普通词，所取命中里约占六成，集中在[[jātakapāḷi]]的偈颂、[[jātaka-aṭṭhakathā]]、格言书和词典。
+同形的 sattu 作“敌人”讲时是普通词，所取命中里约占六成，集中在[[jātakapāḷi]]的偈颂、[[jātakaaṭṭhakathā]]、格言书和词典。
 
-[[jātakapāḷi]]的[[kusajātaka]]有偈：“*Tuyheva sattavo ete, na hi te mayha sattavo*”（这些只是你的敌人，他们不是我的敌人）。{{para|id=147-2010|title=jātakapāḷi 2010|style=reference}}[[jātaka-aṭṭhakathā]]注[[saṅkhapālajātaka]]的偈句时，以“怨敌”解释：“*Mayañhi vo sattavoti mayaṃ pana nāgānaṃ verino nāma*”（“我们是敌人”：我们是龙的怨敌）。{{para|id=114-680|title=jātaka-aṭṭhakathā 680|style=reference}}
+[[jātakapāḷi]]的[[kusajātaka]]有偈：“*Tuyheva sattavo ete, na hi te mayha sattavo*”（这些只是你的敌人，他们不是我的敌人）。{{para|id=147-2010|title=jātakapāḷi 2010|style=reference}}[[jātakaaṭṭhakathā]]注[[saṅkhapālajātaka]]的偈句时，以“怨敌”解释：“*Mayañhi vo sattavoti mayaṃ pana nāgānaṃ verino nāma*”（“我们是敌人”：我们是龙的怨敌）。{{para|id=114-680|title=jātaka-aṭṭhakathā 680|style=reference}}
 
 [[ajātasattu]]的名字就用这个词。[[sumaṅgalavilāsinī]]说：“*Ajātoyeva rañño sattu bhavissatīti nemittakehi niddiṭṭhoti ajātasattu*”（占相师指出“他还未出生就将是国王的敌人”，所以叫[[ajātasattu]]）。{{para|id=103-642|title=sumaṅgalavilāsinī 642|style=reference}}[[sādhuvilāsinī]]给出词源：“*Sasati hiṃsatīti sattu, verī, ajātoyeva sattu ajātasattu*”（伤害、加害，故名 sattu，即怨敌；未出生就是敌人，所以叫[[ajātasattu]]），这里的国王指其父[[bimbisāra]]：“*Raññoti pitu bimbisārarañño*”（“国王的”：父亲[[bimbisāra]]王的）。{{para|id=189-17|title=sādhuvilāsinī 17|style=reference}}
 

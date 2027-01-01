@@ -1,7 +1,7 @@
 ---
 word: asekkha
 meaning: 无学
-summary: 无学（asekkha，又作 asekha）指学已完成、再无须修学的圣者，即阿拉汉（[[arahant]]）；与之相对，四道者与前三果者称为有学（[[sekkha]]），其余凡夫称为“非有学非无学”。《法集论》以最上的阿拉汉果为无学法，《人施设论》说“阿拉汉是无学”。经中说成就无学的正见乃至无学的正解脱十法，就是无学；律中规定具足无学的戒蕴、定蕴、慧蕴、解脱蕴、解脱智见蕴者可以授具足戒、给依止。注释书解释：因上面再无可学，所以是无学；或者是已达圆满的有学。
+summary: 无学（asekkha，又作 asekha）指学已完成、再无须修学的圣者，即阿拉汉（[[arahanta]]）；与之相对，四道者与前三果者称为有学（[[sekkha]]），其余凡夫称为“非有学非无学”。《法集论》以最上的阿拉汉果为无学法，《人施设论》说“阿拉汉是无学”。经中说成就无学的正见乃至无学的正解脱十法，就是无学；律中规定具足无学的戒蕴、定蕴、慧蕴、解脱蕴、解脱智见蕴者可以授具足戒、给依止。注释书解释：因上面再无可学，所以是无学；或者是已达圆满的有学。
 quality: draft
 content_type: markdown-e2
 ---
@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在“有学三法”的释义中说：“*Upari sikkhitabbābhāvato na sekkhāti asekkhā. Vuḍḍhippattā vā sekkhātipi asekkhā. Arahattaphaladhammānaṃ etaṃ adhivacanaṃ*”（因上面再无应学，所以不是有学，即无学；或者，已达增长圆满的有学，也是无学。这是阿拉汉果诸法的名称）。{{para|id=96-861|title=dhammasaṅgaṇī-aṭṭhakathā 861|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1560|title=mohavicchedanī 1560|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在“有学三法”的释义中说：“*Upari sikkhitabbābhāvato na sekkhāti asekkhā. Vuḍḍhippattā vā sekkhātipi asekkhā. Arahattaphaladhammānaṃ etaṃ adhivacanaṃ*”（因上面再无应学，所以不是有学，即无学；或者，已达增长圆满的有学，也是无学。这是阿拉汉果诸法的名称）。{{para|id=96-861|title=dhammasaṅgaṇī-aṭṭhakathā 861|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1560|title=mohavicchedanī 1560|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]就人而言：“*Sekkhadhamme atikkamma aggaphale ṭhito tato uttari sikkhitabbābhāvato khīṇāsavo asekkhoti vuccati*”（超越有学法、住于最上果、此后再无应学，所以漏尽者称为无学）。{{para|id=97-1539|title=vibhaṅga-aṭṭhakathā 1539|style=reference}}[[abhidhānappadīpikāṭīkā]]把它列为阿拉汉的同义词之一：“*Tato uttari karaṇīyābhāvato natthi sikkhā etassāti asekkho*”（因此后再无应作，他没有〔要修的〕学，所以是无学）。{{para|id=9-51|title=abhidhānappadīpikāṭīkā 51|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]就人而言：“*Sekkhadhamme atikkamma aggaphale ṭhito tato uttari sikkhitabbābhāvato khīṇāsavo asekkhoti vuccati*”（超越有学法、住于最上果、此后再无应学，所以漏尽者称为无学）。{{para|id=97-1539|title=vibhaṅga-aṭṭhakathā 1539|style=reference}}[[abhidhānappadīpikāṭīkā]]把它列为阿拉汉的同义词之一：“*Tato uttari karaṇīyābhāvato natthi sikkhā etassāti asekkho*”（因此后再无应作，他没有〔要修的〕学，所以是无学）。{{para|id=9-51|title=abhidhānappadīpikāṭīkā 51|style=reference}}
 
-[[puggalapaññatti-aṭṭhakathā]]进一步区分两种无学：“*Khīṇāsavā aññassa santike sīlādīnaṃ sikkhitattā sikkhitaasekkhā nāma. Buddhapaccekabuddhā sayambhūtatāya asikkhitaasekkhā nāma*”（漏尽者因曾在他人处学习戒等，名为“已学的无学”；佛与独觉因是自觉者，名为“未〔从他〕学的无学”）。{{para|id=98-227|title=puggalapaññatti-aṭṭhakathā 227|style=reference}}
+[[puggalapaññattiaṭṭhakathā]]进一步区分两种无学：“*Khīṇāsavā aññassa santike sīlādīnaṃ sikkhitattā sikkhitaasekkhā nāma. Buddhapaccekabuddhā sayambhūtatāya asikkhitaasekkhā nāma*”（漏尽者因曾在他人处学习戒等，名为“已学的无学”；佛与独觉因是自觉者，名为“未〔从他〕学的无学”）。{{para|id=98-227|title=puggalapaññatti-aṭṭhakathā 227|style=reference}}
 
 ## 论中的界定
 
@@ -44,14 +44,14 @@ content_type: markdown-e2
 
 律藏《大品》（[[mahāvaggapāḷi@律藏]]）规定可以授具足戒、给依止、收沙马内拉的比库条件：“*Asekkhena sīlakkhandhena samannāgato hoti, asekkhena samādhikkhandhena samannāgato hoti, asekkhena paññākkhandhena samannāgato hoti, asekkhena vimuttikkhandhena samannāgato hoti, asekkhena vimuttiñāṇadassanakkhandhena samannāgato hoti*”（具足无学的戒蕴、定蕴、慧蕴、解脱蕴、解脱智见蕴）。{{para|id=215-476|title=vinayapitaka 476|style=reference}}
 
-注释家指出这里的“无学”不限于阿拉汉果。[[sāratthadīpanī-ṭīkā]]说：“*Asekkhassa ayanti hi asekkho, sīlakkhandho*”（属于无学者的，就是“无学的”戒蕴）；“*Asekkhasīlan ti ca na maggaphalameva adhippetaṃ, atha kho yaṃkiñci asekkhasantāne pavattasīlaṃ lokiyalokuttaramissakassa sīlassa idhādhippetattā*”（“无学戒”并不只指道果，而是指在无学者相续中转起的任何戒，因为这里所指的是世间与出世间混合的戒）；并说这些条件是为了让比库“*paṭhamaṃ tāva attasampattiyaṃ niyojetuṃ*”（先让自己具足成就）而说的，不是构成犯罪的要件。{{para|id=206-1161|title=sāratthadīpanī-ṭīkā 1161|style=reference}}[[vimativinodanī-ṭīkā]]也说：“*Asekkhassa ayanti asekkho, lokiyalokuttaro sīlakkhandho*”（属于无学者的是“无学的”，即世间与出世间的戒蕴）。{{para|id=210-1918|title=vimativinodanī-ṭīkā 1918|style=reference}}
+注释家指出这里的“无学”不限于阿拉汉果。[[sāratthadīpanīṭīkā]]说：“*Asekkhassa ayanti hi asekkho, sīlakkhandho*”（属于无学者的，就是“无学的”戒蕴）；“*Asekkhasīlan ti ca na maggaphalameva adhippetaṃ, atha kho yaṃkiñci asekkhasantāne pavattasīlaṃ lokiyalokuttaramissakassa sīlassa idhādhippetattā*”（“无学戒”并不只指道果，而是指在无学者相续中转起的任何戒，因为这里所指的是世间与出世间混合的戒）；并说这些条件是为了让比库“*paṭhamaṃ tāva attasampattiyaṃ niyojetuṃ*”（先让自己具足成就）而说的，不是构成犯罪的要件。{{para|id=206-1161|title=sāratthadīpanī-ṭīkā 1161|style=reference}}[[vimativinodanīṭīkā]]也说：“*Asekkhassa ayanti asekkho, lokiyalokuttaro sīlakkhandho*”（属于无学者的是“无学的”，即世间与出世间的戒蕴）。{{para|id=210-1918|title=vimativinodanī-ṭīkā 1918|style=reference}}
 
 {{ref}}
 
 ## 相关条目
 
 - [[sekkha]]
-- [[arahant]]
+- [[arahanta]]
 - [[arahatta]]
 - [[arahattaphala]]
 - [[khīṇāsava]]

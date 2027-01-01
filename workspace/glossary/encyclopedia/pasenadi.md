@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[pācityādiyojanā]]解释其名：“*Pasenadissāti paccuṭṭhaṃ, paṭipakkhaṃ vā senaṃ jinātīti pasenadi jakārassa dakāraṃ katvā*”（巴谢那地：战胜迎面而来的军队或敌对的军队，所以名 pasenadi，是把 ja 音变为 da 音）。{{para|id=202-1693|title=pācityādiyojanā 1693|style=reference}}
 
-[[sādhuvilāsinī]]说他的父亲是大拘萨罗王：“*Kosalaraññoti pasenadikosalassa pitu mahākosalarañño*”（拘萨罗王，即巴谢那地拘萨罗的父亲大拘萨罗王）。{{para|id=189-31|title=sādhuvilāsinī 31|style=reference}}[[manorathapūraṇī]]记载，大拘萨罗王把女儿嫁给宾比萨勒王（[[bimbisāra]]）时，以两国之间一个年收入十万的卡西村作为女儿的嫁资；阿阇世王（[[ajātasattu]]）弑父后，母亲也因悲伤而死，巴谢那地王便要收回这个村，阿阇世王则说那是他母亲的产业，舅甥二人因此交战。{{para|id=102-499|title=manorathapūraṇī 499|style=reference}}[[therīgāthā-aṭṭhakathā]]说，长老尼须摩那（[[sumanā]]）生为大拘萨罗王的姊妹，听了佛陀为巴谢那地王所说的“四种不可轻视的年少者”之法而生信，后来在祖母去世后随国王到精舍布施，证不来果而出家。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
+[[sādhuvilāsinī]]说他的父亲是大拘萨罗王：“*Kosalaraññoti pasenadikosalassa pitu mahākosalarañño*”（拘萨罗王，即巴谢那地拘萨罗的父亲大拘萨罗王）。{{para|id=189-31|title=sādhuvilāsinī 31|style=reference}}[[manorathapūraṇī]]记载，大拘萨罗王把女儿嫁给宾比萨勒王（[[bimbisāra]]）时，以两国之间一个年收入十万的卡西村作为女儿的嫁资；阿阇世王（[[ajātasattu]]）弑父后，母亲也因悲伤而死，巴谢那地王便要收回这个村，阿阇世王则说那是他母亲的产业，舅甥二人因此交战。{{para|id=102-499|title=manorathapūraṇī 499|style=reference}}[[therīgāthāaṭṭhakathā]]说，长老尼须摩那（[[sumanā]]）生为大拘萨罗王的姊妹，听了佛陀为巴谢那地王所说的“四种不可轻视的年少者”之法而生信，后来在祖母去世后随国王到精舍布施，证不来果而出家。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
 
 ## 生平
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 国王把一些村庄赐给婆罗门作为“王赐的梵施”：巴客勒萨帝（[[pokkharasāti]]）所住的郁卡达{{para|id=93-372|title=dīghanikāyapāḷi 372|style=reference}}、卢希遮（Lohicca）所住的娑罗婆提迦（Sālavatikā）{{para|id=93-967|title=dīghanikāyapāḷi 967|style=reference}}、弊宿（[[pāyāsi]]）所住的塞达维亚（[[setabyā]]）{{para|id=94-1477|title=dīghanikāyapāḷi 1477|style=reference}}、商吉（[[caṅkī]]）所住的奥巴萨达村（[[opāsāda]]）{{para|id=165-1387|title=majjhimanikāyapāḷi 1387|style=reference}}，都是这样得来的。
 
-[[sāratthappakāsinī]]说，揭德林附近的王园（[[rājakārāma]]）是国王所建；外道曾集资请国王允许他们在揭德林旁建寺。{{para|id=137-794|title=sāratthappakāsinī 794|style=reference}}[[dhammapada-aṭṭhakathā]]记载，国王看见数千比库每天到给孤独长者、维沙卡（[[visākhā]]）等家中受供，也想供养僧团，却发现比库们与他不亲近；为了与僧团亲近，他向释迦族求娶佛陀亲族的女儿，摩诃那摩（Mahānāma）把婢女所生的女儿婆萨巴（[[vāsabhā]]）嫁给他，国王立她为第一王后，她不久生下一子。{{para|id=122-1009|title=dhammapada-aṭṭhakathā 1009|style=reference}}{{para|id=122-1024|title=dhammapada-aṭṭhakathā 1024|style=reference}}{{para|id=122-1025|title=dhammapada-aṭṭhakathā 1025|style=reference}}
+[[sāratthappakāsinī]]说，揭德林附近的王园（[[rājakārāma]]）是国王所建；外道曾集资请国王允许他们在揭德林旁建寺。{{para|id=137-794|title=sāratthappakāsinī 794|style=reference}}[[dhammapadaaṭṭhakathā]]记载，国王看见数千比库每天到给孤独长者、维沙卡（[[visākhā]]）等家中受供，也想供养僧团，却发现比库们与他不亲近；为了与僧团亲近，他向释迦族求娶佛陀亲族的女儿，摩诃那摩（Mahānāma）把婢女所生的女儿婆萨巴（[[vāsabhā]]）嫁给他，国王立她为第一王后，她不久生下一子。{{para|id=122-1009|title=dhammapada-aṭṭhakathā 1009|style=reference}}{{para|id=122-1024|title=dhammapada-aṭṭhakathā 1024|style=reference}}{{para|id=122-1025|title=dhammapada-aṭṭhakathā 1025|style=reference}}
 
 律藏中的伍巴难达（[[upananda]]）曾答应在国王处安居，却到别处衣多的两处住所去安居，国王因此讥嫌他说话不实。{{para|id=215-1182|title=vinayapitaka 1182|style=reference}}国王在冷天披着贵重的毛毯去听偷兰难陀（Thullanandā）比库尼说法，愿供养她所需之物。{{para|id=214-2612|title=(VN)Bhikkhunīvibhaṅgo 2612|style=reference}}一位离车族人追到沙瓦提，请国王把携宝出走、已在比库尼中出家的妻子交还，国王说：既已在比库尼中出家，就不能对她做什么。{{para|id=214-2291|title=(VN)Bhikkhunīvibhaṅgo 2291|style=reference}}国王园中的画堂也曾是比库尼学处的制戒因缘。{{para|id=214-3076|title=(VN)Bhikkhunīvibhaṅgo 3076|style=reference}}
 
@@ -110,7 +110,7 @@ content_type: markdown-e2
 
 ### 一斗饭经（Doṇapākasutta，相应部·寇瑟拉相应）
 
-国王饭后喘着气来见佛陀，佛陀说饮食知量的偈；国王命青年善见（Sudassana）每餐时诵此偈，逐渐减食至一升饭，身体轻健，感叹佛陀以现世与来世两种利益怜悯他。{{para|id=167-1458|title=saṃyuttanikāyapāḷi 1458|style=reference}}{{para|id=167-1464|title=saṃyuttanikāyapāḷi 1464|style=reference}}{{para|id=167-1469|title=saṃyuttanikāyapāḷi 1469|style=reference}}[[dhammapada-aṭṭhakathā]]记有类似的故事。{{para|id=122-3054|title=dhammapada-aṭṭhakathā 3054|style=reference}}
+国王饭后喘着气来见佛陀，佛陀说饮食知量的偈；国王命青年善见（Sudassana）每餐时诵此偈，逐渐减食至一升饭，身体轻健，感叹佛陀以现世与来世两种利益怜悯他。{{para|id=167-1458|title=saṃyuttanikāyapāḷi 1458|style=reference}}{{para|id=167-1464|title=saṃyuttanikāyapāḷi 1464|style=reference}}{{para|id=167-1469|title=saṃyuttanikāyapāḷi 1469|style=reference}}[[dhammapadaaṭṭhakathā]]记有类似的故事。{{para|id=122-3054|title=dhammapada-aṭṭhakathā 3054|style=reference}}
 
 ### 第一战经、第二战经（Paṭhama/Dutiyasaṅgāmasutta，相应部·寇瑟拉相应）
 
@@ -226,15 +226,15 @@ content_type: markdown-e2
 
 《后宫学处》的因缘说，国王要去园林，园丁报告佛陀正坐在园中树下，国王说：“好，我们去亲近世尊。”{{para|id=214-1486|title=vinayapitaka 1486|style=reference}}《起世因本经》中佛陀说，国王向如来行礼，并不是因为如来出身、力量、容色、威势胜过他，而是敬重法。{{para|id=95-270|title=dīghanikāyapāḷi 270|style=reference}}国王在《法庄严经》中陈述的敬信，被佛陀称为“法的纪念”，嘱比库受持。{{para|id=165-1148|title=majjhimanikāyapāḷi 1148|style=reference}}
 
-国王的恩德也及于佛陀的弟子。[[apadāna-aṭṭhakathā]]说，童子迦叶（Kumārakassapa）的母亲出家后才发现怀孕，生下孩子后，国王认为养育孩子会妨碍比库尼修行，便交给乳母抚养，取名迦叶。{{para|id=107-3451|title=apadāna-aṭṭhakathā 3451|style=reference}}[[theragāthā-aṭṭhakathā]]说，他长大后由国王带到佛前出家，因幼年出家、又是国王养子，所以年老后仍称“童子迦叶”。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
+国王的恩德也及于佛陀的弟子。[[apadānaaṭṭhakathā]]说，童子迦叶（Kumārakassapa）的母亲出家后才发现怀孕，生下孩子后，国王认为养育孩子会妨碍比库尼修行，便交给乳母抚养，取名迦叶。{{para|id=107-3451|title=apadāna-aṭṭhakathā 3451|style=reference}}[[theragāthāaṭṭhakathā]]说，他长大后由国王带到佛前出家，因幼年出家、又是国王养子，所以年老后仍称“童子迦叶”。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
 
 ## 小部中的记载
 
 《佛种姓》（Buddhavaṃsa）、《譬喻》（Apadāna）、《长老偈》（Theragāthā）三书未见巴谢那地王的专章；他在三书的注释中作为其他人物故事的背景出现：
 
-- [[apadāna-aṭṭhakathā]]《须曼伽罗长老譬喻释》说，须曼伽罗（Sumaṅgala）见到巴谢那地王对佛陀与僧团的大布施，心生出家之念。{{para|id=107-2312|title=apadāna-aṭṭhakathā 2312|style=reference}}
-- [[apadāna-aṭṭhakathā]]《童子迦叶长老譬喻释》说国王抚养了童子迦叶。{{para|id=107-3451|title=apadāna-aṭṭhakathā 3451|style=reference}}
-- [[theragāthā-aṭṭhakathā]]说，勇长老（[[vīra]]）生于巴谢那地王的大臣之家{{para|id=128-509|title=theragāthā-aṭṭhakathā 509|style=reference}}；渔夫之子耶输阇（Yasoja）等人在暂具河捕到一条金色大鱼，献给国王，国王带去请问佛陀，佛陀因此说《迦毗罗经》{{para|id=128-4944|title=theragāthā-aṭṭhakathā 4944|style=reference}}；童子迦叶由国王抚养。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
+- [[apadānaaṭṭhakathā]]《须曼伽罗长老譬喻释》说，须曼伽罗（Sumaṅgala）见到巴谢那地王对佛陀与僧团的大布施，心生出家之念。{{para|id=107-2312|title=apadāna-aṭṭhakathā 2312|style=reference}}
+- [[apadānaaṭṭhakathā]]《童子迦叶长老譬喻释》说国王抚养了童子迦叶。{{para|id=107-3451|title=apadāna-aṭṭhakathā 3451|style=reference}}
+- [[theragāthāaṭṭhakathā]]说，勇长老（[[vīra]]）生于巴谢那地王的大臣之家{{para|id=128-509|title=theragāthā-aṭṭhakathā 509|style=reference}}；渔夫之子耶输阇（Yasoja）等人在暂具河捕到一条金色大鱼，献给国王，国王带去请问佛陀，佛陀因此说《迦毗罗经》{{para|id=128-4944|title=theragāthā-aṭṭhakathā 4944|style=reference}}；童子迦叶由国王抚养。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
 - 《长老尼偈》的注释说，须摩那长老尼听了佛陀为巴谢那地王说的法而生信。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
 
 {{ref}}

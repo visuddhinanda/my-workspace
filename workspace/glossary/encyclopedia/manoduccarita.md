@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesa-aṭṭhakathā]]解释 duccarita：“*Kāye pavattaṃ , kāyato vā pavattaṃ , duṭṭhu caritaṃ , kilesapūtikattā vā duṭṭhu caritanti kāyaduccaritaṃ . Vacīmanoduccaritesupi eseva nayo*”（在身上转起、或从身转起的恶劣之行，或因烦恼腐臭而为恶劣之行，所以是身恶行；语恶行、意恶行也是同样的道理）。{{para|id=118-219|title=mahāniddesa-aṭṭhakathā 219|style=reference}}
+manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesaaṭṭhakathā]]解释 duccarita：“*Kāye pavattaṃ , kāyato vā pavattaṃ , duṭṭhu caritaṃ , kilesapūtikattā vā duṭṭhu caritanti kāyaduccaritaṃ . Vacīmanoduccaritesupi eseva nayo*”（在身上转起、或从身转起的恶劣之行，或因烦恼腐臭而为恶劣之行，所以是身恶行；语恶行、意恶行也是同样的道理）。{{para|id=118-219|title=mahāniddesa-aṭṭhakathā 219|style=reference}}
 
 [[vibhaṅgapāḷi]]在《小事分别》中列出三恶行：“*Tattha katamāni tīṇi duccaritāni ? Kāyaduccaritaṃ , vacīduccaritaṃ , manoduccaritaṃ*”（其中，什么是三恶行？身恶行、语恶行、意恶行）{{para|id=74-2721|title=vibhaṅgapāḷi 2721|style=reference}}，并定义：“*tattha katamaṃ manoduccaritaṃ ? Abhijjhā , byāpādo , micchādiṭṭhi – idaṃ vuccati ‘‘ manoduccaritaṃ ’’*”（其中，什么是意恶行？[[abhijjhā]]、[[byāpāda]]、[[micchādiṭṭhi]]——这称为意恶行）。{{para|id=74-2724|title=vibhaṅgapāḷi 2724|style=reference}}同处另一种定义从业的角度说：“*akusalaṃ manokammaṃ manoduccaritaṃ*”（不善的意业是意恶行）。{{para|id=74-2725|title=vibhaṅgapāḷi 2725|style=reference}}
 
-义注沿用前一定义。[[samantapāsādikā]]说：“*Manoduccaritan ti abhijjhābyāpādamicchādiṭṭhiyo veditabbā*”（意恶行：应知是[[abhijjhā]]、[[byāpāda]]、[[micchādiṭṭhi]]）{{para|id=138-632|title=samantapāsādikā 632|style=reference}}，[[mahāniddesa-aṭṭhakathā]]所说全同。{{para|id=118-219|title=mahāniddesa-aṭṭhakathā 219|style=reference}}[[manorathapūraṇī]]说：“*Manoduccaritan ti abhijjhādi tividhaṃ akusalakammaṃ . Manosucaritan ti tassa paṭipakkhabhūtaṃ tividhaṃ kusalakammaṃ*”（意恶行是[[abhijjhā]]等三种不善业；意善行是与之相对的三种善业）。{{para|id=100-11|title=manorathapūraṇī 11|style=reference}}
+义注沿用前一定义。[[samantapāsādikā]]说：“*Manoduccaritan ti abhijjhābyāpādamicchādiṭṭhiyo veditabbā*”（意恶行：应知是[[abhijjhā]]、[[byāpāda]]、[[micchādiṭṭhi]]）{{para|id=138-632|title=samantapāsādikā 632|style=reference}}，[[mahāniddesaaṭṭhakathā]]所说全同。{{para|id=118-219|title=mahāniddesa-aṭṭhakathā 219|style=reference}}[[manorathapūraṇī]]说：“*Manoduccaritan ti abhijjhādi tividhaṃ akusalakammaṃ . Manosucaritan ti tassa paṭipakkhabhūtaṃ tividhaṃ kusalakammaṃ*”（意恶行是[[abhijjhā]]等三种不善业；意善行是与之相对的三种善业）。{{para|id=100-11|title=manorathapūraṇī 11|style=reference}}
 
 ## 两种讲法：依学处与依业道
 
@@ -26,7 +26,7 @@ manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesa-
 
 ## 作为意业
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《业道对照》中说明三恶行与三业的关系：“*Tividhaṃ kāyaduccaritaṃ akusalaṃ kāyakammameva hoti , catubbidhaṃ vacīduccaritaṃ akusalaṃ vacīkammameva hoti , tividhaṃ manoduccaritaṃ akusalaṃ manokammameva hoti*”（三种身恶行只是不善身业，四种语恶行只是不善语业，三种意恶行只是不善[[manokamma]]）。{{para|id=96-1143|title=dhammasaṅgaṇī-aṭṭhakathā 1143|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《业道对照》中说明三恶行与三业的关系：“*Tividhaṃ kāyaduccaritaṃ akusalaṃ kāyakammameva hoti , catubbidhaṃ vacīduccaritaṃ akusalaṃ vacīkammameva hoti , tividhaṃ manoduccaritaṃ akusalaṃ manokammameva hoti*”（三种身恶行只是不善身业，四种语恶行只是不善语业，三种意恶行只是不善[[manokamma]]）。{{para|id=96-1143|title=dhammasaṅgaṇī-aṭṭhakathā 1143|style=reference}}
 
 ## 果报
 
@@ -48,9 +48,9 @@ manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesa-
 
 经中一再教导断除意恶行。[[aṅguttaranikāya]]二集说世尊对阿难说：“*ekaṃsenāhaṃ , ānanda , akaraṇīyaṃ vadāmi kāyaduccaritaṃ vacīduccaritaṃ manoduccaritan*”（阿难，我断然说身恶行、语恶行、意恶行是不应作的）{{para|id=85-53|title=dukanipātapāḷi 53|style=reference}}，《结集问答》亦引此经。{{para|id=42-236|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 236|style=reference}}同集说“思择力”就是思惟恶行有现世与来世的恶报，然后“*manoduccaritaṃ pahāya manosucaritaṃ bhāveti , suddhaṃ attānaṃ pariharati*”（断除意恶行，修习意善行，保持自身清净）{{para|id=85-36|title=dukanipātapāḷi 36|style=reference}}，同品各经所说全同。{{para|id=85-38|title=dukanipātapāḷi 38|style=reference}}{{para|id=85-40|title=dukanipātapāḷi 40|style=reference}}同品又对婆罗门说，众生因作了意恶行、未作意善行而堕入恶趣。{{para|id=85-51|title=dukanipātapāḷi 51|style=reference}}
 
-[[aṅguttaranikāya]]六集《恶行经》说：“*manoduccaritassa pahānāya manosucaritaṃ bhāvetabbaṃ*”（为了断除意恶行，应修习意善行）。{{para|id=89-818|title=chakkanipātapāḷi 818|style=reference}}[[saṃyuttanikāyapāḷi]]《恶行经》说，比库要先清净善法的起点：“*Manoduccaritaṃ pahāya manosucaritaṃ bhāvessasi*”（你要断除意恶行，修习意善行），然后依戒修习四念处。{{para|id=171-1097|title=saṃyuttanikāyapāḷi 1097|style=reference}}[[dhammapadapāḷi]]的偈说：“*Manoduccaritaṃ hitvā , manasā sucaritaṃ care*”（舍弃意恶行，以意修善行）{{para|id=156-759|title=dhammapadapāḷi 759|style=reference}}，[[dhammapada-aṭṭhakathā]]引此偈{{para|id=122-3343|title=dhammapada-aṭṭhakathā 3343|style=reference}}，[[peṭakopadesapāḷi]]亦同。{{para|id=155-575|title=peṭakopadesapāḷi 575|style=reference}}
+[[aṅguttaranikāya]]六集《恶行经》说：“*manoduccaritassa pahānāya manosucaritaṃ bhāvetabbaṃ*”（为了断除意恶行，应修习意善行）。{{para|id=89-818|title=chakkanipātapāḷi 818|style=reference}}[[saṃyuttanikāyapāḷi]]《恶行经》说，比库要先清净善法的起点：“*Manoduccaritaṃ pahāya manosucaritaṃ bhāvessasi*”（你要断除意恶行，修习意善行），然后依戒修习四念处。{{para|id=171-1097|title=saṃyuttanikāyapāḷi 1097|style=reference}}[[dhammapadapāḷi]]的偈说：“*Manoduccaritaṃ hitvā , manasā sucaritaṃ care*”（舍弃意恶行，以意修善行）{{para|id=156-759|title=dhammapadapāḷi 759|style=reference}}，[[dhammapadaaṭṭhakathā]]引此偈{{para|id=122-3343|title=dhammapada-aṭṭhakathā 3343|style=reference}}，[[peṭakopadesapāḷi]]亦同。{{para|id=155-575|title=peṭakopadesapāḷi 575|style=reference}}
 
-[[majjhimanikāyapāḷi]]《有学经》说圣弟子有[[hiri]]与[[ottappa]]：“*hirīyati kāyaduccaritena vacīduccaritena manoduccaritena*”（对身恶行、语恶行、意恶行感到羞惭）。{{para|id=165-52|title=majjhimanikāyapāḷi 52|style=reference}}[[vibhaṅgapāḷi]]则把放纵于恶行列为[[pamāda]]：“*Kāyaduccarite vā vacīduccarite vā manoduccarite vā pañcasu vā kāmaguṇesu cittassa vossaggo*”（于身恶行、语恶行、意恶行或五欲中放纵心）。{{para|id=74-2553|title=vibhaṅgapāḷi 2553|style=reference}}[[mahāniddesapāḷi]]说“意寂默”的第一项是：“*Tividhānaṃ manoduccaritānaṃ pahānaṃ manomoneyyaṃ*”（断除三种意恶行是意寂默）。{{para|id=149-1908|title=mahāniddesapāḷi 1908|style=reference}}《声律论·词根鬘品》引义释说，智慧名为 dhonā，是因为“*vacīduccaritaṃ manoduccaritaṃ dhutañca dhotañca sandhotañca niddhotañca*”（以它抖落、洗净、彻底洗净语恶行、意恶行）。{{para|id=16-2213|title=saddanītippakaraṇaṃ (dhātumālā) 2213|style=reference}}
+[[majjhimanikāyapāḷi]]《有学经》说圣弟子有[[hirī]]与[[ottappa]]：“*hirīyati kāyaduccaritena vacīduccaritena manoduccaritena*”（对身恶行、语恶行、意恶行感到羞惭）。{{para|id=165-52|title=majjhimanikāyapāḷi 52|style=reference}}[[vibhaṅgapāḷi]]则把放纵于恶行列为[[pamāda]]：“*Kāyaduccarite vā vacīduccarite vā manoduccarite vā pañcasu vā kāmaguṇesu cittassa vossaggo*”（于身恶行、语恶行、意恶行或五欲中放纵心）。{{para|id=74-2553|title=vibhaṅgapāḷi 2553|style=reference}}[[mahāniddesapāḷi]]说“意寂默”的第一项是：“*Tividhānaṃ manoduccaritānaṃ pahānaṃ manomoneyyaṃ*”（断除三种意恶行是意寂默）。{{para|id=149-1908|title=mahāniddesapāḷi 1908|style=reference}}《声律论·词根鬘品》引义释说，智慧名为 dhonā，是因为“*vacīduccaritaṃ manoduccaritaṃ dhutañca dhotañca sandhotañca niddhotañca*”（以它抖落、洗净、彻底洗净语恶行、意恶行）。{{para|id=16-2213|title=saddanītippakaraṇaṃ (dhātumālā) 2213|style=reference}}
 
 ## 义释与论书中的归类
 

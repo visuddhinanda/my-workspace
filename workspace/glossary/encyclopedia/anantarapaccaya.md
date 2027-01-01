@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-anantara 意为“无间、紧接”。[[visuddhimagga-mahāṭīkā]]解释：“*Antarāyatīti antaraṃ, byavadhāyakanti attho. Nāssa antaraṃ vijjatīti anantaro, anantaro ca so paccayo cāti anantarapaccayo*”（造成间隔的叫“间”，意思是隔开者；它没有间隔，所以是“无间”；既是无间又是缘，所以名无间缘）。{{para|id=67-890|title=visuddhimagga-mahāṭīkā 890|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]说：“*Na vijjati paccayuppannena saha antaraṃ etassa paccayassāti anantarapaccayo*”（此缘与缘所生法之间没有间隔，所以名无间缘）。{{para|id=178-1662|title=abhidhammatthavibhāvinīṭīkā 1662|style=reference}}
+anantara 意为“无间、紧接”。[[visuddhimaggamahāṭīkā]]解释：“*Antarāyatīti antaraṃ, byavadhāyakanti attho. Nāssa antaraṃ vijjatīti anantaro, anantaro ca so paccayo cāti anantarapaccayo*”（造成间隔的叫“间”，意思是隔开者；它没有间隔，所以是“无间”；既是无间又是缘，所以名无间缘）。{{para|id=67-890|title=visuddhimagga-mahāṭīkā 890|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]说：“*Na vijjati paccayuppannena saha antaraṃ etassa paccayassāti anantarapaccayo*”（此缘与缘所生法之间没有间隔，所以名无间缘）。{{para|id=178-1662|title=abhidhammatthavibhāvinīṭīkā 1662|style=reference}}
 
-[[visuddhimagga]]在《发趣缘论》中定义：“*Anantarabhāvena upakārako dhammo anantarapaccayo*”（以无间的方式起资助作用的法，是无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]所说全同。{{para|id=98-1922|title=paṭṭhānappakaraṇa-aṭṭhakathā 1922|style=reference}}《发趣论释（Paṭṭhānuddesa-dīpanī）》说得更具体：“*Anantare khaṇe niruddho citta cetasikadhammasamūho anantarapaccayo*”（在紧前刹那灭去的心与心所之聚，是无间缘）。{{para|id=25-43|title=paṭṭhānuddesa dīpanīpāṭha 43|style=reference}}
+[[visuddhimagga]]在《发趣缘论》中定义：“*Anantarabhāvena upakārako dhammo anantarapaccayo*”（以无间的方式起资助作用的法，是无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]所说全同。{{para|id=98-1922|title=paṭṭhānappakaraṇa-aṭṭhakathā 1922|style=reference}}《发趣论释（Paṭṭhānuddesa-dīpanī）》说得更具体：“*Anantare khaṇe niruddho citta cetasikadhammasamūho anantarapaccayo*”（在紧前刹那灭去的心与心所之聚，是无间缘）。{{para|id=25-43|title=paṭṭhānuddesa dīpanīpāṭha 43|style=reference}}
 
 ## 心的定律
 
-[[visuddhimagga]]指出无间缘的要义：“*yo hi esa cakkhuviññāṇānantarā manodhātu, manodhātuanantarā manoviññāṇadhātūtiādi cittaniyamo, so yasmā purimapurimacittavaseneva ijjhati, na aññathā, tasmā attano attano anantaraṃ anurūpassa cittuppādassa uppādanasamattho dhammo anantarapaccayo*”（眼识之后是意界，意界之后是意识界，诸如此类的心的定律，只依前前心而成立，不依其他；所以，能使与自己相应的心紧接着生起的法，是无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[visuddhimagga-mahāṭīkā]]补充，定律还包括“*santīraṇānantarā voṭṭhabbanaṃ, cutianantarā paṭisandhīti*”（推度之后是确定，死心之后是结生）等。{{para|id=67-890|title=visuddhimagga-mahāṭīkā 890|style=reference}}
+[[visuddhimagga]]指出无间缘的要义：“*yo hi esa cakkhuviññāṇānantarā manodhātu, manodhātuanantarā manoviññāṇadhātūtiādi cittaniyamo, so yasmā purimapurimacittavaseneva ijjhati, na aññathā, tasmā attano attano anantaraṃ anurūpassa cittuppādassa uppādanasamattho dhammo anantarapaccayo*”（眼识之后是意界，意界之后是意识界，诸如此类的心的定律，只依前前心而成立，不依其他；所以，能使与自己相应的心紧接着生起的法，是无间缘）。{{para|id=65-923|title=visuddhimagga 923|style=reference}}[[visuddhimaggamahāṭīkā]]补充，定律还包括“*santīraṇānantarā voṭṭhabbanaṃ, cutianantarā paṭisandhīti*”（推度之后是确定，死心之后是结生）等。{{para|id=67-890|title=visuddhimagga-mahāṭīkā 890|style=reference}}
 
 论中的例子正是这种次第。[[paṭṭhānapāḷi]]的《缘的解说》说：“*Anantarapaccayoti – cakkhuviññāṇadhātu taṃsampayuttakā ca dhammā manodhātuyā taṃsampayuttakānañca dhammānaṃ anantarapaccayena paccayo. Manodhātu taṃsampayuttakā ca dhammā manoviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ anantarapaccayena paccayo*”（无间缘：眼识界及其相应法以无间缘资助意界及其相应法；意界及其相应法以无间缘资助意识界及其相应法）。{{para|id=81-15|title=paṭṭhānapāḷi 15|style=reference}}耳、鼻、舌识亦然。{{para|id=81-16|title=paṭṭhānapāḷi 16|style=reference}}{{para|id=81-17|title=paṭṭhānapāḷi 17|style=reference}}{{para|id=81-18|title=paṭṭhānapāḷi 18|style=reference}}
 
@@ -26,7 +26,7 @@ anantara 意为“无间、紧接”。[[visuddhimagga-mahāṭīkā]]解释：�
 
 ## 诸心之间的无间缘
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]逐类说明哪些心能作哪些心的无间缘，例如：“*kāmāvacarakusalo attanā sadisasseva kāmāvacarakusalassa anantarapaccayo hoti. Ñāṇasampayuttakāmāvacarakusalo pana rūpāvacarakusalassa arūpāvacarakusalassa lokuttarakusalassāti imesaṃ tiṇṇaṃ rāsīnaṃ anantarapaccayo hoti*”（欲界善只是与自己同类的欲界善的无间缘；智相应的欲界善则是色界善、无色界善、出世间善这三聚的无间缘）；“*Lokuttarakusalo lokuttaravipākasseva anantarapaccayo hoti*”（出世间善只是出世间果报的无间缘）。{{para|id=98-1986|title=paṭṭhānappakaraṇa-aṭṭhakathā 1986|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]逐类说明哪些心能作哪些心的无间缘，例如：“*kāmāvacarakusalo attanā sadisasseva kāmāvacarakusalassa anantarapaccayo hoti. Ñāṇasampayuttakāmāvacarakusalo pana rūpāvacarakusalassa arūpāvacarakusalassa lokuttarakusalassāti imesaṃ tiṇṇaṃ rāsīnaṃ anantarapaccayo hoti*”（欲界善只是与自己同类的欲界善的无间缘；智相应的欲界善则是色界善、无色界善、出世间善这三聚的无间缘）；“*Lokuttarakusalo lokuttaravipākasseva anantarapaccayo hoti*”（出世间善只是出世间果报的无间缘）。{{para|id=98-1986|title=paṭṭhānappakaraṇa-aṭṭhakathā 1986|style=reference}}
 
 ## 与等无间缘的关系
 
@@ -36,7 +36,7 @@ anantara 意为“无间、紧接”。[[visuddhimagga-mahāṭīkā]]解释：�
 
 ## 色法没有无间缘
 
-无间缘只在名法之间成立。[[abhidhammāvatāra-abhinavaṭīkā]]说：“*rūpadhammā pana anantarapaccayā natthi*”（而色法没有无间缘）。{{para|id=179-2538|title=abhidhammāvatāra-abhinavaṭīkā 2538|style=reference}}
+无间缘只在名法之间成立。[[abhidhammāvatāraabhinavaṭīkā]]说：“*rūpadhammā pana anantarapaccayā natthi*”（而色法没有无间缘）。{{para|id=179-2538|title=abhidhammāvatāra-abhinavaṭīkā 2538|style=reference}}
 
 ## 律藏中的用法
 

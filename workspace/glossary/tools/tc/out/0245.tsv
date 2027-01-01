@@ -1,0 +1,15 @@
+KEEP	saritā	用户审定 EXCLUDE；语料一致：73-1837/150-671 爱的同义词列表；118-148 注「如急流、湿润」；82-110 等 saritā anussaritā 作忆念者；157-748 河流
+ROW	sāḷha	1			萨拉	人名：弥伽罗之孙萨拉、离车人萨拉、比库萨拉等同名者。	214-2166 弥伽罗之孙；87-1563 对萨拉说法（离车）；94-387/171-2078 比库萨拉命终；216-2768 毗舍离结集长老；同名不同人译名相同，不拆行，改类1去tag；21-275 为 āsāḷha 月名残形，忽略
+ROW	virāgadhamma	1			离贪法	有为法套语「尽法、坏法、离贪法、灭法」之一，义为具消褪之性。	118-737 注 anivattī hutvā vigacchanasabhāvā（消褪离去之性）；65-1469/168-137/77-390 khayadhamma vayadhamma virāgadhamma nirodhadhamma 套语；原解释「会离贪的法」与注释不符，改解释
+ROW	ānantarika	4			无间业	弑母、弑父、杀阿拉汉、出佛身血、破僧五业及造此业者，命终必堕地狱。	74-2924 五无间业；77-3303 mātughātako ānantariko；208-469 律中无间业者；98-219 ānantarikā 指造业者；此义占绝大多数，按主义项不带tag规则去「经论」
+ROW	ānantarika	4	经		无间定	ānantariko cetosamādhi，紧接其后即生果的定（注释指道，或道后之果）。	105-1052/187-1061 注释：此处指观后之道
+ROW	ānantarika	4	非术语		紧邻的/邻座	律中 ānantarika bhikkhu 等指紧挨着坐的比库，泛指「紧接、相邻」时不是术语。	216-1643 ānantarikaṃ bhikkhuṃ vuṭṭhāpesi；140-876 注 attano anantaraṃ nisinnassa
+VAR	ānantarika	anantarikassāpi（syā.）（215-2358）
+ROW	asurinda	1			阿修罗王	阿修罗之主的称号，指毗摩质多罗、罗睺、波呵罗陀、毗卢遮那、商婆罗等。	167-3253/170-1238 vepacitti asurindo；216-2740/189-863 rāhu asurindo；102-89 注 asurajeṭṭhako，pahārāda；167-3292 verocano；167-3325 sambara；全部样本均为称号；「阿修罗主经」实为 asurindaka（婆罗门名），非本词头，删去专名行，改类1
+KEEP	bhiṃsanaka	130-615 注 bhayajanakāni；164-489 可怖林；91-862 可怖地震；均为普通形容词
+KEEP	evamāhāra	全部样本为宿住随念套语 evaṃnāmo…evamāhāro（153-687、74-2507、93-356），普通词
+ROW	iñjita	3	经论		动摇	爱、见、慢等烦恼之动摇（如九动摇「我是」等、taṇhiñjita），或禅中扰动的粗禅支。	74-3038 九动摇；150-785 taṇhiñjitaṃ diṭṭhiñjitaṃ māniñjitaṃ；165-421/131-537 iñjitasmiṃ 指初禅等未灭的寻伺等扰动；193-321 注 jhānassa khobhakaraṃ jhānaṅgaṃ；补入禅中义
+ROW	iñjita	3	非术语		摇动	律注安般念等处 kāyo cittampi iñjitā phanditā，泛指身心扰动、摇动时不是术语。	151-866/138-1725 sāraddhā ca honti iñjitā ca phanditā ca
+ROW	tidasa	1			三十天	偈颂中指三十三天及其天众，词典亦作诸天通称。	107-2070 注 tidasā ti tāvatiṃsabhavanā；107-1879 tidasaṃ tāvatiṃsabhavanaṃ；126-739 sahindakā tāvatiṃsā devā；21-75/9-53 词典：诸天通称；检索 33 处及样本均无「三十」数词用法，删非术语行，改类1去tag
+ROW	adhiccasamuppanna	2			无因生	无因论邪见：认为我与世间、苦乐无因偶然而生（adhiccasamuppannikā）。	93-197/103-573 无因论；168-173 asayaṃkāraṃ aparaṃkāraṃ adhiccasamuppannaṃ dukkhaṃ；74-2904 四见之一；此义占绝大多数，按主义项不带tag规则去「见」
+ROW	adhiccasamuppanna	2	名		偶成名	四种名（时分名、标志名、因缘名、偶成名）之一，随意所取、不依词义的名字。	64-1287/118-992/138-592 āvatthikaṃ liṅgikaṃ nemittikaṃ adhiccasamuppannaṃ；210-181 vacanatthamanapekkhitvā

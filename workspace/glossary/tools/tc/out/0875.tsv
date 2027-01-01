@@ -1,0 +1,13 @@
+ROW	bhinnorudīpa	1			宾诺卢迪巴	锡兰地名，阿嘎菩提一世施予大僧房住众	63-10662~10663 katvā tasseva mahāpariveṇanivāsino bhinnorudīpaṃ datvāna，是「施予」的地/岛而非所建精舍，去「精舍」
+ROW	bhoga-sutta			bhogasutta			语料写作连写 Bhogasuttaṃ（88-1468 增支五集），带连字符的词头语料不存在，改重定向
+ROW	bhogasutta	1			财经	增支部五集，财富的五过患与五利益	88-1468 7. Bhogasuttaṃ（Dīghacārikavagga）；总表原无此连写词头，由 bhoga-sutta 移来
+KEEP	bhojanasuddhika	111-2031 菩萨为波罗奈王，以食洁净得名 bhojanasuddhikarājā；111-2030 Yassatthā dūramāyanti 即使者本生
+ROW	bhujaka	1			布阇咖树	天宫与香醉山才有的香木	126-1613 bhujako nāma eko sugandharukkho devaloke ca gandhamādane ca atthi, aññattha natthi：不只香醉山，补天界
+KEEP	bhāratayuddha	23-867、134-573 与 sītāharaṇa 并举，作杂秽语（无义谈）之例，指婆罗多战争故事
+KEEP	bhātikābhaya	63-7994 tadaccaye tassa putto nāmako bhātikābhayo，承前古达甘那帝须之子继位
+ROW	bhīruka-jātaka			pañcagarujātaka			语料只有连写 Bhīrukajātakaṃ（148-740 本生 132），即义注所称 Pañcagarujātaka（总表已有，同译五尊本生）；连字符词头不存在，改重定向
+VAR	pañcagarujātaka	bhīrukajātaka（CST 本生经 148-740 标题）
+ROW	bhīsi			bhisi			语料无 bhīsi 各词形（检索 0）；唯一命中 22-4027 bhīseti 是「恐吓」动词，同形异词；褥垫义语料写作 bhisi（总表已有），改重定向
+ROW	bhūtapāla-nanda			bhūtapālananda			语料连写 bhūtapālanando（204-657 九难陀名单），带连字符词头不存在，改重定向；另 bhūtapāla（总表已有）是比库名，非此王
+ROW	bhūtapālananda	1			布达巴拉难德	古印度九难陀王之一	204-657 Uggasenanando … bhūtapālanando … dhananando ime nava nandā；由 bhūtapāla-nanda 移来，译名沿用
+KEEP	bidalamañca	216-1754 律藏摄颂 miḍḍhi bidalamañcañca，与 miḍḍhi 等卧具并列，竹榻义合

@@ -12,19 +12,19 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《不善业道论》中定义：“*Tattha pāṇassa atipāto pāṇātipāto nāma; pāṇavadho, pāṇaghātoti vuttaṃ hoti. Pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ. Tasmiṃ pana pāṇe pāṇasaññino jīvitindriyupacchedakaupakkamasamuṭṭhāpikā kāyavacīdvārānaṃ aññataradvārappavattā vadhakacetanā pāṇātipāto*”（其中，对众生的击倒名为杀生，即杀害众生、伤害众生。这里的“众生”在世俗上是有情，在胜义上是命根。对众生有众生想，发起断其命根的加行、经身门或语门之一而转起的杀心思，就是杀生）。{{para|id=96-1107|title=dhammasaṅgaṇī-aṭṭhakathā 1107|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-925|title=paṭisambhidāmagga-aṭṭhakathā 925|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《不善业道论》中定义：“*Tattha pāṇassa atipāto pāṇātipāto nāma; pāṇavadho, pāṇaghātoti vuttaṃ hoti. Pāṇoti cettha vohārato satto, paramatthato jīvitindriyaṃ. Tasmiṃ pana pāṇe pāṇasaññino jīvitindriyupacchedakaupakkamasamuṭṭhāpikā kāyavacīdvārānaṃ aññataradvārappavattā vadhakacetanā pāṇātipāto*”（其中，对众生的击倒名为杀生，即杀害众生、伤害众生。这里的“众生”在世俗上是有情，在胜义上是命根。对众生有众生想，发起断其命根的加行、经身门或语门之一而转起的杀心思，就是杀生）。{{para|id=96-1107|title=dhammasaṅgaṇī-aṭṭhakathā 1107|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-925|title=paṭisambhidāmagga-aṭṭhakathā 925|style=reference}}
 
-[[itivuttaka-aṭṭhakathā]]进一步解释“击倒”（atipāta）：“*pāṇassa saraseneva patanasabhāvassa antarā eva atipātanaṃ atipāto, saṇikaṃ patituṃ adatvā sīghaṃ pātananti attho. Atikkamma vā satthādīhi abhibhavitvā pātanaṃ atipāto*”（众生本会依自性而倒下，在中途就把它击倒，是“击倒”，意思是不让它慢慢倒下而迅速使之倒下；或者，以刀等压倒而使之倒下，是“击倒”）。同段说，“众生”在胜义上是色、无色二种命根，色命根被破坏，另一种也随之灭。{{para|id=124-1126|title=itivuttaka-aṭṭhakathā 1126|style=reference}}
+[[itivuttakaaṭṭhakathā]]进一步解释“击倒”（atipāta）：“*pāṇassa saraseneva patanasabhāvassa antarā eva atipātanaṃ atipāto, saṇikaṃ patituṃ adatvā sīghaṃ pātananti attho. Atikkamma vā satthādīhi abhibhavitvā pātanaṃ atipāto*”（众生本会依自性而倒下，在中途就把它击倒，是“击倒”，意思是不让它慢慢倒下而迅速使之倒下；或者，以刀等压倒而使之倒下，是“击倒”）。同段说，“众生”在胜义上是色、无色二种命根，色命根被破坏，另一种也随之灭。{{para|id=124-1126|title=itivuttaka-aṭṭhakathā 1126|style=reference}}
 
 [[samantapāsādikā]]在第三[[pārājika]]的解释中，分开“众生”“杀生”“杀生者”“杀生的加行”四个概念：“*“ Pāṇātipāto ” ti yāya cetanāya jīvitindriyupacchedakaṃ payogaṃ samuṭṭhāpeti, sā vadhakacetanā “ pāṇātipāto ” ti vuccati. “ Pāṇātipātī ” ti vuttacetanāsamaṅgi puggalo daṭṭhabbo*”（“杀生”：以某种思心发起断命根的加行，这杀心思称为杀生。“杀生者”：应理解为具有此思心的人）。{{para|id=138-1795|title=samantapāsādikā 1795|style=reference}}
 
 ## 五支与六种加行
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]列出杀生成立的条件与方式：“*Tassa pañca sambhārā honti – pāṇo, pāṇasaññitā, vadhakacittaṃ, upakkamo, tena maraṇanti. Cha payogā – sāhatthiko, āṇattiko, nissaggiyo, thāvaro, vijjāmayo, iddhimayoti*”（它有五支：众生、知是众生、杀心、加行、因此而死。六种加行：亲手的、教令的、投掷的、设置的、咒术所成的、神通所成的）。{{para|id=96-1108|title=dhammasaṅgaṇī-aṭṭhakathā 1108|style=reference}}[[samantapāsādikā]]所列六种加行相同。{{para|id=138-1795|title=samantapāsādikā 1795|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]列出杀生成立的条件与方式：“*Tassa pañca sambhārā honti – pāṇo, pāṇasaññitā, vadhakacittaṃ, upakkamo, tena maraṇanti. Cha payogā – sāhatthiko, āṇattiko, nissaggiyo, thāvaro, vijjāmayo, iddhimayoti*”（它有五支：众生、知是众生、杀心、加行、因此而死。六种加行：亲手的、教令的、投掷的、设置的、咒术所成的、神通所成的）。{{para|id=96-1108|title=dhammasaṅgaṇī-aṭṭhakathā 1108|style=reference}}[[samantapāsādikā]]所列六种加行相同。{{para|id=138-1795|title=samantapāsādikā 1795|style=reference}}
 
 ## 罪的轻重
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明杀生之罪的轻重：“*So guṇavirahitesu tiracchānagatādīsu pāṇesu khuddake pāṇe appasāvajjo, mahāsarīre mahāsāvajjo. Kasmā? Payogamahantatāya. Payogasamattepi vatthumahantatāya. Guṇavantesu manussādīsu appaguṇe appasāvajjo, mahāguṇe mahāsāvajjo. Sarīraguṇānaṃ pana samabhāve sati kilesānaṃ upakkamānañca mudutāya appasāvajjo, tibbatāya mahāsāvajjoti veditabbo*”（对没有德行的畜生等众生，杀小的罪轻，杀身体大的罪重。为什么？因为加行大；即使加行相同，也因为对象大。对有德行的人等，杀德行少的罪轻，杀德行大的罪重。身体与德行相同时，烦恼与加行柔弱则罪轻，猛利则罪重）。{{para|id=96-1107|title=dhammasaṅgaṇī-aṭṭhakathā 1107|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明杀生之罪的轻重：“*So guṇavirahitesu tiracchānagatādīsu pāṇesu khuddake pāṇe appasāvajjo, mahāsarīre mahāsāvajjo. Kasmā? Payogamahantatāya. Payogasamattepi vatthumahantatāya. Guṇavantesu manussādīsu appaguṇe appasāvajjo, mahāguṇe mahāsāvajjo. Sarīraguṇānaṃ pana samabhāve sati kilesānaṃ upakkamānañca mudutāya appasāvajjo, tibbatāya mahāsāvajjoti veditabbo*”（对没有德行的畜生等众生，杀小的罪轻，杀身体大的罪重。为什么？因为加行大；即使加行相同，也因为对象大。对有德行的人等，杀德行少的罪轻，杀德行大的罪重。身体与德行相同时，烦恼与加行柔弱则罪轻，猛利则罪重）。{{para|id=96-1107|title=dhammasaṅgaṇī-aṭṭhakathā 1107|style=reference}}
 
 [[milindapañhapāḷi]]提出一个两难：“*yo ajānanto pāṇātipātaṃ karoti, so balavataraṃ apuññaṃ pasavatī*”（不知而杀生者，生更大的非福），而律中又说“*anāpatti ajānantassā*”（不知者无罪）。{{para|id=152-888|title=milindapañhapāḷi 888|style=reference}}
 

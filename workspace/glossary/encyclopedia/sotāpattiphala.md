@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[udāna-aṭṭhakathā]]解释入流者与向入流果者：“*Sotāpannoti maggasaṅkhātaṃ sotaṃ āpajjitvā pāpuṇitvā ṭhito, sotāpattiphalaṭṭhoti attho*”（“入流者”是进入、到达称为道的“流”而住立者，意思是住于入流果者）；“*Sotāpattiphalasacchikiriyāya paṭipannoti sotāpattiphalassa attapaccakkhakaraṇāya paṭipajjamāno paṭhamamaggaṭṭho*”（“向证入流果者”是为亲证入流果而行道的住于第一道者）。{{para|id=123-1210|title=udāna-aṭṭhakathā 1210|style=reference}}
+[[udānaaṭṭhakathā]]解释入流者与向入流果者：“*Sotāpannoti maggasaṅkhātaṃ sotaṃ āpajjitvā pāpuṇitvā ṭhito, sotāpattiphalaṭṭhoti attho*”（“入流者”是进入、到达称为道的“流”而住立者，意思是住于入流果者）；“*Sotāpattiphalasacchikiriyāya paṭipannoti sotāpattiphalassa attapaccakkhakaraṇāya paṭipajjamāno paṭhamamaggaṭṭho*”（“向证入流果者”是为亲证入流果而行道的住于第一道者）。{{para|id=123-1210|title=udāna-aṭṭhakathā 1210|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释“果”：“*Phalati vipaccatīti phalaṃ*”（结果、成熟，所以是果）。{{para|id=120-166|title=paṭisambhidāmagga-aṭṭhakathā 166|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释“果”：“*Phalati vipaccatīti phalaṃ*”（结果、成熟，所以是果）。{{para|id=120-166|title=paṭisambhidāmagga-aṭṭhakathā 166|style=reference}}
 
 [[puggalapaññattipāḷi]]以断结界定：“*Tiṇṇaṃ saṃyojanānaṃ pahānāya paṭipanno puggalo sotāpattiphalasacchikiriyāya paṭipanno. Yassa puggalassa tīṇi saṃyojanāni pahīnāni – ayaṃ vuccati puggalo “ sotāpanno ”*”（为断三结而行道者，是向证入流果者；已断三结者，称为入流者）。{{para|id=76-231|title=puggalapaññattipāḷi 231|style=reference}}
 
@@ -26,17 +26,17 @@ content_type: markdown-e2
 
 ## 道后之果
 
-[[visuddhimagga]]在《入流者论》中说明，入流道智之后紧接生起果心：“*Imassa pana ñāṇassa anantaraṃ tasseva vipākabhūtāni dve tīṇi vā phalacittāni uppajjanti. Anantaravipākattāyeva hi lokuttarakusalānaṃ “ samādhimānantarikaññamāhū ” ti*”（这〔道〕智之后，紧接生起作为它果报的两个或三个果心；正因为出世间善是无间得果的，所以说“〔此〕定名为无间”）。{{para|id=65-1892|title=visuddhimagga 1892|style=reference}}同书解释为何是两三个：“*Tasmā yassa dve anulomāni, tassa tatiyaṃ gotrabhu catutthaṃ maggacittaṃ tīṇi phalacittāni honti. Yassa tīṇi anulomāni, tassa catutthaṃ gotrabhu pañcamaṃ maggacittaṃ dve phalacittāni honti*”（所以，有两个随顺心者，第三是种姓心，第四是道心，有三个果心；有三个随顺心者，第四是种姓心，第五是道心，有两个果心）。{{para|id=65-1893|title=visuddhimagga 1893|style=reference}}有人主张可以只有一个果心，此说被否定：“*Tasmā na sārato paccetabbaṃ*”（所以不应视为可靠）。{{para|id=65-1894|title=visuddhimagga 1894|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]则列出“三、二或一个”果心的说法，并指出后来以入定方式生起的果也包括在内：“*Kālantaraphalaṃ pana samāpattivasena uppajjamānaṃ nirodhā vuṭṭhahantassa uppajjamānañca eteneva saṅgahitaṃ*”（以入定方式、或从灭尽定出定时生起的异时之果，也由此包摄）。{{para|id=120-166|title=paṭisambhidāmagga-aṭṭhakathā 166|style=reference}}
+[[visuddhimagga]]在《入流者论》中说明，入流道智之后紧接生起果心：“*Imassa pana ñāṇassa anantaraṃ tasseva vipākabhūtāni dve tīṇi vā phalacittāni uppajjanti. Anantaravipākattāyeva hi lokuttarakusalānaṃ “ samādhimānantarikaññamāhū ” ti*”（这〔道〕智之后，紧接生起作为它果报的两个或三个果心；正因为出世间善是无间得果的，所以说“〔此〕定名为无间”）。{{para|id=65-1892|title=visuddhimagga 1892|style=reference}}同书解释为何是两三个：“*Tasmā yassa dve anulomāni, tassa tatiyaṃ gotrabhu catutthaṃ maggacittaṃ tīṇi phalacittāni honti. Yassa tīṇi anulomāni, tassa catutthaṃ gotrabhu pañcamaṃ maggacittaṃ dve phalacittāni honti*”（所以，有两个随顺心者，第三是种姓心，第四是道心，有三个果心；有三个随顺心者，第四是种姓心，第五是道心，有两个果心）。{{para|id=65-1893|title=visuddhimagga 1893|style=reference}}有人主张可以只有一个果心，此说被否定：“*Tasmā na sārato paccetabbaṃ*”（所以不应视为可靠）。{{para|id=65-1894|title=visuddhimagga 1894|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]则列出“三、二或一个”果心的说法，并指出后来以入定方式生起的果也包括在内：“*Kālantaraphalaṃ pana samāpattivasena uppajjamānaṃ nirodhā vuṭṭhahantassa uppajjamānañca eteneva saṅgahitaṃ*”（以入定方式、或从灭尽定出定时生起的异时之果，也由此包摄）。{{para|id=120-166|title=paṭisambhidāmagga-aṭṭhakathā 166|style=reference}}
 
 [[abhidhammatthavibhāvinīṭīkā]]以譬喻说明果心的作用：“*dve vā tīṇi vā phalacittāni apanītaggimhi ṭhāne uṇhattanibbāpanatthāya ghaṭehi abhisiñcamānamudakaṃ viya samucchinnakilesepi santāne darathapaṭippassambhakāni hutvā pavattitvā*”（两个或三个果心，如同火已移去之处为消除余热而用瓶浇灌的水，在烦恼已断的相续中作为平息热恼者而转起）。{{para|id=178-1780|title=abhidhammatthavibhāvinīṭīkā 1780|style=reference}}
 
-论家也讨论圣果是否算作“果报”。[[kathāvatthu-aṭṭhakathā]]在《圣法果报论》的注释中说，对“*Sotāpattiphalaṃ na vipāko*”（入流果不是果报）等问，论敌着眼于入流道等“趋向减损”而承认圣果非果报：“*sotāpattimaggādīnaṃ apacayagāmitaṃ sandhāya ariyaphalānaṃ navipākabhāvaṃ paṭijānāti*”（就入流道等趋向减损而言，承认圣果非果报）。{{para|id=98-1080|title=kathāvatthu-aṭṭhakathā 1080|style=reference}}
+论家也讨论圣果是否算作“果报”。[[kathāvatthuaṭṭhakathā]]在《圣法果报论》的注释中说，对“*Sotāpattiphalaṃ na vipāko*”（入流果不是果报）等问，论敌着眼于入流道等“趋向减损”而承认圣果非果报：“*sotāpattimaggādīnaṃ apacayagāmitaṃ sandhāya ariyaphalānaṃ navipākabhāvaṃ paṭijānāti*”（就入流道等趋向减损而言，承认圣果非果报）。{{para|id=98-1080|title=kathāvatthu-aṭṭhakathā 1080|style=reference}}
 
 ## 证果之后
 
 [[visuddhimagga]]说，证得入流果后，“*Ettāvatā ca panesa sotāpanno nāma dutiyo ariyapuggalo hoti. Bhusaṃ pamattopi hutvā sattakkhattuṃ devesu ca manussesu ca sandhāvitvā saṃsaritvā dukkhassantassa karaṇasamattho hoti*”（至此，他成为名为入流者的第二位圣者；即使十分放逸，在天、人之间往返流转七次，也能究竟苦边）。{{para|id=65-1895|title=visuddhimagga 1895|style=reference}}之后有五种省察：“*maggaṃ paccavekkhati, tato “ ayaṃ me ānisaṃso laddho ” ti phalaṃ paccavekkhati*”（省察道，然后以“我已得此利益”省察果），再省察已断与残余的烦恼和涅槃；“*Iti sotāpannassa ariyasāvakassa pañca paccavekkhaṇāni honti*”（如此，入流圣弟子有五种省察）。{{para|id=65-1896|title=visuddhimagga 1896|style=reference}}
 
-[[dhammapadapāḷi]]第一七八偈赞叹入流果：“*Pathabyā ekarajjena, saggassa gamanena vā*”（胜于统治大地，或升往天界，）{{para|id=156-581|title=dhammapadapāḷi 581|style=reference}}“*Sabbalokādhipaccena, sotāpattiphalaṃ varaṃ*”（〔胜于〕统领一切世间，入流果最胜）。{{para|id=156-582|title=dhammapadapāḷi 582|style=reference}}[[dhammapada-aṭṭhakathā]]解释其理由：“*sotāpanno pana pihitāpāyadvāro hutvā sabbadubbalopi aṭṭhame bhave na nibbattati, tasmā sotāpattiphalameva varaṃ uttamanti attho*”（而入流者已关闭恶趣之门，即使最弱者也不会生到第八有，所以唯有入流果是殊胜、最上的）。{{para|id=122-2735|title=dhammapada-aṭṭhakathā 2735|style=reference}}
+[[dhammapadapāḷi]]第一七八偈赞叹入流果：“*Pathabyā ekarajjena, saggassa gamanena vā*”（胜于统治大地，或升往天界，）{{para|id=156-581|title=dhammapadapāḷi 581|style=reference}}“*Sabbalokādhipaccena, sotāpattiphalaṃ varaṃ*”（〔胜于〕统领一切世间，入流果最胜）。{{para|id=156-582|title=dhammapadapāḷi 582|style=reference}}[[dhammapadaaṭṭhakathā]]解释其理由：“*sotāpanno pana pihitāpāyadvāro hutvā sabbadubbalopi aṭṭhame bhave na nibbattati, tasmā sotāpattiphalameva varaṃ uttamanti attho*”（而入流者已关闭恶趣之门，即使最弱者也不会生到第八有，所以唯有入流果是殊胜、最上的）。{{para|id=122-2735|title=dhammapada-aṭṭhakathā 2735|style=reference}}
 
 ## 证果之道
 

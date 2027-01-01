@@ -1,0 +1,11 @@
+KEEP	sakalikaggi	74-609 火种列举；82-39、165-1421 碎片/木屑之火，普通词
+KEEP	sakapariggaha	69-1241、179-1713 与 parapariggaha 对举，普通词
+ASK	sakata	语料无此词：14-617、14-3176、17-3721 sakato 是语法书「saka 词根+从格 -to」（susa paca sakato kkha kkā），57-333 sakatā 疑为 sakkā 之讹；非术语行「车」实为 sakaṭa（卷舌 ṭ）。夜叉萨咖达（觉帝咖宫第五门）应拼 sakaṭa，检索未找到出处（yamakoli、pañcame dvārakoṭṭhake 均 0 条），总表也无 sakaṭa 词头。建议把 sakata 改为重定向到 sakaṭa 并新建 sakaṭa（类 3：夜叉 + 非术语 车），是否照办？
+ROW	samantabhadda	0	非术语		遍善	作普通词时义为一切处皆善，颂文中常作佛陀称号	8-1768、8-1847 礼佛颂称佛；15-1007 samantabhaddo bhagavā；11-2252 dhammarājā samantabhaddo；lemma 及 samantabhaddā/ssa/ṃ 等词形检索均无「普贤王」用例，国王行无语料支持，删
+KEEP	samasīsakathā	151-1962、151-1969 无碍解道慧品第七论；120-2458 义注同
+KEEP	samaṇakolañña	113-2155、148-6912 rājānaṃ kāliṅgaṃ samaṇakolaññaṃ；113-2178 转轮王；152-1350 kāliṅgarājā samaṇakolañño
+ROW	sambodhivagga	1			正觉品	增支部九集第一品	92-5、92-87 navakanipātapāḷi 1. Sambodhivaggo…paṭhamo；102-277、184-280 九集义注、复注同；现行「三集第十一品」误
+KEEP	sammusanatā	73-2153、74-2690、76-251 muṭṭhasacca 定义中失念同义词
+KEEP	samādhivagga	171-2431、171-2469 谛相应 1. Samādhivaggo；137-865、199-752 义注复注同
+ROW	sappaṭigha-rūpa			sappaṭigharūpa			连字符拼写语料无（lemma 0 条），语料为复合词 sappaṭigharūpa
+ROW	sappaṭigharūpa	1			有对色	五净色与七境色共十二种粗色（论）	178-537、180-1502 十二种 sappaṭigharūpa 与 appaṭigharūpa 对举；179-1801、24-148

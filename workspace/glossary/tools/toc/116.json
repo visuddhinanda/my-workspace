@@ -1,0 +1,4647 @@
+[
+  {
+    "book": 116,
+    "para": 3,
+    "level": 1,
+    "title": "Khuddakapāṭha-aṭṭhakathā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 1233,
+    "chars": 369421,
+    "parent": null,
+    "prev": null,
+    "next": 4,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 4,
+    "level": 2,
+    "title": "Ganthārambhakathā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 48,
+    "chars": 4663,
+    "parent": 3,
+    "prev": null,
+    "next": 20,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 20,
+    "level": 4,
+    "title": "Khuddakavavatthānaṃ",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 17,
+    "chars": 2362,
+    "parent": 4,
+    "prev": 4,
+    "next": 37,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 4,
+        "title": "Ganthārambhakathā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 37,
+    "level": 4,
+    "title": "Nidānasodhanaṃ",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 15,
+    "chars": 1618,
+    "parent": 4,
+    "prev": 20,
+    "next": 53,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 4,
+        "title": "Ganthārambhakathā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 52,
+    "level": 2,
+    "title": "1. Saraṇattayavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๑. พรรณนาพระสรณตรัย"
+      },
+      {
+        "lang": "my",
+        "title": "၁. သရဏတ္တယဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 39,
+    "chars": 13943,
+    "parent": 3,
+    "prev": 37,
+    "next": 53,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 53,
+    "level": 4,
+    "title": "Buddhavibhāvanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "การชี้แจงเรื่องพระพุทธะ"
+      },
+      {
+        "lang": "my",
+        "title": "ဗုဒ္ဓဝိဘာဝနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "解说佛陀"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 2892,
+    "parent": 52,
+    "prev": 37,
+    "next": 61,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 61,
+    "level": 4,
+    "title": "Saraṇagamanagamakavibhāvanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ชี้แจงเรื่องสรณคมน์และผู้ถึงสรณคมน์"
+      },
+      {
+        "lang": "my",
+        "title": "သရဏဂမနဂမကဝိဘာဝနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1393,
+    "parent": 52,
+    "prev": 53,
+    "next": 64,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 64,
+    "level": 4,
+    "title": "Bhedābhedaphaladīpanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "แสดงสรณคมน์ขาด ไม่ขาด และผล"
+      },
+      {
+        "lang": "my",
+        "title": "ဘေဒါဘေဒဖလဒီပနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 7,
+    "chars": 1201,
+    "parent": 52,
+    "prev": 61,
+    "next": 71,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 71,
+    "level": 4,
+    "title": "Gamanīyadīpanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "แสดงสรณะที่ควรถึง"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 3229,
+    "parent": 52,
+    "prev": 64,
+    "next": 77,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 77,
+    "level": 4,
+    "title": "Dhammasaṅghasaraṇavibhāvanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ชี้แจงสรณะคือพระธรรมและพระสงฆ์"
+      },
+      {
+        "lang": "my",
+        "title": "ဓမ္မသင်္ဃသရဏဝိဘာဝနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "解说皈依法及僧"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1825,
+    "parent": 52,
+    "prev": 71,
+    "next": 82,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 82,
+    "level": 4,
+    "title": "Anupubbavavatthānakāraṇaniddeso",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อธิบายเหตุในการกำหนดตามลำดับ"
+      },
+      {
+        "lang": "my",
+        "title": "အနုပုဗ္ဗဝဝတ္ထာနကာရဏနိဒ္ဒေသော"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 2,
+    "chars": 511,
+    "parent": 52,
+    "prev": 77,
+    "next": 84,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 84,
+    "level": 4,
+    "title": "Upamāpakāsanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ประกาศด้วยข้ออุปมา"
+      },
+      {
+        "lang": "my",
+        "title": "ဥပမာပကာသနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 7,
+    "chars": 2871,
+    "parent": 52,
+    "prev": 82,
+    "next": 92,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 52,
+        "title": "1. Saraṇattayavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 91,
+    "level": 2,
+    "title": "2. Sikkhāpadavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๒. พรรณนาสิกขาบท"
+      },
+      {
+        "lang": "zh",
+        "title": "学处注"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 79,
+    "chars": 24723,
+    "parent": 3,
+    "prev": 84,
+    "next": 92,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 92,
+    "level": 4,
+    "title": "Sikkhāpadapāṭhamātikā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "หัวข้อปาฐะว่าด้วยสิกขาบท"
+      },
+      {
+        "lang": "my",
+        "title": "သိက္ခာပဒပါဌမာတိကာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 17,
+    "chars": 1906,
+    "parent": 91,
+    "prev": 84,
+    "next": 109,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 109,
+    "level": 4,
+    "title": "Sādhāraṇavisesavavatthānaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กำหนดความแปลกกันของสิกขาบททั่วไป"
+      },
+      {
+        "lang": "my",
+        "title": "သာဓာရဏဝိသေသဝဝတ္ထာနံ"
+      },
+      {
+        "lang": "zh",
+        "title": "确定共同与不同"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 2,
+    "chars": 528,
+    "parent": 91,
+    "prev": 92,
+    "next": 111,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 111,
+    "level": 4,
+    "title": "Sādhāraṇavibhāvanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ชี้แจงบททั่วไป"
+      },
+      {
+        "lang": "my",
+        "title": "သာဓာရဏဝိဘာဝနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "解说共通的"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 2392,
+    "parent": 91,
+    "prev": 109,
+    "next": 121,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 121,
+    "level": 4,
+    "title": "Purimapañcasikkhāpadavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนา ๕ สิกขาบทข้างต้น"
+      },
+      {
+        "lang": "my",
+        "title": "ပုရိမပဉ္စသိက္ခာပဒဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "解释前五学处"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 2,
+    "chars": 1693,
+    "parent": 91,
+    "prev": 111,
+    "next": 123,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 123,
+    "level": 4,
+    "title": "Ekatānānatādivinicchayaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "วินิจฉัยสิกขาบทอย่างเดียวกันและต่างกัน เป็นต้น"
+      },
+      {
+        "lang": "my",
+        "title": "ဧကတာနာနတာဒိဝိနိစ္ဆယံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 32,
+    "chars": 13181,
+    "parent": 91,
+    "prev": 121,
+    "next": 155,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 155,
+    "level": 4,
+    "title": "Pacchimapañcasikkhāpadavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนา ๕ สิกขาบทหลัง"
+      },
+      {
+        "lang": "my",
+        "title": "ပစ္ဆိမပဉ္စသိက္ခာပဒဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 15,
+    "chars": 5003,
+    "parent": 91,
+    "prev": 123,
+    "next": 171,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 91,
+        "title": "2. Sikkhāpadavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 170,
+    "level": 2,
+    "title": "3. Dvattiṃsākāravaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๓. พรรณานาทวัตติงสาการ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 144,
+    "chars": 62182,
+    "parent": 3,
+    "prev": 155,
+    "next": 171,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 171,
+    "level": 4,
+    "title": "Padasambandhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาการสัมพันธ์แห่งบท"
+      },
+      {
+        "lang": "my",
+        "title": "ပဒသမ္ဗန္ဓဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "解释文字的结合"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 2933,
+    "parent": 170,
+    "prev": 155,
+    "next": 181,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 170,
+        "title": "3. Dvattiṃsākāravaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 181,
+    "level": 4,
+    "title": "Asubhabhāvanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อสุภภาวนา"
+      },
+      {
+        "lang": "my",
+        "title": "အသုဘဘာဝနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 113,
+    "chars": 56982,
+    "parent": 170,
+    "prev": 171,
+    "next": 294,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 170,
+        "title": "3. Dvattiṃsākāravaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 294,
+    "level": 4,
+    "title": "Pakiṇṇakanayo",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ปกิณณกนัย นัยเบ็ดเตล็ด"
+      },
+      {
+        "lang": "my",
+        "title": "ပကိဏ္ဏကနယော"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 20,
+    "chars": 2244,
+    "parent": 170,
+    "prev": 181,
+    "next": 315,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 170,
+        "title": "3. Dvattiṃsākāravaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 314,
+    "level": 2,
+    "title": "4. Kumārapañhavaṇṇanā",
+    "translations": [],
+    "layer": "atthakatha",
+    "paragraphs": 92,
+    "chars": 20698,
+    "parent": 3,
+    "prev": 294,
+    "next": 315,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 315,
+    "level": 4,
+    "title": "Aṭṭhuppatti",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "အဋ္ဌုပ္ပတ္တိ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 552,
+    "parent": 314,
+    "prev": 294,
+    "next": 319,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 314,
+        "title": "4. Kumārapañhavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 319,
+    "level": 4,
+    "title": "Nikkhepappayojanaṃ",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "နိက္ခေပပ္ပယောဇနံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 608,
+    "parent": 314,
+    "prev": 315,
+    "next": 322,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 314,
+        "title": "4. Kumārapañhavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 322,
+    "level": 4,
+    "title": "Pañhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "ပဉှဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 84,
+    "chars": 19517,
+    "parent": 314,
+    "prev": 319,
+    "next": 407,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 314,
+        "title": "4. Kumārapañhavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 406,
+    "level": 2,
+    "title": "5. Maṅgalasuttavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "๕. อรรถกถามงคลสูตร"
+      },
+      {
+        "lang": "zh",
+        "title": "吉祥经注"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 371,
+    "chars": 97970,
+    "parent": 3,
+    "prev": 322,
+    "next": 407,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 407,
+    "level": 4,
+    "title": "Nikkhepappayojanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ประโยชน์แห่งบทตั้ง"
+      },
+      {
+        "lang": "my",
+        "title": "နိက္ခေပပ္ပယောဇနံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 526,
+    "parent": 406,
+    "prev": 322,
+    "next": 410,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 410,
+    "level": 4,
+    "title": "Paṭhamamahāsaṅgītikathā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ในที่นี้ กถาพรรณนาปฐมมหาสังคายนา"
+      },
+      {
+        "lang": "my",
+        "title": "ပဌမမဟာသင်္ဂီတိကထာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 50,
+    "chars": 16496,
+    "parent": 406,
+    "prev": 407,
+    "next": 460,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 460,
+    "level": 4,
+    "title": "Evamiccādipāṭhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาปาฐะว่า เอวํ เป็นต้น"
+      },
+      {
+        "lang": "my",
+        "title": "ဧဝမိစ္စာဒိပါဌဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 87,
+    "chars": 25523,
+    "parent": 406,
+    "prev": 410,
+    "next": 547,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 547,
+    "level": 4,
+    "title": "Maṅgalapañhasamuṭṭhānakathā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "เรื่องมูลเหตุเกิดมงคลปัญหา"
+      },
+      {
+        "lang": "my",
+        "title": "မင်္ဂလပဉှသမုဋ္ဌာနကထာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 12,
+    "chars": 7199,
+    "parent": 406,
+    "prev": 460,
+    "next": 559,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 559,
+    "level": 4,
+    "title": "Bahūdevātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า พหู เทวา"
+      },
+      {
+        "lang": "my",
+        "title": "ဗဟူဒေဝါတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 2087,
+    "parent": 406,
+    "prev": 547,
+    "next": 567,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 567,
+    "level": 4,
+    "title": "Asevanācātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า อเสวนา จ"
+      },
+      {
+        "lang": "my",
+        "title": "အသေဝနာစာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 45,
+    "chars": 10377,
+    "parent": 406,
+    "prev": 559,
+    "next": 612,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 612,
+    "level": 4,
+    "title": "Patirūpadesavāsocātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ปฏิรูปเทสวาโส จ"
+      },
+      {
+        "lang": "my",
+        "title": "ပတိရူပဒေသဝါသောစာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 3667,
+    "parent": 406,
+    "prev": 567,
+    "next": 622,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 622,
+    "level": 4,
+    "title": "Bāhusaccañcātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า พาหุสจฺจญฺจ"
+      },
+      {
+        "lang": "my",
+        "title": "ဗာဟုသစ္စဉ္စာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 19,
+    "chars": 3292,
+    "parent": 406,
+    "prev": 612,
+    "next": 641,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 641,
+    "level": 4,
+    "title": "Mātāpituupaṭṭhānantigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า มาตาปิตุอุปฏฺฐานํ"
+      },
+      {
+        "lang": "my",
+        "title": "မာတာပိတုဥပဋ္ဌာနန္တိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 29,
+    "chars": 4783,
+    "parent": 406,
+    "prev": 622,
+    "next": 670,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 670,
+    "level": 4,
+    "title": "Dānañcātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ทานญฺจ"
+      },
+      {
+        "lang": "my",
+        "title": "ဒါနဉ္စာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 15,
+    "chars": 2847,
+    "parent": 406,
+    "prev": 641,
+    "next": 685,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 685,
+    "level": 4,
+    "title": "Āratītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า อารตี"
+      },
+      {
+        "lang": "my",
+        "title": "အာရတီတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 2812,
+    "parent": 406,
+    "prev": 670,
+    "next": 695,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 695,
+    "level": 4,
+    "title": "Gāravocātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า คารโว จ"
+      },
+      {
+        "lang": "my",
+        "title": "ဂါရဝေါစာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 22,
+    "chars": 6641,
+    "parent": 406,
+    "prev": 685,
+    "next": 717,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 717,
+    "level": 4,
+    "title": "Khantīcātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ขนตี จ"
+      },
+      {
+        "lang": "my",
+        "title": "ခန္တီစာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 30,
+    "chars": 3989,
+    "parent": 406,
+    "prev": 695,
+    "next": 747,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 747,
+    "level": 4,
+    "title": "Tapocātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ตโป จ"
+      },
+      {
+        "lang": "my",
+        "title": "တ‌ပေါစာတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 2158,
+    "parent": 406,
+    "prev": 717,
+    "next": 755,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 755,
+    "level": 4,
+    "title": "Phuṭṭhassalokadhammehītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ผุฏฺฐสฺส โลกธมฺเมหิ"
+      },
+      {
+        "lang": "my",
+        "title": "ဖုဋ္ဌဿလောကဓမ္မေဟီတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 11,
+    "chars": 1839,
+    "parent": 406,
+    "prev": 747,
+    "next": 766,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 766,
+    "level": 4,
+    "title": "Etādisānītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า เอตาทิสานิ"
+      },
+      {
+        "lang": "my",
+        "title": "ဧတာဒိသာနီတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 11,
+    "chars": 3712,
+    "parent": 406,
+    "prev": 755,
+    "next": 778,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 406,
+        "title": "5. Maṅgalasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 777,
+    "level": 2,
+    "title": "6. Ratanasuttavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนารัตนสูตร"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 145,
+    "chars": 64559,
+    "parent": 3,
+    "prev": 766,
+    "next": 778,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 778,
+    "level": 4,
+    "title": "Nikkhepappayojanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ประโยชน์แห่งบทตั้ง"
+      },
+      {
+        "lang": "my",
+        "title": "နိက္ခေပပ္ပယောဇနံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 657,
+    "parent": 777,
+    "prev": 766,
+    "next": 784,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 784,
+    "level": 4,
+    "title": "Vesālivatthu",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "เรื่องกรุงเวสาลี"
+      },
+      {
+        "lang": "my",
+        "title": "ဝေသာလိဝတ္ထု"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 4015,
+    "parent": 777,
+    "prev": 778,
+    "next": 790,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 790,
+    "level": 4,
+    "title": "Bhagavato nimantanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "การนิมนต์พระผู้มีพระภาคเจ้า"
+      },
+      {
+        "lang": "my",
+        "title": "ဘဂဝတော နိမန္တနံ"
+      },
+      {
+        "lang": "zh",
+        "title": "邀请世尊"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 12,
+    "chars": 6586,
+    "parent": 777,
+    "prev": 784,
+    "next": 802,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 802,
+    "level": 4,
+    "title": "Yānīdhātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ยานีธ"
+      },
+      {
+        "lang": "my",
+        "title": "ယာနီဓါတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「在此」﹙等﹚的偈颂) (ß Yà nãdha bhå tà ni samà gatà ni,\nbhummà ni và yà ni'va antalikkhe,\nsabbe'va bhå tà sumanà bhavantu,\natho'pi sakkacca suõ antu bhà sita§ .û ) 凡集在此诸鬼神，无论地居或空居，\n愿一切鬼神欢喜，并恭敬听闻所说。)"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 2731,
+    "parent": 777,
+    "prev": 790,
+    "next": 808,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 808,
+    "level": 4,
+    "title": "Tasmā hītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ตสฺมา หิ"
+      },
+      {
+        "lang": "my",
+        "title": "တသ္မာ ဟီတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「故(一切鬼神倾听)」﹙等﹚的偈颂)\n(ß Tasmà hi bhå tà nisà metha sabbe,\nmetta§ karotha mà nusiyà pajà ya,\ndivà ca ratto ca haranti ye bali§ ,\ntasmà hi ne rakkhatha appamattà .û ti.\n故鬼神，一切倾听：散播慈爱给人类，\n日夜带来献供祀，故护他们莫放逸。)"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 16,
+    "chars": 2946,
+    "parent": 777,
+    "prev": 802,
+    "next": 824,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 824,
+    "level": 4,
+    "title": "Yaṃkiñcītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ยงฺกิญจิ"
+      },
+      {
+        "lang": "my",
+        "title": "ယံကိဉ္စီတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「凡(此世他世财富)」﹙等﹚的偈颂) (ß Ya§ ki¤ ci vitta§ idha và hura§ và ,\nsaggesu và ya§ ratana§ paõ ãta§ ,\nna no sama§ atthi Tathà gatena,\nidam'pi Buddhe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n凡此世他世财富，或者天界殊胜宝，\n无与如来等同者，这是佛的殊胜宝，\n以此真实愿平安。)"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 28,
+    "chars": 15305,
+    "parent": 777,
+    "prev": 808,
+    "next": 852,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 852,
+    "level": 4,
+    "title": "Khayaṃ virāgantigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ขยํ วิราคํ"
+      },
+      {
+        "lang": "my",
+        "title": "ခယ ဝိရာဂန္တိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1475,
+    "parent": 777,
+    "prev": 824,
+    "next": 855,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 855,
+    "level": 4,
+    "title": "Yaṃ buddhaseṭṭhotigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ยมฺพุทฺธเสฏฺโฐ"
+      },
+      {
+        "lang": "my",
+        "title": "ယံ ဗုဒ္ဓသေဋ္ဌောတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「最上佛(所赞)」﹙等﹚的偈颂)\n(ß Yam Buddhaseññho parivaõ õ ayã suci§ ,\nsamà dhimà nantarika¤ ¤ amà hu,\nsamà dhinà tena samo na vijjati,\nidam'pi Dhamme ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n最上佛所赞清浄，即是称为无间定，\n无与该定等同者，这是法的殊胜宝，\n以此真实愿平安。)"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1888,
+    "parent": 777,
+    "prev": 852,
+    "next": 860,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 860,
+    "level": 4,
+    "title": "Ye puggalātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาว่า เย ปคฺคลา"
+      },
+      {
+        "lang": "my",
+        "title": "ယေ ပုဂ္ဂလာတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(四双八)辈众」﹙等﹚的偈颂)\n(ß Ye puggalà aññha sata§ pasatthà ,\ncattà ri età ni yugà ni honti,\nte dakkhiõ eyyà Sugatassa sà vakà ,\netesu dinnà ni mahapphalà ni,\nidam'pi Saï ghe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n被寂静者所称赞，即是四双八辈众，\n善至弟子堪受供，布施他们得大果，\n这是"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 7,
+    "chars": 2989,
+    "parent": 777,
+    "prev": 855,
+    "next": 867,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 867,
+    "level": 4,
+    "title": "Ye suppayuttātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "ယေ သုပ္ပယုတ္တာတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(以坚固心)善从事」﹙等﹚的偈颂)\n(ß Ye suppayuttà manasà daëhena,\nnikkà mino Gotamasà sanamhi,te pattipattà amata§ vigayha,\nladdhà mudhà nibbuti§ bhu¤ jamà nà ,\nidam'pi Saï ghe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û 以坚固心善从事，离欲苟答马之教，\n彼得利得入不死，免费获得享寂灭， 这是僧的殊胜"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 1853,
+    "parent": 777,
+    "prev": 860,
+    "next": 871,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 871,
+    "level": 4,
+    "title": "Yathindakhīlotigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ยถินฺทขีโล"
+      },
+      {
+        "lang": "my",
+        "title": "ယထိန္ဒခီလောတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「犹如帝柱(依地立)」﹙等﹚的偈颂)\n(ß Yath'indakhãlo pañhavi§ sito siyà ,\ncatubbhi và tebhi asampakampiyo,\ntathå pama§ sappurisa§ vadà mi,\nyo ariyasaccà ni avecca passati,\nidam'pi Saï ghe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n犹如帝柱依地立，四面来风不动摇；\n我说如此善男子，确实照见诸圣"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 2016,
+    "parent": 777,
+    "prev": 867,
+    "next": 876,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 876,
+    "level": 4,
+    "title": "Ye ariyasaccānītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า เย อริยสจฺจานิ"
+      },
+      {
+        "lang": "my",
+        "title": "ယေ အရိယသစ္စာနီတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「凡(明了)诸圣谛者」﹙等﹚的偈颂) (ß Ye ariyasaccà ni vibhà vayanti,\ngambhãrapa¤ ¤ ena sudesità ni,\nki¤ cà pi te honti bhusappamattà ,\nna te bhava§ aññhama§ à diyanti,\nidam'pi Saï ghe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n凡明了诸圣谛者，乃深慧者所善说，\n即使他们极放逸，也不受取第八有，"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1625,
+    "parent": 777,
+    "prev": 871,
+    "next": 881,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 881,
+    "level": 4,
+    "title": "Sahāvassātigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า สหาวสฺส"
+      },
+      {
+        "lang": "my",
+        "title": "သဟာဝဿာတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「就在(见具足)同时」﹙等﹚的偈颂)\n(ß Sahà 'v'assa dassanasampadà ya,\ntay'assu dhammà jahità bhavanti,\nsakkà yadiññhi vicikicchita¤ ca,\nsãlabbata§ và pi yadatthi ki¤ ci,\ncatå h'apà yehi ca vippamutto,\ncha cà bhiñhà nà ni abhabbo kà tu§ ,\nidam'pi Saï ghe ratana§ paõ ãt"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 2121,
+    "parent": 777,
+    "prev": 876,
+    "next": 884,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 884,
+    "level": 4,
+    "title": "Catūhapāyehītigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า จตูหปาเยหิ"
+      },
+      {
+        "lang": "my",
+        "title": "စတူဟပါယေဟီတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(已经解脱)四恶趣」﹙等﹚的偈颂)"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 1733,
+    "parent": 777,
+    "prev": 881,
+    "next": 888,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 888,
+    "level": 4,
+    "title": "Kiñcāpi sotigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า กิญฺจาปิ โส"
+      },
+      {
+        "lang": "my",
+        "title": "ကိဉ္စာပိ သောတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「即使他(造)某(恶业)」﹙等﹚的偈颂)\n(ß Ki¤ cà pi so kamma§ karoti pà paka§ ,\nkà yena và cà uda cetasà và ,\nabhabbo so tassa pañicchà dà ya,\nabhabbatà diññhapadassa vuttà ,\nidam'pi Saï ghe ratana§ paõ ãta§ ,\netena saccena suvatthi hotu.û\n即使他造某恶业，经由身、语或者意，\n他不可能隐瞒它，谓见道者"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 2118,
+    "parent": 777,
+    "prev": 884,
+    "next": 894,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 894,
+    "level": 4,
+    "title": "Vanappagumbetigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า วนปฺปคุมฺเพ"
+      },
+      {
+        "lang": "my",
+        "title": "ဝနပ္ပဂုမ္ဗေတိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(花开)森林树丛(上)」﹙等﹚的偈颂)\n(Vanappagumbe yathā phussitagge, gimhānamāse paṭhamasmiṃ gimhe;\nTathūpamaṃ dhammavaraṃ adesayi, nibbānagāmiṃ paramaṃ hitāya;\nIdampi buddhe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.\n犹如热季第一月，花开森林树丛上；\n譬喻所说最胜法，导至涅槃最上益，\n这是佛的殊胜宝，以此真实"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 2037,
+    "parent": 777,
+    "prev": 888,
+    "next": 898,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 898,
+    "level": 4,
+    "title": "Varo varaññūtigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า วโร วรญฺญู"
+      },
+      {
+        "lang": "my",
+        "title": "ဝရော ဝရညူတိဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1874,
+    "parent": 777,
+    "prev": 894,
+    "next": 903,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 903,
+    "level": 4,
+    "title": "Khīṇantigāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาว่า ขีณํ"
+      },
+      {
+        "lang": "my",
+        "title": "ခီဏန္တိဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(旧的)已尽(不生新)」﹙等﹚的偈颂)\nKhīṇaṃ purāṇaṃ nava natthi sambhavaṃ, \nvirattacittāyatike bhavasmiṃ;\nTe khīṇabījā avirūḷhichandā, \nnibbanti dhīrā yathāyaṃ[ yathayaṃ( ka.)] padīpo;\nIdampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu\n旧的已尽不生新，在未来有心离贪， 种子已尽不增欲"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 2544,
+    "parent": 777,
+    "prev": 898,
+    "next": 908,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 908,
+    "level": 4,
+    "title": "Yānīdhātigāthāttayavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนา ๓ คาถาว่า ยานีธ เป็นต้น"
+      },
+      {
+        "lang": "my",
+        "title": "ယာနီဓါတိဂါထာတ္တယဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释「(凡集)在此(诸鬼神)」﹙等﹚的三首偈颂)\nYānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;\nTathāgataṃ devamanussapūjitaṃ, buddhaṃ namassāma suvatthi hotu.\n(帝释天王说：)\n凡集在此诸鬼神，无论地居或空居，\n如来受天人崇敬，我们敬佛愿平安。\nYānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;\nTa"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 14,
+    "chars": 8025,
+    "parent": 777,
+    "prev": 903,
+    "next": 923,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 777,
+        "title": "6. Ratanasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 922,
+    "level": 2,
+    "title": "7. Tirokuṭṭasuttavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อรรถกถาติโตกุฑฑสูตร"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 99,
+    "chars": 23462,
+    "parent": 3,
+    "prev": 908,
+    "next": 923,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 923,
+    "level": 4,
+    "title": "Nikkhepappayojanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ประโยชน์แห่งการตั้งพระสูตร"
+      },
+      {
+        "lang": "my",
+        "title": "နိက္ခေပပ္ပယောဇနံ"
+      },
+      {
+        "lang": "zh",
+        "title": "（排在这里的目的）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 658,
+    "parent": 922,
+    "prev": 908,
+    "next": 927,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 927,
+    "level": 4,
+    "title": "Anumodanākathā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "กถาอนุโมทนา"
+      },
+      {
+        "lang": "my",
+        "title": "အနုမောဒနာကထာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（随喜论）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 19,
+    "chars": 6801,
+    "parent": 922,
+    "prev": 923,
+    "next": 946,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 946,
+    "level": 4,
+    "title": "Paṭhamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "ပဌမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第一偈）\n\n（“Tirokuṭṭesu tiṭṭhanti, sandhisiṅghāṭakesu ca;\nDvārabāhāsu tiṭṭhanti, āgantvāna sakaṃ gharaṃ.û\n他们站着在墙外，及马路的交接处，\n他们站在门柱旁，来到了自己的家。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 2,
+    "chars": 918,
+    "parent": 922,
+    "prev": 927,
+    "next": 948,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 948,
+    "level": 4,
+    "title": "Dutiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่"
+      },
+      {
+        "lang": "my",
+        "title": "ဒုတိယဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释第二偈）\n\n（“Pahūte annapānamhi, khajjabhojje upaṭṭhite;\nNa tesaṃ koci sarati, sattānaṃ kammapaccayā.\n准备丰盛的食物，饮料、副食与主食，\n由于有情的业缘，无人能记得他们。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 1698,
+    "parent": 922,
+    "prev": 946,
+    "next": 954,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 954,
+    "level": 4,
+    "title": "Tatiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๓"
+      },
+      {
+        "lang": "my",
+        "title": "တတိယဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第三偈）\n\n（“Evaṃ dadanti ñātīnaṃ, ye honti anukampakā;\nSuciṃ paṇītaṃ kālena, kappiyaṃ pānabhojanaṃ.û\n他们由于有悲悯，如此布施为诸亲；\n饮料食物皆清净，殊胜适时与适宜。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 1217,
+    "parent": 922,
+    "prev": 948,
+    "next": 960,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 960,
+    "level": 4,
+    "title": "Catutthagāthāpubbaddhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "การพรรณนาคาถาที่ ๔ สัมพันธ์กับคาถาที่ ๓"
+      },
+      {
+        "lang": "my",
+        "title": "စတုတ္ထဂါထာပုဗ္ဗဒ္ဓဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第四前半偈）\n\n（“Idaṃ vo ñātīnaṃ hotu, sukhitā hontu ñātayo.\n“愿这（施与）亲戚们，愿诸亲戚得快乐！”）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 9,
+    "chars": 938,
+    "parent": 922,
+    "prev": 954,
+    "next": 969,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 969,
+    "level": 4,
+    "title": "Catutthagāthāparaddhapañcamagāthāpubbaddhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาตอนปลายของคาถาที่ ๔ สัมพันธ์กับตอนต้นของคาถาที่ ๕"
+      },
+      {
+        "lang": "my",
+        "title": "စတုတ္ထဂါထာပရဒ္ဓပဉ္စမဂါထာပုဗ္ဗဒ္ဓဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第四后半偈及第五前半偈）\n\n（“ Te ca tattha samāgantvā, ñātipetā samāgatā;\nPahūte annapānamhi, sakkaccaṃ anumodare.\n来此聚集诸亡亲，他们来集在此处，\n丰富食物并饮料，他们恭敬地随喜：）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1066,
+    "parent": 922,
+    "prev": 960,
+    "next": 972,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 972,
+    "level": 4,
+    "title": "Pañcamagāthāparaddhachaṭṭhagāthāpubbaddhavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาตอนปลายของคาถาที่ ๕ สัมพันธ์กับตอนต้นของคาถาที่ ๖"
+      },
+      {
+        "lang": "my",
+        "title": "ပဉ္စမဂါထာပရဒ္ဓဆဋ္ဌဂါထာပုဗ္ဗဒ္ဓဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第五后半偈及第六前半偈）\n\n（“Ciraṃ jīvantu no ñātī, yesaṃ hetu labhāmase;\nAmhākañca katā pūjā, dāyakā ca anipphalā.\n“我们获得之原因，愿我们亲戚长寿！\n已对我们做供养，施者并非无果报。”）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 14,
+    "chars": 3472,
+    "parent": 922,
+    "prev": 969,
+    "next": 986,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 986,
+    "level": 4,
+    "title": "Chaṭṭhagāthāparaddhasattamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาตอนปลายของคาถาที่ ๖ สัมพันธ์กับคาถาที่ ๗"
+      },
+      {
+        "lang": "my",
+        "title": "ဆဋ္ဌဂါထာပရဒ္ဓသတ္တမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第六后半偈及第七偈）\n\n（“Na hi tattha kasi atthi, gorakkhettha na vijjati;\nVaṇijjā tādisī natthi, hiraññena kayokayaṃ.\nIto dinnena yāpenti, petā kālaṅkatā tahiṃ.û\n那里既没有农耕，那里也没有牧牛，\n同样的没有贸易，也没有黄金买卖。\n由此布施而赡养，亡故在那的饿鬼。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 1275,
+    "parent": 922,
+    "prev": 972,
+    "next": 992,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 992,
+    "level": 4,
+    "title": "Aṭṭhamanavamagāthādvayavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาสองคาถาคือคาถาที่ ๘ และคาถาที่ ๙"
+      },
+      {
+        "lang": "my",
+        "title": "အဋ္ဌမနဝမဂါထာဒွယဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第八及第九偈）\n-（“Unname udakaṃ vuṭṭhaṃ, yathā ninnaṃ pavattati;\n\nEvameva ito dinnaṃ, petānaṃ upakappati.\nYathā vārivahā pūrā, paripūrenti sāgaraṃ;\nEvameva ito dinnaṃ, petānaṃ upakappati.û\n犹如高处的雨 “雨（vuṭṭhaṃ）”，锡兰版为“流（vaṭṭaṃ）”。水，向着低处而运流；\n如是由此的布施，得以资益诸饿鬼！\n犹如充满的流"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 752,
+    "parent": 922,
+    "prev": 986,
+    "next": 995,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 995,
+    "level": 4,
+    "title": "Dasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๐"
+      },
+      {
+        "lang": "my",
+        "title": "ဒသမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第十偈）\n\n（“Adāsi me akāsi me, ñātimittā sakhā ca me.\nPetānaṃ dakkhiṇaṃ dajjā, pubbe katamanussaraṃ.û\n“他曾施我为我做，是我的亲友同伴。”\n忆及先前他所做，应为饿鬼行布施。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 907,
+    "parent": 922,
+    "prev": 992,
+    "next": 998,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 998,
+    "level": 4,
+    "title": "Ekādasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๑"
+      },
+      {
+        "lang": "my",
+        "title": "ဧကာဒသမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第十一偈）\n\n（“Na hi ruṇṇaṃ vā soko vā, yā caññā paridevanā;\nNa taṃ petānamatthāya, evaṃ tiṭṭhanti ñātayo.û\n不要哭泣勿忧愁，不要任何的悲泣！\n处在如此的亲戚，对那饿鬼无利益。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 750,
+    "parent": 922,
+    "prev": 995,
+    "next": 1004,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1004,
+    "level": 4,
+    "title": "Dvādasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๒"
+      },
+      {
+        "lang": "my",
+        "title": "ဒွါဒသမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第十二偈）\n\n（“Ayañca kho dakkhiṇā dinnā, saṅghamhi suppatiṭṭhitā;\nDīgharattaṃ hitāyassa, ṭhānaso upakappati.û\n做了这样的布施，施与僧团善住立，\n对于长夜有利益，立刻即能得资益。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1135,
+    "parent": 922,
+    "prev": 998,
+    "next": 1007,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1007,
+    "level": 4,
+    "title": "Terasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถานี้ ๑๓"
+      },
+      {
+        "lang": "my",
+        "title": "တေရသမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第十三偈）\n\n（“So ñātidhammo ca ayaṃ nidassito,\npetāna pūjā ca katā uḷārā.\nBalañca bhikkhūnamanuppadinnaṃ,\ntumhehi puññaṃ pasutaṃ anappakanti.û\n已经示此亲戚法，供养饿鬼实广大，\n布施比库威力强，你们福德实非小。）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 14,
+    "chars": 1851,
+    "parent": 922,
+    "prev": 1004,
+    "next": 1022,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 922,
+        "title": "7. Tirokuṭṭasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1021,
+    "level": 2,
+    "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อรรถกถานิธิกัณฑสูตร"
+      },
+      {
+        "lang": "zh",
+        "title": "伏藏经注"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 109,
+    "chars": 23466,
+    "parent": 3,
+    "prev": 1007,
+    "next": 1022,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1022,
+    "level": 4,
+    "title": "Nikkhepakāraṇaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "เหตุตั้งพระสูตร"
+      },
+      {
+        "lang": "my",
+        "title": "နိက္ခေပကာရဏံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 556,
+    "parent": 1021,
+    "prev": 1007,
+    "next": 1027,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1027,
+    "level": 4,
+    "title": "Suttaṭṭhuppatti",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "เหตุเกิดพระสูตร"
+      },
+      {
+        "lang": "my",
+        "title": "သုတ္တဋ္ဌုပ္ပတ္တိ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 891,
+    "parent": 1021,
+    "prev": 1022,
+    "next": 1032,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1032,
+    "level": 4,
+    "title": "Paṭhamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑"
+      },
+      {
+        "lang": "my",
+        "title": "ပဌမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1964,
+    "parent": 1021,
+    "prev": 1027,
+    "next": 1035,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1035,
+    "level": 4,
+    "title": "Dutiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "ဒုတိယဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 9,
+    "chars": 1625,
+    "parent": 1021,
+    "prev": 1032,
+    "next": 1044,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1044,
+    "level": 4,
+    "title": "Tatiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๓"
+      },
+      {
+        "lang": "my",
+        "title": "တတိယဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 900,
+    "parent": 1021,
+    "prev": 1035,
+    "next": 1049,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1049,
+    "level": 4,
+    "title": "Catutthapañcamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๔ และที่ ๕"
+      },
+      {
+        "lang": "my",
+        "title": "စတုတ္ထပဉ္စမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 9,
+    "chars": 1202,
+    "parent": 1021,
+    "prev": 1044,
+    "next": 1058,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1058,
+    "level": 4,
+    "title": "Chaṭṭhagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๖"
+      },
+      {
+        "lang": "my",
+        "title": "ဆဋ္ဌဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 1576,
+    "parent": 1021,
+    "prev": 1049,
+    "next": 1064,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1064,
+    "level": 4,
+    "title": "Sattamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๗"
+      },
+      {
+        "lang": "my",
+        "title": "သတ္တမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "(解释第七偈）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 1573,
+    "parent": 1021,
+    "prev": 1058,
+    "next": 1074,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1074,
+    "level": 4,
+    "title": "Aṭṭhamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๘"
+      },
+      {
+        "lang": "my",
+        "title": "အဋ္ဌမဂါထာဝဏ္ဏနာ"
+      },
+      {
+        "lang": "zh",
+        "title": "（解释第八偈）"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 8,
+    "chars": 2130,
+    "parent": 1021,
+    "prev": 1064,
+    "next": 1082,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1082,
+    "level": 4,
+    "title": "Navamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๙"
+      },
+      {
+        "lang": "my",
+        "title": "နဝမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1033,
+    "parent": 1021,
+    "prev": 1074,
+    "next": 1087,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1087,
+    "level": 4,
+    "title": "Dasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๐"
+      },
+      {
+        "lang": "my",
+        "title": "ဒသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 11,
+    "chars": 1410,
+    "parent": 1021,
+    "prev": 1082,
+    "next": 1098,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1098,
+    "level": 4,
+    "title": "Ekādasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "ဧကာဒသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 10,
+    "chars": 2751,
+    "parent": 1021,
+    "prev": 1087,
+    "next": 1108,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1108,
+    "level": 4,
+    "title": "Dvādasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๒ พระผู้มีพระภาคเจ้า ครั้นทรงแสดงสมบัติของเทวดาและมนุษย์ ที่ต่ำกว่าสมบัติคือความเป็นพระราชา ที่บุคคลพึงได้ด้วยบุญญานุภาพ ด้วยคาถามอย่างนี้แล้ว บัดนี้ เมื่อทรงแสดงสมบัติคือความเป็นพระราชาทั้งสองนั้น จึงตรัสคาถานี้ว่า ความเป็นพระราชาเฉพาะประเ"
+      },
+      {
+        "lang": "my",
+        "title": "ဒွါဒသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 827,
+    "parent": 1021,
+    "prev": 1098,
+    "next": 1111,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1111,
+    "level": 4,
+    "title": "Terasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๓"
+      },
+      {
+        "lang": "my",
+        "title": "တေရသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1170,
+    "parent": 1021,
+    "prev": 1108,
+    "next": 1116,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1116,
+    "level": 4,
+    "title": "Cuddasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๔"
+      },
+      {
+        "lang": "my",
+        "title": "စုဒ္ဒသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 1052,
+    "parent": 1021,
+    "prev": 1111,
+    "next": 1120,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1120,
+    "level": 4,
+    "title": "Pannarasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๕"
+      },
+      {
+        "lang": "my",
+        "title": "ပန္နရသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 861,
+    "parent": 1021,
+    "prev": 1116,
+    "next": 1123,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1123,
+    "level": 4,
+    "title": "Soḷasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑๖"
+      },
+      {
+        "lang": "my",
+        "title": "သောဠသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 7,
+    "chars": 1920,
+    "parent": 1021,
+    "prev": 1120,
+    "next": 1131,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1021,
+        "title": "8. Nidhikaṇḍasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1130,
+    "level": 2,
+    "title": "9. Mettasuttavaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "อรรถกถาเมตตสูตร"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 106,
+    "chars": 33731,
+    "parent": 3,
+    "prev": 1123,
+    "next": 1131,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1131,
+    "level": 4,
+    "title": "Nikkhepappayojanaṃ",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "ประโยชน์ของการตั้งสูตร"
+      },
+      {
+        "lang": "my",
+        "title": "နိက္ခေပပ္ပယောဇနံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 5,
+    "chars": 1083,
+    "parent": 1130,
+    "prev": 1123,
+    "next": 1136,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1136,
+    "level": 4,
+    "title": "Nidānasodhanaṃ",
+    "translations": [
+      {
+        "lang": "my",
+        "title": "နိဒါနသောဓနံ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 12,
+    "chars": 5822,
+    "parent": 1130,
+    "prev": 1131,
+    "next": 1148,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1148,
+    "level": 4,
+    "title": "Paṭhamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๑"
+      },
+      {
+        "lang": "my",
+        "title": "ပဌမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 14,
+    "chars": 7155,
+    "parent": 1130,
+    "prev": 1136,
+    "next": 1162,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1162,
+    "level": 4,
+    "title": "Dutiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๒"
+      },
+      {
+        "lang": "my",
+        "title": "ဒုတိယဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 11,
+    "chars": 4523,
+    "parent": 1130,
+    "prev": 1148,
+    "next": 1173,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1173,
+    "level": 4,
+    "title": "Tatiyagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๓"
+      },
+      {
+        "lang": "my",
+        "title": "တတိယဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 1743,
+    "parent": 1130,
+    "prev": 1162,
+    "next": 1179,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1179,
+    "level": 4,
+    "title": "Catutthagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๔"
+      },
+      {
+        "lang": "my",
+        "title": "စတုတ္ထဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 6,
+    "chars": 2727,
+    "parent": 1130,
+    "prev": 1173,
+    "next": 1185,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1185,
+    "level": 4,
+    "title": "Pañcamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๕"
+      },
+      {
+        "lang": "my",
+        "title": "ပဉ္စမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 1260,
+    "parent": 1130,
+    "prev": 1179,
+    "next": 1189,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1189,
+    "level": 4,
+    "title": "Chaṭṭhagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๖"
+      },
+      {
+        "lang": "my",
+        "title": "ဆဋ္ဌဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 1457,
+    "parent": 1130,
+    "prev": 1185,
+    "next": 1192,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1192,
+    "level": 4,
+    "title": "Sattamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๗"
+      },
+      {
+        "lang": "my",
+        "title": "သတ္တမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 3,
+    "chars": 500,
+    "parent": 1130,
+    "prev": 1189,
+    "next": 1195,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1195,
+    "level": 4,
+    "title": "Aṭṭhamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๘"
+      },
+      {
+        "lang": "my",
+        "title": "အဋ္ဌမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 4,
+    "chars": 1838,
+    "parent": 1130,
+    "prev": 1192,
+    "next": 1199,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1199,
+    "level": 4,
+    "title": "Navamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "พรรณนาคาถาที่ ๙ พระผู้มีพระภาคเจ้า ครั้น ทรงแสดงการเจริญเมตตาภาวนาอย่างนี้แล้วเมื่อทรงแสดงความไม่มีอิริยาบถแน่นอนของผู้ประกอบเนื่อง ๆ ซึ่งการเจริญเมตตานั้นอยู่ จึงตรัสว่า ติฏฺฐํ จรํ ฯ เป ฯ อธิฏฺเฐยฺย ดังนี้. คาถานั้นมีความว่า ผู้เจริญเมตตาเมื่อเจริญเมตตาม"
+      },
+      {
+        "lang": "my",
+        "title": "နဝမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 7,
+    "chars": 1821,
+    "parent": 1130,
+    "prev": 1195,
+    "next": 1206,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1206,
+    "level": 4,
+    "title": "Dasamagāthāvaṇṇanā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "การพรรณนาคาถาที่ ๑๐"
+      },
+      {
+        "lang": "my",
+        "title": "ဒသမဂါထာဝဏ္ဏနာ"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 14,
+    "chars": 2338,
+    "parent": 1130,
+    "prev": 1199,
+    "next": 1220,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "book": 116,
+    "para": 1220,
+    "level": 4,
+    "title": "Nigamanakathā",
+    "translations": [
+      {
+        "lang": "en",
+        "title": "นิคมกถา"
+      },
+      {
+        "lang": "my",
+        "title": "နိဂမနကထာ"
+      },
+      {
+        "lang": "zh",
+        "title": "结论"
+      }
+    ],
+    "layer": "atthakatha",
+    "paragraphs": 16,
+    "chars": 1444,
+    "parent": 1130,
+    "prev": 1206,
+    "next": null,
+    "path": [
+      {
+        "book": 134,
+        "para": 134,
+        "title": "khuddakapāṭha-aṭṭhakathā",
+        "level": 0
+      },
+      {
+        "book": 116,
+        "para": 3,
+        "title": "Khuddakapāṭha-aṭṭhakathā",
+        "level": 1
+      },
+      {
+        "book": 116,
+        "para": 1130,
+        "title": "9. Mettasuttavaṇṇanā",
+        "level": 2
+      }
+    ]
+  }
+]

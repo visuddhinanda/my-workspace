@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sammādiṭṭhi 由 sammā（正确地）与 diṭṭhi（见）组成。[[paṭisambhidāmagga-aṭṭhakathā]]给出三种字义：“*Sammā passati, sammā vā tāya passanti, pasatthā sundarā vā diṭṭhīti sammādiṭṭhi*”（正确地见，或者以它正确地见，或者是值得称赞的、美好的见，所以名正见）。{{para|id=120-421|title=paṭisambhidāmagga-aṭṭhakathā 421|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说相同，并说：“*dassanaṭṭhena sammādiṭṭhi*”（以见之义为正见）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅga-aṭṭhakathā]]以特相来说：“*Tattha sammā dassanalakkhaṇā sammādiṭṭhi*”（其中，以正确地见为特相的是正见）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
+sammādiṭṭhi 由 sammā（正确地）与 diṭṭhi（见）组成。[[paṭisambhidāmaggaaṭṭhakathā]]给出三种字义：“*Sammā passati, sammā vā tāya passanti, pasatthā sundarā vā diṭṭhīti sammādiṭṭhi*”（正确地见，或者以它正确地见，或者是值得称赞的、美好的见，所以名正见）。{{para|id=120-421|title=paṭisambhidāmagga-aṭṭhakathā 421|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说相同，并说：“*dassanaṭṭhena sammādiṭṭhi*”（以见之义为正见）。{{para|id=96-1217|title=dhammasaṅgaṇī-aṭṭhakathā 1217|style=reference}}[[vibhaṅgaaṭṭhakathā]]以特相来说：“*Tattha sammā dassanalakkhaṇā sammādiṭṭhi*”（其中，以正确地见为特相的是正见）。{{para|id=97-515|title=vibhaṅga-aṭṭhakathā 515|style=reference}}
 
 “正见”一词也可指具正见的人。[[papañcasūdanī]]解释《正见经》的标题句时说：“*Tattha sammādiṭṭhīti sobhanāya pasatthāya ca diṭṭhiyā samannāgato*”（这里的“正见”，是具有美好、值得称赞之见的人）；当它用于法时，则指“*sobhanā pasatthā ca diṭṭhi*”（美好而值得称赞的见）。{{para|id=130-936|title=papañcasūdanī 936|style=reference}}
 

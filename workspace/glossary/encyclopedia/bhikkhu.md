@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[vibhaṅga-aṭṭhakathā]]在《分别论义注》的《释义（Niddesavaṇṇanā）》中解释词根义：“*Bhikkhatīti yācati. Yo hi koci bhikkhati, bhikkhaṃ esati gavesati, so taṃ labhatu vā mā vā, atha kho bhikkhatīti bhikkhu*”（“乞”就是求。凡是乞、寻求食物的人，不论得或不得，因为他乞，所以是比库）。{{para|id=97-1535|title=vibhaṅga-aṭṭhakathā 1535|style=reference}}同段又说：“*Bhikkhakoti byañjanena padaṃ vaḍḍhitaṃ; bhikkhanadhammatāya bhikkhūti attho*”（“乞者”是以字母增广了词形，意思是：以乞为其本性，所以是比库）。{{para|id=97-1535|title=vibhaṅga-aṭṭhakathā 1535|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]在《分别论义注》的《释义（Niddesavaṇṇanā）》中解释词根义：“*Bhikkhatīti yācati. Yo hi koci bhikkhati, bhikkhaṃ esati gavesati, so taṃ labhatu vā mā vā, atha kho bhikkhatīti bhikkhu*”（“乞”就是求。凡是乞、寻求食物的人，不论得或不得，因为他乞，所以是比库）。{{para|id=97-1535|title=vibhaṅga-aṭṭhakathā 1535|style=reference}}同段又说：“*Bhikkhakoti byañjanena padaṃ vaḍḍhitaṃ; bhikkhanadhammatāya bhikkhūti attho*”（“乞者”是以字母增广了词形，意思是：以乞为其本性，所以是比库）。{{para|id=97-1535|title=vibhaṅga-aṭṭhakathā 1535|style=reference}}
 
 [[samantapāsādikā]]在《比库句分别释（Bhikkhupadabhājanīyavaṇṇanā）》中补充了“乞”的意涵：“*labhanto vā alabhanto vā ariyāya yācanāya yācatīti attho*”（意思是：不论得或不得，以圣者的乞求方式而乞）。{{para|id=138-1003|title=samantapāsādikā 1003|style=reference}}并解释何谓“过乞食生活”：“*Yo hi koci appaṃ vā mahantaṃ vā bhogakkhandhaṃ pahāya agārasmā anagāriyaṃ pabbajito, so kasigorakkhādīhi jīvikakappanaṃ hitvā liṅgasampaṭicchaneneva bhikkhācariyaṃ ajjhupagatoti bhikkhu*”（凡是舍弃或少或多的财产、从在家出家成为无家者，舍弃耕作、牧牛等谋生方式，只凭接受〔出家〕相，就是“已进入乞食生活”的比库）。{{para|id=138-1003|title=samantapāsādikā 1003|style=reference}}“着割截衣者”（bhinnapaṭadhara）一义，该段说：“*Gihivatthavisabhāgānaṃ vā kāsāvānaṃ dhāraṇamatteneva bhinnapaṭadharoti bhikkhu*”（或者，仅仅因为穿着不同于在家衣服的袈裟，就是着割截衣的比库）。{{para|id=138-1003|title=samantapāsādikā 1003|style=reference}}
 
-经藏义注另有一种通行的语源解释。[[paṭisambhidāmagga-aṭṭhakathā]]说：“*Idha bhikkhūti imasmiṃ sāsane bhikkhu. Saṃsāre bhayaṃ ikkhatīti bhikkhu*”（“此处的比库”：在此教法中的比库；因为他看见轮回中的怖畏，所以是比库）。{{para|id=120-524|title=paṭisambhidāmagga-aṭṭhakathā 524|style=reference}}[[papañcasūdanī]]解释佛陀称呼“诸比库”（bhikkhavo）的用意：“*Tañca bhikkhanasīlatādiguṇayogasiddhattā vuttaṃ*”（这是因为〔他们〕具有以乞为习性等德行而成立的称呼）。{{para|id=130-105|title=papañcasūdanī 105|style=reference}}
+经藏义注另有一种通行的语源解释。[[paṭisambhidāmaggaaṭṭhakathā]]说：“*Idha bhikkhūti imasmiṃ sāsane bhikkhu. Saṃsāre bhayaṃ ikkhatīti bhikkhu*”（“此处的比库”：在此教法中的比库；因为他看见轮回中的怖畏，所以是比库）。{{para|id=120-524|title=paṭisambhidāmagga-aṭṭhakathā 524|style=reference}}[[papañcasūdanī]]解释佛陀称呼“诸比库”（bhikkhavo）的用意：“*Tañca bhikkhanasīlatādiguṇayogasiddhattā vuttaṃ*”（这是因为〔他们〕具有以乞为习性等德行而成立的称呼）。{{para|id=130-105|title=papañcasūdanī 105|style=reference}}
 
 ## 律藏与论藏所列的各种比库
 

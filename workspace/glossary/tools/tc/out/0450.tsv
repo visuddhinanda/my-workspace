@@ -1,0 +1,17 @@
+ROW	nagga-vagga			naggavagga			连字符拼写语料无（--lemma 0 条）；语料作 naggavagga（22 段：207-734 比库尼波提木叉 Naggavaggo tatiyo、139-1180、207-2385），同 cittāgāra-vagga 处理改重定向
+ASK	nagga-vagga	总表尚无主词头 naggavagga（裸品，比库尼巴吉帝亚第三品；207-734、139-1180、214-2864），nagga-vagga 已改重定向，是否新建 naggavagga 行（类1、裸品）？
+ROW	nissaggiyapācittiya	1			尼萨耆巴吉帝亚	须先舍物再悔过的罪；亦指该类三十学处	201-1139 超期存放犯之；138-111 tiṃsa sikkhāpadāni nissaggiyapācittiyāni、207-139 品名；原解释超 30 字，压缩
+ROW	olīyanā	1			退缩	心的退缩，论中昏沉（thina）定义用语；亦指滞于有	73-1947、74-1685 thina 定义；96-2310 olīyanākāro；173-1848、120-1628 olīyanaṃ atidhāvanaṃ 常见者滞于有
+ROW	panāda	4			巴那达	古代国王，跋陀吉长老前身（yūpo suvaṇṇayo）	128-3738/3782、111-2133 panādo nāma so rājā 跋陀吉偈；63-282 王名；主义项去 tag
+ROW	panāda	4	天神		巴那达	大集会经所列天神（乾闼婆）之一	95-1281、104-1156 panādo opamañño ca devasūto ca mātali；原「其他」行含义不明，据语料改为天神
+ROW	panāda	4	非术语		吼声	作普通词时义为呼声、喧声	128-1796 panādo āsi tāvade；144-10253 panādo vimhayo ahu；112-594 paraghosa
+VAR	panāda	pasādo（syā. aṭṭha.，143-8932）
+ROW	parihāna-dhamma			parihānadhamma			连字符拼写语料无（--lemma 0 条）；语料作 parihānadhamma（76-195、82-425），总表已有主词头，改重定向
+ROW	parihānadhamma	1			退法	会退失（禅定、善法）的；多指退法者（人）	76-195 parihānadhammo puggalo 退失等至；82-425/427、89-607 人；170-586、136-169 parihānasabhāva 退失之法
+ROW	parisaggata	0	非术语		在众中	作普通词时义为在会众中（固定句式）	82-1338、76-300 sabhaggato vā parisaggato vā 妄语句；98-300 gāmaparisāya ṭhito
+VAR	parisaggata	parisāgato（syā. kaṃ.；86-154、166-300）；parisagato（sī. ka.；149-2192）
+ROW	paritta-subha			parittasubhā			连字符拼写语料无（--lemma 0 条）；语料作 parittasubhā，总表已有主词头（少净天），改重定向
+ROW	pavattipaṭisandhi	1			转起与结生	发趣论省略语：转起时与结生时都要列出	69-2772、70-1217 (pavattipaṭisandhi kātabbā)；174-1410 pavattiñca paṭisandhiñca yojetvā；65-1097 āruppe pavattipaṭisandhīsu
+ROW	pañcālī	2			般遮罗的	属般遮罗王的（如般遮罗军）	115-2764 pañcāliyā ti pañcālarañño santakā；115-2742、147-5754/5778 pañcāliyā/-yaṃ senā；主义项去 tag；语法书 13-1991 pañcāli 般遮罗后裔例
+ROW	pañcālī	2	人		般遮罗女	般遮罗王之女，本生偈中多为呼格	113-5170 pañcālī ti pañcālarājadhīte；148-9238 pañcāli gāthāhi subhāsitāhi
+VAR	pañcālī	pañcālīnaṃ（bahūsu，147-5766 作 pañcāliyaṃ）

@@ -1,0 +1,15 @@
+KEEP	indakhila	语料均为门柱/界柱义：207-1343 村界以门柱计；130-584、182-1843 阿兰若以门柱外定义；130-2203 譬喻；律论中作界标仍是普通词
+KEEP	indriyabhāvanāsutta	166-1438/1452 中部第152经标题；132-1073 义注；129-3237 引用
+KEEP	itaritara	126-3719 itaritarena=随便的；180-1511 此彼（根境之间）；22-1464 语法复合词例，皆普通词
+ROW	janesabha	3	专名		阇尼沙	大会经中随那罗王来会的乾达婆天子，义注释为 janavasabha	104-1159 janesabhoti janavasabho devaputto（义注明确释为阇尼沙天子，原音译阇内萨巴改从 janavasabha 现行译名）；94-1044、95-1148 大会经偈
+ROW	janesabha	3	非术语		人中雄牛	作普通词时指人中最胜者，语法书所举称号例	22-240 janīnaṃ āsabho janesabho
+VAR	janesabha	janosabho（syā.）
+ROW	jatā	0	非术语		阇、多音步	作普通词时为韵律学 ja（阇格）与 ta（多格）音步缩写连写；非 jaṭā（结发）	1-345、1-402、1-435 vuttodaya 韵律 jatā=jagaṇa tagaṇa；9-1358 语法；全部 7 处无「结发」或阇达巴拉德瓦加（该名应作 jaṭā-，拼写不同）
+ROW	jotiya	4			觉帝亚王	七十三劫前的转轮王，曼阇利供养长老前生所见	143-8340/8341 ito tesattatikappe… jotiyo nāma cakkavattī
+ROW	jotiya	4	外道		觉帝亚	大史中般度迦巴亚王为之建屋的尼干陀	63-2480 jotiyassa nigaṇṭhassa gharaṃ kāresi bhūpati；原「财官（见 Jotika）」行语料无据（7 处全查无光明财官），删除
+ROW	jotiya	4	非术语		光	作普通词时为 joti（光、火）的复数/属格等变格形	123-542、124-646 ākāsagatā sabbā jotiyo；188-1462、201-4663 jotiyā；5-876
+KEEP	jāliyasutta	93-692/697 长部第7经标题；103-1298、189-1031 义注复注
+KEEP	kammavācāsampatti	207-1245/1247、208-554、201-3329 结界三成就之一（相、众、甘马语），现行解释与语料一致
+ROW	khadiravaniya-revata			khadiravaniya			连字符拼写语料无（--lemma 0 条）；语料作 khadiravaniyarevato（130-2326、162-2691、128-1174 等），即 khadiravaniya 长老行（离婆多，舍利弗之弟），改重定向
+KEEP	khaṇḍahālajātaka	109-1267、110-1082、112-2598 等本生注引 jā.2.22.982 起之本生，现行无误
+VAR	khaṇḍahālajātaka	147-7481 candakumārajātakaṃ 一作 khaṇḍahālajātakaṃ（sī. pī.）

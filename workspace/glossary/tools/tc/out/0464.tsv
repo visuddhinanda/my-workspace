@@ -1,0 +1,10 @@
+KEEP	appamāṇasubhā	100-148、108-377 色界诸天次第，三禅天之二；178-388 三禅天地；74-3321 修中品三禅生其中
+KEEP	asaddha	42-747、88-36 无信之比库；64-1092 注 buddhādīsu saddhāvirahitā；177-2681 法句97 双关（不轻信）；皆普通形容词
+KEEP	asambodha	73-892、74-622 痴的同义词串 aññāṇaṃ…asambodho；97-631、209-101 释义，作普通词
+ROW	asibandhakaputta	1			刀匠之子	那烂陀村长，尼乾陀弟子，于巴瓦利咖芒果园见佛	170-1768、170-1779 nāḷandāyaṃ pāvārikambavane，村长 gāmaṇi、nigaṇṭhasāvako；121-444 asibandhakassa nāma putto；旧解释「巴利雷耶咖」有误，改为巴瓦利咖芒果园
+KEEP	atipaṇḍita	110-2459～2464 本生中与菩萨（名 paṇḍita）合伙的狡诈商人名 atipaṇḍito；152-563 彌兰王问「你们太聪明」作普通形容词
+ASK	atta-kilamatha	--lemma 0 条，带连字符拆写形语料无；语料作 attakilamathānuyoga（49 段：166-1103 araṇavibhaṅga「yo attakilamathānuyogo dukkho…micchāpaṭipadā」、153-765、209-1747），单独 attakilamatho 仅见释义（210-136）。总表无 attakilamathānuyoga 主词头。建议新建 attakilamathānuyoga（类1 自苦行，两边之一）并把本行改为重定向
+KEEP	ayogakkhemakāma	74-706、164-701 anatthakāmā ahitakāmā… 不欲其安稳者；97-1577 注 catūhi yogehi khemaṃ na icchanti；普通词
+ROW	bhikkhupātimokkha	1			比库巴帝摩卡	比库所诵的巴帝摩卡，含巴拉基咖至灭诤共227条学处。	207-1231 ganthapātimokkhaṃ bhikkhupātimokkhaṃ bhikkhunipātimokkhanti duvidhaṃ，五诵分；100-314、138-1060；译名按风格统一作「巴帝摩卡」（原作「巴蒂摩卡」）；130-1740 古师称某经为 bhikkhupātimokkha 属比喻，不另立行
+KEEP	bodhipakkhika	74-1653 bodhipakkhikā dhammā 七觉支；155-750 sattatiṃsa bodhipakkhikā dhammā 念住至八支圣道；180-2009 maggañāṇassa pakkhe bhavānaṃ
+ASK	bojjhaṅga-saṃyutta	--lemma 0 条，带连字符拆写形语料无；语料作 bojjhaṅgasaṃyutta（18 段：171-415「2. Bojjhaṅgasaṃyuttaṃ」相应部大品第二相应即 SN46，137-128、97-1159）。总表无 bojjhaṅgasaṃyutta 主词头。建议词头改为 bojjhaṅgasaṃyutta（类1 觉支相应），或新建主词头后本行改重定向

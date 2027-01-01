@@ -1,0 +1,11 @@
+KEEP	attaparitāpanānuyogamanuyutta	76-143、76-445 四种人之「自苦、修自苦行者」；165-297、95-1462、87-1586 同一公式，与现行一致
+KEEP	avisāhāra	73-401、73-405 心一境性/定根定义词串「ṭhiti saṇṭhiti avaṭṭhiti avisāhāro avikkhepo」；96-1791、120-1825 释为与散乱相对；定的异名，与现行一致
+ASK	bhojana-vagga	带连字符的拼写在语料中 0 条（--lemma 0）；语料写作 bhojanavagga：207-226 比库巴帝摩卡 Bhojanavaggo catuttho、207-935 比库尼巴帝摩卡 dvādasamo、139-321 Bhojanavaggassa、214-877。总表无 bhojanavagga 行，是否把本词头改为 bhojanavagga（类1，食品，律藏波逸提第四品；比库尼戒中为第十二品），bhojana-vagga 改为重定向？
+ROW	bījaka	3	人名		比阇咖	须提那之子；本生中前世为目犍连的奴隶	用户已审 EXCLUDE，人名与非术语两行保留；仅补解释：样本多数是本生中的奴隶 Bījaka（117-1672 vedehassa vaco sutvā bījako；147-7636 bījako nāma dāso；147-8067 moggallānosi bījako），现行解释只写须提那之子（138-905），不全；译名相同不拆行
+ROW	bījaka	3	非术语		种子	作普通词时义为种子、子嗣、睾丸等	205-27 kulavaṃsabījaka 传宗接代之子；106-4140 purisabhāvassa lakkhaṇabhūtāni bījakāni 睾丸；138-890 bījakampi dehi 留个子嗣
+KEEP	cittānupassanā	171-1036 ayaṃ citte cittānupassanā；94-1380 大念处经心随观章；104-1545 十六种心随观；四念处之一，与现行一致
+KEEP	diṭṭhibyasana	217-2970、95-1480、74-2930 五衰损（亲属、财、病、戒、见）之一；118-321 释为损坏正见的邪见，与现行一致
+KEEP	diṭṭhikantāra	73-883 邪见定义词串 diṭṭhigahanaṃ diṭṭhikantāro；118-594 释为如盗贼旷野般有险；与现行一致
+KEEP	diṭṭhivipanna	76-254 人施设「何为见失坏者」；215-481、216-325 律中 atidiṭṭhiyā diṭṭhivipanno；120-1547 释为正见坏灭者；与现行一致
+KEEP	gilānabhatta	215-2154 毗舍佉请施病者食；141-475、208-832 分配病者食；215-1107 七日事为父母等求病者食；律中用法为主，与现行一致
+KEEP	jantāgharapīṭha	215-361、216-2053 弟子为戒师持火房座入火房；208-733 收起火房座；与现行一致

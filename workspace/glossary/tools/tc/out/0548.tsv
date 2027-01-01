@@ -1,0 +1,12 @@
+ASK	orambhāgiya-saṃyojana	带连字符的拼写在语料中不存在（--lemma 0 条）；语料实际写作复合词 orambhāgiyasaṃyojana（180-2182 pañca orambhāgiyasaṃyojanāni；133-141、191-1518、193-269 等）。总表无 orambhāgiyasaṃyojana 词头。建议把本词头改名为 orambhāgiyasaṃyojana（类1 下分结），或新增该词头后把本行改为重定向——请用户决定。
+KEEP	paccavekkhaṇāñāṇa	64-1695、120-1766 十九种省察智；74-2443 出定后省察；142-330 律注释解脱知见；均与现行一致
+KEEP	paramatthavinicchaya	61-31、61-56 阿奴律陀所作论；177-10627 书题 Paramatthavinicchayo；178-1165 等复注引用
+KEEP	paridevitatta	74-702、94-1424、149-688 皆为「悲」的定义套语 ādevitattaṃ paridevitattaṃ
+ROW	parittabhūmaka	1			小地	属欲界地的（行、烦恼、寻伺等）；义注另释为异熟少的行。	74-2479 行分为 parittabhūmaka/mahābhūmaka；97-2035、120-1437 kāmāvacaro parittabhūmako，又释 appavipāko；67-1083 kāmabhūmako；186-1252 烦恼 parittabhūmakā；187-934 寻伺
+KEEP	parivīmaṃsa	166-457 择法觉支 pavicinati pavicayati parivīmaṃsaṃ āpajjati；97-1455 olokanaṃ gavesanaṃ；普通词审察
+ROW	patiṭṭhīyati	0	非术语		发怒	作普通词时接 kuppati byāpajjati 后，义为因嗔而执拗；文法书中为 patiṭṭhāti 被动「被安立」。	149-1229、166-1005 kuppati byāpajjati patiṭṭhīyati；118-1082 注 kodhavasena gaṇabhāvaṃ gacchati；9-1143、22-6085 文法书 patiṭṭhīyate 被安立
+VAR	patiṭṭhīyati	patitthīyati（76-302 正文作 patitthīyati，patiṭṭhīyati 为 syā. ka. 异读）
+KEEP	patāpana	用户已审。114-2070、147-1591、21-2167 地狱名；114-4493 nirayaṃ patāpanaṃ；105-481 amittānaṃ patāpanā 普通义（折磨）；120-429 释为照耀；与现行两行无明确冲突
+VAR	patāpana	patāpanaṃ 为 mahātāpanaṃ 的异读（77-3427，sī. syā. kaṃ. pī.）
+KEEP	phārusakapāna	36-593、149-2087、208-326、203-1793 八种浆之一，yāmakālika
+KEEP	phāsukāma	95-713、149-706 atthakāmā hitakāmā phāsukāmā 套语；118-971 注 sukhavihārakāmā；普通词

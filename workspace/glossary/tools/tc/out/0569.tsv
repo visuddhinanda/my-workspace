@@ -1,0 +1,12 @@
+KEEP	buddhasīha	61-48、200-10150 佛授弟子佛狮长老；108-2376、201-4252 佛中狮子赞称；用户已审，无反证
+KEEP	cetokhilasutta	130-1744 中部第16经；164-631 经题
+KEEP	chandika	74-2491 saddhā chandikā paññavanto；155-1035 nibbānena chandikā，均普通义
+KEEP	cittappassaddhi	73-391、177-264 美心所；171-663 轻安觉支；178-1054 cittassa passambhanaṃ
+VAR	cittappassaddhi	cittapassaddhi（CST 正文 73-391、74-1535；syā. ka. 作 cittappassaddhi）
+KEEP	corivuṭṭhāpanasamuṭṭhāna	205-359、207-1329 由第五、第六等起生；201-2671 vācācitta / kāyavācācitta
+KEEP	cūḷavedallasutta	130-2661 中部第44经（ma. ni.1.460）；206-30 法施比库尼所说
+KEEP	dabbasena	109-1797 evaṃnāmako kosalarājā；109-1800 攻取波罗奈；146-1152 所行藏
+VAR	dabbasena	dubbhisena 的异读 dabbasenā（148-2362，sī. pī.），非本人名
+ROW	daddarajātaka	1			达达罗本生	本生经中同名三篇（第172、304、438号）	148-1040 第172；148-2371 第304；148-5242 第438（46-791 即 tittirajātaka）。三篇同名同译名，按规则不算歧义，合并为一行；原「其他」行解释无内容
+KEEP	daṇḍamantara	76-445、164-482 苦行者「不从棍棒之间受食」，普通词
+KEEP	devahita	167-2584 供佛热水的婆罗门；107-3836 优波瓦那之在家友；91-442 rañño hito devahito 普通义

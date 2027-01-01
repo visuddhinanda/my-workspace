@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]解说[[paṭiccasamuppāda]]诸支的字义时说：“*Namatīti nāmaṃ. Ruppatīti rūpaṃ*”（倾向，所以是名；变坏，所以是色）。{{para|id=65-896|title=visuddhimagga 896|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]注名色二法，给出三种含义：“*Nāmarūpaduke nāmakaraṇaṭṭhena namanaṭṭhena nāmanaṭṭhena ca nāmaṃ. Ruppanaṭṭhena rūpaṃ*”（在名色二法中，以作名之义、倾向之义、使倾向之义为名；以变坏之义为色）。{{para|id=96-893|title=dhammasaṅgaṇī-aṭṭhakathā 893|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]注名色二法，给出三种含义：“*Nāmarūpaduke nāmakaraṇaṭṭhena namanaṭṭhena nāmanaṭṭhena ca nāmaṃ. Ruppanaṭṭhena rūpaṃ*”（在名色二法中，以作名之义、倾向之义、使倾向之义为名；以变坏之义为色）。{{para|id=96-893|title=dhammasaṅgaṇī-aṭṭhakathā 893|style=reference}}
 
 ### 作名之义
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 ### 倾向与使倾向之义
 
-[[mohavicchedanī]]区分名中的两类法：“*Ārammaṇābhimukhaṃ pana namanaṭṭhena, aññamaññaṃ tattha nāmanaṭṭhena ca cattāro arūpakkhandhāva nāmaṃ. Nibbānaṃ pana ārammaṇādhipatipaccayatāya attani anavajjadhammānaṃ nāmanaṭṭheneva nāmaṃ veditabbaṃ*”（以朝向[[ārammaṇa@论]]而倾向之义，以及在那里互相使倾向之义，只有四[[arūpakkhandha]]是名；[[nibbāna]]则应知只以使倾向之义为名，因为它作为所缘增上缘，使无过失的法倾向于自己）。{{para|id=180-1708|title=mohavicchedanī 1708|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]也说：“*Cattāro khandhā namanaṭṭhena nāmaṃ. Te hi ārammaṇābhimukhā namanti*”（四蕴以倾向之义为名，因为它们朝向所缘而倾向）。{{para|id=120-452|title=paṭisambhidāmagga-aṭṭhakathā 452|style=reference}}
+[[mohavicchedanī]]区分名中的两类法：“*Ārammaṇābhimukhaṃ pana namanaṭṭhena, aññamaññaṃ tattha nāmanaṭṭhena ca cattāro arūpakkhandhāva nāmaṃ. Nibbānaṃ pana ārammaṇādhipatipaccayatāya attani anavajjadhammānaṃ nāmanaṭṭheneva nāmaṃ veditabbaṃ*”（以朝向[[ārammaṇa@论]]而倾向之义，以及在那里互相使倾向之义，只有四[[arūpakkhandha]]是名；[[nibbāna]]则应知只以使倾向之义为名，因为它作为所缘增上缘，使无过失的法倾向于自己）。{{para|id=180-1708|title=mohavicchedanī 1708|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]也说：“*Cattāro khandhā namanaṭṭhena nāmaṃ. Te hi ārammaṇābhimukhā namanti*”（四蕴以倾向之义为名，因为它们朝向所缘而倾向）。{{para|id=120-452|title=paṭisambhidāmagga-aṭṭhakathā 452|style=reference}}
 
 ## 名的范围
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 ### 是否包括涅槃
 
-[[dhammasaṅgaṇīpāḷi]]的定义把无为界列入名（见上）。{{para|id=73-2113|title=dhammasaṅgaṇīpāḷi 2113|style=reference}}[[sumaṅgalavilāsinī]]也说：“*nāman ti cattāro arūpino khandhā nibbānañca*”（名是四无色蕴和[[nibbāna]]）。{{para|id=105-650|title=sumaṅgalavilāsinī 650|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]同样把[[nibbāna]]列入名，但说明在它所注的那一处只取世间的部分：“*Idha pana nāmanti lokikameva adhippetaṃ, rūpaṃ pana ekantena lokikameva*”（但这里所说的名只指[[lokiya]]的；色则一定是[[lokiya]]的）。{{para|id=120-452|title=paṭisambhidāmagga-aṭṭhakathā 452|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]的定义把无为界列入名（见上）。{{para|id=73-2113|title=dhammasaṅgaṇīpāḷi 2113|style=reference}}[[sumaṅgalavilāsinī]]也说：“*nāman ti cattāro arūpino khandhā nibbānañca*”（名是四无色蕴和[[nibbāna]]）。{{para|id=105-650|title=sumaṅgalavilāsinī 650|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]同样把[[nibbāna]]列入名，但说明在它所注的那一处只取世间的部分：“*Idha pana nāmanti lokikameva adhippetaṃ, rūpaṃ pana ekantena lokikameva*”（但这里所说的名只指[[lokiya]]的；色则一定是[[lokiya]]的）。{{para|id=120-452|title=paṭisambhidāmagga-aṭṭhakathā 452|style=reference}}
 
 ### 经中的列举
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 缘识而有的名
 
-[[vibhaṅgapāḷi]]解释“缘识，名色”时，名只有三蕴：“*Tattha katamaṃ nāmaṃ? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – idaṃ vuccati ‘nāmaṃ’*”（其中，什么是名？[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]——这称为“名”）。{{para|id=74-913|title=vibhaṅgapāḷi 913|style=reference}}[[visuddhimagga]]说法相同：“*nāman ti ārammaṇābhimukhaṃ namanato vedanādayo tayo khandhā*”（名是受等三蕴，因为它们朝向所缘而倾向）。{{para|id=65-1086|title=visuddhimagga 1086|style=reference}}[[visuddhimagga-mahāṭīkā]]注“名色缘六处”时也说：“*Idhāpi nāman ti khandhattayasseva gahaṇe kāraṇaṃ vuttanayameva*”（这里名只取三蕴的理由，也如前所说）。{{para|id=67-1041|title=visuddhimagga-mahāṭīkā 1041|style=reference}}
+[[vibhaṅgapāḷi]]解释“缘识，名色”时，名只有三蕴：“*Tattha katamaṃ nāmaṃ? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – idaṃ vuccati ‘nāmaṃ’*”（其中，什么是名？[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]——这称为“名”）。{{para|id=74-913|title=vibhaṅgapāḷi 913|style=reference}}[[visuddhimagga]]说法相同：“*nāman ti ārammaṇābhimukhaṃ namanato vedanādayo tayo khandhā*”（名是受等三蕴，因为它们朝向所缘而倾向）。{{para|id=65-1086|title=visuddhimagga 1086|style=reference}}[[visuddhimaggamahāṭīkā]]注“名色缘六处”时也说：“*Idhāpi nāman ti khandhattayasseva gahaṇe kāraṇaṃ vuttanayameva*”（这里名只取三蕴的理由，也如前所说）。{{para|id=67-1041|title=visuddhimagga-mahāṭīkā 1041|style=reference}}
 
 ### 作为触之缘的名
 
@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]的《名色把握论（Nāmarūpapariggahakathā）》说，止乘者从禅出定后，把握诸[[jhānaṅga]]及相应法，“*Pariggahetvā sabbampetaṃ ārammaṇābhimukhaṃ namanato namanaṭṭhena nāman ti vavatthapetabbaṃ*”（把握之后，应当把这一切，因其朝向所缘而倾向，以倾向之义确定为“名”）。{{para|id=65-1311|title=visuddhimagga 1311|style=reference}}另一种从四界差别入手的行者，先把握色，再由门而明了诸无色法：“*So sabbepi te arūpadhamme namanalakkhaṇena ekato katvā ‘etaṃ nāman’ti passati*”（他把所有这些无色法以倾向的特相合为一类，看作“这是名”）。{{para|id=65-1316|title=visuddhimagga 1316|style=reference}}
 
-[[dukanipāta-ṭīkā]]说明为什么经注只举四无色蕴为名：“*Sammasanacārassa adhippetattā ‘cattāro arūpakkhandhā’tveva vuttaṃ*”（因为意在[[sammasana]]的范围，所以只说“四[[arūpakkhandha]]”）。{{para|id=182-208|title=dukanipāta-ṭīkā 208|style=reference}}
+[[dukanipātaṭīkā]]说明为什么经注只举四无色蕴为名：“*Sammasanacārassa adhippetattā ‘cattāro arūpakkhandhā’tveva vuttaṃ*”（因为意在[[sammasana]]的范围，所以只说“四[[arūpakkhandha]]”）。{{para|id=182-208|title=dukanipāta-ṭīkā 208|style=reference}}
 
 ## 发趣法中的名
 

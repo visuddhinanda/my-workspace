@@ -32,7 +32,7 @@ satibala 由 sati（[[sati]]）与 bala（[[bala]]）组成。注释书一致以
 
 念力与念根是同一法的两种称呼。《相应部·根相应·沙盖德经》说：“*yaṃ satindriyaṃ taṃ satibalaṃ , yaṃ satibalaṃ taṃ satindriyaṃ*”（凡念根即是念力，凡念力即是念根），并以河中洲喻五根与五力：“*Seyyathāpi , bhikkhave , nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā , tassa majjhe dīpo*”（诸比库，譬如一条河趋向东方、倾向东方、斜向东方，其中有一洲）。{{para|id=171-1317|title=saṃyuttanikāyapāḷi 1317|style=reference}}
 
-《相应部·[[bala-saṃyutta]]》说修习念力的方式：“*Idha , bhikkhave , bhikkhu saddhābalaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ , vīriyabalaṃ … pe … satibalaṃ*”（诸比库，在此，比库修习依于远离、依于离贪、依于灭、趋向舍遣的信力，精进力……念力……）。{{para|id=171-1498|title=saṃyuttanikāyapāḷi 1498|style=reference}}《增支部·一集》也以“*satibalaṃ bhāveti*”（修习念力）列为一法。{{para|id=84-361|title=ekakanipātapāḷi 361|style=reference}}
+《相应部·[[balasaṃyutta]]》说修习念力的方式：“*Idha , bhikkhave , bhikkhu saddhābalaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ , vīriyabalaṃ … pe … satibalaṃ*”（诸比库，在此，比库修习依于远离、依于离贪、依于灭、趋向舍遣的信力，精进力……念力……）。{{para|id=171-1498|title=saṃyuttanikāyapāḷi 1498|style=reference}}《增支部·一集》也以“*satibalaṃ bhāveti*”（修习念力）列为一法。{{para|id=84-361|title=ekakanipātapāḷi 361|style=reference}}
 
 ## 修习与作用
 

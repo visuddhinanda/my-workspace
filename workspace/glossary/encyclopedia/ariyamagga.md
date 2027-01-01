@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[mahāniddesa-aṭṭhakathā]]解释“四圣道”时说：“*Yato catūhi ariyamaggehīti yadā catūhi niddosanibbānamagganasaṅkhātehi maggehi*”（“以四圣道”：即以名为“无过失的、寻求涅槃”的四种道）。{{para|id=118-871|title=mahāniddesa-aṭṭhakathā 871|style=reference}}
+[[mahāniddesaaṭṭhakathā]]解释“四圣道”时说：“*Yato catūhi ariyamaggehīti yadā catūhi niddosanibbānamagganasaṅkhātehi maggehi*”（“以四圣道”：即以名为“无过失的、寻求涅槃”的四种道）。{{para|id=118-871|title=mahāniddesa-aṭṭhakathā 871|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]把论文中的“圣道”释为出世间道：“*Maggārammaṇattike ariyamaggaṃ ārabbhāti lokuttaramaggaṃ ārammaṇaṃ katvā*”（在缘道三法中，“缘圣道”即以出世间道为所缘）。{{para|id=96-2250|title=dhammasaṅgaṇī-aṭṭhakathā 2250|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]把论文中的“圣道”释为出世间道：“*Maggārammaṇattike ariyamaggaṃ ārabbhāti lokuttaramaggaṃ ārammaṇaṃ katvā*”（在缘道三法中，“缘圣道”即以出世间道为所缘）。{{para|id=96-2250|title=dhammasaṅgaṇī-aṭṭhakathā 2250|style=reference}}
 
 [[līnatthappakāsanā]]把经中的“不死之门”释为圣道：“*Amatadvāran ti ariyamaggaṃ*”（“不死之门”即圣道）；同段又说，道慧为八支所共有，其余诸法是“圣道之支”。{{para|id=194-320|title=līnatthappakāsanā 320|style=reference}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 [[dhammasaṅgaṇīpāḷi]]以圣道为准立“缘道三法”。缘道法是：“*Ariyamaggaṃ ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā maggārammaṇā*”（缘圣道而生起的心、心所法，这些是缘道法）。{{para|id=73-1806|title=dhammasaṅgaṇīpāḷi 1806|style=reference}}道增上法是：“*Ariyamaggaṃ adhipatiṃ karitvā ye uppajjanti cittacetasikā dhammā – ime dhammā maggādhipatino. Ariyamaggasamaṅgissa vīmaṃsādhipateyyaṃ maggaṃ bhāvayantassa vīmaṃsaṃ ṭhapetvā; taṃsampayutto vedanākkhandho … pe … viññāṇakkhandho*”（以圣道为增上而生起的心、心所法，是道增上法；以及具足圣道者以观为增上修道时，除去观，与之相应的受蕴乃至识蕴）。{{para|id=73-1808|title=dhammasaṅgaṇīpāḷi 1808|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]说明出世间的戒：“*“ Catūhi ariyamaggehī ” tiādinā maggaphalapariyāpannaṃ sīlaṃ maggaphalasampayuttaṃ vuttaṃ*”（以“以四圣道”等语，说的是属于道果、与道果相应的戒）。{{para|id=66-106|title=visuddhimagga-mahāṭīkā 106|style=reference}}
+[[visuddhimaggamahāṭīkā]]说明出世间的戒：“*“ Catūhi ariyamaggehī ” tiādinā maggaphalapariyāpannaṃ sīlaṃ maggaphalasampayuttaṃ vuttaṃ*”（以“以四圣道”等语，说的是属于道果、与道果相应的戒）。{{para|id=66-106|title=visuddhimagga-mahāṭīkā 106|style=reference}}
 
 ## 论事中的争论
 
@@ -48,19 +48,19 @@ content_type: markdown-e2
 
 ## 圣道的修习
 
-[[mahāniddesa-aṭṭhakathā]]解释两种修道次第。先止后观：“*yo puggalo samathapubbaṅgamaṃ purecārikaṃ katvā sahavipassanaṃ ariyamaggaṃ bhāveti, paṭhamaṃ samādhiṃ uppādetvā pacchā sahavipassanaṃ ariyamaggaṃ uppādetīti attho*”（意思是：某人以止为先导，修习带观的圣道，先生起定，后生起带观的圣道）。{{para|id=118-1179|title=mahāniddesa-aṭṭhakathā 1179|style=reference}}先观后止：“*yo puggalo vipassanaṃ pubbaṅgamaṃ purecārikaṃ katvā ariyamaggaṃ bhāveti, paṭhamaṃ vipassanaṃ uppādetvā pacchā ariyamaggasampayuttaṃ samādhiṃ bhāvetīti attho*”（意思是：某人以观为先导修习圣道，先生起观，后修与圣道相应的定）。{{para|id=118-1180|title=mahāniddesa-aṭṭhakathā 1180|style=reference}}
+[[mahāniddesaaṭṭhakathā]]解释两种修道次第。先止后观：“*yo puggalo samathapubbaṅgamaṃ purecārikaṃ katvā sahavipassanaṃ ariyamaggaṃ bhāveti, paṭhamaṃ samādhiṃ uppādetvā pacchā sahavipassanaṃ ariyamaggaṃ uppādetīti attho*”（意思是：某人以止为先导，修习带观的圣道，先生起定，后生起带观的圣道）。{{para|id=118-1179|title=mahāniddesa-aṭṭhakathā 1179|style=reference}}先观后止：“*yo puggalo vipassanaṃ pubbaṅgamaṃ purecārikaṃ katvā ariyamaggaṃ bhāveti, paṭhamaṃ vipassanaṃ uppādetvā pacchā ariyamaggasampayuttaṃ samādhiṃ bhāvetīti attho*”（意思是：某人以观为先导修习圣道，先生起观，后修与圣道相应的定）。{{para|id=118-1180|title=mahāniddesa-aṭṭhakathā 1180|style=reference}}
 
-[[nettippakaraṇa-aṭṭhakathā]]说圣道本身虽一，前分行道却有多种：“*Sabbo ariyamaggoti sammādiṭṭhiādibhāvena abhinnopi ariyamaggo satipaṭṭhānādipubbabhāgapaṭipadābhedena anekabhedabhinno niravaseso ariyamaggo*”（“一切圣道”：圣道就正见等而言虽无分别，但依念处等前分行道的差别而有多种，指全部的圣道）。{{para|id=121-594|title=nettippakaraṇa-aṭṭhakathā 594|style=reference}}
+[[nettippakaraṇaaṭṭhakathā]]说圣道本身虽一，前分行道却有多种：“*Sabbo ariyamaggoti sammādiṭṭhiādibhāvena abhinnopi ariyamaggo satipaṭṭhānādipubbabhāgapaṭipadābhedena anekabhedabhinno niravaseso ariyamaggo*”（“一切圣道”：圣道就正见等而言虽无分别，但依念处等前分行道的差别而有多种，指全部的圣道）。{{para|id=121-594|title=nettippakaraṇa-aṭṭhakathā 594|style=reference}}
 
 [[līnatthappakāsanā]]在《太阳省略品》的解释中说：“*Yathā aruṇuggaṃ sūriyuggamanassa ekantikaṃ pubbanimittaṃ, evaṃ kalyāṇamittatā ariyamaggapātubhāvassāti sadisūpamā*”（如黎明是日出的必然前兆，善友之谊也是圣道生起的前兆——这是同类譬喻）。{{para|id=199-78|title=līnatthappakāsanā 78|style=reference}}
 
 ## 佛陀与圣道
 
-[[mahāniddesa-aṭṭhakathā]]解释佛陀“生起未生之道”：“*Anuppannassa maggassa uppādetāti sakasantāne nauppannapubbassa chaasādhāraṇañāṇahetubhūtassa ariyamaggassa bodhimūle lokahitatthaṃ sakasantāne uppādetā*”（“未生之道的生起者”：为了世间的利益，于菩提树下在自身相续中生起以前未生的、作为六不共智之因的圣道）。同段说，弟子相续中的圣道也是依世尊所说而生，所以世尊称为“道的生出者”。{{para|id=118-1116|title=mahāniddesa-aṭṭhakathā 1116|style=reference}}
+[[mahāniddesaaṭṭhakathā]]解释佛陀“生起未生之道”：“*Anuppannassa maggassa uppādetāti sakasantāne nauppannapubbassa chaasādhāraṇañāṇahetubhūtassa ariyamaggassa bodhimūle lokahitatthaṃ sakasantāne uppādetā*”（“未生之道的生起者”：为了世间的利益，于菩提树下在自身相续中生起以前未生的、作为六不共智之因的圣道）。同段说，弟子相续中的圣道也是依世尊所说而生，所以世尊称为“道的生出者”。{{para|id=118-1116|title=mahāniddesa-aṭṭhakathā 1116|style=reference}}
 
 本生偈中常以登上圣道劝人：“*Ariyamaggaṃ samārūha, nekāsī labhate sukhaṃ*”（登上圣道吧，独自进食者得不到安乐）。{{para|id=147-2922|title=jātakapāḷi 2922|style=reference}}
 
-[[sāratthadīpanī-ṭīkā]]解释“畜生论”时说，它称为“畜生”是因为与圣道相背：“*Tatiye ariyamaggassāti ettha saggamaggopi saṅgahetabbo. Aniyyānikattā saggamokkhamaggānaṃ tiracchānabhūtā hi kathā tiracchānakathā*”（第三〔学处〕中的“圣道的”，这里也应包括生天之道；因为不能出离，对生天之道与解脱之道而言是横亘之物的言论，就是畜生论）。{{para|id=206-490|title=sāratthadīpanī-ṭīkā 490|style=reference}}
+[[sāratthadīpanīṭīkā]]解释“畜生论”时说，它称为“畜生”是因为与圣道相背：“*Tatiye ariyamaggassāti ettha saggamaggopi saṅgahetabbo. Aniyyānikattā saggamokkhamaggānaṃ tiracchānabhūtā hi kathā tiracchānakathā*”（第三〔学处〕中的“圣道的”，这里也应包括生天之道；因为不能出离，对生天之道与解脱之道而言是横亘之物的言论，就是畜生论）。{{para|id=206-490|title=sāratthadīpanī-ṭīkā 490|style=reference}}
 
 {{ref}}
 

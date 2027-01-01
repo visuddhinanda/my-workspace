@@ -1,0 +1,12 @@
+ASK	sammā-sambodhi	--lemma sammā-sambodhi 0 条，语料无连字符写法；搜 sammāsambodhiṃ/sammāsambodhi 命中 309 段（138-642 anuttaraṃ sammāsambodhiṃ abhisambuddho，130-332 释 sammā sāmañca bodhiṃ；101-890、105-255 注为阿拉汉果/一切知智），但总表无 sammāsambodhi 主词头。建议词头改为 sammāsambodhi（类1 正自觉，tag 空）；若保留连字符形则应改重定向，需先建主词头（仿 ariya-sacca 之问）
+ROW	ghaṭa	0	非术语		罐	作普通词时指水罐、瓶；另有同形动词 ghaṭati（努力）。	样本多为器皿：130-2041 酥油罐、188-725 udakaharaṇaghaṭe 水罐、202-351 糖罐；91-790、164-512 uṭṭhahato ghaṭato vāyamato、155-1094 ghaṭeti vāyamati 为动词 ghaṭati 努力，同形异词
+ROW	mano-dhātu			manodhātu	意界		--lemma 0 条，语料只有连写 manodhātu；总表已有 manodhātu 主词头（意界，用户已审·百科已写），仿 mano-kamma→manokamma 改重定向
+ROW	siri	4	宫殿		吉祥宫	无比见佛在家时三座宫殿之一。	108-2266 Anomadassī: siri upasiri sirivaḍḍhoti tayo pāsādā
+ROW	siri	4	天女		吉祥天女	本生等处人格化的福运女神 Sirī（又称 Lakkhī）。	原 tag「其他/另有同名者」含糊，语料所指为女神：112-2329 Sirikāḷakaṇṇi 本生 sirī ca lakkhī ca（自称居四大王天）；111-2624 Siri 本生福运依于宝珠、鸡；147-3040 āsā ca saddhā ca sirī；152-1045 siridevatā
+ROW	siri	4	非术语		光辉、荣华、福运	作普通词时指光彩、威荣、福运；sire 多为 siras（头）处格。	20 条样本全为普通义：183-613、145-1891 siriyā 光辉，147-6516 siriṃ pattaṃ 荣华，183-970 sirī 释 issariyaṃ；143-12623、128-3394 sire katvāna añjaliṃ 为「头上」同形异词
+ROW	pīṭha	1			椅	座具；律分四种，脚高限八佛指，不得填棉。	214-398 pīṭhaṃ nāma cattāri pīṭhāni masārakaṃ…āhaccapādakaṃ；207-326 tūlonaddhaṃ 巴吉帝亚；原解释「损坏僧团公用座椅犯巴吉帝亚」与语料不符（207-909 为在阁楼坐卧 āhaccapādaka 椅犯巴吉帝亚，非损坏），改写并缩短
+KEEP	vīra	样本多为普通义「勇者」，常作佛陀称呼：165-984、108-84 uṭṭhehi vīra vijitasaṅgāma，150-1559 vīro bhagavā；长老义 128-518 vīro vīranāmako 属实；9-313 vīra 为诗学「勇」味。未见反证，保留现行
+KEEP	nissita	用户已审；样本一致：132-989、123-1516 taṇhādiṭṭhīhi nissitassa calitaṃ（经中依止者）；88-766、86-394 nissito hoti 依靠（普通义）
+KEEP	phusitvā	全为动词「触后/触证后」：170-740 kāyena phoṭṭhabbaṃ phusitvā；176-334、193-367 vimokkhe kāyena phusitvā viharati（释 paṭilabhitvā）；208-27 dvārabāhaṃ phusitvā 接触，无独立术语义
+KEEP	ñāya	用户已审；样本一致：171-2220、168-327 ariyo ñāyo 释为缘起；134-265、192-1078 ñāyo = ariyo aṭṭhaṅgiko maggo；92-298 ñāyassa adhigamāya；124-1574、211-486 ñāyena 方法/道理；66-1041、196-363 ñāyanti 为 ñāyati（被知）同形异词
+KEEP	kaṭṭha	样本均为木柴、木头：117-641 sukkhāni kaṭṭhāni、213-186 tiṇañca kaṭṭhañca、17-3923 dāru kaṭṭhaṃ；22-5264 kaṭṭhaṃ 为 kasati（耕）过去分词同形异词

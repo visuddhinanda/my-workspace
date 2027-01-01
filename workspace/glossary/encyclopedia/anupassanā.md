@@ -12,17 +12,17 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[anudīpanīpāṭha]]把 anupassanā 解作“随而又随地观”：“*Aniccassa dhammassa anuanupassanāti sambandho. ‘ Anuanupassanā ’ ti ca ñāṇacakkhunā punappunaṃ nijjhāyanā olokanā*”（〔“无常随观”〕应连读为对无常法的一再随观；“一再随观”即以智眼一再地审视、观看）。{{para|id=24-401|title=anudīpanīpāṭha 401|style=reference}}[[visuddhimagga-mahāṭīkā]]解释入出息念中的“随观”：“*Anupassatīti jhānasampayuttañāṇena ceva vipassanāñāṇena ca anu anu passati*”（随观：以与禅相应的智与观智，一再一再地观）。{{para|id=66-1160|title=visuddhimagga-mahāṭīkā 1160|style=reference}}
+[[anudīpanīpāṭha]]把 anupassanā 解作“随而又随地观”：“*Aniccassa dhammassa anuanupassanāti sambandho. ‘ Anuanupassanā ’ ti ca ñāṇacakkhunā punappunaṃ nijjhāyanā olokanā*”（〔“无常随观”〕应连读为对无常法的一再随观；“一再随观”即以智眼一再地审视、观看）。{{para|id=24-401|title=anudīpanīpāṭha 401|style=reference}}[[visuddhimaggamahāṭīkā]]解释入出息念中的“随观”：“*Anupassatīti jhānasampayuttañāṇena ceva vipassanāñāṇena ca anu anu passati*”（随观：以与禅相应的智与观智，一再一再地观）。{{para|id=66-1160|title=visuddhimagga-mahāṭīkā 1160|style=reference}}
 
-[[vibhaṅgapāḷi]]《念处分别》界定随观为慧：“*Anupassīti. Tattha katamā anupassanā? Yā paññā pajānanā … amoho dhammavicayo sammādiṭṭhi – ayaṃ vuccati ‘ anupassanā ’. Imāya anupassanāya upeto hoti samupeto upāgato samupāgato upapanno sampanno samannāgato. Tena vuccati ‘ anupassī ’ ti*”（“随观者”：其中什么是随观？慧、了知……无痴、择法、正见——这称为“随观”；具有、具足此随观，所以称为“随观者”）。{{para|id=74-1323|title=vibhaṅgapāḷi 1323|style=reference}}[[vibhaṅga-aṭṭhakathā]]说明这一句的用意：“*Tattha yāya anupassanāya kāyānupassī nāma hoti, taṃ dassetuṃ tattha katamā anupassanā? Yā paññā pajānanātiādi vuttaṃ*”（其中，为了显示以何种随观而成为身随观者，说了“其中什么是随观？慧、了知”等）。{{para|id=97-1259|title=vibhaṅga-aṭṭhakathā 1259|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=104-1463|title=sumaṅgalavilāsinī 1463|style=reference}}与[[papañcasūdanī]]{{para|id=130-1202|title=papañcasūdanī 1202|style=reference}}解释“随观者”时都引了《分别论》这段。
+[[vibhaṅgapāḷi]]《念处分别》界定随观为慧：“*Anupassīti. Tattha katamā anupassanā? Yā paññā pajānanā … amoho dhammavicayo sammādiṭṭhi – ayaṃ vuccati ‘ anupassanā ’. Imāya anupassanāya upeto hoti samupeto upāgato samupāgato upapanno sampanno samannāgato. Tena vuccati ‘ anupassī ’ ti*”（“随观者”：其中什么是随观？慧、了知……无痴、择法、正见——这称为“随观”；具有、具足此随观，所以称为“随观者”）。{{para|id=74-1323|title=vibhaṅgapāḷi 1323|style=reference}}[[vibhaṅgaaṭṭhakathā]]说明这一句的用意：“*Tattha yāya anupassanāya kāyānupassī nāma hoti, taṃ dassetuṃ tattha katamā anupassanā? Yā paññā pajānanātiādi vuttaṃ*”（其中，为了显示以何种随观而成为身随观者，说了“其中什么是随观？慧、了知”等）。{{para|id=97-1259|title=vibhaṅga-aṭṭhakathā 1259|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=104-1463|title=sumaṅgalavilāsinī 1463|style=reference}}与[[papañcasūdanī]]{{para|id=130-1202|title=papañcasūdanī 1202|style=reference}}解释“随观者”时都引了《分别论》这段。
 
 ## 念处中的随观
 
 ### 身随观
 
-[[mahāniddesa-aṭṭhakathā]]解释身随观的复合方式：“*Kāyānupassanāti kāyassa anupassanā, kāyaṃ vā anupassanā*”（身随观：对身的随观，或随观身），并说“身中”之后再说“身随观”，重复“身”字是为了显示不混杂、确定、分解密集等。{{para|id=118-168|title=mahāniddesa-aṭṭhakathā 168|style=reference}}
+[[mahāniddesaaṭṭhakathā]]解释身随观的复合方式：“*Kāyānupassanāti kāyassa anupassanā, kāyaṃ vā anupassanā*”（身随观：对身的随观，或随观身），并说“身中”之后再说“身随观”，重复“身”字是为了显示不混杂、确定、分解密集等。{{para|id=118-168|title=mahāniddesa-aṭṭhakathā 168|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]说明随观的内容：“*yā ayaṃ yathāvutte assāsapassāsakāye, tassa nissayabhūte karajakāye ca kāyasseva anupassanā anudakabhūtāya marīciyā udakānupassanā viya na aniccādisabhāve kāye niccādibhāvānupassanā, atha kho yathārahaṃ aniccadukkhānattāsubhabhāvassevānupassanā*”（在上述的出入息身及其所依的业生身中，只随观身——不是像在无水的阳焰中看见水那样，在无常等性质的身中看见常等，而是随宜地只观其无常、苦、无我、不净的性质）；又说：“*kāye ‘ ahan ’ ti vā ‘ maman ’ ti vā ‘ itthī ’ ti vā ‘ puriso ’ ti vā gahetabbassa kassaci abhāvato tādisaṃ ananupassitvā kāyamattasseva anupassanā kāyānupassanā*”（因为身中没有任何可执为“我”“我所”“女”“男”的东西，不作如此观，只观身而已，是身随观）。{{para|id=66-1161|title=visuddhimagga-mahāṭīkā 1161|style=reference}}
+[[visuddhimaggamahāṭīkā]]说明随观的内容：“*yā ayaṃ yathāvutte assāsapassāsakāye, tassa nissayabhūte karajakāye ca kāyasseva anupassanā anudakabhūtāya marīciyā udakānupassanā viya na aniccādisabhāve kāye niccādibhāvānupassanā, atha kho yathārahaṃ aniccadukkhānattāsubhabhāvassevānupassanā*”（在上述的出入息身及其所依的业生身中，只随观身——不是像在无水的阳焰中看见水那样，在无常等性质的身中看见常等，而是随宜地只观其无常、苦、无我、不净的性质）；又说：“*kāye ‘ ahan ’ ti vā ‘ maman ’ ti vā ‘ itthī ’ ti vā ‘ puriso ’ ti vā gahetabbassa kassaci abhāvato tādisaṃ ananupassitvā kāyamattasseva anupassanā kāyānupassanā*”（因为身中没有任何可执为“我”“我所”“女”“男”的东西，不作如此观，只观身而已，是身随观）。{{para|id=66-1161|title=visuddhimagga-mahāṭīkā 1161|style=reference}}
 
 ### 随观即业处
 
@@ -30,9 +30,9 @@ content_type: markdown-e2
 
 ### 随观与智
 
-[[paṭisambhidāmaggapāḷi]]在入出息念的解释中把随观等同于智：“*viññāṇaṃ cittaṃ upaṭṭhānaṃ sati anupassanā ñāṇaṃ. Cittaṃ upaṭṭhānaṃ, no sati; sati upaṭṭhānañceva sati ca. Tāya satiyā tena ñāṇena taṃ cittaṃ anupassati*”（识是心，是现起处；念是念；随观是智。心是现起处而不是念；念既是现起处又是念。以那念、以那智随观那心）。{{para|id=151-974|title=paṭisambhidāmaggapāḷi 974|style=reference}}[[visuddhimagga-mahāṭīkā]]解释：“*Anupassanā ñāṇan ti samathavasena nimittassa anupassanā, vipassanāvasena … nāmarūpassa anupassanā ca ñāṇaṃ, tattha yathābhūtāvabodho*”（随观是智：就止而言是对禅相的随观，就观而言是对名色的随观，这就是智，即对其如实的觉知）。{{para|id=66-1160|title=visuddhimagga-mahāṭīkā 1160|style=reference}}
+[[paṭisambhidāmaggapāḷi]]在入出息念的解释中把随观等同于智：“*viññāṇaṃ cittaṃ upaṭṭhānaṃ sati anupassanā ñāṇaṃ. Cittaṃ upaṭṭhānaṃ, no sati; sati upaṭṭhānañceva sati ca. Tāya satiyā tena ñāṇena taṃ cittaṃ anupassati*”（识是心，是现起处；念是念；随观是智。心是现起处而不是念；念既是现起处又是念。以那念、以那智随观那心）。{{para|id=151-974|title=paṭisambhidāmaggapāḷi 974|style=reference}}[[visuddhimaggamahāṭīkā]]解释：“*Anupassanā ñāṇan ti samathavasena nimittassa anupassanā, vipassanāvasena … nāmarūpassa anupassanā ca ñāṇaṃ, tattha yathābhūtāvabodho*”（随观是智：就止而言是对禅相的随观，就观而言是对名色的随观，这就是智，即对其如实的觉知）。{{para|id=66-1160|title=visuddhimagga-mahāṭīkā 1160|style=reference}}
 
-[[visuddhimagga]]引《无碍解道》的生灭智定义：“*Jātaṃ rūpaṃ paccuppannaṃ, tassa nibbattilakkhaṇaṃ udayo, vipariṇāmalakkhaṇaṃ vayo, anupassanā ñāṇaṃ*”（已生的现在色，它的生起相是生，变异相是灭，随观是智）。{{para|id=65-1592|title=visuddhimagga 1592|style=reference}}[[abhidhammāvatāra-abhinavaṭīkā]]解释：“*Anupassanāpi ñāṇan ti yā udayassa ca vayassa ca anupassanā, sā ñāṇanti varañāṇena sammāsambuddhena desitaṃ*”（“随观也是智”：对生与灭的随观，具最胜智的正自觉者说它是智）。{{para|id=179-2429|title=abhidhammāvatāra-abhinavaṭīkā 2429|style=reference}}
+[[visuddhimagga]]引《无碍解道》的生灭智定义：“*Jātaṃ rūpaṃ paccuppannaṃ, tassa nibbattilakkhaṇaṃ udayo, vipariṇāmalakkhaṇaṃ vayo, anupassanā ñāṇaṃ*”（已生的现在色，它的生起相是生，变异相是灭，随观是智）。{{para|id=65-1592|title=visuddhimagga 1592|style=reference}}[[abhidhammāvatāraabhinavaṭīkā]]解释：“*Anupassanāpi ñāṇan ti yā udayassa ca vayassa ca anupassanā, sā ñāṇanti varañāṇena sammāsambuddhena desitaṃ*”（“随观也是智”：对生与灭的随观，具最胜智的正自觉者说它是智）。{{para|id=179-2429|title=abhidhammāvatāra-abhinavaṭīkā 2429|style=reference}}
 
 ## 七随观
 
@@ -42,29 +42,29 @@ content_type: markdown-e2
 
 ### 各自的对治
 
-[[paṭisambhidāmagga-aṭṭhakathā]]说明七随观的次第与对治：“*Aniccanti anupassanā aniccānupassanā. Sā niccasaññāpaṭipakkhā. Dukkhanti anupassanā dukkhānupassanā. Sā sukhasaññāpaṭipakkhā. Anattāti anupassanā anattānupassanā. Sā attasaññāpaṭipakkhā. Tissannaṃ anupassanānaṃ paripūrattā nibbindatīti nibbidā*”（观为无常是无常随观，它对治常想；观为苦是苦随观，它对治乐想；观为无我是无我随观，它对治我想；由于三种随观圆满而厌离，所以是厌离），厌离随观对治喜，离染随观对治贪，灭随观对治集，舍遣随观对治执取。{{para|id=120-413|title=paṭisambhidāmagga-aṭṭhakathā 413|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]说明七随观的次第与对治：“*Aniccanti anupassanā aniccānupassanā. Sā niccasaññāpaṭipakkhā. Dukkhanti anupassanā dukkhānupassanā. Sā sukhasaññāpaṭipakkhā. Anattāti anupassanā anattānupassanā. Sā attasaññāpaṭipakkhā. Tissannaṃ anupassanānaṃ paripūrattā nibbindatīti nibbidā*”（观为无常是无常随观，它对治常想；观为苦是苦随观，它对治乐想；观为无我是无我随观，它对治我想；由于三种随观圆满而厌离，所以是厌离），厌离随观对治喜，离染随观对治贪，灭随观对治集，舍遣随观对治执取。{{para|id=120-413|title=paṭisambhidāmagga-aṭṭhakathā 413|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]说：“*Aniccassa, aniccanti vā anupassanā aniccānupassanā. Tebhūmikadhammānaṃ aniccataṃ gahetvā pavattāya vipassanāyetaṃ nāmaṃ*”（对无常者的随观，或随观为“无常”，是无常随观；这是取三地法的无常性而转起之观的名称），并解释灭随观：“*Yathā vā saṅkhārā nirujjhantiyeva, āyatiṃ punabbhavavasena na uppajjanti, evaṃ anupassanā nirodhānupassanā*”（或者，随观诸行只是灭去、未来不再以再有的方式生起，是灭随观）。{{para|id=66-222|title=visuddhimagga-mahāṭīkā 222|style=reference}}
+[[visuddhimaggamahāṭīkā]]说：“*Aniccassa, aniccanti vā anupassanā aniccānupassanā. Tebhūmikadhammānaṃ aniccataṃ gahetvā pavattāya vipassanāyetaṃ nāmaṃ*”（对无常者的随观，或随观为“无常”，是无常随观；这是取三地法的无常性而转起之观的名称），并解释灭随观：“*Yathā vā saṅkhārā nirujjhantiyeva, āyatiṃ punabbhavavasena na uppajjanti, evaṃ anupassanā nirodhānupassanā*”（或者，随观诸行只是灭去、未来不再以再有的方式生起，是灭随观）。{{para|id=66-222|title=visuddhimagga-mahāṭīkā 222|style=reference}}
 
 ### 七随观与七慧
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释《大慧论》说，七随观分别圆满七种慧：“*Tattha aniccānupassanā tāva yasmā aniccato diṭṭhesu saṅkhāresu ‘ yadaniccaṃ, taṃ dukkhan ’ ti dukkhato ca ‘ yaṃ dukkhaṃ, tadanattā ’ ti anattato ca javati, tasmā sā bhāvitā bahulīkatā javanapaññaṃ paripūreti*”（其中，无常随观在见为无常的诸行中，以“无常的是苦”而趋向苦，以“苦的是无我”而趋向无我，所以修习、多作它，就圆满速慧）{{para|id=120-2266|title=paṭisambhidāmagga-aṭṭhakathā 2266|style=reference}}；灭随观圆满深慧，舍遣随观圆满无比慧：“*Tasmā sayaṃ asāmantattā asāmantapaññaṃ paripūreti*”（所以由于自身无比，圆满无比慧）。{{para|id=120-2267|title=paṭisambhidāmagga-aṭṭhakathā 2267|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释《大慧论》说，七随观分别圆满七种慧：“*Tattha aniccānupassanā tāva yasmā aniccato diṭṭhesu saṅkhāresu ‘ yadaniccaṃ, taṃ dukkhan ’ ti dukkhato ca ‘ yaṃ dukkhaṃ, tadanattā ’ ti anattato ca javati, tasmā sā bhāvitā bahulīkatā javanapaññaṃ paripūreti*”（其中，无常随观在见为无常的诸行中，以“无常的是苦”而趋向苦，以“苦的是无我”而趋向无我，所以修习、多作它，就圆满速慧）{{para|id=120-2266|title=paṭisambhidāmagga-aṭṭhakathā 2266|style=reference}}；灭随观圆满深慧，舍遣随观圆满无比慧：“*Tasmā sayaṃ asāmantattā asāmantapaññaṃ paripūreti*”（所以由于自身无比，圆满无比慧）。{{para|id=120-2267|title=paṭisambhidāmagga-aṭṭhakathā 2267|style=reference}}
 
 ### 观力
 
-[[visuddhimagga-mahāṭīkā]]解释灭尽定的“观力”时说：“*yasmā vipassanā saṅkhepato sattahi anupassanāhi saṅgahitā, tasmā tato tato samāpattito vuṭṭhāya tāsaṃ vasena anupassanā kātabbā*”（因为观简要地说由七随观所摄，所以从各个等至出起之后，应依它们作随观）。{{para|id=67-1784|title=visuddhimagga-mahāṭīkā 1784|style=reference}}
+[[visuddhimaggamahāṭīkā]]解释灭尽定的“观力”时说：“*yasmā vipassanā saṅkhepato sattahi anupassanāhi saṅgahitā, tasmā tato tato samāpattito vuṭṭhāya tāsaṃ vasena anupassanā kātabbā*”（因为观简要地说由七随观所摄，所以从各个等至出起之后，应依它们作随观）。{{para|id=67-1784|title=visuddhimagga-mahāṭīkā 1784|style=reference}}
 
 ## 三随观
 
-七随观中前三种是根本。[[visuddhimagga]]解释坏灭随观智的偈颂：“*Kusalo tīsu anupassanāsūti aniccānupassanādīsu tīsu cheko bhikkhu. Catasso ca vipassanāsūti nibbidādīsu ca catūsu vipassanāsu*”（“善巧于三随观”：善巧于无常随观等三种的比库；“及四种观”：厌离等四种观）。{{para|id=65-1698|title=visuddhimagga 1698|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-1056|title=paṭisambhidāmagga-aṭṭhakathā 1056|style=reference}}
+七随观中前三种是根本。[[visuddhimagga]]解释坏灭随观智的偈颂：“*Kusalo tīsu anupassanāsūti aniccānupassanādīsu tīsu cheko bhikkhu. Catasso ca vipassanāsūti nibbidādīsu ca catūsu vipassanāsu*”（“善巧于三随观”：善巧于无常随观等三种的比库；“及四种观”：厌离等四种观）。{{para|id=65-1698|title=visuddhimagga 1698|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-1056|title=paṭisambhidāmagga-aṭṭhakathā 1056|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]又说《观论》所列的四十种随观，就性质而言都摄入三随观：“*ākārabhedabhinnāsu cattālīsāya anupassanāsu sabhāvasaṅgahavasena tīsuyeva anupassanāsu ekasaṅgahaṃ karonto*”（把以行相差别而分的四十种随观，就自性而摄入三种随观），其中五蕴各有五种无我随观、十种无常随观、二十五种苦随观。{{para|id=120-2479|title=paṭisambhidāmagga-aṭṭhakathā 2479|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]又说《观论》所列的四十种随观，就性质而言都摄入三随观：“*ākārabhedabhinnāsu cattālīsāya anupassanāsu sabhāvasaṅgahavasena tīsuyeva anupassanāsu ekasaṅgahaṃ karonto*”（把以行相差别而分的四十种随观，就自性而摄入三种随观），其中五蕴各有五种无我随观、十种无常随观、二十五种苦随观。{{para|id=120-2479|title=paṭisambhidāmagga-aṭṭhakathā 2479|style=reference}}
 
-三随观属于道前的修行。[[līnatthappakāsanā]]说：“*Tisso anupassanā pubbabhāgāyeva vipassanāpariyāpannattā*”（三随观只是前分，因为属于观）。{{para|id=198-510|title=līnatthappakāsanā 510|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]以洗衣作比喻，说在四道之前都要一再“*tīsu anupassanāsu kammappavattanaṃ*”（在三随观中用功），如同洗衣时一再加入三种灰汁。{{para|id=96-1753|title=dhammasaṅgaṇī-aṭṭhakathā 1753|style=reference}}[[līnatthappakāsanā]]也说：“*Tayo khārā viya tisso anupassanā cittasaṃkilesassa visodhanato*”（三随观如三种灰汁，因为能净化心的杂染）。{{para|id=197-292|title=līnatthappakāsanā 292|style=reference}}
+三随观属于道前的修行。[[līnatthappakāsanā]]说：“*Tisso anupassanā pubbabhāgāyeva vipassanāpariyāpannattā*”（三随观只是前分，因为属于观）。{{para|id=198-510|title=līnatthappakāsanā 510|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]以洗衣作比喻，说在四道之前都要一再“*tīsu anupassanāsu kammappavattanaṃ*”（在三随观中用功），如同洗衣时一再加入三种灰汁。{{para|id=96-1753|title=dhammasaṅgaṇī-aṭṭhakathā 1753|style=reference}}[[līnatthappakāsanā]]也说：“*Tayo khārā viya tisso anupassanā cittasaṃkilesassa visodhanato*”（三随观如三种灰汁，因为能净化心的杂染）。{{para|id=197-292|title=līnatthappakāsanā 292|style=reference}}
 
 ## 道也称为随观
 
-[[visuddhimagga]]说观与道都有舍遣的作用：“*Ubhayampi pana purimapurimaññāṇānaṃ anuanupassanato anupassanāti vuccati*”（两者都因为随前前的智之后而观，所以称为随观）。{{para|id=64-1711|title=visuddhimagga 1711|style=reference}}[[visuddhimagga-mahāṭīkā]]解释：“*Maggañāṇampi hi gotrabhuñāṇassa anu pacchā nibbānadassanato ‘ anupassanā ’ ti vuccati*”（因为道智也是随种姓智之后而见涅槃，所以称为“随观”）。{{para|id=66-1239|title=visuddhimagga-mahāṭīkā 1239|style=reference}}
+[[visuddhimagga]]说观与道都有舍遣的作用：“*Ubhayampi pana purimapurimaññāṇānaṃ anuanupassanato anupassanāti vuccati*”（两者都因为随前前的智之后而观，所以称为随观）。{{para|id=64-1711|title=visuddhimagga 1711|style=reference}}[[visuddhimaggamahāṭīkā]]解释：“*Maggañāṇampi hi gotrabhuñāṇassa anu pacchā nibbānadassanato ‘ anupassanā ’ ti vuccati*”（因为道智也是随种姓智之后而见涅槃，所以称为“随观”）。{{para|id=66-1239|title=visuddhimagga-mahāṭīkā 1239|style=reference}}
 
 {{ref}}
 

@@ -1,7 +1,7 @@
 ---
 word: abbhānāraha
 meaning: 应出罪者
-summary: 应出罪者（abbhānāraha）是犯[[saṅghādisesa]]、已行毕[[mānatta]]、等待[[saṅgha]]为其作[[abbhāna]]的[[bhikkhu]]。律藏《别住犍度》为[[abbhānāraha]]制定专门的行法：不得接受本住[[bhikkhu]]的礼拜、起迎等，只在同类之间依长幼相待，不得与[[pārivāsika]]等同住一处。[[abbhānāraha]]若在期间再犯[[saṅghādisesa]]，须[[mūlāyapaṭikassanā]]，重新授[[mānatta]]。义注说放下了行法的人须先重新受持行法，才成为[[abbhānāraha]]；律注又说没有行毕[[mānatta]]就不是[[abbhānāraha]]，对非[[abbhānāraha]]所作的[[abbhāna]]不成立。律藏把[[abbhānāraha]]列为十种[[avandiya]]之一。
+summary: 应出罪者（abbhānāraha）是犯[[saṅghādisesa]]、已行毕[[mānatta]]、等待[[saṅgha]]为其作[[abbhāna]]的[[bhikkhu]]。律藏《别住犍度》为[[abbhānāraha]]制定专门的行法：不得接受本住[[bhikkhu]]的礼拜、起迎等，只在同类之间依长幼相待，不得与[[pārivāsika]]等同住一处。[[abbhānāraha]]若在期间再犯[[saṅghādisesa]]，须[[mūlāyapaṭikassana]]，重新授[[mānatta]]。义注说放下了行法的人须先重新受持行法，才成为[[abbhānāraha]]；律注又说没有行毕[[mānatta]]就不是[[abbhānāraha]]，对非[[abbhānāraha]]所作的[[abbhāna]]不成立。律藏把[[abbhānāraha]]列为十种[[avandiya]]之一。
 quality: draft
 content_type: markdown-e2
 ---
@@ -72,7 +72,7 @@ abbhānāraha 由 abbhāna（[[abbhāna]]）与 araha（应得、值得）组成
 - [[mānatta]]
 - [[mānattāraha]]
 - [[mānattacārika]]
-- [[mūlāyapaṭikassanā]]
+- [[mūlāyapaṭikassana]]
 - [[mūlāyapaṭikassanāraha]]
 - [[parivāsa]]
 - [[saṅghādisesa]]

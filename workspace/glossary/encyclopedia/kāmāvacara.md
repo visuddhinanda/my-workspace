@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-kāmāvacara 由 kāma（欲）与 avacara（行、出没）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]简释：“*kāme avacarantīti kāmāvacarā rūpe avacarantīti rūpāvacarā. Arūpe avacarantīti arūpāvacarā*”（行于欲中，所以名欲界的；行于色中名色界的；行于无色中名无色界的）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}
+kāmāvacara 由 kāma（欲）与 avacara（行、出没）组成。[[dhammasaṅgaṇīaṭṭhakathā]]简释：“*kāme avacarantīti kāmāvacarā rūpe avacarantīti rūpāvacarā. Arūpe avacarantīti arūpāvacarā*”（行于欲中，所以名欲界的；行于色中名色界的；行于无色中名无色界的）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}
 
-“欲”有两种。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*uddānato dve kāmā, vatthukāmo ca kilesakāmo ca. Tattha kilesakāmo atthato chandarāgova vatthukāmo tebhūmakavaṭṭaṃ*”（概括说有两种欲：事欲与烦恼欲；烦恼欲实即欲贪，事欲是三地的轮转）；两种欲所行的地域“*so catunnaṃ apāyānaṃ, manussānaṃ, channañca devalokānaṃ vasena ekādasavidho padeso*”（是由四恶趣、人间、六天界构成的十一种地域）。{{para|id=96-940|title=dhammasaṅgaṇī-aṭṭhakathā 940|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-1152|title=paṭisambhidāmagga-aṭṭhakathā 1152|style=reference}}
+“欲”有两种。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*uddānato dve kāmā, vatthukāmo ca kilesakāmo ca. Tattha kilesakāmo atthato chandarāgova vatthukāmo tebhūmakavaṭṭaṃ*”（概括说有两种欲：事欲与烦恼欲；烦恼欲实即欲贪，事欲是三地的轮转）；两种欲所行的地域“*so catunnaṃ apāyānaṃ, manussānaṃ, channañca devalokānaṃ vasena ekādasavidho padeso*”（是由四恶趣、人间、六天界构成的十一种地域）。{{para|id=96-940|title=dhammasaṅgaṇī-aṭṭhakathā 940|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-1152|title=paṭisambhidāmagga-aṭṭhakathā 1152|style=reference}}
 
 注释书以“有刀者出没之处”为喻：“*Yathā hi yasmiṃ padese sasatthā purisā avacaranti, so vijjamānesupi aññesu dvipadacatuppadesu avacarantesu, tesaṃ abhilakkhitattā sasatthāvacaro tveva vuccati*”（如同某处有持刀者出没，即使也有别的两足、四足者出没，因为他们显著，那地方仍称为“持刀者出没处”）；同样，此地域虽也有色界等法出现，仍称为欲界；并省略后词，把欲界本身称为“欲”。{{para|id=96-940|title=dhammasaṅgaṇī-aṭṭhakathā 940|style=reference}}
 
@@ -28,11 +28,11 @@ kāmāvacara 由 kāma（欲）与 avacara（行、出没）组成。[[dhammasa�
 
 ## 色界中的欲界心
 
-欲界心也可在色界、无色界生起，为何仍称欲界的？[[dhammasaṅgaṇī-aṭṭhakathā]]以战象为喻：“*yathā pana saṅgāme avacaraṇato saṅgāmāvacaroti laddhanāmako nāgo nagare carantopi saṅgāmāvacaro tveva vuccati*”（如同因出没于战场而得名“战场象”的象，即使行于城中，仍称为“战场象”）。又说：“*Apica kāmabhavasaṅkhāte kāme paṭisandhiṃ avacāretītipi kāmāvacaraṃ*”（此外，因为它在名为欲有的欲中引生结生，所以也名欲界的）。{{para|id=96-941|title=dhammasaṅgaṇī-aṭṭhakathā 941|style=reference}}
+欲界心也可在色界、无色界生起，为何仍称欲界的？[[dhammasaṅgaṇīaṭṭhakathā]]以战象为喻：“*yathā pana saṅgāme avacaraṇato saṅgāmāvacaroti laddhanāmako nāgo nagare carantopi saṅgāmāvacaro tveva vuccati*”（如同因出没于战场而得名“战场象”的象，即使行于城中，仍称为“战场象”）。又说：“*Apica kāmabhavasaṅkhāte kāme paṭisandhiṃ avacāretītipi kāmāvacaraṃ*”（此外，因为它在名为欲有的欲中引生结生，所以也名欲界的）。{{para|id=96-941|title=dhammasaṅgaṇī-aṭṭhakathā 941|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]以不善思为例说明这一点：除两种忧俱思外，其余不善思也会在色界、无色界生起，“*tattha pana paṭisandhiṃ na ākaḍḍhanti, kāmāvacareyeva paṭisandhivasena vipākaṃ avacārentīti kāmāvacarātveva vuttā*”（但它们在那里不牵引结生，只在欲界以结生的方式使异熟出现，所以仍称为欲界的）。{{para|id=97-642|title=vibhaṅga-aṭṭhakathā 642|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]以不善思为例说明这一点：除两种忧俱思外，其余不善思也会在色界、无色界生起，“*tattha pana paṭisandhiṃ na ākaḍḍhanti, kāmāvacareyeva paṭisandhivasena vipākaṃ avacārentīti kāmāvacarātveva vuttā*”（但它们在那里不牵引结生，只在欲界以结生的方式使异熟出现，所以仍称为欲界的）。{{para|id=97-642|title=vibhaṅga-aṭṭhakathā 642|style=reference}}
 
-[[dhammasaṅgaṇī-mūlaṭīkā]]另提一解，把“欲”解为欲爱：“*kāmataṇhā kāmo, evaṃ rūpārūpataṇhā rūpaṃ arūpañca. Ārammaṇakaraṇavasena tāni yattha avacaranti, te kāmāvacarā dayoti*”（欲爱即“欲”，同样，色爱、无色爱即“色”“无色”；它们以作为所缘的方式行于哪些法中，那些法就是欲界的等等）。{{para|id=172-152|title=mūlaṭīkā 152|style=reference}}[[paramatthadīpanī]]则强调，“行”不能解作“生起”，否则与论文“在此行、属于此”的措辞不合：“*Etthaca avacaratīti padassa uppajjatīti attho na gahetabbo. So hi attho pāḷiyāca nasameti*”（这里“行”一词不应取“生起”义，因为那个意思与圣典不合）。{{para|id=23-138|title=paramatthadīpanī 138|style=reference}}
+[[dhammasaṅgaṇīmūlaṭīkā]]另提一解，把“欲”解为欲爱：“*kāmataṇhā kāmo, evaṃ rūpārūpataṇhā rūpaṃ arūpañca. Ārammaṇakaraṇavasena tāni yattha avacaranti, te kāmāvacarā dayoti*”（欲爱即“欲”，同样，色爱、无色爱即“色”“无色”；它们以作为所缘的方式行于哪些法中，那些法就是欲界的等等）。{{para|id=172-152|title=mūlaṭīkā 152|style=reference}}[[paramatthadīpanī]]则强调，“行”不能解作“生起”，否则与论文“在此行、属于此”的措辞不合：“*Etthaca avacaratīti padassa uppajjatīti attho na gahetabbo. So hi attho pāḷiyāca nasameti*”（这里“行”一词不应取“生起”义，因为那个意思与圣典不合）。{{para|id=23-138|title=paramatthadīpanī 138|style=reference}}
 
 ## 欲界心
 

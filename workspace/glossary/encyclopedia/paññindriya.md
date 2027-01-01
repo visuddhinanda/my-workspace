@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-paññindriya 由 paññā（慧）与 indriya（根）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]在《根聚释》中解释：“*Pajānātīti paññā. Kiṃ pajānāti? ‘ Idaṃ dukkhan ’ tiādinā nayena ariyasaccāni*”（了知，所以是慧。了知什么？以“这是苦”等方式了知诸圣谛）；“*Sāva avijjāya abhibhavanato adhipatiyaṭṭhena indriyaṃ. Dassanalakkhaṇe vā indaṭṭhaṃ kāretīti indriyaṃ. Paññāva indriyaṃ paññindriyaṃ*”（它克服无明，以增上义而为根；或者在见的特相上起主宰作用，所以为根。慧即是根，名为慧根）。{{para|id=96-1209|title=dhammasaṅgaṇī-aṭṭhakathā 1209|style=reference}}
+paññindriya 由 paññā（慧）与 indriya（根）组成。[[dhammasaṅgaṇīaṭṭhakathā]]在《根聚释》中解释：“*Pajānātīti paññā. Kiṃ pajānāti? ‘ Idaṃ dukkhan ’ tiādinā nayena ariyasaccāni*”（了知，所以是慧。了知什么？以“这是苦”等方式了知诸圣谛）；“*Sāva avijjāya abhibhavanato adhipatiyaṭṭhena indriyaṃ. Dassanalakkhaṇe vā indaṭṭhaṃ kāretīti indriyaṃ. Paññāva indriyaṃ paññindriyaṃ*”（它克服无明，以增上义而为根；或者在见的特相上起主宰作用，所以为根。慧即是根，名为慧根）。{{para|id=96-1209|title=dhammasaṅgaṇī-aṭṭhakathā 1209|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]特别说明这是持业释：“*Nayidaṃ “ purisassa indriyaṃ purisindriyan ” tiādi viya paññāya indriyaṃ paññindriyaṃ. Atha kho paññā eva indriyaṃ paññindriyanti vuttaṃ hoti*”（这不像“男人的根是男根”那样，是“慧的根”为慧根；而是说慧本身就是根，名为慧根）；并区分根与力：“*Avijjāya na kampatīti paññābalaṃ*”（不为无明所动摇，是慧力）。{{para|id=120-1407|title=paṭisambhidāmagga-aṭṭhakathā 1407|style=reference}}[[papañcasūdanī]]另作解释：“*vibhajitvā vibhajitvā amatadvāraṃ paññapeti dassetīti paññā. Tasmiṃ atthe indattaṃ karotīti paññindriyaṃ*”（一再分析而显示不死之门，所以是慧；在此义上起主宰作用，所以是慧根）。{{para|id=132-374|title=papañcasūdanī 374|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]特别说明这是持业释：“*Nayidaṃ “ purisassa indriyaṃ purisindriyan ” tiādi viya paññāya indriyaṃ paññindriyaṃ. Atha kho paññā eva indriyaṃ paññindriyanti vuttaṃ hoti*”（这不像“男人的根是男根”那样，是“慧的根”为慧根；而是说慧本身就是根，名为慧根）；并区分根与力：“*Avijjāya na kampatīti paññābalaṃ*”（不为无明所动摇，是慧力）。{{para|id=120-1407|title=paṭisambhidāmagga-aṭṭhakathā 1407|style=reference}}[[papañcasūdanī]]另作解释：“*vibhajitvā vibhajitvā amatadvāraṃ paññapeti dassetīti paññā. Tasmiṃ atthe indattaṃ karotīti paññindriyaṃ*”（一再分析而显示不死之门，所以是慧；在此义上起主宰作用，所以是慧根）。{{para|id=132-374|title=papañcasūdanī 374|style=reference}}
 
 [[abhidhammatthavibhāvinīṭīkā]]说：“*Pakārena jānāti aniccādivasena avabujjhatīti paññā, sā eva yathāsabhāvāvabodhane ādhipaccayogato indriyanti paññindriyaṃ*”（以种种方式了知，即以无常等觉悟，所以是慧；它在如实觉悟自性上具有增上，所以是根，名慧根），并以孩童、村民、钱商认识钱币的不同为喻，区分想、识、慧。{{para|id=178-1059|title=abhidhammatthavibhāvinīṭīkā 1059|style=reference}}
 
@@ -22,7 +22,7 @@ paññindriya 由 paññā（慧）与 indriya（根）组成。[[dhammasaṅga�
 
 [[dhammasaṅgaṇīpāḷi]]以一长串同义词界定慧根：“*Katamaṃ tasmiṃ samaye paññindriyaṃ hoti? Yā tasmiṃ samaye paññā pajānanā vicayo pavicayo dhammavicayo sallakkhaṇā upalakkhaṇā paccupalakkhaṇā paṇḍiccaṃ kosallaṃ nepuññaṃ vebhabyā cintā upaparikkhā bhūrī medhā pariṇāyikā vipassanā sampajaññaṃ patodo paññā paññindriyaṃ paññābalaṃ paññāsatthaṃ paññāpāsādo paññāāloko paññāobhāso paññāpajjoto paññāratanaṃ amoho dhammavicayo sammādiṭṭhi – idaṃ tasmiṃ samaye paññindriyaṃ hoti*”（那时的慧根是什么？那时的慧、了知、简择、遍简择、择法、观察、细察、审察、贤明、善巧、精巧、明辨、思惟、考察、广慧、智慧、引导、观、正知、刺棒、慧、慧根、慧力、慧剑、慧楼、慧光、慧明、慧灯、慧宝、无痴、择法、正见——这就是那时的慧根）。{{para|id=73-406|title=dhammasaṅgaṇīpāḷi 406|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]逐词解释，如：“*Aniccādīni vicinātīti vicayo*”（简择无常等，所以是简择）；“*Catusaccadhamme vicinātīti dhammavicayo*”（简择四谛法，所以是择法）；“*Asani viya siluccaye kilese medhati hiṃsatīti medhā*”（如雷电击山岩般摧伤烦恼，所以是智慧）。{{para|id=96-1325|title=dhammasaṅgaṇī-aṭṭhakathā 1325|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]逐词解释，如：“*Aniccādīni vicinātīti vicayo*”（简择无常等，所以是简择）；“*Catusaccadhamme vicinātīti dhammavicayo*”（简择四谛法，所以是择法）；“*Asani viya siluccaye kilese medhati hiṃsatīti medhā*”（如雷电击山岩般摧伤烦恼，所以是智慧）。{{para|id=96-1325|title=dhammasaṅgaṇī-aṭṭhakathā 1325|style=reference}}
 
 ## 经中的慧根
 
@@ -36,7 +36,7 @@ paññindriya 由 paññā（慧）与 indriya（根）组成。[[dhammasaṅga�
 
 《摩利迦经》说其余四根依慧而安立：“*Paññavato, bhikkhave, ariyasāvakassa tadanvayā saddhā saṇṭhāti, tadanvayaṃ vīriyaṃ saṇṭhāti, tadanvayā sati saṇṭhāti, tadanvayo samādhi saṇṭhātī*”（诸比库，具慧的圣弟子，信随之而安立，精进随之而安立，念随之而安立，定随之而安立）。{{para|id=171-1360|title=saṃyuttanikāyapāḷi 1360|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]说明证道时慧根居首：“*Paññindriyaṃ ādhipateyyaṃ hotīti maggakkhaṇe nibbānaṃ ārammaṇaṃ katvā saccadassanakiccakaraṇavasena ca kilesappahānakiccakaraṇavasena ca paññindriyameva jeṭṭhakaṃ hoti*”（“慧根为增上”：在道的刹那，以涅槃为所缘，就作见谛之事、作断烦恼之事而言，慧根就是首长）。{{para|id=120-1983|title=paṭisambhidāmagga-aṭṭhakathā 1983|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]说明证道时慧根居首：“*Paññindriyaṃ ādhipateyyaṃ hotīti maggakkhaṇe nibbānaṃ ārammaṇaṃ katvā saccadassanakiccakaraṇavasena ca kilesappahānakiccakaraṇavasena ca paññindriyameva jeṭṭhakaṃ hoti*”（“慧根为增上”：在道的刹那，以涅槃为所缘，就作见谛之事、作断烦恼之事而言，慧根就是首长）。{{para|id=120-1983|title=paṭisambhidāmagga-aṭṭhakathā 1983|style=reference}}
 
 ## 慧根与圣者的类别
 

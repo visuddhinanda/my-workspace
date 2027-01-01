@@ -1,0 +1,13 @@
+KEEP	thūpavaṃsa	53-691/53-709 书尾题名；61-29、62-233 列为锡兰史书之一，书名类1无误
+KEEP	tirīṭa	98-379 rukkhattacavatthāni 树皮衣；200-9430 着之犯恶作；13-2879 语法书释作 veṭṭhana（头巾），偶见，非术语
+KEEP	toraṇavatthu	170-1930 antarā ca sāvatthiṃ antarā ca sāketaṃ 门楼地；144-8073、106-2077 同一地，专名类1无误
+KEEP	uhasati	16-1535 uhasatī ti avahasati 嘲笑；76-507、114-4470 调笑，普通动词
+VAR	uhasati	ūhasati（正文/sī. pī.）；ohasati（syā. kaṃ.）
+ROW	ujjaya	1			乌阇亚	人名：婆罗门、长老及仙吞山经辟支佛同名	87-424、91-735 乌阇亚婆罗门；128-1291、162-281 乌阇亚长老；166-399 仙吞山经辟支佛名。诸人同译乌阇亚，按规则同名同译名不拆行，改类1合为一行
+ROW	ukkāsika	3	律		浴巾（搓背布）	律中许用、拧成条状搓背去垢的沐浴布	216-1209 anujānāmi ukkāsikaṃ；141-230、208-1534 vatthavaṭṭi 搓背；202-2033 释名
+ROW	ukkāsika	3	非术语		咳声示意	作普通词时指入厕所前咳嗽示意	203-3289 vinā ukkāsikaṃ vise、203-3568 ukkāsikaṃ vajjetvā 入厕不先咳声犯恶作，与浴巾义不同
+KEEP	upakaṃsa	113-730 大坎萨王之子、副王；183-68、185-837 引同句，专名类1无误
+KEEP	upasāgara	113-731 摩偷罗大萨嘎拉王之子、副王；127-1102 同人，专名类1无误
+KEEP	upatthambhakakamma	132-758、182-484 支持业定义；179-2411 论疏；阿毗达摩四业之一，类1无误
+ROW	upekkhā-ñāṇa			upekkhāñāṇa	舍智	连字符拼写，语料无此形	--lemma 0条；语料实作 upekkhāñāṇa（96-2234、130-159 等9处）。仿 saṅkhārupekkhā-ñāṇa 例改重定向
+ROW	upekkhāñāṇa	1			舍智	观智次第中的行舍智，注释书定型句用	96-2234、119-415、130-159、135-29 upekkhāñāṇena anupekkhāya 即行舍智；表中尚无此词头，新增主行

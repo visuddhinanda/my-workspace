@@ -1,0 +1,13 @@
+KEEP	ceta	用户已审；样本 cetasā/ceto 多为心（87-1492 以心遍满；94-343 cetasā ceto paricca；206-2257 cetovimutti），cetaṃ/cetāni/cete 多为 ca+etaṃ 连声（118-924、130-456、98-799），ceteti 为动词（213-905、25-123），与现行两行相符；另见极少数 Ceta 国/人（109-691 cetehi cetaputtehi；117-4366 cetaraṭṭhe），属 ceti/cetiya 专名，不足以改表
+ROW	paṇḍita	3	人名		潘迪达	本生中菩萨为商人时之名（与 Atipaṇḍita 合伙），另有同名者	110-2459 Kūṭavāṇija 本生，菩萨名 Paṇḍita、伙伴名 Atipaṇḍita；110-2462 paṇḍito/atipaṇḍito 对举；同名他人译名相同不拆行，原「菩萨」「其他」两行合并为一行，tag 改人名；类改 3（专名义只有一个译名）
+ROW	paṇḍita	3	非术语		贤者	作普通词时指智者、贤人，绝大多数用法	样本 20 条全为智者：153-1441 paṇḍito sucintitacintī；110-1644 medhāvī=paṇḍito；115-2472 本生中称大药等为 paṇḍita（尊称，非名）
+KEEP	kevala	样本皆「仅、唯、全部」：203-2045 na kevalaṃ；74-1281 kevalassa dukkhakkhandhassa；197-22 kevalaṃ rūpameva；普通词
+KEEP	catuttha	皆序数「第四」：87-1598 catutthaṃ jhānaṃ；69-2746 catutthassa maggassa；123-1515 章节编号；普通词
+KEEP	suta	术语义「闻/多闻」：95-714 saddhā sīla suta cāga paññā；206-168 sutadharo；普通义「所闻」：95-449/74-3370 diṭṭha suta muta viññāta、208-627 diṭṭhena vā sutena vā；88-1081 evaṃ me sutaṃ；与现行两行相符
+KEEP	pāpuṇati	皆「到达、获得」：122-557 maggaphalāni pāpuṇanti；211-939 sīmataṃ pāpuṇanti；普通动词
+KEEP	vaṇṇa	论「颜色」：97-1141/203-3035 三十二身分 vaṇṇato；23-1056 vaṇṇo=rūpārammaṇa；语法「字母」：203-3033；非术语称赞/容色：93-43 vaṇṇaṃ vadamāno、126-157 容色、217-787 vaṇṇampi bhaṇati；另 112-556 vaṇṇena=kāraṇena（理由）少见；与现行相符
+KEEP	sameti	皆「相合、符合」：173-417 pāḷiyā na sameti；166-72 atthato sameti byañjanato ca；混入 same/samena（平等、公正，112-2449 dhammena samena），同形异词；普通词
+KEEP	atīta	论「过去」：74-9 rūpaṃ atītaṃ niruddhaṃ；77-836；96-1541；非术语：本生 110-3043 atīte bārāṇasiyaṃ、112-2400 atītaṃ āhari（过去的故事）；与现行相符
+ROW	pāda	4	律学		巴达	律中价值单位，一咖哈巴那的四分之一，盗取值一巴达犯巴拉基咖	138-1292 pādaṃ vā pādārahaṃ vā；212-951 kahāpaṇassa catuttho bhāgo pādo；沿用现行行（类改 4，因普通义「脚」占绝大多数）
+ROW	pāda	4	诗律		句	注释中指偈颂的一句（四句偈之一句）	133-783 catuppadikāya gāthāya paṭhamapādo ādi；195-939；66-937 paṭhamena pādena ādikalyāṇā
+ROW	pāda	4	非术语		脚	作普通词时指脚、足，亦指器物的脚、山脚	样本多为脚：106-3103 buddhassa pāde vanditvā；201-3811 catūhi pādehi（床脚）；88-1095 vāmena pādena；113-835 pabbatapāde

@@ -30,21 +30,21 @@ content_type: markdown-e2
 
 ### 《法集论》
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说，《法集论》的《心生起品（Cittuppādakaṇḍa）》以逐句解析的方式详说了善三法，其余三法、二法照此类推：“*Ettāvatā kusalattiko sabbesaṃ kusalādidhammānaṃ padabhājananayena vitthārito hoti. Yasmā pana yvāyaṃ kusalattikassa vibhajananayo vutto, sesatikadukānampi eseva vibhajananayo hoti*”（至此，善三法已以逐句解析的方式详说了一切善等法。因为对善三法所说的解析方式，也就是其余三法、二法的解析方式）；所以论中略去其余的详说，另以《摘要品（Nikkhepakaṇḍa）》作中等详略的解说。{{para|id=96-2188|title=dhammasaṅgaṇī-aṭṭhakathā 2188|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说，《法集论》的《心生起品（Cittuppādakaṇḍa）》以逐句解析的方式详说了善三法，其余三法、二法照此类推：“*Ettāvatā kusalattiko sabbesaṃ kusalādidhammānaṃ padabhājananayena vitthārito hoti. Yasmā pana yvāyaṃ kusalattikassa vibhajananayo vutto, sesatikadukānampi eseva vibhajananayo hoti*”（至此，善三法已以逐句解析的方式详说了一切善等法。因为对善三法所说的解析方式，也就是其余三法、二法的解析方式）；所以论中略去其余的详说，另以《摘要品（Nikkhepakaṇḍa）》作中等详略的解说。{{para|id=96-2188|title=dhammasaṅgaṇī-aṭṭhakathā 2188|style=reference}}
 
 ### 《发趣论》
 
-在《发趣论》中，善三法是二十二个三法的第一个。第六次结集的问答说：“*tesu bhante dvāvīsatiyā tikesu paṭhame kusalattike sattasu mahāvāresu paṭhamo paṭiccamahāvāro*”（尊者，在那二十二个三法的第一个善三法中，七大分的第一个“缘起大分”）以“*Kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjati hetupaccayā*”（缘善法，以因缘生起善法）等方式宣说。{{para|id=44-227|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 227|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]在列出善三法的问数后说：“*Yathā ca kusalattikassa, evaṃ vedanāttikādīnampīti sabbesupi dvāvīsatiyā tikesu –*”（如善三法，受三法等也是如此，在全部二十二个三法中——）。{{para|id=98-2188|title=paṭṭhānappakaraṇa-aṭṭhakathā 2188|style=reference}}
+在《发趣论》中，善三法是二十二个三法的第一个。第六次结集的问答说：“*tesu bhante dvāvīsatiyā tikesu paṭhame kusalattike sattasu mahāvāresu paṭhamo paṭiccamahāvāro*”（尊者，在那二十二个三法的第一个善三法中，七大分的第一个“缘起大分”）以“*Kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjati hetupaccayā*”（缘善法，以因缘生起善法）等方式宣说。{{para|id=44-227|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 227|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]在列出善三法的问数后说：“*Yathā ca kusalattikassa, evaṃ vedanāttikādīnampīti sabbesupi dvāvīsatiyā tikesu –*”（如善三法，受三法等也是如此，在全部二十二个三法中——）。{{para|id=98-2188|title=paṭṭhānappakaraṇa-aṭṭhakathā 2188|style=reference}}
 
 ## 以善三法判别
 
 注释书常以善三法来判别某法的性质。[[visuddhimagga]]在《头陀支杂论（Dhutaṅgapakiṇṇakakathā）》中列出“*Kusalattikato ceva, dhutādīnaṃ vibhāgato*”（依善三法，依头陀等的分别）等判别门{{para|id=64-628|title=visuddhimagga 628|style=reference}}，并说：“*Tattha kusalattikatoti sabbāneva hi dhutaṅgāni sekkhaputhujjanakhīṇāsavānaṃ vasena siyā kusalāni, siyā abyākatāni, natthi dhutaṅgaṃ akusalanti*”（其中“依善三法”：一切[[dhutaṅga]]，依有学、凡夫与漏尽者而言，或是善，或是无记，没有不善的头陀支）。{{para|id=64-631|title=visuddhimagga 631|style=reference}}
 
-律学中也以善三法判别罪。[[kaṅkhāvitaraṇī-purāṇaṭīkā]]说，提到善三法，是为了防止误以为不作而犯的罪在善三法之外：“*Yaṃ panettha akiriyalakkhaṇaṃ kammaṃ, taṃ kusalattikavinimuttaṃ siyāti aniṭṭhappasaṅganivāraṇappayojanaṃ kusalattika ggahaṇaṃ*”（此中不作之相的业，会被以为在善三法之外，提到善三法的目的就是防止这种不当的推论）。{{para|id=212-86|title=kaṅkhāvitaraṇī 86|style=reference}}
+律学中也以善三法判别罪。[[kaṅkhāvitaraṇīpurāṇaṭīkā]]说，提到善三法，是为了防止误以为不作而犯的罪在善三法之外：“*Yaṃ panettha akiriyalakkhaṇaṃ kammaṃ, taṃ kusalattikavinimuttaṃ siyāti aniṭṭhappasaṅganivāraṇappayojanaṃ kusalattika ggahaṇaṃ*”（此中不作之相的业，会被以为在善三法之外，提到善三法的目的就是防止这种不当的推论）。{{para|id=212-86|title=kaṅkhāvitaraṇī 86|style=reference}}
 
 ## 与受三法的交涉
 
-[[vibhaṅga-aṭṭhakathā]]在解释受的粗细时指出，善三法与[[vedanāttika]]（受三法）的说法各有其范围，不可混用。受三法说乐、苦受粗，不苦不乐受细。有人在讲受三法时拿善三法来反驳，说不苦不乐受也有善、不善、无记，“*Tattha kusalākusalā oḷārikā, abyākatā sukhumā. Kasmā? Kusalattike pāḷiyaṃ āgatattāti. Evaṃ kusalattiko rakkhito hoti, vedanāttiko pana bhinno*”（其中善与不善的粗，无记的细。为什么？因为善三法的经文中这样说。这样，善三法保住了，受三法却被破坏了）。{{para|id=97-58|title=vibhaṅga-aṭṭhakathā 58|style=reference}}；反之，拿受三法来反驳善三法所说“*Kusalākusalā vedanā oḷārikā, abyākatā vedanā sukhumā*”（善与不善的受粗，无记的受细），则“*vedanāttiko rakkhito hoti, kusalattiko pana bhinno*”（受三法保住了，善三法却被破坏了）。正确的做法是：“*kusalādīnaṃ kusalattikalakkhaṇena, sukhādīnaṃ vedanāttikalakkhaṇena oḷārikasukhumataṃ kathento na bhindati nāma*”（就善等以善三法的标准、就乐等以受三法的标准来讲粗细，就不会破坏〔任何一方〕）。{{para|id=97-59|title=vibhaṅga-aṭṭhakathā 59|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]在解释受的粗细时指出，善三法与[[vedanāttika]]（受三法）的说法各有其范围，不可混用。受三法说乐、苦受粗，不苦不乐受细。有人在讲受三法时拿善三法来反驳，说不苦不乐受也有善、不善、无记，“*Tattha kusalākusalā oḷārikā, abyākatā sukhumā. Kasmā? Kusalattike pāḷiyaṃ āgatattāti. Evaṃ kusalattiko rakkhito hoti, vedanāttiko pana bhinno*”（其中善与不善的粗，无记的细。为什么？因为善三法的经文中这样说。这样，善三法保住了，受三法却被破坏了）。{{para|id=97-58|title=vibhaṅga-aṭṭhakathā 58|style=reference}}；反之，拿受三法来反驳善三法所说“*Kusalākusalā vedanā oḷārikā, abyākatā vedanā sukhumā*”（善与不善的受粗，无记的受细），则“*vedanāttiko rakkhito hoti, kusalattiko pana bhinno*”（受三法保住了，善三法却被破坏了）。正确的做法是：“*kusalādīnaṃ kusalattikalakkhaṇena, sukhādīnaṃ vedanāttikalakkhaṇena oḷārikasukhumataṃ kathento na bhindati nāma*”（就善等以善三法的标准、就乐等以受三法的标准来讲粗细，就不会破坏〔任何一方〕）。{{para|id=97-59|title=vibhaṅga-aṭṭhakathā 59|style=reference}}
 
 {{ref}}
 

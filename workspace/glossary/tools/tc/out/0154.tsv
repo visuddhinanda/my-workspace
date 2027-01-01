@@ -1,0 +1,13 @@
+KEEP	bhuttāvī	206-263 bhuttavanto已食者；214-783 律中与pavārita连用作构成要素，仍为普通形容词
+KEEP	pajānanā	73-406、74-2471 paññā pajānanā… 慧的异名；121-523 pajānanākāro
+KEEP	asappurisa	76-342 四种人之非善人；100-1657 lāmakapurisa；87-1666 katamo ca asappuriso
+ROW	dhammavādi	3	律		如法说者	律中诤事里依法而说的一方，与非法说者相对	216-954 dhammavādī puggalo/saṅgho；216-1028 多数如法说者（多数决）；215-2679 十八事知如法说者；原「专名 迦叶佛时比库」无据：125-771 dhammavādī ca adhammavādī ca 仅为描述语，非人名
+ROW	dhammavādi	3	非术语		说法者	作普通词时指依法而说者，如佛陀称号之一	93-715 kālavādī bhūtavādī atthavādī dhammavādī；103-450 依出世间法而说
+ROW	dukkha-paṭipadā			dukkhāpaṭipadā	苦行道	四行道之一。	带连字符拼法语料 0 条；实际作 dukkhāpaṭipadā（100-1478、182-1662）或 dukkhapaṭipadā（74-2426 Vibh、105-301），总表已有 dukkhāpaṭipadā，改为重定向
+VAR	dukkha-paṭipadā	dukkhapaṭipadā（74-2426、97-1896 等，与 dukkhāpaṭipadā 并存）
+KEEP	samucchinna	149-1202 pahīnāni samucchinnāni…；93-148 attā samucchinno；135-188 慢被阿拉汉道断除，均为「已断」普通分词
+ROW	aññāya	0	非术语		了知后	作普通词时为 ājānāti 连续体「了知后」；亦常为 añña 阴性变格「别的」	131-1290 aññāyāti jānitvā；150-1448 aññāya jānitvā；121-775 tabbinimuttāya aññāya paṭipadāya（别的）；样本无「不知」义，删去
+ROW	cuti-citta			cuticitta	死心	一生最后的心。	带连字符拼法语料 0 条；实作 cuticitta（176-889、66-1243），总表主词头 cuticitta（用户已审，译「死心」），改为重定向
+ROW	tathāgata-bala			tathāgatabala	如来力	如来十力。	带连字符拼法语料 0 条；实作 tathāgatabala（151-1755 dasa tathāgatabalāni；97-1825），改为重定向到 tathāgatabala
+ROW	tathāgatabala	1			如来力	如来独有之力，通常指如来十力	151-1755 十如来力；119-310 不共他人之如来力；98-869 如来力不共声闻（新主词头，接 tathāgata-bala 重定向）
+KEEP	ukkuṭika	76-445、98-380 外道蹲踞苦行；139-843、207-2056 众学法踮脚/以踵行入俗家；216-188、201-3187 蹲坐合掌（普通）

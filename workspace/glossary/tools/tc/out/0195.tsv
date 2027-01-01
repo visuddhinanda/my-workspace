@@ -1,0 +1,13 @@
+ROW	atthadassī	3	专名		义见佛	过去二十四佛中第十四佛	用户审过；语料明确另有普通形容词用法：147-1900 atthadassinaṃ 见利益者；115-3599 atthadassinī 明事理的(女子)；128-5333 见义者；故由类2改类3，佛行按类3规则标专名；「其他」同名者译名相同不拆行，并入
+ROW	atthadassī	3	非术语		见义者	作普通词时指能见利益、明事理者	147-1900；115-3599；128-5333；107-2525 词义解释
+ROW	bhujissa	3	律		自由人	律中指非奴隶（含已放免）之人，可被度出家	205-590/201-554 bhujissoti adāso；208-429 bhujisso 可否出家；209-1866 放免奴隶；原解释仅限已放免奴隶过窄；经中多为普通义，改类3
+ROW	bhujissa	3	非术语		自在的	作普通词时指自由自主；亦形容戒“令得自在”	83-101/166-106 sīlāni…bhujissāni（戒令脱渴爱之奴役）；104-488；126-71 attādhīno…bhujisso；117-5248、129-5368 故事中赎身得自由
+KEEP	jantāghara	律中皆为浴火房：215-444 入火房仪轨；216-1288 烟道；202-1117 aggisālā；149-1220 经中亦同义
+KEEP	phussā	107-609/110-574/145-2368 帝须佛上首女弟子 Phussā；129-3628/188-1414 phussā=phusitvā 触；phussaṃ/phusse 多为 Phussa 佛或鬼宿，属 phussa 词头
+ROW	anicca-saññā			aniccasaññā	无常想	观五蕴无常。	连字符拼写语料无结果（--lemma 0 条），应为 aniccasaññā 的书写形式
+KEEP	apalokanakamma	208-1335 求听甘马行五处（召回、驱出、剃发、梵坛罚、甘马相）；216-1093 四种僧甘马之一；142-562 分配食券等
+ROW	kamma-patha			kammapatha	业道	十善、十不善业道。	连字符拼写语料无结果（--lemma 0 条），应为 kammapatha 的书写形式
+KEEP	musāvādī	166-1026/170-1769 十不善列举中的「妄语者」；157-439；165-73 皆普通施事名词
+ROW	samudayadhamma	3	相应部		集法经	相应部蕴相应三部同名经，说不知色等集法即无明	169-787 samudayadhamme saṅkhāre…nappajānāti；169-795 ariyasāvako…pajānāti；原「其他」行为同名经、译名相同，不拆行，并入；术语义只一个，类4改类3
+ROW	samudayadhamma	3	非术语		集法	作普通词时义为有生起性的，如「凡集法者皆灭法」	40-374/94-189/77-659 yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhammaṃ；169-943 rūpaṃ…samudayadhammo
+KEEP	saṇṭhapeti	107-2484 gharāvāsaṃ saṇṭhapetvā 成家立业；205-883 cittaṃ saṇṭhapemi 安住心；64-179 gamanaṃ saṇṭhapeti 端正威仪；皆普通动词

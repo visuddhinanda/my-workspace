@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 ## 心的解脱
 
-[[therīgāthā-aṭṭhakathā]]解释一位长老尼的偈句“*padīpasseva nibbānaṃ, vimokkho ahu cetaso*”（如灯熄灭，心得解脱）时说：“*Vimokkhoti kilesehi vimokkho. So pana yasmā paramatthato cittassa santati, tasmā vuttaṃ “ cetaso ” ti*”（解脱是从烦恼中解脱；因为就胜义而言它是心的相续，所以说“心的”）。{{para|id=106-1780|title=therīgāthā-aṭṭhakathā 1780|style=reference}}
+[[therīgāthāaṭṭhakathā]]解释一位长老尼的偈句“*padīpasseva nibbānaṃ, vimokkho ahu cetaso*”（如灯熄灭，心得解脱）时说：“*Vimokkhoti kilesehi vimokkho. So pana yasmā paramatthato cittassa santati, tasmā vuttaṃ “ cetaso ” ti*”（解脱是从烦恼中解脱；因为就胜义而言它是心的相续，所以说“心的”）。{{para|id=106-1780|title=therīgāthā-aṭṭhakathā 1780|style=reference}}
 
 {{ref}}
 

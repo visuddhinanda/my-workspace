@@ -1,0 +1,14 @@
+ROW	paccavekkhaṇanimitta	1			省察相	五支正定第五支，注释释为省察智。	105-1080/120-512/180-2092 五支正定之支，paccavekkhaṇañāṇaṃ paccavekkhaṇanimittaṃ nāma；101-61 即省察智；原解释过泛，补语境
+ROW	pattarasa	3	律		叶汁浆	律许可的叶汁浆，属时分药，煮熟菜汁除外。	215-1756 sabbaṃ pattarasaṃ ṭhapetvā ḍākarasaṃ；201-3553 pattaraso yāmakāliko；203-1795 煮者仅午前
+ROW	pattarasa	3	非术语		叶味	作普通词时指叶的滋味或汁液，见味处、水界的列举。	73-1358 味处定义 mūlaraso…pattaraso…；74-607 外水界列举；149-2068 尼德萨释 rasa；论、经中非律义，原表缺此义
+ROW	paṇamanā	0	非术语		弯曲	作普通词时指身体前屈或后仰，见轻安、欠伸的定义。	64-1640/138-1698 身行 ānamanā vinamanā sannamanā paṇamanā；74-2577 欠伸定义；120-1805 purato namanā、66-1176 pacchato namanā 注释两说；18-50/175-6 混入 paṇamana「礼敬」(=paṇāma)，非本词
+ROW	paṭaggi	1			逆火	野火逼近时迎面放的火，律许比库为护寺而放。	原译「火堂／保管火种之处」与语料不符：141-277 paṭaggin ti paṭiaggiṃ；210-679 paṭipakkhabhūto, paṭimukhaṃ gacchanto aggi；216-1384 davaḍāhe ḍayhamāne paṭaggiṃ dātuṃ；110-1471 本生同义
+ASK	paṭhavī	paṭhavī 只是 CST 的版本异读（sī. syā. 等），19 处全部出现在异读括号里，正文一律作 pathavī（76-315、84-302、143-566、148-407、164-7 等），pathavī 词频远高。按规则应改为重定向 → pathavī，并把现行两行（3｜经论｜地；3｜非术语｜大地）移到新词头 pathavī 下。但总表目前没有 pathavī 行（相关复合词也混用 paṭhavīdhātu/paṭhavīkasiṇa 与 pathavīlekhūpama），单改本词会丢失义项。请确认：是否新建 pathavī（照搬现行两行）并把 paṭhavī 改为重定向？
+VAR	paṭhavī	pathavī 正文；paṭhavī (sī. syā. kaṃ. pī.)；puthuviyā (sī.)、puthaviyā (pī.)（148-6919）
+KEEP	paṭippassambhanā	73-430/74-1548 轻安定义词（论，安息）；66-104/126-2481/120-166/205-1437/209-2069 注释、律注中烦恼、加行、依止、坐卧处取得的止息（非术语）；现行两行与语料一致
+VAR	paṭippassambhanā	paṭipassambhanā 正文（73-430），paṭippassambhanā (sī. syā.)
+ROW	phaṇahatthaka	1			蹼手者	手指间有皮膜相连者，律中列为不应令出家者之一。	215-649 na phaṇahatthako pabbājetabbo；140-338/208-437 vaggulipakkhakā viya aṅguliyo sambaddhā，可剖开后令出家；202-1293 六指者亦摄；104-136/131-1114 与大人相网缦手对比；原解释超长且「多指者应截去」等细节移出
+KEEP	phārusaka	用户已审。21-112/117-2579/147-8314 帝释园林 phārusakaṃ（专名）；126-1348/160-1233/197-92 施果、201-3547 phalaraso phārusakaṃ、118-1516 果浆（非术语）；与现行两行一致
+KEEP	potaliputta	166-1019 Veḷuvana，游方者 potaliputto 访 araññakuṭikā 中的 samiddhi；166-1022/1023 佛评；194-618 注；现行一致
+VAR	potaliputta	pāṭaliputta（77-2153 论事正文），potaliputtassa (ma. ni. 3.300)
+ROW	puññaphalūpajīvī	1			依福果生活者	人施设四种人之一：只靠宿世福果而活，如上层诸天。	76-136/76-420~423 人施设四法 uṭṭhānaphalūpajīvī / puññaphalūpajīvī 分类；76-421 他化自在天以上诸天 puññaphalūpajīvino；184-549/187-655 attano puññaphalameva upajīvanti；属论中人施设类型，与总表 pathavīlekhūpama 等同类，改为类 1

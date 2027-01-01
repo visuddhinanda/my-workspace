@@ -1,0 +1,17 @@
+ROW	sīlava	4	菩萨		大戒王	大戒本生中菩萨为波罗奈王，又称 sīlavamahārājā	110-1719/1720/1729 大戒本生 sīlavamahārājā；162-2556 长老偈 sīlavo thero
+ROW	sīlava	4	其他		西拉瓦	长老偈中西拉瓦长老等同名者	162-2556 长老偈 Sīlavattheragāthā「sīlavo thero」
+ROW	sīlava	4	非术语		具戒	作普通词时为 sīlavant 词干，义同 sīlavā 持戒者	88-1426、82-19、205-1530 sīlavato 具戒者（绝大多数用法）；13-2148 语法书 sīlavo=sīlavā
+KEEP	attamana	170-325、164-409 attamanā…abhinandunti 欢喜；53-447 rājā attamano；全为普通形容词
+KEEP	sīlavā	192-836 sīlavā sīlasampanno；139-210 sīlamassa atthīti sīlavā；90-708 sīlavā hoti pātimokkhasaṃvarasaṃvuto；义一致为具戒者
+KEEP	vipula	143-10091 padesarajjaṃ vipulaṃ；164-1732 cetasā vipulena mahaggatena；128-4804 vipulaṃ sukhaṃ；皆普通形容词广大
+KEEP	anattha	89-250 bahuno janassa anatthāya；82-1277 adhammo ca anattho ca；122-1409 祸害；皆普通词无益/祸害
+ROW	suññata	2			空性	名词 suññatā，无我之空，如空性心解脱、空随观	170-1727 suññatā cetovimutti；98-1489 dve suññatā 无我相与涅槃；97-1257 channavuti suññatā
+ROW	suññata	2	解脱门		空	形容词，修饰解脱、三昧、触、道，如空解脱、空三昧	151-1135 suññato vimokkho；77-1824 suññato phasso；73-829 jhānaṃ…suññataṃ；96-1669 suññatanti lokuttaramaggassa nāmaṃ；另 65-1500、169-773 suññato（=suñña 从格「视为空」）属 suñña，不算本词
+KEEP	diṭṭhigata	194-38、96-1643 diṭṭhiyeva diṭṭhigataṃ；74-3101 dvāsaṭṭhi diṭṭhigatāni；214-1277 ariṭṭha pāpakaṃ diṭṭhigataṃ；一律指邪见，与现行一致
+ROW	canda	4	月天		月天子	月亮天子，作为被信奉的天神	【用户已审本词，提请再确认】删除「国王」行：阿槃提王旃陀钵殊多拼作 caṇḍa（caṇḍapajjoto，122-612、99-722、107-2418），不是 canda；candapajjoto（87-1202）是「月光」。非术语行删「暴恶」（那是 caṇḍa）。150-821 candavatikānaṃ cando devatā 月天
+ROW	canda	4	其他		旃陀	月王子本生中的王子旃陀等同名者	117-1454 candaṃ abhisiñciṃsu、147-7036 ghātessaṃ candañca sūriyañca（月王子本生）
+ROW	canda	4	非术语		月	作普通词时指月亮，多作譬喻	66-860 cando viya；151-909 yathā cando abbhā mutto；64-288 cando pannaraso
+ROW	nidāna	4	十七特征		来源	制戒的来源（地点），如韦萨离、王舍城等七处。	207-1324 nidānaṃ nāma vesāli-rājagaha…sattavidhaṃ paññattiṭṭhānaṃ；217-2682 aṭṭhapārājikānaṃ nidānaṃ jānitabbaṃ
+ROW	nidāna	4	序		序	经论开头交代时地人的序分，或巴帝摩卡的序言部分	新增：123-136 udānadesanāya nidānaṃ ṭhapentena；96-237 Abhidhamme dve nidānāni；188-151 paṭhamamahāsaṅgītikāle vuttaṃ nidānaṃ；203-2219、212-720 nidānaṃ uddisitvā cattāri pārājikāni（巴帝摩卡序）
+ROW	nidāna	4	非术语		因	作普通词时义为原因、缘由，如「在此缘由此事件」	新增：214-746 etasmiṃ nidāne etasmiṃ pakaraṇe（最常见）；86-1054 tīṇimāni nidānāni kammānaṃ samudayāya；118-1332 phalaṃ nidetīti nidānaṃ；161-1880 yato nidānaṃ；原类 2 只一行，无法覆盖这些用法
+KEEP	musā	213-598、214-17 musā bhaṇāmi；127-2600 no ca musā bhaṇāmi；副词「虚妄地」，术语义由 musāvāda 承担；9-1262 musa 词根另为一词

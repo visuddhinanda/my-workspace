@@ -1,0 +1,12 @@
+ROW	vakkali	1			瓦格离	信解第一的长老	用户已审（主义项去 tag）。但现行「其他」行译名同为瓦格离，按用户规则「同名不同人译名相同不拆行」应并为一行、类改 1；样本全指信解第一长老（84-186 saddhādhimuttānaṃ、169-577/583 病中自刃、120-1568 yo dhammaṃ passati）；111-71 vakkale 为 vakkala 树皮，非本词。此修改需用户再确认
+KEEP	abhisambujjhati	99-434、87-254 如来证得无上正自觉；171-2560 现证四圣谛；动词，非术语，译名可用
+ROW	acarima	0	非术语		非最后的	作普通词时几乎只见于 apubbaṃ acarimaṃ，意为同时、不先不后	样本 20 条全为 apubbaṃ acarimaṃ：1-663 二佛不同时出世、120-505 船同时作四事、90-107 漏尽与命尽同时；解释补语境
+ROW	agocara	3	律学		非行处	比库不宜出入的妓女家、酒馆等处	74-1640、149-2696 katamo agocaro? vesiyāgocaro…；97-1574 ayuttaṭṭhānaṃ agocaro；203-1995 律注；沿用现行 tag
+ROW	agocara	3	非术语		非境界	作普通词时指非其境界、非所缘；鸟兽离开自己的领域	179-446、177-1143 natthi kiñci agocaraṃ（无非所缘）；171-901 mā agocare carittha paravisaye（鹌鹑喻）
+ASK	catu-pārisuddhi-sīla	--lemma 0 条，连字符拆写形；语料作 catupārisuddhisīla（检索 catupārisuddhisīlaṃ 等 101 段：187-1109 pātimokkhasaṃvarādi 四种、183-56、192-1675），释义「巴帝摩卡律仪等四种戒」正确。总表无 catupārisuddhisīla 主词头，ROW 无法改名：建议词头改为 catupārisuddhisīla（类1 四遍净戒，解释不变），或先建主词头后本行改重定向（同 ariya-sacca 先例）
+ROW	kosalla	3			善巧	慧的异名；如增益、损减、方便三善巧，蕴处界等四善巧	96-942、199-146 kosallaṃ vuccati paññā；65-298 upāyakosalla；195-743 catūsu kosallesu；121-473 paṇḍiccaṃ kosallaṃ nepuññaṃ（慧的同义词）；解释补四善巧与慧义
+ROW	kosalla	3	非术语		熟练	作普通词时泛指对技艺、语言等的熟练	120-49 māgadhike kosallaṃ（通晓摩揭陀语）；106-1519 天神赞叹其技巧
+KEEP	upatthambheti	样本均为普通义「支撑、支持」：213-362 撑墙、74-1409 cittaṃ upatthambheti、187-651 食支持色身、136-628 支持其说
+KEEP	cavamāna	样本几乎全为天眼定型句 satte passati cavamāne upapajjamāne（93-908、86-479）；65-222 āsannacutikā 即将死没者；普通分词
+ROW	gandhabbā			gandhabba	乾达婆		复数形，与总表 gandhabba（乾达婆/天众，290）同词重复，改重定向；样本 91-253 asurā nāgā gandhabbā、9-112 pañcasikhādīnaṃ gandhabbānaṃ adhipo 为天众；另 152-24 gaṇikā gandhabbā tikicchā、111-1622 guttilagandhabba 为音乐/乐师义，宜在 gandhabba 下补非术语行
+KEEP	kavāṭa	门扇：216-1563 anujānāmi kavāṭaṃ、208-1557 不得持钵推门扇、202-50 kavati saddaṃ karotīti kavāṭaṃ、101-167 破城门扇；律中器物词，沿用

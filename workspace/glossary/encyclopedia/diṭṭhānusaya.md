@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-diṭṭhānusaya 由 diṭṭhi（见）与 anusaya（随眠）组成。[[mahāniddesa-aṭṭhakathā]]解释：“*Diṭṭhānusayoti diṭṭhi ca sā appahīnaṭṭhena anusayo cāti diṭṭhānusayo*”（见随眠：它是见，又以未断之义是随眠，所以名见随眠）。同段说明“随眠”的意思：“*Kenaṭṭhena anusayā? Anusayanaṭṭhena. Ko esa anusayaṭṭho nāmāti? Appahīnaṭṭho*”（以什么意义是随眠？以随眠之义。这随眠之义是什么？是未断之义）；“*Anusentīti anurūpaṃ kāraṇaṃ labhitvā uppajjantīti attho*”（“随眠”的意思是得到相应的因缘就生起）。{{para|id=118-880|title=mahāniddesa-aṭṭhakathā 880|style=reference}}
+diṭṭhānusaya 由 diṭṭhi（见）与 anusaya（随眠）组成。[[mahāniddesaaṭṭhakathā]]解释：“*Diṭṭhānusayoti diṭṭhi ca sā appahīnaṭṭhena anusayo cāti diṭṭhānusayo*”（见随眠：它是见，又以未断之义是随眠，所以名见随眠）。同段说明“随眠”的意思：“*Kenaṭṭhena anusayā? Anusayanaṭṭhena. Ko esa anusayaṭṭho nāmāti? Appahīnaṭṭho*”（以什么意义是随眠？以随眠之义。这随眠之义是什么？是未断之义）；“*Anusentīti anurūpaṃ kāraṇaṃ labhitvā uppajjantīti attho*”（“随眠”的意思是得到相应的因缘就生起）。{{para|id=118-880|title=mahāniddesa-aṭṭhakathā 880|style=reference}}
 
 同一注释又指出见随眠的内容：“*Tattha diṭṭhānusayoti dvāsaṭṭhividhā diṭṭhi*”（其中，见随眠是六十二种见）。{{para|id=118-883|title=mahāniddesa-aṭṭhakathā 883|style=reference}}
 
@@ -32,9 +32,9 @@ diṭṭhānusaya 由 diṭṭhi（见）与 anusaya（随眠）组成。[[mahā
 
 [[yamakapāḷi]]《随眠双论·生处分》说：“*Kattha diṭṭhānusayo anuseti? Sabbasakkāyapariyāpannesu dhammesu ettha diṭṭhānusayo anuseti*”（见随眠于何处随眠？于一切有身所摄的法中，见随眠在此随眠）。{{para|id=79-828|title=yamakapāḷi 828|style=reference}}疑随眠的答语完全相同。{{para|id=79-829|title=yamakapāḷi 829|style=reference}}
 
-[[yamakappakaraṇa-aṭṭhakathā]]解释：“*Diṭṭhānusayavicikicchānusayā pana kevalaṃ lokuttaradhammesveva nānusenti. Tebhūmakesu pana sabbesupi anusentiyeva*”（见随眠与疑随眠只是不随眠于出世间法，在一切三界法中都随眠）；“*sabbasakkāyapariyāpannesūti saṃsāravaṭṭanissitaṭṭhena sakkāyapariyāpannesu sabbadhammesūti attho*”（“一切有身所摄”，意思是以依止轮回之义而摄于有身的一切法）；“*Tattha panete pañcasu cittuppādesu sahajātānusayanavasena anusenti*”（它们在五种心中以俱生随眠的方式随眠）——即四种与见相应的心随眠见，一种与疑相应的心随眠疑；此外也缘这些心或其他三界法而以所缘方式随眠。{{para|id=98-1781|title=yamakappakaraṇa-aṭṭhakathā 1781|style=reference}}
+[[yamakappakaraṇaaṭṭhakathā]]解释：“*Diṭṭhānusayavicikicchānusayā pana kevalaṃ lokuttaradhammesveva nānusenti. Tebhūmakesu pana sabbesupi anusentiyeva*”（见随眠与疑随眠只是不随眠于出世间法，在一切三界法中都随眠）；“*sabbasakkāyapariyāpannesūti saṃsāravaṭṭanissitaṭṭhena sakkāyapariyāpannesu sabbadhammesūti attho*”（“一切有身所摄”，意思是以依止轮回之义而摄于有身的一切法）；“*Tattha panete pañcasu cittuppādesu sahajātānusayanavasena anusenti*”（它们在五种心中以俱生随眠的方式随眠）——即四种与见相应的心随眠见，一种与疑相应的心随眠疑；此外也缘这些心或其他三界法而以所缘方式随眠。{{para|id=98-1781|title=yamakappakaraṇa-aṭṭhakathā 1781|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]的说法相同：“*Diṭṭhānusayo catūsu diṭṭhigatasampayuttesu*”（见随眠在四种与见相应的〔心〕中）；“*Tayopi avasesatebhūmakadhammesu ārammaṇavaseneva uppajjamānā diṭṭhivicikicchāmohā*”（这三者〔见、疑、无明〕在其余三界法中只以所缘方式生起）。{{para|id=120-1435|title=paṭisambhidāmagga-aṭṭhakathā 1435|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]的说法相同：“*Diṭṭhānusayo catūsu diṭṭhigatasampayuttesu*”（见随眠在四种与见相应的〔心〕中）；“*Tayopi avasesatebhūmakadhammesu ārammaṇavaseneva uppajjamānā diṭṭhivicikicchāmohā*”（这三者〔见、疑、无明〕在其余三界法中只以所缘方式生起）。{{para|id=120-1435|title=paṭisambhidāmagga-aṭṭhakathā 1435|style=reference}}
 
 《随眠双论》在“处”上比较诸随眠。在欲界，见随眠在苦受中也随眠，与只在乐受、舍受中随眠的欲贪随眠、慢随眠不同：“*Dukkhāya vedanāya ettha vicikicchānusayo ca paṭighānusayo ca diṭṭhānusayo ca anusenti, no ca tattha kāmarāgānusayo ca mānānusayo ca anusenti*”（在苦受中，疑随眠、瞋随眠、见随眠随眠，欲贪随眠与慢随眠则不随眠）。{{para|id=79-971|title=yamakapāḷi 971|style=reference}}[[mohavicchedanī]]概括：“*Yattha diṭṭhānusayo, tattha bhavarāgānusayo anusetīti? Kāmadhātuyā tīsu vedanāsu diṭṭhānusayova, rūpārūpabhavesu tadubhayaṃ anuseti*”（凡见随眠随眠之处，有贪随眠也随眠吗？在欲界的三种受中只有见随眠，在色、无色有中两者都随眠）。{{para|id=180-2538|title=mohavicchedanī 2538|style=reference}}
 

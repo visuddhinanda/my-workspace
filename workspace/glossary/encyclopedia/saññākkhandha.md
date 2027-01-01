@@ -38,7 +38,7 @@ saññākkhandha 由 saññā（想）与 khandha（蕴、聚）组成。[[nāma
 
 ## 阳焰之喻
 
-[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴：“*Marīcikūpamā saññā, saṅkhārā kadalūpamā*”（想如阳焰，行如芭蕉）。{{para|id=169-650|title=saṃyuttanikāyapāḷi 650|style=reference}}[[vibhaṅga-aṭṭhakathā]]引此偈{{para|id=97-128|title=vibhaṅga-aṭṭhakathā 128|style=reference}}，并解释想为何如阳焰：“*Saññāpi asārakaṭṭhena ‘ marīcisadisā ’. Tathā agayhupagaṭṭhena*”（想以无实质之义如阳焰，也以不可执取之义〔如阳焰〕）；“*Yathā ca marīci mahājanaṃ vippalambheti,‘ paripuṇṇavāpī viya paripuṇṇanadī viya dissatī ’ ti vadāpeti; evaṃ saññāpi vippalambheti,‘ idaṃ nīlakaṃ subhaṃ sukhaṃ niccan ’ ti vadāpeti*”（如阳焰诳惑众人，使人说“看起来像满池的水、满河的水”；想也这样诳惑人，使人说“这青色是净的、乐的、常的”）。{{para|id=97-133|title=vibhaṅga-aṭṭhakathā 133|style=reference}}
+[[saṃyuttanikāyapāḷi]]《泡沫经》以五喻观五蕴：“*Marīcikūpamā saññā, saṅkhārā kadalūpamā*”（想如阳焰，行如芭蕉）。{{para|id=169-650|title=saṃyuttanikāyapāḷi 650|style=reference}}[[vibhaṅgaaṭṭhakathā]]引此偈{{para|id=97-128|title=vibhaṅga-aṭṭhakathā 128|style=reference}}，并解释想为何如阳焰：“*Saññāpi asārakaṭṭhena ‘ marīcisadisā ’. Tathā agayhupagaṭṭhena*”（想以无实质之义如阳焰，也以不可执取之义〔如阳焰〕）；“*Yathā ca marīci mahājanaṃ vippalambheti,‘ paripuṇṇavāpī viya paripuṇṇanadī viya dissatī ’ ti vadāpeti; evaṃ saññāpi vippalambheti,‘ idaṃ nīlakaṃ subhaṃ sukhaṃ niccan ’ ti vadāpeti*”（如阳焰诳惑众人，使人说“看起来像满池的水、满河的水”；想也这样诳惑人，使人说“这青色是净的、乐的、常的”）。{{para|id=97-133|title=vibhaṅga-aṭṭhakathā 133|style=reference}}
 
 ## 在修观中的想蕴
 

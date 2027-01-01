@@ -67,7 +67,6 @@ content_type: markdown-e2
 - [[pāṭidesanīya]]
 - [[thullaccaya]]
 - [[dukkaṭa]]
-- [[desanā]]
 
 # 分类标签
 

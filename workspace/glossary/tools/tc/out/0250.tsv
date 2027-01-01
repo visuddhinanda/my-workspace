@@ -1,0 +1,16 @@
+KEEP	agada	样本以普通义「解毒药」为主：152-1594、152-2449 Milinda 药喻；103-408、123-468 tathāgata 词源 agado viya agado 仍是药义；两次检索未见 Agada 王名用例（人名行依来源保留）
+ROW	karaṇḍaka	4	道院		咖兰达咖庵	雪山附近的道院	沿用现行行
+ROW	karaṇḍaka	4	人名		咖兰达咖	羯陵伽国王，后成辟支佛	112-3428 dantapure karaṇḍako nāma kaliṅgānaṃ rājā paccekabuddha；替换含义不明的「其他」行
+ROW	karaṇḍaka	4	塔		咖兰达咖塔	斯里兰卡支提山上的塔	53-315 karaṇḍaka cetiyaṅgaṇaṃ（cetiyagiri，天爱帝须王造窟）
+ROW	karaṇḍaka	4	非术语		匣	作普通词时义为箱、匣（珠宝匣、舍利匣等）	样本大多为普通义：151-718 maṇi karaṇḍake；56-273 dhātukaraṇḍaka；106-2956 karaṇḍakesu pakkhipitvā
+KEEP	upāgata	全为普通动词分词「来到、具足」：150-2111 upeto samupeto upāgato；143-13038 upāgataṃ mahāvīraṃ
+KEEP	anattamanatā	普通词「不悦」：73-924 论 dosa 同义词串；199-310 anattamanatañca attamanatañca；153-953 hoti anattamanatā domanassaṃ
+KEEP	attamanatā	普通词「悦意」：73-399 pīti 同义词串；118-104 词释 sakamanatā；153-957 attamanatā somanassaṃ
+ROW	dosacarita	1			瞋行者	瞋性格者，修业处时按性格分类用。	拼写更正：dosa-carita lemma 0 条；dosacarito 等命中 68 段：153-1612 Netti keci dosacaritā；178-1714 caritabheda；179-2160 dosacaritassa anukūlā；同 rāgacarita 先例
+ROW	dosa-carita			dosacarita			连字符拼写语料无，改为重定向
+ROW	khandhasantāna	1			蕴相续	诸蕴的相续。	拼写更正：khandha-santāna lemma 0 条；khandhasantāna 各格命中 83 段：24-248、15-997 khandhasantāno、67-170 宿住随念
+ROW	khandha-santāna			khandhasantāna			连字符拼写语料无，改为重定向
+ROW	navakatara	1			资历较浅者	戒腊较少者，与上座（vuḍḍhatara）相对；多指比库，也用于比库尼、沙马内拉。	中文「资历更浅的比库」过窄：210-3052 navakatarāya bhikkhuniyā；209-1924 navakatarassa sāmaṇerassa；94-586、65-227、152-98 比库间
+KEEP	nicchāta	普通形容词「无饥渴（无贪求）」，阿拉汉描述词串：165-10 nicchāto nibbuto sītībhūto；151-2017 nekkhammena kāmacchandato nicchāto；125-2118 icchāya nicchāto
+ROW	pātimokkhasaṃvarasīla	1			巴帝摩卡防护戒	四遍净戒之一。	拼写更正：pātimokkha-saṃvara-sīla lemma 0 条；连写命中 70 段：64-139 清净道论 idaṃ pātimokkhasaṃvarasīlaṃ nāma；178-1769；205-171；译名按用户已审 pātimokkhasaṃvara「巴帝摩卡防护」统一
+ROW	pātimokkha-saṃvara-sīla			pātimokkhasaṃvarasīla			连字符拼写语料无，改为重定向

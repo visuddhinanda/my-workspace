@@ -1,0 +1,15 @@
+ROW	dakkhiṇa	3	经论		施	阴性 dakkhiṇā：供养出家人或回向亡者的施物、布施，如僧伽施、个人施。	样本 20 条约 12 条为 dakkhiṇā 施：77-2992 saṅgho dakkhiṇaṃ paṭiggaṇhāti；1-858 dātabbāti dakkhiṇā deyyadhammavatthu；126-2025 dakkhiṇeyya 释义；185-1108 六支施；127-374 回向；表中无 dakkhiṇā 词条，补术语行
+ROW	dakkhiṇa	3	非术语		右/南	作普通词时指右、南方（dakkhiṇato、dakkhiṇena）；偶指老师酬金。	94-1489 dakkhiṇato nagarassa；130-2086 方位；63-12958 南方；104-706 给老师的 dakkhiṇā（酬金）
+KEEP	domanassa	样本一致为心苦受：151-216/74-704 定义 cetasikaṃ asātaṃ；153-210 cetasikaṃ idaṃ domanassaṃ；类 1 忧无误
+ROW	pasāda	4			净信	对三宝的信，如律「令未信者生信」、对佛法僧的净信。	净信是主义项（pasādāya 378 次几乎全是律「appasannānaṃ pasādāya」214-42/213-2320；经 130-1495 satthari pasādo；论 74-1172 yā saddhā…abhippasādo），原 tag「经」不确（律根本 377 次），按主义项去 tag
+ROW	pasāda	4	论		净色	眼耳鼻舌身五根净色（pasādarūpa）。	23-1000 pasādakāyo…pasīdantīti pasādā；23-1053；177-6558 pasādā bāhiraṃ
+ROW	pasāda	4	非术语		明净/欢喜	作普通词时指清澈、明净、欢喜（如眼之明净、喜悦叠词）。	130-668 hāse soke pasāde 叠词；114-635 netto pañcahi pasādehi（眼五色明净）
+ROW	muti	0	非术语		慧/觉知	作普通词时指慧、觉知（=mati），如 mutimā 有慧者；词形多混入 musā、muta。	【用户已审，需再确认】muti 本身语料只作「慧」：21-532 buddhi medhā mati muti；212-922 muti ñāṇaṃ、mutimā ñāṇavā；125-1857 mutiyā paññāya；67-272 munātīti muti。「所觉」义的样本全是 muta 的 mutaṃ/mute（177-2484、87-275），总表已有 muta（所觉）词条，本词「觉」行与之重复；「看法/思量」义无语料支持（Sn852 na mutiyā 注为 mutarūpa 或 sammuti，149-1133）
+KEEP	suñña	用户已审；样本与现行一致：151-1771 suññaṃ attena vā attaniyena vā（空）；151-1138 suññato vimokkho；34-235 disā suññā、73-1329 suñño gāmo（普通义空的）
+KEEP	nīvaraṇa	样本全为盖：88-440 pañca nīvaraṇe；73-1943 论列六盖（含无明盖）；151-836；类 1 盖无误
+ROW	bodhī	2	专名		菩提	女性人名：菩提长老尼、迦叶一世之女菩提公主等。	106-4107 Bodhī evaṃnāmikā therī（长老尼）；现行「菩提公主」；同名不同人译名相同不拆
+ROW	bodhī			bodhi	菩提	觉悟、菩提树义即 bodhi（长音 ī 为主格/诗律形），按 bodhi 各行选义。	样本绝大多数就是 bodhi 的变格：96-1656/206-2050 bodhiyā aṅgāti bojjhaṅgā（觉悟）；134-602 bodhī rukkho maggo sabbaññutaññāṇaṃ；138-2491 cetiyaṃ paṭimaṃ bodhiṃ vandatha（菩提树）；词频分布与 bodhi 几乎相同。bodhi 表中已列为术语（觉悟/树），本词原「非术语」行与之矛盾，改为重定向
+KEEP	paṭisambhidā	用户已审；样本一致：120-31/74-2424 四无碍解；107-541 saha paṭisambhidāhi arahattaṃ；124-712、138-1656 paṭisambhidāyaṃ 指《无碍解道》
+KEEP	mettā	样本全为慈：74-1915 metti mettāyanā mettācetovimutti；83-151 mettāya cetovimuttiyā；171-768 四梵住并列；101-523 mettaṃ kāyakammaṃ（慈身业，同义）；类 1 慈无误
+ROW	satipaṭṭhāna	2			念处	四念处：身、受、心、法随观的念；亦指《念处经》（MN10）。	主义项：171-1143/74-1372 cattāro satipaṭṭhānā；120-1789 satiyeva upaṭṭhānaṃ；104-1305/97-1276 majjhimanikāyamhi satipaṭṭhāne 指经名
+ROW	satipaṭṭhāna	2	三念处		三念处	佛陀对恭敬、不恭敬、兼有两类的弟子都不起爱憎的三种念处。	186-1231 tayo satipaṭṭhānā yadariyo…（DN33/MN137）；130-1175、97-1096 注 tayo satipaṭṭhānā：satigocaro、tidhā paṭipannesu sāvakesu satthuno paṭighānunayavītivattatā、sati；表中缺此义，补行

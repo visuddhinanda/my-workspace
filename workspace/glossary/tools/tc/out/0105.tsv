@@ -1,0 +1,13 @@
+ROW	vipallāsa	4			颠倒	想、心、见颠倒；四颠倒，常与四食、四取等并列	155-201 一颠倒三颠倒四颠倒处；177-4611 想心见三颠倒；191-1225 四颠倒与四取四轭并列
+ROW	vipallāsa	4	语法		倒置	语法书中指字母换位，或性、数、格的替换	9-2082 vipari+asu 构词；22-4360 hassa vipallāso 换位；9-2661 padatthassa vipallāse
+ROW	vipallāsa	4	非术语		颠倒	作普通词时指次序颠倒、反过来，或泛指错误把握	201-1275 vipallāsenāpi vattabbaṃ 倒过来说；138-789 vipallāsaṃ… viparītaggāha
+KEEP	appatta	样本均为未达到/未得（appattassa pattiyā 等），74-3000；215-2364 appatto osāraṇaṃ 亦普通义
+KEEP	abhisambuddha	样本多为已正觉/为如来所觉悟（123-470、151-1601）；偈名义见于复合词 abhisambuddhagāthā，111-1593、112-341 等三十余处
+KEEP	rāhula	用户已审；样本均指佛子罗睺罗长老（165-312 教诫罗睺罗、143-2322 长老偈、16-1377 得名由来），无反证
+KEEP	pariyanta	样本均为边际、尽头（108-154 avīciṃ pariyantaṃ katvā；137-427 无有边际），普通词
+ROW	vicinati	0	非术语		寻找、考察	作普通词时指搜寻、探察、拣择	128-1662 vicinanti brahāvane 林中寻找；144-1571 vicinaṃ naddasaṃ pupphaṃ 寻花；215-1356 vematikā vicinanti 疑者考察；191-471 考察文句；原译「选择」与语料不合
+VAR	vicinati	vicinayati（pī. ka.）155-1049
+ROW	āsevana-paccaya			āsevanapaccaya		连字符拼写，见 āsevanapaccaya	--lemma 0 条；āsevanapaccayo 见 98-1932、180-2620，主词头已在表
+KEEP	supina	样本均为梦（110-2092 十六大梦；180-2075 四种梦），普通词
+KEEP	vikāla	律中非时：212-1656 日出至正午为时，余为非时；209-2436 非时入村；206-1254 非时食
+ROW	nissaya-paccaya			nissayapaccaya		连字符拼写，见 nissayapaccaya	--lemma 0 条；nissayapaccayo 见 98-1926、65-927，主词头已在表

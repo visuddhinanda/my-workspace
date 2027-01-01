@@ -1,0 +1,12 @@
+KEEP	appaggha	样本皆为普通词「价值低」：214-2631 mahagghaṃ cetāpetukāmassa appagghaṃ cetāpeti；202-1707 cīvarāni appagghāni；76-317 potthako appaggho
+KEEP	capala	普通词「轻浮、躁动」：86-1073 uddhato unnaḷo capalo mukharo；129-3061 pattacīvaramaṇḍanādinā cāpalyena；117-5287 作「流涎」(117-5307 paggharitalālo)亦属普通义
+ASK	kilesa-parinibbāna	连字符拼写语料无（--lemma 0 条）；语料作 kilesaparinibbāna（65 段：105-330、132-317、97-1943 三种般涅槃 kilesaparinibbānaṃ bodhipallaṅke ahosi；186-563、120-1661）。现行「烦恼般涅槃」正确，解释宜改为「三种般涅槃之一，佛陀于菩提座断尽烦恼」。总表无 kilesaparinibbāna 主词头，ROW 无法改名：建议新建主词头 kilesaparinibbāna（类1，烦恼般涅槃），本行改重定向
+ROW	meṇḍaka	3	居士		曼达咖	跋提城富翁，维沙卡祖父，五大福者之一	215-1747~1753 meṇḍako gahapati 供佛；1-650、151-1890 meṇḍakassa gahapatissa puññavato iddhi；99-1239、122-1107 五 amitabhogā 之一
+ROW	meṇḍaka	3	非术语		公羊	作普通词时义为公羊（含羊形饰物）；meṇḍakapañha 两难问亦用此词	65-52、108-368 sattaratanamayānaṃ meṇḍakānaṃ；122-3502 dve meṇḍake kārāpetvā 羊像；46-291、152-643 meṇḍake pañhe 两难问
+KEEP	paridevanā	149-707 ādevo paridevo ādevanā paridevanā 同义列举；123-177、206-737 paridevanaṃ paridevo；177-6974 soko ca paridevanā 缘起支；余为 tattha kā paridevanā（148-3137、129-546）悲泣
+ROW	phulla	0	非术语		盛开	作普通词时义为开花的、盛开；律中 khaṇḍaphulla 指破损处	样本全为「盛开」：117-4962 padumā phullā、162-2252 dumāni phullāni、187-642 sabbapāliphullo；216-1603、204-223 khaṇḍaphulla 破损（phullanti bhinnaṃ）；--lemma phulla、phullo nāma、phullanāmakā 等检索均无国王用例，「九十二劫前七位同名王」无语料依据，删去
+ROW	suppabuddha	3	人名		善觉	人名：麻风者善觉、释迦族善觉（耶输陀罗之父）等同名者	123-1112、157-500 suppabuddho kuṭṭhī 麻风者（样本多数）；152-703 suppabuddho ca sakko 释迦族；108-3491 suppabuddhe nāma kumāre、128-2355 nāmena suppabuddho 亦为同名者；同名不同人译名同，不拆行（原 王子/其他 两行合并）
+ROW	suppabuddha	3	非术语		善觉醒	作普通词时义为善觉醒，如「乔达摩弟子常善觉醒」偈	漏收普通义：15-1488、66-1342、122-3895、184-799 suppabuddhaṃ pabujjhanti sadā gotamasāvakā（122-3912 念佛而善觉醒）
+KEEP	sāhu	普通词＝sādhu：195-408 sādhusaddena samānatthaṃ；211-884 sāhūti sādhu sundaraṃ；201-3187 戒师应允语 sāhu lahu opāyikaṃ；76-532 sāhu saddhā
+KEEP	tanubhāva	普通词「稀薄、变薄」：125-754 sakadāgāmianāgāmimaggehi tanubhāvena 烦恼变薄；101-959 aṇḍakapālānaṃ tanubhāvo 蛋壳变薄；131-1098 鼻孔细
+KEEP	upanāhī	普通形容词「怀恨者」：76-70 kodhano ca upanāhī ca；206-1821 upanāhena samannāgato；183-592 upanayhanasīlo

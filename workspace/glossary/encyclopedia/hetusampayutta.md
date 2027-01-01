@@ -12,15 +12,15 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-hetusampayutta 由 hetu（因）与 sampayutta（相应）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Ekuppādāditāya hetunā sampayuttāti hetusampayuttā. Hetunā vippayuttāti hetuvippayuttā*”（以同时生起等方式与因相应，所以是因相应；与因不相应，所以是因不相应）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1590|title=mohavicchedanī 1590|style=reference}}
+hetusampayutta 由 hetu（因）与 sampayutta（相应）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Ekuppādāditāya hetunā sampayuttāti hetusampayuttā. Hetunā vippayuttāti hetuvippayuttā*”（以同时生起等方式与因相应，所以是因相应；与因不相应，所以是因不相应）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1590|title=mohavicchedanī 1590|style=reference}}
 
 “因”指作为根的法。同一段说：“*hetudhammāti mūlaṭṭhena hetusaṅkhātā dhammā*”（因法，是以根的意义而称为因的法）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}
 
 ## 与“有因”二法的关系
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说，“有因、无因”与“因相应、因不相应”两个二法在意义上没有差别：“*Imesaṃ dvinnampi dukānaṃ kiñcāpi atthato nānattaṃ natthi, desanāvilāsena pana tathā bujjhantānaṃ vā puggalānaṃ ajjhāsayavasena vuttā*”（这两个二法虽然在意义上没有差别，但依说法的多样，或依如此才能领悟者的意乐而说）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}[[mohavicchedanī]]也说：“*Ayaṃ hetusampayuttaduko anantare vuttasahetukadukena atthato ninnānākaraṇo*”（这个因相应二法，在意义上与前面说的有因二法没有区别）。{{para|id=180-1590|title=mohavicchedanī 1590|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说，“有因、无因”与“因相应、因不相应”两个二法在意义上没有差别：“*Imesaṃ dvinnampi dukānaṃ kiñcāpi atthato nānattaṃ natthi, desanāvilāsena pana tathā bujjhantānaṃ vā puggalānaṃ ajjhāsayavasena vuttā*”（这两个二法虽然在意义上没有差别，但依说法的多样，或依如此才能领悟者的意乐而说）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}[[mohavicchedanī]]也说：“*Ayaṃ hetusampayuttaduko anantare vuttasahetukadukena atthato ninnānākaraṇo*”（这个因相应二法，在意义上与前面说的有因二法没有区别）。{{para|id=180-1590|title=mohavicchedanī 1590|style=reference}}
 
-论母中由此又组合出“因且因相应”“因相应而非因”等二法。[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*Hetusampayuttadukena saddhiṃ yojanāyapi eseva nayo*”（与因相应二法组合时，也是同样的道理）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}巴利论母如《第六次结集问答》所列：“*Hetū ceva dhammā hetusampayuttā ca hetusampayuttā ceva dhammā na ca hetū*”（既是因又是因相应的法，是因相应而不是因的法）。{{para|id=44-31|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 31|style=reference}}
+论母中由此又组合出“因且因相应”“因相应而非因”等二法。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*Hetusampayuttadukena saddhiṃ yojanāyapi eseva nayo*”（与因相应二法组合时，也是同样的道理）。{{para|id=96-875|title=dhammasaṅgaṇī-aṭṭhakathā 875|style=reference}}巴利论母如《第六次结集问答》所列：“*Hetū ceva dhammā hetusampayuttā ca hetusampayuttā ceva dhammā na ca hetū*”（既是因又是因相应的法，是因相应而不是因的法）。{{para|id=44-31|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 31|style=reference}}
 
 ## 哪些法是因相应
 

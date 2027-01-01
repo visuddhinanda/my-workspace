@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-saññojanavippayutta 由 saññojana（结，又作 saṃyojana）与 vippayutta（不相应的）组成。“结”的意思，[[dhammasaṅgaṇī-aṭṭhakathā]]解释结组时说：“*Saṃyojanagocchake yassa saṃvijjanti , taṃ puggalaṃ vaṭṭasmiṃ saṃyojenti bandhantīti saṃyojanā*”（在结组中，它们存在于谁，就把那人结缚在轮回中，所以称为结）。{{para|id=96-879|title=dhammasaṅgaṇī-aṭṭhakathā 879|style=reference}}[[mohavicchedanī]]所说相同。{{para|id=180-1617|title=mohavicchedanī 1617|style=reference}}
+saññojanavippayutta 由 saññojana（结，又作 saṃyojana）与 vippayutta（不相应的）组成。“结”的意思，[[dhammasaṅgaṇīaṭṭhakathā]]解释结组时说：“*Saṃyojanagocchake yassa saṃvijjanti , taṃ puggalaṃ vaṭṭasmiṃ saṃyojenti bandhantīti saṃyojanā*”（在结组中，它们存在于谁，就把那人结缚在轮回中，所以称为结）。{{para|id=96-879|title=dhammasaṅgaṇī-aṭṭhakathā 879|style=reference}}[[mohavicchedanī]]所说相同。{{para|id=180-1617|title=mohavicchedanī 1617|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]在两处给出定义。在《摄品（Nikkhepakaṇḍa）》中说：“*Katame dhammā saṃyojanavippayuttā ? Tehi dhammehi ye dhammā vippayuttā vedanākkhandho … pe … viññāṇakkhandho ; sabbañca rūpaṃ , asaṅkhatā ca dhātu – ime dhammā saṃyojanavippayuttā*”（什么是与结不相应的法？与那些〔结〕法不相应的受蕴……识蕴，一切色，以及无为界，这些是与结不相应的法）。{{para|id=73-1913|title=dhammasaṅgaṇīpāḷi 1913|style=reference}}在《义注品（Aṭṭhakathākaṇḍa）》中则按心的种类列举：“*Katame dhammā saṃyojanavippayuttā ? Uddhaccasahagato moho , catūsu bhūmīsu kusalaṃ , catūsu bhūmīsu vipāko , tīsu bhūmīsu kiriyābyākataṃ , rūpañca , nibbānañca – ime dhammā saṃyojanavippayuttā*”（什么是与结不相应的法？与[[uddhaccasahagata]]的痴，四地的善，四地的果报，三地的唯作无记，色，以及涅槃，这些是与结不相应的法）。{{para|id=73-2291|title=dhammasaṅgaṇīpāḷi 2291|style=reference}}
 

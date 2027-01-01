@@ -12,17 +12,17 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[sāratthadīpanī-ṭīkā]]解释词义：“*Saṃ sukhaṃ hitañca phalati visarati vināsetīti samphaṃ, attano paresañca anupakārakaṃ yaṃ kiñci, samphaṃ palapati etāyāti samphappalāpo*”（毁坏“saṃ”即安乐与利益，所以是 sampha，指对自己与他人都无益的任何事；借以空谈 sampha 的，就是杂秽语）。{{para|id=204-1330|title=sāratthadīpanī-ṭīkā 1330|style=reference}}《长部·戒蕴品》的新复注[[sādhuvilāsinī]]所释相同：“*Samphan ti ‘san’ ti vuttaṃ sukhaṃ, hitañca phalati paharati vināsetīti atthena ‘samphan’ ti laddhanāmaṃ attano, paresañca anupakārakaṃ yaṃ kiñci atthaṃ*”（sampha：以“打击、毁坏称为 saṃ 的安乐与利益”之义而得名 sampha，即对自他无益的任何事），并指出 palāpa 就是“*palāpasaṅkhātena niratthakavacanena*”（称为“空谈”的无意义的话）。{{para|id=188-1103|title=sādhuvilāsinī 1103|style=reference}}
+[[sāratthadīpanīṭīkā]]解释词义：“*Saṃ sukhaṃ hitañca phalati visarati vināsetīti samphaṃ, attano paresañca anupakārakaṃ yaṃ kiñci, samphaṃ palapati etāyāti samphappalāpo*”（毁坏“saṃ”即安乐与利益，所以是 sampha，指对自己与他人都无益的任何事；借以空谈 sampha 的，就是杂秽语）。{{para|id=204-1330|title=sāratthadīpanī-ṭīkā 1330|style=reference}}《长部·戒蕴品》的新复注[[sādhuvilāsinī]]所释相同：“*Samphan ti ‘san’ ti vuttaṃ sukhaṃ, hitañca phalati paharati vināsetīti atthena ‘samphan’ ti laddhanāmaṃ attano, paresañca anupakārakaṃ yaṃ kiñci atthaṃ*”（sampha：以“打击、毁坏称为 saṃ 的安乐与利益”之义而得名 sampha，即对自他无益的任何事），并指出 palāpa 就是“*palāpasaṅkhātena niratthakavacanena*”（称为“空谈”的无意义的话）。{{para|id=188-1103|title=sādhuvilāsinī 1103|style=reference}}
 
-就体性而言，[[dhammasaṅgaṇī-aṭṭhakathā]]定义：“*Anatthaviññāpikā kāyavacīpayogasamuṭṭhāpikā akusalacetanā ‘samphappalāpo’*”（令人知晓无益之事、发起身语加行的不善思，是杂秽语）。{{para|id=96-1120|title=dhammasaṅgaṇī-aṭṭhakathā 1120|style=reference}}[[sādhuvilāsinī]]解释“无益”：所想说的内容虽然存在，但因为无果，不算是所说的“义”，所以称“令人知晓无益之事”：“*so pana aphalattā bhāsitatthapariyāyena atthoyeva nāma na hotīti āha ‘anatthaviññāpikā’ ti*”（但它因为无果，按“所说之义”的意思而言根本不算是义，所以说“令人知晓无益之事”）。{{para|id=188-1115|title=sādhuvilāsinī 1115|style=reference}}
+就体性而言，[[dhammasaṅgaṇīaṭṭhakathā]]定义：“*Anatthaviññāpikā kāyavacīpayogasamuṭṭhāpikā akusalacetanā ‘samphappalāpo’*”（令人知晓无益之事、发起身语加行的不善思，是杂秽语）。{{para|id=96-1120|title=dhammasaṅgaṇī-aṭṭhakathā 1120|style=reference}}[[sādhuvilāsinī]]解释“无益”：所想说的内容虽然存在，但因为无果，不算是所说的“义”，所以称“令人知晓无益之事”：“*so pana aphalattā bhāsitatthapariyāyena atthoyeva nāma na hotīti āha ‘anatthaviññāpikā’ ti*”（但它因为无果，按“所说之义”的意思而言根本不算是义，所以说“令人知晓无益之事”）。{{para|id=188-1115|title=sādhuvilāsinī 1115|style=reference}}
 
 ## 轻重与成立要素
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说：“*So āsevanamandatāya appasāvajjo. Āsevanamahantatāya mahāsāvajjo. Tassa dve sambhārā – bhāratayuddhasītāharaṇādiniratthakakathāpurekkhāratā, tathārūpīkathākathanañcāti. Pare pana taṃ kathaṃ agaṇhante kammapathabhedo natthi, parena samphappalāpe gahiteyeva hoti*”（它因串习少而罪轻，因串习多而罪重。它有两个要素：以《婆罗多》战争、悉多被劫等无益之谈为先导，以及说出这类话。若他人不接受那些话，就不破坏业道；只有他人接受了杂秽语，才成业道）。{{para|id=96-1120|title=dhammasaṅgaṇī-aṭṭhakathā 1120|style=reference}}[[sāratthadīpanī-ṭīkā]]所说全同。{{para|id=204-1330|title=sāratthadīpanī-ṭīkā 1330|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说：“*So āsevanamandatāya appasāvajjo. Āsevanamahantatāya mahāsāvajjo. Tassa dve sambhārā – bhāratayuddhasītāharaṇādiniratthakakathāpurekkhāratā, tathārūpīkathākathanañcāti. Pare pana taṃ kathaṃ agaṇhante kammapathabhedo natthi, parena samphappalāpe gahiteyeva hoti*”（它因串习少而罪轻，因串习多而罪重。它有两个要素：以《婆罗多》战争、悉多被劫等无益之谈为先导，以及说出这类话。若他人不接受那些话，就不破坏业道；只有他人接受了杂秽语，才成业道）。{{para|id=96-1120|title=dhammasaṅgaṇī-aṭṭhakathā 1120|style=reference}}[[sāratthadīpanīṭīkā]]所说全同。{{para|id=204-1330|title=sāratthadīpanī-ṭīkā 1330|style=reference}}
 
 [[sādhuvilāsinī]]解释例子与轻重：“*Yaṃ janaṃ gāhāpayituṃ pavattito, tena aggahite appasāvajjo, gahite mahāsāvajjo*”（为让某人接受而说，那人未接受则罪轻，接受了则罪重）；又说“婆罗多”指名为婆罗多的两兄弟系诸王之间的战争故事，“悉多被劫”指夜叉达萨吉利（Dasagiri）劫走悉多王后、罗摩王将她夺回的故事。{{para|id=188-1115|title=sādhuvilāsinī 1115|style=reference}}
 
-[[abhidhammatthavibhāvinī-ṭīkā]]也说：“*Sītāharaṇādianatthaviññāpanappayogasamuṭṭhāpikā saṃkiliṭṭhacetanā samphappalāpo, so pana parehi tasmiṃ anatthe gahiteyeva kammapatho*”（发起令人知晓悉多被劫等无益之事的加行的染污思，是杂秽语；但只有他人接受了那无益之事，才成业道）。{{para|id=178-1358|title=abhidhammatthavibhāvinīṭīkā 1358|style=reference}}
+[[abhidhammatthavibhāvinīṭīkā]]也说：“*Sītāharaṇādianatthaviññāpanappayogasamuṭṭhāpikā saṃkiliṭṭhacetanā samphappalāpo, so pana parehi tasmiṃ anatthe gahiteyeva kammapatho*”（发起令人知晓悉多被劫等无益之事的加行的染污思，是杂秽语；但只有他人接受了那无益之事，才成业道）。{{para|id=178-1358|title=abhidhammatthavibhāvinīṭīkā 1358|style=reference}}
 
 ## 离杂秽语
 

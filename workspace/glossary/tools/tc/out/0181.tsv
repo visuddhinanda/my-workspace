@@ -1,0 +1,14 @@
+ROW	akiriyā	3	十七特征		未做	律中学处分类：因不作应作之事而犯（不作犯）。	139-644、139-947 十七特征列 akiriyaṃ；209-1330 vihesakapaccayāpatti akiriyā；179-1282 kātabbaṃ akaronto āpajjati tā akiriyā；与 kiriyā 表例一致
+ROW	akiriyā	3	非术语		不作	作普通词时指不作、不为，如离恶、不作恶。	137-11、217-1519 virati…akiriyā akaraṇaṃ；66-58 sāvajjassa akiriyā；91-162 akiriyāya dhammaṃ deseti
+KEEP	anaṅgaṇa	93-429、76-466 禅定定型句 citte…anaṅgaṇe；164-142 无秽经；112-1755 anaṅgaṇassa=无过者，仍属无秽义
+KEEP	asaññī	95-1856、121-1039 无想有情；93-186、166-50、74-3024 八无想论；93-774、132-41 一般“无想/无知觉”可归入无想
+ROW	desetabba	3	律学		应忏悔	律中指罪应发露忏悔（āpatti desetabbā）。	206-2264、131-157、212-804、203-2123 āpatti desetabbā；214-1588 pācittiyaṃ desetabbaṃ；tag、译名依 deseti 律学行
+ROW	desetabba	3	非术语		应开示	作普通词时指法应开示、应宣说。	214-2053、88-1082、101-325 dhammo desetabbo；118-1200 desetabbānaṃ
+ROW	osadha	0	非术语		药	作普通词时指药、药草。	样本 20 条全为“药”：114-1739、152-1653、16-1033；115-2328 mahāsattassa osadhaṃ 亦指药；人名作 Mahosadha / osadhakumāra（108-3916 因持药得名），bare osadha 未见作人名，删专名行
+KEEP	upanidhāya	74-3067、96-2084、157-224 “比照、相比之下”，普通词；术语另有 upanidhāpaññatti（116-472、179-2046）
+KEEP	ārohanta	214-2686 ārohanto nāma mahāmatto bhikkhūsu pabbajito（沙瓦提大臣出家）；216-1286、171-729、111-1569 等皆“登上”
+ROW	akiriya	3	十七特征		未做	律中学处分类：因不作应作之事而犯（不作犯）。	142-103 akiriyato ti yaṃ akaronto āpajjati；139-1367、139-137、138-2436 十七特征列；原类 2 仅一行，语料另有普通义，改类 3
+ROW	akiriya	3	非术语		不作	作普通词时指不作、不为，如不作恶；亦指无作论之“无作”。	91-171、213-10 akiriyaṃ vadāmi kāyaduccaritassa；87-1766 sabbakammānaṃ akiriyaṃ paññapeti；152-1178 bahuvidhaṃ akiriyaṃ karoti
+ROW	puñña-kiriya-vatthu			puññakiriyavatthu	福业事	见 puññakiriyavatthu。	连字符拼写语料 0 条（--lemma 0）；语料作 puññakiriyavatthu（102 段）
+ROW	puññakiriyavatthu	1			福业事	布施、持戒、修习等作福之事。	105-734 puññakiriyā ca sā…vatthu cāti puññakiriyavatthu；124-983、102-149 福业事经；原表仅有连字符形，补此主词头
+KEEP	sammasana	151-277、65-1466 ekaṃ sammasanaṃ；120-119 sammasane ñāṇaṃ=kalāpasammasanañāṇa；23-1462、172-654 皆观智之思惟

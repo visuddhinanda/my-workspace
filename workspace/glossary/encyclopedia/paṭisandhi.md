@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-paṭisandhi 由前缀 paṭi（再、对）与 sandhi（连结）组成。[[paṭisambhidāmagga-aṭṭhakathā]]解释：“*Paṭisandhīti āyatiṃ uppatti. Sā hi bhavantarapaṭisandhānato paṭisandhīti vuccati*”（结生：未来的生起；因为它连结另一有，所以称为结生）。{{para|id=120-415|title=paṭisambhidāmagga-aṭṭhakathā 415|style=reference}}[[visuddhimagga]]把它与死（cuti）对举：“*Ettha ca purimaṃ cavanato cuti. Pacchimaṃ bhavantarādipaṭisandhānato paṭisandhīti vuccati*”（此中，前者因死去而称为死；后者因连结另一有等而称为结生）。{{para|id=65-1047|title=visuddhimagga 1047|style=reference}}[[visuddhimagga]]在观察生灭时也以“取”称结生、以“舍”称死：“*Tattha ādānan ti paṭisandhi. Nikkhepanan ti cuti*”（其中，“取”是结生，“舍”是死）。{{para|id=65-1526|title=visuddhimagga 1526|style=reference}}
+paṭisandhi 由前缀 paṭi（再、对）与 sandhi（连结）组成。[[paṭisambhidāmaggaaṭṭhakathā]]解释：“*Paṭisandhīti āyatiṃ uppatti. Sā hi bhavantarapaṭisandhānato paṭisandhīti vuccati*”（结生：未来的生起；因为它连结另一有，所以称为结生）。{{para|id=120-415|title=paṭisambhidāmagga-aṭṭhakathā 415|style=reference}}[[visuddhimagga]]把它与死（cuti）对举：“*Ettha ca purimaṃ cavanato cuti. Pacchimaṃ bhavantarādipaṭisandhānato paṭisandhīti vuccati*”（此中，前者因死去而称为死；后者因连结另一有等而称为结生）。{{para|id=65-1047|title=visuddhimagga 1047|style=reference}}[[visuddhimagga]]在观察生灭时也以“取”称结生、以“舍”称死：“*Tattha ādānan ti paṭisandhi. Nikkhepanan ti cuti*”（其中，“取”是结生，“舍”是死）。{{para|id=65-1526|title=visuddhimagga 1526|style=reference}}
 
 ## 结生不是“移来”
 
@@ -20,7 +20,7 @@ paṭisandhi 由前缀 paṭi（再、对）与 sandhi（连结）组成。[[pa�
 
 ## 在缘起中的位置
 
-注释书解释缘起的“二十行相”时，把结生识列为现在果五法之首。[[visuddhimagga]]引经说：“*idha paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ, pasādo āyatanaṃ, phuṭṭho phasso, vedayitaṃ vedanā, ime pañca dhammā idhūpapattibhavasmiṃ purekatassa kammassa paccayā*”（此世的结生是识，入胎是名色，净色是处，所触是触，所受是受——这五法在此生有中，以过去所作业为缘）；并解释：“*paṭisandhi viññāṇan ti yaṃ bhavantarapaṭisandhānavasena uppannattā paṭisandhīti vuccati, taṃ viññāṇaṃ*”（“结生是识”：因以连结另一有的方式生起而称为结生的，就是那个识）。{{para|id=65-1274|title=visuddhimagga 1274|style=reference}}[[vibhaṅga-aṭṭhakathā]]所说全同{{para|id=97-965|title=vibhaṅga-aṭṭhakathā 965|style=reference}}；[[paṭisambhidāmagga-aṭṭhakathā]]亦同。{{para|id=120-991|title=paṭisambhidāmagga-aṭṭhakathā 991|style=reference}}未来果五法也以结生识开头：“*āyatiṃ paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ*”（未来的结生是识，入胎是名色……）。{{para|id=65-1276|title=visuddhimagga 1276|style=reference}}
+注释书解释缘起的“二十行相”时，把结生识列为现在果五法之首。[[visuddhimagga]]引经说：“*idha paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ, pasādo āyatanaṃ, phuṭṭho phasso, vedayitaṃ vedanā, ime pañca dhammā idhūpapattibhavasmiṃ purekatassa kammassa paccayā*”（此世的结生是识，入胎是名色，净色是处，所触是触，所受是受——这五法在此生有中，以过去所作业为缘）；并解释：“*paṭisandhi viññāṇan ti yaṃ bhavantarapaṭisandhānavasena uppannattā paṭisandhīti vuccati, taṃ viññāṇaṃ*”（“结生是识”：因以连结另一有的方式生起而称为结生的，就是那个识）。{{para|id=65-1274|title=visuddhimagga 1274|style=reference}}[[vibhaṅgaaṭṭhakathā]]所说全同{{para|id=97-965|title=vibhaṅga-aṭṭhakathā 965|style=reference}}；[[paṭisambhidāmaggaaṭṭhakathā]]亦同。{{para|id=120-991|title=paṭisambhidāmagga-aṭṭhakathā 991|style=reference}}未来果五法也以结生识开头：“*āyatiṃ paṭisandhi viññāṇaṃ, okkanti nāmarūpaṃ*”（未来的结生是识，入胎是名色……）。{{para|id=65-1276|title=visuddhimagga 1276|style=reference}}
 
 [[visuddhimagga]]说明心相续如何在生死之间不断：“*Cutito pana puna paṭisandhi, paṭisandhito puna bhavaṅganti evaṃ bhavagatiṭhitinivāsesu saṃsaramānānaṃ sattānaṃ avicchinnaṃ cittasantānaṃ pavattatiyeva. Yo panettha arahattaṃ pāpuṇāti, tassa cuticitte niruddhe niruddhameva hotīti*”（从死再结生，从结生再有分，如此在诸有、趣、住、居中流转的有情，其心相续不断地转起；而其中证得阿拉汉者，死心一灭就完全灭了）。{{para|id=65-409|title=visuddhimagga 409|style=reference}}
 

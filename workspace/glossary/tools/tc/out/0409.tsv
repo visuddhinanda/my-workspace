@@ -1,0 +1,14 @@
+KEEP	rūpasañcetanā	169-291 六思身之一；94-1441、74-735 色思于世间可爱可意；96-984 以所缘示心；语料一致
+KEEP	sandhīyati	112-1092 友谊重续；173-634 连结；117-5837 不皱眉（bhākuṭi 句）；均普通动词
+KEEP	subhagavana	94-220 佛住邬卡塔善福林娑罗王树下；130-96 释名；104-277 evaṃnāmake vane；单一地名
+KEEP	sukhapaṭisaṃvedī	82-458、151-959 安般念「觉知乐而入息」；77-2191 涅槃乐觉知者；76-143 类 brahmabhūta 句；均作描述性复合形容词，沿用非术语
+ROW	sundarikā	2	河名		孙陀利咖河	拘萨罗国河名，婆罗门认为可洗罪	159-1546 kosalesu sundarikāya nadiyā tīre；164-203、130-877 与 payāgā、bāhukā 并列圣河；125-1748 evaṃnāmikāya nadiyā
+ROW	sundarikā	2	人名		孙陀利咖	被外道唆使诽谤佛陀而遭杀害的游方女	123-395 sundarikaṃ nāma paribbājikaṃ；188-573 sundarikāya paribbājikāya maraṇa；107-1045、184-615 因孙陀利咖而受诽谤（譬喻）；原 tag「其他」含义不明，改为人名；两义样本约各半，均带 tag
+KEEP	sītībhūta	76-448、87-1592 nicchāto nibbuto sītībhūto 阿拉汉；98-383 内无燃烧烦恼而清凉；167-2637 arahante sītībhūte
+VAR	sītībhūta	sītibhūto（sī. ka. / sī. pī. ka.，76-143、165-10；149-844 正文作 sītibhūto）
+ASK	tadārammaṇa-citta	语料中只见连写 tadārammaṇacitta（search 17 段：97-709 ekādasa tadārammaṇacittāni；177-1741、179-526、67-417 tadārammaṇacittaṃ），带连字符形不存在；总表中无连写词头。是否把词头改为 tadārammaṇacitta（内容 类1/彼所缘心 不变），还是保留连字符词头？
+ROW	tapana	0	非术语		热恼	作普通词时义为烧灼、热恼（常释 tapo）；词典中 tapano 亦指太阳	116-749、109-152 …tapanato tapo；124-453 tapanaṃ=后悔热恼；21-234、9-169 tapano=太阳；地狱名语料主形为 tāpana（147-1591 tāpano，tapano 仅 sī.pī. 异读；114-2224 tapatīti tāpano），152-849 tapanā mahānirayā 为形容词「炽热的」
+ROW	tapana		地狱	tāpana	炎热地狱	地狱名，tāpana 的异读	147-1591 tāpano[tapano(sī.pī.)]；总表 tāpana 已有 地狱/炎热地狱 行
+VAR	tapana	地狱名 tāpano 异读 tapano（sī. pī.，147-1591）
+ASK	uddhambhāgiya-saṃyojana	语料中只见连写 uddhambhāgiyasaṃyojana（search 24 段：179-2494、180-2182 pañca uddhambhāgiyasaṃyojanāni、121-997），经中多为分写 uddhambhāgiyāni saṃyojanāni；带连字符形不存在，总表另有 uddhambhāgiya（上分）。是否把词头改为 uddhambhāgiyasaṃyojana（类1/上分结 不变），或改为重定向到 uddhambhāgiya？
+ROW	vessāmitta	1			毗奢蜜多罗	古代吠陀仙人之一；亦为夜叉名	165-1393、93-445、88-1291 aṭṭhako vāmako vāmadevo vessāmitto 古仙；147-8020 往生天界的古人；105-624、95-1150 vessāmittapabbatavāsī 夜叉；同名异人译名相同，按规则不拆行，原「仙人/其他」两行合并

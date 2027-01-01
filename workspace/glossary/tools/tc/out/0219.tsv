@@ -1,0 +1,11 @@
+KEEP	avinīta	样本全为 sappurisadhamme avinīto 等普通义（169-500、97-907、130-929），非术语无误
+ROW	hari	3	专名		哈拉天	大会经中一类天众（harayo devā）	94-1086 athāguṃ harayo devā 天众名；原解释「见 Harayo」非语境说明，改写
+ROW	hari	3	非术语		绿色、金色	作普通词时指绿色、金黄色；同形有 hare（呼格“喂”）、harāyati（羞惭）	74-564 hari harivaṇṇaṃ 颜色；112-2605 hare 呼格；22-4146 harāyati 羞惭；21-89 vāsudevo hari 毗湿奴异名（辞书，罕见）
+ROW	nevasaññīnāsaññī	1			非想非非想者	生于非想非非想处的有情，或见解中称我非想非非想	121-1039 bhavagge nibbattasattā 有顶有情；166-50、74-3026 nevasaññīnāsaññīvāda 我见；原解释只提有情，补见解用法
+KEEP	saṇṭhiti	73-819、74-1455 cittassa ṭhiti saṇṭhiti 定的同义词（论）；119-234 esā lokassa saṇṭhiti 普通义；现行两行与语料一致，用户已审，维持
+ROW	yasasa			yasa	名声		样本 136 处全为 yasasā（yasa 的 s 语干具格，93-609、94-840、189-448 以名声/随从），未见人名耶舍用法；只是 yasa 的变格形，改重定向 yasa
+ROW	duppaññā			duppañña	劣慧者		只是 duppañña 的复数/阴性形（64-1092、130-608 nippaññānametaṃ adhivacanaṃ），总表已有 duppañña（类1 劣慧者），改重定向
+ROW	jotipāla	1			护光	人名，多指迦叶佛时为青年婆罗门的菩萨；另有同名导师、长老	用户已审：主义项去 tag。但两行译名同为「护光」，按「同名不同人译名相同不拆行」应合并：165-805 迦叶佛时菩萨 jotipālo māṇavo；94-862 govinda 之子（亦菩萨）；90-687 jotipālo nāma satthā 古代导师；68-433 thera jotipāla 长老——同译护光，无需 tag 区分
+ROW	mahāpadesa	1			大教法	经中判定所闻是否佛说的四依据；律中判断可否的四准则	94-485、132-86 经中四大教法（buddhāpadesa 等）；202-1632、211-1647 律中 idaṃ na kappati 四准则（mahāva.305）；两套同译名，原解释只说律义，补经义
+ROW	mita	0	非术语		有量的	作普通词时义为已量度、有限度；nīti 文献中偶作 mitta（友）	113-2077 mitaṃ khāde 适量；86-271 bhāgaso mito 分量划定；113-605 sahassena samaṃ mitā 等同；31-433 kupito mito 友；检索 mita 及 mitaṃ/mito/mite/mitā 110 段未见要塞专名，删专名行
+KEEP	pitta	97-1197、95-350 三十二身分之胆汁；152-800 vāta pitta semha 体液，均普通词

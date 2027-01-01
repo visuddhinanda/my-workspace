@@ -1,0 +1,13 @@
+KEEP	ālopa	主义「一口食」：134-386/152-2334 cattāro pañca ālope、202-2224 ekekaṃ ālopaṃ；非术语「抢夺」：137-986 gāmanigamādīnaṃ vilopakaraṇaṃ、113-4524 divā gāmaghātā，与现行两行一致
+KEEP	ānantariya	用户已审；无间业 99-1361、138-1841、77-2043；无间定 100-1480 anantaravipākadāyakaṃ maggasamādhiṃ、87-1284；普通义 120-426 cittānantariya「紧接」；与现行一致
+KEEP	antaradhāna	普通「消失、隐没」：74-700 死亡同义词、42-853 saddhammassa antaradhānāya、152-1071 隐身；99-345 五种隐没亦作普通义用
+KEEP	kilanta	均为「疲倦」：164-476 kilanto tasito pipāsito、95-1571 kāyo kilanto、189-1033 parissantakāyā
+KEEP	ohāretvā	均为「剃除」：94-123/165-945 kesamassuṃ ohāretvā 出家套语、115-2787 kese ohāretvā
+ROW	pādakajjhāna	1			基础禅那	修神通或引生道之观前所入、作基础的禅那。	语料连写 pādakajjhāna（检索 105 段）：120-1279 神变前入基础禅、67-1588 道前出起观之足处禅、96-1702 决定道之禅支；原词头 pādaka-jjhāna 为连字符拼写，改立本词头
+ROW	pādaka-jjhāna			pādakajjhāna			--lemma 0 条，连字符拼写语料无；语料只作 pādakajjhāna（67-76、120-1279、178-1009），改重定向（主词头同批新立）
+ROW	abhisaṅkhāra	3			行作	造作业的意志，如福行、非福行、不动行三行。	现行 tag「-」为占位符，主义项按规则 tag 留空；术语义 118-768 puññāpuññāneñjābhisaṅkhārā、105-465 sabbe abhisaṅkhāre、150-2137 kilesā khandhā abhisaṅkhārā
+ROW	abhisaṅkhāra	3	非术语		加工、推动力	作普通词指加工调制、推动力、事前决意等时。	65-1056/173-428 bījānaṃ abhisaṅkhāro 种子调制；86-70 abhisaṅkhārassa gati 轮的推动力；120-1091/123-157 pubbe ca abhisaṅkhāro 入定前预定时限，补入解释
+KEEP	adhimutti	术语「意乐/志向」：74-2480/151-639 katamā sattānaṃ adhimutti（十力之种种意乐）、118-1126 cittavosaggo、204-994 ajjhāsayadhātu；96-2406 cittassa adhimutti 指八定，属少数；adhimutta- 分词形非本词
+ROW	anārambha	3	律		无害处	比库拟建住处的地点如法、无伤害（无虫蚁等）的性质。	律 150 处：213-1507/213-1582 anārambhaṃ nāma na kipillikānaṃ āsayo、212-192 anārambhaṃ saparikkamanaṃ
+ROW	anārambha	3	非术语		无造作	作普通词指不造作、不发起，如经中「无造作处」（涅槃）。	经中非律义：159-2562/125-2162 anārambhe vimuttino＝nibbāne、185-254 varameva anārambho durārambhato「不发起」；原表只标类 1，补非术语行
+KEEP	dava	普通「嬉戏、玩笑」：170-1176 neva davāya、203-2855 davā＝kīḷādhippāyena、217-1980 kāyikena davena；同形异词：50-128/17-3960 词根 du/dava 语法条目、46-1153 ayasalākayo davā 非本词义

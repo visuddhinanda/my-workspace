@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-apariyāpanna 是 pariyāpanna（被包含的、所系的）加否定前缀 a- 构成。[[dhammasaṅgaṇī-aṭṭhakathā]]在“后二法”（piṭṭhiduka）释中解释：“*Tebhūmakavaṭṭe pariyāpannā antogadhāti pariyāpannā. Tasmiṃ na pariyāpannāti apariyāpannā*”（包含、摄入于三地轮转之中，所以是所系；不包含于其中，所以是非所系）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}《断痴论（Mohavicchedanī）》照录此说，并点明所指：“*Tebhūmakavaṭṭe pariyāpannā antogadhāti pariyāpannā, lokiyadhammāva. Tattha na pariyāpannāti apariyāpannā, lokuttarā*”（包含、摄入于三地轮转之中，所以是所系，即世间法；不包含于其中，所以是非所系，即出世间法）。{{para|id=180-1690|title=mohavicchedanī 1690|style=reference}}
+apariyāpanna 是 pariyāpanna（被包含的、所系的）加否定前缀 a- 构成。[[dhammasaṅgaṇīaṭṭhakathā]]在“后二法”（piṭṭhiduka）释中解释：“*Tebhūmakavaṭṭe pariyāpannā antogadhāti pariyāpannā. Tasmiṃ na pariyāpannāti apariyāpannā*”（包含、摄入于三地轮转之中，所以是所系；不包含于其中，所以是非所系）。{{para|id=96-888|title=dhammasaṅgaṇī-aṭṭhakathā 888|style=reference}}《断痴论（Mohavicchedanī）》照录此说，并点明所指：“*Tebhūmakavaṭṭe pariyāpannā antogadhāti pariyāpannā, lokiyadhammāva. Tattha na pariyāpannāti apariyāpannā, lokuttarā*”（包含、摄入于三地轮转之中，所以是所系，即世间法；不包含于其中，所以是非所系，即出世间法）。{{para|id=180-1690|title=mohavicchedanī 1690|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]的论母把这一对列为：“*pariyāpannā dhammā*”（所系法）{{para|id=73-289|title=dhammasaṅgaṇīpāḷi 289|style=reference}}、“*apariyāpannā dhammā*”（非所系法）。{{para|id=73-290|title=dhammasaṅgaṇīpāḷi 290|style=reference}}
 
@@ -40,7 +40,7 @@ apariyāpanna 是 pariyāpanna（被包含的、所系的）加否定前缀 a- �
 
 ## 论事中的“见趣非所系”
 
-[[kathāvatthupāḷi]]的《非所系论（Apariyāpannakathā）》驳斥“见趣是非所系”的主张。论主先问：若见趣是非所系，它是否就是道、果、涅槃等？对方不能承认。{{para|id=77-2731|title=kathāvatthupāḷi 2731|style=reference}}对方的理由是：“*Puthujjano ‘kāmesu vītarāgo’ti vattabboti? Āmantā. ‘Vigatadiṭṭhiyo’ti vattabboti? Na hevaṃ vattabbe. Tena hi diṭṭhigataṃ apariyāpannanti*”（凡夫可以说是“离欲贪者”吗？是的。可以说是“离见者”吗？不能这样说。那么见趣就是非所系）。{{para|id=77-2732|title=kathāvatthupāḷi 2732|style=reference}}[[kathāvatthu-aṭṭhakathā]]说明持此见的是东山住部（Pubbaseliya）：“*yasmā puthujjano jhānalābhī kāmesu vītarāgoti vattabbo hoti, na pana vigatadiṭṭhikoti, tasmā diṭṭhigataṃ apariyāpannanti yesaṃ laddhi, seyyathāpi pubbaseliyānaṃ*”（因为得禅的凡夫可以说是离欲贪者，却不能说是离见者，所以“见趣是非所系”——持此主张的，如东山住部）。{{para|id=98-1338|title=kathāvatthu-aṭṭhakathā 1338|style=reference}}
+[[kathāvatthupāḷi]]的《非所系论（Apariyāpannakathā）》驳斥“见趣是非所系”的主张。论主先问：若见趣是非所系，它是否就是道、果、涅槃等？对方不能承认。{{para|id=77-2731|title=kathāvatthupāḷi 2731|style=reference}}对方的理由是：“*Puthujjano ‘kāmesu vītarāgo’ti vattabboti? Āmantā. ‘Vigatadiṭṭhiyo’ti vattabboti? Na hevaṃ vattabbe. Tena hi diṭṭhigataṃ apariyāpannanti*”（凡夫可以说是“离欲贪者”吗？是的。可以说是“离见者”吗？不能这样说。那么见趣就是非所系）。{{para|id=77-2732|title=kathāvatthupāḷi 2732|style=reference}}[[kathāvatthuaṭṭhakathā]]说明持此见的是东山住部（Pubbaseliya）：“*yasmā puthujjano jhānalābhī kāmesu vītarāgoti vattabbo hoti, na pana vigatadiṭṭhikoti, tasmā diṭṭhigataṃ apariyāpannanti yesaṃ laddhi, seyyathāpi pubbaseliyānaṃ*”（因为得禅的凡夫可以说是离欲贪者，却不能说是离见者，所以“见趣是非所系”——持此主张的，如东山住部）。{{para|id=98-1338|title=kathāvatthu-aṭṭhakathā 1338|style=reference}}
 
 {{ref}}
 

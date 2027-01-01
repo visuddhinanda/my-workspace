@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[vajirabuddhi-ṭīkā]]解释五种惩治甘马的名称：“*Yena kammena santajjanaṃ karīyati, taṃ tajjanīyakammaṃ nāma*”（以之作呵责的甘马，名为呵责甘马），并依次说明[[niyassakamma]]、[[pabbājanīyakamma]]、[[paṭisāraṇīyakamma]]、[[ukkhepanīyakamma]]的得名。{{para|id=209-2221|title=vajirabuddhi-ṭīkā 2221|style=reference}}
+[[vajirabuddhiṭīkā]]解释五种惩治甘马的名称：“*Yena kammena santajjanaṃ karīyati, taṃ tajjanīyakammaṃ nāma*”（以之作呵责的甘马，名为呵责甘马），并依次说明[[niyassakamma]]、[[pabbājanīyakamma]]、[[paṭisāraṇīyakamma]]、[[ukkhepanīyakamma]]的得名。{{para|id=209-2221|title=vajirabuddhi-ṭīkā 2221|style=reference}}
 
 同书又以问答说明：“*Tajjanīyakammassa kiṃ mūlan ti saṅgho mūlaṃ. Tajjanīyakammassa kiṃ vatthūti kalahajātāpattivatthu*”（呵责甘马以什么为根本？以僧团为根本。以什么为事由？以争执所生的罪为事由）；“*Kasmā tajjanīyakammanti vuccatīti saṅgho kalahakārakapuggalaṃ kalahe ca bhede ca bhayaṃ dassetvā khantiyā janeti, upasame janeti, tasmā ‘tajjanīyakamman’ ti vuccati*”（为什么称为呵责甘马？僧团让好诤的人看到争执与分裂的怖畏，令他生起忍耐、生起寂止，所以称为“呵责甘马”）；又说“*Kathaṃ tajjanīyakammaṃ kataṃ hotīti samaggena saṅghena ñatticatutthena kammena*”（呵责甘马怎样才算作成？由和合的僧团以白四甘马作成）。{{para|id=209-2226|title=vajirabuddhi-ṭīkā 2226|style=reference}}
 

@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 复注说明所度之疑的内容。《自说义注》说：“*Tattha paṭibhayakantārasadisā soḷasavatthukā ca aṭṭhavatthukā ca tiṇṇā vicikicchā etenāti tiṇṇavicikiccho*”（此中，如险难旷野般的十六事疑与八事疑已被他度过，所以是度疑者）{{para|id=123-1135|title=udāna-aṭṭhakathā 1135|style=reference}}，并说上文“见法者”等就是为此而说。{{para|id=123-1134|title=udāna-aṭṭhakathā 1134|style=reference}}《精义明灯》{{para|id=206-952|title=sāratthadīpanī-ṭīkā 952|style=reference}}、《中部复注》{{para|id=193-161|title=līnatthappakāsanā 161|style=reference}}与《增支部六集复注》{{para|id=183-532|title=chakkanipāta-ṭīkā 532|style=reference}}所说相同。
 
-[[vibhaṅga-aṭṭhakathā]]解释《分别论》的五个动词：“*Tiṇṇavicikicchoti vicikicchaṃ taritvā atikkamitvā ṭhito . Niddesepissa tiṇṇoti idaṃ vicikicchāya animuggabhāvadassanavasena vuttaṃ . Uttiṇṇoti idaṃ tassā atikkamadassanavasena*”（“度疑者”：度过、超越疑而住。释义中“度过”是为显示不沉没于疑而说，“越过”是为显示超越疑而说），“渡尽”显示以修习之力克服灾难，“到达彼岸”是到达无疑的彼岸，“抵达彼岸”是以修习抵达那彼岸。{{para|id=97-1676|title=vibhaṅga-aṭṭhakathā 1676|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释《分别论》的五个动词：“*Tiṇṇavicikicchoti vicikicchaṃ taritvā atikkamitvā ṭhito . Niddesepissa tiṇṇoti idaṃ vicikicchāya animuggabhāvadassanavasena vuttaṃ . Uttiṇṇoti idaṃ tassā atikkamadassanavasena*”（“度疑者”：度过、超越疑而住。释义中“度过”是为显示不沉没于疑而说，“越过”是为显示超越疑而说），“渡尽”显示以修习之力克服灾难，“到达彼岸”是到达无疑的彼岸，“抵达彼岸”是以修习抵达那彼岸。{{para|id=97-1676|title=vibhaṅga-aṭṭhakathā 1676|style=reference}}
 
 ## 见法者的定型句
 

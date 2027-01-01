@@ -14,7 +14,7 @@ paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*�
 
 ### [[paccaya@论]]
 
-缘：一法对另一法的住立或生起起助成作用。[[paṭṭhānappakaraṇa-aṭṭhakathā]]定义：“*Lakkhaṇato pana upakārakalakkhaṇo paccayo*”（从相来说，缘以助成为相）。{{para|id=98-1918|title=paṭṭhānappakaraṇa-aṭṭhakathā 1918|style=reference}}[[paṭṭhānapāḷi]]中的缘句占该词命中的大多数，论藏根本前 20 条抽样全部属于这一义：“*Abyākato dhammo abyākatassa dhammassa sahajātapaccayena paccayo*”（[[abyākata]]法以[[sahajātapaccaya]]为[[abyākata]]法之缘）。{{para|id=81-1438|title=paṭṭhānapāḷi 1438|style=reference}}经藏根本前 30 条抽样中约三分之二（[[paṭisambhidāmaggapāḷi]]、[[nettippakaraṇapāḷi]]等）也属于这一义。{{para|id=151-270|title=paṭisambhidāmaggapāḷi 270|style=reference}}
+缘：一法对另一法的住立或生起起助成作用。[[paṭṭhānappakaraṇaaṭṭhakathā]]定义：“*Lakkhaṇato pana upakārakalakkhaṇo paccayo*”（从相来说，缘以助成为相）。{{para|id=98-1918|title=paṭṭhānappakaraṇa-aṭṭhakathā 1918|style=reference}}[[paṭṭhānapāḷi]]中的缘句占该词命中的大多数，论藏根本前 20 条抽样全部属于这一义：“*Abyākato dhammo abyākatassa dhammassa sahajātapaccayena paccayo*”（[[abyākata]]法以[[sahajātapaccaya]]为[[abyākata]]法之缘）。{{para|id=81-1438|title=paṭṭhānapāḷi 1438|style=reference}}经藏根本前 30 条抽样中约三分之二（[[paṭisambhidāmaggapāḷi]]、[[nettippakaraṇapāḷi]]等）也属于这一义。{{para|id=151-270|title=paṭisambhidāmaggapāḷi 270|style=reference}}
 
 ### [[paccaya@资具]]
 
@@ -40,11 +40,11 @@ paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*�
 
 ### Paccaya 长老
 
-[[theragāthā-aṭṭhakathā]]记载，一位生于 Rohita 城刹帝利家、“*paccayoti laddhanāmo*”（得名 Paccaya）的国王，听佛说法后舍国出家。{{para|id=128-4660|title=theragāthā-aṭṭhakathā 4660|style=reference}}[[theragāthāpāḷi]]收有他的偈，首句是“*Pañcāhāhaṃ pabbajito, sekho appattamānaso*”（我出家五日，是有学，尚未达到心愿）{{para|id=162-1153|title=theragāthāpāḷi 1153|style=reference}}，义注立为《缘长老偈释（Paccayattheragāthāvaṇṇanā）》一章。{{para|id=128-4659|title=theragāthā-aṭṭhakathā 4659|style=reference}}
+[[theragāthāaṭṭhakathā]]记载，一位生于 Rohita 城刹帝利家、“*paccayoti laddhanāmo*”（得名 Paccaya）的国王，听佛说法后舍国出家。{{para|id=128-4660|title=theragāthā-aṭṭhakathā 4660|style=reference}}[[theragāthāpāḷi]]收有他的偈，首句是“*Pañcāhāhaṃ pabbajito, sekho appattamānaso*”（我出家五日，是有学，尚未达到心愿）{{para|id=162-1153|title=theragāthāpāḷi 1153|style=reference}}，义注立为《缘长老偈释（Paccayattheragāthāvaṇṇanā）》一章。{{para|id=128-4659|title=theragāthā-aṭṭhakathā 4659|style=reference}}
 
 ### 名为 Paccaya 的象
 
-[[cariyāpiṭaka-aṭṭhakathā]]说，菩萨出生之日，一头母象送来一头白色幼象，“*Tassa mahāsattaṃ paccayaṃ katvā laddhattā ‘‘paccayo’’tveva nāmaṃ kariṃsu*”（因为是以大士为缘而得到的，所以就给它取名 Paccaya）。{{para|id=109-620|title=cariyāpiṭaka-aṭṭhakathā 620|style=reference}}
+[[cariyāpiṭakaaṭṭhakathā]]说，菩萨出生之日，一头母象送来一头白色幼象，“*Tassa mahāsattaṃ paccayaṃ katvā laddhattā ‘‘paccayo’’tveva nāmaṃ kariṃsu*”（因为是以大士为缘而得到的，所以就给它取名 Paccaya）。{{para|id=109-620|title=cariyāpiṭaka-aṭṭhakathā 620|style=reference}}
 
 本页基于抽样撰写：paccaya 共 12459 条命中，取经、律、论根本与经、律义注各前 20–30 条及黑体 80 / 447 条。
 

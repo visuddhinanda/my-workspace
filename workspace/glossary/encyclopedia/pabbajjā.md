@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-经中常说“从家出家，成为无家者”（agārasmā anagāriyaṃ pabbajati）。[[dukanipāta-ṭīkā]]解释“无家”：“*Agārassa hitaṃ kasigorakkhādi agāriyaṃ, taṃ natthi etthāti anagāriyaṃ, pabbajjāti*”（对家有益的耕种、牧牛等是家业；其中没有这些，所以名为无家，即出家）。{{para|id=182-14|title=dukanipāta-ṭīkā 14|style=reference}}
+经中常说“从家出家，成为无家者”（agārasmā anagāriyaṃ pabbajati）。[[dukanipātaṭīkā]]解释“无家”：“*Agārassa hitaṃ kasigorakkhādi agāriyaṃ, taṃ natthi etthāti anagāriyaṃ, pabbajjāti*”（对家有益的耕种、牧牛等是家业；其中没有这些，所以名为无家，即出家）。{{para|id=182-14|title=dukanipāta-ṭīkā 14|style=reference}}
 
-在律中，出家指沙马内拉、沙马内莉的出家。[[vinayavinicchaya-ṭīkā]]说：“*Pabbajjāti sāmaṇerasāmaṇeripabbajjā*”（出家：沙马内拉、沙马内莉的出家）。{{para|id=201-3181|title=vinayavinicchaya-ṭīkā 3181|style=reference}}
+在律中，出家指沙马内拉、沙马内莉的出家。[[vinayavinicchayaṭīkā]]说：“*Pabbajjāti sāmaṇerasāmaṇeripabbajjā*”（出家：沙马内拉、沙马内莉的出家）。{{para|id=201-3181|title=vinayavinicchaya-ṭīkā 3181|style=reference}}
 
 ## 出家的程序
 
@@ -28,11 +28,11 @@ content_type: markdown-e2
 
 ### 律注的解释
 
-[[vinayālaṅkāra-ṭīkā]]引律注，说明“令出家”包含三件事：“*Kesacchedanaṃ kāsāyacchādanaṃ saraṇadānanti hi imāni tīṇi karonto ‘pabbājetī’ti vuccati*”（剃发、披袈裟、授三归依，做这三件事的人称为“令出家”）；其中授三归依必须由比库作：“*Bhikkhuto añño pabbājetuṃ na labhatīti saraṇadānaṃ sandhāya vuttaṃ*”（“比库以外的人不得令出家”，是就授三归依而说的）。{{para|id=211-796|title=vinayālaṅkāra-ṭīkā 796|style=reference}}[[vinayavinicchaya-ṭīkā]]说，三归依的授与受，师徒双方的念诵都必须正确：“*ekassāpi akkharassa vipattisabbhāve na hotīti attho*”（意思是，即使有一个字音错误，〔出家〕也不成立）。{{para|id=201-3181|title=vinayavinicchaya-ṭīkā 3181|style=reference}}
+[[vinayālaṅkāraṭīkā]]引律注，说明“令出家”包含三件事：“*Kesacchedanaṃ kāsāyacchādanaṃ saraṇadānanti hi imāni tīṇi karonto ‘pabbājetī’ti vuccati*”（剃发、披袈裟、授三归依，做这三件事的人称为“令出家”）；其中授三归依必须由比库作：“*Bhikkhuto añño pabbājetuṃ na labhatīti saraṇadānaṃ sandhāya vuttaṃ*”（“比库以外的人不得令出家”，是就授三归依而说的）。{{para|id=211-796|title=vinayālaṅkāra-ṭīkā 796|style=reference}}[[vinayavinicchayaṭīkā]]说，三归依的授与受，师徒双方的念诵都必须正确：“*ekassāpi akkharassa vipattisabbhāve na hotīti attho*”（意思是，即使有一个字音错误，〔出家〕也不成立）。{{para|id=201-3181|title=vinayavinicchaya-ṭīkā 3181|style=reference}}
 
 ## 不应令出家的人
 
-律藏《大犍度》在各种因缘下列出不应令出家的人，令出家者犯[[dukkaṭa]]。[[vinayasaṅgaha-aṭṭhakathā]]在《出家抉择论》开头总说：“*pabbajjāpekkhaṃ kulaputtaṃ pabbājentena ye pāḷiyaṃ ‘na bhikkhave pañcahi ābādhehi phuṭṭho pabbājetabbo’tiādinā paṭikkhittā puggalā, te vajjetvā pabbajjādosavirahito puggalo pabbājetabbo*”（为求出家的善男子出家时，应避开律文中以“诸比库，患五种病者不应令出家”等方式所禁止的人，令无出家过失的人出家）。{{para|id=208-421|title=vinayasaṅgaha-aṭṭhakathā 421|style=reference}}
+律藏《大犍度》在各种因缘下列出不应令出家的人，令出家者犯[[dukkaṭa]]。[[vinayasaṅgahaaṭṭhakathā]]在《出家抉择论》开头总说：“*pabbajjāpekkhaṃ kulaputtaṃ pabbājentena ye pāḷiyaṃ ‘na bhikkhave pañcahi ābādhehi phuṭṭho pabbājetabbo’tiādinā paṭikkhittā puggalā, te vajjetvā pabbajjādosavirahito puggalo pabbājetabbo*”（为求出家的善男子出家时，应避开律文中以“诸比库，患五种病者不应令出家”等方式所禁止的人，令无出家过失的人出家）。{{para|id=208-421|title=vinayasaṅgaha-aṭṭhakathā 421|style=reference}}
 
 ### 患五种病者
 
@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 ## 经中的出家
 
-经中“出家”还用来叙述佛陀与弟子舍家的经过。[[suttanipāta-aṭṭhakathā]]解释《出家经》的缘起：阿难想到舍利弗等大弟子的出家已被称说，世尊的出家却还没有，于是在祇园精舍为比库们称说世尊的出家：“*Pabbajjaṃ kittayissāmīti pabbajjāsuttaṃ*”（“我要称说出家”：这是《出家经》）。{{para|id=125-1678|title=suttanipāta-aṭṭhakathā 1678|style=reference}}
+经中“出家”还用来叙述佛陀与弟子舍家的经过。[[suttanipātaaṭṭhakathā]]解释《出家经》的缘起：阿难想到舍利弗等大弟子的出家已被称说，世尊的出家却还没有，于是在祇园精舍为比库们称说世尊的出家：“*Pabbajjaṃ kittayissāmīti pabbajjāsuttaṃ*”（“我要称说出家”：这是《出家经》）。{{para|id=125-1678|title=suttanipāta-aṭṭhakathā 1678|style=reference}}
 
 {{ref}}
 

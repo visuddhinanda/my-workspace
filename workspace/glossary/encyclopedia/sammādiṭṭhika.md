@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 其三，说明所具之见的种类。[[sāratthappakāsinī]]在《界相应》的《五学处经》等释中说：“*Sammā sobhanā viññupasatthā etesaṃ diṭṭhīti sammādiṭṭhikā , kammapathapariyāpannāya ‘‘ atthi dinnan ’’ tiādikāya kammassakatadiṭṭhiyā sammattapariyāpannāya maggadiṭṭhiyā ca samannāgatāti attho*”（他们的见是正确的、美好的、为智者所称赞的，所以是正见者；意思是具有业道所摄、以“有布施”等为内容的业自性见，以及正性所摄的道见）。{{para|id=134-563|title=sāratthappakāsinī 563|style=reference}}[[manorathapūraṇī]]在《安达迦宾达经》释中则分五种：“*Sammādiṭṭhikāti kammassakatajjhāna-vipassanāmagga-phalavasena pañcavidhāya sammādiṭṭhiyā samannāgatā . Apica paccavekkhaṇañāṇampi sammādiṭṭhiyevāti veditabbā*”（“正见者”即具有业自性、禅、观、道、果五种正见者；此外，省察智也应知是正见）。{{para|id=101-250|title=manorathapūraṇī 250|style=reference}}
 
-在不同语境中，注释家对“正见者”所指层次的判定不同。[[līnatthappakāsanā]]在《阿吒那智护卫经》复注中说：“*Sammādiṭṭhiketi kammapathasammādiṭṭhiyā sammādiṭṭhike*”（“正见者”即以业道正见而为正见者）。{{para|id=187-617|title=līnatthappakāsanā 617|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]解释《无碍解道》“如来、如来弟子与正见者，这三种人见具足”{{para|id=151-812|title=paṭisambhidāmaggapāḷi 812|style=reference}}时说：“*Yo ca sammādiṭṭhikoti tadubhayavinimutto lokiyasammādiṭṭhiyā sammādiṭṭhiko*”（“以及正见者”，是除那两者之外，以世间正见而为正见者）；其中“如来弟子”指已得道、得果者。{{para|id=120-1655|title=paṭisambhidāmagga-aṭṭhakathā 1655|style=reference}}
+在不同语境中，注释家对“正见者”所指层次的判定不同。[[līnatthappakāsanā]]在《阿吒那智护卫经》复注中说：“*Sammādiṭṭhiketi kammapathasammādiṭṭhiyā sammādiṭṭhike*”（“正见者”即以业道正见而为正见者）。{{para|id=187-617|title=līnatthappakāsanā 617|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]解释《无碍解道》“如来、如来弟子与正见者，这三种人见具足”{{para|id=151-812|title=paṭisambhidāmaggapāḷi 812|style=reference}}时说：“*Yo ca sammādiṭṭhikoti tadubhayavinimutto lokiyasammādiṭṭhiyā sammādiṭṭhiko*”（“以及正见者”，是除那两者之外，以世间正见而为正见者）；其中“如来弟子”指已得道、得果者。{{para|id=120-1655|title=paṭisambhidāmagga-aṭṭhakathā 1655|style=reference}}
 
 ## 正见者的内容：不颠倒见
 
@@ -78,7 +78,7 @@ content_type: markdown-e2
 
 [[paramatthadīpanī]]说：“*Yepana sammādiṭṭhikesu bālā abyattā , te kadāci tesaṃ micchādiṭṭhikānaṃ laddhiṃ gahetvā pāṇaṃ vadhantā ādito vematikajātāva honti*”（正见者中的愚昧无知者，有时接受那些邪见者的主张而杀生，起初是怀疑的）。{{para|id=23-179|title=paramatthadīpanī 179|style=reference}}
 
-故事文献中，正见者常与邪见者对举。[[rasavāhinī]]记王舍城一个信梵天的邪见者与一个正见者的儿子玩球，正见者之子念“*namo buddhayā*”（礼敬佛陀）而常胜。{{para|id=36-1090|title=rasavāhinī 1090|style=reference}}《声论·词鬘》引此故事的义注原文讨论其句法{{para|id=15-1490|title=saddanītippakaraṇaṃ (padamālā) 1490|style=reference}}；《味流》另一故事记邪见者与正见者各自祈求其所奉者显示威力。{{para|id=36-1171|title=rasavāhinī 1171|style=reference}}[[dhammapada-aṭṭhakathā]]记外道信徒禁止孩子与正见居士的孩子一同礼敬沙门。{{para|id=122-4078|title=dhammapada-aṭṭhakathā 4078|style=reference}}[[namakkāraṭīkā]]说，“有信的正见善男子”应日夜持诵礼佛偈。{{para|id=1-962|title=namakkāraṭīkā 962|style=reference}}
+故事文献中，正见者常与邪见者对举。[[rasavāhinī]]记王舍城一个信梵天的邪见者与一个正见者的儿子玩球，正见者之子念“*namo buddhayā*”（礼敬佛陀）而常胜。{{para|id=36-1090|title=rasavāhinī 1090|style=reference}}《声论·词鬘》引此故事的义注原文讨论其句法{{para|id=15-1490|title=saddanītippakaraṇaṃ (padamālā) 1490|style=reference}}；《味流》另一故事记邪见者与正见者各自祈求其所奉者显示威力。{{para|id=36-1171|title=rasavāhinī 1171|style=reference}}[[dhammapadaaṭṭhakathā]]记外道信徒禁止孩子与正见居士的孩子一同礼敬沙门。{{para|id=122-4078|title=dhammapada-aṭṭhakathā 4078|style=reference}}[[namakkāraṭīkā]]说，“有信的正见善男子”应日夜持诵礼佛偈。{{para|id=1-962|title=namakkāraṭīkā 962|style=reference}}
 
 {{ref}}
 

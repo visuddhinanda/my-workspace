@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 ## 年龄
 
-律藏原本规定未满十五岁的孩童不得出家。[[mahāvaggapāḷi@律藏]]《蛇风病事》记载，阿难尊者的护持家族因病死尽，只留下两个孩童；阿难想起“*na ūnapannarasavasso dārako pabbājetabbo*”（不满十五岁的孩童不应令出家）的规定，便请示世尊。世尊问他们能否驱赶乌鸦，得知能够后开许：“*anujānāmi, bhikkhave, ūnapannarasavassaṃ dārakaṃ kākuḍḍepakaṃ pabbājetun*”（诸比库，我允许令能驱乌鸦的未满十五岁孩童出家）。{{para|id=215-565|title=vinayapitaka 565|style=reference}}[[mahāvagga-aṭṭhakathā]]解释“能驱乌鸦”的标准：“*yo vāmahatthena leḍḍuṃ gahetvā nisinno sakkoti āgatāgate kāke uḍḍāpetvā purato nikkhittaṃ bhattaṃ bhuñjituṃ, ayaṃ kākuḍḍepako nāma, taṃ pabbājetuṃ vaṭṭati*”（能坐着以左手拿土块，赶走飞来的乌鸦，同时吃放在面前的饭，这名为能驱乌鸦者，可以令他出家）。{{para|id=140-232|title=samantapāsādikā 232|style=reference}}
+律藏原本规定未满十五岁的孩童不得出家。[[mahāvaggapāḷi@律藏]]《蛇风病事》记载，阿难尊者的护持家族因病死尽，只留下两个孩童；阿难想起“*na ūnapannarasavasso dārako pabbājetabbo*”（不满十五岁的孩童不应令出家）的规定，便请示世尊。世尊问他们能否驱赶乌鸦，得知能够后开许：“*anujānāmi, bhikkhave, ūnapannarasavassaṃ dārakaṃ kākuḍḍepakaṃ pabbājetun*”（诸比库，我允许令能驱乌鸦的未满十五岁孩童出家）。{{para|id=215-565|title=vinayapitaka 565|style=reference}}[[mahāvaggaaṭṭhakathā]]解释“能驱乌鸦”的标准：“*yo vāmahatthena leḍḍuṃ gahetvā nisinno sakkoti āgatāgate kāke uḍḍāpetvā purato nikkhittaṃ bhattaṃ bhuñjituṃ, ayaṃ kākuḍḍepako nāma, taṃ pabbājetuṃ vaṭṭati*”（能坐着以左手拿土块，赶走飞来的乌鸦，同时吃放在面前的饭，这名为能驱乌鸦者，可以令他出家）。{{para|id=140-232|title=samantapāsādikā 232|style=reference}}
 
 ## 摄受人数
 

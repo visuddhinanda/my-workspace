@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ## 身行的止息
 
-[[visuddhimagga]]在《灭尽定论》中引《无碍解道》：“*Catutthaṃ jhānaṃ samāpannassa assāsapassāsā kāyasaṅkhārā paṭippassaddhā honti*”（入第四禅者，出入息这些身行止息），与第二禅中寻伺（语行）止息、灭尽定中想与受（心行）止息并列。{{para|id=65-2097|title=visuddhimagga 2097|style=reference}}[[visuddhimagga-mahāṭīkā]]解释：“*Te pana yasmā catutthajjhāne vūpasantā honti, tasmā āha catutthajjhānaṃ … pe … paṭippassaddhā hontī ti*”（因为它们在第四禅中寂止，所以说“入第四禅者……止息”）。{{para|id=67-1785|title=visuddhimagga-mahāṭīkā 1785|style=reference}}
+[[visuddhimagga]]在《灭尽定论》中引《无碍解道》：“*Catutthaṃ jhānaṃ samāpannassa assāsapassāsā kāyasaṅkhārā paṭippassaddhā honti*”（入第四禅者，出入息这些身行止息），与第二禅中寻伺（语行）止息、灭尽定中想与受（心行）止息并列。{{para|id=65-2097|title=visuddhimagga 2097|style=reference}}[[visuddhimaggamahāṭīkā]]解释：“*Te pana yasmā catutthajjhāne vūpasantā honti, tasmā āha catutthajjhānaṃ … pe … paṭippassaddhā hontī ti*”（因为它们在第四禅中寂止，所以说“入第四禅者……止息”）。{{para|id=67-1785|title=visuddhimagga-mahāṭīkā 1785|style=reference}}
 
 ## 神通与无色定的基础
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 注释书又以第四禅为“如来卧”（tathāgataseyyā）。《增支部》复注说：“*catutthajjhānameva seyyā catutthajjhānaseyyā. Kiṃ pana taṃ catutthajjhānanti? Ānāpānacatutthajjhānaṃ*”（第四禅本身就是卧，即第四禅卧。那是什么样的第四禅？是入出息念的第四禅）。{{para|id=182-1907|title=catukkanipāta-ṭīkā 1907|style=reference}}长部复注进一步辨析：有人说是世间的第四禅等至，但“*na ca bhagavā lokiyacatutthajjhānasamāpajjanabahulo vihāsi*”（世尊并不是多入世间第四禅而住的），所以应理解为“*aggaphalabhūtaṃ catutthajjhānaṃ tathāgataseyyā ti veditabbaṃ*”（属于最上果的第四禅，是如来卧）。{{para|id=186-605|title=līnatthappakāsanā 605|style=reference}}
 
-[[aṭṭhakanipāta-ṭīkā]]解释“圣默然”：“*Catutthajjhānan ti ukkaṭṭhaniddesenetaṃ vuttaṃ, paṭhamajjhānādīnipi ariyo tuṇhībhāvotveva saṅkhaṃ gacchanti*”（第四禅：这是就最高者而说，初禅等也都算作圣默然）。{{para|id=184-20|title=aṭṭhakanipāta-ṭīkā 20|style=reference}}
+[[aṭṭhakanipātaṭīkā]]解释“圣默然”：“*Catutthajjhānan ti ukkaṭṭhaniddesenetaṃ vuttaṃ, paṭhamajjhānādīnipi ariyo tuṇhībhāvotveva saṅkhaṃ gacchanti*”（第四禅：这是就最高者而说，初禅等也都算作圣默然）。{{para|id=184-20|title=aṭṭhakanipāta-ṭīkā 20|style=reference}}
 
 {{ref}}
 

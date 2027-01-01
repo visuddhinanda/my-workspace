@@ -1,0 +1,10 @@
+KEEP	manosilātala	107-717、114-4138 雪山六十由旬雄黄岩；96-125、189-930 辟支佛于阿诺达塔湖边雄黄岩着衣；地名义一致
+ROW	mañcapaṭipādaka	1			床脚座	垫在床脚下、可拆下的支座，律制高不过八指	208-694、215-380 可「nīharitvā ekamantaṃ nikkhipitabbā」，与床（mañco）分开晒洗，是独立构件而非床脚本身；216-1537 高床脚座摇晃；142-172、208-1596 aṭṭhaṅgulaparama；原译「床脚」改「床脚座」
+ASK	nipphanna-rūpa	连字符拼写在语料中 0 处；正确拼写 nipphannarūpa（28 段：65-364 清净道论 nipphannarūpaṃ rūparūpaṃ；180-1502 十八种完成色；23-1018），总表尚无 nipphannarūpa。建议：新建 nipphannarūpa 主行（1｜｜｜完成色｜十八种真实色，与非完成色相对），nipphanna-rūpa 改为重定向 → nipphannarūpa。另 16-1944 声论中 nipphannarūpā 指「已成就的词形」（语法普通义），如需可设 3 类加非术语行。请定
+ROW	pallava	0	非术语		嫩芽	作普通词时义为嫩叶、新芽，诗文中常喻手、唇	全部样本与检索均为嫩叶义：114-2910 如风吹菩提树嫩叶颤动；110-1752 叶花果芽；21-1796 pallavo=kisalayaṃ；11-1775 唇如嫩芽；检索 pallava* 30 段无一专名，俱罗塞卡拉（kulasekhara）在语料中 0 形，原「首领 巴拉瓦」行无语料依据，删除（另有 pallavakā 部族名独立成行）
+KEEP	paramadiṭṭhadhammanibbāna	93-152~157、74-2937~2941 现法涅槃论者五种「最上现法涅槃」；130-230 同；译名解释合用
+KEEP	parikappāvahāra	138-1553 parikappetvā gaṇhato avahāro，分物品预谋与处所预谋；207-1348 五种盗取之一；译名解释一致
+ROW	paṭisandhika	1			结生的	属于结生时的（结生之再有、结生诸食）；复合词尾作「……结生者」	150-1031 kammabhavo ca paṭisandhiko ca punabbhavo 结生的再有；130-1013、134-102 paṭisandhikā āhārā 结生时的食；65-1107 paṭisandhikaṃ vipākaviññāṇaṃ；单用多为形容词「结生的」；23-744 gahitapaṭisandhikassa sattassa 复合词尾才作「结生者」
+KEEP	paṭṭhānavara	96-78、98-2204 等偈「tikañca paṭṭhānavaraṃ dukuttamaṃ」，98-2204 释为 pavaraṃ tikapaṭṭhānañca；一致
+ASK	pirā	语料无 pirā/pira 形（检索 0 段）；35 处全是 pire：214-1311 驱出沙马内拉甘达咖「cara pire vinassa」，205-1283、207-1890 释为 para amāmaka（外人、非我所属者）呼格/不变词，193-671 亦释作 parato。现行「父亲」错误。建议：词头改为 pire（0｜非术语｜｜外人｜作普通词时为呼格不变词「外人、走开」，见律中驱出语 cara pire vinassa），pirā 删除或改重定向 → pire。请定
+KEEP	pupphavatī	109-414、117-850 bārāṇasī pupphavatī nāma ahosi 波罗奈古名；146-153 nagare pupphavatiyā；152-773 utunī pupphavatī、21-809 pupphavatī garugabbhā 经期女；两行一致

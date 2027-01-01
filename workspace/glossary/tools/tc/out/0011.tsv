@@ -1,0 +1,13 @@
+KEEP	bhāveti	171-184 修习八支圣道；164-655 修习神足；64-1198 修慈；均普通动词「修习」；210-330、195-875 bhāvena 属 bhāva 同形异词
+ROW	sandha	0	非术语		指、针对	作普通词时几乎都是 sandhāya「指…而言、就…说」	201-2053、141-553、102-64 等样本全为 sandhāya「指…而说」；lemma 检索 4950 段均为 sandhāya/sandhāna；访佛比库在 CST 作 saddho（83-68 āyasmā saddho，经名 83-67 Saddhasuttaṃ），sandha 仅 PTS 读法，专名行删去（宜并入 saddha 另立人名行）
+VAR	sandha	saddha（CST 83-68 比库名 āyasmā saddho）；sandha（PTS）
+KEEP	mano	77-751、78-3623 意（处/界）；164-1019 manasā dhammaṃ viññāya 以意识知法；167-2801 manasi karoti 作意；160-148 manaso piyā 意所喜，亦可译意
+ROW	diṭṭhi	2	中性		见	泛指见解，含正见、圣者之见、表明己见等不带贬义时	199-8 aviparītā diṭṭhi；182-72 diṭṭhi ariyā niyyānikā；125-1773 paramā diṭṭhi＝一切知智；211-2191 diṭṭhimpi āvikātuṃ 表明己见；原解释「未加正时多指邪见」与本行矛盾，改写
+ROW	diṭṭhi	2	贬义		邪见	单用而指烦恼、六十二见、常见断见等邪见时	71-977、186-190 diṭṭhi 与贪、痴并列为烦恼；151-762、151-801 诸见为结；130-191 断见常见；样本中 diṭṭhe/diṭṭheva（dhamme）属 diṭṭha 同形异词
+ROW	assati			asati	失念		214-1753、214-1865 等律 anāpatti 句 assatiyā 即 asati（失念、无意中）；74-2690 assati＝asati 失念；检索 assatiyā/asatiyā 两拼并行（215-2191 assatiyā，97-2112 asatiyā），asati 已有失念行，故改重定向；其余 assatha（16-1635 as 之祈使）、assati 投射（16-2112）、assasati（205-721）为同形异词
+VAR	assati	assatiyā（CST 律根本 214-1753、215-2191）；asatiyā（97-2112、212-2006）
+KEEP	jāta	134-747 生起、成为；110-2784 变得显著；106-2702 jātassa maraṇaṃ 已生者；均普通分词
+KEEP	devā	用户已审；77-586、204-1080、94-1496 天（诸天）；另见 96-2181 deve vuṭṭhe（雨）、107-843「evaṃ, devā」称国王，二义已在 deva 词头的非术语、称呼行，不据此改
+KEEP	assa	111-1877 asse 马；11-1623 assa atthi 他的；116-1160 suvaco ca assa 会是；均普通词
+KEEP	pavatti	100-1584 pavatte（转起期）受；120-1064 pavatta 与结生对举；53-217、113-256 pavattiṃ suṇāti 消息；132-40 识之发生
+KEEP	sīla	64-339、126-766 五戒、109-1961 戒清净、86-816 有学戒；17-3619、17-3632 语法书「…sīlaṃ yassa」习性义为非术语

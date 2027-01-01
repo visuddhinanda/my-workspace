@@ -1,0 +1,13 @@
+KEEP	devamanussa	用户已审；191-198 satthā devamanussānaṃ 佛号；129-598 devamanussesu saṃsaranto 泛指天与人，现行两行合适
+KEEP	lobha	73-891 lobho akusalamūlaṃ；130-959 三不善根；样本皆为心所贪，无普通义
+KEEP	devadatta	122-2559、110-1801 佛堂弟叛佛；17-1999、13-1250 文法例名 devadatto pacati，已在非术语行
+ROW	asañña-satta			asaññasatta		连字符写法，见 asaññasatta	--lemma 0 条；语料作 asaññasatta（论 1260 处），总表已有主词头
+ROW	cakkhu-viññāṇa			cakkhuviññāṇa		连字符写法，见 cakkhuviññāṇa	--lemma 0 条；语料作 cakkhuviññāṇa，总表已有主词头
+ROW	vimutti	1			解脱	从烦恼解脱；五种解脱，多指果解脱。	原解释「心解脱与慧解脱」过窄：104-69 五种解脱；101-637 道解脱与果解脱；98-374 阿拉汉果解脱；180-1736 八定与涅槃亦称解脱。译名不变
+ROW	paṭivirata	0	非术语		远离	作普通词时指远离、戒除（杀生等恶行）。	166-320 pāṇātipātā paṭivirato 离杀生；165-1372 远离受奴婢；「离开」易误为离去，改「远离」
+ROW	gaṇa	4	律学		众	律中比库群：与僧、个人并列时为二三人，别众食指四人以上。	213-2213 saṅghassa vā gaṇassa vā puggalassa vā；207-1729 gaṇabhojana 四人以上；141-73 ūne gaṇe 四人；原为类 2 单行不合规，补文法、诗律义与非术语行
+ROW	gaṇa	4	文法		动词类	文法书中动词词根的分类（如 bhūvādi 类）。	16-2493 bhūvādi gaṇe；16-2061 curādi gaṇe；16-3350 divādi gaṇe
+ROW	gaṇa	4	诗律		音组	诗律中三音节一组的格律单位（ma、na 等）。	1-510 ma na ja ra gaṇehi 韵律分析
+ROW	gaṇa	4	非术语		群、众	作普通词时泛指群体、会众、一群人。	128-1664 paṭipucchiṃ gaṇaṃ 询问众人；181-962 sāvakagaṇo；64-696 经师众/论师众
+KEEP	assādeti	69-1689、81-1490 Paṭṭhāna「assādeti abhinandati」乐享、耽味；168-1081 享受利养；普通动词
+ROW	kammaṭṭhānā			kammaṭṭhāna		复数形，见 kammaṭṭhāna	词形 kammaṭṭhānā 仅 1 次，样本皆为 kammaṭṭhānaṃ/kammaṭṭhāne；总表已有主词头 kammaṭṭhāna（同两行）

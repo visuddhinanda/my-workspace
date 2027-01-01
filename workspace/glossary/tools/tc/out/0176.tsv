@@ -1,0 +1,13 @@
+KEEP	phāṇita	用户已审；语料一致：203-2533、208-340 七日药（sappi…madhu phāṇitaṃ）；115-3583、204-581 泛指糖蜜
+ROW	uccheda	3	经论		断灭	断见、断灭论中所说有情死后断灭	93-202 sato sattassa ucchedaṃ；155-800 五见归断；简要解释原含编辑备注，清理
+ROW	uccheda	3	非术语		切断、断绝	作普通词时指断除（如断除贪瞋痴、障碍）	215-1723 ucchedaṃ vadāmi rāgassa；201-4206 palibodhānaṃ ucchedaṃ
+KEEP	aparisesa	93-941、88-977 aparisesā nirujjhanti 无余灭；166-18 无余知见，均普通形容词
+ASK	brahma-vihāra	词头带连字符，本地语料无此拼写（lemma 检索 0 条）；正写 brahmavihāra 命中 176 段（66-888 慈等禅为梵住；181-179 四无量）。总表无 brahmavihāra 行：建议把本词头改名为 brahmavihāra（类 1 梵住），不宜做指向不存在词头的重定向，请确认
+ROW	dubbhāsita	3	律学		恶说	七罪聚之末，轻于恶作的言语罪	217-2555 七罪聚列 dubbhāsitaṃ；214-114 vācāya dubbhāsitassa；现行类 2 仅一行，改类 3 补非术语行
+ROW	dubbhāsita	3	非术语		恶语	作普通词时指说得不好的话，与 subhāsita 相对	88-1360、42-879 vācā subhāsitā hoti no dubbhāsitā；159-2272 bālo dubbhāsitaṃ bhaṇaṃ
+ROW	kosambiya			kosambī			用户已审为高赏比经，但语料明确不符：211 处几乎全是 kosambī 的处格 kosambiyaṃ（157-809、213-1777 bhagavā kosambiyaṃ viharati ghositārāme；120-2357 kosambiyaṃ seṭṭhikule）；中部第48经另有 kosambiyasutta 词头。建议改为重定向到 kosambī，交用户再确认
+ROW	paripucchā	3	经论		遍问	与授诵并列的学习环节，请问讲解经义；注释书亦指义注	140-140 Paripucchāti pāḷiyā atthavaṇṇanā；120-44 五因之一；97-1777 paripucchā nāma aṭṭhakathā；术语行原缺 tag、解释仅「询问」，补正
+ROW	paripucchā	3	非术语		询问	作普通词时指询问、请问	171-999 kalyāṇī paripucchā；147-5913 nakkhattaṃyeva paripuccha
+KEEP	mahābhoga	93-603、89-552 aḍḍho mahaddhano mahābhogo 富有；全为普通形容词
+ROW	navakamma	1			营事	僧团建造、修缮精舍等工程，及委派比库主持营事	213-472 āḷavakā bhikkhū navakammaṃ karonti；216-1682 navakammaṃ dātabbaṃ；210-2630 navakammasammuti；原解释过长，精简
+KEEP	pariyosānakalyāṇa	94-204、93-969 dhammaṃ deseti … pariyosānakalyāṇaṃ；64-1314 三善定型句

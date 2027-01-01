@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 同处又说识与心、意同义：“*Viññāṇaṃ cittaṃ manoti atthato ekaṃ. Tadetaṃ vijānanalakkhaṇena sabhāvato ekavidhampi jātivasena tividhaṃ kusalaṃ, akusalaṃ, abyākatañca*”（识、心、意，意义是一。它以了别为相，就自性而言只有一种，就种类而言则有三种：善、不善、无记）。{{para|id=65-370|title=visuddhimagga 370|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]以相、味、现起、足处说明心（即识）：“*Lakkhaṇādito pana vijānanalakkhaṇaṃ cittaṃ, pubbaṅgamarasaṃ, sandahanapaccupaṭṭhānaṃ, nāmarūpapadaṭṭhānaṃ*”（就相等而言，心以了别为相，以先导为味，以连结为现起，以名色为足处）。{{para|id=96-1170|title=dhammasaṅgaṇī-aṭṭhakathā 1170|style=reference}}并说：“*Catubhūmakacittañhi novijānanalakkhaṇaṃ nāma natthi. Sabbaṃ vijānanalakkhaṇameva*”（四地的心，没有不以了别为相的；全都以了别为相）。{{para|id=96-1170|title=dhammasaṅgaṇī-aṭṭhakathā 1170|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]以相、味、现起、足处说明心（即识）：“*Lakkhaṇādito pana vijānanalakkhaṇaṃ cittaṃ, pubbaṅgamarasaṃ, sandahanapaccupaṭṭhānaṃ, nāmarūpapadaṭṭhānaṃ*”（就相等而言，心以了别为相，以先导为味，以连结为现起，以名色为足处）。{{para|id=96-1170|title=dhammasaṅgaṇī-aṭṭhakathā 1170|style=reference}}并说：“*Catubhūmakacittañhi novijānanalakkhaṇaṃ nāma natthi. Sabbaṃ vijānanalakkhaṇameva*”（四地的心，没有不以了别为相的；全都以了别为相）。{{para|id=96-1170|title=dhammasaṅgaṇī-aṭṭhakathā 1170|style=reference}}
 
 ## 六识身
 

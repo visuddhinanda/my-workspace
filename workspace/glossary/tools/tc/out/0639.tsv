@@ -1,0 +1,12 @@
+KEEP	bhaya-vagga	增支部四集第十三品即 Bhayavagga（四集 121–130 经），现行无误；连字符词头语料检索无命中属正常
+KEEP	bhaṅgodaka	215-1596 随许叶汤治肢风；140-643/211-2258 注释，现行无误
+KEEP	bhaṇḍagāma-vagga	增支部四集第一品 Bhaṇḍagāmavagga，现行无误
+KEEP	bhikkhu-saṃyutta	相应部第二十一相应（比库相应），现行无误
+KEEP	bhogamada	74-2514/180-120 憍列举之一；97-2072 释为以财富生慢；107-2003 一般用法同义
+KEEP	brahmanimantanikasutta	130-2829 中部第49经；164-1697 经题；40-243 目录
+ROW	bubbuḷa	0	非术语		水泡	作普通词时指水面气泡，常作喻（受如水泡）	全部7处皆为水泡：180-1772 受如水泡喻；177-15222 喻；99-1228/110-723 乳粥起泡；152-748 海面泡；语料中无名为 Bubbula 的村落，删专名行
+VAR	bubbuḷa	pubbuḷā（ka.）152-748
+ROW	bākulasutta	1			薄拘罗经	中部第124经	现行缺中文；132-539 中部第124经注；99-986/120-2358 巴库拉长老临般涅槃前所说；166-595 经题
+ROW	bālāvatāra	1			初学者入门	瓦吉萨拉所作巴利语法书	61-56 Cūḷaganthavaṃsa 记 Bālāvatāra 为 Vācissara 应法称（Dhammakitti）居士等请而作，现行「法称所作」有误；12-2 本书；61-58 有其复注
+ROW	cakkapeyyāla	2	相应部		转轮略品	注释书述相应部自此段起隐没时所指之末段	97-1941/105-327/132-315 saṃyuttanikāyo cakkapeyyālato paṭṭhāya yāva oghataraṇā antaradhāyati；相应部原典中未检得此品名，按现行保留
+ROW	cakkapeyyāla	2	律藏		轮略	律藏经分别、附随中各条件轮转组合的略说段	213-695 第四巴拉基咖 vatthuvisārakassa cakkapeyyālaṃ；213-1435 第五僧残；217-1732 附随；138-1951 注释。原释「附随中」过窄，补经分别

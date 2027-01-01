@@ -1,0 +1,12 @@
+KEEP	sahabhū	96-885、180-1663 cittasahabhuno 论义；94-1077、104-1172 Sahabhū devā 天名；13/17/19/52 为语法变格例
+KEEP	sakaparisa	76-399、87-1017 sakaparisaṃ ubbejetā；125-2083、133-1402 sakko sakaparisāya 自己的随众，普通词
+KEEP	sampakopa	73-1838、149-1180 瞋的同义词列 kopo pakopo sampakopo；96-2277 upasaggena padaṃ vaḍḍhitaṃ
+KEEP	samullapanā	用户已审；64-170、74-2585 lapanā 邪命列；64-181 sabbatobhāgena uddhaṃ katvā lapanā；107-1099、150-2247 samullapanaṃ phāsu 交谈；125-260 samullapana-saṃsagga
+KEEP	sannamanā	64-1640、138-1698 入出息念身行 ānamanā vinamanā sannamanā；74-2577 vijambhitā 定义；97-2126 samantato namanā
+ROW	satha	0	非术语		狡诈者	作普通词时多为 saṭha（狡诈）、sattha/satthā 的误拼，或词根名。	210-694 sathena=saṭhena 狡诈；46-778、46-1069 sathā=satthā 大师；46-79 sathāni=satthāni 论书；16-645、16-2697、16-2701 词根 satha；13-837 语法
+VAR	satha	sathā=satthā、sathāni=satthāni（46 号书）；sathena=saṭhena（210-694）
+KEEP	sañjikāputta	165-942、165-1016 菩提王子差遣的青年 māṇava，称 samma；216-1320 律中同段
+ROW	saṅkhapāla	1			商卡巴拉	菩萨为龙王时之名（商卡巴拉本生、所行藏）。	search 14 段全指龙王：114-628 saṅkhapālo nāma nāgarājā；146-741 所行藏；109-1227；53-229；未见同名他指，故删「其他」行并为类 1
+ROW	saṅkhepavaṇṇanā	3	书名		略释	萨达摩友帝巴拉（车帕多）所作《摄阿毗达摩义论》注释书名。	61-60 Saṅkhepavaṇṇanā…saddhammajotipālācariyena katā；62-474 chappado…paramatthadhamme chekatāya saṅkhepavaṇṇanaṃ；tag 按书名规则由专名改书名
+ROW	saṅkhepavaṇṇanā	3	非术语		简略解释	作普通词时指注释中对偈颂或段落的简要解释。	64-42、97-1667、125-1448 ayaṃ saṅkhepavaṇṇanā；66-51 对 vitthārasaṃvaṇṇanā；185-758 saṅkhepo=saṅkhepavaṇṇanā
+KEEP	saṇḍasaṇḍacārinī	76-445、165-14 裸行者苦行列 na yattha makkhikā saṇḍasaṇḍacārinī；98-377 samūhasamūhacārinī，普通词

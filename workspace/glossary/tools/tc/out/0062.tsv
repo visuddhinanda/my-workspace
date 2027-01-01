@@ -1,0 +1,12 @@
+KEEP	matthaka	作「顶、头顶、终点」普通词：99-940 头顶亲吻；129-4343 matthakaṃ pāpeti 完成；107-447 阿僧祇之末
+KEEP	anussarati	动词「忆念、回忆」，术语义由 anussati、pubbenivāsa 等承担：93-906 忆念宿住；89-172 忆念自己的施舍；184-779 回忆种姓
+KEEP	vibhatta	过去分词「已分别、已解说、已划分」：96-1786 一法于六处分别；97-1074 已解说；147-4332 城邑分区规整
+KEEP	padhāna	用户已审；语料与现行两行一致：74-1390 精勤=正精进；100-14 四精勤；97-1554 首要（pāmokkha）；173-1381 padhāna=pakati（数论自性）仅偶见，不足另立
+ROW	kāya-kamma			kāyakamma	身业		连字符拼写，语料检索 0 条；主词头 kāyakamma（词频 1000），仿 sammā-diṭṭhi 改重定向
+ROW	sena	3	人名		犀那	斯里兰卡犀那诸王及其他名 Sena 者，如法句注中的兄弟犀那。	122-5107 兄名 Seno、弟 Aparājita；斯里兰卡诸王同名同译（他藏 253 处），按「同名不同人译名相同不拆行」合并原「国王」「其他」两行；原「其他」行解释「见原释义」无信息
+ROW	sena	3	非术语		鹰	作普通词时为鹰、隼（seno）；同形的 senā 军队、sena 床座、sena=saka 自己的都不是本词专名义。	111-325 seno 鹰；202-1886 seno=kulalo；214-1007 senā 四军；187-856 sena=卧处；67-550 sena=sakena
+ROW	patthanā	3	经论		愿求	发愿求成佛、求上首弟子等果位；论中为亲依止缘所列法之一，亦为贪爱异名。	107-193 佛前发愿乃成；99-882 patthanaṃ katvā 求为辩才第一；69-867 亲依止缘列 patthanā；96-2275 贪爱异名；现行术语行缺语境 tag，按类 3 规则补「经论」
+ROW	patthanā	3	非术语		愿望	作普通词泛指希望、祈愿语气（如 patthanāyaṃ 愿望式）时不是术语。	210-2062 patthanāyaṃ 指语法上的愿望语气；108-1018 一般愿望
+ROW	samudaya-sacca			samudayasacca	集谛		连字符拼写，语料检索 0 条；主词头 samudayasacca（用户已审），仿 sammā-diṭṭhi 改重定向
+KEEP	āyu	术语义寿命占绝大多数：96-724 寿九万年；120-2012 寿=命根（三命行之一）；77-2158 论中寿=命根；「年岁」义少见，现行两行可用
+ROW	micchā-diṭṭhi			micchādiṭṭhi	邪见		连字符拼写，语料检索 0 条；主词头 micchādiṭṭhi（用户已审），仿 sammā-diṭṭhi 改重定向

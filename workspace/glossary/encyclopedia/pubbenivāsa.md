@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]在《宿住随念智论》中定义：“*Pubbenivāsoti pubbe atītajātīsu nivutthakkhandhā. Nivutthāti ajjhāvutthā anubhūtā attano santāne uppajjitvā niruddhā. Nivutthadhammā vā. Nivutthāti gocaranivāsena nivutthā attano viññāṇena viññātā paricchinnā, paraviññāṇaviññātāpi vā chinnavaṭumakānussaraṇādīsu, te buddhānaṃyeva labbhanti*”（宿住，是以前在过去诸生中曾住过的诸蕴。“住过”是指居住过、经历过，在自己的相续中生起而已灭；或是曾住之法。“住过”又指以所行境之住而住过的，即以自己的识所识知、所界定的；或在忆念断绝轮转者等事上，也包括他人之识所识知的，这些唯诸佛能得）。{{para|id=65-166|title=visuddhimagga 166|style=reference}}同书解释经文中的“宿住”一词：“*Pubbenivāsan ti samanantarātītabhavaṃ ādiṃ katvā tattha tattha nivutthasantānaṃ*”（“宿住”：从紧邻的过去一生开始，在各处所住过的相续）。{{para|id=65-167|title=visuddhimagga 167|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]把范围扩及与蕴相关之事：“*pubbenivāsoti pubbe nivutthakkhandhā ca khandhapaṭibaddhañca*”（宿住是以前住过的诸蕴，以及与诸蕴相关的〔事物〕）。{{para|id=96-2404|title=dhammasaṅgaṇī-aṭṭhakathā 2404|style=reference}}[[līnatthappakāsanā]]具体说明：“*Atītabhave khandhā tappaṭibaddhanāmagottāni ca sabbaṃ pubbenivāsanteva saṅgahitanti*”（过去生中的诸蕴，以及与之相关的名与姓，全都摄为“宿住”）。{{para|id=192-731|title=līnatthappakāsanā 731|style=reference}}[[manorathapūraṇī]]则说：“*Pubbenivāsan ti pubbenivutthakkhandhaparamparaṃ*”（宿住，是以前住过的诸蕴的连续）。{{para|id=100-620|title=manorathapūraṇī 620|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]把范围扩及与蕴相关之事：“*pubbenivāsoti pubbe nivutthakkhandhā ca khandhapaṭibaddhañca*”（宿住是以前住过的诸蕴，以及与诸蕴相关的〔事物〕）。{{para|id=96-2404|title=dhammasaṅgaṇī-aṭṭhakathā 2404|style=reference}}[[līnatthappakāsanā]]具体说明：“*Atītabhave khandhā tappaṭibaddhanāmagottāni ca sabbaṃ pubbenivāsanteva saṅgahitanti*”（过去生中的诸蕴，以及与之相关的名与姓，全都摄为“宿住”）。{{para|id=192-731|title=līnatthappakāsanā 731|style=reference}}[[manorathapūraṇī]]则说：“*Pubbenivāsan ti pubbenivutthakkhandhaparamparaṃ*”（宿住，是以前住过的诸蕴的连续）。{{para|id=100-620|title=manorathapūraṇī 620|style=reference}}
 
 ## 经中的忆念宿住定型句
 
@@ -24,9 +24,9 @@ content_type: markdown-e2
 
 ## 宿住与明
 
-在三明中，以宿住为所缘的智是第一明。[[tikanipātapāḷi]]《帝堪那经》（Tikaṇṇasuttaṃ）在同一定型句后说：“*Ayamassa paṭhamā vijjā adhigatā hoti; avijjā vihatā, vijjā uppannā; tamo vihato, āloko uppanno*”（这是他证得的第一明：无明已破，明已生；黑暗已破，光明已生）。{{para|id=86-478|title=tikanipātapāḷi 478|style=reference}}[[manorathapūraṇī]]解释同经偈颂“知宿住”一句：“*Yovetīti yo aveti avagacchati*”（“知”：凡了解、通晓者）。{{para|id=100-620|title=manorathapūraṇī 620|style=reference}}[[suttanipāta-aṭṭhakathā]]解释《婆塞特经》（Vāseṭṭhasuttaṃ）的同一偈：“*Yo pubbenivāsaṃ pākaṭaṃ katvā jānāti*”（凡使宿住显明而知者）。{{para|id=125-2034|title=suttanipāta-aṭṭhakathā 2034|style=reference}}
+在三明中，以宿住为所缘的智是第一明。[[tikanipātapāḷi]]《帝堪那经》（Tikaṇṇasuttaṃ）在同一定型句后说：“*Ayamassa paṭhamā vijjā adhigatā hoti; avijjā vihatā, vijjā uppannā; tamo vihato, āloko uppanno*”（这是他证得的第一明：无明已破，明已生；黑暗已破，光明已生）。{{para|id=86-478|title=tikanipātapāḷi 478|style=reference}}[[manorathapūraṇī]]解释同经偈颂“知宿住”一句：“*Yovetīti yo aveti avagacchati*”（“知”：凡了解、通晓者）。{{para|id=100-620|title=manorathapūraṇī 620|style=reference}}[[suttanipātaaṭṭhakathā]]解释《婆塞特经》（Vāseṭṭhasuttaṃ）的同一偈：“*Yo pubbenivāsaṃ pākaṭaṃ katvā jānāti*”（凡使宿住显明而知者）。{{para|id=125-2034|title=suttanipāta-aṭṭhakathā 2034|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]说明宿住随念智为何名“明”：“*Tayidaṃ pubbe nivutthakkhandhapaṭicchādakaṃ tamaṃ vijjhatīti vijjā. Taṃ tamaṃ vijjhitvā te khandhe vidite pākaṭe karotīti viditakaraṇaṭṭhenāpi vijjā*”（它刺破了遮蔽过去所住诸蕴的黑暗，所以是明；刺破那黑暗后使那些蕴为人所知、显明，所以就“使知”之义也是明）。{{para|id=96-2404|title=dhammasaṅgaṇī-aṭṭhakathā 2404|style=reference}}[[līnatthappakāsanā]]说：“*Taman ti mohatamaṃ. Vijjhatīti vihanati, pajahatīti attho*”（“黑暗”是痴的黑暗；“刺破”是破除、舍断之义）。{{para|id=187-796|title=līnatthappakāsanā 796|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]说明宿住随念智为何名“明”：“*Tayidaṃ pubbe nivutthakkhandhapaṭicchādakaṃ tamaṃ vijjhatīti vijjā. Taṃ tamaṃ vijjhitvā te khandhe vidite pākaṭe karotīti viditakaraṇaṭṭhenāpi vijjā*”（它刺破了遮蔽过去所住诸蕴的黑暗，所以是明；刺破那黑暗后使那些蕴为人所知、显明，所以就“使知”之义也是明）。{{para|id=96-2404|title=dhammasaṅgaṇī-aṭṭhakathā 2404|style=reference}}[[līnatthappakāsanā]]说：“*Taman ti mohatamaṃ. Vijjhatīti vihanati, pajahatīti attho*”（“黑暗”是痴的黑暗；“刺破”是破除、舍断之义）。{{para|id=187-796|title=līnatthappakāsanā 796|style=reference}}
 
 ## 如来的宿住智力
 
@@ -42,13 +42,13 @@ content_type: markdown-e2
 
 经中“忆念宿住”不一定指神通。[[sāratthappakāsinī]]解释《被食经》（Khajjanīyasuttaṃ）时说：“*pubbenivāsan ti na idaṃ abhiññāvasena anussaraṇaṃ sandhāya vuttaṃ, vipassanāvasena pana pubbenivāsaṃ anussarante samaṇabrāhmaṇe sandhāyetaṃ vuttaṃ*”（“宿住”：这里说的不是以神通而忆念，而是指以观而忆念宿住的沙门婆罗门）；并区别二者的所缘：“*Abhiññāvasena hi samanussarantassa khandhāpi upādānakkhandhāpi khandhapaṭibaddhāpi paṇṇattipi ārammaṇaṃ hotiyeva*”（以神通忆念者，诸蕴、诸取蕴、与蕴相关者乃至概念都可作所缘）。{{para|id=135-214|title=sāratthappakāsinī 214|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]指出，忆念此生直到结生的智，尚不能称为宿住智：“*Pubbenivāsañāṇaṃ nāma na hoti atītāsu jātīsu nivutthadhammārammaṇattābhāvā*”（它还不是宿住智，因为它不以过去诸生中住过的法为所缘）。{{para|id=67-169|title=visuddhimagga-mahāṭīkā 169|style=reference}}
+[[visuddhimaggamahāṭīkā]]指出，忆念此生直到结生的智，尚不能称为宿住智：“*Pubbenivāsañāṇaṃ nāma na hoti atītāsu jātīsu nivutthadhammārammaṇattābhāvā*”（它还不是宿住智，因为它不以过去诸生中住过的法为所缘）。{{para|id=67-169|title=visuddhimagga-mahāṭīkā 169|style=reference}}
 
 ## 宿住随念第一
 
 [[ekakanipātapāḷi]]《是第一品》（Etadaggavagga）列比库弟子中：“*Pubbenivāsaṃ anussarantānaṃ yadidaṃ sobhito*”（忆念宿住者中，〔第一〕是索比达）。{{para|id=84-209|title=ekakanipātapāḷi 209|style=reference}}[[manorathapūraṇī]]说明原因：“*So kira pubbenivāsaṃ anupaṭipāṭiyā anussaramāno pañca kappasatāni asaññibhave acittakapaṭisandhiṃ nayato aggahesi ākāse padaṃ dassento viya*”（据说他依次第忆念宿住时，以推理把握了在无想有中五百劫的无心结生，如同在虚空中显示足迹）。{{para|id=99-988|title=manorathapūraṇī 988|style=reference}}同书又说，他得阿拉汉后“*pubbenivāsañāṇe ciṇṇavasī ahosi*”（于宿住智得自在），佛陀以此事为缘由，把他立于第一之位。{{para|id=99-990|title=manorathapūraṇī 990|style=reference}}[[līnatthappakāsanā]]所记相同，并说声闻依佛陀所给的方法越过无想有而往前忆念。{{para|id=186-11|title=līnatthappakāsanā 11|style=reference}}
 
-比库尼弟子中：“*Pubbenivāsaṃ anussarantīnaṃ yadidaṃ bhaddā kāpilānī*”（忆念宿住的比库尼中，〔第一〕是巴达迦毕罗尼）。{{para|id=84-228|title=ekakanipātapāḷi 228|style=reference}}[[manorathapūraṇī]]记载她在莲花盛佛时于汉沙瓦帝城（Haṃsavatī）见佛把一位比库尼立为宿住第一，于是发愿求此位：“*satthāraṃ ekaṃ bhikkhuniṃ pubbenivāsaṃ anussarantīnaṃ aggaṭṭhāne ṭhapentaṃ disvā adhikārakammaṃ katvā taṃ ṭhānantaraṃ patthesi*”（见导师把一位比库尼立于忆念宿住者的第一之位，便作了殊胜业，发愿求此位）。{{para|id=99-1150|title=manorathapūraṇī 1150|style=reference}}[[therīgāthā-aṭṭhakathā]]说她得阿拉汉后：“*pubbenivāsañāṇe ciṇṇavasī ahosi*”（于宿住智得自在），导师在祇园把她立于忆念宿住的比库尼中第一。{{para|id=106-1087|title=therīgāthā-aṭṭhakathā 1087|style=reference}}
+比库尼弟子中：“*Pubbenivāsaṃ anussarantīnaṃ yadidaṃ bhaddā kāpilānī*”（忆念宿住的比库尼中，〔第一〕是巴达迦毕罗尼）。{{para|id=84-228|title=ekakanipātapāḷi 228|style=reference}}[[manorathapūraṇī]]记载她在莲花盛佛时于汉沙瓦帝城（Haṃsavatī）见佛把一位比库尼立为宿住第一，于是发愿求此位：“*satthāraṃ ekaṃ bhikkhuniṃ pubbenivāsaṃ anussarantīnaṃ aggaṭṭhāne ṭhapentaṃ disvā adhikārakammaṃ katvā taṃ ṭhānantaraṃ patthesi*”（见导师把一位比库尼立于忆念宿住者的第一之位，便作了殊胜业，发愿求此位）。{{para|id=99-1150|title=manorathapūraṇī 1150|style=reference}}[[therīgāthāaṭṭhakathā]]说她得阿拉汉后：“*pubbenivāsañāṇe ciṇṇavasī ahosi*”（于宿住智得自在），导师在祇园把她立于忆念宿住的比库尼中第一。{{para|id=106-1087|title=therīgāthā-aṭṭhakathā 1087|style=reference}}
 
 {{ref}}
 

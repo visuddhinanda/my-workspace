@@ -1,0 +1,14 @@
+KEEP	moggalla	87-1470/1472、100-1557 艾雷亚王随从目嘎拉；17-2317 文法例 moggallassa putto moggallāno（目犍连姓之祖名）同译；样本中 moggallānaṃ 等属 moggallāna，不计
+VAR	moggalla	puggalo（ka.）
+KEEP	muttatta	74-1687 cattattā vantattā muttattā；105-678 nibbānaṃ…muttattā；100-630 makkhikāya muttattā：均为「因已解脱/脱离」普通抽象名词
+ROW	nakulā	3	女弟子		那拘拉	须毗陀佛的上首女弟子，亦为其上首女护法名	145-1394、107-565、108-2241 Sobhita 佛 aggasāvikā；145-1398 nakulā ceva cittā ca aggupaṭṭhikā（同名异人，译名同不拆）；原「其他」行无实据，删
+ROW	nakulā	3	非术语		獴	作普通词时为 nakula（獴）的复数	82-1510 ahi vicchikā…nakulā；147-10343 khaggā varāhā nakulā；210-393 maṅgusāti nakulā；17-2256 ahinakula；另 91-673 摄颂 nakulā 指那拘拉父母经
+ROW	nandivisāla	1			难提维萨拉	菩萨前生为牛之名；亦为一天子名	214-38、110-1365~1374、139-20 菩萨为牛 nandivisālo balībaddo；167-1247 nandivisālo devaputto；同名异者译名相同，不拆行，改类 1 去 tag
+KEEP	nevasaññānāsaññāyatanūpaga	74-3323、87-1338 nevasaññānāsaññāyatanūpagānaṃ devānaṃ sahabyataṃ；92-204 第九有情居；166-137 viññāṇaṃ…upagaṃ
+KEEP	nisada	215-1571 anujānāmi nisadaṃ nisadapotakaṃ；140-636 pisanasilā；141-389 重物列举；56-369、64-1572 譬喻中研磨石，义一致
+VAR	nisada	dahanasalākaṃ（ka.）
+KEEP	nāgavana	102-108 seṭṭhino nāgavanaṃ nāma uyyānaṃ、91-276 乌嘎居士园林；164-1000~1008、122-4139 野象林普通义
+KEEP	phoṭṭhabbasaññā	95-1509、169-307 六想身；74-1773 paṭighasaññā 之一；样本全为术语用法
+ROW	piyaka	3	司库		毕耶咖	蒙达王的司库	88-396~426 piyako kosārakkho muṇḍassa rañño
+ROW	piyaka	3	非术语		卡丹巴树	作普通词时多指卡丹巴树，亦指某种鹿、宝石名或「可爱的」	用户已审（EXCLUDE），仅改非术语行：语料中普通义主要不是「亲爱者」——21-1853 kadambo piyako nīpo、202-1031 nīpoti piyakoti、9-1546 kadambe 树名；21-2048 piyako camūru 鹿名；123-356 摩尼宝石名；114-4173 白花；仅 113-3081 sabbāpi piyakāyeva 为「可爱的」
+KEEP	piṇḍapātahetu	86-328 na piṇḍapātahetu…pabbajito；95-1435 taṇhuppāda；87-309 anesanaṃ：均为「为钵食之故」普通用法

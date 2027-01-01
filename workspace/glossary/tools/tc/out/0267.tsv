@@ -1,0 +1,16 @@
+ROW	vacchagotta	1				婆蹉种	人名，多指游方者婆蹉种，后出家成阿拉汉	两行译名相同，按规则同名不拆行，改类1：170-1984/165-510 游方者；165-575 出家成阿拉汉；86-564 venāgapurika 婆罗门；162-653 长老
+ROW	ṭhānācāvana	1				位置移动	律中指使物离开原处（盗戒），亦指出精离本处	现解释只说盗物，语料另有出精戒用法：210-726 引 pārā.237「vissaṭṭhīti ṭhānācāvanā vuccati」；205-1124 sambhavassa ṭhānācāvanaṃ（精离本处）；盗戒用法 138-1316、201-572 等。译名不改，只改解释（用户已审，请再确认）
+KEEP	appaṭivedha	14-2042、94-379 ananubodhā appaṭivedhā 不通达；73-1839 愚痴同义词列，普通否定词
+ROW	avakkanti	2				入胎	gabbhassa/nāmarūpassa avakkanti，指结生入胎、名色下生	主义项（约 18/20 样本）去 tag，并把 nāmarūpassa avakkanti 归入结生义（174-1240 复注：gabbhassa avakkanti 泛指结生 okkanti）：165-1348、152-767 gabbhassa；168-478、153-458 nāmarūpassa；比照 okkanti 行
+ROW	avakkanti	2	趣入			趣入	niyāmāvakkanti、ariyadhammassa avakkanti，趣入正性决定、圣道	191-803 niyāmassa avakkanti；76-200 ariyadhammassa avakkanti（种姓者）；98-215 okkanti nibbatti pātubhāvo
+ROW	ekāgārika	3	经论			一家食者	苦行语境，只在一家乞食得食即回者	类3术语行按规则写语境 tag（比照 okkanti「经论」）：165-14、93-717、100-986 一家食者
+ROW	ekāgārika	3	非术语			洗劫一家	作普通词时指围住一户人家抢劫（ekāgārikaṃ karoti）	150-2492、69-875、100-581 ekameva gehaṃ parivāretvā vilumpanaṃ
+ROW	kakudha	4	居士			咖古达	那提咖近事男，证不还果	沿用
+ROW	kakudha	4	天子			咖古达天子	拘利子，目犍连侍者转生	167-1080、88-736、88-738 koliyaputto
+ROW	kakudha	4	河名			咖古塔河	拘尸那罗附近河，佛最后沐浴处	新增：94-502/94-515 kakudhā nadī（sī. pī. kakuthā）；104-641；沿用 kakutthā 行译名
+ROW	kakudha	4	非术语			阿周那树	作普通词时指阿周那树，或牛峰、王权标志	201-2068 kakudhoti ajjuno；107-3245 kakudharukkha；215-247 树神；111-1435 牛峰；114-2031 pañca kakudhāni 王者标志；159-1744 系 pakudha 异读
+VAR	kakudha	kakuthā（sī. pī.，河名）；kakudho 为 pakudho 异读（sī.）
+KEEP	kikī	165-810、94-29 kikī kāsirājā 迦叶佛时王；125-1454、116-1153 kikī sakuṇikā 鸟
+KEEP	kāyikavācasika	64-143、73-2146 身语的（违犯/不违犯），普通形容词
+ROW	mahāmattā	0	非术语			大臣	作普通词时义为大臣（mahāmatta 复数）	样本 20 条全为 mahāmatta 复数「大臣」：140-664、215-1746、214-2273；「王后摩诃马达」查 mahāmattā nāma、mahāmattāya 均 0 条，语料无此人，删该行；词头宜作 mahāmatta（总表无此词头）
+ROW	mano-sañcetanā				manosañcetanā	意思	拼写异体，重定向到 manosañcetanā	lemma 搜索 0 条；CST 作 manosañcetanā（总表已有，意思）；「意思食」应为 manosañcetanāhāra

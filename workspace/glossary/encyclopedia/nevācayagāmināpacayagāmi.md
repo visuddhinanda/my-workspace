@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[abhidhammamātikāpāḷi]]所列的三法论母为：“*Ācayagāmino dhammā, apacayagāmino dhammā, nevācayagāmināpacayagāmino dhammā*”（趣积集法，趣灭散法，非趣积集非趣灭散法）。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]先解释前两项：“积集”是由业与烦恼所积聚的结生、死殁、趣与转起，世间有漏的善与不善趋向它，名趣积集；涅槃离于积聚，名灭散，诸圣道以它为所缘而转起，名趣灭散。对第三项则只说：“*Tatiyapadaṃ ubhayapaṭikkhepena vuttaṃ*”（第三项是以否定两者而说的）。{{para|id=96-860|title=dhammasaṅgaṇī-aṭṭhakathā 860|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]先解释前两项：“积集”是由业与烦恼所积聚的结生、死殁、趣与转起，世间有漏的善与不善趋向它，名趣积集；涅槃离于积聚，名灭散，诸圣道以它为所缘而转起，名趣灭散。对第三项则只说：“*Tatiyapadaṃ ubhayapaṭikkhepena vuttaṃ*”（第三项是以否定两者而说的）。{{para|id=96-860|title=dhammasaṅgaṇī-aṭṭhakathā 860|style=reference}}
 
 ## 论中的界定
 
@@ -58,4 +58,4 @@ content_type: markdown-e2
 
 {{category|阿毗达摩}} {{category|心路与心类}} {{category|无记心}}
 
-本词条基于前 60 / 共 234 条命中撰写；义注与论母部分另据 [[dhammasaṅgaṇī-aṭṭhakathā]]、[[abhidhammamātikāpāḷi]]、[[mohavicchedanī]] 补检。
+本词条基于前 60 / 共 234 条命中撰写；义注与论母部分另据 [[dhammasaṅgaṇīaṭṭhakathā]]、[[abhidhammamātikāpāḷi]]、[[mohavicchedanī]] 补检。

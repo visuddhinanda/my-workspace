@@ -6,13 +6,13 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有贪（bhavarāga）是对诸有（bhava）的贪。[[paṭisambhidāmagga-aṭṭhakathā]]解释七[[anusaya]]时说：“*Bhavesu rāgo bhavarāgo*”（于诸有的贪，是有贪）。{{para|id=120-496|title=paṭisambhidāmagga-aṭṭhakathā 496|style=reference}}
+有贪（bhavarāga）是对诸有（bhava）的贪。[[paṭisambhidāmaggaaṭṭhakathā]]解释七[[anusaya]]时说：“*Bhavesu rāgo bhavarāgo*”（于诸有的贪，是有贪）。{{para|id=120-496|title=paṭisambhidāmagga-aṭṭhakathā 496|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串同义词界定它所在的几个法。《法集论》（Dhammasaṅgaṇī）在结组中说：“*Tattha katamaṃ bhavarāgasaṃyojanaṃ? Yo bhavesu bhavachando bhavarāgo bhavanandī bhavataṇhā bhavasineho bhavapariḷāho bhavamucchā bhavajjhosānaṃ – idaṃ vuccati bhavarāgasaṃyojanaṃ*”（其中，什么是有贪结？凡对诸有的有欲、有贪、有喜、有爱、有爱着、有热恼、有昏迷、有执取——这称为有贪结）。{{para|id=73-1904|title=dhammasaṅgaṇīpāḷi 1904|style=reference}}同书在漏组中以同样的词界定有漏（[[bhavāsava]]）{{para|id=73-1880|title=dhammasaṅgaṇīpāḷi 1880|style=reference}}；《分别论》（Vibhaṅga）以同样的词界定[[bhavataṇhā]]{{para|id=74-2658|title=vibhaṅgapāḷi 2658|style=reference}}，[[paṭisambhidāmagga-aṭṭhakathā]]亦引此文。{{para|id=120-490|title=paṭisambhidāmagga-aṭṭhakathā 490|style=reference}}《小义释》（Cūḷaniddesa）解释“*bhavarāgarattā*”（为有贪所染）时也说：“*bhavarāgo vuccati yo bhavesu bhavacchando bhavarāgo bhavanandī bhavataṇhā*”（所谓有贪，就是对诸有的有欲、有贪、有喜、有爱……）。{{para|id=150-875|title=cūḷaniddesapāḷi 875|style=reference}}《分别论随复注》（Vibhaṅga-anuṭīkā）则简释为：“*Bhavacchando bhavarāgo*”（有欲即有贪）。{{para|id=173-1648|title=anuṭīkā 1648|style=reference}}
+bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串同义词界定它所在的几个法。《法集论》（Dhammasaṅgaṇī）在结组中说：“*Tattha katamaṃ bhavarāgasaṃyojanaṃ? Yo bhavesu bhavachando bhavarāgo bhavanandī bhavataṇhā bhavasineho bhavapariḷāho bhavamucchā bhavajjhosānaṃ – idaṃ vuccati bhavarāgasaṃyojanaṃ*”（其中，什么是有贪结？凡对诸有的有欲、有贪、有喜、有爱、有爱着、有热恼、有昏迷、有执取——这称为有贪结）。{{para|id=73-1904|title=dhammasaṅgaṇīpāḷi 1904|style=reference}}同书在漏组中以同样的词界定有漏（[[bhavāsava]]）{{para|id=73-1880|title=dhammasaṅgaṇīpāḷi 1880|style=reference}}；《分别论》（Vibhaṅga）以同样的词界定[[bhavataṇhā]]{{para|id=74-2658|title=vibhaṅgapāḷi 2658|style=reference}}，[[paṭisambhidāmaggaaṭṭhakathā]]亦引此文。{{para|id=120-490|title=paṭisambhidāmagga-aṭṭhakathā 490|style=reference}}《小义释》（Cūḷaniddesa）解释“*bhavarāgarattā*”（为有贪所染）时也说：“*bhavarāgo vuccati yo bhavesu bhavacchando bhavarāgo bhavanandī bhavataṇhā*”（所谓有贪，就是对诸有的有欲、有贪、有喜、有爱……）。{{para|id=150-875|title=cūḷaniddesapāḷi 875|style=reference}}《分别论随复注》（Vibhaṅga-anuṭīkā）则简释为：“*Bhavacchando bhavarāgo*”（有欲即有贪）。{{para|id=173-1648|title=anuṭīkā 1648|style=reference}}
 
 《藏释》（[[peṭakopadesa]]）从“期望未来之有”解释这个名称：“*so aññathā bhavameva santaṃ anāgataṃ bhavaṃ patthayati, tena vuccati ‘bhavarāgo’ti*”（他期望另一种状态的有，即未来的有，所以称为“有贪”）。{{para|id=155-1063|title=peṭakopadesapāḷi 1063|style=reference}}
 
@@ -20,7 +20,7 @@ bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串
 
 ### 七随眠
 
-[[visuddhimagga]]列七[[anusaya]]：“*kāmarāgānusayo, paṭigha, māna, diṭṭhi, vicikicchā, bhavarāga, avijjānusayoti evaṃ vuttā kāmarāgādayo satta*”（欲贪随眠、瞋、慢、见、疑、有贪、无明随眠，这样说的欲贪等七种）。{{para|id=65-1961|title=visuddhimagga 1961|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]所列相同，并说：“*Thāmagato kāmarāgo kāmarāgānusayo. Evaṃ sesesupi*”（坚固了的欲贪就是欲贪随眠，其余也是这样）。{{para|id=120-496|title=paṭisambhidāmagga-aṭṭhakathā 496|style=reference}}《胜义抉择》（Paramatthavinicchaya）的偈颂说：“*Bhavarāgo avijjāti, cha sattā nusayā matā*”（……有贪、无明，〔这些〕被认为是七随眠）{{para|id=177-12594|title=paramatthavinicchayo 12594|style=reference}}；《经礼敬（Suttavandanā）》也有同样的偈句。{{para|id=4-366|title=suttavandanā 366|style=reference}}
+[[visuddhimagga]]列七[[anusaya]]：“*kāmarāgānusayo, paṭigha, māna, diṭṭhi, vicikicchā, bhavarāga, avijjānusayoti evaṃ vuttā kāmarāgādayo satta*”（欲贪随眠、瞋、慢、见、疑、有贪、无明随眠，这样说的欲贪等七种）。{{para|id=65-1961|title=visuddhimagga 1961|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]所列相同，并说：“*Thāmagato kāmarāgo kāmarāgānusayo. Evaṃ sesesupi*”（坚固了的欲贪就是欲贪随眠，其余也是这样）。{{para|id=120-496|title=paṭisambhidāmagga-aṭṭhakathā 496|style=reference}}《胜义抉择》（Paramatthavinicchaya）的偈颂说：“*Bhavarāgo avijjāti, cha sattā nusayā matā*”（……有贪、无明，〔这些〕被认为是七随眠）{{para|id=177-12594|title=paramatthavinicchayo 12594|style=reference}}；《经礼敬（Suttavandanā）》也有同样的偈句。{{para|id=4-366|title=suttavandanā 366|style=reference}}
 
 《论事》（Kathāvatthu）辩论有贪随眠是否无记：“*Bhavarāgānusayo abyākatoti? Āmantā*”（有贪随眠是无记吗？是的）{{para|id=77-2400|title=kathāvatthupāḷi 2400|style=reference}}；又辩论有贪随眠与有贪缠是否不同。{{para|id=77-2700|title=kathāvatthupāḷi 2700|style=reference}}
 

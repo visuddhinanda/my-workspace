@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sāsava 由 sa-（具有、与……同在）加 āsava（漏）构成。[[dhammasaṅgaṇī-aṭṭhakathā]]在漏组释中先解释“漏”，再说：“*Attānaṃ ārammaṇaṃ katvā pavattehi saha āsavehīti sāsavā. Evaṃ pavattamānā natthi etesaṃ āsavāti anāsavā*”（与以自己为所缘而转起的诸漏同在，所以是有漏；不存在如此转起的漏，所以是无漏）。{{para|id=96-878|title=dhammasaṅgaṇī-aṭṭhakathā 878|style=reference}}《断痴论（Mohavicchedanī）》照录这一解释，并点明所指：“*Attānaṃ ārammaṇaṃ katvā pavattehi saha āsavehīti sāsavā, sabbe lokiyadhammā*”（与以自己为所缘而转起的诸漏同在，所以是有漏，即一切世间法）；无漏则是“*nava lokuttaradhammāva*”（只有九出世间法）。{{para|id=180-1610|title=mohavicchedanī 1610|style=reference}}
+sāsava 由 sa-（具有、与……同在）加 āsava（漏）构成。[[dhammasaṅgaṇīaṭṭhakathā]]在漏组释中先解释“漏”，再说：“*Attānaṃ ārammaṇaṃ katvā pavattehi saha āsavehīti sāsavā. Evaṃ pavattamānā natthi etesaṃ āsavāti anāsavā*”（与以自己为所缘而转起的诸漏同在，所以是有漏；不存在如此转起的漏，所以是无漏）。{{para|id=96-878|title=dhammasaṅgaṇī-aṭṭhakathā 878|style=reference}}《断痴论（Mohavicchedanī）》照录这一解释，并点明所指：“*Attānaṃ ārammaṇaṃ katvā pavattehi saha āsavehīti sāsavā, sabbe lokiyadhammā*”（与以自己为所缘而转起的诸漏同在，所以是有漏，即一切世间法）；无漏则是“*nava lokuttaradhammāva*”（只有九出世间法）。{{para|id=180-1610|title=mohavicchedanī 1610|style=reference}}
 
 “同在”不是指与漏相应。[[visuddhimagga]]在《慧的分类》中把有漏解释为漏的所缘：“*Dutiyaduke āsavānaṃ ārammaṇabhūtā sāsavā. Tesaṃ anārammaṇā anāsavā. Atthato panesā lokiyalokuttarāva hoti*”（在第二对二法中，作为诸漏所缘的是有漏，不作为其所缘的是无漏；就意义而言，这就是世间与出世间）。{{para|id=65-287|title=visuddhimagga 287|style=reference}}其复注更明确：“*Ārammaṇabhāvena vaṇo viya āsave kāmāsavādike paggharatīti sampayogabhāvābhāvepi sahāsavehīti sāsavaṃ*”（因为作为所缘，像疮流脓一样流出欲漏等诸漏，所以即使没有相应的关系，也是“与漏同在”，即有漏）。{{para|id=66-101|title=visuddhimagga-mahāṭīkā 101|style=reference}}[[sāratthappakāsinī]]也说：“*Sāsavan ti āsavānaṃ ārammaṇabhāvena paccayabhūtaṃ*”（“有漏”：以所缘的方式作为诸漏之缘的）。{{para|id=135-125|title=sāratthappakāsinī 125|style=reference}}
 

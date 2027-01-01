@@ -12,15 +12,15 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-mahābhūta 由 mahā（大）与 bhūta（已生起者、存在物）组成。[[visuddhimagga-mahāṭīkā]]解释：“*Tatthāyaṃ vacanattho – mahantāni bhūtāni jātāni nibbattānīti mahābhūtānīti*”（此中字义是：广大地生起、出生了，所以是大种）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}
+mahābhūta 由 mahā（大）与 bhūta（已生起者、存在物）组成。[[visuddhimaggamahāṭīkā]]解释：“*Tatthāyaṃ vacanattho – mahantāni bhūtāni jātāni nibbattānīti mahābhūtānīti*”（此中字义是：广大地生起、出生了，所以是大种）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}
 
 [[visuddhimagga]]在《四界差别修习》中说：“*Sabbāpi hi dhātuyo ruppanalakkhaṇaṃ anatītattā rūpāni. Mahantapātubhāvādīhi kāraṇehi mahābhūtāni*”（一切界都不越变坏之相，所以是色；以大规模显现等理由，所以是大种）。{{para|id=64-2174|title=visuddhimagga 2174|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]列出五种理由：“*Etāni hi mahantapātubhāvato, mahābhūtasāmaññato, mahāparihārato, mahāvikārato, mahantabhūtattā cāti imehi kāraṇehi mahābhūtānīti vuccanti*”（它们因大规模显现、与“大幻”相似、须大护持、有大变异、是大而真实的存在，以这些理由称为大种）。{{para|id=96-1973|title=dhammasaṅgaṇī-aṭṭhakathā 1973|style=reference}}所谓“大规模显现”，是说：“*etāni hi anupādinnakasantānepi upādinnakasantānepi mahantāni pātubhūtāni*”（它们在非执受相续与执受相续中都大规模地显现），如一个轮围世界的广大。{{para|id=96-1973|title=dhammasaṅgaṇī-aṭṭhakathā 1973|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]列出五种理由：“*Etāni hi mahantapātubhāvato, mahābhūtasāmaññato, mahāparihārato, mahāvikārato, mahantabhūtattā cāti imehi kāraṇehi mahābhūtānīti vuccanti*”（它们因大规模显现、与“大幻”相似、须大护持、有大变异、是大而真实的存在，以这些理由称为大种）。{{para|id=96-1973|title=dhammasaṅgaṇī-aṭṭhakathā 1973|style=reference}}所谓“大规模显现”，是说：“*etāni hi anupādinnakasantānepi upādinnakasantānepi mahantāni pātubhūtāni*”（它们在非执受相续与执受相续中都大规模地显现），如一个轮围世界的广大。{{para|id=96-1973|title=dhammasaṅgaṇī-aṭṭhakathā 1973|style=reference}}
 
 ## 如幻师
 
-“与大幻相似”一义，[[visuddhimagga-mahāṭīkā]]解释说，mahābhūta 本可指变现种种奇事的幻师：“*mahantāni vā abhūtāni etthāti mahābhūto, māyākāro*”（或者，在他那里有许多不真实之物，所以是“大幻者”，即幻师）；而地等四界：“*Pathavīādayo pana vañcakatāya, aniddisitabbaṭṭhānatāya ca mahābhūtā viya mahābhūtā*”（地等因能欺诳、其所在之处不可指示，如同幻师，所以称为大种）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}所谓欺诳：“*sayaṃ anīlādisabhāvāni hutvā nīlādisabhāvassa upaṭṭhāpanaṃ*”（自身不是青等性质，却显现为青等）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}
+“与大幻相似”一义，[[visuddhimaggamahāṭīkā]]解释说，mahābhūta 本可指变现种种奇事的幻师：“*mahantāni vā abhūtāni etthāti mahābhūto, māyākāro*”（或者，在他那里有许多不真实之物，所以是“大幻者”，即幻师）；而地等四界：“*Pathavīādayo pana vañcakatāya, aniddisitabbaṭṭhānatāya ca mahābhūtā viya mahābhūtā*”（地等因能欺诳、其所在之处不可指示，如同幻师，所以称为大种）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}所谓欺诳：“*sayaṃ anīlādisabhāvāni hutvā nīlādisabhāvassa upaṭṭhāpanaṃ*”（自身不是青等性质，却显现为青等）。{{para|id=66-1572|title=visuddhimagga-mahāṭīkā 1572|style=reference}}
 
 ## 经中的用法：色的界定
 
@@ -44,7 +44,7 @@ mahābhūta 由 mahā（大）与 bhūta（已生起者、存在物）组成。[
 
 ## 律注中的用例
 
-律中也用到“大种”一词，指有情身体的组成。[[vimativinodanī-ṭīkā]]注齿木学处时说：“*Mahābhūtesūti pāṇasarīrasannissitesu pathavīādimahābhūtesu*”（“于大种中”，即于依止有情身体的地等大种中）；并说明：“*Sabbaṃ vaṭṭatīti attano, paresañca sarīranissitaṃ sabbaṃ vaṭṭati*”（“一切皆可”，即依止自己与他人身体的一切都可以〔不经受取而用〕）。{{para|id=210-1421|title=vimativinodanī-ṭīkā 1421|style=reference}}
+律中也用到“大种”一词，指有情身体的组成。[[vimativinodanīṭīkā]]注齿木学处时说：“*Mahābhūtesūti pāṇasarīrasannissitesu pathavīādimahābhūtesu*”（“于大种中”，即于依止有情身体的地等大种中）；并说明：“*Sabbaṃ vaṭṭatīti attano, paresañca sarīranissitaṃ sabbaṃ vaṭṭati*”（“一切皆可”，即依止自己与他人身体的一切都可以〔不经受取而用〕）。{{para|id=210-1421|title=vimativinodanī-ṭīkā 1421|style=reference}}
 
 {{ref}}
 

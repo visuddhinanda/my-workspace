@@ -78,7 +78,7 @@ content_type: markdown-e2
 
 ### 小萨迦格经（Cūḷasaccakasuttaṃ）
 
-《中部》第三十五经。[[bhagavā]]住在[[mahāvana]][[kūṭāgārasālā]]，尼干陀子[[saccaka]]在[[vesāli]]的集会中夸口说，无论[[samaṇa]]、[[brāhmaṇa]]，乃至自称[[arahant]]、[[sammāsambuddha]]的人，与他辩论都会动摇、腋下流汗。{{para|id=164-1189|title=majjhimanikāyapāḷi 1189|style=reference}}
+《中部》第三十五经。[[bhagavā]]住在[[mahāvana]][[kūṭāgārasālā]]，尼干陀子[[saccaka]]在[[vesāli]]的集会中夸口说，无论[[samaṇa]]、[[brāhmaṇa]]，乃至自称[[arahanta]]、[[sammāsambuddha]]的人，与他辩论都会动摇、腋下流汗。{{para|id=164-1189|title=majjhimanikāyapāḷi 1189|style=reference}}
 
 ### 善星经（Sunakkhattasuttaṃ）
 

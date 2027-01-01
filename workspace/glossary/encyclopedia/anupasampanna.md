@@ -22,11 +22,11 @@ content_type: markdown-e2
 
 ### 包括畜生
 
-[[kaṅkhāvitaraṇī-abhinavaṭīkā]]在打人学处的注释中说：“*Anupasampanneti gahaṭṭhe vā pabbajite vā itthiyā vā purise vā antamaso tiracchānagatepi*”（“对未受达上者”：在家人或出家人、女人或男人，下至畜生）；又说若以贪染心打女人，则犯桑咖地谢沙。{{para|id=212-1828|title=kaṅkhāvitaraṇī 1828|style=reference}}
+[[kaṅkhāvitaraṇīabhinavaṭīkā]]在打人学处的注释中说：“*Anupasampanneti gahaṭṭhe vā pabbajite vā itthiyā vā purise vā antamaso tiracchānagatepi*”（“对未受达上者”：在家人或出家人、女人或男人，下至畜生）；又说若以贪染心打女人，则犯桑咖地谢沙。{{para|id=212-1828|title=kaṅkhāvitaraṇī 1828|style=reference}}
 
 ### 专指沙马内拉
 
-在另一些学处中，注释书把它收窄为沙马内拉。[[samantapāsādikā]]在故意〔令生疑悔〕学处的注释中说：“*Anupasampannassāti sāmaṇerassa*”（“对未受达上者”即对沙马内拉）。{{para|id=139-715|title=samantapāsādikā 715|style=reference}}[[kaṅkhāvitaraṇī-abhinavaṭīkā]]在遣去学处的注释中也说：“*Anupasampanneti sāmaṇere. Sova idha anupasampannoti adhippetoti vadanti*”（“对未受达上者”即对沙马内拉；他们说，这里所指的未受达上者就是他）。{{para|id=212-1703|title=kaṅkhāvitaraṇī 1703|style=reference}}
+在另一些学处中，注释书把它收窄为沙马内拉。[[samantapāsādikā]]在故意〔令生疑悔〕学处的注释中说：“*Anupasampannassāti sāmaṇerassa*”（“对未受达上者”即对沙马内拉）。{{para|id=139-715|title=samantapāsādikā 715|style=reference}}[[kaṅkhāvitaraṇīabhinavaṭīkā]]在遣去学处的注释中也说：“*Anupasampanneti sāmaṇere. Sova idha anupasampannoti adhippetoti vadanti*”（“对未受达上者”即对沙马内拉；他们说，这里所指的未受达上者就是他）。{{para|id=212-1703|title=kaṅkhāvitaraṇī 1703|style=reference}}
 
 ### 出家而未受达上者
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 说上人法与粗罪
 
-向未受达上者说自己真实证得的上人法，犯巴吉帝亚：“*Āroceyyāti anupasampannassa – “ paṭhamaṃ jhānaṃ samāpajjāmī ” ti bhaṇantassa āpatti pācittiyassa*”（“告知”：对未受达上者说“我入初禅”，犯巴吉帝亚）。{{para|id=214-245|title=vinayapitaka 245|style=reference}}向未受达上者说比库的粗罪，同样以未受达上者为对象；[[vinayavinicchaya-ṭīkā]]则说明未受达上者自己的“粗罪”指什么：“*Anupasampannassa pañcadhā mataṃ duṭṭhullaṃ ajjhācāran ti ca pāṇātipātādipañcasikkhāpadavītikkamā gahitā*”（“未受达上者五种粗恶的过失”，指违犯杀生等五学处），并驳斥以泄精等为其粗罪的说法，理由是：“*Pāṇātipātādīni hi daseva sikkhāpadāni sāmaṇerānaṃ paññattāni*”（因为为沙马内拉制定的只有杀生等十学处）。{{para|id=201-1534|title=vinayavinicchaya-ṭīkā 1534|style=reference}}
+向未受达上者说自己真实证得的上人法，犯巴吉帝亚：“*Āroceyyāti anupasampannassa – “ paṭhamaṃ jhānaṃ samāpajjāmī ” ti bhaṇantassa āpatti pācittiyassa*”（“告知”：对未受达上者说“我入初禅”，犯巴吉帝亚）。{{para|id=214-245|title=vinayapitaka 245|style=reference}}向未受达上者说比库的粗罪，同样以未受达上者为对象；[[vinayavinicchayaṭīkā]]则说明未受达上者自己的“粗罪”指什么：“*Anupasampannassa pañcadhā mataṃ duṭṭhullaṃ ajjhācāran ti ca pāṇātipātādipañcasikkhāpadavītikkamā gahitā*”（“未受达上者五种粗恶的过失”，指违犯杀生等五学处），并驳斥以泄精等为其粗罪的说法，理由是：“*Pāṇātipātādīni hi daseva sikkhāpadāni sāmaṇerānaṃ paññattāni*”（因为为沙马内拉制定的只有杀生等十学处）。{{para|id=201-1534|title=vinayavinicchaya-ṭīkā 1534|style=reference}}
 
 ### 未满二十岁者
 
@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 比库尼僧团成立之初，比库尼们对摩诃波阇波提说：“*ayyā anupasampannā, mayañcamhā upasampannā; evañhi bhagavatā paññattaṃ bhikkhūhi bhikkhuniyo upasampādetabbā*”（尊姊是未受达上者，而我们是已受达上者；因为世尊规定比库尼应由比库授达上）。{{para|id=216-2457|title=vinayapitaka 2457|style=reference}}
 
-在食物的净法上，未受达上者也有作用。[[vimativinodanī-ṭīkā]]说：“*akappiyakuṭiyaṃ vutthampi anupasampannassa dinne kappiyaṃ hoti*”（在不净的储屋中存放过的〔食物〕，给了未受达上者之后也成为可用的）。{{para|id=210-2307|title=vimativinodanī-ṭīkā 2307|style=reference}}
+在食物的净法上，未受达上者也有作用。[[vimativinodanīṭīkā]]说：“*akappiyakuṭiyaṃ vutthampi anupasampannassa dinne kappiyaṃ hoti*”（在不净的储屋中存放过的〔食物〕，给了未受达上者之后也成为可用的）。{{para|id=210-2307|title=vimativinodanī-ṭīkā 2307|style=reference}}
 
 {{ref}}
 

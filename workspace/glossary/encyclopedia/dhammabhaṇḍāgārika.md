@@ -26,11 +26,11 @@ content_type: markdown-e2
 
 ### 法的受持与结集
 
-[[udāna-aṭṭhakathā]]说，佛陀当着比库们所说的自说，由比库们传给法藏官；不在比库面前所说的，后来佛陀又为法藏官重说，“*Evaṃ sabbānipi tāni āyasmā ānando ekajjhaṃ katvā dhārento bhikkhūnañca vācento aparabhāge paṭhamamahāsaṅgītikāle udānantveva saṅgahaṃ āropesīti veditabbaṃ*”（这样，阿难尊者把这一切汇集起来受持，并教给比库们，后来在第一次大结集时以“自说”之名结集）。{{para|id=123-147|title=udāna-aṭṭhakathā 147|style=reference}}
+[[udānaaṭṭhakathā]]说，佛陀当着比库们所说的自说，由比库们传给法藏官；不在比库面前所说的，后来佛陀又为法藏官重说，“*Evaṃ sabbānipi tāni āyasmā ānando ekajjhaṃ katvā dhārento bhikkhūnañca vācento aparabhāge paṭhamamahāsaṅgītikāle udānantveva saṅgahaṃ āropesīti veditabbaṃ*”（这样，阿难尊者把这一切汇集起来受持，并教给比库们，后来在第一次大结集时以“自说”之名结集）。{{para|id=123-147|title=udāna-aṭṭhakathā 147|style=reference}}
 
 小部诸书义注的序分常说该书属于“*dhammabhaṇḍāgārikena paṭiññātesu caturāsītiyā dhammakkhandhasahassesu*”（法藏官所自称的八万四千法蕴之中）的若干法蕴，见于《自说义注》{{para|id=123-44|title=udāna-aṭṭhakathā 44|style=reference}}、《如是语义注》{{para|id=124-34|title=itivuttaka-aṭṭhakathā 34|style=reference}}、《天宫事义注》{{para|id=126-33|title=vimānavatthu-aṭṭhakathā 33|style=reference}}、《饿鬼事义注》{{para|id=127-30|title=petavatthu-aṭṭhakathā 30|style=reference}}、《长老偈义注》{{para|id=128-38|title=theragāthā-aṭṭhakathā 38|style=reference}}与《所行藏义注》（Cariyāpiṭaka-aṭṭhakathā）。{{para|id=109-36|title=cariyāpiṭaka-aṭṭhakathā 36|style=reference}}
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释《双运论（Yuganaddhakathā）》开头的“如是我闻”说，法将（[[dhammasenāpati]]）在法王住世时、法王般涅槃那一年先行般涅槃，所以这部经是“*dhammarāje dharamāneyeva dhammabhaṇḍāgārikena desitaṃ*”（法王在世时由法藏官所说），法将是当面听闻之后才说“如是我闻”的。{{para|id=120-2056|title=paṭisambhidāmagga-aṭṭhakathā 2056|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释《双运论（Yuganaddhakathā）》开头的“如是我闻”说，法将（[[dhammasenāpati]]）在法王住世时、法王般涅槃那一年先行般涅槃，所以这部经是“*dhammarāje dharamāneyeva dhammabhaṇḍāgārikena desitaṃ*”（法王在世时由法藏官所说），法将是当面听闻之后才说“如是我闻”的。{{para|id=120-2056|title=paṭisambhidāmagga-aṭṭhakathā 2056|style=reference}}
 
 ### 义注叙事中的法藏官
 

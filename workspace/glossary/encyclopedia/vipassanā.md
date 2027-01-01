@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-vipassanā 由前缀 vi-（种种、特别）与 passanā（看见）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释：“*Aniccādivasena vividhehi ākārehi dhamme passatīti vipassanā. Paññāvesā atthato*”（依无常等种种方式观见诸法，所以是观；就实义而言，它就是慧）。{{para|id=96-1256|title=dhammasaṅgaṇī-aṭṭhakathā 1256|style=reference}}[[abhidhānappadīpikāṭīkā]]把它列为慧的异名，并说：“*Tattha vividhaṃ aniccādikaṃ saṅkhāresu passatīti vipassanā*”（其中，于诸行观见种种无常等，所以是观）。{{para|id=9-489|title=abhidhānappadīpikāṭīkā 489|style=reference}}
+vipassanā 由前缀 vi-（种种、特别）与 passanā（看见）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Aniccādivasena vividhehi ākārehi dhamme passatīti vipassanā. Paññāvesā atthato*”（依无常等种种方式观见诸法，所以是观；就实义而言，它就是慧）。{{para|id=96-1256|title=dhammasaṅgaṇī-aṭṭhakathā 1256|style=reference}}[[abhidhānappadīpikāṭīkā]]把它列为慧的异名，并说：“*Tattha vividhaṃ aniccādikaṃ saṅkhāresu passatīti vipassanā*”（其中，于诸行观见种种无常等，所以是观）。{{para|id=9-489|title=abhidhānappadīpikāṭīkā 489|style=reference}}
 
 [[manorathapūraṇī]]注“分属于明的二法”时给出简要定义：“*Samathoti cittekaggatā. Vipassanāti saṅkhārapariggāhakañāṇaṃ*”（止，是心一境性；观，是遍取诸行的智）。{{para|id=100-128|title=manorathapūraṇī 128|style=reference}}
 

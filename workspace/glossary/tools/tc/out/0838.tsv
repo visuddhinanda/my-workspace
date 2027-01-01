@@ -1,0 +1,16 @@
+KEEP	phaleṭhita	18-41 cattāro phaleṭhitā；76-30 人施设「住果者」，与现行一致
+ROW	phārusa	3	律		法鲁沙果	律中八种浆所用果名（即 phārusaka）	203-316 phārusaṃ…pānakaṃ yāmakālikaṃ 浆；203-2528 phārusañca pānakaṃ；语料无园林义（三十三天园林为 phārusakavana），删园林行
+ROW	phārusa	3	非术语		粗恶	作普通词时同 pharusa，粗恶、刺耳	31-294 phārusa-vacaṃ 粗恶语
+KEEP	pilakkhaguhā	165-616 删陀迦游方者住此，佛住高赏比瞿师罗园；131-701 窟口有 pilakkha 树
+KEEP	pilindagāma	215-1611/1612 毕陵伽婆蹉入此村乞食（即园民村）
+ROW	pipphaliguhā			pippaliguhā	毕钵罗窟		pipphali- 仅 122-770 及 157-46 异读(syā.)；主读 pippaliguhā 见 157-46、171-488、122-1199/1317/2086、123-233 等 9 段，高频者做主词头
+VAR	pipphaliguhā	pipphaliguhāyaṃ (syā.)、simbaliguhāyaṃ (ka.)、vipphaliguhāyaṃ (sī.)
+ASK	pokkharakkhī	全语料仅 147-7286 一处，且只在异读里（sī./pī.：ghaṭṭiyā oparakkhī ca pokkharakkhī ca nāyikā/gāyikā）；主读为 Ghaṭṭikā uparikkhī ca, pokkharaṇī ca bhārikā，是一串歌舞女名（147-7285 ramāpeyyuṃ，147-7287 naccantiyo），看不出「月王子之妻」。是否改为重定向到 pokkharaṇī（需在 pokkharaṇī 下补一行人名「莲池女」），还是删除本词头？
+VAR	pokkharakkhī	pokkharaṇī（主读）；pokkharakkhī (sī. pī.)
+ROW	poṭiriya	1			波提利耶	迦毗罗卫村长，索那·波提利耶子长老之父	128-4308 kapilavatthusmiṃ poṭiriyassa nāma gāmabhojakassa putto…soṇo；162-1026 soṇo poṭiriyo thero（sī. 作 selissariyo，只是异读，现行「塞利萨利亚」误）；162-1055 poṭiriyaputto
+VAR	poṭiriya	selissariyo (sī.)、poṭṭiriyaputto (syā.)
+ROW	pubbavicira			pubbajira	东维吉拉		仅见于异读：166-1298 主读 pubbajiraṃ（异读 pubbaviciraṃ saṃyuttake）；170-404 主读 pubbavijjanaṃ（异读 pubbaviciraṃ sī.）；跋耆村名，改重定向到现行所指 pubbajira
+VAR	pubbavicira	pubbajiraṃ（中部主读）、pubbavijjanaṃ（相应部主读）、pubbavijjhanaṃ (pī.)、pappajitañhitaṃ/upavajjitaṃ (ka.)
+KEEP	pucimandajātaka	148-2475 第311本生标题；148-2489 pucimandajātakaṃ paṭhamaṃ
+ROW	pulinapupphiya	1			沙花王	譬喻经中七十劫前的转轮王	143-5960、128-1999 ito sattatikappamhi eko pulinapupphiyo（七十劫前为王；九十一劫前是 143-5957 行善之时，现行「九十一劫前」误）
+VAR	pulinapupphiya	tesattatikappe (sī. syā.)

@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在论母释义中说：“*Pītittike pītiyā saha ekuppādādibhāvaṃ gatāti pītisahagatā, pītisampayuttāti attho*”（在喜三法中，与喜达到同生等的状态，所以是喜俱，意思是与喜相应）；并说明这一组三法设立的用意：“*Iti vedanāttikato padadvayameva gahetvā nippītikassa sukhassa sappītikasukhato visesadassanavasena ayaṃ tiko vutto*”（这样，从受三法中只取两语，为了显示无喜之乐与有喜之乐的差别，而说此三法）。{{para|id=96-857|title=dhammasaṅgaṇī-aṭṭhakathā 857|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1551|title=mohavicchedanī 1551|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在论母释义中说：“*Pītittike pītiyā saha ekuppādādibhāvaṃ gatāti pītisahagatā, pītisampayuttāti attho*”（在喜三法中，与喜达到同生等的状态，所以是喜俱，意思是与喜相应）；并说明这一组三法设立的用意：“*Iti vedanāttikato padadvayameva gahetvā nippītikassa sukhassa sappītikasukhato visesadassanavasena ayaṃ tiko vutto*”（这样，从受三法中只取两语，为了显示无喜之乐与有喜之乐的差别，而说此三法）。{{para|id=96-857|title=dhammasaṅgaṇī-aṭṭhakathā 857|style=reference}}[[mohavicchedanī]]所说全同。{{para|id=180-1551|title=mohavicchedanī 1551|style=reference}}
 
 [[vibhaṅgapāḷi]]《智分别》也以相应来解释：“*Pītisampayuttā paññā pītisahagatā paññā, pītivippayuttā paññā na pītisahagatā paññā*”（与喜相应的慧是喜俱慧，与喜不相应的慧是非喜俱慧）。{{para|id=74-2333|title=vibhaṅgapāḷi 2333|style=reference}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]把定按喜三法分为三种：“*Tatiyattike catukkanaye ādito dvīsu pañcakanaye ca tīsu jhānesu ekaggatā pītisahagato samādhi*”（在第三组三法中，四法分的前二禅与五法分的前三禅中的一境性，是喜俱定），第三、第四禅中的是乐俱定，最后一禅中的是舍俱定；“*Upacārasamādhi pana pītisukhasahagato vā hoti upekkhāsahagato vā*”（近行定则或与喜乐俱，或与舍俱）。{{para|id=64-664|title=visuddhimagga 664|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]解释入出息念中“觉知喜”时说：“*Sappītike dve jhāne samāpajjatīti pītisahagatāni dve paṭhamadutiyajhānāni paṭipāṭiyā samāpajjati*”（“入两种有喜禅”：依次入喜俱的初禅、二禅两种禅）。{{para|id=66-1220|title=visuddhimagga-mahāṭīkā 1220|style=reference}}
+[[visuddhimaggamahāṭīkā]]解释入出息念中“觉知喜”时说：“*Sappītike dve jhāne samāpajjatīti pītisahagatāni dve paṭhamadutiyajhānāni paṭipāṭiyā samāpajjati*”（“入两种有喜禅”：依次入喜俱的初禅、二禅两种禅）。{{para|id=66-1220|title=visuddhimagga-mahāṭīkā 1220|style=reference}}
 
 ## 经中的用法：第三禅的障碍
 

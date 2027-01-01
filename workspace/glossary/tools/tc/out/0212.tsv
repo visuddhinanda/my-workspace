@@ -1,0 +1,13 @@
+KEEP	yuganaddha	151-1384 samathavipassanaṃ yuganaddhaṃ bhāveti；120-1120 yuge naddhā viya；138-2284 律注 attanā ca parehi cāti yuganaddhaṃ 一并，普通义
+VAR	yuganaddha	yuganandha（166-1395 正文作 yuganandhā，sī. syā. kaṃ. 作 yuganaddhā；202-485 yuganandho, yuganaddho 并举）
+KEEP	anuddhata	66-507 uddhaccapakkhikānaṃ anadhimattatāya anuddhataṃ；114-1193 言语 anuddhataṃ；形容词「不掉举」，普通词
+KEEP	lomahaṃsa	97-2190 lomānaṃ haṃsanaṃ；167-1973 bhayaṃ chambhitattaṃ lomahaṃsaṃ；130-2497 喜忧皆可生；普通词
+ROW	paṇītabhojana	3	律		美食	律中指酥、油、蜜、糖、鱼、肉、乳、酪等九种胜妙食；无病为己乞求犯巴吉帝亚，比库尼犯应悔过。	207-223 九种列举；217-1623 巴吉帝亚/应悔过；206-296 paṇītasaṃsaṭṭhāni bhojanāni
+ROW	paṇītabhojana	3	非术语		美味饮食	作普通词时泛指精美丰盛的饮食，经注故事多见。	100-136 paṇītabhojanaṃ bhuñjitvā；110-1587 hiyyo tava gehe paṇītabhojanaṃ；122-3441 vejjakammaṃ katvā paṇītabhojanaṃ labhitvā；133-1110 佛成道后 —— 非律制九种美食义
+KEEP	upaṭṭhānasālā	215-383 sammajjitabbā；82-369 upaṭṭhānasālāyaṃ sannisinnā；139-164 bhojanasālā；205-701 dhammasabhā；律经同义
+ROW	uruvelā	1			乌鲁韦拉	尼连禅河边，佛成道前苦行、成道之地；锡兰另有同名村，译名同。	157-6 najjā nerañjarāya tīre bodhirukkhamūle；100-1069 mahāvelā mahāvālikarāsi；63-1904 ujjeniṃ uruvelañca（锡兰建村名）。用户已定主义项去 tag；「其他」行为同名异地、译名相同，按「同名不同地译名相同不拆行」规则合并，请再确认
+KEEP	vaṇṇapokkharatā	103-1173 vaṇṇassa pokkharatā, sundarabhāvo；99-1492 sampannarūpatā；93-527 paramāya vaṇṇapokkharatāya samannāgato；普通描述词
+ROW	anuddhato				anuddhata	不掉举	anuddhata 的阳性主格形式。	88-613 uddhaccakukkuccaṃ pahāya anuddhato viharati；118-1208 uddhaccavirahito；变格形，非独立词头
+KEEP	diṭṭhivipatti	74-2694 sabbāpi micchādiṭṭhi diṭṭhivipatti；96-896 sammādiṭṭhivināsikā；216-2317 律中 diṭṭhivipattiyā pātimokkhaṃ ṭhapeti；经律论同义
+ROW	juṇha	3	人名		准哈	人名：拘萨罗林居长老、波斯匿王大臣、准哈本生之王等。	110-1210 kāḷatthero/juṇhatthero（林居长老）；122-2716/104-988 rañño kāḷo ca juṇho cāti dve amaccā（大臣，听法证入流）；113-882 juṇhamhī mahārāja（准哈王）；原行只写长老，而大臣用例更多，tag 长老→人名、中文去「长老」
+ROW	juṇha	3	非术语		白分；月光	作普通词时指月亮渐盈的白半月，或月明、月光。	201-4765 vassūpagamanaṃ kāḷe kappati, juṇhe no kappati；215-1438 āgame juṇhe komudiyā；147-7494 juṇhaṃ byapahataṃ tamaṃ（月光）；律中多作白分

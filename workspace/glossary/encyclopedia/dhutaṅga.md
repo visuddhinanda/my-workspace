@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[visuddhimagga]]解释：“*Sabbāneva panetāni tena tena samādānena dhutakilesattā dhutassa bhikkhuno aṅgāni , kilesadhunanato vā dhutanti laddhavohāraṃ ñāṇaṃ aṅgaṃ etesanti dhutaṅgāni . Atha vā dhutāni ca tāni paṭipakkhaniddhunanato aṅgāni ca paṭipattiyātipi dhutaṅgāni*”（这一切，因为以各种受持抖落了烦恼，是“抖落者”（dhuta）比库的支，所以是头陀支；或者，以抖落烦恼而得名为“抖落”的智是它们的支，所以是头陀支；又或者，它们因抖落对立面而是“抖落”，又是修行的支，所以也是头陀支）。{{para|id=64-435|title=visuddhimagga 435|style=reference}}[[mahāniddesa-aṭṭhakathā]]所说全同。{{para|id=118-722|title=mahāniddesa-aṭṭhakathā 722|style=reference}}
+[[visuddhimagga]]解释：“*Sabbāneva panetāni tena tena samādānena dhutakilesattā dhutassa bhikkhuno aṅgāni , kilesadhunanato vā dhutanti laddhavohāraṃ ñāṇaṃ aṅgaṃ etesanti dhutaṅgāni . Atha vā dhutāni ca tāni paṭipakkhaniddhunanato aṅgāni ca paṭipattiyātipi dhutaṅgāni*”（这一切，因为以各种受持抖落了烦恼，是“抖落者”（dhuta）比库的支，所以是头陀支；或者，以抖落烦恼而得名为“抖落”的智是它们的支，所以是头陀支；又或者，它们因抖落对立面而是“抖落”，又是修行的支，所以也是头陀支）。{{para|id=64-435|title=visuddhimagga 435|style=reference}}[[mahāniddesaaṭṭhakathā]]所说全同。{{para|id=118-722|title=mahāniddesa-aṭṭhakathā 722|style=reference}}
 
-[[visuddhimagga]]说明它的特相等：“*Sabbāneva panetāni samādānacetanālakkhaṇāni . Vuttampi cetaṃ ‘‘ yo samādiyati , so puggalo . Yena samādiyati , cittacetasikā ete dhammā . Yā samādānacetanā , taṃ dhutaṅgaṃ . Yaṃ paṭikkhipati , taṃ vatthū ’’ ti . Sabbāneva ca loluppaviddhaṃsanarasāni , nilloluppabhāvapaccupaṭṭhānāni appicchatādiariyadhammapadaṭṭhānāni*”（这一切都以受持之思为特相。如说：“受持者是人；以之受持的，是心与心所法；受持之思是头陀支；所拒绝的是事。”这一切都以破除贪求为作用，以无贪求为现起，以[[appicchatā]]等圣法为近因）。{{para|id=64-436|title=visuddhimagga 436|style=reference}}[[mahāniddesa-aṭṭhakathā]]亦引此说。{{para|id=118-723|title=mahāniddesa-aṭṭhakathā 723|style=reference}}《清净道论大复注》补充：“*Samādānacetanāya gahaṇaṃ taṃmūlakattā pariharaṇacetanāpi dhutaṅgameva*”（说受持之思，是因为〔头陀支〕以它为根本；守护〔头陀支〕的思也是头陀支）。{{para|id=66-251|title=visuddhimagga-mahāṭīkā 251|style=reference}}
+[[visuddhimagga]]说明它的特相等：“*Sabbāneva panetāni samādānacetanālakkhaṇāni . Vuttampi cetaṃ ‘‘ yo samādiyati , so puggalo . Yena samādiyati , cittacetasikā ete dhammā . Yā samādānacetanā , taṃ dhutaṅgaṃ . Yaṃ paṭikkhipati , taṃ vatthū ’’ ti . Sabbāneva ca loluppaviddhaṃsanarasāni , nilloluppabhāvapaccupaṭṭhānāni appicchatādiariyadhammapadaṭṭhānāni*”（这一切都以受持之思为特相。如说：“受持者是人；以之受持的，是心与心所法；受持之思是头陀支；所拒绝的是事。”这一切都以破除贪求为作用，以无贪求为现起，以[[appicchatā]]等圣法为近因）。{{para|id=64-436|title=visuddhimagga 436|style=reference}}[[mahāniddesaaṭṭhakathā]]亦引此说。{{para|id=118-723|title=mahāniddesa-aṭṭhakathā 723|style=reference}}《清净道论大复注》补充：“*Samādānacetanāya gahaṇaṃ taṃmūlakattā pariharaṇacetanāpi dhutaṅgameva*”（说受持之思，是因为〔头陀支〕以它为根本；守护〔头陀支〕的思也是头陀支）。{{para|id=66-251|title=visuddhimagga-mahāṭīkā 251|style=reference}}
 
 ## 十三支
 
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 头陀支也可能沦为骄慢或求利的工具。[[sumaṅgalavilāsinī]]解释“苦行者的随烦恼”时说：“*Ekacco hi dhutaṅgaṃ samādiyati , so teneva dhutaṅgena ko añño mayā sadiso dhutaṅgadharoti attamano hoti paripuṇṇasaṅkappo*”（有人受持头陀支，就以此头陀支自满：“还有谁像我这样持头陀支？”以为已经足够）。{{para|id=105-79|title=sumaṅgalavilāsinī 79|style=reference}}复注说这是“*Kevalaṃ dhutaṅgasuddhiko hutvā kammaṭṭhānaṃ ananuyuñjanto*”（只是净持头陀支而不修业处）的人。{{para|id=187-83|title=līnatthappakāsanā 83|style=reference}}[[papañcasūdanī]]记载一位名叫 Piyagāmika 的比库看到持头陀支的比库得到利养，想“*ahampi dhutaṅgaṃ samādiyitvā lābhaṃ uppādemī*”（我也受持头陀支来获得利养），于是住在冢间，夜里把一头老牛误认作天王而整夜合掌求饶。{{para|id=130-604|title=papañcasūdanī 604|style=reference}}
 
-律注说，安居时不应立“*sabbe terasa dhutaṅgāni samādiyantu*”（大家都要受持十三头陀支）之类的规约，这种规约是“*adhammikavattaṃ*”（不如法的规约）。{{para|id=141-344|title=samantapāsādikā 344|style=reference}}[[vinayasaṅgaha-aṭṭhakathā]]所说全同。{{para|id=208-682|title=vinayasaṅgaha-aṭṭhakathā 682|style=reference}}
+律注说，安居时不应立“*sabbe terasa dhutaṅgāni samādiyantu*”（大家都要受持十三头陀支）之类的规约，这种规约是“*adhammikavattaṃ*”（不如法的规约）。{{para|id=141-344|title=samantapāsādikā 344|style=reference}}[[vinayasaṅgahaaṭṭhakathā]]所说全同。{{para|id=208-682|title=vinayasaṅgaha-aṭṭhakathā 682|style=reference}}
 
 ### 史书中的头陀支
 

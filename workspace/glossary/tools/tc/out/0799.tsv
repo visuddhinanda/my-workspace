@@ -1,0 +1,12 @@
+KEEP	adūsanā	73-423 法集论 adussanā 的 syā. 异读（论行已注明异读形）；202-2890 kammadūsanaṃ/adūsanaṃ 指不使羯磨失效，合非术语行
+VAR	adūsanā	adussanā 异读 adūsanā（syā.），73-423
+KEEP	adūsitatta	73-423 adussitattaṃ 的 syā. 异读；211-457 bījato paṭṭhāya adūsitattā 指（钵）自种子起未受污染，合非术语行
+VAR	adūsitatta	adussitattaṃ 异读 adūsitattaṃ（syā.），73-423
+KEEP	aggavaṃsa	61-34、62-471 aggavaṃso thero 著 saddanīti，62-471 在 Arimaddana（蒲甘）
+KEEP	ahidīpa	109-128、113-2218 kāradīpo ahidīpo nāma（阿基帝所居岛之古名）
+KEEP	ajitakesakambala	39-92 条目名；110-3095 与富兰那迦叶、末伽梨拘舍罗等六师并列
+KEEP	ajjhattikadhamma	109-2020、188-891 ajjhattikadhamme bāhirakadhamme ca 遍知（与外法相对的内在诸法）
+KEEP	akataññujātaka	148-502 第 90 本生标题；148-506 品末
+ASK	ahetu-paṭisandhika	词头拼写不见于语料（lemma 搜索 0 条）；语料实为 ahetukapaṭisandhika（15 段：138-2024、206-1265 律注说 paṇḍaka 等三种 vatthuvipanna 为无因结生者；172-467、180-1434、67-372 论注）。总表无 ahetukapaṭisandhika 主词头。建议：词头改为 ahetukapaṭisandhika（类 1，无因结生者，以无因心结生者，论注及律注论 paṇḍaka 时出现），ahetu-paṭisandhika 删除或作重定向——是否照办？
+ASK	akitti-dvāra	带连字符词头不见于语料；实际拼写 akittidvāra（109-128、113-2218 akittidvāraṃ：阿基帝出波罗奈城所经之门，由此得名）。建议词头改为 akittidvāra，其余（类 1，阿基帝门）不变——是否照办？
+ASK	akitti-tittha	带连字符词头不见于语料；实际拼写 akittitittha（109-128、113-2218 akittititthaṃ：阿基帝离波罗奈渡河之渡口，由此得名）。建议词头改为 akittitittha，其余（类 1，阿基帝渡口）不变——是否照办？

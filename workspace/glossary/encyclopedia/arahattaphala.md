@@ -6,13 +6,13 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-阿拉汉果（arahattaphala）是四沙门果（[[sāmaññaphala]]）中的第四果，即阿拉汉（[[arahant]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=171-151|title=saṃyuttanikāyapāḷi 151|style=reference}}
+阿拉汉果（arahattaphala）是四沙门果（[[sāmaññaphala]]）中的第四果，即阿拉汉（[[arahanta]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=171-151|title=saṃyuttanikāyapāḷi 151|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释四道四果的名称，说到阿拉汉果：“*Kilesehi ārakattā, kilesārīnaṃ hatattā, saṃsāracakkassa arānaṃ hatattā, pāpakaraṇe rahābhāvā, paccayādīnaṃ arahattā arahaṃ, arahato bhāvo arahattaṃ. Kiṃ taṃ? Arahattaphalaṃ. Arahattassa maggo arahattamaggo. Arahattameva phalaṃ arahattaphalaṃ*”（因远离烦恼、杀烦恼贼、毁轮回轮的辐、无作恶的隐秘处、应受资具等，所以是阿拉汉；阿拉汉的状态是阿拉汉果位。那是什么？是阿拉汉果。通往阿拉汉果位的道是阿拉汉道；阿拉汉果位本身就是果，所以是阿拉汉果）。{{para|id=120-442|title=paṭisambhidāmagga-aṭṭhakathā 442|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释四道四果的名称，说到阿拉汉果：“*Kilesehi ārakattā, kilesārīnaṃ hatattā, saṃsāracakkassa arānaṃ hatattā, pāpakaraṇe rahābhāvā, paccayādīnaṃ arahattā arahaṃ, arahato bhāvo arahattaṃ. Kiṃ taṃ? Arahattaphalaṃ. Arahattassa maggo arahattamaggo. Arahattameva phalaṃ arahattaphalaṃ*”（因远离烦恼、杀烦恼贼、毁轮回轮的辐、无作恶的隐秘处、应受资具等，所以是阿拉汉；阿拉汉的状态是阿拉汉果位。那是什么？是阿拉汉果。通往阿拉汉果位的道是阿拉汉道；阿拉汉果位本身就是果，所以是阿拉汉果）。{{para|id=120-442|title=paṭisambhidāmagga-aṭṭhakathā 442|style=reference}}
 
 [[paramatthadīpanī]]解释阿拉汉果心：“*Arahattañca taṃ phalañcāti arahattaphalaṃ. Tena sampayuttaṃ, tasmiṃvā pariyāpannaṃ cittanti nirutti*”（既是阿拉汉果位又是果，所以是阿拉汉果；与之相应的心，或属于它的心〔是阿拉汉果心〕，这是词的解释），并说果心中的“果”是“*vipākabhūto aṭṭhaṅgika maggo*”（成为异熟的八支道）。{{para|id=23-350|title=paramatthadīpanī 350|style=reference}}
 
@@ -40,11 +40,11 @@ content_type: markdown-e2
 
 ## 不动心解脱
 
-[[papañcasūdanī]]解释《心材喻大经》（Mahāsāropamasutta）：“*Akuppā cetovimuttīti arahattaphalavimutti. Ayamattho etassāti etadatthaṃ, arahattaphalatthamidaṃ brahmacariyaṃ … Etaṃ sāran ti etaṃ arahattaphalaṃ brahmacariyassa sāraṃ. Etaṃ pariyosānan ti etaṃ arahattaphalaṃ brahmacariyassa pariyosānaṃ*”（不动心解脱，是阿拉汉果解脱；此梵行以阿拉汉果为目的……“这是心髓”：这阿拉汉果是梵行的心髓；“这是终点”：这阿拉汉果是梵行的终点）。{{para|id=130-2282|title=papañcasūdanī 2282|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]解释“不动”：“*Sā hi na kuppati na calati na parihāyatīti akuppā*”（它不动摇、不动转、不退失，所以是不动的），并说依《十上经》的说法，“解脱”也指阿拉汉果。{{para|id=120-532|title=paṭisambhidāmagga-aṭṭhakathā 532|style=reference}}[[līnatthappakāsanā]]说：“*Vimuttīti arahattaphalaṃ paṭipakkhato sabbaso vimuttattā*”（解脱是阿拉汉果，因为它完全从对立面解脱）。{{para|id=187-1073|title=līnatthappakāsanā 1073|style=reference}}
+[[papañcasūdanī]]解释《心材喻大经》（Mahāsāropamasutta）：“*Akuppā cetovimuttīti arahattaphalavimutti. Ayamattho etassāti etadatthaṃ, arahattaphalatthamidaṃ brahmacariyaṃ … Etaṃ sāran ti etaṃ arahattaphalaṃ brahmacariyassa sāraṃ. Etaṃ pariyosānan ti etaṃ arahattaphalaṃ brahmacariyassa pariyosānaṃ*”（不动心解脱，是阿拉汉果解脱；此梵行以阿拉汉果为目的……“这是心髓”：这阿拉汉果是梵行的心髓；“这是终点”：这阿拉汉果是梵行的终点）。{{para|id=130-2282|title=papañcasūdanī 2282|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]解释“不动”：“*Sā hi na kuppati na calati na parihāyatīti akuppā*”（它不动摇、不动转、不退失，所以是不动的），并说依《十上经》的说法，“解脱”也指阿拉汉果。{{para|id=120-532|title=paṭisambhidāmagga-aṭṭhakathā 532|style=reference}}[[līnatthappakāsanā]]说：“*Vimuttīti arahattaphalaṃ paṭipakkhato sabbaso vimuttattā*”（解脱是阿拉汉果，因为它完全从对立面解脱）。{{para|id=187-1073|title=līnatthappakāsanā 1073|style=reference}}
 
 ### 心解脱与慧解脱
 
-[[cūḷaniddesa-aṭṭhakathā]]把无漏的心解脱与慧解脱分别配于阿拉汉果的定与慧：“*Anāsavaṃ cetovimuttin ti āsavavirahitaṃ arahattaphalasamādhiṃ. Paññāvimuttin ti arahattaphalapaññaṃ*”（无漏心解脱，是离漏的阿拉汉果定；慧解脱，是阿拉汉果慧）；又提出另一解释：“*Taṇhācaritena vā appanājhānabalena kilese vikkhambhetvā adhigataṃ arahattaphalaṃ rāgavirāgā cetovimutti, diṭṭhicaritena upacārajjhānamattaṃ nibbattetvā vipassitvā adhigataṃ arahattaphalaṃ avijjāvirāgā paññāvimutti*”（或者，爱行者以安止禅之力镇伏烦恼而证得的阿拉汉果，是由离贪而来的心解脱；见行者只生起近行禅、修观而证得的阿拉汉果，是由离无明而来的慧解脱）。{{para|id=119-369|title=cūḷaniddesa-aṭṭhakathā 369|style=reference}}[[suttanipāta-aṭṭhakathā]]所说全同。{{para|id=125-2143|title=suttanipāta-aṭṭhakathā 2143|style=reference}}
+[[cūḷaniddesaaṭṭhakathā]]把无漏的心解脱与慧解脱分别配于阿拉汉果的定与慧：“*Anāsavaṃ cetovimuttin ti āsavavirahitaṃ arahattaphalasamādhiṃ. Paññāvimuttin ti arahattaphalapaññaṃ*”（无漏心解脱，是离漏的阿拉汉果定；慧解脱，是阿拉汉果慧）；又提出另一解释：“*Taṇhācaritena vā appanājhānabalena kilese vikkhambhetvā adhigataṃ arahattaphalaṃ rāgavirāgā cetovimutti, diṭṭhicaritena upacārajjhānamattaṃ nibbattetvā vipassitvā adhigataṃ arahattaphalaṃ avijjāvirāgā paññāvimutti*”（或者，爱行者以安止禅之力镇伏烦恼而证得的阿拉汉果，是由离贪而来的心解脱；见行者只生起近行禅、修观而证得的阿拉汉果，是由离无明而来的慧解脱）。{{para|id=119-369|title=cūḷaniddesa-aṭṭhakathā 369|style=reference}}[[suttanipātaaṭṭhakathā]]所说全同。{{para|id=125-2143|title=suttanipāta-aṭṭhakathā 2143|style=reference}}
 
 ## 阿拉汉果根
 
@@ -58,7 +58,7 @@ content_type: markdown-e2
 
 ### 以阿拉汉果为所缘的心
 
-[[abhidhammāvatāra-purāṇaṭīkā]]说一切心中只有六种能以阿拉汉果、阿拉汉道为所缘：“*Cattāro ñāṇasaṃyuttā, kiriyā ca voṭṭhabbanampi ca kiriyābhiññāmano cāti cha ca cittāni gocaraṃ kātuṃ sakkonti*”（四种智相应的唯作心、确定心以及唯作神通心，这六种心能以之为所缘），善的智相应心与善的神通心则不能。{{para|id=179-449|title=abhidhammāvatāra-purāṇaṭīkā 449|style=reference}}
+[[abhidhammāvatārapurāṇaṭīkā]]说一切心中只有六种能以阿拉汉果、阿拉汉道为所缘：“*Cattāro ñāṇasaṃyuttā, kiriyā ca voṭṭhabbanampi ca kiriyābhiññāmano cāti cha ca cittāni gocaraṃ kātuṃ sakkonti*”（四种智相应的唯作心、确定心以及唯作神通心，这六种心能以之为所缘），善的智相应心与善的神通心则不能。{{para|id=179-449|title=abhidhammāvatāra-purāṇaṭīkā 449|style=reference}}
 
 ### 论事中的辩论
 
@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 ## 阿拉汉果与涅槃
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释“灭是其出离”时说：“*idha arahattaphalaṃ nirodhoti adhippetaṃ. Arahattaphalena hi nibbāne diṭṭhe puna āyatiṃ sabbasaṅkhārā na hontī*”（这里“灭”指阿拉汉果；因为以阿拉汉果见到涅槃之后，未来不再有一切行）。{{para|id=120-503|title=paṭisambhidāmagga-aṭṭhakathā 503|style=reference}}[[jātaka-aṭṭhakathā]]说：“*Tattha arahattaphalampi, phalasamāpattivihārassa ceva, anupādāparinibbānassa ca, paṭipadāyeva nāma hoti*”（其中阿拉汉果也正是果等至之住与无取般涅槃的行道）。{{para|id=110-908|title=jātaka-aṭṭhakathā 908|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释“灭是其出离”时说：“*idha arahattaphalaṃ nirodhoti adhippetaṃ. Arahattaphalena hi nibbāne diṭṭhe puna āyatiṃ sabbasaṅkhārā na hontī*”（这里“灭”指阿拉汉果；因为以阿拉汉果见到涅槃之后，未来不再有一切行）。{{para|id=120-503|title=paṭisambhidāmagga-aṭṭhakathā 503|style=reference}}[[jātakaaṭṭhakathā]]说：“*Tattha arahattaphalampi, phalasamāpattivihārassa ceva, anupādāparinibbānassa ca, paṭipadāyeva nāma hoti*”（其中阿拉汉果也正是果等至之住与无取般涅槃的行道）。{{para|id=110-908|title=jātaka-aṭṭhakathā 908|style=reference}}
 
 {{ref}}
 
@@ -74,7 +74,7 @@ content_type: markdown-e2
 
 - [[arahatta]]
 - [[arahattamagga]]
-- [[arahant]]
+- [[arahanta]]
 - [[sāmaññaphala]]
 - [[anāgāmiphala]]
 - [[asekkha]]

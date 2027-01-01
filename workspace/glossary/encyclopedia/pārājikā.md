@@ -1,7 +1,7 @@
 ---
 word: pārājikā
 meaning: 巴拉基咖
-summary: 巴拉基咖（pārājikā）作书名时，指律藏根本典的第一部，WikiPali 所据第六次结集本题为《巴拉基咖巴利》（[[pārājikapāḷi]]）。它与《巴吉帝亚巴利》（[[pācittiyapāḷi]]）共同收载逐条解说[[pātimokkha]]的[[suttavibhaṅga]]。全书依次为韦兰迦篇与[[pārājika]]、[[saṅghādisesa]]、[[aniyata@律学]]、[[nissaggiyapācittiya]]四篇，书名取自第一篇“巴拉基咖篇”。其义注是[[samantapāsādikā]]的第一卷[[pārājikakaṇḍa-aṭṭhakathā]]。
+summary: 巴拉基咖（pārājikā）作书名时，指律藏根本典的第一部，WikiPali 所据第六次结集本题为《巴拉基咖巴利》（[[pārājikapāḷi]]）。它与《巴吉帝亚巴利》（[[pācittiyapāḷi]]）共同收载逐条解说[[pātimokkha]]的[[suttavibhaṅga]]。全书依次为韦兰迦篇与[[pārājika]]、[[saṅghādisesa]]、[[aniyata@律学]]、[[nissaggiyapācittiya]]四篇，书名取自第一篇“巴拉基咖篇”。其义注是[[samantapāsādikā]]的第一卷[[pārājikakaṇḍaaṭṭhakathā]]。
 quality: draft
 content_type: markdown-e2
 ---
@@ -47,7 +47,7 @@ content_type: markdown-e2
 - [[suttavibhaṅga]]
 - [[pārājika]]
 - [[samantapāsādikā]]
-- [[pārājikakaṇḍa-aṭṭhakathā]]
+- [[pārājikakaṇḍaaṭṭhakathā]]
 
 # 分类标签
 

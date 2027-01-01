@@ -1,0 +1,15 @@
+ROW	bhattā	0	非术语		丈夫/饭食	作普通词时为 bhattar 主格「丈夫、扶养者」，或 bhatta 从格/复数「饭食、忠诚的」。	全部样本及检索无专名用法：147-9627 bhattā paññāṇamitthiyā 丈夫；21-3519 词汇书 bhattā=sāmin；113-6651 kuto bhattā kumāriyo 夫婿；164-149 gāmaṃ bhattāya 饭食；182-1459 suṭṭhu bhattā 亲近的。现行专名行「哈达/见 Hatthā」无语料依据，删除
+ROW	cara	0	非术语		行/实行	作普通词时多为动词 carati 命令式/词干「行、实行」，或 cara「行走者、密探」。	样本全为动词与复合词：43-1036 cara brahmacariyaṃ；147-5178 dhammaṃ cara mahārāja；198-345 antaraṃ caro 密探；148-8565 antalikkhacaro。大选王世系在 CST 作 varo/upavaro（103-1088；112-4041 Cetiyajātaka），检索 caro/cara 未见王名 Cara，现行两条「查拉」专名行无依据
+KEEP	vatta	用户已审。样本与表一致：43-1302 tecattālīsāya vattesu；141-540 navakassa vatte；211-1199 saddhivihārikavatta 义务；vattā 说者、vatteti 转起 为混入，已在非术语行说明
+KEEP	itthannāma	全为甘马语/律文中的「某某」占位词：208-1139 saṅgho itthannāmaṃ bhikkhuṃ abbheyya；216-2526 itthannāmā upasampadāpekkhā；非术语正确
+KEEP	duggati	88-1422 apāyaṃ duggatiṃ vinipātaṃ nirayaṃ 恶趣；124-337 dukkhassa gati duggati；77-2546 论中亦同义；165-573 sugate duggate 属 duggata，已在非术语行说明
+KEEP	ākāra	用户已审；样本多为「方式、方面」（201-4854 aṭṭhahi ākārehi；151-1106 navahi ākārehi），论中「行相」见 176-1159 ñāṇena ākarīyatīti ākāro；另有同形 ā-kāra「字母 ā」（188-555 ākārassa rassaṃ katvā），属混入，证据不足以改表
+ROW	nāga	4	人名		那嘎	人名，如斯里兰卡律师那嘎长老等同名者。	原「长老」「其他」两行同音译（那嘎/那嘎长老），按同名同译不拆行规则合并；沿用专名
+ROW	nāga	4	龙		龙	一类众生，有卵生等四生，为金翅鸟所食。	169-1270 jalābujānaṃ nāgānaṃ sahabyataṃ；169-1292 supaṇṇā…nāge haranti；117-2220 ayaṃ nāgo mama aggabhakkho；215-1633 nāgo āyasmantaṃ mahāmoggallānaṃ；与 yakkha 夜叉作术语一致，原列非术语，新增
+ROW	nāga	4	圣者		龙象	喻佛陀、阿拉汉，注释释为「不造恶」(āguṃ na karoti)。	129-3119 pāpaṃ na karoti tasmā nāgo；125-799 āguṃ na karotītipi nāgo；125-2322 bhadrāvudhapucchā；119-275 nāgassa tava bhagavato；表中缺，新增
+ROW	nāga	4	非术语		象	作普通词时指大象（王象、野象），亦指龙华树等。	165-312 rañño nāgo īsādanto；166-624 āraññako nāgo hatthidamaka；109-626 sabbasetaṃ gajuttamaṃ；21-2792 nāgo uraga-hatthīsu nāgarukkhe
+ROW	māsa	0	非术语		月/豆	作普通词时指月份，或豆类（māsa 豆）；货币「摩沙咖」是 māsaka，不属本词。	样本与 --lemma 检索全为月份：216-805 ekassa māsassa mānattāraho；212-1249 pacchimo māso cīvaramāso；74-3304 tiṃsa rattiyo māso；126-3454 māse=māsasassāni 豆。未见 māsa 单独作货币，原律学「摩沙咖」行应属 māsaka（总表未收，是否新增 māsaka 请用户定）
+ROW	channa	4	律学		覆藏	律中指罪被隐瞒，与 vivaṭa「发露」对举。	191-1437 channaṃ āpattiṃ āpajjitvā channaṃ chādentaṃ；沿用现行
+ROW	channa	4	人名		阐陀	悉达多太子的马夫，后出家为比库，受梵罚。	108-3955 samma channa…kaṇḍakañca ādāya gaccha；169-612 āyasmā channo；214-362 saṅgho channassa bhikkhuno aññavādakaṃ ropeyya；166-1295 āvuso channa；表中缺，新增
+ROW	channa	4	非术语		六/覆盖的	作普通词时多为 cha 属格 channaṃ「六个的」，或「覆盖的、有屋顶的、适宜的」。	最常见为数词：217-954 channaṃ āpattisamuṭṭhānānaṃ；74-1645 channaṃ indriyānaṃ；138-2545 channaṃ cīvarānaṃ；165-660 channaṃ na upenti 有顶处；128-217 channā=patirūpa 适宜
+KEEP	anuttara	165-1014 lokavidū anuttaro purisadammasārathi 无上士；164-194 anuttaraṃ puññakkhettaṃ；92-348 anuttaraṃ sammāsambodhiṃ；论中 73-2095 dhammā anuttarā（道果涅槃）、74-1338 anuttaraṃ cittaṃ 亦译无上，现行可用

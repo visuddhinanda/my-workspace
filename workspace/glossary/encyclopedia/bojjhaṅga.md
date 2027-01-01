@@ -12,17 +12,17 @@ content_type: markdown-e2
 
 ## 七觉支的名目
 
-[[dīghanikāyapāḷi]]的《十上经》列出七觉支：“*Satta bojjhaṅgā – satisambojjhaṅgo, dhammavicayasambojjhaṅgo, vīriyasambojjhaṅgo, pītisambojjhaṅgo, passaddhisambojjhaṅgo, samādhisambojjhaṅgo, upekkhāsambojjhaṅgo*”（七觉支：念觉支、择法觉支、精进觉支、喜觉支、轻安觉支、定觉支、舍觉支）。{{para|id=95-1541|title=dīghanikāyapāḷi 1541|style=reference}}[[abhidhammamātikāpāḷi]]的《觉支分别》论母所列全同。{{para|id=180-66|title=abhidhammamātikāpāḷi 66|style=reference}}[[khuddakapāṭha-aṭṭhakathā]]说“七”是限定数目：“*sattāti ūnādhikanivāraṇagaṇanaparicchedo*”（“七”是排除少于、多于的数目限定）。{{para|id=116-379|title=khuddakapāṭha-aṭṭhakathā 379|style=reference}}
+[[dīghanikāyapāḷi]]的《十上经》列出七觉支：“*Satta bojjhaṅgā – satisambojjhaṅgo, dhammavicayasambojjhaṅgo, vīriyasambojjhaṅgo, pītisambojjhaṅgo, passaddhisambojjhaṅgo, samādhisambojjhaṅgo, upekkhāsambojjhaṅgo*”（七觉支：念觉支、择法觉支、精进觉支、喜觉支、轻安觉支、定觉支、舍觉支）。{{para|id=95-1541|title=dīghanikāyapāḷi 1541|style=reference}}[[abhidhammamātikāpāḷi]]的《觉支分别》论母所列全同。{{para|id=180-66|title=abhidhammamātikāpāḷi 66|style=reference}}[[khuddakapāṭhaaṭṭhakathā]]说“七”是限定数目：“*sattāti ūnādhikanivāraṇagaṇanaparicchedo*”（“七”是排除少于、多于的数目限定）。{{para|id=116-379|title=khuddakapāṭha-aṭṭhakathā 379|style=reference}}
 
 ## 词源与定义
 
 ### 两种解释
 
-bojjhaṅga 是 bodhi（觉）与 aṅga（支）的复合。[[vibhaṅga-aṭṭhakathā]]解释：“*Bojjhaṅgāti bodhiyā bodhissa vā aṅgāti bojjhaṅgā*”（觉支：觉（bodhiyā，阴性）的支分，或觉者（bodhissa，阳性）的支分，所以名觉支）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}
+bojjhaṅga 是 bodhi（觉）与 aṅga（支）的复合。[[vibhaṅgaaṭṭhakathā]]解释：“*Bojjhaṅgāti bodhiyā bodhissa vā aṅgāti bojjhaṅgā*”（觉支：觉（bodhiyā，阴性）的支分，或觉者（bodhissa，阳性）的支分，所以名觉支）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}
 
 第一解中，“觉”指七法的和合。同段说：“*satidhammavicayavīriyapītipassaddhisamādhiupekkhāsaṅkhātāya dhammasāmaggiyā ariyasāvako bujjhatīti katvā bodhīti vuccati*”（以名为念、择法、精进、喜、轻安、定、舍的诸法和合，圣弟子得以觉悟，所以〔此和合〕称为觉），而觉悟有三义：“*bujjhati kilesasantānaniddāya uṭṭhahati, cattāri vā ariyasaccāni paṭivijjhati, nibbānameva vā sacchikaroti*”（觉悟，即从烦恼相续的睡眠中醒来，或通达四圣谛，或证悟涅槃）；觉支即此和合的支分，“*jhānaṅgamaggaṅgādīni viya*”（如同禅支、道支等）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}
 
-第二解中，“觉”指觉悟的人。同段说：“*tassa bodhissa aṅgātipi bojjhaṅgā, senaṅgarathaṅgādayo viya. Tenāhu aṭṭhakathācariyā – “ bujjhanakassa puggalassa aṅgāti vā bojjhaṅgā ” ti*”（是那位觉者的支分，所以也名觉支，如同军支、车支等。因此义注师们说：“或者是觉悟之人的支分，所以名觉支”）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}[[visuddhimagga]]取此解：“*Bujjhanakasattassa pana aṅgabhāvena satiādayo satta bojjhaṅgā*”（念等七法作为觉悟者的支分，是七觉支）。{{para|id=65-1923|title=visuddhimagga 1923|style=reference}}[[visuddhimagga-mahāṭīkā]]解释“觉悟者”：“*Bujjhanakasattassāti catunnaṃ ariyasaccānaṃ paṭivijjhanakasattassa*”（“觉悟者的”：通达四圣谛者的）。{{para|id=67-1659|title=visuddhimagga-mahāṭīkā 1659|style=reference}}
+第二解中，“觉”指觉悟的人。同段说：“*tassa bodhissa aṅgātipi bojjhaṅgā, senaṅgarathaṅgādayo viya. Tenāhu aṭṭhakathācariyā – “ bujjhanakassa puggalassa aṅgāti vā bojjhaṅgā ” ti*”（是那位觉者的支分，所以也名觉支，如同军支、车支等。因此义注师们说：“或者是觉悟之人的支分，所以名觉支”）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}[[visuddhimagga]]取此解：“*Bujjhanakasattassa pana aṅgabhāvena satiādayo satta bojjhaṅgā*”（念等七法作为觉悟者的支分，是七觉支）。{{para|id=65-1923|title=visuddhimagga 1923|style=reference}}[[visuddhimaggamahāṭīkā]]解释“觉悟者”：“*Bujjhanakasattassāti catunnaṃ ariyasaccānaṃ paṭivijjhanakasattassa*”（“觉悟者的”：通达四圣谛者的）。{{para|id=67-1659|title=visuddhimagga-mahāṭīkā 1659|style=reference}}
 
 ### 《无碍解道》的界定
 
@@ -34,9 +34,9 @@ bojjhaṅga 是 bodhi（觉）与 aṅga（支）的复合。[[vibhaṅga-aṭ�
 
 ## 世间与出世间
 
-阿毗达摩就出世间道说七觉支。[[vibhaṅgapāḷi]]的《觉支分别·论分别》说：“*Idha bhikkhu yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā*”（在此，比库于修习出世间禅那——出离的、导向消减的、为断诸见、为证初地——之时）……“*tasmiṃ samaye satta bojjhaṅgā honti*”（那时有七觉支）。{{para|id=74-1543|title=vibhaṅgapāḷi 1543|style=reference}}[[vibhaṅga-aṭṭhakathā]]的释义也说七法和合“*lokuttaramaggakkhaṇe uppajjamānāya*”（于出世间道的刹那生起）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}
+阿毗达摩就出世间道说七觉支。[[vibhaṅgapāḷi]]的《觉支分别·论分别》说：“*Idha bhikkhu yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā*”（在此，比库于修习出世间禅那——出离的、导向消减的、为断诸见、为证初地——之时）……“*tasmiṃ samaye satta bojjhaṅgā honti*”（那时有七觉支）。{{para|id=74-1543|title=vibhaṅgapāḷi 1543|style=reference}}[[vibhaṅgaaṭṭhakathā]]的释义也说七法和合“*lokuttaramaggakkhaṇe uppajjamānāya*”（于出世间道的刹那生起）。{{para|id=97-1448|title=vibhaṅga-aṭṭhakathā 1448|style=reference}}
 
-经的义注则兼说世间、出世间。[[manorathapūraṇī]]作“*lokiyalokuttaramaggakkhaṇe uppajjamānāya*”（于世间、出世间道的刹那生起），并引经：“*satta bojjhaṅge bhāvetvā anuttaraṃ sammāsambodhiṃ abhisambuddho*”（修习七觉支而证无上正等正觉）。{{para|id=99-1523|title=manorathapūraṇī 1523|style=reference}}[[khuddakapāṭha-aṭṭhakathā]]所说全同。{{para|id=116-379|title=khuddakapāṭha-aṭṭhakathā 379|style=reference}}[[sāratthappakāsinī]]注《觉悟经》时指出：“*Imasmiṃ sutte missakabojjhaṅgā kathitā*”（此经中所说的是〔世间、出世间〕相杂的觉支）。{{para|id=137-183|title=sāratthappakāsinī 183|style=reference}}[[līnatthappakāsanā]]解释相杂说法的用意：“*Missakanayena hi bojjhaṅgesu vuccamānesu tadaṅgādivivekadassanavasena vipassanābojjhaṅgādayo vibhajitvā vuccanti*”（以相杂的方式说觉支时，是依显示彼分等远离，分别说观的觉支等）。{{para|id=192-567|title=līnatthappakāsanā 567|style=reference}}
+经的义注则兼说世间、出世间。[[manorathapūraṇī]]作“*lokiyalokuttaramaggakkhaṇe uppajjamānāya*”（于世间、出世间道的刹那生起），并引经：“*satta bojjhaṅge bhāvetvā anuttaraṃ sammāsambodhiṃ abhisambuddho*”（修习七觉支而证无上正等正觉）。{{para|id=99-1523|title=manorathapūraṇī 1523|style=reference}}[[khuddakapāṭhaaṭṭhakathā]]所说全同。{{para|id=116-379|title=khuddakapāṭha-aṭṭhakathā 379|style=reference}}[[sāratthappakāsinī]]注《觉悟经》时指出：“*Imasmiṃ sutte missakabojjhaṅgā kathitā*”（此经中所说的是〔世间、出世间〕相杂的觉支）。{{para|id=137-183|title=sāratthappakāsinī 183|style=reference}}[[līnatthappakāsanā]]解释相杂说法的用意：“*Missakanayena hi bojjhaṅgesu vuccamānesu tadaṅgādivivekadassanavasena vipassanābojjhaṅgādayo vibhajitvā vuccanti*”（以相杂的方式说觉支时，是依显示彼分等远离，分别说观的觉支等）。{{para|id=192-567|title=līnatthappakāsanā 567|style=reference}}
 
 ## 修习
 

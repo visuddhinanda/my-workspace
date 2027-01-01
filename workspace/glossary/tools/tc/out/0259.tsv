@@ -1,0 +1,14 @@
+KEEP	evaṃsukhadukkhappaṭisaṃvedī	20 条样本全是宿住随念套语（164-182、82-278、93-356），普通复合词
+KEEP	ghaṭanā	69-1664、70-421、70-735 发趣论「iha ghaṭanā natthi」组合；138-2279 lepaghaṭana 涂泥接合、137-120 ganthanā ghaṭanā 结合，非术语
+ROW	gādha	0	非术语		立足处；洞穴	作普通词时指水中可立足的浅处、立足处；鼠喻中指洞穴	112-4493 gādhaṃ patiṭṭhaṃ 立足；170-1284 水中着底；169-295 gādhanti 得立足；76-376 鼠 gādhaṃ kattā 掘穴；原译「巢穴」只覆盖鼠喻
+KEEP	hatthāroha	117-3704、113-1307 象兵；101-944 象师等通称；专名行指相应部象兵村长，沿用
+KEEP	lujjati	76-316 水上画线速坏；150-1872、170-351 眼等坏灭；123-786 lujjatīti loko 世间词源；普通动词
+ROW	nirabbuda	3	地狱		尼罗浮陀地狱	苦期极长的地狱名	82-788 vīsati abbudā nirayā evameko nirabbudo nirayo；159-2269
+ROW	nirabbuda	3	非术语		无疵；大数	作普通词时指无瑕疵、无祸患（僧团、国土、教法）；亦为极大数目名	213-30 nirabbudo bhikkhusaṅgho；133-676 raṭṭhaṃ khemaṃ nirabbudaṃ；62-85 sāsanaṃ nirabbudaṃ；48-583、195-1154 数名；82-796 地狱寿量计数
+ROW	sabala	3	犬名		斑犬	地狱中噬人的犬名，与 Sāma 并称	147-7957 Sabalo ca sāmo ca duve suvānā（大那罗陀迦叶本生，地狱）；原解释「世间间地狱」有误
+ROW	sabala	3	非术语		斑驳	作普通词时义为杂色、斑驳（戒有斑点等）；sa+bala 时义为有力、带军队	37-79 khaṇḍa chidda sabala kammāsa；115-1826 sabalā=kabaravaṇṇā 犬；63-2377、60-75 sabalo/sabalehi 带兵；8-991 有力
+ROW	samalaṅkata	3	专名		庄严王	一百二十九劫前的国王（譬喻经）	143-6661、128-2566 Ūnatiṃse kappasate samalaṅkatanāmako（129 劫前，非「七十劫前」）
+ROW	samalaṅkata	3	非术语		庄严的	过去分词：善加装饰的	143-2796 bheriyo samalaṅkatā；145-1849 nāriyo samalaṅkatā；152-1677 以无碍解庄严
+ROW	sopāna	0	非术语		阶梯	作普通词时指楼梯、台阶	94-695 莲池四阶；211-2166 律许三种阶梯（砖、石、木）；122-2852 天降阶梯；各处都是普通名词，无专门术语义
+ROW	sāgata	1			沙格德	佛弟子长老，饮酒戒缘起者，曾为佛侍者；燃灯佛侍者同名	214-1041/1042 饮酒戒缘起；104-38、133-1110 佛侍者；108-1637 燃灯佛侍者；同名同译不拆行；「欢迎」义仅见 svāgata 异读
+VAR	sāgata	svāgataṃ 异读作 sāgataṃ（sī. pī.）：95-205、165-510、165-1082；89-241（sī.）

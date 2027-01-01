@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-vatthupurejāta 由 vatthu（依处）与 purejāta（前生）组成。[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释“前生”：“*purejātaṃ nāma yassa paccayo hoti, tato purimataraṃ jātaṃ jātikkhaṇaṃ atikkamitvā ṭhitikkhaṇappattaṃ*”（前生，是比它所缘助的法更早生起、已越过生刹那而到达住刹那的〔法〕）。{{para|id=98-2017|title=paṭṭhānappakaraṇa-aṭṭhakathā 2017|style=reference}}
+vatthupurejāta 由 vatthu（依处）与 purejāta（前生）组成。[[paṭṭhānappakaraṇaaṭṭhakathā]]解释“前生”：“*purejātaṃ nāma yassa paccayo hoti, tato purimataraṃ jātaṃ jātikkhaṇaṃ atikkamitvā ṭhitikkhaṇappattaṃ*”（前生，是比它所缘助的法更早生起、已越过生刹那而到达住刹那的〔法〕）。{{para|id=98-2017|title=paṭṭhānappakaraṇa-aṭṭhakathā 2017|style=reference}}
 
 《发趣论纲要灯（Paṭṭhānuddesa dīpanīpāṭha）》解释“依处前生依止”：“*Vatthurūpameva purejātaṃ hutvā nissayo vatthupurejāta nissayo. Tattha cittacetasikānaṃ nissayaṭṭhānaṭṭhena vatthu nāma. Purejātanti attano attano paccayuppannassa dhammassa uppattikkhaṇato purime khaṇe jātaṃ*”（依处色本身作为前生而为依止，就是依处前生依止。其中，因为是心与心所的依止处，所以名为依处；前生，是在各自所缘生之法生起的刹那之前的刹那已经生起）。{{para|id=25-71|title=paṭṭhānuddesa dīpanīpāṭha 71|style=reference}}
 
@@ -20,13 +20,13 @@ vatthupurejāta 由 vatthu（依处）与 purejāta（前生）组成。[[paṭ�
 
 ## 依处前生的范围
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]说前生缘只是色法，并分为两类：“*Ayaṃ pana purejātapaccayo suddharūpameva hoti. Tañca kho uppādakkhaṇaṃ atikkamitvā ṭhitippattaṃ aṭṭhārasavidhaṃ rūparūpameva. Taṃ sabbampi vatthupurejātaṃ ārammaṇapurejātanti dvidhā ṭhitaṃ. Tattha cakkhāyatanaṃ … pe … kāyāyatanaṃ vatthurūpanti idaṃ vatthupurejātaṃ nāma*”（这前生缘只是纯粹的色法，而且只是越过生刹那、到达住位的十八种色色。它全部分为依处前生与所缘前生两类。其中，眼处……身处与依处色，名为依处前生）。{{para|id=98-2018|title=paṭṭhānappakaraṇa-aṭṭhakathā 2018|style=reference}}[[abhidhammāvatāra-abhinavaṭīkā]]说：“*Yathā cettha ‘vatthurūpānī’ti hadayavatthunopi gahaṇaṃ*”（此处“诸依处色”也包括心所依处）。{{para|id=179-2548|title=abhidhammāvatāra-abhinavaṭīkā 2548|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]说前生缘只是色法，并分为两类：“*Ayaṃ pana purejātapaccayo suddharūpameva hoti. Tañca kho uppādakkhaṇaṃ atikkamitvā ṭhitippattaṃ aṭṭhārasavidhaṃ rūparūpameva. Taṃ sabbampi vatthupurejātaṃ ārammaṇapurejātanti dvidhā ṭhitaṃ. Tattha cakkhāyatanaṃ … pe … kāyāyatanaṃ vatthurūpanti idaṃ vatthupurejātaṃ nāma*”（这前生缘只是纯粹的色法，而且只是越过生刹那、到达住位的十八种色色。它全部分为依处前生与所缘前生两类。其中，眼处……身处与依处色，名为依处前生）。{{para|id=98-2018|title=paṭṭhānappakaraṇa-aṭṭhakathā 2018|style=reference}}[[abhidhammāvatāraabhinavaṭīkā]]说：“*Yathā cettha ‘vatthurūpānī’ti hadayavatthunopi gahaṇaṃ*”（此处“诸依处色”也包括心所依处）。{{para|id=179-2548|title=abhidhammāvatāra-abhinavaṭīkā 2548|style=reference}}
 
 ## 《发趣论》缘分别
 
 《发趣论》缘分别在前生缘下先说五处：“*Purejātapaccayoti – cakkhāyatanaṃ cakkhuviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（前生缘：眼处以前生缘为眼识界及其相应法之缘），耳、鼻、舌、身处亦然。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}然后说心所依的色：“*Yaṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti, taṃ rūpaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo. Manoviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ kiñci kāle purejātapaccayena paccayo, kiñci kāle na purejātapaccayena paccayo*”（意界与意识界依之而转起的色，以前生缘为意界及其相应法之缘；对意识界及其相应法，有时以前生缘为缘，有时不以前生缘为缘）。{{para|id=81-43|title=paṭṭhānapāḷi 43|style=reference}}
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]解释：“*Cakkhāyatanan tiādi vatthupurejātavasena vuttaṃ. Rūpāyatanan tiādi ārammaṇapurejātavasena. Kiñcikāle purejātapaccayenāti pavattiṃ sandhāya vuttaṃ. Kiñcikāle na purejātapaccayenāti paṭisandhiṃ sandhāya vuttaṃ*”（“眼处”等是就依处前生而说，“色处”等是就所缘前生而说；“有时以前生缘”是就生命进程而说，“有时不以前生缘”是就结生而说）。{{para|id=98-2017|title=paṭṭhānappakaraṇa-aṭṭhakathā 2017|style=reference}}[[visuddhimagga-mahāṭīkā]]也说：“*Yaṃ rūpan ti hadayavatthuṃ sandhāyāha. Tattha ‘kiñci kāle’ti pavattikālavasena vuttaṃ*”（“凡色”是指心所依处；其中“有时”是依生命进程之时而说）。{{para|id=67-905|title=visuddhimagga-mahāṭīkā 905|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]解释：“*Cakkhāyatanan tiādi vatthupurejātavasena vuttaṃ. Rūpāyatanan tiādi ārammaṇapurejātavasena. Kiñcikāle purejātapaccayenāti pavattiṃ sandhāya vuttaṃ. Kiñcikāle na purejātapaccayenāti paṭisandhiṃ sandhāya vuttaṃ*”（“眼处”等是就依处前生而说，“色处”等是就所缘前生而说；“有时以前生缘”是就生命进程而说，“有时不以前生缘”是就结生而说）。{{para|id=98-2017|title=paṭṭhānappakaraṇa-aṭṭhakathā 2017|style=reference}}[[visuddhimaggamahāṭīkā]]也说：“*Yaṃ rūpan ti hadayavatthuṃ sandhāyāha. Tattha ‘kiñci kāle’ti pavattikālavasena vuttaṃ*”（“凡色”是指心所依处；其中“有时”是依生命进程之时而说）。{{para|id=67-905|title=visuddhimagga-mahāṭīkā 905|style=reference}}
 
 [[mūlaṭīkā]]解释为什么在前生缘这里要特别举出依处：“*idha pana vatthu na vatthudhammesu purejātapaccayā uppajjamānānaṃ dhammānaṃ niyamato chabbidhaṃ vatthu purejātapaccayo hotīti imamatthaṃ dassetuṃ idaṃ vuttaṃ*”（但在此，为了显示：在有依处的诸法中，对以前生缘生起的诸法，六种依处必定是前生缘），又说：“*Ārammaṇapurejātampi hi vatthupurejāte avijjamāne na labbhati*”（因为依处前生不存在时，所缘前生也不可得）。{{para|id=174-1247|title=mūlaṭīkā 1247|style=reference}}
 
@@ -40,13 +40,13 @@ vatthupurejāta 由 vatthu（依处）与 purejāta（前生）组成。[[paṭ�
 
 ## 与其他缘的关系
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]说前生缘可同时具备另外八种缘的身份，“*Ayampi ukkaṭṭhaniddesova ārammaṇapurejāte panettha nissayaindriyavippayuttapaccayatā na labbhati*”（这也是就最多而说，其中的所缘前生不得依止、根、不相应缘的身份），换言之，依止、根、不相应缘的身份只属于依处前生。{{para|id=98-2093|title=paṭṭhānappakaraṇa-aṭṭhakathā 2093|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]说前生缘可同时具备另外八种缘的身份，“*Ayampi ukkaṭṭhaniddesova ārammaṇapurejāte panettha nissayaindriyavippayuttapaccayatā na labbhati*”（这也是就最多而说，其中的所缘前生不得依止、根、不相应缘的身份），换言之，依止、根、不相应缘的身份只属于依处前生。{{para|id=98-2093|title=paṭṭhānappakaraṇa-aṭṭhakathā 2093|style=reference}}
 
 [[abhidhammāvatāro]]说：“*Vippayuttapaccayoti vatthupurejātāni ceva pacchājātā cittacetasikā ca*”（不相应缘是诸依处前生，以及后生的心与心所）。{{para|id=177-4715|title=abhidhammāvatāro 4715|style=reference}}[[paramatthadīpanī]]说不相应缘有四种：“*sahajāto vatthupurejāto vatthārammaṇapurejāto pacchājātoti*”（俱生、依处前生、依处所缘前生、后生）。{{para|id=23-1405|title=paramatthadīpanī 1405|style=reference}}
 
 《发趣论纲要灯》把依处前生一类的缘归为六种：“*Tattha cha vatthupurejātā nāma vatthupurejāto vatthupurejātanissayo vatthupurejātindriyaṃ vatthupurejātavippayuttaṃ vatthupurejātatthi vatthu purejātaavigato*”（其中六种依处前生类是：依处前生、依处前生依止、依处前生根、依处前生不相应、依处前生有、依处前生不离）。{{para|id=25-185|title=paṭṭhānuddesa dīpanīpāṭha 185|style=reference}}同书以譬喻说明：“*Tattha pañca pasādarūpāni pañcannaṃ viññāṇadhātūnaṃ mātaro viya puttakānaṃ vatthupurejātena ca vatthupurejātindriyena ca vatthu purejātavippayuttena ca paccayā honti*”（其中五净色如母亲之于孩子，以依处前生、依处前生根、依处前生不相应为五识界之缘）；心所依处则“*rukkho viya rukkhadevatānaṃ*”（如树之于树神），在结生刹那以俱生依止、在生命进程中以依处前生与依处前生不相应为意界、意识界之缘。{{para|id=25-230|title=paṭṭhānuddesa dīpanīpāṭha 230|style=reference}}同书又说，依处前生与依处所缘前生已在依止缘下以“依止”之名讲过。{{para|id=25-102|title=paṭṭhānuddesa dīpanīpāṭha 102|style=reference}}
 
-[[abhidhammāvatāra-abhinavaṭīkā]]说明前生缘与依止缘、所缘缘的区别：“*vatthārammaṇānaṃ purejātākārena upakārakatā purejātapaccayatāti ayamassa nissayārammaṇapaccayatāhi viseso*”（依处与所缘以“前生”的方式所作的助成，就是前生缘性，这是它与依止缘性、所缘缘性的不同）。{{para|id=179-2548|title=abhidhammāvatāra-abhinavaṭīkā 2548|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]说明前生缘与依止缘、所缘缘的区别：“*vatthārammaṇānaṃ purejātākārena upakārakatā purejātapaccayatāti ayamassa nissayārammaṇapaccayatāhi viseso*”（依处与所缘以“前生”的方式所作的助成，就是前生缘性，这是它与依止缘性、所缘缘性的不同）。{{para|id=179-2548|title=abhidhammāvatāra-abhinavaṭīkā 2548|style=reference}}
 
 {{ref}}
 

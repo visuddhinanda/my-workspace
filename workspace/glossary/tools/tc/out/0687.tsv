@@ -1,0 +1,13 @@
+KEEP	vanaropa	77-1937、167-584 ārāmaropā vanaropā 偈（相应部植林经）；133-419 义注释种林者；211-332 复注引同偈；现行经名行＋非术语行可用
+KEEP	verabahula	42-890、88-1432 多仇者（五过患之一）；97-2229 bahuvero；101-448 人仇、不善仇皆多；普通词
+KEEP	veḷusumana	53-360、63-5122 杜达嘎马尼十大勇士之一；53-390、63-5704 东门作战骑马杀达米拉人；63-5338 国王见其为驯马者
+VAR	veṇakula	venakula（底本）；veṇakula（sī. syā. kaṃ. pī.）；veṇukula（syā. kaṃ.）
+ASK	veṇakula	本词在 CST 全为异读：76-424、86-54、89-547、165-1334、166-751、167-1563 底本均作 venakula，veṇakula 只在版本注（sī. syā. 等）。总表无 venakula 词头，无法直接改重定向。是否把词头改为 venakula（0 非术语，竹匠家），veṇakula 改为指向它的重定向？
+KEEP	veṇḍu	167-1028 veṇḍu devaputto 于佛前说偈；133-535 义注：天子之名；104-1170、186-1019 长部大会经 veṇḍudevatā 诸天名（同名，译名同）
+VAR	veṇḍu	veṇhu（sī. ka.）
+KEEP	vinandhanarajju	211-2159、216-1270 律藏允许 daṇḍakathina…vinandhanarajju 缝衣；141-251 义注：缚大小梯架之绳；202-2054 释为 vinandhanā rajju
+KEEP	viriyārambha	8-1023 底本作 viriyārambho；73-403 法集论精进根、74-763 正精进、84-78 增支一集底本作 vīriyārambha，本形为 sī. syā. 异读；215-353、216-8 律 vīriyārambhassa 赞叹。总表无 vīriyārambha 词头，本行暂作该概念词头；精进之发起，论中精进根定义首项
+VAR	viriyārambha	vīriyārambha（底本）；viriyārambha（sī. syā. kaṃ. pī.）；vīriyārabbhassa（ka.）
+KEEP	vivekakathā	用户已审（EXCLUDE）。151-1916、151-1938、120-2434 无碍解道远离论章名；125-2196/2197 经集义注中泛指关于远离的谈说；现行专名＋非术语两行与语料一致
+KEEP	viññāṇañcāyatanakusala	81-1395、81-3444、69-2019 发趣论：空无边处善为识无边处善之所缘缘；180-2694、172-705 注疏同；论术语
+KEEP	vālikārāma	216-2782/2783 律藏七百结集：诸上座往沙园裁决诤事；138-232 韦萨离沙园七百比库结集；204-437 优波离住沙园；63-1055 大史同

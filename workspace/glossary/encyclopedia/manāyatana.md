@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-manāyatana 由 mano（意）与 āyatana（处）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]解释论中“意、意处”这一组同义语时说，再提一次“意”，是为了表明意本身就是处：“*nayidaṃ devāyatanaṃ viya manassa āyatanattā manāyatanaṃ, atha kho mano eva āyatanaṃ manāyatanan*”（这不像“天神之处”那样，因为是意的处而名意处；而是意本身就是处，名为意处）。{{para|id=96-1305|title=dhammasaṅgaṇī-aṭṭhakathā 1305|style=reference}}[[mahāniddesa-aṭṭhakathā]]的两处{{para|id=118-110|title=mahāniddesa-aṭṭhakathā 110|style=reference}}{{para|id=118-1105|title=mahāniddesa-aṭṭhakathā 1105|style=reference}}与[[paṭisambhidāmagga-aṭṭhakathā]]所说全同。{{para|id=120-1820|title=paṭisambhidāmagga-aṭṭhakathā 1820|style=reference}}
+manāyatana 由 mano（意）与 āyatana（处）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释论中“意、意处”这一组同义语时说，再提一次“意”，是为了表明意本身就是处：“*nayidaṃ devāyatanaṃ viya manassa āyatanattā manāyatanaṃ, atha kho mano eva āyatanaṃ manāyatanan*”（这不像“天神之处”那样，因为是意的处而名意处；而是意本身就是处，名为意处）。{{para|id=96-1305|title=dhammasaṅgaṇī-aṭṭhakathā 1305|style=reference}}[[mahāniddesaaṭṭhakathā]]的两处{{para|id=118-110|title=mahāniddesa-aṭṭhakathā 110|style=reference}}{{para|id=118-1105|title=mahāniddesa-aṭṭhakathā 1105|style=reference}}与[[paṭisambhidāmaggaaṭṭhakathā]]所说全同。{{para|id=120-1820|title=paṭisambhidāmagga-aṭṭhakathā 1820|style=reference}}
 
 同段列出“处”的五种意义，并指出意处取其中三种：“*Tattha nivāsaṭhānaṭṭhena ākaraṭṭhena samosaraṇaṭhānaṭṭhena sañjātidesaṭṭhena kāraṇaṭṭhena ca āyatanaṃ veditabbaṃ*”（其中，应以住所义、矿藏义、汇聚处义、出生地义、原因义理解“处”）；“*Idha pana sañjātidesaṭṭhena samosaraṇaṭhānaṭṭhena kāraṇaṭṭhenāti tidhāpi vaṭṭati*”（这里则以出生地义、汇聚处义、原因义三种都可以）。{{para|id=96-1305|title=dhammasaṅgaṇī-aṭṭhakathā 1305|style=reference}}[[mohavicchedanī]]也说：“*Sañjātisamosaraṇaṭṭhānaṭṭhena hettha cittaṃ manāyatanaṃ, sesā pana aṭṭhatiṃsa dhammā dhammāyatanan*”（这里，心以出生与汇聚之处的意义是意处，其余三十八法是法处）。{{para|id=180-1328|title=mohavicchedanī 1328|style=reference}}
 
@@ -30,7 +30,7 @@ manāyatana 由 mano（意）与 āyatana（处）组成。[[dhammasaṅgaṇī-
 
 就略与广而言，十二处中只有意处与法处的一部分属于名：“*saṅkhepato hi manāyatanassa ceva dhammāyatanekadesassa ca nāmena tadavasesānañca āyatanānaṃ rūpena saṅgahitattā dvādasāpi āyatanāni nāmarūpamattameva honti*”（略说，意处与法处的一部分摄于名，其余诸处摄于色，所以十二处只是名色）；广说则：“*Manāyatanaṃ kusalākusalavipākakiriyaviññāṇabhedena ekūnanavutippabhedaṃ ekavīsuttarasatappabhedañca*”（意处依善、不善、果报、唯作识的区别，有八十九种，或一百二十一种）。{{para|id=65-552|title=visuddhimagga 552|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]以“看”为例说明诸处和合：“*Tathā cakkhu cakkhāyatanaṃ, rūpaṃ rūpāyatanaṃ, dassanaṃ manāyatanaṃ, vedanādayo taṃsampayuttā dhammā dhammāyatanaṃ*”（同样，眼是眼处，色是色处，看是意处，与之相应的受等诸法是法处）；四处和合，才有前视、旁视，并没有一个“谁”在看。{{para|id=97-1625|title=vibhaṅga-aṭṭhakathā 1625|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]以“看”为例说明诸处和合：“*Tathā cakkhu cakkhāyatanaṃ, rūpaṃ rūpāyatanaṃ, dassanaṃ manāyatanaṃ, vedanādayo taṃsampayuttā dhammā dhammāyatanaṃ*”（同样，眼是眼处，色是色处，看是意处，与之相应的受等诸法是法处）；四处和合，才有前视、旁视，并没有一个“谁”在看。{{para|id=97-1625|title=vibhaṅga-aṭṭhakathā 1625|style=reference}}
 
 [[līnatthappakāsanā]]在《无闻经》复注中指出，经中“心”（citta）这一名称“*Manāyatanasseva nāmaṃ, na samādhipaññattīnaṃ*”（就是意处的名称，不是如“修习心与慧”等句中那样指定或施设）。{{para|id=196-364|title=līnatthappakāsanā 364|style=reference}}
 

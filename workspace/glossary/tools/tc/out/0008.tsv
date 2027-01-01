@@ -1,0 +1,10 @@
+KEEP	daṭṭhabba	174-1377、102-37、66-530 attho daṭṭhabbo「应理解为」；100-1482 daṭṭhabbā 应视为；均注释书惯用语，普通词
+KEEP	deva	94-1131 deve tāvatiṃse、116-682 cātumahārājikānaṃ devānaṃ 天人；107-1853、157-655、111-103 deva 称国王（陛下）；110-2073 devaṃ vassāpehi、201-1653 devo na vassati、204-734 devoti megho 雨/雨云；现行三行与语料一致
+KEEP	kāraṇa	152-1062 kiṃ kāraṇaṃ 原因；124-1496 hetunā kāraṇena；137-479 atthañca kāraṇañca 理由；110-1948 taṃ kāraṇaṃ 事情；均普通词（kammakāraṇa 刑罚见于复合词）
+KEEP	atta	151-718、169-501 rūpasmiṃ attānaṃ samanupassati 我（被否定）；110-2657、214-2857 attānaṃ 自己；用户已审，与语料一致
+KEEP	tathāgata	99-1392、151-1759、74-2471 如来（佛号，绝大多数）；170-1973 hoti ca na ca hoti tathāgato paraṃ maraṇā 有情义；用户已审，与语料一致
+KEEP	pubbanta	77-987 pubbante kaṅkhā、153-594 pubbante ñāṇaṃ、93-65 pubbantaṃ ārabbha、121-519 pubbanto atītaddhabhūtā khandhāyatanadhātuyo 前际＝过去；201-980 律中 suddhanta 的前端（受具时）为同义引申
+KEEP	paññā	74-2394、155-11 sutamayī paññā、151-380 慧；114-2261、122-1600 attano paññāya 日常聪慧亦可译慧；paññāyanti/paññāto（204-1348）属 paññāyati/paññāta 同形异词，忽略
+ASK	attā	与第 4 条 atta 重复：两词头现行行完全相同（3｜经 我／非术语 自己），词形展开同一组（attānaṃ/attā/attato…，wikipali search --lemma attā 展开含 atta）；语料义项无问题（123-324 eso me attā 我；82-821 attānaṃ sukheti 自己）。用户两条都已审过，是否把 attā 改为重定向到 atta（或反之）？
+KEEP	pada	202-2114、66-976、192-391 padena/padaṃ 注释中的词（语法，占绝大多数）；212-1478 律 padaso 的 pada＝偈句，属词/句；114-5065 amataṃ padaṃ 境；133-483 padasā 步行；92-269、211-970 padesaṃ 属 padesa 同形异词
+KEEP	uppanna	73-1809 katame dhammā uppannā 论母已生法；79-3744 论中已生；215-2072 pāvāro uppanno、94-56 putto uppanno 普通「生起、出现」

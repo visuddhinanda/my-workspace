@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-僧食（saṅghabhatta）是施给全体[[saṅgha]]的饭食。[[vinayasaṅgaha-aṭṭhakathā]]说：“*Saṅghabhattaṃ nāma sakalassa saṅghassa dātabbaṃ bhattaṃ*”（僧食是应施给整个僧团的饭食）。{{para|id=208-794|title=vinayasaṅgaha-aṭṭhakathā 794|style=reference}}
+僧食（saṅghabhatta）是施给全体[[saṅgha]]的饭食。[[vinayasaṅgahaaṭṭhakathā]]说：“*Saṅghabhattaṃ nāma sakalassa saṅghassa dātabbaṃ bhattaṃ*”（僧食是应施给整个僧团的饭食）。{{para|id=208-794|title=vinayasaṅgaha-aṭṭhakathā 794|style=reference}}
 
 {{toc}}
 

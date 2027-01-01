@@ -6,21 +6,21 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-意界（manodhātu）是阿毗达摩十八[[dhātu]]中的一界，位于眼识界等五识界与[[manoviññāṇadhātu]]之间。[[paṭisambhidāmagga-aṭṭhakathā]]说：“*Manodhātūti ca tisso manodhātuyo*”（“意界”是三种意界）。{{para|id=120-378|title=paṭisambhidāmagga-aṭṭhakathā 378|style=reference}}
+意界（manodhātu）是阿毗达摩十八[[dhātu]]中的一界，位于眼识界等五识界与[[manoviññāṇadhātu]]之间。[[paṭisambhidāmaggaaṭṭhakathā]]说：“*Manodhātūti ca tisso manodhātuyo*”（“意界”是三种意界）。{{para|id=120-378|title=paṭisambhidāmagga-aṭṭhakathā 378|style=reference}}
 
 {{toc}}
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]在《意界释（Manodhātuniddesa）》中说：“*sabhāvasuññatanissattaṭṭhena manoyeva dhātu manodhātu*”（以空于自性、非有情之义，意本身就是界，所以名意界）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]则说：“*Mananamattā dhātu manodhātu*”（只是“知”的界，所以名意界）。{{para|id=178-1186|title=abhidhammatthavibhāvinīṭīkā 1186|style=reference}}[[visuddhimagga-mahāṭīkā]]说明“仅仅”的意思：“*Manoviññāṇato uppajjanavisiṭṭhamananakiccānaṃ abhāvato manomattā dhātu manodhātu*”（因为没有意识〔界〕那样生起的特别的了知作用，只是意的界，所以名意界）。{{para|id=67-387|title=visuddhimagga-mahāṭīkā 387|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]在《意界释（Manodhātuniddesa）》中说：“*sabhāvasuññatanissattaṭṭhena manoyeva dhātu manodhātu*”（以空于自性、非有情之义，意本身就是界，所以名意界）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]则说：“*Mananamattā dhātu manodhātu*”（只是“知”的界，所以名意界）。{{para|id=178-1186|title=abhidhammatthavibhāvinīṭīkā 1186|style=reference}}[[visuddhimaggamahāṭīkā]]说明“仅仅”的意思：“*Manoviññāṇato uppajjanavisiṭṭhamananakiccānaṃ abhāvato manomattā dhātu manodhātu*”（因为没有意识〔界〕那样生起的特别的了知作用，只是意的界，所以名意界）。{{para|id=67-387|title=visuddhimagga-mahāṭīkā 387|style=reference}}
 
-“界”的一般意义，[[paṭisambhidāmagga-aṭṭhakathā]]解释为：“*Etā pana attano sabhāvaṃ dhārentīti dhātuyo*”（它们持有自己的自性，所以名为界）；又说：“*dhātūti nijjīvamattassetaṃ adhivacanaṃ*”（“界”是“仅仅无命者”的称呼）。{{para|id=120-378|title=paṭisambhidāmagga-aṭṭhakathā 378|style=reference}}
+“界”的一般意义，[[paṭisambhidāmaggaaṭṭhakathā]]解释为：“*Etā pana attano sabhāvaṃ dhārentīti dhātuyo*”（它们持有自己的自性，所以名为界）；又说：“*dhātūti nijjīvamattassetaṃ adhivacanaṃ*”（“界”是“仅仅无命者”的称呼）。{{para|id=120-378|title=paṭisambhidāmagga-aṭṭhakathā 378|style=reference}}
 
 ## 《分别论》的界定
 
 [[vibhaṅgapāḷi]]的《界分别（Dhātuvibhaṅga）·论分别（Abhidhammabhājanīya）》说：“*Tattha katamā manodhātu? Cakkhuviññāṇadhātuyā uppajjitvā niruddhasamanantarā uppajjati cittaṃ mano mānasaṃ hadayaṃ paṇḍaraṃ mano manāyatanaṃ manindriyaṃ viññāṇaṃ viññāṇakkhandho tajjāmanodhātu*”（其中，什么是意界？眼识界生起、灭去之后，紧接着生起的心、意、意所、心、明净、意、意处、意根、识、识蕴、相应的意界）；耳、鼻、舌、身识界亦同；又“*sabbadhammesu vā pana paṭhamasamannāhāro uppajjati cittaṃ…tajjāmanodhātu – ayaṃ vuccati ‘manodhātu’*”（或者于一切法中最初的作意，所生起的心……相应的意界——这称为意界）。{{para|id=74-651|title=vibhaṅgapāḷi 651|style=reference}}
 
-[[vibhaṅga-aṭṭhakathā]]把这段经文分成两部分解释。前半指领受的意界：“*Tajjā manodhātūti tasmiṃ ārammaṇe jātā kusalākusalavipākato duvidhā manodhātu sampaṭicchanakiccā*”（“相应的意界”：于该所缘中生起的、依善与不善果报而有两种的、执行领受作用的意界）；后半指转向的意界：“*Etena pañcadvārāvajjanakiccā kiriyamanodhātu gahitāti veditabbā*”（以此应知是取执行五门转向作用的唯作意界）。{{para|id=97-306|title=vibhaṅga-aṭṭhakathā 306|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]把这段经文分成两部分解释。前半指领受的意界：“*Tajjā manodhātūti tasmiṃ ārammaṇe jātā kusalākusalavipākato duvidhā manodhātu sampaṭicchanakiccā*”（“相应的意界”：于该所缘中生起的、依善与不善果报而有两种的、执行领受作用的意界）；后半指转向的意界：“*Etena pañcadvārāvajjanakiccā kiriyamanodhātu gahitāti veditabbā*”（以此应知是取执行五门转向作用的唯作意界）。{{para|id=97-306|title=vibhaṅga-aṭṭhakathā 306|style=reference}}
 
 ## 三种意界与其作用
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]说果报意界的相、作用、现状、近因：“*Cakkhuviññāṇādīnaṃ anantaraṃ rūpādivijānanalakkhaṇā manodhātu, rūpādisampaṭicchanarasā, tathābhāvapaccupaṭṭhānā, cakkhuviññāṇādiapagamapadaṭṭhānā*”（意界以紧随眼识等之后了知色等为相，以领受色等为作用，以如此〔领受〕的状态为现状，以眼识等的离去为近因）。{{para|id=65-383|title=visuddhimagga 383|style=reference}}它随前面五识的善恶果报而分为两种：“*kusalavipākānantaraṃ kusalavipākā, akusalavipākānantaraṃ akusalavipākā manodhātu uppajjati*”（善果报〔的五识〕之后生起善果报的意界，不善果报之后生起不善果报的意界）。{{para|id=65-402|title=visuddhimagga 402|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]也说这种心“*Sampaṭicchanakiccameva hetaṃ hoti. Idañhi pañcadvāre pañcasu ārammaṇesu sampaṭicchanaṃ hutvā vipaccati*”（它只有领受作用；它在五门中对五种所缘作为领受而成熟）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]也说这种心“*Sampaṭicchanakiccameva hetaṃ hoti. Idañhi pañcadvāre pañcasu ārammaṇesu sampaṭicchanaṃ hutvā vipaccati*”（它只有领受作用；它在五门中对五种所缘作为领受而成熟）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}
 
 ### 唯作意界：转向
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 ## 依处
 
-意界依于色而转。[[paṭṭhānapāḷi]]说：“*Yaṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti, taṃ rūpaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（意界与意识界所依而转的那个色，以[[purejātapaccaya]]缘于意界及其相应诸法）；对意识界则是“*kiñci kāle purejātapaccayena paccayo, kiñci kāle na purejātapaccayena paccayo*”（有时以前生缘为缘，有时不以前生缘为缘）。{{para|id=81-43|title=paṭṭhānapāḷi 43|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]明说：“*Imassa cittassa vatthu nibaddhaṃ hadayavatthumeva hoti*”（这种心的[[vatthu]]固定是心所依处）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[visuddhimagga-mahāṭīkā]]自问自答：“*Manodhātumanoviññāṇadhātūnaṃ nissayalakkhaṇaṃ hadayavatthūti kathametaṃ viññātabbanti? Āgamato, yuttito ca*”（意界与意识界以心所依处为依止之相，这如何得知？由圣典，也由道理）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
+意界依于色而转。[[paṭṭhānapāḷi]]说：“*Yaṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti, taṃ rūpaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（意界与意识界所依而转的那个色，以[[purejātapaccaya]]缘于意界及其相应诸法）；对意识界则是“*kiñci kāle purejātapaccayena paccayo, kiñci kāle na purejātapaccayena paccayo*”（有时以前生缘为缘，有时不以前生缘为缘）。{{para|id=81-43|title=paṭṭhānapāḷi 43|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]明说：“*Imassa cittassa vatthu nibaddhaṃ hadayavatthumeva hoti*”（这种心的[[vatthu]]固定是心所依处）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[visuddhimaggamahāṭīkā]]自问自答：“*Manodhātumanoviññāṇadhātūnaṃ nissayalakkhaṇaṃ hadayavatthūti kathametaṃ viññātabbanti? Āgamato, yuttito ca*”（意界与意识界以心所依处为依止之相，这如何得知？由圣典，也由道理）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
 
 ## 论中的分类
 

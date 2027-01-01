@@ -1,0 +1,12 @@
+KEEP	peta	127-2238、118-424、138-1547 peto 饿鬼（律 213-306 亦同）；149-672 peto vuccati mato、161-636 petaṃ kālakata 亡者；73-1326 等法集论 petaṃ＝pi etaṃ 连声，现行两行与语料一致
+KEEP	manasikāra	177-264、166-245 作意心所；74-2856 ayoniso manasikāro；180-1322 manasmiṃ kāro 定义；64-1141 修观作意亦即作意，单义
+KEEP	kappiya	215-1753 yaṃ tato kappiyaṃ taṃ sādituṃ、210-584 kappiyaṃ kārāpetvā 律允许/净；73-1951 akappiye kappiyasaññitā；96-325 vākacīra appagghaṃ sundaraṃ kappiyaṃ 合适，现行两行合用
+ROW	kāma-guṇa			kāmaguṇa		带连字符拼写，见 kāmaguṇa	wikipali search --lemma kāma-guṇa 0 条；语料拼作 kāmaguṇa（总表已有，用户已审，同译欲种），本行为重复异写，改重定向
+ROW	bhaṇḍa	3	比库		班达	阿难的共住弟子，与阿宾吉迦比多闻，被大迦叶举告	168-985 bhaṇḍañca nāma bhikkhuṃ ānandassa saddhivihāriṃ（相应部迦叶相应）；现行「同伴」改为共住弟子
+ROW	bhaṇḍa	3	非术语		物品	作普通词时义为货物、财物、资具；律盗戒中按价值论罪	201-362、203-1652、208-1522 盗戒中 bhaṇḍaṃ 财物；110-940 vikkiṇanto 货物；21-3009 bhājanādi parikkhāre 资具
+VAR	bhaṇḍa	bhaṇḍu（sī.）见 168-985
+KEEP	vaya	96-2126 khayo vayo bhedo、151-499 phussa phussa vayaṃ passati 坏灭；103-1183 paṭhamena vayasā、120-524 三时 年龄；202-1596 vayaṃ katvā＝paribbayaṃ 花费，现行两行合用
+KEEP	anupubba	215-1678 anupubbena cārikaṃ caramāno、112-4473、137-482、129-2296 均为次第/渐次，普通词；anupubbikathā 等复合另立
+ROW	purejāta-paccaya			purejātapaccaya		带连字符拼写，见 purejātapaccaya	wikipali search --lemma purejāta-paccaya 0 条；语料拼作 purejātapaccaya（总表已有，用户已审，同译前生缘），本行为重复异写，改重定向
+KEEP	thoka	138-102 thokaṃ vissamissāmi、127-1710 thokaṃ thokaṃ maṃsaṃ、152-1515 akusalaṃ thokaṃ 少量/稍许，普通词
+ROW	cetasikā			cetasika		复数形，见 cetasika	（用户已审 AUTO，交再确认）样本全为 cetasika 各格：73-990 cetasikaṃ sukhaṃ、179-107 cetasike、177-4988 cetasikā dhammā、73-1984 katame dhammā cetasikā；总表已有 cetasika 两行（论 心所／非术语 心的，语料已核），与本词头现行两行完全重复，建议改为重定向

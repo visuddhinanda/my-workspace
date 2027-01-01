@@ -1,0 +1,14 @@
+ROW	mātaṅga	3	专名		马当嘎	人名：旃陀罗出身的菩萨（马当嘎本生）、辟支佛马当嘎等	用户已审 zh 保留；语料约半数是普通词「象」，表缺非术语行：117-6152 koñcaṃ nadati mātaṅgo kuñjaro、112-4378/202-1826 mātaṅgoti hatthī vuccati、143-2023/147-4513 象群；专名：109-1096~1101 菩萨马当嘎（diṭṭhamaṅgalikā）、131-300 同、107-1418 辟支佛马当嘎。原菩萨/其他两行译名同为马当嘎，按规则同名不同人不拆行，合并为一行 tag 专名（需用户再确认）
+ROW	mātaṅga	3	非术语		象	作普通词时指象，多见于偈颂（mātaṅgo kuñjaro）	117-6152、117-3845 象；112-4378 mātaṅgoti hatthī；17-2215 mattabahumātaṅgaṃ vanaṃ
+ROW	parimukha	3	律		拔胸毛	律：比库令人修剪胸毛（parimukhaṃ kārāpenti），犯恶作	216-1355/216-1465 小品 parimukhaṃ kārāpenti；141-269 普端严释；211-2038 na parimukhaṃ kārāpetabbaṃ。但语料绝大多数是 parimukhaṃ satiṃ upaṭṭhapetvā，表缺该用法，改类3
+ROW	parimukha	3	非术语		面前、现前	作普通词时指面前/对着，多见于 parimukhaṃ satiṃ upaṭṭhapetvā（令念现前）	64-1598、164-287、171-1884 parimukhaṃ satiṃ upaṭṭhapetvā；74-1668 分别论释为鼻端或口相；64-1616/120-1727 kammaṭṭhānābhimukhaṃ；158-826 ajjhattaṃ parimukhaṃ sūpaṭṭhitā
+ROW	sattakkhattu-parama			sattakkhattuparama			拼写有误（连字符形 0 命中）；语料通行 sattakkhattuparamo（检索 85 段），改重定向
+ROW	sattakkhattuparama	1			极七返者	三种入流者之一，最多再受生七次而证阿拉汉	76-221 人施设 katamo ca puggalo sattakkhattuparamo；98-248、65-2133 清净道论；77-2519 论事 Sattakkhattuparamakathā。另：总表 sattakkhattuṃparama（词频 2）宜并入此词头
+ROW	ti-lakkhaṇa			tilakkhaṇa			拼写有误（连字符形 0 命中）；语料作 tilakkhaṇa（检索 127 段），改重定向
+ROW	tilakkhaṇa	1			三相	无常、苦、无我三相，多见于 tilakkhaṇaṃ āropetvā（观修）	检索 127 段：tilakkhaṇaṃ āropetvā saṅkhāre sammasati（注释、复注多处）；nijjhāyati tilakkhaṇaṃ
+KEEP	ḍeti	普通词「飞」：76-459/93-315/164-1365 pakkhī sakuṇo yena yeneva ḍeti；130-2225 ḍetīti uppatati；另在语源释中作「行、去」（1-640、107-3126）及 pāsaṇḍa 释中「投」（16-513），均非术语
+KEEP	bhūrī	用户已审；语料相符：73-774 等法集论慧的同义词 bhūrī medhā；188-357 yogā ve jāyate bhūrī 慧；150-2173/151-1840 bhūri vuccati pathavī 大地（释 bhūripañña）；21-627 词汇书 bhūrī=大地
+KEEP	brahmabhūta	1-699/82-1056/166-1078 佛陀称号 dhammabhūto brahmabhūto；165-17/76-143 brahmabhūtena attanā viharati；100-724 seṭṭhabhūtena；23-326 brahmabhūtā sotāpanna 生梵天界者；210-133 brahmabhūtā 修饰住，与现行两行一致
+ROW	dhammadinna	1			法授	人名：塔朗嘎拉的法授长老（阿拉汉）、居士法授等	阳性样本：130-895~897、65-1619、97-2161 法授长老（阿拉汉，其师未证）；171-2369 tasmātiha vo dhammadinna 居士法授（相应部）。两行译名实为同一音译「法授」，同名不同人不拆行，合并为类1。阴性 dhammadinnāya/dhammadinnaṃ bhikkhuniṃ（164-1627、189-1023、99-1111）属 dhammadinnā 词头
+KEEP	jaccandha	普通词「生盲」：157-653~655 盲人摸象；165-611 jaccandho puriso；179-1241 jātiyā andho jaccandho；96-1909 盲人与跛人喻
+ROW	kaḷevara	0	非术语		身体、尸体	作普通词时指身体（活身或死尸），如 kaḷevarassa nikkhepo（舍身，即死）	现行「尸体」过窄：167-1229 byāmamatte kaḷevare sasaññimhi samanake 指活身；100-1242 kaḷevareti attabhāve；74-700 kaḷevarassa nikkhepo 死的同义语；129-423、63-5146 指尸体

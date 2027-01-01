@@ -20,9 +20,9 @@ content_type: markdown-e2
 
 ### 大小与形状
 
-[[sāratthadīpanī-ṭīkā]]说瞻部洲与[[avīci]]大地狱一样，纵横一万由旬：“*avīcimahānirayo jambudīpo ca tathā dasasahassayojanamevāti attho*”（意思是无间大地狱与瞻部洲同样都是一万由旬）。{{para|id=204-1096|title=sāratthadīpanī-ṭīkā 1096|style=reference}}同书又说其形状与城市之数：“*Tattha jambudīpo sakaṭasaṇṭhāno, channavutiyā paṭṭanakoṭisatasahassehi chapaṇṇāsaratanāgārehi navanavutiyā doṇamukhasatasahassehi tikkhattuṃ tesaṭṭhiyā nagarasahassehi ca samannāgato*”（其中瞻部洲形如车厢，具有九百六十亿港埠、五十六座宝库、九百九十万大城中心与三次六万三千座城）；其他三洲则是“*Aparagoyāno ādāsasaṇṭhāno, pubbavideho aḍḍhacandasaṇṭhāno, uttarakuru pīṭhasaṇṭhāno*”（西牛货洲形如镜，东胜身洲形如半月，北俱卢洲形如椅座）。{{para|id=204-1098|title=sāratthadīpanī-ṭīkā 1098|style=reference}}
+[[sāratthadīpanīṭīkā]]说瞻部洲与[[avīci]]大地狱一样，纵横一万由旬：“*avīcimahānirayo jambudīpo ca tathā dasasahassayojanamevāti attho*”（意思是无间大地狱与瞻部洲同样都是一万由旬）。{{para|id=204-1096|title=sāratthadīpanī-ṭīkā 1096|style=reference}}同书又说其形状与城市之数：“*Tattha jambudīpo sakaṭasaṇṭhāno, channavutiyā paṭṭanakoṭisatasahassehi chapaṇṇāsaratanāgārehi navanavutiyā doṇamukhasatasahassehi tikkhattuṃ tesaṭṭhiyā nagarasahassehi ca samannāgato*”（其中瞻部洲形如车厢，具有九百六十亿港埠、五十六座宝库、九百九十万大城中心与三次六万三千座城）；其他三洲则是“*Aparagoyāno ādāsasaṇṭhāno, pubbavideho aḍḍhacandasaṇṭhāno, uttarakuru pīṭhasaṇṭhāno*”（西牛货洲形如镜，东胜身洲形如半月，北俱卢洲形如椅座）。{{para|id=204-1098|title=sāratthadīpanī-ṭīkā 1098|style=reference}}
 
-[[buddhavaṃsa-aṭṭhakathā]]叙述[[cakkavatti]]巡行四洲时，也说“*Taṃ dasasahassayojanappamāṇaṃ jambudīpaṃ abhivijinitvā*”（征服那一万由旬大小的瞻部洲后），再去征服七千由旬的西牛货洲和八千由旬的北俱卢洲。{{para|id=108-1795|title=buddhavaṃsa-aṭṭhakathā 1795|style=reference}}
+[[buddhavaṃsaaṭṭhakathā]]叙述[[cakkavatti]]巡行四洲时，也说“*Taṃ dasasahassayojanappamāṇaṃ jambudīpaṃ abhivijinitvā*”（征服那一万由旬大小的瞻部洲后），再去征服七千由旬的西牛货洲和八千由旬的北俱卢洲。{{para|id=108-1795|title=buddhavaṃsa-aṭṭhakathā 1795|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 教法的传承
 
-[[samantapāsādikā]]记载摩哂陀长老到狮子洲时，国王问：“*Idāni pana jambudīpe aññepi evarūpā samaṇā santī*”（现在瞻部洲还有其他这样的沙门吗？），长老答：“*Santi, mahārāja; etarahi jambudīpo kāsāvapajjoto isivātapaṭivāto*”（有的，大王；如今瞻部洲袈裟光明照耀，仙人之风吹拂）。{{para|id=138-424|title=samantapāsādikā 424|style=reference}}[[sāratthadīpanī-ṭīkā]]说律注先列出“*jambudīpe tāva ācariyaparamparā yāva tatiyasaṅgīti*”（直到第三次结集为止在瞻部洲的师承），再列狮子洲的师承。{{para|id=204-611|title=sāratthadīpanī-ṭīkā 611|style=reference}}律藏[[parivārapāḷi]]开头的师承偈中也说到从瞻部洲来到〔狮子洲〕的诸长老：“*Ete nāgā mahāpaññā, jambudīpā idhāgatā*”（这些大慧的龙象，从瞻部洲来到此地）{{para|id=217-15|title=vinayapitaka 15|style=reference}}；以及“*Sāsanaṃ anurakkhanto, jambudīpe patiṭṭhito*”（守护教法，住于瞻部洲）。{{para|id=217-36|title=vinayapitaka 36|style=reference}}复注解释后一句，说苏摩那长老在狮子洲教法衰微时到瞻部洲学习，守护教法，就住在那里。{{para|id=204-611|title=sāratthadīpanī-ṭīkā 611|style=reference}}
+[[samantapāsādikā]]记载摩哂陀长老到狮子洲时，国王问：“*Idāni pana jambudīpe aññepi evarūpā samaṇā santī*”（现在瞻部洲还有其他这样的沙门吗？），长老答：“*Santi, mahārāja; etarahi jambudīpo kāsāvapajjoto isivātapaṭivāto*”（有的，大王；如今瞻部洲袈裟光明照耀，仙人之风吹拂）。{{para|id=138-424|title=samantapāsādikā 424|style=reference}}[[sāratthadīpanīṭīkā]]说律注先列出“*jambudīpe tāva ācariyaparamparā yāva tatiyasaṅgīti*”（直到第三次结集为止在瞻部洲的师承），再列狮子洲的师承。{{para|id=204-611|title=sāratthadīpanī-ṭīkā 611|style=reference}}律藏[[parivārapāḷi]]开头的师承偈中也说到从瞻部洲来到〔狮子洲〕的诸长老：“*Ete nāgā mahāpaññā, jambudīpā idhāgatā*”（这些大慧的龙象，从瞻部洲来到此地）{{para|id=217-15|title=vinayapitaka 15|style=reference}}；以及“*Sāsanaṃ anurakkhanto, jambudīpe patiṭṭhito*”（守护教法，住于瞻部洲）。{{para|id=217-36|title=vinayapitaka 36|style=reference}}复注解释后一句，说苏摩那长老在狮子洲教法衰微时到瞻部洲学习，守护教法，就住在那里。{{para|id=204-611|title=sāratthadīpanī-ṭīkā 611|style=reference}}
 
 ## 相关经文
 

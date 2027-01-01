@@ -1,0 +1,16 @@
+ROW	niyasa			niyassakamma	依止甘马	niyassakamma 的异读/简写	现行「专名 耶舍」无语料依据；212-1079、212-1859 七种甘马列举 niyasaṃ；215-367 正文 niyassaṃ、ka. 作 niyasaṃ；16-2114 niyasakammaṃ；101-929 ayaso niyaso 为注释用语，非专名；主词头 niyassakamma（词频 108）
+VAR	niyasa	niyasaṃ 为 niyassaṃ 异读（ka.）215-367
+KEEP	nānatta-vagga	相应部界相应第一品名 Nānattavagga；--lemma 无结果因是带连字符的品名词头，无需改动
+ROW	nānākhaṇika			nānākkhaṇika	异刹那	nānākkhaṇika 的异读	69-884、81-1514、81-2925 正文 nānākkhaṇikā，nānākhaṇikā 仅为 syā./ka. 异读；nānākkhaṇikā 命中 199 段远多于本形；132-1057、194-317 注释书用 nānākhaṇika。主词头 nānākkhaṇika 表中尚无，需补一行（类 1，异刹那，业缘之异刹那业）
+VAR	nānākhaṇika	nānākhaṇikā 为 nānākkhaṇikā 异读（syā. ka.）69-884；（ka.）81-1514
+KEEP	nānāpada	16-1883、16-3391、120-1447 不同的词/句；201-5054 nānāpadapubbikā；均为普通词
+KEEP	nānātitthiya-vagga	相应部天子相应第三品名 Nānātitthiyavagga；--lemma 无结果因是带连字符的品名词头，无需改动
+ROW	nātaputta			nāṭaputta	尼干陀若提子	nāṭaputta 的异读	5 处全在异读括号中：91-156（ka. sī.）、93-225（pī.）、159-1744（sī. pī.）、165-124（pī.）、170-1731（sī.），正文均作 nāṭaputto；主词头 nāṭaputta 表中尚无，需补一行（类 1，尼干陀若提子，耆那教主）
+VAR	nātaputta	nātaputto、nāthaputto 为 nāṭaputto 异读（sī. pī. ka.）93-225、165-124
+KEEP	obhāsakamma	64-171、74-2587 nemittikatā 定义中的 obhāsakammaṃ（暗示求利）；64-247 同；97-2140 义注举例，与「邪命之一」一致
+ROW	okkalā			ukkalā	乌咖拉	ukkalā 的异读	166-436 中部正文 okkalā vassabhaññā，169-361 相应部正文 ukkalā、异读 okkalā，同一族群；132-384 okkalajanapadavāsino；ukkalā 词频 8 高于 okkalā 5，做主词头；143-13780 okkalā 为 oghuḷhā 的 sī. 异读
+VAR	okkalā	okkalā 为 ukkalā 异读（ma. ni. 3.343 引）169-361；okkalā 为 oghuḷhā 异读（sī.）143-13780
+KEEP	okkāmukha	93-391、103-1088、125-1578 甘蔗王（okkāka）长子，被逐后为释迦族祖；63-305 同
+VAR	okkāmukha	ukkāmukhaṃ（sī. syā.）93-391
+ROW	osāraka	3	律		外廊	律中无廊精舍檐下以竹木延出的檐棚/外廊	216-1558 āḷindaṃ paghanaṃ pakuṭṭaṃ osārakaṃ；141-304 义注 anāḷindake vihāre … katachadanapamukhaṃ；112-3987 osārake nipajjāpesuṃ 屋外廊下
+ROW	osāraka	3	非术语		诵出者	作普通词时指诵出、唱诵者（＝sarabhāṇaka）	172-198 Sarabhāṇakassa osārakassa

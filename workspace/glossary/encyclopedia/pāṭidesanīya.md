@@ -69,7 +69,6 @@ pāṭidesanīya 意为“应发露的”。《满足希求》解释《增支部
 - [[pātimokkha]]
 - [[pācittiya]]
 - [[dukkaṭa]]
-- [[desanā]]
 - [[sekkhasammata]]
 - [[ācāravipatti]]
 - [[āpattikkhandha]]

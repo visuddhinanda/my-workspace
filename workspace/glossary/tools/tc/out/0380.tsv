@@ -1,0 +1,15 @@
+KEEP	sandhātā	164-1014、76-454 bhinnānaṃ vā sandhātā 使分裂者和合；19-2221 语法释形；全为普通词
+KEEP	sucibhūta	82-930、165-18 athenena sucibhūtena attanā 不盗而清净自身；98-388 注释；全为普通形容
+KEEP	sīlasāmaññagata	89-61、95-1521 六和敬 tathārūpesu sīlesu sīlasāmaññagato viharati；76-328 人施设；101-236 释 samānasīlataṃ gato
+ROW	tejo-kasiṇa			tejokasiṇa		异体拼写，见 tejokasiṇa	带连字符形 --lemma 0 条；语料一律连写 tejokasiṇa（64-771、64-1055、73-645）
+ROW	tejokasiṇa	1			火遍	十遍之一，以火为所缘的遍处修习。	64-771 十遍列举；64-1055 清净道论火遍论；73-645 法集论；65-18 神变修习；词形 tejokasiṇaṃ/tejokasiṇe 共 33 段（总表无此主词头，新增）
+KEEP	timbaruka	168-121~124 Timbaruka 游方者问苦乐自作他作；173-1077 timbarukadiṭṭhi；唯 200-4261 timbarukassa phalaṃ 为果名（仅 1 见），不另立行
+KEEP	vaṇṇamacchariya	88-1560、73-1906、74-2912 五悭之列；180-1626 释身色与德之称赞悭
+ROW	verocana	4	阿修罗		毗卢遮那	阿修罗王名，相应部中与帝释同访佛陀。	167-3292 Verocanaasurindasutta；167-3330 verocana asurindo
+ROW	verocana	4	其他		毗卢遮那	宝珠名，帝释赐予古沙王的摩尼宝。	147-1999 adā verocanaṃ maṇiṃ；114-2601 sakko verocanaṃ nāma maṇikkhandhaṃ adāsi；198-404 verocano nāma maṇī
+ROW	verocana	4	龙王		毗卢遮那	龙王名，那罗陀佛时起七宝亭供佛。	145-1632 yadā verocano nāgo dānaṃ dadāti；108-2486 verocano nāma nāgarājā（现行表缺此义，新增）
+ROW	verocana	4	非术语		太阳	作普通词时为太阳的别称，义为遍照者。	100-1244 verocano ti sūriyo；133-529 virocatīti verocano；87-516、167-1008、21-232 dinakara 同义；此义在语料中最常见
+KEEP	vuttodaya	20-18 idaṃ vuttodayaṃ nāma 韵律书本名即 Vuttodaya；61-30 vuttodayaṃ nāma pakaraṇaṃ；1-249 等 namakkāraṭīkā 引作韵律依据
+ROW	vāmana	2			侏儒	身材矮小畸形者；律中不应令出家，授者犯恶作。	215-649 na vāmano pabbājetabbo；140-340 jaṅgha/kaṭi/ubhayavāmana；104-139 经注 khujjā vāmanā 同义；现行 tag「律学」为唯一主义项，去 tag；「不应受达上」文字有误，改写
+ROW	vāmana	2	专名		瓦摩那	毗湿奴别名，亦为方位象名；见于辞书类文献。	9-72 毗湿奴异名列中 vāmano；51-360 sarojanābho so vāmano kaṇhaviggaho；21-132 方位象 puṇḍarīko vāmano kumudo（现行表缺，新增）
+KEEP	āvasathapiṇḍa	214-678/686 波逸提 bhojanavagga 第一学处定义与缘起；207-207 agilānena eko āvasathapiṇḍo bhuñjitabbo；139-321 释 āvasathe piṇḍo

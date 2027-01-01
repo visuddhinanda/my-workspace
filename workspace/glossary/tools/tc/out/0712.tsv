@@ -1,0 +1,11 @@
+ROW	saddasāratthajālinī	1			声精义网	巴利语法书；《小书史》称新无垢觉所作	61-61 Saddasāratthajālinī…navena-vimalabuddhācariyena kataṃ（语料作者为新无垢觉，非那吉达）；61-35 同；22-51 《声论》引其说元音
+ROW	saddhātissa	1			萨达帝须王	斯里兰卡国王，杜达嘎马尼之弟	全部5处皆此王：63-7564 Duṭṭhagāmaṇibhātā…saddhātisso；56-480 杜达嘎马尼之弟将为弥勒第二上首弟子；62-168 伐塔嘎马尼之父；204-660 建饥荒寺；语料无其他同名者，删「其他」行
+ROW	sahadeva	2			萨哈提婆	般度王五子之一，见鸠那罗本生	114-4181、147-3244 ajjuno nakulo bhīmaseno yudhiṭṭhilo sahadevo；114-4208 ime pañca paṇḍurājaputtā（主用法，tag 留空）
+ROW	sahadeva	2	长老		萨哈提婆长老	《界史》中以神通引国王出舍利室的长老	56-416 sahadevo nāma thero…iddhiyā…dhātugabbhato taṃ bahi akāsi；原解释「随末示摩往雪山」语料无据（查 sahadevattherena 等 0 处）；51-304 sahadevehi 为 saha devehi 同形，非本词
+ROW	sahajātattha	1			俱生义	论注中「俱生」之义，如说 paṭicca 即俱生义	98-2236 paṭiccattho nāma sahajātattho（依止缘处）；176-1340、176-1378 paṭiccattho sahajātattho；175-201 sahajāteti sahajātatthe；非指俱生缘本身，改解释
+KEEP	sakkasenāpati	63-13496 Sakkasenāpatiṭṭhānaṃ datvā puttassa attano（迦叶五世授子此职）；63-13523 建寺；63-13556 率军援般底王；现行与语料一致
+KEEP	samaṇamuṇḍikasutta	165-702、165-732 中部第78经经题；131-793 义注；40-400 问答
+KEEP	samaṇasaññāvagga	82-966、82-1024 (11)1. samaṇasaññāvaggo paṭhamo（增支十集第十一品）；102-639、184-744 注疏同
+ROW	sambhāraseda	1			药草蒸疗	律中佛许的以多种叶子蒸汗治肢体风病之法	215-1596 anujānāmi bhikkhave sambhārasedanti（治 aṅgavāta 肢体风）；140-643 sambhārasedanti nānāvidhapaṇṇabhaṅgasedaṃ；211-2258 同；aṅgavāta 非痛风，改解释
+ASK	sampaṭicchana-citta	连字符写法语料无（--lemma 0 条；本地 CST 亦 0）；语料作连写 sampaṭicchanacitta（本地约 10 处：sampaṭicchanacittaṃ 3、-dvaya 2、-āni/-esu/-ato 各 1），总表无 sampaṭicchanacitta 主词头。建议：新增主词头 sampaṭicchanacitta（类1，领受心，心路中接受五识所缘的果报心），本行改重定向指向它——请确认
+ROW	samphusita	0	非术语		接触的	作普通词时义为接触的、紧合的（如心与所缘相触、双唇紧合）	语料无国王用法（--lemma 4 段、本地 CST 全部词形均无王名），删「国王」行；172-294 samphusitassa ārammaṇena samāgatassa cittassa（与所缘相会）；122-2699 samphusitaṃ dantāvaraṇaṃ（双唇紧合）；164-493、165-961 samphusito 为 saṃphuṭito 的 syā. 异读（萎缩）；原「洒落/被洒」语料无据

@@ -1,0 +1,15 @@
+KEEP	cīvara	201-3665、216-1373、215-2264 等均为比库衣物，律中规定密集；类 1 无歧义
+KEEP	sakkā	样本 sakkā 几乎全为不变词「可能」(192-187、110-1252)；族名义见 94-966、207-1532 sakkesu viharati；sakkaṃ/sakkānaṃ 为帝释 Sakka 形，属另一词头
+KEEP	deseti	样本多为说法 dhammaṃ deseti(165-1396、94-186)；律中 āpattiṃ deseti 忏悔见 206-1697 desessāmi；dese 混入 desa 处所(138-1285)
+KEEP	abyākata	73-1755、80-314 等论中无记法为主义项；170-1963 abyākataṃ bhagavatā 未记说；216-1087 诤事无记亦为无记义
+KEEP	gotama	108-2120、201-5106 乔达摩佛；165-548 bho gotama、93-556 samaṇaṃ gotamaṃ 均指佛，主义项无 tag 合用户决定
+ROW	vihāra	2			精舍	比库的住处、寺院；律中关于建造、僧物、住宿的规定多涉此义。	类 2 原只一行且主义项带 tag；精舍义占绝大多数：207-1583、217-206 saṅghike vihāre、129-1479 vihāraṃ agamāsi、211-427 vihāro nāma…āvāso
+ROW	vihāra	2	经论		住	经论中指禅修住法、安住方式，如空住、无相住、圣者之住。	缺失义项：151-504 animitto/appaṇihito/suññato vihāro；164-220 santā ete vihārā ariyassa vinaye；171-72 yena…vihārena paṭhamābhisambuddho viharāmi；195-1036 jhānasamāpattīnaṃ katamena vihārena
+KEEP	gati	164-480 pañca gatiyo、123-505、177-6178 趣；206-981 gati parāyaṇaṃ、113-91 等为普通义；样本多混入语法 ga/gami/gasa（14-3301、9-794），9-197 gatiyaṃ 为词根义注；合用户审定
+ROW	dutiyā	4	经		伴侣	经中作阴性名词「伴侣、同伴」，如「信为人伴侣」、以爱为伴。	124-1255 saddhā dutiyā purisassa hoti（照抄现行行）
+ROW	dutiyā	4	语法		第二格	语法书中指第二格（业格）词尾，即 dutiyā vibhatti。	缺失义项：22-1932 sampadānatthe dutiyā；19-212 kamme dutiyā；203-2726 accantasaṃyoge dutiyā；48-137 dutiyā vibhatti；52-131
+ROW	dutiyā	4	非术语		第二	作序数词「第二」时不是术语，最常见。	179-1150、92-12 dutiyā upanisā、149-465 dutiyā arati、212-1250（照抄现行行）
+ROW	dāna	4			布施	十波罗蜜、十福业事之一；经论中施舍财物、饮食等的善行。	布施为主义项去 tag：158-994 āmisadānañca dhammadānañca、71-1686、70-3995、179-1058 dānaṃ sīla、110-530
+ROW	dāna	4	律		授予	律中僧团以羯磨授予某事，如授予摩那埵、授予迦提那衣、授予不痴毗尼。	缺失义项：208-1055 mānattassa dānaṃ、216-1343 sikkāsammutiyā dānaṃ、201-3571 kathinadussassa dānaṃ、216-1009 amūḷhavinayassa dānāni、207-1929 九种单白羯磨之一 sammutiṃ dānaṃ paṭiggahaṃ
+ROW	dāna	4	非术语		给予	作普通词时泛指给东西、交付，不是术语。	201-1068 aññassa dānena（照抄现行行）
+KEEP	cakkhu	69-3459、86-76、192-1220 pasādacakkhu 眼净色；166-1031 天眼、206-1042 五眼、171-1569 cakkhuṃ udapādi 智眼均译「眼」，同译名不拆；141-264 cakkhu dubbalaṃ 普通义

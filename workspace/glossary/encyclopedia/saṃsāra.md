@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 saṃsāra 来自词根 sar（行走）加前缀 saṃ。[[saddanītippakaraṇaṃ (dhātumālā)]]说：“*Sara gatiyaṃ. Sarati, visarati, ussarati. Ussāraṇā. Saro. Saṃsāro iccādīni*”（sar 是“行”义，〔由此有〕sarati、visarati、ussarati、ussāraṇā、saro、saṃsāro 等）；“*Saṃsāroti vaṭṭaṃ, yo “ bhavo ” tipi vuccati*”（saṃsāra 就是轮转，也称为“有”）。{{para|id=16-1245|title=saddanītippakaraṇaṃ (dhātumālā) 1245|style=reference}}[[līnatthappakāsanā]]解释：“*Saṃsārenāti aparāparaṃ cavanupapajjanavasena bhavesu saṃsaraṇena*”（“以轮回”，即以一再死去、投生的方式在诸有中流转）。{{para|id=192-1415|title=līnatthappakāsanā 1415|style=reference}}
 
-注释书常引一首偈界定轮回。[[visuddhimagga]]引作：“*Khandhānañca paṭipāṭi, dhātuāyatanāna ca;*”（蕴、界、处的次第）{{para|id=65-974|title=visuddhimagga 974|style=reference}}“*Abbocchinnaṃ vattamānā, saṃsāroti pavuccatī*”（不断地转起，称为轮回）。{{para|id=65-975|title=visuddhimagga 975|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=104-341|title=sumaṅgalavilāsinī 341|style=reference}}与[[sāratthappakāsinī]]{{para|id=134-352|title=sāratthappakāsinī 352|style=reference}}也引用了这首偈。[[sāratthappakāsinī]]在《无始相应》注中简述：“*Saṃsāroti khandhādīnaṃ avicchinnappavattā paṭipāṭi*”（轮回，就是蕴等不断转起的次第）。{{para|id=134-619|title=sāratthappakāsinī 619|style=reference}}[[therīgāthā-aṭṭhakathā]]则说它是“*kilesakammavipākavaṭṭabhūtānaṃ khandhāyatanādīnaṃ paṭipāṭipavattisaṅkhāto saṃsāro*”（作为烦恼、业、果报三轮转的蕴、处等次第转起，名为轮回）。{{para|id=106-4468|title=therīgāthā-aṭṭhakathā 4468|style=reference}}
+注释书常引一首偈界定轮回。[[visuddhimagga]]引作：“*Khandhānañca paṭipāṭi, dhātuāyatanāna ca;*”（蕴、界、处的次第）{{para|id=65-974|title=visuddhimagga 974|style=reference}}“*Abbocchinnaṃ vattamānā, saṃsāroti pavuccatī*”（不断地转起，称为轮回）。{{para|id=65-975|title=visuddhimagga 975|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=104-341|title=sumaṅgalavilāsinī 341|style=reference}}与[[sāratthappakāsinī]]{{para|id=134-352|title=sāratthappakāsinī 352|style=reference}}也引用了这首偈。[[sāratthappakāsinī]]在《无始相应》注中简述：“*Saṃsāroti khandhādīnaṃ avicchinnappavattā paṭipāṭi*”（轮回，就是蕴等不断转起的次第）。{{para|id=134-619|title=sāratthappakāsinī 619|style=reference}}[[therīgāthāaṭṭhakathā]]则说它是“*kilesakammavipākavaṭṭabhūtānaṃ khandhāyatanādīnaṃ paṭipāṭipavattisaṅkhāto saṃsāro*”（作为烦恼、业、果报三轮转的蕴、处等次第转起，名为轮回）。{{para|id=106-4468|title=therīgāthā-aṭṭhakathā 4468|style=reference}}
 
 ## 无始的轮回
 
@@ -28,9 +28,9 @@ saṃsāra 来自词根 sar（行走）加前缀 saṃ。[[saddanītippakaraṇa
 
 ## 渴爱为伴
 
-[[manorathapūraṇī]]解释《渴爱生起经》的“以渴爱为伴”：“*ayañhi satto anamatagge saṃsāravaṭṭe saṃsaranto na ekakova saṃsarati, taṇhaṃ pana dutiyikaṃ labhantova saṃsarati*”（这有情在无始的轮回轮转中流转，并非独自流转，而是得渴爱为伴侣而流转）；偈中的“轮回”指“*khandhadhātuāyatanānaṃ paṭipāṭiṃ*”（蕴、界、处的次第）。{{para|id=100-1033|title=manorathapūraṇī 1033|style=reference}}[[itivuttaka-aṭṭhakathā]]也说，有情走向“*khandhādīnaṃ aparāparuppattisaṅkhātaṃ saṃsāraṃ*”（名为蕴等一再生起的轮回）而不得解脱，原因是“*Taṇhāyogayuttattā*”（因为与渴爱之轭相系）。{{para|id=124-970|title=itivuttaka-aṭṭhakathā 970|style=reference}}
+[[manorathapūraṇī]]解释《渴爱生起经》的“以渴爱为伴”：“*ayañhi satto anamatagge saṃsāravaṭṭe saṃsaranto na ekakova saṃsarati, taṇhaṃ pana dutiyikaṃ labhantova saṃsarati*”（这有情在无始的轮回轮转中流转，并非独自流转，而是得渴爱为伴侣而流转）；偈中的“轮回”指“*khandhadhātuāyatanānaṃ paṭipāṭiṃ*”（蕴、界、处的次第）。{{para|id=100-1033|title=manorathapūraṇī 1033|style=reference}}[[itivuttakaaṭṭhakathā]]也说，有情走向“*khandhādīnaṃ aparāparuppattisaṅkhātaṃ saṃsāraṃ*”（名为蕴等一再生起的轮回）而不得解脱，原因是“*Taṇhāyogayuttattā*”（因为与渴爱之轭相系）。{{para|id=124-970|title=itivuttaka-aṭṭhakathā 970|style=reference}}
 
-[[therīgāthā-aṭṭhakathā]]解释“愚者的轮回漫长”：“*Yathā hi anupacchinnattā avijjātaṇhānaṃ aparicchinnatāyeva bhavapabandhassa pubbā koṭi na paññāyati, evaṃ parāpi koṭīti*”（因为无明与渴爱未被断除，有的相续没有界限，所以前际不可得知，后际也同样如此）。{{para|id=106-4468|title=therīgāthā-aṭṭhakathā 4468|style=reference}}[[nettippakaraṇa-aṭṭhakathā]]解释《导论》“这轮回……”一段时说，前面的无明是后面的无明之因，如种子之于芽。{{para|id=121-537|title=nettippakaraṇa-aṭṭhakathā 537|style=reference}}
+[[therīgāthāaṭṭhakathā]]解释“愚者的轮回漫长”：“*Yathā hi anupacchinnattā avijjātaṇhānaṃ aparicchinnatāyeva bhavapabandhassa pubbā koṭi na paññāyati, evaṃ parāpi koṭīti*”（因为无明与渴爱未被断除，有的相续没有界限，所以前际不可得知，后际也同样如此）。{{para|id=106-4468|title=therīgāthā-aṭṭhakathā 4468|style=reference}}[[nettippakaraṇaaṭṭhakathā]]解释《导论》“这轮回……”一段时说，前面的无明是后面的无明之因，如种子之于芽。{{para|id=121-537|title=nettippakaraṇa-aṭṭhakathā 537|style=reference}}
 
 ## 对轮回的迷惑
 
@@ -46,7 +46,7 @@ saṃsāra 来自词根 sar（行走）加前缀 saṃ。[[saddanītippakaraṇa
 
 [[cūḷaniddesapāḷi]]解释“以识灭，这在此灭尽”时说，以预流道智灭行作识，“*satta bhave ṭhapetvā anamatagge saṃsāre ye uppajjeyyuṃ nāmañca rūpañca, etthete nirujjhanti*”（除了七有之外，在无始的轮回中本应生起的名与色，在此都灭尽了），一来道、不还道、阿拉汉道依次灭除其余，阿拉汉般涅槃时最后的识灭尽。{{para|id=150-717|title=cūḷaniddesapāḷi 717|style=reference}}
 
-[[theragāthā-aṭṭhakathā]]解释长老偈“这是最后的身”时说：“*jātimaraṇa sahito khandhādipaṭipāṭisaññito saṃsāro idāni āyatiṃ punabbhavābhāvato punabbhavo natthi, ayamantimā jātīti attho*”（伴随生死、名为蕴等次第的轮回，如今因为未来不再有再有，所以没有再有；意思是这是最后的生）。{{para|id=128-4447|title=theragāthā-aṭṭhakathā 4447|style=reference}}
+[[theragāthāaṭṭhakathā]]解释长老偈“这是最后的身”时说：“*jātimaraṇa sahito khandhādipaṭipāṭisaññito saṃsāro idāni āyatiṃ punabbhavābhāvato punabbhavo natthi, ayamantimā jātīti attho*”（伴随生死、名为蕴等次第的轮回，如今因为未来不再有再有，所以没有再有；意思是这是最后的生）。{{para|id=128-4447|title=theragāthā-aṭṭhakathā 4447|style=reference}}
 
 {{ref}}
 

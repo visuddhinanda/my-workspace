@@ -1,0 +1,13 @@
+ROW	pāvuraṇa	3	律		披衣	律中比库尼乞求的外披衣，分冬用重衣、夏用轻衣，限价	201-2767 轻衣价限、比库尼舍堕；139-1078 garupāvuraṇa 冬季披衣；202-769 十六迦利沙般
+ROW	pāvuraṇa	3	非术语		披盖物	作普通词时指披裹身体的布、外衣、被毯，常与 attharaṇa 并列	95-652 DN 富贵者得细软敷具披盖物；149-249/118-78 attharaṇā pāvuraṇā 释为裹身披用；112-4219 冬用披盖；样本多数为普通义，律中专义只见比库尼重衣轻衣条
+VAR	pāvuraṇa	pāpuraṇa（sī. syā. pī.，95-652）
+KEEP	saddhāpaṭilābha	93-275/164-1009 so tena saddhāpaṭilābhena samannāgato 获得信；100-72 世间皈依=于佛等获得信；均为普通复合词，非固定术语
+ROW	sahapayoga	1			同时加行	律中五种盗取之一：正施盗取动作（移离原处等）的阶段	205-477 payogena saha vattamāno avahāro sahapayogo；138-1276/207-1347 五盗之二，ṭhānācāvanavasena；205-502 至同时加行则前加行罪止息；原译「自作加行」不合语料（与 pubbapayogapañcaka 行「同时加行」一致）
+ROW	setaka	3	地名		塞达咖	松巴国的市镇（SN 多作 Sedaka）	171-553 sumbhesu viharati setakaṃ nāma sumbhānaṃ nigamo；同镇 171-982/985、110-2393 作 sedakaṃ；语料中无 Desaka 拼写（desakaṃ 皆为「说者」），原译「德萨咖」改按 Sedaka/Setaka 音译，tag 专名→地名
+ROW	setaka	3	非术语		白的	作普通词时义为白色（白衣即在家衣）、水清无泥	68-228/201-3287 setakāni datvā 给白衣令还俗；104-630 setakā=nikkaddamā；138-2016 parisuddho；216-1439 白色涂料
+ASK	siluccaya	现行「国王 岩聚王：一万五千劫前八位同名王」在语料中找不到：本地 46 处样本及 --lemma siluccaya 全部命中均为「山」（21-1994 山的同义词；113-4848 siluccayo meru；143-6029 nerū nagānaṃ pavaro siluccayo；101-618 himavā…aññe siluccaye），另查 siluccayasanāmakā 等 0 条。是否删去国王行、改为类 0 非术语「山」？若该王出自他书或异拼，请指明
+KEEP	sītavana	167-3105 rājagahe viharati sītavane；136-85/101-671 evaṃnāmake susāne 王舍城寒林；129-2124/162-2291 supupphite sītavane, sītale girikandare 诗中泛指，普通义行成立
+KEEP	tadanudhammatā	74-2423/151-202 tadanudhammatā sati santiṭṭhati 住分；183-754/97-1895 释为 tadanurūpasabhāvo 与之相应的性质，描述语而非固定术语
+ROW	toraṇa	1			门楼	城门、宫殿或住处入口的牌楼式大门；律中许可寺院设立	216-1567 anujānāmi koṭṭhakaṃ…toraṇaṃ 许可；21-701/9-602 toraṇaṃ tu bahidvāraṃ 外门；111-560 nagaradvārasaṅkhātaṃ toraṇaṃ；1-550/104-132 足下吉相之一；原解释只言住处，语料多为城门宫门
+KEEP	upasamānussati	64-1185/99-1422 upasamaṃ ārabbha uppannā anussati，以诸苦寂止（涅槃）为所缘；201-4167 十随念之一
+ROW	aniruddha	0	非术语		未灭的	作普通词时义为尚未灭、未止息（诸法、心、禅支等）；人名 Anuruddha 偶误作此形	样本 47 处均为「未灭」：165-421 pītisukhaṃ aniruddhaṃ；77-703 paccuppannaṃ aniruddhaṃ；130-2648 cittaṃ aniruddhaṃ；人名仅 171-1013 yenāyasmā aniruddho 一处，同段即作 anuruddhena，系误植，不立专名行（阿那律见 anuruddha）

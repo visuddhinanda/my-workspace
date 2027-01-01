@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 ### 对证道无欲
 
-注释书解释“无欲者”时说：“*Acchandikāti kattukamyatākusalacchandarahitā. Uttarakurukā manussā acchandikaṭṭhānaṃ paviṭṭhā*”（“无欲者”，即没有想作的善欲者；北俱卢人属于无欲者之列）。{{para|id=97-2041|title=vibhaṅga-aṭṭhakathā 2041|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]{{para|id=120-1439|title=paṭisambhidāmagga-aṭṭhakathā 1439|style=reference}}、《增支部六集复注》{{para|id=183-780|title=chakkanipāta-ṭīkā 780|style=reference}}与[[līnatthappakāsanā]]{{para|id=186-210|title=līnatthappakāsanā 210|style=reference}}{{para|id=192-1765|title=līnatthappakāsanā 1765|style=reference}}{{para|id=195-1104|title=līnatthappakāsanā 1104|style=reference}}所说全同。《清净道论大复注》说北俱卢人与魔等一样，因为没有求涅槃之欲而属于无欲者{{para|id=66-655|title=visuddhimagga-mahāṭīkā 655|style=reference}}；《断痴论》说他们对修道“*uttarakurukādayo viya acchandikā*”（如北俱卢人等那样无欲）。{{para|id=180-2352|title=mohavicchedanī 2352|style=reference}}
+注释书解释“无欲者”时说：“*Acchandikāti kattukamyatākusalacchandarahitā. Uttarakurukā manussā acchandikaṭṭhānaṃ paviṭṭhā*”（“无欲者”，即没有想作的善欲者；北俱卢人属于无欲者之列）。{{para|id=97-2041|title=vibhaṅga-aṭṭhakathā 2041|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]{{para|id=120-1439|title=paṭisambhidāmagga-aṭṭhakathā 1439|style=reference}}、《增支部六集复注》{{para|id=183-780|title=chakkanipāta-ṭīkā 780|style=reference}}与[[līnatthappakāsanā]]{{para|id=186-210|title=līnatthappakāsanā 210|style=reference}}{{para|id=192-1765|title=līnatthappakāsanā 1765|style=reference}}{{para|id=195-1104|title=līnatthappakāsanā 1104|style=reference}}所说全同。《清净道论大复注》说北俱卢人与魔等一样，因为没有求涅槃之欲而属于无欲者{{para|id=66-655|title=visuddhimagga-mahāṭīkā 655|style=reference}}；《断痴论》说他们对修道“*uttarakurukādayo viya acchandikā*”（如北俱卢人等那样无欲）。{{para|id=180-2352|title=mohavicchedanī 2352|style=reference}}
 
 ### 其他记载
 
@@ -94,13 +94,13 @@ content_type: markdown-e2
 
 《譬喻》的偈颂说，弟子们“*Aññe ca uttarakuruṃ, esanāya durāsadā*”（还有一些〔弟子〕前往北俱卢洲寻求〔饮食〕，他们难以接近）。{{para|id=143-572|title=therāpadānapāḷi 572|style=reference}}{{para|id=107-1640|title=apadāna-aṭṭhakathā 1640|style=reference}}《譬喻义注》解释：“*ekacce uttarakuruṃ dīpaṃ gacchanti, te durāsadā etesu ṭhānesu esanāya gavesanāya paccayapariyesanāya gacchantīti sambandho*”（有些前往北俱卢洲；他们难以接近，为了寻求资具而前往这些地方，这样连读）。{{para|id=107-1641|title=apadāna-aṭṭhakathā 1641|style=reference}}《譬喻》另一处也说有人依自己的力量前往北俱卢洲。{{para|id=143-13310|title=therāpadānapāḷi 13310|style=reference}}
 
-义注多处讲述七位比库登山修行的故事：其中最年长者证得阿拉汉后，在无热恼池洗漱，从北俱卢洲取来食物请其余比库吃，他们拒绝，说要等自己也证得殊胜时再自己去取。见于[[manorathapūraṇī]]的达巴末罗子（[[dabba]]）事{{para|id=99-901|title=manorathapūraṇī 901|style=reference}}、《譬喻义注》{{para|id=107-3458|title=apadāna-aṭṭhakathā 3458|style=reference}}、《法句义注》{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}与[[udāna-aṭṭhakathā]]的巴希亚木衣（[[bāhiya]]）事{{para|id=123-291|title=udāna-aṭṭhakathā 291|style=reference}}，以及《经集义注》的萨毗亚（[[sabhiya]]）事。{{para|id=125-1816|title=suttanipāta-aṭṭhakathā 1816|style=reference}}
+义注多处讲述七位比库登山修行的故事：其中最年长者证得阿拉汉后，在无热恼池洗漱，从北俱卢洲取来食物请其余比库吃，他们拒绝，说要等自己也证得殊胜时再自己去取。见于[[manorathapūraṇī]]的达巴末罗子（[[dabba]]）事{{para|id=99-901|title=manorathapūraṇī 901|style=reference}}、《譬喻义注》{{para|id=107-3458|title=apadāna-aṭṭhakathā 3458|style=reference}}、《法句义注》{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}与[[udānaaṭṭhakathā]]的巴希亚木衣（[[bāhiya]]）事{{para|id=123-291|title=udāna-aṭṭhakathā 291|style=reference}}，以及《经集义注》的萨毗亚（[[sabhiya]]）事。{{para|id=125-1816|title=suttanipāta-aṭṭhakathā 1816|style=reference}}
 
 ### 其他
 
 《塔史》（[[thūpavaṃsa]]）记载，建大塔时僧团派两位漏尽的沙马内拉乌达拉（Uttara）与苏玛那（Sumana）去北俱卢洲取来石板，放在舍利室中。{{para|id=53-507|title=thupavaṃsa 507|style=reference}}《舍利史》以“北俱卢洲”比喻国土丰饶，说它像阿拉咖曼达城（[[ālakamandā]]）一样是金银等宝物之地。{{para|id=56-322|title=dhātuvaṃsa 322|style=reference}}
 
-《法句义注》记载光明财官（[[jotika]]）的妻子是与他同造福业的女人，生在北俱卢洲，由天神带来，带着一筒米和三块光石{{para|id=122-5116|title=dhammapada-aṭṭhakathā 5116|style=reference}}；光明长老证得阿拉汉时，天神又把她带回北俱卢洲。{{para|id=122-5138|title=dhammapada-aṭṭhakathā 5138|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]亦记此事。{{para|id=120-2403|title=paṭisambhidāmagga-aṭṭhakathā 2403|style=reference}}
+《法句义注》记载光明财官（[[jotika]]）的妻子是与他同造福业的女人，生在北俱卢洲，由天神带来，带着一筒米和三块光石{{para|id=122-5116|title=dhammapada-aṭṭhakathā 5116|style=reference}}；光明长老证得阿拉汉时，天神又把她带回北俱卢洲。{{para|id=122-5138|title=dhammapada-aṭṭhakathā 5138|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]亦记此事。{{para|id=120-2403|title=paṭisambhidāmagga-aṭṭhakathā 2403|style=reference}}
 
 《佛种姓义注》说，在那勒德佛（[[nārada]]）时，菩萨为仙人，前往北俱卢洲取来食物，七日供养佛陀与随从。{{para|id=108-2491|title=buddhavaṃsa-aṭṭhakathā 2491|style=reference}}《本生义注》说，有神通的仙人们乞食时有的前往北俱卢洲{{para|id=115-1739|title=jātaka-aṭṭhakathā 1739|style=reference}}；《索那难陀本生》说难陀智者在北俱卢洲乞食。{{para|id=114-2645|title=jātaka-aṭṭhakathā 2645|style=reference}}[[manorathapūraṇī]]说赤马（[[rohitassa]]）在乞食时到北俱卢洲乞食，在世界边缘进食。{{para|id=100-1241|title=manorathapūraṇī 1241|style=reference}}《导论义注》解释某人的偈说，他曾生在长寿的北俱卢人中。{{para|id=121-906|title=nettippakaraṇa-aṭṭhakathā 906|style=reference}}
 

@@ -1,0 +1,12 @@
+KEEP	khara	样本均为普通义粗硬、剧烈：164-81、166-810 dukkhā tibbā kharā 剧苦；125-1774 kakkhaḷā pharusā；9-1903 词根释义；卡拉夜叉（Sūciloma 之友）为少数专名义，现行两行合理
+KEEP	rattindiva	全为普通词昼夜：202-2126 ratti ca divo ca；180-2232 四大王天一昼夜；122-1443 整日夜
+KEEP	tuṇhībhūta	全为普通义沉默：164-1210 萨遮迦沉默；207-644 律中默然站立（仍是普通义）；209-1989 布萨默然
+KEEP	abhiṇhaṃ	全为副词经常、屡屡：88-480 应常省察；22-413 释为 abhikkhaṇaṃ
+KEEP	parikkhīṇa	普通分词已尽：92-331 āsavā parikkhīṇā；171-2684 苦蕴已尽；110-2910 蒜已用尽
+ROW	saṅga	3	经论		执着	贪、瞋、痴、慢、见五着；经中泛指系着、执着	原 tag「论」过窄：74-2914 论中列五着，但经中同义常见——191-868 kāmā hi loke saṅgo、112-1728 saṅgaṃ loke upaccaguṃ、124-1446 七着、97-2222 五着；建议 tag 改为「经论」，交用户再确认
+ROW	saṅga	3	非术语		律摄（缩略）；着（词根释义）	作普通词时见于引注缩略 vi. saṅga.（律摄）及词根释义 saṅge，不是五着	照抄现行：212-758、211-941 vi. saṅga. aṭṭha.；16-370 sanja saṅge
+VAR	saṅga	167-627 paṅkaṃ 异读 saṅgaṃ（sī. syā.）
+KEEP	kaṇṭaka	214-1308~1312 Kaṇṭaka 沙马内拉（驱摈学处）；余为普通义刺、障碍：113-6615 脚被刺扎、77-1109 禅那之刺、82-559；另见 Kaṇṭaka 塔（锡兰 cetiyapabbata）极少，未单列
+KEEP	lūkha	全为普通义粗劣、憔悴：95-1819 lūkha vā paṇīta 粗或精食；215-1565 kisā lūkhā 消瘦；149-2619 粗衣
+KEEP	pavedeti	普通动词宣说、表明：93-472 sayaṃ abhiññā sacchikatvā pavedeti；103-782 释为 bodheti viññāpeti pakāseti；126-1870 表露喜悦
+KEEP	paṭisañcikkhati	普通动词审思、省察：88-646 bhikkhu iti paṭisañcikkhati；132-158 注释同义

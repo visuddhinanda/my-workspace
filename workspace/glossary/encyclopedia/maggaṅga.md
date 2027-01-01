@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]解释《法集论》中“道支、道所摄”一语：“*maggassa aṅganti maggaṅgaṃ; maggakoṭṭhāsoti attho*”（道的支分，所以是道支，意思是道的部分）；“*evaṃ magge pariyāpannanti maggapariyāpannaṃ. Maggasannissitanti attho*”（如此包含在道中，所以是“道所摄”，意思是依止于道）。{{para|id=96-1655|title=dhammasaṅgaṇī-aṭṭhakathā 1655|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]解释《法集论》中“道支、道所摄”一语：“*maggassa aṅganti maggaṅgaṃ; maggakoṭṭhāsoti attho*”（道的支分，所以是道支，意思是道的部分）；“*evaṃ magge pariyāpannanti maggapariyāpannaṃ. Maggasannissitanti attho*”（如此包含在道中，所以是“道所摄”，意思是依止于道）。{{para|id=96-1655|title=dhammasaṅgaṇī-aṭṭhakathā 1655|style=reference}}
 
 [[abhidhammatthavibhāvinīṭīkā]]给出两种解释：“*Sugatiduggatīnaṃ, nibbānassa ca abhimukhaṃ pāpanato maggā, tesaṃ pathabhūtāni aṅgāni, maggassa vā aṭṭhaṅgikassa aṅgāni maggaṅgāni*”（因为引导趋向善趣、恶趣与涅槃，所以是“道”；作为这些道之路径的支分，或八支之道的支分，名为道支）；又说：“*Micchādiṭṭhiādayo duggatimaggattā maggaṅgāni*”（邪见等因为是通往恶趣之道，也是道支）。{{para|id=178-1589|title=abhidhammatthavibhāvinīṭīkā 1589|style=reference}}
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 在[[paṭṭhāna]]的道缘中，道支的范围较广。[[visuddhimagga]]说：“*Yato tato vā niyyānaṭṭhena upakārakāni kusalādibhedāni dvādasa maggaṅgāni maggapaccayo*”（以从任何处出离之义作助益的、分为善等的十二道支，是道缘）；并说“*Ete pana dvepi jhānamaggapaccayā dvipañcaviññāṇāhetukacittesu na labbhantīti veditabbā*”（应知这两种缘——禅缘与道缘——在双五识与无因心中都不可得）。{{para|id=65-940|title=visuddhimagga 940|style=reference}}
 
-[[paṭṭhānappakaraṇa-aṭṭhakathā]]列出十二支：“*ahetukacittuppādavajjesu sesacittesu uppannāni paññā, vitakko, sammāvācākammantājīvā, vīriyaṃ, sati, samādhi, micchādiṭṭhi, micchāvācākammantājīvāti imāni dvādasaṅgāni*”（在除无因心生起以外的其余心中生起的慧、寻、正语、正业、正命、精进、念、定、邪见、邪语、邪业、邪命，这十二支）；又说“*Maggassa pana hetupacchimakattā ahetukacittesu maggaṅgāni na uddhaṭāni*”（因为道以因为最低条件，所以在无因心中不举道支）。{{para|id=98-2054|title=paṭṭhānappakaraṇa-aṭṭhakathā 2054|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]列出十二支：“*ahetukacittuppādavajjesu sesacittesu uppannāni paññā, vitakko, sammāvācākammantājīvā, vīriyaṃ, sati, samādhi, micchādiṭṭhi, micchāvācākammantājīvāti imāni dvādasaṅgāni*”（在除无因心生起以外的其余心中生起的慧、寻、正语、正业、正命、精进、念、定、邪见、邪语、邪业、邪命，这十二支）；又说“*Maggassa pana hetupacchimakattā ahetukacittesu maggaṅgāni na uddhaṭāni*”（因为道以因为最低条件，所以在无因心中不举道支）。{{para|id=98-2054|title=paṭṭhānappakaraṇa-aṭṭhakathā 2054|style=reference}}
 
 [[abhidhammatthavibhāvinīṭīkā]]指出，就法的自性计，道支只有九种：“*maggaṅgā nava micchāsaṅkappavāyāmasamādhīnaṃ vitakkavīriyacittekaggatāsabhāvena sammāsaṅkappādīhi ekato gahitattā*”（道支是九种，因为邪思惟、邪精进、邪定以寻、精进、心一境性的自性，与正思惟等合为一）。{{para|id=178-1599|title=abhidhammatthavibhāvinīṭīkā 1599|style=reference}}
 

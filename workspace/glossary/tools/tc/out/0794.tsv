@@ -1,0 +1,11 @@
+KEEP	tintiṇika	语料仅 3 处全作罗望子（酸角）：200-4253 果名；201-2003 =ciñcā；209-1167 果名注释；专名义本地语料未见，证据不足不删
+KEEP	tipiṭakālaṅkāra	62-646 国王赐名号；62-649、62-894 比库名号（sāsanavaṃsa）
+ROW	tuttha	0	非术语		蓝矾	作普通词时指蓝矾（药）或蓝靛类植物，多见辞书	语料仅 3 处全在辞书/语法书：9-1600 =nīlī 蓝靛；9-1602 rasañjana/nīlī；13-2952 tutthaṃ=osadhaṃ 药；「满足」实为 tuṭṭha，「图达居士」CST 亦不作 tuttha（--lemma 检索无人名用例）
+KEEP	uddesavibhaṅgasutta	132-819、166-1072、166-1099 中部第138经标题
+KEEP	uddhaṃsota-akaniṭṭhagāmī	语料分写 uddhaṃsoto akaniṭṭhagāmī（共 70 段）：76-230 人施设定义；67-1816 清净道论大复注；术语与译名无误
+KEEP	upajotiya	148-8147、113-3841/3843 本生：三守门人之一（upajotiyo ca upajjhāyo ca gaṇḍakucchi）
+ROW	upasampadāvagga	1			具足戒品	增支部五集第二十六品	88-1552 「(26)6. Upasampadāvaggo」pañcakanipāta；88-1575 品末；原解释「第十六品」有误
+VAR	upajotiya	gaṇḍakucchi 异读 aṇḍakucchi（sī. syā. pī.）
+KEEP	uppādasaṃyutta	169-1164、169-1186 相应部第26相应标题；135-452 义注
+KEEP	upārambhanā	74-2848 upārambha 同义词列；97-2206 义注 punappunaṃ upārambhanā；普通词
+KEEP	ussadagata	74-2483、74-2486 āsevitāni…ussadagatāni；97-2037 =vepullagatāni 增盛；普通词

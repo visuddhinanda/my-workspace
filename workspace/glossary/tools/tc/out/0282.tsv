@@ -1,0 +1,14 @@
+ROW	somā	1			索马	人名：索马长老尼，或拘萨罗王后索马（与萨库拉为姊妹）	41-199、167-1991 索马比库尼（魔罗诱惑）；165-1152/1153 somā ca bhaginī sakulā ca bhaginī（中部·拘萨罗王后）；同名异人译名相同，不拆行；「其他」行无具体所指，并入。样本中大量 somaṃ 是 so imaṃ 连声（156-567、153-536、167-2446），非本词
+ROW	tūlikā	3	律		棉褥	填三种棉絮的褥子，高广大床之一，不如法	42-457、93-293 高广大床清单；103-488、206-1453 tiṇṇaṃ tūlānaṃ aññatarapuṇṇā tūlikā；201-3516 ṭhapetvā tūlikaṃ
+ROW	tūlikā	3	非术语		画笔	作普通词时指画师的画笔	104-153 aviraḷā tūlikāya dassitaparicchedā viya dantā（如画笔勾勒的齿）；另一例 chekena cittakārena tūlikāya paricchinditvā（检索）
+ROW	akammaññatā	1			不适业性	心或名身不堪任用之态，用于界定昏沉与睡眠	73-2035 cittassa akammaññatā=thina；73-1948 kāyassa akammaññatā=middha；96-2311 kāya=khandhattaya 名身；原解释只说心，不全
+KEEP	anibbatta	74-23、74-56 ajātā anibbattā anuppannā 同义串；180-1958 anuppannānaṃ=anibbattānaṃ；65-1556 anibbattena na jāto；均普通词「未生起」
+ROW	dhammasaññā	2			法想	六想之一，缘法所缘而生的想	168-695 dhammadhātuṃ paṭicca uppajjati dhammasaññā；74-720 六想；170-724；经论用法占绝大多数，按主义项不带 tag 规则把「经论」tag 去掉
+ROW	dhammasaññā	2	律		如法想	律判罪「adhamme dhammasaññā」，把非法甘马/事认作如法	200-7078 adhamme dhammasaññāya；201-2892 adhamme dhammasaññāya dukkaṭaṃ；另 126-2337（蛙以为是法）属普通用法，少见
+KEEP	kammāyatana	118-728 kammameva kammāyatanaṃ, kasigorakkhakammādinā；97-2163 pāpakaṃ kammāyatanaṃ=渔猎等业；74-2595 与 sippāyatana 并列；普通词「职业」
+KEEP	khajja	203-312 piṭṭhaṃ mūlaṃ phalaṃ khajjaṃ（律·时分食）；17-3460 khajjaṃ khādanīyaṃ；163-573 khajjaṃ bhojjaṃ；另有同形动词 khajjanti「被吃」（215-802）与文法书词根条目（9-912），非本词
+ROW	kāma-loka			kāmaloka			连字符拼写在语料中 0 条；语料作 kāmaloka（检索 54 段：178-1377 sabbasmimpi kāmaloke；23-1134 kāmadhātuyanti kāmaloke）；总表无 kāmaloka 行，一并新建
+ROW	kāmaloka	1			欲界	欲望支配的生存界（四恶趣、人间、六欲天），论疏多用	24-269 ekādasavidhe kāmaloke；176-354 idhāti kāmaloke, tatthāti brahmaloke；173-2211 与 rūpaloka 对举；与 kāmāvacara、kāmadhātu 同译「欲界」
+ROW	lokanāthā			lokanātha			样本与检索所见 lokanāthā 均为 lokanātha（阳性）的复数/呼格，指诸佛（190-19 lokahitatthameva lokanāthā tiṭṭhanti；195-413 kassapabuddhādayo lokanāthā；60-106）；检索 lokanāthā/lokanāthāya 等，未见维阇耶巴忽一世之女「世主女」用例，专名行无语料支持，删去（如需保留请用户决定）
+ROW	lokanātha	1			世间怙主	佛的称号	163-1107 lokanāthaṃ anuttaraṃ；103-41 parinibbute bhagavati lokanāthe；145-125 lokanāthaṃ namassatha；63-13482 指弥勒佛；固定佛号，按术语处理（原为非术语）
+KEEP	maṃsalohita	149-2707 upasussatu maṃsalohitaṃ；122-1963 以血肉祭神；97-271 maṃsalohitehi asamphuṭṭhokāso；普通词「血肉」

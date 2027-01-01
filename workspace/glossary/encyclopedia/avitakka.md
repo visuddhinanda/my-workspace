@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[visuddhimagga]]解释第二禅定义语中的“无寻无伺”：“*Avitakkaṃ avicāran ti bhāvanāya pahīnattā etasmiṃ, etassa vā vitakko natthīti avitakkaṃ. Imināva nayena avicāraṃ*”（“无寻无伺”：由于已经通过修习而断除，在此〔禅〕中、或此〔禅〕的寻不存在，所以是无寻；依同样的方式〔理解〕无伺）。同段引《分别论》说：“*iti ayañca vitakko ayañca vicāro santā honti samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantikatā, tena vuccati avitakkaṃ avicāran*”（如是此寻与此伺已寂静、已止息、已寂止、已没、已全没、已消失、已全消失、已干、已全干、已终尽，因此称为无寻无伺）。{{para|id=64-994|title=visuddhimagga 994|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说全同。{{para|id=96-1430|title=dhammasaṅgaṇī-aṭṭhakathā 1430|style=reference}}
+[[visuddhimagga]]解释第二禅定义语中的“无寻无伺”：“*Avitakkaṃ avicāran ti bhāvanāya pahīnattā etasmiṃ, etassa vā vitakko natthīti avitakkaṃ. Imināva nayena avicāraṃ*”（“无寻无伺”：由于已经通过修习而断除，在此〔禅〕中、或此〔禅〕的寻不存在，所以是无寻；依同样的方式〔理解〕无伺）。同段引《分别论》说：“*iti ayañca vitakko ayañca vicāro santā honti samitā vūpasantā atthaṅgatā abbhatthaṅgatā appitā byappitā sositā visositā byantikatā, tena vuccati avitakkaṃ avicāran*”（如是此寻与此伺已寂静、已止息、已寂止、已没、已全没、已消失、已全消失、已干、已全干、已终尽，因此称为无寻无伺）。{{para|id=64-994|title=visuddhimagga 994|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说全同。{{para|id=96-1430|title=dhammasaṅgaṇī-aṭṭhakathā 1430|style=reference}}
 
-“无寻”也可以指本来就没有寻的心。[[abhidhammāvatāra-purāṇaṭīkā]]区分两种无寻：“*aññattha vitakko jhānacittena vippahīno bhāsito, imesu pana neva jhānacittena pahīnā, pakatiyā vitakkavirahitāni dvipañcaviññāṇāni*”（别处所说的寻是由禅心断除的，而这里〔的双五识〕不是由禅心断除，双五识本来就没有寻）。{{para|id=179-138|title=abhidhammāvatāra-purāṇaṭīkā 138|style=reference}}
+“无寻”也可以指本来就没有寻的心。[[abhidhammāvatārapurāṇaṭīkā]]区分两种无寻：“*aññattha vitakko jhānacittena vippahīno bhāsito, imesu pana neva jhānacittena pahīnā, pakatiyā vitakkavirahitāni dvipañcaviññāṇāni*”（别处所说的寻是由禅心断除的，而这里〔的双五识〕不是由禅心断除，双五识本来就没有寻）。{{para|id=179-138|title=abhidhammāvatāra-purāṇaṭīkā 138|style=reference}}
 
 ## 有寻二法中的无寻法
 
@@ -40,13 +40,13 @@ content_type: markdown-e2
 
 ### 他心智与无寻定
 
-[[paṭisambhidāmagga-aṭṭhakathā]]解释他心智能知入无寻无伺定者的心：“*Avitakkaṃ avicāraṃ samādhin ti vitakkavicārakkhobhavirahitasantacittassāpi jānanasamatthataṃ dassentena vuttaṃ*”（“无寻无伺定”，是为了显示〔他心智〕连离寻伺之扰动的寂静心也能知道才说的）。{{para|id=120-2453|title=paṭisambhidāmagga-aṭṭhakathā 2453|style=reference}}
+[[paṭisambhidāmaggaaṭṭhakathā]]解释他心智能知入无寻无伺定者的心：“*Avitakkaṃ avicāraṃ samādhin ti vitakkavicārakkhobhavirahitasantacittassāpi jānanasamatthataṃ dassentena vuttaṃ*”（“无寻无伺定”，是为了显示〔他心智〕连离寻伺之扰动的寂静心也能知道才说的）。{{para|id=120-2453|title=paṭisambhidāmagga-aṭṭhakathā 2453|style=reference}}
 
 ## 果报与证得
 
-[[jātaka-aṭṭhakathā]]解释“以无寻禅往生光音天”的偈句：“*Avitakkena jhānena, hoti ābhassarūpagoti so puggalo tathā katvā paṭiladdhena dutiyena jhānena ābhassarabrahmalokūpago hotīti*”（“以无寻禅，往生光音”：此人如此修习，以所得的第二禅往生光音梵天界）。{{para|id=110-2904|title=jātaka-aṭṭhakathā 2904|style=reference}}
+[[jātakaaṭṭhakathā]]解释“以无寻禅往生光音天”的偈句：“*Avitakkena jhānena, hoti ābhassarūpagoti so puggalo tathā katvā paṭiladdhena dutiyena jhānena ābhassarabrahmalokūpago hotīti*”（“以无寻禅，往生光音”：此人如此修习，以所得的第二禅往生光音梵天界）。{{para|id=110-2904|title=jātaka-aṭṭhakathā 2904|style=reference}}
 
-[[therīgāthā-aṭṭhakathā]]解释长老尼偈“得无寻”：“*dutiyajjhānapādakassa aggaphalassa adhigamena avitakkassa lābhinī amhīti yojanā*”（应连结为：由于证得以第二禅为基础的最上果，我是得无寻者）。{{para|id=106-1153|title=therīgāthā-aṭṭhakathā 1153|style=reference}}
+[[therīgāthāaṭṭhakathā]]解释长老尼偈“得无寻”：“*dutiyajjhānapādakassa aggaphalassa adhigamena avitakkassa lābhinī amhīti yojanā*”（应连结为：由于证得以第二禅为基础的最上果，我是得无寻者）。{{para|id=106-1153|title=therīgāthā-aṭṭhakathā 1153|style=reference}}
 
 {{ref}}
 

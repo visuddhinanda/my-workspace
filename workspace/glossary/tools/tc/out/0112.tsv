@@ -1,0 +1,10 @@
+ASK	sāmañña-phala	--lemma sāmañña-phala 0 条，带连字符的拆写形；语料作 sāmaññaphala（--lemma 348 段：95-1430 四沙门果、103-721 ariyaphalaṃ sāmaññaphalaṃ、130-1303 Sāmaññaphale 指沙门果经），但总表无 sāmaññaphala 主词头（只有 sāmaññaphalasutta）。建议词头改为 sāmaññaphala（类1 沙门果，解释不变）；若保留本行则应改重定向，但需先建主词头（同 ariya-sacca 先例）
+KEEP	ucca	201-3707 高座；89-551 高贵家族；122-5087 高声，均为普通形容词「高」
+ROW	akkhāta	0	非术语		所说的	作普通词时指「已宣说的、已讲述的」（akkhāti 过去分词）。	现行译名「未说的」错误（那是 anakkhāta）：134-172 suṭṭhu akkhāto kathito；123-1162 desitaṃ akkhātaṃ pakāsitaṃ；130-500 anakkhātassa maggassa akkhātā；170-1340 vūpasamo akkhāto
+KEEP	bhabba	170-80 bhabbo dukkhakkhayāya；88-1035 bhabbo niyāmaṃ okkamituṃ；217-2765 bhabbo kathinaṃ attharituṃ，均「能够、堪能」
+KEEP	kopa	98-303 kopanti dubbalakodhaṃ（论义）；73-2030 瞋的同义词列；122-3251、164-733 泛指生气；139-350、209-2493 kammaṃ kopeti 另义，解释已提
+KEEP	sabhāga	用户已审；202-1439 律 sabhāgā āpatti；98-17、174-19 论 sabhāgo visabhāgo；118-1243、133-575 泛指相投、适宜，与现行三行一致
+ROW	manoviññāṇa-dhātu			manoviññāṇadhātu			--lemma 0 条，带连字符的拆写形；语料作 manoviññāṇadhātu，总表已有该主词头（意识界，用户已审·百科已写），改重定向
+KEEP	uttarāsaṅga	211-1480 三衣受持/舍；217-2780 以上衣敷迦絺那；216-299 偏袒上衣，律中均指三衣之上衣
+KEEP	kammavipāka	180-2145 ahosi kammaṃ ahosi kammavipāko；98-1069、77-1986 论事；143-11223 以业异熟受苦，均业之果报
+KEEP	saṃvacchara	86-767 dvādasamāsiyo saṃvaccharo；115-3561、214-3513 ekaṃ vassaṃ = ekaṃ saṃvaccharaṃ，均普通「年」

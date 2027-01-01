@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 《断痴论》说：“*Imesu ca pacchimā dve ganthā paṭhamena maggena pahīyanti, byāpādo tatiyena, abhijjhā catūhipi*”（其中后两系由第一[[magga]]断，[[byāpāda]]由第三[[magga]]断，[[abhijjhā]]由〔直到〕第四〔道〕断）。{{para|id=180-1635|title=mohavicchedanī 1635|style=reference}}《大义释义注》说：“*kilesapaṭipāṭiyā abhijjhākāyagantho arahattamaggena pahīyati, byāpādo kāyagantho anāgāmimaggena*”（依[[kilesa]]的次第，贪身系由[[arahattamagga]]断，[[byāpāda]][[kāyagantha]]由[[anāgāmimagga]]断）{{para|id=118-877|title=mahāniddesa-aṭṭhakathā 877|style=reference}}；同书在《离坏经义释》中也说：“*Abhijjhākāyagantho arahattamaggena*”（贪身系由[[arahattamagga]]〔断〕）。{{para|id=118-1320|title=mahāniddesa-aṭṭhakathā 1320|style=reference}}《入阿毗达摩论》说：“*abhijjhākāyagantho catutthamaggañāṇavajjhova*”（贪身系只由第四[[magga]]智断）{{para|id=177-4623|title=abhidhammāvatāro 4623|style=reference}}，并列出四系。{{para|id=177-4612|title=abhidhammāvatāro 4612|style=reference}}《胜义抉择（Paramatthavinicchaya）》亦列出[[abhijjhākāyagantha]]。{{para|id=177-12568|title=paramatthavinicchayo 12568|style=reference}}
 
-《大义释》说[[arahant]]“*Ganthā tassa na vijjanti*”（他没有诸系）。{{para|id=149-1307|title=mahāniddesapāḷi 1307|style=reference}}《法句义注》解释“无爱、无不爱者，即无诸系”时说：“*yesaṃ piyaṃ natthi, tesaṃ abhijjhākāyagantho pahīyati*”（没有所爱的人，断除[[abhijjhākāyagantha]]），没有不爱的人断除[[byāpāda]][[kāyagantha]]。{{para|id=122-3122|title=dhammapada-aṭṭhakathā 3122|style=reference}}
+《大义释》说[[arahanta]]“*Ganthā tassa na vijjanti*”（他没有诸系）。{{para|id=149-1307|title=mahāniddesapāḷi 1307|style=reference}}《法句义注》解释“无爱、无不爱者，即无诸系”时说：“*yesaṃ piyaṃ natthi, tesaṃ abhijjhākāyagantho pahīyati*”（没有所爱的人，断除[[abhijjhākāyagantha]]），没有不爱的人断除[[byāpāda]][[kāyagantha]]。{{para|id=122-3122|title=dhammapada-aṭṭhakathā 3122|style=reference}}
 
 ### 修习与对治
 

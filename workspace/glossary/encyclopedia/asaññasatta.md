@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 名义
 
-[[vibhaṅga-aṭṭhakathā]]解释：“*Asaññasattānan ti saññāvirahitānaṃ sattānaṃ*”（“无想有情”：离开了想的有情）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]说“无想”是以想为代表，指一切名蕴都没有：“*Saññāvirāgabhāvanānibbattarūpasantatimattattā natthi saññā, taṃmukhena vuttāvasesā arūpakkhandhā ca etesanti asaññā. Teyeva sattāti asaññasattā*”（因为他们只是由离想之修习所生的色相续，所以没有想，也没有以想为代表所说的其余无色蕴，因此名“无想”；他们就是有情，所以名无想有情）。{{para|id=178-1311|title=abhidhammatthavibhāvinīṭīkā 1311|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]解释：“*Asaññasattānan ti saññāvirahitānaṃ sattānaṃ*”（“无想有情”：离开了想的有情）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]说“无想”是以想为代表，指一切名蕴都没有：“*Saññāvirāgabhāvanānibbattarūpasantatimattattā natthi saññā, taṃmukhena vuttāvasesā arūpakkhandhā ca etesanti asaññā. Teyeva sattāti asaññasattā*”（因为他们只是由离想之修习所生的色相续，所以没有想，也没有以想为代表所说的其余无色蕴，因此名“无想”；他们就是有情，所以名无想有情）。{{para|id=178-1311|title=abhidhammatthavibhāvinīṭīkā 1311|style=reference}}
 
 [[sumaṅgalavilāsinī]]说经中只提“想”，是以想为说法之首：“*Asaññasattāti desanāsīsametaṃ, acittuppādā rūpamattakaattabhāvāti attho*”（“无想有情”是以〔想〕为说法之首，意思是没有心生起、只有色的自体）。{{para|id=103-574|title=sumaṅgalavilāsinī 574|style=reference}}[[sādhuvilāsinī]]进一步说明这只是说法的方式，并不表示那里有别的无色法：“*na pana tattha aññesaṃ arūpadhammānampi atthitāyāti dasseti*”（并不是表示那里有其他无色法）。{{para|id=188-1349|title=sādhuvilāsinī 1349|style=reference}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ## 往生之因
 
-[[sumaṅgalavilāsinī]]描述往生的过程：有人在外道中出家，修风遍至第四禅，出定后见心的过患，“*citte sati hatthacchedādidukkhañceva sabbabhayāni ca honti, alaṃ iminā cittena, acittakabhāvova santo*”（有心就有断手等苦和一切怖畏，够了，这心！无心的状态才是寂静），禅那未退而死，“*asaññasattesu nibbattati*”（生于无想有情中）。{{para|id=103-574|title=sumaṅgalavilāsinī 574|style=reference}}[[vibhaṅga-aṭṭhakathā]]所说相近：他们认为“*acittakabhāvo nāma sobhano, diṭṭhadhammanibbānametan*”（无心的状态是美好的，这就是现法涅槃），于是“*saññāvirāgaṃ janetvā tatrūpagaṃ pañcamaṃ samāpattiṃ bhāvetvā tattha nibbattanti*”（生起对想的离染，修习导向那里的第五定，而生于彼处）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}
+[[sumaṅgalavilāsinī]]描述往生的过程：有人在外道中出家，修风遍至第四禅，出定后见心的过患，“*citte sati hatthacchedādidukkhañceva sabbabhayāni ca honti, alaṃ iminā cittena, acittakabhāvova santo*”（有心就有断手等苦和一切怖畏，够了，这心！无心的状态才是寂静），禅那未退而死，“*asaññasattesu nibbattati*”（生于无想有情中）。{{para|id=103-574|title=sumaṅgalavilāsinī 574|style=reference}}[[vibhaṅgaaṭṭhakathā]]所说相近：他们认为“*acittakabhāvo nāma sobhano, diṭṭhadhammanibbānametan*”（无心的状态是美好的，这就是现法涅槃），于是“*saññāvirāgaṃ janetvā tatrūpagaṃ pañcamaṃ samāpattiṃ bhāvetvā tattha nibbattanti*”（生起对想的离染，修习导向那里的第五定，而生于彼处）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}
 
 ## 在彼处的情形
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 ### 寿量与死没
 
-[[vibhaṅga-aṭṭhakathā]]说他们保持结生时的姿势：“*Ṭhatvā nibbatto ṭhitako eva hoti, nisīditvā nibbatto nisinnakova nipajjitvā nibbatto nipannova. Cittakammarūpakasadisā hutvā pañca kappasatāni tiṭṭhanti*”（站着生的就一直站着，坐着生的一直坐着，躺着生的一直躺着；像画中的人像一样，住五百劫）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说他们保持结生时的姿势：“*Ṭhatvā nibbatto ṭhitako eva hoti, nisīditvā nibbatto nisinnakova nipajjitvā nibbatto nipannova. Cittakammarūpakasadisā hutvā pañca kappasatāni tiṭṭhanti*”（站着生的就一直站着，坐着生的一直坐着，躺着生的一直躺着；像画中的人像一样，住五百劫）。{{para|id=97-2311|title=vibhaṅga-aṭṭhakathā 2311|style=reference}}
 
 寿尽时的死没，经中说是“想的生起”。[[sumaṅgalavilāsinī]]以箭为喻：“*Evameva jhānavegakkhittā upapajjitvā yattako jhānavego, tattakameva kālaṃ tiṭṭhanti, jhānavege pana parihīne tattha rūpakkhandho antaradhāyati, idha pana paṭisandhisaññā uppajjati*”（同样，他们被禅那之力射出而往生，禅那之力有多大，就住多久；禅那之力耗尽时，那里的色蕴消失，而在这里生起结生的想）。{{para|id=103-574|title=sumaṅgalavilāsinī 574|style=reference}}
 

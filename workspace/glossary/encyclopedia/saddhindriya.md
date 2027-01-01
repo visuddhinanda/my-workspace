@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-saddhindriya 由 saddhā（信）与 indriya（根）组成。[[dhammasaṅgaṇī-aṭṭhakathā]]在《根聚释》中解释：“*Saddahanti etāya, sayaṃ vā saddahati, saddahanamattameva vā esāti saddhā. Sāva assaddhiyassa abhibhavanato adhipatiyaṭṭhena indriyaṃ. Adhimokkhalakkhaṇe vā indaṭṭhaṃ kāretīti indriyaṃ. Saddhāva indriyaṃ saddhindriyaṃ*”（以它而信、它自己信、或它只是信的作用，所以叫信；它克服不信，以增上义而为根；或者在胜解的特相上起主宰作用，所以为根。信即是根，名为信根）。{{para|id=96-1193|title=dhammasaṅgaṇī-aṭṭhakathā 1193|style=reference}}
+saddhindriya 由 saddhā（信）与 indriya（根）组成。[[dhammasaṅgaṇīaṭṭhakathā]]在《根聚释》中解释：“*Saddahanti etāya, sayaṃ vā saddahati, saddahanamattameva vā esāti saddhā. Sāva assaddhiyassa abhibhavanato adhipatiyaṭṭhena indriyaṃ. Adhimokkhalakkhaṇe vā indaṭṭhaṃ kāretīti indriyaṃ. Saddhāva indriyaṃ saddhindriyaṃ*”（以它而信、它自己信、或它只是信的作用，所以叫信；它克服不信，以增上义而为根；或者在胜解的特相上起主宰作用，所以为根。信即是根，名为信根）。{{para|id=96-1193|title=dhammasaṅgaṇī-aṭṭhakathā 1193|style=reference}}
 
 同书在《欲界善心释》中强调这是持业释：“*Yathā vā itthiyā indriyaṃ itthindriyaṃ, na tathā idaṃ. Idaṃ pana saddhāva indriyaṃ saddhindriyanti*”（不像“女人的根”称为女根那样；这里是“信即是根”，称为信根）；并区分根与力：“*Adhimokkhalakkhaṇe indaṭṭhaṃ kāretīti saddhindriyaṃ. Asaddhiye na kampatīti saddhābalaṃ*”（在胜解的特相上起主宰作用，是信根；不为不信所动摇，是信力）。{{para|id=96-1317|title=dhammasaṅgaṇī-aṭṭhakathā 1317|style=reference}}[[manorathapūraṇī]]说法相近：“*saddhādhurena indaṭṭhaṃ karotīti saddhindriyaṃ*”（以信为担当而起主宰作用，所以是信根）{{para|id=100-1462|title=manorathapūraṇī 1462|style=reference}}；又说“*saddhāva attano saddhādhure indaṭṭhaṃ karotīti saddhindriyaṃ*”（信在自己信的职分上起主宰作用，所以是信根）。{{para|id=99-1514|title=manorathapūraṇī 1514|style=reference}}
 
 ## 论中的界定
 
-[[dhammasaṅgaṇīpāḷi]]以同义词界定信根：“*Katamaṃ tasmiṃ samaye saddhindriyaṃ hoti? Yā tasmiṃ samaye saddhā saddahanā okappanā abhippasādo saddhā saddhindriyaṃ saddhābalaṃ – idaṃ tasmiṃ samaye saddhindriyaṃ hoti*”（那时的信根是什么？那时的信、信受、深入、明净、信、信根、信力——这就是那时的信根）。{{para|id=73-402|title=dhammasaṅgaṇīpāḷi 402|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]解释其中各词：“*Buddhādīnaṃ guṇe ogāhati, bhinditvā viya anupavisatīti okappanā. Buddhādīnaṃ guṇesu etāya sattā ativiya pasīdanti, sayaṃ vā abhippasīdatīti abhippasādo*”（深入佛等的功德，如穿透般进入，所以叫“深入”；有情以它对佛等功德极为明净，或它自己极为明净，所以叫“明净”）。{{para|id=96-1317|title=dhammasaṅgaṇī-aṭṭhakathā 1317|style=reference}}
+[[dhammasaṅgaṇīpāḷi]]以同义词界定信根：“*Katamaṃ tasmiṃ samaye saddhindriyaṃ hoti? Yā tasmiṃ samaye saddhā saddahanā okappanā abhippasādo saddhā saddhindriyaṃ saddhābalaṃ – idaṃ tasmiṃ samaye saddhindriyaṃ hoti*”（那时的信根是什么？那时的信、信受、深入、明净、信、信根、信力——这就是那时的信根）。{{para|id=73-402|title=dhammasaṅgaṇīpāḷi 402|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]解释其中各词：“*Buddhādīnaṃ guṇe ogāhati, bhinditvā viya anupavisatīti okappanā. Buddhādīnaṃ guṇesu etāya sattā ativiya pasīdanti, sayaṃ vā abhippasīdatīti abhippasādo*”（深入佛等的功德，如穿透般进入，所以叫“深入”；有情以它对佛等功德极为明净，或它自己极为明净，所以叫“明净”）。{{para|id=96-1317|title=dhammasaṅgaṇī-aṭṭhakathā 1317|style=reference}}
 
 ## 经中的信根
 

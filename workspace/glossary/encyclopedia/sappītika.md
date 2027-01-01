@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sappītika 由 sa（具有、与……俱）与 pīti（喜）加形容词后缀组成。[[visuddhimagga-mahāṭīkā]]解释“有喜、无喜”：“*Sappītikanippītikavasenāti saha pītiyā vattatīti sappītiko, pītisampayutto. Natthi etassa pītīti nippītiko, pītivippayutto*”（依有喜、无喜：与喜一起转起，所以是有喜，即与喜相应；它没有喜，所以是无喜，即与喜不相应）。{{para|id=66-322|title=visuddhimagga-mahāṭīkā 322|style=reference}}
+sappītika 由 sa（具有、与……俱）与 pīti（喜）加形容词后缀组成。[[visuddhimaggamahāṭīkā]]解释“有喜、无喜”：“*Sappītikanippītikavasenāti saha pītiyā vattatīti sappītiko, pītisampayutto. Natthi etassa pītīti nippītiko, pītivippayutto*”（依有喜、无喜：与喜一起转起，所以是有喜，即与喜相应；它没有喜，所以是无喜，即与喜不相应）。{{para|id=66-322|title=visuddhimagga-mahāṭīkā 322|style=reference}}
 
 《分别论》以同样的方式界定有喜的慧：“*Pītisampayuttā paññā sappītikā paññā, pītivippayuttā paññā appītikā paññā*”（与喜相应的慧是有喜慧，与喜不相应的慧是无喜慧）。{{para|id=74-2332|title=vibhaṅgapāḷi 2332|style=reference}}这是该论慧分别二法论母中的一对：“*Sappītikā paññā, appītikā paññā*”（有喜慧、无喜慧）。{{para|id=74-2138|title=vibhaṅgapāḷi 2138|style=reference}}
 
@@ -26,7 +26,7 @@ sappītika 由 sa（具有、与……俱）与 pīti（喜）加形容词后缀
 
 [[visuddhimagga]]以有喜、无喜把定分为两种：“*Tatiyaduke catukkanaye dvīsu pañcakanaye tīsu jhānesu ekaggatā sappītiko samādhi. Avasesesu dvīsu jhānesu ekaggatā nippītiko samādhi. Upacārasamādhi pana siyā sappītiko, siyā nippītikoti evaṃ sappītikanippītikavasena duvidho*”（在第三组二法中，四分法前两禅、五分法前三禅中的心一境性是有喜定；其余两禅中的心一境性是无喜定；近行定则可能有喜，也可能无喜；如此依有喜、无喜分为两种）。{{para|id=64-659|title=visuddhimagga 659|style=reference}}
 
-[[visuddhimagga-mahāṭīkā]]细说近行定：“*Ekāvajjanavīthiyaṃ pana ādito dukatikajjhānānaṃ upacārasamādhi sappītikova, itaresaṃ nippītikova*”（在同一转向的心路中，前两禅〔或前三禅〕的近行定只是有喜的，其余的只是无喜的），因为在同一心路中受不会转变。{{para|id=66-327|title=visuddhimagga-mahāṭīkā 327|style=reference}}
+[[visuddhimaggamahāṭīkā]]细说近行定：“*Ekāvajjanavīthiyaṃ pana ādito dukatikajjhānānaṃ upacārasamādhi sappītikova, itaresaṃ nippītikova*”（在同一转向的心路中，前两禅〔或前三禅〕的近行定只是有喜的，其余的只是无喜的），因为在同一心路中受不会转变。{{para|id=66-327|title=visuddhimagga-mahāṭīkā 327|style=reference}}
 
 《小义释义注》解释“以有喜〔禅〕修禅”：“*Sappītikenāti pītisampayuttena dukatikajhānena. Nippītikenāti pītivirahitena tadavasesajhānena*”（以有喜：以与喜相应的二禅组、三禅组；以无喜：以离喜的其余禅）。{{para|id=119-286|title=cūḷaniddesa-aṭṭhakathā 286|style=reference}}
 
@@ -46,7 +46,7 @@ sappītika 由 sa（具有、与……俱）与 pīti（喜）加形容词后缀
 
 ## 入出息念中的“觉知喜”
 
-[[visuddhimagga]]引《无碍解道》解释入出息念的“觉知喜”：“*Kathaṃ ārammaṇato pīti paṭisaṃviditā hoti? Sappītike dve jhāne samāpajjati. Tassa samāpattikkhaṇe jhānapaṭilābhena ārammaṇato pīti paṭisaṃviditā hoti, ārammaṇassa paṭisaṃviditattā*”（怎样从所缘觉知喜？入两种有喜禅；在入定的刹那，由于得禅，从所缘觉知喜，因为所缘已被觉知）；“*Kathaṃ asammohato? Sappītike dve jhāne samāpajjitvā vuṭṭhāya jhānasampayuttaṃ pītiṃ khayato vayato sammasati*”（怎样从不迷惑〔觉知〕？入两种有喜禅后出定，审察与禅相应的喜为尽、为灭）。{{para|id=64-1699|title=visuddhimagga 1699|style=reference}}同书解释“令心喜悦”也依两种有喜禅，分为依定与依观两种。{{para|id=64-1704|title=visuddhimagga 1704|style=reference}}[[vimativinodanī-ṭīkā]]说：“*Sappītike dve jhāneti pītisahagatāni catukkanaye dve paṭhamadutiyajjhānāni*”（两种有喜禅，是四分法中与喜俱行的第一、第二两禅）。{{para|id=210-633|title=vimativinodanī-ṭīkā 633|style=reference}}[[visuddhimagga-mahāṭīkā]]{{para|id=66-1220|title=visuddhimagga-mahāṭīkā 1220|style=reference}}、[[sāratthadīpanī-ṭīkā]]{{para|id=205-918|title=sāratthadīpanī-ṭīkā 918|style=reference}}、《显隐义复注》{{para|id=194-341|title=līnatthappakāsanā 341|style=reference}}{{para|id=199-644|title=līnatthappakāsanā 644|style=reference}}所释相同。
+[[visuddhimagga]]引《无碍解道》解释入出息念的“觉知喜”：“*Kathaṃ ārammaṇato pīti paṭisaṃviditā hoti? Sappītike dve jhāne samāpajjati. Tassa samāpattikkhaṇe jhānapaṭilābhena ārammaṇato pīti paṭisaṃviditā hoti, ārammaṇassa paṭisaṃviditattā*”（怎样从所缘觉知喜？入两种有喜禅；在入定的刹那，由于得禅，从所缘觉知喜，因为所缘已被觉知）；“*Kathaṃ asammohato? Sappītike dve jhāne samāpajjitvā vuṭṭhāya jhānasampayuttaṃ pītiṃ khayato vayato sammasati*”（怎样从不迷惑〔觉知〕？入两种有喜禅后出定，审察与禅相应的喜为尽、为灭）。{{para|id=64-1699|title=visuddhimagga 1699|style=reference}}同书解释“令心喜悦”也依两种有喜禅，分为依定与依观两种。{{para|id=64-1704|title=visuddhimagga 1704|style=reference}}[[vimativinodanīṭīkā]]说：“*Sappītike dve jhāneti pītisahagatāni catukkanaye dve paṭhamadutiyajjhānāni*”（两种有喜禅，是四分法中与喜俱行的第一、第二两禅）。{{para|id=210-633|title=vimativinodanī-ṭīkā 633|style=reference}}[[visuddhimaggamahāṭīkā]]{{para|id=66-1220|title=visuddhimagga-mahāṭīkā 1220|style=reference}}、[[sāratthadīpanīṭīkā]]{{para|id=205-918|title=sāratthadīpanī-ṭīkā 918|style=reference}}、《显隐义复注》{{para|id=194-341|title=līnatthappakāsanā 341|style=reference}}{{para|id=199-644|title=līnatthappakāsanā 644|style=reference}}所释相同。
 
 {{ref}}
 

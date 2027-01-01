@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[samantapāsādikā]]在《天眼智论（Dibbacakkhuñāṇakathā）》中解释“天”：“*dibbasadisattā dibbaṃ. Devatānañhi sucaritakammanibbattaṃ pittasemharuhirādīhi apalibuddhaṃ upakkilesavinimuttatāya dūrepi ārammaṇasampaṭicchanasamatthaṃ dibbaṃ pasādacakkhu hoti. Idañcāpi vīriyabhāvanābalanibbattaṃ ñāṇacakkhu tādisamevāti dibbasadisattā dibbaṃ*”（因与天相似，所以是天。天人有由善行之业所生、不被胆汁痰血等所障碍、因脱离杂染而能摄取远处所缘的天的净色眼；这由精进修习之力所生的智眼也是如此，因与天〔眼〕相似，所以是天）。同段又说，因依天住而获得、自身依止天住，因光明遍取而有大光辉，因能见墙壁等后面的色而有大行境，也称为“天”；“*Dassanaṭṭhena cakkhu*”（以“见”义为眼）。{{para|id=138-714|title=samantapāsādikā 714|style=reference}}[[itivuttaka-aṭṭhakathā]]的解释相同，并总结：“*dibbañca taṃ cakkhu cāti dibbacakkhu*”（既是天的又是眼，所以是天眼）。{{para|id=124-995|title=itivuttaka-aṭṭhakathā 995|style=reference}}
+[[samantapāsādikā]]在《天眼智论（Dibbacakkhuñāṇakathā）》中解释“天”：“*dibbasadisattā dibbaṃ. Devatānañhi sucaritakammanibbattaṃ pittasemharuhirādīhi apalibuddhaṃ upakkilesavinimuttatāya dūrepi ārammaṇasampaṭicchanasamatthaṃ dibbaṃ pasādacakkhu hoti. Idañcāpi vīriyabhāvanābalanibbattaṃ ñāṇacakkhu tādisamevāti dibbasadisattā dibbaṃ*”（因与天相似，所以是天。天人有由善行之业所生、不被胆汁痰血等所障碍、因脱离杂染而能摄取远处所缘的天的净色眼；这由精进修习之力所生的智眼也是如此，因与天〔眼〕相似，所以是天）。同段又说，因依天住而获得、自身依止天住，因光明遍取而有大光辉，因能见墙壁等后面的色而有大行境，也称为“天”；“*Dassanaṭṭhena cakkhu*”（以“见”义为眼）。{{para|id=138-714|title=samantapāsādikā 714|style=reference}}[[itivuttakaaṭṭhakathā]]的解释相同，并总结：“*dibbañca taṃ cakkhu cāti dibbacakkhu*”（既是天的又是眼，所以是天眼）。{{para|id=124-995|title=itivuttaka-aṭṭhakathā 995|style=reference}}
 
 《阿毗达摩入门新复注》补充“眼”的含义：“*Yathā hi maṃsacakkhu viññāṇādhiṭṭhitaṃ samavisamaṃ ācikkhantaṃ viya pavattati, idaṃ pana tato sātisayaṃ cakkhukiccakārīti dibbañca taṃ cakkhu cāti dibbacakkhu*”（正如肉眼为识所依、好像在指出平与不平而转起，这〔天眼〕则比它更胜一筹地履行眼的作用，所以既是天的又是眼，名为天眼）。{{para|id=179-2301|title=abhidhammāvatāra-abhinavaṭīkā 2301|style=reference}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 **“清净”之义。** [[samantapāsādikā]]解释天眼为何称“清净”：“*Cutūpapātadassanena diṭṭhivisuddhihetuttā visuddhaṃ*”（因为见死与生，是见清净的因，所以是清净的）；只见死而不见生的人会执断见，只见生而不见死的人会执新有情出现之见，两者都见才能超越这两种见。{{para|id=138-714|title=samantapāsādikā 714|style=reference}}
 
-**三明中的第二明。** [[yamakappakaraṇa-aṭṭhakathā]]说：“*dibbacakkhūti dutiyavijjāñāṇaṃ. Paññācakkhūti tatiyavijjāñāṇaṃ*”（天眼是第二明之智，慧眼是第三明之智）。{{para|id=98-1717|title=yamakappakaraṇa-aṭṭhakathā 1717|style=reference}}[[theragāthāpāḷi]]中，有长老说：“*Rattiyā majjhimaṃ yāmaṃ, dibbacakkhuṃ visodhayiṃ*”（夜里中分，我清净了天眼）。{{para|id=162-2581|title=theragāthāpāḷi 2581|style=reference}}[[samantapāsādikā]]说，圆满波罗蜜的大士心一倾向就能以天眼见众生，初学者则需先作预备，并请读者参考[[visuddhimagga]]。{{para|id=138-713|title=samantapāsādikā 713|style=reference}}
+**三明中的第二明。** [[yamakappakaraṇaaṭṭhakathā]]说：“*dibbacakkhūti dutiyavijjāñāṇaṃ. Paññācakkhūti tatiyavijjāñāṇaṃ*”（天眼是第二明之智，慧眼是第三明之智）。{{para|id=98-1717|title=yamakappakaraṇa-aṭṭhakathā 1717|style=reference}}[[theragāthāpāḷi]]中，有长老说：“*Rattiyā majjhimaṃ yāmaṃ, dibbacakkhuṃ visodhayiṃ*”（夜里中分，我清净了天眼）。{{para|id=162-2581|title=theragāthāpāḷi 2581|style=reference}}[[samantapāsādikā]]说，圆满波罗蜜的大士心一倾向就能以天眼见众生，初学者则需先作预备，并请读者参考[[visuddhimagga]]。{{para|id=138-713|title=samantapāsādikā 713|style=reference}}
 
 **修习方法。** 《阿毗达摩入门新复注》说修天眼要以八遍为所缘，使心能堪引发，并说光明遍最为殊胜：“*ālokakasiṇasseva pabhāvissajjanasabhāvena ālokakaraṇena itarehi visiṭṭhattā visiṭṭhanti paridīpitaṃ*”（光明遍因有放光的性质、能造作光明，胜过其他〔遍〕，所以说是最殊胜的）。{{para|id=179-2301|title=abhidhammāvatāra-abhinavaṭīkā 2301|style=reference}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 [[dīghanikāyapāḷi]]《等诵经》的三法中说：“*Tīṇi cakkhūni – maṃsacakkhu, dibbacakkhu, paññācakkhu*”（三眼：肉眼、天眼、慧眼）。{{para|id=95-1388|title=dīghanikāyapāḷi 1388|style=reference}}[[sumaṅgalavilāsinī]]解释三者：“*Maṃsacakkhu cakkhupasādo. Dibbacakkhu ālokanissitaṃ ñāṇaṃ. Paññācakkhu lokiyalokuttarapaññā*”（肉眼是眼净色，天眼是依于光明的智，慧眼是世间与出世间的慧）。{{para|id=105-747|title=sumaṅgalavilāsinī 747|style=reference}}[[mahāniddesapāḷi]]则说世尊具五眼，天眼是其中之一，即上引“以清净、超越人的天眼”一段。{{para|id=149-2567|title=mahāniddesapāḷi 2567|style=reference}}
 
-[[kathāvatthupāḷi]]有《天眼论（Dibbacakkhukathā）》，驳斥“肉眼为法所支持就成为天眼”的主张；[[kathāvatthu-aṭṭhakathā]]解释：“*Puna puṭṭho maṃsacakkhu dhammupatthaddhaṃ dibbacakkhu hotīti laddhivasena paṭijānāti*”（再被问时，他依自己的见解承认：肉眼为法所支持就成为天眼）。{{para|id=98-904|title=kathāvatthu-aṭṭhakathā 904|style=reference}}
+[[kathāvatthupāḷi]]有《天眼论（Dibbacakkhukathā）》，驳斥“肉眼为法所支持就成为天眼”的主张；[[kathāvatthuaṭṭhakathā]]解释：“*Puna puṭṭho maṃsacakkhu dhammupatthaddhaṃ dibbacakkhu hotīti laddhivasena paṭijānāti*”（再被问时，他依自己的见解承认：肉眼为法所支持就成为天眼）。{{para|id=98-904|title=kathāvatthu-aṭṭhakathā 904|style=reference}}
 
 ## 天眼第一
 

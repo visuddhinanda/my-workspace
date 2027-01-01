@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[suttanipāta-aṭṭhakathā]]在《那罗迦经释》中解释：“*bodhisattoti bujjhanakasatto, sammāsambodhiṃ gantuṃ araho satto*”（“菩萨”是将觉悟的众生，是堪能达到正自觉的众生）。{{para|id=125-2089|title=suttanipāta-aṭṭhakathā 2089|style=reference}}
+[[suttanipātaaṭṭhakathā]]在《那罗迦经释》中解释：“*bodhisattoti bujjhanakasatto, sammāsambodhiṃ gantuṃ araho satto*”（“菩萨”是将觉悟的众生，是堪能达到正自觉的众生）。{{para|id=125-2089|title=suttanipāta-aṭṭhakathā 2089|style=reference}}
 
 [[sumaṅgalavilāsinī]]在《大譬喻经》释中并列几种解释：“*Bodhisattoti paṇḍitasatto bujjhanakasatto. Bodhisaṅkhātesu vā catūsu maggesu satto āsatto laggamānasoti bodhisatto*”（“菩萨”是智者众生、将觉悟的众生；或者，对称为“菩提”的四道执著、贴附、心系其上，所以是菩萨）。{{para|id=104-73|title=sumaṅgalavilāsinī 73|style=reference}}
 
-[[tikanipāta-ṭīkā]]又给出“具有觉智的众生”一解：“*Atha vā bodhīti ñāṇaṃ “bujjhati etenā” ti katvā, bodhimā satto bodhisatto, purimapade uttarapadalopaṃ katvā yathā “ñāṇasatto” ti*”（或者，菩提是智，因为“以此而觉”；具有菩提的众生是菩萨，这是把前词的后缀省去而成，如同“智众生”）。{{para|id=182-909|title=tikanipāta-ṭīkā 909|style=reference}}并说明菩萨身份从何时开始：“*Buddhānañhi pādamūle abhinīhārato paṭṭhāya paṇḍitova so satto, na andhabāloti bodhisatto*”（从在诸佛足下发愿起，他就是智者众生，而不是盲愚者，所以是菩萨）。{{para|id=182-909|title=tikanipāta-ṭīkā 909|style=reference}}
+[[tikanipātaṭīkā]]又给出“具有觉智的众生”一解：“*Atha vā bodhīti ñāṇaṃ “bujjhati etenā” ti katvā, bodhimā satto bodhisatto, purimapade uttarapadalopaṃ katvā yathā “ñāṇasatto” ti*”（或者，菩提是智，因为“以此而觉”；具有菩提的众生是菩萨，这是把前词的后缀省去而成，如同“智众生”）。{{para|id=182-909|title=tikanipāta-ṭīkā 909|style=reference}}并说明菩萨身份从何时开始：“*Buddhānañhi pādamūle abhinīhārato paṭṭhāya paṇḍitova so satto, na andhabāloti bodhisatto*”（从在诸佛足下发愿起，他就是智者众生，而不是盲愚者，所以是菩萨）。{{para|id=182-909|title=tikanipāta-ṭīkā 909|style=reference}}
 
 ## 经中的用法
 

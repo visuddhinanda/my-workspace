@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ## 意门与意业
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]《业论》说明不善意业如何在意门中生起：“*Yadā pana kāyaṅgavācaṅgāni acopetvā raho nisinno abhijjhābyāpādamicchādiṭṭhisahagatāni cittāni uppādeti, tadā kammaṃ manokammaṃ, dvārampi manodvārameva*”（若不动身支、语支，独坐而生起与贪求、瞋恚、邪见俱的心，这时业是意业，门也是意门）。{{para|id=96-1093|title=dhammasaṅgaṇī-aṭṭhakathā 1093|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]《业论》说明不善意业如何在意门中生起：“*Yadā pana kāyaṅgavācaṅgāni acopetvā raho nisinno abhijjhābyāpādamicchādiṭṭhisahagatāni cittāni uppādeti, tadā kammaṃ manokammaṃ, dvārampi manodvārameva*”（若不动身支、语支，独坐而生起与贪求、瞋恚、邪见俱的心，这时业是意业，门也是意门）。{{para|id=96-1093|title=dhammasaṅgaṇī-aṭṭhakathā 1093|style=reference}}
 
 同书说明在五门心路中，与诸心俱生的思都是意业：“*Cakkhuviññāṇasahajāto hi phasso cakkhusamphasso nāma, cetanā manokammaṃ nāma, taṃ cittaṃ manokammadvāraṃ nāma*”（与眼识俱生的触名为眼触，思名为意业，那心名为意业门）。{{para|id=96-1103|title=dhammasaṅgaṇī-aṭṭhakathā 1103|style=reference}}
 

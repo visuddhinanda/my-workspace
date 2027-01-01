@@ -1,0 +1,11 @@
+ROW	eka-vokāra-bhava			ekavokārabhava		异体拼写，见 ekavokārabhava	语料只有连写 ekavokārabhava（74-920 分别论 upapattibhava；97-920；77-1440）；连字符形无命中，仿 catu-vokāra-bhava 改重定向
+KEEP	mukhara	普通形容词「多嘴、饶舌」：89-566、41-1159 uddhatā…capalā mukharā；129-4470 mukhakharā kharavādino；律 201-3992、208-1364 仅作形容恶口比库
+KEEP	sammāpaṭipadā	171-104/108 与 micchāpaṭipadā 对立（正见…正定）；64-1335、76-410 正行道；一义，类 1 成立
+ROW	vijitasaṅgāma	0	非术语		战胜者	作普通词时指战胜者，多为佛、阿拉汉或国王的称号	查遍 lemma 全部 75 处都找不到「为帝须佛施草的守谷人」这个专名：215-103/140-51 梵天称佛「uṭṭhehi vīra vijitasaṅgāma」；88-621 战胜的战士；63-2407 形容 paṇḍukābhaya；99-857、99-1084 国王凯旋；143-13590 形容猎人。专名行删掉，改为类 0
+ROW	assaji	1			阿沙基	五比库之一、舍利弗之师；律中另有同名的六群比库	两人同名、译名相同，按规则不拆行：215-305/308 为舍利弗说法；169-588 病中受佛慰问；43-1038 五比库；六群阿沙基见律中 assajipunabbasukā
+KEEP	asuta	普通词「未闻」：203-1697、211-352 adiṭṭhaṃ asutaṃ aparisaṅkitaṃ；124-1713 见闻觉知；206-166 听闻未闻之法
+ROW	gharūpacāra	1			家宅周边	律中村落界限：中等人从屋檐滴水处掷出簸箕或杵所及的范围	138-1258 udakapātaṭṭhāne ṭhitassa majjhimassa purisassa suppapāto vā musalapāto vā gharūpacāro；「掷土块」（leḍḍupāta）是从家宅周边再向外量出的 gāmūpacāra（138-1260、213-199），原解释把两者混淆了
+ROW	iṇāyika	3	律		负债者	律中不得为其出家的欠债人	215-550 na iṇāyiko pabbājetabbo；140-216、201-3228 给出定义；201-3312 iṇāyikañca dāsañca
+ROW	iṇāyika	3	非术语		债主	作普通词时多指债主，也可指欠债人	133-1061、210-302 yesaṃ…iṇaṃ gahitaṃ te iṇāyikā（债主）；127-33、211-1881、209-2648 被债主催逼；208-431 mama iṇāyiko（欠债人）；原表缺「债主」义
+KEEP	juhati	普通动词「献祭、供火」：159-1546、165-16 aggiṃ juhati；133-1046 比喻义，指布施给应供者
+KEEP	jātimanta	用户已审。109-1108、113-3908 苦行婆罗门 Jātimanta 因出身而骄慢，被马当嘎菩萨所折服；107-1596、193-778 形容出身高贵；117-2432、152-1466 也形容宝珠品质上乘，可以归入非术语行

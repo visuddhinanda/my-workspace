@@ -1,0 +1,17 @@
+ROW	samanā			samana			语料无 samanā（dental n）形；词形展开全是 samana 中性「平息」：132-107 诤事平息；133-212 samanaṃ niggahetuṃ；13-2891 文法。吉吉王长女名作 Samaṇī（99-1233、144-7898「Samaṇī samaṇaguttā ca」），非 samanā，现行「公主」行无语料支持，并入 samana（非术语）
+ASK	samanā	吉吉王七女之长在语料作 Samaṇī（99-1233、106-188、144-7898 等「Samaṇī samaṇaguttā ca, bhikkhunī bhikkhudāyikā」），总表无 samaṇī 词头。是否新增 samaṇī（专名，萨马妮/吉吉王长女）？
+KEEP	satavalika	216-1374 犍度 gihinivattha 五种之一；141-272、207-2028 dīghasāṭakaṃ anekakkhattuṃ obhañjitvā ovaṭṭikaṃ；110-3055 本生作普通「百褶」仅 1 处，不另立行
+KEEP	sattigumba	113-4441 鹦鹉兄弟之一，落盗贼村长大；113-4548 tadā sattigumbo devadatto ahosi；148-8685 本生偈
+KEEP	sayha	166-400 Aparo muni sayho anomanikkamo、132-364 sayho nāma so buddho（辟支佛）；148-2459、148-5102 本生偈 CST 正文 seyya，sayha 为异读（sī. syā. pī.），即「其他」行所指的同名者；125-1148、133-711、195-852 可忍/能做（非术语）。用户已审，无明确问题
+VAR	sayha	seyya（CST 正文）/ sayha（sī. syā. pī.）148-2459、148-5102；seyha / sayha（sī. pī.）152-1176
+ROW	saṃvelliya	1			兜裆	如力士、工人般兜裆束下衣；比库禁，月事比库尼许用	两处同义，不是两个意思：216-1376 chabbaggiyā saṃvelliyaṃ nivāsenti 犯恶作，141-273 mallakammakārādayo viya kacchaṃ bandhitvā nivāsenti；216-2514 月事比库尼「anujānāmi saṃvelliyaṃ, kaṭisuttakaṃ」，210-2759 注同样 kacchaṃ bandhitvā nivāsanaṃ。「卷起至胯部」「内衬布」与注不合，合并为一行
+ROW	sibbi	0	非术语		缝	作普通词时为 sibbati「缝」的过去式等；sibbinī 喻渴爱	专名行无独立用例：147-5855 正文 sivissa，sibbissa 仅是异读（sī. pī.），尸毗应查 sivi；其余全是缝：113-203 cīvarameva sibbi、17-3119 asibbi, sibbi 文法、208-1459 paccāgataṃ sibbeti；89-588、96-2265 sibbinī 渴爱
+VAR	sibbi	sivissa（CST 正文）/ sibbissa（sī. pī.）147-5855
+ROW	sinānadāna	0	非术语		施浴粉	作普通词时指送人沐浴用品，列在讨好在家人的邪命中	74-1637、150-2456 与竹施、叶施、花施、果施、齿木施并列（以此讨好，邪命）；97-1569 sinānadāne sinānacuṇṇāni koṭṭitāni 浴粉；原解释仅「普通词。」，补语境
+ROW	sonuttara	2			索努达拉	六牙象本生中射杀象王的猎人，天赐前世	语料 13 处中 12 处是六牙象本生猎人：113-5728 sonuttaraṃ nāma nesādaṃ pesetvā、113-5886 dante ādāya、113-5913 Devadatto；现行「其他…见原释义」不可用，改作主义项无 tag
+ROW	sonuttara	2	马		索努达拉	帝沙佛出家时所乘的骏马	108-3147 Tissabuddhavaṃsa sonuttaraṃ nāma anuttaraṃ turaṅgavaramāruyha mahābhinikkhamanaṃ
+ROW	sonuttara	2	长老		索努达拉长老	住供养僧院的阿拉汉（锡兰史传）	照抄现行行；CST 本地语料与 lemma 检索均无此人（他 0），保留待查
+KEEP	sukhadhātu	74-616、166-346 乐、苦、喜、忧、舍、无明六界之首；74-617 kāyasamphassajā sātā sukhā vedanā 身触生乐受；132-284 sukhañca taṃ … dhātu；1-794 为文法「sukha 词根」同形，忽略
+ROW	susumāragiri	1			苏苏马拉山	跋嘎国都城，佛陀住其鹿野苑	CST 正文多作 susumāragire（检索 24 段，如 87-640、89-90、164-560、214-1091、216-1320），suṃsumāragire 多只在异读（sī. syā. pī.）中，正文仅 91-349、91-612 等少数；按词频以 susumāragiri 为主词头，译名随之
+ROW	suṃsumāragiri			susumāragiri			异读拼写，见 susumāragiri（87-640、214-1091 异读注）
+VAR	susumāragiri	suṃsumāragire（sī. syā. kaṃ. pī.）87-640；saṃsumāragire（ka. / katthaci）214-1091、89-90

@@ -1,0 +1,14 @@
+KEEP	gaṇḍa	样本多为「疮」：113-6231、207-2548、92-146 以身喻疮；甘达园丁出自法句义注「甘达芒果树」故事，保留园丁行
+KEEP	kiccha	全是「艰难、费力」的普通用法：186-197、110-2383、94-126；24-175 vicikicchā 词源解说不算本词用法
+ROW	malla	3	专名		末罗	末罗族及其国土，拘尸那罗、波婆所在	用户审过（EXCLUDE），但现行 tag「人名」和解释「见 Tela」与语料不符：语料里指族名、国名，95-6 mallesu viharati 指国土，124-1721 upavattane mallānaṃ sālavane、95-1295 pāveyyakānaṃ mallānaṃ 指族人，215-1765 rojo mallo 是末罗族人；译名不变，交用户再确认
+ROW	malla	3	非术语		力士	作普通词时义为摔跤手、力士	22-2049 alaṃ mallo mallassa；22-4647 mallo mallena saddhiṃ yujjhati
+KEEP	rajju	全是「绳子」：170-1232、212-990、134-817
+ROW	samudācaranti	0	非术语		现起	作普通词时指念头、烦恼现起、侵扰	「支配」不合语料：101-649 注释 manodvāre caranti，120-707 kilesā na samudācaranti 意为烦恼不现起，74-2420 saññāmanasikārā samudācaranti 意为想与作意现起；149-2026 naṃ samudācaranti 意为侵扰
+KEEP	upananda	用户已审过；样本几乎都是释迦子伍巴难达比库（213-2027、43-405、214-950），111-2910 本生里的海鸦是同名者，没有明确问题
+KEEP	mahāvana	用户已审过；韦萨离大林占多数（90-400、209-169），迦毗罗卫大林见 15-274、204-447，108-2261 pavana 作普通词，与现行一致
+ROW	rakkhita	3	人名		勒奇达	人名，如释迦族出家的勒奇达长老、派往婆那婆私的勒奇达长老等	原「长老 / 其他」两行译名实际相同（「长老」不属于译名），按同名不同人不拆行的规则合并：128-2050 长老偈 Rakkhita；138-346、63-2739 派往婆那婆私的勒奇达长老；65-25 清净道论里的勒奇达长老
+ROW	rakkhita	3	非术语		被守护	作普通词时义为受保护的、守护好的	样本绝大多数是过去分词：113-689、149-2694、208-1535
+KEEP	ajjhāvasanta	全是「居住（agāraṃ ajjhāvasanto 居家）」的普通分词：128-100、36-439、124-1619
+ROW	makkha	3	经论		覆	抹杀他人恩德、功德的不善法	经中常见，不限于论：149-374、82-193、129-2058 经中烦恼列表，76-239、74-2648 论中定义；tag 论→经论；108-2663 makkhaṃ asahamāno 的注释 140-97 释为 kodha，仍属此义
+ROW	makkha	3	非术语		涂抹	同形 makkheti（涂抹、沾污）时不是术语	205-768 pāde makkhehi、64-2094 makkhanti 作涂抹
+VAR	makkha	makkhāyanā makkhāyitattaṃ 另有 makkhiyanā makkhiyitattaṃ（sī. ka.）、makkhīyanā makkhīyitattaṃ（sī.）

@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-upanissaya 由前缀 upa-（甚、强）与 nissaya（依止）组成。[[visuddhimagga]]在《发趣缘论》中解释：“*tadadhīnavuttitāya attano phalena nissito na paṭikkhittoti nissayo. Yathā pana bhuso āyāso upāyāso, evaṃ bhuso nissayo upanissayo, balavakāraṇassetaṃ adhivacanaṃ*”（因〔果〕依它而转起，被自己的果所依、不被排斥，所以名依止；如同强烈的疲惫名为 upāyāsa，强烈的依止名为亲依止，这是强有力的因的同义词）；“*Tasmā balavakāraṇabhāvena upakārako dhammo upanissayapaccayoti veditabbo*”（所以，应知以强因的身份起资助作用的法是亲依止缘）。{{para|id=65-928|title=visuddhimagga 928|style=reference}}[[paṭṭhānappakaraṇa-aṭṭhakathā]]{{para|id=98-1927|title=paṭṭhānappakaraṇa-aṭṭhakathā 1927|style=reference}}与[[mohavicchedanī]]{{para|id=180-2612|title=mohavicchedanī 2612|style=reference}}所说全同。[[abhidhammatthavibhāvinīṭīkā]]也说：“*balavabhāvena nissayo paccayo upanissayapaccayo upa-saddassa atisayajotakattā*”（以强有力的方式依止的缘是亲依止缘，因为 upa- 一词表示超胜）。{{para|id=178-1665|title=abhidhammatthavibhāvinīṭīkā 1665|style=reference}}
+upanissaya 由前缀 upa-（甚、强）与 nissaya（依止）组成。[[visuddhimagga]]在《发趣缘论》中解释：“*tadadhīnavuttitāya attano phalena nissito na paṭikkhittoti nissayo. Yathā pana bhuso āyāso upāyāso, evaṃ bhuso nissayo upanissayo, balavakāraṇassetaṃ adhivacanaṃ*”（因〔果〕依它而转起，被自己的果所依、不被排斥，所以名依止；如同强烈的疲惫名为 upāyāsa，强烈的依止名为亲依止，这是强有力的因的同义词）；“*Tasmā balavakāraṇabhāvena upakārako dhammo upanissayapaccayoti veditabbo*”（所以，应知以强因的身份起资助作用的法是亲依止缘）。{{para|id=65-928|title=visuddhimagga 928|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]{{para|id=98-1927|title=paṭṭhānappakaraṇa-aṭṭhakathā 1927|style=reference}}与[[mohavicchedanī]]{{para|id=180-2612|title=mohavicchedanī 2612|style=reference}}所说全同。[[abhidhammatthavibhāvinīṭīkā]]也说：“*balavabhāvena nissayo paccayo upanissayapaccayo upa-saddassa atisayajotakattā*”（以强有力的方式依止的缘是亲依止缘，因为 upa- 一词表示超胜）。{{para|id=178-1665|title=abhidhammatthavibhāvinīṭīkā 1665|style=reference}}
 
 ## 论中的界定
 
@@ -40,7 +40,7 @@ upanissaya 由前缀 upa-（甚、强）与 nissaya（依止）组成。[[visudd
 
 ## 只资助名法
 
-依《发趣论》，亲依止缘的缘所生法只有名法，色法并无严格意义上的亲依止缘。[[visuddhimagga-mahāṭīkā]]说：“*paṭṭhāne arūpānaṃyeva upanissayapaccayassa āgatattā nippariyāyena rūpadhammānaṃ upanissayapaccayo natthi*”（因为《发趣论》中只就无色法说亲依止缘，所以就究竟而言，色法没有亲依止缘）；经中说“依人、依林丛”，是经教的方便说法：“*suttantikapariyāyena vinā abhāvo upanissayapaccayoti veditabbo*”（应知依经教的方便说法，“无之则无”就是亲依止缘）。{{para|id=66-1591|title=visuddhimagga-mahāṭīkā 1591|style=reference}}
+依《发趣论》，亲依止缘的缘所生法只有名法，色法并无严格意义上的亲依止缘。[[visuddhimaggamahāṭīkā]]说：“*paṭṭhāne arūpānaṃyeva upanissayapaccayassa āgatattā nippariyāyena rūpadhammānaṃ upanissayapaccayo natthi*”（因为《发趣论》中只就无色法说亲依止缘，所以就究竟而言，色法没有亲依止缘）；经中说“依人、依林丛”，是经教的方便说法：“*suttantikapariyāyena vinā abhāvo upanissayapaccayoti veditabbo*”（应知依经教的方便说法，“无之则无”就是亲依止缘）。{{para|id=66-1591|title=visuddhimagga-mahāṭīkā 1591|style=reference}}
 
 {{ref}}
 

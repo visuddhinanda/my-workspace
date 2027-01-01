@@ -1,0 +1,15 @@
+KEEP	uttiṇṇa	150-1475 渡过疑惑（tiṇṇo uttiṇṇo 同义词串）；157-410、102-385 出水上岸；113-5841 洗浴后上岸；均普通义
+ROW	āḷavi	1	长老		阿罗毘·乔达摩	经集彼岸品末与婆迦利、跋陀罗弗陀并举的信解脱长老	经集 Pārāyana 偈「bhadrāvudho āḷavi gotamo ca」（搜索命中）：āḷavi 此处只作长老名 Āḷavi-Gotama 的前半；地名义与已审 āḷavī 重复
+ROW	āḷavi		地	āḷavī			地名样本全为 āḷaviyaṃ/āḷaviṃ（214-328、91-295、159-617），主格 āḷavī 14 次 ≫ āḷavi 2 次；地名义归已审词头 āḷavī
+ROW	akatti			akitti			147-5238 kisavaccho akatti [akitti (sī. pī.), akanti (syā.)]；148-6961 Akittiṃ [akattiṃ (ka.)]：akatti 只是 akitti 的版本异读；其余样本为 akattha/akate（karoti 变形），非本词
+VAR	akitti	akatti（缅 147-5238、115-1721；ka. 148-6961 akattiṃ）；akanti（syā.）
+ROW	asaṅkhāra	4			无行（无催促）	论：不经催促自发生起的心（善、不善、果心的分类）	65-372、180-1405、177-122 心分类 asaṅkhāraṃ/sasaṅkhāraṃ；179-1209；与 sasaṅkhāra 两义对齐
+ROW	asaṅkhāra	4	经		无行（不费力）	经：不加功用（asaṅkhārena appayogena），如无行般涅槃者	100-833、120-1661、199-476 asaṅkhārena appayogena；85-171 增支二集 sasaṅkhārā/asaṅkhārā
+ROW	asaṅkhāra	4	非术语		无造作	作普通词时指无行法、无缘（与 animitta、appaccaya 并列）	77-1222 saṅkhāre/asaṅkhāre voharantassa；171-1289 animittaṃ anidānaṃ asaṅkhāraṃ appaccayaṃ
+ROW	kosalarājā	1			拘萨罗王	拘萨罗国王，多指巴谢那地王，亦指本生等中的历代拘萨罗王	类1 tag 应空（原为「-」）；99-1240、205-1144 巴谢那地；215-2620 长寿王故事 dīghīti kosalarājā；本生中多位拘萨罗王
+ROW	nibbindā	0	非术语		厌离	作普通词时为 nibbindati「厌离」的分词、动词形	全语料 nibbindā 仅 2 处：106-2305、144-7404「nibbindā dukkhasaṅghāṭe」均为厌离义；未见渠名；其余为 nibbindaṃ virajjati（169-347 等）、nibbindanti（169-158）
+ROW	pajjota	3	人名		钵殊陀王	阿般提国王（caṇḍapajjota），耆婆曾为其治病	215-2054、215-2056 rājā pajjoto（耆婆事）；132-178 caṇḍapajjoto nāmesa rājā；140-754 pajjoto nāma rājā
+ROW	pajjota	3	非术语		光明	作普通词时指光明、灯火，如四种光明（日月火慧）	1-566、87-1202 cattāro pajjotā；148-3324 santamhi pajjote；129-4180 pajjotasseva nibbānaṃ 灯灭；195-623 pajjotatīti pajjoto
+ROW	parissāvana	1			滤水囊	比库随身八资具之一，饮水前滤除小生物的滤水布	110-714、100-1620、103-907 列八资具，随身携带；216-1282/1283 途中向同伴借 parissāvana 饮水：非大型框架器（大型者为 ottharaka），原「（大型）」与语料不符
+KEEP	pavedenti	82-1489、74-3054 sayaṃ abhiññā sacchikatvā pavedenti（宣说）；88-1196 宣告恶业；217-2394；均普通动词
+ASK	sukkha-vipassaka	词头连字符写法语料不存在（--lemma 0 条）；正字 sukkhavipassaka 共 87 段（186-378、67-1590、181-477 纯观无禅那而证果者），总表无 sukkhavipassaka 词头。建议把本词头改名为 sukkhavipassaka（类1，干观者，「不依禅那、纯修观而证果者」），或新建该词头后本条改重定向——落表脚本不能新建词头，请定夺

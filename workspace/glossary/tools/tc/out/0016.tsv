@@ -1,0 +1,13 @@
+ROW	cha	0	非术语		六	作普通词时义为数字六；语法书中亦作字母/词缀cha	样本20条全为数词（81-4142、95-1757 cha dhammā、209-2550 cha chedanakāni）或语法（14-2629 kha cha sa paccayā）；六六经巴利名为Chachakkasutta，不以cha单独为经名，原经名行应归chachakka
+KEEP	gaṇhāti	样本均为普通动词「拿、取、执」（139-158、201-3297 gabbhaṃ gaṇhāti、99-1558 arahattaṃ gaṇhāti）
+ROW	santi	3	经论		寂静	阴性名词「寂静」，多指涅槃（santipada等）	150-1181 santi vuccati amataṃ nibbānaṃ；51-1233 dadātu santiṃ
+ROW	santi	3	非术语		有	作普通词时为atthi复数「有、存在」，及santa诸格	166-444、118-1320 na santi、98-1481 evaṃ sante；原「有/寂静」两义混于一行，拆开
+KEEP	patti	样本多为patta（钵、已得）同形混入；patti本身「获得、证得」为普通词（73-1086 paṭhamāya bhūmiyā pattiyā）；124-1414 pattiṃ dassāma 为回向功德分，属pattidāna
+KEEP	janeti	动词「产生」（44-73 chandaṃ janeti、24-271 vipākaṃ janeti）；jane 多为jana「人」复数同形混入（209-585、110-2347）
+KEEP	sādhu	多为感叹「善哉、好」（90-640、105-1023）及形容词「好」（156-1169 saṃvaro sādhu）
+VAR	sādhu	sāhu（sī. syā.）76-532
+KEEP	ṭhiti	论中生住灭之住（24-222 uppādakkhaṇe ṭhiti、169-1183 uppādo ṭhiti）；普通「维持、持续」（88-1052 saddhammassa ṭhitiyā、95-426 kāyassa ṭhitiyā）
+KEEP	gacchanti	普通动词「去、走」及 saṅkhaṃ/avarodhaṃ gacchanti「归入」（216-2289、180-1769）
+KEEP	ariya	术语「圣」：ariyo aṭṭhaṅgiko maggo（171-352）、74-2844 ariyā vuccanti buddhā ca buddhasāvakā ca；非术语「高贵」如 112-2379 ariyena vedena
+KEEP	vattati	普通动词「转起、进行」，注释中多作「(词)用于…义」（1-648 guṇe vattati）；vattaṃ 为vatta（义务）同形混入（104-454）
+VAR	vattati	vattate（ka.）155-372

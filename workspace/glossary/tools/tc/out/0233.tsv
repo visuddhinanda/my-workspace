@@ -1,0 +1,11 @@
+KEEP	kulūpaka	213-1225 udāyī kulūpako；88-811 五法成就之亲近家比库；138-2182 kulapayirupāsanako；亦用于亲近某家的苦行者（113-3909 kulūpako tāpaso、99-1318 辟支佛），同义，不拆行
+KEEP	nesāda	143-9277 nesādo nāma brāhmaṇo（譬喻经人名）；其余 111-180、114-3007、214-111 均为猎人/猎户族（9-1434 nisādanato nesādo）
+ROW	sauddesa	0	非术语		连同名姓	作普通词时义为「带有名姓等标示的」，多见宿住随念套语 sākāraṃ sauddesaṃ	124-1503 nāmagottādivasena sauddesaṃ, vaṇṇādivasena sākāraṃ；165-55、95-172 等宿住随念套语；现译「详细」与注释不符
+KEEP	saṅghāta	190-460 sañjīvo kāḷasuttaṃ saṅghāto（八大地狱）；202-1459 saṃhananaṃ；104-1703 saṅghātaṃ vināsaṃ；16-518 等语法书 saṅghāte 作词根义（聚合），均普通义
+KEEP	subbata	143-5294、128-1474 subbato nāma nāmena cakkavattī（转轮王名）；128-1479 subbatā aṭṭhatiṃsa；其余 162-116、128-4550 sundaravato sīlasampanno 善持戒者
+KEEP	vaccamagga	213-96 三道 vaccamagge passāvamagge mukhe 犯巴拉基咖；213-97、203-1674；经中 46-498 指肛门（医疗），同义
+VAR	vaccamagga	pavisanaṃ sādayati（ka.），见 213-98
+KEEP	voropeyya	213-382 jīvitā voropeyya（第三巴拉基咖）；166-353、77-2536 五逆罪套语；恒与 jīvitā 连用，普通动词「夺（命）」
+ASK	āloka-saññā	带连字符写法语料无（--lemma 0 条）；语料作 ālokasaññā（93 段：87-457、95-1412 光明想；64-339 以光明想除昏沉；151-837），但总表尚无 ālokasaññā 主词头，本流程无法新建。建议把本词头改名为 ālokasaññā（类1，光明想），或新建后把本行改为重定向
+KEEP	dāṭhā	63-10367 moggallāno tathā dāṭhā（王统史人名）；其余 112-4822、128-57 獠牙，104-796、56-61、94-650 佛牙
+KEEP	gilānupaṭṭhāka	215-2215 看病人得亡比库衣钵；88-860 五法成就看病人；208-789 一日照料亦算；215-2223 亦有沙马内拉看病人，同义

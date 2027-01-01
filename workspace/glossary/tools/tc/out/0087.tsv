@@ -1,0 +1,11 @@
+ASK	assāsa-passāsa	--lemma 0 条，带连字符的拆写形；语料作 assāsapassāsa（--lemma assāsapassāsa 373 段：66-1214 清净道论大疏、104-744 nāhu assāsapassāso、98-1755 双论注），但总表无 assāsapassāsa 主词头。建议词头改为 assāsapassāsa（类1 入出息），或先建该主词头后本行改重定向（同 ariya-sacca 先例）
+KEEP	sakkāra	用户已审；样本与现行一致：128-3141/162-719 sakkāro kāpurisena dujjaho、216-1931 uppannaṃ sakkāraṃ 作经论恭敬；53-450/131-1325/47-1327 作款待礼遇
+KEEP	saṃsandati	168-767 等 saṃsandanti samenti 相合；45-248 乐声相合；210-349 与经相合，均普通词
+KEEP	moggallāna	用户已审；样本多为大目犍连长老（164-1264、122-2851、138-2017）；9-1220 语法书释名
+ROW	nanda	3			难德	佛异母弟难德长老，及巴拉亚那学童等同名者	原「长老」「其他」两行译名同为难德，同名不同人不拆行，合并且主义项去 tag：157-226、199-346、122-401 难德长老；150-567/129-6587 巴拉亚那学童；113-5566 婆罗门难德
+ROW	nanda	3	非术语		喜	作普通词时义为欢喜，一般不是专名	202-18 nando 喜乐（色力等）；19-2232 词根 nanda；另 nande 多为女名 Nandā 呼格（192-1537、126-240）
+KEEP	vināsa	113-134、112-2938 vināsaṃ pāpuṇāti 毁灭；93-142 断见 ucchedaṃ vināsaṃ；均普通词
+ASK	moceti	律中常作第一桑咖地谢沙的专门用法「泄出（精）」：203-1679 upakkamitvā moceti saṅghādiseso、213-814 nīlaṃ…khīravaṇṇaṃ moceti、213-925 mocessāmīti ceteti、200-2975；另 212-1946 sannidhiṃ mocetvā 解除储存。是否补律行（类3，tag 律，译「泄出」），其余保留非术语「释放」（114-2268 释放囚犯、208-1535 解开腰带）？
+KEEP	puṇṇa	用户已审；样本与现行一致：164-822/170-416 富楼那长老；165-235 Puṇṇa Koliyaputta 其他；113-5471 puṇṇaṃ kumbhaṃ、194-167 māso puṇṇo 作普通词满
+KEEP	lohita	用户已审；74-1320、116-263、97-1200 三十二身分之血；112-978、215-2311 普通血/红色；另 124-1115/212-861 lohitaṃ uppādeti 出佛身血另有词头 lohituppāda，证据不足以改
+KEEP	satimā	171-1004、74-1318 ātāpī sampajāno satimā 具念；171-1911 upekkhako satimā；149-2902 释为具念者，全为术语同一义

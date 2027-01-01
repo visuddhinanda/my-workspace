@@ -1,0 +1,12 @@
+ROW	gopakamoggallānasutta	1			瞿默摩嘎喇那经	中部第108经，佛灭后阿难答瞿默摩嘎喇那	166-163 中部经名；188-216/188-433 佛灭后阿难所说；原中文空缺，按 gopakamoggallāna 瞿默摩嘎喇那补译名
+KEEP	guttila	126-1333 菩萨为波罗奈乐师古提拉；152-743 以肉身升三十三天者之一；111-1622 同一人
+ROW	hemavata-sutta			hemavatasutta	雪山夜叉经	hemavatasutta 的连字符写法	语料无此拼写（--lemma 0 条）；语料作 hemavatasuttaṃ（159-511、159-615、125-767），改为重定向
+ROW	hemavatasutta	1			雪山夜叉经	经集第一品第9经，雪山夜叉与七岳夜叉问佛	159-511 经集经名；125-767 hemavatena puṭṭho bhagavā；总表无此主词头，补一行
+KEEP	indriyajātaka	148-4781 本生第423经；110-1156 等八集本生引用；现行与语料一致
+KEEP	jambukhādakasaṃyutta	136-663/170-1528 相应部第4品（第三十八相应）；136-665 阎浮车游方者为舍利弗外甥
+ROW	jīvakasutta	1			耆婆经	中部第55经；增支部八集第26经同名	165-109/131-149 中部第55经；91-302/91-303 增支部8.26 耆婆问何为近事男，同名同译名不拆行，补解释
+KEEP	kalyāṇadhammatara	76-353、87-1687 四种人「善法中更善法者」，普通比较级
+KEEP	kalyāṇatara	76-349、87-1675 四种人「善中更善者」，普通比较级
+KEEP	kandarakasutta	165-5/131-6 中部第51经；76-447 论藏引用
+KEEP	kaṇḍuvamāna	76-447、87-1591 以鹿角搔背；98-382 以指甲搔；普通动词现在分词
+VAR	kaṇḍuvamāna	kaṇḍūyamāno（sī.）

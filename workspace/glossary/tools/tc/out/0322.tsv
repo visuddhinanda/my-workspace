@@ -1,0 +1,14 @@
+KEEP	paribhūta	152-1491、152-1224 oññāta avaññāta hīḷita paribhūta 并列；95-927 mittāmaccānaṃ paribhūto；129-2715 paribhūto=avaññāto。全为普通形容词「被轻视」
+KEEP	pihaka	74-1320、89-199 三十二身分列举 kilomakaṃ pihakaṃ papphāsaṃ；97-241、64-2135 hadayassa vāmapasse 脾的位置说明。唯一义「脾」
+KEEP	rogabyasana	95-1480、217-2970 五衰损 ñāti/bhoga/roga/sīla/diṭṭhibyasana；74-701 愁之定义；100-1574 rogoyeva ārogyavināsanato byasanaṃ。唯一义
+ROW	sambodhiparāyana	2			趣向正觉	说入流者'决定、趣向正觉'，正觉指上三道	主义项：76-221、169-1001、164-796 sotāpanno avinipātadhammo niyato sambodhiparāyano，占绝大多数，按主义项不带 tag 规则去掉「经论」tag
+ROW	sambodhiparāyana	2	菩萨		趣向正等觉	说得授记的菩萨决定趣向成佛（正等正觉）	少数：23-64 菩萨 niyatā sambodhiparāyanā；109-1944 所行藏义注菩萨大愿
+VAR	sambodhiparāyana	sambodhiparāyaṇo（sī. ka.）
+KEEP	saññābhava	65-1217、74-920 九有列举 saññābhavo asaññābhavo nevasaññānāsaññābhavo；97-920 saññāvataṃ bhavo；77-1442 论事。唯一义「有想有」
+VAR	saññābhava	saññabhavo（173-476 mūlaṭīkā 所记 pāṭha）
+KEEP	sārī	9-1219、122-341、129-4739 sārī/sāriyā brāhmaṇī 舍利弗之母；118-1561、185-416、205-1363 sāriyo 棋子；sārito（166-1069、132-815 damito）为 sāreti 过去分词同形，现行非术语行已注明
+ROW	tatra-majjhattatā			tatramajjhattatā		异体拼写，见 tatramajjhattatā	wikipali --lemma 0 条；语料只作连写 tatramajjhattatā（23-480、65-452 等）
+ROW	tatramajjhattatā	1			中舍性	美心所之一，令心心所平衡不偏。	178-90 美心所列举；65-452 tesu dhammesu majjhattatā；180-1323 samavāhitalakkhaṇā；138-689 第四禅舍即中舍性。原解释「同 tatra-majjhattatā」指向不存在的异体，改写
+KEEP	taṭṭikā	208-285 tālapaṇṇehi vā vākehi vā katataṭṭikā；207-1657 十种卧具之一；202-1417 亦有竹制。144-3007 taṭṭike maṇīmaye 为器皿（taṭṭaka）同形，罕见
+ROW	upasīva	1			优波湿婆	人名，巴婆利十六弟子之一，于彼岸道品问佛。	本词头全指人：150-1233 upasīvo ti tassa brāhmaṇassa nāmaṃ；159-3444、182-620 十六学童名单；143-13380 āyasmā upasīvo thero。经名应为 upasīvamāṇavapucchā，非本词头，现行「优波湿婆问/第六经」不符
+VAR	upasīva	upasivo（ka.）

@@ -1,0 +1,11 @@
+KEEP	pamajjitatta	13 处全是《分别论》放逸定义同义词串及其引文：74-2553 分别论846；97-2085 分别论注；99-283 增支注引 vibha.846；类1 放逸性无误
+ROW	paranimmita-vasavatti-deva			paranimmitavasavattideva		异体拼写，见 paranimmitavasavattideva	带连字符写法语料 0 条（--lemma 无结果）；语料写作 paranimmitavasavattideve（73-2082、97-292、104-348），改为重定向
+KEEP	paranimmitavasavattideva	14 处皆指他化自在天诸天：97-292 欲界上限；98-741 论事注以上诸天；181-986 食物比较；类1 他化自在天人无误
+VAR	paranimmitavasavattideva	paranimmitavasavattī deve（底本分写）/ paranimmitavasavattideve（sī. ka.；sī. syā.；ka.）73-2082、76-421、151-456
+ASK	paricchinnākāsa-kasiṇa	带连字符写法语料 0 条；语料写作 paricchinnākāsakasiṇa（9 段：64-1071 清净道论限定虚空遍章、64-1982 除限定虚空遍外九遍、120-1585、186-353 与去遍虚空相区别）。总表无 paricchinnākāsakasiṇa 主词头，不宜直接改重定向。建议把本条词头改为 paricchinnākāsakasiṇa（类1，限定虚空遍；解释：十遍之一，以墙孔等有限空间为所缘，区别于去遍虚空），是否照此改名？
+KEEP	payogasiddhi	19-7～19-2463 皆为目犍连派语法书《用法成就》自称及各品结语（iti payogasiddhiyaṃ …kaṇḍo）；22-3126 引作书名；22-2449 一处为普通义「用法之成立」，孤例不另立行
+KEEP	paññāvāhī	76-219 随法行者定义 paññāvāhiṃ paññāpubbaṅgamaṃ；98-245 paññaṃ vāhetīti paññāvāhī；183-810 慧导人趋涅槃；类1 慧为导无误（与 saddhāvāhī 相对，24-421）
+ROW	paṇṇasālaka	0	非术语		草庵	作普通词时指叶舍、草庵（小茅棚），诗中 pajahiṃ paṇṇasālakaṃ	全部 14 处只两句偈：145-346 佛种姓善慧 pajahiṃ paṇṇasālakaṃ 及其注（96-309、107-105、110-104）、146-23 所行藏 pāvisiṃ paṇṇasālakaṃ；--lemma 检索只展开出 paṇṇasālakaṃ 一形，无任何村名用法，删「叶舍村」专名行，改类0
+KEEP	paṭicchādanīya	215-1606 大品 anujānāmi paṭicchādanīyaṃ；140-647、211-2278 释为 maṃsarasena；215-1641、152-1499 苏毕雅以股肉作肉汁；9-1293 语源；类1 肉汁无误
+KEEP	phalakhādanīya	139-404、208-303 八种嚼食之一；139-422 列波罗蜜、椰子、芒果等；215-1627/1634/1772 大品许取果食；类1 果嚼食无误
+ASK	potthā	语料无阴性 potthā 形：检索 potthā/potthāya 0 条；所见 14 处皆中性 pottha/potthaṃ——21-1729、9-1443 词典 potthaṃ lepyādikammani（泥塑、塑作），189-291 塑像，37-80 紧那罗女飞行所需之物（羽衣），63-13491 大史 dhammasaṅgaṇikaṃ potthaṃ（书卷，同 potthaka）。「瓦萨巴王叔母 波塔」在语料中查无（检索 mātulānī 等亦无大史相关结果）。建议：词头改为 pottha（类0 非术语，泥塑/书卷），删专名行，potthā 作重定向？专名是否另有出处请确认

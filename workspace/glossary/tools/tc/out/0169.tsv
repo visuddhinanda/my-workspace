@@ -1,0 +1,13 @@
+KEEP	pajāpati	用户已审；样本多为「妻」（214-924 upananda 友人之妻；213-500 二妻），神名 Pajāpati 见 95-1145、117-5776、97-2194（brahmunā vā pajāpatinā），魔义见 130-200（根本法门注 pajāpatiṃ maññati），与现行三行一致
+KEEP	sampayoga	用户已审；论及注释多为心心所相应（180-1271 sampayogato；75-10 catūhi sampayogo），经中 appiyehi sampayogo（164-363、94-1428）与 209-647 kāyānaṃ sampayogaṃ 为普通「会合/接触」义，与现行一致（「论」行解释里的「现行行缺 tag，补为「论」」属批注文字，可另行清理）
+ROW	sātarūpa	3	经论		可悦色	四谛/爱生起定型句 piyarūpaṃ sātarūpaṃ，指爱所生起、住着的可意法	74-715、164-370、94-1439 定型句；97-2034 注 sātajātikaṃ assādapadaṭṭhānaṃ iṭṭhārammaṇaṃ；只清理解释中的批注文字，类/tag/译名不变
+ROW	sātarūpa	3	非术语		可悦的	作普通词时指可悦的样貌，如 sātarūpena（以可悦之相）	91-759 otiṇṇo sātarūpena；123-609 注 sātarūpenāti iṭṭhasabhāvena
+KEEP	aja	样本多为「山羊」（148-7994 mahiṃsā sūkarā ajā；113-2342 ajaṃ māretvā；201-3498）；ajānaṃ（不知，166-1387）、ajāti（无生，151-127）、词根 aja（9-625）属同形异词，不算本词
+KEEP	aṃsa	样本为「肩」（99-188 pattacīvaraṃ aṃse laggetvā；211-2130 ubho aṃse pārupati）与「部分」（133-1300 aṃsoti koṭṭhāso；101-90），普通词
+KEEP	sasaṅkhāra	用户已审；论中心分类 sasaṅkhārena 居多（74-1970、73-1023、96-1800），经注 sasaṅkhāraparinibbāyī 为费力/有加行（100-833、183-821 sappayogena kilamanto），与现行两行一致
+ROW	ārambhati	0	非术语		发起/开始	作普通词时指开始、发起（精进），如 ārambhatha nikkamatha（你们当发起、当出离）	现行译名「触犯」与语料不符：99-177、128-5349 ārambhatha nikkamatha yuñjatha buddhasāsane；153-379、121-431 注为精进之足处；16-1101 ārabhati 同义列举
+VAR	ārambhati	ārabhatha（pī.），见 155-592
+KEEP	bāhiya	用户已审；绝大多数指巴希亚木衣（157-74 bāhiyaṃ dārucīriyaṃ；99-914；122-1865），SN 另一位 āyasmā bāhiyo（170-427、171-964）及阿那律弟子 bāhiyo（116-536）属「其他」；18-50 ajjhattikā bāhiyā「外部的」为罕见普通用法，不足以另立行
+ROW	dhamma-vicaya-sambojjhaṅga			dhammavicayasambojjhaṅga			连字符拼法在 WikiPali 语料中 0 条，属 dhammavicayasambojjhaṅga（总表已有，用户已审）的拼写变体，改为重定向
+ROW	ukkhittaka	3	律		被举者	正在受举罪甘马处罚的比库，因行为或见解上执拗不改而被举。	215-702 āpattiyā adassane ukkhittako vibbhami；142-454 ukkhittakā tayo；207-1252 三种被举者
+ROW	ukkhittaka	3	非术语		撩起（衣）	作普通词时见众学法 ukkhittakāya（撩起衣），指衣向上撩起	207-367 na ukkhittakāya antaraghare nisīdissāmi；207-2042 注 ukkhittakāyāti ukkhepena…ukkhittacīvaro hutvā；139-832 同（ukkhittakāya 约 27 处）

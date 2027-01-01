@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-[[visuddhimagga]]解释：“*nāssa antoti anantaṃ. Anantameva ānañcaṃ. Viññāṇaṃ ānañcaṃ viññāṇānañcanti avatvā viññāṇañcan ti vuttaṃ. Ayañhettha rūḷhīsaddo. Taṃ viññāṇañcaṃ adhiṭṭhānaṭṭhena āyatanamassa sasampayuttadhammassa jhānassa devānaṃ devāyatanamivāti viññāṇañcāyatanaṃ*”（它没有边际，所以是“无边”；无边即是“无边性”。识的无边性，不说 viññāṇānañca 而说 viññāṇañca，这里是惯用语。这识无边以依处之义，是连同相应诸法的这禅那的处，如诸天的天处，所以名识无边处）。{{para|id=64-2007|title=visuddhimagga 2007|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说相同，并说“识无边处想俱行”是“*Ākāse pavattaviññāṇārammaṇassa jhānassetaṃ adhivacanaṃ*”（以在虚空中转起之识为所缘的禅那的名称）。{{para|id=96-1596|title=dhammasaṅgaṇī-aṭṭhakathā 1596|style=reference}}
+[[visuddhimagga]]解释：“*nāssa antoti anantaṃ. Anantameva ānañcaṃ. Viññāṇaṃ ānañcaṃ viññāṇānañcanti avatvā viññāṇañcan ti vuttaṃ. Ayañhettha rūḷhīsaddo. Taṃ viññāṇañcaṃ adhiṭṭhānaṭṭhena āyatanamassa sasampayuttadhammassa jhānassa devānaṃ devāyatanamivāti viññāṇañcāyatanaṃ*”（它没有边际，所以是“无边”；无边即是“无边性”。识的无边性，不说 viññāṇānañca 而说 viññāṇañca，这里是惯用语。这识无边以依处之义，是连同相应诸法的这禅那的处，如诸天的天处，所以名识无边处）。{{para|id=64-2007|title=visuddhimagga 2007|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说相同，并说“识无边处想俱行”是“*Ākāse pavattaviññāṇārammaṇassa jhānassetaṃ adhivacanaṃ*”（以在虚空中转起之识为所缘的禅那的名称）。{{para|id=96-1596|title=dhammasaṅgaṇī-aṭṭhakathā 1596|style=reference}}
 
 [[abhidhammatthavibhāvinīṭīkā]]从另一角度解释此“识”为何称为无边：“*Viññāṇameva anantaṃ viññāṇānantaṃ, paṭhamāruppaviññāṇaṃ. Tañhi uppādādiantavantampi anantākāse pavattanato attānaṃ ārabbha pavattāya bhāvanāya uppādādiantaṃ aggahetvā anantato pharaṇavasena pavattanato ca “ anantan ” ti vuccati*”（识本身无边，即第一无色禅之识。它虽有生起等边际，但因在无边的虚空中转起，又因以它为所缘的修习不取其生起等边际、以无边的方式遍满而转起，所以称为“无边”）；并说 viññāṇañca 是“*ākārassa rassattaṃ, na-kārassa lopañca katvā*”（把长音 ā 变短，并省去 na 音）而成。{{para|id=178-986|title=abhidhammatthavibhāvinīṭīkā 986|style=reference}}[[paramatthadīpanī]]也说：“*Viññāṇañcāyatananti ettha viññāṇaṃnāma ākāsānañcāyatanacittameva*”（在“识无边处”中，所谓识，就是空无边处心）。{{para|id=23-304|title=paramatthadīpanī 304|style=reference}}
 
@@ -22,9 +22,9 @@ content_type: markdown-e2
 
 [[vibhaṅgapāḷi]]的《禅分别》说：“*“ Viññāṇañcāyatanan ” ti viññāṇañcāyatanaṃ samāpannassa vā upapannassa vā diṭṭhadhammasukhavihārissa vā cittacetasikā dhammā*”（“识无边处”，是入识无边处者、生于识无边处者或现法乐住者的心与心所法）。{{para|id=74-1781|title=vibhaṅgapāḷi 1781|style=reference}}
 
-注释书说此名兼指禅那与所缘。[[visuddhimagga]]解释第三无色禅的“超越识无边处”时说：“*etthāpi ca pubbe vuttanayeneva jhānampi viññāṇañcāyatanaṃ ārammaṇampi*”（这里也依前面所说的方式，禅那是识无边处，所缘也是〔识无边处〕）；所缘之所以也称为处，是因为它是第二无色禅的所缘，“*devānaṃ devāyatanaṃ viya adhiṭṭhānaṭṭhena*”（以依处之义，如诸天的天处），又因为它是该禅那生起之因，“*“ kambojā assānaṃ āyatanan ” tiādīni viya sañjātidesaṭṭhena*”（如“甘蒲阇是马的产地”等，以出生地之义）。{{para|id=64-2013|title=visuddhimagga 2013|style=reference}}[[dhammasaṅgaṇī-aṭṭhakathā]]所说相同。{{para|id=96-1598|title=dhammasaṅgaṇī-aṭṭhakathā 1598|style=reference}}
+注释书说此名兼指禅那与所缘。[[visuddhimagga]]解释第三无色禅的“超越识无边处”时说：“*etthāpi ca pubbe vuttanayeneva jhānampi viññāṇañcāyatanaṃ ārammaṇampi*”（这里也依前面所说的方式，禅那是识无边处，所缘也是〔识无边处〕）；所缘之所以也称为处，是因为它是第二无色禅的所缘，“*devānaṃ devāyatanaṃ viya adhiṭṭhānaṭṭhena*”（以依处之义，如诸天的天处），又因为它是该禅那生起之因，“*“ kambojā assānaṃ āyatanan ” tiādīni viya sañjātidesaṭṭhena*”（如“甘蒲阇是马的产地”等，以出生地之义）。{{para|id=64-2013|title=visuddhimagga 2013|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]所说相同。{{para|id=96-1598|title=dhammasaṅgaṇī-aṭṭhakathā 1598|style=reference}}
 
-[[dhammasaṅgaṇī-aṭṭhakathā]]又说，识无边处以下地的定为所缘，所以是内所缘；而唯作空无边处只作唯作识无边处的所缘，异熟则不作任何〔无色心〕的所缘：“*Vipākaṃ pana na kassaci ārammaṇaṃ hoti. Kasmā? Vipākato vuṭṭhahitvā cittassa abhinīhārāsambhavato*”（异熟则不作任何〔无色心〕的所缘；为什么？因为不可能从异熟出起而引心〔趋向上地〕）。{{para|id=96-2447|title=dhammasaṅgaṇī-aṭṭhakathā 2447|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]又说，识无边处以下地的定为所缘，所以是内所缘；而唯作空无边处只作唯作识无边处的所缘，异熟则不作任何〔无色心〕的所缘：“*Vipākaṃ pana na kassaci ārammaṇaṃ hoti. Kasmā? Vipākato vuṭṭhahitvā cittassa abhinīhārāsambhavato*”（异熟则不作任何〔无色心〕的所缘；为什么？因为不可能从异熟出起而引心〔趋向上地〕）。{{para|id=96-2447|title=dhammasaṅgaṇī-aṭṭhakathā 2447|style=reference}}
 
 ## 修习与超越
 

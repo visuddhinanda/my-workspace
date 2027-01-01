@@ -34,13 +34,12 @@ kāla	EXCLUDE	10/10	-	（用户审定）按总表“经：时间、时机”则 
 akusala	AUTO	10/10	论	全为不善
 satthā	AUTO	8/10	经	大师（佛陀）8（atha satthā dhammadassī、satthā āha）；非术语 2（satthaṃ 刀）
 pubba	EXCLUDE	0/10	-	全为 pubbe“以前”，未见“脓”
-attā	AUTO	4/10	经	（用户审定）术语“我”4（na meso attā；ayaṃ attā paramadiṭṭhadhammanibbānaṃ patto）；非术语 6（反身 attānaṃ dasseyya、attānaṃ paṭicchādetvā，语法 attaṃ）。请定
 pada	AUTO	9/10	语法,经	语法“词/句”8（imesaṃ dvinnaṃ padānaṃ attho）、涅槃之“境”1（sāmaṃ diṭṭhaṃ padaṃ mama）；非术语 1（pade padaṃ akkamitvā 足迹）
 uppanna	EXCLUDE	0/10	-	全为“已生起的”泛用（kukkuccaṃ uppannaṃ、uppanno rogo），未见论母“已生法”
 santika	EXCLUDE	0/10	-	全为 santike“在……身边”，未见近色
 kirāti	EXCLUDE	0/10	-	全为小品词 kira“据说”（rājā kirā’ti），同形异词
 ārammaṇa	AUTO	10/10	论	全为所缘（含发趣所缘缘）
-arahant	AUTO	7/10	专名	阿拉汉 7（bhagavā arahaṃ sammāsambuddho；arahantānaṃ）；非术语 3（arahati“应当”）
+arahanta	AUTO	7/10		阿拉汉 7（bhagavā arahaṃ sammāsambuddho；arahantānaṃ）；非术语 3（arahati“应当”）
 phala	AUTO	5/10	论	（用户审定）沙门果 5（magge phale ca；aggamaggassa ca phalassa ca；dvinnaṃ phalānaṃ aññataraṃ phalaṃ）；非术语 5（业果/结果 kammānaṃ phalaṃ vipāko、果实 harīṭakiyā phalaṃ、buddhapūjāyidaṃ phalaṃ）。请定
 santati	EXCLUDE	5/10	-	（用户审定）相续 5（pavatti santati nāma；dve santatiyo）；同形 santa 5（santaṃ bhikkhuṃ、etaṃ santaṃ etaṃ paṇītaṃ）。形式展开混入 santaṃ 所致，请定
 sandha	EXCLUDE	0/10	-	全为 sandhāya“针对、就……而言”，未见比库散达
@@ -50,7 +49,7 @@ gāthā	EXCLUDE	0/10	-	全为泛指偈颂（imāya gāthāya），未见九分�
 kāma	AUTO	8/10		欲（事欲/烦恼欲：vivicceva kāmehi、vatthukāmā、kāme dosadassāvino）8；非术语 2（kāmaṃ“诚然”、kāmā sampajjanti 愿望）；未见欲界
 sacca	AUTO	5/10	经	（用户审定）谛 5（cattāri saccāni；dvīsu saccesu）；非术语 5（saccaṃ, bhagavā“是的、真的”、saccaṃ kira tvaṃ）。请定
 sutta	AUTO	5/10	九分教	（用户审定）经/经藏 5（suttaṃ, geyyaṃ, veyyākaraṇaṃ；sutte cattāro mahāpadesā；kiñci suttaṃ ānetvā）；非术语 5：线 3（pañcavaṇṇena suttena sibbitvā）、语法规则 2（idaṃ suttaṃ natthi）。请定
-buddhā	EXCLUDE	0/10	-	全为“佛/诸佛”（buddhaṃ saraṇaṃ、namatthu buddhānaṃ），未见菩提王子之妻佛陀女
+buddha	EXCLUDE	0/10	-	全为“佛/诸佛”（buddhaṃ saraṇaṃ、namatthu buddhānaṃ），未见菩提王子之妻佛陀女
 saṅkhāra	AUTO	10/10	蕴,有为,缘起	行蕴 4（vedanā… saññā… saṅkhārā）、诸行/有为 4（aniccā vata saṅkhārā；saṅkhārānaṃ ṭhiti）、缘起之行 2（avijjā saṅkhārānaṃ paccayo）
 sāsana	AUTO	8/10	经	教法 8（imasmiṃ sāsane bhikkhū；kataṃ buddhassa sāsanaṃ）；非术语 2（sāsanaṃ pesesi 送信）
 āpajjati	AUTO	7/10	律学	犯罪 7（āpattiṃ āpajjati、dukkaṭaṃ āpajjati）；非术语 3（vāyāmaṃ āpajjati、byāpāraṃ āpajjati）
@@ -78,7 +77,6 @@ sampayutta	AUTO	10/10	论	全为相应（含相应缘）
 āsava	AUTO	10/10	经论	全为漏
 kāli	EXCLUDE	0/10	-	全为 kāla 处格 kāle“时”，未见迦利池
 rāga	AUTO	10/10	经论	全为贪
-atītā	EXCLUDE	2/10	-	过去法 2（cakkhu aniccaṃ atītaṃ；atītānaṃ dhammānaṃ）；其余 8 为本生“atītaṃ āhari / atīte bārāṇasiyaṃ”
 aññamañña	EXCLUDE	3/10	-	（用户审定）相互缘 3（发趣 aññamaññe nava；-aññamañña-nissaya-）；非术语 7“互相”（aññamaññaṃ āpucchitabbaṃ）。请定
 aṅga	AUTO	0/10		（用户审定）未见国名鸯伽；10 条全为“支/分、条件”（pañcahi aṅgehi samannāgato、dve aṅgāni）。总表非术语行自注“在法义中多为术语”，疑“支”义应作术语，请定
 sarīra	EXCLUDE	1/10	-	舍利 1（bhagavato sarīrāni aṭṭhabhāge karoma）；其余“身体”
@@ -88,7 +86,7 @@ jīvita	EXCLUDE	1/10	-	命根 1（jīvitaṃ jīvitindriyaṃ）；其余“生�
 pabbajita	AUTO	6/10	经	（用户审定）名词“出家人”6（gahaṭṭhena vā pabbajitena vā；aññe pabbajitā nāma natthi）；分词“出家了的”4（sakyakulā pabbajito；dhammadesanaṃ sutvā pabbajitā）。二者界线模糊，请定
 mūla	AUTO	5/10	论,律	（用户审定）论之根 3（kusalamūlānī nayena mūlato；mūlaṃ kātabbaṃ）、律之根/本 2（adhikaraṇassa mūlaṃ jānāti；mūlāya paṭikassanā）；非术语 5（mūlena kiṇitvā 价钱、mūlehi bhesajjehi 根药、phasso mūlaṃ vedanāya 泛“根源”）。请定
 nirodha	AUTO	7/10	经论	灭（灭谛、涅槃、灭尽定）7（nirodhaṃ sacchikaromi；virāgo nirodho nibbānaṃ）；非术语 3（ekuppādanirodhā 泛“灭去”、kammassa nirodhena）
-desanā	AUTO	10/10	律	全为说法/开示（tāya desanāya desitaṃ；desanaṃ ārabhi）；未见律之发露
+desanā	EXCLUDE	10/10	律	全为说法/开示（tāya desanāya desitaṃ；desanaṃ ārabhi）；未见律之发露；用户 2027-01-01 总表删除 desanā
 paṭipadā	AUTO	9/10	经	行道 9（dukkhā paṭipadā khippābhiññā；dukkhanirodhagāminī paṭipadā）；非术语 1（tesaṃ paṭipadaṃ pūrento 做法）
 anāgata	AUTO	5/10	论	（用户审定）未来法 5（anāgatā uppādino dhammā te atthīti；atītaṃ anāgataṃ paccuppannan ti kālabhedato）；非术语 5（āvāsikā bhikkhū anāgatā 未到、pāḷiyaṃ anāgatesu 未出现、语法未来时）。请定
 gahapati	AUTO	10/10	经	（用户审定）10 条全为居士/家主（santi kho, gahapati, cakkhuviññeyyā rūpā；pūraṇo gahapati），未见轮王居士宝。总表“居士”与非术语“家主”难以区分，按表计为 10/10，但疑应整体视作普通称呼，请定
@@ -97,7 +95,7 @@ nimitta	AUTO	8/10	禅修,律学	禅修之相 6（tattha nimittaṃ gaṇhāhi；
 sahajāta	AUTO	10/10	论	全为俱生缘
 ajjhatta	EXCLUDE	6/10	-	（用户审定）内法/于内 6（siyā ajjhattā siyā bahiddhā；ajjhattaṃ vā dhammesu dhammānupassī）；非术语 4（purisassa dhammā ajjhattaṃ uppajjamānā、ajjhattaṃ sukhadukkhaṃ 泛“自身内”）。请定
 ākāsa	EXCLUDE	3/10	-	（用户审定）虚空（遍/空无边处所缘）3（kasiṇaṃ ugghāṭetvā ākāso；rūpanissaraṇe ākāse cittaṃ upasaṃharato）；非术语 7 天空（ākāse uppatitvā；ākāse pallaṅkaṃ ābhujitvā）。未见空界，请定
-hatthā	EXCLUDE	0/10	-	全为 hattha“手”，未见女护法哈达
+hattha	EXCLUDE	0/10	-	全为 hattha“手”，未见女护法哈达
 dīpa	EXCLUDE	0/10	-	全为 dīpeti“显示”、dīpa 洲/灯、dīpā 豹皮，未见比库迪巴
 kula	AUTO	4/10	律学	（用户审定）律之施主家 4（kulesu cārittaṃ āpajjeyya；bahukāni kulāni upasaṅkamati；kulamaccharinī）；非术语 6 家族/家庭（aḍḍhe kulasmiṃ uppajjiṃ；attano kulaṃ punāti）。请定
 pahāna	AUTO	7/10	经论	断 7（sabbakilesānaṃ pahānāya；pahānavinayo；akusalāni kusalehi pahānaṃ gacchanti）；非术语 3（vivādamūlassa pahānaṃ、pahānaṃ apassanto 泛舍弃）
@@ -157,7 +155,7 @@ adhivacana	EXCLUDE	1/10	-	增语 1（paṇṇattiyeva adhivacanaṃ, sā ca voh�
 dīghati	EXCLUDE	0/10	-	全为 dīgha“长”，未见人名迪伽帝
 upādāna	AUTO	10/10	经论	全为取（taṇhāpaccayā upādānaṃ；catūhi upādānehi）
 nissaggiya	AUTO	9/10	律藏	（用户审定）9 条为律中犯尼萨耆（应舍）罪的专门用法（paṭilābhena nissaggiyaṃ hoti；sattāhātikkantaṃ nissaggiyaṃ），非“经分别第四部分”篇名；1 条为杀生加行 nissaggiyo（投掷）。总表术语行只写篇名、非术语行写“应舍”，罪名义究竟算哪边请定
-channā	EXCLUDE	0/10	-	全为数词 channaṃ“六的”或 channa“被覆盖的”，未见阐那比库尼
+channa	EXCLUDE	0/10	-	全为数词 channaṃ“六的”或 channa“被覆盖的”，未见阐那比库尼
 lābha	AUTO	4/10	经	（用户审定）利得（世间法）4（lābhā dummocayā, yasā dummocayā；vāyamati lābhāya；icchā uppajjati lābhāya）；非术语 6（lābhā te“你真有福”、语法 labha lābhe）。请定
 iddhi	AUTO	10/10	经	全为神变（adhiṭṭhānā iddhi, vikubbanā iddhi；iddhiyā ākāseneva gacchanti）
 addhā	EXCLUDE	2/10	-	三时 2（atītaṃ addhānaṃ；atīto addhā）；其余副词“确实”、addhāna 路途
@@ -170,7 +168,6 @@ dasama	EXCLUDE	0/10	-	全为序数“第十”，未见达萨马居士
 vana	EXCLUDE	1/10	-	爱之异名 1（vanaṃ vanatho santhavo sineho）；其余树林
 devamanussa	AUTO	3/10	经	（用户审定）总表术语行与非术语行同为“天与人”，无从区分。样本：佛号“天人师”3（satthā devamanussānaṃ）；泛指天与人 7（devamanussesu saṃsaranto）。是否保留、如何界定请定
 devadatta	AUTO	8/10	专名	提婆达多 8（devadatto saṅghaṃ bhinditvā；devadatto āpāyiko nerayiko）；非术语 2（文法例名 ko devadatto、sādhu devadatto mātaramabhī）
-kammaṭṭhānā	AUTO	10/10	禅修	全为业处（kammaṭṭhānaṃ gahetvā）
 mahā	EXCLUDE	0/10	-	全为“大”，未见比库摩诃
 pasāda	AUTO	9/10	经,论	净信 5（appasannānaṃ vā pasādāya；satthari pasādo）、净色 4（catunnaṃ mahābhūtānaṃ upādāya pasādo）；非术语 1（动词 pasādehi cittaṃ）
 suñña	EXCLUDE	5/10	-	（用户审定）空 5（suññato samādhi；rāgadosamohehi suññattā suññaṃ；sattena suññā pañcakkhandhā）；非术语 5（suñño gāmo、suññāya gosālāya、suññaṃ antepuraṃ、aratiyā suñño“无……的”）。请定
@@ -240,19 +237,17 @@ peta	EXCLUDE	1/10	-	饿鬼 1（petā asurā athavāpi mānusā）；其余多为
 kappiya	AUTO	10/10	律学	全为律之“允许、净”（kappiyaṃ kāretuṃ；akappiye kappiyasaññitā）
 bhaṇḍa	EXCLUDE	0/10	-	全为“物品/货物”（sakaṭesu bhaṇḍaṃ āropetvā），未见比库班达
 vaya	AUTO	7/10	论	坏灭 7（udayañca vayañca paṭivijjhituṃ；rūpakkhandhassa vayaṃ passati）；非术语 3（vaye pariṇate 年岁、bhogānaṃ vayo 花费、tamokhandhassa vayo）
-cetasikā	AUTO	5/10	论	（用户审定）心所 5（cetasikā khandhā；cetasikaṃ ekaṃ khandhañca vatthuñca paṭicca）；非术语 5 形容词“心的”（cetasikaṃ sukhaṃ；dukkhaṃ kāyikañca cetasikañca）。请定
 canda	EXCLUDE	3/10	-	（用户审定）月天子 1（candoti cettha candadevaputto）、同名者 2（mātā candā nāma；本生名 candaṃ vā）；非术语 7 月亮。请定
 āloka	EXCLUDE	6/10	-	（用户审定）光明/慧光 6（cakkhuṃ udapādi… āloko udapādi；āloko pharitabbo；maggañāṇālokaṃ）；非术语 4 普通光（āloke nikkhitto；tenassa āloko antaradhāyi）。请定
 santāna	AUTO	9/10	论	相续 9（attano santāne；ekasmiṃ santāne pavattamānaṃ）；非术语 1（satānaṃ santānaṃ sappurisānaṃ，santa 复数属格）
 saṅkhata	AUTO	10/10	论	全为有为（vedanā aniccā saṅkhatā；saṅkhatassa saṅkhatalakkhaṇāni）
 paṭiggaṇhāti	EXCLUDE	6/10	-	（用户审定）律之受取 6（khādissāmi bhuñjissāmīti paṭiggaṇhāti, āpatti dukkaṭassa；udakadantaponaṃ paṭiggaṇhāti）；非术语 4（paṭiggaṇhātu bhagavā imaṃ āhāraṃ 受请、aṭṭha garudhamme paṭiggaṇhāmi、vāmato paṭiggaṇhāti）。请定
-cetiyā	EXCLUDE	0/10	-	全为 cetiya“塔庙”，未见夜叉女切帝亚
+cetiya	EXCLUDE	0/10	-	全为 cetiya“塔庙”，未见夜叉女切帝亚
 abhikkanta	EXCLUDE	1/10	-	威仪前进 1（pāsādikena abhikkantena paṭikkantena）；其余赞叹 abhikkantaṃ bho gotama、abhikkantā ratti 夜已深
 kukkucca	AUTO	9/10	论,律学	律之疑悔 5（tassa kukkuccaṃ ahosi… anāpatti）、恶作心所 4（uddhaccaṃ, kukkuccaṃ, vicikicchā）；非术语 1（asaṃyatakukkuccaṃ 不当举止）
 vasī	EXCLUDE	2/10	-	五自在 2（vasī homa mahāmune；jhānassa lābhimhi vasimhi）；其余 vasi“住了”、vasin“主宰者”
 phoṭṭhabba	AUTO	10/10	论	全为触所缘
 subha	EXCLUDE	3/10	-	（用户审定）净/净想 3（asubhe subhanti vipallāsa；subhāya dhātuyā rāgānusayo）；非术语 7（人名须婆学童 2、美好 subhā bhūmi、词典条）。未见净天，请定
-jīvā	EXCLUDE	0/10	-	全为 jīva/jīvati 同形（taṃ jīvaṃ taṃ sarīraṃ），未见公主吉瓦
 upacāra	AUTO	8/10	论,律学	律之近处 5（gāmassa upacāraṃ atikkamantiyā；dvādasahatthaṃ upacāraṃ）、近行 3（upacārena vā appanāya vā）；非术语 2（转用 dhanuggahācariyo upacārena、maggassa upacārena）
 cakka	EXCLUDE	2/10	-	轮宝 1（pitarā pavattitaṃ cakkaṃ anuvattati）、法轮 1（pavattanaṭṭhena cakkanti dhammacakkaṃ）；其余发趣“cakkaṃ bandhitabbaṃ 轮转法”、刑轮等
 dussīla	AUTO	10/10	经	全为破戒者
@@ -296,7 +291,6 @@ mānasa	EXCLUDE	4/10	-	（用户审定）心之异名 4（cittaṃ mano mānasa�
 parikamma	AUTO	8/10	论	遍作 8（parikammaṃ katvā puna pādakajjhānaṃ samāpajjitvā；dvīsu parikamma bhāvanā upacāra bhāvanāsu）；非术语 2（vijjāya parikammaṃ pabbajjā 准备、leṇe parikammaṃ 修饰）
 vuṭṭhāna	AUTO	9/10	,律学	出定/出起心 7（mahaggatā khandhā parittassa vuṭṭhānassa anantarapaccayena；arūpasamāpattito vuṭṭhānaṃ）、出罪 2（āpattiyā vuṭṭhānaṃ na jānāti）；非术语 1（āsanā vuṭṭhāti 起身）
 aññāṇa	AUTO	10/10	论	全为无知/痴（dukkhe aññāṇaṃ… pubbante aññāṇaṃ）
-ajjhattikā	AUTO	9/10	论	内 9（ajjhattikā pathavīdhātu；ajjhattikā indriyā）；非术语 1（dātabbavatthu ajjhattikaṃ bāhiraṃ 施物之内外）
 katattā	EXCLUDE	3/10	-	（用户审定）已作业 3（kusalassa kammassa katattā upacitattā vipākā；kammassa katattā uppannā cittacetasikā）；非术语 7 泛“由于已作”（vāritassa katattā；paccayehi samāgantvā katattā saṅkhataṃ）。请定
 sakkāra	EXCLUDE	4/10	-	（用户审定）恭敬（世间利养）4（lābhaṃ silokaṃ sakkāraṃ；mahantaṃ sakkāraṃ labhati；samakaṃ sakkāraṃ labhanti）；非术语 6 礼遇/隆重仪式（mahantena sakkārena gehaṃ netvā）。请定
 nanda	AUTO	9/10	长老,其他	难陀长老 5（āyasmā nando）、同名者 4（nandā 比库尼、nando nāma rājā、nando devaputto、学童难陀）；非术语 1（nandasi 动词）
@@ -322,10 +316,10 @@ bhāva	EXCLUDE	1/10	-	性根 1（liṅgādīni etasmiṃ satīti bhāvo）；其
 ānandā	EXCLUDE	0/10	-	10 条全为阿难尊者（āyasmantaṃ ānandaṃ），属 ānanda 另一词条；未见王后之女阿难达
 āhāra	AUTO	8/10	论	四食 8（kabaḷīkāro āhāro；cattāro āhārā；发趣 āhārapaccaya）；非术语食物 2
 asati	EXCLUDE	0/10	-	全为“没有……时”（kismiṃ asati；asati antarāye），未见失念
-kappa	AUTO	6/10	时间	（用户审定）劫 6（imasmiṃyeva kappamhi；kappaṃ vā tiṭṭheyya；asaṅkhyeyyehi kappānaṃ）；非术语 4（kappaṃ labhitvā 得许、kappo yogyatā、人名 kappassa）；未见净法、妄分别。请定
+kappa	AUTO	6/10		（用户审定）劫 6（imasmiṃyeva kappamhi；kappaṃ vā tiṭṭheyya；asaṅkhyeyyehi kappānaṃ）；非术语 4（kappaṃ labhitvā 得许、kappo yogyatā、人名 kappassa）；未见净法、妄分别。请定
 upādā	EXCLUDE	1/10	-	所造 1（upādā ca noupādā ca dhammaṃ）；其余 9 为 upādānaṃ“取”另词
 manu	AUTO	9/10	专名	摩奴 9（manuno apaccaṃ mānavo；manuno ādikhattiyassa；añño manu asmiṃ manvantaraṃ）；1 条标题
-dinnā	EXCLUDE	0/10	-	全为“已施/已给予”（raññā dinnā、dinnā dakkhiṇā），未见王后迪那
+dinna	EXCLUDE	0/10	-	全为“已施/已给予”（raññā dinnā、dinnā dakkhiṇā），未见王后迪那
 nibbatti	AUTO	6/10	经	（用户审定）投生 6（多为不定过去时动词“投生于”：devaloke nibbatti、brāhmaṇakule nibbatti；名词 sambhavaṃ jātiṃ nibbattiṃ esanti）；非术语“产生”4（diṭṭhīnaṃ nibbatti、nipphannarūpassa nibbatti）。术语义多以动词形出现，请定
 uppāda	AUTO	4/10	论	（用户审定）生住灭之生 4（rūpassa uppādo ṭhiti；dukkhasseso uppādo；vedanāya uppādo vidito；dhammānaṃ uppādaṃ āvajjantassa）；非术语“生起/为了生起”6（satisambojjhaṅgassa uppādāya；jivhāviññāṇassa uppādāya）。请定
 sampatti	EXCLUDE	0/10	-	全为“福乐/圆满”（dibbamānusikā sampattiyo），未见四成就等法义
@@ -338,7 +332,6 @@ muti	EXCLUDE	6/10	-	（用户审定）所觉（muta）6（diṭṭhe sute mute v
 bodhī	EXCLUDE	0/10	-	全为“菩提/菩提树”（bodhiṃ patvā），未见菩提公主
 mutta	EXCLUDE	3/10	-	（用户审定）尿 3（kesānaṃ… muttassa kujjhasi；gūthaṃ vā muttaṃ vā；律 muttassa karaṇe）；非术语“已解脱”7（mutto so mārabandhanā；nīvaraṇehi cittaṃ muttaṃ）。请定
 saṅkhā	EXCLUDE	4/10	-	（用户审定）名称 4（tesaṃ dhammānaṃ saṅkhā samaññā；tassa saṅkhā… samaññā；moḷiyaphagguno ti saṅkhā udapādi；na tassā saṅkhā atthi）；非术语 6（saṅkhāya“审察后”、海螺 saṅkhā paṇava、计数）。请定
-uttarī	EXCLUDE	0/10	-	全为 uttariṃ“更进一步/此外”，未见比库尼郁多利
 samānā	EXCLUDE	0/10	-	全为“是……的/相同”（maraṇadhammā samānā），未见等天
 icchā	EXCLUDE	6/10	-	（用户审定）贪之异名 6（vaso nāma icchā lobho；pāpikā icchā；icchāya āditto；icchāya nicchāto）；非术语 4（attano icchāya dentu 随意、sotuṃ icchā 想听）。请定
 piyā	EXCLUDE	0/10	-	全为“可爱的/爱妻”，未见公主毕耶
@@ -434,7 +427,6 @@ mahāpathavi	EXCLUDE	0/10	-	全为“大地”，未见大地猴
 sandhi	EXCLUDE	4/10	-	（用户审定）语法连音 2（samodhāne-sandhi；tedhā sandhiṃ catuddhā padaṃ）、论结生/连结 2（sandhiyaṃ paṭisandhikāle；pāpapākāya sandhiyā）；非术语 6（sandhiṃ chindanti 穿墙 4、gharānaṃ sandhī、kammaṭṭhāna pañca sandhayo）。请定
 āsaya	EXCLUDE	5/10	-	（用户审定）意乐 5（sattānaṃ āsayaṃ jānanto；āsayato sadisatā；catubbidhaṃ… āsayo；tiracchānagatassāpi āsayaṃ jānāti）；非术语 5（住处 āsayaṃ kappesi、身内容器 atthi tassa āsayo）。请定
 rammā	EXCLUDE	0/10	-	全为“可爱的”，未见女护法罗玛
-khuddakā	EXCLUDE	0/10	-	全为“小的”，未见库达咖人
 phusatī	EXCLUDE	0/10	-	全为动词 phusati“触/犯”（ānantariyaṃ phusati），未见王后普沙蒂
 phāsuvihāra	EXCLUDE	5/10	-	（用户审定）修行安乐住 5（alaṃ phāsuvihārāya pahitattassa bhikkhuno；pesalānaṃ… phāsuvihārāya；aparitassāya phāsuvihārāya）；非术语 5（问候 appābādhaṃ… phāsuvihāraṃ pucchati；食观 phāsuvihāro ca me bhavissati 身体安适）。请定
 niyāma	EXCLUDE	4/10	-	（用户审定）入决定 4（abhabbo niyāmaṃ okkamituṃ×2；niyato niyāmaṃ okkamati；so niyāmo… asaṅkhato）；非术语“方式”6（iminā niyāmeneva；teneva niyāmena）；未见五定法。请定
@@ -455,7 +447,7 @@ appaṭigha	AUTO	8/10	论	无对 8（rūpaṃ… appaṭighaṃ；appaṭigho dh
 anuppāda	AUTO	7/10	经	不生（涅槃/烦恼不生）7（anuppāde ñāṇaṃ；anuppādo, asaṅkhatadhammo；anuppādo khemaṃ）；非术语 3（正勤定型句 anuppannānaṃ… anuppādāya）
 pamatta	EXCLUDE	0/10	-	全为“放逸的”，未见放逸王
 udaya	EXCLUDE	2/10	-	同名者 2（iccāyasmā udayo 学童优陀耶；udayo yuvarājā 楞伽副王）；其余“生起/利润”，含生灭随观之 udaya 3（viññāṇakkhandhassa udayaṃ passati，总表归非术语）
-bahukā	EXCLUDE	0/10	-	全为“多的”，未见巴胡咖河
+bahuka	EXCLUDE	0/10	-	全为“多的”，未见巴胡咖河
 yoni	AUTO	8/10	经	生（四生/受生处）8（catasso… yoniyo；bhave yoniyā gatiyā viññāṇaṭṭhitiyā；aṇḍajādīsu yonīsu）；非术语 2（vijjā ca yoni ca 来源、imaṃ yoniṃ upāgato）
 uggata	EXCLUDE	0/10	-	全为“升起”（aruṇe uggate），未见刹帝利乌嘎达
 muta	AUTO	10/10	论	全为所觉（diṭṭhaṃ sutaṃ mutaṃ viññātaṃ；gandhāyatana… mutaṃ）
@@ -474,7 +466,6 @@ yamaka	EXCLUDE	1/10	-	阎摩迦长老 1（āyasmā yamako… pāpakaṃ diṭṭ
 alābha	EXCLUDE	5/10	-	（用户审定）八世间法 5（lābho, alābho, yaso, ayaso…×3；lābhe āgate alābho；alābhena… ayasena）；非术语“损失/不得”5（gihīnaṃ alābhāya parisakkati；tassa alābhāya nissārito）。请定
 issariya	EXCLUDE	0/10	-	全为“主权/自在”，未见将军伊萨利亚
 seta	EXCLUDE	1/10	-	白山 1（seto ti kelāsakūṭo adhippeto）；其余“白色”（身分观 vaṇṇato setaṃ 等）
-mudita	EXCLUDE	6/10	-	（用户审定）喜（muditā 梵住）6（mettaṃ… karuṇaṃ muditaṃ upekkhaṃ bhāvetha；muditāya pārisuddhiyā；muditāya padaṭṭhānaṃ）；非术语“欢喜的”4（dhammaṃ sutvāna mudito；piyaṃ disvā mudito assa）。请定
 pariyāpanna	EXCLUDE	4/10	-	（用户审定）所系 4（tebhūmakavaṭṭe pariyāpannā… lokiyadhammā；na pariyāpannāti apariyāpannā, lokuttarā；pariyāpannaṃ kusalaṃ dhammaṃ paṭicca）；非术语“所属”6（pātimokkhuddesānaṃ… kattha pariyāpannaṃ×3；micchādiṭṭhīsu pariyāpannaṃ）。请定
 sunakha	EXCLUDE	0/10	-	全为“狗”，未见狗地狱
 mada	EXCLUDE	5/10	-	（用户审定）骄慢 5（māno atimāno mado pamādo 烦恼列举×3；jātiṃ paṭicca mado majjanā；madena channo）；非术语 5（食观 neva davāya na madāya×2、madaṃ āpajjiṃsu 醉、语法词根）。请定
@@ -558,7 +549,6 @@ acala	EXCLUDE	0/10	-	全为“不动”（acalaṃ padaṃ），未见阿加拉
 dhammavādī	EXCLUDE	6/10	-	（用户审定）律如法说者 6（ime tattha bhikkhū dhammavādino；adhammavādī pācīnakā bhikkhū, dhammavādī pāveyyakā；yebhuyyasikā… dhammavādīnaṃ）；非术语 4（正语 kālavādī bhūtavādī atthavādī dhammavādī；dhammaṃ vadatīti dhammavādī）。请定
 parāmaṭṭha	EXCLUDE	6/10	-	（用户审定）所执取 6（parāmāsavippayuttā parāmaṭṭhā；parāmaṭṭho ceva no ca parāmāso；parāmāso ceva parāmaṭṭho ca）；非术语 4（gahitaṃ parāmaṭṭhaṃ abhiniviṭṭhaṃ 见之执取×2、parāmaṭṭho diṭṭhiṃ、dārakā parāmaṭṭhā 被抓）。请定
 vikkhepa	EXCLUDE	5/10	-	（用户审定）散乱 5（cetaso vikkhepaṃ pahāya/appahāya×2；vikkhepassa abhibhavanato… indriyaṃ；tathāvidho vikkhepo na hotīti avikkhepo；vikkhepaṃ anupatitaṃ）；非术语 5（katipāhaṃ vikkhepaṃ katvā 推托、vikkhepaṃ āpajjati 搪塞、kaṭṭhānaṃ nānābhāvā vikkhepā 分开、sakko… vikkhepaṃ akāsi）。请定
-dhammavādi	EXCLUDE	0/10	-	（用户审定）10 条全为律中“如法说者”（dhammavādino bahutarā；adhammavādino balavanto, dhammavādino dubbalā；ime tattha bhikkhū dhammavādino），未见迦叶佛时说法比库。按规则应 EXCLUDE；但此非术语行实为 dhammavādī 之律学术语义（总表 dhammavādī 有“律 如法说者”行），是否并入/按律义匹配请定
 ukkuṭika	EXCLUDE	2/10	-	律众学法踮脚行 2（na ukkuṭikāya antaraghare gamissāmi；ukkuṭikā vuccati paṇhiyo ukkhipitvā）；其余“蹲坐合掌”（ukkuṭikaṃ nisīditvā añjaliṃ paggahetvā×6）；未见外道蹲踞苦行
 kisa	EXCLUDE	0/10	-	全为“瘦”（kiso lūkho dubbaṇṇo），另 1 条为邪命外道名 kiso saṃkicco（非基萨仙人）
 pabbajā	EXCLUDE	0/10	-	全为动词 pabbaja/pabbajanti“出家”（总表归非术语），未见名词短读
@@ -585,7 +575,7 @@ kiñcana	EXCLUDE	3/10	-	（用户审定）障碍 3（rāgo kiñcano, doso kiñca
 nindā	EXCLUDE	1/10	-	八世间法之毁 1（akkosanagarahanādibhedāya nindāya… nindāpasaṃsāsu）；其余“指责”、语法
 sunakkhatta	AUTO	9/10	专名	善星 9（sunakkhatto licchaviputto；evameva kho, sunakkhatta…）；非术语 1（sunakkhattova candimā）
 amarā	EXCLUDE	0/10	-	多为“不死/诸天（sanarāmarā）”、amarāvikkhepa、amaratapa；未见大药贤者之妻阿马拉
-appiyā	EXCLUDE	0/10	-	全为“不可爱的”（appiyā vā dāyādā haranti），未见苏比亚
+appiya	EXCLUDE	0/10	-	全为“不可爱的”（appiyā vā dāyādā haranti），未见苏比亚
 kalāpa	AUTO	7/10	论	色聚 7（cha kalāpā hutvā；kalāpā paramāṇuparimāṇā；cittojajā kalāpā）；非术语“捆/束”3（dārūnaṃ kalāpaṃ；kullo… kalāpaṃ katvā）
 pariḷāha	EXCLUDE	0/10	-	全为“热恼/焦热”（dosajo pariḷāho；kāmarāgapariḷāhā），含大热恼经 1 条（etamhā pariḷāhā añño pariḷāho mahantataro）但非地狱名本身
 saparivāra	EXCLUDE	0/10	-	全为“带眷属”，未见有眷属王
@@ -629,7 +619,7 @@ sudhamma	AUTO	10/10	其他	全是专名但都落在「其他」：比丘善法 7
 jappā	EXCLUDE	2/10	-	「渴求」2（jappā nāma vuccati taṇhā；āsā… jappā pajappā 同义串）；非术语 8（jappanti mante 念诵、jappa vacane 语法、hassaṃ jappaṃ 言谈）
 vāha	EXCLUDE	0/10	-	多为 vā+ahaṃ（gaccheyyaṃ vāhaṃ）、kammassa vāhasā、vāhā 量单位/载，马名未见
 mani	EXCLUDE	0/10	-	样本全是 mano 的变格 manassa/mane（误取另一词），摩尼夜叉未见
-andhā	EXCLUDE	0/10	-	全是「盲」（paññācakkhu natthi te andhā；andhaṃ tamaṃ），安达族未见
+andha	EXCLUDE	0/10	-	全是「盲」（paññācakkhu natthi te andhā；andhaṃ tamaṃ），安达族未见
 vedeha	AUTO	10/10		全是毗提诃王（majjhe ca rājā vedeho amaccaparivārito；vedehassa yasassino；vedehaṃ dukkhitaṃ disvā），多出自大隧道本生
 āyūhana	AUTO	9/10	论	论「造作」9（purimakammabhavasmiṃ moho avijjā, āyūhanā saṅkhārā ×2；āyūhanaṃ abhisaṅkharaṇaṃ；uppādaṃ pavattaṃ nimittaṃ āyūhanaṃ paṭisandhiṃ）；非术语 1（sattānaṃ āyūhanaṃ hoti 努力）
 ajita	AUTO	8/10	婆罗门,其他	婆罗门阿逸多 4（ajito jeṭṭhantevāsī；yametaṃ pañhaṃ apucchi ajita；ajitāti bhagavā）、其他 4（ajito kesakambalo ×2、licchavīnaṃ senāpati、kulo ca ajito thero）；非术语 2（yaṃ no ajitaṃ taṃ jināma）；弥勒未见
@@ -759,12 +749,10 @@ bhisa	EXCLUDE	0/10	-	全是「莲藕」（bhisāni te brāhmaṇa yo ahāsi 莲�
 kasāva	EXCLUDE	3/10	-	（用户审定）经论「浊」3（rāgo kasāvo, doso kasāvo, moho kasāvo；tayo kasāvā, aparepi tayo kasāvā；sārambhaṃ kakkasaṃ kasāvañca… hitvā）；非术语「涩」7（madhuraṃ tittakaṃ… kasāvaṃ 味列举 ×4；kasāvehi bhesajjehi 律 ×2；kasāvaṃ devo pivatu）。请定
 kulaghara	EXCLUDE	0/10	-	全是「族家、娘家」（kulagharaṃ gatā；kosambiyaṃ kulaghare nibbattitvā），专名未见
 okkanti	EXCLUDE	3/10	-	（用户审定）经论「入胎」3（okkanti nāmarūpan ti yā gabbhe rūpārūpadhammānaṃ okkanti ×2；okkantīti pañcavokārapaṭisandhiyeva vuccati）；非术语 7（多为分词 okkanta 形式撞车：thinamiddhe okkante；niddaṃ okkantassa；lajjidhamme okkantassa）。请定
-aparantā	EXCLUDE	0/10	-	全是「后际」（pubbante… aparante kaṅkhati；aparantakappikā aparantaṃ ārabbha），阿巴兰达人未见
 datta	EXCLUDE	0/10	-	首领未见；非术语 9（datto 语法 ×6、tissa datta mittā 泛称人名例、datto nāma mitto nāma）；1 条 tesu datto bodhisatto 为另一人，主表无行
 guttā	EXCLUDE	1/10	-	古达长老尼 1（sāvatthiyaṃ brāhmaṇakule nibbattā, guttā tissā nāmaṃ ahosi）；非术语 9（tayājja guttā viharemu ×3；dantā guttā rakkhitā）。total 33
 osadhī	EXCLUDE	6/10	-	（用户审定）星名「药星」6（套语 abhikkantena vaṇṇena… osadhī viya tārakā ×5；alaṅkatā tāravarāva osadhī）；非术语 4（tiṇalatāni osadhyo 药草 ×2、somo tu osadhi ’ndusu 词典、osadhi 语法）。套语频繁，请定
 manohara	EXCLUDE	0/10	-	全是「悦意、迷人」（ummādantī manoharā；ativiya manoharaṃ ambavanaṃ），园林未见
-kalyāṇī	EXCLUDE	2/10	-	锡兰 Kalyāṇī 河/地区 2（kalyāṇiyaṃ pavattaghaṇḍisaddo；parato kalyāṇiṃ orato nāgadīpaṃ）；非术语 8（janapadakalyāṇī ×3、kalyāṇī paripucchā ×2、kalyāṇī āvaṭṭanī māyā）
 daḷhadhamma	EXCLUDE	1/10	-	坚法王 1（ahaṃ ce daḷhadhammassa… nābhirādhayiṃ）；另 1 条本生题名摄颂（daḷhadhamma sakuñjara）；非术语 8（daḷhadhammā dhanuggahā 强弓射手 ×3、语法变格 ×4）
 siṅga	EXCLUDE	0/10	-	全是「角」（suvaṇṇamayāni siṅgāni；siṅgena paharitvā），《分别论》轻佻义未见
 isigaṇa	EXCLUDE	0/10	-	全是「仙人众」（tadā isigaṇo buddhaparisā ahosi；upaḍḍhaṃ isigaṇaṃ ādāya），辟支佛未见
@@ -831,7 +819,7 @@ saṅkhitta	EXCLUDE	4/10	-	（用户审定）经心「收缩」4（saṅkhitta�
 vinayavinicchaya	AUTO	7/10	专名	专名《律抉择》7（buddhadattācariyena attano vinayavinicchaye；ayaṃ vinayavinicchayo racito；surasaṃ imaṃ vinayavinicchayaṃ；vinayavinicchaya-ṭīkā）；非术语「律事裁决」3（vinayavinicchaye hi āgate garuke ṭhātabbaṃ；vinayavinicchaye vattamāne suṇāti）
 bījagāma	AUTO	0/10	律学	（用户审定）锡兰村名 0；10 条全是律学「种子类」（pañcavidhassa bījagāmassa ceva… bhūtagāmassa；bhūtagāmaparimocitaṃ pañcavidhampi bījagāmaṃ vikopentassa dukkaṭaṃ；bījagāmo tividho hoti）。主表列为非术语，但这是律中与 bhūtagāma 对举的专门用语，请定是否改为术语行
 mahāpuññā	EXCLUDE	2/10	-	五大福人 2（pañca mahāpuññā nāma meṇḍako seṭṭhi… ×2）；非术语 8（mahāpuññā ayaṃ dārikā；svāgataṃ te mahāpuñña；tissabrahmādīnaṃ viya mahāpuññānaṃ）
-kālikā	AUTO	0/10	律学	（用户审定）专名迦利 0；5 条是律学「时药」（madhumhi cattāro kālikā；paṭiggahitā cattāro, kālikā yāvakālikaṃ；visaṅkete ca kālike），5 条是「待时的」（sandiṭṭhikaṃ hitvā kālikaṃ anudhāvāmi ×5）。主表把时药义列为非术语；若四时药应标则需新行，否则 EXCLUDE。请定
+kālika	AUTO	0/10	律学	（用户审定）专名迦利 0；5 条是律学「时药」（madhumhi cattāro kālikā；paṭiggahitā cattāro, kālikā yāvakālikaṃ；visaṅkete ca kālike），5 条是「待时的」（sandiṭṭhikaṃ hitvā kālikaṃ anudhāvāmi ×5）。主表把时药义列为非术语；若四时药应标则需新行，否则 EXCLUDE。请定
 mucchā	EXCLUDE	5/10	-	（用户审定）经论「迷醉（贪）」5（bahalakilesabhāvena mucchanti etāya pāṇinoti mucchā；rasataṇhāya mucchaṃ mohaṃ āpanno；adhimattataṇhāya mucchaṃ anāpanno；icchā mucchā pīḷayitabbā）；非术语「昏厥」5（kucchirogo mucchā pakkhandikā 病名；mucchāti sativissajjanakā；koṭṭitabhāvena mucchaṃ āpannattā；词根 ×2）。请定
 māgadhā	EXCLUDE	1/10	-	摩揭陀人 1（āgato kho mahāsamaṇo, māgadhānaṃ giribbajaṃ）；非术语 9（rājānaṃ māgadhaṃ ajātasattuṃ ×3 形容词、māgadhaṃ saddalakkhaṇaṃ 语法 ×5、vesāliṃ māgadhaṃ puraṃ）
 vijjha	EXCLUDE	0/10	-	全是动词 vijjhati「射、刺」（vijjha vijjha, pahara pahara；mā maṃ vijjha），岩名未见
@@ -839,7 +827,7 @@ ghata	EXCLUDE	0/10	-	全是「酥、熟酥」（ghataṃ pivitvā balaṃ hoti�
 gomaya	EXCLUDE	1/10	-	经名 1（摄颂 nadī pupphañca pheṇañca, gomayañca nakhāsikhaṃ）；非术语「牛粪」9（allāni ca gomayāni pakkhipeyya；chakaṇan ti gomayaṃ）
 gamika	EXCLUDE	0/10	-	人名未见；全是「远行者」（gamikānaṃ bhikkhūnaṃ vattaṃ；gamikena bhikkhunā dārubhaṃṇḍaṃ paṭisāmetvā；suvaṇṇabhūmiṃ gamikehi vāṇijehi）。律中 gamikavatta 属行仪类别，如要标请另议
 sunanda	AUTO	10/10	其他	全是专名，均落「其他」：须难陀婆罗门/沙门/苦行者 4（sunando nāma nāmena, brāhmaṇo mantapāragū）、憍陈如佛之父 1（sunando nāma khattiyo pitā）、阴性 Sunandā 5（王后、婆罗门女、上首女弟子 nandā ceva sunandā ca）；莲华上佛之父未见
-ghaṭanā	AUTO	8/10	论	论「组合」8（发趣论 iha ghaṭanā natthi ×2；ghaṭanā (1)/(8) 标题 ×4；ghaṭanā kusalattikasadisāyeva；ūnaūnatara… lābhakkamena ghaṭanā vuccati）；非术语 2（purimena saddhiṃ pacchimassa ghaṭanā；gāthāya saddhiṃ ghaṭanā）。total 36
+ghaṭana	AUTO	8/10	论	论「组合」8（发趣论 iha ghaṭanā natthi ×2；ghaṭanā (1)/(8) 标题 ×4；ghaṭanā kusalattikasadisāyeva；ūnaūnatara… lābhakkamena ghaṭanā vuccati）；非术语 2（purimena saddhiṃ pacchimassa ghaṭanā；gāthāya saddhiṃ ghaṭanā）。total 36
 hatthāroha	EXCLUDE	0/10	-	全是「象兵」（hatthārohā anīkaṭṭhā, rathikā pattikārakā；hatthārohānaṃ assārohānaṃ），象师村长未见
 nirabbuda	EXCLUDE	2/10	-	地狱 2（vīsati nirabbudā nirayā, evameko ababo；eko nirabbudo nirayo tattake kāle）；非术语 8（数名 sataṃ sahassānaṃ nirabbudānaṃ ×4、abbudaṃ nirabbudaṃ、khemaṃ nirabbudaṃ 无祸）
 sabala	EXCLUDE	0/10	-	全是「斑驳」（khaṇḍampi chiddampi sabalampi kammāsampi；gāvī sabalāti），地狱犬未见
@@ -853,7 +841,7 @@ padavibhāga	EXCLUDE	0/10	-	全是注释法「分词」（yaṃ idanti padavibh�
 disampati	EXCLUDE	3/10	-	（用户审定）迪萨帕帝王 3（govinde brāhmaṇe kālaṅkate rājā disampati paridevesi；rājā disampati kālamakāsi；disampatimhi raññe kālaṅkate）；非术语「方之主/大王」7（manujindo disampati 词典；nānisamma disampati 呼格；macchasseva disampati）。请定
 jeṭṭhā	EXCLUDE	0/10	-	全是「最长的」及星宿名（jeṭṭhā bhaginī；jeṭṭhānaṃ gilānānañca；visākhā anurādhā jeṭṭhā mūlaṃ），王后未见。total 47
 sindhu	EXCLUDE	1/10	-	信度河 1（sindhuyā nadiyā tīre）；非术语 9（aṇṇavo sāgaro sindhu 海；sindhuyāti nadiyā；sindhavo 信度马 ×5 形式撞车）
-vibhūsanā	EXCLUDE	5/10	-	（用户审定）省思/戒条 5（na maṇḍanāya na vibhūsanāya yāvadeva imassa kāyassa ṭhitiyā ×3；mālā… vibhūsanānaṃ ṭhānaṃ；chavirāgavasena ca sādiyanaṃ vibhūsanaṃ）；非术语 5（kaṇṇavibhūsanaṃ、bāhumūlavibhūsanaṃ、kappake vibhūsane、诗学 vibhūsanaṃ ×2）。请定
+vibhūsana	EXCLUDE	5/10	-	（用户审定）省思/戒条 5（na maṇḍanāya na vibhūsanāya yāvadeva imassa kāyassa ṭhitiyā ×3；mālā… vibhūsanānaṃ ṭhānaṃ；chavirāgavasena ca sādiyanaṃ vibhūsanaṃ）；非术语 5（kaṇṇavibhūsanaṃ、bāhumūlavibhūsanaṃ、kappake vibhūsane、诗学 vibhūsanaṃ ×2）。请定
 koñca	EXCLUDE	1/10	-	其他 1（mantāvatīnagare koñcassa nāma rañño dhītā）；非术语 9（koñcaṃ nadati mātaṅgo 象鸣 ×3、koñcaṃ mayūrañca 鹭鸟、khīṇapattānaṃ koñcānaṃ），宫殿未见。total 39
 pavicaya	AUTO	10/10		全是慧的「简择」（paññā pajānanā vicayo pavicayo dhammavicayo ×5；dhammānaṃ pavicayo yathābhūtaṃ；paññāya pavicinato pavicayato ×2；suttassa yo pavicayo）
 āmagandha	EXCLUDE	0/10	-	全是喻烦恼的「腥臭」（āmagandho nāma sabbe kilesā；na āmagandho mama kappati；brahmuno āmagandhe bhāsamānassa），婆罗门阿马甘达作人名未见
@@ -896,10 +884,10 @@ mahāmāyā	AUTO	10/10	专名	全是摩耶夫人（mātā mahāmāyā ahosi, pit
 narinda	EXCLUDE	0/10	-	全是「人主、国王」（sabbesaṃ narindānaṃ seṭṭho；gamissāma mayaṃ narindā 呼格），龙王未见
 nāmarūpapariccheda	AUTO	6/10	专名	（用户审定）专名《名色分别论》6（iti nāmarūpaparicchede nāmattayavibhāgo nāma 品末题记 ×3；paramatthavinicchaya-nāmarūpapariccheda-abhidhammatthasaṅgahānaṃ kārako；idha ceva nāmarūpaparicchede ca；attano vasanaṭṭhānaṃ… nāmarūpaparicchede kittitaṃ）；非术语「名色区分」4（nāmarūpaparicchedo ti… paricchijja avabodho 观智 ×2；abhidhammeti nāmarūpaparicchede 指论藏 ×2）。观智义本身也像术语，请定
 sajjā	EXCLUDE	0/10	-	全是动词 sajjati/sajjeti 及语法（na sajjanti na bhajanti；brahmapārisajja），天女未见
-lokanāthā	EXCLUDE	0/10	-	全是佛号「世间怙主」（lokanāthaṃ pūjayitvā；kassapabuddhādayo lokanāthā），公主未见
+lokanātha	EXCLUDE	0/10	-	全是佛号「世间怙主」（lokanāthaṃ pūjayitvā；kassapabuddhādayo lokanāthā），公主未见
 koñcā	EXCLUDE	1/10	-	苍鹭宫 1（haṃsā koñcā mayūrākhyā, pāsādāpi tayo matā）；非术语「苍鹭」9（koñcā mayūrā diviyā ca haṃsā ×3；koñcaṃ nadati 象鸣）
 maddava	EXCLUDE	2/10	-	马达瓦王 2（sabbaññaṃ sukaraṃ ṭhānaṃ, evaṃ jānāhi maddavā ×2）；非术语「柔和」8（ajjavaṃ maddavaṃ tapaṃ；mudubhāvo maddavaṃ）
-pheggū	EXCLUDE	0/1	-	（样本不足 10，按比例自动判 EXCLUDE）样本不足（total 1）：唯一一例为「白木/边材」（tacapapaṭikā palujjeyyuṃ, pheggū palujjeyyuṃ），长老尼未见。倾向 EXCLUDE
+pheggu	EXCLUDE	0/1	-	（样本不足 10，按比例自动判 EXCLUDE）样本不足（total 1）：唯一一例为「白木/边材」（tacapapaṭikā palujjeyyuṃ, pheggū palujjeyyuṃ），长老尼未见。倾向 EXCLUDE
 rājinī	EXCLUDE	0/10	-	全是普通「王后」与 rājan 变格 rājini（smimhi raññe rājini；āruḷhe rājini），迦叶五世王后未见
 sumaṅgala	AUTO	8/10	弟子,其他	燃灯佛上首弟子 2（sumaṅgalo ca tisso ca, ahesuṃ aggasāvakā ×2）、其他 6（作者 sumaṅgala sanāmena；sumaṅgalo ānando ahosi；城名 nagaraṃ sumaṅgalaṃ nāma；tassa sumaṅgaloti nāmaṃ）；非术语 2（sunakkhattaṃ sumaṅgalaṃ；sumuhuttaṃ sudivasaṃ sumaṅgalaṃ）
 thīna	EXCLUDE	4/10	-	（用户审定）「昏沉」4（thinaṃ[thīnaṃ] nāma yā cittassa akallatā；līyitattaṃ thinaṃ[thīnaṃ] thīyanā；niddaṃ tandiṃ sahe thīnaṃ；cetopahananaṃ thīnaṃ）；非术语「诸女人」6（thīnaṃ saddhātumarahati；thīnañhi cittaṃ yathā vānarassa；thīnaṃ satasahassānaṃ）。同形异词多，请定
@@ -947,7 +935,6 @@ pātabyatā	EXCLUDE	5/10	-	（用户审定）术语「耽溺（欲）」5（kām
 dukkhasamphassa	EXCLUDE	3/10	-	（用户审定）论「苦触（所触）」3（sukhasamphassaṃ dukkhasamphassaṃ garukaṃ lahukaṃ ×2；atthi sukhasamphassaṃ, atthi dukkhasamphassaṃ）；非术语「触感粗糙」5（dubbaṇṇo duggandho dukkhasamphasso，粗布/果实）；泛指苦触 2（anekehi dukkhasamphassehi parihato）
 kāsika	EXCLUDE	0/10	-	全是「迦尸产的（布）」（kāsikaṃ vatthaṃ mahagghaṃ；kāsikā kañcukā）；1 例城名 kāsikaṃ nāma nagaraṃ（108-3265），迦尸人未见
 pariṇāyika	AUTO	2/2		（样本不足 10，按比例自动判 AUTO）语料仅 2 例，均为慧的异名（bhūri medhā pariṇāyikāti）。样本不足；若按 pariṇāyikā 同处理可 AUTO
-pariṇāyikā	AUTO	10/10		10 例全是法集论慧的异名「引导」（bhūri medhā pariṇāyikā vipassanā sampajaññaṃ ×5；‘pariṇāyikā’tiādīsu ×3；parinetīti pariṇāyikā），主导者（女主人）未见
 phandita	EXCLUDE	2/10	-	多为安般念「颤动」（sāraddhā ca honti iñjitā ca phanditā ca ×8）；术语「动摇」仅 180-137（nava phanditāni, nava papañcitāni）及 134-247（virūpaṃ phanditaṃ vipphanditaṃ，见的动摇）2 例
 sunetta	AUTO	9/10	其他	「弟子（索比达佛上首弟子）」未见；9 例是其他同名者：导师妙眼（sunettassa satthuno ×5）、他佛侍者（sunetto nāma upaṭṭhāko ×2）、辟支佛（sunettassa nāma paccekabuddhassa）、isiṃ sunetta；非术语 1（sundaratāya sunetto）
 usuma	EXCLUDE	2/10	-	多为一般热气（usumaṃ muñci；usumaṃ gāhāpento；sarīre usumā vattati）；分别论火界同义语仅 74-609（usmā usmāgataṃ usumaṃ usumagataṃ ×2）
@@ -963,7 +950,7 @@ pālī	EXCLUDE	0/10	-	人名未见；样本为 pālito（另一词，佛陀上�
 sandhāna	EXCLUDE	5/10	-	（用户审定）居士「散达那」5（sandhāno gahapati ×3；sandhānena gahapatinā；sandhāno ti tassa nāmaṃ）；非术语「连结」5（bhavantarena bhavantarassa sandhānaṃ；pubbavacanena aparaṃ vacanaṃ sandhānaṃ gacchati）
 vibhāta	EXCLUDE	0/10	-	全是「天亮」（vibhātāya rattiyā ×6；ratti vibhātā），王子未见
 yasava	EXCLUDE	4/10	-	（用户审定）专名 4 例都是「yasavā nāma rājā pitā」（某过去佛之父王，须弥陀佛），与主表「在家护法」释义是否同人待核；非术语「有名望的」6（dīghāyu yasavā hoti；vaṇṇavā yasavā homi；文法 yasassī-yasavā）
-avihā	AUTO	10/10		10 例全是净居天「无烦天」（vehapphalā avihā atappā sudassā；so avihā cuto atappaṃ gacchati；avihato paṭṭhāya；na vihāyantīti avihā），不舍弃义未见
+aviha	AUTO	10/10		10 例全是净居天「无烦天」（vehapphalā avihā atappā sudassā；so avihā cuto atappaṃ gacchati；avihato paṭṭhāya；na vihāyantīti avihā），不舍弃义未见
 pajjunna	EXCLUDE	5/10	-	（用户审定）雨神专名 5（pajjunnaṃ devarājānaṃ ālapanto；pajjunno devarājāpi；kokanadā pajjunnassa dhītā；pajjunno vuccati megho, ayaṃ pana meghavasena laddhanāma ×2）；两可 3（etena saccavajjena pajjunno abhivassatu ×2；devo pajjunno kāle sammā pavassatu）；非术语「雨云」2（megho valāhako devo pajjunno）。若两可算雨神则 8/10
 santusita	EXCLUDE	2/10	-	多为「知足」（eko santusito tamāhu bhikkhuṃ；kodha santusito loke）；天王仅 2（tusitā devatā, santusito devarājā；cātumahārāja-suyāma-santusita-…），129-1051 tato cutā santusitaṃ 指兜率天处
 serī	EXCLUDE	1/10	-	多为「自在」（sukhī serī sayaṃvasī；dhammopi serī puggalopi serī）；天子仅 167-1173（serī nāma rājā ahosiṃ，天子自述前世）1 例
@@ -1019,8 +1006,6 @@ suruci	AUTO	8/10	菩萨,其他	菩萨（婆罗门苏鲁吉）4（ahaṃ tena sam
 vikkama	EXCLUDE	0/10	-	多为「勇猛、跨步」（vikkama re haripāda ×2；atulo vikkamo）；63-15495（rajjaṃ vikkama bāhuso）是维咖马巴忽王名拆分，将军未见
 anuvicāra	EXCLUDE	2/10	-	多为动词 anuvicāreti「随思惟」（cetasā anuvitakketi anuvicāreti manasānupekkhati ×7）；论「随伺」仅 2（cāro vicāro anuvicāro upavicāro ×2），另 16-1247 词表 1
 esikā	EXCLUDE	0/10	-	全是「门柱、界柱」（saddhā te esikā vīra ×2；esikā viya daḷhaṃ patiṭṭhitattā），国名未见
-palāsā	EXCLUDE	0/10	-	全是「叶/波罗奢树」（sākhaṃ palāsaṃ pupphaṃ phalaṃ；ajānantamimaṃ palāsaṃ ×3；dhave ca khadire ca palāse ca），论「恼害」未见
-sudassā	AUTO	7/10	经论	净居天「善现天」7（avihā, atappā, sudassā, sudassī, akaniṭṭhā；atappā cuto sudassaṃ gacchati；sukhena dissantīti sudassā 等释名 ×3；arahattaṃ… sudassaṃ gacchati）；非术语「易见」3（sudassaṃ vajjamaññesaṃ ×3）
 suramma	EXCLUDE	1/10	-	多为形容词「极可爱」（puraṃ surammaṃ ×4；ambavanaṃ surammaṃ ×3）；宫殿名仅 108-4050（rammo surammo subhako, tayo pāsādamuttamā）1 例
 vatthugāthā	EXCLUDE	4/10	-	（用户审定）经集彼岸道品「序偈」4（cūḷani. pārāyanavagga, vatthugāthā；nālakasuttassa vatthugāthāyo ×2；pārāyanavaggassa nidānamāropentena ānanda）；非术语「事由偈」5，多为律注（vinītavatthūnaṃ nidānavatthudīpikā tanti vatthugāthā nāma；uddānagāthānaṃ vatthu vatthugāthā），204-344 不明。律中「事由偈」本身似也是文献术语，请定
 ajjuna	EXCLUDE	4/10	-	（用户审定）国王 3（ajjuno nāma rājā mahisakaraṭṭhe；ajjuno kekakādhipo；ajjuno ca aṅgīrase aparaddho），长老 1（… ajjuno thero…）；非术语「阿朱那树」5（gahetvā ajjunaṃ pupphaṃ；kakudhoti ajjuno）；另 13-1338 史诗英雄阿周那 1
@@ -1065,7 +1050,6 @@ passambhanā	AUTO	9/10	论	论「轻安」9（passaddhi paṭipassaddhi passambh
 tagara	EXCLUDE	0/10	-	全是「零陵香」（candanaṃ tagaraṃ vāpi ×5；parūḷhakacchā tagarā ×2），城名未见
 tāpana	EXCLUDE	6/10	-	（用户审定）地狱「炎热」4（soḷasa vassasahassāni tāpane āyuppamāṇaṃ ×2；mahāvīci, tāpano ca patāpano；tāpane pecca paccati），人名 2（tāpanā kuhiṃ gatā；kaniṭṭhabhaginī ca te tāpanā）；非术语「烧热」4（aggimhi tāpanaṃ；kilesānaṃ tāpanato tapo）
 bharaṇa	EXCLUDE	0/10	-	全是「扶养」及词根释义（bhara bharaṇe ×4；taṃ pana bharaṇaṃ jātakālato ×2），勇士巴拉那未见
-paṇḍū	EXCLUDE	1/10	-	多为 paṇḍavo（般度之子/马名 hayo sāmassa paṇḍavo ×3；文法 paṇḍuno apaccaṃ paṇḍavo）或「苍黄」；潘迪亚仅 63-13618（viggahaṃ ghoraṃ, pāpakammena paṇḍuno）1 例
 purisabhāva	EXCLUDE	2/10	-	论「男性（男根）」2（purisattaṃ purisabhāvo idaṃ taṃ rūpaṃ purisindriyaṃ；purisabhāvassa paccayabhūte dhamme）；余多为一般「男身/男性特征」（liṅgasampattīti purisabhāvo ×2；purisassa purisabhāvo… pātubhavati ×2；purisabhāvaṃ nāseti）
 rakkhamāna	EXCLUDE	0/10	-	全是现在分词「守护着」（jīvitaṃ rakkhamāno ×4；khettaṃ rakkhamānā ×2），水池未见
 sibbinī	AUTO	8/10	论	论「缝者（爱）」8（taṇhā sibbinī；kā sibbinī；ghaṭanaṭṭhena sibbinīti ×2；sibbiniṃ taṇhaṃ accagā ×2；saṅgo paṅko ca sibbinī；词表 sibbinī bhavanetti）；非术语「颅缝」2（purisasīse sibbinī ujukā, itthisīse sibbinī vaṅkā；cittasibbanā 异读）
@@ -1127,7 +1111,6 @@ manojava	EXCLUDE	0/10	-	全是「迅疾如意」（pīṭhaṃ… manojavaṃ ga
 naḷakāra	EXCLUDE	0/10	-	全是「编苇工」（pesakārā naḷakārā kumbhakārā ×2；sippena naḷakāro so ×2），天子未见
 sahassāra	EXCLUDE	0/10	-	全是「千辐」（pādatalesu cakkāni jātāni sahassārāni ×3；cakkaratanaṃ… sahassāraṃ sanemikaṃ ×4），国王未见
 sataporisa	EXCLUDE	0/10	-	全是「百人深/高」（gambhīro sataporiso ×4；vammikaṃ sataporisaṃ ×2；sataporise papāte），地狱未见
-sobhitā	EXCLUDE	0/10	-	全是「庄严的」（gandhadāmehi sobhitā；sīlādiguṇena sobhitā）；108-4095/4096 为索比达佛名（sobhita-padumuttara…），长老尼未见
 vidhātā	EXCLUDE	1/10	-	多为「安排者」（aghassa tātā hitassa ca vidhātā ×5；vidahanato vidhātā）；天神仅 147-6732（dhātā vidhātā varuṇo kuvero）1 例
 apalokita	EXCLUDE	0/10	-	全是「告知/回顾」（apalokito no satthā；apalokitā vā anapalokitā vā；nāgāpalokitaṃ）或涅槃异名（amataṃ apalokitaṃ），经名未见
 dhammaddhaja	EXCLUDE	0/10	-	全是「以法为幢」（dhammaddhajo dhammaketu dhammādhipateyyo ×5；dhammaddhajaṃ samussayanto），国师专名未见
@@ -1277,7 +1260,6 @@ saṅkhepavaṇṇanā	EXCLUDE	2/10	-	书名《略释》2（saṅkhepavaṇṇan
 sunettā	EXCLUDE	4/12	-	（用户审定）总数 12。辟支佛善眼 3（athaddasāsiṃ sambuddhaṃ, sunettaṃ bhāvitindriyaṃ ×2；sunettaṃ nāma paccekabuddhaṃ）；婆罗门女 1（asadisabrāhmaṇagāme sunettāya nāma brāhmaṇakaññāya）；形容词「美目」6（tambanakhiṃ sunettaṃ ×3；subhaṃ sunettaṃ virajaṃ ×2；sutanuṃ sunettaṃ）
 uracchadā	EXCLUDE	1/10	-	吉吉王女仅 117-3521 uracchadā nāma kumārikā 1；其余「胸饰」（āveḷaṃ… uracchadaṃ harantipi ×8 律文）
 aggimukha	EXCLUDE	3/10	-	（用户审定）火口蛇 3（daṭṭho aggimukhena vā ×2；aggimukhena daṭṭhassa sakalasarīraṃ jhāyitvā）；同偈下句 hoti aggimukheva so ×3 可读作「如在火口中」，未计；非术语 4：aggimukhā devā ×2、mahāsinerupi aggimukhe vilīyati、植物名
-amittatāpanā	EXCLUDE	5/10	-	（用户审定）朱迦迦之妻 5（jūjako… amittatāpanāya nāma bhariyāya；amittatāpanā ciñcamāṇavikā 今生对应；amittatāpanā sammā brāhmaṇaṃ paricarati；imaṃ amittatāpanaṃ palāpessāma）；形容词「折磨敌人」5（parantapan ti amittatāpanaṃ；amittānaṃ tapanasīlā ×2；mā tvaṃ soci amittatāpanā 呼王）。与 amittatāpana 同一问题
 bāhuna	EXCLUDE	0/10	-	全是 bāhu 具格/属格「以臂」（bāhunā paharitvā；bāhuno heṭṭhimabhāgaṃ）；比库名未见
 caturārakkhā	EXCLUDE	2/10	-	（用户审定）书名《四护》2（vakkhāmi caturārakkhaṃ 开篇；书目 milinda-pañho vaṇṇanā, caturārakkhā）；四护卫业处 6（buddhānussati mettā asubhaṃ maraṇassatīti imā caturārakkhā nāma；caturārakkhaṃ ahāpentā ×4），表中列为非术语，但这是固定法数组合，疑应作术语；文法例 2
 codanāvatthu	EXCLUDE	3/10	-	（用户审定）城名 3（codanāvatthu nāma ekaṃ nagaraṃ；yena codanāvatthu tadavasari；codanāvatthusmiṃ viharitvā）；举罪依据 7（tīṇi codanāvatthūni – diṭṭhena, sutena, parisaṅkāya；catūhi codanāvatthūhi），表中列为非术语，但为律学固定概念，疑应作术语
@@ -1327,7 +1309,6 @@ nisabhā	EXCLUDE	1/10	-	宫殿仅 145-2354 guhāsela nārisaya nisabhā, tayo p�
 patāpana	EXCLUDE	5/10	-	（用户审定）炎热地狱 5（athāparo mahāvīci, tāpano ca patāpano ×2；so upeti nirayaṃ patāpanaṃ；patāpano avīci'tthī 词典；tāpanaṃ gacchati, mahātāpanaṃ[patāpanaṃ] 异读）；非术语 5：amittānaṃ patāpanā「炙烤」、taṃ patāpeti pabhāseti… patāpano（照耀）、attu'patāpanā'nuyoga（自苦行，连写）×2、visaṃ nicco'patāpanaṃ
 ramanā	EXCLUDE	0/10	-	全是「喜乐」ramana（ratīti ramanaṃ；ramudhātu ramane）；罗曼那人未见
 ratanapāsāda	EXCLUDE	2/10	-	无畏山寺宝殿 2（kāresi ratanapāsādaṃ, abhayagirimhi；tathā ratanapāsādaṃ 同书）；其余泛称宝殿：毗舍佉东园 upāsikāya ratanapāsāde ×5、天宫 ×3
-samanā	EXCLUDE	0/10	-	全是 samana「平息」（tathevassa samanaṃ vinayasammukhatā；samanaṃ niggahetuṃ）；公主名未见
 sayha	EXCLUDE	3/10	-	（用户审定）辟支佛萨哈 3（aparo muni sayho anomanikkamo；sayho nāma so buddho ×2）；「可忍/能做」7（sayhāni kammāni ×2；sayhaṃ hotīti kātuṃ sakkā hoti；sahitabbanti sayhaṃ；seyya[sayha] 异读 ×2）
 sibbi	EXCLUDE	0/10	-	全是 sibbati「缝」（cīvarameva sibbi；sūciyā sibbeti；sibbinī）；尸毗未见
 āpāna	EXCLUDE	0/10	-	全是酒会/饮酒处或 āpa 复数属格 āpānaṃ（文法例多）；万尼首领未见

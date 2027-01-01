@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 定义
 
-[[visuddhimagga]]在《果等至论（Phalasamāpattikathā）》中，以九个问题展开论述：“*kā phalasamāpatti, ke taṃ samāpajjanti, ke na samāpajjanti, kasmā samāpajjanti, kathañcassā samāpajjanaṃ hoti, kathaṃ ṭhānaṃ, kathaṃ vuṭṭhānaṃ, kiṃ phalassa anantaraṃ, kassa ca phalaṃ anantaranti*”（什么是果等至？谁入？谁不入？为何入？如何入？如何住？如何出？果之后是什么？果在什么之后？）。{{para|id=65-2071|title=visuddhimagga 2071|style=reference}}[[paṭisambhidāmagga-aṭṭhakathā]]在《行舍智释》中列出同样的问题。{{para|id=120-1084|title=paṭisambhidāmagga-aṭṭhakathā 1084|style=reference}}
+[[visuddhimagga]]在《果等至论（Phalasamāpattikathā）》中，以九个问题展开论述：“*kā phalasamāpatti, ke taṃ samāpajjanti, ke na samāpajjanti, kasmā samāpajjanti, kathañcassā samāpajjanaṃ hoti, kathaṃ ṭhānaṃ, kathaṃ vuṭṭhānaṃ, kiṃ phalassa anantaraṃ, kassa ca phalaṃ anantaranti*”（什么是果等至？谁入？谁不入？为何入？如何入？如何住？如何出？果之后是什么？果在什么之后？）。{{para|id=65-2071|title=visuddhimagga 2071|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]在《行舍智释》中列出同样的问题。{{para|id=120-1084|title=paṭisambhidāmagga-aṭṭhakathā 1084|style=reference}}
 
 第一问的答案是：“*Tattha kā phalasamāpattīti yā ariyaphalassa nirodhe appanā*”（其中，什么是果等至？就是圣果在灭〔即涅槃〕中的安止）。{{para|id=65-2072|title=visuddhimagga 2072|style=reference}}
 

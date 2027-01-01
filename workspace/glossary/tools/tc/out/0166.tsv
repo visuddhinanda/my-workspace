@@ -1,0 +1,13 @@
+KEEP	samasama	164-920 同等地安置；211-1084 数目相等；95-383 与我相等的正觉者：均普通义
+KEEP	kittisadda	93-375 kalyāṇo kittisaddo abbhuggato；95-1482 pāpako kittisaddo：名声，普通词
+ROW	loka-dhamma				lokadhamma			语料不作连字符拼写；--lemma loka-dhamma 0 条，lokadhamma 190 段（74-3009 八世间法；97-2254）
+ROW	lokadhamma	1			世间法	八世间法：得失、毁誉、称讥、苦乐。	74-3009 aṭṭhasu lokadhammesu；105-970、116-756 lokassa dhammā
+ROW	vāsī	3	器具		小斧	比库资具之一的小斧，律中论分配与重物。	21-1449 资具偈 bandhanaṃ vāsi sūci；208-915、201-3853 小斧可分/重物；166-738 地狱以斧削（原为类2单行，不合规，改类3）
+ROW	vāsī	3	非术语		居住者	作普通词时义为住者（多作复合词尾 -vāsī）。	117-4566 kaliṅgesu vāsī；194-104 tattha vāsīhi 当地住者；63-1663 aṭavīvāsino；另 148-875 duggandho vāsi 为 vāyati 过去式（发出气味）
+ROW	avigata-paccaya				avigatapaccaya			语料不作连字符拼写；lemma 搜索 0 条；avigatapaccaya 188 段（81-61 二十四缘之一），总表已有该主词头
+KEEP	candimā	167-989 candimā devaputto 月天子；113-242 sukkapakkheva candimā 月亮；22-3071 月天子/月宫
+ROW	kitti	3	人名		吉帝	锡兰史中多位同名人物（如廷臣）。	原两人名行译名相同，同名不同人不拆行，合并为一行，类4→3；样本 20 条全为名声义
+ROW	kitti	3	非术语		名声	作普通词时义为名誉、称誉，一般不是专名。	121-867 yaso ti kitti ca parivāro ca；124-1404 kittī ti thutighoso；109-1327 yaso kitti ca vaḍḍhati
+KEEP	ucchijjati	93-149 attā kāyassa bhedā ucchijjati；120-1428 断见语境；动词，普通义「断灭」
+KEEP	vandana	207-1302 yathāvuḍḍhaṃ vandanaṃ sādiyati；144-1855 vandanāya idaṃ phalaṃ：礼拜，普通词
+KEEP	sabrahmaka	87-226 sadevake loke samārake sabrahmake 套语；138-610 saha brahmunā：普通词

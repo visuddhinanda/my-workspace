@@ -1,0 +1,13 @@
+ROW	selantarasamūha	1			岩间僧舍	斯里兰卡寺院，长老出岩间聚众比库而得名	63-14259~14262 长老自岩间出（selantarābhinikkhamma）聚比库而居，故称 Selantarasamūha，非「王所建」；63-14978 同处
+KEEP	senāsanagāhāpaka	88-1583 分卧具人之差定（与律中 senāsanaggāhāpaka 同）
+ROW	serinī			serī			语料无女名塞利尼：仅 9-1949、21-2392 两处 serini，均为 serin（serī 自在）之处格（tasmiṃ serini … sacchando）；「象城名妓」无据；--lemma/词形检索均无其他用例
+ROW	seriva	2			塞利瓦	塞利瓦商人本生中的贪心商人	110-947 serivā evaṃnāmako vāṇijo；110-1094 本生名录 serivaṃ；110-940 serivanāmaka vāṇija；商人为主义项
+ROW	seriva	2	国		塞利瓦国	国名，菩萨为陶器商人之国	110-940 serivaraṭṭhe kacchapuṭavāṇijo（仅见于复合词）
+KEEP	setaketujātaka	148-3583、148-3602 本生名（第377）
+ROW	sevatti			sevati			无此词形：9-480 sevateti＝sevate+iti，112-2504 sevateva＝sevate+eva，均属 sevati；注意总表尚无 sevati 词头（普通词，可按需补一行类0 非术语「亲近」）
+ROW	silāmegha	2	王号		西拉美伽	斯里兰卡国王的称号	63-11999 sa … ahu rājā, silāmeghoti saññito 王号
+ROW	silāmegha	2	寺		西拉美伽山寺	斯里兰卡寺院 silāmegha pabbata	63-13514 bhaṇḍikapariveṇañca, silāmeghañca pabbataṃ 与诸寺并列；原「尼寺/王后修复」「其他」两行语料无据，改为王号、寺二义
+KEEP	silārāma	108-2799、145-1991 苏阇多佛于月城石园涅槃
+KEEP	silāvatī	167-1850、167-1858 释迦族地 silāvatiyaṃ
+VAR	sinipura	sinisūra（底本 93-391、103-1088；sinipura 为 sī. syā. 异读）
+ASK	sinipura	拼写竞争：sinisūra 在长部底本 93-391 与长部义注 103-1088 各 1 处（共 2），sinipura 仅经集义注 125-1578 正文 1 处、93-391 为 sī. syā. 异读。按词频应以 sinisūra 为主词头、sinipura 作重定向，但总表尚无 sinisūra 词头；是否新建 sinisūra（类1「悉尼苏拉」，甘蔗王之子）并把 sinipura 改为重定向？

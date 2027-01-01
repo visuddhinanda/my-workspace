@@ -12,9 +12,9 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-cetovimutti 由 ceto（心）与 vimutti（解脱）组成。[[nettippakaraṇa-aṭṭhakathā]]说明这里的“心”是以心代称定：“*Cetovimuttiyāti cetoti cittaṃ, tadapadesena cettha samādhi vuccati*”（心解脱：“心”就是心，这里借心之名说的是定）；“*Paṭippassaddhivasena paṭipakkhato vimuccatīti vimutti*”（以止息的方式从对立面解脱，所以是解脱）；“*Ceto ca taṃ vimutti cāti cetovimutti*”（它是心，又是解脱，所以名心解脱）。{{para|id=121-265|title=nettippakaraṇa-aṭṭhakathā 265|style=reference}}
+cetovimutti 由 ceto（心）与 vimutti（解脱）组成。[[nettippakaraṇaaṭṭhakathā]]说明这里的“心”是以心代称定：“*Cetovimuttiyāti cetoti cittaṃ, tadapadesena cettha samādhi vuccati*”（心解脱：“心”就是心，这里借心之名说的是定）；“*Paṭippassaddhivasena paṭipakkhato vimuccatīti vimutti*”（以止息的方式从对立面解脱，所以是解脱）；“*Ceto ca taṃ vimutti cāti cetovimutti*”（它是心，又是解脱，所以名心解脱）。{{para|id=121-265|title=nettippakaraṇa-aṭṭhakathā 265|style=reference}}
 
-[[vibhaṅga-mūlaṭīkā]]的解释简明：“*Rāgādīhi cetaso vimuttibhūto samādhi cetovimutti. Paññāva vimutti paññāvimutti*”（作为心从贪等解脱的定，是心解脱；慧本身就是解脱，是慧解脱）。{{para|id=173-998|title=mūlaṭīkā 998|style=reference}}
+[[vibhaṅgamūlaṭīkā]]的解释简明：“*Rāgādīhi cetaso vimuttibhūto samādhi cetovimutti. Paññāva vimutti paññāvimutti*”（作为心从贪等解脱的定，是心解脱；慧本身就是解脱，是慧解脱）。{{para|id=173-998|title=mūlaṭīkā 998|style=reference}}
 
 ## 与慧解脱成对
 
@@ -24,11 +24,11 @@ cetovimutti 由 ceto（心）与 vimutti（解脱）组成。[[nettippakaraṇa-
 
 经中描述阿拉汉的套语是“以诸漏尽，于现法中自证知、作证、具足而住无漏心解脱、慧解脱”。[[papañcasūdanī]]解释《如所愿经》中的这句话：“*Cetovimuttiṃ paññāvimuttin ti ettha cetovacanena arahattaphalasampayuttova samādhi, paññāvacanena taṃsampayuttā paññāva vuttā. Tattha ca samādhi rāgato vimuttattā cetovimutti, paññā avijjāya vimuttattā paññāvimuttīti veditabbā*”（“心解脱、慧解脱”：这里以“心”字说的是与阿拉汉果相应的定，以“慧”字说的是与之相应的慧。其中，定因从贪解脱而为心解脱，慧因从无明解脱而为慧解脱）；又说：“*apicettha samathaphalaṃ cetovimutti, vipassanāphalaṃ paññāvimuttīti veditabbā*”（此外，这里应知止的果是心解脱，观的果是慧解脱）。{{para|id=130-831|title=papañcasūdanī 831|style=reference}}
 
-[[cūḷaniddesa-aṭṭhakathā]]列出几种理解：“*Arahattaphalasamādhi rāgavirāgā cetovimutti, arahattaphalapaññā avijjāvirāgā paññāvimuttīti veditabbā*”（阿拉汉果定是离贪的心解脱，阿拉汉果慧是离无明的慧解脱）；或者，“*Taṇhācaritena vā appanājhānabalena kilese vikkhambhetvā adhigataṃ arahattaphalaṃ rāgavirāgā cetovimutti*”（贪行者以安止禅的力量镇伏烦恼而证得的阿拉汉果，是离贪的心解脱）；又或者，“*Anāgāmiphalaṃ vā kāmarāgaṃ sandhāya rāgavirāgā cetovimutti*”（或者就欲贪而言，不来果是离贪的心解脱）。{{para|id=119-369|title=cūḷaniddesa-aṭṭhakathā 369|style=reference}}
+[[cūḷaniddesaaṭṭhakathā]]列出几种理解：“*Arahattaphalasamādhi rāgavirāgā cetovimutti, arahattaphalapaññā avijjāvirāgā paññāvimuttīti veditabbā*”（阿拉汉果定是离贪的心解脱，阿拉汉果慧是离无明的慧解脱）；或者，“*Taṇhācaritena vā appanājhānabalena kilese vikkhambhetvā adhigataṃ arahattaphalaṃ rāgavirāgā cetovimutti*”（贪行者以安止禅的力量镇伏烦恼而证得的阿拉汉果，是离贪的心解脱）；又或者，“*Anāgāmiphalaṃ vā kāmarāgaṃ sandhāya rāgavirāgā cetovimutti*”（或者就欲贪而言，不来果是离贪的心解脱）。{{para|id=119-369|title=cūḷaniddesa-aṭṭhakathā 369|style=reference}}
 
 ## 世间的心解脱：慈心解脱等
 
-“心解脱”也用来称呼世间的禅定。[[vibhaṅga-aṭṭhakathā]]解释“慈心解脱”：“*Byāpādena vimuttassa cetaso vimutti cetovimutti*”（从瞋恚解脱的心的解脱，是心解脱）。{{para|id=97-278|title=vibhaṅga-aṭṭhakathā 278|style=reference}}[[manorathapūraṇī]]说：“*Yasmā pana taṃsampayuttacittaṃ nīvaraṇādīhi paccanīkadhammehi vimuccati, tasmā sā “ cetovimuttī ” ti vuccati*”（因为与之相应的心从五盖等对立法中解脱，所以它称为心解脱）；并说：“*“ cetovimuttī ” ti vuttattā pana idha tikacatukkajjhānavasena appanāva adhippetā*”（因为说了“心解脱”，这里指的是三禅、四禅〔分法〕中的安止）。{{para|id=99-208|title=manorathapūraṇī 208|style=reference}}[[sāratthappakāsinī]]也说：“*Mettā cetovimuttīti ettha mettāti vutte appanāpi upacāropi vaṭṭati, cetovimuttīti appanāyeva*”（“慈心解脱”：说“慈”时，安止与近行都可以；说“心解脱”时，只指安止）。{{para|id=137-262|title=sāratthappakāsinī 262|style=reference}}
+“心解脱”也用来称呼世间的禅定。[[vibhaṅgaaṭṭhakathā]]解释“慈心解脱”：“*Byāpādena vimuttassa cetaso vimutti cetovimutti*”（从瞋恚解脱的心的解脱，是心解脱）。{{para|id=97-278|title=vibhaṅga-aṭṭhakathā 278|style=reference}}[[manorathapūraṇī]]说：“*Yasmā pana taṃsampayuttacittaṃ nīvaraṇādīhi paccanīkadhammehi vimuccati, tasmā sā “ cetovimuttī ” ti vuccati*”（因为与之相应的心从五盖等对立法中解脱，所以它称为心解脱）；并说：“*“ cetovimuttī ” ti vuttattā pana idha tikacatukkajjhānavasena appanāva adhippetā*”（因为说了“心解脱”，这里指的是三禅、四禅〔分法〕中的安止）。{{para|id=99-208|title=manorathapūraṇī 208|style=reference}}[[sāratthappakāsinī]]也说：“*Mettā cetovimuttīti ettha mettāti vutte appanāpi upacāropi vaṭṭati, cetovimuttīti appanāyeva*”（“慈心解脱”：说“慈”时，安止与近行都可以；说“心解脱”时，只指安止）。{{para|id=137-262|title=sāratthappakāsinī 262|style=reference}}
 
 [[majjhimanikāyapāḷi]]《有明大经》又说第四禅是“不苦不乐心解脱”：“*Cattāro kho, āvuso, paccayā adukkhamasukhāya cetovimuttiyā samāpattiyā. Idhāvuso, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati*”（贤友，入不苦不乐心解脱有四个条件：在此，比库断乐、断苦，先前喜忧已灭，具足而住于不苦不乐、舍念清净的第四禅）。{{para|id=164-1547|title=majjhimanikāyapāḷi 1547|style=reference}}
 

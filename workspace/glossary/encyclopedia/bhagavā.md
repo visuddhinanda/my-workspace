@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-世尊（bhagavā）是佛陀的称号，通用于诸佛。[[mahāniddesapāḷi]]称它是“*buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti*”（诸佛世尊在菩提树下证得一切知智的同时现证而成的施设）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}在随念佛陀（[[buddhānussati]]）的经文中，它与“阿拉汉”（[[arahant]]）、“正自觉者”等并列，并作为十号的最后一号：“*sammāsambuddho vijjācaraṇasampanno … buddho bhagavā*”（正自觉者、明行具足……佛陀、世尊）。{{para|id=64-1186|title=visuddhimagga 1186|style=reference}}注释传统把它解释为表示尊重的称呼：“*Bhagavāti gāravādhivacanaṃ*”（“世尊”是尊重的称呼）{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}，而不是父母所起的名字：“*Bhagavāti netaṃ nāmaṃ mātarā kataṃ, na pitarā kataṃ*”（“世尊”这个名称，不是母亲所起，不是父亲所起）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}
+世尊（bhagavā）是佛陀的称号，通用于诸佛。[[mahāniddesapāḷi]]称它是“*buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti*”（诸佛世尊在菩提树下证得一切知智的同时现证而成的施设）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}在随念佛陀（[[buddhānussati]]）的经文中，它与“阿拉汉”（[[arahanta]]）、“正自觉者”等并列，并作为十号的最后一号：“*sammāsambuddho vijjācaraṇasampanno … buddho bhagavā*”（正自觉者、明行具足……佛陀、世尊）。{{para|id=64-1186|title=visuddhimagga 1186|style=reference}}注释传统把它解释为表示尊重的称呼：“*Bhagavāti gāravādhivacanaṃ*”（“世尊”是尊重的称呼）{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}，而不是父母所起的名字：“*Bhagavāti netaṃ nāmaṃ mātarā kataṃ, na pitarā kataṃ*”（“世尊”这个名称，不是母亲所起，不是父亲所起）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}
 
 {{toc}}
 
@@ -20,11 +20,11 @@ content_type: markdown-e2
 
 [[mahāniddesapāḷi]]有一段常被引用的话：“*Bhagavāti netaṃ nāmaṃ mātarā kataṃ, na pitarā kataṃ*”（“世尊”这个名称，不是母亲所起，不是父亲所起）；“*vimokkhantikametaṃ buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti yadidaṃ bhagavāti*”（这是诸佛世尊在菩提树下证得一切知智的同时、于解脱究竟处现证而成的施设，即“世尊”）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}
 
-[[mahāniddesa-aṭṭhakathā]]解释“解脱究竟”（vimokkhantika）：“*vimokkho arahattamaggo, vimokkhassa anto arahattaphalaṃ, tasmiṃ vimokkhante bhavaṃ vimokkhantikaṃ nāmaṃ*”（解脱是阿拉汉道，解脱的究竟是阿拉汉果，在此解脱究竟处生起的名称，叫“解脱究竟之名”）。{{para|id=118-1015|title=mahāniddesa-aṭṭhakathā 1015|style=reference}}这段注释说明，此名之所以“不是人所起”，是因为它随一切知智的证得而成立。
+[[mahāniddesaaṭṭhakathā]]解释“解脱究竟”（vimokkhantika）：“*vimokkho arahattamaggo, vimokkhassa anto arahattaphalaṃ, tasmiṃ vimokkhante bhavaṃ vimokkhantikaṃ nāmaṃ*”（解脱是阿拉汉道，解脱的究竟是阿拉汉果，在此解脱究竟处生起的名称，叫“解脱究竟之名”）。{{para|id=118-1015|title=mahāniddesa-aṭṭhakathā 1015|style=reference}}这段注释说明，此名之所以“不是人所起”，是因为它随一切知智的证得而成立。
 
 ## 词义解释
 
-注释传统从字形上给出多种解释。[[mahāniddesapāḷi]]以 bhagga（已破）解释：“*Api ca bhaggarāgoti bhagavā, bhaggadosoti bhagavā, bhaggamohoti bhagavā, bhaggamānoti bhagavā, bhaggadiṭṭhīti bhagavā*”（又，已破贪故是世尊，已破瞋故是世尊，已破痴故是世尊，已破慢故是世尊，已破见故是世尊）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}同段又以 bhaj（分别）和 bhāgī（有份者）解释：“*bhaji vibhaji pavibhaji dhammaratananti bhagavā*”（分、分别、详细分别法宝，所以是世尊）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}[[mahāniddesa-aṭṭhakathā]]把“分、分别、详细分别”配合三类听众：“*Ugghaṭitaññūnaṃ vasena bhaji. Vipañcitaññūnaṃ vasena vibhaji. Neyyānaṃ vasena pavibhaji*”（为略说即知者而分，为广说乃知者而分别，为须引导者而详细分别）。{{para|id=118-1008|title=mahāniddesa-aṭṭhakathā 1008|style=reference}}
+注释传统从字形上给出多种解释。[[mahāniddesapāḷi]]以 bhagga（已破）解释：“*Api ca bhaggarāgoti bhagavā, bhaggadosoti bhagavā, bhaggamohoti bhagavā, bhaggamānoti bhagavā, bhaggadiṭṭhīti bhagavā*”（又，已破贪故是世尊，已破瞋故是世尊，已破痴故是世尊，已破慢故是世尊，已破见故是世尊）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}同段又以 bhaj（分别）和 bhāgī（有份者）解释：“*bhaji vibhaji pavibhaji dhammaratananti bhagavā*”（分、分别、详细分别法宝，所以是世尊）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}[[mahāniddesaaṭṭhakathā]]把“分、分别、详细分别”配合三类听众：“*Ugghaṭitaññūnaṃ vasena bhaji. Vipañcitaññūnaṃ vasena vibhaji. Neyyānaṃ vasena pavibhaji*”（为略说即知者而分，为广说乃知者而分别，为须引导者而详细分别）。{{para|id=118-1008|title=mahāniddesa-aṭṭhakathā 1008|style=reference}}
 
 [[visuddhimagga]]另引古偈，以六义概括：“*Bhāgyavā bhaggavā yutto, bhagehi ca vibhattavā*”（具福德、已破除、与诸“bhaga”相应、已分别）{{para|id=64-1295|title=visuddhimagga 1295|style=reference}}；“*Bhattavā vantagamano, bhavesu bhagavā tatoti*”（受亲近、已吐弃诸有中的去处，所以是世尊）。{{para|id=64-1296|title=visuddhimagga 1296|style=reference}}并逐一解释，例如“具福德”：“*yasmā lokiyalokuttarasukhābhinibbattakaṃ dānasīlādipārappattaṃ bhāgyamassa atthi, tasmā bhāgyavāti vattabbe bhagavāti vuccatīti ñātabbaṃ*”（因为他具有能生世间、出世间乐，而已到达布施、持戒等彼岸的福德，所以本应说“具福者”（bhāgyavā），却说成“世尊”（bhagavā），应如此了解）。{{para|id=64-1297|title=visuddhimagga 1297|style=reference}}“已破除”一义有偈：“*Bhaggarāgo bhaggadoso, bhaggamoho anāsavo*”（已破贪、已破瞋、已破痴、无漏）{{para|id=64-1299|title=visuddhimagga 1299|style=reference}}；“*Bhaggāssa pāpakā dhammā, bhagavā tena vuccatī*”（他的恶法已破，因此称为世尊）。{{para|id=64-1300|title=visuddhimagga 1300|style=reference}}
 
@@ -37,7 +37,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[buddha]]
-- [[arahant]]
+- [[arahanta]]
 - [[tathāgata]]
 - [[buddhānussati]]
 - [[sabbaññutañāṇa]]

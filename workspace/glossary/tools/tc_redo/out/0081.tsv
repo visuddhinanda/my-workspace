@@ -1,0 +1,11 @@
+KEEP	bodhivagga	123-57、157-4 自说经第一品「菩提品」；157-92 品末
+KEEP	cakkavattivagga	137-206、171-597、199-211 皆为相应部第五品标题，与现行一致
+KEEP	chaḷindriyavagga	137-558、171-1217、199-484 根相应第三品标题
+KEEP	cittavīthi	177-10897 六门；178-1410 至彼所缘心路后死心；179-503 转向等心生起（心定法）
+KEEP	cittalatāvagga	126-763、160-518 天宫事第二品；126-1141 第二杂色林品
+KEEP	cāpālavagga	137-638、171-1547、199-550 神足相应第一品
+KEEP	dhammacakkakathā	120-2174、151-1686 无碍解道双品第七论；120-2176 依转法轮经而说
+KEEP	malavagga	122-3352、156-764 法句第十八品；156-1367 垢品十二偈
+KEEP	sampaṭicchanacitta	178-20/21 舍俱领受心（无因心）；178-308 领受所见色之心
+ROW	atthaka	0	非术语		有义的	作普通词时为 attha+ka「关于义/有义」；非「八颂品」	语料 4 处无一指经集八颂品（八颂品应为 aṭṭhakavagga）：68-253「vepulla…vetulla atthako ekaṃ」义上为一；195-1087 atthako pana 就义而言；4-131 Bhāsantaṃ atthakaṃ name；147-5229 仅为 aṭṭhaka（人名）之 syā. 异读
+VAR	atthaka	147-5229 atthako（syā.）为 aṭṭhako（sī. pī.）之异读，指人名 aṭṭhaka

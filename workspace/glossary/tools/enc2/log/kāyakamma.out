@@ -1,0 +1,20 @@
+**Files written**
+- `../encyclopedia/kāyakamma.md` — 48 distinct citations; every Pali quote passed the programmatic substring check against `wikipali get` output.
+- Intermediate files in `enc_work/kāyakamma/` (search results, fetched paragraphs, `draft.md`, `build.py`).
+- `enc_verdicts.tsv` — 2 lines appended.
+
+**Sense decision**
+- Single term sense: 身业, one of the three kamma. Category 1 with an empty tag is confirmed, so there is one entry and no disambiguation page.
+- The sense is the same across sutta, vinaya and abhidhamma, and across mūla, aṭṭhakathā and ṭīkā:
+  - 74-2726 `Akusalā kāyasañcetanā akusalaṃ kāyakammaṃ`
+  - 165-142 `kāyakammaṃ, vacīkammaṃ, manokamman`
+  - 96-1040 `kāyena pana katattā taṃ kāyakammanti vuccati`
+- The vinaya commentaries' classification of offences by door is an application of the same sense, not a separate one: 207-1332 `kāyadvāre āpajjitabbā kāyakamman ti vuccati`.
+- Non-term use: none found. The loosest case is the vinaya narrative 215-2615 `ananulomikaṃ kāyakammaṃ vacīkammaṃ upadaṃsenti`, which the commentary still reads as bodily and verbal kamma (140-893 `kāyena paharantā kāyakammaṃ upadaṃsenti`).
+- Sampling: top 80 of 712 hits, 40 of 66 bold hits, and mūla samples of 45 sutta, 4 vinaya and 45 abhidhamma hits. The 26 bold hits I did not read are noted in the entry's footer.
+
+**Verdict lines: 2**
+- `OK` (HIGH) — the row stands as it is.
+- `EX` (LOW) — "身体的业。" is not wrong but vague; I proposed a fuller explanation modelled on the `vacīkamma` row.
+
+One marking choice to be aware of: `[[kamma]]` is left unmarked in the entry, because the only `kamma` row in master-terms is the 律学 sense (甘马), which does not fit here.

@@ -1,0 +1,21 @@
+**Files written** (in `workspace/glossary/encyclopedia/`)
+- `catusamuṭṭhāna.md` — Vinaya sense (四重等起)
+- `catusamuṭṭhāna@论.md` — Abhidhamma sense (四等起)
+- `catusamuṭṭhāna@消歧义.md` — disambiguation page
+- Intermediate files are in `tools/enc_work/catusamuṭṭhāna/`.
+
+All 74 hits (17 bold) were fetched and every one is cited. Every Pali quote passed the programmatic substring check against `wikipali get` output.
+
+**Sense decision: two term senses (ambiguous), so category 1 → 2**
+- **Vinaya, about 23 of 74 paragraphs:** an offence arising from four of the six origins. There are only two types: body / body-speech / body-mind / body-speech-mind (= `addhānasamuṭṭhāna`), or speech / body-speech / speech-mind / body-speech-mind (= `ananuññātasamuṭṭhāna`). Evidence: 207-1325, 205-359, 139-302, 139-1391.
+- **Abhidhamma (`论`, new), about 51 of 74 paragraphs:** matter produced by the four causes kamma, citta, utu and āhāra. Evidence: 96-2173/2174, 184-821, 96-985, 64-2173, 65-1321.
+- **Non-term use:** none found in the 74 paragraphs.
+
+I kept the existing untagged row as the Vinaya sense, matching its sibling rows (`ekasamuṭṭhāna`, `dvisamuṭṭhāna`, `chasamuṭṭhāna`). By frequency the Abhidhamma sense is about twice as large, so whether to swap which sense is untagged is your call; it is recorded as a LOW-confidence `TAG` line.
+
+**Verdict lines appended to `enc_verdicts.tsv`: 5**
+- `CAT` 1 → 2 (HIGH)
+- `ADDSENSE` `2|论|四等起|…` (HIGH)
+- `EX` — the current gloss is not wrong; the proposal adds the two types (HIGH)
+- `TAG` — the swap question above (LOW)
+- `OK` — 四重等起 confirmed as the Chinese for the Vinaya sense (HIGH)

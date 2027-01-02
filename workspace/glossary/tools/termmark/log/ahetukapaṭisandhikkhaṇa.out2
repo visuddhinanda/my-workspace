@@ -1,0 +1,18 @@
+I've added the term marks to `encyclopedia/ahetukapaṭisandhikkhaṇa.md`. This time every *italic* Pali quote, every `{{...}}` template and the `word`/`meaning`/`quality`/`content_type` fields are unchanged. A script compared them before and after the edit: all 20 italic passages and all 30 templates match.
+
+**What I marked** (in the summary, the body, and the Chinese translations of the quotes):
+- **Category 1 terms, marked as plain `[[w]]`:** 业所造色, 果报, 唯作无记, 心等起, 非因缘, 非道缘, 不苦不乐, 舍俱, 乐俱, 喜俱, 非异熟非异熟法法, 执受取所缘.
+- **Other categories:** 蕴 → `[[khandha]]`, 受 → `[[vedanā]]`, 相应 → `[[sampayutta]]`, 俱生 → `[[sahajāta]]`, 无因 → `[[ahetuka]]`, and 无记 → `[[abyākata]]` (the default sense, so no tag).
+- **With the 论 tag:** 依处 → `[[vatthu@论]]`, 缘 → `[[paccaya@论]]`, 法 → `[[dhamma@论]]`, 色 → `[[rūpa@论]]`, 相杂 → `[[saṃsaṭṭha@论]]`.
+- **Chinese plus bracketed Pali:** the two openings "无因结生刹那（ahetukapaṭisandhikkhaṇa）是…" became `[[ahetukapaṭisandhikkhaṇa]]是…`.
+
+**What I left alone:**
+- Headings, book and section titles in 《》, and the Pali inside quotation marks.
+- The entry's own headword wherever it is the subject of the sentence, as the rules allow.
+- 结生 and 阿毗达摩, because they are not on the candidate list. The existing marks for them (`[[paṭisandhi]]`, `[[paṭṭhāna]]`, `[[ahetukapaṭisandhi]]`) are still there.
+
+**Two wording changes:** "心所依处" is now just `[[vatthu@论]]`, which displays as 依处, and "与舍俱/与乐俱的推度心" is now `[[upekkhāsahagata]]/[[sukhasahagata]]的推度心`.
+
+**Left for you:** the summary still reads "以无因的果报心结生（[[ahetukapaṭisandhi]]）", and that mark already displays 无因结生, so the same idea appears twice. I didn't change it.
+
+The log has 23 replacement types, in `termmark/log/ahetukapaṭisandhikkhaṇa.tsv`. I found no senses missing from the master table, so there are no MISSING lines.

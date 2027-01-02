@@ -1,0 +1,15 @@
+ROW	sammoda-kumāra			sammodakumāra			词头去连字符，重定向到 sammodakumāra
+ROW	sammodakumāra	1			萨摩达童子	巴卡长老（Pakkha）在家时的本名	128-1612 释迦族生、名 sammodakumāro，后称 pakkha；原词头带连字符改为无连字符
+ROW	sammukhāthavika	1			面赞长老	《譬喻》中当面赞佛的长老	143-5808 Sammukhāthavikattheraapadāna；143-5880 āyasmā sammukhāthaviko thero；107-2912 义注；「九十劫前国王」语料无据（该篇所列王名为 Girasāra 等，143-5876），「其他」笼统行删
+ROW	samotthata	0	非术语		遍覆	作普通词时义为遍布、铺满（samotata 异读）	160-2902 puṇḍarīkasamotatā 的 ka. 异读，唯一出处；「七劫前国王」语料查无，删
+VAR	samotthata	samotthatā（ka.）/ samogatā（syā.），底本 samotatā（160-2902）
+KEEP	sampayuttapaṭisandhi	81-2897 论注括注「dukkhāya vedanāya sampayuttapaṭisandhi na labbhati」，论中用语
+ROW	samukkāpanā			samukkācanā			149-2160 仅见于 syā. 异读（ukkāpanā samukkāpanā），底本作 ukkācanā samukkācanā，为其异体（主词头 samukkācanā 总表暂无）
+VAR	samukkāpanā	ukkāpanā samukkāpanā（syā.），底本 ukkācanā samukkācanā（149-2160）
+ROW	samādhisaṃyutta			jhānasaṃyutta			169-1458 Jhānasaṃyuttaṃ samattaṃ，samādhisaṃyuttaṃ 仅为 syā. kaṃ. 异读，同一相应（主词头 jhānasaṃyutta 禅相应 总表暂无）
+VAR	samādhisaṃyutta	samādhisaṃyuttaṃ（syā. kaṃ.），底本 jhānasaṃyuttaṃ（169-1458）
+ROW	sannaka	0	非术语		一类苦行者	作普通词时指一类苦行者（词典释 sannakaddu 树名）	9-1528 Sannakā tāpasā，唯一出处；「毗耶达西佛在家护法」查 sannako/sannakā/sannakassa 等无一处（sandaka 仅为 Sandakasutta 游方者，非同一人），删
+KEEP	sannibbāpaka	143-5323 ito sattakappasate sannibbāpaka khattiyo，一百零七劫前国王
+VAR	sannibbāpaka	sanniṭṭho nāma（ka.）（143-5323）
+ROW	sanniratittha	1			散尼拉渡精舍	《大史》载国王于补罗提城（Pulatthinagara）所建	63-12277~12278 大史第46章 rājā…sakāresi…sanniratitthañca pulatthinagare；该章非摩哂陀二世事（摩哂陀二世在第48章），建者语料未指明为摩哂陀二世，解释改
+KEEP	sappaccayacittasamaṅgī	70-839 论注 cetopariyañāṇena sappaccayacittasamaṅgissa cittaṃ jānāti，论中用语

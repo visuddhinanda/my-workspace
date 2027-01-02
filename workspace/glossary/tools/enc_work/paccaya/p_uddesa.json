@@ -1,0 +1,55 @@
+{
+  "count": 3103,
+  "rows": [
+    {
+      "book": 44,
+      "paragraph": 217,
+      "score": 64.93584,
+      "paliTitle": "Paṭṭhāna",
+      "bold": [],
+      "highlight": "Vissajjanā – tesu bhante dvīsu paricchedavāresu paṭhame mātikānikkhepavāre paccayuddese <mark>hetupaccayo</mark> <mark>ārammaṇapaccayo</mark> <mark>adhipatipaccayo</mark> <mark>anantarapaccayo</mark> samanantarapaccayo sahajātapaccayo aññamaññapaccayo nissayapaccayo",
+      "text": null
+    },
+    {
+      "book": 65,
+      "paragraph": 915,
+      "score": 64.901054,
+      "paliTitle": "Paṭṭhānapaccayakathā",
+      "bold": [],
+      "highlight": "Tatridaṃ vuccati, bhagavatā hi ‘‘<mark>hetupaccayo</mark>, <mark>ārammaṇapaccayo</mark>, <mark>adhipatipaccayo</mark>, <mark>anantarapaccayo</mark>, samanantarapaccayo, sahajātapaccayo, aññamaññapaccayo, nissayapaccayo, upanissayapaccayo, purejātapaccayo",
+      "text": null
+    },
+    {
+      "book": 23,
+      "paragraph": 1360,
+      "score": 26.447666,
+      "paliTitle": "Paccaya saṅgaha paramatthadīpanī",
+      "bold": [
+        "ārammaṇapaccayo",
+        "adhipatipaccayo",
+        "anantarapaccayo",
+        "samanantarapaccayo"
+      ],
+      "highlight": "Ārammaṇabhāneva upakārakā chaḷārammaṇadhammā <mark>ārammaṇapaccayo</mark>. Adhipati saddattho heṭṭhā vuttoyeva. Adhipati bhāvena upakārako dhammo <mark>adhipatipaccayo</mark>. So duvidho ārammaṇādhipati sahājātādhipativasena.",
+      "text": null
+    },
+    {
+      "book": 69,
+      "paragraph": 392,
+      "score": 12.056874,
+      "paliTitle": "1. Paccayānulomaṃ",
+      "bold": [],
+      "highlight": "<mark>Anantarapaccayo</mark>",
+      "text": null
+    },
+    {
+      "book": 69,
+      "paragraph": 838,
+      "score": 12.056874,
+      "paliTitle": "1. Vibhaṅgavāro",
+      "bold": [],
+      "highlight": "<mark>Anantarapaccayo</mark>",
+      "text": null
+    }
+  ]
+}

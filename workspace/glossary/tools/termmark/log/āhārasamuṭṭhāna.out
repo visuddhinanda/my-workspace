@@ -1,0 +1,20 @@
+I've added term marks throughout `encyclopedia/āhārasamuṭṭhāna.md` and written the replacement log to `termmark/log/āhārasamuṭṭhāna.tsv`. Every planned replacement found its text exactly once. I haven't re-read the finished page to check how it reads.
+
+**What got marked:**
+- **The headword 食生:** marked as `[[āhārasamuṭṭhāna]]` in ordinary prose and in the Chinese translations of quotes. I left it unmarked where it is the subject (the summary and the first sentence), in headings, and in the word-origin sentence.
+- **色 (rūpa):** `[[rūpa@论]]` wherever it means rūpa in the technical sense, including 食生色 and 色相续.
+- **缘 (paccaya):** `[[paccaya@论]]` for the condition relations ("为缘", "之缘").
+- **Other terms:**
+  - 段食, 食, 食素
+  - 时节等起, 心等起, 食缘, 有缘, 不离去缘, 俱生缘, 非根缘
+  - 大种, 所造色, 执受, 空界, 轻快性, 柔软性, 适业性, 火界
+  - 识缘名色, 化生, 果报, 外的, 无想有情, 色命根, 此身
+- **An existing mark:** in the summary, "食物（[[kabaḷīkārāhāra]]）" repeated the Chinese, so I dropped "食物" and kept the mark.
+
+**Deliberately left unmarked:**
+- **业生色 where the Pali is kammaja / kammajarūpa** (passages 96-2180, 65-1514, 130-998). kammajarūpa is on the candidate list but has no row in `master-terms.md`, so a mark there might not display. Where 业生色 translates kaṭattārūpa (69-433, 174-1366), I marked it `[[kaṭattārūpa]]`. If kammajarūpa is meant to be a glossary term, it needs adding to the master table first.
+- **食缘 in the Visuddhimagga five-way list** (食缘、食缘食生、食缘时节生). There it means "rūpa that has food as its condition", not the food condition among the 24 conditions.
+- **Words with no candidate entry:** 业等起, 能生缘, 缘所生, 胎生, 色界梵天.
+- **Titles in 《》** (e.g. 《四界差别修习》, 《正见经》), which are being handled separately.
+
+No senses were missing from the master table, so the log has no `MISSING` lines.

@@ -1,0 +1,20 @@
+I've added term marks to `encyclopedia/agatigamana.md`. The two marks that failed last time's check are gone: "色身" and "随顺智" are now left unmarked, because `rūpakāya` and `anulomañāṇa` aren't headwords in `master-terms.md`.
+
+**Checks I ran:**
+- All Pali italics, `{{...}}` templates, headings and the `word`/`meaning`/`quality`/`content_type` fields are identical to the committed version.
+- Every mark matches a row in `master-terms.md`. `dosa`, `ariya`, `rāga`, `akusala`, `citta` and `upakkilesa` are written without a tag, because each has only one term row.
+
+I haven't run the official check script on this attempt.
+
+**What was marked:**
+- **Headword:** each `[[agatigamana]]`, plus the four kinds as 行`[[chandāgati]]`, 行`[[dosāgati]]`, 行`[[mohāgati]]` and 行`[[bhayāgati]]`. I left the headword unmarked in the summary's opening phrase, the body's opening sentence and the headings.
+- **Other terms:** `dosa`, `moha`, `bhikkhu`, `ariya`, `rāga`, `kāya`, `akusala` + `citta`, `alajjī`, `alajjipuggala`, `magga`, `upakkilesa`, `suññata`, `satipaṭṭhāna`, `rājā`, `bārāṇasī`, `ñāṇa`, `saṅkhāra@有为` and `khanti@忍耐`.
+- **Left unmarked:**
+  - 欲 (`chanda`): the glossary's only sense is the Vinaya one, consent sent to the Sangha by an absent bhikkhu.
+  - 法 / 依法 (`dhamma`): used in its ordinary sense here.
+  - "人" (`puggala`): refers to people in general.
+  - 《》 book titles.
+
+The log is at `tools/termmark/log/agatigamana.tsv`. It has one MISSING line: 欲 (`chanda`) in the sense of partial, biased craving (180-2180) isn't in the master table.
+
+**Decision for you:** should `chanda` get this term sense in the master table? If so, the 欲 in this entry can be marked in a later pass.

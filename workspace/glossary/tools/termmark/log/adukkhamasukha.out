@@ -1,0 +1,18 @@
+I've added term marks to `encyclopedia/adukkhamasukha.md` and written the log to `tools/termmark/log/adukkhamasukha.tsv`.
+
+**What I marked** (in the summary, the body text and the Chinese translations of quotes):
+- **不苦不乐 and its feeling:** 不苦不乐 became `[[adukkhamasukha]]`, and 不苦不乐受 became `[[adukkhamasukha]][[vedanā]]`. Where 受 means a kind of feeling, it became `[[vedanā]]`.
+- **Words with several senses:** 苦受 became `[[dukkha@受]]`, and the 苦 in “乐受应视为苦” became `[[dukkha@谛]]`. 舍受 became `[[upekkhā@受]]`, and 有味的 became `[[sāmisa@经论]]`. “相应的法” became `[[sampayutta]]` plus `[[dhammā@法义]]`.
+- **Latent tendencies:** 无明随眠 and 瞋随眠 are marked. The verb 随眠 became `[[anuseti]]`, and 应断 became `[[pahātabba]]`.
+- **Other single-sense terms:** 无明, 渴爱, 无常, 比库, 第四禅 (as 第四`[[jhāna]]`), 喜忧已灭, 舍念清净 and 心解脱.
+- **The Abhidhamma passage:** the three realms (欲界, 色界, 无色界), 不系属, and the aggregates of perception, formations and consciousness.
+- Where a Chinese term was followed by its Pali in brackets, I dropped the Pali as the rules say.
+
+**What I left unmarked:**
+- **乐受, 贪随眠 and 断了:** their Pali words (sukha, rāgānusaya, pahīna) are not on the candidate list, so 苦受 is marked next to an unmarked 乐受.
+- **Places where the sense was unclear or ordinary:** 断乐、断苦, 苦乐之灭, 乐与苦之间, 条件 (ordinary sense), 入 (samāpatti) and 感受.
+- **The etymology section's breakdown** of the word into 不苦 and 不乐, plus headings and the book title 《第四禅论》.
+
+**One gap to look at:** upekkhāvedanā is on the candidate list but has no row in `master-terms.md`. So the two 舍受 that translate it (in paragraphs 97-1279 and 194-61) are unmarked. I logged this as a MISSING line.
+
+I kept all the marks that were already in the entry, including the untagged `[[dukkha]]`, `[[sukha]]` and `[[upekkhā]]` in the 相关条目 list. Those are links to other entries, so I treated them as links and didn't add tags.

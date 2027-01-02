@@ -1,0 +1,24 @@
+I've added the term marks to `encyclopedia/ajātasattu.md` and written the log to `termmark/log/ajātasattu.tsv` (39 lines plus a header). No other files were touched and the WikiPali API wasn't called.
+
+**What changed**
+- **Duplicated names:** 13 existing marks had the Chinese name written right before them, like `天赐（[[devadatta]]）`. I cut each down to just the mark, so the name won't show twice. I also turned `伍巴格·曼迪咖子（Upaka Maṇḍikāputta）` into `[[maṇḍikāputta]]`.
+- **One tag added:** `[[vebhāra]]` became `[[vebhāra@山名]]`. This word has two senses in the master table and no default, and here it is the mountain.
+- **New marks** in the summary, body and quote translations:
+  - **People and places:** devadatta, bimbisāra, pasenadi, vassakāra, vajjī, jīvaka, kāsi, kāsigāma, sāvatthi, jetavana, gaṅgā, licchavī, mallā, vesāli, moggallāna, udayabhadda, and magadha / māgadha / kosala.
+  - **Titles and terms:** buddha, bhagavā, bhikkhu, bhikkhusaṅgha, thera, samaṇa, brāhmaṇa, khattiya, vihāra, uposatha, saṅghabheda, sotāpattiphala, sāmaññaphala, parinibbāna, iddhi, dāsa.
+  - **Tagged senses:** `[[saraṇa]]` for 皈依, `[[dhamma@教法]]` for 听法, and `[[deva@称呼]]` for 陛下.
+
+**Left unmarked on purpose**
+- **Protected text:** book titles in 《》, headings, the 相关条目 list, and the headword 阿阇世 itself.
+- **Not the Buddha:** 世尊 where it translates *bhante* (a form of address, not bhagavā), and 优陀夷 for *udayo*.
+- **Uncertain cases:**
+  - 国王 / 王 (rājā, used as an ordinary title)
+  - 破戒 (dussīla; here it's an adjective, and the sentence would read badly marked)
+  - 芒果园 (neither ambavana sense fits)
+  - 地狱 and 佛灭后
+
+**Two things to check when you review**
+- **Doubled 国:** `[[magadha]]国王` will show as 摩揭陀国国王.
+- **Name clashes:** some glossary names don't match the wording used elsewhere in the entry. `[[kāsigāma]]` shows 迦尸村, but the entry says 卡西 elsewhere. `[[maṇḍikāputta]]` shows 优波迦曼迪咖子 instead of 伍巴格·曼迪咖子.
+
+No MISSING senses turned up.

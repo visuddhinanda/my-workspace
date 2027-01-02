@@ -1,0 +1,19 @@
+I added term marks to `aggivessana.md` and wrote the log (33 replacement types) to `tools/termmark/log/aggivessana.tsv`.
+
+**What got marked**
+- **Names and places:** 佛陀/世尊/比库, 萨迦格/长爪/阿吉拉瓦德, 游方者, 沙马内拉, 胜军王子 (as `[[jayasena@王子]]`), 韦萨离, 灵鹫山, 王舍城, 喂松鼠处, 林中小屋 and 大林.
+- **Doctrinal terms:** 受, 苦受 (as `[[dukkha@受]]`), 不苦不乐, 无常, 无我, 有为, 缘生, 弟子, 阿拉汉, 色 (as `[[rūpa@论]]`), 自我 (as `[[attā]]`), 见解 (as `[[diṭṭhi@中性]]`), 出家, 苦行, 说法, 观, 身 and 出离.
+- Marks went into the `summary:` line, the body text and the Chinese translations after quotes.
+
+**Check against last time's rejection**
+- 沙门果 is not marked. `sāmaññaphala` is not in the master table, so no mark uses it.
+- Italic Pali, every `{{...}}` template, and the `word`/`meaning`/`quality`/`content_type` fields are exactly as before; a script comparison confirmed this.
+- Every mark I added matches a headword and tag in the master table. One mark that was already in the entry, `[[sumaṅgalavilāsinī]]`, has no headword in the master table. I kept it because the rules say not to remove existing marks, but the validator may flag it.
+
+**Left unmarked on purpose**
+- **Not in the candidate list:** 乐受 (`sukha`) and 正慧 (`paññā`). So 苦受 is marked but 乐受 next to it is not.
+- **Unsure of the match:** 成道, 大出离 and 受随观.
+- **Left as the rules require:** titles in 《》, the headings, and the entry's own name 阿吉韦思那.
+- **Existing mark kept as is:** the untagged `[[jayasena]]`.
+
+No MISSING lines were needed.

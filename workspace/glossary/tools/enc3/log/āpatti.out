@@ -1,0 +1,18 @@
+I wrote one entry for āpatti, because it has a single term sense. Every quotation passed the program check, and `check_marks.py` printed OK.
+
+**Files written:**
+- `enc3_test/āpatti.md`: cites 30 passages.
+- `enc_work/āpatti/`: working files (`paras.json`, `manifest.json`, `lookup.txt`, the draft and the build script).
+- `enc_verdicts.tsv`: 1 line added.
+
+**Sense decision:** single term sense, 罪. I sampled the mūla texts, aṭṭhakathā and ṭīkā of sutta, vinaya and abhidhamma, all 60 bold hits, and the grammar books. Nearly every hit (well over 99%) uses the vinaya sense. Examples:
+- 201-242 *soyeva āpajjīyatīti āpatti*
+- 217-1514, the list of seven āpatti
+- 85-226, light and heavy āpatti
+- 73-2133, the five and seven āpattikkhandha
+
+**Non-term use:** it exists but is very rare. It means "falling into, reaching" (pāpuṇana) and shows up in a rhetoric/grammar ṭīkā, for example 11-1029 *ocikyahīnatāya āpatti pāpuṇanaṃ*. It is too rare to change the category. The entry has a short section on it with the citation.
+
+**Verdict lines:** 1, `OK` (category 1, 罪 and the 简要解释 kept as they are, confidence HIGH).
+
+The entry ends with 「本词条基于黑体命中前 60 / 共 389 条及各部抽样（全部命中约 14323 条）撰写」. Some terms that appear in the passages are in the master table but were not printed by the term lookup, so I left them as plain Chinese without marks: garukāpatti, lahukāpatti, saññāvimokkha and akiriya. I also left 轻/重 unmarked where they modify āpatti.

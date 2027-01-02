@@ -1,0 +1,16 @@
+I finished all 10 words in batch 0007 and wrote the results to `out/0007.tsv`. Every word needed changes, so all 10 are ROW: KEEP 0 / ROW 10 / VAR 0 / ASK 0.
+
+Changes worth checking:
+- **Rows deleted because the corpus has no evidence:**
+  - **nātha:** I found no person named Nātha (the current "general" row and the "其他" row). Only the everyday sense 依怙 is left, so its class drops to 0. My searches couldn't be limited to the Mahāvaṃsa, so a general there could have been missed.
+  - **seta:** no mountain named Seta turned up, so the 山名 row is gone. What's left is King Pasenadi's white elephant Seta and the everyday sense, so class 3.
+  - **mahī:** nothing besides the river turned up for the "其他" row, so class 3.
+- **Words you already reviewed where I added rows:** your decisions are kept unchanged. The new rows go back to you for re-confirmation.
+  - **vāseṭṭha:** added the ancient sage Vāseṭṭha (165-1616), and the clan name (the Buddha addresses the Malla people as "vāseṭṭhā", 94-570).
+  - **yamaka:** added the monk Yamaka (SN 22.85) and a figure of speech in poetics (叠韵).
+  - **nigrodha:** split the "其他" row into five people: a monk, the novice Nigrodha, a Sakyan, the main character of Jātaka 445, and the deer king of Jātaka 12.
+  - **jaṭila:** the "其他" row is now Jaṭila the rich man who became a monk (Dhammapada commentary).
+- **Split mixed rows:**
+  - **udaya:** now 7 people, each on its own row. Two of them are Sri Lankan Udayas in different Mahāvaṃsa chapters, and I didn't check whether they are the same man.
+  - **abhaya:** the "其他" row became four rows (a Licchavi, a Sri Lankan monk, a city and a thief), and 国王 now names one specific king. I kept the existing 长老 row (a Sāvatthī brahmin) without re-checking it. The 长老 in Theragāthā 26 is actually Prince Abhaya, who became a monk.
+  - **kesi:** now three rows: the horse-trainer, Buddhaghosa's father, and an asura. The paccekabuddha and the Jātaka 346 ascetic are spelled kesī (long ī), so I left them out of kesi.

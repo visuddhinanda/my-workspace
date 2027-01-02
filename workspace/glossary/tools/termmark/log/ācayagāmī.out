@@ -1,0 +1,18 @@
+`ācayagāmī.md` is marked in place and the log is at `termmark/log/ācayagāmī.tsv` (47 replacement types plus 3 MISSING lines). Pali text, `{{para}}` templates, book titles in 《》, headings and the protected frontmatter fields are byte-identical to the committed version; I did not run the pipeline's own `.check` step.
+
+Judgement calls worth a glance:
+
+- **Headword**: `趣积集` is marked everywhere except where it is the sentence subject (summary opening, body opening, “趣积集不只限于…”), in “趣积集三法”, and in headings.
+- **法**: rendered as `[[dhamma@论]]` throughout (27 places), including the Aṅguttara sutta translation (“趣积集法”), where the 论 tag is the least certain. “划分诸法” became `[[dhammā@法义]]`.
+- **善与不善**: marked as separate `[[kusala]]` and `[[akusala]]`, not `[[kusalākusala]]`.
+- **Compounds split into two marks**: `无为界` → `[[asaṅkhata]][[dhātu@论]]`, `无明缘行` → `[[avijjāpaccaya]][[saṅkhāra@缘起]]`.
+- **Left unmarked as unsure**:
+  - “那个人” (puggala, ordinary sense)
+  - “墙” (pākāra is only the vinaya boundary wall in the master table)
+  - “因” (renders kāraṇa, not hetu)
+  - “一词”
+  - “心生起” and “善心”
+  - “业有”
+  - “积集—灭散” as a pair
+
+MISSING lines logged: `kamma` in the sense 业 (the master table only has 律学：甘马) and `kiriya` / `kiriyā` in the sense 唯作 (only 十七特征 rows exist). Both occur repeatedly in this entry and are unmarked.

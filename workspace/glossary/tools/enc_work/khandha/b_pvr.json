@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 217,
+      "paragraph": 3642,
+      "rank": 2009,
+      "paliTitle": "5. Navasaṅgahavaggo",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 3566,
+          "title": "Pañcavaggo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 3594,
+          "title": "5. Navasaṅgahavaggo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 226,
+          "title": "Vin V"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3642,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-3594/read#3642",
+      "highlight": "<mark>Khandhā</mark>  ceva samuṭṭhānā, adhikaraṇameva ca;"
+    }
+  ]
+}

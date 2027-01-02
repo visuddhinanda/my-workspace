@@ -1,0 +1,17 @@
+I've added the term marks to `encyclopedia/adinnādāna.md` and written the log to `tools/termmark/log/adinnādāna.tsv`. The log has 24 lines after the header, plus one line listing what I left unmarked. I changed no Pali text, `{{para}}` templates, headings or book titles.
+
+**What was marked:**
+- **The headword:** "偷盗" is now `[[adinnādāna]]` in the prose and in quote translations. It stays unmarked where it is the sentence subject, in the etymology sentence, in headings and in bold lead-ins. I used `adinnādāna` throughout rather than the duplicate headword `adinnādānā`. The earlier `abyāpāda` entry used `adinnādānā` for "离不与取", so the two entries differ on this.
+- **"离偷盗" / "离杀生":** these are now `[[veramaṇī]][[adinnādāna]]` and `[[veramaṇī]][[pāṇātipāta]]`.
+- **Other terms:** 未给予之物 → `[[adinna]]`, 比库 → `[[bhikkhu]]`, 巴拉基咖 → `[[pārājika]]`, 恶作 → `[[dukkaṭa]]`, 粗罪 → `[[thullaccaya]]`, 巴达 → `[[pāda]]`, 五学处 → 五`[[sikkhāpada]]`, 果报 → `[[vipāka]]`, 圣弟子 → `[[ariyasāvaka]]`, 林野 → `[[arañña]]`.
+- **The five kinds of theft** (偷取, 强夺, etc.) are now `[[theyyāvahāra]]`, `[[pasayhāvahāra]]`, `[[paṭicchannāvahāra]]`, `[[parikappāvahāra]]` and `[[kusāvahāra]]`.
+- **Words that also have an ordinary sense,** marked only where they are terms: 戒 → `[[sīla]]`, 不善 → `[[akusala]]`, 居士 → `[[gahapati]]`, 寿命 → `[[āyu]]`, 拿走/取走 → `[[haraṇa]]`. "村落" → `[[gāma]]` only in the Vinaya rule, where it is the village of the theft rule.
+- **Existing marks:** all kept. For "杀生（[[pāṇātipāta]]）" I dropped the repeated Chinese and kept the mark.
+
+**Left unmarked because I wasn't sure:**
+- 低劣/贵重 (used in their ordinary sense here).
+- "身体" in the Sāleyyaka quote.
+- "村落" in the sutta passage (82-1481), where it isn't clearly the theft-rule sense.
+- Words that aren't candidate headwords: 小戒, 十不善业道, 加行, 盗心 and 盗思.
+
+I found no missing sense to report, so the log has no MISSING line.

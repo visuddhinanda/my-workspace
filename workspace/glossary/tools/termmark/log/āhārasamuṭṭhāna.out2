@@ -1,0 +1,19 @@
+I've added the term marks to `āhārasamuṭṭhāna.md` and written the log to `termmark/log/āhārasamuṭṭhāna.tsv`. A script compared the new file against the committed version: all 26 italic Pali passages, every `{{...}}` template, every heading, and the `word` / `meaning` / `quality` / `content_type` fields are unchanged. That was last time's failure reason.
+
+**What got marked:**
+- **Single-sense terms, no tag:** `kabaḷīkārāhāra`, `ojā`, `mahābhūta`, `utusamuṭṭhāna`, `cittasamuṭṭhāna`, `lahutā`, `mudutā`, `kammaññatā`, `ākāsadhātu`, `tejodhātu`, `upādinna`, `kaṭattārūpa`, `upādārūpa`, `sahajātapaccaya`, `atthipaccaya`, `avigatapaccaya`, `āhārapaccaya`, `naāhārapaccaya`, `naindriyapaccaya`, `rūpajīvitindriya`, `asaññasatta`, `vipāka`, `opapātika`, `viññāṇapaccaya`, `nāmarūpa`.
+- **`[[āhāra]]` and `[[santati]]`:** each has only one term row, so no tag.
+- **`[[kāya]]`:** its default row has an empty tag, so no tag.
+- **`[[rūpa@论]]`** for 色/色法 used in the Abhidhamma sense.
+- **`[[paccaya@论]]`** for 缘 used as a noun ("的缘", "之缘"). Verb-like uses such as 为缘 and 而为缘 are left unmarked.
+
+**Left unmarked on purpose:**
+- Compounds containing the headword (食生色 and the like).
+- The etymology sentence "āhāra（食）".
+- The mother's food (an ordinary meal).
+- 外的 (`bāhira`): I wasn't sure it is used as a term here.
+- 食缘 in the Visuddhimagga five-way list (65-1514): it means "conditioned by nutriment", not the condition of that name among the twenty-four conditions.
+
+**Two MISSING lines in the log:**
+- **`āhārapaccaya`:** the sense at 65-1514 has no row in the master table.
+- **`kammajarūpa`:** it is on the candidate list as 业生色, but `master-terms.md` has no row for it. I still marked it once, as `[[kammajarūpa]]`, at the 执受的业生色 phrase in 65-1514, where the Pali is exactly *kammajarūpaṃ*. If that headword shouldn't be used until the master table has a row for it, that one mark needs to come out.

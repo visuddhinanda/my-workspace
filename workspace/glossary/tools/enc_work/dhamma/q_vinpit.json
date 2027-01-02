@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 97,
+      "paragraph": 1937,
+      "rank": 1010,
+      "paliTitle": "Paṭhamabalaniddeso",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 1803,
+          "title": "16. Ñāṇavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 1915,
+          "title": "(10.) Dasakaniddesavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 97,
+          "paragraph": 1916,
+          "title": "Paṭhamabalaniddeso",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1937,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-1916/read#1937",
+      "highlight": "Imesu pana tīsu khettesu, ṭhapetvā imaṃ cakkavāḷaṃ, aññasmiṃ cakkavāḷe buddhā uppajjantīti suttaṃ natthi, na uppajjantīti pana atthi. <b>Tīṇi piṭakāni</b> – <mark>vinayapiṭakaṃ</mark>, suttantapiṭakaṃ, abhidhammapiṭakanti. Tisso saṅgītiyo – mahākassapattherassa saṅgīti, yasattherassa saṅgīti, moggaliputtatissattherassa saṅgītīti. Imā tisso saṅgītiyo āruḷhe tepiṭake buddhavacane imaṃ cakkavāḷaṃ muñcitvā aññattha buddhā uppajjantīti suttaṃ natthi, nuppajjantīti pana atthi."
+    }
+  ]
+}

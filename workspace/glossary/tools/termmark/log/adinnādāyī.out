@@ -1,0 +1,22 @@
+I've added term marks to `encyclopedia/adinnādāyī.md` and written the log to `tools/termmark/log/adinnādāyī.tsv` (43 rows). I compared the file before and after: every Pali quote, `{{...}}` template and 《》 title is unchanged. The frontmatter fields other than `summary:` and all headings weren't touched.
+
+**What got marked**
+- **偷盗者 → `[[adinnādāyī]]`** everywhere except where the entry defines or introduces its own headword: the opening definitions in the summary and first line, the two sentences where 偷盗者 is the subject, the etymology glosses "所以是偷盗者", headings, and 《偷盗者经》.
+- **Theft-related phrases:**
+  - 偷盗 → `[[adinnādāna]]`.
+  - "离偷盗是回避之道" → `[[veramaṇī]][[adinnādāna]]`, since that passage (164-227) has *veramaṇī*.
+  - "离偷盗者" → 离`[[adinnādāna]]`者, because it means someone who abstains from theft, not a thief.
+  - I fixed one spot in the summary where a blanket replace would have changed the meaning: "称赞偷盗者" means "one who praises stealing", so it's now 称赞`[[adinnādāna]]`者, not 称赞`[[adinnādāyī]]`.
+- **Words for people in lists** (杀生者, 邪淫者, 妄语者, 两舌者, 恶口者, 绮语者, 贪求者) → the action term plus 者, e.g. `[[pāṇātipāta]]`者. This follows the earlier logs, because the person-form headwords (*pāṇātipātī* and so on) aren't in the candidate list.
+- **Other single-sense terms, marked `[[w]]`:** 非善人, 更非善人, 非梵行者, 比库, 比库尼, 沙马内拉, 近事男/女, 地狱, 恶趣 (as `[[apāya]]`, matching the abrahmacārī entry), 善趣, 天, 邪见, 正见, 恶欲, 戒失坏, 世尊, 圣弟子, 结, 般涅槃, 果报 (as `[[vipāka]]`), 忧, 喜 (as `[[somanassa]]`), 居士, 众生, 防护 (as `[[saṃvara]]`), 善/不善, and the four castes.
+- **Tagged:** 迦叶 in the Pāyāsi sutta → `[[kassapa@其他]]`, since it's Kumārakassapa, not the past Buddha.
+
+**Deliberately left unmarked**
+- 摩诃迦旃延: the `kaccāna` mark would display 咖吒那 and drop "摩诃".
+- 苦 in 苦与忧: I couldn't tell whether the 受 or the 谛 sense of *dukkha* fits.
+- 恶人 and 法: too ambiguous here.
+- 饮酒放逸者 and 饮酒者: not candidates.
+- 十不善业道: *kammapatha* is in the candidate list but not in the master table.
+- 自在天创造: it is a candidate (*issaranimmānahetu*), but I didn't mark it because the Chinese doesn't match the term word for word.
+
+I found no senses missing from the master table, so the log has no `MISSING` lines.

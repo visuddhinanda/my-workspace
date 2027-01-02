@@ -32,11 +32,11 @@ def common_prefix(a,b):
         n+=1
     return n
 
-def load_dist_forms(path):
-    """dist.jsonl → ({词: [词形]}, {词形: {认领它的词}})"""
-    import json,collections
+def load_dist_forms(path=None):
+    """分布快照（snapshots/words/*.jsonl 中 src=dist）→ ({词: [词形]}, {词形: {认领它的词}})"""
+    import json,collections,snap
     df={}; own=collections.defaultdict(set)
-    for l in open(path,encoding='utf-8'):
+    for l in snap.lines('dist'):
         d=json.loads(l); w=norm(d['word']); fs=[norm(x) for x in d.get('forms') or []]
         df[w]=fs
         for f in fs: own[f].add(w)

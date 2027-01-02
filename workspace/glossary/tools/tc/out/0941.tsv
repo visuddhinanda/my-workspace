@@ -1,0 +1,12 @@
+KEEP	siva-sutta	总表已有无连字符词头 sivasutta（1｜湿婆经｜湿婆天子访佛），无需另立；167-1129 相应部天子相应 Sivasuttaṃ，195-711 Sivasuttavaṇṇanā
+ROW	siṅgālakapitā	1				悉嘎拉咖父	沙瓦提人，因子名悉嘎拉咖得名，出家修骨想的长老	128-724 长老偈注：生于沙瓦提，子名 siṅgālaka，故称 siṅgālakapitā，后出家于婆嘎族修骨想；原释义「沙瓦提居士」不确，实为长老
+VAR	siṅgālakapitā	siṅgālapitā（长老偈本文 162-112，标题 Siṅgālapituttheragāthā）；sīgālapitā（sī.）
+KEEP	sobbha-vihāra	总表已有无连字符词头 sobbhavihāra（1｜沼精舍｜犀那二世建像堂），无需另立；63-13150 大史 Rājadvayadīpana 章：Dāsi sobbhavihāre ca, kāresi paṭimāgharaṃ
+ROW	sonaka	1				索那咖	安古拉饿鬼事中精通治术、劝阻安古拉过度布施的人	127-1300 饿鬼事注：nītisatthe kataparicayo sonako nāma eko puriso，劝阻安古拉布施；原释义「王舍城国师之子，后为辟支佛」是 soṇaka（ṇ，第529本生，114-1755、147-1442），与本词不同，总表尚无 soṇaka 词头
+ROW	soraṭṭhakā			suraṭṭha			异读，见 suraṭṭha	仅 152-1635 弥林达问作 soreyyakā 的异读（sī. pī.），即苏拉塔居民，不单立词头
+VAR	soraṭṭhakā	soraṭṭhakā 为 soreyyakā 的异读（sī. pī.），152-1635
+KEEP	soṇṇābha	143-6733 长老譬喻：ito vīsatikappamhi, soṇṇābhā aṭṭha khattiyā，二十劫前八位同名王
+KEEP	sucandā	108-2911 佛种姓注第15章毗耶达西佛：pitā sudatto, mātā sucandā nāma devī
+KEEP	sudassanamāḷa	63-3572 大史「受持大寺」章划界：so sudassanamāḷato，阿努拉德普勒地名
+KEEP	sudassanārāma	108-3028 佛种姓注第17章法见佛：sudassanārāme 说十三头陀功德、立哈利达为第一，第三次集会
+ROW	suddhavāsa			suddhāvāsa			异体拼写，见 suddhāvāsa	唯一一处 173-1579 论复注 suddhavāsānaṃ 指净居天，是 suddhāvāsa（词频600，用户已审）的短音拼法；「辟支梵天」义语料作 suddhāvāso paccekabrahmā（167-2229 梵天界经、167-2243、167-2247），应并入 suddhāvāsa 另加一行（tag 梵天），本批只能改本词，请另行补到 suddhāvāsa

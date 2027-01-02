@@ -1,0 +1,16 @@
+The entry `acelaka.md` is marked in place and the log is at `termmark/log/acelaka.tsv`. The entry went from 21 marks to 173; all the earlier marks are kept, and no other file was touched. I did not run the pipeline's own checker on it.
+
+Judgement calls worth a glance:
+
+- **Headword**: `裸形外道` / `裸形者` is marked everywhere (58 marks in all) except the two defining first sentences (`裸形外道（acelaka）指/是…`), headings and book titles. The non-sectarian "naked" sense (`裸身而行`, `赤身逃走`) is left unmarked.
+- **`[[hatthāvalekhana]]` for 舔手者**: the entry's quotes read *hatthāpalekhano*; I treated it as a variant spelling of the candidate headword.
+- **`[[brāhmaṇa@经]]` in “沙门难知、婆罗门难知”**: I chose the "true brahmin" sense because it is paired with 沙门 as a spiritual ideal. This is the least certain tag.
+- **`[[acela@人名]]` for 裸行迦叶 and `[[kassapa@其他]]` for the vocative 迦叶**: both refer to the Acela Kassapa of the 《迦叶狮子吼经》.
+- **`[[parivāsa@外道]]`**: the 别住 of a former sectarian is the four-month probation, not the saṅghādisesa penalty.
+- **`[[arahanta]]`, not `arahant`**: both headwords were candidates for 阿拉汉; I used the 类1 one.
+- **`[[nimantana]]` for 不接受邀请**: the glossary gloss mentions bhikkhus, but the sense (a meal invitation) is the same here.
+- **`[[rājā]]` and `[[loka]]`**: both are 类3; I marked 国王（问佛陀） and 世间（那些阿拉汉） as term uses.
+
+Left unmarked as unsure or not candidates: 苦行者, 游方女, 软食, 心成就, 沙门性／婆罗门性, 其他外道, 半月一食的轮流进食, 四种人, 焦灼之道, and a few more — the log's last row before `MISSING` lists these.
+
+The log has one `MISSING` line: `acelaka` in the plain sense "naked" (104-119, the newborn Bodhisatta walking unclothed), which the master table does not have.

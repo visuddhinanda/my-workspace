@@ -1,0 +1,18 @@
+I've added term marks to `encyclopedia/ahetukapaṭisandhikkhaṇa.md`, in both the `summary:` line and the body text, including the Chinese translations after the Pali quotes. All 29 planned replacements were found in the file and applied. The log is at `tools/termmark/log/ahetukapaṭisandhikkhaṇa.tsv`: a header plus 22 rows, one for each kind of replacement.
+
+**Marks added:**
+- **Category 1 (no tag):** 果报 → `[[vipāka]]`, 唯作无记 → `[[kiriyābyākata]]`, 业所造色 → `[[kaṭattārūpa]]`, 非因缘 → `[[nahetupaccaya]]`, 非道缘 → `[[namaggapaccaya]]`, 非异熟非异熟法法 → `[[nevavipākanavipākadhammadhamma]]`, 执受取所缘 → `[[upādinnupādāniya]]`, 不苦不乐 → `[[adukkhamasukha]]`. The mind-accompanied-by terms 舍俱 / 乐俱 / 喜俱 became `[[upekkhāsahagata]]` / `[[sukhasahagata]]` / `[[pītisahagata]]`.
+- **Category 3, used as terms here:** 蕴 → `[[khandha]]` (every one of 一蕴 / 三蕴 / 诸蕴), 无因 → `[[ahetuka]]`, 受 → `[[vedanā]]`, 相应 → `[[sampayutta]]`, 俱生 → `[[sahajāta]]`.
+- **Categories 2 and 4:**
+  - 无记 → `[[abyākata]]`, using the default sense with no tag.
+  - These took the 论 tag: 色 → `[[rūpa@论]]`, 依处 / 心所依处 → `[[vatthu@论]]`, 缘 in 互为缘 → `[[paccaya@论]]`, 法 → `[[dhamma@论]]`, 相杂 → `[[saṃsaṭṭha@论]]`.
+- **Split compounds:** there is no headword for 果报无记, so I wrote it as `[[vipāka]][[abyākata]]`. Likewise 心生色 became `[[cittasamuṭṭhāna]][[rūpa@论]]`.
+
+**Left unmarked:**
+- 结生 and 转起: neither headword is in the candidate list.
+- The verb 缘 (paṭicca, as in "缘……生起") is not the 缘 of the 24 conditions.
+- Headings and the bold lead-in "蕴、业所造色与依处".
+- The triad names 受三法, 果报三法 and so on, and book titles such as 《俱生分》.
+- The entry's own headword, 无因结生刹那, and the marks that were already there.
+
+I found no sense missing from the master table, so the log has no MISSING line.

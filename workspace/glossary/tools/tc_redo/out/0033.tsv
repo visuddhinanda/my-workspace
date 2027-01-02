@@ -1,0 +1,26 @@
+ROW	potaliya	2			伯塔利亚	中部《伯塔利亚经》中阿巴那镇的居士	165-69 potaliyo gahapati；131-126 evaṃnāmako gahapati；193-77
+ROW	potaliya	2	游方者		伯塔利亚	增支四集《伯塔利亚经》中问四种人的游方者	87-963 potaliyo paribbājako；87-964 佛为说四种人；原一行混两人，拆开
+ROW	sumbha	4	国名		松巴	松巴国（sumbhesu），有塞达咖镇，佛曾住此	171-553、171-982 sumbhesu viharati sedakaṃ nāma sumbhānaṃ nigamo；41-1116
+ROW	sumbha	4	辟支佛		松巴	仙人山经所列辟支佛之一	166-379 sumbho subho matulo（仙人山经）；107-1097 辟支佛名表；原一行混国名与辟支佛，拆开
+ROW	sumbha	4	非术语		打；坑	作普通词时为词根 sumbh（打击），或 sumbha 坑	16-1938 sumbha pahāre；22-4594 sumbhati 诸形；16-1072 sumbho āvāṭo
+KEEP	antarapeyyāla	相应部因缘相应第九品、附随及本生中的章名，同一章题用语，语料一致：134-471、142-74、147-8613、117-2962
+VAR	antarapeyyāla	anantarapeyyālaṃ（sī. syā.）217-1637
+KEEP	mahāpanāda	各处均为同一古王（苏鲁吉之子、跋陀吉前身）：95-248 长部转轮王经其所造祭柱；111-2137、111-2151 苏鲁吉本生；113-3119；104-517 宫殿沉恒河
+ROW	manoja	4	国王		摩诺阇	索那难陀本生中梵增城国王，阎浮提上首王	114-2638 brahmavaḍḍhanaṃ…manojo nāma rājā；147-2141 rājābhirājā manojo；109-1490 manojo rājā sāriputtatthero
+ROW	manoja	4	狮子		摩诺阇	摩诺阇本生中亲近豺而丧身的狮子	112-2910 puttassa manojoti nāmaṃ；148-4069 migarājā sakhā mama；112-2940 manojo vipakkhasevako；原一行混国王与狮子，拆开
+ROW	manoja	4	非术语		意生	作普通词时义为意生、悦意	8-2287 manojo manamodano（佛德颂）；26-1581 manoja vāyu；112-3792 为本生标题列举，归 manojajātaka
+ROW	phussadeva	2	勇士		弗沙天	《大史》《塔史》中度多伽摩尼王十勇士之一，乌巴拉之子	63-5124 十勇士名；63-5373 uppalassa suto；63-5830 吹螺；53-412 坐王后座
+ROW	phussadeva	2	上首弟子		弗沙天	法见佛的上首弟子（与帕杜摩并称）	145-2207 padumo phussadevo ca aggasāvakā（法见佛史）；108-3053；96-736；110-568
+ROW	phussadeva	2	长老		弗沙天	律藏师资相承中的善说法长老，乌帕帝沙之弟子	217-28、138-331 upatisso ca medhāvī, phussadevo mahākathī；62-152 师承；原一行混三人，拆开
+VAR	phussadeva	cūḷadevo 异读 phussadevo（sī.）217-39
+ROW	sarabhaṅga	2			萨拉班嘎	菩萨前生的仙人（萨拉班嘎本生、根本生），迦梨提瓦拉等之师	114-221 射箭得名；147-184 ayaṃ isi sarabhaṅgo；112-4163 sarabhaṅgo pana ahameva；131-205 sarabhaṅgo bodhisatto
+ROW	sarabhaṅga	2	辟支佛		萨拉班嘎	仙人山经所列辟支佛之一	166-391 仙人山经；132-362 sarabhaṅgo lomahaṃso…ime pañca janā；107-1097 辟支佛名表
+ROW	sarabhaṅga	2	长老		萨拉班嘎	《长老偈》中说偈的萨拉班嘎长老	162-2102、162-2122 sarabhaṅgattheragāthā；129-1774 sammutiyā sarabhaṅgoti nāmaṃ；原一行混三者，拆开
+ROW	sikhaṇḍi	3	专名		希坎迪	帝释所问经中摩多梨御者之子，跋陀所爱者	94-1165 sikhaṇḍī nāma mātalissa saṅgāhakassa putto；尸弃佛之兄在 153-1061 正文作 sikhiddha，sikhaṇḍi 仅为 sī. 异读，不立义项，改记 VAR
+ROW	sikhaṇḍi	3	非术语		有冠者；孔雀	作普通词时指孔雀，或有顶髻（发髻）者	9-412、21-2092 孔雀；147-3139 sikhaṇḍī jīvajīvakā；112-2781 sikhaṇḍino cūḷāya samannāgatā
+VAR	sikhaṇḍi	sikhiddhe 异读 sikhaṇḍi（sī.）153-1061 尸弃佛之兄
+ROW	nandivisāla	2			难提维萨拉	难提维萨拉本生中菩萨前生的公牛，拉百车	110-1365 起；214-38 nandivisālo balībaddo（律经分别）；139-20 bodhisatto…nandivisālo nāma
+ROW	nandivisāla	2	天子		难提维萨拉	相应部天子相应中以偈问佛的天子	167-1247 nandivisālo devaputto；167-1310 摄颂；原一行混公牛与天子，拆开
+ROW	revatī	2			瑞瓦蒂	难提亚之妻，悭吝不施，生前被夜叉带往地狱（天宫事、法句义注）	126-2358、126-2368 revatiṃ gehato nīharitvā；122-3198 mātuladhītaraṃ revatiṃ；160-2552、161-2648 摄颂
+ROW	revatī	2	近事女		瑞瓦蒂	舍利弗长老的女护持者，供养长老舍利时被踩死生天（相应部准陀经义注）	137-453 revatī nāma ekā therassa upaṭṭhāyikā；137-454；原一行「余同名者同译」拆开，语料仅见此二人
+ROW	revatī	2	星宿		奎宿	二十七星宿之一，见于语法书、辞书	16-579 …revatī cāti sattavīsati nakkhattāni；9-163 星宿名释

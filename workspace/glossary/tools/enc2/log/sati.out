@@ -1,0 +1,22 @@
+**Files written**
+- `../encyclopedia/sati.md` — one entry, 75 Pali quotes across 64 citations, every quote program-checked as an exact substring of `wikipali get` output (0 mismatches).
+- `enc_verdicts.tsv` — created with 2 lines.
+- Intermediates are in `enc_work/sati/`.
+
+**Sense decision: single term sense, plus non-term uses (category 3 confirmed)**
+- **Term — 念:** one sense only, the mental factor. Evidence: 73-442 `yā tasmiṃ samaye sati anussati paṭissati … satindriyaṃ satibalaṃ sammāsati`; 65-437 `sā apilāpanalakkhaṇā, asammosarasā`; 171-1174 `cirakatampi cirabhāsitampi saritā`. No disambiguation page is needed.
+- **Non-term uses exist:**
+  - Locative of *santa*, "有……时", a homograph: 216-2003 `sati karaṇīye`, 214-823 `sati paccaye paribhuñjati`, and the feminine 207-80 `satiyā paccāsāya` in the Pātimokkha.
+  - Everyday "remembering / regaining or losing consciousness" in narrative: 213-2349 `vissaritvā cirena satiṃ paṭilabhitvā`, 99-1024 `satiṃ vissajjetvā`.
+  - Vocative of *satī*, "贤女": 113-5401 `satīti sati sobhane uttameti ālapanametaṃ`.
+- **Share (form `sati`, 40 sampled per layer):** about 80% term in Abhidhamma mūla, about 45% in Sutta mūla, and only 2–3 of the 44 Vinaya mūla hits. The rest is the locative.
+
+**Verdict lines: 2**
+- `OK` for row 1 (cat 3, tag 经论, 念), HIGH.
+- `EX` for row 2, HIGH: the explanation should say that only narrative "想起/神志" is non-term, while "记忆" as the sutta definition of satindriya is still the term. It should also add the feminine `satiyā` locative and the *satī* vocative.
+
+Two things you might trip over:
+- The table frequency 99767 is inflated. The lemma expansion of `sati` pulls in `so`, `sā`, `santi`, `sataṃ` and about 150 other forms; restricting to the real sati forms gives 6292 paragraphs. I noted this in the `OK` line, since there is no FIELD for frequency.
+- The long word list pasted after the task (dhamma, nāma, … metti) was not processed; I did `sati` only, as the task states.
+
+The entry is based on the first 80 of 6292 hits, plus 60 of 491 bold hits and the layer samples; its closing line says so.

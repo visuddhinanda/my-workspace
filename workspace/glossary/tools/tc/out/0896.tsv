@@ -1,0 +1,12 @@
+KEEP	kalyāṇāsaya	74-2488 善意乐，普通描述语，唯一一处
+KEEP	kammāradeva	63-3707 大寺界标所经村名 kammāradevagāma（阿努拉德普勒）
+KEEP	kandagalakajātaka	148-1376 第210本生标题，拼法与 jataka_names.json 一致
+ROW	kannakujja			kaṇṇakujja	曲女城	僧院异读拼法，见 kaṇṇakujja	216-2761 kaṇṇakujjaṃ [kannakujjaṃ (sī.)]；正文拼 kaṇṇakujja，另见 213-32、216-2815
+VAR	kannakujja	kaṇṇakujjaṃ 正文；kannakujjaṃ (sī.)
+ROW	kapitthavana	0	非术语		木苹果林	作普通词时指木苹果树林，如曼达基尼池周围林带	133-1206 曼达基尼池周围依次为 jambuvana、ambavana、kapitthavana，为普通林名；语料中无巴瓦利住处之义，删
+ROW	kappūramūlāyatana	1			樟脑根处	斯里兰卡地名，国王之女耶输陀罗在此建佛像殿	63-14975~14976 Kappūramūlāyatane rañño dhītā yasodharā akāresi paṭimāgharaṃ；原解释「或指樟脑僧院」无据
+KEEP	kapālanāga	63-10779 Devī kapālanāgaṃ vihāraṃ sādhukāriya，前文 63-10776 国王与王后名建寺，与现行一致
+ROW	karakaṇḍa	1			咖拉甘达	甘蔗王（okkāka）被放逐的长子之一，释迦族祖先	93-391 okkāko jeṭṭhakumāre raṭṭhasmā pabbājesi – okkāmukhaṃ karakaṇḍaṃ…；全语料仅此一处，「其他同名者」无据删
+VAR	karakaṇḍa	karakaṇḍuṃ (sī. syā.)
+ROW	karamba	0	非术语		一种植物	作普通词时为律复注僧伽罗语注释中的水生植物名	209-1164 Karamandakaṃ karamba… 植物名注释；全语料仅此一处，无人名「咖兰巴」用例，专名行删
+KEEP	karaṇīyavimāna	126-2628 天宫事注标题，沙瓦提居士浴后供养世尊生天的故事

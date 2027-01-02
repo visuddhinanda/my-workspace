@@ -1,0 +1,16 @@
+**Files written**
+- `/home/ubuntu/workspace/my-workspace/workspace/glossary/tools/enc3_test/khandha.md`: the entry. It cites 26 passages, and a program confirmed all 40 Pali quotes against the `wikipali get` text. `check_marks.py` prints OK.
+- Intermediate files are in `tools/enc_work/khandha/`.
+- One line was appended to `enc_verdicts.tsv`.
+
+**Sense decision: a single term sense, 蕴, so one entry.** I sampled the hits across sutta, vinaya and abhidhamma, and across mūla, aṭṭhakathā and ṭīkā. The entry says it is based on the first 180 of 8630 hits.
+- **蕴 (the five aggregates):** this is by far the main use. It accounts for nearly all of the abhidhamma hits and most of the sutta and commentary hits (169-231, 74-531, 69-12).
+- **戒、定、慧三蕴:** when a sutta says "three khandhas" on its own, it means sīla, samādhi and paññā (93-861, 164-1583). The Vibhaṅga commentary (97-15) calls this the "quality" (guṇa) use of the same word, and the glossary already writes 戒蕴 and 定蕴 with 蕴. So I made it a section of the one entry, not a separate sense.
+- **Vinaya commentaries:** the same word is used for a group of offences (142-77) and for the rulings behind the name Khandhaka (209-1713). These are covered in a short section of the entry.
+- **Non-term use exists:** khandha often means shoulder or tree trunk (87-1825, 213-224, 166-1326, and the commentary's own gloss at 16-3178). Almost all of the 11 hits in the Vinaya root text are this ordinary use.
+
+**Verdict lines: 1.** It is an `EX` line (HIGH) proposing a fuller 简要解释 for the 论 row. The category (3) and both rows' tags stay as they are.
+
+Two things for you to decide:
+- **慧蕴 has no glossary row.** paññākkhandha appears in the cited quotes but is in neither glossary, so I wrote 慧蕴 as plain Chinese. Should it be added?
+- **One book-name mark changed.** `check_marks.py` rejects `[[līnatthappakāsanā]]` (the title of book 187), so I used its other full title, `[[pāthikavaggaṭīkā]]`.

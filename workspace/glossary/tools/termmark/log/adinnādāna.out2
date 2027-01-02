@@ -1,0 +1,25 @@
+I've added the term marks to `encyclopedia/adinnādāna.md`. The file now has 101 term marks, up from 28.
+
+**Protected text is unchanged.** After writing the file, a script compared it against the original and confirmed these are identical:
+- all 22 *italic* Pali quotes
+- every `{{...}}` template
+- every heading and every 《》 book title
+- the frontmatter fields `word`, `meaning`, `quality` and `content_type`
+
+The last attempt failed the italic check, so the script only changed Chinese text outside the italics.
+
+**What I marked**, in the `summary:` line, the body text and the Chinese translations of quotes:
+- **Core terms:** `[[adinnādāna]]`, `[[adinna]]`, `[[adinnādāyī]]`, `[[veramaṇī]]`, `[[pāṇātipāta]]`
+- **Discipline terms:** `[[bhikkhu]]`, `[[pārājika]]`, `[[thullaccaya]]`, `[[dukkaṭa]]`, `[[pāda]]`, `[[sikkhāpada]]`, `[[sīla]]`
+- **Other terms:** `[[vipāka]]`, `[[akusala]]`, `[[gahapati]]`, `[[ariyasāvaka]]`, `[[āyu]]`
+- **Theft terms:** `[[haraṇa]]`, the five kinds of taking (`[[theyyāvahāra]]` and the other four), and `[[gāma]]` / `[[arañña]]` in the rule text
+- **Bracket cleanup:** I dropped the doubled Chinese in "杀生（[[pāṇātipāta]]）", leaving just the mark.
+
+**What I left unmarked:**
+- Sentences where 偷盗 is the subject: the opening sentence and the first sentence of the summary.
+- The definition phrases "名为偷盗" and "就是偷盗".
+- Headings and bold sub-headings.
+- The phrases about villages and the wilderness in 82-1481, because those paragraphs aren't in the candidate list for `gāma` or `arañña`.
+- Words I wasn't sure were used as terms: 身体, 罪, 加行, 盗心, 十不善业道, 小戒.
+
+The replacement log is at `tools/termmark/log/adinnādāna.tsv`. It has 21 replacement lines and no MISSING lines.

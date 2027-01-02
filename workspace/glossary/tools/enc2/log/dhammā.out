@@ -1,0 +1,24 @@
+**Files written**
+- `../encyclopedia/dhammā@长老尼.md`: person entry, 7 citations. Its "相关经文" section covers the Therīgāthā verse and the commentary. No Apadāna chapter for her was found (searches for dhammātheriyāpadānaṃ and similar forms returned nothing).
+- `../encyclopedia/dhammā@法义.md`: entry for the plural form, 17 citations. It ends with the line "based on 20 paragraphs out of 10984".
+- `../encyclopedia/dhammā@消歧义.md`: disambiguation page, 4 citations.
+- Work files are in `enc_work/dhammā/`: `manifest.json`, `expand_check.py`, the drafts and the raw `get` and `search` output.
+- A script checked all 41 Pali quotes against the `wikipali get` text, and all match. Every `[[…]]` mark uses a headword and tag that exist in master-terms.
+
+**Sense decision:** two term senses, so I kept both table tags and wrote the disambiguation page.
+- **长老尼:** a nun from Sāvatthī. Her verse is Therīgāthā, Ekakanipāta no. 17 (163-86…90), and the commentary is 106-258…264. This sense appears in only about 4 of 10984 paragraphs.
+- **法义:** the plural of dhamma. It covers:
+  - about 45% of hits are in Abhidhamma mūla texts, meaning "phenomena that each hold their own nature" (130-121, 172-95, 96-1358);
+  - numbered lists of items to practise (95-1681);
+  - the classes of offence in the pātimokkha (214-2159);
+  - the teaching (216-2365);
+  - mental objects (135-123);
+  - the 62 views (149-573).
+- **Non-term use:** it exists. In 217-2469, "ime dhammā nānatthā…" just means "these [words]".
+
+**Verdict lines:** 5 appended to `enc_verdicts.tsv`.
+- **VARIANT (HIGH):** the 法义 row is just the plural of dhamma, so it should merge into dhamma@论 / @教法 / @所缘. I still wrote the 法义 entry because the task asks for one entry per sense; it would go if the row is merged.
+- **TAG 法义→论 (LOW)**
+- **EX (HIGH)**
+- **CAT stays 2 (LOW):** it would become 1 if the 法义 row is merged.
+- **OK for the 长老尼 row (HIGH)**

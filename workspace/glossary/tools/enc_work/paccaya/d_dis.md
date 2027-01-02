@@ -1,0 +1,62 @@
+---
+word: paccaya@消歧义
+meaning: 缘
+summary: paccaya 是多义词。辞书[[abhidhānappadīpikā]]说它用于 ṇa 等后缀、信、[[cīvara]]等资具、因与所依诸义。作术语讲有三项：论藏所说诸法之间的缘；出家人的四资具；语法书中的后缀。在“有什么因、什么缘”“以此为理由”“有某种理由时”等句式中泛指原因、理由，是普通用法，注释书说这时 paccaya 只是 hetu 的同义词。另有长老与象以 Paccaya 为名。{{p|21-2816}}{{p|98-1918}}{{p|64-201}}{{p|17-2295}}{{p|138-795}}{{p|135-430}}{{p|128-4660}}{{p|109-620}}
+quality: draft
+content_type: markdown-e2
+---
+{{ai}}
+paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*Ṇādo saddhā, cīvarādi, hetvā ’dhāresu paccayo*”（paccaya 用于 ṇa 等〔后缀〕、信、[[cīvara]]等〔资具〕、因与所依诸义）。{{p|21-2816}}
+
+{{toc}}
+
+## 术语义项
+
+### [[paccaya@论]]
+
+缘：一法对另一法的住立或生起起助成作用。[[paṭṭhānappakaraṇa-aṭṭhakathā]]定义：“*Lakkhaṇato pana upakārakalakkhaṇo paccayo*”（从相来说，缘以助成为相）。{{p|98-1918}}[[paṭṭhānapāḷi]]中的缘句占该词命中的大多数，论藏根本前 20 条抽样全部属于这一义：“*Abyākato dhammo abyākatassa dhammassa sahajātapaccayena paccayo*”（[[abyākata]]法以[[sahajātapaccaya]]为[[abyākata]]法之缘）。{{p|81-1438}}经藏根本前 30 条抽样中约三分之二（[[paṭisambhidāmaggapāḷi]]、[[nettippakaraṇapāḷi]]等）也属于这一义。{{p|151-270}}
+
+### [[paccaya@资具]]
+
+资具：[[cīvara]]等出家人赖以维生之物。[[visuddhimagga]]说：“*cīvarādayo hi yasmā te paṭicca nissāya paribhuñjamānā pāṇino ayanti pavattanti, tasmā paccayāti vuccanti*”（[[cīvara]]等，众生依之、靠之、受用之而得以转起，所以称为 paccaya）。{{p|64-201}}这一义主要见于义注，律藏义注前 30 条抽样中约占四成；根本典籍中少见，如[[parivārapāḷi]]的“*Nimantito paccayehi*”（受资具的邀请）。{{p|217-311}}
+
+### [[paccaya@语法]]
+
+后缀：语法书中接在词根或词干之后的成分。[[padarūpasiddhi]]说：“*Dhātūhi, liṅgehi ca paccayā parāva hontīti paribhāsato*”（根据“后缀总是接在[[dhātu@语法]]与名词词干之后”这条通则）。{{p|17-2295}}这一义集中在语法书，如[[mahākaccāyanasaddāpāṭha]]的“*Avaṇṇo ye paccaye pare lopamāpajjate*”（后缀 ya 在后时，a 类元音脱落）。{{p|14-1846}}
+
+## 非术语用法
+
+### 原因、理由
+
+经律中“有什么因、什么缘”的提问，paccaya 只是泛指原因。[[pārājikapāḷi]]中沙利子问：“*Ko pana, bhante, hetu ko paccayo yena bhagavato ca kakusandhassa bhagavato ca koṇāgamanassa bhagavato ca kassapassa brahmacariyaṃ ciraṭṭhitikaṃ ahosī*”（尊者，是什么因、什么缘，使拘留孙世尊、拘那含世尊、迦叶世尊的梵行久住？）。{{p|213-29}}[[samantapāsādikā]]解释：“*Hetu paccayoti ubhayametaṃ kāraṇādhivacanaṃ*”（因、缘，这两个都是原因的名称）。{{p|138-795}}[[sāratthappakāsinī]]注“无因无缘”一句也说：“*paccayoti hetuvevacanameva*”（缘只是因的同义词）。{{p|135-430}}[[dasakanipātapāḷi]]的《摩诃离经》同样以“*Ko pana, bhante, hetu ko paccayo kalyāṇassa kammassa kiriyāya*”（尊者，作善业的因是什么、缘是什么？）发问。{{p|82-361}}
+
+律中常见的是“理由”义。[[pātimokkhapāḷi]]的学处说：“*etadeva paccayaṃ karitvā anaññaṃ, pācittiyaṃ*”（就以此为理由而非其他，[[pācittiya]]）{{p|207-175}}，[[pācittiyapāḷi]]解释：“*anaññan ti na añño koci paccayo hoti*”（“非其他”：没有其他任何理由）。{{p|214-433}}又如“*Siyā ca tassa bhikkhuno kocideva paccayo senaṃ gamanāya*”（如果那位[[bhikkhu]]有某种去军中的理由）{{p|207-244}}，[[pācittiyapāḷi]]释为“*siyā paccayo siyā karaṇīyaṃ*”（有理由、有要办的事）。{{p|214-1016}}[[samantapāsādikā]]解释“有理由时”：“*Sati paccayeti yāmakālikaṃ pipāsāya sati pipāsacchedanatthaṃ*”（“有理由时”：口渴时为了解渴而〔受用〕[[yāmakālika]]）。{{p|139-392}}律藏根本前 30 条抽样中约三分之二属于这类用法。
+
+### 信
+
+辞书[[abhidhānappadīpikā]]列出的“信”义{{p|21-2816}}，[[abhidhānappadīpikāṭīkā]]也以 paccaya 解释[[saddhā]]：“*Paccaye saddahane saddhā*”（[[saddhā]]用于信赖、相信之义）。{{p|9-2372}}抽样中未见这一义的用例。
+
+## 专名
+
+### Paccaya 长老
+
+[[theragāthā-aṭṭhakathā]]记载，一位生于 Rohita 城刹帝利家、“*paccayoti laddhanāmo*”（得名 Paccaya）的国王，听佛说法后舍国出家。{{p|128-4660}}[[theragāthāpāḷi]]收有他的偈，首句是“*Pañcāhāhaṃ pabbajito, sekho appattamānaso*”（我出家五日，是有学，尚未达到心愿）{{p|162-1153}}，义注立为《缘长老偈释（Paccayattheragāthāvaṇṇanā）》一章。{{p|128-4659}}
+
+### 名为 Paccaya 的象
+
+[[cariyāpiṭaka-aṭṭhakathā]]说，菩萨出生之日，一头母象送来一头白色幼象，“*Tassa mahāsattaṃ paccayaṃ katvā laddhattā ‘‘paccayo’’tveva nāmaṃ kariṃsu*”（因为是以大士为缘而得到的，所以就给它取名 Paccaya）。{{p|109-620}}
+
+本页基于抽样撰写：paccaya 共 12459 条命中，取经、律、论根本与经、律义注各前 20–30 条及黑体 80 / 447 条。
+
+{{ref}}
+
+## 相关条目
+
+- [[paccaya@论]]
+- [[paccaya@资具]]
+- [[paccaya@语法]]
+- [[hetu@论]]
+
+# 分类标签
+
+{{category|阿毗达摩}} {{category|缘起与发趣法}}

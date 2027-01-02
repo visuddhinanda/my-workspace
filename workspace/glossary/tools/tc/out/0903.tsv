@@ -1,0 +1,12 @@
+KEEP	kumbhapura	131-183 迦陵伽国檀达基王的孔巴城，吉萨瓦恰苦行者依之住于王园；全语料仅此 1 处
+KEEP	kumbhigallaka	63-8433 大史第35章（十二王章）vihāre kumbhigallake 建伍波萨他堂；全语料仅此 1 处
+KEEP	kumudadāyaka	143-6639 施白莲长老譬喻；143-6623 Kukuttho nāma sakuṇo，143-6626 莲华上佛，鸟身供白莲，与现行解释一致
+KEEP	kumārasena	63-9887 大史十王章（达都犀那段）Kumārasenassa'petvā pubbabhogaṃ visodhayi；全语料仅此 1 处，上下文不足以推翻现行解释
+ROW	kundalī			bhaddalī	跋达利	bhaddalī 的版本异读（sī. pī.），风驰本生中的母驴	148-1925 vātaggamiva bhaddalīti [kundalīti (sī. pī.), gadrabhīti (syā.)]，仅此 1 处且是异读；111-2177 bhaddalī nāma gadrabhī（第266风驰本生）。现行「大隧道本生鸲鹆」是 kuṇḍalī（卷舌 ṇ，113-811），非本词；「其他」行笼统，删；非术语义「戴耳环者」语料用 kuṇḍalī，非本拼写
+VAR	kundalī	kundalī（sī. pī.）、gadrabhī（syā.），正文 bhaddalī（148-1925）
+ROW	kuraṅgavī			kuruṅgadevī	古伦嘎德维	kuruṅgadevī 的版本异读（sī. pī.）	147-3248 kuruṅgadevī [kuraṅgavī (sī. pī.)] nāma lomasuddarī … eḷikakumāraṃ kāmayamānā，本词只作异读出现 1 次，正文为 kuruṅgadevī
+VAR	kuraṅgavī	kuraṅgavī（sī. pī.），正文 kuruṅgadevī（147-3248）
+KEEP	kurundapillaka	63-11586 大史三王章 kappūrapariveṇe ca, kurundapillake tathā，斯里兰卡寺院名；全语料仅此 1 处
+KEEP	kurundiya-vihāra	表中本连字符词头无行（词头不用连字符，不立）；检索 kurundiyavihāra 各形 0 处，kurundiya 命中 205-1417、209-2140 均为古注 kurundī 的处格，非寺名
+KEEP	kuruvaka-tittha	表中本连字符词头无行（词头不用连字符，不立）；语料作 kuruvakatitthaṃ（132-1046 吉达拉山精舍莲池中的浴处），表中已有 kuruvakatittha 条
+KEEP	kusaghara	56-200 佛塔史般涅槃章 nivāsanaṃ kusaghare pūjayiṃsu mahājanā，供奉佛下衣之处；全语料仅此 1 处

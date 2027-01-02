@@ -1,0 +1,18 @@
+ROW	anula			anulā			词形只有 anulaṃ/anulā，9 处全是阴性 Anulā：63-7937/7943/7985 篡位王后、63-3150 王妃、145-1115 芒伽罗佛女护法、127-1048 长者女，均已在 anulā 词头分行；检索 anulo/anulassa/anulatthero 0 处，「阿奴拉长老」与「其他」行无语料依据，删去。改重定向到 anulā
+ROW	māgandiyā			māgaṇḍiyā			仅 2 处 māgandiyāti，是 māgaṇḍiya（婆罗门，呼格）的 sī. syā. 异读（149-985、159-2877），婆罗门已在 māgaṇḍiya 词头；优填王后在语料一律拼 Māgaṇḍiyā（122-651、99-1305、120-2391 等 21 段），改重定向到 māgaṇḍiyā
+VAR	māgandiyā	māgandiyāti（sī. syā. pī.）＝ māgaṇḍiyāti
+ASK	māgandiyā	总表无 māgaṇḍiyā 词头，王后义项会随重定向悬空：建议新建 māgaṇḍiyā｜类1｜摩犍提女｜摩犍提婆罗门之女，后为优填王后，害沙摩瓦蒂（122-643/651/676、99-1312）。是否新建？
+ROW	maddha			addhā			7 处全是 maddhā，为 m-addhā 连声（…āna’m addhā）：59-6774 cetanāna maddhā、68-957 aṭṭhakathāna’maddhā、16-2455 addhāna’maddhā padavī（道路同义词）；无独立词 maddha，斯里兰卡地名「马达」无语料依据，删去。改重定向到 addhā
+ROW	niyasa	3	律		依止甘马	即依止甘马（niyassakamma），七种甘马之一	212-1079、212-1859 tajjanīyaṃ niyasaṃ pabbājanīyaṃ…七种甘马；215-367 niyassaṃ 的 ka. 异读；16-2114 niyaso bālaṃ…niyasakammaṃ。原「专名 耶舍」行无语料依据（yasa 另有词头），删去；tag 改为 律
+ROW	niyasa	3	非术语		无名声	作普通词时 ni-yasa 无名声、耻辱	101-929 āyasakyan ti ayasabhāvaṃ, ayaso niyaso hotīti
+VAR	niyasa	niyasaṃ（ka.）＝ niyassaṃ
+ROW	vittāra			vitthāra			3 处全是 vitthāra 的异拼：13-2776 tana-vittāre（字根义）、36-1568 vittārena kathesi、204-1223 vittārato；「维达拉（俱罗塞卡拉盟友）」无语料依据，删去。改重定向到 vitthāra
+ROW	cūlani			cūḷaniddesa			语料仅 1 处：124-1525（ma. ni. 3.79; cūlani. mogharājamāṇavapucchāniddesa 85），为《小义释》引用略称；朱拉尼王在语料拼 cūḷanī（115-3583 cūḷanissa、115-3680 sāriputto ca cūḷanī），不是 cūlani，此处删去。改重定向到 cūḷaniddesa
+ASK	cūlani	总表无 cūḷanī 词头：大隧道本生的北般遮罗王在语料作 Cūḷanī（115-3583、115-3680），是否新建 cūḷanī｜朱拉尼王？（另：cūḷaniddesa 词头现行有「王」行，应移走）
+ROW	hāritā			hārita			语料无阴性 Hāritā：162-173/128-938 bhinda hāritā 为哈利塔长老呼格（长音为格律）、108-3028 hāritaṃ mahāsāvakaṃ 为阳性、148-5273 hārita 鸟名、2-811 为韵律名；「般达咖之妻夜叉女」一处也没有，删去。改重定向到 hārita
+ASK	hārita	hāritā 改重定向后，hārita 词头缺两个义项：① 法见佛（Dhammadassī）的头陀第一大弟子哈利塔（108-3028 hāritaṃ nāma mahāsāvakaṃ etadagge ṭhapesi）；② 非术语 鸟名（148-5273 nidhisavhaya hārita pāṭaliko，鸟名列举）。是否补进 hārita？
+ROW	mahānidāna			mahānidānasutta			15 处全指《大因缘经》（长部第15经）：104-1375、130-1340 dīghanikāyamhi mahānidāne、186-320 mahānidānaṃ suttaṃ、134-440（dī. ni. 2.95）；另 61-58 Sotatthakī-mahānidāna 为小觉音所著书名（一处）；检索 mahānidāno/mahānidānassa 0 处，「大因缘王」无依据，删去。不带 sutta 的词头不放经名，改重定向到 mahānidānasutta
+ROW	maṇi	3	夜叉		摩尼夜叉	阿吒曩胝经所列应祈请的夜叉首领之一	95-1153、95-1287 Dadhimukho maṇi māṇivaro dīgho（阿吒曩胝经夜叉名单）；原类 0 带术语行自相矛盾，改类 3
+ROW	maṇi	3	非术语		宝珠	作普通词时指宝珠、摩尼宝	166-764 maṇi veḷuriyo subho jātimā；151-722 maṇi karaṇḍake pakkhitto；62-668 anagghaṃ maṇiṃ；样本 20 条均为宝珠
+ROW	siṅgāla	0	非术语		豺	作普通词时义为豺、野干，本生故事中极常见	样本 20 条全是豺（111-125、148-1981、16-2116、110-3005）；长部第31经的居士子在语料作 Siṅgālaka（95-902 siṅgālako gahapatiputto，105-517 siṅgālakoti tassa nāmaṃ），不作 siṅgāla；检索 siṅgālo nāma 0 处，独立人名无依据。两条人名行（实为同一人且重复）删去，改类 0
+ASK	siṅgāla	总表无 siṅgālaka 词头：长部《教授辛嘎拉经》的王舍城居士子在语料作 Siṅgālaka（95-902、95-903、105-517；sī. 作 sigālaka），是否新建 siṅgālaka｜类1｜辛嘎拉｜王舍城居士子，佛为说教授辛嘎拉经？

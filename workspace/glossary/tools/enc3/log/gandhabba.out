@@ -1,0 +1,23 @@
+**Files written** (all in `enc3_test/`; working files in `enc_work/gandhabba/`):
+- `gandhabba.md`: the default sense, 乾达婆, a class of heavenly beings.
+- `gandhabba@人名.md`: 乾达巴, an attendant of King Eḷeyya. None of the Khuddaka books has a chapter on him.
+- `gandhabba@入胎.md`: 入胎众生, the being about to enter the womb. This sense is new and not yet in the table.
+- `gandhabba@消歧义.md`: the disambiguation page.
+
+All Pali quotes match the `wikipali get` text, checked by a script. The summary lines also carry citations. `check_marks.py` prints OK.
+
+**Sense decision:** the word is ambiguous, with three term senses and one ordinary use. All 238 hits were reviewed.
+- **Heavenly beings, about 70% of hits.** They are the beings who live in the scent of roots, flowers and so on (169-1308). They belong to the Four Great Kings' heaven (197-502), and Dhataraṭṭha rules them (95-1046).
+- **Being about to enter the womb, about 18 hits.** It appears in the "three things together make conception" formula (164-1354), glossed as *tatrūpagasatto* (130-2519). The table has no row for this sense.
+- **Personal name, 3 hits.** These are 87-1470 and 87-1472, plus 100-1557.
+- **Ordinary use (non-term), about 15% of hits.** It means musician or music: *gandhabbā nāma gāyanakā* (205-14), *gandhabbaṃ kāresuṃ* (111-1621).
+
+Three things need your decision:
+- **Adding the new sense.** `gandhabba@入胎` is not in the master table yet. Per the project rule I didn't add it. Wherever a `[[gandhabba@入胎]]` mark would go, the pages use plain text instead, so `check_marks` passes. If you approve the new sense, I'll add the row and turn those back into marks.
+- **Links to the disambiguation page.** The other pages refer to it in plain text for the same reason. `[[gandhabba@消歧义]]` fails `check_marks` because it isn't a table tag.
+- **Inconsistent Chinese.** This word uses 乾达婆, but the dhataraṭṭha, pañcasikha and gandhabbakāyikā rows use 乾闼婆. I only noted this in the verdict; nothing was changed.
+
+**Verdict lines:** I appended 3 to `enc_verdicts.tsv`:
+- ADDSENSE, HIGH: the womb-entering sense.
+- EX, LOW: the short explanation for the default row.
+- OK, HIGH: the 人名 and 非术语 rows and category 4 stay as they are.

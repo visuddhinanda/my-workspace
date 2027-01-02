@@ -1,0 +1,15 @@
+`abhibhāyatana.md` is marked in place: the entry went from 11 to 178 term marks, and the log is at `termmark/log/abhibhāyatana.tsv`. Pali italics, `{{...}}` templates, 《》 titles, headings and the four protected frontmatter fields are byte-identical to the original; I did not run the pipeline's own `.check` step.
+
+Judgement calls worth a look:
+
+- **胜处 itself**: marked in quote translations and non-subject prose (38 places). Left plain in the definition sentence, the summary, sentences where it is the subject, and headings.
+- **六胜处**: left unmarked, because it means the sense-door "conquered bases", which the master table doesn't have. Logged as `MISSING`.
+- **小 / 无量**: left unmarked. Here they describe the size of the kasiṇa object, which doesn't match the 论 rows for `paritta` / `appamāṇa`. Both logged as `MISSING`.
+- **色**: marked as `[[rūpa@所缘]]` only where it is the thing seen (`rūpāni passati`, `cakkhunā rūpaṃ`). 色界, 内色, 外色, 遍色 and the colour words are untouched.
+- **内无色想 → 内`[[arūpasaññī]]`**: this will display as "内无色想者", which reads slightly differently from the original. 内有色想 became 内有`[[rūpasaññā]]`, since `rūpasaññī` is not a candidate.
+- **智慧 → `[[ñāṇa]]`**: all 11 places correspond to `ñāṇa-` compounds in the Pali, but the display will read "智" rather than "智慧".
+- **以遍作遍作想**: I read this as `kasiṇa` + `parikamma` and marked it 以`[[kasiṇa]]`作`[[parikamma]]`想. The Chinese is ambiguous, so check this one.
+- **处**: marked as `[[āyatana]]` only in the twelve-bases sense (意处, 法处, the sense-door passage). The etymological "处" is left alone.
+- **经 / 论**: marked only in the one sentence that contrasts them (经是方便说 / 论是非方便说), as `[[sutta]]` and `[[abhidhamma@论藏]]`. Generic "经中" is unmarked.
+
+Also left unmarked as ordinary or uncertain uses: 外, 人 / 行者, 想, 法, 入定. The log has a `NOTE` line listing them.

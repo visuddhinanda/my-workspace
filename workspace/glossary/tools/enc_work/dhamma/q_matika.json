@@ -1,0 +1,101 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 67,
+      "paragraph": 901,
+      "rank": 3030,
+      "paliTitle": "Paṭṭhānapaccayakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 759,
+          "title": "17. Paññābhūminiddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 877,
+          "title": "Paṭṭhānapaccayakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 261,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 901,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-877/read#901",
+      "highlight": "‘‘Purimā purimā kusalā dhammā pacchimānaṃ pacchimānaṃ kusalānaṃ dhammānaṃ upanissayapaccayena paccayo, purimā purimā kusalā dhammā pacchimānaṃ pacchimānaṃ akusalānaṃ dhammānaṃ kesañci, kusalā abyākatānaṃ, akusalā akusalānaṃ, kusalānaṃ kesañci, akusalā abyākatānaṃ, <mark>abyākatā</mark> abyākatānaṃ, <mark>abyākatā</mark> kusalānaṃ, <mark>abyākatā</mark> akusalānaṃ, puggalopi, senāsanampi upanissayapaccayena paccayo’’ti (paṭṭhā. 1.1.9)."
+    },
+    {
+      "book": 67,
+      "paragraph": 708,
+      "rank": 1010,
+      "paliTitle": "Nirodhaniddesakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 589,
+          "title": "16. Indriyasaccaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 682,
+          "title": "Nirodhaniddesakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 213,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 708,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-682/read#708",
+      "highlight": "Aparo nayo – yadi pana nibbānaṃ abhāvamattameva siyā, tassa ‘‘gambhīro duddaso duranubodho santo paṇīto atakkāvacaro nipuṇo paṇḍitavedanīyo’’ti (dī. ni. 2.64, 67; ma. ni. 2.337; saṃ. ni. 1.172; mahāva. 7-8) gambhīrāditā, ‘‘asaṅkhatañca vo, bhikkhave, dhammaṃ desessāmī’’tiādinā (saṃ. ni. 4.366) asaṅkhatāditā, ‘‘<mark>abyākatā</mark> dhammā apaccayādhammā’’tiādinā abyākatadhammāditā ca na vattabbā siyā. Na hi abhāvassa  koci sabhāvo atthi, yena so gambhīrāsaṅkhatādiākārato viññāyeyya. Abhāvo hi abhāvo eva, kuto tassa gambhīrāsaṅkhātādibhāvasambandho. Kiñcāyamabhāvo sabbesaṃ kilesānaṃ sabbasattasantānagatānaṃ eko vā bhaveyya aneko vā. Yadi eko, ekeneva maggena sabbakilesābhāvo kato, sacchikato cāti aññassa, aññesañca maggānaṃ niratthakatāti na siyā maggabahutā, ekajjhañca sabbasattānaṃ nibbānādhigamo āpajjati. Siyā panevaṃ eko eva so nibbānasaññito kilesābhāvo, so pana na maggehi kātabbo, atha kho sacchikātabboti. Evaṃ sati visesato maggassa niratthakatā āpajjati, kilesānaṃ appahānatoti ekopi maggo na siyā. Asati ca kilesappahāne dukkhassa anupacchedanato kilesābhāvasacchikiriyā kimatthiyā siyā, atha pana maggānaṃ santānagatasaṃyojanattayappahānādipaṭiniyatakiccatāya catūsu maggesu pāṭiyekkaṃ kilesābhāvo. Evaṃ sati sabhāvapabhedena vinā na bahubhāvoti so kilesakkhayapariyāyena vutto sabhāvadhammo eva siyā."
+    }
+  ]
+}

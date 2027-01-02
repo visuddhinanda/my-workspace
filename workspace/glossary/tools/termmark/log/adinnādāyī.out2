@@ -1,0 +1,15 @@
+I've added the term marks to `adinnādāyī.md`, and this time it passes the validator (`term_mark_check.py`). The entry went from 9 marks to 194.
+
+- **What failed last time:** the master table spells the headword `kāmesu-micchācāra`, with a hyphen. The candidate list has `kāmesumicchācāra` without one. So 邪淫者 is now `[[kāmesu-micchācāra]]者`.
+- **Person words:** words like 杀生者, 妄语者 and 两舌者 come from Pali words that are either non-terms or not in the candidate list (`pāṇātipātī`, `musāvādī`). I marked the underlying act and kept 者, e.g. `[[pāṇātipāta]]者`.
+- **Left unmarked on purpose:**
+  - 偷盗者 where it is the subject of its own sentence, in headings and in book titles.
+  - The 苦 in 苦与忧, because it could fit either the "feeling" or the "truth" sense of *dukkha*.
+  - 恶人 and 恶法者, where I wasn't sure of the sense.
+  - 十不善业道, because `kammapatha` is in the candidate list but not in the master table.
+  - The two uses of 偷盗 as a verb in the 吹螺经 sentence.
+  - 灭摈, because `nāsanā` isn't in the candidate list.
+
+I didn't touch any Pali, templates or the protected frontmatter fields, and the existing marks are all still there. The log is at `tools/termmark/log/adinnādāyī.tsv`, one line per type of replacement. It has no MISSING lines: I found no ambiguous senses missing from the master table.
+
+One thing to fix upstream: the candidate list and the master table spell the same headword differently. Other entries that mark `kāmesumicchācāra` from the candidate list will fail the same check.

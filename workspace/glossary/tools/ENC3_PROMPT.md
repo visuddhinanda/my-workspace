@@ -1,0 +1,77 @@
+# Task: write encyclopedia entries for one master-table word and check its table rows
+
+Word: `{WORD}`. Its current master-table rows follow. Columns: 序号 | 巴利 | 类 | tag | 重定向 | 中文 | 简要解释 | 词频 | 分布 | 来源 | 状态.
+```
+{ROWS}
+```
+Categories:
+- 1: always a term, unambiguous
+- 2: always a term, ambiguous
+- 3: sometimes a term, unambiguous
+- 4: sometimes a term, ambiguous
+
+A row with tag 非术语 describes the word's ordinary-language use. **Every row is a preliminary guess.** Your job is to settle them from the corpus.
+
+## Read first
+- The skill: `/home/ubuntu/.claude/plugins/cache/wikipali/wikipali-workspace/0.5.0/skills/encyclopedia/SKILL.md` and its `references/` (entry-types, citation, book-names, taxonomy). Follow its retrieval flow, citation rules and self-check.
+- Style examples: any 2 files in `/home/ubuntu/workspace/my-workspace/workspace/glossary/encyclopedia/`, for example `abhijjhādomanassa.md` and `vesāli.md`.
+
+## Hard rules
+- The table's 简要解释 is only a hint for picking senses and filtering hits. Never copy it into an entry. Every sentence, including the summary, must come from corpus evidence and carry a `{{para|id=book-para|title=…|style=reference}}` citation. If there is no evidence, do not write the sentence.
+- For term claims, quote the Pali with a Chinese translation and a citation. Check every quote as an exact substring of `wikipali get` output, using a program.
+- Narratives about people, places and heavenly realms may be told in descriptive Chinese, but each event still needs its citation. For persons and Buddhas, check the Khuddaka books (Buddhavaṃsa, Apadāna, Thera-/Therīgāthā and their commentaries) for a chapter on them, and state whether one exists.
+- Chinese names come from the glossary: `grep -P '^\| \d+ \| WORD \|' ../master-terms.md`. Book names follow the glossary; in prose, write a book as a term mark with its full title, e.g. `[[vibhaṅgapāḷi]]`.
+- **Term marks come from the term lookup, not from memory.** After retrieval, once you know which passages you will cite, run
+  `python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/term_lookup.py <book-para> <book-para> …`
+  with every coordinate you plan to cite (it fetches the Pali, finds the terms in it and prints all their master-table rows, including 非术语 rows). Write the entry **with term marks directly**, using only headwords and tags printed there (plus full book titles). A redirect headword is allowed as a mark when the corpus spells the word that way (keep the mark consistent with the corpus spelling). A row tagged 非术语 tells you the word's ordinary use: where the word is used in that ordinary sense, do not mark it. Words flagged 「多为普通义」 get a mark only when the context clearly uses the term sense. A term mark **replaces** the Chinese word: write `[[vedanā]]` where you would write 受 (the page renders the glossary's Chinese). Mark every occurrence in the prose, in the `summary:` line, and in the Chinese translations of quotations; never touch the Pali text itself (italics or quoted Pali). In sentences about the entry's own headword you may leave that headword unmarked.
+- **Rows with an empty tag.** A term row whose tag is empty is the dominant default sense: write it as `[[w]]`, without a tag. Only the other senses take `[[w@tag]]`.
+- Use the user's style: 比库、比库尼、甘马、伍波萨他、巴帝摩卡、阿拉汉、沙马内拉、巴拉基咖、桑咖地谢沙、沙瓦提、韦萨离、拘萨罗、巴谢那地、沙利子、摩嘎喇那.
+- When there are many hits and you used only part of them, end the entry with 「本词条基于前 N / 共 M 条命中撰写」.
+- Call the wikipali CLI one call at a time, with `sleep 2` after each call. Never make parallel calls or tight loops.
+- Only write the files listed below. Do not copy from other projects.
+
+## Decide the senses first (from the corpus)
+Sample the hits across sutta, vinaya and abhidhamma, and across mūla, aṭṭhakathā and ṭīkā. For each real sense, note its approximate share and 1–2 citations. Then choose one case:
+- **Single term sense:** write one entry, `{OUTDIR}/{WORD}.md`.
+- **Two or more term senses (ambiguous):**
+  - Write one entry per sense, `{OUTDIR}/{WORD}@<tag>.md`.
+  - Also write a disambiguation page, `{OUTDIR}/{WORD}@消歧义.md`. It lists each sense as `[[{WORD}@tag]]`, with a one-line sourced description.
+  - Reuse the existing tags when they fit. Create a new tag only for a sense that is clearly real but missing from the table.
+- **No term use at all (ordinary word):** write no entry, and record NONTERM with the evidence.
+- In **every** case, state whether a non-term use exists and give evidence.
+
+## Frontmatter of each entry
+```
+---
+word: <巴利 or 巴利@tag>
+meaning: <中文>
+summary: <one-paragraph summary, sourced>
+quality: draft
+content_type: markdown-e2
+---
+```
+The body starts with `{{ai}}`. Put intermediate files in `enc_work/{WORD}/`.
+
+## Table verdict (required)
+Append TSV lines to `enc_verdicts.tsv`, one per finding, without a header:
+`{WORD}<TAB>FIELD<TAB>current<TAB>proposed<TAB>evidence (book-para, short Pali)<TAB>confidence HIGH|LOW`
+
+FIELD is one of:
+- `CAT` (category)
+- `TAG` (rename a tag)
+- `ADDSENSE` (a missing sense; proposed = `cat|tag|zh|简要解释`)
+- `DELSENSE` (a sense with no corpus support)
+- `ZH` (wrong or non-user-style Chinese)
+- `EX` (wrong 简要解释)
+- `NONTERM` (the word is not a term)
+- `VARIANT` (another spelling of this word; proposed = the main headword by frequency)
+- `OK` (the rows are confirmed as they are)
+
+Always write at least one line. Write `OK` when nothing needs to change.
+
+## Check marks before finishing
+Run `python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/term_lookup.py --md <entry>` once more on the finished entry if you added citations, then
+`python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/check_marks.py <entry files>` and fix every problem it reports (it must print OK).
+
+## Finish
+Reply only with: the files written, the sense decision, and the number of verdict lines.

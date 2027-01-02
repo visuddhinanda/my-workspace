@@ -17,7 +17,7 @@
 - [`common-terms.md`](common-terms.md) —— 公共领域术语表：以上四表中经律论任何地方都是术语且无歧义、并经 WikiPali 语料检索复核确认的词，按词频降序。
 - [`common-terms-candidates.md`](common-terms-candidates.md) —— 备选公共表：结构上符合公共表条件、但未能用语料确认的词（语料未见、未经复核、有待定事项），每条注明原因。
 - [`common-terms-exclude.md`](common-terms-exclude.md) —— 用户确认不是公共术语的词，生成公共表与备选表时一律排除。
-- [`snapshots/`](snapshots/) —— 复核依据：`search.jsonl`（4516 词的 WikiPali 语料检索快照：词形、经/律/论各 6 条例句、异读）；`review-pending.md`（待用户确定的事项）。
+- [`snapshots/`](snapshots/) —— 复核依据：`words/<巴利拼写>.jsonl`（WikiPali 语料快照，一个拼写一个文件，每行 `src` 标来源：`search` 经/律/论例句与异读、`search_pn` 专名例句、`dist` 分布、`fresh` 总表校对时现场检索；读写用 `tools/snap.py`）；`review-pending.md`（待用户确定的事项）。
 
 以上四张新表与公共表 2026-12-15 由 claude-opus-5-5 整理，2026-12-27 经语料复核分类、校正词头拼写，译名、分类、解释价值均**未经用户确认**。
 

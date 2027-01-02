@@ -1,0 +1,11 @@
+KEEP	kārapiṭṭhi	63-10948 大史：目犍连王于咖拉毕提建小寺；唯一出处，专名无误
+KEEP	kāsapabbata	63-2267 大史：般度迦婆耶在咖萨山附近集结兵力；唯一出处
+ROW	kāsaya				kāsika			148-2109 kāsayo 仅为 kāsiyā 的 sī. pī. 异读（迦尸人），非独立词，改重定向到 kāsika
+VAR	kāsaya	kāsiyā / kāsayo（sī. pī.）148-2109
+KEEP	kāsikhaṇḍa	63-10571 大史：kāsikhaṇḍe 地名；唯一出处
+ROW	kāsāvappajjota	0	非术语		袈裟光明	作普通词时指袈裟光辉映照（满城比库）	152-76 弥兰王问：长老们令奢羯罗城袈裟辉映；原解释仅「普通词。」补语境
+ROW	kāyanibbindajātaka	1			厌身本生	第293本生，本生经三集	148-2230 第293 Kāyanibbindajātakaṃ；拼法与 jataka_names.json 一致；原解释「见 Kāyavicchinda」无依据，改写
+KEEP	kāḷadīghāvika	63-11663 大史：造迦罗迪伽及精勤堂；唯一出处
+KEEP	kāḷakacchagāma	132-1047 中部义注：提婆长老于咖拉咖恰村龙大寺讲经，随后往卡利亚尼
+ROW	kāḷamattika	0	非术语		黑土	作普通词时指黑色土壤，谈论地面时用	122-981 法句义注比库谈地面「黑土、红土」；检索 kāḷamattika* 全语料仅此 1 处，专名（池名）行无依据删去
+KEEP	kāḷatittha	63-14129 大史：某王居黑渡统治一年；唯一出处

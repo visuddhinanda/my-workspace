@@ -1,0 +1,107 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 217,
+      "paragraph": 1649,
+      "rank": 1010,
+      "paliTitle": "6. Adhikaraṇapariyāyavāro",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 1507,
+          "title": "Antarapeyyālaṃ",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 1641,
+          "title": "Samathabhedo",
+          "level": 3
+        },
+        {
+          "book": 217,
+          "paragraph": 1642,
+          "title": "6. Adhikaraṇapariyāyavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 262,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1649,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-1642/read#1649",
+      "highlight": "295. Āpattādhikaraṇassa kiṃ pubbaṅgamanti? Lobho pubbaṅgamo, doso pubbaṅgamo, moho pubbaṅgamo, alobho pubbaṅgamo, adoso pubbaṅgamo, amoho pubbaṅgamo. Kati ṭhānānīti? Satta āpattikkhandhā ṭhānāni. Kati vatthūnīti? Satta āpattikkhandhā vatthūni. Kati bhūmiyoti? Satta āpattikkhandhā bhūmiyo. Kati hetūti? Cha hetū [kati hetūti nava hetū, tayo kusalahetū (sī. syā.)] – tayo akusalahetū, tayo abyākatahetū. Kati mūlānīti? Cha āpattisamuṭṭhānāni mūlāni. Katihākārehi āpattiṃ āpajjatīti? Chahākārehi āpattiṃ āpajjati – <mark>alajjitā</mark>, aññāṇatā, kukkuccapakatatā, akappiye kappiyasaññitā, kappiye akappiyasaññitā, satisammosā. [cūḷava. 239] Āpattādhikaraṇaṃ katihi samathehi sammatīti? Āpattādhikaraṇaṃ tīhi samathehi sammati – sammukhāvinayena ca paṭiññātakaraṇena ca, sammukhāvinayena ca tiṇavatthārakena ca."
+    },
+    {
+      "book": 217,
+      "paragraph": 2966,
+      "rank": 1010,
+      "paliTitle": "7. Musāvādavaggo",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 2831,
+          "title": "Upālipañcakaṃ",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2960,
+          "title": "7. Musāvādavaggo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 338,
+          "title": "vi 3"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2966,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2960/read#2966",
+      "highlight": "447. ‘‘Katihi  nu kho, bhante, ākārehi bhikkhu āpattiṃ āpajjatī’’ti? ‘‘Pañcahupāli, ākārehi bhikkhu āpattiṃ āpajjati. Katamehi pañcahi? <mark>Alajjitā</mark>, aññāṇatā, kukkuccapakatatā, akappiye kappiyasaññitā, kappiye akappiyasaññitā – imehi kho, upāli, pañcahākārehi bhikkhu āpattiṃ āpajjati."
+    }
+  ]
+}

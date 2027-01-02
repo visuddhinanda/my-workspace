@@ -1,9 +1,9 @@
 import json,glob,sys
-SN='/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/search_pn.jsonl'
+SN='search_pn'  # snap 来源
 a,b=int(sys.argv[1]),int(sys.argv[2])
 words=[w.strip() for w in open('verify_pn.txt',encoding='utf-8') if w.strip()][a:b]
 snap={}
-for l in open(SN,encoding='utf-8'):
+for l in __import__('snap').lines(SN):
     d=json.loads(l); snap[d['word']]=d
 cur={}
 for f in sorted(glob.glob('out/pn/*.tsv')):

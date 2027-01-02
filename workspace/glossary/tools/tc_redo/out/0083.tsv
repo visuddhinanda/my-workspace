@@ -1,0 +1,11 @@
+KEEP	aṅgulimālapiṭaka	68-255、134-767 列于 abuddhavacana 伪经名单（vaṇṇapiṭaka、aṅgulimālapiṭaka…），现行无误
+ROW	bodhisutta	1			菩提经	《自说经》菩提品开头三经，佛成道后于菩提树下观缘起。	123-56 bodhivaggo ādi, suttesu paṭhamaṃ bodhisuttaṃ；123-146 paṭhamādīni tīṇi bodhisuttāni；123-44；原解释「七觉支为不衰退法」语料无据
+KEEP	indriyasamatta	66-576、67-1551、204-1377 satipi indriyasamatte（诸根平衡），现行无误
+KEEP	khettūpamapetavatthu	127-30 vatthūsu khettūpamapetavatthu ādi；161-5、161-15 饿鬼事第一篇
+ASK	kundi	整个词头语料无据，建议删除：本地 3 处为 kunda（茉莉，9-1587、51-2735）与动词 kundeti（16-2707）；检索 kundiṃ/kundiyaṃ/kundī/kuṇḍī 等 0 条，--lemma kuṇḍi 只得 kuṇḍa（锅，139-390）与 kuṇḍiyo 异读（161-1690）；无「俱卢国衮迪村」。拘利族城镇已另有 kuṇḍikā 词头
+ROW	lābhavāsī	1			拉巴瓦西比库	《大史》中受寺产供养而住的比库（三部派皆有）。	63-13837 nikāyattayavāsīnaṃ bhikkhūnaṃ lābhavāsinaṃ；63-14931 ārāmañca adāso lābhavāsinaṃ；63-14942 saṅghassa pākavaṭṭatthaṃ；系「以供养收益为生而住」的比库群体，原「苦行比库」语料无据，「派」不确
+ASK	sumā	整个词头语料无据，建议删除：3 处均非人名——8-326 sumato（su+mata）、48-1033 sumeva（语尾 suṃ+eva）、162-17 sumaṃ 为 sudaṃ 的异读（ka. aṭṭha.）；检索 sumā/sumāya 0 条，无来斯里兰卡的长老尼苏玛
+KEEP	thullakoṭṭhita	99-865 三处 thullakoṭṭhita（护国故乡）；--lemma thullakoṭṭhika 15 段（131-863、193-571 raṭṭhapālasutta），后者词频高，重定向正确
+ROW	viriyindriya			vīriyindriya			3 处全是异读：73-391、74-831 vīriyindriyaṃ[viriyindriyaṃ(sī. syā.)]，151-110 (syā.)；CST 正文通行 vīriyindriya，主词头应为 vīriyindriya（精进根，五根之一），总表现无此词头需新增（同 viriyabala→vīriyabala）
+VAR	viriyindriya	vīriyindriya 的异读 viriyindriya（sī. syā.）
+KEEP	ahetupaṭisandhika	200-1025 tayo vatthuvipannā hi, ahetupaṭisandhikā；201-705 无因结生者，现行无误

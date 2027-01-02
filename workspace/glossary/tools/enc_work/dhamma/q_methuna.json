@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 213,
+      "paragraph": 90,
+      "rank": 1010,
+      "paliTitle": "Santhatabhāṇavāro",
+      "path": [
+        {
+          "book": 275,
+          "paragraph": 275,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 213,
+          "paragraph": 3,
+          "title": "(VN)Pārājikapāḷi",
+          "level": 1
+        },
+        {
+          "book": 213,
+          "paragraph": 34,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 213,
+          "paragraph": 35,
+          "title": "1. Paṭhamapārājikaṃ",
+          "level": 3
+        },
+        {
+          "book": 213,
+          "paragraph": 68,
+          "title": "Santhatabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 90,
+          "title": "pārā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/213-68/read#90",
+      "highlight": "55. [mahāni. 49, 50, 51] <b>Methunadhammo</b> nāma yo so <mark>asaddhammo</mark> gāmadhammo vasaladhammo duṭṭhullaṃ odakantikaṃ rahassaṃ dvayaṃdvayasamāpatti, eso methunadhammo nāma."
+    }
+  ]
+}

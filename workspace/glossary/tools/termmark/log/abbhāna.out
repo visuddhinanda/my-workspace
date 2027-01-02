@@ -1,0 +1,16 @@
+`abbhāna.md` is marked in place and passes `term_mark_check.py` (marks 35 → 258; Pali, templates and frontmatter fields unchanged). The log is at `termmark/log/abbhāna.tsv`.
+
+Judgement calls you may want to review:
+
+- **出罪 as the headword**: marked `[[abbhāna@律学]]` wherever it is a noun and not the sentence subject. I left it plain in the definition sentences, in sentences with 出罪 as subject, and in headings.
+- **Verb uses left plain**: 使…出罪, 再出罪, 未出罪 and 出罪者 render `abbheti`, not the noun, so they are unmarked. So are 应出罪（时）, which is the `abbhānāraha` status, and 一般的出罪 (`āpattivuṭṭhāna`).
+- **召入**: marked `[[abbhāna@受戒]]` only in the quotation translation; the two sentences with abbhāna as subject keep 召入 plain.
+- **Existing `中文（[[x]]）` pairs**: kept as they are, following the earlier trial entries. The only change is `[[udāyī]]` → `[[udāyī@长老]]`.
+- **犯**: marked `[[āpajjati]]` only in the one prose sentence tied to 216-931, where the candidate list confirms the Pali verb.
+- **心狂乱、受苦痛折磨或被举罪的**: became `[[khittacitta]]、[[vedanāṭṭa]]或[[ukkhittaka]]`, dropping 的. 心狂乱 → `khittacitta` is the least certain of the three.
+- **Left unmarked on purpose**:
+  - 有能力的（比库）: the glossary's 有能者 doesn't read in that position.
+  - 四人、五人、十人僧团 in the summary.
+  - 中间罪: its term is not a candidate.
+  - 人 in 事与人: ordinary sense.
+- **MISSING**: one line for `dhamma` — 如法 (`dhammena`, a kamma done according to rule, 215-2344) fits none of the three term rows in the master table.

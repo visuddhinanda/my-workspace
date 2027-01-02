@@ -1,0 +1,13 @@
+The entry `ābhassara.md` is marked up and the log is written to `termmark/log/ābhassara.tsv`. `term_mark_check.py` passes, and marks went from 9 to 205.
+
+Things you might not expect:
+
+- **识住／畜生／饿鬼 are not marked.** The candidate list gives `viññāṇaṭṭhiti`, `tiracchānayoni` and `pettivisaya`, but the master table spells them with hyphens (`viññāṇa-ṭṭhiti`, `tiracchāna-yoni`, `petti-visaya`). I left them unmarked and added a NOTE line to the log.
+- **遍净天 is marked `[[subhakiṇha]]`, which is not a master-table headword.** The master table only has `subhakiṇṇā`. I used the candidate headword because the entry already carried that mark, so the checker accepts it.
+- **光音天 as subject is left unmarked.** Sentences where 光音天（众） is the subject, the opening definition, headings, and quoted lemmata such as “诸光音天” and “如光音天”： keep the Chinese. Every other occurrence is `[[ābhassara]]`.
+- **寿量 is split between two headwords.** It is `[[āyuppamāṇa]]` by default and `[[āyu]]` where the Pali has *āyu*, *-āyuka* or *yāvatāyukaṃ*.
+- **“光音天身” keeps 身 unmarked.** There *kāya* means a group, which is the 非术语 row. `[[kāya@身]]` is used only for 身一想异, 身体大小 and 身坏命终.
+- **Left unmarked as unsure:** 天众／诸天 (`devā` and `deva` overlap), 上品／中品／下品, 主宰, and 行与住. These are in a second NOTE line.
+- **Summary line:** `少光天（[[parittābha]]）` and `无量光天（[[appamāṇābha]]）` were collapsed to the bare marks.
+
+No MISSING lines were needed.

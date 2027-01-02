@@ -1,0 +1,19 @@
+The entry `ācāragocarasampanna.md` is marked in place and the log is at `termmark/log/ācāragocarasampanna.tsv`. Pali text, `{{para}}` templates, 《》 titles and headings are byte-identical to the committed version (checked by script), and all existing marks are kept.
+
+Marked, across summary, prose and quote translations:
+
+- **Headword:** `[[ācāragocarasampanna]]` only where it is a predicate in the stock-phrase translation, plus the closing "所以称为…" of 74-1641. Where it is the subject or the lemma being explained, it stays as text.
+- **Unambiguous terms:** `bhikkhu`, `bhikkhunī`, `pātimokkhasaṃvara`, `pātimokkha`, `vajja`, `sikkhāpada`, `sīlasaṃvara`, `avītikkama`, `vītikkama`, `dussīlya`, `veḷudāna`, `micchājīvā`, `pāribhaṭyatā`, `paṇḍaka`, `titthiya`, `titthiyasāvaka`, `yāgu`, `okkhittacakkhu`, `satipaṭṭhāna`, `jhāna`.
+- **Sometimes-terms, used as terms here:** `sīla`, `agocara`, `kula`, `thera`, `paṭikkanta`, `citta`, `kusala` — all without a tag, since each has a single term row.
+- **Tagged:** `[[dhamma@教法]]` for "说法" (*dhammaṃ bhaṇati*), the only tagged mark.
+
+Left unmarked, which you may want to look at:
+
+- **巴帝摩卡防护戒**: `pātimokkhasaṃvarasīla` is in the candidate list and `term_forms.tsv` but has no row in `master-terms.md`, so I left it as text and noted it in the log.
+- **正行 / 行处 / 非行**: `ācāra`, `gocara` and `anācāra` are not in the candidate list, so only their existing marks remain.
+- **持戒** (in 持戒比库 / 比库持戒): `[[sīlavā]]` (具戒者) would not read grammatically there.
+- **断事（ubbāhikā）**: the candidate is `ubbāhika` (断事人), a different word.
+- **以妓女…酒馆为行处**: the list structure does not map onto `vesiyāgocara` and the other compound headwords.
+- **法 in 善法 / 有助益的法**: the right `dhamma` tag is unclear.
+
+No `MISSING` lines were needed.

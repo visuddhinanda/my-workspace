@@ -1,0 +1,22 @@
+The entry `abhijjhādomanassa.md` now carries term marks throughout the summary, prose and quotation translations, and the log is at `termmark/log/abhijjhādomanassa.tsv`. Pali text, templates, headings, book titles and the protected frontmatter fields are unchanged.
+
+I only processed `abhijjhādomanassa`: your message ended with two more names, `saṅghādisesa` and `vesāli`, but neither has a candidate file in `termmark/cand/`, so I left them alone.
+
+Choices you may want to check:
+
+- **Headword left unmarked**: the defining first sentence of the summary and of the body, the sentence "贪忧也是“流入”…的恶法", and the two headings containing 贪忧.
+- **"贪" and "忧" as the two halves of the compound** are marked `[[abhijjhā]]` and `[[domanassa]]`, so "贪" will display as 贪求.
+- **Tag choices**: `[[kāya@身]]` for the body in the satipaṭṭhāna formula, `[[dhamma@论]]` for 法 as phenomena (心、法亦同 / 于法随观法 / 恶不善法), and `[[ānanda@长老]]`.
+- **`[[sampajāna]]` and `[[satimā]]`** replace 正知 and 具念, so they will display as 正知者 and 具念者.
+- **"断除诸盖"** became `[[pahāna]]诸[[nīvaraṇa]]`, which will read as 断诸盖.
+
+Left unmarked because I was not sure:
+
+- 眼、色、耳、鼻、舌、身、意 in the sense-restraint passage
+- 苦 / 苦受 and 感受
+- 心的 (adjectival *cetasika*)
+- verbal phrases such as 随观身, 执取其相, 善加旁观
+- 根律仪, 不守护根门者 and 说法
+- 贪着 in the summary
+
+One `MISSING` line is logged: `samatha` is used as 止 (calm, the direct opposite of 贪忧) at 121-401, but the master table only has the vinaya sense 灭诤, so 止 is unmarked.

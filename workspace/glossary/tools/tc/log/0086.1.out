@@ -1,0 +1,10 @@
+KEEP 4／ROW 6 词（8 行）／VAR 0／ASK 0
+
+- **KEEP**：samādiyati、iriyāpatha、katattā（你已审过，语料没有问题）、sodheti
+- **ROW**：
+  - 改成重定向：ajjhattikā → ajjhattika，iriyā-patha → iriyāpatha，gaṇana → gaṇanā。
+  - suvaṇṇa：只补了解释，它也作「肤色好的」用。
+  - vajja：由类 1 改为类 3，加了一行非术语（缺陷，以及同形的「应说」「奏响」）。
+  - asuci：由类 0 改为类 3，新加一行 tag=律 的「不净」，律中指精液，见出精戒 asuci mucci。这一行是我新判的，请你看一下。
+
+结果写在 `out/0086.tsv`。

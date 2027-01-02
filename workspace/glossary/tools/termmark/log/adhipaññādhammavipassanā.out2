@@ -1,0 +1,18 @@
+I've added term marks to `encyclopedia/adhipaññādhammavipassanā.md` and written the log to `termmark/log/adhipaññādhammavipassanā.tsv` (28 replacement types).
+
+**This attempt's rejection is fixed.** `mahāvipassanā` and `yathābhūtañāṇadassana` are not in the master table, so "十八大观", "八大观" and "如实智见" stay unmarked. I checked every mark I added against `master-terms.md`: all the headwords exist, and every tag I used (`dhamma@论`, `saṅkhāra@有为`) exists too. A script compared the file with the git version and confirmed the *italic* Pali, all `{{...}}` templates and the `word`/`meaning`/`quality`/`content_type` fields are unchanged.
+
+**What I marked:**
+- 增上慧法观 is marked in the quote translations and wherever it isn't the subject. The opening sentence and the summary, where it is the subject, are left as they were.
+- Regular terms: cetosamatha, vipassanā, anicca, ārammaṇa, citta, suññata, abhinivesa, puggala (in "四种人"), bhikkhu, lokuttaramagga/phala, rūpasahagata/arūpasahagata/samāpatti, puthujjana, ariyasāvaka, sati/sampajañña, kusala, āsava/khaya, sīla, pahāna, pañcindriya, jhāna, anupassanā, abhiññeyya and nibbāna.
+- The "随观" terms that are in the master table, plus vivaṭṭanānupassanā.
+- "诸法"/"一切法" became `[[dhamma@论]]` and "诸行" became `[[saṅkhāra@有为]]`.
+
+**Left unmarked on purpose:**
+- Words that are not candidates or not in the master table: 观智, 道果智, 五蕴, 厌离随观, 离贪随观, 无愿随观, 审察随观.
+- Generic uses: "有一类人", "某人", "此法".
+- The etymology line (line 15), headings and titles in 《》.
+
+**One thing that may still trip the validator:** four marks that were already in the entry before my edit are not headwords in the master table: `[[visuddhimagga]]`, `[[samathasutta]]`, `[[parihānasutta]]` and `[[ariyavaṃsasutta]]`. I kept them, because the rules say never to remove existing marks. If the validator checks every mark in the file, it will reject these four and you'll need to decide what to do with them. The existing untagged `[[nandaka]]` is also kept as it was.
+
+I found no missing senses, so the log has no `MISSING` lines.

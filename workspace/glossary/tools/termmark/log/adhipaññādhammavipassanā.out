@@ -1,0 +1,15 @@
+I've added term marks to `encyclopedia/adhipaññādhammavipassanā.md`, changing 19 lines of the entry including the `summary:` line. The log is in `termmark/log/adhipaññādhammavipassanā.tsv`, one line per replacement type (34 lines). Every replacement was checked to match exactly once, and no Pali text, templates, headings or book titles were touched.
+
+**What I marked**
+- **The headword itself:** I marked 增上慧法观 as `[[adhipaññādhammavipassanā]]` wherever it is not the subject, e.g. 得增上慧法观者 and 致力于增上慧法观. I left it plain in the definition sentences, the etymology sentence, and where it is the subject.
+- **Pairs and terms with tags:** 心寂止 / 内心寂止 became `[[cetosamatha]]` / 内`[[cetosamatha]]`. 诸法 and 一切法 became `[[dhamma@论]]`, and 诸行 became `[[saṅkhāra@有为]]`. 被遍知 became 被`[[pariññā@三遍知]]`.
+- **Single-sense and category-3 terms:** 观, 无常, 空性, 所缘, 心, 慧, 涅槃, 人 (only where it means a type of person, as in 四种人), 比库, 出世间道, 果, 与色俱 / 与无色俱, 等至, 凡夫, 圣弟子, 念, 正知, 善, 漏, 灭尽, 省察, 应证知, 戒, 断, 常, 五根, 禅, 随观, and 11 of the named 随观 (无常随观, 苦随观, and so on).
+- The old 观（`[[vipassanā]]`） has become plain `[[vipassanā]]`, with the brackets dropped.
+
+**What I left unmarked, and why**
+- **执取实质的执著 (*sārādānābhinivesa*):** if 执著 were marked `[[abhinivesa]]`, the page would read 执取实质的执取. I wasn't sure that's acceptable, so I left it.
+- **苦, 厌离随观, 离贪随观, 无愿随观:** these are not in the candidate list.
+- **出世间道果 (as one phrase), 色界、无色界定, 诸定 in the paraphrase, and 有戒:** I wasn't sure which term or form these stand for, so I left them.
+- **The existing `[[nandaka]]` mark:** I kept it as it is. It has no tag, so the rule about fixing wrong tags doesn't apply, even though the headword has two tagged senses.
+
+**Two headwords missing from the glossary:** `yathābhūtañāṇadassana` (如实智见) and `mahāvipassanā` (大观) are in the candidate list but don't appear in `master-terms.md`. I marked them without a tag because each has only one sense in the candidate list. You may want to add them to the master table. I noted this in the log, not as `MISSING` lines, because those are meant for missing senses, not missing headwords.

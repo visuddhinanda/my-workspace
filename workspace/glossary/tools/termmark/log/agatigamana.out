@@ -1,0 +1,14 @@
+I've added term marks to `encyclopedia/agatigamana.md` (17 lines changed) and written the replacement log to `tools/termmark/log/agatigamana.tsv`.
+
+**What got marked**
+- **The headword:** 行不应行 → `[[agatigamana]]` throughout. I left it plain in three places: the headword's own definition at the start of the summary and of the body, the section headings, and the book title 《第一不应行经》.
+- **The four kinds:** 行欲／瞋／痴／怖不应行 → 行`[[chandāgati]]`／`[[dosāgati]]`／`[[mohāgati]]`／`[[bhayāgati]]`. I kept the verb 行.
+- **Other terms:** `[[dosa]]`, `[[moha]]`, `[[bhikkhu]]`, `[[ariya]]`, `[[rāga]]`, `[[kāya]]`, `[[akusala]]``[[citta]]`, `[[alajjī]]`, `[[alajjipuggala]]`, `[[magga]]` (初道, 由道断除), `[[upakkilesa]]`, `[[suññata]]`, `[[satipaṭṭhāna]]`, `[[rūpakāya]]`, `[[rājā]]`, `[[bārāṇasī]]`, `[[anulomañāṇa]]`, `[[ñāṇa]]`, `[[saṅkhāra@有为]]` and `[[khanti@忍耐]]`.
+- **Existing marks:** the ones already there (`[[alajjī]]`, `[[lajjī]]`, the four 不应行 terms and the related-entry links) are unchanged.
+
+**Deliberately left unmarked**
+- **欲 (chanda):** the master table only has the Vinaya sense (a monk's consent sent to the Sangha), but here it means partiality. I logged it as MISSING: chanda, 偏私之贪欲, 180-2180. Should I add that sense to the table?
+- **法 (dhamma):** in 逾越法, 依法治国 and 摄护正法 it means justice or righteousness, or the sense was unclear, so I didn't mark it.
+- **断除 (pahāna):** it's used as a verb in these sentences, so I didn't mark it.
+- **Several 王 forms:** I left 大王, 王法 and 正法治国之王 unmarked.
+- **Words not on the candidate list:** these include 恶道 and 无愿／无相解脱门.

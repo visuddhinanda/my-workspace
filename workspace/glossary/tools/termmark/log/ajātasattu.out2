@@ -1,0 +1,8 @@
+I've added term marks to `encyclopedia/ajātasattu.md` and written the log to `tools/termmark/log/ajātasattu.tsv`. I haven't rerun the official checker. My own check confirms the entry now has no `sāmaññaphala` marks, which is what got the last attempt rejected.
+
+- **Untouched parts:** I compared the file before and after the edit. All the *italic* Pali, every `{{...}}` template, the frontmatter fields `word`/`meaning`/`quality`/`content_type`, the headings and the 《》 book titles are unchanged.
+- **Marks:** 50 different headwords are marked, in the summary, the body and the Chinese translations of quotes. Every mark I added or fixed is a headword from the candidate list that exists in `master-terms.md`. Where the entry already had a mark, I dropped the Chinese name in front of it, e.g. `巴谢那地王（[[pasenadi]]）` → `[[pasenadi]]`.
+- **Tags:** I used `[[dhamma@教法]]` for 听法 and `[[deva@称呼]]` for 陛下. I changed the existing `[[vebhāra]]` to `[[vebhāra@山名]]`, because both of its rows in the master table carry a tag.
+- **Left unmarked on purpose:** 沙门果, 国王 (ordinary sense), 破戒, 地狱, 芒果园, 法眼, 结集, 舍利, and the 世尊 that translates *bhante*.
+- **Added to the log as MISSING:** `sāmaññaphala` (沙门果, paragraphs 93-235/255/268) is in the candidate list but not in the master table. Either add it to the master table or take it out of the candidate list so this doesn't happen again.
+- **Book-name marks:** the entry already had marks for `sumaṅgalavilāsinī`, `manorathapūraṇī` and `sāratthadīpanī-ṭīkā`, which are not in the master table either. I kept them because the rules say not to remove existing marks, but the checker may flag them too.

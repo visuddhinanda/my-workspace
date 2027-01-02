@@ -1,0 +1,101 @@
+[
+  {
+    "id": "62e5f45f-c3cd-40c7-8da5-f37fe8f2cf23",
+    "content": "<span>17. Dhammātherīgāthā</span>",
+    "content_type": "html",
+    "html": "<span><span><span>17. Dhammātherīgāthā</span></span></span>\n",
+    "book": 163,
+    "paragraph": 86,
+    "word_start": 2,
+    "word_end": 4,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "f637a835-242d-40e8-80ff-bc919c28cde9",
+    "content": "<span> 17.</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 17.</span></span></span>\n",
+    "book": 163,
+    "paragraph": 87,
+    "word_start": 2,
+    "word_end": 5,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "e7668f48-e58b-4dae-a517-729d9b2a375a",
+    "content": "<span>‘‘ Piṇḍapātaṃ<code>M0.380</code> caritvāna , daṇḍamolubbha dubbalā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Piṇḍapātaṃ<code>M0.380</code> caritvāna , daṇḍamolubbha dubbalā ;</span></span></span>\n",
+    "book": 163,
+    "paragraph": 88,
+    "word_start": 2,
+    "word_end": 10,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

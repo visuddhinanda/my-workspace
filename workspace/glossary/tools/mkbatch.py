@@ -1,9 +1,9 @@
 import json,glob,sys
-SN='/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/search.jsonl'
+SN='search'  # snap 来源
 a,b=int(sys.argv[1]),int(sys.argv[2])
 words=[w.strip() for w in open('verify_words.txt',encoding='utf-8') if w.strip()][a:b]
 snap={}
-for l in open(SN,encoding='utf-8'):
+for l in __import__('snap').lines(SN):
     d=json.loads(l); snap[d['word']]=d
 cur={}
 for d,nm in [('abhi','论'),('bud','佛学')]:

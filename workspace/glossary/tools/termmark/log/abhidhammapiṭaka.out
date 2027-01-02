@@ -1,0 +1,23 @@
+The entry is marked (21 → 168 marks) and the log is written, but `term_mark_check.py` reports `FAIL：斜体巴利改变` on it. That is a false alarm from the checker, not a change to the Pali; I did not edit the checker, since only the entry and the log were in scope.
+
+**Why the checker fails.** Its italic pattern `\*[^*\n]+\*` mis-pairs asterisks in paragraphs that start with a bold lead such as `**按部与分教。**`. From there on it treats the Chinese text *between* the Pali quotes as "italics", so any mark added in those eight paragraphs trips it. With the bold leads stripped before matching, all 42 Pali italic spans are identical before and after, and the bold leads and `{{...}}` templates are unchanged. If `run_termmark.sh` runs this check, it will restore the backup and record FAIL until the checker ignores `**…**`.
+
+**What was marked.**
+- **Piṭaka names:** 论藏, 律藏, 阿毗达摩 and 小部, in quote translations and in prose.
+- **Book names in the unbracketed list:** 法集、界论、人施设、论事, plus 小诵、法句.
+- **Persons and titles:** 佛陀, 世尊, 如来, 沙利子, 那先, 阿那律, 长老, 阿拉汉, 佛陀达萨王.
+- **Doctrinal terms:** 善法/不善法/无记法, 因缘、所缘缘, 结集, 教法, 教理, 轮围世界, 雨安居, 结跏趺坐, 断, 慧, and the lists 三明/六神通/四无碍解 and 十八界/四谛/二十二根/九因/四食.
+
+The log has one line per replacement type with the class and tag reasoning.
+
+**What was left unmarked.**
+- **论藏 as the entry's own headword:** in the `summary:` line, the opening definition, headings and bold leads, and where it is quoted as a word being explained.
+- **增上戒学 / 增上心学:** the candidate headwords `adhisīlasikkhā` / `adhicittasikkhā` are spelled `adhisīla-sikkhā` / `adhicitta-sikkhā` in the master table, so a mark with the candidate spelling would not resolve.
+- **Ordinary-sense uses:** 见证 (`kāyasakkhī`), 不摄 (`asaṅgahita`), 名色的分别 (not the book).
+- **Not in the candidate list:** 三十三天, 记说, 随眠, 双论, 发趣, 经藏, 天神.
+
+One `MISSING` line is logged: `uddesa` as 总说 (the outline, as opposed to 分别) at 132-741, where the master table only has the recitation sense.
+
+Two calls you may want to reverse:
+- **`satthā` where the Chinese said 佛陀:** in the 122-2849 translation the Pali is *satthari*, so "佛陀还在天界时" is now `[[satthā]]` and will display as 大师.
+- **`dhamma@论` for 善法 etc.:** I used it rather than `dhammā@法义`, which would display as 善诸法.

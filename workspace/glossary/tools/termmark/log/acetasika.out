@@ -1,0 +1,22 @@
+I've added term marks to `encyclopedia/acetasika.md` and written the log to `tools/termmark/log/acetasika.tsv`. I only changed the Chinese wording. Pali quotes, `{{para}}` templates, headings, book titles and the protected frontmatter fields are unchanged. I haven't re-read the whole file after the last fix, but the places I checked afterwards are as planned.
+
+**What got marked**
+- **Main terms:** 非心所 → `[[acetasika]]`, 心所 → `[[cetasika]]`, 心 → `[[citta]]`, 色 → `[[rūpa@论]]`, 界 → `[[dhātu@论]]`. The 法 in 心所法 and 非心所法 → `[[dhamma@论]]`, and 诸法 → `[[dhammā@法义]]`.
+- **Classifications:** 蕴, 处, 谛, 根, 神足, plus 色蕴, 识蕴, 法处, 苦谛 and 心神足.
+- **Conditions:** the full set in the 发趣论 section, such as 因缘, 所缘缘, 非因缘, 增上缘, 前生缘, 后生缘, 不相应缘, 俱生缘, 亲依止缘, 俱生, 前生, 后生 and 结生刹那.
+- **Other:** in the 论事 section, 戒, 布施, 破戒者, 持戒者, 触, 信, 正语, 异熟 and 思.
+- **Judgement calls:**
+  - 心所依处 → `[[vatthu@论]]`.
+  - 清净 (in 70-4181) → `[[vodāna@发趣]]`.
+  - 有缘 in the list of conditions → `[[atthipaccaya]]`, because there it means the "existence" condition, not `sappaccaya`.
+- **Changed existing mark:** the summary had `[[dhammadhātu]]` with no tag. This headword has no untagged row, so I changed it to `[[dhammadhātu@十八界]]`. The mark was kept, only the tag was added.
+
+**Left unmarked on purpose**
+- 非心所 where it is the subject of the sentence.
+- 非色法 and 非心所法 in 192-198, where the text is discussing the a- prefix as a word form.
+- The ordinary "result" sense of 果 and 可爱的果.
+- 积聚, which is used in its ordinary sense here.
+- 不摄.
+- 大众部 inside the quote translation, because `mahāsaṅghikā` isn't on the candidate list. The existing `[[mahāsaṅghikā]]` mark in the body text is kept.
+
+I found no senses missing from the master table, so the log has no MISSING lines.

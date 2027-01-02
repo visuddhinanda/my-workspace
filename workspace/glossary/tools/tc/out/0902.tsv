@@ -1,0 +1,12 @@
+KEEP	koṭṭhāgāma	63-12410 大史（小王统）仅此 1 处，王施予寺院的村名，与现行一致
+KEEP	kubulagalla	63-14494 大史仅此 1 处，作战据点地名（ṭhānā kubulagallā），与现行一致
+ROW	kukkurovāda	1			狗王教诫	狗本生中菩萨（狗王）所立教诫	110-1285 狗本生义注「kukkurovādo dasa vassasahassāni pavatti」；现行 tag「-」无意义，改为空
+ASK	kukkuta	语料中 kukkuta 仅 1 处：9-516 名义灯复注「kucchitaṃ karotīti kukkutaṃ…kukkuccaṃ」，实为 kukkata（恶作）之异写，与鸡/财官无关。高赏比财官语料拼作 kukkuṭa（99-1291、120-2390 kukkuṭaseṭṭhi），鸡亦作 kukkuṭa（110-2688 等）。「其他」行无依据应删。建议把财官、鸡两义移到新词头 kukkuṭa（财官 tag 财官；鸡 非术语），kukkuta 改为重定向 kukkuṭa；但总表尚无 kukkuṭa 词头，请确认是否新建
+ROW	kukkuttha			kukutthā			语料无 kukkuttha；仅 143-13270 异读 kukkutthā（syā. ka.），为水鸟 kukutthā 之异读；「咖古达」专名无依据（河名在 kakudha 下）
+ROW	kukkutthā			kukutthā			143-13270 仅作 kukutthā 的异读（syā. ka.），水鸟名；「咖古塔河」专名无依据（河名在 kakudha/kakutthā 下）
+VAR	kukutthā	kukkutthā（syā. ka.）、kutthakā（pī.）
+ROW	kukutthā	0	非术语		一种水鸟	作普通词时指栖于河边的一种水禽	143-13270 长老譬喻「kukutthā…ca nadīcarā」与鸽、鹅并列为水鸟；语料无河名/专名用法（咖古塔河在 kakudha 下），删专名行
+VAR	kulavaddhana	kulavaḍḍhana（114-935、114-937 义注拼法）
+ROW	kulavaddhana	1			兴家	小须陀须摩本生中善见城富商	147-680 本生偈呼格 kulavaddhana；114-935/937 小须陀须摩本生义注作 kulavaḍḍhana，「kulavaḍḍhane apagate」为人名；语料无普通词「增益家族者」用例，删非术语行。语料主拼法为 kulavaḍḍhana（2 处），日后可考虑改主词头
+ROW	kumba	0	非术语		覆盖	作普通词时仅见动词 kumbeti「覆盖」，非专名	16-2829 词根集「Kubi acchādane. Kumbeti」仅此 1 处；检索 kumbagāma/kumbo 等 0 条，昆巴村无语料依据，删
+KEEP	kumbalavāṭa	63-3698 大史仅此 1 处，行程中经过的地名（tato kumbalavāṭaṃ…agā），与现行一致

@@ -1,0 +1,12 @@
+`abbhānāraha.md` is marked in place and the checker passes: marks went from 23 to 218, with Pali italics, `{{...}}` templates and the protected frontmatter fields unchanged.
+
+The replacement log is at `termmark/log/abbhānāraha.tsv`. There are no MISSING lines.
+
+Judgement calls you may want to glance at:
+
+- **Headword left unmarked in places:** the two defining sentences (“应出罪者（abbhānāraha）是…”) and adjectival or verbal uses such as “应出罪的比库” and “应出罪期间”. In those only 比库 is marked.
+- **出罪 as a verb:** only noun uses became `[[abbhāna@律学]]`. Verb renderings of *abbheti* (“应出罪”, “为…出罪”, “未出罪”) are left alone, following the `abbhāna` entry's precedent.
+- **Existing marks given tags:** `[[abbhāna]]` → `@律学` (summary and etymology line), `[[upāli]]` → `@长老`, `[[pārivāsika]]` → `@律学`. The 相关条目 link list is untouched.
+- **佛陀 → `[[buddha]]`:** marked in prose (four places), though the underlying Pali there is mostly *bhagavā*. Revert these if you'd rather keep them plain.
+- **Left unmarked as ordinary or uncertain:** 少欲的, 接受, 我允许, and 犯 (*āpajjati*); also 中间罪, 根本罪 and 重罪者.
+- **Displayed names that differ from the original wording:** 阿阇梨 → `[[ācariya]]` shows as “老师”, 别住者 → `[[pārivāsika@律学]]` shows as “别住比库”, and 应退回原本者 → `[[mūlāyapaṭikassanāraha]]` shows as “应与退回原本者”.

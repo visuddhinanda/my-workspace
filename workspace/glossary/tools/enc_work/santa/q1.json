@@ -1,0 +1,521 @@
+{
+  "count": 10,
+  "rows": [
+    {
+      "book": 149,
+      "paragraph": 1986,
+      "rank": 4040,
+      "paliTitle": "154.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 1927,
+          "title": "14. Tuvaṭṭakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 1981,
+          "title": "154.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 426,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1986,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-1981/read#1986",
+      "highlight": "<b>Ajjhattaṃ</b>  <b>upasantassā</b>ti. Ajjhattaṃ rāgaṃ <mark>santassa</mark>, dosaṃ <mark>santassa</mark>, mohaṃ <mark>santassa</mark>…pe… sabbākusalābhisaṅkhāre <mark>santassa</mark> upasantassa vūpasantassa nibbutassa paṭipassaddhiyāti – ajjhattaṃ upasantassa."
+    },
+    {
+      "book": 143,
+      "paragraph": 12857,
+      "rank": 2009,
+      "paliTitle": "511.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 11249,
+          "title": "40. Pilindavacchavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 12772,
+          "title": "10. Ajitattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 12855,
+          "title": "511.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 12857,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-12855/read#12857",
+      "highlight": "Jāyamānassa <mark>santassa</mark>, āloko vipulo ahu."
+    },
+    {
+      "book": 148,
+      "paragraph": 2878,
+      "rank": 2009,
+      "paliTitle": "151.",
+      "path": [
+        {
+          "book": 167,
+          "paragraph": 167,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 148,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 148,
+          "paragraph": 2326,
+          "title": "4. Catukkanipāto",
+          "level": 2
+        },
+        {
+          "book": 148,
+          "paragraph": 2767,
+          "title": "4. Kokilavaggo",
+          "level": 3
+        },
+        {
+          "book": 148,
+          "paragraph": 2869,
+          "title": "338. Thusajātakaṃ (4-4-8)",
+          "level": 4
+        },
+        {
+          "book": 148,
+          "paragraph": 2876,
+          "title": "151.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2878,
+          "title": "jā.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/148-2876/read#2878",
+      "highlight": "Daharasseva <mark>santassa</mark>, dantehi phalamacchidā."
+    },
+    {
+      "book": 143,
+      "paragraph": 2826,
+      "rank": 1010,
+      "paliTitle": "103.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 2509,
+          "title": "3. Subhūtivaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 2669,
+          "title": "2. Upavānattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 2825,
+          "title": "103.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2826,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-2825/read#2826",
+      "highlight": "‘‘Cakkavattissa <mark>santassa</mark>, catudīpissarassa me;"
+    },
+    {
+      "book": 143,
+      "paragraph": 9919,
+      "rank": 1010,
+      "paliTitle": "46.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 9769,
+          "title": "34. Gandhodakavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 9892,
+          "title": "5. Phusitakampiyattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 9918,
+          "title": "46.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9919,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-9918/read#9919",
+      "highlight": "‘‘Devabhūtassa <mark>santassa</mark>, athāpi mānusassa vā;"
+    },
+    {
+      "book": 144,
+      "paragraph": 6458,
+      "rank": 1010,
+      "paliTitle": "174.",
+      "path": [
+        {
+          "book": 162,
+          "paragraph": 162,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 5922,
+          "title": "56. Yasavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 6300,
+          "title": "10. Upavānattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 6457,
+          "title": "174.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 6458,
+          "title": "apa.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-6457/read#6458",
+      "highlight": "‘‘Cakkavattissa <mark>santassa</mark>, cātuddīpissarassa me;"
+    },
+    {
+      "book": 156,
+      "paragraph": 197,
+      "rank": 1010,
+      "paliTitle": "60.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 195,
+          "title": "5. Bālavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 196,
+          "title": "60.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 22,
+          "title": "dhammapada"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 21,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 23,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 197,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-196/read#197",
+      "highlight": "Dīghā  jāgarato ratti, dīghaṃ <mark>santassa</mark> yojanaṃ;"
+    },
+    {
+      "book": 160,
+      "paragraph": 930,
+      "rank": 1010,
+      "paliTitle": "300.",
+      "path": [
+        {
+          "book": 179,
+          "paragraph": 179,
+          "title": "vimānavatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 160,
+          "paragraph": 3,
+          "title": "Vimānavatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 160,
+          "paragraph": 4,
+          "title": "1. Itthivimānaṃ",
+          "level": 2
+        },
+        {
+          "book": 160,
+          "paragraph": 881,
+          "title": "3. Pāricchattakavaggo",
+          "level": 3
+        },
+        {
+          "book": 160,
+          "paragraph": 914,
+          "title": "2. Ucchudāyikāvimānavatthu",
+          "level": 4
+        },
+        {
+          "book": 160,
+          "paragraph": 928,
+          "title": "300.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 930,
+          "title": "vimāna."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/160-928/read#930",
+      "highlight": "Na chaḍḍitaṃ no pana khāditaṃ mayā, <mark>santassa</mark> bhikkhussa sayaṃ adāsahaṃ."
+    },
+    {
+      "book": 160,
+      "paragraph": 1854,
+      "rank": 1010,
+      "paliTitle": "812.",
+      "path": [
+        {
+          "book": 179,
+          "paragraph": 179,
+          "title": "vimānavatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 160,
+          "paragraph": 3,
+          "title": "Vimānavatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 160,
+          "paragraph": 4,
+          "title": "1. Itthivimānaṃ",
+          "level": 2
+        },
+        {
+          "book": 160,
+          "paragraph": 1526,
+          "title": "4. Mañjiṭṭhakavaggo",
+          "level": 3
+        },
+        {
+          "book": 160,
+          "paragraph": 1838,
+          "title": "10. Ucchuvimānavatthu",
+          "level": 4
+        },
+        {
+          "book": 160,
+          "paragraph": 1852,
+          "title": "812.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1854,
+          "title": "vimāna."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/160-1852/read#1854",
+      "highlight": "Na chaḍḍitaṃ no pana khāditaṃ mayā, <mark>santassa</mark> bhikkhussa sayaṃ adāsahaṃ."
+    },
+    {
+      "book": 165,
+      "paragraph": 226,
+      "rank": 1010,
+      "paliTitle": "76.",
+      "path": [
+        {
+          "book": 184,
+          "paragraph": 184,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 165,
+          "paragraph": 3,
+          "title": "(MN)Majjhimapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 165,
+          "paragraph": 4,
+          "title": "1. Gahapativaggo",
+          "level": 2
+        },
+        {
+          "book": 165,
+          "paragraph": 123,
+          "title": "6. Upālisuttaṃ",
+          "level": 4
+        },
+        {
+          "book": 165,
+          "paragraph": 201,
+          "title": "76.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 226,
+          "title": "ma.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/165-201/read#226",
+      "highlight": "‘‘<mark>Santassa</mark> bhūripaññassa, mahāpaññassa vītalobhassa;"
+    }
+  ]
+}

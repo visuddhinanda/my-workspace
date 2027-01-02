@@ -1,0 +1,28 @@
+KEEP	rakkhaka	63-13626 āvāsaṃ rakkhako nāma, tassa senāpatī akā 大史人名（唯一人名所指）；其余 9-618、120-2401、107-1993、195-483 等均为普通义「守护者」
+KEEP	upavāna	107-3836 沙瓦提婆罗门出身、佛陀侍者；99-951/104-38/123-816 侍者名录；171-466 与舍利弗同住憍赏弥；143-2834 长老偈；均同一人
+ROW	yamakavagga	2			双品	法句经第一品（第1–20偈）	156-4 1. yamakavaggo、156-70 paṭhamo；122-37、122-5211 sabbapaṭhame yamakavagge；原一行混指多部同名品，按所指拆开
+ROW	yamakavagga	2	相应部		双品	相应部六处相应第二品（35.13–22）	170-35 2. yamakavaggo、170-66 dutiyo；136-17、136-19 注；198-21 复注
+ROW	yamakavagga	2	增支八集		双品	增支部八集第八品（8.71–80）	91-876 (8)3. yamakavaggo、91-975；102-241 注；184-267 复注
+ROW	yamakavagga	2	增支十集		双品	增支部十集第七品（10.61–70）	82-465 (7)2. yamakavaggo、82-534；184-596 复注
+VAR	yamakavagga	增支十集 jāṇussoṇivaggo 作 yamakavaggo（ka.）（82-1391）
+ROW	gahapativagga	2	中部		居士品	中部中五十经篇第一品（第51–60经）	165-305 gahapativaggo niṭṭhito paṭhamo；131-4 注；193-4 复注；原一行混指多部同名品，按所指拆开，各部用例相当，均带 tag
+ROW	gahapativagga	2	因缘相应		居士品	相应部因缘相应第五品（12.41–50）	168-314 5. gahapativaggo、168-384 pañcamo；134-263、134-265 注
+ROW	gahapativagga	2	六处相应		居士品	相应部六处相应第十三品（35.124–135，首经郁伽）	170-806 13. gahapativaggo、170-870 terasamo；136-220 paṭhame uggo；198-230 复注；41-982 结集问答
+ROW	gahapativagga	2	增支八集		居士品	增支部八集第三品（8.21–30）	91-378 gahapativaggo tatiyo；102-103、102-132 注；184-126 复注
+ROW	cūḷasubhaddā	2			小善贤	给孤独长者之女，嫁沙鸡多城迦罗长者之子	122-3942/3943 anāthapiṇḍikassa dhītaraṃ cūḷasubhaddaṃ；100-1094 sāketa kāḷakaseṭṭhiputta；65-87、99-867、152-2092 优婆夷；原一行混两人，拆开
+ROW	cūḷasubhaddā	2	本生		小善贤	六牙本生中象王的小王后，后转生为王后报怨	113-5729 dve aggamahesiyo cūḷasubhaddā mahāsubhaddā；113-5731/5733/5862 六牙象王
+ROW	sabbamitta	4			一切友	迦叶佛的侍者比库	94-23 kassapassa…sabbamitto nāma bhikkhu upaṭṭhāko；96-754、107-637、108-3821、145-3046 同；原「人名」一行混指多人，拆开
+ROW	sabbamitta	4	长老		一切友	长老偈中的一切友长老	162-832 … sabbamitto thero…；162-877 长老名录 somamitto sabbamitto
+ROW	sabbamitta	4	婆罗门		一切友	悉达多太子幼年受教的婆罗门师	152-1256 udiccajātimantaṃ…sabbamittaṃ nāma brāhmaṇaṃ upanetvā
+ROW	sabbamitta	4	国王		一切友	瓶本生中饮酒的国王	113-5537、148-9523 akkhātarūpaṃ tava sabbamitta（瓶本生向一切友王说酒过）
+ROW	sabbamitta	4	非术语		一切友	作普通词时义为以一切众生为友的、所有朋友	162-2660、129-2857/2891 sabbamitto sabbasakho；112-2305 sabbamittehi dhaṃsati
+ROW	mahāraṭṭha	3	国名		摩诃拉他国	大法护长老受遣弘法之国（今马哈拉施特拉）	53-287、62-940/941、138-346/370 mahādhammarakkhitattheraṃ mahāraṭṭhaṃ；62-945 缅传称近暹罗，同一地；原「其他／另有同名者」行语料查无别的所指，删去
+ROW	mahāraṭṭha	3	非术语		大国	作普通词时义为大国、大王国	37-183 soḷasamahājanapadā…mahāraṭṭhā；103-680、185-683 dvinnaṃ mahāraṭṭhānaṃ（鸯伽、摩揭陀）；114-2404 vipularaṭṭho
+ROW	sutanū	3	专名		苏达努	维巴西佛在家之妻善见的别名	108-3285 sutanūtipi sudassanā vuccati；「本生中亦有同名者」系苏达努本生之男子 sutanu（短音，112-2966，另一词头），删去
+ROW	sutanū	3	非术语		身姿美好的	作普通词时形容女子身材匀称美丽	114-1228 suṭṭhu tanuko；115-3439 sobhanasarīrā；126-3005 sundarasarīrā；22-725 语法例词
+ROW	suyāma	2			须夜摩	夜摩天王	93-942 suyāmo nāma devaputto；99-480、113-2479、122-2853 持拂；125-914 yāmabhavane suyāmassa devī；原一行混两人，拆开
+ROW	suyāma	2	婆罗门		须夜摩	为菩萨占相的八婆罗门之一	152-1255、107-729、110-686、130-2141、206-832 rāmo dhajo…yañño subhojo suyāmo sudatto
+ROW	ubbarī	4			伍拔莉	饿鬼事中般遮罗梵授王之王后	161-1199 bhariyā kandati ubbarī；127-1621 ubbarīti nāmaṃ kārāpetvā aggamahesiṭṭhāne；127-1652；原「人名」一行混两人，拆开
+ROW	ubbarī	4	公主		伍拔莉	法句义注中拘留孙佛时母鸡转生的公主	122-4290 kakusandhassa…kukkuṭī…ubbarī nāma rājadhītā ahosi（猪仔故事）
+ROW	ubbarī	4	非术语		后妃	作普通词时指王后、妻室	112-1362 mama bhariyā…ubbarī（韦那萨卡本生）；148-10070、115-3598 ubbariṃ kena dosena dajjāsi dakarakkhino
+VAR	ubbarī	uppari（ka.）（161-1199）；uppariṃ（sī.）（148-10070）

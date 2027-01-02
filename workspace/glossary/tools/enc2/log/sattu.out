@@ -1,0 +1,23 @@
+**Files written** (in `workspace/glossary/encyclopedia/`):
+- `sattu.md` — 麨, the default untagged sense, 24 citations
+- `sattu@器具.md` — 防锈粉, 2 citations
+- `sattu@消歧义.md` — disambiguation page, 12 citations
+
+Intermediate files are in `tools/enc_work/sattu/`. All quotes passed the programmatic substring check against `wikipali get` output (0 misses).
+
+**Sense decision:** ambiguous, with two term senses plus a non-term use, based on all 174 hit paragraphs.
+- **麨 (food):** parched grain pounded to flour, one of the five bhojana; about 69 paragraphs across vinaya, abhidhamma, niddesa and commentaries (214-790, 139-376).
+- **器具 (needle-tube filling):** only 2 paragraphs in the whole corpus (216-1268, 141-250). I kept the existing row, but flagged LOW whether it deserves a separate sense. The commentary glosses the needles' problem as dirt, so "防锈" is an interpretive rendering.
+- **Non-term use exists: "enemy"** (glossed verī). It makes up most of the remaining ~103 paragraphs, which also include grammar-book word lists: Jātaka verses, nīti texts, lexicons, and the explanation of the name Ajātasattu (147-2010, 114-680, 189-17, 103-642).
+
+**Verdict lines:** 5 appended to `enc_verdicts.tsv`:
+- `CAT` 2→4 (HIGH)
+- `ADDSENSE` `4|非术语|敌人|…` (HIGH)
+- `EX` for the 麨 row (HIGH)
+- `EX` for the 器具 row (LOW)
+- `OK` for the tags and Chinese of both rows (HIGH)
+
+Three things you may want to check:
+- The default sense is saved as `sattu.md` rather than `sattu@<tag>.md`, because its tag is empty.
+- Book-title marks such as `[[pācittiyapāḷi]]` are not master-terms headwords; I followed the existing entries, which do the same.
+- The frontmatter summaries carry no `{{para}}` citations, matching the style examples; every summary claim is cited in the body.

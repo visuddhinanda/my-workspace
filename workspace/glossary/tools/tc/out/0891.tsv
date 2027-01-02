@@ -1,0 +1,11 @@
+KEEP	hakureḷi	36-2355 laṅkāyaṃ…hakureḷīti eko gāmo 斯里兰卡村名，全语料仅此 1 处
+KEEP	hatthibhoga	63-8306/8307 hatthivutthaṃ janapadaṃ adā hatthissa…Hatthibhogo janapado 王把象所住之地赐给象，故名象食区
+ROW	hatthikucchi-vihāra			hatthikucchivihāra			连字符拼写语料 0 条（--lemma 0）；总表已有 hatthikucchivihāra，归主词头；语料仅见地名 hatthikucchiyaṃ（139-87 律注）
+KEEP	hatthipora	63-5699 tato gāmo hatthiporoti vuccati 大史村名，全语料仅此 1 处
+KEEP	hatthiporikā	143-13777 mādhurakā kosalakā kaliṅgā hatthiporikā 譬喻经部族名录
+KEEP	hatthipura	112-4108 车帝王诸子建城，taṃ nagaraṃ hatthipuraṃ nāma bhavissati（车帝本生注）
+ROW	hatthāḷhaka-vihāra			hatthāḷhakavihāra			连字符拼写语料 0 条；总表已有 hatthāḷhakavihāra；语料见 63-4611 Hatthāḷhake…bhikkhunīnaṃ upassaye 比库尼住处
+ROW	haṃsajātaka			cūḷahaṃsajātaka			jataka_names.json 无 haṃsajātaka；唯一命中 147-2593 Cūḷa[culla] haṃsajātakaṃ 是 cūḷahaṃsajātaka（第502）因异读括号被拆开
+VAR	haṃsajātaka	cūḷahaṃsajātaka：culla（sī. syā. pī.）147-2593
+KEEP	haṃsavaha	108-2739 sirīnandādeviyā upasene…haṃsavahaṃ nāma varaturaṅgam 须阇多佛出家所乘马
+KEEP	haṃsavaṭṭa	63-8730 mūcelarukkhaparato haṃsavaṭṭaṃ manoramaṃ 大史建筑名，仅此 1 处

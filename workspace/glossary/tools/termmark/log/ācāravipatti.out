@@ -1,0 +1,14 @@
+`ācāravipatti.md` is marked in place and passes `term_mark_check.py` against the backup copy (marks 24 → 228, Pali italics, templates and protected frontmatter unchanged). The log is at `termmark/log/ācāravipatti.tsv`; no `MISSING` lines were needed.
+
+What was marked:
+- **Vipatti family:** 行失坏, 戒失坏, 见失坏, 命失坏 and standalone 失坏 (`[[vipatti]]`).
+- **Offence classes:** `[[pārājika]]`, `[[saṅghādisesa]]`, `[[pācittiya]]`, `[[dukkaṭa]]`, `[[dubbhāsita]]`, plus standalone 罪 as `[[āpatti]]`.
+- **Procedure terms:** `[[codanā]]`, `[[codaka@律]]`, `[[anuvijjaka]]`, `[[pātimokkhaṭṭhapana]]`, `[[pavāraṇā]]`, `[[anuvādādhikaraṇa]]`, `[[ukkhepanīyakamma]]`, `[[kamma]]`.
+- **Others:** `[[bhikkhu]]`, `[[pātimokkha]]`, `[[sikkhāpada]]`, `[[micchādiṭṭhi]]`, `[[antaggāhikādiṭṭhi]]`, `[[akusalamūla]]`, `[[kusalacitta]]`, `[[akusalacitta]]`, `[[kusala]]`, `[[akusala]]`, `[[abyākata]]`, `[[sikkhā]]`, `[[cetanā]]`, `[[kāyasaṃsagga]]`.
+- **Existing marks:** `举罪甘马（[[ukkhepanīyakamma]]）` and `审问者（[[anuvijjaka]]）` were collapsed to the mark alone.
+
+Deliberately left unmarked (reasons are in the log):
+- **Headword as subject:** 行失坏 in the defining sentences, plus the elliptical "戒、见、行失坏" at the end of the summary.
+- **Verb uses:** 以…举罪, 遮说戒 as a verb in the quote translations, 覆藏, and 犯.
+- **Compounds and names:** 罪聚, named rules such as 持长衣学处, and 尼萨耆 in 尼萨耆巴吉帝亚.
+- **Unsure or non-matching senses:** 为活命 (`ājīva`), 杂染 (renders saṃkilesa, not the candidate `saṃkiliṭṭha`), 无根 (`mūla`), 法 in 诸不善法, and 行相、标记、迹象 (`nimitta`, ordinary sense).

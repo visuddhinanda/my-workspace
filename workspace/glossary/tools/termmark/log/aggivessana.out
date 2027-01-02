@@ -1,0 +1,23 @@
+I added term marks to `encyclopedia/aggivessana.md` and wrote the log to `tools/termmark/log/aggivessana.tsv`. No other file was changed and the WikiPali API was not called.
+
+**What got marked** (summary, body and the Chinese translations after quotes):
+- **Plain marks, no tag:** buddha, bhagavā, bhikkhu, saccaka, dīghanakha, aciravata, paribbājaka, samaṇuddesa, and the place names vesāli, gijjhakūṭa, rājagaha, kalandakanivāpa, araññakuṭikā and mahāvana. Also pabbajjā, dukkarakārika, vedanā, anicca, anatta, saṅkhata, paṭiccasamuppanna, sāvaka, arahant, attā, citta, vipassanā, kāya, nekkhamma and sāmaññaphala.
+- **Marks with a tag:**
+  - 胜军王子 → `[[jayasena@王子]]`
+  - 苦受 → `[[dukkha@受]]`
+  - 一切色 → `[[rūpa@论]]`
+  - 见解 → `[[diṭṭhi@中性]]`
+  - 说法 → 说`[[dhamma@教法]]`
+- **The three feelings:** 乐受、苦受、不苦不乐受 became 乐`[[vedanā]]`、`[[dukkha@受]]`、`[[adukkhamasukha]]``[[vedanā]]`, so they still display as 乐受、苦受、不苦不乐受.
+- **阿吉韦思那:** marked `[[aggivessana]]` in the translated quotes and in sentences like "被佛陀称为阿吉韦思那".
+
+**Existing marks:** the one change was 胜军王子（`[[jayasena]]`）→ 胜军王子（`[[jayasena@王子]]`). jayasena has two senses and no untagged default, so the bare mark needed a tag. I left the `[[jayasena]]` link in the 相关条目 list unchanged.
+
+**Left unmarked on purpose:**
+- 阿吉韦思那 in the opening definition, in headings, and where the name is only mentioned in quotes ("以‘阿吉韦思那’相称").
+- Book titles in 《》.
+- Words not in the candidate list: 尼干陀, 竹林, 五蕴, 正慧, 解脱, and 阿阇世王 where it has no existing mark.
+- Unsure cases, where I chose to leave them: 成道 (possibly sambodhi), 欲乐 (possibly kāma) and 证知.
+- Ordinary uses: 人生初期 (vaya meaning age) and 已善调伏的象马牛 (danta).
+
+I found no missing senses, so the log has no MISSING lines.

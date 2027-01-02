@@ -41,8 +41,8 @@ for l in open(G+'vinaya-terms.md',encoding='utf-8'):
     rows[w].setdefault('vinaya',[]).append((cat,tag,redir,zh,ex))
 # dist
 dist={}
-if os.path.exists(G+'snapshots/dist.jsonl'):
-    for l in open(G+'snapshots/dist.jsonl',encoding='utf-8'):
+if True:
+    for l in __import__('snap').lines('dist'):
         d=json.loads(l); dist[N(d['word'])]=d.get('rows')
 def dsum(w):
     r=dist.get(w)

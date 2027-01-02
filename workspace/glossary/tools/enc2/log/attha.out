@@ -1,0 +1,17 @@
+**Files written**
+- `workspace/glossary/encyclopedia/attha@论.md` (义)
+- `workspace/glossary/encyclopedia/attha@经.md` (利益)
+- `workspace/glossary/encyclopedia/attha@消歧义.md`
+- Working files are in `tools/enc_work/attha/`: the search results, `paras.json`, `manifest.json`, `build.py`, the drafts and `unused.txt`.
+
+All 53 quotes match the `wikipali get` text exactly when checked by the script. Every term mark uses a headword and tag that exist in master-terms. The one exception is the book mark `[[mahāvaggapāḷi@律藏]]`, which isn't a master-terms headword but is already used 30 times in existing entries. Three fetched paragraphs weren't used: 102-153, 16-1371 and 176-1283. The reasons are in `unused.txt`.
+
+**Sense decision:** the word is ambiguous, with two term senses, so I kept both existing tags.
+- **论 (义):** the "meaning" that is the object of 义无碍解, the result as opposed to "法" as the cause. It splits into five kinds, one of which is the meaning of what is said. Evidence: 65-302, 74-2007, 74-2015, 151-1616. About 12 of the top 30 sutta mūla hits are this sense, mostly in 《无碍解道》. In abhidhamma mūla there is one, and in vinaya mūla none.
+- **经 (利益):** benefit — for oneself, for others, for both; in this life, the next, and the highest. Evidence: 168-150, 88-437, 149-898, 150-2582, 82-1080. A ṭīkā (175-60) explicitly separates this sense from "meaning of what is said". About 9 of the top 30 sutta mūla hits are this sense.
+- **Non-term use exists and is by far the most common.** It covers "need" (X-ena attho), "for the sake of" (atthāya), the commentary gloss "……ti attho", wealth, affairs and legal cases. atthaṃ in the sense of "setting / disappearing" is a different word with the same spelling. Evidence: 215-1599, 214-838, 209-1093, 187-544, 122-3558, 150-1265. Nearly all of the top 30 vinaya mūla hits are "need" or "for the sake of". Most abhidhamma mūla hits are other words that happen to match, such as attheva (= atthi eva) and anattha.
+
+**Verdict lines:** 3 appended to `enc_verdicts.tsv`.
+- OK: category 4 with the two term senses is confirmed.
+- EX: the 非术语 row's description should add "need" and "for the sake of", and mention the "setting" homograph. Confidence HIGH.
+- ZH: suggest 意思/需要/目的. Confidence LOW.

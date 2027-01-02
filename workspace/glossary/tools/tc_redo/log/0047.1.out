@@ -1,0 +1,7 @@
+KEEP 1 / ROW 8 个词 / VAR 1 / ASK 0
+
+- **KEEP（1）**：tissavāpi。
+- **ROW（8）**：gandhārarājā、paṇḍuka、sappurisasutta、saṅghatissa、sekhasutta、sotthija、ākāsagotta、ambatittha，都按新规则把同名异指拆成了单独的行。
+- **VAR（1）**：ambatittha 的版本异读 ambatitthaka（sī.）。
+
+结果已写入 `tc_redo/out/0047.tsv`。

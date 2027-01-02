@@ -1,16 +1,12 @@
 import json,subprocess,time,sys,os
-OUT='/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/dist.jsonl'
+import snap  # 写入 snapshots/words/<拼写>.jsonl，src=dist
 words=[w.strip() for w in open(sys.argv[1],encoding='utf-8') if w.strip()]
 done=set()
-if os.path.exists(OUT):
-    for l in open(OUT,encoding='utf-8'):
-        try: done.add(json.loads(l)['word'])
-        except: pass
+done=snap.done('dist')
 # reuse forms from snapshots
 forms={}
-for fn in ['search.jsonl','search_pn.jsonl']:
-    p='/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/'+fn
-    for l in open(p,encoding='utf-8'):
+for fn in ['search','search_pn']:
+    for l in snap.lines(fn):
         d=json.loads(l)
         if d.get('forms'): forms[d['word']]=[x[0] for x in d['forms']]
 def call(args):
@@ -35,5 +31,5 @@ for w in words:
     if fs:
         d=call(['dist',','.join(fs),'--limit','500'])
         rec['rows']=[{'book':r['book'],'para':r['paragraph'],'title':r.get('paliTitle',''),'count':r['count'],'tags':[t['name'] for t in r.get('tags',[])]} for r in (d or {}).get('rows',[])] if d else None
-    with open(OUT,'a',encoding='utf-8') as o: o.write(json.dumps(rec,ensure_ascii=False)+'\n')
+    snap.append('dist',rec)
     print(w,flush=True)

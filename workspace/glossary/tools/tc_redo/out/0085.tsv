@@ -1,0 +1,11 @@
+KEEP	bhaṇḍāgāraamacca	101-80 vaṇṇena… bhaṇḍāgāraamacco viya 相貌端正之例，唯一一处，现行无误
+KEEP	bheravāya	128-4267 himavantasamīpe bheravāya nāma pabbataguhāyaṃ 桑布拉迦旃延长老修观处，唯一一处（词头为屈折形，词干应为 bheravā，供参考）
+ROW	bhima			bhīma			语料无 bhima：11 处样本全是 abhimato/abhimānī 拆写（18-493、63-14315）；天乐师名实作 bhīmo（160-1961、126-2287 āḷambo gaggaro bhīmo），改为重定向到 bhīma（bhīma 现行无「天乐师」义项，宜补）
+ROW	bodhitissavihāra	1			菩提帝沙精舍	小史所载由声望卓著的菩提帝沙所建的精舍	63-11616 bodhitissavihārañca, bodhitasso(=bodhitisso) mahāyaso，唯一一处；原解释「见 Bodhitissa」改为说明
+ASK	brahmana	唯一用例 127-947 brahmacintitan ti brāhmaṇānamatthāya brahmanā cintitaṃ：brahmanā 是 brahman（梵天）的具格「由梵天所思」，不是 brāhmaṇa，现行「婆罗门、同 brāhmaṇa」有误。应改为重定向到梵天词头（brahma/brahmā），但总表中查无 brahma/brahmā 词头；请定是新立 brahma 词头后重定向，还是本行改为「梵天」
+ROW	dinnā			dinna			删「王后 迪那」行：乌嘎犀那王的王后语料作 dhammadinnā（122-1301 uggasenassa… rañño dhammadinnā nāma aggamahesī），非 dinnā；399 处样本均为 dinna 的阴性/复数「已给予」（141-380 saṅghassa dinnā、215-1243 dinnā hoti pavāraṇā），归主词头 dinna（非术语）
+ROW	bahukā			bahuka			187 处样本均为 bahuka「多」的阴性/复数（41-708 bahukā nu kho kappā、208-770 bahukāpi bhikkhū），归 bahuka（非术语）；「巴胡咖河」语料作 bāhukā（长 ā，中部布喻经 bāhukaṃ nadiṃ… kiṃ bāhukā nadī karissati），不是 bahukā，宜另立 bāhukā 词头收河名
+ROW	uttarī			uttari			删「比库尼 郁多利」行：463 处样本全是副词 uttariṃ/uttarī「更、此外、以上」（94-1287 uttariṃ pañhaṃ apucchi、185-1314 manussadhammato uttarī）；检索 uttarī/uttarītherī/「uttarī bhikkhunī」均无比库尼名用例。与 uttari 只差词尾长短音、同一词，改重定向到 uttari（原解释「上衣」属 uttarīya，误）
+ROW	pheggū			pheggu			删「长老尼 佩古」行：检索 pheggū/pheggu/phegguṃ 共约 50 段（164-1059~1084 心材喻经、83-31 tacopi pheggupi、165-548、112-3871、76-432 人施设），全为「白木、边材」义，无一处作长老尼名；与 pheggu 只差词尾长短音、同一词，改重定向到 pheggu（非术语）
+ROW	rohanā			rohana			删「专名 卢哈纳人」行：语料无 rohanā 作部族名；仅 16-2954 mūla rohane、19-1970 ruha=rohane（词根义「生长」）、63-4464 nāvāyo rohane（登船），均为 rohana「生长、登上」，归 rohana（非术语）
+VAR	rohanā	148-8464 nāhaṃ rohaṇa 异读 rohanta（sī. pī.）、rohana（syā.），属鹿王 rohaṇa，非本词

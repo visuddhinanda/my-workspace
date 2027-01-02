@@ -1,0 +1,21 @@
+**Files written**
+- `workspace/glossary/encyclopedia/paccaya@论.md`
+- `workspace/glossary/encyclopedia/paccaya@资具.md`
+- `workspace/glossary/encyclopedia/paccaya@语法.md`
+- `workspace/glossary/encyclopedia/paccaya@消歧义.md`
+- Intermediate files are in `tools/enc_work/paccaya/`. A script checked every quote against `wikipali get` output, and all matched.
+
+**Sense decision:** the word has three term senses, so I wrote a disambiguation page plus one entry per sense.
+- **论 (缘, condition):** the dominant sense. About two-thirds of all occurrences are in the Paṭṭhāna, and all of the first 20 Abhidhamma mūla hits are this sense. Key sources are 98-1918 (*upakārakalakkhaṇo paccayo*) and 65-892.
+- **资具 (requisites):** found mainly in the commentaries, about 40% of the first 30 Vinaya aṭṭhakathā hits. Key sources are 64-201 and 140-151 (*cattāro nissayeti cattāro paccaye*).
+- **语法 (后缀, suffix):** a new tag, because this sense is missing from the table. It comes from the grammar books: 17-2295, 14-1846 and 13-2412.
+- **Non-term use exists:** "reason, ground" in *ko hetu ko paccayo* (213-29) and in Vinaya phrases like *etadeva paccayaṃ karitvā* (207-175). It is about two-thirds of the Vinaya mūla sample, and the commentaries say paccaya here is just a synonym of hetu (138-795, 135-430). The dictionaries also list a "trust" sense, but I found no actual use of it in the sample.
+- **Proper names:** an elder named Paccaya, whose chapter is in the Theragāthā with its commentary chapter (162-1153, 128-4659), and an elephant named Paccaya (109-620). I listed both on the disambiguation page only and wrote no separate entry.
+
+**Verdict lines:** 6 appended to `enc_verdicts.tsv`:
+- ADDSENSE 语法, HIGH
+- ADDSENSE for the elder, LOW: please decide whether it belongs in the table.
+- EX for the 论 row, HIGH
+- EX for the 非术语 row, HIGH
+- ZH 条件/原因 → 原因/理由, LOW
+- OK for the 资具 row and category 4, HIGH

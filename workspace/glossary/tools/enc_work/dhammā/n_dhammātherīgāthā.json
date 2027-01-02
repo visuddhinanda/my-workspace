@@ -1,0 +1,41 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 163,
+      "paragraph": 86,
+      "rank": 1010,
+      "paliTitle": "17. Dhammātherīgāthā",
+      "path": [
+        {
+          "book": 182,
+          "paragraph": 182,
+          "title": "therīgāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 163,
+          "paragraph": 3,
+          "title": "Therīgāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 163,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 86,
+          "title": "therī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/163-86/read",
+      "highlight": "17. <mark>Dhammātherīgāthā</mark>"
+    }
+  ]
+}

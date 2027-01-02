@@ -6,8 +6,8 @@ for l in open('final/common-terms.md',encoding='utf-8'):
         p=[x.strip() for x in l.strip().strip('|').split('|')]; rows.append(p)
 rows=rows[a:b]
 snap={}
-for fn in ['search.jsonl','search_pn.jsonl']:
-    for l in open('/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/'+fn,encoding='utf-8'):
+for fn in ['search','search_pn']:
+    for l in __import__('snap').lines(fn):
         d=json.loads(l); snap[d['word'].lower()]=d
 out=[]
 for p in rows:

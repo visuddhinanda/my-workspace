@@ -1,0 +1,71 @@
+{
+  "count": 10984,
+  "rows": [
+    {
+      "book": 217,
+      "paragraph": 2750,
+      "rank": 6489070,
+      "paliTitle": "2. Kathinaanantarapaccayādi",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 2740,
+          "title": "Kathinabhedo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2749,
+          "title": "2. Kathinaanantarapaccayādi",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 173,
+          "title": "Vin V"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 304,
+          "title": "vi 3"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 327,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 429,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2750,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2749/read#2750",
+      "highlight": "404. Payogassa  katame <mark>dhammā</mark> anantarapaccayena paccayo, samanantarapaccayena paccayo, nissayapaccayena paccayo, upanissayapaccayena paccayo, purejātapaccayena paccayo, pacchājātapaccayena paccayo, sahajātapaccayena paccayo? Pubbakaraṇassa katame <mark>dhammā</mark> anantarapaccayena  paccayo…pe… paccuddhārassa katame <mark>dhammā</mark>… adhiṭṭhānassa katame <mark>dhammā</mark>… atthārassa katame <mark>dhammā</mark>… mātikānañca palibodhānañca katame <mark>dhammā</mark>… vatthussa katame <mark>dhammā</mark> anantarapaccayena paccayo, samanantarapaccayena paccayo, nissayapaccayena paccayo, upanissayapaccayena  paccayo, purejātapaccayena paccayo, pacchājātapaccayena paccayo, sahajātapaccayena paccayo?"
+    }
+  ]
+}

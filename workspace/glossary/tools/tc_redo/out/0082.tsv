@@ -1,0 +1,15 @@
+ROW	dhammakaraka	1			滤水瓶	比库用以取水、滤水的带滤器水瓶，列于资具中。	152-419 thero dhammakarakena udakaṃ gahetvā；53-322 过去三佛之 dhammakaraka 与腰带、浴衣同供奉；150-2414、149-2621 与钵、滤水囊并列资具；语料证实义为滤水瓶，去掉 ⚠
+VAR	dhammakaraka	dhammakaraṇa（149-2621、150-2414 正文；152-419 ka.）
+ROW	kimbilā			kimilā			CST 正文均作 kimilā，kimbilā 只是 sī. pī./sī. syā. 异读（88-1382、161-1169、170-1194、171-1931）；检索 kimilāyaṃ/kimilāya 共 15 段，按词频高者作主词头
+ROW	kimilā	1			金弥拉城	恒河畔城市，有竹林（或尼拘律林），金弥拉长老的故乡。	88-1382 bhagavā kimilāyaṃ viharati veḷuvane；170-1194 gaṅgāya nadiyā tīre；101-420 kimilāyanti evaṃnāmake nagare，长老为该城商人子；160-685 kimilāyaṃ upāsikā；阴性城名，与男性人名 kimila 不同词；译名随 kimila「金弥拉」
+VAR	kimilā	kimbilā（sī. pī.／sī. syā.）；kimmilā（syā. kaṃ.，170-1194）
+ROW	kota	0	非术语		（ko taṃ 连写）	语料中均为疑问代词 ko 与 taṃ/te 连写，并非独立词。	57-313 ko taṃ sañjānāti ko taṃ saddahissati（讹连为 kotaṃ）；63-11916 kotaṃ nāseyya paṇḍito＝ko taṃ；36-617 bhante kote ābādho＝ko te；四处均无达米拉将军「科达」，专名行按规则删
+ROW	mahāanāthapiṇḍika	1			大给孤独长者	即给孤独长者，为区别于小给孤独长者而称「大」。	137-853 cūḷaanāthapiṇḍiko, mahāanāthapiṇḍiko 并列于七大伍巴萨咖；110-1139、122-2534 与巴谢那地王、小给孤独、维沙卡并举；112-4635
+ROW	sakata	0	非术语		（语法：sak 词根）	语料仅见语法书经文「susa paca sakato」（sak 词根的从格），非独立词；车应作 sakaṭa。	14-617、14-3176、17-3721 susa paca sakato kkha kkā ca；57-333 sakatā 为讹写；检索 sakato/sakatā/sakatassa 等仅此 4 处，sakaṭo 检索亦无守觉帝咖宫门夜叉（122-5137 第一门夜叉为 yamakoḷi），夜叉行无依据删去
+ROW	thullatissa	1			粗帝须	相应部迦叶相应中不满大迦叶说法、后还俗的比库尼。	168-1030 thullatissā bhikkhunī anattamanavācaṃ nicchāresi；168-1037 cavittha ca pana thullatissā bhikkhunī brahmacariyamhā；134-703 sarīrena thūlā, nāmena tissā；语料词形均为阴性 thullatissā，只此一人
+KEEP	tikavagga	89-814、89-835 增支部六集 tikavaggo ekādasamo；101-774、101-783 义注同品；仅此一处
+KEEP	venī	88-1296/1298/1300/1302 veniṃ [veṇiṃ sī. syā. kaṃ. pī.] 为 veṇī 异写（婆罗门不娶之竹匠种姓女）；重定向正确
+ROW	viḍūḍabha			viṭaṭūbha			CST 正文作 viṭaṭūbha（lemma 检索 31 段：165-1098、165-1159 中部；122-1007 法句义注 Viṭaṭūbhavatthu；113-1407 跋陀萨拉本生）；viḍūḍabha 仅 sī. syā. kaṃ. pī. 异读及语法书 16-3313/3315 举例，按词频改重定向
+ROW	viṭaṭūbha	1			毗琉璃	巴谢那地王与释迦族婢女所生之子，篡位后屠灭释迦族。	165-1098 piyo te viṭaṭūbho senāpati；165-1159 viṭaṭūbho senāpati rañño pasenadissa kosalassa putto；122-1038、113-1417 rajjaṃ labhitvā sabbepi sākiye māressāmi；语料只此一人
+VAR	viṭaṭūbha	viḍūḍabha（sī. syā. kaṃ. pī.，165-1098）
+ROW	ahicchatta	0	非术语		蘑菇	作普通词时义为蘑菇（ahi+chatta「蛇伞」），律中伤害植物戒注释提及。	202-95 ahiṃ sappaṃ chādetīti ahicchattaṃ；200-3216、201-1617 pupphitaṃ tu ahicchattaṃ；lemma 检索仅此 3 处，无龙王用例，龙王行删去，类改 0

@@ -1,11 +1,8 @@
 import json,subprocess,time,re,sys,os
-OUT='/home/ubuntu/workspace/my-workspace/workspace/glossary/snapshots/search_pn.jsonl'
+import snap  # 写入 snapshots/words/<拼写>.jsonl，src=search_pn
 words=[w.strip() for w in open(sys.argv[1],encoding='utf-8') if w.strip()]
 done=set()
-if os.path.exists(OUT):
-    for l in open(OUT,encoding='utf-8'):
-        try: done.add(json.loads(l)['word'])
-        except: pass
+done=snap.done('search_pn')
 def call(args):
     for i in range(3):
         r=subprocess.run(['wikipali',*args,'--json'],capture_output=True,text=True)
@@ -41,5 +38,5 @@ for w in words:
             rec['search'][tag]={'count':s.get('count',0),'rows':rows}
     txt=' '.join(r['text'] for v in rec['search'].values() if v for r in v['rows'])
     rec['variants']=sorted(set(VAR.findall(txt)))
-    with open(OUT,'a',encoding='utf-8') as o: o.write(json.dumps(rec,ensure_ascii=False)+'\n')
+    snap.append('search_pn',rec)
     print(w,flush=True)

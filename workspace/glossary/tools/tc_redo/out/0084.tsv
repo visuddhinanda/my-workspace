@@ -1,0 +1,13 @@
+KEEP	akittidvāra	109-128、113-2218 taṃ akittidvāraṃ nāma jātaṃ：阿基帝散财出家所出之门，与现行一致
+KEEP	akittitittha	109-128、113-2218 yena titthena nadiṃ otiṇṇo, taṃ akittititthaṃ nāma jātaṃ：阿基帝渡河处，与现行一致
+ASK	ariyakoti	整个词头语料无据，建议删除：本地语料 0 处；--lemma 命中 138-1081、212-881 均为 ariyaka（ariyakaṃ nāma ariyavohāro，圣语/摩揭陀语），非本词；检索 ariyakoṭi/ariyakoṭivihāre/ariyakoṭṭiyavihāre 等 0 条，无「大达达长老所住精舍」
+ROW	nandiyāvatta			nandiyāvaṭṭa			本拼写仅 2 处（175-114、195-214 nandiyāvattassa nayassa bhūmi）；--lemma nandiyāvaṭṭa 命中 51 段（153-95 netti ayaṃ nayo nandiyāvaṭṭo；121-106、181-268 释名），主拼写为 nandiyāvaṭṭa。「鱼」义检索两页均无用例，删；主词头另见 204-676、210-113 nandiyāvaṭṭa 作吉祥器形（非术语）
+ROW	niraggala			niraggaḷa			本拼写仅 2 处（8-432、21-2356，语法/辞书类）；--lemma niraggaḷa 命中 51 段：91-18 sammāpāsaṃ vājapeyyaṃ niraggaḷaṃ（祭祀名，100-1223 natthi ettha aggaḷāti）、88-573/164-791 bhikkhu niraggaḷo（拔除五下分结者），主拼写为 niraggaḷa
+ROW	nāmasutta	2			名经	相应部天神相应「名征服一切」偈之经	167-725 1. nāmasuttaṃ（SN 1 devatāsaṃyutta addhavagga）
+ROW	nāmasutta	2	语法		名词章	迦旃延文法第二章（名词规则）的章名	14-286 kaccāyanabyākaraṇa 2. nāma：nāmasuttaṃ niṭṭhitaṃ（新增义项）
+ROW	pokkharakkhī			pokkharaṇī			仅 147-7286 一处，且为异读：底本 ghaṭṭikā uparikkhī ca, pokkharaṇī ca bhārikā，pokkharakkhī 只见于 sī./pī. 注；月王子本生（544）中月王子诸妻之一，底本名 pokkharaṇī。注意：主词头 pokkharaṇī 现仅「池塘」一行，需补「人名」行（月王子之妻，147-7286），否则此义丢失
+VAR	pokkharakkhī	ghaṭṭiyā oparakkhī ca pokkharakkhī ca nāyikā（sī.）；…gāyikā（pī.）；底本 pokkharaṇī
+KEEP	pārisuddhisīla	23-1462 cattāri pārisuddhisīlānīti catupārisuddhisīlaṃ；181-935 attano pārisuddhisīlaṃ：遍净戒，与现行一致
+ROW	sinipura	1			悉尼布拉	第三甘蔗王长后所生四王子之一，被逐出国	125-1578 tatiyaokkākassa… sabbajeṭṭhāya cattāro puttā– okkāmukho, karakaṇḍu, hatthiniko, sinipuro；93-391 长部阿摩昼经底本作 sinisūraṃ（sī. syā. sinipuraṃ），103-1088 义注 sinisūro；同一人，两拼写各 2 处，沿用现行词头
+VAR	sinipura	sinisūra（93-391 底本、103-1088）；sinipuraṃ（sī. syā.）
+ROW	bhallātakavihāra	1			巴拉达咖精舍	《小史》所载维阇耶巴忽一世所修建的精舍之一	63-14909 bhallātakavihāro ca, tatheva paragāmako（小史 Lokasāsanasaṅgahakaraṇa 章，上文 63-14870 与朱罗国使者事，属维阇耶巴忽一世）；原「达都犀那所建」与语料不符

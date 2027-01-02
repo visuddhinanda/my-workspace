@@ -1,0 +1,19 @@
+I've added term marks throughout `encyclopedia/adhipatipaccaya.md` and written the log to `termmark/log/adhipatipaccaya.tsv`. The edit script checked that each replaced passage occurred exactly once. I haven't re-read the whole page since, and no other file was changed.
+
+**What was marked:**
+- **Causal-relation names** (`paccaya` 缘): the twenty-four 缘 and related phrases such as 作为缘 are marked `[[paccaya@论]]`. The 增上 family is marked too: `[[sahajātādhipati]]`, `[[ārammaṇādhipati]]`, `[[adhipati]]`, `[[kusalādhipati]]`, and the four 欲/精进/心/观增上.
+- **Phenomena and mind:** 法 is `[[dhamma@论]]`, 色 is `[[rūpa@论]]`, and 心, 心心所 and 所缘 are `[[citta]]`, `[[cittacetasika]]` and `[[ārammaṇa]]`.
+- **Ethical qualities:** 善 / 不善 / 无记, plus 蕴, 相应, 俱生 and 心生色.
+- **Practice and the path:** 布施, 戒, 禅那, 道, 果, 有学, 贪, 涅槃. 见 is `[[diṭṭhi@中性]]`, because the Pali has no word marking it as wrong view.
+- **Bracketed Pali:** where a marked word was followed by its Pali in brackets, I dropped the brackets, e.g. 俱生增上（sahajātādhipati） became `[[sahajātādhipati]]`.
+- The existing `[[uposatha]]` mark was kept unchanged.
+
+**What I left unmarked:**
+- **增上缘 where the entry is talking about itself:** the opening definition in both the summary and the body. Other uses of 增上缘 are marked.
+- **欲 (chanda):** the master table only has its monastic-procedure sense (consent sent to a Sangha meeting), which isn't what it means here.
+- **The list of other relations in the mohavicchedanī quote** (因, 前生, 业, 禅, 道, 俱生, 相互 …): I wasn't sure whether these should be marked as relation names, so I left them as they were.
+- **Section headings** and book titles in 《》.
+
+**Missing senses in the master table:** two meanings used here aren't in the master table. Both are logged as `MISSING`; you may want to add them:
+- `chanda`: 论 sense, "欲" as one of the four 增上 (81-13)
+- `kamma`: 论 sense, "业" as the name of a causal relation (180-2644)

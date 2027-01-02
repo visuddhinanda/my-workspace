@@ -1,0 +1,1 @@
+KEEP 4（bāhitikasutta、catussālā、dantapura、deḍḍubhakaṃ）／ROW 5 词（bimbī、candikā、chavakuṭikā、daddulabhakkha、daṇḍasammuti）／VAR 0／ASK 1（bhavaṅga-sota：语料里只有连写的 bhavaṅgasota，总表还没有这个词头，没法改成重定向，建议改名）。结果在 `tc/out/0555.tsv`。10 个词是逐个核查的，但文件是最后一次写入的，没有做完一个词追加一次。

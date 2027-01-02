@@ -1,0 +1,13 @@
+KEEP	nandanavagga	133-161、167-84、195-271 相应部诸天相应第二品 nandanavaggo；133-239 nandanavaggo dutiyo；语料仅此一指
+KEEP	aparāpariyavedanīyakamma	65-1408、131-1024 两者之间五速行思为后后受业；113-3930、114-213 与解释一致
+KEEP	aparanna	9-1254 muggādike dhaññavisese aparannasaddo；189-906 muggamāsādi aparannaṃ，对 pubbanna（稻麦等）而言；普通词
+KEEP	bhikkhunīsaṃyutta	133-869、167-1971、195-1045 5. bhikkhunīsaṃyuttaṃ（相应部第五相应）；133-871 首经阿罗毗迦
+KEEP	bhāravagga	135-72、169-135 3. bhāravaggo；135-74 首经 pañcupādānakkhandhā（蕴相应第三品）；语料仅此一指
+ROW	karerimaṇḍalamāḷā			karerimaṇḍalamāḷa			104-7 注释作阳性 karerimaṇḍalamāḷo ti vuccati，词干应为 māḷa；正文仅见处格 -māḷe，主词头改 karerimaṇḍalamāḷa
+ROW	karerimaṇḍalamāḷa	1			咖雷利圆亭	祇园咖雷利屋附近的坐堂，长部大譬喻经、自说经比库集会处	由 karerimaṇḍalamāḷā 移来；94-6 karerimaṇḍalamāḷe sannisinnānaṃ（大譬喻经）；157-291 自说经；104-7 karerimaṇḍapassa avidūre katāya nisīdanasālāya；123-762 karerī 为 varuṇa 树名
+KEEP	suddhavipassanāyānika	24-120 suddhaṃ vipassanāyānaṃ yesaṃ te suddhavipassanāyānikā；67-1159 samathaṃ anissāya；67-1590 ajhānalābhī … sukkhavipassako
+ROW	veṇakula			venakula			CST 正文通作 venakula（13 处：76-424、86-54、87-880、89-547、165-1334、166-751、167-1563 等），veṇakula 只见于版本注（sī. syā. kaṃ. pī.），主词头改 venakula
+ROW	venakula	0	非术语		竹匠家	作普通词时指竹匠（编竹器者）家，列于旃陀罗、猎户等卑贱家中	由 veṇakula 移来；76-424 caṇḍālakule vā nesādakule vā venakule vā rathakārakule；166-751 nīcakulāni；165-1334 下贱种姓列举
+VAR	venakula	veṇakula（sī. syā. kaṃ. pī.；89-547 sabbattha）；veṇukula（syā. kaṃ.，165-1334）
+KEEP	bhārasutta	169-136 1. bhārasuttaṃ（相应部蕴相应重担品首经）；67-525、173-88 bhārasutte (saṃ. ni.3.22) 五取蕴为重担；语料仅此一经
+KEEP	bhūmicālavagga	91-783、102-199、184-198 (7)2. bhūmicālavaggo；102-240 bhūmicālavaggo sattamo（增支部八集第七品）

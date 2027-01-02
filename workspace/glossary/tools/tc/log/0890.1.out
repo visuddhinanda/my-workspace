@@ -1,0 +1,12 @@
+0890 批次 10 个词都已校完，结果写在 `out/0890.tsv`：KEEP 3 / ROW 7 词 / VAR 2 / ASK 0
+
+- **KEEP（3）**：guḷavaṇṇa、guṇābhilaṅkāra、gāḷhagaṅgā。
+- **改为重定向（6）**：
+  - gulissāni → goliyāni：CST 正文拼 goliyāni。
+  - guna → guṇa：语料里 guna 只出现一次，是 guṇe 的误拼。
+  - guthakūpa → gūthakūpa：误拼，同一段里作 gūthakūpo。
+  - gāmani、gāmanī → gāmaṇī：「镜面王之称」和「达米拉将军」两个人名义项在语料里查不到，已删。
+  - gāyikā → bhārikā：gāyikā 只是 pī. 版的异读。
+- **gūthakhādaka**：改为类 0 非术语「食粪者」。饿鬼故事只出现在复合词 gūthakhādakapetavatthu 里，笼统的「其他」行已删。
+- **需要你留意**：有 5 个重定向目标词不在总表里，我另外为它们写了 ROW 行：goliyāni、guṇa（邪命外道 + 非术语）、gūthakūpa、gāmaṇī、bhārikā（人名 + 非术语）。所以 ROW 行实际涉及 12 个词，不只上面统计的 7 个输入词。
+- **VAR（2）**：goliyāni 有 gulissāni/golissāni 异读；bhārikā 有 nāyikā/gāyikā 异读。

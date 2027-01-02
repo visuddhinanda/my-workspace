@@ -1,0 +1,19 @@
+`accekacīvara.md` is marked in place and the log is at `termmark/log/accekacīvara.tsv`. Pali italics, `{{para}}` templates, book titles, headings and the protected frontmatter fields are byte-identical to before; no other file was touched.
+
+The entry now carries marks for 35 candidate headwords, plus the ones that were already there. The choices worth knowing about:
+
+- **Headword:** `急施衣` is marked everywhere (including `非急施衣` and `作急施衣想`) except the two opening `急施衣（accekacīvara）是…` sentences, the headings and the 《急施衣学处问》 title.
+- **Tagged marks:** `咖提咖月` → `[[kattikā@月]]`, `因这件事` → `[[vatthu@律学]]`, `生起了信乐` → `[[pasāda@经]]`.
+- **Single-sense headwords written without a tag:** `pavāraṇā`, `paññatti`, `dukkaṭa`, `adhiṭṭhāna`.
+- **`衣时期限`:** only `衣时` is marked, giving `[[cīvarakāla]]期限`.
+- **Plain `衣`:** marked as `[[cīvara]]` where it stands for a robe; `雨安居衣` and `衣月` are left alone because their Pali words are not candidates.
+- **`犯`:** marked as `[[āpajjati]]` only in the one translation of *āpattiṃ āpajjati*; every other `犯` is unmarked.
+
+Left unmarked on purpose:
+
+- **`尼萨耆巴吉帝亚` / `尼萨耆`:** the offence name belongs to `nissaggiyapācittiya`, which is not a candidate, and the only term row for `nissaggiya` is "经分别第四部分". I did not split out `[[pācittiya]]` either. The log has a `MISSING` line for `nissaggiya` as an offence name (213-2432).
+- **`个人`:** this is the ordinary sense of `puggala`.
+- **`尊者`, `安居`, `律藏`, `词语`:** the match to `āyasmā`, `vassa`, `vinaya`, `pada` was uncertain or would read awkwardly.
+- **`卡提那`:** `kaṭhina` is not in the candidate list, so the plain-text occurrences stay as they are.
+
+The existing `[[sāvatthī]]` is kept as written, while the new mark for `舍卫城` uses the candidate spelling `[[sāvatthi]]`, so the entry now has both spellings. `sāvatthī` has no row in the master table.

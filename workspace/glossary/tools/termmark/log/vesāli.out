@@ -1,0 +1,14 @@
+`vesāli.md` is marked up and the log is written; `term_mark_check.py` passes (marks 18 → 243, with Pali, templates and protected frontmatter fields unchanged).
+
+- **Entry headword:** 韦萨离 is marked `[[vesāli]]` everywhere except the defining first sentences, sentences where it is the subject, the phrase 得名“韦萨离”, and headings.
+- **Tagged senses:** the main choices were `[[mahāvana@韦萨离]]` (and `@迦毗罗卫` for the one near 咖毕拉瓦图), `[[ānanda@长老]]`, `[[cetiya@塔庙]]`, `[[cāpāla@塔]]`, `[[tathāgata@佛号]]`, `[[rājā@国王]]`, `[[brāhmaṇa@社会]]` and `[[dhamma@教法]]`. The full list with reasons is in the log.
+- **Bracketed Pali dropped:** 支提（cetiya）, 拘利村（Koṭigāma） and 悦意河（Vaggumudā） became bare marks.
+- **Left unmarked on purpose:**
+  - The names in 乌铁那/乔达摩咖/萨兰达达支提: the glossary has no cetiya sense for `udena`, `gotamaka` or `sārandada`, so only 支提 is marked and each is logged as `MISSING`.
+  - 一位瓦吉子比库 in the Vajjiputtasutta is one monk, not the ten-points group, so only `[[bhikkhu]]` is marked there.
+  - Also skipped: bare 安居, 十事, 正念正知, 比库尼, headings and 《》 titles.
+- **Existing marks:** all kept as they were, including `大林（[[mahāvana]]）` in the summary, which still has no tag although `mahāvana` is a 类 4 word. I did not add `@韦萨离` there.
+
+One display mismatch to be aware of: `[[vajjiputtakā]]` renders as 跋耆子比库 while the rest of the entry uses 瓦吉 (`[[vajjī]]`).
+
+Only the entry and `termmark/log/vesāli.tsv` were changed.

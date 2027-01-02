@@ -1,0 +1,13 @@
+The entry `abhijjhākāyagantha.md` is marked in place and the log is at `termmark/log/abhijjhākāyagantha.tsv` (49 replacement types, no `MISSING` lines). A check after the edit confirmed that the Pali italics, `{{...}}` templates, book titles, headings and line count are unchanged.
+
+Choices you may want to review:
+
+- **Headword**: `贪身系` is marked everywhere except the opening definitions (summary and first sentence) and eight sentences where it is the subject.
+- **Split forms**: `贪求身系` became `[[abhijjhā]][[kāyagantha]]` to mirror the split Pali *abhijjhā kāyagantho*, and `嗔恚身系` became `[[byāpāda]][[kāyagantha]]` because there is no compound headword among the candidates.
+- **欲贪**: I marked `[[chandarāga]]` for the Brahmā passage (96-2288) and `[[kāmarāga]]` where the quoted Pali has *kāmarāga*. Two occurrences are left unmarked because I could not tell which word stands behind them: “贪求与欲贪有区别” and “断的是欲贪”. The Pali paragraphs are not available locally, so the `chandarāga` choice rests on the candidate list's paragraph references.
+- **Tagged senses**: `[[diṭṭhi@中性]]`, `[[dhamma@论]]`, `[[rūpa@论]]`, `[[paccaya@论]]`, `[[abhiññā@证知]]` and `[[pariññā@三遍知]]`; `[[magga]]` and `[[kāma]]` use the untagged default sense.
+- **Left unmarked as unsure or not candidates**:
+  - `依处` (*vatthu* here is a general "basis", not the 论 sense);
+  - the bare `身` (*kāya*);
+  - the verbal `贪求` in the etymology sentence;
+  - `系／四系`, `色贪、无色贪`, `八支圣道`, `欲轭`, `欲暴流` and `身至念`, none of which are candidates.

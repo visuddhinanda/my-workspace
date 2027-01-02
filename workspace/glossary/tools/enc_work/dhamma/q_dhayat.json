@@ -1,0 +1,449 @@
+{
+  "count": 722,
+  "rows": [
+    {
+      "book": 74,
+      "paragraph": 569,
+      "rank": 927010,
+      "paliTitle": "2. Abhidhammabhājanīyaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 539,
+          "title": "2. Āyatanavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 544,
+          "title": "2. Abhidhammabhājanīyaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 82,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 569,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-544/read#569",
+      "highlight": "167. Tattha  katamaṃ <mark>dhammāyatanaṃ</mark>? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, yañca rūpaṃ anidassanaappaṭighaṃ dhammāyatanapariyāpannaṃ, asaṅkhatā ca dhātu."
+    },
+    {
+      "book": 73,
+      "paragraph": 550,
+      "rank": 483540,
+      "paliTitle": "Suññatavāro",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 388,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 389,
+          "title": "Kāmāvacarakusalaṃ",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 526,
+          "title": "Suññatavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 550,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-526/read#550",
+      "highlight": "144. Katamaṃ tasmiṃ samaye <mark>dhammāyatanaṃ</mark> hoti? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – idaṃ tasmiṃ samaye <mark>dhammāyatanaṃ</mark> hoti."
+    },
+    {
+      "book": 73,
+      "paragraph": 461,
+      "rank": 468724,
+      "paliTitle": "Koṭṭhāsavāro",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 388,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 389,
+          "title": "Kāmāvacarakusalaṃ",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 451,
+          "title": "Koṭṭhāsavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 28,
+          "title": "abhi 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 461,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-451/read#461",
+      "highlight": "66. Katamaṃ  tasmiṃ samaye <mark>dhammāyatanaṃ</mark> hoti? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – idaṃ tasmiṃ samaye <mark>dhammāyatanaṃ</mark> hoti."
+    },
+    {
+      "book": 73,
+      "paragraph": 522,
+      "rank": 468724,
+      "paliTitle": "Koṭṭhāsavāro",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 388,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 389,
+          "title": "Kāmāvacarakusalaṃ",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 451,
+          "title": "Koṭṭhāsavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 33,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 522,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-451/read#522",
+      "highlight": "119. Katamaṃ tasmiṃ samaye ekaṃ <mark>dhammāyatanaṃ</mark> hoti? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – idaṃ tasmiṃ samaye ekaṃ <mark>dhammāyatanaṃ</mark> hoti."
+    },
+    {
+      "book": 74,
+      "paragraph": 593,
+      "rank": 9090,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 539,
+          "title": "2. Āyatanavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 577,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 585,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 81,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 97,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 593,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-585/read#593",
+      "highlight": "Dasāyatanā anārammaṇā. Manāyatanaṃ sārammaṇaṃ. <mark>Dhammāyatanaṃ</mark> siyā sārammaṇaṃ, siyā anārammaṇaṃ. Manāyatanaṃ cittaṃ. Ekādasāyatanā no cittā. Ekādasāyatanā acetasikā. <mark>Dhammāyatanaṃ</mark> siyā cetasikaṃ, siyā acetasikaṃ. Dasāyatanā cittavippayuttā. <mark>Dhammāyatanaṃ</mark> siyā cittasampayuttaṃ, siyā cittavippayuttaṃ. Manāyatanaṃ na vattabbaṃ – ‘‘cittena sampayutta’’ntipi, ‘‘cittena vippayutta’’ntipi. Dasāyatanā cittavisaṃsaṭṭhā. <mark>Dhammāyatanaṃ</mark> siyā cittasaṃsaṭṭhaṃ, siyā cittavisaṃsaṭṭhaṃ. Manāyatanaṃ na vattabbaṃ – ‘‘cittena saṃsaṭṭha’’ntipi, ‘‘cittena visaṃsaṭṭha’’ntipi. Chāyatanā no cittasamuṭṭhānā. Chāyatanā siyā cittasamuṭṭhānā, siyā no cittasamuṭṭhānā. Ekādasāyatanā no cittasahabhuno. <mark>Dhammāyatanaṃ</mark> siyā cittasahabhū, siyā no cittasahabhū. Ekādasāyatanā no cittānuparivattino. <mark>Dhammāyatanaṃ</mark> siyā cittānuparivatti, siyā no cittānuparivatti. Ekādasāyatanā no cittasaṃsaṭṭhasamuṭṭhānā. <mark>Dhammāyatanaṃ</mark> siyā cittasaṃsaṭṭhasamuṭṭhānaṃ, siyā no cittasaṃsaṭṭhasamuṭṭhānaṃ. Ekādasāyatanā no cittasaṃsaṭṭhasamuṭṭhānasahabhuno. <mark>Dhammāyatanaṃ</mark> siyā cittasaṃsaṭṭhasamuṭṭhānasahabhū, siyā no cittasaṃsaṭṭhasamuṭṭhānasahabhū. Ekādasāyatanā no cittasaṃsaṭṭhasamuṭṭhānānuparivattino. <mark>Dhammāyatanaṃ</mark> siyā cittasaṃsaṭṭhasamuṭṭhānānuparivatti, siyā no cittasaṃsaṭṭhasamuṭṭhānānuparivatti."
+    },
+    {
+      "book": 78,
+      "paragraph": 1728,
+      "rank": 5028,
+      "paliTitle": "(Kha) paccanīkaṃ",
+      "path": [
+        {
+          "book": 84,
+          "paragraph": 84,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 78,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 78,
+          "paragraph": 1463,
+          "title": "3. Āyatanayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 78,
+          "paragraph": 1664,
+          "title": "1. Padasodhanavāro",
+          "level": 3
+        },
+        {
+          "book": 78,
+          "paragraph": 1697,
+          "title": "(Kha) paccanīkaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1728,
+          "title": "yama.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/78-1697/read#1728",
+      "highlight": "<mark>Dhammāyatanaṃ</mark> ṭhapetvā avaseso na <mark>dhammāyatanaṃ</mark>, dhammo. Dhammañca dhammāyatanañca ṭhapetvā avasesaṃ na ceva dhammo na ca <mark>dhammāyatanaṃ</mark>."
+    },
+    {
+      "book": 74,
+      "paragraph": 586,
+      "rank": 4040,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 539,
+          "title": "2. Āyatanavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 577,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 585,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 77,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 91,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 586,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-585/read#586",
+      "highlight": "171. Ekādasāyatanā na hetū. <mark>Dhammāyatanaṃ</mark> siyā hetu, siyā na hetu. Dasāyatanā ahetukā. Dvāyatanā siyā sahetukā, siyā ahetukā. Dasāyatanā hetuvippayuttā. Dvāyatanā siyā hetusampayuttā, siyā hetuvippayuttā. Dasāyatanā na vattabbā – ‘‘hetū  ceva sahetukā cā’’tipi, ‘‘sahetukā ceva na ca hetū’’tipi. Manāyatanaṃ na vattabbaṃ – ‘‘hetu ceva sahetukañcā’’ti, siyā sahetukañceva na ca hetu, siyā na vattabbaṃ – ‘‘sahetukañceva na ca hetū’’ti. <mark>Dhammāyatanaṃ</mark> siyā hetu ceva sahetukañca, siyā sahetukañceva na ca hetu, siyā na vattabbaṃ – ‘‘hetu ceva sahetukañcā’’tipi, ‘‘sahetukañceva na ca hetū’’tipi. Dasāyatanā na vattabbā – ‘‘hetū ceva hetusampayuttā cā’’tipi, ‘‘hetusampayuttā ceva na ca hetū’’tipi. Manāyatanaṃ na vattabbaṃ – ‘‘hetu ceva hetusampayuttañcā’’ti, siyā hetusampayuttañceva na ca hetu, siyā na vattabbaṃ – ‘‘hetusampayuttañceva na  ca hetū’’ti. <mark>Dhammāyatanaṃ</mark> siyā hetu ceva hetusampayuttañca, siyā hetusampayuttañceva na ca hetu, siyā na vattabbaṃ – ‘‘hetu ceva hetusampayuttañcā’’tipi, ‘‘hetusampayuttañceva na ca hetū’’tipi. Dasāyatanā na hetūahetukā. Manāyatanaṃ siyā na hetusahetukaṃ, siyā na hetuahetukaṃ. <mark>Dhammāyatanaṃ</mark> siyā na hetusahetukaṃ, siyā na hetuahetukaṃ, siyā na vattabbaṃ – ‘‘na hetusahetuka’’ntipi, ‘‘na hetuahetuka’’ntipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 594,
+      "rank": 4040,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 539,
+          "title": "2. Āyatanavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 577,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 585,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 98,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 80,
+          "title": "Vibh"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 90,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 82,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 594,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-585/read#594",
+      "highlight": "Chāyatanā ajjhattikā. Chāyatanā bāhirā. Navāyatanā upādā. Dvāyatanā no upādā. <mark>Dhammāyatanaṃ</mark> siyā upādā, siyā no upādā. Pañcāyatanā upādinnā. Saddāyatanaṃ anupādinnaṃ. Chāyatanā siyā upādinnā, siyā anupādinnā. Ekādasāyatanā no upādānā. <mark>Dhammāyatanaṃ</mark> siyā upādānaṃ, siyā no upādānaṃ. Dasāyatanā upādāniyā. Dvāyatanā siyā upādāniyā, siyā anupādāniyā. Dasāyatanā upādānavippayuttā. Dvāyatanā siyā upādānasampayuttā, siyā upādānavippayuttā. Dasāyatanā na vattabbā – ‘‘upādānā ceva upādāniyā cā’’ti, upādāniyā ceva no ca upādānā. Manāyatanaṃ na vattabbaṃ – ‘‘upādānañceva upādāniyañcā’’ti, siyā upādāniyañceva no ca upādānaṃ, siyā na vattabbaṃ – ‘‘upādāniyañceva no ca upādāna’’nti. <mark>Dhammāyatanaṃ</mark> siyā upādānañceva  upādāniyañca, siyā upādāniyañceva no ca upādānaṃ, siyā na vattabbaṃ – ‘‘upādānañceva  upādāniyañcā’’tipi, ‘‘upādāniyañceva no ca upādāna’’ntipi. Dasāyatanā na vattabbā – ‘‘upādānā ceva upādānasampayuttā cā’’tipi, ‘‘upādānasampayuttā ceva no ca upādānā’’tipi. Manāyatanaṃ na vattabbaṃ – ‘‘upādāniyañceva upādānasampayuttañcā’’ti, siyā upādānasampayuttañceva no ca upādānaṃ, siyā na vattabbaṃ – ‘‘upādānasampayuttañceva no ca upādāna’’nti. <mark>Dhammāyatanaṃ</mark> siyā upādānañceva upādānasampayuttañca, siyā upādānasampayuttañceva no ca upādānaṃ, siyā na vattabbaṃ – ‘‘upādānañceva upādānasampayuttañcā’’tipi, ‘‘upādānasampayuttañceva no ca upādāna’’ntipi. Dasāyatanā upādānavippayuttaupādāniyā. Dvāyatanā siyā upādānasampayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā, siyā na vattabbā – ‘‘upādānavippayuttaupādāniyā’’tipi, ‘‘upādānavippayuttaanupādāniyā’’tipi."
+    }
+  ]
+}

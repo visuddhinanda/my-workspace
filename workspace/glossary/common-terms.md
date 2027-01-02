@@ -5,7 +5,7 @@
 ## 体例
 
 - 来源：[`vinaya-terms.md`](vinaya-terms.md)、[`abhi-terms.md`](abhi-terms.md)、[`buddhist-terms.md`](buddhist-terms.md)、[`proper-names.md`](proper-names.md)。由 claude-opus-5-5 整理，2026-12-27。共 4746 条。
-- 入选条件：①该词在**收录它的每一张表里**都只有一行、类为 1（律藏表为 tag 空且非重定向行）；②经 WikiPali 语料检索复核（经、律、论各取例句，快照见 [`snapshots/search.jsonl`](snapshots/search.jsonl)），确认任何位置都是术语、无歧义；③复核中无待定事项。只满足①的词放在 [`common-terms-candidates.md`](common-terms-candidates.md)。任一表里有 tag、有非术语行或是异写重定向的，都不收。律藏表 tag 空只表示律中无歧义，其中器物、饮食、身体残疾等在经论里是普通词的（如鞋、斧、粥、池塘）另行剔除。
+- 入选条件：①该词在**收录它的每一张表里**都只有一行、类为 1（律藏表为 tag 空且非重定向行）；②经 WikiPali 语料检索复核（经、律、论各取例句，快照见 [`snapshots/words/`](snapshots/words/)），确认任何位置都是术语、无歧义；③复核中无待定事项。只满足①的词放在 [`common-terms-candidates.md`](common-terms-candidates.md)。任一表里有 tag、有非术语行或是异写重定向的，都不收。律藏表 tag 空只表示律中无歧义，其中器物、饮食、身体残疾等在经论里是普通词的（如鞋、斧、粥、池塘）另行剔除。
 - 同词多表译名不同时，按 律 → 佛学 → 论 → 专名 的顺序取第一张表的译名与解释；「来源」列列出收录它的全部表。
 - 词频：WikiPali `GET /v2/case` 同算法（首选词根全部词形的词次合计）；无数据的排在最后。
 - 解释价值：「低」＝一般读者看得懂，无需解释；「中」＝常听说但需一句话说明（专名默认为中）；「高」＝佛教专门概念，不解释看不懂。非术语行不评。由 claude-opus-5-5 评定，用户尚未确认。取自译名与解释所来自的那张表。

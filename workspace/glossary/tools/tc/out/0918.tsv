@@ -1,0 +1,14 @@
+KEEP	nandigāma	63-5671 大史：杜多伽摩尼进军中于难提村（nandigāmamhi）杀难提迦，现行行与语料一致
+ROW	navanandā			navananda		词尾复数形，见 navananda	204-653 navanandānaṃ 属格复数，主词头改用词干 navananda
+ROW	navananda	1			九难陀	旃陀掘多之前相继统治的九位难陀王	204-653 dasabhātukānaṃ…navanandānaṃ dvevīsati, candaguttassa…（王统年数）；原解释「见 Nanda（20）」无用，改写
+ROW	naḷasākiyā	1			那拉释迦族	毗卢择迦屠释迦时持芦苇得免者之称	122-1040 naḷaṃ gahetvā ṭhitā naḷasākiyā nāma jātā（与 tiṇasākiyā 并列）
+ROW	naḷini-jātaka			niḷinikājātaka		连字符旧词头，见 niḷinikājātaka	语料无此形；WikiPali 本生标题第526为 Niḷinikājātaka（toc/jataka_names.json），词头不用连字符
+ROW	nevasaññānāsaññāyatanapaccavekkhaṇā			nevasaññānāsaññāyatanapaccavekkhaṇa		非词干形，见 nevasaññānāsaññāyatanapaccavekkhaṇa	69-2892 形为 …paccavekkhaṇaṃ（中性），词干以 -a 结尾
+ROW	nevasaññānāsaññāyatanapaccavekkhaṇa	1			非想非非想处省察	发趣论所缘缘中出定后省察非想非非想处禅	69-2892 mahaggatārammaṇo…ārammaṇapaccayena…nevasaññānāsaññāyatanapaccavekkhaṇaṃ paccavekkhati
+KEEP	nevasekkhanāsekkhamūlaka	69-2264 发趣论 nevasekkhanāsekkhamūlake tīṇi，以非有学非无学为根的门，现行行可用
+KEEP	nevasekkhanāsekkhādhipati	69-2341 发趣论增上缘下 nevasekkhanāsekkhādhipati sampayuttakānaṃ khandhānaṃ…，现行行可用
+ROW	niganthā			nigaṇṭha		nigaṇṭha 的版本异读拼写	164-550 正文 nigaṇṭhā，niganthā 仅为 syā. ka. 异读；192-1321 列举外道名单中同为此误拼；主词头 nigaṇṭha（总表暂无，需另立）
+VAR	niganthā	niganthā（syā. ka.，164-550 nigaṇṭhā 之异读）
+KEEP	nikkathaṃkatha	97-1677 kathaṃkathāto nikkhanto ti nikkathaṃkatho，离疑，普通词
+KEEP	nikumba	152-1623 弥兰陀问列举诸国 sakkayavana…nigumbepi [nikumbepi (sī. syā. pī.)]…kāsikosala，国名无误；CST 正文作 nigumba
+VAR	nikumba	nigumba（CST 正文，152-1623）；nikumba（sī. syā. pī.）

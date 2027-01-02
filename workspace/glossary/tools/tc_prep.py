@@ -2,7 +2,7 @@
 """总表语料校对：为一批词生成 LLM 输入（tc/in/NNN.md）。
 用法：python3 tc_prep.py NNN 词1 词2 …
 材料：总表现行行、指向本词的重定向、用户已审记录、词形、本地 CST 随机 20 例（tc/kwic.jsonl）、
-WikiPali 搜索缓存（snapshots/search.jsonl / search_pn.jsonl）。两者都没有样本时现场 wikipali search（每次后 sleep 2，加锁）。"""
+WikiPali 搜索快照（snapshots/words/<拼写>.jsonl，见 snap.py）。两者都没有样本时现场 wikipali search（每次后 sleep 2，加锁）。"""
 import sys, os, re, json, subprocess, time, fcntl, unicodedata
 T = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(T)
 N = lambda s: unicodedata.normalize('NFC', s.strip())
@@ -39,15 +39,17 @@ for fn in ['user_review_log.tsv', 'strict_user.tsv', 'variant_user.tsv']:
 
 def jl(path):
     out = {}
-    if os.path.exists(path):
-        for l in open(path, encoding='utf-8'):
+    import snap
+    src = snap.lines(path) if path in ('search', 'search_pn', 'fresh') else (open(path, encoding='utf-8') if os.path.exists(path) else [])
+    if True:
+        for l in src:
             try:
                 d = json.loads(l)
                 if N(d['word']) in W: out[N(d['word'])] = d
             except Exception: pass
     return out
-kw = jl(T + '/tc/kwic.jsonl'); sc = jl(G + '/snapshots/search.jsonl'); sp = jl(G + '/snapshots/search_pn.jsonl')
-fresh = jl(T + '/tc/search_fresh.jsonl')
+kw = jl(T + '/tc/kwic.jsonl'); sc = jl('search'); sp = jl('search_pn')
+fresh = jl('fresh')
 
 def wp_search(w):
     with open('/tmp/wikipali_api.lock', 'w') as lk:
@@ -57,7 +59,7 @@ def wp_search(w):
     try: d = json.loads(r.stdout)
     except Exception: d = None
     rec = {'word': w, 'time': time.strftime('%F %T'), 'result': d}
-    open(T + '/tc/search_fresh.jsonl', 'a', encoding='utf-8').write(json.dumps(rec, ensure_ascii=False) + '\n')
+    import snap; snap.append('fresh', rec)
     return rec
 
 def clean(h):

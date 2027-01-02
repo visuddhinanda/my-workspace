@@ -1,0 +1,14 @@
+`abrahmacariya.md` is marked in place: marks went from 26 to 179, and `term_mark_check.py` passes (Pali italics, templates and the protected frontmatter fields are unchanged; every new mark and tag exists in the master table). Headings, book titles in 《》 and the 相关条目 list are untouched.
+
+The log is at `termmark/log/abrahmacariya.tsv`, with no `MISSING` lines.
+
+Judgement calls worth a glance:
+
+- **Headword itself:** `非梵行` is marked everywhere except where it is the subject of its sentence (the opening definition, “非梵行”即…, 非梵行有四支, 以贪、痴为根, and similar).
+- **`brahmacariya` tag:** I used `@不淫` in two places — “梵行削减非梵行” (130-910) and “离淫欲称为梵行” (125-1378) — and the untagged default elsewhere.
+- **`magga`:** “以道入道” and “三道” take `@律`; “道” as a synonym of 梵行 in the 《吉祥经》 gloss takes the untagged default.
+- **`淫欲` → `[[methuna]]`:** “淫欲法” (methunadhamma) and “行淫之心 / 为行淫” (sevana) are left unmarked.
+- **`阿拉汉`:** marked as `[[arahanta]]` (类 1) rather than `[[arahant]]`; both are candidates.
+- **`偷盗`:** marked as `[[adinnādāna]]` rather than the duplicate headword `adinnādānā`.
+- **Left unmarked as unsure:** 邪淫, 无贪, 驱出, 果报, 出家后, 身的清净, and “离” (veramaṇī) used as a verb.
+- **`巴拉基咖`:** not in the candidate list, so the plain-text occurrences stay unmarked; the existing `[[pārājika]]` is kept.

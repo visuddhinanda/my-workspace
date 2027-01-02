@@ -1,0 +1,101 @@
+[
+  {
+    "id": "e7668f48-e58b-4dae-a517-729d9b2a375a",
+    "content": "<span>‘‘ Piṇḍapātaṃ<code>M0.380</code> caritvāna , daṇḍamolubbha dubbalā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Piṇḍapātaṃ<code>M0.380</code> caritvāna , daṇḍamolubbha dubbalā ;</span></span></span>\n",
+    "book": 163,
+    "paragraph": 88,
+    "word_start": 2,
+    "word_end": 10,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "48bcdbfd-019f-45a8-9382-7f745d5366df",
+    "content": "<span>Vedhamānehi gattehi , tattheva nipatiṃ chamā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Vedhamānehi gattehi , tattheva nipatiṃ chamā ;</span></span></span>\n",
+    "book": 163,
+    "paragraph": 89,
+    "word_start": 2,
+    "word_end": 8,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "501c6957-a009-4cc9-b9cd-c6708fcf3b63",
+    "content": "<span>Disvā<code>T0.445</code> ādīnavaṃ kāye , atha cittaṃ vimucci me ’’ ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Disvā<code>T0.445</code> ādīnavaṃ kāye , atha cittaṃ vimucci me ’’ ti .</span></span></span>\n",
+    "book": 163,
+    "paragraph": 90,
+    "word_start": 2,
+    "word_end": 14,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

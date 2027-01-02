@@ -1,0 +1,24 @@
+**Files written** (in `../encyclopedia/`):
+- `dhamma@教法.md`
+- `dhamma@论.md`
+- `dhamma@所缘.md`
+- `dhamma@律学.md` (new tag, proposed via ADDSENSE)
+- `dhamma@消歧义.md`
+
+Intermediate files are in `enc_work/dhamma/`. All 65 Pali quotes were checked by program as exact substrings of `wikipali get` output.
+
+**Sense decision:** ambiguous, four term senses plus a confirmed non-term use.
+- **教法:** the taught and learned Dhamma, and the supramundane dhamma realised through it (214-167, 64-1312, 124-1084).
+- **论:** phenomena bearing their own nature (96-846). This is by far the dominant sense: 30/30 in the abhidhamma mūla sample and about 28/30 in the sutta mūla sample.
+- **所缘:** the object of mano, i.e. dhammāyatana (170-459, 74-569).
+- **律学 (new):** the classed offences of the Pātimokkha, which the commentary glosses as āpattiyo (207-21, 207-1298).
+- **Non-term use exists:** the compound-final "of the nature of …" (168-137), good conduct or merit (148-5616), propriety (16-2922), custom (205-1232), and fact or cause (217-2713, 96-842).
+
+The entries rest on a sample, not the full 82,725 occurrences: the commentarial definition passages plus the first 30 mūla hits each for sutta, vinaya and abhidhamma. Each entry states this at the end.
+
+**Verdict lines:** 9 appended to `enc_verdicts.tsv`: CAT (unchanged at 4), ADDSENSE 律学, EX ×3, TAG, ZH, OK ×2.
+
+Three of them are LOW confidence and need your call:
+- **TAG:** 论 is the dominant sense, so by the empty-tag rule it should lose its tag. I kept `dhamma@论` because existing entries already use that mark widely.
+- **ZH:** 所缘 sense 法所缘 → 法, since 法所缘 is already the rendering of `dhammārammaṇa`.
+- **EX (非术语 row):** vinaya `dhammena` ("lawfully", about 11 of the 30 vinaya sample hits) is filed under non-term for now. If you treat 如法 as a vinaya term, it needs its own sense.

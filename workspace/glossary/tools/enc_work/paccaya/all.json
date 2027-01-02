@@ -1,0 +1,47 @@
+{
+  "count": 12459,
+  "rows": [
+    {
+      "book": 142,
+      "paragraph": 349,
+      "rank": 1595980,
+      "paliTitle": "Kathinaatthatādivaṇṇanā",
+      "path": [
+        {
+          "book": 160,
+          "paragraph": 160,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 142,
+          "paragraph": 3,
+          "title": "(SP) Parivāra-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 142,
+          "paragraph": 346,
+          "title": "Kathinabhedaṃ",
+          "level": 2
+        },
+        {
+          "book": 142,
+          "paragraph": 347,
+          "title": "Kathinaatthatādivaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 349,
+          "title": "pari.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/142-347/read#349",
+      "highlight": "404. <b>Payogassā</b>ti cīvaradhovanādino sattavidhassa pubbakaraṇassatthāya yo udakāharaṇādiko payogo kayirati, tassa payogassa. <b>Katame dhammā anantarapaccayena <mark>paccayo</mark></b>ti anāgatavasena anantarā hutvā katame dhammā <mark>paccayā</mark> hontīti attho. <b>Samanantarapaccayenā</b>ti suṭṭhu anantarapaccayena, anantarapaccayameva āsannataraṃ katvā pucchati. <b>Nissayapaccayenā</b>ti uppajjamānassa payogassa nissayaṃ ādhārabhāvaṃ upagatā viya hutvā katame dhammā <mark>paccayā</mark> hontīti attho. <b>Upanissayapaccayenā</b>ti upetena nissayapaccayena; nissayapaccayameva upagatataraṃ katvā pucchati. <b>Purejātapaccayenā</b>ti iminā paṭhamaṃ uppannassa paccayabhāvaṃ pucchati. <b>Pacchājātapaccayenā</b>ti iminā pacchā uppajjanakassa paccayabhāvaṃ pucchati. <b>Sahajātapaccayenā</b>ti iminā apubbaṃ acarimaṃ uppajjamānānaṃ paccayabhāvaṃ pucchati. <b>Pubbakaraṇassā</b>ti dhovanādino pubbakaraṇassa. <b>Paccuddhārassā</b>ti purāṇasaṅghāṭiādīnaṃ paccuddharaṇassa. <b>Adhiṭṭhānassā</b>ti kathinacīvarādhiṭṭhānassa. <b>Atthārassā</b>ti kathinatthārassa. <b>Mātikānañca palibodhānañcā</b>ti aṭṭhannaṃ mātikānaṃ dvinnañca palibodhānaṃ. <b>Vatthussā</b>ti saṅghāṭiādino kathinavatthussa; sesaṃ vuttanayameva."
+    }
+  ]
+}

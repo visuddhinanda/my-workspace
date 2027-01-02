@@ -1,0 +1,19 @@
+`abyāpāda.md` is marked in place and the log is written to `termmark/log/abyāpāda.tsv`. `term_mark_check.py` passes (marks 17 → 190; Pali, templates and frozen frontmatter fields unchanged).
+
+Things you may want to look at:
+
+- **Three candidates could not be marked.** `brahmavihāra`, `kusalamūla` and `kusalakammapatha` are in the candidate list but have no row in `master-terms.md`, so 四梵住, 善根 and 十善业道 are left as plain text.
+- **One MISSING line: `dhammapada`.** The master table only has the book sense (小部第二部), but the entry uses 法句 as in 四法句 (*cattāri dhammapadāni*, 95-1438). All 法句 are left unmarked.
+- **Compounds split into two marks.** `abyāpādavitakka`, `nekkhammavitakka` and `avihiṃsāvitakka` are not candidates, so 无瞋恚寻 became `[[abyāpāda]][[vitakka]]`, and likewise for 出离寻 and 不害寻. 三善寻 / 三善界 / 善法 / 欲界善心 got `[[kusala]]` on the 善 in the same way.
+- **Existing marks lost their Chinese gloss.** `[[byāpāda]]（瞋恚）`, `[[adosa]]（无瞋）` and `[[mettā]]（慈）` are now just the mark, following the abrahmacariya log.
+- **Tag choices.**
+  - `[[sāḷha@人名]]`: the Sāḷhasutta interlocutor is Migāra's grandson.
+  - `[[dhamma@论]]`: for 善法.
+  - `[[upekkhā@心所]]`: for the supplied 〔舍〕.
+- **Deliberately unmarked.**
+  - The headword where it is the sentence subject, and in headings.
+  - 出离 in the last section and in 从瞋恚中出离, which renders *nissaraṇa* / *nissaṭa*, not `nekkhamma`.
+  - 法 in 无瞋恚是法, where the sense is unclear.
+  - 贪 in 害、不乐、贪, which is *rāga*, not `lobha`.
+
+The log gives the reason for each replacement type.

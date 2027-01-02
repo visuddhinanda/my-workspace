@@ -1,0 +1,10 @@
+I checked all 10 words and wrote the results to `tools/tc/out/0197.tsv`. Counts: KEEP 5 / ROW 5 words (6 rows) / VAR 0 / ASK 1.
+
+- **Kept as they are (5):** evaṃnāma, sahagata, ummujjati, vibhajitabba, nikāmalābhī. The corpus samples agree with the current rows.
+- **Hyphenated spellings turned into redirects (3):** pacceka-bodhi, samādhi-sambojjhaṅga and passaddhi-sambojjhaṅga all get 0 hits in the corpus. Each now points to its unhyphenated form, following how upekkhā-sambojjhaṅga is already handled.
+- **Question for you (ASK):** pacceka-bodhi now redirects to paccekabodhi, but the master table has no paccekabodhi headword yet. The corpus has it in 150 passages (e.g. 103-845, 97-1606, 107-1094). Should I add paccekabodhi as a class 1 term, 独觉菩提?
+- **ṭhānaso:** I only rewrote the explanation. Besides "immediately" (121-626), it also means "by way of its ground/condition" when paired with hetuso (164-451; 173-1656 says ṭhāna here means paccaya).
+- **rādhā:** The corpus shows three changes are needed:
+  - I removed "the elder Rādha is translated the same way". The elder's forms (rādhaṃ, rādhe) belong to the masculine rādha, which already has its own headword, 喇特.
+  - The name row now only covers Paduma Buddha's chief female disciple (145-1573, 108-2409).
+  - The non-term row was wrong: in the grammar books rādhā appears as an example feminine noun ending in -ā ("kathā niddā sudhā rādhā", 17-237, 22-765), not as the root rādha.

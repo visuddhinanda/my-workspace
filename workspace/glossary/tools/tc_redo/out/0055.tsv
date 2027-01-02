@@ -1,0 +1,25 @@
+ROW	kapijātaka	2	第250		猴本生	本生第250篇（二集）	148-1726 250. kapijātakaṃ；148-1733 品尾
+ROW	kapijātaka	2	第404		猴本生	本生第404篇（七集）	148-4246 404. kapijātakaṃ；148-4268 品尾
+ROW	khemārāma	2	韦沙布佛		凯马园	《佛种姓》中韦沙布佛般涅槃之园	145-2755 vessabhū…khemārāmamhi nibbuto；53-147 佛塔史同
+ROW	khemārāma	2	拘留孙佛		凯马园	《佛种姓》中拘留孙佛般涅槃之园	145-2837 kakusandho…khemārāmamhi nibbuto；53-151 佛塔史同；38-24 Khemārāma Migadāya 所指不明，暂不立行
+ROW	khemārāma	2	寺名		凯马园	《大史》中斯里兰卡寺院名	63-5660 Duṭṭhagāmaṇi 品：…khemārāmoti vuccati
+ROW	kittisirimegha	2			吉帝吉祥云	《小史》中南地统治者，波罗迦摩巴忽一世之叔	63-15088 四王行品；63-15447 接管兄长之国；63-15544、63-15571
+ROW	kittisirimegha	2	国王		吉帝吉祥云	《小史》八王品中受灌顶的早期斯里兰卡国王	63-10463 Aṭṭharājaka 品：tathābhisitto so kittisirimegho narādhipo
+ROW	kumārapetavatthu	2	小品		童子饿鬼事	《饿鬼事》第三小品第5则	161-1474 Cūḷavaggo 5. Kumārapetavatthu；161-1508 品尾；127-1996 义注（舍卫城弃婴）
+ROW	kumārapetavatthu	2	大品		童子饿鬼事	《饿鬼事》第四大品第6则	161-2415 Mahāvaggo 6. Kumārapetavatthu；161-2438 品尾
+ROW	kuruṅgamigajātaka	2	第21		羚羊本生	本生第21篇（一集）	148-119 21. kuruṅgamigajātakaṃ；148-123 品尾
+ROW	kuruṅgamigajātaka	2	第206		羚羊本生	本生第206篇（二集）	148-1344 206. kuruṅgamigajātakaṃ；148-1351 品尾；122-2560 法句义注引（jā.1.2.111）
+ROW	kākajātaka	2	第140		乌鸦本生	本生第140篇（一集）	148-780 140. kākajātakaṃ；148-784 品尾
+ROW	kākajātaka	2	第146		乌鸦本生	义注对第146篇海乌鸦本生的称呼	122-3766 法句义注五老比库事 imaṃ kākajātakaṃ，前句 122-3765 引 jā.1.1.146 pūrateva mahodadhī
+VAR	kākajātaka	148-4032 第395篇 pārāvatajātakaṃ 异读 kākajātakaṃ（sī. pī.）、maṇijātakaṃ（syā.）
+ASK	kākajātaka	110-1602 鸽本生义注说贪吃比库事见「navakanipāte kākajātake」，九集中无以 kākajātaka 为题者（疑指第434篇 cakkavākajātaka 或误指第395篇），是否另立一行？
+ROW	mahāsumana	2	天王		大须摩那	《佛塔史》中须摩那峰天王，向佛求礼拜物	53-374 mahāsumana deviṇdo pūjiyaṃ yāci
+ROW	mahāsumana	2	居士子		大须摩那	《法句义注》中大蒙达居士长子，小须摩那之兄	122-4732 mahāmuṇḍassa upāsakassa mahāsumano cūḷasumanoti dve puttā；122-4733 阿那律不收他作沙马内拉
+ROW	mahāsumana	2	长老		大须摩那	拘那含佛留在楞伽岛的长老	138-443 善见律第三结集论：拘那含佛 mahāsumanaṃ nāma theraṃ dīpe ṭhapetvā
+ROW	mahāsāgara	3	国王		大海王	本生、饿鬼事义注中北秣菟罗王，沙竭罗、优波沙竭罗之父	113-731 瓶贤者本生 uttaramadhurāya mahāsāgaro nāma rājā；127-1102 同一人。按新规则删「其他」笼统行：lemma 检索全部 4 处只有此王与普通义，无其他同名者（非用户 EXCLUDE 决定的改动，仅删空行）
+ROW	mahāsāgara	3	非术语		大洋（泛指）	作普通词时泛指大海	107-1698 mahāsamuddaṃ mahāsāgaraṃ；206-414 mahāsāgaraṃ bandhantena
+ROW	māgaṇḍiya	2	婆罗门		摩犍提	俱卢国婆罗门，摩犍提女之父；《经集·摩犍提经》对话者	149-989、149-1008 大义释 tassa brāhmaṇassa nāmaṃ；122-651 法句义注沙马瓦帝事
+ROW	māgaṇḍiya	2	游方者		摩犍提	《中部·摩犍提经》中于劫摩沙昙与佛问答的游方者	165-589、165-613 māgaṇḍiyo paribbājako；131-674 中部义注；193-426 复注 dve māgaṇḍiyā 明言有两位，故取代「其他」行
+ROW	nanduttara	2	青年		难陀上	《大史》舍利安置品中恒河边青年，索努达拉长老前世	63-6919 nanduttaro…gaṅgātīramhi māṇavo；63-6945
+ROW	nanduttara	2	佛子		难陀上	《佛种姓》中那罗陀佛之子	145-1656 那罗陀佛种姓 vijitasenā nāma nārī, nanduttaro nāma atrajo
+ROW	nanduttara	2	宫殿		难陀上	《佛种姓义注》中波头摩佛在家时三宫殿之一	108-2355 波头摩佛种姓注 nanduttara-vasuttara-yasuttarānāmakā tayo pāsādā。另：106-1312、163-380 nanduttarā therī 为女性长老，长音另一词，不并入

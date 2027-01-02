@@ -1,0 +1,13 @@
+KEEP	tadārammaṇacitta	179-526 ekādasa tadārammaṇacittāni；67-417；194-560 均为心路中彼所缘心，单一术语义
+KEEP	uddhambhāgiyasaṃyojana	67-1647、179-2486 五上分结（色贪无色贪慢掉举无明）；133-431 dibbayoga＝五上分结；单一术语义
+ROW	thīnamiddha	1			昏沉睡眠	五盖之一。	164-322、164-1368 五盖套语；82-61、88-89 五盖。注意：CST 通行拼写为 thinamiddha（wikipali search --lemma thinamiddha 命中 379 段，如 99-212、96-1801、132-602），thīnamiddha 仅 29 处且多为异读（sī. syā. kaṃ. pī.）；总表无 thinamiddha 词头，建议主词头改为 thinamiddha、本词改重定向（vigatathīnamiddha、thīnamiddhanīvaraṇa 同理）
+VAR	thīnamiddha	thinamiddha（CST 正文）；thīnamiddha（sī. syā. kaṃ. pī.）
+KEEP	dukkhāpaṭipadā	191-424、179-33 四行道 dukkhāpaṭipadā dandhābhiññā/khippābhiññā；100-1478 释义；73-612 异读 dukkhapaṭipadaṃ（已有重定向）
+VAR	dukkhāpaṭipadā	dukkhapaṭipadā（73-612 CST 正文；dukkhāpaṭipadā bahūsu）
+KEEP	naggavagga	139-1180、202-837、207-2385 比库尼波逸提第三品；207-2387 naggā 学处；样本全部为此义
+ROW	paṭikkūlasaññā	1			厌逆想	观所缘可厌逆的想，多指「于食厌逆想」业处。	64-2067、66-1469 āhāre paṭikkūlasaññā 业处；184-335 sarīre paṭikkūlasaññaṃ 于身厌逆想。注意：wikipali search --lemma paṭikūlasaññā 命中 50 段（根本经典十想、七想等套语），paṭikkūla 形 23 段多在清净道论系，且 92-148 paṭikkūlasaññā 为异读（sī. syā. pī.）；总表无 paṭikūlasaññā 词头，建议主词头改为 paṭikūlasaññā、本词改重定向
+VAR	paṭikkūlasaññā	paṭikūlasaññā（CST 根本正文）；paṭikkūlasaññā（sī. syā. pī.）
+KEEP	hasituppādacitta	179-1272 词义；179-1548 khīṇāsavānaṃ；67-406、175-485 世尊微笑由生笑心起；120-1145 十八无因心之一
+ROW	accima	0	非术语		有焰的、火	作普通词时 accimant「具火焰的」，修饰火，或作火的异名	165-1335、165-1633 aggi accimā ceva vaṇṇavā ca pabhassaro；66-1574 accimato＝aggissa；9-120、16-210 火的异名。原「阿吉马王（大选王后裔）」行：lemma accimant 44 段、accimā/accimo/accimassa 检索及 mahāneru 王统检索均无国王 Accimā，按规则删除
+KEEP	attakilamatha	210-136、204-843 自我折磨；64-1223、120-203 与 kāmasukha 并为两边；131-707 abhavo＝attakilamatho；单一术语义
+KEEP	bojjhaṅgasaṃyutta	137-125、171-415 saṃyuttanikāya 大品第二相应；97-1159 saṃ. ni.5.182 起；相应部第四十六相应无误

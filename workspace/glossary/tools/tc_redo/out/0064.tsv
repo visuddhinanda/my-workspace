@@ -1,0 +1,15 @@
+ROW	vegabbhari	1			维当巴利	外道弟子天子，于竹林访佛并说偈	167-1271 诸外道弟子天子名单（异读 veṭambarī）；167-1288 对阿戈达咖说偈；195-761 复注；语料中无其他同名者，删「其他」行
+VAR	vegabbhari	veṭambarī（sī. syā. kaṃ. pī.）
+ROW	vījamāna	0	非术语		扇着	作普通词时义为正在扇风的（vījati 现在分词），亦拼 bījamāna	59-9378 在前扇风；90-130 阿难为佛扇风（异读 bījayamāno）；检索 vījamāna/bījamāna 各形未见名为扇王的国王，删国王行
+ROW	yūthikapupphiya	2	第17品		素馨花长老	长老譬喻第17品（Supāricariya品）第7篇的长老	143-6756 第17品第7篇 Yūthikapupphiyattheraapadāna；143-6771 结语；原行「两位同名」合为一行，按新规则拆分
+ROW	yūthikapupphiya	2	第20品		素馨花长老	长老譬喻第20品（Tamālapupphiya品）第10篇的长老	143-7397 第20品第10篇 Yūthikapupphiyattheraapadāna；143-7412 结语
+ROW	amaragiri	1			不死山宫	过去佛阿达达西（Atthadassī）在家时三座宫殿之一	145-2120 佛种姓·阿达达西佛章 Amaragiri sugiri vāhanā 三宫；108-2937 义注同列三宫；原解释未写明是哪位佛，补明
+ROW	ariyālaṅkāra	2	长老		阿利耶兰咖拉	缅甸长老，精于语法（界与词缀），为国王之师	62-648 ariyālaṅkāratthero 精于 dhātupaccayavibhāga，后为王师；62-672 同一长老
+ROW	ariyālaṅkāra	2	沙马内拉		阿利耶兰咖拉	缅甸沙马内拉，随维马拉卓帝等比库出使	62-885 saddhiṃ ariyālaṅkārena nāma sāmaṇerena
+KEEP	aruna	212-1406 kāye aruno vā makkhanaṃ：aruno 为 aru（伤口）属格，非人名；现行非术语行正确
+KEEP	aruṇaka	143-4411 aruṇavā 的 sī. 本异读 aruṇakā（七位同名转轮王），重定向 aruṇavā 合适
+VAR	aruṇaka	143-4411 aruṇavā 异读 aruṇakā（sī.）、aruṇasā（syā.）
+KEEP	asitadevala	131-1199 阿萨拉亚那经义注 so ahaṃ asitadevalo：唯一一处，即该经中的古仙人（菩萨前身），无同名者
+KEEP	cātumāsika	107-1315、125-327 oropayitvā 偈 cātumāsikabrahmadatto（见科维拉树）；107-1382、125-433 ohārayitvā 偈 aññopi cātumāsikabrahmadatto（每四月游园）——两王已分行；209-2021 cātumāsikā 作普通词（四个月的）
+KEEP	cūlavagga	157-819 cūḷavaggo 的 pī. 本异读 cūlavaggo，重定向 cūḷavagga 合适
+VAR	cūlavagga	157-819 cūḷavaggo 异读 cullavaggo（sī.）、cūlavaggo（pī.）

@@ -1,0 +1,25 @@
+The entry is marked (12 → 209 marks) and the log is written, but `term_mark_check.py` still reports `FAIL：斜体巴利改变`, so `run_termmark.sh` will restore the backup unless the checker is fixed.
+
+## Why the checker fails
+
+The failure is a false positive. The checker's italic pattern `\*[^*\n]+\*` mis-pairs asterisks on any line that starts with a `**粗体小标题**`. From there on it treats the Chinese text between two Pali quotes as "italic", so any mark on such a line counts as a Pali change. This is almost certainly what rejected the earlier attempt too.
+
+My own comparison shows nothing protected was touched:
+- all 43 italic Pali spans, 116 templates, 47 《》 titles, 8 headings and 11 bold lead-ins are identical;
+- the four frontmatter fields and the 相关条目 section are identical;
+- the checker's own pattern passes once bold spans are stripped first.
+
+I did not edit the checker, since the task limits me to the entry and the log. The fix is to exclude `**…**` before matching italics, e.g. `(?<!\*)\*(?!\*)[^*\n]+\*(?!\*)`.
+
+## Marking choices worth knowing
+
+- **Headword**: `桑咖地谢沙` is marked 45 times. It is left plain in the opening definition sentence, where it stands alone as the quoted word being explained, in the "称为／所以是桑咖地谢沙" naming sentences, and in headings and bold lead-ins.
+- **Bold lead-ins** (e.g. `**比库十三条。**`): left unmarked, treated like headings.
+- **`犯`**: marked as `[[āpajjati]]` 15 times, including where the Pali has no verb (e.g. "犯桑咖地谢沙" for *tassa saṅghādiseso*). `初犯即成` is left as a fixed label.
+- **`泄精`**: "故意泄精" and "故意的泄精" are replaced whole by `[[sukkavissaṭṭhi]]`, because the glossary's Chinese already includes "故意".
+- **`这一类罪`**: where it translates *āpattinikāya*, it became `这[[āpattinikāya]]`.
+- **Not in the candidate list, so not marked**: `巴帝摩卡` (pātimokkha), `出罪` (abbhāna) and `粗罪` (duṭṭhulla, which is also absent from the master table). The three existing marks in the opening quote, `[[parivāsa]]（别住）`, `[[mānatta]]（马那达）` and `[[abbhāna]]（出罪）`, are untouched, so `parivāsa` and `abbhāna` there remain untagged although both have two senses.
+- **Left unmarked as unsure**: `瞋恚〔谤〕`, `诵文`, `刹那`, `一人／这人`, `比库尼分别` (a book name).
+- **MISSING**: two log lines for `dhamma` in the Vinaya sense of "rule/offence" ("法"指罪, "桑咖地谢沙法"), at 207-1372 and 214-2292.
+
+The two marks I am least sure of are `三个[[pada@语法]]` and `"粗"[[sadda@语法]]的意义`; they fit the sense, but the first will display as "词/句".

@@ -1,0 +1,6 @@
+KEEP 2 / ROW 8 词 / VAR 0 / ASK 0
+
+- kālaka 改成重定向到 kāḷaka。它现在的两行（财官「迦罗咖」和非术语「黑色的」）要移到 kāḷaka 下，但总表里还没有 kāḷaka 这一条，需要另建。
+- moha-carita 改成重定向到 mohacarita，做法和 rāga-carita 一样。它的「痴行者」行要移到 mohacarita 下，而总表里也还没有 mohacarita 这一条。
+
+结果在 `out/0252.tsv`。

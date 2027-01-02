@@ -1,0 +1,101 @@
+[
+  {
+    "id": "025e7a40-90bb-45d6-8e5d-8988f53a93d1",
+    "content": "<span>‘‘ Aparehipi , bhikkhave , tīhaṅgehi samannāgataṃ pabbājanīyakammaṃ dhammakammañca hoti , vinayakammañca , suvūpasantañca .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Aparehipi , bhikkhave , tīhaṅgehi samannāgataṃ pabbājanīyakammaṃ dhammakammañca hoti , vinayakammañca , suvūpasantañca .</span></span></span>\n",
+    "book": 216,
+    "paragraph": 155,
+    "word_start": 2,
+    "word_end": 17,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:49:20.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "1ba4edac-3dec-409f-b7fc-8b129dcc88b0",
+    "content": "<span>Āpattiyā kataṃ hoti desanāgāminiyā āpattiyā kataṃ hoti adesitāya āpattiyā kataṃ hoti … pe … codetvā kataṃ hoti , sāretvā kataṃ hoti , āpattiṃ āropetvā kataṃ hoti … pe … sammukhā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … paṭipucchā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … paṭiññāya kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe …<code>T1.47</code> āpattiyā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … desanāgāminiyā āpattiyā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … adesitāya āpattiyā kataṃ hoti , dhammena<code>V0.29</code> kataṃ hoti , samaggena kataṃ hoti … pe … codetvā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … sāretvā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe …<code>T1.48</code> āpattiṃ āropetvā kataṃ hoti , dhammena kataṃ<code>M0.31</code> hoti , samaggena kataṃ hoti – imehi kho , bhikkhave , tīhaṅgehi samannāgataṃ pabbājanīyakammaṃ dhammakammañca hoti , vinayakammañca , suvūpasantañca .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Āpattiyā kataṃ hoti desanāgāminiyā āpattiyā kataṃ hoti adesitāya āpattiyā kataṃ hoti … pe … codetvā kataṃ hoti , sāretvā kataṃ hoti , āpattiṃ āropetvā kataṃ hoti … pe … sammukhā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … paṭipucchā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … paṭiññāya kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe …<code>T1.47</code> āpattiyā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … desanāgāminiyā āpattiyā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … adesitāya āpattiyā kataṃ hoti , dhammena<code>V0.29</code> kataṃ hoti , samaggena kataṃ hoti … pe … codetvā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe … sāretvā kataṃ hoti , dhammena kataṃ hoti , samaggena kataṃ hoti … pe …<code>T1.48</code> āpattiṃ āropetvā kataṃ hoti , dhammena kataṃ<code>M0.31</code> hoti , samaggena kataṃ hoti – imehi kho , bhikkhave , tīhaṅgehi samannāgataṃ pabbājanīyakammaṃ dhammakammañca hoti , vinayakammañca , suvūpasantañca .</span></span></span>\n",
+    "book": 216,
+    "paragraph": 155,
+    "word_start": 18,
+    "word_end": 192,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:49:20.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "c770c5ce-d589-4af5-8df0-c7727a476d69",
+    "content": "<span>10. Dutiyanavakaṃ [ idaṃ navakaṃ porāṇapotthakesu avisuddhivaseneva āgataṃ , vuccamānatatiyanavakena ca saṃsaṭṭhaṃ . taṃ paṭivisodhakehi asaṃsaṭṭhaṃ katvā visuṃ patiṭṭhāpitaṃ . sīhaḷasyāmapotthakesu pana taṃ visuddhivaseneva āgataṃ . taṃ panevaṃ veditabbaṃ –§10- mūlāyavisuddhinavaka ( sī . syā .)§183. idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo … pe … parimāṇāyo paṭicchannāyo … pe … parimāṇāyo paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīhi .(1-3)§ idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati aparimāṇāyo appaṭicchannāyo … pe … aparimāṇāyo paṭicchannāyo … pe … aparimāṇāyo paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīti .(4-6)§ idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjatī parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi appaṭicchannāyo … pe … parimāṇāyopi aparimāṇāyopi paṭicchannāyo … pe … parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīhi .(7-9)§ mūlāya visuddhinavakaṃ niṭṭhitaṃ .]</span>",
+    "content_type": "html",
+    "html": "<span><span><span>10. Dutiyanavakaṃ [ idaṃ navakaṃ porāṇapotthakesu avisuddhivaseneva āgataṃ , vuccamānatatiyanavakena ca saṃsaṭṭhaṃ . taṃ paṭivisodhakehi asaṃsaṭṭhaṃ katvā visuṃ patiṭṭhāpitaṃ . sīhaḷasyāmapotthakesu pana taṃ visuddhivaseneva āgataṃ . taṃ panevaṃ veditabbaṃ –§10- mūlāyavisuddhinavaka ( sī . syā .)§183. idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyo appaṭicchannāyo … pe … parimāṇāyo paṭicchannāyo … pe … parimāṇāyo paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīhi .(1-3)§ idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjati parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati aparimāṇāyo appaṭicchannāyo … pe … aparimāṇāyo paṭicchannāyo … pe … aparimāṇāyo paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīti .(4-6)§ idha pana bhikkhave bhikkhu sambahulā saṃghādisesā āpattiyo āpajjatī parimāṇampi aparimāṇampi … pe … vavatthitampi sambhinnampi . so saṃghaṃ tāsaṃ āpattīnaṃ samodhānaparivāsaṃ yācati , tassa saṃgho tāsaṃ āpattīnaṃ samodhānaparivāsaṃ deti , so parivasanto antarā sambahulā saṃghādisesā āpattiyo āpajjati parimāṇāyopi aparimāṇāyopi appaṭicchannāyo … pe … parimāṇāyopi aparimāṇāyopi paṭicchannāyo … pe … parimāṇāyopi aparimāṇāyopi paṭicchannāyopi appaṭicchannāyopi . so saṃghaṃ antarāāpattīnaṃ mūlāyapaṭikassanaṃ yācati , taṃ saṃgho antarāāpattīnaṃ mūlāya paṭikassati dhammikena kammena akuppena ṭhānārahena , dhammena samodhānaparivāsaṃ deti , dhammena mānattaṃ deti , dhammena abbheti . so bhikkhave bhikkhu visuddho tāhi āpattīhi .(7-9)§ mūlāya visuddhinavakaṃ niṭṭhitaṃ .]</span></span></span>\n",
+    "book": 216,
+    "paragraph": 922,
+    "word_start": 2,
+    "word_end": 320,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:49:52.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

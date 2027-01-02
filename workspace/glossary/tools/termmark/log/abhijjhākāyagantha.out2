@@ -1,0 +1,13 @@
+The entry is marked (9 → 178 marks) and the log is written. I did not run the project's own validator, but my own check found every mark's headword and tag in `master-terms.md`, and italic Pali, `{{...}}` templates, headings, book titles and the four frozen frontmatter fields are byte-identical to before.
+
+- **Last run's failure:** `nāmakāya` and `rūpakāya` are in the candidate list but have no headword in the master table, so 名身 / 色身 are now left unmarked. I noted this in the log as plain rows, not as `MISSING` lines, since the sense isn't ambiguous — the headwords are simply absent.
+- **Headword left unmarked as subject:** 贪身系 is left as plain text in the opening definition and in sentences where it is the subject (e.g. 贪身系在八种…生起, 贪身系由阿拉汉道断). Everywhere else it is `[[abhijjhākāyagantha]]`.
+- **Split compounds:** 贪求身系 and 嗔恚身系 are written as two marks, `[[abhijjhā]][[kāyagantha]]` and `[[byāpāda]][[kāyagantha]]`. For 嗔恚身系 there is no compound headword among the candidates; for 贪求身系 the two marks follow the Pali, which writes it as two words.
+- **欲贪:** the two mentions of Brahmā's 欲贪 are `[[chandarāga]]`, on the strength of the candidate list and the earlier log's note for 96-2288, not a fresh check of the Pali. Where the Pali is clearly *kāmarāga* I used `[[kāmarāga]]`. Two places where I couldn't tell which word lies behind it (贪求与欲贪有区别, 断的是欲贪) are unmarked.
+- **Left unmarked as unsure:**
+  - 依处 (*vatthu*), which here means the basis of greed, not the Abhidhamma sense in the table.
+  - 色贪 / 无色贪.
+  - 身至念.
+  - Bare 系 / 四系 (*gantha* is not a candidate).
+
+Files changed: `encyclopedia/abhijjhākāyagantha.md` and `tools/termmark/log/abhijjhākāyagantha.tsv` only.

@@ -1,16 +1,3 @@
-para_cache/
-termmark/bak/
-termmark/cand/
-termmark/log/*.out*
-enc2/log/
-enc_work/
-STOP
-pipeline.log
-tc/kwic.jsonl
-tc/in/
-tc/log/
 tc/lock/
-tc/STOP
-tc_redo/in/
-tc_redo/log/
 tc_redo/lock/
+enc_work/lock/

@@ -1,0 +1,56 @@
+ROW	citta	4			心	经论通用，指心、心识；论中分八十九/一百二十一心。	74-1389 cittaṃ mano mānasaṃ；80-352 论中心
+ROW	citta	4	居士		质多	质多居士（Citto gahapati），马七伽桑达城在家弟子。	13-1766、15-2200 citto gahapati
+ROW	citta	4	象舍利弗		质多	质多象舍利弗比库，屡还俗后证阿拉汉（增支·长部布吒婆罗经）。	89-574、89-582 āyasmā citto hatthisāriputto；39-201 布吒婆罗经
+ROW	citta	4	本生		质多	质多桑布达本生中的质多贤者（菩萨）。	113-3916、113-3919 cittapaṇḍita（cittasambhūtajātaka）
+ROW	citta	4	老比库		质多	增支义注故事中因见王后而发狂的老出家质多长老。	99-106 cittatthero nāma vuḍḍhapabbajito
+ROW	citta	4	缅甸长老		质多	缅甸史传中凯都摩蒂城的质多长老。	62-690 cittattherā（ketumatīnagara）
+ROW	citta	4	星宿		角宿	二十七星宿之一，阳性形 citta 如 cittena nakkhattena。	9-2177 cittena nakkhattena
+ROW	citta	4	历法		制呾罗月	以角宿命名的月份，十二月之首（cittamāsa）。	9-192 cittamāsādayo；21-282 cittamāso tu rammako
+ROW	citta	4	非术语		缤纷	作形容词指斑斓、多彩、种种时不是术语。	沿用现行
+KEEP	thera	样本均为长老/对比库尊称（212-810 十腊以上为长老；122-1545、107-2256）；无同名专名，无需改
+ROW	devā	1			天	天界众生的总称	删「其他/提婆」行：本地语料检索 devā nāma 等 8 处均为「所谓天」（124-1584 三种天、199-720），无名为 Devā 的人；只剩一义改类1。107-843「evaṃ, devā」为 deva 呼格+ti，属 deva 陛下义
+ROW	gotama	2			乔达摩佛	二十五佛中最后一佛	照用户审定；165-548 bho gotama；108-2120 gotamo nāma buddho
+ROW	gotama	2	族姓		乔达摩	释迦族所属族姓（gotamagotta）。	删「另有同名者」：同名者已分行；15-2328、24-406 gotamagotta
+ROW	gotama	2	王舍城长老		乔达摩	长老偈一集乔达摩长老，王舍城婆罗门出身。	128-3262 rājagahe brāhmaṇakule … gotamo；162-769
+ROW	gotama	2	释迦长老		乔达摩	长老偈二集乔达摩长老，释迦王族出身，以族姓为名。	128-5360 sakyarājakule … gotamoti gottavaseneva；162-1283
+ROW	gotama	2	沙瓦提长老		乔达摩	长老偈十集「另一乔达摩」长老，沙瓦提婆罗门出身。	129-2521 aparassa gotamattherassa（dasakanipāta）
+ROW	gotama	2	斯里兰卡长老		乔达摩	斯里兰卡史传中受王供钵的乔达摩长老。	53-365 gotamattherassa nāma adāsi
+ROW	gotama	2	仙人		乔达摩	本生偈中被阿周那王所害的安吉罗娑·乔达摩仙人。	114-336、147-225 aṅgīrasaṃ gotamaṃ heṭhayitvā … tapassiṃ
+ROW	paṇḍita	4	本生		潘迪达	欺诈商人本生中菩萨为商人时之名，与阿帝潘迪达合伙。	110-2459 nāmaggahaṇadivase cassa paṇḍitoti nāmaṃ；110-2462 sādhu kho paṇḍito nāma na tveva atipaṇḍito
+ROW	paṇḍita	4	沙马内拉		潘迪达	法句义注中沙利子的弟子潘迪达沙马内拉。	122-1628 paṇḍito tveva nāmaṃ bhavissati；122-1615、122-1631 paṇḍitasāmaṇera
+ROW	paṇḍita	4	非术语		贤者	作普通词时指智者、贤人，绝大多数用法	153-1441、122-3567、100-172 paṇḍito thero 等均为普通义
+ROW	tissa	2	佛		帝思佛	二十四佛中第十七佛。	107-2683 tisso bhagavā；108-3146 tisso nāma mahāpuriso；128-861 tissassa sammāsambuddhassa。现行「多位长老…等同名」行已按新规则逐人拆开；样本中 tisso/tissa 多为数词「三」或 iti+assa（171-371、168-155），非本词
+ROW	tissa	2	佛表弟		帝思	佛姑母阿弥达之子帝思长老，长老偈一集、相应部帝思经。	128-1139 bhagavato pitucchāputto … tisso；169-523；122-221；206-338 amitā … tissatthero tassā putto；122-219~234 法句义注骄慢帝思（前生提毗罗）亦是此人
+ROW	tissa	2	卢卢瓦王子		帝思	长老偈一集另一帝思，卢卢瓦城王族出身，受频婆娑罗王画卷启发出家。	128-2421 roruvanagare rājakule nibbatti；162-560
+ROW	tissa	2	王舍城长老		帝思	长老偈二集帝思长老，王舍城婆罗门出身。	128-3514 rājagahe brāhmaṇakule … tissoti laddhanāmo；162-842
+ROW	tissa	2	梵天		帝思	比库帝思死后生梵天界，与大目犍连对话（增支）。	89-240、90-388 tisso nāma bhikkhu … tisso brahmā
+ROW	tissa	2	目犍连子		帝思	梵天帝思，转生为目犍连子帝思长老（律义注因缘）。	138-245 tissaṃ nāma mahābrahmānaṃ；138-248；138-266 tisso sāmaṇero
+ROW	tissa	2	阿育王弟		帝思	阿育王同母弟帝思王子，后出家为长老。	138-288 rañño ekamātiko bhātā tissakumāro；124-1570、137-150 asokarañño kaniṭṭhabhātā；63-1474
+ROW	tissa	2	迦叶佛弟子		帝思	迦叶佛上首弟子，原为问臭秽的婆罗门帝思。	125-1118 tisso nāma brāhmaṇo kassapaṃ bhagavantaṃ pucchi；125-1137 aggasāvako；143-3862
+ROW	tissa	2	毗婆尸佛弟子		帝思	毗婆尸佛二上首弟子之一，原为国师之子（长部大譬喻经）。	94-188 khaṇḍo ca rājaputto tisso ca purohitaputto；104-32；99-567
+ROW	tissa	2	林住沙马内拉		帝思	法句义注林住帝思沙马内拉，沙利子弟子。	122-1526 vanavāsītisso nāma；122-1527 tisso nāma hutvā … tīṇi nāmāni
+ROW	tissa	2	舍卫城族姓子		帝思	念处义注中舍卫城舍四十亿出家林居的族姓子帝思。	104-1410、130-1143、181-362 tisso nāma kuṭumbikaputto
+ROW	tissa	2	莲池比库		帝思	义注中见莲池而修观的帝思比库。	125-1728、133-1172、183-415 tisso nāma āraddhavipassako bhikkhu
+ROW	tissa	2	精进长老		帝思	法句义注中佛将入灭时独自精进而证阿拉汉的帝思长老。	122-3073、122-3075 tissatthero nāma bhikkhu … arahattaṃ pāpuṇi
+ROW	tissa	2	沙瓦提长老		帝思	法句义注中因贪衣终生不用而转生为虱的沙瓦提帝思长老。	122-3394、122-3396 sāvatthivāsī kulaputto … tissattheroti paññāyi
+ROW	tissa	2	宝匠家长老		帝思	法句义注中受宝匠家供养、被疑偷宝珠的帝思长老。	122-2169、122-2170 maṇikārakulūpakaṃ tissattheraṃ
+ROW	tissa	2	憍赏弥长老		帝思	法句义注中憍赏弥住帝思长老（其沙马内拉证阿拉汉）。	122-1791、122-1792 kosambivāsītissattherasāmaṇeravatthu
+ROW	tissa	2	斯里兰卡长老		帝思	斯里兰卡富那婆苏族长之子帝思长老，赴印度问学后回岛扫支提庭。	97-1777 punabbasukuṭumbikaputtassa tissattherassa；62-164；142-160 jambukolacetiyaṅgaṇaṃ
+ROW	tissa	2	山住长老		帝思	慈心义注故事中住舍那山（或列那山）的帝思长老。	101-528、104-482 senagirivāsī tissatthero；130-2809、206-2182 作 leṇagirivāsī
+ROW	tissa	2	质多罗山长老		帝思	义注中在质多罗山镇伏烦恼证阿拉汉的帝思长老。	99-198 cittalapabbate tissatthero viya
+ROW	tissa	2	支提山长老		帝思	义注中因见路上笑女而观骨想的支提山住帝思长老。	137-298 cetiyapabbatavāsino tissattherassa
+ROW	tissa	2	揭德林比库		帝思	斯里兰卡摩诃斯那王时揭德林寺派比库帝思，毁大寺戒坛。	62-182 jetavanavāsīnañca … tisso nāma bhikkhu … mahāvihāre sīmaṃ samūhani
+ROW	tissa	2	渡海沙马内拉		帝思	斯里兰卡沙马内拉帝思，渡海赴印度礼菩提树（昆达利故事）。	36-2414、36-2415 tisso sāmaṇero mahābodhiṃ vandissāmīti nāvaṃ abhiruyha
+ROW	tissa	2	书师		帝思	弥林达问中那先所举已故书法师帝思长老。	152-446 tissatthero nāma lekhācariyo ahosi
+ROW	tissa	2	律师承		帝思	律藏附随师承偈中列名的帝思长老（三偈各一，是否同一人未定）。	217-22、217-34、217-38；138-325、138-337、138-341 tissatthero ca medhāvī
+ROW	tissa	2	例名		帝思	律及义注中作举例的假设人名（如净施「tissassa bhikkhuno」），相当「某甲」。	203-792、138-2576、207-1844 tissassa bhikkhuno dammi；101-523 devatthero tissatthero；211-830
+ROW	sāriputta	2			沙利子	佛的上首弟子	照用户审定；样本 20 条均为佛弟子（170-404、166-336）
+ROW	sāriputta	2	斯里兰卡长老		沙利子	斯里兰卡波隆那鲁沃时代沙利子大师，应波罗迦摩巴忽王请作复注。	按新规则拆「其他」行；61-56 parakkamabāhu … āyācitena sāriputtācariyena kato；62-600 sīhaḷindassa rañño ācariyassa sāriputtattherassa
+ROW	sāriputta	2	缅甸长老		沙利子	缅甸达拉城出身、赐号法悦（Dhammavilāsa）的沙利子长老。	62-274 dalanagare … sāriputto nāma … dhammavilāsoti lañchaṃ；62-275。另 62-327 与大弥丹迦罗并受供寺的沙利子长老所指未明，未单列
+KEEP	aṅga	用户已审；样本均为支分/要件（203-3537、215-496）及国名（42-490、15-2520 aṅgā janapado），未见其他所指
+KEEP	vasā	133 条样本两义俱在：脂（97-1204 vilīnasneho、211-647 律开许脂药）；其余为 vasa/vasati 变形及未调教母牛（125-179），与现行两行一致
+ROW	jetavana	2			揭德林	沙瓦提给孤独园	照用户审定；样本 20 条均为沙瓦提祇园（157-751 sāvatthiyaṃ … jetavane anāthapiṇḍikassa ārāme）
+ROW	jetavana	2	斯里兰卡寺		揭德林	斯里兰卡摩诃斯那王所建祇园寺，祇园寺派（jetavanavāsī）所在。	按新规则拆「其他」行；62-175 mahāsenena … kārāpite jetavanavihāre；68-283、68-284 jetavanavāsino；63-10782
+ROW	jetavana	2	蒲甘寺		揭德林	缅甸阿奴律陀王在阿利摩陀那城（蒲甘）为长老所建揭德林寺。	62-394 arimaddananagaraṃ sampattakāle jetavanaṃ nāma vihāraṃ kārāpetvā adāsi
+ROW	jetavana	2	缅甸附属寺		揭德林	缅甸史传中王赐给古那罗摩长老的附属寺揭德林。	62-540 jetavanaṃ nāma parivāravihāraṃ … guṇārāmattherassa adāsi（是否即蒲甘寺未能确定，暂分列）
+ROW	jetavana	2	缅甸寺		揭德林	缅甸史传中揭德林长老交给三教幢长老的揭德林寺。	62-626 jetavanatthero … jetavanavihāraṃ tassa niyyādesi（tisāsanadhaja）

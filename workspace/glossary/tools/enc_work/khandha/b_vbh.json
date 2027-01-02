@@ -1,0 +1,923 @@
+{
+  "count": 68,
+  "rows": [
+    {
+      "book": 74,
+      "paragraph": 3276,
+      "rank": 557620,
+      "paliTitle": "4. Arūpadhātu",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 3103,
+          "title": "18. Dhammahadayavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 3225,
+          "title": "4. Dhammadassanavāro",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 3273,
+          "title": "4. Arūpadhātu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 565,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 435,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3276,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-3273/read#3276",
+      "highlight": "1019. Arūpadhātuyā  upapattikkhaṇe katame cattāro <mark>khandhā</mark> pātubhavanti? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – arūpadhātuyā upapattikkhaṇe ime cattāro <mark>khandhā</mark> pātubhavanti."
+    },
+    {
+      "book": 74,
+      "paragraph": 3156,
+      "rank": 483540,
+      "paliTitle": "3. Arūpadhātu",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 3103,
+          "title": "18. Dhammahadayavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 3122,
+          "title": "2. Uppattānuppattivāro",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 3153,
+          "title": "3. Arūpadhātu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 407,
+          "title": "Vibh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3156,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-3153/read#3156",
+      "highlight": "996. Tattha  katame arūpadhātuyā cattāro <mark>khandhā</mark>? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime vuccanti ‘‘arūpadhātuyā cattāro <mark>khandhā</mark>’’."
+    },
+    {
+      "book": 74,
+      "paragraph": 3168,
+      "rank": 483540,
+      "paliTitle": "4. Apariyāpannaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 3103,
+          "title": "18. Dhammahadayavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 3122,
+          "title": "2. Uppattānuppattivāro",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 3165,
+          "title": "4. Apariyāpannaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 549,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3168,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-3165/read#3168",
+      "highlight": "998. Tattha katame apariyāpanne cattāro <mark>khandhā</mark>? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime vuccanti ‘‘apariyāpanne cattāro <mark>khandhā</mark>’’."
+    },
+    {
+      "book": 74,
+      "paragraph": 531,
+      "rank": 15150,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 80,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 74,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 66,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 531,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#531",
+      "highlight": "Rūpakkhandho  anārammaṇo. Cattāro <mark>khandhā</mark> sārammaṇā. Viññāṇakkhandho cittaṃ. Cattāro <mark>khandhā</mark> no cittā. Tayo <mark>khandhā</mark> cetasikā. Dve <mark>khandhā</mark> acetasikā. Tayo <mark>khandhā</mark> cittasampayuttā. Rūpakkhandho cittavippayutto. Viññāṇakkhandho na vattabbo – ‘‘cittena sampayutto’’tipi, ‘‘cittena vippayutto’’tipi. Tayo <mark>khandhā</mark> cittasaṃsaṭṭhā. Rūpakkhandho cittavisaṃsaṭṭho. Viññāṇakkhandho na vattabbo – ‘‘cittena saṃsaṭṭho’’tipi, ‘‘cittena visaṃsaṭṭho’’tipi. Tayo <mark>khandhā</mark> cittasamuṭṭhānā. Viññāṇakkhandho no cittasamuṭṭhāno. Rūpakkhandho siyā cittasamuṭṭhāno, siyā no cittasamuṭṭhāno. Tayo <mark>khandhā</mark> cittasahabhuno. Viññāṇakkhandho no cittasahabhū. Rūpakkhandho siyā cittasahabhū, siyā no cittasahabhū. Tayo <mark>khandhā</mark> cittānuparivattino. Viññāṇakkhandho no cittānuparivatti. Rūpakkhandho  siyā cittānuparivatti, siyā no cittānuparivatti. Tayo <mark>khandhā</mark> cittasaṃsaṭṭhasamuṭṭhānā. Dve <mark>khandhā</mark> no cittasaṃsaṭṭhasamuṭṭhānā. Tayo <mark>khandhā</mark> cittasaṃsaṭṭhasamuṭṭhānasahabhuno. Dve <mark>khandhā</mark> no cittasaṃsaṭṭhasamuṭṭhānasahabhuno. Tayo <mark>khandhā</mark> cittasaṃsaṭṭhasamuṭṭhānānuparivattino. Dve <mark>khandhā</mark> no cittasaṃsaṭṭhasamuṭṭhānānuparivattino."
+    },
+    {
+      "book": 74,
+      "paragraph": 535,
+      "rank": 12120,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 68,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 84,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 535,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#535",
+      "highlight": "Rūpakkhandho na dassanena pahātabbo. Cattāro <mark>khandhā</mark> siyā dassanena pahātabbā, siyā na dassanena pahātabbā. Rūpakkhandho na bhāvanāya pahātabbo. Cattāro <mark>khandhā</mark> siyā bhāvanāya pahātabbā, siyā na bhāvanāya pahātabbā. Rūpakkhandho na dassanena pahātabbahetuko. Cattāro <mark>khandhā</mark> siyā dassanena pahātabbahetukā, siyā na dassanena pahātabbahetukā. Rūpakkhandho na bhāvanāya pahātabbahetuko. Cattāro <mark>khandhā</mark> siyā bhāvanāya pahātabbahetukā, siyā na bhāvanāya pahātabbahetukā. Rūpakkhandho avitakko. Cattāro <mark>khandhā</mark> siyā savitakkā, siyā avitakkā. Rūpakkhandho avicāro. Cattāro  <mark>khandhā</mark> siyā savicārā, siyā avicārā. Rūpakkhandho appītiko, cattāro <mark>khandhā</mark> siyā sappītikā, siyā appītikā. Rūpakkhandho na pītisahagato. Cattāro <mark>khandhā</mark> siyā pītisahagatā, siyā na pītisahagatā. Dve <mark>khandhā</mark> na sukhasahagatā. Tayo <mark>khandhā</mark> siyā sukhasahagatā, siyā na sukhasahagatā. Dve <mark>khandhā</mark> na upekkhāsahagatā. Tayo <mark>khandhā</mark> siyā upekkhāsahagatā, siyā na upekkhāsahagatā."
+    },
+    {
+      "book": 74,
+      "paragraph": 520,
+      "rank": 8080,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 517,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 63,
+          "title": "Vibh"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 61,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 520,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-517/read#520",
+      "highlight": "Rūpakkhandho neva dassanena na bhāvanāya pahātabbo. Cattāro <mark>khandhā</mark> siyā dassanena pahātabbā, siyā bhāvanāya pahātabbā, siyā neva dassanena na bhāvanāya pahātabbā. Rūpakkhandho neva dassanena na bhāvanāya pahātabbahetuko. Cattāro <mark>khandhā</mark> siyā dassanena pahātabbahetukā, siyā bhāvanāya pahātabbahetukā, siyā neva dassanena na bhāvanāya pahātabbahetukā. Rūpakkhandho nevācayagāmināpacayagāmī. Cattāro <mark>khandhā</mark> siyā ācayagāmino, siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Rūpakkhandho nevasekkhanāsekkho. Cattāro <mark>khandhā</mark> siyā sekkhā, siyā asekkhā, siyā nevasekkhanāsekkhā. Rūpakkhandho paritto. Cattāro <mark>khandhā</mark> siyā parittā, siyā mahaggatā, siyā appamāṇā. Rūpakkhandho anārammaṇo. Cattāro <mark>khandhā</mark> siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā, siyā na vattabbā – ‘‘parittārammaṇā’’tipi, ‘‘mahaggatārammaṇā’’tipi, ‘‘appamāṇārammaṇā’’tipi. Rūpakkhandho majjhimo. Cattāro <mark>khandhā</mark> siyā hīnā, siyā majjhimā, siyā paṇītā. Rūpakkhandho aniyato. Cattāro <mark>khandhā</mark> siyā micchattaniyatā, siyā sammattaniyatā, siyā aniyatā."
+    },
+    {
+      "book": 74,
+      "paragraph": 532,
+      "rank": 8080,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 81,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 68,
+          "title": "Vibh"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 75,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 532,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#532",
+      "highlight": "Viññāṇakkhandho ajjhattiko. Tayo <mark>khandhā</mark> bāhirā. Rūpakkhandho siyā ajjhattiko, siyā bāhiro. Cattāro <mark>khandhā</mark> no upādā. Rūpakkhandho siyā upādā, siyā no upādā, siyā upādinnā, siyā anupādinnā. Cattāro  <mark>khandhā</mark> no upādānā. Saṅkhārakkhandho siyā upādānaṃ, siyā no upādānaṃ. Rūpakkhandho upādāniyo. Cattāro <mark>khandhā</mark> siyā upādāniyā, siyā anupādāniyā. Rūpakkhandho upādānavippayutto. Cattāro <mark>khandhā</mark> siyā upādānasampayuttā, siyā upādānavippayuttā. Rūpakkhandho na vattabbo – ‘‘upādānañceva upādāniyo cā’’ti, ‘‘upādāniyo ceva no ca upādānaṃ’’. Tayo <mark>khandhā</mark> na vattabbā – ‘‘upādānañceva upādāniyā cā’’ti, siyā upādāniyā ceva no ca upādānā, siyā na vattabbā – ‘‘upādāniyā ceva no ca upādānā’’ti. Saṅkhārakkhandho siyā upādānañceva upādāniyo ca, siyā upādāniyo ceva no ca upādānaṃ, siyā na vattabbo – ‘‘upādānañceva upādāniyo cā’’tipi, ‘‘upādāniyo ceva no ca upādāna’’ntipi. Rūpakkhandho na vattabbo – ‘‘upādānañceva upādānasampayutto  cā’’tipi, ‘‘upādānasampayutto ceva no ca upādāna’’ntipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘upādānā ceva upādānasampayuttā cā’’ti, siyā upādānasampayuttā ceva no ca upādānā, siyā na vattabbā – ‘‘upādānasampayuttā ceva no ca upādānā’’ti. Saṅkhārakkhandho siyā upādānañceva upādānasampayutto ca, siyā upādānasampayutto ceva no ca upādānaṃ, siyā na vattabbo – ‘‘upādānañceva  upādānasampayutto cā’’tipi, ‘‘upādānasampayutto ceva no ca upādāna’’ntipi. Rūpakkhandho upādānavippayuttaupādāniyo. Cattāro <mark>khandhā</mark> siyā upādānavippayuttaupādāniyā, siyā upādānavippayuttaanupādāniyā, siyā na vattabbā – ‘‘upādānavippayuttaupādāniyā’’tipi, ‘‘upādānavippayuttaanupādāniyā’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 536,
+      "rank": 8080,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 536,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#536",
+      "highlight": "Rūpakkhandho kāmāvacaro. Cattāro <mark>khandhā</mark> siyā kāmāvacarā, siyā na kāmāvacarā. Rūpakkhandho na rūpāvacaro. Cattāro <mark>khandhā</mark> siyā rūpāvacarā, siyā na rūpāvacarā. Rūpakkhandho na arūpāvacaro. Cattāro <mark>khandhā</mark> siyā arūpāvacarā, siyā na arūpāvacarā. Rūpakkhandho pariyāpanno. Cattāro <mark>khandhā</mark> siyā pariyāpannā, siyā apariyāpannā. Rūpakkhandho aniyyāniko. Cattāro <mark>khandhā</mark> siyā niyyānikā, siyā aniyyānikā. Rūpakkhandho aniyato. Cattāro <mark>khandhā</mark> siyā niyatā, siyā aniyatā. Rūpakkhandho sauttaro. Cattāro <mark>khandhā</mark> siyā sauttarā, siyā anuttarā. Rūpakkhandho araṇo. Cattāro <mark>khandhā</mark> siyā saraṇā, siyā araṇāti."
+    },
+    {
+      "book": 74,
+      "paragraph": 526,
+      "rank": 7059,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 75,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 71,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 63,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 526,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#526",
+      "highlight": "Cattāro <mark>khandhā</mark> no āsavā. Saṅkhārakkhandho siyā āsavo, siyā no āsavo. Rūpakkhandho sāsavo. Cattāro <mark>khandhā</mark>  siyā sāsavā, siyā anāsavā. Rūpakkhandho āsavavippayutto. Cattāro <mark>khandhā</mark> siyā āsavasampayuttā, siyā āsavavippayuttā. Rūpakkhandho  na vattabbo – ‘‘āsavo ceva sāsavo cā’’ti, sāsavo ceva no ca āsavo. Tayo <mark>khandhā</mark> na vattabbā – ‘‘āsavā ceva sāsavā cā’’ti, siyā sāsavā ceva no ca āsavā, siyā na vattabbā – ‘‘sāsavā ceva no ca āsavā’’ti. Saṅkhārakkhandho siyā āsavo ceva sāsavo ca, siyā sāsavo ceva no ca āsavo, siyā na vattabbo – ‘‘āsavo ceva sāsavo cā’’tipi, ‘‘sāsavo ceva no ca āsavo’’tipi. Rūpakkhandho na vattabbo – ‘‘āsavo ceva āsavasampayutto cā’’tipi, ‘‘āsavasampayutto ceva no ca āsavo’’tipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘āsavā ceva āsavasampayuttā cā’’ti, siyā āsavasampayuttā ceva no ca āsavā, siyā na vattabbā – ‘‘āsavasampayuttā ceva no ca āsavā’’ti. Saṅkhārakkhandho siyā āsavo ceva āsavasampayutto ca, siyā āsavasampayutto ceva no ca āsavo, siyā na vattabbo – ‘‘āsavo ceva āsavasampayutto cā’’tipi, ‘‘āsavasampayutto ceva no ca āsavo’’tipi. Rūpakkhandho āsavavippayuttasāsavo. Cattāro <mark>khandhā</mark> siyā āsavavippayuttasāsavā, siyā āsavavippayuttaanāsavā, siyā  na vattabbā – ‘‘āsavavippayuttasāsavā’’tipi, ‘‘āsavavippayuttaanāsavā’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 527,
+      "rank": 7059,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 76,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 65,
+          "title": "Vibh"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 72,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 527,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#527",
+      "highlight": "Cattāro <mark>khandhā</mark> no saṃyojanā. Saṅkhārakkhandho siyā saṃyojanaṃ, siyā no saṃyojanaṃ. Rūpakkhandho saṃyojaniyo. Cattāro <mark>khandhā</mark>  siyā saṃyojaniyā, siyā asaṃyojaniyā. Rūpakkhandho saṃyojanavippayutto. Cattāro <mark>khandhā</mark> siyā saṃyojanasampayuttā, siyā saṃyojanavippayuttā. Rūpakkhandho na vattabbo – ‘‘saṃyojanañceva saṃyojaniyo cā’’ti, ‘‘saṃyojaniyo ceva no ca saṃyojanaṃ’’. Tayo <mark>khandhā</mark> na vattabbā – ‘‘saṃyojanā ceva saṃyojaniyā cā’’ti, siyā saṃyojaniyā ceva  no ca saṃyojanā, siyā na vattabbā – ‘‘saṃyojaniyā ceva no ca saṃyojanā’’ti. Saṅkhārakkhandho siyā saṃyojanañceva saṃyojaniyo ca, siyā saṃyojaniyo ceva no ca saṃyojanaṃ, siyā na vattabbo – ‘‘saṃyojanañceva saṃyojaniyo cā’’tipi, ‘‘saṃyojaniyo ceva no ca saṃyojana’’ntipi. Rūpakkhandho na vattabbo – ‘‘saṃyojanañceva saṃyojanasampayutto cā’’tipi, ‘‘saṃyojanasampayutto ceva no ca saṃyojana’’ntipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘saṃyojanā ceva saṃyojanasampayuttā cā’’ti, siyā saṃyojanasampayuttā ceva no ca saṃyojanā, siyā na vattabbā – ‘‘saṃyojanasampayuttā ceva no ca saṃyojanā’’ti. Saṅkhārakkhandho siyā saṃyojanañceva saṃyojanasampayutto ca, siyā saṃyojanasampayutto ceva no ca saṃyojanaṃ, siyā na vattabbo – ‘‘saṃyojanañceva saṃyojanasampayutto  cā’’tipi, ‘‘saṃyojanasampayutto ceva no ca saṃyojana’’ntipi. Rūpakkhandho saṃyojanavippayuttasaṃyojaniyo. Cattāro <mark>khandhā</mark> siyā saṃyojanavippayuttasaṃyojaniyā, siyā saṃyojanavippayuttaasaṃyojaniyā, siyā na  vattabbā – ‘‘saṃyojanavippayuttasaṃyojaniyā’’tipi, ‘‘saṃyojanavippayuttaasaṃyojaniyā’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 528,
+      "rank": 7059,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 64,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 78,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 528,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#528",
+      "highlight": "Cattāro <mark>khandhā</mark> no ganthā. Saṅkhārakkhandho siyā gantho, siyā no gantho. Rūpakkhandho ganthaniyo. Cattāro <mark>khandhā</mark> siyā ganthaniyā, siyā aganthaniyā. Rūpakkhandho ganthavippayutto. Cattāro <mark>khandhā</mark> siyā ganthasampayuttā, siyā ganthavippayuttā. Rūpakkhandho na vattabbo – ‘‘gantho ceva ganthaniyo cā’’ti, ‘‘ganthaniyo ceva no ca gantho’’. Tayo <mark>khandhā</mark> na vattabbā  – ‘‘ganthā ceva ganthaniyā cā’’ti, siyā ganthaniyā ceva no ca ganthā, siyā na vattabbā – ‘‘ganthaniyā ceva no ca ganthā’’ti. Saṅkhārakkhandho siyā gantho ceva ganthaniyo ca, siyā ganthaniyo ceva no ca gantho, siyā na vattabbo – ‘‘gantho ceva ganthaniyo cā’’tipi, ‘‘ganthaniyo ceva no ca gantho’’tipi. Rūpakkhandho na vattabbo – ‘‘gantho ceva ganthasampayutto cā’’tipi, ‘‘ganthasampayutto ceva no ca gantho’’tipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘ganthā ceva ganthasampayuttā cā’’ti, siyā ganthasampayuttā ceva no ca ganthā, siyā na vattabbā – ‘‘ganthasampayuttā ceva no ca ganthā’’ti. Saṅkhārakkhandho siyā gantho ceva ganthasampayutto ca, siyā ganthasampayutto ceva no ca gantho, siyā na vattabbo – ‘‘gantho ceva ganthasampayutto cā’’tipi, ‘‘ganthasampayutto ceva no ca gantho’’ti pi. Rūpakkhandho ganthavippayuttaganthaniyo. Cattāro <mark>khandhā</mark> siyā ganthavippayuttaganthaniyā, siyā ganthavippayuttaaganthaniyā, siyā na vattabbā – ‘‘ganthavippayuttaganthaniyā’’tipi, ‘‘ganthavippayuttaaganthaniyā’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 529,
+      "rank": 7059,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 66,
+          "title": "Vibh"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 73,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 65,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 79,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 529,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#529",
+      "highlight": "Cattāro <mark>khandhā</mark> no oghā…pe… no yogā…pe… no  nīvaraṇā. Saṅkhārakkhandho siyā nīvaraṇaṃ, siyā no nīvaraṇaṃ. Rūpakkhandho nīvaraṇiyo. Cattāro <mark>khandhā</mark> siyā nīvaraṇiyā, siyā anīvaraṇiyā. Rūpakkhandho nīvaraṇavippayutto. Cattāro <mark>khandhā</mark> siyā nīvaraṇasampayuttā, siyā nīvaraṇavippayuttā. Rūpakkhandho na vattabbo – ‘‘nīvaraṇañceva nīvaraṇiyo cā’’ti, ‘‘nīvaraṇiyo ceva no ca nīvaraṇaṃ’’. Tayo <mark>khandhā</mark> na vattabbā – ‘‘nīvaraṇā ceva nīvaraṇiyā cā’’ti, siyā nīvaraṇiyā ceva no ca nīvaraṇā, siyā na vattabbā – ‘‘nīvaraṇiyā ceva no ca nīvaraṇā’’ti. Saṅkhārakkhandho siyā nīvaraṇañceva nīvaraṇiyo  ca, siyā nīvaraṇiyo ceva no ca nīvaraṇaṃ, siyā na vattabbo – ‘‘nīvaraṇañceva nīvaraṇiyo cā’’tipi, ‘‘nīvaraṇiyo ceva no ca nīvaraṇa’’ntipi. Rūpakkhandho na vattabbo – ‘‘nīvaraṇañceva nīvaraṇasampayutto cā’’tipi, ‘‘nīvaraṇasampayutto ceva no ca nīvaraṇa’’ntipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘nīvaraṇā ceva nīvaraṇasampayuttā cā’’ti, siyā nīvaraṇasampayuttā ceva no ca nīvaraṇā, siyā na vattabbā – ‘‘nīvaraṇasampayuttā ceva no ca nīvaraṇā’’ti. Saṅkhārakkhandho siyā nīvaraṇañceva nīvaraṇasampayutto ca, siyā nīvaraṇasampayutto ceva no ca nīvaraṇaṃ, siyā na vattabbo – ‘‘nīvaraṇañceva nīvaraṇasampayutto cā’’tipi, ‘‘nīvaraṇasampayutto ceva no  ca nīvaraṇa’’ntipi. Rūpakkhandho  nīvaraṇavippayuttanīvaraṇiyo. Cattāro <mark>khandhā</mark> siyā nīvaraṇavippayuttanīvaraṇiyā, siyā nīvaraṇavippayuttaanīvaraṇiyā, siyā na vattabbā – ‘‘nīvaraṇavippayuttanīvaraṇiyā’’tipi, ‘‘nīvaraṇavippayuttaanīvaraṇiyā’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 533,
+      "rank": 7059,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 67,
+          "title": "abhi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 83,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 533,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#533",
+      "highlight": "Cattāro <mark>khandhā</mark> no kilesā. Saṅkhārakkhandho siyā kileso, siyā no kileso. Rūpakkhandho saṃkilesiko. Cattāro <mark>khandhā</mark> siyā saṃkilesikā, siyā asaṃkilesikā. Rūpakkhandho asaṃkiliṭṭho. Cattāro <mark>khandhā</mark> siyā saṃkiliṭṭhā, siyā asaṃkiliṭṭhā. Rūpakkhandho kilesavippayutto. Cattāro <mark>khandhā</mark> siyā kilesasampayuttā, siyā kilesavippayuttā. Rūpakkhandho na vattabbo – ‘‘kileso ceva saṃkilesiko cā’’ti, ‘‘saṃkilesiko ceva no ca kileso’’. Tayo <mark>khandhā</mark> na vattabbā – ‘‘kilesā ceva saṃkilesikā cā’’ti, siyā saṃkilesikā ceva no ca kilesā, siyā na vattabbā – ‘‘saṃkilesikā ceva no ca kilesā’’ti. Saṅkhārakkhandho siyā kileso ceva saṃkilesiko ca, siyā saṃkilesiko ceva no ca kileso, siyā na vattabbo – ‘‘kileso ceva saṃkilesiko cā’’tipi, ‘‘saṃkilesiko ceva no ca kileso’’tipi. Rūpakkhandho na vattabbo – ‘‘kileso ceva saṃkiliṭṭho cā’’tipi, ‘‘saṃkiliṭṭho ceva no  ca kileso’’tipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘kileso ceva saṃkiliṭṭhā cā’’ti, siyā saṃkiliṭṭhā ceva no ca kilesā, siyā na vattabbā – ‘‘saṃkiliṭṭhā ceva no ca kilesā’’ti. Saṅkhārakkhandho siyā kileso ceva saṃkiliṭṭho ca, siyā saṃkiliṭṭho ceva no ca kileso, siyā na vattabbo – ‘‘kileso ceva saṃkiliṭṭho cā’’tipi, ‘‘saṃkiliṭṭho ceva no ca kileso’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 523,
+      "rank": 6060,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 70,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 74,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 62,
+          "title": "abhi 2"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 64,
+          "title": "Vibh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 523,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#523",
+      "highlight": "153. Cattāro  <mark>khandhā</mark> na hetū. Saṅkhārakkhandho siyā hetu, siyā na hetu. Rūpakkhandho ahetuko. Cattāro <mark>khandhā</mark> siyā sahetukā, siyā ahetukā. Rūpakkhandho hetuvippayutto. Cattāro <mark>khandhā</mark> siyā hetusampayuttā, siyā hetuvippayuttā. Rūpakkhandho na vattabbo – ‘‘hetu ceva sahetuko cā’’tipi, ‘‘sahetuko ceva na ca hetū’’tipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘hetū ceva sahetukā cā’’ti, siyā sahetukā ceva na ca hetū, siyā na vattabbā – ‘‘sahetukā ceva na ca hetū’’ti. Saṅkhārakkhandho siyā hetu ceva sahetuko ca, siyā  sahetuko ceva na ca hetu, siyā na vattabbo – ‘‘hetu ceva sahetuko cā’’tipi, ‘‘sahetuko ceva na ca hetū’’tipi. Rūpakkhandho na vattabbo – ‘‘hetu ceva hetusampayutto cā’’tipi, ‘‘hetusampayutto ceva na ca hetū’’tipi. Tayo <mark>khandhā</mark> na vattabbā – ‘‘hetū ceva hetusampayuttā cā’’ti, siyā hetusampayuttā ceva na ca hetū, siyā na vattabbā – ‘‘hetusampayuttā ceva na ca hetū’’ti. Saṅkhārakkhandho siyā hetu ceva hetusampayutto ca, siyā hetusampayutto ceva na  ca hetu, siyā na vattabbo – ‘‘hetu ceva hetusampayutto cā’’tipi, ‘‘hetusampayutto ceva na ca hetū’’tipi. Rūpakkhandho na hetu ahetuko. Tayo <mark>khandhā</mark> siyā na hetū sahetukā, siyā na hetū ahetukā. Saṅkhārakkhandho siyā na hetu sahetuko, siyā na hetu ahetuko, siyā na vattabbo – ‘‘na hetu sahetuko’’tipi, ‘‘na hetu ahetuko’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 530,
+      "rank": 6049,
+      "paliTitle": "2. Dukaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 522,
+          "title": "2. Dukaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 67,
+          "title": "Vibh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 530,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-522/read#530",
+      "highlight": "Cattāro <mark>khandhā</mark> no parāmāsā. Saṅkhārakkhandho siyā parāmāso, siyā no parāmāso. Rūpakkhandho parāmaṭṭho. Cattāro <mark>khandhā</mark> siyā parāmaṭṭhā, siyā aparāmaṭṭhā. Rūpakkhandho parāmāsavippayutto. Tayo <mark>khandhā</mark> siyā parāmāsasampayuttā, siyā parāmāsavippayuttā. Saṅkhārakkhandho siyā parāmāsasampayutto, siyā parāmāsavippayutto, siyā na vattabbo – ‘‘parāmāsasampayutto’’tipi, ‘‘parāmāsavippayutto’’tipi. Rūpakkhandho na vattabbo – ‘‘parāmāso ceva parāmaṭṭho cā’’ti, ‘‘parāmaṭṭho ceva no ca parāmāso’’. Tayo <mark>khandhā</mark> na vattabbā – ‘‘parāmāsā ceva parāmaṭṭhā cā’’ti, siyā parāmaṭṭhā ceva no ca parāmāsā, siyā na vattabbā – ‘‘parāmaṭṭhā ceva no ca parāmāsā’’ti. Saṅkhārakkhandho siyā parāmāso ceva parāmaṭṭho ca, siyā parāmaṭṭho ceva no ca parāmāso, siyā na vattabbo – ‘‘parāmāso ceva parāmaṭṭho cā’’tipi, ‘‘parāmaṭṭho ceva no ca parāmāso’’tipi. Rūpakkhandho parāmāsavippayuttaparāmaṭṭho. Cattāro <mark>khandhā</mark> siyā parāmāsavippayuttaparāmaṭṭhā, siyā parāmāsavippayuttaaparāmaṭṭhā, siyā na vattabbā – ‘‘parāmāsavippayuttaparāmaṭṭhā’’tipi, ‘‘parāmāsavippayuttaaparāmaṭṭhā’’tipi."
+    }
+  ]
+}

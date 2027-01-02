@@ -1,0 +1,33 @@
+ROW	kaṃsa	4	国王		甘沙	本生中贝拿勒斯王之名（梵授王），见嗜欲本生、三鸟本生	148-2111、111-2591 Kaṃsoti tassa nāmaṃ bārāṇasiggaho；147-11 三鸟本生同称
+ROW	kaṃsa	4	阿西坦阇那王		甘沙	瓶本生中北路阿西坦阇那城大甘沙王之子，后为王	113-730 kaṃso rājā ahosi, upakaṃso uparājā；瓶本生 Asitañjana 大甘沙王二子之长；原「其他」行据此落实，余无查得者删
+ROW	kaṃsa	4	币值		甘沙	律中币值单位，一甘沙合四咖哈巴那	21-2961 kaṃso catukahāpaṇe；搜索 catukkaṃsaparamaṃ 注 kaṃso nāma catukkahāpaṇiko（粗重覆衣）
+ROW	kaṃsa	4	非术语		青铜器	作普通词时指青铜器、铜盘、金盘或铜锣	115-944 satapalaṃ kaṃsaṃ 铜盘；156-439 kaṃso upahato 破锣；98-396 suvaṇṇapāti；151-949 kaṃse ākoṭite
+ROW	nisabha	4	弟子		尼沙巴	无比见佛的上首弟子（与阿诺摩并称）	107-569、108-2328 nisabho ca anomo ca dve aggasāvakā；99-597 aggasāvako nisabhatthero
+ROW	nisabha	4	长老		尼沙巴	长老偈中尼沙巴长老，毗婆尸佛时种善根	128-4327 Nisabhattheragāthā 五欲偈；按新规则由「其他」行拆出
+ROW	nisabha	4	居士		尼沙巴	义见佛的上首侍者（优婆塞）之一，与那拘罗并称	145-2137 Atthadassībuddhavaṃsa nakulo ca nisabho ca ahesuṃ aggupaṭṭhakā；由「其他」行拆出
+ROW	nisabha	4	山名		尼沙巴山	须菩提譬喻中雪山附近的山，菩萨作苦行者住处	128-105、107-2336 nisabho nāma pabbato；143-2516 vasāmi nisabhe；由「其他」行拆出
+ROW	nisabha	4	非术语		牛王	作普通词时指牛群之首的牛王，喻佛陀或上士	107-3245 gavasahassa jeṭṭhako、133-378 gavasatasahassajeṭṭhako nisabho；107-1671 usabho nisabho āsabho；126-2801 isinisabha；用户已审为 EXCLUDE（自动匹配），本次仅按同名异指新规拆「其他」行
+KEEP	thūpārāma	样本 63-8887、53-349、64-687、100-558 等皆指阿努拉德普勒塔园，单一所指
+ROW	mahinda	2			摩哂陀	阿育王子长老，传法斯里兰卡（多数用法）	63-1340/1367 阿育王子出家证阿拉汉；96-240 mahindo iṭṭiyo uttiyo；36-2322 tambapaṇṇidīpaṃ pasādessati；原解释「同名国王亦用此名」拆出
+ROW	mahinda	2	帝释		帝释	本生偈中作帝释（大因陀罗）之称	114-3894 ahaṃ mahindena pesito；147-3201 dhītā mahindassa
+ROW	mahinda	2	佛父		摩哂陀	九十二劫前弗沙佛之父，国王	136-44 dvānavutikappe mahindo nāma rājā；99-856 tassa pitā mahindo nāma rājā；新拆出
+ROW	mahinda	2	锡兰王四世		摩哂陀	《小史》三王章，由副王继位的斯里兰卡王（摩哂陀四世）	63-13777 yuvarājā mahindo so rājāsi tadanantaraṃ（Tirājaka 章）；新拆出
+ROW	mahinda	2	锡兰王五世		摩哂陀	《小史》楞伽劫掠章，为朱罗所俘的斯里兰卡王（摩哂陀五世）	63-13986 Laṃkāvilopa 章首 mahindo…tadaccaye；63-14083 aṭṭhatālīsavassamhi mahindo divaṃgato；新拆出
+ASK	mahinda	《小史》46–53 章另有多名 Mahinda（王子/ādipāda/副王/国王），未能逐一确定所指是否同一人，需定是否各立一行：63-12078 ādipāda mahinda 之子；63-12101 silāmegha 王之子 mahinda；63-12393/12477 mahindo nāma khattiyo（五王章）；63-12670/12804/12830 Ekarājaka 章副王 mahinda 及其弟；63-12942/13080/13219/13236/13245 Rājadvayadīpana 章副王 mahinda；63-13350/13356 Dvirājaka 章 ādipāda mahinda；63-14231/14277 Rohaṇa 章 mahīpa mahinda 之女/子 mahinda
+ROW	cālā	2			查拉	舍利弗之妹，比库尼，长老尼偈、比库尼相应中受魔扰	106-2655 cālāya theriyā gāthā；167-2032 yena cālā bhikkhunī；122-1813 sāriputta 三妹 cālā upacālā sīsūpacālā
+ROW	cālā	2	弟子		查拉	弗沙佛的上首女弟子，与优波查拉并称	96-742、110-577 jayaseno pitā sirimā mātā…cālā ca upacālā ca dve aggasāvikā（弗沙佛）；145-2447；原解释「古佛上首女弟子亦同名」拆出。注：128-1206 之 cālā 为舍利弗外甥（阳性 cāla 呼格），cāleti 等为动词同形，均非本词
+ROW	suppabuddha	4			善觉	王舍城麻风病人，闻法证初果后被母牛触死（自说经）	157-500/502 suppabuddho kuṭṭhī；123-1112 rājagahe suppabuddho nāma kuṭṭhī；133-1446 得名缘由；原「人名」行拆分，本所指最多
+ROW	suppabuddha	4	释迦族		善觉	释迦族人，耶输陀罗之父，谤佛后陷入地中	122-2199 Suppabuddhasakyavatthu；152-703 suppabuddho ca sakko 入地；63-326 suppabuddho ca sākiyo；由原「人名」行拆出
+ROW	suppabuddha	4	佛子		善觉	毗舍浮佛出家前之子	108-3491 sucittāya deviyā suppabuddhe nāma kumāre；145-2726 suppabuddho nāma atrajo；104-51；新拆出
+ROW	suppabuddha	4	国王		善觉	譬喻经中道施长老宿世所遇之王	143-6384、128-2355 nāmena suppabuddhoti nāyako so narissaro；新拆出
+ROW	suppabuddha	4	非术语		善觉醒	作普通词时义为善觉醒，如「乔达摩弟子常善觉醒」偈	15-1488、66-1342 suppabuddhaṃ pabujjhanti sadā gotamasāvakā
+ROW	yaññadatta	4	佛父		祭授	拘那含佛之父，婆罗门	145-2889 brāhmaṇo yaññadatto ca āsi buddhassa so pitā；108-3711；94-28 大本经；由原行拆出
+ROW	yaññadatta	4	本生		祭授	黑岛仙人本生中被毒蛇咬伤、以真实语得救的童子	113-256/274 hataṃ visaṃ jīvatu yaññadatto；148-5481；109-1686 所行藏黑岛仙人行；新拆出
+ROW	yaññadatta	4	非术语		祭授	文法书、注释中作泛称例名（某甲），与天授并举	14-2114 devadatto pacati yaññadatto pacati；17-1637；52-647；118-946 yaññadattassa maraṇaṃ；209-103；原解释「文法书常作泛称例名」拆出
+ROW	vacchagotta	2			婆蹉种	游方者婆蹉种，屡问无记等，后出家成阿拉汉	165-510/575 vacchagotto paribbājako…arahataṃ ahosi；170-1984~2005 婆蹉种相应；162-653 长老偈同一人
+ROW	vacchagotta	2	婆罗门		婆蹉种	增支部中的韦那伽补罗婆罗门婆蹉种	86-564 venāgapuriko vacchagotto brāhmaṇo；与游方者不同人，新拆出
+ROW	sabbakāma	4	弟子		一切欲	须弥陀佛的上首弟子，与舍罗那并称	108-2707 sudatto rājā pitā…saraṇo ca sabbakāmo ca dve aggasāvakā（须弥陀佛）；由原「人名」行拆出
+ROW	sabbakāma	4	长老		一切欲	佛灭后生于毗舍离刹帝利家的长老，长老偈作者	129-1478 vesāliyaṃ khattiyakule…sabbakāmoti laddhanāmo；128-3121 nissaṭo sabbakāmehī 偈；由原「人名」行拆出
+ROW	sabbakāma	4	非术语		一切欲乐	作普通词时指一切所欲、一切欲乐之物	117-572 sabbakāmehi santappetvā；147-6842 duhe tidive sabbakāme；117-2959 sabbakāmānaṃ dātā
+ROW	assaji	2			阿沙基	五比库之一、舍利弗之师，说缘起偈	215-305/308 addasā sāriputto…assajiṃ；215-725 koṇḍañño vappo bhaddiyo mahānāmo ca assaji；43-1038；169-588 病比库相应
+ROW	assaji	2	六群比库		阿沙基	律中六群比库之一，与富那婆娑共住枳吒山，行污家被驱出	131-583 assaji ca punabbasuko ca chasu chabbaggiyesu dve gaṇācariyā；138-2455 污家学处；由原行「律中另有同名的六群比库」拆出

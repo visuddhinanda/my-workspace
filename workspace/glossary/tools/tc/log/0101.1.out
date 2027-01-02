@@ -1,0 +1,14 @@
+KEEP 3 / ROW 6 个词 / VAR 1 / ASK 1
+
+- **KEEP：** pāsādika、sakuṇa、viññatti。
+- **ROW：**
+  - **vepulla**：补上地名「毗富罗山」（王舍城五山之一）。
+  - **yañña**：删掉「阿若憍陈如」人名行，改为非术语「祭祀」。
+  - **carī**：删掉「查利」专名行，改为非术语（动词 carati 的过去式）。
+  - **bhaṅga**：以「坏灭」为主义项，不带 tag；另有「衣 / 麻布」行和非术语行。
+  - **asubha**：只补充了解释。
+  - **pāna**：补上非术语行「饮料；饮」。
+- **VAR：** vepulla 有异读 vepula。
+- **ASK：** 语料里没有 kusala-mūla 这个拼写，正确拼写是 kusalamūla，但总表还没有 kusalamūla 这一行。建议新建 kusalamūla（善根），kusala-mūla 改为重定向到它。要不要这样做？
+
+结果在 `out/0101.tsv`。

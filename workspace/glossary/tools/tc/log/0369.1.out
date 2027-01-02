@@ -1,0 +1,8 @@
+KEEP 5 / ROW 5 个词 / VAR 1 / ASK 0
+
+ROW 的 5 个词是 paccayattha、passambhanā、puppharasa、saṃvega-vatthu、tagara。其中两处改动需要你特别留意：
+
+- **paccayattha**（你审过的词）：补了语法义「词缀义」，类改为 4。这次修改要等你再确认。
+- **tagara**：删去「城名 达嘎拉城」，改为类 0 普通词（零陵香）。检索 4 次都没找到城名用例。
+
+saṃvega-vatthu 改为重定向，指向表里原来没有的新词头 saṃvegavatthu。这个新词头是我另起一行 ROW 加的。

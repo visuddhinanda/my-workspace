@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 74,
+      "paragraph": 2007,
+      "rank": 1010,
+      "paliTitle": "3. Hetuvāro",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 2000,
+          "title": "15. Paṭisambhidāvibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 2001,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 2006,
+          "title": "3. Hetuvāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 332,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2007,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-2006/read#2007",
+      "highlight": "720. Catasso paṭisambhidā – atthapaṭisambhidā, dhammapaṭisambhidā niruttipaṭisambhidā, paṭibhānapaṭisambhidā. Hetumhi ñāṇaṃ dhammapaṭisambhidā, <mark>hetuphale</mark> ñāṇaṃ atthapaṭisambhidā, tatra dhammaniruttābhilāpe  ñāṇaṃ niruttipaṭisambhidā, ñāṇesu ñāṇaṃ paṭibhānapaṭisambhidā. Ayaṃ hetuvāro."
+    }
+  ]
+}

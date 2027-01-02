@@ -1,0 +1,61 @@
+{
+  "count": 4008,
+  "rows": [
+    {
+      "book": 42,
+      "paragraph": 796,
+      "score": 81.21786,
+      "paliTitle": "Dhammavihārīsutta",
+      "bold": [],
+      "highlight": "Vi – yodhājīvavagge bhante tatiyaṃ dhammavihārisuttaṃ ‘‘idha <mark>bhikkhu</mark> <mark>bhikkhu</mark> <mark>dhammaṃ</mark> <mark>pariyāpuṇāti</mark> <mark>suttaṃ</mark> <mark>geyyaṃ</mark> <mark>veyyākaraṇaṃ</mark> gāthaṃ udānaṃ dutivuttakaṃ jātakaṃ abbhutadhammaṃ vedallaṃ, so tāya dhammapariyattiyā",
+      "text": null
+    },
+    {
+      "book": 42,
+      "paragraph": 850,
+      "score": 31.763193,
+      "paliTitle": "Dutiyasaddhammasammosasutta",
+      "bold": [],
+      "highlight": "Katame pañca, idha bhikkhave bhikkhū <mark>dhammaṃ</mark> na pariyāpuṇanti <mark>suttaṃ</mark> <mark>geyyaṃ</mark> <mark>veyyākaraṇaṃ</mark> gāthaṃ udānaṃ itivuttakaṃ jātakaṃ abbhutadhammaṃ vedallaṃ.",
+      "text": null
+    },
+    {
+      "book": 61,
+      "paragraph": 23,
+      "score": 29.310656,
+      "paliTitle": "1. Piṭakattayaparicchedo",
+      "bold": [],
+      "highlight": "<mark>Suttaṃ</mark>, <mark>geyyaṃ</mark>, <mark>veyyākaraṇaṃ</mark>, gāthā, udānaṃ, itivuttakaṃ, jātakaṃ, abbhutadhammaṃ, vedallanti, navappabhedaṃ hoti.",
+      "text": null
+    },
+    {
+      "book": 16,
+      "paragraph": 2910,
+      "score": 26.88153,
+      "paliTitle": "Rakārantadhātu",
+      "bold": [
+        "dhamma"
+      ],
+      "highlight": "Ayañhi ‘‘<mark>dhammaṃ</mark> <mark>pariyāpuṇāti</mark> <mark>suttaṃ</mark> geyyan’’tiādīsu pariyattiyaṃ dissati. ‘‘Hetumhi ñāṇaṃ dhammapaṭisambhidā’’tiādīsu hetumhi.",
+      "text": null
+    },
+    {
+      "book": 16,
+      "paragraph": 2920,
+      "score": 25.696125,
+      "paliTitle": "Rakārantadhātu",
+      "bold": [],
+      "highlight": "‘‘Idha <mark>bhikkhu</mark> <mark>dhammaṃ</mark> jānāti <mark>suttaṃ</mark> <mark>geyyaṃ</mark> veyyākaraṇan’’tiādīsu pariyattiyaṃ. ‘‘Tasmiṃ kho pana samaye dhammā honti. Dhammesu dhammānupassī viharatī’’tiādīsu nissattanijjīvatāyaṃ.",
+      "text": null
+    },
+    {
+      "book": 65,
+      "paragraph": 304,
+      "score": 25.674917,
+      "paliTitle": "Paññāpabhedakathā",
+      "bold": [],
+      "highlight": "Idha <mark>bhikkhu</mark> <mark>dhammaṃ</mark> jānāti <mark>suttaṃ</mark> <mark>geyyaṃ</mark> … pe … vedallaṃ. Ayaṃ vuccati dhammapaṭisambhidā. So tassa tasseva bhāsitassa atthaṃ jānāti ‘ ayaṃ imassa bhāsitassa attho, ayaṃ imassa bhāsitassa attho ’ti.",
+      "text": null
+    }
+  ]
+}

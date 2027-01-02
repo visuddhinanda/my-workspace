@@ -1,0 +1,27 @@
+I wrote one entry for `santa`. All 45 Pāli quotes were checked by script as exact matches against the `wikipali get` text, and all term marks exist in master-terms.
+
+**Files written**
+- `../encyclopedia/santa.md` — 36 citations, all with full `{{para}}` templates. Its last line says it is based on the first 80 of 380 bold hits plus 30 sampled hits per layer, out of 2885 hits in total.
+- `enc_work/santa/`:
+  - source data: `dist.json`, `bold.json`, `s_*.json` (samples per layer), `q*.json`, `g*.json`, `paras.json`
+  - the draft and checker: `draft.md`, `fin.py`, `chk.txt`
+  - `manifest.json` (36 items, every one cited in the entry)
+- `enc_verdicts.tsv` — 2 lines appended.
+
+**Sense decision: single term sense (category 3 confirmed), so one file, `santa.md`, and no disambiguation page.**
+- The grammar book Saddanīti lists six uses of *santa* (16-2081; the same list is in 182-356 and 192-795).
+- **Term use, "寂静":** two of the six are the term:
+  - calm as a quality of the Dhamma, nibbāna, concentration and liberation (164-930 *santo paṇīto*, 118-1644 *etaṃ santaṃ … nibbānaṃ*, 165-478 *santā vimokkhā*, 213-380);
+  - a person whose defilements have ceased (149-339 *rāgassa samitattā santo*, 166-1167 *muni santo*).
+  
+  I kept these as one sense because the commentaries explain both the same way, as the calming of defilements.
+- **Non-term use exists, and it is the majority in the vinaya and abhidhamma samples.** The other four uses are ordinary words, with evidence:
+  - "existing, present": 207-320 *santaṃ bhikkhuṃ*, 214-1548, 213-537, 74-1343, 98-643 *evaṃ sante*
+  - "good people": 122-3968, 125-603, 113-715
+  - "tired": 156-197
+  - "having subsided": 74-1729, 97-1263
+- In the sutta mūla sample about three quarters of hits are the term use; in the vinaya mūla sample only 2 of 30 are.
+
+**Verdict lines: 2**
+- `EX` on the term row (LOW): the description should also cover the calmed person (*santo upasanto*) and the calm of liberation.
+- `EX` on the 非术语 row (HIGH): add "present" and "having subsided" (*vitakko vicāro santā honti*). The row as written misses these.

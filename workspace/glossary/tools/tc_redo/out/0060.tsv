@@ -1,0 +1,17 @@
+ROW	dhammaka	2	国王		达摩咖	高见佛（Anomadassī）时护持佛的国王	108-2328 高见佛传：Dhammako nāma rājā upaṭṭhāko
+ROW	dhammaka	2	近事男		达摩咖	喜见佛（Piyadassī）的上首近事男之一	145-2058 喜见佛史：sandhako dhammako ceva aggupaṭṭhakā；二人分属不同佛，拆行
+ROW	dāṭhiya	2			达提耶	伐多伽摩尼王时五达米拉王之末，原为将军，篡位称王	63-7734 dāṭhiyo tu camūpati；63-7736 杀 pīḷayamāra 后称王二年（63-7737）
+ROW	dāṭhiya	2	陀都舍那时		达提耶	后期篡位的达米拉王，为陀都舍那王所杀	63-9827 dāṭhiyo damiḷo；63-9828 dhātusenahato；与前者相隔数百年，拆行
+KEEP	jayabāhu	3 处均指同一人：63-14605 毗阇耶巴忽之弟；63-14698 受嫁苏蜜多；63-15087 四王记中之王
+ROW	kittaggabodhi	2			吉达嘎菩提	小史中国王之外甥，卢诃那（Rohaṇa）之主，有四子三女	63-12576 rājā … bhāgineyyassa kittaggabodhino；63-12801 rohaṇādhipatissā’suṃ puttā kittaggabodhito（二处相距一章，按同一人处理）
+ROW	kittaggabodhi	2	副王之子		吉达嘎菩提	副王摩哂陀与公主吉帝所生之子，任阿迪巴达	63-13203/13204 mahindassuparājassa rājadhītāya kittiyā putto kittaggabodhi ādipādo；与前者不同人，拆开笼统「同名数人」
+KEEP	kukkurajātaka	148-124/128 本生第22 Kukkurajātaka，与 jataka_names.json 标题一致；16-2151 引其偈
+KEEP	kāladevala	107-725 净饭王家供养之八定苦行者 kāladevalo；107-853 佛诞日礼拜；59-2430 同一人
+KEEP	mahāsikha	143-4810 五劫前五位同名转轮王（一偈合称，不可逐个区分）；107-2721 义注释 sikhā=cūḷā；188-1206 作「大焰」普通词
+ROW	mahāsummathera	2			大孙马长老	度多伽摩尼王时期勇士之父所侍奉的长老，为其说法	63-5303 upaṭṭhāko mahāsumma-therassā’si pitā；63-5305 mahāsummatherassa dhammaṃ sutvā kuṭumbiko
+ROW	mahāsummathera	2	大周罗王时		大孙马长老	大周罗大帝沙王佣工所得供养钵食的长老	63-7892/7893 katvāna sālilavanaṃ … piṇḍapātaṃ mahāsumma-therassā’dā mahīpati（伐多伽摩尼之后，距前者约百年，拆行）
+ROW	mahāsīva	2	国王		大湿婆王	穆达湿婆之子，继兄郁帝耶为斯里兰卡国王十年	53-355 taṃ kaniṭṭho mahāsīvo dasavassāneva rajjaṃ kāresi
+ROW	mahāsīva	2	长老		大湿婆	斯里兰卡持律传承中摩诃帕杜摩之弟子、优波离之师	62-152 tassa sisso mahāpadumo, tassa sisso mahāsīvo, tassa sisso upāli
+ROW	mahāsīva	2	伐多伽摩尼时		大湿婆	伐多伽摩尼王出逃时张弓射杀湿婆者	63-7749/7751 rājā’pi nikkhami … sīvaṃ vijjhi mahāsīvo；原「其他」行按语料拆为长老与此人
+ROW	maṅkura	2			曼古拉	弥兰陀王的大臣，与提婆曼提耶等同去见那先	152-131/133 devamantiyo ca anantakāyo ca maṅkuro ca … milindo
+ROW	maṅkura	2	王子		曼古拉	迦罗阿育王十子（兄弟王）之一	204-657 kāḷāsokassa puttā bhaddaseno koraṇḍavaṇṇo maṅkuro …；与前者不同人，拆行

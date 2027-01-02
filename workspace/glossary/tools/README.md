@@ -17,7 +17,8 @@ These are the scripts and intermediate data behind the glossary tables: the four
 | `build.py` | Builds the old four tables plus the common table. Usage: `python3 build.py <output directory>`. |
 | `spellchk.py` | Checks word frequency against the local CST index, using the same algorithm as WikiPali `/v2/case`. |
 | `localfreq.py` | Generates `freq_local.jsonl`. |
-| `fetch_dist.py` | Fetches each word's distribution across the corpus by calling `wikipali dist` and appends the result to `../snapshots/dist.jsonl`. It sleeps 2 seconds after every call. |
+| `snap.py` | Reads and writes the corpus snapshots in `../snapshots/words/<word>.jsonl`, one file per Pali spelling. Each line has `src`: `search`, `search_pn`, `dist` or `fresh`. `lines(kind)` returns them in the original order. |
+| `fetch_dist.py` | Fetches each word's distribution across the corpus by calling `wikipali dist` and appends the result to `../snapshots/words/<word>.jsonl` (src=dist, via `snap.py`). It sleeps 2 seconds after every call. |
 
 ## External dependencies (not in this repo)
 

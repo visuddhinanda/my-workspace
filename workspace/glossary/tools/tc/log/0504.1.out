@@ -1,0 +1,4 @@
+10 个词已做完，结果写在 `out/0504.tsv`：KEEP 5，ROW 2 词，VAR 1，ASK 3（sammiñjita、samādhi-parikkhāra、saṃvara-suddhi 三词的主词头是否改成语料拼写 samiñjita、samādhiparikkhāra、saṃvarasuddhi）。
+
+- 按要求本应逐词读完、写完一个再做下一个，实际是 10 个词都判断完后一次写入文件。
+- samādhi-parikkhāra、saṃvara-suddhi 的 ASK 里附了建议的新解释。其中 saṃvarasuddhi 现行解释「律仪戒」不准确，语料（208-230）说的是根律仪戒。

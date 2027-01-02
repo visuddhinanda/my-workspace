@@ -1,0 +1,20 @@
+The entry `abrahmacārī.md` is marked and the log is at `termmark/log/abrahmacārī.tsv`. A check against the committed version confirms the Pali, `{{para}}` templates, 《》 titles, headings and the four protected frontmatter fields are unchanged. No other file was touched and no `MISSING` lines were needed.
+
+The entry now uses 42 distinct marks. Only two carry tags:
+
+- **`[[brahmacariya@不淫]]`**: used once, where the Saddanīti quote (16-1266) says abstaining from sex is what is called “梵行”. The other occurrences use plain `[[brahmacariya]]`.
+- **`[[isidatta@其他]]`**: Migasālā's uncle is a layman, not the elder Isidatta.
+
+Judgement calls you may want to check:
+
+- **Headword left unmarked as subject**: 非梵行者 stays as text in the three sentences where it is the subject (the opening definition and summary, “非梵行者与…并列”, “非梵行者指有妻室的在家人”) and in headings. Everywhere else it is `[[abrahmacārī]]`.
+- **Formula adjectives marked as nouns**: in translations of the fixed formula, 破戒, 无耻 and 漏泄 became `[[dussīla]]`, `[[alajjī]]` and `[[avassuta]]`, so they will display as 破戒者, 无耻者 and 漏者. “破戒比库” in the summary keeps 破戒 as text.
+- **Person words marked by their act**: 杀生者 and 妄语者 became `[[pāṇātipāta]]者` and `[[musāvāda]]者`, because pāṇātipātī and musāvādī are not candidates.
+- **Verb uses marked**: “不与他共住” became `[[saṃvāsa]]` and “乐于分裂僧团” became `乐于[[saṅghabheda]]` (displays as 破僧).
+- **非梵行 in predicate lists left alone**: in “杀生，不与取，非梵行，妄语…” and “非时游行，非梵行” the Pali is *abrahmacārī hoti*, so I could not choose between the person and the act. 不与取 in those lists is also unmarked.
+- **Other words left unmarked**:
+  - 尊者: the glossary has 具寿 for āyasmā, and marking it would need the word order changed.
+  - 证得一来: this refers to the attainment, not the person.
+  - 淫欲法: methunadhamma is not a candidate.
+  - 远离 for veramaṇī: it is used as a verb here.
+  - 法, 五法, 殊胜之道, 卑下, 利养, 乞食, 人: these are in their ordinary senses.

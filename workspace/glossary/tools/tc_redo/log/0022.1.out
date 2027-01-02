@@ -1,0 +1,21 @@
+KEEP 1 / ROW 9 / VAR 3 / ASK 0
+
+- **KEEP:** nigrodhārāma. Every use refers to the same park at Kapilavatthu.
+- **ROW:** the other 9 words were rewritten, with 39 rows in total.
+  - **paṇḍu:** the vague 其他 row is gone. In its place are three attested people: the Pāṇḍya kings of the Cūḷavaṃsa, the king of Pāṭaliputta in the Dāṭhāvaṃsa, and the father of Paṇḍuputta the ājīvaka (130-783).
+  - **mahāsena:** split into the Sri Lankan king (main sense, no tag), the devaputta in the Milinda, and a king of Pāṭaliputta in the Rasavāhinī.
+  - **nimi:** now two rows: the Bodhisatta king and the king in the Kumbhakāra Jātaka who became a paccekabuddha. Class changed from 1 to 2.
+  - **kapila:** five people (the bhikkhu of Kassapa Buddha's time, the ascetic, the chaplain in the Cetiya Jātaka, Mahākassapa's father, and a Sri Lankan minister), plus a new place row for the Pañcāla city (variant kampilla).
+  - **sudatta:** Anāthapiṇḍika is the main sense. The other rows are three kings who were fathers of past Buddhas (Sumedha, Sumana, Piyadassī) and an elder in a lineage list. The feminine Sudattā was removed from this headword, because long-ā female names are separate headwords. I didn't check whether a sudattā headword exists; only amitā's was checked. If there isn't one, the female names cut from this row (the mother of Sumedha Buddha and the chief female disciples) have no other place in the table yet.
+  - **uttiya:** seven rows: three different elders in the Theragāthā, the wanderer, the householder, Mahinda's companion, and the Sri Lankan king.
+  - **amita:** changed to class 0 (non-term). Every person named here is actually the feminine Amitā, and the amitā headword already exists. The "同名国王" (king of the same name) row has no support in the corpus, so it was deleted.
+  - **ekarāja:** split into the Bodhisatta king and the father of Candakumāra.
+  - **videha:** now four rows: the country, the king in the Umaṅga Jātaka, the king in the Gandhāra Jātaka, and the short form of pubbavideha (the eastern continent).
+- **VAR:** 3 variant-reading lines (kapila, sudatta, amita).
+- **ASK:** none.
+
+Two judgement calls worth checking:
+- **paṇḍu:** the Pāṇḍya kings are several different rulers. I kept them in one row because "Paṇḍu" there is a dynastic title, not a personal name.
+- **videha:** the generic use of "the Videhan" for a king stays in the country row rather than getting a row per king.
+
+Results are in `tc_redo/out/0022.tsv`.

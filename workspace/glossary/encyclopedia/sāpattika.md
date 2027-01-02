@@ -1,12 +1,12 @@
 ---
 word: sāpattika
 meaning: 有罪者
-summary: 有罪者（sāpattika）指身上有罪（[[āpatti]]）、尚未出罪的比库，与无罪者（anāpattika）相对。律藏规定有罪者不应行伍波萨他、不应自恣、不应听巴帝摩卡，违者犯[[dukkaṭa]]；在伍波萨他日或自恣日犯了罪的，应先向一位比库忏悔或表白；僧团可以对有罪者遮止巴帝摩卡或自恣。注释书又由此推出有罪者不应给予清净。注释书在别处也用此词：受人指控而不顾僧团与举罪者、带着罪离去，是《阿沙卡隆卡经》所说的第六种人的过失；《王学处》注说无理指责他人的比库“他自己才是有罪者”，复注说那是指恶作。
+summary: 有罪者（sāpattika）指身上有[[āpatti]]、尚未出罪的比库，与无罪者（anāpattika）相对。律藏规定有罪者不应行伍波萨他、不应自恣、不应听巴帝摩卡，违者犯[[dukkaṭa]]；在伍波萨他日或自恣日犯了罪的，应先向一位比库忏悔或表白；僧团可以对有罪者遮止巴帝摩卡或自恣。注释书又由此推出有罪者不应给予清净。注释书在别处也用此词：受人指控而不顾僧团与举罪者、带着罪离去，是《阿沙卡隆卡经》所说的第六种人的过失；《王学处》注说无理指责他人的比库“他自己才是有罪者”，复注说那是指恶作。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有罪者（sāpattika）指身上有罪（[[āpatti]]）而尚未出罪的比库。律藏《大品·伍波萨他犍度》说：“*bhagavatā paññattaṃ ‘na sāpattikena uposatho kātabbo’ ti*”（世尊已制定：“有罪者不应行伍波萨他”）。{{para|id=215-917|title=vinayapitaka 917|style=reference}}
+有罪者（sāpattika）指身上有[[āpatti]]而尚未出罪的比库。律藏《大品·伍波萨他犍度》说：“*bhagavatā paññattaṃ ‘na sāpattikena uposatho kātabbo’ ti*”（世尊已制定：“有罪者不应行伍波萨他”）。{{para|id=215-917|title=vinayapitaka 917|style=reference}}
 
 {{toc}}
 

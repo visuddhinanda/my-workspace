@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 熔炉王的王子们
 
-《长部》的《安巴达经（Ambaṭṭhasutta）》中，佛陀向婆罗门青年安巴达讲述释迦族的来历：熔炉王（[[okkāka]]）为了让爱妃之子继位，把年长的王子们逐出国境；他们住在雪山边湖畔的大柚木林中，因怕血统混乱而与自己的姊妹同住。熔炉王听说后赞叹：“*sakyā vata, bho, kumārā, paramasakyā vata, bho, kumārā*”（王子们真能干啊，王子们实在太能干了），“*Tadagge kho pana ambaṭṭha sakyā paññāyanti; so ca nesaṃ pubbapuriso*”（安巴达，从那时起，释迦族就为人所知；他就是他们的祖先）。{{para|id=93-392|title=dīghanikāyapāḷi 392|style=reference}}《经集义注》在《大集会经释》中复述此事，并说：“*Ayaṃ tāva sakyānaṃ uppatti*”（这就是释迦族的起源）。{{para|id=125-1581|title=suttanipāta-aṭṭhakathā 1581|style=reference}}后期的《界清净论（Sīmavisodhanī）》也据此说佛陀生于“*sakyāti laddhanāmānaṃ rājūnamabbhantare*”（得名为释迦的诸王之中）。{{para|id=37-43|title=sīmavisodhanī 43|style=reference}}
+《长部》的《安巴达经（Ambaṭṭhasutta）》中，佛陀向婆罗门青年安巴达讲述释迦族的来历：[[okkāka]]为了让爱妃之子继位，把年长的王子们逐出国境；他们住在雪山边湖畔的大柚木林中，因怕血统混乱而与自己的姊妹同住。熔炉王听说后赞叹：“*sakyā vata, bho, kumārā, paramasakyā vata, bho, kumārā*”（王子们真能干啊，王子们实在太能干了），“*Tadagge kho pana ambaṭṭha sakyā paññāyanti; so ca nesaṃ pubbapuriso*”（安巴达，从那时起，释迦族就为人所知；他就是他们的祖先）。{{para|id=93-392|title=dīghanikāyapāḷi 392|style=reference}}《经集义注》在《大集会经释》中复述此事，并说：“*Ayaṃ tāva sakyānaṃ uppatti*”（这就是释迦族的起源）。{{para|id=125-1581|title=suttanipāta-aṭṭhakathā 1581|style=reference}}后期的《界清净论（Sīmavisodhanī）》也据此说佛陀生于“*sakyāti laddhanāmānaṃ rājūnamabbhantare*”（得名为释迦的诸王之中）。{{para|id=37-43|title=sīmavisodhanī 43|style=reference}}
 
 ### 词义的解释
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 释迦族的都城是咖毕拉瓦图。《破斥犹疑》说：“*Tañhi kapilassa isino nivāsaṭṭhāne katattā kapilavatthūti vuttaṃ*”（因为它建在咖毕拉仙人的住处，所以称为咖毕拉瓦图）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}《安巴达经》中佛陀说：“*Sakaṃ kho panetaṃ, ambaṭṭha, sakyānaṃ yadidaṃ kapilavatthuṃ*”（安巴达，咖毕拉瓦图是释迦族自己的地方）。{{para|id=93-388|title=dīghanikāyapāḷi 388|style=reference}}
 
-经中另有释迦族的城镇：天臂城（[[devadaha]]）{{para|id=169-27|title=saṃyuttanikāyapāḷi 27|style=reference}}、那嘎拉咖（[[nagaraka]]）{{para|id=171-11|title=saṃyuttanikāyapāḷi 11|style=reference}}、美达卢巴（Medāḷupa）{{para|id=165-1139|title=majjhimanikāyapāḷi 1139|style=reference}}、遮堵玛（Cātumā）{{para|id=165-427|title=majjhimanikāyapāḷi 427|style=reference}}，义注还提到维卢（Veḷu）镇。{{para|id=113-1416|title=jātaka-aṭṭhakathā 1416|style=reference}}《吉祥悦意》说维丹那（[[vedhañña]]）是“*dhanumhi katasikkhā vedhaññanāmakā eke sakyā*”（精于弓术、名为维丹那的一支释迦族人），佛陀曾住在他们芒果林中为学艺而建的长楼。{{para|id=105-353|title=sumaṅgalavilāsinī 353|style=reference}}
+经中另有释迦族的城镇：[[devadaha]]{{para|id=169-27|title=saṃyuttanikāyapāḷi 27|style=reference}}、[[nagaraka]]{{para|id=171-11|title=saṃyuttanikāyapāḷi 11|style=reference}}、美达卢巴（Medāḷupa）{{para|id=165-1139|title=majjhimanikāyapāḷi 1139|style=reference}}、遮堵玛（Cātumā）{{para|id=165-427|title=majjhimanikāyapāḷi 427|style=reference}}，义注还提到维卢（Veḷu）镇。{{para|id=113-1416|title=jātaka-aṭṭhakathā 1416|style=reference}}《吉祥悦意》说[[vedhañña]]是“*dhanumhi katasikkhā vedhaññanāmakā eke sakyā*”（精于弓术、名为维丹那的一支释迦族人），佛陀曾住在他们芒果林中为学艺而建的长楼。{{para|id=105-353|title=sumaṅgalavilāsinī 353|style=reference}}
 
 佛世的释迦族臣属于拘萨罗国。《起世因本经》中佛陀说：“*Sakyā kho pana, vāseṭṭha, rañño pasenadissa kosalassa anuyuttā bhavanti*”（瓦色德，释迦族是拘萨罗巴谢那地王的臣属），向巴谢那地王行礼、起迎、合掌。{{para|id=95-270|title=dīghanikāyapāḷi 270|style=reference}}
 
@@ -52,9 +52,9 @@ content_type: markdown-e2
 
 ### 佛陀的出身
 
-《经集》的《出家经》中，菩萨自述：“*Ādiccā nāma gottena, sākiyā nāma jātiyā*”（姓为日种，族为释迦）。{{para|id=159-1441|title=suttanipātapāḷi 1441|style=reference}}菩萨出生时，阿私陀（[[asita@人名]]）仙人来到释迦族那里，“*idamavocāsi sakye, ‘‘kuhiṃ kumāro ahamapi daṭṭhukāmo’’*”（对释迦人说：“王子在哪里？我也想见他。”）{{para|id=159-2359|title=suttanipātapāḷi 2359|style=reference}}他看了王子后哭泣，释迦人问他是否预见王子有灾难{{para|id=159-2377|title=suttanipātapāḷi 2377|style=reference}}，他说不是。{{para|id=159-2380|title=suttanipātapāḷi 2380|style=reference}}他离开王宫时，“*So sākiyānaṃ vipulaṃ janetvā pītiṃ*”（他使释迦人生起了广大的喜悦）。{{para|id=159-2389|title=suttanipātapāḷi 2389|style=reference}}
+《经集》的《出家经》中，菩萨自述：“*Ādiccā nāma gottena, sākiyā nāma jātiyā*”（姓为日种，族为释迦）。{{para|id=159-1441|title=suttanipātapāḷi 1441|style=reference}}菩萨出生时，[[asita@人名]]仙人来到释迦族那里，“*idamavocāsi sakye, ‘‘kuhiṃ kumāro ahamapi daṭṭhukāmo’’*”（对释迦人说：“王子在哪里？我也想见他。”）{{para|id=159-2359|title=suttanipātapāḷi 2359|style=reference}}他看了王子后哭泣，释迦人问他是否预见王子有灾难{{para|id=159-2377|title=suttanipātapāḷi 2377|style=reference}}，他说不是。{{para|id=159-2380|title=suttanipātapāḷi 2380|style=reference}}他离开王宫时，“*So sākiyānaṃ vipulaṃ janetvā pītiṃ*”（他使释迦人生起了广大的喜悦）。{{para|id=159-2389|title=suttanipātapāḷi 2389|style=reference}}
 
-《破斥犹疑》记载佛陀的近亲：净饭王（[[suddhodana]]）等五兄弟与姊妹阿米达；佛陀与[[nanda]]是净饭王之子，摩诃那马与阿那律是苏寇达那之子，阿难是阿米陀达那之子。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}义注又记载，净饭王为太子立宫时，释迦族把自己的女儿们打扮后送来{{para|id=108-3929|title=buddhavaṃsa-aṭṭhakathā 3929|style=reference}}；《满足希求》另记释迦族起初以太子不习技艺为由不肯送女。{{para|id=100-541|title=manorathapūraṇī 541|style=reference}}
+《破斥犹疑》记载佛陀的近亲：[[suddhodana]]等五兄弟与姊妹阿米达；佛陀与[[nanda]]是净饭王之子，摩诃那马与阿那律是苏寇达那之子，阿难是阿米陀达那之子。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}义注又记载，净饭王为太子立宫时，释迦族把自己的女儿们打扮后送来{{para|id=108-3929|title=buddhavaṃsa-aṭṭhakathā 3929|style=reference}}；《满足希求》另记释迦族起初以太子不习技艺为由不肯送女。{{para|id=100-541|title=manorathapūraṇī 541|style=reference}}
 
 ### 回到故乡
 
@@ -98,7 +98,7 @@ content_type: markdown-e2
 
 ### 安巴达经（Ambaṭṭhasutta）
 
-婆罗门青年安巴达三次以“卑贱”辱骂释迦族{{para|id=93-384|title=dīghanikāyapāḷi 384|style=reference}}{{para|id=93-386|title=dīghanikāyapāḷi 386|style=reference}}{{para|id=93-388|title=dīghanikāyapāḷi 388|style=reference}}，佛陀问他的姓氏，指出释迦族是熔炉王的后裔，而安巴达的祖先甘哈亚那（[[kaṇhāyana]]）是熔炉王婢女所生。{{para|id=93-390|title=dīghanikāyapāḷi 390|style=reference}}{{para|id=93-392|title=dīghanikāyapāḷi 392|style=reference}}{{para|id=93-393|title=dīghanikāyapāḷi 393|style=reference}}安巴达的同伴因此喧哗。{{para|id=93-403|title=dīghanikāyapāḷi 403|style=reference}}
+婆罗门青年安巴达三次以“卑贱”辱骂释迦族{{para|id=93-384|title=dīghanikāyapāḷi 384|style=reference}}{{para|id=93-386|title=dīghanikāyapāḷi 386|style=reference}}{{para|id=93-388|title=dīghanikāyapāḷi 388|style=reference}}，佛陀问他的姓氏，指出释迦族是熔炉王的后裔，而安巴达所属的[[kaṇhāyana]]，其祖先是熔炉王婢女所生。{{para|id=93-390|title=dīghanikāyapāḷi 390|style=reference}}{{para|id=93-392|title=dīghanikāyapāḷi 392|style=reference}}{{para|id=93-393|title=dīghanikāyapāḷi 393|style=reference}}安巴达的同伴因此喧哗。{{para|id=93-403|title=dīghanikāyapāḷi 403|style=reference}}
 
 ### 起世因本经（Aggaññasutta）
 

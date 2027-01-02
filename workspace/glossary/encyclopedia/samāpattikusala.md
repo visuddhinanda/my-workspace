@@ -1,12 +1,12 @@
 ---
 word: samāpattikusala
 meaning: 等至善巧
-summary: 等至善巧（samāpattikusala）指禅修者在进入定（[[samāpatti]]）上的善巧。《相应部·禅那相应》《分别论·智分别》以“于定等至善巧”与[[samādhikusala]]等并举，区分四种禅修者；《增支部》六集、七集把它列为定的诸种善巧之首或之一。义注解释为能使心欢喜、适宜而入禅，能镇伏诸盖、安置其心，或能掌握适宜的食物与时节而入定。《增支部》十集又以“禅修者、等至善巧者、他心善巧者”形容能审察他人所宣称证悟的如来或如来弟子。
+summary: 等至善巧（samāpattikusala）指禅修者在进入[[samāpatti]]上的善巧。《相应部·禅那相应》《分别论·智分别》以“于定等至善巧”与[[samādhikusala]]等并举，区分四种禅修者；《增支部》六集、七集把它列为定的诸种善巧之首或之一。义注解释为能使心欢喜、适宜而入禅，能镇伏诸盖、安置其心，或能掌握适宜的食物与时节而入定。《增支部》十集又以“禅修者、等至善巧者、他心善巧者”形容能审察他人所宣称证悟的如来或如来弟子。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-等至善巧（samāpattikusala）指禅修者在进入定上的善巧。经中以“*samādhismiṃ samāpattikusalo*”（于定等至善巧）与定善巧（[[samādhikusala]]）等并举{{para|id=169-1399|title=saṃyuttanikāyapāḷi 1399|style=reference}}，又作“*samādhissa samāpattikusalo*”（定的等至善巧者）。{{para|id=89-157|title=chakkanipātapāḷi 157|style=reference}}
+等至善巧（samāpattikusala）指禅修者在进入定上的善巧。经中以“*samādhismiṃ samāpattikusalo*”（于定等至善巧）与[[samādhikusala]]等并举{{para|id=169-1399|title=saṃyuttanikāyapāḷi 1399|style=reference}}，又作“*samādhissa samāpattikusalo*”（定的等至善巧者）。{{para|id=89-157|title=chakkanipātapāḷi 157|style=reference}}
 
 {{toc}}
 
@@ -37,7 +37,7 @@ samāpattikusala 由 samāpatti（等至，入定）与 kusala（善巧）组成
 
 同集《力经》（Balasutta）说，不是定的等至善巧者、住立善巧者、出起善巧者，又不恭敬、不恒常、不适宜而行的比库，“*abhabbo samādhismiṃ balataṃ pāpuṇituṃ*”（不能在定上达到力）{{para|id=89-706|title=chakkanipātapāḷi 706|style=reference}}；反之则“*bhabbo samādhismiṃ balataṃ pāpuṇituṃ*”（能在定上达到力）。{{para|id=89-707|title=chakkanipātapāḷi 707|style=reference}}
 
-《增支部》七集《第一自在经》（Paṭhamavasasutta）以定善巧为首、等至善巧次之的七法，说具足者“*cittaṃ vase vatteti*”（使心随己自在而转）{{para|id=90-254|title=sattakanipātapāḷi 254|style=reference}}；《第二自在经》（Dutiyavasasutta）把七法说为沙利子（[[sāriputta]]）所具：“*sāriputto samādhikusalo hoti, samādhissa samāpattikusalo*”（沙利子是定善巧者、定的等至善巧者）。{{para|id=90-256|title=sattakanipātapāḷi 256|style=reference}}
+《增支部》七集《第一自在经》（Paṭhamavasasutta）以定善巧为首、等至善巧次之的七法，说具足者“*cittaṃ vase vatteti*”（使心随己自在而转）{{para|id=90-254|title=sattakanipātapāḷi 254|style=reference}}；《第二自在经》（Dutiyavasasutta）把七法说为[[sāriputta]]所具：“*sāriputto samādhikusalo hoti, samādhissa samāpattikusalo*”（沙利子是定善巧者、定的等至善巧者）。{{para|id=90-256|title=sattakanipātapāḷi 256|style=reference}}
 
 《增支部》九集《禅那经》（Jhānasutta）说，非想非非想处等至与想受灭这两处，“*jhāyīhete, bhikkhave, samāpattikusalehi samāpattivuṭṭhānakusalehi samāpajjitvā vuṭṭhahitvā sammā akkhātabbānīti vadāmī*”（诸比库，我说：这两者应由善于等至、善于从等至出起的禅修者入定、出定后正确地宣说）。{{para|id=92-295|title=navakanipātapāḷi 295|style=reference}}
 

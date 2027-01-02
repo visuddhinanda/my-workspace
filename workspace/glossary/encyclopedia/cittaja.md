@@ -54,7 +54,7 @@ cittaja 由 citta（心）与 ja（生）构成。语法书把它作为从格依
 
 ### 睡眠之色
 
-注释书曾讨论睡眠（[[middha]]）是否为色。[[dhammasaṅgaṇī]]的义注引述主张睡眠为色者的说法：“*Tividhañhi middhaṃ – cittajaṃ utujaṃ āhārajañca*”（睡眠有三种：心生、时节生、食生），并加以反驳，认为经中说的是禅那心中不可能有心生的睡眠，并没有证明睡眠是色。{{para|id=96-2318|title=dhammasaṅgaṇī-aṭṭhakathā 2318|style=reference}}复注解释“*Cittajassāsambhavavacanatoti*”（因为说的是心生者不可能生起），即在禅那刹那不可能有心生的昏沉睡眠。{{para|id=172-620|title=mūlaṭīkā 620|style=reference}}《清净道论缘起》（Visuddhimagga-nidānakathā）指出，睡眠色等见于《解脱道论》（Vimuttimagga），该书说：“*middhaṃ nāma tividhaṃ āhārajaṃ utujaṃ cittajañcāti. Tesu cittajameva nīvaraṇaṃ hoti*”（睡眠有食生、时节生、心生三种，其中只有心生的是[[nīvaraṇa]]）。{{para|id=68-367|title=visuddhimagga nidānakathā 367|style=reference}}
+注释书曾讨论[[middha]]是否为色。[[dhammasaṅgaṇī]]的义注引述主张睡眠为色者的说法：“*Tividhañhi middhaṃ – cittajaṃ utujaṃ āhārajañca*”（睡眠有三种：心生、时节生、食生），并加以反驳，认为经中说的是禅那心中不可能有心生的睡眠，并没有证明睡眠是色。{{para|id=96-2318|title=dhammasaṅgaṇī-aṭṭhakathā 2318|style=reference}}复注解释“*Cittajassāsambhavavacanatoti*”（因为说的是心生者不可能生起），即在禅那刹那不可能有心生的昏沉睡眠。{{para|id=172-620|title=mūlaṭīkā 620|style=reference}}《清净道论缘起》（Visuddhimagga-nidānakathā）指出，睡眠色等见于《解脱道论》（Vimuttimagga），该书说：“*middhaṃ nāma tividhaṃ āhārajaṃ utujaṃ cittajañcāti. Tesu cittajameva nīvaraṇaṃ hoti*”（睡眠有食生、时节生、心生三种，其中只有心生的是[[nīvaraṇa]]）。{{para|id=68-367|title=visuddhimagga nidānakathā 367|style=reference}}
 
 ### 动作与神变
 

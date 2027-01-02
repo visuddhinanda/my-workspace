@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-粪扫衣者（paṃsukūlika）是以穿粪扫衣（[[paṃsukūla]]）为常行的比库。义注说：“*paṃsukūlassa dhāraṇaṃ paṃsukūlaṃ, taṃ sīlaṃ etassāti paṃsukūliko*”（穿粪扫衣称为粪扫衣，以此为常行者，是粪扫衣者）。{{para|id=123-947|title=udāna-aṭṭhakathā 947|style=reference}}律注把它解释为受持粪扫衣支（[[paṃsukūlikaṅga]]）而成为粪扫衣者。{{para|id=138-876|title=samantapāsādikā 876|style=reference}}
+粪扫衣者（paṃsukūlika）是以穿[[paṃsukūla]]为常行的比库。义注说：“*paṃsukūlassa dhāraṇaṃ paṃsukūlaṃ, taṃ sīlaṃ etassāti paṃsukūliko*”（穿粪扫衣称为粪扫衣，以此为常行者，是粪扫衣者）。{{para|id=123-947|title=udāna-aṭṭhakathā 947|style=reference}}律注把它解释为受持[[paṃsukūlikaṅga]]而成为粪扫衣者。{{para|id=138-876|title=samantapāsādikā 876|style=reference}}
 
 {{toc}}
 
@@ -24,17 +24,17 @@ paṃsukūla 本身的词源，[[visuddhimagga]]说：“*paṃsūnaṃ upari �
 
 ### 另一用法：指粪扫衣本身
 
-在《譬喻》佛想长老（[[buddhasaññaka@第8品]]）的偈中，paṃsukūlika 是中性名词，指粪扫衣本身。《譬喻义注》说：“*paṃsukūlameva paṃsukūlikaṃ, satthuno paṃsukūlaṃ dumagge laggitaṃ disvā ahaṃ añjaliṃ paggahetvā taṃ paṃsukūlaṃ avandiṃ*”（粪扫衣就是 paṃsukūlika；见到导师的粪扫衣挂在树梢，我合掌礼敬那件粪扫衣）。{{para|id=107-2671|title=apadāna-aṭṭhakathā 2671|style=reference}}义注记载此长老前世在帝思佛时“*dumagge laggitaṃ bhagavato paṃsukūlacīvaraṃ disvā pasannamānaso*”（见到挂在树梢的世尊粪扫衣，心生净信）。{{para|id=107-2670|title=apadāna-aṭṭhakathā 2670|style=reference}}
+在《譬喻》[[buddhasaññaka@第8品]]的偈中，paṃsukūlika 是中性名词，指粪扫衣本身。《譬喻义注》说：“*paṃsukūlameva paṃsukūlikaṃ, satthuno paṃsukūlaṃ dumagge laggitaṃ disvā ahaṃ añjaliṃ paggahetvā taṃ paṃsukūlaṃ avandiṃ*”（粪扫衣就是 paṃsukūlika；见到导师的粪扫衣挂在树梢，我合掌礼敬那件粪扫衣）。{{para|id=107-2671|title=apadāna-aṭṭhakathā 2671|style=reference}}义注记载此长老前世在帝思佛时“*dumagge laggitaṃ bhagavato paṃsukūlacīvaraṃ disvā pasannamānaso*”（见到挂在树梢的世尊粪扫衣，心生净信）。{{para|id=107-2670|title=apadāna-aṭṭhakathā 2670|style=reference}}
 
 ## 自愿受持，不作强制
 
 ### 天赐的五事
 
-律藏《破僧犍度（Saṅghabhedakkhandhaka）》记载，天赐（[[devadatta]]）请求佛陀规定五事，其中一条是：“*Yāvajīvaṃ paṃsukūlikā assu; yo gahapaticīvaraṃ sādiyeyya, vajjaṃ naṃ phuseyya*”（愿比库们终身作粪扫衣者，接受居士衣者即有过）。佛陀拒绝，说：“*Yo icchati, paṃsukūliko hotu; yo icchati, gahapaticīvaraṃ sādiyatu*”（愿意的就作粪扫衣者，愿意的就接受居士衣）。{{para|id=216-1903|title=vinayapitaka 1903|style=reference}}
+律藏《破僧犍度（Saṅghabhedakkhandhaka）》记载，[[devadatta]]请求佛陀规定五事，其中一条是：“*Yāvajīvaṃ paṃsukūlikā assu; yo gahapaticīvaraṃ sādiyeyya, vajjaṃ naṃ phuseyya*”（愿比库们终身作粪扫衣者，接受居士衣者即有过）。佛陀拒绝，说：“*Yo icchati, paṃsukūliko hotu; yo icchati, gahapaticīvaraṃ sādiyatu*”（愿意的就作粪扫衣者，愿意的就接受居士衣）。{{para|id=216-1903|title=vinayapitaka 1903|style=reference}}
 
 ### 耆婆请开许居士衣
 
-律藏《衣犍度（Cīvarakkhandhaka）》记载，耆婆（[[jīvaka]]）向佛陀请愿：“*Bhagavā, bhante, paṃsukūliko, bhikkhusaṅgho ca*”（尊者，世尊是粪扫衣者，比库僧团也是），请佛接受一对希维衣，并开许比库僧团接受居士衣。佛陀于是说：“*anujānāmi, bhikkhave, gahapaticīvaraṃ. Yo icchati, paṃsukūliko hotu*”（诸比库，我允许居士衣；愿意的就作粪扫衣者）。{{para|id=215-2069|title=vinayapitaka 2069|style=reference}}《一切善见律注》解释耆婆这句话：“*bhagavato hi buddhattaṃ pattato paṭṭhāya yāva idaṃ vatthaṃ, etthantare vīsati vassāni na koci gahapaticīvaraṃ sādiyi, sabbe paṃsukūlikāva ahesuṃ*”（从世尊成佛直到此事，其间二十年没有人接受居士衣，全都是粪扫衣者）。{{para|id=140-762|title=samantapāsādikā 762|style=reference}}
+律藏《衣犍度（Cīvarakkhandhaka）》记载，[[jīvaka]]向佛陀请愿：“*Bhagavā, bhante, paṃsukūliko, bhikkhusaṅgho ca*”（尊者，世尊是粪扫衣者，比库僧团也是），请佛接受一对希维衣，并开许比库僧团接受居士衣。佛陀于是说：“*anujānāmi, bhikkhave, gahapaticīvaraṃ. Yo icchati, paṃsukūliko hotu*”（诸比库，我允许居士衣；愿意的就作粪扫衣者）。{{para|id=215-2069|title=vinayapitaka 2069|style=reference}}《一切善见律注》解释耆婆这句话：“*bhagavato hi buddhattaṃ pattato paṭṭhāya yāva idaṃ vatthaṃ, etthantare vīsati vassāni na koci gahapaticīvaraṃ sādiyi, sabbe paṃsukūlikāva ahesuṃ*”（从世尊成佛直到此事，其间二十年没有人接受居士衣，全都是粪扫衣者）。{{para|id=140-762|title=samantapāsādikā 762|style=reference}}
 
 《金刚觉复注》据此讨论苏迪纳出家的年代：有些义注抄本写苏迪纳“*gahapaticīvaraṃ paṭikkhipitvā paṃsukūlikadhutaṅgavasena paṃsukūliko hotī*”（拒绝居士衣，以粪扫衣头陀支而成为粪扫衣者），复注认为这种写法“*‘acirūpasampanno’ti vacanena virujjhati*”（与“新受具足”一语相违），也与“二十年间全都是粪扫衣者”的义注之说相违。{{para|id=209-303|title=vajirabuddhi-ṭīkā 303|style=reference}}
 
@@ -60,7 +60,7 @@ paṃsukūla 本身的词源，[[visuddhimagga]]说：“*paṃsūnaṃ upari �
 
 ### 舍弃资具的粪扫衣者
 
-《一切善见律注》《卧坐具犍度（Senāsanakkhandhaka）》注说，粪扫衣者领了坐卧处（[[senāsana]]）而舍弃该处的衣资具，这份资具不移到别的住处，而在同一院落另配给他人：“*Paṃsukūliko ‘vasāmī’ti senāsanaṃ jaggissati, itaro ‘paccayaṃ gaṇhāmī’ti, evaṃ dvīhi kāraṇehi senāsanaṃ sujaggitataraṃ bhavissati*”（粪扫衣者因“我住这里”而照料坐卧处，另一人因“我领受资具”而照料，这样以两种原因，坐卧处会被照料得更好）。{{para|id=141-341|title=samantapāsādikā 341|style=reference}}《律摄义注》所说全同。{{para|id=208-855|title=vinayasaṅgaha-aṭṭhakathā 855|style=reference}}《波逸提等文法解》解释“另一人”是“*paṃsukūlikato aññassa bhikkhussa*”（粪扫衣者以外的另一位比库）。{{para|id=202-2140|title=pācityādiyojanā 2140|style=reference}}
+《一切善见律注》《卧坐具犍度（Senāsanakkhandhaka）》注说，粪扫衣者领了[[senāsana]]而舍弃该处的衣资具，这份资具不移到别的住处，而在同一院落另配给他人：“*Paṃsukūliko ‘vasāmī’ti senāsanaṃ jaggissati, itaro ‘paccayaṃ gaṇhāmī’ti, evaṃ dvīhi kāraṇehi senāsanaṃ sujaggitataraṃ bhavissati*”（粪扫衣者因“我住这里”而照料坐卧处，另一人因“我领受资具”而照料，这样以两种原因，坐卧处会被照料得更好）。{{para|id=141-341|title=samantapāsādikā 341|style=reference}}《律摄义注》所说全同。{{para|id=208-855|title=vinayasaṅgaha-aṭṭhakathā 855|style=reference}}《波逸提等文法解》解释“另一人”是“*paṃsukūlikato aññassa bhikkhussa*”（粪扫衣者以外的另一位比库）。{{para|id=202-2140|title=pācityādiyojanā 2140|style=reference}}
 
 同段引[[mahāpaccarī]]说，粪扫衣者不作说明就住下的，“*vutthavassassa ca pādamūle ṭhapetvā sāṭakaṃ denti, vaṭṭati*”（施主把布放在住过雨安居者的脚边施予，可以受）；若说“我们施雨安居衣”，则归在该坐卧处住雨安居的比库。{{para|id=141-341|title=samantapāsādikā 341|style=reference}}《除疑》说明：“*Etena gahaṭṭhehi pādamūle ṭhapetvā dinnampi paṃsukūlikānampi vaṭṭatīti dasseti*”（以此显示，在家人放在脚边施予的，粪扫衣者也可受）。{{para|id=210-2600|title=vimativinodanī-ṭīkā 2600|style=reference}}《律庄严复注》所说全同。{{para|id=211-1314|title=vinayālaṅkāra-ṭīkā 1314|style=reference}}
 
@@ -88,17 +88,17 @@ paṃsukūla 本身的词源，[[visuddhimagga]]说：“*paṃsūnaṃ upari �
 
 ### 佛陀与弟子
 
-《中部》《大萨古鲁陀夷经》中，佛陀对萨古鲁陀夷（[[sakuludāyī]]）说，若弟子因他知足于衣而恭敬他，那就不对，因为“*santi kho pana me, udāyi, sāvakā paṃsukūlikā lūkhacīvaradharā te susānā vā saṅkārakūṭā vā pāpaṇikā vā nantakāni uccinitvā saṅghāṭiṃ karitvā dhārenti*”（伍达夷，我有些弟子是粪扫衣者、穿粗衣者，他们从冢间、垃圾堆、店铺拾取布片，做成僧伽梨来穿），而佛陀自己有时穿居士衣。{{para|id=165-658|title=majjhimanikāyapāḷi 658|style=reference}}《破斥犹疑》说，佛陀拾取包裹婢女富那（[[puṇṇā@女奴名]]）尸体的麻布粪扫衣之日，“*mahāpathavī akampi*”（大地震动）；此处要说的是：“*ahaṃ ekasmiṃyeva kāle paṃsukūlaṃ gaṇhiṃ, mayhaṃ pana sāvakā dhutaṅgasamādānato paṭṭhāya yāvajīvaṃ dhutaṅgaṃ na bhindantī*”（我只在一段时间拾取粪扫衣，而我的弟子从受持头陀支起，终身不破头陀支）。{{para|id=131-741|title=papañcasūdanī 741|style=reference}}
+《中部》《大萨古鲁陀夷经》中，佛陀对[[sakuludāyī]]说，若弟子因他知足于衣而恭敬他，那就不对，因为“*santi kho pana me, udāyi, sāvakā paṃsukūlikā lūkhacīvaradharā te susānā vā saṅkārakūṭā vā pāpaṇikā vā nantakāni uccinitvā saṅghāṭiṃ karitvā dhārenti*”（伍达夷，我有些弟子是粪扫衣者、穿粗衣者，他们从冢间、垃圾堆、店铺拾取布片，做成僧伽梨来穿），而佛陀自己有时穿居士衣。{{para|id=165-658|title=majjhimanikāyapāḷi 658|style=reference}}《破斥犹疑》说，佛陀拾取包裹婢女[[puṇṇā@女奴名]]尸体的麻布粪扫衣之日，“*mahāpathavī akampi*”（大地震动）；此处要说的是：“*ahaṃ ekasmiṃyeva kāle paṃsukūlaṃ gaṇhiṃ, mayhaṃ pana sāvakā dhutaṅgasamādānato paṭṭhāya yāvajīvaṃ dhutaṅgaṃ na bhindantī*”（我只在一段时间拾取粪扫衣，而我的弟子从受持头陀支起，终身不破头陀支）。{{para|id=131-741|title=papañcasūdanī 741|style=reference}}
 
 ### 大迦叶
 
-《中部》《大牛角林经（Mahāgosiṅgasutta）》中，佛陀赞许大迦叶（[[mahākassapa]]）：“*Kassapo hi, sāriputta, attanā ca āraññiko āraññikattassa ca vaṇṇavādī, attanā ca piṇḍapātiko piṇḍapātikattassa ca vaṇṇavādī, attanā ca paṃsukūliko paṃsukūlikattassa ca vaṇṇavādī*”（沙利子，迦叶自己是林野住者并称赞林野住，自己是常乞食者并称赞常乞食，自己是粪扫衣者并称赞粪扫衣）。{{para|id=164-1134|title=majjhimanikāyapāḷi 1134|style=reference}}《相应部》《老经》中，大迦叶说他长期作林野住者、常乞食者、粪扫衣者等，是看到两种利益：“*Attano ca diṭṭhadhammasukhavihāraṃ sampassamāno, pacchimañca janataṃ anukampamāno*”（为自己现法乐住，并怜悯后人）。{{para|id=168-980|title=saṃyuttanikāyapāḷi 980|style=reference}}
+《中部》《大牛角林经（Mahāgosiṅgasutta）》中，佛陀赞许[[mahākassapa]]：“*Kassapo hi, sāriputta, attanā ca āraññiko āraññikattassa ca vaṇṇavādī, attanā ca piṇḍapātiko piṇḍapātikattassa ca vaṇṇavādī, attanā ca paṃsukūliko paṃsukūlikattassa ca vaṇṇavādī*”（沙利子，迦叶自己是林野住者并称赞林野住，自己是常乞食者并称赞常乞食，自己是粪扫衣者并称赞粪扫衣）。{{para|id=164-1134|title=majjhimanikāyapāḷi 1134|style=reference}}《相应部》《老经》中，大迦叶说他长期作林野住者、常乞食者、粪扫衣者等，是看到两种利益：“*Attano ca diṭṭhadhammasukhavihāraṃ sampassamāno, pacchimañca janataṃ anukampamāno*”（为自己现法乐住，并怜悯后人）。{{para|id=168-980|title=saṃyuttanikāyapāḷi 980|style=reference}}
 
 ### 以粪扫衣者为众
 
 《相应部》《三十人经（Tiṃsamattasutta）》记载三十位波婆比库“*sabbe āraññikā sabbe piṇḍapātikā sabbe paṃsukūlikā sabbe tecīvarikā sabbe sasaṃyojanā*”（全都是林野住者、常乞食者、粪扫衣者、三衣者，全都还有结缚）来见佛陀，佛陀为他们说法令其解脱。{{para|id=168-916|title=saṃyuttanikāyapāḷi 916|style=reference}}律藏记载第二次结集前，“*saṭṭhimattā pāveyyakā bhikkhū – sabbe āraññikā, sabbe piṇḍapātikā, sabbe paṃsukūlikā, sabbe tecīvarikā, sabbeva arahanto*”（约六十位波婆比库，全都是林野住者、常乞食者、粪扫衣者、三衣者，全都是阿拉汉）聚集于阿合恒伽山。{{para|id=216-2759|title=vinayapitaka 2759|style=reference}}
 
-律藏《经分别》记载，伍巴赛那（[[upasena]]）的弟子说自己并不喜欢粪扫衣，只因“*Upajjhāyo me, bhante, paṃsukūliko. Evaṃ ahampi paṃsukūliko*”（尊者，我的戒师是粪扫衣者，所以我也是粪扫衣者）；伍巴赛那说他只为愿作林野住者、常乞食者、粪扫衣者的人授具足、给依止。{{para|id=213-2203|title=vinayapitaka 2203|style=reference}}《弥兰陀问经》引了同样的话，并说：“*Evaṃ kho, mahārāja, dhutaguṇavarasamādiṇṇo jinasāsanavare issaro hoti*”（大王，受持殊胜头陀功德者，就这样在胜者的教法中成为自在者）。{{para|id=152-1810|title=milindapañhapāḷi 1810|style=reference}}
+律藏《经分别》记载，[[upasena]]的弟子说自己并不喜欢粪扫衣，只因“*Upajjhāyo me, bhante, paṃsukūliko. Evaṃ ahampi paṃsukūliko*”（尊者，我的戒师是粪扫衣者，所以我也是粪扫衣者）；伍巴赛那说他只为愿作林野住者、常乞食者、粪扫衣者的人授具足、给依止。{{para|id=213-2203|title=vinayapitaka 2203|style=reference}}《弥兰陀问经》引了同样的话，并说：“*Evaṃ kho, mahārāja, dhutaguṇavarasamādiṇṇo jinasāsanavare issaro hoti*”（大王，受持殊胜头陀功德者，就这样在胜者的教法中成为自在者）。{{para|id=152-1810|title=milindapañhapāḷi 1810|style=reference}}
 
 ### 义注中的事例与用语
 

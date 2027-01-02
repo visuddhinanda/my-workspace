@@ -1,7 +1,7 @@
 ---
 word: vipākadhammadhamma
 meaning: 异熟法法
-summary: 异熟法法（vipākadhammadhamma）是阿毗达摩论母“异熟三法”（vipākattika）的第二项，与异熟（[[vipāka]]）、非异熟非异熟法法（[[nevavipākanavipākadhammadhamma]]）并列，指以产生异熟为自性的法。《法集论》界定为欲界、色界、无色界及不系属的善与不善法，义释品简称为四地的善与不善。义注以“生法、老法”为喻，解作“以异熟为自性、为本性的法”。复注说它以有随眠为伴、有作用力为相。《论事》驳斥“异熟即是异熟法法”的主张；《发趣论》则以此三法遍说诸缘。
+summary: 异熟法法（vipākadhammadhamma）是阿毗达摩论母“异熟三法”（vipākattika）的第二项，与[[vipāka]]、[[nevavipākanavipākadhammadhamma]]并列，指以产生异熟为自性的法。《法集论》界定为欲界、色界、无色界及不系属的善与不善法，义释品简称为四地的善与不善。义注以“生法、老法”为喻，解作“以异熟为自性、为本性的法”。复注说它以有随眠为伴、有作用力为相。《论事》驳斥“异熟即是异熟法法”的主张；《发趣论》则以此三法遍说诸缘。
 quality: draft
 content_type: markdown-e2
 ---

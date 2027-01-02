@@ -26,7 +26,7 @@ saṃyutta 意为“相应”，指按主题归类的一组经。《精义明灯
 
 义注按“部”把佛语分为五类。《吉祥悦意》说：“*Sabbameva cetaṃ dīghanikāyo, majjhimanikāyo, saṃyuttanikāyo, aṅguttaranikāyo, khuddakanikāyoti pañcappabhedaṃ hoti*”（这一切〔佛语〕分为五类：长部、中部、相应部、增支部、小部）。{{para|id=103-173|title=sumaṅgalavilāsinī 173|style=reference}}《一切善见律注》{{para|id=138-188|title=samantapāsādikā 188|style=reference}}{{para|id=138-118|title=samantapāsādikā 118|style=reference}}、《法集论义注》{{para|id=96-204|title=dhammasaṅgaṇī-aṭṭhakathā 204|style=reference}}、《导论释（Nettivibhāvinī）》{{para|id=191-58|title=nettivibhāvinī 58|style=reference}}与《小典籍史》{{para|id=61-17|title=cūḷaganthavaṃsapāḷi 17|style=reference}}所列相同。小部诸书的义注开头说明本书属于小部时，也照例列出五部，如《经集义注》。{{para|id=118-58|title=mahāniddesa-aṭṭhakathā 58|style=reference}}{{para|id=109-33|title=cariyāpiṭaka-aṭṭhakathā 33|style=reference}}{{para|id=120-52|title=paṭisambhidāmagga-aṭṭhakathā 52|style=reference}}{{para|id=123-41|title=udāna-aṭṭhakathā 41|style=reference}}{{para|id=124-31|title=itivuttaka-aṭṭhakathā 31|style=reference}}{{para|id=126-30|title=vimānavatthu-aṭṭhakathā 30|style=reference}}{{para|id=127-27|title=petavatthu-aṭṭhakathā 27|style=reference}}{{para|id=128-35|title=theragāthā-aṭṭhakathā 35|style=reference}}{{para|id=204-338|title=sāratthadīpanī-ṭīkā 338|style=reference}}
 
-按九分教，《法集论义注》说：“*Sabbampi sagāthakaṃ suttaṃ geyyan ti veditabbaṃ. Visesena saṃyuttanikāye sakalopi sagāthāvaggo*”（一切有偈的经都应知为祇夜（[[geyya]]），特别是相应部的整个有偈篇）。{{para|id=96-221|title=dhammasaṅgaṇī-aṭṭhakathā 221|style=reference}}
+按九分教，《法集论义注》说：“*Sabbampi sagāthakaṃ suttaṃ geyyan ti veditabbaṃ. Visesena saṃyuttanikāye sakalopi sagāthāvaggo*”（一切有偈的经都应知为[[geyya]]，特别是相应部的整个有偈篇）。{{para|id=96-221|title=dhammasaṅgaṇī-aṭṭhakathā 221|style=reference}}
 
 ## 结集与传承
 

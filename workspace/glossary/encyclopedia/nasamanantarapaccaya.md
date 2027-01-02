@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-非等无间缘（nasamanantarapaccaya）是阿毗达摩《发趣论》（[[paṭṭhāna]]）中的一个否定缘名，即对等无间缘（[[samanantarapaccaya]]）的否定。《发趣论·三法发趣》的问句分在“缘逆”的问句中，把二十四缘逐一加上否定词 na 提问，其中紧接“以非无间缘”之后有“以非等无间缘”一问：“*Siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya naārammaṇapaccayā … naadhipatipaccayā … naanantarapaccayā … nasamanantarapaccayā*”（可否缘善法，以非所缘缘……以非增上缘……以非无间缘……以非等无间缘，而生起善法？）。{{para|id=81-115|title=paṭṭhānapāḷi 115|style=reference}}
+非等无间缘（nasamanantarapaccaya）是阿毗达摩《发趣论》（[[paṭṭhāna]]）中的一个否定缘名，即对[[samanantarapaccaya]]的否定。《发趣论·三法发趣》的问句分在“缘逆”的问句中，把二十四缘逐一加上否定词 na 提问，其中紧接“以非无间缘”之后有“以非等无间缘”一问：“*Siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya naārammaṇapaccayā … naadhipatipaccayā … naanantarapaccayā … nasamanantarapaccayā*”（可否缘善法，以非所缘缘……以非增上缘……以非无间缘……以非等无间缘，而生起善法？）。{{para|id=81-115|title=paṭṭhānapāḷi 115|style=reference}}
 
 {{toc}}
 

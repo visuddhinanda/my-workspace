@@ -1,7 +1,7 @@
 ---
 word: atirekacīvara
 meaning: 多余的衣
-summary: 多余的衣（atirekacīvara）是律中指未受持（[[adhiṭṭhāna@律学]]）、也未共有（[[vikappanā]]）的衣。律藏《经分别》第一卡提那学处起因于六群比库持用多余的衣，后因阿难欲把多余的衣留给沙利子，佛陀开许多余的衣最多保存十日，过十日即犯尼萨耆巴吉帝亚；在卡提那期间则另有开许。《衣犍度》又开许多余的衣可以共有。义注、复注讨论衣在何种情况下成为多余的衣、如何舍出，以及这条“十日为限”的规定与急施衣、雨浴衣等学处的关系。
+summary: 多余的衣（atirekacīvara）是律中指未[[adhiṭṭhāna@律学]]、也未[[vikappanā]]的衣。律藏《经分别》第一卡提那学处起因于六群比库持用多余的衣，后因阿难欲把多余的衣留给沙利子，佛陀开许多余的衣最多保存十日，过十日即犯尼萨耆巴吉帝亚；在卡提那期间则另有开许。《衣犍度》又开许多余的衣可以共有。义注、复注讨论衣在何种情况下成为多余的衣、如何舍出，以及这条“十日为限”的规定与急施衣、雨浴衣等学处的关系。
 quality: draft
 content_type: markdown-e2
 channels:
@@ -90,7 +90,7 @@ atirekacīvara 由 atireka（多余的、额外的）与 cīvara（衣）组成�
 
 ### 急施衣
 
-《一切善见》在急施衣（[[accekacīvara]]）学处注中，把各种衣的宽限汇总：“*Iti atirekacīvarassa dasāhaṃ parihāro*”（如此，多余的衣有十日的宽限）。{{para|id=138-2941|title=samantapāsādikā 2941|style=reference}}复注讨论此段的文句。《除疑》说“*Idāni paṭhamakathinādisikkhāpadehi tassa tassa cīvarassa labbhamānaṃ parihāraṃ idheva ekato sampiṇḍetvā dassento ‘‘ atirekacīvarassā ’’ tiādimāha*”（现在把第一卡提那等学处中各种衣所得的宽限在这里合并说明，所以说“多余的衣的”等）{{para|id=210-1165|title=vimativinodanī-ṭīkā 1165|style=reference}}；《精义明灯》所说相同。{{para|id=205-1631|title=sāratthadīpanī-ṭīkā 1631|style=reference}}
+《一切善见》在[[accekacīvara]]学处注中，把各种衣的宽限汇总：“*Iti atirekacīvarassa dasāhaṃ parihāro*”（如此，多余的衣有十日的宽限）。{{para|id=138-2941|title=samantapāsādikā 2941|style=reference}}复注讨论此段的文句。《除疑》说“*Idāni paṭhamakathinādisikkhāpadehi tassa tassa cīvarassa labbhamānaṃ parihāraṃ idheva ekato sampiṇḍetvā dassento ‘‘ atirekacīvarassā ’’ tiādimāha*”（现在把第一卡提那等学处中各种衣所得的宽限在这里合并说明，所以说“多余的衣的”等）{{para|id=210-1165|title=vimativinodanī-ṭīkā 1165|style=reference}}；《精义明灯》所说相同。{{para|id=205-1631|title=sāratthadīpanī-ṭīkā 1631|style=reference}}
 
 《一切善见》又说急施衣学处：“*Kāmañcesa ‘‘ dasāhaparamaṃ atirekacīvaraṃ dhāretabban ’’ ti imināva siddho , atthuppattivasena pana apubbaṃ viya atthaṃ dassetvā sikkhāpadaṃ ṭhapitaṃ*”（虽然这已由“多余的衣可持有最多十日”成立，但依事缘，显示仿佛新的意义而制定了这条学处）{{para|id=138-2938|title=samantapāsādikā 2938|style=reference}}；《度疑》所载同。{{para|id=207-1579|title=kaṅkhāvitaraṇī 1579|style=reference}}《大义注》（[[mahāaṭṭhakathā]]）也这样说。{{para|id=212-258|title=kaṅkhāvitaraṇī 258|style=reference}}复注对这段文字有不同意见：《精义明灯》{{para|id=205-1632|title=sāratthadīpanī-ṭīkā 1632|style=reference}}与《度疑新复注》{{para|id=212-1438|title=kaṅkhāvitaraṇī 1438|style=reference}}认为这是抄写错误的文句；《金刚觉复注》列出不同读法，认为后说的才是要点。{{para|id=209-971|title=vajirabuddhi-ṭīkā 971|style=reference}}{{para|id=209-972|title=vajirabuddhi-ṭīkā 972|style=reference}}《精义明灯》说义注所说的“存放的衣”，是以主要的衣代指一切多余的衣。{{para|id=205-1630|title=sāratthadīpanī-ṭīkā 1630|style=reference}}
 
@@ -98,7 +98,7 @@ atirekacīvara 由 atireka（多余的、额外的）与 cīvara（衣）组成�
 
 ### 雨浴衣
 
-《一切善见》在雨浴衣（[[vassikasāṭika]]）学处注中引用十日之限：“*‘‘ Dasāhaparamaṃ atirekacīvaraṃ dhāretabban ’’ ti ( pārā .462) ca vuttaṃ . Tasmā ekāhadvīhādivasena yāva dasāhānāgatāya vassūpanāyikāya*”（又说“多余的衣可持有最多十日”，所以在入安居前一两日乃至十日内……），并讨论若开许雨浴衣无期限受持，就会与这条规定相违。{{para|id=138-2902|title=samantapāsādikā 2902|style=reference}}{{para|id=138-2903|title=samantapāsādikā 2903|style=reference}}
+《一切善见》在[[vassikasāṭika]]学处注中引用十日之限：“*‘‘ Dasāhaparamaṃ atirekacīvaraṃ dhāretabban ’’ ti ( pārā .462) ca vuttaṃ . Tasmā ekāhadvīhādivasena yāva dasāhānāgatāya vassūpanāyikāya*”（又说“多余的衣可持有最多十日”，所以在入安居前一两日乃至十日内……），并讨论若开许雨浴衣无期限受持，就会与这条规定相违。{{para|id=138-2902|title=samantapāsādikā 2902|style=reference}}{{para|id=138-2903|title=samantapāsādikā 2903|style=reference}}
 
 ### 六年卧具
 

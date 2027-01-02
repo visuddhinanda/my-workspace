@@ -72,7 +72,7 @@ dussīlya 是由 dussīla（恶戒者、无戒者）加抽象词缀构成的名�
 
 ### 法句偈
 
-《法句·自品》第162偈说：“*Yassa accantadussīlyaṃ, māluvā sālamivotthataṃ*”（谁的极度破戒，如蔓草缠覆娑罗树）。{{para|id=156-529|title=dhammapadapāḷi 529|style=reference}}《导论》也引此偈。{{para|id=153-1545|title=nettippakaraṇapāḷi 1545|style=reference}}《法句义注》解释：“*accantadussīlyan ti ekantadussīlabhāvo*”（“极度破戒”是完全无戒的状态），并说这里的破戒指“*dussīlassa cha dvārāni nissāya uppannā taṇhā*”（依无戒者六门而生的渴爱）。{{para|id=122-2564|title=dhammapada-aṭṭhakathā 2564|style=reference}}义注记载此偈的因缘：“*imaṃ dhammadesanaṃ satthā veḷuvane viharanto devadattaṃ ārabbha kathesi*”（导师住在竹林时，就天赐（[[devadatta]]）说了这一法）。{{para|id=122-2559|title=dhammapada-aṭṭhakathā 2559|style=reference}}
+《法句·自品》第162偈说：“*Yassa accantadussīlyaṃ, māluvā sālamivotthataṃ*”（谁的极度破戒，如蔓草缠覆娑罗树）。{{para|id=156-529|title=dhammapadapāḷi 529|style=reference}}《导论》也引此偈。{{para|id=153-1545|title=nettippakaraṇapāḷi 1545|style=reference}}《法句义注》解释：“*accantadussīlyan ti ekantadussīlabhāvo*”（“极度破戒”是完全无戒的状态），并说这里的破戒指“*dussīlassa cha dvārāni nissāya uppannā taṇhā*”（依无戒者六门而生的渴爱）。{{para|id=122-2564|title=dhammapada-aṭṭhakathā 2564|style=reference}}义注记载此偈的因缘：“*imaṃ dhammadesanaṃ satthā veḷuvane viharanto devadattaṃ ārabbha kathesi*”（导师住在竹林时，就[[devadatta]]说了这一法）。{{para|id=122-2559|title=dhammapada-aṭṭhakathā 2559|style=reference}}
 
 ## 论事中的“无表破戒”
 

@@ -1,7 +1,7 @@
 ---
 word: cakkhāyatana
 meaning: 眼处
-summary: 眼处（cakkhāyatana）是十二处（[[āyatana]]）的第一处、六内处之首，即缘四大种的眼净色。[[dhammasaṅgaṇīpāḷi]]以“缘四大种的净色，属于自体，不可见而有对”定义它，并给出眼、眼处、眼界、眼根、世间、门、海、白净、田、依处、导、眼目、此岸、空村等十四个异名。注释书以“住处、矿藏、会聚处、生处、因”五义解释“处”。[[paṭṭhānapāḷi]]说眼处以前生缘（[[purejātapaccaya]]）资助眼识界及其相应法。
+summary: 眼处（cakkhāyatana）是十二[[āyatana]]的第一处、六内处之首，即缘四大种的眼净色。[[dhammasaṅgaṇīpāḷi]]以“缘四大种的净色，属于自体，不可见而有对”定义它，并给出眼、眼处、眼界、眼根、世间、门、海、白净、田、依处、导、眼目、此岸、空村等十四个异名。注释书以“住处、矿藏、会聚处、生处、因”五义解释“处”。[[paṭṭhānapāḷi]]说眼处以[[purejātapaccaya]]资助眼识界及其相应法。
 quality: draft
 content_type: markdown-e2
 ---

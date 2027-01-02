@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲寻（kāmavitakka）是与欲相应的寻（[[vitakka]]），三不善寻之一。《分别论》说：“*Tattha katame tayo akusalavitakkā ? Kāmavitakko , byāpādavitakko , vihiṃsāvitakko*”（其中什么是三不善寻？欲寻、瞋恚寻、害寻）{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}；“*tattha katamo kāmavitakko ? Kāmapaṭisaṃyutto takko vitakko micchāsaṅkappo – ayaṃ vuccati ‘‘ kāmavitakko ’’*”（其中什么是欲寻？与欲相应的思考、寻、[[micchāsaṅkappa]]——这称为“欲寻”）。{{para|id=74-2706|title=vibhaṅgapāḷi 2706|style=reference}}
+欲寻（kāmavitakka）是与欲相应的[[vitakka]]，三不善寻之一。《分别论》说：“*Tattha katame tayo akusalavitakkā ? Kāmavitakko , byāpādavitakko , vihiṃsāvitakko*”（其中什么是三不善寻？欲寻、瞋恚寻、害寻）{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}；“*tattha katamo kāmavitakko ? Kāmapaṭisaṃyutto takko vitakko micchāsaṅkappo – ayaṃ vuccati ‘‘ kāmavitakko ’’*”（其中什么是欲寻？与欲相应的思考、寻、[[micchāsaṅkappa]]——这称为“欲寻”）。{{para|id=74-2706|title=vibhaṅgapāḷi 2706|style=reference}}
 
 {{toc}}
 
@@ -28,9 +28,9 @@ kāmavitakka 由 kāma（[[kāma]]，欲）与 vitakka（寻）组成。《长�
 
 **有因而起。** 《相应部·有因经（Sanidānasutta）》说：“*sanidānaṃ , bhikkhave , uppajjati kāmavitakko , no anidānaṃ*”（诸比库，欲寻有因而生，不是无因）{{para|id=168-720|title=saṃyuttanikāyapāḷi 720|style=reference}}；其次第是：“*Kāmadhātuṃ , bhikkhave , paṭicca uppajjati kāmasaññā , kāmasaññaṃ paṭicca uppajjati kāmasaṅkappo*”（缘欲界生起欲想，缘欲想生起欲思惟），乃至欲求。{{para|id=168-721|title=saṃyuttanikāyapāḷi 721|style=reference}}《藏释》{{para|id=155-1174|title=peṭakopadesapāḷi 1174|style=reference}}与《导论义注》{{para|id=121-837|title=nettippakaraṇa-aṭṭhakathā 837|style=reference}}说缘乐受生喜，缘喜生贪，“*rāgaṃ paṭicca uppajjate kāmavitakko*”（缘贪生起欲寻）。{{para|id=155-1174|title=peṭakopadesapāḷi 1174|style=reference}}《藏释》又说：“*Yassa vitakketi kāmavitakko tameva vitakkaṃ kāmavitakkena niddisīyati*”（他所思惟的欲寻，就以“欲寻”来指称那寻）。{{para|id=155-515|title=peṭakopadesapāḷi 515|style=reference}}
 
-**梅吉亚的经历。** 《增支部·梅吉亚经》中，梅吉亚长老（[[meghiya]]）在芒果林中“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti , seyyathidaṃ – kāmavitakko , byāpādavitakko , vihiṃsāvitakko*”（多半有三种恶不善寻现起，即欲寻、瞋恚寻、害寻）{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}，他回来向佛陀报告。{{para|id=92-32|title=navakanipātapāḷi 32|style=reference}}《自说》所记相同{{para|id=157-352|title=udānapāḷi 352|style=reference}}；《自说义注》记一说，认为他是对花果嫩叶起贪而生欲寻{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}，《增支部·九集复注》亦引此说。{{para|id=184-287|title=navakanipāta-ṭīkā 287|style=reference}}
+**梅吉亚的经历。** 《增支部·梅吉亚经》中，[[meghiya]]在芒果林中“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti , seyyathidaṃ – kāmavitakko , byāpādavitakko , vihiṃsāvitakko*”（多半有三种恶不善寻现起，即欲寻、瞋恚寻、害寻）{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}，他回来向佛陀报告。{{para|id=92-32|title=navakanipātapāḷi 32|style=reference}}《自说》所记相同{{para|id=157-352|title=udānapāḷi 352|style=reference}}；《自说义注》记一说，认为他是对花果嫩叶起贪而生欲寻{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}，《增支部·九集复注》亦引此说。{{para|id=184-287|title=navakanipāta-ṭīkā 287|style=reference}}
 
-**在家者的欲寻。** 《增支部·二集》说，年老而受用诸欲、“*kāmavitakkehi khajjati*”（被欲寻所啃噬）的人，不算长老。{{para|id=85-100|title=dukanipātapāḷi 100|style=reference}}《中部·调御地经》说胜军王子（[[jayasena]]）“*kāmavitakkehi khajjamāno*”（被欲寻所啃噬），不可能知见以出离所知之事{{para|id=166-616|title=majjhimanikāyapāḷi 616|style=reference}}；缅甸结集问答亦引此经。{{para|id=40-635|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 635|style=reference}}
+**在家者的欲寻。** 《增支部·二集》说，年老而受用诸欲、“*kāmavitakkehi khajjati*”（被欲寻所啃噬）的人，不算长老。{{para|id=85-100|title=dukanipātapāḷi 100|style=reference}}《中部·调御地经》说[[jayasena]]王子“*kāmavitakkehi khajjamāno*”（被欲寻所啃噬），不可能知见以出离所知之事{{para|id=166-616|title=majjhimanikāyapāḷi 616|style=reference}}；缅甸结集问答亦引此经。{{para|id=40-635|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 635|style=reference}}
 
 **大善见王的舍离。** 《长部·大善见王经》说，大善见王（Mahāsudassana）到大庄严楼阁门前说：“*tiṭṭha , kāmavitakka , tiṭṭha , byāpādavitakka , tiṭṭha , vihiṃsāvitakka*”（欲寻，止步；瞋恚寻，止步；害寻，止步）。{{para|id=94-714|title=dīghanikāyapāḷi 714|style=reference}}《长部义注》解释：“*ettāvatā kāmavitakkāti kāmavitakka tayā ettāvatā nivattitabbaṃ , ito paraṃ tuyhaṃ abhūmi*”（“欲寻，到此为止”：欲寻，你到此就该回去，此外不是你的地方）。{{para|id=104-889|title=sumaṅgalavilāsinī 889|style=reference}}
 
@@ -56,7 +56,7 @@ kāmavitakka 由 kāma（[[kāma]]，欲）与 vitakka（寻）组成。《长�
 
 ## 出离寻与正思惟
 
-**三种断。** 《分别论义注》解释正思惟（[[sammāsaṅkappa]]）：“*nekkhammavitakko kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati*”（出离寻生起时，击破、斩断欲寻的立足处）{{para|id=97-529|title=vibhaṅga-aṭṭhakathā 529|style=reference}}；修观者为击破欲寻而观察欲寻或其他行，观的刹那中与观相应的思惟以彼分方式击破它。{{para|id=97-530|title=vibhaṅga-aṭṭhakathā 530|style=reference}}其专门的对治是：“*Ekantato pana kāmavitakkassa tāva asubhesu paṭhamajjhānameva paccanīkaṃ*”（专就欲寻而言，只有不净上的初禅是它的对治），所以修不净入禅时，与禅相应的寻以镇伏方式，观的刹那以彼分方式，道的刹那以正断方式，“*kāmavitakkassa paccanīko hutvā uppajjati*”（成为欲寻的对治而生起）。{{para|id=97-531|title=vibhaṅga-aṭṭhakathā 531|style=reference}}《无碍解道义注》所说全同。{{para|id=120-696|title=paṭisambhidāmagga-aṭṭhakathā 696|style=reference}}{{para|id=120-697|title=paṭisambhidāmagga-aṭṭhakathā 697|style=reference}}《四护卫灯（Caturārakkhadīpanī）》偈说：“*Asubhā kāmavitakkaṃ*”（以不净〔对治〕欲寻）。{{para|id=26-1114|title=caturārakkhadīpanī 1114|style=reference}}
+**三种断。** 《分别论义注》解释[[sammāsaṅkappa]]：“*nekkhammavitakko kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati*”（出离寻生起时，击破、斩断欲寻的立足处）{{para|id=97-529|title=vibhaṅga-aṭṭhakathā 529|style=reference}}；修观者为击破欲寻而观察欲寻或其他行，观的刹那中与观相应的思惟以彼分方式击破它。{{para|id=97-530|title=vibhaṅga-aṭṭhakathā 530|style=reference}}其专门的对治是：“*Ekantato pana kāmavitakkassa tāva asubhesu paṭhamajjhānameva paccanīkaṃ*”（专就欲寻而言，只有不净上的初禅是它的对治），所以修不净入禅时，与禅相应的寻以镇伏方式，观的刹那以彼分方式，道的刹那以正断方式，“*kāmavitakkassa paccanīko hutvā uppajjati*”（成为欲寻的对治而生起）。{{para|id=97-531|title=vibhaṅga-aṭṭhakathā 531|style=reference}}《无碍解道义注》所说全同。{{para|id=120-696|title=paṭisambhidāmagga-aṭṭhakathā 696|style=reference}}{{para|id=120-697|title=paṭisambhidāmagga-aṭṭhakathā 697|style=reference}}《四护卫灯（Caturārakkhadīpanī）》偈说：“*Asubhā kāmavitakkaṃ*”（以不净〔对治〕欲寻）。{{para|id=26-1114|title=caturārakkhadīpanī 1114|style=reference}}
 
 **念根。** [[nettippakaraṇapāḷi]]说：“*Yena kāmavitakkaṃ vāreti , idaṃ satindriyaṃ*”（以之遮止欲寻的，这是念根）{{para|id=153-257|title=nettippakaraṇapāḷi 257|style=reference}}；又说欲寻等是“未生的恶不善法”。{{para|id=153-256|title=nettippakaraṇapāḷi 256|style=reference}}《导论义注》解释：“*Satipaṭṭhānabhāvanāya suniggahito kāmavitakkoti*”（以念处之修，欲寻被善加制伏）{{para|id=121-335|title=nettippakaraṇa-aṭṭhakathā 335|style=reference}}，《导论复注》说这是因为不净随观属于身随观念处。{{para|id=190-251|title=nettippakaraṇa-ṭīkā 251|style=reference}}
 
@@ -64,7 +64,7 @@ kāmavitakka 由 kāma（[[kāma]]，欲）与 vitakka（寻）组成。《长�
 
 **阿毗达摩。** 《随灯（Anudīpanīpāṭha）》说欲寻、瞋恚寻等区分并不使心本身成为不同的心。{{para|id=24-81|title=anudīpanīpāṭha 81|style=reference}}《论事》破“受用所成的福增长”之说，反问施者施后思惟欲寻时福是否仍增长{{para|id=77-1924|title=kathāvatthupāḷi 1924|style=reference}}；破“受持所生的戒增长”之说亦然。{{para|id=77-2369|title=kathāvatthupāḷi 2369|style=reference}}
 
-**律。** 律藏记载世尊呵责须提那（[[sudinna]]）说：“*kāmavitakkānaṃ samugghāto akkhāto*”（我已说过要根除欲寻）。{{para|id=213-56|title=vinayapitaka 56|style=reference}}[[samantapāsādikā]]说这是讲断除烦恼的出世间道{{para|id=138-910|title=samantapāsādikā 910|style=reference}}。律藏又记载一位比库思惟欲寻时遗精，佛陀说：“*anāpatti , bhikkhu , vitakkentassā*”（比库，思惟者无罪）{{para|id=213-985|title=vinayapitaka 985|style=reference}}；义注说这里的欲寻是关于居家生活的欲寻，虽说无罪，但不应随寻而转。{{para|id=138-2086|title=samantapāsādikā 2086|style=reference}}
+**律。** 律藏记载世尊呵责[[sudinna]]说：“*kāmavitakkānaṃ samugghāto akkhāto*”（我已说过要根除欲寻）。{{para|id=213-56|title=vinayapitaka 56|style=reference}}[[samantapāsādikā]]说这是讲断除烦恼的出世间道{{para|id=138-910|title=samantapāsādikā 910|style=reference}}。律藏又记载一位比库思惟欲寻时遗精，佛陀说：“*anāpatti , bhikkhu , vitakkentassā*”（比库，思惟者无罪）{{para|id=213-985|title=vinayapitaka 985|style=reference}}；义注说这里的欲寻是关于居家生活的欲寻，虽说无罪，但不应随寻而转。{{para|id=138-2086|title=samantapāsādikā 2086|style=reference}}
 
 **本生。** 《本生义注·饮水本生》说五百位出家的友人半夜生起欲寻，佛陀不点名地为他们说法。{{para|id=113-1083|title=jātaka-aṭṭhakathā 1083|style=reference}}
 

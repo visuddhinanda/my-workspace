@@ -1,12 +1,12 @@
 ---
 word: diṭṭhigatavippayutta
 meaning: 邪见不相应
-summary: 邪见不相应（diṭṭhigatavippayutta）是阿毗达摩对[[lobha]]根不善心的分类用语，指不与邪见（[[diṭṭhigata]]）相应的贪心，与[[diṭṭhigatasampayutta]]相对。八种贪俱心中，悦俱、舍俱各有邪见不相应的无行、有行两种，共四种。《法集论》说这四种贪俱心与两种忧俱心或见所断、或修所断；义注说一来道断其中粗的部分，阿拉汉道断尽。《摄阿毗达摩义论》说慢生起于这四种心中，《法集论》说有漏只生起于这四种心中。《发趣论》在系、取等对中常以“邪见不相应的贪”为例。
+summary: 邪见不相应（diṭṭhigatavippayutta）是阿毗达摩对[[lobha]]根不善心的分类用语，指不与[[diṭṭhigata]]相应的贪心，与[[diṭṭhigatasampayutta]]相对。八种贪俱心中，悦俱、舍俱各有邪见不相应的无行、有行两种，共四种。《法集论》说这四种贪俱心与两种忧俱心或见所断、或修所断；义注说一来道断其中粗的部分，阿拉汉道断尽。《摄阿毗达摩义论》说慢生起于这四种心中，《法集论》说有漏只生起于这四种心中。《发趣论》在系、取等对中常以“邪见不相应的贪”为例。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪见不相应（diṭṭhigatavippayutta）是阿毗达摩用来区分[[lobha]]根不善心的用语，指不与邪见（[[diṭṭhigata]]）相应的心，与邪见相应（[[diṭṭhigatasampayutta]]）相对。《摄阿毗达摩义论》列八种贪俱心，其中四种是邪见不相应：“*somanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikamekaṃ , sasaṅkhārikamekaṃ*”（悦俱、邪见不相应、无行的一种，有行的一种），舍俱的一组也是如此。{{para|id=178-13|title=abhidhammatthasaṅgaho 13|style=reference}}
+邪见不相应（diṭṭhigatavippayutta）是阿毗达摩用来区分[[lobha]]根不善心的用语，指不与[[diṭṭhigata]]相应的心，与[[diṭṭhigatasampayutta]]相对。《摄阿毗达摩义论》列八种贪俱心，其中四种是邪见不相应：“*somanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikamekaṃ , sasaṅkhārikamekaṃ*”（悦俱、邪见不相应、无行的一种，有行的一种），舍俱的一组也是如此。{{para|id=178-13|title=abhidhammatthasaṅgaho 13|style=reference}}
 
 {{toc}}
 

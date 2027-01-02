@@ -1,18 +1,18 @@
 ---
 word: purindada
 meaning: 曾施者
-summary: 曾施者（purindada）是帝释（[[sakka]]）的名号之一。《相应部·帝释名经》说，帝释在前世为人时“先前布施”（pure dānaṃ adāsi），所以称为曾施者；义注与语法书都依此解释，语法书说它是 pura（先前）加 dada（施）而成，pura 的 a 变为 i 并加鼻音。偈颂中它常与摩伽婆（[[maghavā]]）、婆娑婆（[[vāsava]]）、善逝之夫（[[sujampati]]）、鬼神之主等名号并列，也常见于“你是天神、乾达婆，还是帝释曾施者”这一问句。另一用法见于《中部·伍巴离经》伍巴离居士赞佛的偈，以“曾施者、能者”称佛陀，义注释为“最先施予法施者”。小部《佛种姓》中，佛陀自述在法见佛（[[dhammadassī]]）时曾为帝释曾施者。
+summary: 曾施者（purindada）是[[sakka]]的名号之一。《相应部·帝释名经》说，帝释在前世为人时“先前布施”（pure dānaṃ adāsi），所以称为曾施者；义注与语法书都依此解释，语法书说它是 pura（先前）加 dada（施）而成，pura 的 a 变为 i 并加鼻音。偈颂中它常与[[maghavā]]、[[vāsava]]、[[sujampati]]、鬼神之主等名号并列，也常见于“你是天神、乾达婆，还是帝释曾施者”这一问句。另一用法见于《中部·伍巴离经》伍巴离居士赞佛的偈，以“曾施者、能者”称佛陀，义注释为“最先施予法施者”。小部《佛种姓》中，佛陀自述在[[dhammadassī]]时曾为帝释曾施者。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-曾施者（purindada）是帝释（[[sakka]]）的名号之一。《相应部·帝释名经》说：“*Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati*”（诸比库，天帝帝释前世为人时先前布施，所以称为曾施者）。{{para|id=167-3341|title=saṃyuttanikāyapāḷi 3341|style=reference}}
+曾施者（purindada）是[[sakka]]的名号之一。《相应部·帝释名经》说：“*Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati*”（诸比库，天帝帝释前世为人时先前布施，所以称为曾施者）。{{para|id=167-3341|title=saṃyuttanikāyapāḷi 3341|style=reference}}
 
 {{toc}}
 
 ## 名称与词源
 
-《相应部》中佛陀两次说明这个名号的由来。《帝释名经》列举帝释的诸名，紧接“曾施者”之后说：“*sakkaccaṃ dānaṃ adāsi, tasmā sakkoti vuccati*”（恭敬地布施，所以称为帝释）。{{para|id=167-3342|title=saṃyuttanikāyapāḷi 3342|style=reference}}《马哈离经》中佛陀对离车人马哈离（[[mahāli]]）说的完全相同：“*Sakko, mahāli, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati*”（马哈离，天帝帝释前世为人时先前布施，所以称为曾施者）。{{para|id=167-3360|title=saṃyuttanikāyapāḷi 3360|style=reference}}《法句义注》引述此说{{para|id=122-791|title=dhammapada-aṭṭhakathā 791|style=reference}}，语法书《声律论·词根鬘品》也全文引用。{{para|id=16-753|title=saddanītippakaraṇaṃ (dhātumālā) 753|style=reference}}
+《相应部》中佛陀两次说明这个名号的由来。《帝释名经》列举帝释的诸名，紧接“曾施者”之后说：“*sakkaccaṃ dānaṃ adāsi, tasmā sakkoti vuccati*”（恭敬地布施，所以称为帝释）。{{para|id=167-3342|title=saṃyuttanikāyapāḷi 3342|style=reference}}《马哈离经》中佛陀对离车人[[mahāli]]说的完全相同：“*Sakko, mahāli, devānamindo pubbe manussabhūto samāno pure dānaṃ adāsi, tasmā purindadoti vuccati*”（马哈离，天帝帝释前世为人时先前布施，所以称为曾施者）。{{para|id=167-3360|title=saṃyuttanikāyapāḷi 3360|style=reference}}《法句义注》引述此说{{para|id=122-791|title=dhammapada-aṭṭhakathā 791|style=reference}}，语法书《声律论·词根鬘品》也全文引用。{{para|id=16-753|title=saddanītippakaraṇaṃ (dhātumālā) 753|style=reference}}
 
 义注的解释都本于此。《本生义注》说：“*So hi pure dānaṃ dinnattā purindado*”（因为他先前布施，所以是曾施者）。{{para|id=114-272|title=jātaka-aṭṭhakathā 272|style=reference}}《天宫事义注》说：“*Purindadāti sakkaṃ ālapati. So hi pure dānaṃ adāsīti ‘purindado’ti vuccati*”（“曾施者啊”是在称呼帝释，因为他先前布施，所以称为曾施者）{{para|id=126-1725|title=vimānavatthu-aṭṭhakathā 1725|style=reference}}；又说：“*pure dadātīti ‘purindado’ti vissuto sakko*”（因先前施予而以“曾施者”闻名的帝释）。{{para|id=126-2762|title=vimānavatthu-aṭṭhakathā 2762|style=reference}}《饿鬼事义注》说：“*purimattabhāve pure dānassa paṭṭhapitattā ‘purindado’ti laddhanāmo sakko devarājā*”（因在前一生先行布施而得名“曾施者”的天王帝释）。{{para|id=127-1207|title=petavatthu-aṭṭhakathā 1207|style=reference}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 “曾施者”常与帝释的其他名号并列。《名词灯明》说：“*Sakko purindado deva, rājā vajirapāṇi ca*”（帝释、曾施者、天王、持金刚者）{{para|id=21-94|title=abhidhānappadīpikā 94|style=reference}}；《声律论》作：“*Sakko purindado indo, vatrabhū pākasāsano*”（帝释、曾施者、因陀罗、胜筏多者、治巴咖者）。{{para|id=16-745|title=saddanītippakaraṇaṃ (dhātumālā) 745|style=reference}}《名词灯明复注》逐一解释二十个名号。{{para|id=9-83|title=abhidhānappadīpikāṭīkā 83|style=reference}}
 
-《本生·萨拉班嘎本生》的偈说：“*Purindado bhūtapatī yasassī, devānamindo sakko maghavā sujampati*”（曾施者、鬼神之主、有名望者、天帝、帝释、摩伽婆、善逝之夫）。{{para|id=147-178|title=jātakapāḷi 178|style=reference}}义注逐一解释：“*bhūtesu jeṭṭhakattā bhūtapati, parivārasampadāya yasassī, paramissaratāya devānamindo, sattannaṃ vattapadānaṃ suṭṭhu katattā sakko, purimajātivasena maghavā, sujāya asurakaññāya patibhāvena sujampati*”（因是众生中最长者，所以是鬼神之主；因随从具足，所以有名望；因有最高主权，所以是天帝；因善行七种誓行，所以是帝释；依前生之名，所以是摩伽婆；因是阿修罗少女苏阇的丈夫，所以是善逝之夫）。{{para|id=114-272|title=jātaka-aṭṭhakathā 272|style=reference}}《相应部复注》解释婆娑婆、千眼（[[sahassakkha]]）、摩伽婆与曾施者等名号。{{para|id=195-1651|title=līnatthappakāsanā 1651|style=reference}}
+《本生·萨拉班嘎本生》的偈说：“*Purindado bhūtapatī yasassī, devānamindo sakko maghavā sujampati*”（曾施者、鬼神之主、有名望者、天帝、帝释、摩伽婆、善逝之夫）。{{para|id=147-178|title=jātakapāḷi 178|style=reference}}义注逐一解释：“*bhūtesu jeṭṭhakattā bhūtapati, parivārasampadāya yasassī, paramissaratāya devānamindo, sattannaṃ vattapadānaṃ suṭṭhu katattā sakko, purimajātivasena maghavā, sujāya asurakaññāya patibhāvena sujampati*”（因是众生中最长者，所以是鬼神之主；因随从具足，所以有名望；因有最高主权，所以是天帝；因善行七种誓行，所以是帝释；依前生之名，所以是摩伽婆；因是阿修罗少女苏阇的丈夫，所以是善逝之夫）。{{para|id=114-272|title=jātaka-aṭṭhakathā 272|style=reference}}《相应部复注》解释婆娑婆、[[sahassakkha]]、摩伽婆与曾施者等名号。{{para|id=195-1651|title=līnatthappakāsanā 1651|style=reference}}
 
 《长老偈义注》以帝释的多个名号说明“一义有多种名称”：“*yathā ‘sakko purindado maghavā’ti*”（如“帝释、曾施者、摩伽婆”）。{{para|id=128-2612|title=theragāthā-aṭṭhakathā 2612|style=reference}}
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ## 用以称佛陀
 
-《中部·伍巴离经》中，伍巴离（[[upāli]]）居士以一连串名号赞颂佛陀，其中一句是：“*Purindadassa sakkassa, bhagavato tassa sāvakohamasmi*”（我是那曾施者、能者、世尊的弟子）。{{para|id=165-219|title=majjhimanikāyapāḷi 219|style=reference}}《精义明灯》亦引此句。{{para|id=205-251|title=sāratthadīpanī-ṭīkā 251|style=reference}}
+《中部·伍巴离经》中，[[upāli]]居士以一连串名号赞颂佛陀，其中一句是：“*Purindadassa sakkassa, bhagavato tassa sāvakohamasmi*”（我是那曾施者、能者、世尊的弟子）。{{para|id=165-219|title=majjhimanikāyapāḷi 219|style=reference}}《精义明灯》亦引此句。{{para|id=205-251|title=sāratthadīpanī-ṭīkā 251|style=reference}}
 
 《破斥犹疑（中部义注）》在这里不作帝释解：“*Purindadassāti sabbapaṭhamaṃ dhammadānadāyakassa. Sakkassāti samatthassa*”（“曾施者”：最先施予法施者；“能者”：有能力者）。{{para|id=131-325|title=papañcasūdanī 325|style=reference}}《中部复注》说明理由：“*Puri-saddo ‘pubbe’ti iminā samānatthoti āha – ‘purindadassāti sabbapaṭhamaṃ dhammadānadāyakassā’ti*”（puri 一词与“先前”同义，所以说“曾施者：最先施予法施者”）。{{para|id=193-170|title=līnatthappakāsanā 170|style=reference}}
 

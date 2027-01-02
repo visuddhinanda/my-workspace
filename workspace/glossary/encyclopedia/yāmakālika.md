@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-夜分药（yāmakālika）由 yāma（夜分，指夜里的一更）与 kālika（有时限的〔可受用物〕）组成，是律学所说四种时药之一，排在[[yāvakālika]]（时药）之后、[[sattāhakālika]]（七日药）与[[yāvajīvika]]（尽形寿药）之前。它的内容是浆（[[pāna]]），受用时限是到当夜的最后一更结束为止。
+夜分药（yāmakālika）由 yāma（夜分，指夜里的一更）与 kālika（有时限的〔可受用物〕）组成，是律学所说四种时药之一，排在[[yāvakālika]]（时药）之后、[[sattāhakālika]]（七日药）与[[yāvajīvika]]（尽形寿药）之前。它的内容是[[pāna]]，受用时限是到当夜的最后一更结束为止。
 
 {{toc}}
 

@@ -1,12 +1,12 @@
 ---
 word: khippābhiññā
 meaning: 速通达
-summary: 速通达（khippābhiññā）意为“迅速的证知”，与迟通达（[[dandhābhiññā]]）相对，是四种[[paṭipadā]]的划分依据之一：苦行道迟通达、苦行道速通达、乐行道迟通达、乐行道速通达。《分别论》说，迅速证知那一境地者所生之慧就是速通达之慧；《增支部》说，五根强盛的人迅速达到诸漏尽的无间定，就是速通达。论藏以此四种行道分别禅那与出世间道，注释书说同一人的四道可以各属不同行道，如大摩嘎喇那长老初道是乐行道速通达、上三道是苦行道速通达。《导论》把四种行道配四种人。此外，“速通达者中第一”（khippābhiññānaṃ）是两项上首称号：比库中是巴希亚木衣（[[bāhiya]]），比库尼中是跋陀昆达拉凯西（[[kuṇḍalakesā]]）。
+summary: 速通达（khippābhiññā）意为“迅速的证知”，与[[dandhābhiññā]]相对，是四种[[paṭipadā]]的划分依据之一：苦行道迟通达、苦行道速通达、乐行道迟通达、乐行道速通达。《分别论》说，迅速证知那一境地者所生之慧就是速通达之慧；《增支部》说，五根强盛的人迅速达到诸漏尽的无间定，就是速通达。论藏以此四种行道分别禅那与出世间道，注释书说同一人的四道可以各属不同行道，如大摩嘎喇那长老初道是乐行道速通达、上三道是苦行道速通达。《导论》把四种行道配四种人。此外，“速通达者中第一”（khippābhiññānaṃ）是两项上首称号：比库中是[[bāhiya]]，比库尼中是[[kuṇḍalakesā]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-速通达（khippābhiññā）意为“迅速的证知”，是四种[[paṭipadā]]中用来区分证悟快慢的一项，与迟通达（[[dandhābhiññā]]）相对。《增支部》列出四种行道：“*Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā*”（苦行道迟通达、苦行道速通达、乐行道迟通达、乐行道速通达）。{{para|id=87-1272|title=catukkanipātapāḷi 1272|style=reference}}
+速通达（khippābhiññā）意为“迅速的证知”，是四种[[paṭipadā]]中用来区分证悟快慢的一项，与[[dandhābhiññā]]相对。《增支部》列出四种行道：“*Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā*”（苦行道迟通达、苦行道速通达、乐行道迟通达、乐行道速通达）。{{para|id=87-1272|title=catukkanipātapāḷi 1272|style=reference}}
 
 {{toc}}
 
@@ -50,7 +50,7 @@ khippābhiññā 由 khippa（迅速）与 abhiññā（证知、通达）组成
 
 “速通达者”（khippābhiññā，复数属格 khippābhiññānaṃ）也用于上首弟子的称号。《增支部·一集》说比库中：“*Khippābhiññānaṃ yadidaṃ bāhiyo dārucīriyo*”（速通达者中〔第一〕，即巴希亚木衣）{{para|id=84-196|title=ekakanipātapāḷi 196|style=reference}}；比库尼中：“*Khippābhiññānaṃ yadidaṃ bhaddā kuṇḍalakesā*”（速通达者中〔第一〕，即跋陀昆达拉凯西）。{{para|id=84-227|title=ekakanipātapāḷi 227|style=reference}}
 
-[[manorathapūraṇī]]解释巴希亚得此称号的原因：“*khippābhiññānan ti khippaṃ adhigataabhiññānaṃ dārucīriyatthero aggoti dasseti. Ayañhi thero saṃkhittadhammadesanāpariyosāne arahattaṃ pāpuṇi, maggaphalānaṃ parikammakiccaṃ nāhosi*”（“速通达者”：显示木衣长老是迅速证得证知者中的第一。因为这位长老在简略说法结束时就证得阿拉汉，道果无须预备功夫）。{{para|id=99-914|title=manorathapūraṇī 914|style=reference}}[[udānaaṭṭhakathā]]说佛陀在他般涅槃后，宣布他是“*mama sāvakānaṃ bhikkhūnaṃ khippābhiññānaṃ*”（我的比库弟子中速通达者）第一。{{para|id=123-335|title=udāna-aṭṭhakathā 335|style=reference}}[[apadānaaṭṭhakathā]]说他在莲花盛佛（[[padumuttara]]）时见佛把一位比库立于速通达者第一之位，便发愿求得此位。{{para|id=107-3458|title=apadāna-aṭṭhakathā 3458|style=reference}}
+[[manorathapūraṇī]]解释巴希亚得此称号的原因：“*khippābhiññānan ti khippaṃ adhigataabhiññānaṃ dārucīriyatthero aggoti dasseti. Ayañhi thero saṃkhittadhammadesanāpariyosāne arahattaṃ pāpuṇi, maggaphalānaṃ parikammakiccaṃ nāhosi*”（“速通达者”：显示木衣长老是迅速证得证知者中的第一。因为这位长老在简略说法结束时就证得阿拉汉，道果无须预备功夫）。{{para|id=99-914|title=manorathapūraṇī 914|style=reference}}[[udānaaṭṭhakathā]]说佛陀在他般涅槃后，宣布他是“*mama sāvakānaṃ bhikkhūnaṃ khippābhiññānaṃ*”（我的比库弟子中速通达者）第一。{{para|id=123-335|title=udāna-aṭṭhakathā 335|style=reference}}[[apadānaaṭṭhakathā]]说他在[[padumuttara]]时见佛把一位比库立于速通达者第一之位，便发愿求得此位。{{para|id=107-3458|title=apadāna-aṭṭhakathā 3458|style=reference}}
 
 跋陀昆达拉凯西的因缘相似：[[manorathapūraṇī]]说她在莲花盛佛时“*satthāraṃ ekaṃ bhikkhuniṃ khippābhiññānaṃ aggaṭṭhāne ṭhapentaṃ disvā adhikārakammaṃ katvā taṃ ṭhānantaraṃ patthesi*”（见导师把一位比库尼立于速通达者第一之位，便作功德而发愿求得此位）。{{para|id=99-1133|title=manorathapūraṇī 1133|style=reference}}
 

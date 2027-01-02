@@ -1,7 +1,7 @@
 ---
 word: titthiya
 meaning: 外道
-summary: 外道（titthiya）指佛教以外依某种见解出家的宗教者。注释书把“渡口”（tittha）解释为六十二见，见解的创立者称为外道师（titthakara），依其见出家的是外道，供养他们的在家人是外道弟子（titthiyasāvaka）。律藏围绕外道制定了多条规定：亲手把食物给外道犯[[pācittiya]]；曾为外道者求出家，须先受四个月的试住（[[parivāsa]]）；受了达上的比库改投外道，成为[[titthiyapakkantaka]]，不得重受达上。经论把与外道及其弟子不相宜的交往列为比库的[[agocara]]。
+summary: 外道（titthiya）指佛教以外依某种见解出家的宗教者。注释书把“渡口”（tittha）解释为六十二见，见解的创立者称为外道师（titthakara），依其见出家的是外道，供养他们的在家人是外道弟子（titthiyasāvaka）。律藏围绕外道制定了多条规定：亲手把食物给外道犯[[pācittiya]]；曾为外道者求出家，须先受四个月的[[parivāsa]]；受了达上的比库改投外道，成为[[titthiyapakkantaka]]，不得重受达上。经论把与外道及其弟子不相宜的交往列为比库的[[agocara]]。
 quality: draft
 content_type: markdown-e2
 ---
@@ -30,7 +30,7 @@ titthiya 由 tittha（渡口、津渡）加后缀 -iya 构成，意为“属于�
 
 ### 曾为外道者的试住
 
-[[mahāvaggapāḷi@律藏]]的《曾为外道者论（Aññatitthiyapubbakathā）》规定，曾为外道的人想在此法与律中出家、受达上，须先受四个月的试住：“*Yo so, bhikkhave, aññopi aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhati pabbajjaṃ, ākaṅkhati upasampadaṃ, tassa cattāro māse parivāso dātabbo*”（诸比库，其他曾为外道者若希求在此法与律中出家、希求达上，应给予他四个月的试住）。同段又规定，曾为外道者受达上后被亲教师（[[upajjhāya]]）如法训诫，反驳其师而回到原来的外道处（titthāyatana），再回来时不应为他授达上。{{para|id=215-509|title=vinayapitaka 509|style=reference}}求试住的人须向[[saṅgha]]三次请求：“*ahaṃ, bhante, aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhāmi upasampadaṃ. Sohaṃ, bhante, saṅghaṃ cattāro māse parivāsaṃ yācāmī*”（大德，我曾为外道，希求在此法与律中受达上；大德，我向僧团请求四个月的试住）{{para|id=215-510|title=vinayapitaka 510|style=reference}}；僧团以[[ñattidutiyakamma]]的形式，先立提案（[[ñatti]]）：“*Yadi saṅghassa pattakallaṃ saṅgho itthannāmassa aññatitthiyapubbassa cattāro māse parivāsaṃ dadeyya. Esā ñatti*”（若僧团时机已到，僧团当给予名为某某的曾为外道者四个月试住。这是提案）{{para|id=215-511|title=vinayapitaka 511|style=reference}}，再作宣告。{{para|id=215-512|title=vinayapitaka 512|style=reference}}
+[[mahāvaggapāḷi@律藏]]的《曾为外道者论（Aññatitthiyapubbakathā）》规定，曾为外道的人想在此法与律中出家、受达上，须先受四个月的试住：“*Yo so, bhikkhave, aññopi aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhati pabbajjaṃ, ākaṅkhati upasampadaṃ, tassa cattāro māse parivāso dātabbo*”（诸比库，其他曾为外道者若希求在此法与律中出家、希求达上，应给予他四个月的试住）。同段又规定，曾为外道者受达上后被[[upajjhāya]]如法训诫，反驳其师而回到原来的外道处（titthāyatana），再回来时不应为他授达上。{{para|id=215-509|title=vinayapitaka 509|style=reference}}求试住的人须向[[saṅgha]]三次请求：“*ahaṃ, bhante, aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhāmi upasampadaṃ. Sohaṃ, bhante, saṅghaṃ cattāro māse parivāsaṃ yācāmī*”（大德，我曾为外道，希求在此法与律中受达上；大德，我向僧团请求四个月的试住）{{para|id=215-510|title=vinayapitaka 510|style=reference}}；僧团以[[ñattidutiyakamma]]的形式，先立[[ñatti]]：“*Yadi saṅghassa pattakallaṃ saṅgho itthannāmassa aññatitthiyapubbassa cattāro māse parivāsaṃ dadeyya. Esā ñatti*”（若僧团时机已到，僧团当给予名为某某的曾为外道者四个月试住。这是提案）{{para|id=215-511|title=vinayapitaka 511|style=reference}}，再作宣告。{{para|id=215-512|title=vinayapitaka 512|style=reference}}
 
 ### 投奔外道者
 

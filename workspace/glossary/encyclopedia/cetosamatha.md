@@ -1,12 +1,12 @@
 ---
 word: cetosamatha
 meaning: 心寂止
-summary: 心寂止（cetosamatha）在经中多以“内心寂止”（ajjhattaṃ cetosamatha）的形式出现，常与增上慧法观（[[adhipaññādhammavipassanā]]）成对。《人施设论》以是否得到色界、无色界等至来界定得心寂止者；义注释为“在自己内心的安止心定”或“定业处”。《增支部》依两者的有无分四种人，说缺哪一方就应立足已得的一方去修另一方，两者皆得则进修漏尽；又说不修习内心寂止，是比库不住于法、有学退失的原因。
+summary: 心寂止（cetosamatha）在经中多以“内心寂止”（ajjhattaṃ cetosamatha）的形式出现，常与[[adhipaññādhammavipassanā]]成对。《人施设论》以是否得到色界、无色界等至来界定得心寂止者；义注释为“在自己内心的安止心定”或“定业处”。《增支部》依两者的有无分四种人，说缺哪一方就应立足已得的一方去修另一方，两者皆得则进修漏尽；又说不修习内心寂止，是比库不住于法、有学退失的原因。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-心寂止（cetosamatha）在经中多作“内心寂止”（ajjhattaṃ cetosamatha），与增上慧法观（[[adhipaññādhammavipassanā]]）并举。《增支部·四集》的《第一定经》说：“*Cattārome, bhikkhave, puggalā santo saṃvijjamānā lokasmiṃ. Katame cattāro? Idha, bhikkhave, ekacco puggalo lābhī hoti ajjhattaṃ cetosamathassa, na lābhī adhipaññādhammavipassanāya*”（诸比库，世间有四种人。哪四种？诸比库，在此，有人得内心寂止，不得增上慧法观……）。{{para|id=87-924|title=catukkanipātapāḷi 924|style=reference}}
+心寂止（cetosamatha）在经中多作“内心寂止”（ajjhattaṃ cetosamatha），与[[adhipaññādhammavipassanā]]并举。《增支部·四集》的《第一定经》说：“*Cattārome, bhikkhave, puggalā santo saṃvijjamānā lokasmiṃ. Katame cattāro? Idha, bhikkhave, ekacco puggalo lābhī hoti ajjhattaṃ cetosamathassa, na lābhī adhipaññādhammavipassanāya*”（诸比库，世间有四种人。哪四种？诸比库，在此，有人得内心寂止，不得增上慧法观……）。{{para|id=87-924|title=catukkanipātapāḷi 924|style=reference}}
 
 {{toc}}
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ### 有学的退失
 
-《增支部·五集》的《第二有学经》列出导致有学（[[sekha]]）比库退失的五法，每一法都以“*riñcati paṭisallānaṃ, nānuyuñjati ajjhattaṃ cetosamathaṃ*”（舍弃独处，不致力于内心寂止）作结：事多务多{{para|id=88-700|title=pañcakanipātapāḷi 700|style=reference}}，以琐事度日{{para|id=88-701|title=pañcakanipātapāḷi 701|style=reference}}，与在家出家者不当交往{{para|id=88-702|title=pañcakanipātapāḷi 702|style=reference}}，过早入村、过午才回{{para|id=88-703|title=pañcakanipātapāḷi 703|style=reference}}，不能随意得到少欲、知足等能削减烦恼的谈话。{{para|id=88-704|title=pañcakanipātapāḷi 704|style=reference}}相反的五法，以“*na riñcati paṭisallānaṃ, anuyuñjati ajjhattaṃ cetosamathaṃ*”（不舍弃独处，致力于内心寂止）作结，导致不退失。{{para|id=88-705|title=pañcakanipātapāḷi 705|style=reference}}{{para|id=88-706|title=pañcakanipātapāḷi 706|style=reference}}{{para|id=88-707|title=pañcakanipātapāḷi 707|style=reference}}{{para|id=88-708|title=pañcakanipātapāḷi 708|style=reference}}{{para|id=88-709|title=pañcakanipātapāḷi 709|style=reference}}
+《增支部·五集》的《第二有学经》列出导致[[sekha]]比库退失的五法，每一法都以“*riñcati paṭisallānaṃ, nānuyuñjati ajjhattaṃ cetosamathaṃ*”（舍弃独处，不致力于内心寂止）作结：事多务多{{para|id=88-700|title=pañcakanipātapāḷi 700|style=reference}}，以琐事度日{{para|id=88-701|title=pañcakanipātapāḷi 701|style=reference}}，与在家出家者不当交往{{para|id=88-702|title=pañcakanipātapāḷi 702|style=reference}}，过早入村、过午才回{{para|id=88-703|title=pañcakanipātapāḷi 703|style=reference}}，不能随意得到少欲、知足等能削减烦恼的谈话。{{para|id=88-704|title=pañcakanipātapāḷi 704|style=reference}}相反的五法，以“*na riñcati paṭisallānaṃ, anuyuñjati ajjhattaṃ cetosamathaṃ*”（不舍弃独处，致力于内心寂止）作结，导致不退失。{{para|id=88-705|title=pañcakanipātapāḷi 705|style=reference}}{{para|id=88-706|title=pañcakanipātapāḷi 706|style=reference}}{{para|id=88-707|title=pañcakanipātapāḷi 707|style=reference}}{{para|id=88-708|title=pañcakanipātapāḷi 708|style=reference}}{{para|id=88-709|title=pañcakanipātapāḷi 709|style=reference}}
 
 ## 在家弟子的心寂止
 

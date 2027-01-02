@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-仅着内外衣（santaruttara）是指只穿下衣（[[antaravāsaka]]）和上衣（[[uttarāsaṅga]]），不带[[saṅghāṭi]]。律藏《大品》规定：“*Na , bhikkhave , santaruttarena gāmo pavisitabbo . Yo paviseyya , āpatti dukkaṭassā*”（诸比库，不应仅着内外衣进入村落；进入者，犯[[dukkaṭa]]）。{{para|id=215-2190|title=vinayapitaka 2190|style=reference}}
+仅着内外衣（santaruttara）是指只穿[[antaravāsaka]]和[[uttarāsaṅga]]，不带[[saṅghāṭi]]。律藏《大品》规定：“*Na , bhikkhave , santaruttarena gāmo pavisitabbo . Yo paviseyya , āpatti dukkaṭassā*”（诸比库，不应仅着内外衣进入村落；进入者，犯[[dukkaṭa]]）。{{para|id=215-2190|title=vinayapitaka 2190|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ santaruttara 由 sa（与……同在）、antara（指下衣）与 uttara（指
 
 ## 第二尼萨耆的制定因缘
 
-《巴拉基咖》第二尼萨耆巴吉帝亚（[[nissaggiyapācittiya]]）的因缘是：佛陀住在[[sāvatthi]]时，“*bhikkhū bhikkhūnaṃ hatthe cīvaraṃ nikkhipitvā santaruttarena janapadacārikaṃ pakkamanti . Tāni cīvarāni ciraṃ nikkhittāni kaṇṇakitāni honti*”（比库们把衣交到其他比库手中，仅着内外衣去游行；那些衣放久了，生了霉斑），阿难尊者巡视住处时见到，呵责后报告佛陀。{{para|id=213-1938|title=vinayapitaka 1938|style=reference}}《附随》记此学处在沙瓦提制定，起因是“*Sambahulā bhikkhū bhikkhūnaṃ hatthe cīvaraṃ nikkhipitvā santaruttarena janapadacārikaṃ pakkamiṃsu*”（多位比库把衣交到其他比库手中，仅着内外衣去游行）。{{para|id=217-146|title=vinayapitaka 146|style=reference}}《度疑》所记相同。{{para|id=207-1459|title=kaṅkhāvitaraṇī 1459|style=reference}}
+《巴拉基咖》第二[[nissaggiyapācittiya]]的因缘是：佛陀住在[[sāvatthi]]时，“*bhikkhū bhikkhūnaṃ hatthe cīvaraṃ nikkhipitvā santaruttarena janapadacārikaṃ pakkamanti . Tāni cīvarāni ciraṃ nikkhittāni kaṇṇakitāni honti*”（比库们把衣交到其他比库手中，仅着内外衣去游行；那些衣放久了，生了霉斑），阿难尊者巡视住处时见到，呵责后报告佛陀。{{para|id=213-1938|title=vinayapitaka 1938|style=reference}}《附随》记此学处在沙瓦提制定，起因是“*Sambahulā bhikkhū bhikkhūnaṃ hatthe cīvaraṃ nikkhipitvā santaruttarena janapadacārikaṃ pakkamiṃsu*”（多位比库把衣交到其他比库手中，仅着内外衣去游行）。{{para|id=217-146|title=vinayapitaka 146|style=reference}}《度疑》所记相同。{{para|id=207-1459|title=kaṅkhāvitaraṇī 1459|style=reference}}
 
 《一切善见律注》解释此学处时，先释 santaruttara 一词，再说阿难尊者是在世尊入香室午间独坐时整理器物、打扫住处、慰问病比库，因而见到。{{para|id=138-2586|title=samantapāsādikā 2586|style=reference}}
 
@@ -56,7 +56,7 @@ santaruttara 由 sa（与……同在）、antara（指下衣）与 uttara（指
 
 ## 渡河时的衣
 
-《一切善见律注》讨论第二尼萨耆的一个情况：精进的比库黎明前把三衣放在岸边下河沐浴，洗着时明相（[[aruṇa]]）升起，三衣成为应舍。此时他处在失衣者的地位，可以“*ekaṃ nivāsetvā dve hatthena gahetvā vihāraṃ gantvā vinayakammaṃ kātabbaṃ*”（穿一件，手拿两件，回到精舍作[[vinayakamma]]）；若精舍里不见同伴比库，可以把僧伽梨放在村外，仅着内外衣到坐堂去作。{{para|id=138-2600|title=samantapāsādikā 2600|style=reference}}《律摄》所说相同：“*saṅghāṭiṃ bahigāme ṭhapetvā santaruttarena āsanasālaṃ gantvā vinayakammaṃ kātabb*”（把僧伽梨放在村外，仅着内外衣到坐堂作戒律甘马）。{{para|id=208-162|title=vinayasaṅgaha-aṭṭhakathā 162|style=reference}}《律庄严复注》解释：为什么去坐堂可以只穿两件？“*naṭṭhacīvarassa santaruttarasādiyanato*”（因为失衣者可以接受内外衣）。{{para|id=211-429|title=vinayālaṅkāra-ṭīkā 429|style=reference}}
+《一切善见律注》讨论第二尼萨耆的一个情况：精进的比库黎明前把三衣放在岸边下河沐浴，洗着时[[aruṇa]]升起，三衣成为应舍。此时他处在失衣者的地位，可以“*ekaṃ nivāsetvā dve hatthena gahetvā vihāraṃ gantvā vinayakammaṃ kātabbaṃ*”（穿一件，手拿两件，回到精舍作[[vinayakamma]]）；若精舍里不见同伴比库，可以把僧伽梨放在村外，仅着内外衣到坐堂去作。{{para|id=138-2600|title=samantapāsādikā 2600|style=reference}}《律摄》所说相同：“*saṅghāṭiṃ bahigāme ṭhapetvā santaruttarena āsanasālaṃ gantvā vinayakammaṃ kātabb*”（把僧伽梨放在村外，仅着内外衣到坐堂作戒律甘马）。{{para|id=208-162|title=vinayasaṅgaha-aṭṭhakathā 162|style=reference}}《律庄严复注》解释：为什么去坐堂可以只穿两件？“*naṭṭhacīvarassa santaruttarasādiyanato*”（因为失衣者可以接受内外衣）。{{para|id=211-429|title=vinayālaṅkāra-ṭīkā 429|style=reference}}
 
 ## 长老尼偈义注中的用例
 

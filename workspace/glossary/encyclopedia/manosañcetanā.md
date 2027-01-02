@@ -1,7 +1,7 @@
 ---
 word: manosañcetanā
 meaning: 意思
-summary: 意思（manosañcetanā）是意的思（[[cetanā]]），在经论中有两个主要用法。其一是四食（[[āhāra]]）中的第三食，即[[manosañcetanāhāra]]：义注说它就是思，以善、不善业而造作，产生有的根本，所以能令众生住立，并引生三有；对它遍知，即遍知三种爱。其二是与身思（[[kāyasañcetanā]]）、语思（[[vacīsañcetanā]]）并列的意门之思：《分别论》说意思是心行（[[cittasaṅkhāra]]），不善的意思是不善意业；义注说它是不生起身、语表而在意门生起的二十九种思。
+summary: 意思（manosañcetanā）是意的[[cetanā]]，在经论中有两个主要用法。其一是四[[āhāra]]中的第三食，即[[manosañcetanāhāra]]：义注说它就是思，以善、不善业而造作，产生有的根本，所以能令众生住立，并引生三有；对它遍知，即遍知三种爱。其二是与[[kāyasañcetanā]]、[[vacīsañcetanā]]并列的意门之思：《分别论》说意思是[[cittasaṅkhāra]]，不善的意思是不善意业；义注说它是不生起身、语表而在意门生起的二十九种思。
 quality: draft
 content_type: markdown-e2
 ---

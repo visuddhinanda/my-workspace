@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇī]]）的王都，有[[mahāvihāra]]，觉音的《清净道论》就在那里写成。《清净道论因缘论（Visuddhimagga-nidānakathā）》说：“*Kattha katoti sīhaḷadīpe anurādhapure mahāvihāre kato*”（〔此论〕在何处所作？在狮子洲阿努拉德城的大寺所作）。{{para|id=68-7|title=visuddhimagga nidānakathā 7|style=reference}}
+阿努拉德城（anurādhapura）是[[tambapaṇṇī]]的王都，有[[mahāvihāra]]，觉音的《清净道论》就在那里写成。《清净道论因缘论（Visuddhimagga-nidānakathā）》说：“*Kattha katoti sīhaḷadīpe anurādhapure mahāvihāre kato*”（〔此论〕在何处所作？在狮子洲阿努拉德城的大寺所作）。{{para|id=68-7|title=visuddhimagga nidānakathā 7|style=reference}}
 
 {{toc}}
 

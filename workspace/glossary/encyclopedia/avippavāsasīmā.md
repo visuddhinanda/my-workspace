@@ -1,9 +1,11 @@
 ---
 word: avippavāsasīmā
 meaning: 不离衣界
-summary: 不离衣界（avippavāsasīmā）是[[saṅgha]]在已结的同一共住界（[[samānasaṃvāsasīmā]]）上，以[[ñattidutiyakamma]]认可为“三衣不离宿”的界。律藏《伍波萨他犍度》记载，摩诃迦叶尊者从安达卡宾达（[[andhakavinda]]）去王舍城参加伍波萨他，渡河时被水冲走、衣服湿透，佛陀因此开许结此界；后来比库把衣放在俗家中，衣物遗失、烧毁、被鼠咬，佛陀又规定须“除去聚落与聚落周边”。结界时先结同一共住界，后结不离衣界；解界时次序相反。义注说，持三衣的比库在界内与衣分离也不犯离衣宿；它不覆盖聚落与聚落周边，没有自己的界相，随同一共住界而行；复注多以“大界”（mahāsīmā）指它，与小界限（[[khaṇḍasīmā]]）、同一共住界并列为三种有界界场。
+summary: 不离衣界（avippavāsasīmā）是[[saṅgha]]在已结的[[samānasaṃvāsasīmā]]上，以[[ñattidutiyakamma]]认可为“三衣不离宿”的界。律藏《伍波萨他犍度》记载，摩诃迦叶尊者从[[andhakavinda]]去王舍城参加伍波萨他，渡河时被水冲走、衣服湿透，佛陀因此开许结此界；后来比库把衣放在俗家中，衣物遗失、烧毁、被鼠咬，佛陀又规定须“除去聚落与聚落周边”。结界时先结同一共住界，后结不离衣界；解界时次序相反。义注说，持三衣的比库在界内与衣分离也不犯离衣宿；它不覆盖聚落与聚落周边，没有自己的界相，随同一共住界而行；复注多以“大界”（mahāsīmā）指它，与[[khaṇḍasīmā]]、同一共住界并列为三种有界界场。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不离衣界（avippavāsasīmā）是为三衣不离宿而认可的界。《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》说：“*Avippavāsatthaṃ sammatā sīmā avippavāsasīmā*”（为了不离〔衣〕而认可的界，是不离衣界）。{{para|id=212-761|title=kaṅkhāvitaraṇī 761|style=reference}}律藏规定：“*Yā sā, bhikkhave, saṅghena sīmā sammatā samānasaṃvāsā ekuposathā, saṅgho taṃ sīmaṃ ticīvarena avippavāsaṃ sammannatu*”（诸比库，僧团已认可为同一共住、同一伍波萨他的那个界，僧团应认可它为三衣不离〔宿〕）。{{para|id=215-799|title=vinayapitaka 799|style=reference}}

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-界摄（dhātusaṅgaha）是以界（[[dhātu]]）来归摄诸法，是[[dhātukathā]]所用的三种摄之一。《界论》问：“*Cakkhāyatanena ye dhammā … phoṭṭhabbadhātuyā ye dhammā khandhasaṅgahena saṅgahitā āyatanasaṅgahena asaṅgahitā dhātusaṅgahena asaṅgahitā , te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi asaṅgahitā ? Te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā*”（凡与眼处……触界以蕴摄而被摄、以处摄而不被摄、以界摄而不被摄的诸法，那些法不被多少蕴、多少处、多少界所摄？那些法不被四蕴、二处、八界所摄）。{{para|id=75-210|title=dhātukathāpāḷi 210|style=reference}}
+界摄（dhātusaṅgaha）是以[[dhātu]]来归摄诸法，是[[dhātukathā]]所用的三种摄之一。《界论》问：“*Cakkhāyatanena ye dhammā … phoṭṭhabbadhātuyā ye dhammā khandhasaṅgahena saṅgahitā āyatanasaṅgahena asaṅgahitā dhātusaṅgahena asaṅgahitā , te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi asaṅgahitā ? Te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā*”（凡与眼处……触界以蕴摄而被摄、以处摄而不被摄、以界摄而不被摄的诸法，那些法不被多少蕴、多少处、多少界所摄？那些法不被四蕴、二处、八界所摄）。{{para|id=75-210|title=dhātukathāpāḷi 210|style=reference}}
 
 {{toc}}
 

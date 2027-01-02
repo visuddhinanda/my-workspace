@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-中途般涅槃者（upahaccaparinibbāyī）是五种不来者（[[anāgāmī]]）之一。《长部·等诵经》列五种不来者：“*Pañca anāgāmino – antarāparinibbāyī , upahaccaparinibbāyī , asaṅkhāraparinibbāyī , sasaṅkhāraparinibbāyī , uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}
+中途般涅槃者（upahaccaparinibbāyī）是五种[[anāgāmī]]之一。《长部·等诵经》列五种不来者：“*Pañca anāgāmino – antarāparinibbāyī , upahaccaparinibbāyī , asaṅkhāraparinibbāyī , sasaṅkhāraparinibbāyī , uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}
 
 {{toc}}
 

@@ -43,7 +43,7 @@ content_type: markdown-e2
 - 仰钵：“*Ukkujjanakāle pana yāvatatiyaṃ yācāpetvā hatthapāsaṃ vijahāpetvā ñattidutiyakammena ukkujjitabbo*”（仰钵时，令其三次请求，离开手及之处，以白二甘马仰钵）。{{para|id=141-260|title=samantapāsādikā 260|style=reference}}{{para|id=208-1429|title=vinayasaṅgaha-aṭṭhakathā 1429|style=reference}}
 - 举发迷惑：“*tassa puggalassa ñattidutiyakammena moho āropetabbo*”（应以白二甘马对那人举发迷惑）。{{para|id=207-1904|title=kaṅkhāvitaraṇī 1904|style=reference}}
 - 异语者与恼乱者：“*Aññavādakakamman ti aññavādakassa bhikkhuno aññavādakāropanatthaṃ kātabbaṃ ñattidutiyakammaṃ*”（异语者甘马，是为了举发某比库为[[aññavādaka]]而作的白二甘马）{{para|id=212-1523|title=kaṅkhāvitaraṇī 1523|style=reference}}；《戒训精要新复注》说，以白二甘马作了异语者、恼乱者甘马之后，再说异语、再恼乱者犯巴吉帝亚。{{para|id=203-2581|title=khuddasikkhā 2581|style=reference}}
-- 断事人：《七百结集犍度》中选定东方四位与波婆四位比库的，是为了以断事人（[[ubbāhika]]）平息诤事而作的白二甘马。{{para|id=212-60|title=kaṅkhāvitaraṇī 60|style=reference}}
+- 断事人：《七百结集犍度》中选定东方四位与波婆四位比库的，是为了以[[ubbāhika]]平息诤事而作的白二甘马。{{para|id=212-60|title=kaṅkhāvitaraṇī 60|style=reference}}
 - 小屋：“*Saṅghena vā sammatāti padabhājaniyaṃ vuttena ñattidutiyakammena, apalokanakammavasena vā saṅghena sammatā*”（“由僧团选定”，即以经分别所说的白二甘马，或以求听甘马由僧团选定）。{{para|id=212-1064|title=kaṅkhāvitaraṇī 1064|style=reference}}
 - 比库尼僧团：如法撤销卡提那，是由和合的比库尼僧团“*ñattidutiyakammena antarā uddharīyati*”（以白二甘马中途撤销）{{para|id=207-2422|title=kaṅkhāvitaraṇī 2422|style=reference}}；自恣时，应以白二甘马选定一位比库尼代表比库尼僧团向比库僧团自恣。{{para|id=207-2531|title=kaṅkhāvitaraṇī 2531|style=reference}}
 - 平息诤事：“*Iminā apalokanakammena vā ñattidutiyakammena vā sammanitabboti dasseti*”（显示应以此求听甘马或白二甘马选定）。{{para|id=202-2020|title=pācityādiyojanā 2020|style=reference}}

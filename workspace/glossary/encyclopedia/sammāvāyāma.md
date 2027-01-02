@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正精进（sammāvāyāma）是八支圣道（ariya aṭṭhaṅgika magga）的第六支，排在正命（[[sammāājīva]]）之后、正念（[[sammāsati]]）之前。它的内容就是四正勤（[[sammappadhāna]]）；在阿毗达摩中，它是精进心所在道支意义上的名称。
+正精进（sammāvāyāma）是八支圣道（ariya aṭṭhaṅgika magga）的第六支，排在[[sammāājīva]]之后、[[sammāsati]]之前。它的内容就是四[[sammappadhāna]]；在阿毗达摩中，它是精进心所在道支意义上的名称。
 
 {{toc}}
 

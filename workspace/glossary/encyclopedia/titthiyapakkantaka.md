@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-投奔外道者（titthiyapakkantaka）是律学名目，指已受达上（[[upasampadā]]）的比库为了成为外道（[[titthiya]]）而接受外道的标志。《一切善见律注》释其词义为“进入外道之中”：“*titthiyesu pakkanto paviṭṭhoti titthiyapakkantako*”（投入、进入诸外道之中，故名投奔外道者）。{{para|id=140-308|title=samantapāsādikā 308|style=reference}}律藏《大品》规定此人不得授予达上，已受达上的应予灭摈；注释书又说也不得令其出家，并把他列入十一种不可能者（abhabba）之中。
+投奔外道者（titthiyapakkantaka）是律学名目，指已受[[upasampadā]]的比库为了成为[[titthiya]]而接受外道的标志。《一切善见律注》释其词义为“进入外道之中”：“*titthiyesu pakkanto paviṭṭhoti titthiyapakkantako*”（投入、进入诸外道之中，故名投奔外道者）。{{para|id=140-308|title=samantapāsādikā 308|style=reference}}律藏《大品》规定此人不得授予达上，已受达上的应予灭摈；注释书又说也不得令其出家，并把他列入十一种不可能者（abhabba）之中。
 
 {{toc}}
 

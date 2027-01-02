@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 《增支部义注》记载，世尊为婆耆舍长老（Vaṅgīsa thera）说三十二身分，“*Satthā ‘mantaparivāsaṃ tāva vasāhī’ti dvattiṃsākāraṃ ācikkhi*”（导师说“你先住〔学〕咒的预备期”，便教他三十二身分），后来他“*dvattiṃsākāraṃ sajjhāyantova tattha khayavayaṃ paṭṭhapetvā vipassanaṃ vaḍḍhetvā arahattaṃ pāpuṇi*”（一边诵三十二身分，一边在其中确立灭与衰，增长观，证得阿拉汉果）。{{para|id=99-890|title=manorathapūraṇī 890|style=reference}}同书记载索那长老尼（Soṇā）在火房经行时“*dvattiṃsākāraṃ sajjhāyantī vipassanaṃ vaḍḍhesi*”（诵三十二身分，增长观）。{{para|id=99-1126|title=manorathapūraṇī 1126|style=reference}}《法句义注》记载一位近事女请比库们教她三十二身分，“*Sā tato paṭṭhāya dvattiṃsākāre sajjhāyaṃ katvā attani khayavayaṃ paṭṭhapetvā tehi bhikkhūhi puretarameva tayo magge, tīṇi ca phalāni pāpuṇi*”（她从此诵三十二身分，在自身确立灭与衰，比那些比库更早证得三道三果）。{{para|id=122-869|title=dhammapada-aṭṭhakathā 869|style=reference}}《法句义注》又记住岩洞帝须长老（Pabbhāravāsī Tissa thera）饭后“*dvattiṃsākāraṃ sajjhāyantova pakkāmi*”（一边诵三十二身分一边离去）。{{para|id=122-4975|title=dhammapada-aṭṭhakathā 4975|style=reference}}
 
-相反的事例见于《增支部义注》：大瓦咖迦拉（[[mahāvācakāla]]）近事男“*tiṃsa vassāni sotāpattimaggatthāya dvattiṃsākāraṃ sajjhāyitvā*”（为了入流道诵三十二身分三十年），因连光明相都未生起，便认为佛的教法不能出离，起了颠倒见，死后投生为恒河中的鳄鱼饿鬼。{{para|id=100-484|title=manorathapūraṇī 484|style=reference}}
+相反的事例见于《增支部义注》：[[mahāvācakāla]]近事男“*tiṃsa vassāni sotāpattimaggatthāya dvattiṃsākāraṃ sajjhāyitvā*”（为了入流道诵三十二身分三十年），因连光明相都未生起，便认为佛的教法不能出离，起了颠倒见，死后投生为恒河中的鳄鱼饿鬼。{{para|id=100-484|title=manorathapūraṇī 484|style=reference}}
 
 {{ref}}
 

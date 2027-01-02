@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-度疑（kaṅkhāvitaraṇī）是对巴帝摩卡（[[pātimokkha]]）的注释。书末题记说：“*buddhaghosoti garūhi gahitanāmadheyyena therena katā ayaṃ kaṅkhāvitaraṇī nāma pātimokkhavaṇṇanā*”（这部名为度疑的巴帝摩卡释，是由师长们称为觉音的长老所作）。{{para|id=207-2708|title=kaṅkhāvitaraṇī 2708|style=reference}}
+度疑（kaṅkhāvitaraṇī）是对[[pātimokkha]]的注释。书末题记说：“*buddhaghosoti garūhi gahitanāmadheyyena therena katā ayaṃ kaṅkhāvitaraṇī nāma pātimokkhavaṇṇanā*”（这部名为度疑的巴帝摩卡释，是由师长们称为觉音的长老所作）。{{para|id=207-2708|title=kaṅkhāvitaraṇī 2708|style=reference}}
 
 {{toc}}
 

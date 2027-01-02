@@ -1,12 +1,12 @@
 ---
 word: pañcavaggiyā
 meaning: 五比库
-summary: 五比库（pañcavaggiyā）是佛陀最初说法的五位比库：阿若憍陈如（[[koṇḍañña@长老名]]）、婆颇（[[vappa@长老名]]）、跋提（Bhaddiya）、摩诃那马（Mahānāma）、阿沙基（[[assaji]]）。注释书说他们是为菩萨看相的婆罗门憍陈如及另外几位婆罗门（一说是其子），预知菩萨必成佛而先行出家，在乌鲁韦拉（[[uruvelā]]）侍奉苦行六年，菩萨恢复进食后离去，住在波罗奈（[[bārāṇasī]]）仙人落处（[[isipatana]]）的鹿野苑。佛陀成道后念其“多有助益”，前往为他们说[[dhammacakkappavattanasutta]]；憍陈如当座得法眼，其余四人在其后四天里相继得法眼，都以“善来比库”得达上；第五日佛陀说[[anattalakkhaṇasutta]]，五人皆证阿拉汉，于是世间有了六位阿拉汉。
+summary: 五比库（pañcavaggiyā）是佛陀最初说法的五位比库：[[koṇḍañña@长老名]]、[[vappa@长老名]]、跋提（Bhaddiya）、摩诃那马（Mahānāma）、[[assaji]]。注释书说他们是为菩萨看相的婆罗门憍陈如及另外几位婆罗门（一说是其子），预知菩萨必成佛而先行出家，在[[uruvelā]]侍奉苦行六年，菩萨恢复进食后离去，住在[[bārāṇasī]][[isipatana]]的鹿野苑。佛陀成道后念其“多有助益”，前往为他们说[[dhammacakkappavattanasutta]]；憍陈如当座得法眼，其余四人在其后四天里相继得法眼，都以“善来比库”得达上；第五日佛陀说[[anattalakkhaṇasutta]]，五人皆证阿拉汉，于是世间有了六位阿拉汉。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-五比库（pañcavaggiyā）是佛陀成道后最先听法、最先出家的五位比库。[[sāratthappakāsinī]]释《无我相经》（[[anattalakkhaṇasutta]]）说：“*pañcavaggiyeti aññāsi koṇḍaññattherādike pañca jane purāṇupaṭṭhāke*”（“五比库”，即阿若憍陈如长老等五位旧日的侍奉者）。{{para|id=135-159|title=sāratthappakāsinī 159|style=reference}}律藏列出这五人：憍陈如（[[koṇḍañña@长老名]]）{{para|id=215-144|title=vinayapitaka 144|style=reference}}、婆颇（[[vappa@长老名]]）与跋提（Bhaddiya）{{para|id=215-145|title=vinayapitaka 145|style=reference}}、摩诃那马（Mahānāma）与阿沙基（[[assaji]]）。{{para|id=215-147|title=vinayapitaka 147|style=reference}}
+五比库（pañcavaggiyā）是佛陀成道后最先听法、最先出家的五位比库。[[sāratthappakāsinī]]释《无我相经》（[[anattalakkhaṇasutta]]）说：“*pañcavaggiyeti aññāsi koṇḍaññattherādike pañca jane purāṇupaṭṭhāke*”（“五比库”，即阿若憍陈如长老等五位旧日的侍奉者）。{{para|id=135-159|title=sāratthappakāsinī 159|style=reference}}律藏列出这五人：[[koṇḍañña@长老名]]{{para|id=215-144|title=vinayapitaka 144|style=reference}}、[[vappa@长老名]]与跋提（Bhaddiya）{{para|id=215-145|title=vinayapitaka 145|style=reference}}、摩诃那马（Mahānāma）与[[assaji]]。{{para|id=215-147|title=vinayapitaka 147|style=reference}}
 
 {{toc}}
 
@@ -24,21 +24,21 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 [[papañcasūdanī]]的说法不同：八位婆罗门中三人作两可的预言，五人断定他必成佛，这五人后来舍弃所得，为菩萨先行出家；又说：“*Tesaṃ puttātipi vadanti. Taṃ aṭṭhakathāya paṭikkhittaṃ*”（也有人说〔五比库〕是他们的儿子，此说被义注否定了）。{{para|id=130-2144|title=papañcasūdanī 2144|style=reference}}[[vajirabuddhiṭīkā]]承此说：“*Ime sandhāya vuttaṃ “pañcavaggiyā”ti. “Tesaṃ puttā”tipi vadanti, taṃ aṭṭhakathāyaṃ paṭikkhittaṃ*”（“五比库”是就这五人而说的；也有人说是他们的儿子，此说已被义注否定）。{{para|id=209-1741|title=vajirabuddhi-ṭīkā 1741|style=reference}}两说并存于注释传统中。
 
-[[theragāthāaṭṭhakathā]]说婆颇是咖毕拉瓦图（[[kapilavatthu]]）婆塞特（[[vāseṭṭha]]）婆罗门之子，与憍陈如等婆罗门之子一同出家。{{para|id=128-1562|title=theragāthā-aṭṭhakathā 1562|style=reference}}
+[[theragāthāaṭṭhakathā]]说婆颇是[[kapilavatthu]][[vāseṭṭha]]婆罗门之子，与憍陈如等婆罗门之子一同出家。{{para|id=128-1562|title=theragāthā-aṭṭhakathā 1562|style=reference}}
 
 ### 侍奉苦行与离去
 
-五比库在乌鲁韦拉（[[uruvelā]]）找到修大精进的菩萨，六年间以扫地等事侍奉他，期待他成佛。{{para|id=107-763|title=apadāna-aṭṭhakathā 763|style=reference}}{{para|id=108-3970|title=buddhavaṃsa-aṭṭhakathā 3970|style=reference}}[[udānaaṭṭhakathā]]与[[sāratthadīpanīṭīkā]]说菩萨修苦行的六年中与侍奉他的五比库同行，并据此解释婆罗门何以知道佛陀的姓氏。{{para|id=123-213|title=udāna-aṭṭhakathā 213|style=reference}}{{para|id=206-781|title=sāratthadīpanī-ṭīkā 781|style=reference}}
+五比库在[[uruvelā]]找到修大精进的菩萨，六年间以扫地等事侍奉他，期待他成佛。{{para|id=107-763|title=apadāna-aṭṭhakathā 763|style=reference}}{{para|id=108-3970|title=buddhavaṃsa-aṭṭhakathā 3970|style=reference}}[[udānaaṭṭhakathā]]与[[sāratthadīpanīṭīkā]]说菩萨修苦行的六年中与侍奉他的五比库同行，并据此解释婆罗门何以知道佛陀的姓氏。{{para|id=123-213|title=udāna-aṭṭhakathā 213|style=reference}}{{para|id=206-781|title=sāratthadīpanī-ṭīkā 781|style=reference}}
 
-菩萨放弃苦行、恢复进食后，五比库认为他已退堕，离他而去。[[majjhimanikāyapāḷi]]的《菩提王子经》（[[bodhirājakumārasutta]]）中佛陀自述：“*atha me te pañcavaggiyā bhikkhū nibbijja pakkamiṃsu – ‘bāhulliko samaṇo gotamo padhānavibbhanto, āvatto bāhullāyā’ti*”（于是那五比库厌离而去，〔说〕“沙门乔达摩奢侈了，放弃精进，转向奢侈了”）。{{para|id=165-963|title=majjhimanikāyapāḷi 963|style=reference}}《桑嘎拉瓦经》（[[saṅgāravasutta@中部]]）{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}、《萨遮迦大经》（[[mahāsaccakasutta]]）{{para|id=164-1247|title=majjhimanikāyapāḷi 1247|style=reference}}所述相同。义注各书也记此事。{{para|id=107-765|title=apadāna-aṭṭhakathā 765|style=reference}}{{para|id=110-721|title=jātaka-aṭṭhakathā 721|style=reference}}[[līnatthappakāsanā]]说他们在卫塞月（[[vesākha]]）的半月离去，去了波罗奈。{{para|id=192-2037|title=līnatthappakāsanā 2037|style=reference}}[[papañcasūdanī]]说菩萨在他们离去后独处，登上菩提场成道。{{para|id=132-451|title=papañcasūdanī 451|style=reference}}
+菩萨放弃苦行、恢复进食后，五比库认为他已退堕，离他而去。[[majjhimanikāyapāḷi]]的《菩提王子经》（[[bodhirājakumārasutta]]）中佛陀自述：“*atha me te pañcavaggiyā bhikkhū nibbijja pakkamiṃsu – ‘bāhulliko samaṇo gotamo padhānavibbhanto, āvatto bāhullāyā’ti*”（于是那五比库厌离而去，〔说〕“沙门乔达摩奢侈了，放弃精进，转向奢侈了”）。{{para|id=165-963|title=majjhimanikāyapāḷi 963|style=reference}}《桑嘎拉瓦经》（[[saṅgāravasutta@中部]]）{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}、《萨遮迦大经》（[[mahāsaccakasutta]]）{{para|id=164-1247|title=majjhimanikāyapāḷi 1247|style=reference}}所述相同。义注各书也记此事。{{para|id=107-765|title=apadāna-aṭṭhakathā 765|style=reference}}{{para|id=110-721|title=jātaka-aṭṭhakathā 721|style=reference}}[[līnatthappakāsanā]]说他们在[[vesākha]]的半月离去，去了波罗奈。{{para|id=192-2037|title=līnatthappakāsanā 2037|style=reference}}[[papañcasūdanī]]说菩萨在他们离去后独处，登上菩提场成道。{{para|id=132-451|title=papañcasūdanī 451|style=reference}}
 
 ### 佛陀决定先为他们说法
 
-佛陀成道后思索先为谁说法，先想到阿拉拉（[[āḷāra]]）与郁头蓝弗（[[uddaka]]），知道二人已死，便想到五比库。律藏《大犍度》记载：“*bahukārā kho me pañcavaggiyā bhikkhū, ye maṃ padhānapahitattaṃ upaṭṭhahiṃsu*”（五比库对我多有助益，在我勤修精进时侍奉我）。佛陀以天眼看到他们住在波罗奈（[[bārāṇasī]]）仙人落处（[[isipatana]]）的鹿野苑，便从乌鲁韦拉前往。{{para|id=215-116|title=vinayapitaka 116|style=reference}}《圣求经》（[[pāsarāsisutta]]）{{para|id=164-958|title=majjhimanikāyapāḷi 958|style=reference}}与《菩提王子经》{{para|id=165-995|title=majjhimanikāyapāḷi 995|style=reference}}有同样的自述。
+佛陀成道后思索先为谁说法，先想到[[āḷāra]]与[[uddaka]]，知道二人已死，便想到五比库。律藏《大犍度》记载：“*bahukārā kho me pañcavaggiyā bhikkhū, ye maṃ padhānapahitattaṃ upaṭṭhahiṃsu*”（五比库对我多有助益，在我勤修精进时侍奉我）。佛陀以天眼看到他们住在[[bārāṇasī]][[isipatana]]的鹿野苑，便从乌鲁韦拉前往。{{para|id=215-116|title=vinayapitaka 116|style=reference}}《圣求经》（[[pāsarāsisutta]]）{{para|id=164-958|title=majjhimanikāyapāḷi 958|style=reference}}与《菩提王子经》{{para|id=165-995|title=majjhimanikāyapāḷi 995|style=reference}}有同样的自述。
 
 [[papañcasūdanī]]解释“侍奉”是指扫地、拿衣钵、供洗脸水与齿木等。{{para|id=130-2139|title=papañcasūdanī 2139|style=reference}}[[sāratthadīpanīṭīkā]]所说相同。{{para|id=206-830|title=sāratthadīpanī-ṭīkā 830|style=reference}}注释书又讨论佛陀为何说“多有助益”：并非只为有恩者说法，而是除憍陈如之外没有人能最先证法，[[papañcasūdanī]]说：“*“Bahukārā kho ime pañcavaggiyā”ti idaṃ pana upakārānussaraṇamattakeneva vuttaṃ*”（“这五比库多有助益”这句，只是就忆念恩惠而说的）。{{para|id=130-2146|title=papañcasūdanī 2146|style=reference}}{{para|id=130-2145|title=papañcasūdanī 2145|style=reference}}[[sāratthadīpanīṭīkā]]所说全同{{para|id=206-836|title=sāratthadīpanī-ṭīkā 836|style=reference}}，[[līnatthappakāsanā]]也说：“*Bahukārā kho ime pañcavaggiyāti idaṃ pana upakārānussaraṇamattakameva*”（“这五比库多有助益”，只是忆念恩惠而已）。{{para|id=192-1779|title=līnatthappakāsanā 1779|style=reference}}[[vimativinodanīṭīkā]]说：“*Bahukārā kho me pañcavaggiyāti upakārassāpi vijjamānataṃ sandhāya vuttaṃ, na pana dhammadesanāya kāraṇattena anupakārānampi desanato*”（“五比库对我多有助益”，是就确有恩惠而说，并不是以此为说法的原因，因为对没有恩惠的人也说法）。{{para|id=210-1810|title=vimativinodanī-ṭīkā 1810|style=reference}}
 
-[[manorathapūraṇī]]在《阿若憍陈如长老事》中说，这只是佛陀的思惟，除憍陈如婆罗门外没有人能最先通达法。{{para|id=99-576|title=manorathapūraṇī 576|style=reference}}此事在注释书中多次重述：[[therīgāthāaṭṭhakathā]]{{para|id=106-10|title=therīgāthā-aṭṭhakathā 10|style=reference}}、[[dhammasaṅgaṇīaṭṭhakathā]]{{para|id=96-828|title=dhammasaṅgaṇī-aṭṭhakathā 828|style=reference}}、[[dhammapadaaṭṭhakathā]]{{para|id=122-339|title=dhammapada-aṭṭhakathā 339|style=reference}}、[[buddhavaṃsaaṭṭhakathā]]{{para|id=108-163|title=buddhavaṃsa-aṭṭhakathā 163|style=reference}}{{para|id=108-4008|title=buddhavaṃsa-aṭṭhakathā 4008|style=reference}}、[[apadānaaṭṭhakathā]]{{para|id=107-819|title=apadāna-aṭṭhakathā 819|style=reference}}、[[jātakaaṭṭhakathā]]{{para|id=110-775|title=jātaka-aṭṭhakathā 775|style=reference}}、[[sāratthappakāsinī]]{{para|id=133-921|title=sāratthappakāsinī 921|style=reference}}{{para|id=135-207|title=sāratthappakāsinī 207|style=reference}}、[[manorathapūraṇī]]{{para|id=100-1196|title=manorathapūraṇī 1196|style=reference}}。[[dhātuvaṃsa]]也有同样记载。{{para|id=56-8|title=dhātuvaṃsa 8|style=reference}}途中佛陀遇见邪命外道伍巴格（[[upaka]]）。{{para|id=108-163|title=buddhavaṃsa-aṭṭhakathā 163|style=reference}}
+[[manorathapūraṇī]]在《阿若憍陈如长老事》中说，这只是佛陀的思惟，除憍陈如婆罗门外没有人能最先通达法。{{para|id=99-576|title=manorathapūraṇī 576|style=reference}}此事在注释书中多次重述：[[therīgāthāaṭṭhakathā]]{{para|id=106-10|title=therīgāthā-aṭṭhakathā 10|style=reference}}、[[dhammasaṅgaṇīaṭṭhakathā]]{{para|id=96-828|title=dhammasaṅgaṇī-aṭṭhakathā 828|style=reference}}、[[dhammapadaaṭṭhakathā]]{{para|id=122-339|title=dhammapada-aṭṭhakathā 339|style=reference}}、[[buddhavaṃsaaṭṭhakathā]]{{para|id=108-163|title=buddhavaṃsa-aṭṭhakathā 163|style=reference}}{{para|id=108-4008|title=buddhavaṃsa-aṭṭhakathā 4008|style=reference}}、[[apadānaaṭṭhakathā]]{{para|id=107-819|title=apadāna-aṭṭhakathā 819|style=reference}}、[[jātakaaṭṭhakathā]]{{para|id=110-775|title=jātaka-aṭṭhakathā 775|style=reference}}、[[sāratthappakāsinī]]{{para|id=133-921|title=sāratthappakāsinī 921|style=reference}}{{para|id=135-207|title=sāratthappakāsinī 207|style=reference}}、[[manorathapūraṇī]]{{para|id=100-1196|title=manorathapūraṇī 1196|style=reference}}。[[dhātuvaṃsa]]也有同样记载。{{para|id=56-8|title=dhātuvaṃsa 8|style=reference}}途中佛陀遇见邪命外道[[upaka]]。{{para|id=108-163|title=buddhavaṃsa-aṭṭhakathā 163|style=reference}}
 
 ### 鹿野苑相见
 
@@ -56,7 +56,7 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ### 得法眼与出家
 
-憍陈如得法眼后请求出家，佛陀以“善来比库”一语为他授达上，这就是他的达上（[[ehibhikkhuupasampadā]]）。{{para|id=215-144|title=vinayapitaka 144|style=reference}}[[samantapāsādikā]]解释这是他在阿萨尔哈月圆日与一亿八千万天神一同证入流果后所得的善来比库达上。{{para|id=140-64|title=samantapāsādikā 64|style=reference}}
+憍陈如得法眼后请求出家，佛陀以“善来比库”一语为他授达上，这就是他的[[ehibhikkhuupasampadā]]。{{para|id=215-144|title=vinayapitaka 144|style=reference}}[[samantapāsādikā]]解释这是他在阿萨尔哈月圆日与一亿八千万天神一同证入流果后所得的善来比库达上。{{para|id=140-64|title=samantapāsādikā 64|style=reference}}
 
 佛陀其后留在精舍内教导其余四人，三人乞食供养六人。{{para|id=215-147|title=vinayapitaka 147|style=reference}}《圣求经》中佛陀自述：“*Dvepi sudaṃ, bhikkhave, bhikkhū ovadāmi, tayo bhikkhū piṇḍāya caranti. Yaṃ tayo bhikkhū piṇḍāya caritvā āharanti tena chabbaggiyā yāpema*”（诸比库，我教导两位比库时，三位比库去乞食；三位比库乞食带回的，我们六人以此维生）。{{para|id=164-975|title=majjhimanikāyapāḷi 975|style=reference}}《菩提王子经》所说相同。{{para|id=165-1012|title=majjhimanikāyapāḷi 1012|style=reference}}婆颇、跋提先得法眼{{para|id=215-145|title=vinayapitaka 145|style=reference}}，二人出家受达上{{para|id=215-146|title=vinayapitaka 146|style=reference}}；其后摩诃那马、阿沙基得法眼，也出家受达上。{{para|id=215-147|title=vinayapitaka 147|style=reference}}
 
@@ -70,9 +70,9 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ### 其后
 
-[[manorathapūraṇī]]说，佛陀为五比库说法后，相继度化亚思（[[yasa]]）等五十五人、贤群众（[[bhaddavaggiyā]]）三十人等。{{para|id=99-390|title=manorathapūraṇī 390|style=reference}}{{para|id=99-962|title=manorathapūraṇī 962|style=reference}}[[sāratthappakāsinī]]{{para|id=134-437|title=sāratthappakāsinī 437|style=reference}}、[[khuddakapāṭhaaṭṭhakathā]]{{para|id=116-939|title=khuddakapāṭha-aṭṭhakathā 939|style=reference}}、[[petavatthuaṭṭhakathā]]{{para|id=127-128|title=petavatthu-aṭṭhakathā 128|style=reference}}也以五比库为佛陀度化众生之首。[[vajirabuddhiṭīkā]]说佛陀在第五日使五比库证阿拉汉后，在第七日为纳拉咖（[[nālaka]]）长老说纳拉咖道。{{para|id=209-1784|title=vajirabuddhi-ṭīkā 1784|style=reference}}
+[[manorathapūraṇī]]说，佛陀为五比库说法后，相继度化[[yasa]]等五十五人、[[bhaddavaggiyā]]三十人等。{{para|id=99-390|title=manorathapūraṇī 390|style=reference}}{{para|id=99-962|title=manorathapūraṇī 962|style=reference}}[[sāratthappakāsinī]]{{para|id=134-437|title=sāratthappakāsinī 437|style=reference}}、[[khuddakapāṭhaaṭṭhakathā]]{{para|id=116-939|title=khuddakapāṭha-aṭṭhakathā 939|style=reference}}、[[petavatthuaṭṭhakathā]]{{para|id=127-128|title=petavatthu-aṭṭhakathā 128|style=reference}}也以五比库为佛陀度化众生之首。[[vajirabuddhiṭīkā]]说佛陀在第五日使五比库证阿拉汉后，在第七日为[[nālaka]]长老说纳拉咖道。{{para|id=209-1784|title=vajirabuddhi-ṭīkā 1784|style=reference}}
 
-[[dhammapadaaṭṭhakathā]]记载，五比库之一的阿沙基长老在王舍城乞食时，伍巴帝思（[[upatissa]]，即沙利子）见到他而得法{{para|id=122-343|title=dhammapada-aṭṭhakathā 343|style=reference}}；佛陀立沙利子与摩嘎喇那（[[moggallāna]]）为上首弟子时，有比库抱怨应先给最先出家的五比库。{{para|id=122-352|title=dhammapada-aṭṭhakathā 352|style=reference}}[[dhammapadaaṭṭhakathā]]又记五比库之一的摩诃那马长老在摩奢止迦山陀（[[macchikāsaṇḍa]]）乞食，质多居士（[[citta]]）见其威仪而生信，证入流果。{{para|id=122-1492|title=dhammapada-aṭṭhakathā 1492|style=reference}}[[sāratthadīpanīṭīkā]]所记相同。{{para|id=206-1767|title=sāratthadīpanī-ṭīkā 1767|style=reference}}
+[[dhammapadaaṭṭhakathā]]记载，五比库之一的阿沙基长老在王舍城乞食时，伍巴帝思（[[upatissa]]，即沙利子）见到他而得法{{para|id=122-343|title=dhammapada-aṭṭhakathā 343|style=reference}}；佛陀立沙利子与[[moggallāna]]为上首弟子时，有比库抱怨应先给最先出家的五比库。{{para|id=122-352|title=dhammapada-aṭṭhakathā 352|style=reference}}[[dhammapadaaṭṭhakathā]]又记五比库之一的摩诃那马长老在[[macchikāsaṇḍa]]乞食，[[citta@居士名]]居士见其威仪而生信，证入流果。{{para|id=122-1492|title=dhammapada-aṭṭhakathā 1492|style=reference}}[[sāratthadīpanīṭīkā]]所记相同。{{para|id=206-1767|title=sāratthadīpanī-ṭīkā 1767|style=reference}}
 
 ## 相关经文
 
@@ -98,7 +98,7 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ### 桑嘎拉瓦经（Saṅgāravasutta，《中部》）
 
-佛陀对桑嘎拉瓦（[[saṅgārava@学童名]]）讲述五比库因他恢复进食而离去。{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}
+佛陀对[[saṅgārava@学童名]]讲述五比库因他恢复进食而离去。{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}
 
 ### 萨遮迦大经（Mahāsaccakasutta，《中部》）
 
@@ -134,7 +134,7 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ### 雪山经（Hemavatasutta，《经集》）
 
-义注说佛陀对五比库转法轮时，娑多耆利夜叉（[[sātāgira]]）最先见到地震等瑞相。{{para|id=125-774|title=suttanipāta-aṭṭhakathā 774|style=reference}}
+义注说佛陀对五比库转法轮时，[[sātāgira]]最先见到地震等瑞相。{{para|id=125-774|title=suttanipāta-aṭṭhakathā 774|style=reference}}
 
 ### 尼拘律劫波经（Nigrodhakappasutta，《经集》）
 

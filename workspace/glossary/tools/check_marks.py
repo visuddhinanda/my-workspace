@@ -33,5 +33,7 @@ for f in sys.argv[1:]:
         if t is None and '' not in T[w]: print(f'{f}: [[{w}]] 没有主义项（空 tag），须写 @{"/".join(sorted(T[w]))}'); bad+=1
         if t=='消歧义' and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','encyclopedia',f'{w}@消歧义.md')): continue
         if t is not None and t not in T[w]: print(f'{f}: [[{w}@{t}]] tag 不存在，可用：{"/".join(sorted(x or "（空）" for x in T[w]))}'); bad+=1
+    for m in re.finditer(r'([\u4e00-\u9fff]{1,8})（(\[\[[^\]]+\]\])）',s):
+        print(f'{f}: 「{m.group(0)}」中文名与标记并写，应只写标记（如 诸天（[[deva]]）→ 诸[[deva]]）'); bad+=1
 print('OK' if not bad else f'{bad} 处问题')
 sys.exit(1 if bad else 0)

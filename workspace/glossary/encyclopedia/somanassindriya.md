@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-悦根（somanassindriya）是二十二[[indriya]]之一，属五受根中专指心上乐受的一根。它与乐根（[[sukhindriya]]）同属乐受，区别在于乐根是身体上的乐，悦根是心上的乐。
+悦根（somanassindriya）是二十二[[indriya]]之一，属五受根中专指心上乐受的一根。它与[[sukhindriya]]同属乐受，区别在于乐根是身体上的乐，悦根是心上的乐。
 
 {{toc}}
 

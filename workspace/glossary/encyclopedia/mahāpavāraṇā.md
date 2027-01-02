@@ -1,12 +1,12 @@
 ---
 word: mahāpavāraṇā
 meaning: 大自恣邀请
-summary: 大自恣邀请（mahāpavāraṇā）指阿沙于月（assayuja）满月日举行的自恣（[[pavāraṇā@自恣]]），复注说因为是受尊崇的自恣，所以称“大”。依前安居入雨的比库在这一天自恣；依后安居入雨的则在一个月后的迦提迦四月满月（[[cātumāsinī]]）自恣。义注以“在大自恣邀请日自恣”作为前安居者安居圆满、称为“已度雨安居者”的标志，也以它为计算年龄、受达上、林野住者寄衣等规定的时间基准。义注、史书还记载佛陀在这一天从天界下降、起程游行，以及多位比库在这一天证得阿拉汉、行清净自恣。
+summary: 大自恣邀请（mahāpavāraṇā）指阿沙于月（assayuja）满月日举行的[[pavāraṇā@自恣]]，复注说因为是受尊崇的自恣，所以称“大”。依前安居入雨的比库在这一天自恣；依后安居入雨的则在一个月后的迦提迦[[cātumāsinī]]自恣。义注以“在大自恣邀请日自恣”作为前安居者安居圆满、称为“已度雨安居者”的标志，也以它为计算年龄、受达上、林野住者寄衣等规定的时间基准。义注、史书还记载佛陀在这一天从天界下降、起程游行，以及多位比库在这一天证得阿拉汉、行清净自恣。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大自恣邀请（mahāpavāraṇā）是雨安居结束时、阿沙于月满月日的自恣（[[pavāraṇā@自恣]]）。《波逸提等文法解（Pācityādiyojanā）》说：“*Mahāpavāraṇāyāti assayujapuṇṇamiyaṃ. Sā hi pūjitapavāraṇattā mahāpavāraṇāti vuccati*”（“在大自恣邀请日”：即在阿沙于月满月日。因为那是受尊崇的自恣，所以称为大自恣邀请）。{{para|id=202-475|title=pācityādiyojanā 475|style=reference}}
+大自恣邀请（mahāpavāraṇā）是雨安居结束时、阿沙于月满月日的[[pavāraṇā@自恣]]。《波逸提等文法解（Pācityādiyojanā）》说：“*Mahāpavāraṇāyāti assayujapuṇṇamiyaṃ. Sā hi pūjitapavāraṇattā mahāpavāraṇāti vuccati*”（“在大自恣邀请日”：即在阿沙于月满月日。因为那是受尊崇的自恣，所以称为大自恣邀请）。{{para|id=202-475|title=pācityādiyojanā 475|style=reference}}
 
 {{toc}}
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 年满二十受达上
 
-未满二十岁学处的注释以大自恣邀请日计算年龄。《一切善见律注》说：“*yo dvādasamāse mātukucchismiṃ vasitvā mahāpavāraṇāya jāto, so tato paṭṭhāya yāva ekūnavīsatime vasse mahāpavāraṇā, taṃ atikkamitvā pāṭipade upasampādetabbo*”（在母胎中住了十二个月、在大自恣邀请日出生的人，从那时起到第十九年的大自恣邀请日，过了那一天，在次日可受达上（[[upasampadā]]））。{{para|id=139-625|title=samantapāsādikā 625|style=reference}}《律摄（Vinayasaṅgaha）》所说相同，并记载古长老们的算法。{{para|id=208-476|title=vinayasaṅgaha-aṭṭhakathā 476|style=reference}}《精义明灯》{{para|id=206-403|title=sāratthadīpanī-ṭīkā 403|style=reference}}、《除疑》{{para|id=210-1508|title=vimativinodanī-ṭīkā 1508|style=reference}}与《律庄严复注》{{para|id=211-788|title=vinayālaṅkāra-ṭīkā 788|style=reference}}{{para|id=211-790|title=vinayālaṅkāra-ṭīkā 790|style=reference}}也以大自恣邀请日出生者为例解释“胎二十”。
+未满二十岁学处的注释以大自恣邀请日计算年龄。《一切善见律注》说：“*yo dvādasamāse mātukucchismiṃ vasitvā mahāpavāraṇāya jāto, so tato paṭṭhāya yāva ekūnavīsatime vasse mahāpavāraṇā, taṃ atikkamitvā pāṭipade upasampādetabbo*”（在母胎中住了十二个月、在大自恣邀请日出生的人，从那时起到第十九年的大自恣邀请日，过了那一天，在次日可受[[upasampadā]]）。{{para|id=139-625|title=samantapāsādikā 625|style=reference}}《律摄（Vinayasaṅgaha）》所说相同，并记载古长老们的算法。{{para|id=208-476|title=vinayasaṅgaha-aṭṭhakathā 476|style=reference}}《精义明灯》{{para|id=206-403|title=sāratthadīpanī-ṭīkā 403|style=reference}}、《除疑》{{para|id=210-1508|title=vimativinodanī-ṭīkā 1508|style=reference}}与《律庄严复注》{{para|id=211-788|title=vinayālaṅkāra-ṭīkā 788|style=reference}}{{para|id=211-790|title=vinayālaṅkāra-ṭīkā 790|style=reference}}也以大自恣邀请日出生者为例解释“胎二十”。
 
 ### 迦提迦四月满月自恣与清净伍波萨他
 
@@ -64,13 +64,13 @@ content_type: markdown-e2
 
 义注说佛陀依三种范围游行，在大自恣邀请日自恣后出发游行大范围。《一切善见律注》说：“*Yadā mahāmaṇḍale cārikaṃ caritukāmā honti, tadā mahāpavāraṇāya pavāretvā pāṭipadadivase mahābhikkhusaṅghaparivārā nikkhamitvā*”（想在大范围游行时，在大自恣邀请日自恣后，于次日由大比库僧团围绕出发）。{{para|id=138-834|title=samantapāsādikā 834|style=reference}}《吉祥悦意（Sumaṅgalavilāsinī）》{{para|id=103-1038|title=sumaṅgalavilāsinī 1038|style=reference}}与《破斥犹疑（Papañcasūdanī）》{{para|id=130-2037|title=papañcasūdanī 2037|style=reference}}所说相同。
 
-若安居期间比库们的止观尚嫩，则“*mahāpavāraṇāya apavāretvā pavāraṇāsaṅgahaṃ datvā kattikapuṇṇamāya pavāretvā*”（不在大自恣邀请日自恣，而给予自恣延期（[[pavāraṇāsaṅgaha]]），在迦提迦满月自恣），然后游行中范围。{{para|id=130-2038|title=papañcasūdanī 2038|style=reference}}《显隐义复注（Līnatthappakāsanā）》解释“自恣延期”：“*Pavāraṇasaṅgahan ti mahāpavāraṇaṃ akatvā āgamanīyasaṅgahaṇaṃ*”（自恣延期：不作大自恣邀请，而摄受〔将来〕应来者）。{{para|id=194-335|title=līnatthappakāsanā 335|style=reference}}
+若安居期间比库们的止观尚嫩，则“*mahāpavāraṇāya apavāretvā pavāraṇāsaṅgahaṃ datvā kattikapuṇṇamāya pavāretvā*”（不在大自恣邀请日自恣，而给予[[pavāraṇāsaṅgaha]]，在迦提迦满月自恣），然后游行中范围。{{para|id=130-2038|title=papañcasūdanī 2038|style=reference}}《显隐义复注（Līnatthappakāsanā）》解释“自恣延期”：“*Pavāraṇasaṅgahan ti mahāpavāraṇaṃ akatvā āgamanīyasaṅgahaṇaṃ*”（自恣延期：不作大自恣邀请，而摄受〔将来〕应来者）。{{para|id=194-335|title=līnatthappakāsanā 335|style=reference}}
 
-《一切善见律注》记载，佛陀在毗兰若（[[verañjā]]）度过雨安居后，“*vutthavasso mahāpavāraṇāya pavāretvā atha kho bhagavā āyasmantaṃ ānandaṃ āmantesi*”（度过雨安居、在大自恣邀请日自恣后，世尊召唤阿难尊者）。{{para|id=138-833|title=samantapāsādikā 833|style=reference}}
+《一切善见律注》记载，佛陀在[[verañjā]]度过雨安居后，“*vutthavasso mahāpavāraṇāya pavāretvā atha kho bhagavā āyasmantaṃ ānandaṃ āmantesi*”（度过雨安居、在大自恣邀请日自恣后，世尊召唤阿难尊者）。{{para|id=138-833|title=samantapāsādikā 833|style=reference}}
 
 ### 从天界下降
 
-义注记载佛陀在三十三天说阿毗达摩三个月后，于大自恣邀请日在僧伽施（[[saṅkassa]]）城门下降。《本生义注》说：“*devaloke temāsaṃ vasitvā mahāpavāraṇāya saṅkassanagaradvāre oruyha*”（在天界住了三个月，于大自恣邀请日在僧伽施城门下降）。{{para|id=110-1378|title=jātaka-aṭṭhakathā 1378|style=reference}}《饿鬼事义注》说：“*tattha tayo māse abhidhammaṃ desetvā mahāpavāraṇāya devagaṇaparivuto devadevo devalokato saṅkassanagaraṃ otaritvā*”（在那里说阿毗达摩三个月，于大自恣邀请日，天中天由天众围绕从天界下降到僧伽施城）。{{para|id=127-1431|title=petavatthu-aṭṭhakathā 1431|style=reference}}《法句义注》记载，大众得知“*idāni sattame divase mahāpavāraṇā bhavissatī*”（第七天就是大自恣邀请日了），便请大目犍连询问佛陀下降的日子。{{para|id=122-2851|title=dhammapada-aṭṭhakathā 2851|style=reference}}
+义注记载佛陀在三十三天说阿毗达摩三个月后，于大自恣邀请日在[[saṅkassa]]城门下降。《本生义注》说：“*devaloke temāsaṃ vasitvā mahāpavāraṇāya saṅkassanagaradvāre oruyha*”（在天界住了三个月，于大自恣邀请日在僧伽施城门下降）。{{para|id=110-1378|title=jātaka-aṭṭhakathā 1378|style=reference}}《饿鬼事义注》说：“*tattha tayo māse abhidhammaṃ desetvā mahāpavāraṇāya devagaṇaparivuto devadevo devalokato saṅkassanagaraṃ otaritvā*”（在那里说阿毗达摩三个月，于大自恣邀请日，天中天由天众围绕从天界下降到僧伽施城）。{{para|id=127-1431|title=petavatthu-aṭṭhakathā 1431|style=reference}}《法句义注》记载，大众得知“*idāni sattame divase mahāpavāraṇā bhavissatī*”（第七天就是大自恣邀请日了），便请大目犍连询问佛陀下降的日子。{{para|id=122-2851|title=dhammapada-aṭṭhakathā 2851|style=reference}}
 
 ## 义注中的事迹
 
@@ -88,13 +88,13 @@ content_type: markdown-e2
 
 萨给多帝须长老在一座寺院安居期间帮助长幼比库，“*mahāpavāraṇāya uposathadivase dhammakathāya janapadaṃ khobhetvā gato*”（在大自恣邀请日的伍波萨他日以说法震动地方后离去），见于《满足希求》{{para|id=99-303|title=manorathapūraṇī 303|style=reference}}与《破斥犹疑》。{{para|id=130-2004|title=papañcasūdanī 2004|style=reference}}
 
-《法句义注》记载：佛陀在大自恣邀请日坐在弥伽罗之母的殿楼下，诸大弟子围绕，为大迦旃延长老留座{{para|id=122-1769|title=dhammapada-aṭṭhakathā 1769|style=reference}}；巴谢那地王在大自恣邀请日盛装到精舍，阿难长老比较日、月、国王、长老与佛陀的光辉{{para|id=122-4803|title=dhammapada-aṭṭhakathā 4803|style=reference}}；一位近事男在三个月安居期间照料长老，在大自恣邀请日供养三衣等物。{{para|id=122-4733|title=dhammapada-aṭṭhakathā 4733|style=reference}}《法句义注》{{para|id=122-3250|title=dhammapada-aṭṭhakathā 3250|style=reference}}与《天宫事义注》{{para|id=126-583|title=vimānavatthu-aṭṭhakathā 583|style=reference}}记载伍塔拉（[[uttarā]]）供养佛陀与僧团直到大自恣邀请日。
+《法句义注》记载：佛陀在大自恣邀请日坐在弥伽罗之母的殿楼下，诸大弟子围绕，为大迦旃延长老留座{{para|id=122-1769|title=dhammapada-aṭṭhakathā 1769|style=reference}}；巴谢那地王在大自恣邀请日盛装到精舍，阿难长老比较日、月、国王、长老与佛陀的光辉{{para|id=122-4803|title=dhammapada-aṭṭhakathā 4803|style=reference}}；一位近事男在三个月安居期间照料长老，在大自恣邀请日供养三衣等物。{{para|id=122-4733|title=dhammapada-aṭṭhakathā 4733|style=reference}}《法句义注》{{para|id=122-3250|title=dhammapada-aṭṭhakathā 3250|style=reference}}与《天宫事义注》{{para|id=126-583|title=vimānavatthu-aṭṭhakathā 583|style=reference}}记载[[uttarā]]供养佛陀与僧团直到大自恣邀请日。
 
 ## 史书中的大自恣邀请
 
 《大史（Mahāvaṃsa）》说第三次结集在大自恣邀请日结束：“*Mahāpavāraṇāya ’so, saṃgīti taṃ samāpayi*”（他在大自恣邀请日完成了那次结集）。{{para|id=63-1600|title=mahāvaṃsapāḷi 1600|style=reference}}《界清净论（Sīmavisodhanī）》也说目犍连子帝须（moggaliputtatissa）“*mahāpavāraṇāya parappavādaṃ bhinditvā kathāvatthuppakaraṇaṃ desetvā tatiyadhammasaṅgītiṃ katvā*”（在大自恣邀请日破斥他宗之说，宣说《论事》，举行第三次法的结集）。{{para|id=37-43|title=sīmavisodhanī 43|style=reference}}
 
-《精义明灯》说摩哂陀（[[mahinda]]）长老“*purimikāyaṃ upagantvā vutthavasso mahāpavāraṇāya pavāretvā*”（依前安居入雨，度过雨安居，在大自恣邀请日自恣），过了一个月才在四月满月日入王宫。{{para|id=204-707|title=sāratthadīpanī-ṭīkā 707|style=reference}}《教史灯（Sāsanavaṃsappadīpikā）》记载五位长老“*mahāpavāraṇāya pavāretvā*”（在大自恣邀请日自恣后）前往阿利马达那（[[arimaddana]]）城。{{para|id=62-273|title=sāsanavaṃsappadīpikā 273|style=reference}}
+《精义明灯》说[[mahinda]]长老“*purimikāyaṃ upagantvā vutthavasso mahāpavāraṇāya pavāretvā*”（依前安居入雨，度过雨安居，在大自恣邀请日自恣），过了一个月才在四月满月日入王宫。{{para|id=204-707|title=sāratthadīpanī-ṭīkā 707|style=reference}}《教史灯（Sāsanavaṃsappadīpikā）》记载五位长老“*mahāpavāraṇāya pavāretvā*”（在大自恣邀请日自恣后）前往[[arimaddana]]城。{{para|id=62-273|title=sāsanavaṃsappadīpikā 273|style=reference}}
 
 《律抉择复注》说，入雨安居的两个初一日与大自恣邀请日的次日，三者称为“初一日”，与住处的分配有关。{{para|id=201-3828|title=vinayavinicchaya-ṭīkā 3828|style=reference}}
 

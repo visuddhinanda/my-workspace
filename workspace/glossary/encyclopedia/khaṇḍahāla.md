@@ -1,7 +1,7 @@
 ---
 word: khaṇḍahāla
 meaning: 骞陀诃罗
-summary: 骞陀诃罗（khaṇḍahāla）是《月王子本生》（[[candakumārajātaka]]）中的婆罗门国师，在花城（[[pupphavatī@城市名]]）辅佐独王（[[ekarāja@月王子之父]]）。他断案受贿，被[[candakumāra]]纠正后怀恨在心，借国王求生天之道，教国王以王子、王后、长者及象马等“一切四数”杀祭，企图借此除掉月王子；最终在祭场上被众人以土块击毙。本生结语说，那时的骞陀诃罗就是[[devadatta]]。《弥兰陀问经》把这一世列为天赐胜过菩萨的例子之一。
+summary: 骞陀诃罗（khaṇḍahāla）是《月王子本生》（[[candakumārajātaka]]）中的婆罗门国师，在[[pupphavatī@城市名]]辅佐[[ekarāja@月王子之父]]。他断案受贿，被[[candakumāra]]纠正后怀恨在心，借国王求生天之道，教国王以王子、王后、长者及象马等“一切四数”杀祭，企图借此除掉月王子；最终在祭场上被众人以土块击毙。本生结语说，那时的骞陀诃罗就是[[devadatta]]。《弥兰陀问经》把这一世列为天赐胜过菩萨的例子之一。
 quality: draft
 content_type: markdown-e2
 ---

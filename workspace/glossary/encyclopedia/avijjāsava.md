@@ -4,6 +4,8 @@ meaning: 无明漏
 summary: 无明漏（avijjāsava）是诸[[āsava]]之一：经中多说[[kāmāsava]]、[[bhavāsava]]、无明漏三漏，论藏加[[diṭṭhāsava]]为四漏。论藏界定为对苦、苦集、苦灭、导向苦灭之道，对过去、未来、过去未来，以及对此缘性与缘起诸法的无知，注释书称之为“于八处无知”。它生起于一切不善心中，与其他诸漏相应；《无碍解道》说入流道等逐步断除其中导向恶趣的、与粗欲贪同处的、与欲贪同处的部分，最后由[[arahattamagga]]无余断除。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无明漏（avijjāsava）是以[[avijjā]]为体的漏。[[dhammasaṅgaṇīpāḷi]]在《漏聚》（Āsavagocchaka）中界定说：“*Tattha katamo avijjāsavo? Dukkhe aññāṇaṃ, dukkhasamudaye aññāṇaṃ, dukkhanirodhe aññāṇaṃ, dukkhanirodhagāminiyā paṭipadāya aññāṇaṃ, pubbante aññāṇaṃ, aparante aññāṇaṃ, pubbantāparante aññāṇaṃ, idappaccayatā paṭiccasamuppannesu dhammesu aññāṇaṃ*”（其中，什么是无明漏？对苦的无知，对苦集的无知，对苦灭的无知，对导向苦灭之道的无知，对过去的无知，对未来的无知，对过去与未来的无知，对此缘性、缘起诸法的无知）。{{para|id=73-1882|title=dhammasaṅgaṇīpāḷi 1882|style=reference}}

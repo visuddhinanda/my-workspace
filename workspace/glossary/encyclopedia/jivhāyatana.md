@@ -1,12 +1,12 @@
 ---
 word: jivhāyatana
 meaning: 舌处
-summary: 舌处（jivhāyatana）是十二处（[[āyatana]]）之一，属六内处，即缘四大种的舌净色。《分别论》《法集论》以“缘四大种的净色，属于自体，不可见而有对，以此舌曾尝、正尝、将尝味”等句式定义它，并给出舌、舌处、舌界、舌根、世间、门、海、白净、田、依处、此岸、空村等异名。注释书说“能尝，所以是舌”，它位于舌的中央、形如青莲花瓣尖端的部位，作为舌识等的依处与门。《发趣论》说舌处以前生缘资助舌识界及其相应法。舌处只存在于欲界；《分别论》说在色界受生时只有眼、色、耳、意、法五处显现，《论事》驳斥色界有情具足六处的主张。
+summary: 舌处（jivhāyatana）是十二[[āyatana]]之一，属六内处，即缘四大种的舌净色。《分别论》《法集论》以“缘四大种的净色，属于自体，不可见而有对，以此舌曾尝、正尝、将尝味”等句式定义它，并给出舌、舌处、舌界、舌根、世间、门、海、白净、田、依处、此岸、空村等异名。注释书说“能尝，所以是舌”，它位于舌的中央、形如青莲花瓣尖端的部位，作为舌识等的依处与门。《发趣论》说舌处以前生缘资助舌识界及其相应法。舌处只存在于欲界；《分别论》说在色界受生时只有眼、色、耳、意、法五处显现，《论事》驳斥色界有情具足六处的主张。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-舌处（jivhāyatana）是十二处中的第四处，属六内处。它所指的法即舌净色，与舌根（[[jivhindriya]]）、舌界（[[jivhādhātu]]）同体异名；称为“处”，是就它作为舌识（[[jivhāviññāṇa]]）及其相应法的依处与门而言。
+舌处（jivhāyatana）是十二处中的第四处，属六内处。它所指的法即舌净色，与[[jivhindriya]]、[[jivhādhātu]]同体异名；称为“处”，是就它作为[[jivhāviññāṇa]]及其相应法的依处与门而言。
 
 {{toc}}
 
@@ -22,7 +22,7 @@ jivhāyatana 由 jivhā（舌）与 āyatana（处）组成。《清净道论》
 
 《法集论》《色品》用四种句式重复舌处的定义。第一种以“尝”说，并列出异名：“*jivhā pesā jivhāyatanaṃ petaṃ jivhādhātu pesā jivhindriyaṃ petaṃ loko peso dvārā pesā samuddo peso paṇḍaraṃ petaṃ khettaṃ petaṃ vatthuṃ petaṃ orimaṃ tīraṃ petaṃ suñño gāmo peso*”（这是舌，这是舌处，这是舌界，这是舌根，这是世间，这是门，这是海，这是白净，这是田，这是依处，这是此岸，这是空村）。{{para|id=73-1338|title=dhammasaṅgaṇīpāḷi 1338|style=reference}}《分别论》所列异名相同。{{para|id=74-549|title=vibhaṅgapāḷi 549|style=reference}}
 
-第二种以味撞击舌说：“*yāya jivhāya anidassanāya sappaṭighāya raso anidassano sappaṭigho paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā*”（在那不可见、有对的舌上，不可见、有对的味曾撞击、正撞击、将撞击或可撞击）。{{para|id=73-1339|title=dhammasaṅgaṇīpāḷi 1339|style=reference}}第三种以舌撞击味说：“*yā jivhā anidassanā sappaṭighā rasamhi anidassanamhi sappaṭighamhi paṭihaññi vā*”（不可见、有对的舌曾撞击不可见、有对的味）。{{para|id=73-1340|title=dhammasaṅgaṇīpāḷi 1340|style=reference}}第四种以依舌、缘味而生起的心法说：“*yaṃ jivhaṃ nissāya rasaṃ ārabbha jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（依此舌、缘味，舌触（[[jivhāsamphassa]]）曾生、正生、将生或可生），舌触所生受、想、思、舌识也是如此。{{para|id=73-1341|title=dhammasaṅgaṇīpāḷi 1341|style=reference}}
+第二种以味撞击舌说：“*yāya jivhāya anidassanāya sappaṭighāya raso anidassano sappaṭigho paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā*”（在那不可见、有对的舌上，不可见、有对的味曾撞击、正撞击、将撞击或可撞击）。{{para|id=73-1339|title=dhammasaṅgaṇīpāḷi 1339|style=reference}}第三种以舌撞击味说：“*yā jivhā anidassanā sappaṭighā rasamhi anidassanamhi sappaṭighamhi paṭihaññi vā*”（不可见、有对的舌曾撞击不可见、有对的味）。{{para|id=73-1340|title=dhammasaṅgaṇīpāḷi 1340|style=reference}}第四种以依舌、缘味而生起的心法说：“*yaṃ jivhaṃ nissāya rasaṃ ārabbha jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（依此舌、缘味，[[jivhāsamphassa]]曾生、正生、将生或可生），舌触所生受、想、思、舌识也是如此。{{para|id=73-1341|title=dhammasaṅgaṇīpāḷi 1341|style=reference}}
 
 ## 所在之处
 
@@ -32,7 +32,7 @@ jivhāyatana 由 jivhā（舌）与 āyatana（处）组成。《清净道论》
 
 ## 在阿毗达摩中的归类
 
-《法集论》把舌处列为所造色（[[upādārūpa]]）之一：“*Katamaṃ taṃ rūpaṃ upādā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ*”（什么色是所造？眼处、耳处、鼻处、舌处、身处……）{{para|id=73-1325|title=dhammasaṅgaṇīpāḷi 1325|style=reference}}；又列为执受色：“*Katamaṃ taṃ rūpaṃ upādiṇṇaṃ? Cakkhāyatanaṃ sotāyatanaṃ ghānāyatanaṃ jivhāyatanaṃ kāyāyatanaṃ*”（什么色是执受？眼处、耳处、鼻处、舌处、身处……）{{para|id=73-1386|title=dhammasaṅgaṇīpāḷi 1386|style=reference}}；又是有对色{{para|id=73-1392|title=dhammasaṅgaṇīpāḷi 1392|style=reference}}，属不可见有对（[[anidassanasappaṭigha]]）：“*Katame dhammā anidassanasappaṭighā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, saddāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, phoṭṭhabbāyatanaṃ*”（哪些法是不可见有对？眼处、耳处、鼻处、舌处、身处、声处、香处、味处、触处）。{{para|id=73-1825|title=dhammasaṅgaṇīpāḷi 1825|style=reference}}
+《法集论》把舌处列为[[upādārūpa]]之一：“*Katamaṃ taṃ rūpaṃ upādā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ*”（什么色是所造？眼处、耳处、鼻处、舌处、身处……）{{para|id=73-1325|title=dhammasaṅgaṇīpāḷi 1325|style=reference}}；又列为执受色：“*Katamaṃ taṃ rūpaṃ upādiṇṇaṃ? Cakkhāyatanaṃ sotāyatanaṃ ghānāyatanaṃ jivhāyatanaṃ kāyāyatanaṃ*”（什么色是执受？眼处、耳处、鼻处、舌处、身处……）{{para|id=73-1386|title=dhammasaṅgaṇīpāḷi 1386|style=reference}}；又是有对色{{para|id=73-1392|title=dhammasaṅgaṇīpāḷi 1392|style=reference}}，属[[anidassanasappaṭigha]]：“*Katame dhammā anidassanasappaṭighā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, saddāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, phoṭṭhabbāyatanaṃ*”（哪些法是不可见有对？眼处、耳处、鼻处、舌处、身处、声处、香处、味处、触处）。{{para|id=73-1825|title=dhammasaṅgaṇīpāḷi 1825|style=reference}}
 
 《法集论》在色的二法、三法分类中逐一说舌处：有色是舌处，有色不是舌处{{para|id=73-1192|title=dhammasaṅgaṇīpāḷi 1192|style=reference}}；外色不是舌处，内色中有的是舌处、有的不是{{para|id=73-1234|title=dhammasaṅgaṇīpāḷi 1234|style=reference}}。它是内色，但不是身触的依处{{para|id=73-1528|title=dhammasaṅgaṇīpāḷi 1528|style=reference}}、不是身识的依处{{para|id=73-1531|title=dhammasaṅgaṇīpāḷi 1531|style=reference}}、不是身处{{para|id=73-1549|title=dhammasaṅgaṇīpāḷi 1549|style=reference}}、不是身界{{para|id=73-1561|title=dhammasaṅgaṇīpāḷi 1561|style=reference}}、不是身根{{para|id=73-1573|title=dhammasaṅgaṇīpāḷi 1573|style=reference}}；外色则不是舌处。{{para|id=73-1547|title=dhammasaṅgaṇīpāḷi 1547|style=reference}}在十一种色的分类中，舌处是其中之一{{para|id=73-1314|title=dhammasaṅgaṇīpāḷi 1314|style=reference}}；《分别论》说“*Ekādasavidhena rūpakkhandho*”（以十一种方式说色蕴）时，舌处也是其一。{{para|id=74-79|title=vibhaṅgapāḷi 79|style=reference}}《断痴论（Mohavicchedanī）》说色依处而分为十一种。{{para|id=180-1507|title=mohavicchedanī 1507|style=reference}}《法集论》以同样的句式定义其余诸处{{para|id=73-1430|title=dhammasaṅgaṇīpāḷi 1430|style=reference}}{{para|id=73-1744|title=dhammasaṅgaṇīpāḷi 1744|style=reference}}，并以十二处说“处善巧”。{{para|id=73-2139|title=dhammasaṅgaṇīpāḷi 2139|style=reference}}
 
@@ -40,7 +40,7 @@ jivhāyatana 由 jivhā（舌）与 āyatana（处）组成。《清净道论》
 
 ## 前生缘
 
-《发趣论》在缘的解说中说：“*Jivhāyatanaṃ jivhāviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（舌处以前生缘（[[purejātapaccaya]]）资助舌识界及其相应诸法）。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}在问答分中，这属于“依处前生”：“*Vatthupurejātaṃ – cakkhāyatanaṃ cakkhuviññāṇassa purejātapaccayena paccayo … jivhāyatanaṃ jivhāviññāṇassa*”（依处前生：眼处以前生缘资助眼识……舌处资助舌识）。{{para|id=81-1498|title=paṭṭhānapāḷi 1498|style=reference}}
+《发趣论》在缘的解说中说：“*Jivhāyatanaṃ jivhāviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（舌处以[[purejātapaccaya]]资助舌识界及其相应诸法）。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}在问答分中，这属于“依处前生”：“*Vatthupurejātaṃ – cakkhāyatanaṃ cakkhuviññāṇassa purejātapaccayena paccayo … jivhāyatanaṃ jivhāviññāṇassa*”（依处前生：眼处以前生缘资助眼识……舌处资助舌识）。{{para|id=81-1498|title=paṭṭhānapāḷi 1498|style=reference}}
 
 ## 六处与缘起
 

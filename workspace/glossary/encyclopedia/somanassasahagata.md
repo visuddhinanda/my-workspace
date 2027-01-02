@@ -1,12 +1,12 @@
 ---
 word: somanassasahagata
 meaning: 悦俱
-summary: 悦俱（somanassasahagata）意为“与悦（[[somanassa]]）俱起的”，即与心的乐受相应。阿毗达摩以悦俱、[[upekkhāsahagata]]区分欲界心：贪根八心中前四为悦俱，欲界善、欲界善果报、欲界唯作各八心中也各有四个悦俱心；无因心中有悦俱的善果报推度心和阿拉汉独有的悦俱唯作意识界。义注解释“俱”在此是“混合、相应”之义，复注说悦即心的乐受。《清净道论》以布施等为例，说明有可喜的对象而欢喜时生起悦俱心，缺乏时生起舍俱心。
+summary: 悦俱（somanassasahagata）意为“与[[somanassa]]俱起的”，即与心的乐受相应。阿毗达摩以悦俱、[[upekkhāsahagata]]区分欲界心：贪根八心中前四为悦俱，欲界善、欲界善果报、欲界唯作各八心中也各有四个悦俱心；无因心中有悦俱的善果报推度心和阿拉汉独有的悦俱唯作意识界。义注解释“俱”在此是“混合、相应”之义，复注说悦即心的乐受。《清净道论》以布施等为例，说明有可喜的对象而欢喜时生起悦俱心，缺乏时生起舍俱心。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-悦俱（somanassasahagata）意为“与悦俱起的”，指与悦（[[somanassa]]，心的乐受）同时生起、相应的心。阿毗达摩据此把一部分心归为悦俱，与舍俱（[[upekkhāsahagata]]）的心相对。
+悦俱（somanassasahagata）意为“与悦俱起的”，指与悦（[[somanassa]]，心的乐受）同时生起、相应的心。阿毗达摩据此把一部分心归为悦俱，与[[upekkhāsahagata]]的心相对。
 
 {{toc}}
 

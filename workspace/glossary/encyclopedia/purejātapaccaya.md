@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-前生缘（purejātapaccaya）是阿毗达摩缘起论（[[paṭṭhāna]]）的二十四缘之一，说的是“先生者资助后生者”的关系：能缘法比缘所生法先生起，并在后者生起时仍然存在，以这种现存的方式资助它。与之相对的是后生缘（[[pacchājātapaccaya]]）。
+前生缘（purejātapaccaya）是阿毗达摩[[paṭṭhāna]]的二十四缘之一，说的是“先生者资助后生者”的关系：能缘法比缘所生法先生起，并在后者生起时仍然存在，以这种现存的方式资助它。与之相对的是[[pacchājātapaccaya]]。
 
 {{toc}}
 

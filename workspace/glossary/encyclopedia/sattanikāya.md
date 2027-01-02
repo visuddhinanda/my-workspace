@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ### 四种生即四种有情聚
 
-《阿毗达摩入门新复注（Abhidhammāvatāra-abhinavaṭīkā）》以四种生（[[yoni]]）为四种有情聚：“*Catasso yoniyoti aṇḍajajalābujasaṃsedajaopapātikavasena cattāro sattanikāyā*”（“四种生”：依卵生、胎生、湿生、化生，是四种有情聚），并逐一解释：“*Tattha bījakapāle nibbatto sattanikāyo aṇḍajayoni nāma. Mātugabbhe jalābuje nibbattasattanikāyo jalābujayoni nāma*”（其中，生于卵壳中的有情聚名为卵生；生于母胎胞衣中的有情聚名为胎生），湿生是依莲花胎、人胎垢等湿气而生的有情聚，化生则是“*Kutoci anuppajjitvā kevalaṃ tattha tattha paripuṇṇaṅgapaccaṅgo hutvā uppajjanakasattanikāyo opapātikayoni nāma*”（不从任何〔母体〕生出，只在各处以肢体具足的状态生起的有情聚，名为化生）。{{para|id=179-1740|title=abhidhammāvatāra-abhinavaṭīkā 1740|style=reference}}
+《阿毗达摩入门新复注（Abhidhammāvatāra-abhinavaṭīkā）》以四种[[yoni]]为四种有情聚：“*Catasso yoniyoti aṇḍajajalābujasaṃsedajaopapātikavasena cattāro sattanikāyā*”（“四种生”：依卵生、胎生、湿生、化生，是四种有情聚），并逐一解释：“*Tattha bījakapāle nibbatto sattanikāyo aṇḍajayoni nāma. Mātugabbhe jalābuje nibbattasattanikāyo jalābujayoni nāma*”（其中，生于卵壳中的有情聚名为卵生；生于母胎胞衣中的有情聚名为胎生），湿生是依莲花胎、人胎垢等湿气而生的有情聚，化生则是“*Kutoci anuppajjitvā kevalaṃ tattha tattha paripuṇṇaṅgapaccaṅgo hutvā uppajjanakasattanikāyo opapātikayoni nāma*”（不从任何〔母体〕生出，只在各处以肢体具足的状态生起的有情聚，名为化生）。{{para|id=179-1740|title=abhidhammāvatāra-abhinavaṭīkā 1740|style=reference}}
 
 ### 有情居即有情聚
 

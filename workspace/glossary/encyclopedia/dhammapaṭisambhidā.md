@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-法无碍解（dhammapaṭisambhidā）是四无碍解（[[paṭisambhidā]]）的第二种。[[vibhaṅgapāḷi]]的《无碍解分别》开篇说：“*Atthe ñāṇaṃ atthapaṭisambhidā , dhamme ñāṇaṃ dhammapaṭisambhidā , tatra dhammaniruttābhilāpe ñāṇaṃ niruttipaṭisambhidā , ñāṇesu ñāṇaṃ paṭibhānapaṭisambhidā*”（于义之智是义无碍解，于法之智是法无碍解，于其中法的言词表达之智是词无碍解，于诸智之智是辩无碍解）。{{para|id=74-2003|title=vibhaṅgapāḷi 2003|style=reference}}
+法无碍解（dhammapaṭisambhidā）是四[[paṭisambhidā]]的第二种。[[vibhaṅgapāḷi]]的《无碍解分别》开篇说：“*Atthe ñāṇaṃ atthapaṭisambhidā , dhamme ñāṇaṃ dhammapaṭisambhidā , tatra dhammaniruttābhilāpe ñāṇaṃ niruttipaṭisambhidā , ñāṇesu ñāṇaṃ paṭibhānapaṭisambhidā*”（于义之智是义无碍解，于法之智是法无碍解，于其中法的言词表达之智是词无碍解，于诸智之智是辩无碍解）。{{para|id=74-2003|title=vibhaṅgapāḷi 2003|style=reference}}
 
 {{toc}}
 

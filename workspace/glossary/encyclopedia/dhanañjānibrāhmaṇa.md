@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-檀那阇尼婆罗门（dhanañjāni brāhmaṇa）是[[rājagaha]]的婆罗门，《中部·檀那阇尼经》（Dhanañjānisutta）的主角。经中一位比库向[[sāriputta]]介绍他：“*Ettha, āvuso, taṇḍulapālidvārāya dhanañjāni nāma brāhmaṇo atthi*”（朋友，这里 Taṇḍulapāli 门有一位名为檀那阇尼的婆罗门）。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}这一称呼与婆罗门女檀那阇尼（[[dhanañjānībrāhmaṇī]]）不同，参见[[dhanañjāni]]。
+檀那阇尼婆罗门（dhanañjāni brāhmaṇa）是[[rājagaha]]的婆罗门，《中部·檀那阇尼经》（Dhanañjānisutta）的主角。经中一位比库向[[sāriputta]]介绍他：“*Ettha, āvuso, taṇḍulapālidvārāya dhanañjāni nāma brāhmaṇo atthi*”（朋友，这里 Taṇḍulapāli 门有一位名为檀那阇尼的婆罗门）。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}这一称呼与[[dhanañjānībrāhmaṇī]]不同，参见[[dhanañjāni]]。
 
 {{toc}}
 
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 放逸的婆罗门
 
-《檀那阇尼经》记载，[[sāriputta]]在南山（[[dakkhiṇāgiri]]）游行时，向从王舍城来的比库问起檀那阇尼是否不放逸，比库答：“*Kuto panāvuso, dhanañjānissa brāhmaṇassa appamādo? Dhanañjāni, āvuso, brāhmaṇo rājānaṃ nissāya brāhmaṇagahapatike vilumpati, brāhmaṇagahapatike nissāya rājānaṃ vilumpati. Yāpissa bhariyā saddhā saddhakulā ānītā sāpi kālaṅkatā; aññāssa bhariyā assaddhā assaddhakulā ānītā*”（朋友，檀那阇尼婆罗门哪里有不放逸？他倚仗国王掠夺婆罗门和居士，又倚仗婆罗门和居士掠夺国王。他从有信之家娶来的有信的妻子已经去世，又从无信之家娶了一位无信的妻子）。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}[[papañcasūdanī]]解释他如何两头掠夺：国王派他去收税，他把收成大多搬进自家，只交少量给王室，被问起时就说今年收成不好。{{para|id=131-1251|title=papañcasūdanī 1251|style=reference}}
+《檀那阇尼经》记载，[[sāriputta]]在[[dakkhiṇāgiri]]游行时，向从王舍城来的比库问起檀那阇尼是否不放逸，比库答：“*Kuto panāvuso, dhanañjānissa brāhmaṇassa appamādo? Dhanañjāni, āvuso, brāhmaṇo rājānaṃ nissāya brāhmaṇagahapatike vilumpati, brāhmaṇagahapatike nissāya rājānaṃ vilumpati. Yāpissa bhariyā saddhā saddhakulā ānītā sāpi kālaṅkatā; aññāssa bhariyā assaddhā assaddhakulā ānītā*”（朋友，檀那阇尼婆罗门哪里有不放逸？他倚仗国王掠夺婆罗门和居士，又倚仗婆罗门和居士掠夺国王。他从有信之家娶来的有信的妻子已经去世，又从无信之家娶了一位无信的妻子）。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}[[papañcasūdanī]]解释他如何两头掠夺：国王派他去收税，他把收成大多搬进自家，只交少量给王室，被问起时就说今年收成不好。{{para|id=131-1251|title=papañcasūdanī 1251|style=reference}}
 
 ### 沙利子的劝诫
 

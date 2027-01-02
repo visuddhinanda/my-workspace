@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-明行足（vijjācaraṇasampanna）意为“具足明（[[vijjā]]）与行（[[caraṇa]]）者”，是佛陀的通行德号之一，在“*arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū*”这一系列中排在第三。{{para|id=93-274|title=dīghanikāyapāḷi 274|style=reference}}
+明行足（vijjācaraṇasampanna）意为“具足[[vijjā]]与[[caraṇa]]者”，是佛陀的通行德号之一，在“*arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū*”这一系列中排在第三。{{para|id=93-274|title=dīghanikāyapāḷi 274|style=reference}}
 
 {{toc}}
 

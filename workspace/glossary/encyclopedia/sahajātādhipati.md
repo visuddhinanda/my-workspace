@@ -1,12 +1,12 @@
 ---
 word: sahajātādhipati
 meaning: 俱生增上
-summary: 俱生增上（sahajātādhipati）是[[adhipatipaccaya]]的两类之一，另一类是所缘增上（[[ārammaṇādhipati]]）。《发趣论》说欲、精进、心、观四者为增上时，资助与它相应的法及其所生的色；注释书称这四者为俱生增上，它们是与所资助的名色同时生起而居首的法，但同一时只有一个为增上。欲界善与唯作的俱生增上见于二因、三因的心，贪俱心中也有，与疑相应的心则没有；色界、出世间的善与唯作则必定带有俱生增上。在诸缘的归摄中，俱生增上归入俱生缘（[[sahajātapaccaya]]）。
+summary: 俱生增上（sahajātādhipati）是[[adhipatipaccaya]]的两类之一，另一类是[[ārammaṇādhipati]]。《发趣论》说欲、精进、心、观四者为增上时，资助与它相应的法及其所生的色；注释书称这四者为俱生增上，它们是与所资助的名色同时生起而居首的法，但同一时只有一个为增上。欲界善与唯作的俱生增上见于二因、三因的心，贪俱心中也有，与疑相应的心则没有；色界、出世间的善与唯作则必定带有俱生增上。在诸缘的归摄中，俱生增上归入[[sahajātapaccaya]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-俱生增上（sahajātādhipati）是阿毗达摩[[paṭṭhāna]]增上缘（[[adhipatipaccaya]]）中的一类，指与被资助的法同时生起、在心中居首的增上法，即欲（[[chanda]]）、精进（[[vīriya]]）、心（[[citta]]）、观（[[vīmaṃsā]]）四者。它与“所缘增上”（[[ārammaṇādhipati]]）相对：后者是被看重的所缘，前者是同时生起的主导法。
+俱生增上（sahajātādhipati）是阿毗达摩[[paṭṭhāna]][[adhipatipaccaya]]中的一类，指与被资助的法同时生起、在心中居首的增上法，即[[chanda]]、[[vīriya]]、[[citta]]、[[vīmaṃsā]]四者。它与“所缘增上”（[[ārammaṇādhipati]]）相对：后者是被看重的所缘，前者是同时生起的主导法。
 
 {{toc}}
 

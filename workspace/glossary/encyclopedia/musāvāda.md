@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-妄语（musāvāda）指为了欺诳他人而说不实之语，或以身体动作表达不实之意。它是十不善业道（[[akusalakammapatha]]）中四种语业的第一种，与两舌、恶口、绮语并列；离妄语（musāvādā veramaṇī）则是五学处之一。律藏把故意妄语（sampajānamusāvāda）制为巴吉帝亚（[[pācittiya]]）。
+妄语（musāvāda）指为了欺诳他人而说不实之语，或以身体动作表达不实之意。它是十[[akusalakammapatha]]中四种语业的第一种，与两舌、恶口、绮语并列；离妄语（musāvādā veramaṇī）则是五学处之一。律藏把故意妄语（sampajānamusāvāda）制为[[pācittiya]]。
 
 {{toc}}
 

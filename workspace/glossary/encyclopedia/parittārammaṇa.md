@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-小所缘（parittārammaṇa）意为“以小〔法〕为所缘的”，是[[dhammasaṅgaṇīpāḷi]]论母中“小所缘三法”（Parittārammaṇattika）的第一项，与广大所缘（[[mahaggatārammaṇa]]）、无量所缘（[[appamāṇārammaṇa]]）并列。此词在论藏中有两种用法：在三法中，指以欲界法为所缘的心、心所；在禅那的“所缘四种”中，指在未扩展的小所缘上转起的禅。
+小所缘（parittārammaṇa）意为“以小〔法〕为所缘的”，是[[dhammasaṅgaṇīpāḷi]]论母中“小所缘三法”（Parittārammaṇattika）的第一项，与[[mahaggatārammaṇa]]、[[appamāṇārammaṇa]]并列。此词在论藏中有两种用法：在三法中，指以欲界法为所缘的心、心所；在禅那的“所缘四种”中，指在未扩展的小所缘上转起的禅。
 
 {{toc}}
 

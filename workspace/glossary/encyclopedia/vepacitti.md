@@ -1,12 +1,12 @@
 ---
 word: vepacitti
 meaning: 毗摩质多罗
-summary: 毗摩质多罗（vepacitti）是阿修罗（[[asura]]）王，经中称“阿修罗王毗摩质多罗”（vepacitti asurindo）。注释书说他是阿修罗中最年长者，与罗睺（[[rāhu]]）、帕哈拉达（[[pahārāda]]）同为阿修罗的首领；他是帝释（[[sakka]]）之妻苏阇的父亲，与帝释是翁婿，时而交战，时而同行。其名义注解释为“心颤动者”：他得罪诸仙人、受仙人诅咒之后，夜里三度惊醒，心从此颤动不安，因此得名。《相应部·帝释相应》中有多部以他为主角的经：他在天阿修罗战中被俘、以五缚绑在善法堂中辱骂帝释；与帝释比赛以善说偈决胜负；患病时拒绝把“桑巴拉幻术”教给帝释；《麦束经》以“毗摩质多罗之缚”比喻魔缚。《长部·大会经》说他与苏质多罗等阿修罗一同来到大会。
+summary: 毗摩质多罗（vepacitti）是[[asura]]王，经中称“阿修罗王毗摩质多罗”（vepacitti asurindo）。注释书说他是阿修罗中最年长者，与[[rāhu]]、[[pahārāda]]同为阿修罗的首领；他是[[sakka]]之妻苏阇的父亲，与帝释是翁婿，时而交战，时而同行。其名义注解释为“心颤动者”：他得罪诸仙人、受仙人诅咒之后，夜里三度惊醒，心从此颤动不安，因此得名。《相应部·帝释相应》中有多部以他为主角的经：他在天阿修罗战中被俘、以五缚绑在善法堂中辱骂帝释；与帝释比赛以善说偈决胜负；患病时拒绝把“桑巴拉幻术”教给帝释；《麦束经》以“毗摩质多罗之缚”比喻魔缚。《长部·大会经》说他与苏质多罗等阿修罗一同来到大会。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-毗摩质多罗（vepacitti）是阿修罗（[[asura]]）之王，经中通常称为“*vepacitti asurindo*”（阿修罗王毗摩质多罗）。{{para|id=167-3474|title=saṃyuttanikāyapāḷi 3474|style=reference}}[[sāratthappakāsinī]]（《显扬心髓》）说：“*vepacittīti so kira asurānaṃ sabbajeṭṭhako*”（毗摩质多罗：据说他是阿修罗中最年长者）。{{para|id=133-1419|title=sāratthappakāsinī 1419|style=reference}}他是帝释（[[sakka]]）的岳父，在《相应部·帝释相应》的多部经中与帝释对举出现。
+毗摩质多罗（vepacitti）是[[asura]]之王，经中通常称为“*vepacitti asurindo*”（阿修罗王毗摩质多罗）。{{para|id=167-3474|title=saṃyuttanikāyapāḷi 3474|style=reference}}[[sāratthappakāsinī]]（《显扬心髓》）说：“*vepacittīti so kira asurānaṃ sabbajeṭṭhako*”（毗摩质多罗：据说他是阿修罗中最年长者）。{{para|id=133-1419|title=sāratthappakāsinī 1419|style=reference}}他是[[sakka]]的岳父，在《相应部·帝释相应》的多部经中与帝释对举出现。
 
 {{toc}}
 

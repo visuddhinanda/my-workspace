@@ -1,12 +1,12 @@
 ---
 word: phoṭṭhabbārammaṇa
 meaning: 触所缘
-summary: 触所缘（phoṭṭhabbārammaṇa）是六所缘中的第五种，即作为心与心所之所缘的可触之物（[[phoṭṭhabba]]）。复注释为“被触故为可触之物，它即是所缘”；义注说地界、火界、风界三大种名为触所缘，并说它由四种等起而生，通于过去、未来、现在。《法集论》在欲界心的定义中以“色所缘、声所缘、香所缘、味所缘、触所缘、法所缘”列举诸心的所缘；身识以现在的触所缘为所缘，善果报身识与乐俱行、不善果报身识与苦俱行。经注把“所觉”（muta）解释为香、味、触三者。
+summary: 触所缘（phoṭṭhabbārammaṇa）是六所缘中的第五种，即作为心与心所之所缘的[[phoṭṭhabba]]。复注释为“被触故为可触之物，它即是所缘”；义注说地界、火界、风界三大种名为触所缘，并说它由四种等起而生，通于过去、未来、现在。《法集论》在欲界心的定义中以“色所缘、声所缘、香所缘、味所缘、触所缘、法所缘”列举诸心的所缘；身识以现在的触所缘为所缘，善果报身识与乐俱行、不善果报身识与苦俱行。经注把“所觉”（muta）解释为香、味、触三者。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-触所缘（phoṭṭhabbārammaṇa）是六所缘中的第五种，即作为心与心所之所缘的可触之物（[[phoṭṭhabba]]）。《法集论》在第一欲界善心的定义中，以六所缘列举心所缘取的对象：“*Yasmiṃ samaye kāmāvacaraṃ kusalaṃ cittaṃ uppannaṃ hoti somanassasahagataṃ ñāṇasampayuttaṃ rūpārammaṇaṃ vā saddārammaṇaṃ vā gandhārammaṇaṃ vā rasārammaṇaṃ vā phoṭṭhabbārammaṇaṃ vā dhammārammaṇaṃ vā yaṃ yaṃ vā panārabbha*”（何时生起与喜俱行、与智相应的欲界善心，以色所缘、声所缘、香所缘、味所缘、触所缘、法所缘，或以任何〔所缘〕为对象）。{{para|id=73-391|title=dhammasaṅgaṇīpāḷi 391|style=reference}}
+触所缘（phoṭṭhabbārammaṇa）是六所缘中的第五种，即作为心与心所之所缘的[[phoṭṭhabba]]。《法集论》在第一欲界善心的定义中，以六所缘列举心所缘取的对象：“*Yasmiṃ samaye kāmāvacaraṃ kusalaṃ cittaṃ uppannaṃ hoti somanassasahagataṃ ñāṇasampayuttaṃ rūpārammaṇaṃ vā saddārammaṇaṃ vā gandhārammaṇaṃ vā rasārammaṇaṃ vā phoṭṭhabbārammaṇaṃ vā dhammārammaṇaṃ vā yaṃ yaṃ vā panārabbha*”（何时生起与喜俱行、与智相应的欲界善心，以色所缘、声所缘、香所缘、味所缘、触所缘、法所缘，或以任何〔所缘〕为对象）。{{para|id=73-391|title=dhammasaṅgaṇīpāḷi 391|style=reference}}
 
 {{toc}}
 
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 phoṭṭhabbārammaṇa 由 phoṭṭhabba（可触之物）与 ārammaṇa（所缘）组成。《摄义显扬复注（Abhidhammatthavibhāvinī-ṭīkā）》在《所缘摄（Ālambaṇasaṅgaha）》的注释中说：“*Phusīyatīti phoṭṭhabbaṃ , tadeva ārammaṇaṃ phoṭṭhabbārammaṇaṃ*”（被触，故为可触之物；它即是所缘，故为触所缘）。{{para|id=178-1155|title=abhidhammatthavibhāvinīṭīkā 1155|style=reference}}
 
-《法集论义注》以三大种界定触所缘：“*Phoṭṭhabbārammaṇepi pathavīdhātu tejodhātu vāyodhātūti tīṇi mahābhūtāni phoṭṭhabbārammaṇaṃ nāma*”（在触所缘中，地界、火界、风界这三大种名为触所缘）。{{para|id=96-1016|title=dhammasaṅgaṇī-aṭṭhakathā 1016|style=reference}}这与《法集论》对触处（[[phoṭṭhabbāyatana]]）的界定一致：“*Katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ ? Pathavīdhātu tejodhātu vāyodhātu kakkhaḷaṃ mudukaṃ saṇhaṃ pharusaṃ sukhasamphassaṃ dukkhasamphassaṃ garukaṃ lahukaṃ*”（何为触处之色？地界、火界、风界，硬、软、滑、粗、乐触、苦触、重、轻）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}同段又以 phoṭṭhabbārammaṇa 的形容词形式说：“*yaṃ phoṭṭhabbārammaṇo kāyaṃ nissāya kāyasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（以触为所缘、依身而已生、正生、将生或可生的身触）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}
+《法集论义注》以三大种界定触所缘：“*Phoṭṭhabbārammaṇepi pathavīdhātu tejodhātu vāyodhātūti tīṇi mahābhūtāni phoṭṭhabbārammaṇaṃ nāma*”（在触所缘中，地界、火界、风界这三大种名为触所缘）。{{para|id=96-1016|title=dhammasaṅgaṇī-aṭṭhakathā 1016|style=reference}}这与《法集论》对[[phoṭṭhabbāyatana]]的界定一致：“*Katamaṃ taṃ rūpaṃ phoṭṭhabbāyatanaṃ ? Pathavīdhātu tejodhātu vāyodhātu kakkhaḷaṃ mudukaṃ saṇhaṃ pharusaṃ sukhasamphassaṃ dukkhasamphassaṃ garukaṃ lahukaṃ*”（何为触处之色？地界、火界、风界，硬、软、滑、粗、乐触、苦触、重、轻）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}同段又以 phoṭṭhabbārammaṇa 的形容词形式说：“*yaṃ phoṭṭhabbārammaṇo kāyaṃ nissāya kāyasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（以触为所缘、依身而已生、正生、将生或可生的身触）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}
 
 《法集论义注》说明触所缘的等起与时间范围：“*Catusamuṭṭhānaṃ atītānāgatapaccuppannaṃ phoṭṭhabbameva phoṭṭhabbārammaṇaṃ*”（由四种等起而生、过去未来现在的可触之物，即是触所缘）。{{para|id=96-985|title=dhammasaṅgaṇī-aṭṭhakathā 985|style=reference}}
 
@@ -22,7 +22,7 @@ phoṭṭhabbārammaṇa 由 phoṭṭhabba（可触之物）与 ārammaṇa（�
 
 ### 身识
 
-《发趣论纲要灯（Paṭṭhānuddesa-dīpanī）》在所缘缘（[[ārammaṇapaccaya]]）一节说，现在的触所缘是两种身识的所缘缘：“*Paccuppannaṃ tividhaṃ phoṭṭhabbārammaṇaṃ duvidhassa kāyaviññāṇacittassa*”（现在的三种触所缘，是两种身识心的〔所缘缘〕）。{{para|id=25-17|title=paṭṭhānuddesa dīpanīpāṭha 17|style=reference}}
+《发趣论纲要灯（Paṭṭhānuddesa-dīpanī）》在[[ārammaṇapaccaya]]一节说，现在的触所缘是两种身识的所缘缘：“*Paccuppannaṃ tividhaṃ phoṭṭhabbārammaṇaṃ duvidhassa kāyaviññāṇacittassa*”（现在的三种触所缘，是两种身识心的〔所缘缘〕）。{{para|id=25-17|title=paṭṭhānuddesa dīpanīpāṭha 17|style=reference}}
 
 《法集论》说善果报的身识与乐俱行：“*kāyaviññāṇaṃ uppannaṃ hoti sukhasahagataṃ phoṭṭhabbārammaṇaṃ*”（生起与乐俱行、以触为所缘的身识）{{para|id=73-956|title=dhammasaṅgaṇīpāḷi 956|style=reference}}；不善果报的身识与苦俱行：“*kāyaviññāṇaṃ uppannaṃ hoti dukkhasahagataṃ*”（生起与苦俱行的身识）。{{para|id=73-1109|title=dhammasaṅgaṇīpāḷi 1109|style=reference}}《分别论》的同类定义{{para|id=74-1217|title=vibhaṅgapāḷi 1217|style=reference}}{{para|id=74-1251|title=vibhaṅgapāḷi 1251|style=reference}}{{para|id=74-1288|title=vibhaṅgapāḷi 1288|style=reference}}{{para|id=74-1300|title=vibhaṅgapāḷi 1300|style=reference}}{{para|id=74-2038|title=vibhaṅgapāḷi 2038|style=reference}}{{para|id=74-2053|title=vibhaṅgapāḷi 2053|style=reference}}所说相同。
 

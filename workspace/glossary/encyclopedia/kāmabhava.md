@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲有（kāmabhava）是佛教对生存形态的三分法中的第一种，指欲界中的存在。经、论通常把它与色有（[[rūpabhava]]）、无色有（[[arūpabhava]]）并列为“三有”；在[[vibhaṅgapāḷi]]所列的九种生有中，它也居首位。注释书对它有三种层面的解释：作为处所（欲界诸地）、作为业与果（[[kammabhava]]与[[upapattibhava]]），以及作为对这种存在的爱。
+欲有（kāmabhava）是佛教对生存形态的三分法中的第一种，指欲界中的存在。经、论通常把它与[[rūpabhava]]、[[arūpabhava]]并列为“三有”；在[[vibhaṅgapāḷi]]所列的九种生有中，它也居首位。注释书对它有三种层面的解释：作为处所（欲界诸地）、作为业与果（[[kammabhava]]与[[upapattibhava]]），以及作为对这种存在的爱。
 
 {{toc}}
 

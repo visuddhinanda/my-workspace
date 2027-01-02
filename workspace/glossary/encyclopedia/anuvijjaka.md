@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-审问者（anuvijjaka）是在僧团中审理举罪诤事（[[adhikaraṇa]]）的比库。《附随》称他为“*Saṅghena anumatena puggalena anuvijjakena*”（为僧团所认可的人、审问者）。{{para|id=217-2649|title=vinayapitaka 2649|style=reference}}
+审问者（anuvijjaka）是在僧团中审理举罪[[adhikaraṇa]]的比库。《附随》称他为“*Saṅghena anumatena puggalena anuvijjakena*”（为僧团所认可的人、审问者）。{{para|id=217-2649|title=vinayapitaka 2649|style=reference}}
 
 {{toc}}
 

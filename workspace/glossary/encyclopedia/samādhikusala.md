@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-定善巧（samādhikusala）指禅修者（[[jhāyī]]）对定（[[samādhi]]）本身的善巧。经中以“*samādhismiṃ samādhikusalo*”（于定定善巧）为句式，与等至善巧（[[samāpattikusala]]）、住立善巧等并举，把禅修者分为四种。{{para|id=169-1399|title=saṃyuttanikāyapāḷi 1399|style=reference}}
+定善巧（samādhikusala）指[[jhāyī]]对[[samādhi]]本身的善巧。经中以“*samādhismiṃ samādhikusalo*”（于定定善巧）为句式，与[[samāpattikusala]]、住立善巧等并举，把禅修者分为四种。{{para|id=169-1399|title=saṃyuttanikāyapāḷi 1399|style=reference}}
 
 {{toc}}
 
@@ -40,7 +40,7 @@ samādhikusala 由 samādhi（定）与 kusala（善巧）组成。《显隐义�
 
 ## 心得自在的七法
 
-《增支部》七集《第一自在经》（Paṭhamavasasutta）以定善巧为比库使心随己而转的七法之首：“*Idha, bhikkhave, bhikkhu samādhikusalo hoti, samādhissa samāpattikusalo hoti, samādhissa ṭhitikusalo hoti, samādhissa vuṭṭhānakusalo hoti, samādhissa kalyāṇakusalo hoti, samādhissa gocarakusalo hoti, samādhissa abhinīhārakusalo hoti*”（诸比库，在此，比库是定善巧者，是定的等至善巧者、住立善巧者、出起善巧者、善妙善巧者、行处善巧者、引发善巧者）；具此七法者“*cittaṃ vase vatteti, no ca bhikkhu cittassa vasena vattati*”（使心随己自在而转，而不随心而转）。{{para|id=90-254|title=sattakanipātapāḷi 254|style=reference}}紧接的《第二自在经》（Dutiyavasasutta）把同样的七法说为沙利子（[[sāriputta]]）所具：“*Idha, bhikkhave, sāriputto samādhikusalo hoti*”（诸比库，在此，沙利子是定善巧者）。{{para|id=90-256|title=sattakanipātapāḷi 256|style=reference}}
+《增支部》七集《第一自在经》（Paṭhamavasasutta）以定善巧为比库使心随己而转的七法之首：“*Idha, bhikkhave, bhikkhu samādhikusalo hoti, samādhissa samāpattikusalo hoti, samādhissa ṭhitikusalo hoti, samādhissa vuṭṭhānakusalo hoti, samādhissa kalyāṇakusalo hoti, samādhissa gocarakusalo hoti, samādhissa abhinīhārakusalo hoti*”（诸比库，在此，比库是定善巧者，是定的等至善巧者、住立善巧者、出起善巧者、善妙善巧者、行处善巧者、引发善巧者）；具此七法者“*cittaṃ vase vatteti, no ca bhikkhu cittassa vasena vattati*”（使心随己自在而转，而不随心而转）。{{para|id=90-254|title=sattakanipātapāḷi 254|style=reference}}紧接的《第二自在经》（Dutiyavasasutta）把同样的七法说为[[sāriputta]]所具：“*Idha, bhikkhave, sāriputto samādhikusalo hoti*”（诸比库，在此，沙利子是定善巧者）。{{para|id=90-256|title=sattakanipātapāḷi 256|style=reference}}
 
 ## 偈颂中的自述与称颂
 

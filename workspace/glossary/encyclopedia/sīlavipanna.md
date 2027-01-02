@@ -1,7 +1,7 @@
 ---
 word: sīlavipanna
 meaning: 戒失坏者
-summary: 戒失坏者（sīlavipanna）是具有戒失坏（[[sīlavipatti]]）的人。《人施设论》说，身的违犯、语的违犯、身语的违犯都是戒失坏，一切恶戒都是戒失坏，具有它的人名为戒失坏者；义注释为“戒已失坏、律仪已破的人”。经藏多与“恶戒者”（[[dussīla]]）连用：佛陀在巴达利村对近事男们说恶戒者、戒失坏者有五种过患；又说戒失坏者失去正定等的近因，如同枝叶失坏的树，树皮、木材、心材都不能圆满。律藏中，“于增上戒中戒失坏”与“行失坏”“见失坏”并列，具备这些条件的比库不应授达上、给依止，僧团也可以对他作呵责甘马等惩治甘马。义注说“于增上戒中戒失坏”指犯[[pārājika]]与[[saṅghādisesa]]两类罪，复注对呵责甘马一处的所指则有不同解释。
+summary: 戒失坏者（sīlavipanna）是具有[[sīlavipatti]]的人。《人施设论》说，身的违犯、语的违犯、身语的违犯都是戒失坏，一切恶戒都是戒失坏，具有它的人名为戒失坏者；义注释为“戒已失坏、律仪已破的人”。经藏多与“恶戒者”（[[dussīla]]）连用：佛陀在巴达利村对近事男们说恶戒者、戒失坏者有五种过患；又说戒失坏者失去正定等的近因，如同枝叶失坏的树，树皮、木材、心材都不能圆满。律藏中，“于增上戒中戒失坏”与“行失坏”“见失坏”并列，具备这些条件的比库不应授达上、给依止，僧团也可以对他作呵责甘马等惩治甘马。义注说“于增上戒中戒失坏”指犯[[pārājika]]与[[saṅghādisesa]]两类罪，复注对呵责甘马一处的所指则有不同解释。
 quality: draft
 content_type: markdown-e2
 ---
@@ -26,7 +26,7 @@ sīlavipanna 由 sīla（戒）与 vipanna（失坏的）组成。《人施设�
 
 ## 戒失坏的五种过患
 
-佛陀在巴达利村（[[pāṭaligāma]]）对近事男们说：“*Pañcime, gahapatayo, ādīnavā dussīlassa sīlavipattiyā. Katame pañca? Idha, gahapatayo, dussīlo sīlavipanno pamādādhikaraṇaṃ mahatiṃ bhogajāniṃ nigacchati*”（居士们，恶戒者因戒失坏有这五种过患。哪五种？在此，恶戒者、戒失坏者因放逸而遭受大的财物损失）。{{para|id=94-350|title=dīghanikāyapāḷi 350|style=reference}}其余四种是：恶名传扬{{para|id=94-351|title=dīghanikāyapāḷi 351|style=reference}}；无论走进刹帝利、婆罗门、居士还是沙门的集会，都没有自信、局促不安{{para|id=94-352|title=dīghanikāyapāḷi 352|style=reference}}；临终时心意迷乱{{para|id=94-353|title=dīghanikāyapāḷi 353|style=reference}}；身坏命终后生于苦界、恶趣、堕处、地狱。{{para|id=94-354|title=dīghanikāyapāḷi 354|style=reference}}
+佛陀在[[pāṭaligāma]]对近事男们说：“*Pañcime, gahapatayo, ādīnavā dussīlassa sīlavipattiyā. Katame pañca? Idha, gahapatayo, dussīlo sīlavipanno pamādādhikaraṇaṃ mahatiṃ bhogajāniṃ nigacchati*”（居士们，恶戒者因戒失坏有这五种过患。哪五种？在此，恶戒者、戒失坏者因放逸而遭受大的财物损失）。{{para|id=94-350|title=dīghanikāyapāḷi 350|style=reference}}其余四种是：恶名传扬{{para|id=94-351|title=dīghanikāyapāḷi 351|style=reference}}；无论走进刹帝利、婆罗门、居士还是沙门的集会，都没有自信、局促不安{{para|id=94-352|title=dīghanikāyapāḷi 352|style=reference}}；临终时心意迷乱{{para|id=94-353|title=dīghanikāyapāḷi 353|style=reference}}；身坏命终后生于苦界、恶趣、堕处、地狱。{{para|id=94-354|title=dīghanikāyapāḷi 354|style=reference}}
 
 这段说法见于《长部·大般涅槃经》{{para|id=94-350|title=dīghanikāyapāḷi 350|style=reference}}、《自说·巴达利村经（Pāṭaligāmiyasutta）》{{para|id=157-880|title=udānapāḷi 880|style=reference}}{{para|id=157-881|title=udānapāḷi 881|style=reference}}{{para|id=157-882|title=udānapāḷi 882|style=reference}}{{para|id=157-883|title=udānapāḷi 883|style=reference}}{{para|id=157-884|title=udānapāḷi 884|style=reference}}与律藏《大品》的巴达利村事。{{para|id=215-1683|title=vinayapitaka 1683|style=reference}}《增支部·五集·戒经》（[[sīlasutta]]）以“诸比库”为对象说同样的五种过患{{para|id=88-1418|title=pañcakanipātapāḷi 1418|style=reference}}{{para|id=88-1419|title=pañcakanipātapāḷi 1419|style=reference}}{{para|id=88-1420|title=pañcakanipātapāḷi 1420|style=reference}}{{para|id=88-1421|title=pañcakanipātapāḷi 1421|style=reference}}{{para|id=88-1422|title=pañcakanipātapāḷi 1422|style=reference}}；《长部·等诵经》的五法中也列出这五种过患。{{para|id=95-1482|title=dīghanikāyapāḷi 1482|style=reference}}《经集义注》解释《衰败经》（[[parābhavasutta]]）时引用其中第二种。{{para|id=125-610|title=suttanipāta-aṭṭhakathā 610|style=reference}}
 
@@ -36,7 +36,7 @@ sīlavipanna 由 sīla（戒）与 vipanna（失坏的）组成。《人施设�
 
 ### 近因之链
 
-《增支部》多部经说，戒失坏者失去其后一连串法的近因。《十集·第一近因经（Paṭhamaupanisasutta）》说：“*Dussīlassa, bhikkhave, sīlavipannassa hatūpaniso hoti avippaṭisāro*”（诸比库，恶戒者、戒失坏者的无悔失去了近因），无悔不存在，愉悦（[[pāmojja]]）就失去近因，依次是喜、轻安、乐、[[sammāsamādhi]]、如实知见、厌离离贪，直到解脱知见。{{para|id=82-22|title=dasakanipātapāḷi 22|style=reference}}这段话在第二、第三近因经中由沙利子（[[sāriputta]]）与阿难（[[ānanda]]）对比库们重说。{{para|id=82-25|title=dasakanipātapāḷi 25|style=reference}}{{para|id=82-28|title=dasakanipātapāḷi 28|style=reference}}《十一集》的三部近因经内容相同。{{para|id=83-30|title=ekādasakanipātapāḷi 30|style=reference}}{{para|id=83-36|title=ekādasakanipātapāḷi 36|style=reference}}{{para|id=83-41|title=ekādasakanipātapāḷi 41|style=reference}}
+《增支部》多部经说，戒失坏者失去其后一连串法的近因。《十集·第一近因经（Paṭhamaupanisasutta）》说：“*Dussīlassa, bhikkhave, sīlavipannassa hatūpaniso hoti avippaṭisāro*”（诸比库，恶戒者、戒失坏者的无悔失去了近因），无悔不存在，[[pāmojja]]就失去近因，依次是喜、轻安、乐、[[sammāsamādhi]]、如实知见、厌离离贪，直到解脱知见。{{para|id=82-22|title=dasakanipātapāḷi 22|style=reference}}这段话在第二、第三近因经中由[[sāriputta]]与[[ānanda]]对比库们重说。{{para|id=82-25|title=dasakanipātapāḷi 25|style=reference}}{{para|id=82-28|title=dasakanipātapāḷi 28|style=reference}}《十一集》的三部近因经内容相同。{{para|id=83-30|title=ekādasakanipātapāḷi 30|style=reference}}{{para|id=83-36|title=ekādasakanipātapāḷi 36|style=reference}}{{para|id=83-41|title=ekādasakanipātapāḷi 41|style=reference}}
 
 《五集·恶戒经》（[[dussīlasutta]]）从正定说起：“*Dussīlassa, bhikkhave, sīlavipannassa hatūpaniso hoti sammāsamādhi*”（诸比库，恶戒者、戒失坏者的正定失去了近因）{{para|id=88-97|title=pañcakanipātapāḷi 97|style=reference}}；《五集·戒经》由沙利子说同样的话。{{para|id=88-1140|title=pañcakanipātapāḷi 1140|style=reference}}《六集·根律仪经（Indriyasaṃvarasutta）》、《七集·惭愧经（Hirīottappasutta）》、《八集·正念正知经（Satisampajaññasutta）》则把这条链往前推：没有根律仪（或惭愧、正念正知），戒就失去近因；“*sīle asati sīlavipannassa hatūpaniso hoti sammāsamādhi*”（戒不存在，戒失坏者的正定就失去了近因）。{{para|id=89-419|title=chakkanipātapāḷi 419|style=reference}}{{para|id=90-556|title=sattakanipātapāḷi 556|style=reference}}{{para|id=91-981|title=aṭṭhakanipātapāḷi 981|style=reference}}
 
@@ -66,7 +66,7 @@ sīlavipanna 由 sīla（戒）与 vipanna（失坏的）组成。《人施设�
 
 ## 污比库尼者的判定
 
-律藏规定污比库尼者（[[bhikkhunidūsaka]]）不得出家、受达上。[[samantapāsādikā]]说明例外：“*Sakiṃ sīlavipannaṃ pana pacchā dūsento sikkhamānāsāmaṇerīsu ca vippaṭipajjanto neva bhikkhunidūsako hoti, pabbajjampi upasampadampi labhati*”（污辱已经一度戒失坏的〔比库尼〕，或对在学尼、沙马内莉行为不轨的，不是污比库尼者，可以出家、受达上）。{{para|id=140-320|title=samantapāsādikā 320|style=reference}}[[kaṅkhāvitaraṇīabhinavaṭīkā]]{{para|id=212-859|title=kaṅkhāvitaraṇī 859|style=reference}}与《律抉择复注》（Vinayavinicchaya-ṭīkā）{{para|id=201-3298|title=vinayavinicchaya-ṭīkā 3298|style=reference}}所说全同；《巴吉帝亚等文法解》（[[pācityādiyojanā]]）说明“*Sīlavipannaṃ bhikkhuninti sambandho*”（“戒失坏的”与“比库尼”连读）。{{para|id=202-1279|title=pācityādiyojanā 1279|style=reference}}
+律藏规定[[bhikkhunidūsaka]]不得出家、受达上。[[samantapāsādikā]]说明例外：“*Sakiṃ sīlavipannaṃ pana pacchā dūsento sikkhamānāsāmaṇerīsu ca vippaṭipajjanto neva bhikkhunidūsako hoti, pabbajjampi upasampadampi labhati*”（污辱已经一度戒失坏的〔比库尼〕，或对在学尼、沙马内莉行为不轨的，不是污比库尼者，可以出家、受达上）。{{para|id=140-320|title=samantapāsādikā 320|style=reference}}[[kaṅkhāvitaraṇīabhinavaṭīkā]]{{para|id=212-859|title=kaṅkhāvitaraṇī 859|style=reference}}与《律抉择复注》（Vinayavinicchaya-ṭīkā）{{para|id=201-3298|title=vinayavinicchaya-ṭīkā 3298|style=reference}}所说全同；《巴吉帝亚等文法解》（[[pācityādiyojanā]]）说明“*Sīlavipannaṃ bhikkhuninti sambandho*”（“戒失坏的”与“比库尼”连读）。{{para|id=202-1279|title=pācityādiyojanā 1279|style=reference}}
 
 {{ref}}
 

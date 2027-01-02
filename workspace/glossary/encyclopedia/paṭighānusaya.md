@@ -1,12 +1,12 @@
 ---
 word: paṭighānusaya
 meaning: 瞋恚随眠
-summary: 瞋恚随眠（paṭighānusaya）是七[[anusaya]]的第二种，即潜伏在相续中、尚未被道断除而得势的瞋恚（[[paṭigha]]）。经中说它随眠于不可爱、不可意之物与苦受，应于苦受中断除；阿毗达摩注释书指出它就是生起于忧俱心中的瞋（[[dosa]]）。它与[[kāmarāgānusaya]]同由一来道断其粗分、不还道断尽。
+summary: 瞋恚随眠（paṭighānusaya）是七[[anusaya]]的第二种，即潜伏在相续中、尚未被道断除而得势的[[paṭigha]]。经中说它随眠于不可爱、不可意之物与苦受，应于苦受中断除；阿毗达摩注释书指出它就是生起于忧俱心中的[[dosa]]。它与[[kāmarāgānusaya]]同由一来道断其粗分、不还道断尽。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-瞋恚随眠（paṭighānusaya）是七[[anusaya]]中的第二种，即以未断之义潜伏在有情相续中、遇缘即起的瞋恚（[[paṭigha]]）。它随眠于不可意的所缘与苦受，由不还道（[[anāgāmimagga]]）断尽。
+瞋恚随眠（paṭighānusaya）是七[[anusaya]]中的第二种，即以未断之义潜伏在有情相续中、遇缘即起的[[paṭigha]]。它随眠于不可意的所缘与苦受，由[[anāgāmimagga]]断尽。
 
 {{toc}}
 

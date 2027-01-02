@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-无行般涅槃者（asaṅkhāraparinibbāyī）是五种不来者（[[anāgāmī]]）之一，与有行般涅槃者（[[sasaṅkhāraparinibbāyī]]）相对。《长部·等诵经》列五种不来者：“*Pañca anāgāmino – antarāparinibbāyī , upahaccaparinibbāyī , asaṅkhāraparinibbāyī , sasaṅkhāraparinibbāyī , uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}
+无行般涅槃者（asaṅkhāraparinibbāyī）是五种[[anāgāmī]]之一，与[[sasaṅkhāraparinibbāyī]]相对。《长部·等诵经》列五种不来者：“*Pañca anāgāmino – antarāparinibbāyī , upahaccaparinibbāyī , asaṅkhāraparinibbāyī , sasaṅkhāraparinibbāyī , uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}
 
 {{toc}}
 
@@ -26,7 +26,7 @@ asaṅkhāraparinibbāyī 由 asaṅkhāra（无行、不费力）与 parinibbā
 
 ## 所证与所生之处
 
-义注说无行般涅槃者是生于净居天（[[suddhāvāsa]]）后在那里证阿拉汉果的不来者。《导论义注》说：“*Tathā yo avihādīsu upapanno asaṅkhārena appayogena arahattaṃ adhigacchati , ayaṃ asaṅkhāraparinibbāyī*”（同样，生于无烦天等，以无行、无加行证得阿拉汉果者，是无行般涅槃者）。{{para|id=121-1060|title=nettippakaraṇa-aṭṭhakathā 1060|style=reference}}《满足希求》在《第二学经》的注释中说：“*Asaṅkhārena appayogena patto asaṅkhāraparinibbāyī nāma*”（以无行、无加行证得者，名为无行般涅槃者）。{{para|id=100-833|title=manorathapūraṇī 833|style=reference}}《显扬心髓》所说全同，并说生于何处都可：“*Yattha katthaci uppanno pana sasaṅkhārena sappayogena arahattaṃ patto sasaṅkhāraparinibbāyī nāma , asaṅkhārena appayogena patto asaṅkhāraparinibbāyī nāma*”（无论生于何处，以有行、有加行证得阿拉汉果者名为有行般涅槃者；以无行、无加行证得者名为无行般涅槃者）。{{para|id=137-154|title=sāratthappakāsinī 154|style=reference}}
+义注说无行般涅槃者是生于[[suddhāvāsa]]后在那里证阿拉汉果的不来者。《导论义注》说：“*Tathā yo avihādīsu upapanno asaṅkhārena appayogena arahattaṃ adhigacchati , ayaṃ asaṅkhāraparinibbāyī*”（同样，生于无烦天等，以无行、无加行证得阿拉汉果者，是无行般涅槃者）。{{para|id=121-1060|title=nettippakaraṇa-aṭṭhakathā 1060|style=reference}}《满足希求》在《第二学经》的注释中说：“*Asaṅkhārena appayogena patto asaṅkhāraparinibbāyī nāma*”（以无行、无加行证得者，名为无行般涅槃者）。{{para|id=100-833|title=manorathapūraṇī 833|style=reference}}《显扬心髓》所说全同，并说生于何处都可：“*Yattha katthaci uppanno pana sasaṅkhārena sappayogena arahattaṃ patto sasaṅkhāraparinibbāyī nāma , asaṅkhārena appayogena patto asaṅkhāraparinibbāyī nāma*”（无论生于何处，以有行、有加行证得阿拉汉果者名为有行般涅槃者；以无行、无加行证得者名为无行般涅槃者）。{{para|id=137-154|title=sāratthappakāsinī 154|style=reference}}
 
 《满足希求》在《无常随观经》的注释中，以“灭尽烦恼”说明，并指出他属于前面那些人当中：“*Asaṅkhāraparinibbāyīti yo tesaṃyeva puggalānaṃ asaṅkhāreneva appayogena kilese khepeti*”（无行般涅槃者：就是那些人当中以无行、无加行灭尽烦恼的人）。{{para|id=101-817|title=manorathapūraṇī 817|style=reference}}《增支部七集复注》解释“那些人当中”是限定格：“*Tesaṃyeva puggalānan ti niddhāraṇe sāmivacanaṃ*”（“就是那些人当中”：是表示限定的属格）。{{para|id=183-821|title=sattakanipāta-ṭīkā 821|style=reference}}《吉祥悦意》也说：“*Ime cattāro pañcasupi suddhāvāsesu labbhanti*”（这四种〔中般涅槃、中途般涅槃、无行、有行〕在五净居天中都有）。{{para|id=105-896|title=sumaṅgalavilāsinī 896|style=reference}}
 

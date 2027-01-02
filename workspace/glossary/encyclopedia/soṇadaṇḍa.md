@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 ### 须跋经（Subhasutta）
 
-注释《长部·须跋经》时，复注说婆罗门兜提耶（[[todeyya]]）统领都提村，就像种德统领瞻波、究罗檀头统领卡努马达村一样：“*soṇadaṇḍo viya campaṃ, kūṭadanto viya ca khāṇumataṃ ajjhāvasati*”（如种德统领瞻波，如究罗檀头统领卡努马达村）。{{para|id=185-1298|title=līnatthappakāsanā 1298|style=reference}}{{para|id=189-1201|title=sādhuvilāsinī 1201|style=reference}}《增支部四集复注》解释[[vassakārasutta]]时也用了这一比喻，但文字作“*So hi taṃ gāmaṃ soṇadaṇḍo viya, campaṃ kūṭadanto viya, khāṇumataṃ adhipatibhāvena ajjhāvasati*”。{{para|id=182-1755|title=catukkanipāta-ṭīkā 1755|style=reference}}
+注释《长部·须跋经》时，复注说婆罗门[[todeyya]]统领都提村，就像种德统领瞻波、究罗檀头统领卡努马达村一样：“*soṇadaṇḍo viya campaṃ, kūṭadanto viya ca khāṇumataṃ ajjhāvasati*”（如种德统领瞻波，如究罗檀头统领卡努马达村）。{{para|id=185-1298|title=līnatthappakāsanā 1298|style=reference}}{{para|id=189-1201|title=sādhuvilāsinī 1201|style=reference}}《增支部四集复注》解释[[vassakārasutta]]时也用了这一比喻，但文字作“*So hi taṃ gāmaṃ soṇadaṇḍo viya, campaṃ kūṭadanto viya, khāṇumataṃ adhipatibhāvena ajjhāvasati*”。{{para|id=182-1755|title=catukkanipāta-ṭīkā 1755|style=reference}}
 
 ## 戒与慧
 

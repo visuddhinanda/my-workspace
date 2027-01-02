@@ -1,12 +1,12 @@
 ---
 word: paṭisandhikkhaṇa
 meaning: 结生刹那
-summary: 结生刹那（paṭisandhikkhaṇa）指新一生开始、结生心（[[paṭisandhicitta]]）生起的那一刹那。[[paṭṭhānapāḷi]]屡以“于结生刹那”标出此时由业所生的名色：异熟无记的诸蕴与业生色（[[kaṭattārūpa]]）、心所依处（[[hadayavatthu]]）相依而起。注释书说《发趣论》缘分别中的“入胎刹那”（okkantikkhaṇa）与之同义，但“入胎”只指五蕴有的结生，“结生”则通于一切有。[[visuddhimagga]]按胎生、化生等列出结生刹那俱起的色聚。
+summary: 结生刹那（paṭisandhikkhaṇa）指新一生开始、[[paṭisandhicitta]]生起的那一刹那。[[paṭṭhānapāḷi]]屡以“于结生刹那”标出此时由业所生的名色：异熟无记的诸蕴与[[kaṭattārūpa]]、[[hadayavatthu]]相依而起。注释书说《发趣论》缘分别中的“入胎刹那”（okkantikkhaṇa）与之同义，但“入胎”只指五蕴有的结生，“结生”则通于一切有。[[visuddhimagga]]按胎生、化生等列出结生刹那俱起的色聚。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-结生刹那（paṭisandhikkhaṇa）是阿毗达摩用语，指一期生命开始时结生心（[[paṭisandhicitta]]）生起的刹那。此时由过去业所生的异熟名法与业生色同时出现，彼此以俱生、相互、依止等缘相资；注释书据此计算各类有情在结生刹那所得的色法。
+结生刹那（paṭisandhikkhaṇa）是阿毗达摩用语，指一期生命开始时[[paṭisandhicitta]]生起的刹那。此时由过去业所生的异熟名法与业生色同时出现，彼此以俱生、相互、依止等缘相资；注释书据此计算各类有情在结生刹那所得的色法。
 
 {{toc}}
 
@@ -20,7 +20,7 @@ paṭisandhikkhaṇa 由 paṭisandhi（结生）与 khaṇa（刹那）组成�
 
 [[paṭṭhānapāḷi]]在无记法的因缘中说明结生刹那名色相依而起：“*paṭisandhikkhaṇe vipākābyākataṃ ekaṃ khandhaṃ paṭicca tayo khandhā kaṭattā ca rūpaṃ … khandhe paṭicca vatthu, vatthuṃ paṭicca khandhā*”（于结生刹那，缘一异熟无记蕴而有三蕴与业生色……缘诸蕴而有依处，缘依处而有诸蕴）。{{para|id=81-160|title=paṭṭhānapāḷi 160|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]解释为何特别提出结生刹那：“*Paṭisandhikkhaṇeti kaṭattārūpasaṅkhātassa abyākatassa abyākataṃ paṭicca uppattidassanatthaṃ vuttaṃ*”（说“于结生刹那”，是为了显示名为业生色的无记法缘无记法而生起）。{{para|id=98-2228|title=paṭṭhānappakaraṇa-aṭṭhakathā 2228|style=reference}}
 
-依处（[[hadayavatthu]]）与结生的诸蕴互为缘，其余业生色则不然。[[paṭṭhānapāḷi]]在非相互缘中说：“*paṭisandhikkhaṇe vipākābyākate khandhe paṭicca kaṭattārūpaṃ*”（于结生刹那，缘异熟无记诸蕴而有业生色〔以非相互缘生起〕）{{para|id=81-303|title=paṭṭhānapāḷi 303|style=reference}}；义注说明此处的业生色“*hadayavatthuvajjaṃ veditabbaṃ*”（应知除去心所依处）。{{para|id=98-2265|title=paṭṭhānappakaraṇa-aṭṭhakathā 2265|style=reference}}[[paramatthadīpanī]]说：“*Pañcavokārabhave paṭisandhikkhaṇe viññāṇaṃ vatthunā vinā patiṭṭhaṃ nalabhati*”（在五蕴有的结生刹那，识离开依处就得不到立足处）。{{para|id=23-1394|title=paramatthadīpanī 1394|style=reference}}
+[[hadayavatthu]]与结生的诸蕴互为缘，其余业生色则不然。[[paṭṭhānapāḷi]]在非相互缘中说：“*paṭisandhikkhaṇe vipākābyākate khandhe paṭicca kaṭattārūpaṃ*”（于结生刹那，缘异熟无记诸蕴而有业生色〔以非相互缘生起〕）{{para|id=81-303|title=paṭṭhānapāḷi 303|style=reference}}；义注说明此处的业生色“*hadayavatthuvajjaṃ veditabbaṃ*”（应知除去心所依处）。{{para|id=98-2265|title=paṭṭhānappakaraṇa-aṭṭhakathā 2265|style=reference}}[[paramatthadīpanī]]说：“*Pañcavokārabhave paṭisandhikkhaṇe viññāṇaṃ vatthunā vinā patiṭṭhaṃ nalabhati*”（在五蕴有的结生刹那，识离开依处就得不到立足处）。{{para|id=23-1394|title=paramatthadīpanī 1394|style=reference}}
 
 ## 结生刹那的色聚
 

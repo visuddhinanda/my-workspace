@@ -1,12 +1,12 @@
 ---
 word: dosakkhaya
 meaning: 瞋尽
-summary: 瞋尽（dosakkhaya）是瞋的灭尽，经论中几乎总与贪尽（[[rāgakkhaya]]）、痴尽（[[mohakkhaya]]）连说。《相应部》以“贪尽、瞋尽、痴尽”说明涅槃、阿拉汉果位、无为、梵行的终点、沙门义等；《分别论》以它定义无为界。义注说，因为依涅槃而贪等灭尽，所以涅槃被称为贪尽、瞋尽、痴尽，这三者都是涅槃的异名，并反驳“离开烦恼的灭尽别无涅槃”之说；阿拉汉果位则因生起于贪等灭尽之时而得此名。复注又说，“令瞋灭尽”的是圣道，“瞋在其中灭尽”的是涅槃，果则依因而得名。
+summary: 瞋尽（dosakkhaya）是瞋的灭尽，经论中几乎总与[[rāgakkhaya]]、[[mohakkhaya]]连说。《相应部》以“贪尽、瞋尽、痴尽”说明涅槃、阿拉汉果位、无为、梵行的终点、沙门义等；《分别论》以它定义无为界。义注说，因为依涅槃而贪等灭尽，所以涅槃被称为贪尽、瞋尽、痴尽，这三者都是涅槃的异名，并反驳“离开烦恼的灭尽别无涅槃”之说；阿拉汉果位则因生起于贪等灭尽之时而得此名。复注又说，“令瞋灭尽”的是圣道，“瞋在其中灭尽”的是涅槃，果则依因而得名。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-瞋尽（dosakkhaya）即瞋（[[dosa]]）的灭尽。在经论里，它几乎总是与贪尽（[[rāgakkhaya]]）、痴尽（[[mohakkhaya]]）连成一组，用来说明[[nibbāna]]、阿拉汉果位（[[arahatta]]）、无为（[[asaṅkhata]]）等。
+瞋尽（dosakkhaya）即[[dosa]]的灭尽。在经论里，它几乎总是与[[rāgakkhaya]]、[[mohakkhaya]]连成一组，用来说明[[nibbāna]]、[[arahatta]]、[[asaṅkhata]]等。
 
 {{toc}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 ### 涅槃与阿拉汉果位
 
-《相应部·阎浮车相应（Jambukhādakasaṃyutta）》中，游方者阎浮咖达咖（[[jambukhādaka]]）问沙利子（[[sāriputta]]）尊者什么是涅槃，尊者答：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati nibbānan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为涅槃）。{{para|id=170-1531|title=saṃyuttanikāyapāḷi 1531|style=reference}}《结集问答（Saṅgāyana-pucchā vissajjanā）》说此经由法将沙利子长老所说。{{para|id=41-1039|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1039|style=reference}}紧接的一经问什么是阿拉汉果位，答案相同：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati arahattan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为阿拉汉果位）。{{para|id=170-1533|title=saṃyuttanikāyapāḷi 1533|style=reference}}《萨曼达咖相应》中，游方者萨曼达咖（[[sāmaṇḍaka]]）所问也得同样的回答。{{para|id=170-1573|title=saṃyuttanikāyapāḷi 1573|style=reference}}
+《相应部·阎浮车相应（Jambukhādakasaṃyutta）》中，游方者[[jambukhādaka]]问[[sāriputta]]尊者什么是涅槃，尊者答：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati nibbānan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为涅槃）。{{para|id=170-1531|title=saṃyuttanikāyapāḷi 1531|style=reference}}《结集问答（Saṅgāyana-pucchā vissajjanā）》说此经由法将沙利子长老所说。{{para|id=41-1039|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1039|style=reference}}紧接的一经问什么是阿拉汉果位，答案相同：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati arahattan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为阿拉汉果位）。{{para|id=170-1533|title=saṃyuttanikāyapāḷi 1533|style=reference}}《萨曼达咖相应》中，游方者[[sāmaṇḍaka]]所问也得同样的回答。{{para|id=170-1573|title=saṃyuttanikāyapāḷi 1573|style=reference}}
 
 《如是语·涅槃界经》说有余依涅槃界：“*Tassa yo rāgakkhayo , dosakkhayo , mohakkhayo – ayaṃ vuccati , bhikkhave , saupādisesā nibbānadhātu*”（他的贪尽、瞋尽、痴尽，诸比库，这称为有余依涅槃界）。{{para|id=158-400|title=itivuttakapāḷi 400|style=reference}}
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ### 《小义释》与《弥兰陀问经》
 
-《小义释》解释“渴爱的灭尽”时，把瞋尽列入一组同义语：“*taṇhakkhayaṃ rāgakkhayaṃ dosakkhayaṃ mohakkhayaṃ gatikkhayaṃ upapattikkhayaṃ*”（渴爱尽、贪尽、瞋尽、痴尽、趣尽、生尽）……{{para|id=150-1224|title=cūḷaniddesapāḷi 1224|style=reference}}同样的词串见于《彼岸道品》的随颂偈释{{para|id=150-2119|title=cūḷaniddesapāḷi 2119|style=reference}}{{para|id=150-2137|title=cūḷaniddesapāḷi 2137|style=reference}}{{para|id=150-2155|title=cūḷaniddesapāḷi 2155|style=reference}}与《犀牛角经》释。{{para|id=150-2713|title=cūḷaniddesapāḷi 2713|style=reference}}《弥兰陀问经·头陀支问》以“*rāgakkhayaṃ dosakkhayaṃ mohakkhayaṃ*”（贪尽、瞋尽、痴尽）称赞头陀支（[[dhutaṅga]]）。{{para|id=152-1790|title=milindapañhapāḷi 1790|style=reference}}
+《小义释》解释“渴爱的灭尽”时，把瞋尽列入一组同义语：“*taṇhakkhayaṃ rāgakkhayaṃ dosakkhayaṃ mohakkhayaṃ gatikkhayaṃ upapattikkhayaṃ*”（渴爱尽、贪尽、瞋尽、痴尽、趣尽、生尽）……{{para|id=150-1224|title=cūḷaniddesapāḷi 1224|style=reference}}同样的词串见于《彼岸道品》的随颂偈释{{para|id=150-2119|title=cūḷaniddesapāḷi 2119|style=reference}}{{para|id=150-2137|title=cūḷaniddesapāḷi 2137|style=reference}}{{para|id=150-2155|title=cūḷaniddesapāḷi 2155|style=reference}}与《犀牛角经》释。{{para|id=150-2713|title=cūḷaniddesapāḷi 2713|style=reference}}《弥兰陀问经·头陀支问》以“*rāgakkhayaṃ dosakkhayaṃ mohakkhayaṃ*”（贪尽、瞋尽、痴尽）称赞[[dhutaṅga]]。{{para|id=152-1790|title=milindapañhapāḷi 1790|style=reference}}
 
 ## 阿毗达摩：无为界
 

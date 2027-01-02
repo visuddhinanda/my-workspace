@@ -1,12 +1,12 @@
 ---
 word: maggahetuka
 meaning: 以道为因
-summary: 以道为因（maggahetuka）是阿毗达摩论母“以道为所缘三法”（maggārammaṇattika）的第二项，前为以道为所缘（[[maggārammaṇa]]），后为道增上（[[maggādhipati]]）。《法集论》以三种方式界定：除去道支之外、与圣道相应的四名蕴；除去[[sammādiṭṭhi]]之外、与之相应的四名蕴（正见既是道又是因）；以及以圣道中的无贪、无瞋、无痴为因的诸蕴。义注据此把复合词解作“以道为因者”“以道中之因为因者”“以本身是道的因为因者”。论中以此判定四圣道是以道为因，《分别论》判定[[anaññātaññassāmītindriya]]、[[aññindriya]]等有时以道为因；《发趣论》专设一品，论以道为因诸法彼此间的缘。
+summary: 以道为因（maggahetuka）是阿毗达摩论母“以道为所缘三法”（maggārammaṇattika）的第二项，前为[[maggārammaṇa]]，后为[[maggādhipati]]。《法集论》以三种方式界定：除去道支之外、与圣道相应的四名蕴；除去[[sammādiṭṭhi]]之外、与之相应的四名蕴（正见既是道又是因）；以及以圣道中的无贪、无瞋、无痴为因的诸蕴。义注据此把复合词解作“以道为因者”“以道中之因为因者”“以本身是道的因为因者”。论中以此判定四圣道是以道为因，《分别论》判定[[anaññātaññassāmītindriya]]、[[aññindriya]]等有时以道为因；《发趣论》专设一品，论以道为因诸法彼此间的缘。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-以道为因（maggahetuka）是阿毗达摩论母（[[mātikā]]）中“以道为所缘三法”（maggārammaṇattika）的第二项，指以[[ariyamagga]]或圣道中的因为其因的诸法。
+以道为因（maggahetuka）是阿毗达摩[[mātikā]]中“以道为所缘三法”（maggārammaṇattika）的第二项，指以[[ariyamagga]]或圣道中的因为其因的诸法。
 
 {{toc}}
 

@@ -12,11 +12,11 @@ content_type: markdown-e2
 
 ## 生平
 
-律藏所记旃陀迦利的事迹都发生在佛陀住沙瓦提揭德林（[[jetavana]]）时。{{para|id=214-2338|title=(VN)Bhikkhunīvibhaṅgo 2338|style=reference}}
+律藏所记旃陀迦利的事迹都发生在佛陀住沙瓦提[[jetavana]]时。{{para|id=214-2338|title=(VN)Bhikkhunīvibhaṅgo 2338|style=reference}}
 
 ### 被举罪与擅自解罪
 
-她好争吵，僧团对她作甘马时，偷兰难陀（Thullanandā）比库尼出言反对。一次偷兰难陀有事去了村里，比库尼僧团就以不见罪为由把旃陀迦利举罪（[[ukkhitta]]）。偷兰难陀回来时，旃陀迦利不为她设座、不备洗脚水，说自己被当作无依无靠的人举了罪。{{para|id=214-2338|title=(VN)Bhikkhunīvibhaṅgo 2338|style=reference}}偷兰难陀说那些比库尼愚笨，不懂甘马，便匆忙召集比库尼僧团为她解罪。佛陀因此制定：比库尼未经僧团同意而为被和合僧团举罪的比库尼解罪，犯[[saṅghādisesa]]。{{para|id=214-2339|title=(VN)Bhikkhunīvibhaṅgo 2339|style=reference}}同一故事也是《比库尼分别》另一条巴吉帝亚学处的缘起。{{para|id=214-3204|title=(VN)Bhikkhunīvibhaṅgo 3204|style=reference}}
+她好争吵，僧团对她作甘马时，偷兰难陀（Thullanandā）比库尼出言反对。一次偷兰难陀有事去了村里，比库尼僧团就以不见罪为由举罪旃陀迦利，使她成为[[ukkhitta]]。偷兰难陀回来时，旃陀迦利不为她设座、不备洗脚水，说自己被当作无依无靠的人举了罪。{{para|id=214-2338|title=(VN)Bhikkhunīvibhaṅgo 2338|style=reference}}偷兰难陀说那些比库尼愚笨，不懂甘马，便匆忙召集比库尼僧团为她解罪。佛陀因此制定：比库尼未经僧团同意而为被和合僧团举罪的比库尼解罪，犯[[saṅghādisesa]]。{{para|id=214-2339|title=(VN)Bhikkhunīvibhaṅgo 2339|style=reference}}同一故事也是《比库尼分别》另一条巴吉帝亚学处的缘起。{{para|id=214-3204|title=(VN)Bhikkhunīvibhaṅgo 3204|style=reference}}
 
 ### 声称舍弃三宝
 

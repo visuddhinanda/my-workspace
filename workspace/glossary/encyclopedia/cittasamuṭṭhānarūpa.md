@@ -16,7 +16,7 @@ cittasamuṭṭhānarūpa 由 citta（心）、samuṭṭhāna（等起、生起
 
 《分别论义注》在缘起支的解说中说：“*kiñcāpi kammajaṃ cittasamuṭṭhānanti dveva santatiyo gahitā , itarāpi pana dve santatiyo gahetabbā*”（虽然只取了业生、心生两种相续，其余两种相续也应取），因为识对它们也是缘。{{para|id=97-1055|title=vibhaṅga-aṭṭhakathā 1055|style=reference}}
 
-复注又说心生色也称为心生（[[cittaja]]）。《发趣论根本复注》（mūlaṭīkā）引述一种说法：《无碍解道》说入流道刹那生起的诸法时，“*‘ ṭhapetvā rūpan ’ ti avatvā cittapaṭibaddhattā cittajarūpānaṃ ‘ ṭhapetvā cittasamuṭṭhānarūpan ’ ti vuttaṃ*”（不说“除去色”，而因心生色系属于心，说“除去心生色”）；复注认为这一引证并不恰当。{{para|id=174-1023|title=mūlaṭīkā 1023|style=reference}}《发趣论随复注》（anuṭīkā）说那是金刚觉长老的说法{{para|id=176-1102|title=anuṭīkā 1102|style=reference}}，另一位长老则主张这里也包括业生等色。{{para|id=176-1101|title=anuṭīkā 1101|style=reference}}{{para|id=174-1022|title=mūlaṭīkā 1022|style=reference}}
+复注又说心生色也称为[[cittaja]]。《发趣论根本复注》（mūlaṭīkā）引述一种说法：《无碍解道》说入流道刹那生起的诸法时，“*‘ ṭhapetvā rūpan ’ ti avatvā cittapaṭibaddhattā cittajarūpānaṃ ‘ ṭhapetvā cittasamuṭṭhānarūpan ’ ti vuttaṃ*”（不说“除去色”，而因心生色系属于心，说“除去心生色”）；复注认为这一引证并不恰当。{{para|id=174-1023|title=mūlaṭīkā 1023|style=reference}}《发趣论随复注》（anuṭīkā）说那是金刚觉长老的说法{{para|id=176-1102|title=anuṭīkā 1102|style=reference}}，另一位长老则主张这里也包括业生等色。{{para|id=176-1101|title=anuṭīkā 1101|style=reference}}{{para|id=174-1022|title=mūlaṭīkā 1022|style=reference}}
 
 ## 哪些心生起心生色
 
@@ -44,7 +44,7 @@ cittasamuṭṭhānarūpa 由 citta（心）、samuṭṭhāna（等起、生起
 
 ### 诸缘
 
-《发趣论义注》逐一说明各缘的作用，通例是：在五蕴有（[[pañcavokāra]]）中，心与心所既为相应法之缘，也为心生色之缘；在无色界则只为相应法之缘。
+《发趣论义注》逐一说明各缘的作用，通例是：在[[pañcavokāra]]中，心与心所既为相应法之缘，也为心生色之缘；在无色界则只为相应法之缘。
 
 - 因缘：“*kāmāvacarakusalahetu kāmabhavarūpabhavesu attanā sampayuttadhammānañceva cittasamuṭṭhānarūpānañca hetupaccayo hoti , arūpabhave sampayuttadhammānaṃyeva*”（欲界善因在欲有、色有中，为自己的相应法与心生色之[[hetupaccaya]]，在无色有中只为相应法之缘）。{{para|id=98-1967|title=paṭṭhānappakaraṇa-aṭṭhakathā 1967|style=reference}}
 - [[adhipatipaccaya]]：俱生增上在生起时“*attanā sampayuttadhammānañceva cittasamuṭṭhānarūpassa ca adhipatipaccayo hoti*”（为自己的相应法与心生色之增上缘）。{{para|id=98-1980|title=paṭṭhānappakaraṇa-aṭṭhakathā 1980|style=reference}}

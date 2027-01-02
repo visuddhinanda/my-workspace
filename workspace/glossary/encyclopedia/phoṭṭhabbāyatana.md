@@ -1,12 +1,12 @@
 ---
 word: phoṭṭhabbāyatana
 meaning: 触处
-summary: 触处（phoṭṭhabbāyatana）是十二处（[[āyatana]]）之一、六外处之一，即身所触的对象，为身识（[[kāyaviññāṇa]]）所识知。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]把它界定为地界、火界、风界三大种，以及硬、软、滑、粗、乐触、苦触、重、轻等触感，不可见而有对，以身触之。注释书说“所触”即“应触而知”者；水界不在其中，所以触处只是除水界以外的三大种。[[paṭṭhānapāḷi]]说触处以前生缘资助身识界与意界及其相应法。
+summary: 触处（phoṭṭhabbāyatana）是十二[[āyatana]]之一、六外处之一，即身所触的对象，为[[kāyaviññāṇa]]所识知。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]把它界定为地界、火界、风界三大种，以及硬、软、滑、粗、乐触、苦触、重、轻等触感，不可见而有对，以身触之。注释书说“所触”即“应触而知”者；水界不在其中，所以触处只是除水界以外的三大种。[[paṭṭhānapāḷi]]说触处以前生缘资助身识界与意界及其相应法。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-触处（phoṭṭhabbāyatana）是经与论共用的十二处之一，属六外处，与身处（[[kāyāyatana]]）相对：身处是能触的内处，触处是所触的外处。所指的法即“所触”（phoṭṭhabba），也称触界（phoṭṭhabbadhātu）。与色、声、香、味诸外处不同，触处不是所造色，而是大种本身。
+触处（phoṭṭhabbāyatana）是经与论共用的十二处之一，属六外处，与[[kāyāyatana]]相对：身处是能触的内处，触处是所触的外处。所指的法即“所触”（phoṭṭhabba），也称触界（phoṭṭhabbadhātu）。与色、声、香、味诸外处不同，触处不是所造色，而是大种本身。
 
 {{toc}}
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 在发趣论中
 
-[[paṭṭhānapāḷi]]的《缘分别》说触处以前生缘资助身识与意界：“*Phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo. Rūpāyatanaṃ saddāyatanaṃ gandhāyatanaṃ rasāyatanaṃ phoṭṭhabbāyatanaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（触处以前生缘为身识界及其相应法之缘；色处、声处、香处、味处、触处以前生缘为意界及其相应法之缘）。{{para|id=81-42|title=paṭṭhānapāḷi 42|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]在有缘（[[atthipaccaya]]）的说明中也列出：“*phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ atthipaccayena paccayo*”（触处以有缘为身识界及其相应法之缘）。{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}
+[[paṭṭhānapāḷi]]的《缘分别》说触处以前生缘资助身识与意界：“*Phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo. Rūpāyatanaṃ saddāyatanaṃ gandhāyatanaṃ rasāyatanaṃ phoṭṭhabbāyatanaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（触处以前生缘为身识界及其相应法之缘；色处、声处、香处、味处、触处以前生缘为意界及其相应法之缘）。{{para|id=81-42|title=paṭṭhānapāḷi 42|style=reference}}[[paṭṭhānappakaraṇaaṭṭhakathā]]在[[atthipaccaya]]的说明中也列出：“*phoṭṭhabbāyatanaṃ kāyaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ atthipaccayena paccayo*”（触处以有缘为身识界及其相应法之缘）。{{para|id=98-1941|title=paṭṭhānappakaraṇa-aṭṭhakathā 1941|style=reference}}
 
 ## 摄属
 

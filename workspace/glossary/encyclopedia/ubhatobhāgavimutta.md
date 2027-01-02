@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-俱分解脱者（ubhatobhāgavimutta）是“由两分而解脱的人”，即既得无色定（乃至八解脱）、又以圣道断尽诸漏的阿拉汉。他是七种圣者（[[ariyapuggala]]）中的第一种，与[[paññāvimutta]]（慧解脱者）相对。
+俱分解脱者（ubhatobhāgavimutta）是“由两分而解脱的人”，即既得无色定（乃至八解脱）、又以圣道断尽诸漏的阿拉汉。他是七种[[ariyapuggala]]中的第一种，与[[paññāvimutta]]（慧解脱者）相对。
 
 {{toc}}
 

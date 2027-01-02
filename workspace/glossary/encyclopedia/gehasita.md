@@ -1,7 +1,7 @@
 ---
 word: gehasita
 meaning: 依家的
-summary: 依家的（gehasita）是形容受、寻、欲等心理状态依于欲种（[[kāmaguṇa]]）的用语，义注释为“依于欲种的”，复注说欲种如同欲贪的家，所以称为“家”。《中部·六处分别经》把三十六种受分为依家的与依出离的两组，各有喜、忧、舍六种，并教导依靠依出离的来断除依家的；《分别论》的《小事分别》列出六种依家的喜、忧、舍，又把亲属寻等多种寻界定为“依家的”邪思惟。《锯喻经》《身至念经》等经教人断除依家的欲与寻、依家的忆念与思惟。
+summary: 依家的（gehasita）是形容受、寻、欲等心理状态依于[[kāmaguṇa]]的用语，义注释为“依于欲种的”，复注说欲种如同欲贪的家，所以称为“家”。《中部·六处分别经》把三十六种受分为依家的与依出离的两组，各有喜、忧、舍六种，并教导依靠依出离的来断除依家的；《分别论》的《小事分别》列出六种依家的喜、忧、舍，又把亲属寻等多种寻界定为“依家的”邪思惟。《锯喻经》《身至念经》等经教人断除依家的欲与寻、依家的忆念与思惟。
 quality: draft
 content_type: markdown-e2
 ---
@@ -58,7 +58,7 @@ gehasita 由 geha（家）与 sita（依止的）组成。义注把此词释为�
 
 ### 锯喻经
 
-《中部·锯喻经》（[[kakacūpamasutta]]）中，佛陀教诫与比库尼过从甚密的帕古纳比库（[[phagguna]]），即使有人当面辱骂、打击那些比库尼，乃至辱骂、打击他自己，也要断除依家的欲与寻：“*tatrāpi tvaṃ , phagguna , ye gehasitā chandā ye gehasitā vitakkā te pajaheyyāsi*”（帕古纳，即使在那时，你也应断除依家的欲、依家的寻）。{{para|id=164-725|title=majjhimanikāyapāḷi 725|style=reference}}{{para|id=164-726|title=majjhimanikāyapāḷi 726|style=reference}}{{para|id=164-727|title=majjhimanikāyapāḷi 727|style=reference}}{{para|id=164-728|title=majjhimanikāyapāḷi 728|style=reference}}义注说：“*Gehasitāti pañcakāmaguṇanissitā . Chandāti taṇhāchandāpi paṭighachandāpi*”（依家的，即依于五欲种的；欲，即贪爱之欲与瞋恚之欲）。{{para|id=130-1861|title=papañcasūdanī 1861|style=reference}}
+《中部·锯喻经》（[[kakacūpamasutta]]）中，佛陀教诫与比库尼过从甚密的[[phagguna]]比库，即使有人当面辱骂、打击那些比库尼，乃至辱骂、打击他自己，也要断除依家的欲与寻：“*tatrāpi tvaṃ , phagguna , ye gehasitā chandā ye gehasitā vitakkā te pajaheyyāsi*”（帕古纳，即使在那时，你也应断除依家的欲、依家的寻）。{{para|id=164-725|title=majjhimanikāyapāḷi 725|style=reference}}{{para|id=164-726|title=majjhimanikāyapāḷi 726|style=reference}}{{para|id=164-727|title=majjhimanikāyapāḷi 727|style=reference}}{{para|id=164-728|title=majjhimanikāyapāḷi 728|style=reference}}义注说：“*Gehasitāti pañcakāmaguṇanissitā . Chandāti taṇhāchandāpi paṭighachandāpi*”（依家的，即依于五欲种的；欲，即贪爱之欲与瞋恚之欲）。{{para|id=130-1861|title=papañcasūdanī 1861|style=reference}}
 
 ### 身至念经与灯喻经
 

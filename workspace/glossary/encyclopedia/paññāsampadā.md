@@ -1,12 +1,12 @@
 ---
 word: paññāsampadā
 meaning: 慧具足
-summary: 慧具足（paññāsampadā）是慧（[[paññā]]）的成就、圆满。经中常把它与其他具足并列：三具足（信、戒、慧）、四具足（信、戒、舍、慧）、五具足（信、戒、闻、舍、慧，或戒、定、慧、解脱、解脱知见）、八具足等。《长膝经》以“具有通达生灭、导向苦尽的圣洁洞察之慧”界定在家人的慧具足；《适时业经》以舍断贪等五种心的染污来界定；《狮子吼大经》则以观智乃至漏尽智为慧具足。注释书说依慧具足而得四无碍解，以正断舍断烦恼显示慧具足。
+summary: 慧具足（paññāsampadā）是[[paññā]]的成就、圆满。经中常把它与其他具足并列：三具足（信、戒、慧）、四具足（信、戒、舍、慧）、五具足（信、戒、闻、舍、慧，或戒、定、慧、解脱、解脱知见）、八具足等。《长膝经》以“具有通达生灭、导向苦尽的圣洁洞察之慧”界定在家人的慧具足；《适时业经》以舍断贪等五种心的染污来界定；《狮子吼大经》则以观智乃至漏尽智为慧具足。注释书说依慧具足而得四无碍解，以正断舍断烦恼显示慧具足。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-慧具足（paññāsampadā）是慧（[[paññā]]）的成就。《增支部》的《长膝经》（Dīghajāṇusutta）说：“*Katamā ca, byagghapajja, paññāsampadā? Idha, byagghapajja, kulaputto paññavā hoti, udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā. Ayaṃ vuccati, byagghapajja, paññāsampadā*”（虎道，什么是慧具足？虎道，在此，善男子有慧，具有通达生灭的、圣洁的、能洞察的、导向苦的正尽的慧。虎道，这称为慧具足）。{{para|id=91-725|title=aṭṭhakanipātapāḷi 725|style=reference}}
+慧具足（paññāsampadā）是[[paññā]]的成就。《增支部》的《长膝经》（Dīghajāṇusutta）说：“*Katamā ca, byagghapajja, paññāsampadā? Idha, byagghapajja, kulaputto paññavā hoti, udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā. Ayaṃ vuccati, byagghapajja, paññāsampadā*”（虎道，什么是慧具足？虎道，在此，善男子有慧，具有通达生灭的、圣洁的、能洞察的、导向苦的正尽的慧。虎道，这称为慧具足）。{{para|id=91-725|title=aṭṭhakanipātapāḷi 725|style=reference}}
 
 {{toc}}
 

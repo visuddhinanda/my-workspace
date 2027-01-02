@@ -1,7 +1,7 @@
 ---
 word: micchāvāyāma
 meaning: 邪精进
-summary: 邪精进（micchāvāyāma）是八邪性（[[micchatta]]）中的第六，与[[sammāvāyāma]]相对。《法集论》说，在不善心生起时，与之俱起的精进在道支的位置上称为邪精进，其定义与精进根、精进力相同。义注说同一个精进，至于根则称精进根，至于道支则称邪精进，至于力则称精进力。论书在十二道支中列出邪见、[[micchāsaṅkappa]]、邪精进、[[micchāsamādhi]]四种不善道支，复注说邪精进是以此方式转起的精进。经中说邪精进是非法、此岸、有恶果报，以正精进使它灭尽、洗除。
+summary: 邪精进（micchāvāyāma）是八[[micchatta]]中的第六，与[[sammāvāyāma]]相对。《法集论》说，在不善心生起时，与之俱起的精进在道支的位置上称为邪精进，其定义与精进根、精进力相同。义注说同一个精进，至于根则称精进根，至于道支则称邪精进，至于力则称精进力。论书在十二道支中列出邪见、[[micchāsaṅkappa]]、邪精进、[[micchāsamādhi]]四种不善道支，复注说邪精进是以此方式转起的精进。经中说邪精进是非法、此岸、有恶果报，以正精进使它灭尽、洗除。
 quality: draft
 content_type: markdown-e2
 ---
@@ -20,7 +20,7 @@ micchāvāyāma 由 micchā（邪、错误）与 vāyāma（精进、努力）�
 
 ### 论书的定义
 
-《法集论》（Dhammasaṅgaṇī）在《十二不善心》中定义：“*Katamo tasmiṃ samaye micchāvāyāmo hoti? Yo tasmiṃ samaye cetasiko vīriyārambho nikkamo parakkamo uyyāmo vāyāmo ussāho ussoḷhī thāmo dhiti asithilaparakkamatā anikkhittachandatā anikkhittadhuratā dhurasampaggāho vīriyaṃ vīriyindriyaṃ vīriyabalaṃ micchāvāyāmo – ayaṃ tasmiṃ samaye micchāvāyāmo hoti*”（什么是那时的邪精进？凡是那时心所的精进发起、出离、勇进、奋发、努力、勤勉、热忱、坚强、坚持、不松懈的勇进、不舍弃的意欲、不舍弃的责任、担起责任、精进、精进根、精进力、邪精进——这是那时的邪精进）。{{para|id=73-885|title=dhammasaṅgaṇīpāḷi 885|style=reference}}同一组语词也用来定义不善心中的精进根{{para|id=73-878|title=dhammasaṅgaṇīpāḷi 878|style=reference}}、精进力{{para|id=73-887|title=dhammasaṅgaṇīpāḷi 887|style=reference}}与策励（[[paggāha]]）。{{para|id=73-898|title=dhammasaṅgaṇīpāḷi 898|style=reference}}
+《法集论》（Dhammasaṅgaṇī）在《十二不善心》中定义：“*Katamo tasmiṃ samaye micchāvāyāmo hoti? Yo tasmiṃ samaye cetasiko vīriyārambho nikkamo parakkamo uyyāmo vāyāmo ussāho ussoḷhī thāmo dhiti asithilaparakkamatā anikkhittachandatā anikkhittadhuratā dhurasampaggāho vīriyaṃ vīriyindriyaṃ vīriyabalaṃ micchāvāyāmo – ayaṃ tasmiṃ samaye micchāvāyāmo hoti*”（什么是那时的邪精进？凡是那时心所的精进发起、出离、勇进、奋发、努力、勤勉、热忱、坚强、坚持、不松懈的勇进、不舍弃的意欲、不舍弃的责任、担起责任、精进、精进根、精进力、邪精进——这是那时的邪精进）。{{para|id=73-885|title=dhammasaṅgaṇīpāḷi 885|style=reference}}同一组语词也用来定义不善心中的精进根{{para|id=73-878|title=dhammasaṅgaṇīpāḷi 878|style=reference}}、精进力{{para|id=73-887|title=dhammasaṅgaṇīpāḷi 887|style=reference}}与[[paggāha]]。{{para|id=73-898|title=dhammasaṅgaṇīpāḷi 898|style=reference}}
 
 ### 同一精进的四种名称
 
@@ -64,7 +64,7 @@ micchāvāyāma 由 micchā（邪、错误）与 vāyāma（精进、努力）�
 
 《增支部十集·第一退还经》说：“*Micchāvāyāmassa kho pāpako vipāko – diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāvāyāmaṃ pajahati; micchāvāyāmā paccorohati*”（邪精进有恶的果报，在现法与来世都是；他如此思择后，舍弃邪精进，从邪精进中退还）。{{para|id=82-1122|title=dasakanipātapāḷi 1122|style=reference}}第二退还经同。{{para|id=82-1129|title=dasakanipātapāḷi 1129|style=reference}}
 
-《相应部·第一给孤独长者经》中，沙利子对病中的给孤独长者（[[anāthapiṇḍika]]）说：“*Yathārūpena kho, gahapati, micchāvāyāmena samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpo te micchāvāyāmo natthi. Atthi ca kho te, gahapati, sammāvāyāmo*”（居士，无闻凡夫具有那样的邪精进，身坏命终后生于恶处、恶趣、堕处、地狱；你没有那样的邪精进，你有正精进）。{{para|id=171-2192|title=saṃyuttanikāyapāḷi 2192|style=reference}}
+《相应部·第一给孤独长者经》中，沙利子对病中的[[anāthapiṇḍika]]说：“*Yathārūpena kho, gahapati, micchāvāyāmena samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpo te micchāvāyāmo natthi. Atthi ca kho te, gahapati, sammāvāyāmo*”（居士，无闻凡夫具有那样的邪精进，身坏命终后生于恶处、恶趣、堕处、地狱；你没有那样的邪精进，你有正精进）。{{para|id=171-2192|title=saṃyuttanikāyapāḷi 2192|style=reference}}
 
 ### 以正精进对治
 
@@ -74,7 +74,7 @@ micchāvāyāma 由 micchā（邪、错误）与 vāyāma（精进、努力）�
 
 ### 邪精进者
 
-《增支部四集·八支经》说，具邪见……邪精进、邪念、邪定者是非善人（[[asappurisa]]）{{para|id=87-1660|title=catukkanipātapāḷi 1660|style=reference}}；自己邪精进又劝他人邪精进的，是比非善人更坏的人。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部·第一非善人经》同。{{para|id=171-110|title=saṃyuttanikāyapāḷi 110|style=reference}}两部《第二道经》也有同样的列举。{{para|id=87-1713|title=catukkanipātapāḷi 1713|style=reference}}{{para|id=87-1740|title=catukkanipātapāḷi 1740|style=reference}}《增支部十集·应亲近经》说，具邪精进等十法的人不应亲近。{{para|id=82-1213|title=dasakanipātapāḷi 1213|style=reference}}《增支部五集·邪精进经》（Micchāvāyāmasutta）说，具五法的比库尼如被投入地狱，其中两法是“*micchāvāyāmā ca hoti, micchāsatinī ca*”（是邪精进者，是邪念者）。{{para|id=88-842|title=pañcakanipātapāḷi 842|style=reference}}
+《增支部四集·八支经》说，具邪见……邪精进、邪念、邪定者是[[asappurisa]]{{para|id=87-1660|title=catukkanipātapāḷi 1660|style=reference}}；自己邪精进又劝他人邪精进的，是比非善人更坏的人。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部·第一非善人经》同。{{para|id=171-110|title=saṃyuttanikāyapāḷi 110|style=reference}}两部《第二道经》也有同样的列举。{{para|id=87-1713|title=catukkanipātapāḷi 1713|style=reference}}{{para|id=87-1740|title=catukkanipātapāḷi 1740|style=reference}}《增支部十集·应亲近经》说，具邪精进等十法的人不应亲近。{{para|id=82-1213|title=dasakanipātapāḷi 1213|style=reference}}《增支部五集·邪精进经》（Micchāvāyāmasutta）说，具五法的比库尼如被投入地狱，其中两法是“*micchāvāyāmā ca hoti, micchāsatinī ca*”（是邪精进者，是邪念者）。{{para|id=88-842|title=pañcakanipātapāḷi 842|style=reference}}
 
 《中部·地生经》（[[bhūmijasutta]]）说，邪精进等的沙门婆罗门，无论有无期望而修梵行，都不能得果：“*ye hi keci samaṇā vā brāhmaṇā vā micchādiṭṭhino micchāsaṅkappā micchāvācā micchākammantā micchāājīvā micchāvāyāmā micchāsatī micchāsamādhino te āsañcepi karitvā brahmacariyaṃ caranti, abhabbā phalassa adhigamāya*”（凡是邪见……邪精进、邪念、邪定的沙门婆罗门，即使怀着期望修梵行，也不能得果）。{{para|id=166-642|title=majjhimanikāyapāḷi 642|style=reference}}《结集问答》也复述了这段经文。{{para|id=40-642|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 642|style=reference}}《长部·弊宿经》{{para|id=94-1545|title=dīghanikāyapāḷi 1545|style=reference}}与《增支部八集·田经》{{para|id=91-395|title=aṭṭhakanipātapāḷi 395|style=reference}}说，布施给具八邪支的人，不得大果。《增支部十集·种子经》以苦种为喻，说邪见……邪精进……邪解脱者“*yañca kāyakammaṃ yathādiṭṭhi samattaṃ samādinnaṃ*”（凡依其见所圆满受持的身业），以及口业、意业〔所导致的结果〕。{{para|id=82-976|title=dasakanipātapāḷi 976|style=reference}}{{para|id=82-977|title=dasakanipātapāḷi 977|style=reference}}
 

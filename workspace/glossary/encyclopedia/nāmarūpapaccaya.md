@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-名色缘（nāmarūpapaccaya）是由名色（[[nāmarūpa]]）与缘（paccaya）组成的复合词，在缘起公式中多以夺格 nāmarūpapaccayā（以名色为缘）出现，接在“识缘名色”之后，引出“名色缘六处”（nāmarūpapaccayā saḷāyatanaṃ）。在《大因缘经》等经中，它也用于“名色缘识”“名色缘触”两句。
+名色缘（nāmarūpapaccaya）是由[[nāmarūpa]]与缘（paccaya）组成的复合词，在缘起公式中多以夺格 nāmarūpapaccayā（以名色为缘）出现，接在“识缘名色”之后，引出“名色缘六处”（nāmarūpapaccayā saḷāyatanaṃ）。在《大因缘经》等经中，它也用于“名色缘识”“名色缘触”两句。
 
 {{toc}}
 

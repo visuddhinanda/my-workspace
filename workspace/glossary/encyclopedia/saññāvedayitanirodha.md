@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-想受灭（saññāvedayitanirodha）是想（[[saññā]]）与受（vedanā）的灭，经中指修行者超越[[nevasaññānāsaññāyatana]]（非想非非想处）之后所进入、心与心所暂时都不转起的定。注释书多称为灭尽定（nirodhasamāpatti）。
+想受灭（saññāvedayitanirodha）是[[saññā]]与受（vedanā）的灭，经中指修行者超越[[nevasaññānāsaññāyatana]]（非想非非想处）之后所进入、心与心所暂时都不转起的定。注释书多称为灭尽定（nirodhasamāpatti）。
 
 {{toc}}
 
@@ -80,7 +80,7 @@ saññāvedayitanirodha 由 saññā（想）、vedayita（所受、受）与 ni
 
 《论事》记载关于想受灭的几项争论。有人认为入想受灭者可能死亡，论主反问：“*Atthi saññāvedayitanirodhaṃ samāpannassa māraṇantiyo phasso, māraṇantiyā vedanā*”（入想受灭者有临终之触、临终之受吗？）{{para|id=77-2800|title=kathāvatthupāḷi 2800|style=reference}}；“*Atthi saññāvedayitanirodhaṃ samāpannassa phasso vedanā saññā cetanā cittanti?*”（入想受灭者有触、受、想、思、心吗？）{{para|id=77-2801|title=kathāvatthupāḷi 2801|style=reference}}；“*Saññāvedayitanirodhaṃ samāpannassa kāye visaṃ kameyya, satthaṃ kameyya, aggi kameyyāti?*”（毒、刀、火能侵入入想受灭者的身体吗？）{{para|id=77-2802|title=kathāvatthupāḷi 2802|style=reference}}{{para|id=77-2803|title=kathāvatthupāḷi 2803|style=reference}}反方则被问：“*Atthi so niyāmo yena niyāmena niyato saññāvedayitanirodhaṃ samāpanno na kālaṃ kareyyāti?*”（是否有某种决定性，使入想受灭者决定不会死？）{{para|id=77-2804|title=kathāvatthupāḷi 2804|style=reference}}
 
-又有人认为想受灭是引向无想有情（[[asaññasatta]]）的定，论主反驳：入想受灭者没有无贪、无瞋、无痴诸善根与信、精进、念、定、慧{{para|id=77-2809|title=kathāvatthupāḷi 2809|style=reference}}，也没有触、受、想、思、心，{{para|id=77-2810|title=kathāvatthupāḷi 2810|style=reference}}并问：“*Ye keci saññāvedayitanirodhaṃ samāpajjanti, sabbe te asaññasattupikāti?*”（凡入想受灭者，都会趋向无想有情吗？）{{para|id=77-2811|title=kathāvatthupāḷi 2811|style=reference}}该品总结所论诸项，包括“*saññāvedayitanirodhasamāpatti lokuttarā, saññāvedayitanirodhasamāpatti lokiyā*”（想受灭定是出世间的、想受灭定是世间的）等异说。{{para|id=77-2832|title=kathāvatthupāḷi 2832|style=reference}}
+又有人认为想受灭是引向[[asaññasatta]]的定，论主反驳：入想受灭者没有无贪、无瞋、无痴诸善根与信、精进、念、定、慧{{para|id=77-2809|title=kathāvatthupāḷi 2809|style=reference}}，也没有触、受、想、思、心，{{para|id=77-2810|title=kathāvatthupāḷi 2810|style=reference}}并问：“*Ye keci saññāvedayitanirodhaṃ samāpajjanti, sabbe te asaññasattupikāti?*”（凡入想受灭者，都会趋向无想有情吗？）{{para|id=77-2811|title=kathāvatthupāḷi 2811|style=reference}}该品总结所论诸项，包括“*saññāvedayitanirodhasamāpatti lokuttarā, saññāvedayitanirodhasamāpatti lokiyā*”（想受灭定是出世间的、想受灭定是世间的）等异说。{{para|id=77-2832|title=kathāvatthupāḷi 2832|style=reference}}
 
 ## 能否生于天界后再入
 

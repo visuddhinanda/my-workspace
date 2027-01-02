@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-法随观（dhammānupassanā）是四念处（[[satipaṭṭhāna]]）的第四种，即在诸法上随观诸法，排在身随观（[[kāyānupassanā]]）、受随观（[[vedanānupassanā]]）、心随观（[[cittānupassanā]]）之后。《长部·大念处经》以“在诸法上随观诸法而住”开始讲述：“*Kathañca pana , bhikkhave , bhikkhu dhammesu dhammānupassī viharati ? Idha , bhikkhave , bhikkhu dhammesu dhammānupassī viharati pañcasu nīvaraṇesu*”（诸比库，比库如何在诸法上随观诸法而住？诸比库，在此，比库在五盖之法上随观诸法而住）。{{para|id=94-1384|title=dīghanikāyapāḷi 1384|style=reference}}
+法随观（dhammānupassanā）是四[[satipaṭṭhāna]]的第四种，即在诸法上随观诸法，排在[[kāyānupassanā]]、[[vedanānupassanā]]、[[cittānupassanā]]之后。《长部·大念处经》以“在诸法上随观诸法而住”开始讲述：“*Kathañca pana , bhikkhave , bhikkhu dhammesu dhammānupassī viharati ? Idha , bhikkhave , bhikkhu dhammesu dhammānupassī viharati pañcasu nīvaraṇesu*”（诸比库，比库如何在诸法上随观诸法而住？诸比库，在此，比库在五盖之法上随观诸法而住）。{{para|id=94-1384|title=dīghanikāyapāḷi 1384|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ dhammānupassanā 由 dhamma（法）与 anupassanā（随观）组成。《胜�
 
 ## 对治“我”的颠倒
 
-义注以四颠倒（[[vipallāsa]]）配四念处，法随观对治“法是我”的颠倒。《分别论义注》说：“*Dhammesu ‘ attā ’ ti vipallāsappahānā dhammapariggāhikā sati maggena samijjhatīti dhammānupassanā nāma*”（由于断除诸法上“是我”的颠倒，摄取诸法的念以道而成就，故名法随观）。{{para|id=97-1365|title=vibhaṅga-aṭṭhakathā 1365|style=reference}}《大义释义注》所说相同{{para|id=118-187|title=mahāniddesa-aṭṭhakathā 187|style=reference}}。
+义注以四[[vipallāsa]]配四念处，法随观对治“法是我”的颠倒。《分别论义注》说：“*Dhammesu ‘ attā ’ ti vipallāsappahānā dhammapariggāhikā sati maggena samijjhatīti dhammānupassanā nāma*”（由于断除诸法上“是我”的颠倒，摄取诸法的念以道而成就，故名法随观）。{{para|id=97-1365|title=vibhaṅga-aṭṭhakathā 1365|style=reference}}《大义释义注》所说相同{{para|id=118-187|title=mahāniddesa-aṭṭhakathā 187|style=reference}}。
 
 《导论义注》说：“*Tathā dhammānupassanā visesato anattasaññāti*”（同样，法随观特别是无我想）。{{para|id=121-553|title=nettippakaraṇa-aṭṭhakathā 553|style=reference}}
 

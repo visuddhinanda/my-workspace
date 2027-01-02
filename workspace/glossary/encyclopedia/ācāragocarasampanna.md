@@ -1,7 +1,7 @@
 ---
 word: ācāragocarasampanna
 meaning: 具足正行与行处
-summary: 具足正行与行处（ācāragocarasampanna）是经中描述持戒[[bhikkhu]]的定型句“住于[[pātimokkhasaṃvara]]，[[ācāragocarasampanna]]，于微小[[vajja]]见怖畏，受持学习诸[[sikkhāpada]]”中的一语。《分别论》逐一解释：身、语、身语[[avītikkama]]，一切[[sīlasaṃvara]]，以及不以[[veḷudāna]]、送花果等佛陀所斥的[[micchājīvā]]谋生，是正行（[[ācāra]]）；不以妓女、寡妇、大龄少女、[[paṇḍaka]]、[[bhikkhunī]]、酒馆为行处，不与国王大臣、[[titthiya]]及[[titthiyasāvaka]]作不随顺的交往，而亲近有信、有净信的[[kula]]，是行处（[[gocara@律学]]）。《清净道论》另把正行说为对[[thera]]的恭敬与威仪，把行处分为亲依止、守护、系缚三种。义注说这一语表明的是[[pātimokkhasaṃvara]]与上位功德的助缘。经中常把它列为[[bhikkhu]]的基本资格，如十种作依怙法、受持断事的资格、授达上的资格等。
+summary: 具足正行与行处（ācāragocarasampanna）是经中描述持戒[[bhikkhu]]的定型句“住于[[pātimokkhasaṃvara]]，[[ācāragocarasampanna]]，于微小[[vajja]]见怖畏，受持学习诸[[sikkhāpada]]”中的一语。《分别论》逐一解释：身、语、身语[[avītikkama]]，一切[[sīlasaṃvara]]，以及不以[[veḷudāna]]、送花果等佛陀所斥的[[micchājīvā]]谋生，是[[ācāra]]；不以妓女、寡妇、大龄少女、[[paṇḍaka]]、[[bhikkhunī]]、酒馆为行处，不与国王大臣、[[titthiya]]及[[titthiyasāvaka]]作不随顺的交往，而亲近有信、有净信的[[kula]]，是[[gocara@律学]]。《清净道论》另把正行说为对[[thera]]的恭敬与威仪，把行处分为亲依止、守护、系缚三种。义注说这一语表明的是[[pātimokkhasaṃvara]]与上位功德的助缘。经中常把它列为[[bhikkhu]]的基本资格，如十种作依怙法、受持断事的资格、授达上的资格等。
 quality: draft
 content_type: markdown-e2
 ---

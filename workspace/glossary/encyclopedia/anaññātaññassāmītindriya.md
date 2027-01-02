@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-未知当知根（anaññātaññassāmītindriya）是三种出世间的根（[[indriya]]）之一，指[[sotāpattimagga]]刹那的慧。{{para|id=171-1223|title=saṃyuttanikāyapāḷi 1223|style=reference}}{{para|id=105-746|title=sumaṅgalavilāsinī 746|style=reference}}
+未知当知根（anaññātaññassāmītindriya）是三种出世间的[[indriya]]之一，指[[sotāpattimagga]]刹那的慧。{{para|id=171-1223|title=saṃyuttanikāyapāḷi 1223|style=reference}}{{para|id=105-746|title=sumaṅgalavilāsinī 746|style=reference}}
 
 {{toc}}
 

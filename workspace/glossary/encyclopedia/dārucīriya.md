@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-巴希亚木衣（dārucīriya）是佛陀的弟子巴希亚（[[bāhiya]]）的称号，以证悟迅速著称。《增支部·一集·第一品》说：“*Khippābhiññānaṃ yadidaṃ bāhiyo dārucīriyo*”（〔我的比库弟子中〕证悟最速者第一，即巴希亚木衣）。{{para|id=84-196|title=ekakanipātapāḷi 196|style=reference}}
+巴希亚木衣（dārucīriya）是佛陀的弟子[[bāhiya]]的称号，以证悟迅速著称。《增支部·一集·第一品》说：“*Khippābhiññānaṃ yadidaṃ bāhiyo dārucīriyo*”（〔我的比库弟子中〕证悟最速者第一，即巴希亚木衣）。{{para|id=84-196|title=ekakanipātapāḷi 196|style=reference}}
 
 {{toc}}
 
@@ -20,13 +20,13 @@ content_type: markdown-e2
 
 ### 前世
 
-义注说，在迦叶佛的教法衰微时，七位比库立誓在教法未灭之前为自己建立依处，用梯子登上一座山后把梯子推倒，在山上修沙门法；其中的上座一夜就证得阿拉汉。{{para|id=123-291|title=udāna-aṭṭhakathā 291|style=reference}}另一位证得不来果，生于梵天界。{{para|id=123-292|title=udāna-aṭṭhakathā 292|style=reference}}其余五人未能证得殊胜，命终生于天界，在今佛时代分别成为布古萨帝（[[pukkusāti]]）王、童子迦叶、巴希亚木衣、达巴末罗子（[[dabba]]）与游方者萨毗亚（[[sabhiya]]）。{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}{{para|id=107-3459|title=apadāna-aṭṭhakathā 3459|style=reference}}
+义注说，在迦叶佛的教法衰微时，七位比库立誓在教法未灭之前为自己建立依处，用梯子登上一座山后把梯子推倒，在山上修沙门法；其中的上座一夜就证得阿拉汉。{{para|id=123-291|title=udāna-aṭṭhakathā 291|style=reference}}另一位证得不来果，生于梵天界。{{para|id=123-292|title=udāna-aṭṭhakathā 292|style=reference}}其余五人未能证得殊胜，命终生于天界，在今佛时代分别成为[[pukkusāti]]王、童子迦叶、巴希亚木衣、[[dabba]]与游方者[[sabhiya]]。{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}{{para|id=107-3459|title=apadāna-aṭṭhakathā 3459|style=reference}}
 
 《法句义注》与《自说义注》另说，过去有四位长者子与一位名妓在园中游乐后，为夺她的钱财与饰物而杀了她；她临死发愿，转生为母夜叉，在数百世中化身为牛杀害这四人，巴希亚木衣是其中之一。{{para|id=122-1388|title=dhammapada-aṭṭhakathā 1388|style=reference}}{{para|id=123-1150|title=udāna-aṭṭhakathā 1150|style=reference}}
 
 ### 船难与“木衣”
 
-《自说义注》说，巴希亚第八次载货要去金地（[[suvaṇṇabhūmi]]）时，船在海中沉没，众人都被鱼鳖所食，他抱着一块船板漂到岸边，赤身上岸，因羞愧躲进灌木丛中，割取阿卡草茎，用树皮缠绕，做成衣服；也有人说他是把木板穿孔、用树皮编缀成衣，“*Evaṃ sabbathāpi dārumayacīradhāritāya “ dārucīriyo ” ti*”（无论哪一种说法，都因为他穿着木做的衣，所以称为“木衣”）。{{para|id=123-284|title=udāna-aṭṭhakathā 284|style=reference}}《譬喻义注》说他出身苏帕拉咖港口的商人家庭，船难后七天才抱着木板漂上苏帕拉咖的岸边，用枯木枝缠上树皮作衣，从神庙中取了一只钵进城。{{para|id=107-3459|title=apadāna-aṭṭhakathā 3459|style=reference}}
+《自说义注》说，巴希亚第八次载货要去[[suvaṇṇabhūmi]]时，船在海中沉没，众人都被鱼鳖所食，他抱着一块船板漂到岸边，赤身上岸，因羞愧躲进灌木丛中，割取阿卡草茎，用树皮缠绕，做成衣服；也有人说他是把木板穿孔、用树皮编缀成衣，“*Evaṃ sabbathāpi dārumayacīradhāritāya “ dārucīriyo ” ti*”（无论哪一种说法，都因为他穿着木做的衣，所以称为“木衣”）。{{para|id=123-284|title=udāna-aṭṭhakathā 284|style=reference}}《譬喻义注》说他出身苏帕拉咖港口的商人家庭，船难后七天才抱着木板漂上苏帕拉咖的岸边，用枯木枝缠上树皮作衣，从神庙中取了一只钵进城。{{para|id=107-3459|title=apadāna-aṭṭhakathā 3459|style=reference}}
 
 ### 被奉为阿拉汉
 

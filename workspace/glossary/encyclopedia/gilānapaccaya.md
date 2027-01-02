@@ -34,7 +34,7 @@ gilānapaccaya 由 gilāna（病人）与 paccaya（资具、缘）组成。《�
 
 - **随所得**：“*Idha pana bhikkhu bhesajjaṃ labhati lūkhaṃ vā paṇītaṃ vā, so yaṃ labhati, teneva santussati, aññaṃ na pattheti, labhantopi na gaṇhāti, ayamassa gilānapaccaye yathālābhasantoso*”（在此，比库得到药，或粗或精，得到什么就以此知足，不求别的，即使得到也不取，这是他在病者资具上的随所得知足）。
 - **随力**：需要油却得到糖蜜的，把糖蜜给同伴比库，从他那里取油或另外寻求来作药，仍是知足。
-- **随相宜**：一个容器里放着尿浸诃梨勒（[[muttaharītaka]]），另一个放着四甜药，若用其中任何一种都能治病，他想到尿浸诃梨勒是诸佛等所称赞的，便拒绝四甜药，以尿浸诃梨勒作药，“*paramasantuṭṭhova hoti, ayamassa gilānapaccaye yathāsāruppasantoso*”（是最知足的，这是他在病者资具上的随相宜知足）。{{para|id=130-2012|title=papañcasūdanī 2012|style=reference}}
+- **随相宜**：一个容器里放着[[muttaharītaka]]，另一个放着四甜药，若用其中任何一种都能治病，他想到尿浸诃梨勒是诸佛等所称赞的，便拒绝四甜药，以尿浸诃梨勒作药，“*paramasantuṭṭhova hoti, ayamassa gilānapaccaye yathāsāruppasantoso*”（是最知足的，这是他在病者资具上的随相宜知足）。{{para|id=130-2012|title=papañcasūdanī 2012|style=reference}}
 
 同样的三分法见于《长部义注》（[[sumaṅgalavilāsinī]]）{{para|id=103-897|title=sumaṅgalavilāsinī 897|style=reference}}{{para|id=103-898|title=sumaṅgalavilāsinī 898|style=reference}}、《满足希求》（[[manorathapūraṇī]]）{{para|id=99-311|title=manorathapūraṇī 311|style=reference}}{{para|id=99-312|title=manorathapūraṇī 312|style=reference}}、《显扬心髓》（[[sāratthappakāsinī]]）{{para|id=134-657|title=sāratthappakāsinī 657|style=reference}}、《大义释义注》{{para|id=118-1246|title=mahāniddesa-aṭṭhakathā 1246|style=reference}}{{para|id=118-1247|title=mahāniddesa-aṭṭhakathā 1247|style=reference}}、《精义明灯》（[[sāratthadīpanīṭīkā]]）{{para|id=205-77|title=sāratthadīpanī-ṭīkā 77|style=reference}}、《小诵义注》（Khuddakapāṭha-aṭṭhakathā）{{para|id=116-705|title=khuddakapāṭha-aṭṭhakathā 705|style=reference}}、《经集义注》{{para|id=125-1333|title=suttanipāta-aṭṭhakathā 1333|style=reference}}、《自说义注》（Udāna-aṭṭhakathā）{{para|id=123-880|title=udāna-aṭṭhakathā 880|style=reference}}与《增支部九集复注》（Navakanipāta-ṭīkā）。{{para|id=184-331|title=navakanipāta-ṭīkā 331|style=reference}}
 
@@ -46,7 +46,7 @@ gilānapaccaya 由 gilāna（病人）与 paccaya（资具、缘）组成。《�
 
 ### 可以开口求取
 
-律注对四资具的求取规定不同。《一切善见律注》在《造房学处》的注中说，衣与钵食两种资具上，乞求等全都不可；住处上只是不可直接乞求，迂回说（[[parikathā]]）、暗示与示相（[[nimittakamma]]）都可以；“*Gilānapaccaye pana viññattipi vaṭṭati, pageva parikathādīni*”（在病者资具上，乞求也是可以的，迂回说等就更不用说了）。{{para|id=138-2251|title=samantapāsādikā 2251|style=reference}}《律摄》（[[vinayasaṅgaha]]）所说全同{{para|id=208-74|title=vinayasaṅgaha-aṭṭhakathā 74|style=reference}}；《精义明灯》说这是“*gilānapaccaye viññattiādikaṃ sabbampi vaṭṭatīti*”（在病者资具上乞求等一切都可以）{{para|id=205-1248|title=sāratthadīpanī-ṭīkā 1248|style=reference}}，《律庄严复注》亦同{{para|id=211-325|title=vinayālaṅkāra-ṭīkā 325|style=reference}}；《律庄严复注》在《入雨安居抉择》中也说：“*Gilānapaccaye sabbampi vaṭṭati*”（在病者资具上一切都可以）。{{para|id=211-1164|title=vinayālaṅkāra-ṭīkā 1164|style=reference}}《律抉择复注》（Vinayavinicchaya-ṭīkā）从偈文推出同样的结论{{para|id=201-828|title=vinayavinicchaya-ṭīkā 828|style=reference}}，并说其余也应如此理解。{{para|id=201-829|title=vinayavinicchaya-ṭīkā 829|style=reference}}《戒训精要》的两部复注都把偈中的“其余”解释为“*gilānapaccaye*”（在病者资具上）。{{para|id=203-2156|title=khuddasikkhā 2156|style=reference}}{{para|id=203-2895|title=khuddasikkhā 2895|style=reference}}
+律注对四资具的求取规定不同。《一切善见律注》在《造房学处》的注中说，衣与钵食两种资具上，乞求等全都不可；住处上只是不可直接乞求，[[parikathā]]、暗示与[[nimittakamma]]都可以；“*Gilānapaccaye pana viññattipi vaṭṭati, pageva parikathādīni*”（在病者资具上，乞求也是可以的，迂回说等就更不用说了）。{{para|id=138-2251|title=samantapāsādikā 2251|style=reference}}《律摄》（[[vinayasaṅgaha]]）所说全同{{para|id=208-74|title=vinayasaṅgaha-aṭṭhakathā 74|style=reference}}；《精义明灯》说这是“*gilānapaccaye viññattiādikaṃ sabbampi vaṭṭatīti*”（在病者资具上乞求等一切都可以）{{para|id=205-1248|title=sāratthadīpanī-ṭīkā 1248|style=reference}}，《律庄严复注》亦同{{para|id=211-325|title=vinayālaṅkāra-ṭīkā 325|style=reference}}；《律庄严复注》在《入雨安居抉择》中也说：“*Gilānapaccaye sabbampi vaṭṭati*”（在病者资具上一切都可以）。{{para|id=211-1164|title=vinayālaṅkāra-ṭīkā 1164|style=reference}}《律抉择复注》（Vinayavinicchaya-ṭīkā）从偈文推出同样的结论{{para|id=201-828|title=vinayavinicchaya-ṭīkā 828|style=reference}}，并说其余也应如此理解。{{para|id=201-829|title=vinayavinicchaya-ṭīkā 829|style=reference}}《戒训精要》的两部复注都把偈中的“其余”解释为“*gilānapaccaye*”（在病者资具上）。{{para|id=203-2156|title=khuddasikkhā 2156|style=reference}}{{para|id=203-2895|title=khuddasikkhā 2895|style=reference}}
 
 ### 施物的转用
 
@@ -60,7 +60,7 @@ gilānapaccaya 由 gilāna（病人）与 paccaya（资具、缘）组成。《�
 
 ## 事例
 
-《满足希求》解释“多受请而受用资具”时，为四资具各举一位长老：衣如巴古拉（Bākula）长老，钵食如西瓦利（Sīvali）长老，住处如阿难（[[ānanda]]）长老，“*Gilānapaccayaṃ pilindavacchathero viya*”（病者资具如毕陵伽婆蹉长老（[[pilindavaccha]]））。{{para|id=100-1339|title=manorathapūraṇī 1339|style=reference}}《增支部复注》解释说：“*Tenetaṃ vuttaṃ “gilānapaccayaṃ pilindavacchatthero viyā” ti*”（所以说“病者资具如毕陵伽婆蹉长老”）。{{para|id=182-1522|title=catukkanipāta-ṭīkā 1522|style=reference}}
+《满足希求》解释“多受请而受用资具”时，为四资具各举一位长老：衣如巴古拉（Bākula）长老，钵食如西瓦利（Sīvali）长老，住处如[[ānanda]]长老，“*Gilānapaccayaṃ pilindavacchathero viya*”（病者资具如[[pilindavaccha]]长老）。{{para|id=100-1339|title=manorathapūraṇī 1339|style=reference}}《增支部复注》解释说：“*Tenetaṃ vuttaṃ “gilānapaccayaṃ pilindavacchatthero viyā” ti*”（所以说“病者资具如毕陵伽婆蹉长老”）。{{para|id=182-1522|title=catukkanipāta-ṭīkā 1522|style=reference}}
 
 《精义明灯》在《第三结集》注中记载，孔塔子帝沙（Kontaputtatissa）长老患腹风病，弟弟苏密多（Sumitta）长老问需要什么，他说需要一捧酥，但拒绝向国王报告、拒绝〔国王供给的〕病者资具，也不许午后专为求酥而行，只许在乞食时随缘求取；弟弟没有乞到，长老因此病而去世。{{para|id=204-566|title=sāratthadīpanī-ṭīkā 566|style=reference}}注中引用的偈说：“*Rañño nivedanaṃ thero, gilānapaccayepi ca*”（长老〔拒绝了〕向国王报告，在病者资具上也……）。{{para|id=204-569|title=sāratthadīpanī-ṭīkā 569|style=reference}}
 

@@ -60,7 +60,7 @@ paramparabhojana 由 parampara（一个接一个、辗转）与 bhojana（[[bhoj
 
 ## 与稠粥的关系
 
-律藏《药犍度》中，对在别处受请后吃另一人的稠粥（[[bhojjayāgu]]）者，佛陀说应“*yathādhammo kāretabbo*”（依法处置）。《一切善见律注》解释：“*paramparabhojanena kāretabbo , bhojjayāguyā hi pavāraṇā hotī*”（应依展转食处置，因为稠粥会引起拒食）。{{para|id=140-660|title=samantapāsādikā 660|style=reference}}《律庄严复注》引此条：“*Na , bhikkhave , aññatra nimantitena aññassa bhojjayāgu paribhuñjitabbā , yo paribhuñjeyya , yathādhammo kāretabbo*”（诸比库，在一处受请者不应吃另一人的稠粥；吃者应依法处置），并说依此“*tathā bhuñjantassa paramparabhojanasikkhāpadena āpatti hoti*”（如此吃的人，依展转食学处犯戒）。{{para|id=211-2311|title=vinayālaṅkāra-ṭīkā 2311|style=reference}}《精义明灯》说明：拒绝稠粥同样构成拒食，所以“*bhojjayāgupi odanagatikāyevā*”（稠粥也与饭同类）。{{para|id=206-1495|title=sāratthadīpanī-ṭīkā 1495|style=reference}}
+律藏《药犍度》中，对在别处受请后吃另一人的[[bhojjayāgu]]者，佛陀说应“*yathādhammo kāretabbo*”（依法处置）。《一切善见律注》解释：“*paramparabhojanena kāretabbo , bhojjayāguyā hi pavāraṇā hotī*”（应依展转食处置，因为稠粥会引起拒食）。{{para|id=140-660|title=samantapāsādikā 660|style=reference}}《律庄严复注》引此条：“*Na , bhikkhave , aññatra nimantitena aññassa bhojjayāgu paribhuñjitabbā , yo paribhuñjeyya , yathādhammo kāretabbo*”（诸比库，在一处受请者不应吃另一人的稠粥；吃者应依法处置），并说依此“*tathā bhuñjantassa paramparabhojanasikkhāpadena āpatti hoti*”（如此吃的人，依展转食学处犯戒）。{{para|id=211-2311|title=vinayālaṅkāra-ṭīkā 2311|style=reference}}《精义明灯》说明：拒绝稠粥同样构成拒食，所以“*bhojjayāgupi odanagatikāyevā*”（稠粥也与饭同类）。{{para|id=206-1495|title=sāratthadīpanī-ṭīkā 1495|style=reference}}
 
 《金刚觉复注》对这条经文有较长的讨论，认为世尊说“依法处置”，是要把最初制定的学处理解为“*aññanimantanato laddhabhojanameva bhuñjantassa āpatti , netaranti*”（只有吃从别处受请所得的食物才犯，其余不犯），并认为此后不犯的情形中才列入常食等。{{para|id=209-2122|title=vajirabuddhi-ṭīkā 2122|style=reference}}同书又记载有些老师的看法：那些比库明知依展转食学处不可吃他人之食，却因稠粥是另外开许的，以为可以吃。{{para|id=209-2123|title=vajirabuddhi-ṭīkā 2123|style=reference}}
 

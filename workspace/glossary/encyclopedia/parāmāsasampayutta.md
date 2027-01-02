@@ -1,12 +1,12 @@
 ---
 word: parāmāsasampayutta
 meaning: 与执取相应
-summary: 与执取相应（parāmāsasampayutta）是阿毗达摩论母“执取组”（parāmāsagocchaka）中的一个分类名目，与“与执取不相应”（[[parāmāsavippayutta]]）成对。此处的执取（[[parāmāsa]]）即邪见。《法集论》的义释品界定：四种邪见相应的心生起时，除去其中生起的执取本身，其余诸法就是与执取相应的法。注释书据此说明：邪见本身不能说与执取相应，慢、瞋、嫉、悭、恶作、疑与一切善、无记法都只与执取不相应。《分别论》以此名目判别蕴、处、界、谛，《发趣论》则以二十四缘逐一论述与执取相应法和与执取不相应法之间的缘起关系。
+summary: 与执取相应（parāmāsasampayutta）是阿毗达摩论母“执取组”（parāmāsagocchaka）中的一个分类名目，与“与执取不相应”（[[parāmāsavippayutta]]）成对。此处的[[parāmāsa]]即邪见。《法集论》的义释品界定：四种邪见相应的心生起时，除去其中生起的执取本身，其余诸法就是与执取相应的法。注释书据此说明：邪见本身不能说与执取相应，慢、瞋、嫉、悭、恶作、疑与一切善、无记法都只与执取不相应。《分别论》以此名目判别蕴、处、界、谛，《发趣论》则以二十四缘逐一论述与执取相应法和与执取不相应法之间的缘起关系。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-与执取相应（parāmāsasampayutta）是阿毗达摩二法论母中“执取组”的名目之一。《法集论》论母列出：“*parāmāsasampayuttā dhammā*”（与执取相应的法）。{{para|id=73-193|title=dhammasaṅgaṇīpāḷi 193|style=reference}}这里的执取（[[parāmāsa]]）指邪见，“与执取相应”就是与邪见俱起而相应。语料中常见词形有 parāmāsasampayutto、parāmāsasampayuttā、parāmāsasampayuttassa 等，几乎全部出自论藏。
+与执取相应（parāmāsasampayutta）是阿毗达摩二法论母中“执取组”的名目之一。《法集论》论母列出：“*parāmāsasampayuttā dhammā*”（与执取相应的法）。{{para|id=73-193|title=dhammasaṅgaṇīpāḷi 193|style=reference}}这里的[[parāmāsa]]指邪见，“与执取相应”就是与邪见俱起而相应。语料中常见词形有 parāmāsasampayutto、parāmāsasampayuttā、parāmāsasampayuttassa 等，几乎全部出自论藏。
 
 {{toc}}
 

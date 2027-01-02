@@ -1,12 +1,12 @@
 ---
 word: sotāpattimagga
 meaning: 入流道
-summary: 入流道（sotāpattimagga）是四出世间道中的第一道，证得它的人在下一刹那成为入流者（[[sotāpanna]]），证得入流果（[[sotāpattiphala]]）。注释书解作“入于〔道之〕流，即是入流；入流即是道”。入流道最先见到涅槃，所以在“见所断”等分类中被称为“见”（dassana）。它断除身见、疑、戒禁取三结，以及嫉、悭；按心来说断除四种见相应心与疑俱心。注释书说它关闭一切恶趣之门，使入流者除七有之外不再于无始轮回中受生。
+summary: 入流道（sotāpattimagga）是四出世间道中的第一道，证得它的人在下一刹那成为[[sotāpanna]]，证得[[sotāpattiphala]]。注释书解作“入于〔道之〕流，即是入流；入流即是道”。入流道最先见到涅槃，所以在“见所断”等分类中被称为“见”（dassana）。它断除身见、疑、戒禁取三结，以及嫉、悭；按心来说断除四种见相应心与疑俱心。注释书说它关闭一切恶趣之门，使入流者除七有之外不再于无始轮回中受生。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-入流道（sotāpattimagga）是出世间的四道之首，其后依次是一来道（[[sakadāgāmimagga]]）、不来道（[[anāgāmimagga]]）与阿拉汉道（[[arahattamagga]]）。正处于此道刹那的人称为入流道者，道刹那之后即成为入流者（[[sotāpanna]]）。
+入流道（sotāpattimagga）是出世间的四道之首，其后依次是[[sakadāgāmimagga]]、[[anāgāmimagga]]与[[arahattamagga]]。正处于此道刹那的人称为入流道者，道刹那之后即成为[[sotāpanna]]。
 
 {{toc}}
 
@@ -18,11 +18,11 @@ content_type: markdown-e2
 
 ## 名为“见”
 
-论母“见所断法”中的“见”就是入流道。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*dassanaṃ nāma sotāpattimaggo; tena pahātabbāti attho. ‘ Kasmā pana sotāpattimaggo dassanaṃ nāma jāto ’ ti? ‘ Paṭhamaṃ nibbānadassanato ’*”（“见”就是入流道，“见所断”即由它断除之义。“为什么入流道名为见？”“因为它最先见到涅槃。”）；种姓（[[gotrabhu]]）虽然更早见到涅槃，却“*disvāpi kattabbakiccaṃ pana na karoti, saṃyojanānaṃ appahānato*”（见到了却不做应做之事，因为不断诸结）。{{para|id=96-2244|title=dhammasaṅgaṇī-aṭṭhakathā 2244|style=reference}}
+论母“见所断法”中的“见”就是入流道。[[dhammasaṅgaṇīaṭṭhakathā]]说：“*dassanaṃ nāma sotāpattimaggo; tena pahātabbāti attho. ‘ Kasmā pana sotāpattimaggo dassanaṃ nāma jāto ’ ti? ‘ Paṭhamaṃ nibbānadassanato ’*”（“见”就是入流道，“见所断”即由它断除之义。“为什么入流道名为见？”“因为它最先见到涅槃。”）；[[gotrabhu]]虽然更早见到涅槃，却“*disvāpi kattabbakiccaṃ pana na karoti, saṃyojanānaṃ appahānato*”（见到了却不做应做之事，因为不断诸结）。{{para|id=96-2244|title=dhammasaṅgaṇī-aṭṭhakathā 2244|style=reference}}
 
 ## 所断的烦恼
 
-[[dhammasaṅgaṇīaṭṭhakathā]]按道的次第列出十结（[[saṃyojana]]）的断除：“*Maggapaṭipāṭiyā diṭṭhivicikicchāsīlabbataparāmāsaissāmacchariyāni sotāpattimaggena pahīyanti*”（依道的次第，见、疑、戒禁取、嫉、悭由入流道断除）。{{para|id=96-2308|title=dhammasaṅgaṇī-aṭṭhakathā 2308|style=reference}}
+[[dhammasaṅgaṇīaṭṭhakathā]]按道的次第列出十[[saṃyojana]]的断除：“*Maggapaṭipāṭiyā diṭṭhivicikicchāsīlabbataparāmāsaissāmacchariyāni sotāpattimaggena pahīyanti*”（依道的次第，见、疑、戒禁取、嫉、悭由入流道断除）。{{para|id=96-2308|title=dhammasaṅgaṇī-aṭṭhakathā 2308|style=reference}}
 
 按心来说，同书说：“*Sotāpattimaggena hi cattāri diṭṭhigatasampayuttāni vicikicchāsahagatanti pañca cittāni pahīyanti*”（由入流道断除四种见相应心与疑俱心这五种心）；如果入流者没有修过入流道，“*tāni pañca cittāni chasu ārammaṇesu pariyuṭṭhānaṃ pāpuṇeyyuṃ*”（那五种心会在六所缘中生起缠缚）。{{para|id=96-1713|title=dhammasaṅgaṇī-aṭṭhakathā 1713|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释“比库”一词时也说：“*Sotāpattimaggena pañca kilese bhindatīti bhikkhu*”（以入流道破除五种烦恼，所以名比库）。{{para|id=97-1537|title=vibhaṅga-aṭṭhakathā 1537|style=reference}}
 

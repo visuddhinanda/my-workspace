@@ -1,12 +1,12 @@
 ---
 word: viññāṇañcāyatana
 meaning: 识无边处
-summary: 识无边处（viññāṇañcāyatana）是四无色（[[āruppa]]）中的第二种。经中的定型句是：完全超越空无边处（[[ākāsānañcāyatana]]），〔思惟〕“识无边”，而具足住于识无边处。注释书说，这里的“识”是遍满虚空而转起的第一无色禅之识，“识无边”本应作 viññāṇānañca，惯用省作 viññāṇañca；此名兼指以该识为所缘的禅那与该所缘本身。修行者须先见空无边处邻近色界禅的过患，再反复作意“识、识”。修成而不退失者，死后生于识无边处天，寿量四万劫。经中又把它列为第六识住、第七有情居。
+summary: 识无边处（viññāṇañcāyatana）是四[[āruppa]]中的第二种。经中的定型句是：完全超越[[ākāsānañcāyatana]]，〔思惟〕“识无边”，而具足住于识无边处。注释书说，这里的“识”是遍满虚空而转起的第一无色禅之识，“识无边”本应作 viññāṇānañca，惯用省作 viññāṇañca；此名兼指以该识为所缘的禅那与该所缘本身。修行者须先见空无边处邻近色界禅的过患，再反复作意“识、识”。修成而不退失者，死后生于识无边处天，寿量四万劫。经中又把它列为第六识住、第七有情居。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-识无边处（viññāṇañcāyatana）是四无色定中的第二种，也是以此定所生的无色界生存之处。它以第一无色禅（空无边处）的识为所缘，在禅修次第上位于空无边处（[[ākāsānañcāyatana]]）之后、无所有处（[[ākiñcaññāyatana]]）之前。
+识无边处（viññāṇañcāyatana）是四无色定中的第二种，也是以此定所生的无色界生存之处。它以第一无色禅（空无边处）的识为所缘，在禅修次第上位于[[ākāsānañcāyatana]]之后、[[ākiñcaññāyatana]]之前。
 
 {{toc}}
 
@@ -32,9 +32,9 @@ content_type: markdown-e2
 
 《增支部》（Aṅguttaranikāya）九集《多梨富沙经》（Tapussasutta）记佛陀自述成道前的经验：起初他的心不趋入识无边处，因为“*ākāsānañcāyatane kho me ādīnavo adiṭṭho, so ca abahulīkato, viññāṇañcāyatane ca ānisaṃso anadhigato*”（我未见空无边处的过患，也未多修习；未证得识无边处的利益）；后来他见到过患、多加修习，才住于识无边处；但住此时，空无边处俱行的想与作意仍会现起，“*Svassa me hoti ābādho*”（那对我是一种病）。{{para|id=92-344|title=navakanipātapāḷi 344|style=reference}}
 
-《相应部》（Saṃyuttanikāya）《识无边处问经》（Viññāṇañcāyatanapañhāsutta）中，摩嘎喇那（[[moggallāna]]）自述住于识无边处时，空无边处俱行的想与作意现起{{para|id=170-1598|title=saṃyuttanikāyapāḷi 1598|style=reference}}；佛陀以神通来到他面前说：“*Mā, brāhmaṇa, viññāṇañcāyatanaṃ pamādo, viññāṇañcāyatane cittaṃ saṇṭhapehi*”（婆罗门，不要放逸于识无边处，把心安住在识无边处）。{{para|id=170-1599|title=saṃyuttanikāyapāḷi 1599|style=reference}}
+《相应部》（Saṃyuttanikāya）《识无边处问经》（Viññāṇañcāyatanapañhāsutta）中，[[moggallāna]]自述住于识无边处时，空无边处俱行的想与作意现起{{para|id=170-1598|title=saṃyuttanikāyapāḷi 1598|style=reference}}；佛陀以神通来到他面前说：“*Mā, brāhmaṇa, viññāṇañcāyatanaṃ pamādo, viññāṇañcāyatane cittaṃ saṇṭhapehi*”（婆罗门，不要放逸于识无边处，把心安住在识无边处）。{{para|id=170-1599|title=saṃyuttanikāyapāḷi 1599|style=reference}}
 
-[[majjhimanikāyapāḷi]]《逐一经》（Anupadasutta）说，沙利子（[[sāriputta]]）住于识无边处时，逐一辨明其中诸法：“*viññāṇañcāyatanasaññā ca cittekaggatā ca, phasso vedanā saññā cetanā cittaṃ chando adhimokkho vīriyaṃ sati upekkhā manasikāro*”（识无边处想、心一境性、触、受、想、思、心、欲、胜解、精进、念、舍、作意），了知它们“*ahutvā sambhonti, hutvā paṭiventī*”（本无而生，有已而灭）。{{para|id=166-244|title=majjhimanikāyapāḷi 244|style=reference}}
+[[majjhimanikāyapāḷi]]《逐一经》（Anupadasutta）说，[[sāriputta]]住于识无边处时，逐一辨明其中诸法：“*viññāṇañcāyatanasaññā ca cittekaggatā ca, phasso vedanā saññā cetanā cittaṃ chando adhimokkho vīriyaṃ sati upekkhā manasikāro*”（识无边处想、心一境性、触、受、想、思、心、欲、胜解、精进、念、舍、作意），了知它们“*ahutvā sambhonti, hutvā paṭiventī*”（本无而生，有已而灭）。{{para|id=166-244|title=majjhimanikāyapāḷi 244|style=reference}}
 
 [[vibhaṅgapāḷi]]解释第三无色禅的“完全超越识无边处”：“*imaṃ viññāṇañcāyatanaṃ atikkanto hoti vītikkanto samatikkanto*”（他已越过、超过、完全超越这识无边处）。{{para|id=74-1784|title=vibhaṅgapāḷi 1784|style=reference}}[[mohavicchedanī]]说，修行者见识无边处邻近空无边处之敌、又以它为所缘的过患，便把第一无色禅之识的不存在反复作意为“无、无”“空、空”，于是生起无所有处。{{para|id=180-2033|title=mohavicchedanī 2033|style=reference}}[[mūlaṭīkā]]说明第三无色禅超越的是第一无色禅之识，而非识无边处本身：“*Pāḷiyañca “ viññāṇañcāyatanasamāpattiṃ sato samāpajjitvā tato vuṭṭhahitvā taññeva viññāṇaṃ abhāvetī ” ti … na vuttaṃ “ taññeva viññāṇañcāyatanaṃ abhāvetī ” ti*”（巴利原典说“正念地入识无边处等至，从中出起后，使那识成为不存在”……并未说“使那识无边处成为不存在”）。{{para|id=172-378|title=mūlaṭīkā 378|style=reference}}
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 [[majjhimanikāyapāḷi]]《行生经》（Saṅkhārupapattisutta）说，具足信、戒、闻、施、慧的比库，听说“*viññāṇañcāyatanūpagā devā dīghāyukā ciraṭṭhitikā sukhabahulā*”（识无边处天寿长、久住、多乐），立志往生，他的行与住如此修习多作，就导向在那里受生。{{para|id=166-521|title=majjhimanikāyapāḷi 521|style=reference}}
 
-经中把它列为第六识住：“*Santi, bhikkhave, sattā sabbaso ākāsānañcāyatanaṃ samatikkamma ‘ anantaṃ viññāṇan ’ ti viññāṇañcāyatanūpagā. Ayaṃ chaṭṭhā viññāṇaṭṭhiti*”（诸比库，有些有情完全超越空无边处，〔思惟〕“识无边”，生于识无边处；这是第六识住）{{para|id=90-282|title=sattakanipātapāḷi 282|style=reference}}，又列为第七有情居（[[sattāvāsa]]）。{{para|id=92-202|title=navakanipātapāḷi 202|style=reference}}
+经中把它列为第六识住：“*Santi, bhikkhave, sattā sabbaso ākāsānañcāyatanaṃ samatikkamma ‘ anantaṃ viññāṇan ’ ti viññāṇañcāyatanūpagā. Ayaṃ chaṭṭhā viññāṇaṭṭhiti*”（诸比库，有些有情完全超越空无边处，〔思惟〕“识无边”，生于识无边处；这是第六识住）{{para|id=90-282|title=sattakanipātapāḷi 282|style=reference}}，又列为第七[[sattāvāsa]]。{{para|id=92-202|title=navakanipātapāḷi 202|style=reference}}
 
 [[dhammasaṅgaṇīpāḷi]]说，为往生无色界而修道、超越识无边处而住于无所有处想俱行之禅的善心，其异熟也同样超越识无边处。{{para|id=73-1032|title=dhammasaṅgaṇīpāḷi 1032|style=reference}}
 

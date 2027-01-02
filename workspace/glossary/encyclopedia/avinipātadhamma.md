@@ -1,12 +1,14 @@
 ---
 word: avinipātadhamma
 meaning: 不堕法
-summary: 不堕法（avinipātadhamma）是形容入流者（[[sotāpanna]]）的定语，意为“不会堕落的”，经中固定作“入流者、不堕法、决定、趣向正觉”（sotāpanno avinipātadhammo niyato sambodhiparāyaṇo）。义注释为“没有堕落之性”，即不会生于四恶趣，因为导向恶趣的诸法已经断除。经中说断除三结即得此果；具足四入流支，或五怖畏怨仇止息、具四入流支并善见圣理的圣弟子，可以自己记说“我已尽地狱……我是入流者、不堕法”，此即“法镜”法门。《人施设论》依此说明极七返、家家、一种三类入流者。
+summary: 不堕法（avinipātadhamma）是形容[[sotāpanna]]的定语，意为“不会堕落的”，经中固定作“入流者、不堕法、决定、趣向正觉”（sotāpanno avinipātadhammo niyato sambodhiparāyaṇo）。义注释为“没有堕落之性”，即不会生于四恶趣，因为导向恶趣的诸法已经断除。经中说断除三结即得此果；具足四入流支，或五怖畏怨仇止息、具四入流支并善见圣理的圣弟子，可以自己记说“我已尽地狱……我是入流者、不堕法”，此即“法镜”法门。《人施设论》依此说明极七返、家家、一种三类入流者。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-不堕法（avinipātadhamma）是经藏描述入流者（[[sotāpanna]]）的固定用语之一，几乎总是出现在“断三结故，是入流者、不堕法、决定、趣向正觉”这一套语中。它说明入流者已经不会再堕入恶趣（[[apāya]]）。
+不堕法（avinipātadhamma）是经藏描述[[sotāpanna]]的固定用语之一，几乎总是出现在“断三结故，是入流者、不堕法、决定、趣向正觉”这一套语中。它说明入流者已经不会再堕入[[apāya]]。
 
 {{toc}}
 

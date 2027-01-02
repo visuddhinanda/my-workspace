@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 雪山夜叉
 
-《满足希求》在《索那俱胝耳长老事》中说，雪山夜叉（[[hemavata@夜叉名]]）“*tiyojanasahassaṃ himavantaṃ akālapupphitaṃ disvā*”（见三千由旬的雪山非时开花），想与朋友[[sātāgira]]一同游赏雪山。{{para|id=99-800|title=manorathapūraṇī 800|style=reference}}复注说，雪山非时开花是佛陀转法轮时的瑞相。{{para|id=181-643|title=ekakanipāta-ṭīkā 643|style=reference}}
+《满足希求》在《索那俱胝耳长老事》中说，[[hemavata@夜叉名]]“*tiyojanasahassaṃ himavantaṃ akālapupphitaṃ disvā*”（见三千由旬的雪山非时开花），想与朋友[[sātāgira]]一同游赏雪山。{{para|id=99-800|title=manorathapūraṇī 800|style=reference}}复注说，雪山非时开花是佛陀转法轮时的瑞相。{{para|id=181-643|title=ekakanipāta-ṭīkā 643|style=reference}}
 
 ## 相关经文
 
@@ -110,7 +110,7 @@ content_type: markdown-e2
 
 ## 其他用例
 
-《善妙义复注》讲到婆罗门巴客勒萨帝（[[pokkharasāti]]）得名的另一说：“*himavantapadese mahāsare padumagabbhe nibbattī*”（生在雪山地区大湖的莲花中）。{{para|id=189-551|title=sādhuvilāsinī 551|style=reference}}《相应部复注》释《栓经》时说，义注以“*himavante kirā*”（据说在雪山）一语开始讲阿那伽鼓（ānaka）的来历。{{para|id=196-950|title=līnatthappakāsanā 950|style=reference}}
+《善妙义复注》讲到婆罗门[[pokkharasāti]]得名的另一说：“*himavantapadese mahāsare padumagabbhe nibbattī*”（生在雪山地区大湖的莲花中）。{{para|id=189-551|title=sādhuvilāsinī 551|style=reference}}《相应部复注》释《栓经》时说，义注以“*himavante kirā*”（据说在雪山）一语开始讲阿那伽鼓（ānaka）的来历。{{para|id=196-950|title=līnatthappakāsanā 950|style=reference}}
 
 {{ref}}
 

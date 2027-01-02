@@ -1,14 +1,14 @@
 ---
 word: aggivessana
 meaning: 阿吉韦思那
-summary: 阿吉韦思那（aggivessana）是经中用来称呼数位人物的名号，[[buddha]]与他人以此称呼对方，而非这些人的本名。见于《中部》的有：在[[vesāli]]与[[buddha]]论辩的尼干陀子萨迦格（[[saccaka]]），在[[gijjhakūṭa]]野猪洞向[[buddha]]自陈“一切我都不认可”的[[paribbājaka]][[dīghanakha]]，在竹林与[[jayasena]]谈论心一境性的[[samaṇuddesa]][[aciravata]]；《长部·沙门果经》中，阿阇世王（[[ajātasattu]]）也以此称呼尼干陀·纳塔子。[[buddha]]对[[saccaka]]讲述自己[[pabbajjā]]、[[dukkarakārika]]与成道的经过，对[[dīghanakha]]讲三[[vedanā]][[anicca]]，都以“阿吉韦思那”相称。《佛种姓》《譬喻》《长老偈》三书未见以此为名的专章。
+summary: 阿吉韦思那（aggivessana）是经中用来称呼数位人物的名号，[[buddha]]与他人以此称呼对方，而非这些人的本名。见于《中部》的有：在[[vesāli]]与[[buddha]]论辩的尼干陀子[[saccaka]]，在[[gijjhakūṭa]]野猪洞向[[buddha]]自陈“一切我都不认可”的[[paribbājaka]][[dīghanakha]]，在竹林与[[jayasena]]谈论心一境性的[[samaṇuddesa]][[aciravata]]；《长部·沙门果经》中，[[ajātasattu]]也以此称呼尼干陀·纳塔子。[[buddha]]对[[saccaka]]讲述自己[[pabbajjā]]、[[dukkarakārika]]与成道的经过，对[[dīghanakha]]讲三[[vedanā]][[anicca]]，都以“阿吉韦思那”相称。《佛种姓》《譬喻》《长老偈》三书未见以此为名的专章。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-阿吉韦思那（aggivessana）是经中称呼数位人物所用的名号，常以呼格出现，例如[[buddha]]对尼干陀子萨迦格（[[saccaka]]）说：“*Puccha, aggivessana, yadākaṅkhasī*”（阿吉韦思那，你想问什么就问吧）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}以此名被称呼的人，在经中另有本名；文献中未见对这一名号本身来历的解释。
+阿吉韦思那（aggivessana）是经中称呼数位人物所用的名号，常以呼格出现，例如[[buddha]]对尼干陀子[[saccaka]]说：“*Puccha, aggivessana, yadākaṅkhasī*”（阿吉韦思那，你想问什么就问吧）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}以此名被称呼的人，在经中另有本名；文献中未见对这一名号本身来历的解释。
 
 {{toc}}
 
@@ -16,7 +16,7 @@ channels:
 
 ### 萨迦格（Saccaka）
 
-尼干陀子萨迦格（[[saccaka]]）在《中部·小萨迦格经》《大萨迦格经》中被[[buddha]]称为阿吉韦思那。注释书说他来[[mahāvana]]时，[[bhikkhu]]们指给他看：“*Esa, aggivessana, bhagavā*”（阿吉韦思那，那就是[[bhagavā]]）。{{para|id=130-2405|title=papañcasūdanī 2405|style=reference}}在《大萨迦格经》末尾，经文明说被如此称呼的就是[[saccaka]]：“*‘Evaṃ, bho’ti kho saccako nigaṇṭhaputto bhagavato paccassosi*”（“是的，先生。”尼干陀子[[saccaka]]回应[[bhagavā]]）。{{para|id=164-1253|title=majjhimanikāyapāḷi 1253|style=reference}}详见[[saccaka]]。
+尼干陀子[[saccaka]]在《中部·小萨迦格经》《大萨迦格经》中被[[buddha]]称为阿吉韦思那。注释书说他来[[mahāvana]]时，[[bhikkhu]]们指给他看：“*Esa, aggivessana, bhagavā*”（阿吉韦思那，那就是[[bhagavā]]）。{{para|id=130-2405|title=papañcasūdanī 2405|style=reference}}在《大萨迦格经》末尾，经文明说被如此称呼的就是[[saccaka]]：“*‘Evaṃ, bho’ti kho saccako nigaṇṭhaputto bhagavato paccassosi*”（“是的，先生。”尼干陀子[[saccaka]]回应[[bhagavā]]）。{{para|id=164-1253|title=majjhimanikāyapāḷi 1253|style=reference}}详见[[saccaka]]。
 
 ### 长爪（Dīghanakha）
 
@@ -24,11 +24,11 @@ channels:
 
 ### 阿吉拉瓦德（Aciravata）
 
-《中部·调御地经（Dantabhūmisutta）》说，[[bhagavā]]住在[[rājagaha]]竹林[[kalandakanivāpa]]时，“*aciravato samaṇuddeso araññakuṭikāyaṃ viharati*”（[[samaṇuddesa]][[aciravata]]住在[[araññakuṭikā]]），胜军王子（[[jayasena]]）去见他。{{para|id=166-612|title=majjhimanikāyapāḷi 612|style=reference}}王子称他为阿吉韦思那：“*Sutaṃ metaṃ, bho aggivessana*”（阿吉韦思那先生，我听说……）{{para|id=166-613|title=majjhimanikāyapāḷi 613|style=reference}}；[[buddha]]后来对他说话时也这样称呼。{{para|id=166-617|title=majjhimanikāyapāḷi 617|style=reference}}详见[[aciravata]]。
+《中部·调御地经（Dantabhūmisutta）》说，[[bhagavā]]住在[[rājagaha]]竹林[[kalandakanivāpa]]时，“*aciravato samaṇuddeso araññakuṭikāyaṃ viharati*”（[[samaṇuddesa]][[aciravata]]住在[[araññakuṭikā]]），[[jayasena]]王子去见他。{{para|id=166-612|title=majjhimanikāyapāḷi 612|style=reference}}王子称他为阿吉韦思那：“*Sutaṃ metaṃ, bho aggivessana*”（阿吉韦思那先生，我听说……）{{para|id=166-613|title=majjhimanikāyapāḷi 613|style=reference}}；[[buddha]]后来对他说话时也这样称呼。{{para|id=166-617|title=majjhimanikāyapāḷi 617|style=reference}}详见[[aciravata]]。
 
 ### 尼干陀·纳塔子（Nigaṇṭha Nāṭaputta）
 
-《长部·沙门果经》中，阿阇世王（[[ajātasattu]]）向[[buddha]]述说自己拜访六师的经过，其中对尼干陀·纳塔子说：“*yathā nu kho imāni, bho aggivessana, puthusippāyatanāni*”（阿吉韦思那先生，就像这些各种技艺一样……）。{{para|id=93-255|title=dīghanikāyapāḷi 255|style=reference}}
+《长部·沙门果经》中，[[ajātasattu]]向[[buddha]]述说自己拜访六师的经过，其中对尼干陀·纳塔子说：“*yathā nu kho imāni, bho aggivessana, puthusippāyatanāni*”（阿吉韦思那先生，就像这些各种技艺一样……）。{{para|id=93-255|title=dīghanikāyapāḷi 255|style=reference}}
 
 ## 相关经文
 

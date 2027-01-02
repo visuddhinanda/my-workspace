@@ -1,12 +1,12 @@
 ---
 word: kāmāvacaradeva
 meaning: 欲界天
-summary: 欲界天（kāmāvacaradeva）是注释文献对属于欲界（[[kāmāvacara]]）的诸天的统称，常作“六欲界天”（cha kāmāvacaradevā），从四大王天起算；与色界、无色界的梵天相对。义注说他们享受五种欲乐、以身光照耀，所以称“天”；以段食（[[kabaḷīkārāhāra]]）为食；与人同属“身异、想异”的识住；以有因的八种大果报心结生，并且总是具足诸根。义注又说须陀洹、斯陀含可在欲界天中终其一生，不来者与阿拉汉则不住于此。劫坏前出来警告世间的“世间警告天”（[[lokabyūha]]）也是欲界天。
+summary: 欲界天（kāmāvacaradeva）是注释文献对属于[[kāmāvacara]]的诸天的统称，常作“六欲界天”（cha kāmāvacaradevā），从四大王天起算；与色界、无色界的梵天相对。义注说他们享受五种欲乐、以身光照耀，所以称“天”；以[[kabaḷīkārāhāra]]为食；与人同属“身异、想异”的识住；以有因的八种大果报心结生，并且总是具足诸根。义注又说须陀洹、斯陀含可在欲界天中终其一生，不来者与阿拉汉则不住于此。劫坏前出来警告世间的“世间警告天”（[[lokabyūha]]）也是欲界天。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲界天（kāmāvacaradeva）是义注与复注对欲界（[[kāmāvacara]]）诸天的统称，通常指“六欲界天”。《满足希求》释“七识住”中的“某些天”说：“*Ekacce ca devāti cha kāmāvacaradevā*”（“以及某些天”：指六欲界天）。{{para|id=101-875|title=manorathapūraṇī 875|style=reference}}《吉祥悦意》以四大王天为首：“*Cātumahārājikādīsu kāmāvacaradevesu*”（在四大王天等欲界天中）。{{para|id=105-389|title=sumaṅgalavilāsinī 389|style=reference}}
+欲界天（kāmāvacaradeva）是义注与复注对[[kāmāvacara]]诸天的统称，通常指“六欲界天”。《满足希求》释“七识住”中的“某些天”说：“*Ekacce ca devāti cha kāmāvacaradevā*”（“以及某些天”：指六欲界天）。{{para|id=101-875|title=manorathapūraṇī 875|style=reference}}《吉祥悦意》以四大王天为首：“*Cātumahārājikādīsu kāmāvacaradevesu*”（在四大王天等欲界天中）。{{para|id=105-389|title=sumaṅgalavilāsinī 389|style=reference}}
 
 {{toc}}
 
@@ -36,7 +36,7 @@ kāmāvacaradeva 由 kāmāvacara（欲界的）与 deva（天）组成。复注
 
 阿毗达摩说，欲界天以有因的八种大果报心结生。《清净道论》说：“*Aṭṭhahi sahetukakāmāvacaravipākehi kāmāvacaradevesu ceva manussesu ca puññavantānaṃ paṭisandhi hoti*”（以八种有因的欲界果报，在欲界天与人中有福者结生）。{{para|id=65-1007|title=visuddhimagga 1007|style=reference}}《迷惑冰消》{{para|id=97-715|title=vibhaṅga-aṭṭhakathā 715|style=reference}}与《法集论义注》{{para|id=96-1849|title=dhammasaṅgaṇī-aṭṭhakathā 1849|style=reference}}所说相同。《阿毗达摩入门古复注（Abhidhammāvatāra-purāṇaṭīkā）》说：“*Kāmāvacaradevānaṃ manussānaṃ ime aṭṭha mahāvipākā duhetukatihetukānaṃ kāmāvacaradevānaṃ , manussānañca paṭisandhiyo bhavanti*”（这八种大果报，成为二因、三因的欲界天与人的结生）{{para|id=179-49|title=abhidhammāvatāra-purāṇaṭīkā 49|style=reference}}；又说：“*Kāmāvacaradevānaṃ vasena ca manussānaṃ vasena ca sattasu kāmāvacara bhūmīsu aṭṭha cittāni sabbadā jāyanti*”（就欲界天与人而言，在七个欲界地中，八种心总是生起）。{{para|id=179-272|title=abhidhammāvatāra-purāṇaṭīkā 272|style=reference}}《阿毗达摩入门》{{para|id=177-125|title=abhidhammāvatāro 125|style=reference}}{{para|id=177-756|title=abhidhammāvatāro 756|style=reference}}与《胜义抉择（Paramatthavinicchaya）》{{para|id=177-11227|title=paramatthavinicchayo 11227|style=reference}}{{para|id=177-11338|title=paramatthavinicchayo 11338|style=reference}}{{para|id=177-11402|title=paramatthavinicchayo 11402|style=reference}}有相应的偈颂。
 
-欲界天总是具足诸根。《阿毗达摩入门》说：“*Kāmāvacaradevānaṃ , niccaṃ rūpāni sattati*”（欲界天恒有七十种色）。{{para|id=177-2538|title=abhidhammāvatāro 2538|style=reference}}《清净道论大复注》解释：“*Na hi te kadācipi vikalindriyā , abhāvakā ca hontī*”（因为他们从来不会根不具足，也不会没有性根）。{{para|id=67-994|title=visuddhimagga-mahāṭīkā 994|style=reference}}同书又说《清净道论》所说的“天与人”指六欲界天与人。{{para|id=67-409|title=visuddhimagga-mahāṭīkā 409|style=reference}}《分别论随复注》说欲界天与一切梵天都是化生（[[opapātika]]）。{{para|id=173-1683|title=anuṭīkā 1683|style=reference}}
+欲界天总是具足诸根。《阿毗达摩入门》说：“*Kāmāvacaradevānaṃ , niccaṃ rūpāni sattati*”（欲界天恒有七十种色）。{{para|id=177-2538|title=abhidhammāvatāro 2538|style=reference}}《清净道论大复注》解释：“*Na hi te kadācipi vikalindriyā , abhāvakā ca hontī*”（因为他们从来不会根不具足，也不会没有性根）。{{para|id=67-994|title=visuddhimagga-mahāṭīkā 994|style=reference}}同书又说《清净道论》所说的“天与人”指六欲界天与人。{{para|id=67-409|title=visuddhimagga-mahāṭīkā 409|style=reference}}《分别论随复注》说欲界天与一切梵天都是[[opapātika]]。{{para|id=173-1683|title=anuṭīkā 1683|style=reference}}
 
 ## 圣者在欲界天
 
@@ -46,7 +46,7 @@ kāmāvacaradeva 由 kāmāvacara（欲界的）与 deva（天）组成。复注
 
 ## 世间警告天
 
-劫坏之前，有名为世间警告天（[[lokabyūha]]）的欲界天到人间警告。《清净道论》说：“*Tadā hi ‘‘ vassasatasahassassaccayena kappuṭṭhānaṃ bhavissatī ’’ ti lokabyūhā nāma kāmāvacaradevā muttasirā vikiṇṇakesā rudamukhā assūni hatthehi puñchamānā rattavatthanivatthā ativiya virūpavesadhārino hutvā manussapathe vicarantā evaṃ ārocenti*”（那时，名为世间警告的欲界天想到“十万年后劫将坏”，披散头发、哭着脸、用手擦泪、穿着红衣、装束极为难看，在人间行走，如此宣告）。{{para|id=65-184|title=visuddhimagga 184|style=reference}}《无碍解道义注》{{para|id=120-1363|title=paṭisambhidāmagga-aṭṭhakathā 1363|style=reference}}、《譬喻义注》{{para|id=107-709|title=apadāna-aṭṭhakathā 709|style=reference}}、《佛种姓义注》{{para|id=108-3896|title=buddhavaṃsa-aṭṭhakathā 3896|style=reference}}、《本生义注》{{para|id=110-666|title=jātaka-aṭṭhakathā 666|style=reference}}、《小诵义注》{{para|id=116-554|title=khuddakapāṭha-aṭṭhakathā 554|style=reference}}、《经集义注》{{para|id=125-1169|title=suttanipāta-aṭṭhakathā 1169|style=reference}}与《结界清净论》{{para|id=37-243|title=sīmavisodhanī 243|style=reference}}都有同样的记载。
+劫坏之前，有名为[[lokabyūha]]的欲界天到人间警告。《清净道论》说：“*Tadā hi ‘‘ vassasatasahassassaccayena kappuṭṭhānaṃ bhavissatī ’’ ti lokabyūhā nāma kāmāvacaradevā muttasirā vikiṇṇakesā rudamukhā assūni hatthehi puñchamānā rattavatthanivatthā ativiya virūpavesadhārino hutvā manussapathe vicarantā evaṃ ārocenti*”（那时，名为世间警告的欲界天想到“十万年后劫将坏”，披散头发、哭着脸、用手擦泪、穿着红衣、装束极为难看，在人间行走，如此宣告）。{{para|id=65-184|title=visuddhimagga 184|style=reference}}《无碍解道义注》{{para|id=120-1363|title=paṭisambhidāmagga-aṭṭhakathā 1363|style=reference}}、《譬喻义注》{{para|id=107-709|title=apadāna-aṭṭhakathā 709|style=reference}}、《佛种姓义注》{{para|id=108-3896|title=buddhavaṃsa-aṭṭhakathā 3896|style=reference}}、《本生义注》{{para|id=110-666|title=jātaka-aṭṭhakathā 666|style=reference}}、《小诵义注》{{para|id=116-554|title=khuddakapāṭha-aṭṭhakathā 554|style=reference}}、《经集义注》{{para|id=125-1169|title=suttanipāta-aṭṭhakathā 1169|style=reference}}与《结界清净论》{{para|id=37-243|title=sīmavisodhanī 243|style=reference}}都有同样的记载。
 
 《小诵义注》{{para|id=116-555|title=khuddakapāṭha-aṭṭhakathā 555|style=reference}}与《经集义注》{{para|id=125-1170|title=suttanipāta-aṭṭhakathā 1170|style=reference}}又说，转轮王出世之前也由欲界天宣告：“*Kāmāvacaradevāyeva ‘‘ vassasatassaccayena cakkavattirājā loke uppajjissatī ’’ ti manussapathe vicaritvā ārocenti*”（也是欲界天在人间行走宣告“百年后转轮王将出现于世”）。{{para|id=125-1170|title=suttanipāta-aṭṭhakathā 1170|style=reference}}
 

@@ -1,12 +1,12 @@
 ---
 word: kusalahetu
 meaning: 善因
-summary: 善因（kusalahetu）是三种善的因，即无贪（[[alobha]]）、无瞋（[[adosa]]）、无痴（[[amoha]]），与三不善因、三无记因合为九因。《法集论》说无贪、无瞋两善因生起于四地的善心中，无痴则除去欲界善心中四个智不相应心之外，生起于四地善心。《分别论·法心分别》说三善因属欲界、色界、无色界与不系属，应证知、应遍知、不应舍断。义注说这里的“因”是“根”的意思，称为“因因”；在《发趣论》中，善法是以善因成就因缘而生起的。律藏《附随》在说明诤事的因时，也列出三善因。
+summary: 善因（kusalahetu）是三种善的因，即[[alobha]]、[[adosa]]、[[amoha]]，与三不善因、三无记因合为九因。《法集论》说无贪、无瞋两善因生起于四地的善心中，无痴则除去欲界善心中四个智不相应心之外，生起于四地善心。《分别论·法心分别》说三善因属欲界、色界、无色界与不系属，应证知、应遍知、不应舍断。义注说这里的“因”是“根”的意思，称为“因因”；在《发趣论》中，善法是以善因成就因缘而生起的。律藏《附随》在说明诤事的因时，也列出三善因。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-善因（kusalahetu）是“善的因”，指无贪（[[alobha]]）、无瞋（[[adosa]]）、无痴（[[amoha]]）三法。《法集论·论母解释》的因聚说：“*Tattha katame tayo kusalahetū ? Alobho , adoso , amoho*”（其中，哪三种是善因？无贪、无瞋、无痴）。{{para|id=73-1831|title=dhammasaṅgaṇīpāḷi 1831|style=reference}}
+善因（kusalahetu）是“善的因”，指[[alobha]]、[[adosa]]、[[amoha]]三法。《法集论·论母解释》的因聚说：“*Tattha katame tayo kusalahetū ? Alobho , adoso , amoho*”（其中，哪三种是善因？无贪、无瞋、无痴）。{{para|id=73-1831|title=dhammasaṅgaṇīpāḷi 1831|style=reference}}
 
 {{toc}}
 
@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 ## 律藏中的用例
 
-律藏《附随》说明四种诤事时，问每一种诤事有几因。诤论诤事（[[vivādādhikaraṇa]]）：“*Kati hetūti ? Nava hetū – tayo kusalahetū , tayo akusalahetū , tayo abyākatahetū*”（有几因？九因：三善因、三不善因、三无记因）{{para|id=217-1647|title=vinayapitaka 1647|style=reference}}；教诫诤事（[[anuvādādhikaraṇa]]）{{para|id=217-1648|title=vinayapitaka 1648|style=reference}}与事诤（[[kiccādhikaraṇa]]）{{para|id=217-1650|title=vinayapitaka 1650|style=reference}}也都是九因。罪诤（[[āpattādhikaraṇa]]）则是“*Cha hetū*”（六因），即三不善因与三无记因；版本夹注记另本（sī. syā.）作“九因”，含三善因。{{para|id=217-1649|title=vinayapitaka 1649|style=reference}}
+律藏《附随》说明四种诤事时，问每一种诤事有几因。[[vivādādhikaraṇa]]：“*Kati hetūti ? Nava hetū – tayo kusalahetū , tayo akusalahetū , tayo abyākatahetū*”（有几因？九因：三善因、三不善因、三无记因）{{para|id=217-1647|title=vinayapitaka 1647|style=reference}}；[[anuvādādhikaraṇa]]{{para|id=217-1648|title=vinayapitaka 1648|style=reference}}与[[kiccādhikaraṇa]]{{para|id=217-1650|title=vinayapitaka 1650|style=reference}}也都是九因。[[āpattādhikaraṇa]]则是“*Cha hetū*”（六因），即三不善因与三无记因；版本夹注记另本（sī. syā.）作“九因”，含三善因。{{para|id=217-1649|title=vinayapitaka 1649|style=reference}}
 
 《金刚觉复注（Vajirabuddhi-ṭīkā）》记载解释说：“*Natthi āpattādhikaraṇaṃ kusalanti vacanato natthi āpattādhikaraṇassa kusalahetu , kusalacittaṃ pana aṅgaṃ hotī*”（依“没有善的罪诤”这句话，罪诤没有善因，但善心可以是〔它的〕支分）。{{para|id=209-2461|title=vajirabuddhi-ṭīkā 2461|style=reference}}《除疑（Vimativinodanī）》则说：“*‘‘ Cha hetū ’’ ti idaṃ kusalānaṃ āpattihetuvohārassa ayuttatāya vuttaṃ , na pana kusalahetūnaṃ abhāvato*”（说“六因”，是因为把善法称为犯罪之因不恰当，并不是因为没有善因）。{{para|id=210-2853|title=vimativinodanī-ṭīkā 2853|style=reference}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-痴尽（mohakkhaya）即痴（moha）的灭尽，在经中几乎总是与贪尽（[[rāgakkhaya]]）、瞋尽（[[dosakkhaya]]）连用，组成“贪尽、瞋尽、痴尽”一组。《相应部·阎浮咖达咖相应》的《涅槃问经》中，沙利子尊者以这一组回答何为涅槃：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati nibbānan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为涅槃）。{{para|id=170-1531|title=saṃyuttanikāyapāḷi 1531|style=reference}}
+痴尽（mohakkhaya）即痴（moha）的灭尽，在经中几乎总是与[[rāgakkhaya]]、[[dosakkhaya]]连用，组成“贪尽、瞋尽、痴尽”一组。《相应部·阎浮咖达咖相应》的《涅槃问经》中，沙利子尊者以这一组回答何为涅槃：“*Yo kho , āvuso , rāgakkhayo dosakkhayo mohakkhayo – idaṃ vuccati nibbānan*”（贤友，凡是贪尽、瞋尽、痴尽，这称为涅槃）。{{para|id=170-1531|title=saṃyuttanikāyapāḷi 1531|style=reference}}
 
 {{toc}}
 

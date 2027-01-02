@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-异熟缘（vipākapaccaya）是[[paṭṭhānapāḷi]]所列二十四缘中的第十四缘，指异熟（[[vipāka]]）的心与心所以其异熟性为俱生诸法之缘。{{para|id=180-1206|title=abhidhammamātikāpāḷi 1206|style=reference}}{{para|id=81-47|title=paṭṭhānapāḷi 47|style=reference}}{{para|id=177-4713|title=abhidhammāvatāro 4713|style=reference}}
+异熟缘（vipākapaccaya）是[[paṭṭhānapāḷi]]所列二十四缘中的第十四缘，指[[vipāka]]的心与心所以其异熟性为俱生诸法之缘。{{para|id=180-1206|title=abhidhammamātikāpāḷi 1206|style=reference}}{{para|id=81-47|title=paṭṭhānapāḷi 47|style=reference}}{{para|id=177-4713|title=abhidhammāvatāro 4713|style=reference}}
 
 {{toc}}
 

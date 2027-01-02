@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有应断因（pahātabbahetuka）是阿毗达摩论母（[[mātikā]]）中的一个分类用语，出现在[[dhammasaṅgaṇīpāḷi]]的第九个三法“见所断因三法”中，即按一法所具的“因”（[[hetu]]）是由见道断、由修道断，还是两者皆非，来划分一切法。
+有应断因（pahātabbahetuka）是阿毗达摩[[mātikā]]中的一个分类用语，出现在[[dhammasaṅgaṇīpāḷi]]的第九个三法“见所断因三法”中，即按一法所具的“因”（[[hetu]]）是由见道断、由修道断，还是两者皆非，来划分一切法。
 
 {{toc}}
 

@@ -1,12 +1,12 @@
 ---
 word: saṅgharāji
 meaning: 僧不和
-summary: 僧不和（saṅgharāji）是律藏中与破僧（[[saṅghabheda]]）并列的用语，指僧团中的分裂。复注定义为“破僧的前一阶段”，即破僧之前所起的争执。《小品·破僧犍度》中伍巴离（[[upāli]]）问佛陀何时只是僧不和而不是破僧、何时既是僧不和又是破僧：一方一至四人、另一方若干人，第四至第八人宣告并行筹，只是僧不和；双方各四人、第九人宣告并行筹，或九人以上，则既是僧不和又是破僧。《附随》另说，不遵行客比库法、住处比库法等也是僧不和而非破僧。律藏又把它与诤论、斗诤、破僧、僧别异等连说，作为比库行事时应顾虑的后果。
+summary: 僧不和（saṅgharāji）是律藏中与[[saṅghabheda]]并列的用语，指僧团中的分裂。复注定义为“破僧的前一阶段”，即破僧之前所起的争执。《小品·破僧犍度》中[[upāli]]问佛陀何时只是僧不和而不是破僧、何时既是僧不和又是破僧：一方一至四人、另一方若干人，第四至第八人宣告并行筹，只是僧不和；双方各四人、第九人宣告并行筹，或九人以上，则既是僧不和又是破僧。《附随》另说，不遵行客比库法、住处比库法等也是僧不和而非破僧。律藏又把它与诤论、斗诤、破僧、僧别异等连说，作为比库行事时应顾虑的后果。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-僧不和（saṅgharāji）是律藏中常与破僧（[[saṅghabheda]]）并举的用语，指僧团中出现的裂痕。《小品·破僧犍度（Saṅghabhedakakkhandhaka）》中，伍巴离（[[upāli]]）问佛陀：“*saṅgharāji saṅgharājīti , bhante , vuccati . Kittāvatā nu kho , bhante , saṅgharāji hoti , no ca saṅghabhedo ? Kittāvatā ca pana saṅgharāji ceva hoti saṅghabhedo cā*”（尊者，说“僧不和、僧不和”，到什么程度是僧不和而不是破僧？到什么程度既是僧不和又是破僧？）。{{para|id=216-1948|title=vinayapitaka 1948|style=reference}}
+僧不和（saṅgharāji）是律藏中常与[[saṅghabheda]]并举的用语，指僧团中出现的裂痕。《小品·破僧犍度（Saṅghabhedakakkhandhaka）》中，[[upāli]]问佛陀：“*saṅgharāji saṅgharājīti , bhante , vuccati . Kittāvatā nu kho , bhante , saṅgharāji hoti , no ca saṅghabhedo ? Kittāvatā ca pana saṅgharāji ceva hoti saṅghabhedo cā*”（尊者，说“僧不和、僧不和”，到什么程度是僧不和而不是破僧？到什么程度既是僧不和又是破僧？）。{{para|id=216-1948|title=vinayapitaka 1948|style=reference}}
 
 {{toc}}
 
@@ -40,7 +40,7 @@ saṅgharāji 由 saṅgha（僧团）与 rāji（线、裂纹）组成。复注
 
 ### 恢复和合
 
-同一犍度中，被举罪的比库被解罪后，追随者们说：“*yasmiṃ , āvuso , vatthusmiṃ ahosi saṅghassa bhaṇḍanaṃ kalaho viggaho vivādo saṅghabhedo saṅgharāji saṅghavavatthānaṃ saṅghanānākaraṇaṃ , so eso bhikkhu āpanno ca ukkhitto ca passi ca osārito ca*”（贤友们，僧团因之发生诤论……僧不和、僧分立、僧别异的那件事，那位比库已犯、已被举罪、已见罪、已被解罪）。{{para|id=215-2693|title=vinayapitaka 2693|style=reference}}{{para|id=215-2694|title=vinayapitaka 2694|style=reference}}{{para|id=215-2695|title=vinayapitaka 2695|style=reference}}{{para|id=215-2696|title=vinayapitaka 2696|style=reference}}于是作僧和合（[[saṅghasāmaggī]]），宣告：“*Nihato saṅghabhedo , nihatā saṅgharāji , nihataṃ saṅghavavatthānaṃ , nihataṃ saṅghanānākaraṇaṃ*”（破僧已灭，僧不和已灭，僧分立已灭，僧别异已灭）。{{para|id=215-2697|title=vinayapitaka 2697|style=reference}}《结集问答·律藏》亦记此事。{{para|id=43-1277|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1277|style=reference}}
+同一犍度中，被举罪的比库被解罪后，追随者们说：“*yasmiṃ , āvuso , vatthusmiṃ ahosi saṅghassa bhaṇḍanaṃ kalaho viggaho vivādo saṅghabhedo saṅgharāji saṅghavavatthānaṃ saṅghanānākaraṇaṃ , so eso bhikkhu āpanno ca ukkhitto ca passi ca osārito ca*”（贤友们，僧团因之发生诤论……僧不和、僧分立、僧别异的那件事，那位比库已犯、已被举罪、已见罪、已被解罪）。{{para|id=215-2693|title=vinayapitaka 2693|style=reference}}{{para|id=215-2694|title=vinayapitaka 2694|style=reference}}{{para|id=215-2695|title=vinayapitaka 2695|style=reference}}{{para|id=215-2696|title=vinayapitaka 2696|style=reference}}于是作[[saṅghasāmaggī]]，宣告：“*Nihato saṅghabhedo , nihatā saṅgharāji , nihataṃ saṅghavavatthānaṃ , nihataṃ saṅghanānākaraṇaṃ*”（破僧已灭，僧不和已灭，僧分立已灭，僧别异已灭）。{{para|id=215-2697|title=vinayapitaka 2697|style=reference}}《结集问答·律藏》亦记此事。{{para|id=43-1277|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1277|style=reference}}
 
 伍巴离随后问僧和合是否如法，佛陀说：若僧团不判定那件事、不追究根源而作和合，是不如法的和合；判定了事情、追究到根源而作的和合才如法。{{para|id=215-2701|title=vinayapitaka 2701|style=reference}}{{para|id=215-2702|title=vinayapitaka 2702|style=reference}}{{para|id=215-2703|title=vinayapitaka 2703|style=reference}}
 

@@ -1,7 +1,7 @@
 ---
 word: diṭṭhigatavippayuttalobhasahagata
 meaning: 贪俱邪见不相应
-summary: 贪俱邪见不相应（diṭṭhigatavippayuttalobhasahagata）是阿毗达摩对八种贪俱心中与邪见（[[diṭṭhigata]]）不相应的四种的合称，即悦俱、舍俱各分无行与有行的四种贪俱邪见不相应心。《法集论》说[[māna]]、[[bhavarāga]]结与[[bhavāsava]]都只在这四种心生起；在系组、取组中，这四种心里生起的[[lobha]]被归为“系不相应”“取不相应”。注释书说一来道、不还道就粗、细的欲贪而断这四种心，阿拉汉道最终断尽。
+summary: 贪俱邪见不相应（diṭṭhigatavippayuttalobhasahagata）是阿毗达摩对八种贪俱心中与[[diṭṭhigata]]不相应的四种的合称，即悦俱、舍俱各分无行与有行的四种贪俱邪见不相应心。《法集论》说[[māna]]、[[bhavarāga]]结与[[bhavāsava]]都只在这四种心生起；在系组、取组中，这四种心里生起的[[lobha]]被归为“系不相应”“取不相应”。注释书说一来道、不还道就粗、细的欲贪而断这四种心，阿拉汉道最终断尽。
 quality: draft
 content_type: markdown-e2
 ---

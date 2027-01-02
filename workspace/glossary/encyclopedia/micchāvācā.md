@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪语（micchāvācā）是与正语（[[sammāvācā]]）相对的不善法，在八邪性、十邪性中居第三位。《中部·大四十经》（[[mahācattārīsakasutta]]）定义：“*Katamā ca, bhikkhave, micchāvācā? Musāvādo, pisuṇā vācā, pharusā vācā, samphappalāpo – ayaṃ, bhikkhave, micchāvācā*”（诸比库，什么是邪语？妄语、离间语、粗恶语、杂秽语——诸比库，这是邪语）。{{para|id=166-430|title=majjhimanikāyapāḷi 430|style=reference}}
+邪语（micchāvācā）是与[[sammāvācā]]相对的不善法，在八邪性、十邪性中居第三位。《中部·大四十经》（[[mahācattārīsakasutta]]）定义：“*Katamā ca, bhikkhave, micchāvācā? Musāvādo, pisuṇā vācā, pharusā vācā, samphappalāpo – ayaṃ, bhikkhave, micchāvācā*”（诸比库，什么是邪语？妄语、离间语、粗恶语、杂秽语——诸比库，这是邪语）。{{para|id=166-430|title=majjhimanikāyapāḷi 430|style=reference}}
 
 {{toc}}
 
@@ -26,7 +26,7 @@ micchāvācā 由 micchā（邪、错误）与 vācā（语）组成。《正法
 
 ## 在邪道次第中的位置
 
-经中说邪语由邪思惟而来，又引生邪业。《增支部》十集的《邪性经》（Micchattasutta）说：“*micchāsaṅkappassa micchāvācā pahoti, micchāvācassa micchākammanto pahoti*”（邪思惟者生起邪语，邪语者生起邪业）；{{para|id=82-973|title=dasakanipātapāḷi 973|style=reference}}《明经》（Vijjāsutta）以无明为这一系列的前导。{{para|id=82-981|title=dasakanipātapāḷi 981|style=reference}}《分别论》把八邪性称为邪道（[[kummagga]]）。{{para|id=74-2858|title=vibhaṅgapāḷi 2858|style=reference}}
+经中说邪语由邪思惟而来，又引生邪业。《增支部》十集的《邪性经》（Micchattasutta）说：“*micchāsaṅkappassa micchāvācā pahoti, micchāvācassa micchākammanto pahoti*”（邪思惟者生起邪语，邪语者生起邪业）；{{para|id=82-973|title=dasakanipātapāḷi 973|style=reference}}《明经》（Vijjāsutta）以无明为这一系列的前导。{{para|id=82-981|title=dasakanipātapāḷi 981|style=reference}}《分别论》把八邪性称为[[kummagga]]。{{para|id=74-2858|title=vibhaṅgapāḷi 2858|style=reference}}
 
 《中部·无戏论经》（[[apaṇṇakasutta]]）说，持断见者“*Santaṃyeva kho pana paraṃ lokaṃ ‘natthi paro loko’ti vācaṃ bhāsati; sāssa hoti micchāvācā*”（他世确实存在，他却说“没有他世”，这是他的邪语），并说他由此舍弃善戒、现起恶戒，“*ayañca micchādiṭṭhi micchāsaṅkappo micchāvācā ariyānaṃ paccanīkatā asaddhammasaññatti attukkaṃsanā paravambhanā*”（这邪见、邪思惟、邪语、与圣者相违、令人信受非正法、自赞、毁他）。{{para|id=165-281|title=majjhimanikāyapāḷi 281|style=reference}}
 
@@ -34,7 +34,7 @@ micchāvācā 由 micchā（邪、错误）与 vācā（语）组成。《正法
 
 《增支部》十集的《第二非法经》（Dutiyaadhammasutta）说：“*Micchāvācā, bhikkhave, adhammo*”（诸比库，邪语是非法），“*ye ca micchāvācāpaccayā aneke pāpakā akusalā dhammā sambhavanti, ayaṃ anattho*”（以邪语为缘而生起的许多恶不善法，这是无益）。{{para|id=82-1039|title=dasakanipātapāḷi 1039|style=reference}}《桑嘎拉瓦经》（[[saṅgāravasutta@增支10.117]]）说：“*micchāvācā orimaṃ tīraṃ, sammāvācā pārimaṃ tīraṃ*”（邪语是此岸，正语是彼岸）。{{para|id=82-1085|title=dasakanipātapāḷi 1085|style=reference}}《第一下降经》（Paṭhamapaccorohaṇīsutta）说：“*Micchāvācāya kho pāpako vipāko – diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāvācaṃ pajahati; micchāvācāya paccorohati*”（“邪语的果报是恶的，在现法与来世都是。”他如此省察后舍断邪语，从邪语下降〔退出〕）。{{para|id=82-1119|title=dasakanipātapāḷi 1119|style=reference}}
 
-《增支部》五集的《邪语经》（Micchāvācāsutta）说，具足五法的比库尼如被带去放置一样堕入地狱，其中包括“*micchāvācā ca hoti, micchākammantā ca*”（是邪语者，是邪业者）。{{para|id=88-839|title=pañcakanipātapāḷi 839|style=reference}}《增支部》四集的《八支经》（Aṭṭhaṅgikasutta）把“*attanā ca micchāvāco hoti, parañca micchāvācāya samādapeti*”（自己是邪语者，又劝导他人于邪语）的人列为比不善人更不善的人。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部·入流相应》的《第一给孤独长者经》对给孤独长者（[[anāthapiṇḍika]]）说：“*Yathārūpāya kho, gahapati, micchāvācāya samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpā te micchāvācā natthi*”（居士，无闻凡夫具足那样的邪语，身坏命终后生于苦界、恶趣、堕处、地狱；你没有那样的邪语）。{{para|id=171-2189|title=saṃyuttanikāyapāḷi 2189|style=reference}}
+《增支部》五集的《邪语经》（Micchāvācāsutta）说，具足五法的比库尼如被带去放置一样堕入地狱，其中包括“*micchāvācā ca hoti, micchākammantā ca*”（是邪语者，是邪业者）。{{para|id=88-839|title=pañcakanipātapāḷi 839|style=reference}}《增支部》四集的《八支经》（Aṭṭhaṅgikasutta）把“*attanā ca micchāvāco hoti, parañca micchāvācāya samādapeti*”（自己是邪语者，又劝导他人于邪语）的人列为比不善人更不善的人。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部·入流相应》的《第一给孤独长者经》对[[anāthapiṇḍika]]说：“*Yathārūpāya kho, gahapati, micchāvācāya samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpā te micchāvācā natthi*”（居士，无闻凡夫具足那样的邪语，身坏命终后生于苦界、恶趣、堕处、地狱；你没有那样的邪语）。{{para|id=171-2189|title=saṃyuttanikāyapāḷi 2189|style=reference}}
 
 ## 被正语舍断
 

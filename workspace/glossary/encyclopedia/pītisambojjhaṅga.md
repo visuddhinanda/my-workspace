@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-喜觉支（pītisambojjhaṅga）是七觉支之一，即作为觉悟之支的喜（[[pīti]]）。七觉支依次是[[satisambojjhaṅga]]、[[dhammavicayasambojjhaṅga]]、精进觉支、喜觉支、[[passaddhisambojjhaṅga]]、[[samādhisambojjhaṅga]]、[[upekkhāsambojjhaṅga]]。{{para|id=74-1522|title=vibhaṅgapāḷi 1522|style=reference}}
+喜觉支（pītisambojjhaṅga）是七觉支之一，即作为觉悟之支的[[pīti]]。七觉支依次是[[satisambojjhaṅga]]、[[dhammavicayasambojjhaṅga]]、精进觉支、喜觉支、[[passaddhisambojjhaṅga]]、[[samādhisambojjhaṅga]]、[[upekkhāsambojjhaṅga]]。{{para|id=74-1522|title=vibhaṅgapāḷi 1522|style=reference}}
 
 {{toc}}
 

@@ -28,7 +28,7 @@ salākabhatta 由 salākā（筹）与 bhatta（饭食）组成。注释书的�
 
 ### 差次请食人与筹
 
-行筹由僧团选出的差次请食人（[[bhattuddesaka]]）负责。律藏记载，六群比库拿走好的饭食、把差的分给比库，佛陀便允许选出具五支的比库为差次请食人：“*yo na chandāgatiṃ gaccheyya, na dosāgatiṃ gaccheyya, na mohāgatiṃ gaccheyya, na bhayāgatiṃ gaccheyya, uddiṭṭhānuddiṭṭhañca jāneyya*”（不随欲、不随瞋、不随痴、不随怖，并知道已分、未分）。{{para|id=216-1718|title=vinayapitaka 1718|style=reference}}差次请食人问应如何分饭，佛陀说：“*Anujānāmi, bhikkhave, salākāya vā paṭṭikāya vā upanibandhitvā opuñjitvā bhattaṃ uddisitun*”（诸比库，我允许把〔字〕系在筹或签上，混合后分配饭食）。{{para|id=216-1722|title=vinayapitaka 1722|style=reference}}
+行筹由僧团选出的[[bhattuddesaka]]负责。律藏记载，六群比库拿走好的饭食、把差的分给比库，佛陀便允许选出具五支的比库为差次请食人：“*yo na chandāgatiṃ gaccheyya, na dosāgatiṃ gaccheyya, na mohāgatiṃ gaccheyya, na bhayāgatiṃ gaccheyya, uddiṭṭhānuddiṭṭhañca jāneyya*”（不随欲、不随瞋、不随痴、不随怖，并知道已分、未分）。{{para|id=216-1718|title=vinayapitaka 1718|style=reference}}差次请食人问应如何分饭，佛陀说：“*Anujānāmi, bhikkhave, salākāya vā paṭṭikāya vā upanibandhitvā opuñjitvā bhattaṃ uddisitun*”（诸比库，我允许把〔字〕系在筹或签上，混合后分配饭食）。{{para|id=216-1722|title=vinayapitaka 1722|style=reference}}
 
 ## 行筹的方法
 

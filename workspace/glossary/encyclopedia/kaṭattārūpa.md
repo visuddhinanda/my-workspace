@@ -1,12 +1,12 @@
 ---
 word: kaṭattārūpa
 meaning: 业所造色
-summary: 业所造色（kaṭattārūpa）是[[paṭṭhānapāḷi]]的术语，意为“因〔业〕已造作而生的色”，即业生色（kammajarūpa）。《发趣论》在业缘（[[kammapaccaya]]）的解说中说，善、不善业以业缘资助果报诸蕴与“业所造色”；在结生刹那，果报诸蕴与业所造色俱生，[[rūpajīvitindriya]]以根缘资助业所造色。注释书说它随所得而包括诸根色与依处色，在[[asaññasatta]]则是唯一的有执受色。
+summary: 业所造色（kaṭattārūpa）是[[paṭṭhānapāḷi]]的术语，意为“因〔业〕已造作而生的色”，即业生色（kammajarūpa）。《发趣论》在[[kammapaccaya]]的解说中说，善、不善业以业缘资助果报诸蕴与“业所造色”；在结生刹那，果报诸蕴与业所造色俱生，[[rūpajīvitindriya]]以根缘资助业所造色。注释书说它随所得而包括诸根色与依处色，在[[asaññasatta]]则是唯一的有执受色。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-业所造色（kaṭattārūpa）是阿毗达摩《发趣论》用来称呼由业所生之色的名称。它在结生刹那与果报心、心所同时生起，在生命期间则随业力相续生起；它与由心等起的色（[[cittasamuṭṭhāna]]）相对。
+业所造色（kaṭattārūpa）是阿毗达摩《发趣论》用来称呼由业所生之色的名称。它在结生刹那与果报心、心所同时生起，在生命期间则随业力相续生起；它与[[cittasamuṭṭhāna]]的色相对。
 
 {{toc}}
 

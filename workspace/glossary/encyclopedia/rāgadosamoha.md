@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-贪瞋痴（rāgadosamoha）是贪（[[rāga]]）、瞋（[[dosa]]）、痴（[[moha]]）三者的并列复合词。《导论解明（Nettivibhāvinī）》解释“hatarāgadosamohā”一词时拆解为：“*rāgo ca doso ca moho ca rāgadosamohā*”（贪、瞋与痴，是贪瞋痴）。{{para|id=191-1205|title=nettivibhāvinī 1205|style=reference}}
+贪瞋痴（rāgadosamoha）是[[rāga]]、[[dosa]]、[[moha]]三者的并列复合词。《导论解明（Nettivibhāvinī）》解释“hatarāgadosamohā”一词时拆解为：“*rāgo ca doso ca moho ca rāgadosamohā*”（贪、瞋与痴，是贪瞋痴）。{{para|id=191-1205|title=nettivibhāvinī 1205|style=reference}}
 
 {{toc}}
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ## 贪瞋痴薄：一来者的定义
 
-经中最常见的用法是以“贪瞋痴薄”定义一来者（[[sakadāgāmī]]）。《人施设论（Puggalapaññatti）》说：“*Idhekacco puggalo tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmī hoti, sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karoti – ayaṃ vuccati puggalo ‘sakadāgāmī’*”（在此，某人因三结遍尽、贪瞋痴薄而成为一来者，只再来此世间一次便作苦边——这人称为“一来者”）。{{para|id=76-224|title=puggalapaññattipāḷi 224|style=reference}}《长部·大般涅槃经》（[[mahāparinibbānasutta]]）中，世尊授记须达多（Sudatta）近事男：“*Sudatto, ānanda, upāsako tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmī sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissati*”（阿难，须达多近事男因三结遍尽、贪瞋痴薄，是一来者，将只再来此世间一次便作苦边）。{{para|id=94-387|title=dīghanikāyapāḷi 387|style=reference}}《增支部》三集的《第一学经》（Paṭhamasikkhāsutta）等也有同样的语句。{{para|id=86-897|title=tikanipātapāḷi 897|style=reference}}
+经中最常见的用法是以“贪瞋痴薄”定义[[sakadāgāmī]]。《人施设论（Puggalapaññatti）》说：“*Idhekacco puggalo tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmī hoti, sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karoti – ayaṃ vuccati puggalo ‘sakadāgāmī’*”（在此，某人因三结遍尽、贪瞋痴薄而成为一来者，只再来此世间一次便作苦边——这人称为“一来者”）。{{para|id=76-224|title=puggalapaññattipāḷi 224|style=reference}}《长部·大般涅槃经》（[[mahāparinibbānasutta]]）中，世尊授记须达多（Sudatta）近事男：“*Sudatto, ānanda, upāsako tiṇṇaṃ saṃyojanānaṃ parikkhayā rāgadosamohānaṃ tanuttā sakadāgāmī sakideva imaṃ lokaṃ āgantvā dukkhassantaṃ karissati*”（阿难，须达多近事男因三结遍尽、贪瞋痴薄，是一来者，将只再来此世间一次便作苦边）。{{para|id=94-387|title=dīghanikāyapāḷi 387|style=reference}}《增支部》三集的《第一学经》（Paṭhamasikkhāsutta）等也有同样的语句。{{para|id=86-897|title=tikanipātapāḷi 897|style=reference}}
 
 注释书解释“薄”有两种意义。《吉祥悦意（Sumaṅgalavilāsinī）》说：“*Rāgadosamohānaṃ tanuttāti ettha kadāci karahaci uppattiyā ca, pariyuṭṭhānamandatāya cāti dvedhāpi tanubhāvo veditabbo. Sakadāgāmissa hi puthujjanānaṃ viya abhiṇhaṃ rāgādayo nuppajjanti, kadāci karahaci uppajjanti. Uppajjamānā ca puthujjanānaṃ viya bahalabahalā nuppajjanti, makkhikāpattaṃ viya tanukatanukā uppajjanti*”（“贪瞋痴薄”：应知“薄”有两种，即偶尔生起与缠缚微弱。一来者的贪等不像凡夫那样经常生起，只偶尔生起；生起时也不像凡夫那样浓厚，而像苍蝇翅膀那样薄）。{{para|id=104-521|title=sumaṅgalavilāsinī 521|style=reference}}《显扬心髓（Sāratthappakāsinī）》在《砖屋经释》中所说全同。{{para|id=137-785|title=sāratthappakāsinī 785|style=reference}}《破斥犹疑（Papañcasūdanī）》在《愿经释》中作：“*Rāgadosamohānaṃ tanuttāti etesaṃ tanubhāvena, tanuttakaraṇenāti vuttaṃ hoti. Tattha dvīhi kāraṇehi tanuttaṃ veditabbaṃ adhiccuppattiyā ca pariyuṭṭhānamandatāya ca*”（“贪瞋痴薄”：即以它们的薄、以使之变薄而说；应知薄有两个原因：偶尔生起与缠缚微弱），并说生起时如“*abbhapaṭalamiva makkhikāpattamiva ca*”（如云层、如苍蝇翅膀）。{{para|id=130-825|title=papañcasūdanī 825|style=reference}}其复注《隐义释（Līnatthappakāsanā）》说：“*Oḷārikānaṃ rāgādīnaṃ samucchindanavasena pavattamāno dutiyamaggo avasiṭṭhānaṃ tesaṃ tanubhāvāpattiyā uppanno nāma hotīti vuttaṃ ‘rāgadosamohānaṃ tanuttā’ti*”（第二道以断除粗重的贪等而转起，因剩余的贪等成为薄弱而说它生起，所以说“贪瞋痴薄”）。{{para|id=192-853|title=līnatthappakāsanā 853|style=reference}}
 

@@ -1,12 +1,12 @@
 ---
 word: tāvatiṃsa
 meaning: 三十三天
-summary: 三十三天（tāvatiṃsa，又作 tāvatiṃsā、tidasa）是欲界六天中的第二天，位于[[sineru]]顶上，天王是[[sakka]]。注释书解释其名，说摩伽（[[magha]]）与三十三位同伴共同行善，死后一起生到这里；也有人认为这只是该天界的名称。三十三天以[[sudhammā]]天会堂、[[vejayanta]]宫、[[pāricchattaka]]树与其下的[[paṇḍukambalasilā]]著称，人间一百年是这里的一昼夜，天寿一千天年。佛陀曾在此天的[[paṇḍukambalasilā]]上住雨安居，为天众与母亲讲说[[abhidhamma]]，然后降至[[saṅkassa]]；经中的天众常在[[sudhammā]]堂集会称颂佛法，帝释多次来见佛陀，[[mahāmoggallāna]]也曾以神通往访。
+summary: 三十三天（tāvatiṃsa，又作 tāvatiṃsā、tidasa）是欲界六天中的第二天，位于[[sineru]]顶上，天王是[[sakka]]。注释书解释其名，说[[magha]]与三十三位同伴共同行善，死后一起生到这里；也有人认为这只是该天界的名称。三十三天以[[sudhammā]]天会堂、[[vejayanta]]宫、[[pāricchattaka]]树与其下的[[paṇḍukambalasilā]]著称，人间一百年是这里的一昼夜，天寿一千天年。佛陀曾在此天的[[paṇḍukambalasilā]]上住雨安居，为天众与母亲讲说[[abhidhamma]]，然后降至[[saṅkassa]]；经中的天众常在[[sudhammā]]堂集会称颂佛法，帝释多次来见佛陀，[[mahāmoggallāna]]也曾以神通往访。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-三十三天（tāvatiṃsa）是佛教宇宙观中欲界（[[kāmāvacara]]）六天的第二层，在四大王天（[[cātumahārājika]]）之上、夜摩天（[[yāma@天界名]]）之下，诸天以[[sakka]]为王。巴利文献中常以复数 tāvatiṃsā 指住在这里的天众，以 tāvatiṃsabhavana（三十三天宫）、tidasapura（三十天城）指这处天界。
+三十三天（tāvatiṃsa）是佛教宇宙观中[[kāmāvacara]]六天的第二层，在[[cātumahārājika]]之上、[[yāma@天界名]]天之下，诸天以[[sakka]]为王。巴利文献中常以复数 tāvatiṃsā 指住在这里的天众，以 tāvatiṃsabhavana（三十三天宫）、tidasapura（三十天城）指这处天界。
 
 {{toc}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 **与他界的比较。** [[navakanipātapāḷi]]说北俱卢洲人以三点胜过三十三天与南赡部洲人：“*Amamā, apariggahā, niyatāyukā, visesaguṇā*”（无我所、无执取、寿量一定、有殊胜功德）。{{para|id=92-177|title=navakanipātapāḷi 177|style=reference}}[[dīghanikāyapāḷi]]《坚固经》中，四大王天对比库说：“*Atthi kho, bhikkhu, tāvatiṃsā nāma devā amhehi abhikkantatarā ca paṇītatarā ca*”（比库，有名为三十三天的天众，比我们更殊胜、更精妙）。{{para|id=93-940|title=dīghanikāyapāḷi 940|style=reference}}
 
-**与阿修罗之战。** 三十三天与阿修罗（[[asura]]）屡有战事。[[saṃyuttanikāyapāḷi]]《毗摩质多罗经》记载：“*Tasmiṃ kho pana, bhikkhave, saṅgāme devā jiniṃsu, asurā parājiniṃsu. Atha kho, bhikkhave, devā tāvatiṃsā vepacittiṃ asurindaṃ kaṇṭhapañcamehi bandhanehi bandhitvā sakkassa devānamindassa santike ānesuṃ sudhammasabhaṃ*”（诸比库，在那一战中天众得胜，阿修罗战败。于是三十三天众以颈为第五的五种缚把阿修罗王[[vepacitti]]绑住，带到善法堂帝释面前）。{{para|id=167-3227|title=saṃyuttanikāyapāḷi 3227|style=reference}}
+**与阿修罗之战。** 三十三天与[[asura]]屡有战事。[[saṃyuttanikāyapāḷi]]《毗摩质多罗经》记载：“*Tasmiṃ kho pana, bhikkhave, saṅgāme devā jiniṃsu, asurā parājiniṃsu. Atha kho, bhikkhave, devā tāvatiṃsā vepacittiṃ asurindaṃ kaṇṭhapañcamehi bandhanehi bandhitvā sakkassa devānamindassa santike ānesuṃ sudhammasabhaṃ*”（诸比库，在那一战中天众得胜，阿修罗战败。于是三十三天众以颈为第五的五种缚把阿修罗王[[vepacitti]]绑住，带到善法堂帝释面前）。{{para|id=167-3227|title=saṃyuttanikāyapāḷi 3227|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 大天经（Maghadevasutta）
 
-三十三天众在善法堂称赞尼弥王（[[nimi]]）如法治国、守持布萨，帝释便下到人间请他上天。{{para|id=165-913|title=majjhimanikāyapāḷi 913|style=reference}}
+三十三天众在善法堂称赞[[nimi]]王如法治国、守持布萨，帝释便下到人间请他上天。{{para|id=165-913|title=majjhimanikāyapāḷi 913|style=reference}}
 
 ### 爱尽小经（Cūḷataṇhāsaṅkhayasutta）
 

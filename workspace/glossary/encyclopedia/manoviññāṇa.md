@@ -1,12 +1,12 @@
 ---
 word: manoviññāṇa
 meaning: 意识
-summary: 意识（manoviññāṇa）是六识身中的第六识，与眼、耳、鼻、舌、身五识并列。经中说“缘意与法而生意识”，并以其生灭可见而说意识无常、无我。注释书解释为“意即是识”，在缘起支“识”的语境中指除双五识以外的三地异熟心；在心路的语境中，则指意门中的转向心或速行心。《阿毗达摩论母》以意识与意识界（[[manoviññāṇadhātu]]）互释；论疏说意识界与意界以心依处为依止。《论事》《弥林达问》等也讨论意识与五识的差别和先后。
+summary: 意识（manoviññāṇa）是六识身中的第六识，与眼、耳、鼻、舌、身五识并列。经中说“缘意与法而生意识”，并以其生灭可见而说意识无常、无我。注释书解释为“意即是识”，在缘起支“识”的语境中指除双五识以外的三地异熟心；在心路的语境中，则指意门中的转向心或速行心。《阿毗达摩论母》以意识与[[manoviññāṇadhātu]]互释；论疏说意识界与意界以心依处为依止。《论事》《弥林达问》等也讨论意识与五识的差别和先后。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-意识（manoviññāṇa）是“意的识”，即依意门、以法为所缘而生起的识，是六识身（viññāṇakāya）的第六项。在经中它与五识并列，构成缘起支“识”（[[viññāṇa]]）的内容；在阿毗达摩中，它与意识界（[[manoviññāṇadhātu]]）大体相当。
+意识（manoviññāṇa）是“意的识”，即依意门、以法为所缘而生起的识，是六识身（viññāṇakāya）的第六项。在经中它与五识并列，构成缘起支“识”（[[viññāṇa]]）的内容；在阿毗达摩中，它与[[manoviññāṇadhātu]]大体相当。
 
 {{toc}}
 
@@ -24,15 +24,15 @@ content_type: markdown-e2
 
 注释书说明，在缘起“行缘识”的语境中，意识指异熟心：“*Dvipañcaviññāṇavajjassa tebhūmakavipākacittassetaṃ adhivacanaṃ*”（这是除双五识以外的三地异熟心的名称）。{{para|id=130-1065|title=papañcasūdanī 1065|style=reference}}[[mahāniddesaaṭṭhakathā]]列出其细目：“*Manoviññāṇaṃ pana dve vipākamanodhātuyo, tisso ahetukavipākamanoviññāṇadhātuyo, aṭṭha sahetukavipākacittāni, pañca rūpāvacaravipākacittāni, cattāri arūpāvacaravipākacittānīti bāvīsatividhaṃ*”（意识则有二十二种：两种异熟意界、三种无因异熟意识界、八种有因异熟心、五种色界异熟心、四种无色界异熟心）。{{para|id=118-822|title=mahāniddesa-aṭṭhakathā 822|style=reference}}
 
-[[kathāvatthupāḷi]]《摄论》说意识归入识蕴（[[viññāṇakkhandha]]）：“*Cakkhuviññāṇaṃ … pe … manoviññāṇaṃ katamakkhandhagaṇanaṃ gacchatīti? Viññāṇakkhandhagaṇanaṃ gacchatīti*”（眼识……意识归入哪一蕴之数？归入识蕴之数）。{{para|id=77-1880|title=kathāvatthupāḷi 1880|style=reference}}
+[[kathāvatthupāḷi]]《摄论》说意识归入[[viññāṇakkhandha]]：“*Cakkhuviññāṇaṃ … pe … manoviññāṇaṃ katamakkhandhagaṇanaṃ gacchatīti? Viññāṇakkhandhagaṇanaṃ gacchatīti*”（眼识……意识归入哪一蕴之数？归入识蕴之数）。{{para|id=77-1880|title=kathāvatthupāḷi 1880|style=reference}}
 
 ## 缘意与法而生
 
-[[saṃyuttanikāyapāḷi]]《第二二法经》（Dutiyadvayasutta）说意识依二法而生，并且无常：“*Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ. Mano anicco vipariṇāmī aññathābhāvī. Dhammā aniccā vipariṇāmino aññathābhāvino*”（缘意与法而生意识。意是无常、变易、变异的；法是无常、变易、变异的）；“*Aniccaṃ kho pana, bhikkhave, paccayaṃ paṭicca uppannaṃ manoviññāṇaṃ, kuto niccaṃ bhavissati!*”（诸比库，缘无常之缘而生的意识，怎么会是常！）；三者的和合称为意触（[[manosamphassa]]）。{{para|id=170-459|title=saṃyuttanikāyapāḷi 459|style=reference}}
+[[saṃyuttanikāyapāḷi]]《第二二法经》（Dutiyadvayasutta）说意识依二法而生，并且无常：“*Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ. Mano anicco vipariṇāmī aññathābhāvī. Dhammā aniccā vipariṇāmino aññathābhāvino*”（缘意与法而生意识。意是无常、变易、变异的；法是无常、变易、变异的）；“*Aniccaṃ kho pana, bhikkhave, paccayaṃ paṭicca uppannaṃ manoviññāṇaṃ, kuto niccaṃ bhavissati!*”（诸比库，缘无常之缘而生的意识，怎么会是常！）；三者的和合称为[[manosamphassa]]。{{para|id=170-459|title=saṃyuttanikāyapāḷi 459|style=reference}}
 
 《伍达夷经》（Udāyīsutta）中，阿难尊者以同样的缘生说明识无我：“*Yo cāvuso, hetu, yo ca paccayo manoviññāṇassa uppādāya, so ca hetu, so ca paccayo sabbena sabbaṃ sabbathā sabbaṃ aparisesaṃ nirujjheyya, api nu kho manoviññāṇaṃ paññāyethā ” ti? “ No hetaṃ, āvuso*”（“贤友，意识生起的因与缘，若全部、一切方式、无余地灭尽，还能见到意识吗？”“不能，贤友。”）。{{para|id=170-1127|title=saṃyuttanikāyapāḷi 1127|style=reference}}
 
-[[majjhimanikāyapāḷi]]《六六经》（Chachakkasutta）以生灭可见破“意识是我”：“*Manoviññāṇassa uppādopi vayopi paññāyati*”（意识的生也可见，灭也可见）；“*Iti mano anattā, dhammā anattā, manoviññāṇaṃ anattā*”（如此，意是无我，法是无我，意识是无我）。{{para|id=166-1368|title=majjhimanikāyapāḷi 1368|style=reference}}[[paṭisambhidāmaggapāḷi]]则把“以意识为我”列为以识为事的我随见（[[attānudiṭṭhi]]）：“*Yaṃ manoviññāṇaṃ, so ahaṃ; yo ahaṃ, taṃ manoviññāṇan*”（凡是意识就是我，凡是我就是意识），如同把灯焰与灯色视为不二。{{para|id=151-731|title=paṭisambhidāmaggapāḷi 731|style=reference}}
+[[majjhimanikāyapāḷi]]《六六经》（Chachakkasutta）以生灭可见破“意识是我”：“*Manoviññāṇassa uppādopi vayopi paññāyati*”（意识的生也可见，灭也可见）；“*Iti mano anattā, dhammā anattā, manoviññāṇaṃ anattā*”（如此，意是无我，法是无我，意识是无我）。{{para|id=166-1368|title=majjhimanikāyapāḷi 1368|style=reference}}[[paṭisambhidāmaggapāḷi]]则把“以意识为我”列为以识为事的[[attānudiṭṭhi]]：“*Yaṃ manoviññāṇaṃ, so ahaṃ; yo ahaṃ, taṃ manoviññāṇan*”（凡是意识就是我，凡是我就是意识），如同把灯焰与灯色视为不二。{{para|id=151-731|title=paṭisambhidāmaggapāḷi 731|style=reference}}
 
 ## 心路中的意识
 

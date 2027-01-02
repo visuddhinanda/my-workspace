@@ -1,12 +1,12 @@
 ---
 word: sakadāgāmiphala
 meaning: 一来果
-summary: 一来果（sakadāgāmiphala）是四沙门果中的第二果，即一来者（[[sakadāgāmī]]）所得之果；一来者之名，义注解释为“以结生的方式只再来此世间一次”。论藏《论事》引佛语说一来果是“欲贪与瞋恚的薄弱”，并据此反驳阿拉汉道断粗欲贪、粗瞋恚等说法；又以“谁断的烦恼更多”论证一来者不会从一来果退失，以“已超越”论证阿拉汉、不来者并不“具有”一来果。复注把一来者分为五种，定义所取的只是此世证果、生天、再回此世般涅槃的一种。律藏、经藏载佛陀说女人出家也能证得一来果，义注记载净饭王听法后证一来果。
+summary: 一来果（sakadāgāmiphala）是四沙门果中的第二果，即[[sakadāgāmī]]所得之果；一来者之名，义注解释为“以结生的方式只再来此世间一次”。论藏《论事》引佛语说一来果是“欲贪与瞋恚的薄弱”，并据此反驳阿拉汉道断粗欲贪、粗瞋恚等说法；又以“谁断的烦恼更多”论证一来者不会从一来果退失，以“已超越”论证阿拉汉、不来者并不“具有”一来果。复注把一来者分为五种，定义所取的只是此世证果、生天、再回此世般涅槃的一种。律藏、经藏载佛陀说女人出家也能证得一来果，义注记载净饭王听法后证一来果。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-一来果（sakadāgāmiphala）是四沙门果中的第二果，位于入流果（[[sotāpattiphala]]）之后、不来果（[[anāgāmiphala]]）之前。《导论》说：“*Tattha brahmacariyassa phalaṃ cattāri sāmaññaphalāni sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaṃ aggaphalaṃ*”（其中，梵行之果是四沙门果：入流果、一来果、不来果、阿拉汉果最上果）。{{para|id=153-408|title=nettippakaraṇapāḷi 408|style=reference}}
+一来果（sakadāgāmiphala）是四沙门果中的第二果，位于[[sotāpattiphala]]之后、[[anāgāmiphala]]之前。《导论》说：“*Tattha brahmacariyassa phalaṃ cattāri sāmaññaphalāni sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaṃ aggaphalaṃ*”（其中，梵行之果是四沙门果：入流果、一来果、不来果、阿拉汉果最上果）。{{para|id=153-408|title=nettippakaraṇapāḷi 408|style=reference}}
 
 {{toc}}
 
@@ -18,7 +18,7 @@ sakadāgāmiphala 由 sakadāgāmī（一来者）与 phala（果）组成。《
 
 《人施设论义注》说：“*paṭisandhivasena sakiṃ āgacchatīti sakadāgāmī. Sakidevāti ekavāraṃyeva. Imaṃ lokaṃ āgantvāti iminā pañcasu sakadāgāmīsu cattāro vajjetvā ekova gahito*”（以结生的方式来一次，所以是一来者。“一次”即仅仅一回。以“来此世间”一语，在五种一来者中除去四种，只取一种）。五种是：“*Ekacco hi idha sakadāgāmiphalaṃ patvā idheva parinibbāyati, ekacco idha patvā devaloke parinibbāyati, ekacco devaloke patvā tattheva parinibbāyati, ekacco devaloke patvā idhūpapajjitvā parinibbāyati*”（有人在此〔人间〕证得一来果，就在此般涅槃；有人在此证得，在天界般涅槃；有人在天界证得，就在那里般涅槃；有人在天界证得，再生于此而般涅槃），这四种不在此列；“*Yo pana idha patvā devaloke yāvatāyukaṃ vasitvā puna idhūpapajjitvā parinibbāyati – ayaṃ ekova idha gahitoti veditabbo*”（在此证得，于天界住满寿量，再生于此而般涅槃者——应知此处只取这一种）。{{para|id=98-256|title=puggalapaññatti-aṭṭhakathā 256|style=reference}}《清净道论大复注》所说全同{{para|id=67-1642|title=visuddhimagga-mahāṭīkā 1642|style=reference}}{{para|id=67-1814|title=visuddhimagga-mahāṭīkā 1814|style=reference}}。
 
-同书又区分一来者与一种者（[[ekabījī]]）：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo – idaṃ nesaṃ nānākaraṇanti*”（一种者只有一次结生，一来者有两次结生——这是二者的差别）。{{para|id=98-256|title=puggalapaññatti-aṭṭhakathā 256|style=reference}}《断痴论（Mohavicchedanī）》也说一来者是“*dutiyamaggaphalasamaṅgī*”（具有第二道与果者），并作同样的区分。{{para|id=180-2357|title=mohavicchedanī 2357|style=reference}}
+同书又区分一来者与[[ekabījī]]：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo – idaṃ nesaṃ nānākaraṇanti*”（一种者只有一次结生，一来者有两次结生——这是二者的差别）。{{para|id=98-256|title=puggalapaññatti-aṭṭhakathā 256|style=reference}}《断痴论（Mohavicchedanī）》也说一来者是“*dutiyamaggaphalasamaṅgī*”（具有第二道与果者），并作同样的区分。{{para|id=180-2357|title=mohavicchedanī 2357|style=reference}}
 
 ### “此世间”指欲界
 
@@ -68,13 +68,13 @@ sakadāgāmiphala 由 sakadāgāmī（一来者）与 phala（果）组成。《
 
 ### 净饭王
 
-《一切善见律注》记载，佛陀回到故乡，净饭王（[[suddhodana]]）“*Imaṃ pana gāthaṃ sutvā sakadāgāmiphale patiṭṭhāsi, dhammapālajātakaṃ sutvā anāgāmiphale patiṭṭhāsi*”（听了此偈，住于一来果；听了护法本生，住于不来果），临终时证阿拉汉。{{para|id=140-249|title=samantapāsādikā 249|style=reference}}《譬喻义注》{{para|id=107-865|title=apadāna-aṭṭhakathā 865|style=reference}}与《本生义注》{{para|id=110-840|title=jātaka-aṭṭhakathā 840|style=reference}}作“大护法本生（[[mahādhammapālajātaka]]）”，所说相同。《精义明灯》引《长老偈注》与《法句义注》，说佛陀以“*dhammaṃ care sucaritan*”（应行善行之法）一偈，“*mahāpajāpatiṃ sotāpattiphale rājānañca sakadāgāmiphale patiṭṭhāpesī*”（使大爱道住于入流果，使国王住于一来果）。{{para|id=206-1236|title=sāratthadīpanī-ṭīkā 1236|style=reference}}
+《一切善见律注》记载，佛陀回到故乡，[[suddhodana]]“*Imaṃ pana gāthaṃ sutvā sakadāgāmiphale patiṭṭhāsi, dhammapālajātakaṃ sutvā anāgāmiphale patiṭṭhāsi*”（听了此偈，住于一来果；听了护法本生，住于不来果），临终时证阿拉汉。{{para|id=140-249|title=samantapāsādikā 249|style=reference}}《譬喻义注》{{para|id=107-865|title=apadāna-aṭṭhakathā 865|style=reference}}与《本生义注》{{para|id=110-840|title=jātaka-aṭṭhakathā 840|style=reference}}作“[[mahādhammapālajātaka]]”，所说相同。《精义明灯》引《长老偈注》与《法句义注》，说佛陀以“*dhammaṃ care sucaritan*”（应行善行之法）一偈，“*mahāpajāpatiṃ sotāpattiphale rājānañca sakadāgāmiphale patiṭṭhāpesī*”（使大爱道住于入流果，使国王住于一来果）。{{para|id=206-1236|title=sāratthadīpanī-ṭīkā 1236|style=reference}}
 
 ### 其他
 
 《天宫事义注》记载一位天女在问答之后，“*sā therassa dhammadesanāya sakadāgāmiphalaṃ pāpuṇi*”（她因长老的说法证得一来果）。{{para|id=126-871|title=vimānavatthu-aṭṭhakathā 871|style=reference}}《塔史》记载长老说法后，在家众中“*sahassaṃ sakadāgāmiphale*”（一千人住于一来果）。{{para|id=53-478|title=thupavaṃsa 478|style=reference}}
 
-《弥兰陀问经》中，那先（[[nāgasena]]）把佛陀所说的诸果比作“世尊的果店”：“*Seyyathīdaṃ, sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaphalaṃ suññataphalasamāpatti animittaphalasamāpatti appaṇihitaphalasamāpatti*”（即入流果、一来果、不来果、阿拉汉果、空果等至、无相果等至、无愿果等至），欲得任何果的人，“*so kammamūlaṃ datvā patthitaṃ phalaṃ kiṇāti*”（就以业为价钱买所求之果）。{{para|id=152-1647|title=milindapañhapāḷi 1647|style=reference}}
+《弥兰陀问经》中，[[nāgasena]]把佛陀所说的诸果比作“世尊的果店”：“*Seyyathīdaṃ, sotāpattiphalaṃ sakadāgāmiphalaṃ anāgāmiphalaṃ arahattaphalaṃ suññataphalasamāpatti animittaphalasamāpatti appaṇihitaphalasamāpatti*”（即入流果、一来果、不来果、阿拉汉果、空果等至、无相果等至、无愿果等至），欲得任何果的人，“*so kammamūlaṃ datvā patthitaṃ phalaṃ kiṇāti*”（就以业为价钱买所求之果）。{{para|id=152-1647|title=milindapañhapāḷi 1647|style=reference}}
 
 《声律论·词鬘品》在举例说明过去条件式时，引了一位富家子若在中年出家、其妻“*sakadāgāmiphale patiṭṭhahissā*”（就会住于一来果）的说法。{{para|id=15-730|title=saddanītippakaraṇaṃ (padamālā) 730|style=reference}}
 

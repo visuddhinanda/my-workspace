@@ -18,9 +18,9 @@ content_type: markdown-e2
 
 ### 过去生
 
-[[manorathapūraṇī]]说，他在莲花盛佛（[[padumuttara]]）时代生于汉沙瓦帝城（Haṃsavatī），听法时见佛陀把一位比库立为分配住处第一，便作功德、发愿求得此位，获佛授记。{{para|id=99-900|title=manorathapūraṇī 900|style=reference}}《譬喻》中他自述：“*Senāsanāni bhikkhūnaṃ , paññāpentaṃ sasāvakaṃ ; Kittayantassa vacanaṃ , suṇitvā mudito ahaṃ*”（听到〔佛陀〕称赞为比库们分配住处的弟子，我心生欢喜）{{para|id=144-4214|title=therāpadānapāḷi 4214|style=reference}}{{para|id=144-4215|title=therāpadānapāḷi 4215|style=reference}}，佛陀授记说：“*Sāvako tassa buddhassa , dabbo nāmena vissuto ; Senāsanapaññāpako , aggo hessatiyaṃ tadā*”（他将是那位佛陀的弟子，名为达巴，为分配住处第一）。{{para|id=144-4229|title=therāpadānapāḷi 4229|style=reference}}{{para|id=144-4230|title=therāpadānapāḷi 4230|style=reference}}[[apadānaaṭṭhakathā]]说他当时是富家之子，供养佛陀与僧团七日后发愿；后来在维巴西佛（[[vipassī]]）时，因结交恶人，明知某比库是阿拉汉仍以不实之事诽谤他。{{para|id=107-3437|title=apadāna-aṭṭhakathā 3437|style=reference}}
+[[manorathapūraṇī]]说，他在[[padumuttara]]时代生于汉沙瓦帝城（Haṃsavatī），听法时见佛陀把一位比库立为分配住处第一，便作功德、发愿求得此位，获佛授记。{{para|id=99-900|title=manorathapūraṇī 900|style=reference}}《譬喻》中他自述：“*Senāsanāni bhikkhūnaṃ , paññāpentaṃ sasāvakaṃ ; Kittayantassa vacanaṃ , suṇitvā mudito ahaṃ*”（听到〔佛陀〕称赞为比库们分配住处的弟子，我心生欢喜）{{para|id=144-4214|title=therāpadānapāḷi 4214|style=reference}}{{para|id=144-4215|title=therāpadānapāḷi 4215|style=reference}}，佛陀授记说：“*Sāvako tassa buddhassa , dabbo nāmena vissuto ; Senāsanapaññāpako , aggo hessatiyaṃ tadā*”（他将是那位佛陀的弟子，名为达巴，为分配住处第一）。{{para|id=144-4229|title=therāpadānapāḷi 4229|style=reference}}{{para|id=144-4230|title=therāpadānapāḷi 4230|style=reference}}[[apadānaaṭṭhakathā]]说他当时是富家之子，供养佛陀与僧团七日后发愿；后来在[[vipassī]]时，因结交恶人，明知某比库是阿拉汉仍以不实之事诽谤他。{{para|id=107-3437|title=apadāna-aṭṭhakathā 3437|style=reference}}
 
-迦叶佛（[[kassapa@佛名]]）教法衰微时，他与另外六位比库一起登上高山，推倒梯子，在山上修沙门法。{{para|id=99-900|title=manorathapūraṇī 900|style=reference}}{{para|id=128-380|title=theragāthā-aṭṭhakathā 380|style=reference}}[[dhammapadaaṭṭhakathā]]讲巴希亚木衣（[[bāhiya]]）的故事时也说到这七位比库，并说他们之中后来有一位是达巴末罗子。{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}
+[[kassapa@佛名]]教法衰微时，他与另外六位比库一起登上高山，推倒梯子，在山上修沙门法。{{para|id=99-900|title=manorathapūraṇī 900|style=reference}}{{para|id=128-380|title=theragāthā-aṭṭhakathā 380|style=reference}}[[dhammapadaaṭṭhakathā]]讲[[bāhiya]]的故事时也说到这七位比库，并说他们之中后来有一位是达巴末罗子。{{para|id=122-1861|title=dhammapada-aṭṭhakathā 1861|style=reference}}
 
 ### 出家与证果
 
@@ -34,9 +34,9 @@ content_type: markdown-e2
 
 ### 受慈地地生众诬谤
 
-慈地地生众（[[mettiyabhummajakā]]）比库是新学而福薄者，分得的都是僧团粗劣的住处与饮食。{{para|id=214-381|title=vinayapitaka 381|style=reference}}
+[[mettiyabhummajakā]]比库是新学而福薄者，分得的都是僧团粗劣的住处与饮食。{{para|id=214-381|title=vinayapitaka 381|style=reference}}
 
-**第一次诬谤。** 一位善施食的居士（kalyāṇabhattika gahapati）听说次日轮到慈地地生众受供，便吩咐婢女以碎米粥与酸菜招待他们；他们以为是达巴末罗子在居士面前离间，心怀不满。{{para|id=213-1617|title=vinayapitaka 1617|style=reference}}{{para|id=213-1618|title=vinayapitaka 1618|style=reference}}{{para|id=216-987|title=vinayapitaka 987|style=reference}}{{para|id=216-988|title=vinayapitaka 988|style=reference}}他们唆使慈地比库尼（[[mettiyā]]）到佛前诬告达巴末罗子犯戒。{{para|id=213-1619|title=vinayapitaka 1619|style=reference}}{{para|id=216-989|title=vinayapitaka 989|style=reference}}佛陀三次问他，他都答“世尊知道我是怎样的”；佛陀说“达巴，达巴们不这样推托”，他才说：“*Yato ahaṃ , bhante , jāto nābhijānāmi supinantenapi methunaṃ dhammaṃ paṭisevitā , pageva jāgaro*”（大德，自我出生以来，连在梦中也不记得行过淫法，何况清醒时）。{{para|id=213-1620|title=vinayapitaka 1620|style=reference}}佛陀命令驱出慈地比库尼，事情查明后，制定了以无根的巴拉基咖罪诬谤者犯桑咖地谢沙的学处。{{para|id=213-1621|title=vinayapitaka 1621|style=reference}}[[apadānaaṭṭhakathā]]说，这次诬谤是他前生诽谤阿拉汉的余报。{{para|id=107-3438|title=apadāna-aṭṭhakathā 3438|style=reference}}《譬喻》中他自述：“*Khīṇāsavopavādena , pāpehi bahucodito*”（因〔前生〕诽谤漏尽者，〔今生〕多遭恶人指控）。{{para|id=144-4301|title=therāpadānapāḷi 4301|style=reference}}{{para|id=144-4302|title=therāpadānapāḷi 4302|style=reference}}
+**第一次诬谤。** 一位善施食的居士（kalyāṇabhattika gahapati）听说次日轮到慈地地生众受供，便吩咐婢女以碎米粥与酸菜招待他们；他们以为是达巴末罗子在居士面前离间，心怀不满。{{para|id=213-1617|title=vinayapitaka 1617|style=reference}}{{para|id=213-1618|title=vinayapitaka 1618|style=reference}}{{para|id=216-987|title=vinayapitaka 987|style=reference}}{{para|id=216-988|title=vinayapitaka 988|style=reference}}他们唆使[[mettiyā]]到佛前诬告达巴末罗子犯戒。{{para|id=213-1619|title=vinayapitaka 1619|style=reference}}{{para|id=216-989|title=vinayapitaka 989|style=reference}}佛陀三次问他，他都答“世尊知道我是怎样的”；佛陀说“达巴，达巴们不这样推托”，他才说：“*Yato ahaṃ , bhante , jāto nābhijānāmi supinantenapi methunaṃ dhammaṃ paṭisevitā , pageva jāgaro*”（大德，自我出生以来，连在梦中也不记得行过淫法，何况清醒时）。{{para|id=213-1620|title=vinayapitaka 1620|style=reference}}佛陀命令驱出慈地比库尼，事情查明后，制定了以无根的巴拉基咖罪诬谤者犯桑咖地谢沙的学处。{{para|id=213-1621|title=vinayapitaka 1621|style=reference}}[[apadānaaṭṭhakathā]]说，这次诬谤是他前生诽谤阿拉汉的余报。{{para|id=107-3438|title=apadāna-aṭṭhakathā 3438|style=reference}}《譬喻》中他自述：“*Khīṇāsavopavādena , pāpehi bahucodito*”（因〔前生〕诽谤漏尽者，〔今生〕多遭恶人指控）。{{para|id=144-4301|title=therāpadānapāḷi 4301|style=reference}}{{para|id=144-4302|title=therāpadānapāḷi 4302|style=reference}}
 
 **第二次诬谤。** 后来慈地地生众从灵鹫山下来，看见一只公羊与母羊交配，便把公羊叫作“达巴末罗子”、母羊叫作“慈地比库尼”，对比库们说：以前我们是听说的，现在亲眼看见了。{{para|id=213-1676|title=vinayapitaka 1676|style=reference}}佛陀再次询问达巴末罗子{{para|id=213-1677|title=vinayapitaka 1677|style=reference}}，查明他们是“*aññabhāgiyassa adhikaraṇassa kiñcidesaṃ lesamattaṃ upādāya*”（取异分事中的某种相似之处为借口），于是制定第二条瞋恨学处。{{para|id=213-1678|title=vinayapitaka 1678|style=reference}}[[samantapāsādikā]]说他们因第一次未能如愿，一直在找机会。{{para|id=138-2387|title=samantapāsādikā 2387|style=reference}}{{para|id=138-2389|title=samantapāsādikā 2389|style=reference}}[[kaṅkhāvitaraṇī]]解释“异分事”：那只被称为“达巴末罗子”的公羊，属于与达巴末罗子尊者的人类、比库身份不同的畜生、公羊之分。{{para|id=207-1408|title=kaṅkhāvitaraṇī 1408|style=reference}}[[kaṅkhāvitaraṇī]]的复注也有相应解释。{{para|id=212-1085|title=kaṅkhāvitaraṇī 1085|style=reference}}{{para|id=212-1089|title=kaṅkhāvitaraṇī 1089|style=reference}}
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 **瓦达的诬谤。** 《小事犍度》记载，慈地地生众又唆使离差维人瓦达（Vaḍḍha）到佛前诬告达巴末罗子与他的妻子有染。{{para|id=216-1308|title=vinayapitaka 1308|style=reference}}佛陀询问后，令僧团对瓦达作覆钵；瓦达后来带着妻儿亲友前来，承认自己“*yohaṃ ayyaṃ dabbaṃ mallaputtaṃ amūlikāya sīlavipattiyā anuddhaṃsesiṃ*”（以无根的破戒诬谤了达巴尊者），佛陀接受他的忏悔，并令僧团为他翻钵。{{para|id=216-1309|title=vinayapitaka 1309|style=reference}}{{para|id=216-1315|title=vinayapitaka 1315|style=reference}}
 
-**受衣。** 达巴末罗子衣服破旧，僧团把一件僧衣给了他；六群比库（[[chabbaggiyā]]）事后抱怨“比库们按亲疏分配僧团的利养”，佛陀因此制定《羸弱学处》。{{para|id=214-1454|title=vinayapitaka 1454|style=reference}}
+**受衣。** 达巴末罗子衣服破旧，僧团把一件僧衣给了他；[[chabbaggiyā]]事后抱怨“比库们按亲疏分配僧团的利养”，佛陀因此制定《羸弱学处》。{{para|id=214-1454|title=vinayapitaka 1454|style=reference}}
 
 ### 般涅槃
 

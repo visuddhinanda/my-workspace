@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-味所缘（rasārammaṇa）是六所缘之一，即作为所缘的味（[[rasa]]）。《摄阿毗达摩义论（Abhidhammatthasaṅgaha）》说：“*Ālambaṇasaṅgahe ārammaṇāni nāma rūpārammaṇaṃ saddārammaṇaṃ gandhārammaṇaṃ rasārammaṇaṃ phoṭṭhabbārammaṇaṃ dhammārammaṇañceti chabbidhāni bhavanti*”（在所缘的总摄中，所缘有六种：色所缘、声所缘、香所缘、味所缘、触所缘与法所缘）。{{para|id=178-257|title=abhidhammatthasaṅgaho 257|style=reference}}
+味所缘（rasārammaṇa）是六所缘之一，即作为所缘的[[rasa]]。《摄阿毗达摩义论（Abhidhammatthasaṅgaha）》说：“*Ālambaṇasaṅgahe ārammaṇāni nāma rūpārammaṇaṃ saddārammaṇaṃ gandhārammaṇaṃ rasārammaṇaṃ phoṭṭhabbārammaṇaṃ dhammārammaṇañceti chabbidhāni bhavanti*”（在所缘的总摄中，所缘有六种：色所缘、声所缘、香所缘、味所缘、触所缘与法所缘）。{{para|id=178-257|title=abhidhammatthasaṅgaho 257|style=reference}}
 
 {{toc}}
 

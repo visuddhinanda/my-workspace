@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪命外道（ājīvakā，单数 ājīvaka）是佛陀时代的一类出家外道（[[titthiya]]）。《满足希求》说：“*Ājīvakoti naggaparibbājako*”（邪命外道：裸体游方者）。{{para|id=101-498|title=manorathapūraṇī 498|style=reference}}
+邪命外道（ājīvakā，单数 ājīvaka）是佛陀时代的一类出家[[titthiya]]。《满足希求》说：“*Ājīvakoti naggaparibbājako*”（邪命外道：裸体游方者）。{{para|id=101-498|title=manorathapūraṇī 498|style=reference}}
 
 {{toc}}
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 与裸形外道的区别
 
-律藏复注区分邪命外道与裸形外道（[[acelaka]]）。[[sāratthadīpanī]]说：“*Aññatitthiyavatthumhi ājīvako acelakoti duvidho naggaparibbājakoti āha ‘‘ naggaparibbājakasseva ājīvakassa vā ’’ tiādi . Tattha ājīvako upari ekameva vatthaṃ upakacchake pavesetvā paridahati , heṭṭhā naggo . Acelako sabbena sabbaṃ naggoyeva*”（在曾为外道者的事中，裸体游方者有邪命外道与裸形外道两种，所以说“只对裸体游方者，即邪命外道……”等。其中，邪命外道上身以一块布从腋下穿过披着，下身裸露；裸形外道则完全裸体）。{{para|id=206-1167|title=sāratthadīpanī-ṭīkā 1167|style=reference}}《波逸提等文法解》所说全同。{{para|id=202-1165|title=pācityādiyojanā 1165|style=reference}}《善妙义复注》也说：“*acchannaparibbājakopi acelako ājīvakoti duvidho . Tesu acelako sabbena sabbaṃ naggo , ājīvako pana upari ekameva vatthaṃ upakacchakantare pavesetvā pariharati , heṭṭhā naggo*”（不披衣的游方者也有裸形外道与邪命外道两种：裸形外道完全裸体，邪命外道则上身以一块布从腋下披着，下身裸露）。{{para|id=189-1114|title=sādhuvilāsinī 1114|style=reference}}
+律藏复注区分邪命外道与[[acelaka]]。[[sāratthadīpanī]]说：“*Aññatitthiyavatthumhi ājīvako acelakoti duvidho naggaparibbājakoti āha ‘‘ naggaparibbājakasseva ājīvakassa vā ’’ tiādi . Tattha ājīvako upari ekameva vatthaṃ upakacchake pavesetvā paridahati , heṭṭhā naggo . Acelako sabbena sabbaṃ naggoyeva*”（在曾为外道者的事中，裸体游方者有邪命外道与裸形外道两种，所以说“只对裸体游方者，即邪命外道……”等。其中，邪命外道上身以一块布从腋下穿过披着，下身裸露；裸形外道则完全裸体）。{{para|id=206-1167|title=sāratthadīpanī-ṭīkā 1167|style=reference}}《波逸提等文法解》所说全同。{{para|id=202-1165|title=pācityādiyojanā 1165|style=reference}}《善妙义复注》也说：“*acchannaparibbājakopi acelako ājīvakoti duvidho . Tesu acelako sabbena sabbaṃ naggo , ājīvako pana upari ekameva vatthaṃ upakacchakantare pavesetvā pariharati , heṭṭhā naggo*”（不披衣的游方者也有裸形外道与邪命外道两种：裸形外道完全裸体，邪命外道则上身以一块布从腋下披着，下身裸露）。{{para|id=189-1114|title=sādhuvilāsinī 1114|style=reference}}
 
 《除疑》从教义上区分：“*akiriyavādī ājīvako nāma , kiriyavādino pana nigaṇṭhāpi aññepi naggatitthikā acelakapade saṅgahitā*”（无作论者名为邪命外道；作论者，即尼干陀与其他裸体外道，摄于“裸形外道”一词之中）。{{para|id=210-1923|title=vimativinodanī-ṭīkā 1923|style=reference}}
 
@@ -90,7 +90,7 @@ content_type: markdown-e2
 
 ### 外道相关的律学规定
 
-投奔外道（[[titthiyapakkantaka]]）的情形中，[[samantapāsādikā]]说：“*Yo pana naggo nhāyanto attānaṃ oloketvā ‘‘ sobhati me ājīvakabhāvo , ājīvako bhavissāmī ’’ ti kāsāyāni anādāya naggova ājīvakānaṃ upassayaṃ gacchati , padavāre padavāre dukkaṭaṃ*”（若有比库裸身洗浴时看着自己，想“邪命外道的样子很适合我，我要成为邪命外道”，不拿袈裟裸身前往邪命外道的住处，每一步犯[[dukkaṭa]]）。{{para|id=140-308|title=samantapāsādikā 308|style=reference}}《律摄义注》{{para|id=208-467|title=vinayasaṅgaha-aṭṭhakathā 467|style=reference}}、《律抉择复注》{{para|id=201-3285|title=vinayavinicchaya-ṭīkā 3285|style=reference}}、[[sāratthadīpanī]]{{para|id=206-1274|title=sāratthadīpanī-ṭīkā 1274|style=reference}}、《律庄严复注》{{para|id=211-777|title=vinayālaṅkāra-ṭīkā 777|style=reference}}{{para|id=211-778|title=vinayālaṅkāra-ṭīkā 778|style=reference}}、《除疑》{{para|id=210-1997|title=vimativinodanī-ṭīkā 1997|style=reference}}与《波逸提等文法解》{{para|id=202-1268|title=pācityādiyojanā 1268|style=reference}}都有解释。
+[[titthiyapakkantaka]]的情形中，[[samantapāsādikā]]说：“*Yo pana naggo nhāyanto attānaṃ oloketvā ‘‘ sobhati me ājīvakabhāvo , ājīvako bhavissāmī ’’ ti kāsāyāni anādāya naggova ājīvakānaṃ upassayaṃ gacchati , padavāre padavāre dukkaṭaṃ*”（若有比库裸身洗浴时看着自己，想“邪命外道的样子很适合我，我要成为邪命外道”，不拿袈裟裸身前往邪命外道的住处，每一步犯[[dukkaṭa]]）。{{para|id=140-308|title=samantapāsādikā 308|style=reference}}《律摄义注》{{para|id=208-467|title=vinayasaṅgaha-aṭṭhakathā 467|style=reference}}、《律抉择复注》{{para|id=201-3285|title=vinayavinicchaya-ṭīkā 3285|style=reference}}、[[sāratthadīpanī]]{{para|id=206-1274|title=sāratthadīpanī-ṭīkā 1274|style=reference}}、《律庄严复注》{{para|id=211-777|title=vinayālaṅkāra-ṭīkā 777|style=reference}}{{para|id=211-778|title=vinayālaṅkāra-ṭīkā 778|style=reference}}、《除疑》{{para|id=210-1997|title=vimativinodanī-ṭīkā 1997|style=reference}}与《波逸提等文法解》{{para|id=202-1268|title=pācityādiyojanā 1268|style=reference}}都有解释。
 
 在舍戒的说法中，[[samantapāsādikā]]说：“*Nigaṇṭhoti maṃ dhārehi , ājīvako , tāpaso , paribbājako , paṇḍaraṅgoti maṃ dhārehī*”（请记住我是尼干陀、邪命外道、苦行者、游方者、白衣外道），以这样的外道同义词，构成[[sikkhāpaccakkhāna]]{{para|id=138-1073|title=samantapāsādikā 1073|style=reference}}；以“邪命外道弟子”等外道弟子的同义词也是如此。{{para|id=138-1074|title=samantapāsādikā 1074|style=reference}}
 

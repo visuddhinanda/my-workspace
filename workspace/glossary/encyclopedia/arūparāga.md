@@ -1,7 +1,7 @@
 ---
 word: arūparāga
 meaning: 无色贪
-summary: 无色贪（arūparāga）是五上分结之一，与色贪（[[rūparāga]]）、慢（[[māna]]）、掉举（[[uddhacca]]）、无明（[[avijjā]]）并列。义注释为“对无色有的欲贪”。经论都说它由阿拉汉道（[[arahattamagga]]）断尽，断尽者称为阿拉汉。《相应部·大品》以多组同样的经文说，为了证知、遍知、灭尽、舍断五上分结，应修八圣道、七觉支、四念处等。《论事》辩论了“无色贪是否属于无色界”这一论题，义注说持此论者是案达派。
+summary: 无色贪（arūparāga）是五上分结之一，与[[rūparāga]]、[[māna]]、[[uddhacca]]、[[avijjā]]并列。义注释为“对无色有的欲贪”。经论都说它由[[arahattamagga]]断尽，断尽者称为阿拉汉。《相应部·大品》以多组同样的经文说，为了证知、遍知、灭尽、舍断五上分结，应修八圣道、七觉支、四念处等。《论事》辩论了“无色贪是否属于无色界”这一论题，义注说持此论者是案达派。
 quality: draft
 content_type: markdown-e2
 channels:
@@ -14,9 +14,9 @@ channels:
 
 ## 词源与定义
 
-义注释无色贪为对无色有（[[arūpabhava]]）的欲贪（[[chandarāga]]）。《法集论义注》解释第四道时说：“*Tattha rūparāgoti rūpabhave chandarāgo. Arūparāgoti arūpabhave chandarāgo*”（其中色贪是对色有的欲贪，无色贪是对无色有的欲贪）。{{para|id=96-1740|title=dhammasaṅgaṇī-aṭṭhakathā 1740|style=reference}}《清净道论大复注》{{para|id=67-1647|title=visuddhimagga-mahāṭīkā 1647|style=reference}}与《阿毗达摩入门新复注（Abhidhammāvatāra-abhinavaṭīkā）》{{para|id=179-1182|title=abhidhammāvatāra-abhinavaṭīkā 1182|style=reference}}所说相同。《大义释义注》作复数：“*Arūparāgāti arūpabhave chandarāgā*”{{para|id=118-389|title=mahāniddesa-aṭṭhakathā 389|style=reference}}，《无碍解道》义注亦同。{{para|id=120-1118|title=paṭisambhidāmagga-aṭṭhakathā 1118|style=reference}}《导论释（Nettivibhāvinī）》则说：“*Arūparāgoti arūpabhavarāgo*”（无色贪是无色有贪）。{{para|id=191-533|title=nettivibhāvinī 533|style=reference}}
+义注释无色贪为对[[arūpabhava]]的[[chandarāga]]。《法集论义注》解释第四道时说：“*Tattha rūparāgoti rūpabhave chandarāgo. Arūparāgoti arūpabhave chandarāgo*”（其中色贪是对色有的欲贪，无色贪是对无色有的欲贪）。{{para|id=96-1740|title=dhammasaṅgaṇī-aṭṭhakathā 1740|style=reference}}《清净道论大复注》{{para|id=67-1647|title=visuddhimagga-mahāṭīkā 1647|style=reference}}与《阿毗达摩入门新复注（Abhidhammāvatāra-abhinavaṭīkā）》{{para|id=179-1182|title=abhidhammāvatāra-abhinavaṭīkā 1182|style=reference}}所说相同。《大义释义注》作复数：“*Arūparāgāti arūpabhave chandarāgā*”{{para|id=118-389|title=mahāniddesa-aṭṭhakathā 389|style=reference}}，《无碍解道》义注亦同。{{para|id=120-1118|title=paṭisambhidāmagga-aṭṭhakathā 1118|style=reference}}《导论释（Nettivibhāvinī）》则说：“*Arūparāgoti arūpabhavarāgo*”（无色贪是无色有贪）。{{para|id=191-533|title=nettivibhāvinī 533|style=reference}}
 
-这两种贪又合称有贪随眠（[[bhavarāgānusaya]]）的转起方式：“*Bhavarāgānusayāti rūparāgārūparāgavasena pavattabhavarāgānusayā*”（有贪随眠：依色贪、无色贪而转起的有贪随眠）。{{para|id=120-1118|title=paṭisambhidāmagga-aṭṭhakathā 1118|style=reference}}《大义释义注》作“*Rūparāgaarūparāgavasena pavattā bhavarāgānusayā*”。{{para|id=118-389|title=mahāniddesa-aṭṭhakathā 389|style=reference}}《长老偈义注》也说：“*bhavarāgappahānāyāti bhavarāgassa rūparāgassa arūparāgassa ca pajahanatthāya*”（“为断有贪”：为舍断有贪，即色贪与无色贪）。{{para|id=128-1155|title=theragāthā-aṭṭhakathā 1155|style=reference}}
+这两种贪又合称[[bhavarāgānusaya]]的转起方式：“*Bhavarāgānusayāti rūparāgārūparāgavasena pavattabhavarāgānusayā*”（有贪随眠：依色贪、无色贪而转起的有贪随眠）。{{para|id=120-1118|title=paṭisambhidāmagga-aṭṭhakathā 1118|style=reference}}《大义释义注》作“*Rūparāgaarūparāgavasena pavattā bhavarāgānusayā*”。{{para|id=118-389|title=mahāniddesa-aṭṭhakathā 389|style=reference}}《长老偈义注》也说：“*bhavarāgappahānāyāti bhavarāgassa rūparāgassa arūparāgassa ca pajahanatthāya*”（“为断有贪”：为舍断有贪，即色贪与无色贪）。{{para|id=128-1155|title=theragāthā-aṭṭhakathā 1155|style=reference}}
 
 《随明论（Anudīpanīpāṭha）》说，贪、欲、爱虽都是贪的同义词，但“*Rūparāgo arūparāgoti pana visuṃ vibhattattā idha kāmasaddena taṃ daññolobho gayhati*”（因为色贪、无色贪已另外分出，这里以“欲”字取其余的贪）。{{para|id=24-75|title=anudīpanīpāṭha 75|style=reference}}《显隐义复注（Līnatthappakāsanā）》也说欲爱是一切贪的通称，而“色爱、无色爱”是别称，“*yathā kāmaguṇikarāgo rūparāgo arūparāgoti*”（如欲乐之贪、色贪、无色贪）。{{para|id=187-717|title=līnatthappakāsanā 717|style=reference}}
 

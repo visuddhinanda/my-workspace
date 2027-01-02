@@ -1,12 +1,12 @@
 ---
 word: bāhanta
 meaning: 外条
-summary: 外条（bāhanta）是割截衣（[[chinnaka]]）各部分的名称之一，见于律藏《衣犍度》佛陀称赞[[ānanda]]仿照摩揭陀田相裁制衣的一段。注释书有两种解释：一说是在侧条（[[anuvivaṭṭa]]）之外各一块，以五条衣为准；一说是披着合度之衣时，收拢起来搭在手臂上、朝外的两端，并说《大义注》取后一说。复注以七条衣为例，说外条是两边缝上的外侧两块，因搭在臂上而名“臂”，因在衣的边端而名“端”。
+summary: 外条（bāhanta）是割截[[chinnaka]]各部分的名称之一，见于律藏《衣犍度》佛陀称赞[[ānanda]]仿照摩揭陀田相裁制衣的一段。注释书有两种解释：一说是在[[anuvivaṭṭa]]之外各一块，以五条衣为准；一说是披着合度之衣时，收拢起来搭在手臂上、朝外的两端，并说《大义注》取后一说。复注以七条衣为例，说外条是两边缝上的外侧两块，因搭在臂上而名“臂”，因在衣的边端而名“端”。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-外条（bāhanta）是割截衣（[[chinnaka]]）的一个部分，与长接边（[[kusi]]）、短条（[[aḍḍhakusi]]）、衣块（[[maṇḍala]]）、小叶（[[aḍḍhamaṇḍala]]）、中条（[[vivaṭṭa]]）、侧条（[[anuvivaṭṭa]]）、颈贴（[[gīveyyaka]]）、胫贴（[[jaṅgheyyaka]]）并列于律藏同一段经文中。{{para|id=215-2136|title=vinayapitaka 2136|style=reference}}
+外条（bāhanta）是割截[[chinnaka]]的一个部分，与[[kusi]]、[[aḍḍhakusi]]、[[maṇḍala]]、[[aḍḍhamaṇḍala]]、[[vivaṭṭa]]、[[anuvivaṭṭa]]、[[gīveyyaka]]、[[jaṅgheyyaka]]并列于律藏同一段经文中。{{para|id=215-2136|title=vinayapitaka 2136|style=reference}}
 
 {{toc}}
 

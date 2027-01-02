@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 **苦果之喻。**《增支部一集》说：“*Micchādiṭṭhikassa, bhikkhave, purisapuggalassa yañceva kāyakammaṃ yathādiṭṭhi samattaṃ samādinnaṃ … sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṃvattanti. Taṃ kissa hetu? Diṭṭhi hissa, bhikkhave, pāpikā*”（诸比库，邪见者依其见所完成、受持的身业……这一切法都导向不可欲、不可爱、不可意、不利与苦；为什么？诸比库，因为他的见是恶的），并以苦楝、苦瓜的种子为喻：种子是苦的，吸收的地味水味都成为苦味。{{para|id=84-302|title=ekakanipātapāḷi 302|style=reference}}复注解释“依其见”：“*Yathādiṭṭhīti atthabyāpanicchāyaṃ yathā-saddo*”（“依其见”：yathā 一词表示遍及之义）。{{para|id=181-946|title=ekakanipāta-ṭīkā 946|style=reference}}[[paṭisambhidāmaggapāḷi]]引此经，并说：“*Micchādiṭṭhikassa purisapuggalassa dveva gatiyo – nirayo vā tiracchānayoni vā*”（邪见者只有两种去处——地狱或畜生）。{{para|id=151-703|title=paṭisambhidāmaggapāḷi 703|style=reference}}{{para|id=151-708|title=paṭisambhidāmaggapāḷi 708|style=reference}}义注说这是为了引诸经来呵责邪见与邪见者。{{para|id=120-1547|title=paṭisambhidāmagga-aṭṭhakathā 1547|style=reference}}
 
-**决定的邪见者。**[[puggalapaññattiaṭṭhakathā]]解释“决定者”时说：“*Micchādiṭṭhikāti niyatamicchādiṭṭhisamaṅgino. Sabbepi hete nirayassa atthāya niyatattā niyatā nāma*”（“邪见者”：具有决定邪见（[[niyatamicchādiṭṭhi]]）的人；这些人都因为必定堕地狱而名为“决定者”）。{{para|id=98-219|title=puggalapaññatti-aṭṭhakathā 219|style=reference}}
+**决定的邪见者。**[[puggalapaññattiaṭṭhakathā]]解释“决定者”时说：“*Micchādiṭṭhikāti niyatamicchādiṭṭhisamaṅgino. Sabbepi hete nirayassa atthāya niyatattā niyatā nāma*”（“邪见者”：具有[[niyatamicchādiṭṭhi]]的人；这些人都因为必定堕地狱而名为“决定者”）。{{para|id=98-219|title=puggalapaññatti-aṭṭhakathā 219|style=reference}}
 
 ## 邪见者与他人
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-命根（jīvitindriya）是二十二根（[[indriya]]）之一，指维持俱生诸法存活的法。阿毗达摩把它分为两种：属于名法的名命根（arūpajīvitindriya），与属于色法的色命根（rūpajīvitindriya）。
+命根（jīvitindriya）是二十二[[indriya]]之一，指维持俱生诸法存活的法。阿毗达摩把它分为两种：属于名法的名命根（arūpajīvitindriya），与属于色法的色命根（rūpajīvitindriya）。
 
 {{toc}}
 

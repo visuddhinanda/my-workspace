@@ -1,12 +1,12 @@
 ---
 word: sakkāyadiṭṭhi
 meaning: 有身见
-summary: 有身见（sakkāyadiṭṭhi）是诸结（[[saṃyojana]]）中三结之首，指未闻法的凡夫把色、受、想、行、识五蕴中的每一蕴以四种方式执为“我”所生的见，合为二十种，故称“二十事有身见”。注释书解作“对实有之身（五取蕴）的见”。它与疑、戒禁取一起由入流道断除，有身见断了，一切见都随之断除。经中法授尼以有身见的有无来说明轮回与出轮回。
+summary: 有身见（sakkāyadiṭṭhi）是诸[[saṃyojana]]中三结之首，指未闻法的凡夫把色、受、想、行、识五蕴中的每一蕴以四种方式执为“我”所生的见，合为二十种，故称“二十事有身见”。注释书解作“对实有之身（五取蕴）的见”。它与疑、戒禁取一起由入流道断除，有身见断了，一切见都随之断除。经中法授尼以有身见的有无来说明轮回与出轮回。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有身见（sakkāyadiṭṭhi），由 sakkāya（有身，即五取蕴）与 diṭṭhi（见）组成。它是把五蕴执为我或我所有的见，在三结中与疑（[[vicikicchā]]）、戒禁取（[[sīlabbataparāmāsa]]）并列，是入流者（[[sotāpanna]]）首先断除的结。
+有身见（sakkāyadiṭṭhi），由 sakkāya（有身，即五取蕴）与 diṭṭhi（见）组成。它是把五蕴执为我或我所有的见，在三结中与[[vicikicchā]]、[[sīlabbataparāmāsa]]并列，是[[sotāpanna]]首先断除的结。
 
 {{toc}}
 
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 [[mahāniddesaaṭṭhakathā]]解释“二十事”：“*rūpādīnaṃ pañcannaṃ khandhānaṃ ekekampi rūpaṃ attato samanupassatī tiādinā nayena catudhā gāhavasena pavattāni vatthūni katvā uppannā*”（以色等五蕴的每一蕴，按“把色看作我”等四种执取方式所转起者为事而生起的〔见〕）。{{para|id=118-594|title=mahāniddesa-aṭṭhakathā 594|style=reference}}[[sumaṅgalavilāsinī]]说：“*Atthato pana rūpaṃ attato samanupassatī tiādinā nayena āgatā vīsativatthukā diṭṭhi sakkāyadiṭṭhi nāma*”（就实义而言，以“把色看作我”等方式所说的二十事见，名为有身见）。{{para|id=105-692|title=sumaṅgalavilāsinī 692|style=reference}}
 
-《藏释（Peṭakopadesa）》从执取的角度说：“*so imesu pañcasu khandhesu attaggāho vā attaniyaggāho vā*”（他对这五蕴执取为我，或执取为我所）。{{para|id=155-799|title=peṭakopadesapāḷi 799|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]说，有身见就是我随见（[[attānudiṭṭhi]]）：“*Sakkāyadiṭṭhi pana attānudiṭṭhiyeva, aññattha āgatapariyāyavacanadassanatthaṃ vuttāti veditabbā*”（有身见就是我随见，应知是为了显示他处所用的同义语而说的）。{{para|id=120-1597|title=paṭisambhidāmagga-aṭṭhakathā 1597|style=reference}}
+《藏释（Peṭakopadesa）》从执取的角度说：“*so imesu pañcasu khandhesu attaggāho vā attaniyaggāho vā*”（他对这五蕴执取为我，或执取为我所）。{{para|id=155-799|title=peṭakopadesapāḷi 799|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]说，有身见就是[[attānudiṭṭhi]]：“*Sakkāyadiṭṭhi pana attānudiṭṭhiyeva, aññattha āgatapariyāyavacanadassanatthaṃ vuttāti veditabbā*”（有身见就是我随见，应知是为了显示他处所用的同义语而说的）。{{para|id=120-1597|title=paṭisambhidāmagga-aṭṭhakathā 1597|style=reference}}
 
 ## 经中的说法
 

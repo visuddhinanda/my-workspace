@@ -1,7 +1,7 @@
 ---
 word: cittasaṃsaṭṭha
 meaning: 心相杂
-summary: 心相杂（cittasaṃsaṭṭha）是阿毗达摩论母“大中间二法”中的一项，与心不相杂（[[cittavisaṃsaṭṭha]]）相对。《法集论》定义心相杂法为受蕴、想蕴、行蕴。义注解释为“从生起到坏灭，以无间隔地结合而与心混合”；心不相杂者则虽同时存在，却不达到这种无间隔的结合。心本身既不能说与心相杂，也不能说与心不相杂。《分别论》在各分别的“问答”中逐一判定蕴、处、界、谛、根等是否心相杂；《界论》与《发趣论》也以此二法为门展开论述。由此又组成“心相杂等起”“心相杂等起俱有”“心相杂等起随转”三个二法。
+summary: 心相杂（cittasaṃsaṭṭha）是阿毗达摩论母“大中间二法”中的一项，与[[cittavisaṃsaṭṭha]]相对。《法集论》定义心相杂法为受蕴、想蕴、行蕴。义注解释为“从生起到坏灭，以无间隔地结合而与心混合”；心不相杂者则虽同时存在，却不达到这种无间隔的结合。心本身既不能说与心相杂，也不能说与心不相杂。《分别论》在各分别的“问答”中逐一判定蕴、处、界、谛、根等是否心相杂；《界论》与《发趣论》也以此二法为门展开论述。由此又组成“心相杂等起”“心相杂等起俱有”“心相杂等起随转”三个二法。
 quality: draft
 content_type: markdown-e2
 ---
@@ -52,7 +52,7 @@ cittasaṃsaṭṭha 由 citta（心）与 saṃsaṭṭha（混合、结合）�
 
 ## 《发趣论》中的用法
 
-《发趣论》（[[paṭṭhāna]]）以“心相杂二法”为门，说明诸法依因缘（[[hetupaccaya]]）等而生起。在单独的二法中，“*Cittasaṃsaṭṭhaṃ dhammaṃ paṭicca cittasaṃsaṭṭho dhammo uppajjati hetupaccayā – cittasaṃsaṭṭhaṃ ekaṃ khandhaṃ paṭicca dve khandhā*”（缘心相杂法，心相杂法以因缘而生起：缘一个心相杂的蕴，〔生起〕两个蕴）{{para|id=70-4416|title=paṭṭhānapāḷi 4416|style=reference}}；“*cittasaṃsaṭṭhe khandhe paṭicca cittasamuṭṭhānaṃ rūpaṃ*”（缘心相杂的诸蕴，〔生起〕心等起色）。{{para|id=70-4417|title=paṭṭhānapāḷi 4417|style=reference}}在“相杂品”中，心相杂的相应诸蕴也被举为心等起法的例子。{{para|id=70-4515|title=paṭṭhānapāḷi 4515|style=reference}}
+《发趣论》（[[paṭṭhāna]]）以“心相杂二法”为门，说明诸法依[[hetupaccaya]]等而生起。在单独的二法中，“*Cittasaṃsaṭṭhaṃ dhammaṃ paṭicca cittasaṃsaṭṭho dhammo uppajjati hetupaccayā – cittasaṃsaṭṭhaṃ ekaṃ khandhaṃ paṭicca dve khandhā*”（缘心相杂法，心相杂法以因缘而生起：缘一个心相杂的蕴，〔生起〕两个蕴）{{para|id=70-4416|title=paṭṭhānapāḷi 4416|style=reference}}；“*cittasaṃsaṭṭhe khandhe paṭicca cittasamuṭṭhānaṃ rūpaṃ*”（缘心相杂的诸蕴，〔生起〕心等起色）。{{para|id=70-4417|title=paṭṭhānapāḷi 4417|style=reference}}在“相杂品”中，心相杂的相应诸蕴也被举为心等起法的例子。{{para|id=70-4515|title=paṭṭhānapāḷi 4515|style=reference}}
 
 在二法与三法的组合中，《发趣论》把心相杂二法与善三法组合：“*Cittasaṃsaṭṭhaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭho kusalo dhammo uppajjati hetupaccayā*”（缘心相杂的善法，心相杂的善法以因缘而生起）{{para|id=71-4766|title=paṭṭhānapāḷi 4766|style=reference}}，不善{{para|id=71-4768|title=paṭṭhānapāḷi 4768|style=reference}}、无记{{para|id=71-4770|title=paṭṭhānapāḷi 4770|style=reference}}{{para|id=71-4772|title=paṭṭhānapāḷi 4772|style=reference}}亦然；也有以善三法为首、与心相杂二法组合的。{{para|id=71-7372|title=paṭṭhānapāḷi 7372|style=reference}}与因二法组合的见于{{para|id=72-750|title=paṭṭhānapāḷi 750|style=reference}}{{para|id=72-883|title=paṭṭhānapāḷi 883|style=reference}}。
 

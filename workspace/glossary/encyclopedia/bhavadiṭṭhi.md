@@ -4,6 +4,8 @@ meaning: 有见
 summary: 有见（bhavadiṭṭhi）是认为“我与世间将会存在”的见解，注释书一致把它解作[[sassatadiṭṭhi]]（常见）。它与[[vibhavadiṭṭhi]]（无有见，即断见）成对出现在经中与《法集论》的经部二法论母中。《无碍解道》把它列为十六种见的第十五种，以“退缩的执着”为其特征，并逐一判定其余各种见中哪些是有见、哪些是无有见；义注据此说一切见不出有见与无有见二者。《中部·小狮子吼经》说执有见者与执无有见者互相对立。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 有见（bhavadiṭṭhi）是认为“我与世间将会存在”的见解，注释书解作[[sassatadiṭṭhi]]（常见），与[[vibhavadiṭṭhi]]（无有见）成对。

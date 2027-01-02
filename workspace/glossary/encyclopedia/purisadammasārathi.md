@@ -20,7 +20,7 @@ purisadammasārathi 由 purisadamma（应调伏的人）与 sārathi（御者）
 
 ## 所调伏的“丈夫”
 
-《清净道论》说明“应调伏的人”（purisadamma）的范围：“*Tattha purisadammāti adantā dametuṃ yuttā tiracchānapurisāpi manussapurisāpi amanussapurisāpi*”（其中，“应调伏的人”是尚未调伏而适合调伏的畜生之人、人类之人、非人之人）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}同段举例：畜生中有阿巴拉叻龙王（[[apalāla]]）、小腹龙王、大腹龙王、阿吉西卡、烟顶、阿罗婆罗龙王、护财象等，“*damitā nibbisā katā saraṇesu ca sīlesu ca patiṭṭhāpitā*”（被调伏、去其毒，安立于皈依与戒中）；人中有萨迦格、巴客勒萨帝、种德、究罗檀头等；非人中有阿罗婆迦夜叉、针毛夜叉、帝释天王等，“*damitā vinītā vicitrehi vinayanūpāyehi*”（以种种教导的方便被调伏、教导）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}
+《清净道论》说明“应调伏的人”（purisadamma）的范围：“*Tattha purisadammāti adantā dametuṃ yuttā tiracchānapurisāpi manussapurisāpi amanussapurisāpi*”（其中，“应调伏的人”是尚未调伏而适合调伏的畜生之人、人类之人、非人之人）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}同段举例：畜生中有[[apalāla]]龙王、小腹龙王、大腹龙王、阿吉西卡、烟顶、阿罗婆罗龙王、护财象等，“*damitā nibbisā katā saraṇesu ca sīlesu ca patiṭṭhāpitā*”（被调伏、去其毒，安立于皈依与戒中）；人中有萨迦格、巴客勒萨帝、种德、究罗檀头等；非人中有阿罗婆迦夜叉、针毛夜叉、帝释天王等，“*damitā vinītā vicitrehi vinayanūpāyehi*”（以种种教导的方便被调伏、教导）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}
 
 《正法光明（小义释义注）》在同样的解说后还补充，佛陀也调伏已调伏者：“*Api ca bhagavā visuddhasīlādīnaṃ paṭhamajjhānādīni sotāpannādīnañca uttarimaggapaṭipadaṃ ācikkhanto dantepi dametiyeva*”（而且世尊为戒已清净者等宣说初禅等，为入流者等宣说更上之道的行道，这也是调伏已调伏者）。{{para|id=119-260|title=cūḷaniddesa-aṭṭhakathā 260|style=reference}}
 
@@ -34,7 +34,7 @@ purisadammasārathi 由 purisadamma（应调伏的人）与 sārathi（御者）
 
 ## 调御的方式
 
-《增支部·四集·葛西经》中，驯马师葛西（[[kesi]]）问佛陀：“*Bhagavā pana , bhante , anuttaro purisadammasārathi . Kathaṃ pana , bhante , bhagavā purisadammaṃ vinetī*”（尊者，世尊是无上调御丈夫；尊者，世尊如何教导应调伏的人？）佛陀答：“*Ahaṃ kho , kesi , purisadammaṃ saṇhenapi vinemi , pharusenapi vinemi , saṇhapharusenapi vinemi*”（葛西，我以柔和教导应调伏的人，也以粗厉教导，也以柔和兼粗厉教导）。柔和的是讲身、语、意善行及其果报与天、人；粗厉的是讲身、语、意恶行及其果报与地狱、畜生、饿鬼界。{{para|id=87-1040|title=catukkanipātapāḷi 1040|style=reference}}《结集问答（Saṅgāyana-puccha vissajjanā）》也以此经作答：“*Kesi bhante assadammasārathi bhagavantaṃ etadavoca ‘‘ bhagavā pana bhante anuttaro purisadammasārathi , kathaṃ pana bhante bhagavā purisadammaṃ vinetī ’’ ti*”（尊者，驯马师葛西对世尊说：“尊者，世尊是无上调御丈夫，世尊如何教导应调伏的人？”）。{{para|id=42-695|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 695|style=reference}}{{para|id=42-699|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 699|style=reference}}《清净道论》在解说本称号时引此经语，并说：“*idañcettha suttaṃ vitthāretabbaṃ*”（此处应展开这部经）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}
+《增支部·四集·葛西经》中，驯马师[[kesi]]问佛陀：“*Bhagavā pana , bhante , anuttaro purisadammasārathi . Kathaṃ pana , bhante , bhagavā purisadammaṃ vinetī*”（尊者，世尊是无上调御丈夫；尊者，世尊如何教导应调伏的人？）佛陀答：“*Ahaṃ kho , kesi , purisadammaṃ saṇhenapi vinemi , pharusenapi vinemi , saṇhapharusenapi vinemi*”（葛西，我以柔和教导应调伏的人，也以粗厉教导，也以柔和兼粗厉教导）。柔和的是讲身、语、意善行及其果报与天、人；粗厉的是讲身、语、意恶行及其果报与地狱、畜生、饿鬼界。{{para|id=87-1040|title=catukkanipātapāḷi 1040|style=reference}}《结集问答（Saṅgāyana-puccha vissajjanā）》也以此经作答：“*Kesi bhante assadammasārathi bhagavantaṃ etadavoca ‘‘ bhagavā pana bhante anuttaro purisadammasārathi , kathaṃ pana bhante bhagavā purisadammaṃ vinetī ’’ ti*”（尊者，驯马师葛西对世尊说：“尊者，世尊是无上调御丈夫，世尊如何教导应调伏的人？”）。{{para|id=42-695|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 695|style=reference}}{{para|id=42-699|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 699|style=reference}}《清净道论》在解说本称号时引此经语，并说：“*idañcettha suttaṃ vitthāretabbaṃ*”（此处应展开这部经）。{{para|id=64-1273|title=visuddhimagga 1273|style=reference}}
 
 ## 在佛德中的位置
 

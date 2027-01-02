@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-利根（tikkhindriya）是以根（[[indriya]]）的锐利程度来区分有情的用语，与钝根（[[mudindriya]]）相对，有时另立中根（majjhindriya）。它最常见于佛陀成道后以佛眼观察世间的经文：“*Addasā kho bhagavā buddhacakkhunā lokaṃ volokento satte apparajakkhe mahārajakkhe tikkhindriye mudindriye svākāre dvākāre suviññāpaye duviññāpaye*”（世尊以佛眼观察世间，见到有情有少尘的、多尘的，利根的、钝根的，善相的、恶相的，易教的、难教的）。{{para|id=167-2120|title=saṃyuttanikāyapāḷi 2120|style=reference}}
+利根（tikkhindriya）是以[[indriya]]的锐利程度来区分有情的用语，与[[mudindriya]]相对，有时另立中根（majjhindriya）。它最常见于佛陀成道后以佛眼观察世间的经文：“*Addasā kho bhagavā buddhacakkhunā lokaṃ volokento satte apparajakkhe mahārajakkhe tikkhindriye mudindriye svākāre dvākāre suviññāpaye duviññāpaye*”（世尊以佛眼观察世间，见到有情有少尘的、多尘的，利根的、钝根的，善相的、恶相的，易教的、难教的）。{{para|id=167-2120|title=saṃyuttanikāyapāḷi 2120|style=reference}}
 
 {{toc}}
 

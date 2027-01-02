@@ -13,17 +13,18 @@ Categories:
 A row with tag 非术语 describes the word's ordinary-language use. **Every row is a preliminary guess.** Your job is to settle them from the corpus.
 
 ## Read first
-- The skill: `/home/ubuntu/.claude/plugins/cache/wikipali/wikipali-workspace/0.5.0/skills/encyclopedia/SKILL.md` and its `references/` (entry-types, citation, book-names, taxonomy). Follow its retrieval flow, citation rules and self-check.
-- Style examples: any 2 files in `/home/ubuntu/workspace/my-workspace/workspace/glossary/encyclopedia/`, for example `abhijjhādomanassa.md` and `vesāli.md`.
+- The skill: `/mnt/visuddhinanda/.claude/plugins/marketplaces/wikipali/plugins/wikipali-workspace/skills/encyclopedia/SKILL.md` and its `references/` (entry-types, citation, book-names, taxonomy). Follow its retrieval flow, citation rules and self-check.
+- Style examples: only `/mnt/visuddhinanda/workspace/my-workspace/workspace/glossary/encyclopedia/abhijjhādomanassa.md` and `khandha.md`. Do not take other existing entries as style models: many older entries use the wrong 「中文（[[w]]）」 form.
 
 ## Hard rules
 - The table's 简要解释 is only a hint for picking senses and filtering hits. Never copy it into an entry. Every sentence, including the summary, must come from corpus evidence and carry a `{{para|id=book-para|title=…|style=reference}}` citation. If there is no evidence, do not write the sentence.
 - For term claims, quote the Pali with a Chinese translation and a citation. Check every quote as an exact substring of `wikipali get` output, using a program.
 - Narratives about people, places and heavenly realms may be told in descriptive Chinese, but each event still needs its citation. For persons and Buddhas, check the Khuddaka books (Buddhavaṃsa, Apadāna, Thera-/Therīgāthā and their commentaries) for a chapter on them, and state whether one exists.
-- Chinese names come from the glossary: `grep -P '^\| \d+ \| WORD \|' ../master-terms.md`. Book names follow the glossary; in prose, write a book as a term mark with its full title, e.g. `[[vibhaṅgapāḷi]]`.
+- Chinese names come from the glossary (`grep -P '^\| \d+ \| WORD \|' ../master-terms.md`); they are for words you leave unmarked. A marked term is written as the mark alone. Book names follow the glossary; in prose, write a book as a term mark with its full title, e.g. `[[vibhaṅgapāḷi]]`.
 - **Term marks come from the term lookup, not from memory.** After retrieval, once you know which passages you will cite, run
-  `python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/term_lookup.py <book-para> <book-para> …`
+  `python3 /mnt/visuddhinanda/workspace/my-workspace/workspace/glossary/tools/term_lookup.py <book-para> <book-para> …`
   with every coordinate you plan to cite (it fetches the Pali, finds the terms in it and prints all their master-table rows, including 非术语 rows). Write the entry **with term marks directly**, using only headwords and tags printed there (plus full book titles). A redirect headword is allowed as a mark when the corpus spells the word that way (keep the mark consistent with the corpus spelling). A row tagged 非术语 tells you the word's ordinary use: where the word is used in that ordinary sense, do not mark it. Words flagged 「多为普通义」 get a mark only when the context clearly uses the term sense. A term mark **replaces** the Chinese word: write `[[vedanā]]` where you would write 受 (the page renders the glossary's Chinese). Mark every occurrence in the prose, in the `summary:` line, and in the Chinese translations of quotations; never touch the Pali text itself (italics or quoted Pali). In sentences about the entry's own headword you may leave that headword unmarked.
+- **Never write the Chinese name and the mark together (user rule 2027-01-02).** Wrong: `诸天（[[deva]]）`, `毗摩质多罗（[[vepacitti]]）`, `乾达婆（[[gandhabba]]）`. Right: `诸[[deva]]`, `[[vepacitti]]`, `[[gandhabba@天众名]]`. The mark takes the place of the Chinese word; keep only grammar words around it (诸、之、的). A bracket after Chinese may hold plain Pali only when the sentence discusses that Pali form itself (etymology, spelling, a different inflected form), e.g. 阿修罗（asura）、诸天（sura）的对手. `check_marks.py` reports every `中文（[[…]]）` as an error.
 - **Choose the row by its tag, not by the Chinese (user rule 2027-01-02).** Several rows of one headword often share the same Chinese (saṅkhāra 行 / saṅkhāra@缘起 行; kāla 时 / kāla@律学 时). Decide which row a passage uses from the row's **tag** (the category, domain or sense it names) and its 简要解释, checked against the context and the Pali of the passage. Matching the Chinese alone is not enough.
 - **Never mark an ordinary use.** When the passage uses the word in the sense of its 非术语 row, or in any everyday sense not covered by a term row, write plain Chinese with no `[[…]]` mark, even if the Chinese happens to equal a term's Chinese.
 - **Rows with an empty tag.** A term row whose tag is empty is the dominant default sense: write it as `[[w]]`, without a tag. Only the other senses take `[[w@tag]]`.
@@ -75,8 +76,8 @@ FIELD is one of:
 Always write at least one line. Write `OK` when nothing needs to change.
 
 ## Check marks before finishing
-Run `python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/term_lookup.py --md <entry>` once more on the finished entry if you added citations, then
-`python3 /home/ubuntu/workspace/my-workspace/workspace/glossary/tools/check_marks.py <entry files>` and fix every problem it reports (it must print OK).
+Run `python3 /mnt/visuddhinanda/workspace/my-workspace/workspace/glossary/tools/term_lookup.py --md <entry>` once more on the finished entry if you added citations, then
+`python3 /mnt/visuddhinanda/workspace/my-workspace/workspace/glossary/tools/check_marks.py <entry files>` and fix every problem it reports (it must print OK).
 
 ## Finish
 Reply only with: the files written, the sense decision, and the number of verdict lines.

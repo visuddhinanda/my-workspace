@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-第三道（tatiyamagga）是注释书按次第称呼四种圣道（[[magga]]）时对第三个道的叫法，所指就是[[anāgāmimagga]]。《如是语义注（Itivuttaka-aṭṭhakathā）》释“为了不来者性”说：“*Yo yassa dhammassa adhigamena anāgāmīti vuccati, saphalo so tatiyamaggo anāgāmitā nāma*”（由证得哪一法而被称为[[anāgāmī]]，那连同其果的第三道，就名为“不来者性”）。{{para|id=124-179|title=itivuttaka-aṭṭhakathā 179|style=reference}}
+第三道（tatiyamagga）是注释书按次第称呼四种圣[[magga]]时对第三个道的叫法，所指就是[[anāgāmimagga]]。《如是语义注（Itivuttaka-aṭṭhakathā）》释“为了不来者性”说：“*Yo yassa dhammassa adhigamena anāgāmīti vuccati, saphalo so tatiyamaggo anāgāmitā nāma*”（由证得哪一法而被称为[[anāgāmī]]，那连同其果的第三道，就名为“不来者性”）。{{para|id=124-179|title=itivuttaka-aṭṭhakathā 179|style=reference}}
 
 {{toc}}
 

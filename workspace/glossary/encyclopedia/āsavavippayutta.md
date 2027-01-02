@@ -1,7 +1,7 @@
 ---
 word: āsavavippayutta
 meaning: 与漏不相应
-summary: 与漏不相应（āsavavippayutta）是阿毗达摩论母“漏组”（āsavagocchaka）中的用语，与“与漏相应”（[[āsavasampayutta]]）相对，指不与任何漏（[[āsava]]）相应的法。《法集论》列举：与忧俱的两种心中的痴、与疑俱的痴、与掉举俱的痴，四地的善与异熟，三地的唯作，以及色与涅槃。漏组最后一对二法又把与漏不相应的法分为有漏（[[sāsava]]）与无漏（[[anāsava]]）两类：前者是除出世间以外的，后者是四道、四果与涅槃；与漏相应的法则不能这样说。
+summary: 与漏不相应（āsavavippayutta）是阿毗达摩论母“漏组”（āsavagocchaka）中的用语，与“与漏相应”（[[āsavasampayutta]]）相对，指不与任何[[āsava]]相应的法。《法集论》列举：与忧俱的两种心中的痴、与疑俱的痴、与掉举俱的痴，四地的善与异熟，三地的唯作，以及色与涅槃。漏组最后一对二法又把与漏不相应的法分为[[sāsava]]与[[anāsava]]两类：前者是除出世间以外的，后者是四道、四果与涅槃；与漏相应的法则不能这样说。
 quality: draft
 content_type: markdown-e2
 ---

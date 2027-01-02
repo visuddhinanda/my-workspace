@@ -1,14 +1,14 @@
 ---
 word: asampajañña
 meaning: 不正知
-summary: 不正知（asampajañña）是“不正知者的状态”，是正知（[[sampajañña]]）的对立面。《法集论》与《分别论》都以无明的同义词串定义它，结句为“痴、不善根”；义注明说它就是痴、就是无明。论母把它与失念（[[muṭṭhassacca]]）合为一对二法。经中说不正知使未生的不善法生起、已生的善法退失，导致大的不利；不舍不正知就不能证得上人法，要舍不正知应修习正知。《藏释》把不正知归于痴行者。
+summary: 不正知（asampajañña）是“不正知者的状态”，是[[sampajañña]]的对立面。《法集论》与《分别论》都以无明的同义词串定义它，结句为“痴、不善根”；义注明说它就是痴、就是无明。论母把它与[[muṭṭhassacca]]合为一对二法。经中说不正知使未生的不善法生起、已生的善法退失，导致大的不利；不舍不正知就不能证得上人法，要舍不正知应修习正知。《藏释》把不正知归于痴行者。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-不正知（asampajañña）是“不正知者（asampajāna）的状态”，与正知（[[sampajañña]]）相对。阿毗达摩以无明（[[avijjā]]）的同义词串来定义它，义注则直接说它是痴（[[moha]]）的异名。在论母与经中，它常与失念（[[muṭṭhassacca]]）并举，构成“失念与不正知”这一对二法。
+不正知（asampajañña）是“不正知者（asampajāna）的状态”，与[[sampajañña]]相对。阿毗达摩以[[avijjā]]的同义词串来定义它，义注则直接说它是[[moha]]的异名。在论母与经中，它常与[[muṭṭhassacca]]并举，构成“失念与不正知”这一对二法。
 
 {{toc}}
 
@@ -62,7 +62,7 @@ channels:
 
 ### 上人法的障碍与对治
 
-《增支部·六集·上人法经》说，不舍这六法就不能证得上人法（[[uttarimanussadhamma]]）：“*Muṭṭhassaccaṃ , asampajaññaṃ , indriyesu aguttadvārataṃ , bhojane amattaññutaṃ , kuhanaṃ , lapanaṃ*”（失念、不正知、根门不守护、饮食不知量、诡诈、谄言）{{para|id=89-726|title=chakkanipātapāḷi 726|style=reference}}；舍了这六法就能证得。{{para|id=89-727|title=chakkanipātapāḷi 727|style=reference}}同集《知足经》给出对治：“*Asantuṭṭhitāya pahānāya santuṭṭhitā bhāvetabbā , asampajaññassa pahānāya sampajaññaṃ bhāvetabbaṃ , mahicchatāya pahānāya appicchatā bhāvetabbā*”（为舍不知足应修知足，为舍不正知应修正知，为舍大欲应修少欲）。{{para|id=89-830|title=chakkanipātapāḷi 830|style=reference}}
+《增支部·六集·上人法经》说，不舍这六法就不能证得[[uttarimanussadhamma]]：“*Muṭṭhassaccaṃ , asampajaññaṃ , indriyesu aguttadvārataṃ , bhojane amattaññutaṃ , kuhanaṃ , lapanaṃ*”（失念、不正知、根门不守护、饮食不知量、诡诈、谄言）{{para|id=89-726|title=chakkanipātapāḷi 726|style=reference}}；舍了这六法就能证得。{{para|id=89-727|title=chakkanipātapāḷi 727|style=reference}}同集《知足经》给出对治：“*Asantuṭṭhitāya pahānāya santuṭṭhitā bhāvetabbā , asampajaññassa pahānāya sampajaññaṃ bhāvetabbaṃ , mahicchatāya pahānāya appicchatā bhāvetabbā*”（为舍不知足应修知足，为舍不正知应修正知，为舍大欲应修少欲）。{{para|id=89-830|title=chakkanipātapāḷi 830|style=reference}}
 
 ## 《导论》与《藏释》的用法
 
@@ -74,7 +74,7 @@ channels:
 
 《藏释》说：“*yo mohacarito puggalo tassa asati ca asampajaññañca*”（痴行的人，〔有〕失念与不正知）。{{para|id=155-833|title=peṭakopadesapāḷi 833|style=reference}}又说：“*mohacaritassa puggalassa paṭhame jhāne dutiye ca asampajaññaṃ nirujjhati*”（痴行的人，不正知在初禅与第二禅中灭）。{{para|id=155-834|title=peṭakopadesapāḷi 834|style=reference}}说到退分禅时，提到“*dosamohacaritassa puggalassa paṭigho ca asati ca asampajaññañca ādīnavaṃ dassitā*”（瞋痴行的人，显示了瞋恚、失念与不正知的过患）。{{para|id=155-835|title=peṭakopadesapāḷi 835|style=reference}}解释第四禅时说：“*dukkhindriyena domanassindriyena ca asampajaññaṃ , tesaṃ nirodhā sampajaññaṃ hoti*”（由苦根与忧根而有不正知，它们灭了就有正知）。{{para|id=155-832|title=peṭakopadesapāḷi 832|style=reference}}
 
-《藏释》把“*Appaṭivedho dhammesu asampajaññā ca*”（对诸法的不通达与不正知）作为无明漏（[[avijjāsava]]）的相{{para|id=155-705|title=peṭakopadesapāḷi 705|style=reference}}；又把不正知与渴爱、忿、随眠等并列为烦恼的说法：“*taṇhāti vā kodhoti vā asampajaññanti vā anusayoti vā*”（或说为渴爱，或忿，或不正知，或随眠）。{{para|id=155-562|title=peṭakopadesapāḷi 562|style=reference}}
+《藏释》把“*Appaṭivedho dhammesu asampajaññā ca*”（对诸法的不通达与不正知）作为[[avijjāsava]]的相{{para|id=155-705|title=peṭakopadesapāḷi 705|style=reference}}；又把不正知与渴爱、忿、随眠等并列为烦恼的说法：“*taṇhāti vā kodhoti vā asampajaññanti vā anusayoti vā*”（或说为渴爱，或忿，或不正知，或随眠）。{{para|id=155-562|title=peṭakopadesapāḷi 562|style=reference}}
 
 {{ref}}
 

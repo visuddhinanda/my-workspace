@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 律藏义注的跋文以治理楞伽的国王纪年。《一切善见律注》的《结语》说：“*Pālayantassa sakalaṃ, laṅkādīpaṃ nirabbudaṃ*”（治理全楞伽洲、使之无患）{{para|id=142-641|title=samantapāsādikā 641|style=reference}}，下句接“*Rañño sirinivāsassa, siripāla yasassino*”（吉祥住、吉祥护、有名望之王）。{{para|id=142-642|title=samantapāsādikā 642|style=reference}}《清净道论因缘论》引同一偈句。{{para|id=68-411|title=visuddhimagga nidānakathā 411|style=reference}}《巴吉帝亚等文法解》（Pācityādiyojanā）解释：“*Tattha sakalaṃ laṅkādīpaṃ nirabbudaṃ katvāti sambandho*”（其中应连读为“使全楞伽洲无患”）。{{para|id=202-2963|title=pācityādiyojanā 2963|style=reference}}
 
-《律抉择复注》（Vinayavinicchaya-ṭīkā）记载，佛授（[[buddhadatta]]）论师从楞伽洲返回故乡瞻部洲途中，遇见[[buddhaghosa]]论师：“*bhadantabuddhadattā cariyo laṅkādīpato sajātibhūmiṃ jambudīpamāgacchanto*”（尊者佛授论师从楞伽洲回到出生地瞻部洲）。{{para|id=201-139|title=vinayavinicchaya-ṭīkā 139|style=reference}}
+《律抉择复注》（Vinayavinicchaya-ṭīkā）记载，[[buddhadatta]]论师从楞伽洲返回故乡瞻部洲途中，遇见[[buddhaghosa]]论师：“*bhadantabuddhadattā cariyo laṅkādīpato sajātibhūmiṃ jambudīpamāgacchanto*”（尊者佛授论师从楞伽洲回到出生地瞻部洲）。{{para|id=201-139|title=vinayavinicchaya-ṭīkā 139|style=reference}}
 
 《清净道论因缘论》的《无畏山派的产生》（Abhayagirinikāyuppatti）说，伐多伽摩尼王（Vaṭṭagāmaṇi）时，“*laṅkādīpe manussā corabhayena dubbhikkhabhayena ca upaddutā bhikkhūnaṃ catūhi paccayehi upaṭṭhātuṃ na sakkonti*”（楞伽洲的人民受盗贼与饥荒之苦，不能以四资具供养比库），比库多去了瞻部洲，留在楞伽洲的长老以根叶维生，仍然诵习三藏。{{para|id=68-232|title=visuddhimagga nidānakathā 232|style=reference}}
 

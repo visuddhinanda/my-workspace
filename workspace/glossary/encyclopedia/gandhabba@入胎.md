@@ -8,7 +8,7 @@ content_type: markdown-e2
 {{ai}}
 > 该词是入胎众生（「三事和合入胎」定型句中将要入胎的众生，非天众乾达婆）。关于本词的其他义项参阅 [[gandhabba@消歧义]]
 
-入胎众生（gandhabba）是此词在[[avakkanti]]语境中的特殊用法，主要见于[[majjhimanikāyapāḷi]]的“三事和合”定型句，以及律、经注释书对这一句的解释。它与天众义的乾达婆（[[gandhabba]]）同形，但注释书另作词源解释。本条只写这一义项；其他义项见消歧义页 gandhabba@消歧义。
+入胎众生（gandhabba）是此词在[[avakkanti]]语境中的特殊用法，主要见于[[majjhimanikāyapāḷi]]的“三事和合”定型句，以及律、经注释书对这一句的解释。它与天众义的[[gandhabba]]同形，但注释书另作词源解释。本条只写这一义项；其他义项见消歧义页 gandhabba@消歧义。
 
 {{toc}}
 

@@ -1,12 +1,12 @@
 ---
 word: sakadāgāmī
 meaning: 一来者
-summary: 一来者（sakadāgāmī）是圣者的第二果位，即证得一来果（[[sakadāgāmiphala]]）者。经论的标准定义是：断尽三结，贪、瞋、痴淡薄，只再来此世间一次便作苦边。注释书解释“一来”指以结生的方式再来人间一次，并分出五种一来者，经中定义所取的只是“在此证果、生天、再生此间而般涅槃”的一种；一来者有两次结生，与只有一次的一种者（[[ekabījī]]）不同。一来道根除粗的欲贪与瞋恚，使其余的变得淡薄，注释书以“偶尔生起”与“缠缚微弱”两点说明这种淡薄。
+summary: 一来者（sakadāgāmī）是圣者的第二果位，即证得[[sakadāgāmiphala]]者。经论的标准定义是：断尽三结，贪、瞋、痴淡薄，只再来此世间一次便作苦边。注释书解释“一来”指以结生的方式再来人间一次，并分出五种一来者，经中定义所取的只是“在此证果、生天、再生此间而般涅槃”的一种；一来者有两次结生，与只有一次的[[ekabījī]]不同。一来道根除粗的欲贪与瞋恚，使其余的变得淡薄，注释书以“偶尔生起”与“缠缚微弱”两点说明这种淡薄。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-一来者（sakadāgāmī，又作 sakadāgāmin）是佛教圣者的第二阶位，介于入流者（[[sotāpanna]]）与不来者（[[anāgāmī]]）之间。他已断身见、疑、戒禁取三结，贪、瞋、痴变得淡薄，在欲界最多只再来一次。
+一来者（sakadāgāmī，又作 sakadāgāmin）是佛教圣者的第二阶位，介于[[sotāpanna]]与[[anāgāmī]]之间。他已断身见、疑、戒禁取三结，贪、瞋、痴变得淡薄，在欲界最多只再来一次。
 
 {{toc}}
 
@@ -34,7 +34,7 @@ sakadāgāmī 由 sakid（一次）、āgāmī（来者）组成。[[puggalapañ
 
 ### 一来者与一种者
 
-同为只再生一次，一来者与入流者中的一种者（[[ekabījī]]）有别。[[puggalapaññattiaṭṭhakathā]]说：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo – idaṃ nesaṃ nānākaraṇanti*”（一种者只有一次结生，一来者有两次结生——这是两者的差别）。{{para|id=98-256|title=puggalapaññatti-aṭṭhakathā 256|style=reference}}
+同为只再生一次，一来者与入流者中的[[ekabījī]]有别。[[puggalapaññattiaṭṭhakathā]]说：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo – idaṃ nesaṃ nānākaraṇanti*”（一种者只有一次结生，一来者有两次结生——这是两者的差别）。{{para|id=98-256|title=puggalapaññatti-aṭṭhakathā 256|style=reference}}
 
 ### 十二种一来者
 

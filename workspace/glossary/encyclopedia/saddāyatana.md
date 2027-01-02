@@ -1,7 +1,7 @@
 ---
 word: saddāyatana
 meaning: 声处
-summary: 声处（saddāyatana）是十二处（[[āyatana]]）之一、六外处之一，即缘四大种的声，是耳识（[[sotaviññāṇa]]）的所缘，所对的内处是耳处（[[sotāyatana]]）。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]以“缘四大种、不可见而有对的声”定义它，列出鼓声、小鼓声、螺声、歌声、人声、非人声等。注释书说声以撞击耳为特相，以作耳识的境为作用。在“见、闻、觉、知”四分中声处名为“所闻”。论中说声处是非执受的，只由心与时节两种原因生起，结生时不生；心生的声也能为耳识所闻。《发趣论》说声处以所缘缘、前生缘等资助耳识界。
+summary: 声处（saddāyatana）是十二[[āyatana]]之一、六外处之一，即缘四大种的声，是[[sotaviññāṇa]]的所缘，所对的内处是[[sotāyatana]]。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]以“缘四大种、不可见而有对的声”定义它，列出鼓声、小鼓声、螺声、歌声、人声、非人声等。注释书说声以撞击耳为特相，以作耳识的境为作用。在“见、闻、觉、知”四分中声处名为“所闻”。论中说声处是非执受的，只由心与时节两种原因生起，结生时不生；心生的声也能为耳识所闻。《发趣论》说声处以所缘缘、前生缘等资助耳识界。
 quality: draft
 content_type: markdown-e2
 ---
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ## 非执受，由心与时节而生
 
-声处是非执受（[[anupādinna]]）之色。[[dhammasaṅgaṇīpāḷi]]说：“*Katamaṃ taṃ rūpaṃ anupādiṇṇaṃ? Saddāyatanaṃ kāyaviññatti vacīviññatti*……”（什么是非执受之色？声处、身表、语表……）{{para|id=73-1387|title=dhammasaṅgaṇīpāḷi 1387|style=reference}}；“*Katamaṃ taṃ rūpaṃ anupādiṇṇaṃ sappaṭighaṃ? Saddāyatanaṃ, yaṃ vā panaññampi atthi rūpaṃ na kammassa katattā*”（什么是非执受而有对之色？声处，以及其他任何非业所作的〔色处等〕）。{{para|id=73-1648|title=dhammasaṅgaṇīpāḷi 1648|style=reference}}[[vibhaṅgapāḷi]]说：“*Pañcāyatanā upādinnupādāniyā. Saddāyatanaṃ anupādinnupādāniyaṃ*”（五处是执受取所缘，声处是非执受取所缘）。{{para|id=74-582|title=vibhaṅgapāḷi 582|style=reference}}[[anuṭīkā]]说：“*Saddāyatanassa ekantato anupādinnattā ‘sotasamphassārammaṇadukādayo vajjetvā’ti vuttaṃ*”（因为声处一定是非执受的，所以说“除去耳触所缘二法等”）。{{para|id=175-506|title=anuṭīkā 506|style=reference}}
+声处是[[anupādinna]]之色。[[dhammasaṅgaṇīpāḷi]]说：“*Katamaṃ taṃ rūpaṃ anupādiṇṇaṃ? Saddāyatanaṃ kāyaviññatti vacīviññatti*……”（什么是非执受之色？声处、身表、语表……）{{para|id=73-1387|title=dhammasaṅgaṇīpāḷi 1387|style=reference}}；“*Katamaṃ taṃ rūpaṃ anupādiṇṇaṃ sappaṭighaṃ? Saddāyatanaṃ, yaṃ vā panaññampi atthi rūpaṃ na kammassa katattā*”（什么是非执受而有对之色？声处，以及其他任何非业所作的〔色处等〕）。{{para|id=73-1648|title=dhammasaṅgaṇīpāḷi 1648|style=reference}}[[vibhaṅgapāḷi]]说：“*Pañcāyatanā upādinnupādāniyā. Saddāyatanaṃ anupādinnupādāniyaṃ*”（五处是执受取所缘，声处是非执受取所缘）。{{para|id=74-582|title=vibhaṅgapāḷi 582|style=reference}}[[anuṭīkā]]说：“*Saddāyatanassa ekantato anupādinnattā ‘sotasamphassārammaṇadukādayo vajjetvā’ti vuttaṃ*”（因为声处一定是非执受的，所以说“除去耳触所缘二法等”）。{{para|id=175-506|title=anuṭīkā 506|style=reference}}
 
 [[visuddhimagga]]按生起原因分色为五类，声处是二生的：“*Yaṃ pana cittato ca ututo ca jātaṃ, taṃ dvijaṃ nāma, taṃ saddāyatanameva*”（由心与时节所生的，名为二生，那就是声处）。{{para|id=65-366|title=visuddhimagga 366|style=reference}}因此声处在结生时不生。[[anudīpanīpāṭha]]说：“*Saddāyatanaṃ nāma paṭisandhikāle na labbhatīti vuttaṃ ‘ekādasāyatanānī’ti*”（因为声处在结生时不可得，所以说“十一处”）。{{para|id=24-312|title=anudīpanīpāṭha 312|style=reference}}[[mūlaṭīkā]]引双论义注：“*saddāyatanassa paṭisandhikkhaṇe anuppattito tena saddhiṃ yamakassa vissajjanameva natthī*”（因为声处在结生刹那不生起，所以与它组成的双句没有解答）。{{para|id=174-924|title=mūlaṭīkā 924|style=reference}}[[anuṭīkā]]解释此处：“*Pucchāmattalābhenāti moghapucchābhāvamāha*”（“只得到问句”，是说〔这些〕不是空问）。{{para|id=176-987|title=anuṭīkā 987|style=reference}}但[[dhātukathāaṭṭhakathā]]说，缘起中的名色兼就结生与生命进行期而言，“*Tenevettha saddāyatanampi saṅgahetvā ekādasahāyatanehi saṅgaho dassito*”（所以这里把声处也摄入，显示以十一处摄）。{{para|id=98-32|title=dhātukathā-aṭṭhakathā 32|style=reference}}
 

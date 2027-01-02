@@ -1,12 +1,12 @@
 ---
 word: vāyodhātu
 meaning: 风界
-summary: 风界（vāyodhātu）是四大种（[[mahābhūta]]）之一，与地界（[[pathavīdhātu]]）、水界（[[āpodhātu]]）、火界（[[tejodhātu]]）并列。《法集论》定义为“风、风性、色的支撑性”；注释书说它以支撑为相，以推动为作用，以引导为现起，并把它称为“支撑界”。经中把风界分为内、外两种：内风界是身中上行风、下行风、腹中风、肠中风、循行肢体之风与入出息等，外风界是四方之风、有尘无尘之风、冷热之风等；佛陀与沙利子教人如实观察内外风界都不是我、我所。注释书又说身体的行住坐卧、往来屈伸，都是心所生的风界推动所致。风界属触处，可以身触知。
+summary: 风界（vāyodhātu）是四[[mahābhūta]]之一，与[[pathavīdhātu]]、[[āpodhātu]]、[[tejodhātu]]并列。《法集论》定义为“风、风性、色的支撑性”；注释书说它以支撑为相，以推动为作用，以引导为现起，并把它称为“支撑界”。经中把风界分为内、外两种：内风界是身中上行风、下行风、腹中风、肠中风、循行肢体之风与入出息等，外风界是四方之风、有尘无尘之风、冷热之风等；佛陀与沙利子教人如实观察内外风界都不是我、我所。注释书又说身体的行住坐卧、往来屈伸，都是心所生的风界推动所致。风界属触处，可以身触知。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-风界（vāyodhātu）是构成一切色法的四大种（[[mahābhūta]]）之一。经中多从身体的“内风界”与外界的“外风界”两方面讲，作为观察无我的业处；论中以“支撑、推动”为它的本质，注释书并以它来说明身体的动作。
+风界（vāyodhātu）是构成一切色法的四[[mahābhūta]]之一。经中多从身体的“内风界”与外界的“外风界”两方面讲，作为观察无我的业处；论中以“支撑、推动”为它的本质，注释书并以它来说明身体的动作。
 
 {{toc}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ## 观风界为无我
 
-[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，沙利子（[[sāriputta]]）列出内风界之后说：“*Yā ceva kho pana ajjhattikā vāyodhātu, yā ca bāhirā vāyodhātu, vāyodhāturevesā. ‘ Taṃ netaṃ mama nesohamasmi na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内风界与外风界，都只是风界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1046|title=majjhimanikāyapāḷi 1046|style=reference}}《界分别经（Dhātuvibhaṅgasutta）》所说全同{{para|id=166-1149|title=majjhimanikāyapāḷi 1149|style=reference}}，[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》中佛陀对罗睺罗（[[rāhula]]）所说亦同。{{para|id=87-1392|title=catukkanipātapāḷi 1392|style=reference}}
+[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，[[sāriputta]]列出内风界之后说：“*Yā ceva kho pana ajjhattikā vāyodhātu, yā ca bāhirā vāyodhātu, vāyodhāturevesā. ‘ Taṃ netaṃ mama nesohamasmi na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内风界与外风界，都只是风界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1046|title=majjhimanikāyapāḷi 1046|style=reference}}《界分别经（Dhātuvibhaṅgasutta）》所说全同{{para|id=166-1149|title=majjhimanikāyapāḷi 1149|style=reference}}，[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》中佛陀对[[rāhula]]所说亦同。{{para|id=87-1392|title=catukkanipātapāḷi 1392|style=reference}}
 
 《象迹喻大经》又以外风界的变化显示其无常：“*Hoti kho so, āvuso, samayo yaṃ bāhirā vāyodhātu pakuppati. Sā gāmampi vahati, nigamampi vahati, nagarampi vahati*”（贤友们，有时外风界会发作，卷走村庄、市镇、城市）；也有时在夏季最后一月，人们要用扇子、拂扇来求风。那么巨大的外风界尚且显出无常性、灭尽性、衰败性、变易性，何况这个短暂的、被爱执取的身体。{{para|id=164-1047|title=majjhimanikāyapāḷi 1047|style=reference}}
 

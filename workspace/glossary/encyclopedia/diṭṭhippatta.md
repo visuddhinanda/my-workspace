@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-见至者（diṭṭhippatta）是“到达见的人”，指以慧为主导而证得入流果以上、尚未证阿拉汉果的圣者。他是七种圣者（[[ariyapuggala]]）之一，与[[saddhāvimutta]]（信解脱者）、[[kāyasakkhī]]（身证者）常并列。语料中也有异读 diṭṭhappatta 与少数 diṭṭhipatta 写法。
+见至者（diṭṭhippatta）是“到达见的人”，指以慧为主导而证得入流果以上、尚未证阿拉汉果的圣者。他是七种[[ariyapuggala]]之一，与[[saddhāvimutta]]（信解脱者）、[[kāyasakkhī]]（身证者）常并列。语料中也有异读 diṭṭhappatta 与少数 diṭṭhipatta 写法。
 
 {{toc}}
 

@@ -1,7 +1,7 @@
 ---
 word: pāpicchatā
 meaning: 恶欲性
-summary: 恶欲性（pāpicchatā）是“有恶欲者（[[pāpiccha]]）的状态”。《分别论》界定为：无信、破戒、少闻、乐群、懈怠、失念、不定、无慧、未尽漏，却希望人们认为自己有信、具戒、多闻、远离、精进、念现前、得定、有慧、漏已尽，这种欲求就是恶欲性。义注以“显示自己没有的功德，并在受取上不知量”为其特相，并与处处欲（atricchatā）、大欲（[[mahicchatā]]）、少欲（[[appicchatā]]）对举。论中它是六诤根、九人垢之一；经律中它与恶友性（[[pāpamittatā]]）等同列为令天赐（[[devadatta]]）堕入地狱、不可救治的非善法。律学注释说，第四[[pārājika]]中以恶欲宣说不实的上人法，是构成要件之一。
+summary: 恶欲性（pāpicchatā）是“有[[pāpiccha]]的状态”。《分别论》界定为：无信、破戒、少闻、乐群、懈怠、失念、不定、无慧、未尽漏，却希望人们认为自己有信、具戒、多闻、远离、精进、念现前、得定、有慧、漏已尽，这种欲求就是恶欲性。义注以“显示自己没有的功德，并在受取上不知量”为其特相，并与处处欲（atricchatā）、[[mahicchatā]]、[[appicchatā]]对举。论中它是六诤根、九人垢之一；经律中它与[[pāpamittatā]]等同列为令[[devadatta]]堕入地狱、不可救治的非善法。律学注释说，第四[[pārājika]]中以恶欲宣说不实的上人法，是构成要件之一。
 quality: draft
 content_type: markdown-e2
 ---
@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 ## 恶欲与虚伪、诈现
 
-注释书把恶欲性与诡诈（[[kuhanā]]）相联系。《法句义注》解释“欲求不实的尊重”一偈时说，愚痴比库正是依《分别论》恶欲性释义所说的方式，“*idaṃ asantasambhāvanaṃ icchati*”（希求这种不实的尊重）。{{para|id=122-1502|title=dhammapada-aṭṭhakathā 1502|style=reference}}《清净道论》说，在三种诡诈事中，“受用资具”一种是被供养衣等时，本来需要，却“*pāpicchataṃ nissāya paṭikkhipanena*”（依恶欲性而拒绝），使施主更加敬信而多送。{{para|id=64-175|title=visuddhimagga 175|style=reference}}《分别论义注》{{para|id=97-2130|title=vibhaṅga-aṭṭhakathā 2130|style=reference}}与《大义释义注》所说全同。{{para|id=118-1262|title=mahāniddesa-aṭṭhakathā 1262|style=reference}}《清净道论大复注》在此说：“*Asantaguṇasambhāvanatālakkhaṇā, paṭiggahaṇe ca amattaññutālakkhaṇā hi pāpicchatā*”（因为恶欲性以显示不存在的功德、在受取上不知量为特相）。{{para|id=66-144|title=visuddhimagga-mahāṭīkā 144|style=reference}}《分别论义注》在叙述一则诈称神通的故事之后，即解释恶欲性的特相。{{para|id=97-2119|title=vibhaṅga-aṭṭhakathā 2119|style=reference}}复注说虚饰（koraja）是“*pāpicchatāya niratthakakāyavacīvipphandaniggahaṇaṃ*”（因恶欲性而无益地抑制身语的动作）。{{para|id=173-2118|title=anuṭīkā 2118|style=reference}}《分别论根本复注》所说相同。{{para|id=173-1031|title=mūlaṭīkā 1031|style=reference}}
+注释书把恶欲性与[[kuhanā]]相联系。《法句义注》解释“欲求不实的尊重”一偈时说，愚痴比库正是依《分别论》恶欲性释义所说的方式，“*idaṃ asantasambhāvanaṃ icchati*”（希求这种不实的尊重）。{{para|id=122-1502|title=dhammapada-aṭṭhakathā 1502|style=reference}}《清净道论》说，在三种诡诈事中，“受用资具”一种是被供养衣等时，本来需要，却“*pāpicchataṃ nissāya paṭikkhipanena*”（依恶欲性而拒绝），使施主更加敬信而多送。{{para|id=64-175|title=visuddhimagga 175|style=reference}}《分别论义注》{{para|id=97-2130|title=vibhaṅga-aṭṭhakathā 2130|style=reference}}与《大义释义注》所说全同。{{para|id=118-1262|title=mahāniddesa-aṭṭhakathā 1262|style=reference}}《清净道论大复注》在此说：“*Asantaguṇasambhāvanatālakkhaṇā, paṭiggahaṇe ca amattaññutālakkhaṇā hi pāpicchatā*”（因为恶欲性以显示不存在的功德、在受取上不知量为特相）。{{para|id=66-144|title=visuddhimagga-mahāṭīkā 144|style=reference}}《分别论义注》在叙述一则诈称神通的故事之后，即解释恶欲性的特相。{{para|id=97-2119|title=vibhaṅga-aṭṭhakathā 2119|style=reference}}复注说虚饰（koraja）是“*pāpicchatāya niratthakakāyavacīvipphandaniggahaṇaṃ*”（因恶欲性而无益地抑制身语的动作）。{{para|id=173-2118|title=anuṭīkā 2118|style=reference}}《分别论根本复注》所说相同。{{para|id=173-1031|title=mūlaṭīkā 1031|style=reference}}
 
 《经集义注》说，前面所讲的恶欲性另有一种说法：“*idhekacco kāyena duccaritaṃ caritvā … tassa paṭicchādanahetu pāpikaṃ icchaṃ paṇidahati, mā maṃ jaññāti icchatī*”（某人以身行恶行……为掩盖它而立恶欲，希望“别让人知道我”）。{{para|id=125-654|title=suttanipāta-aṭṭhakathā 654|style=reference}}《显扬心髓（相应部义注）》说，破戒却希望“人们知道我是具戒者”的恶欲性，属于意的轻浮。{{para|id=134-671|title=sāratthappakāsinī 671|style=reference}}复注同样说：“*Pāpicchatāpi manopāgabbhiyan*”（恶欲性也是意的轻浮）。{{para|id=196-689|title=līnatthappakāsanā 689|style=reference}}《满足希求》说：“*asappuriso pāpicchatāya attano avaṇṇaṃ chādeti*”（非善人以恶欲性掩盖自己的过失）。{{para|id=100-1315|title=manorathapūraṇī 1315|style=reference}}《长老偈义注》说，只得资具而不得禅等的人，“*pāpicchatāya dussīlabhāvena hīnadhammopi samāno*”（虽因恶欲性与破戒而是低劣者），在此世仍为愚者所敬重。{{para|id=128-3219|title=theragāthā-aṭṭhakathā 3219|style=reference}}
 

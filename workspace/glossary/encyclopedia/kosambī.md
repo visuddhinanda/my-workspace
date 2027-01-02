@@ -1,12 +1,12 @@
 ---
 word: kosambī
 meaning: 高赏比
-summary: 高赏比（kosambī，变格形 kosambiyaṃ、kosambiṃ 等）是古印度跋沙国（vaṃsaraṭṭha）的城市，世尊时代由乌铁那王（[[udena]]）统治，城中有瞿沙咖（[[ghosaka]]）等三位财官为佛建造的僧园，其中宏音僧园（[[ghositārāma]]）是世尊与弟子最常住的地方。注释书说城名来自遍布城中的高赏巴树，或来自附近仙人咖散巴的住处。世尊第九次雨安居在此。此地以“高赏比诤事”著称：两位比库因一件小事分裂成两派，世尊劝解不成，独自离去前往巴利雷亚林。律藏统计在此制定的学处共八条，多因阐陀（[[channa]]）而制。王后沙玛瓦蒂（[[sāmāvatī]]）与五百宫女死于宫中大火，天赐（[[devadatta]]）谋求阿阇世王的供养也起念于此。
+summary: 高赏比（kosambī，变格形 kosambiyaṃ、kosambiṃ 等）是古印度跋沙国（vaṃsaraṭṭha）的城市，世尊时代由[[udena]]统治，城中有[[ghosaka]]等三位财官为佛建造的僧园，其中[[ghositārāma]]是世尊与弟子最常住的地方。注释书说城名来自遍布城中的高赏巴树，或来自附近仙人咖散巴的住处。世尊第九次雨安居在此。此地以“高赏比诤事”著称：两位比库因一件小事分裂成两派，世尊劝解不成，独自离去前往巴利雷亚林。律藏统计在此制定的学处共八条，多因[[channa]]而制。王后[[sāmāvatī]]与五百宫女死于宫中大火，[[devadatta]]谋求阿阇世王的供养也起念于此。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-高赏比（kosambī，变格形 kosambiyaṃ、kosambiṃ、kosambiyā 等，偶作 kosambi）是古印度跋沙国（vaṃsaraṭṭha）的城市，世尊时代由乌铁那王（[[udena]]）统治。城郊的宏音僧园（[[ghositārāma]]）是世尊与弟子在此最常住的处所，许多经与学处在这里宣说、制定。
+高赏比（kosambī，变格形 kosambiyaṃ、kosambiṃ、kosambiyā 等，偶作 kosambi）是古印度跋沙国（vaṃsaraṭṭha）的城市，世尊时代由[[udena]]统治。城郊的[[ghositārāma]]是世尊与弟子在此最常住的处所，许多经与学处在这里宣说、制定。
 
 {{toc}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ### 宏音僧园与三位财官
 
-[[sumaṅgalavilāsinī]]说宏音僧园是瞿沙咖财官所建：“*Ghositārāmeti ghositena seṭṭhinā kate ārāme*”（在宏音僧园：在构西塔财官所建的园中），并叙述其前生：他曾是一只亲近独觉佛的狗，死后生为瞿沙咖天子，又转生于高赏比，被一位无子的财官收养，七次遭谋害而不死，后来继承财官之位，与同城的古咖达（Kukkuṭa）、巴瓦利咖（[[pāvārika]]）两位财官并列。{{para|id=103-1298|title=sumaṅgalavilāsinī 1298|style=reference}}[[manorathapūraṇī]]的说法不同：瞿沙咖天子转生于高赏比一位妓女的腹中，生下后被弃于垃圾堆，被高赏比财官的工头捡回。{{para|id=99-1271|title=manorathapūraṇī 1271|style=reference}}《如是语义注》记载三位财官各为世尊建了一座精舍，世尊游行来到高赏比时，他们把精舍献给以佛为首的比库僧团，并连续一个月作大布施，之后也让城中其他人有供养的机会。{{para|id=124-148|title=itivuttaka-aṭṭhakathā 148|style=reference}}城外还有枣园（[[badarikārāma]]），世尊曾住在那里为好学的罗睺罗说《三姿势鹿本生》（Tipallatthamigajātaka）。{{para|id=110-1193|title=jātaka-aṭṭhakathā 1193|style=reference}}
+[[sumaṅgalavilāsinī]]说宏音僧园是瞿沙咖财官所建：“*Ghositārāmeti ghositena seṭṭhinā kate ārāme*”（在宏音僧园：在构西塔财官所建的园中），并叙述其前生：他曾是一只亲近独觉佛的狗，死后生为瞿沙咖天子，又转生于高赏比，被一位无子的财官收养，七次遭谋害而不死，后来继承财官之位，与同城的古咖达（Kukkuṭa）、[[pāvārika]]两位财官并列。{{para|id=103-1298|title=sumaṅgalavilāsinī 1298|style=reference}}[[manorathapūraṇī]]的说法不同：瞿沙咖天子转生于高赏比一位妓女的腹中，生下后被弃于垃圾堆，被高赏比财官的工头捡回。{{para|id=99-1271|title=manorathapūraṇī 1271|style=reference}}《如是语义注》记载三位财官各为世尊建了一座精舍，世尊游行来到高赏比时，他们把精舍献给以佛为首的比库僧团，并连续一个月作大布施，之后也让城中其他人有供养的机会。{{para|id=124-148|title=itivuttaka-aṭṭhakathā 148|style=reference}}城外还有[[badarikārāma]]，世尊曾住在那里为好学的罗睺罗说《三姿势鹿本生》（Tipallatthamigajātaka）。{{para|id=110-1193|title=jātaka-aṭṭhakathā 1193|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 律藏《高赏比犍度》记载，世尊住在宏音僧园时，一位比库犯了罪，他本人先认为是罪、后又认为不是罪，其他比库则认为是罪，于是和合以不见罪举罪羯磨举罪于他；那位比库多闻、持法、持律，联络友伴，比库们由此分裂成两派。{{para|id=215-2605|title=vinayapitaka 2605|style=reference}}《法句义注》说事情起因是一位说法师在厕所的水器里留下余水，持律师说这有罪、又说若非故意则无罪，后来却对自己的弟子说他犯了罪而不知，两边弟子由此互相攻讦。{{para|id=122-260|title=dhammapada-aṭṭhakathā 260|style=reference}}《本生义注·高赏比本生》所述相同。{{para|id=112-4340|title=jātaka-aṭṭhakathā 4340|style=reference}}
 
-《相应部义注》记载世尊三天都以长寿王（[[dīghīti]]）的故事劝诫他们，说“怨恨不能止息怨恨”，比库们仍然争吵，一位比库甚至请世尊不要过问；世尊于是想“我何必管这些人，我要独自生活”，在高赏比乞食后不告诉任何人，独自游行而去。{{para|id=135-261|title=sāratthappakāsinī 261|style=reference}}《相应部·巴利雷亚经》记述此事：世尊在高赏比乞食后，亲自收拾卧具，不招呼侍者，不告知比库僧团，独自一人游行而去。{{para|id=169-480|title=saṃyuttanikāyapāḷi 480|style=reference}}律藏也记载世尊在高赏比乞食后，站在僧团中说偈，然后离开。{{para|id=215-2630|title=vinayapitaka 2630|style=reference}}《中部·随烦恼经》《中部·拘睒弥经》都以高赏比比库“*bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti*”（起争执、起冲突、陷入诤论，以口舌之矛互相刺伤）开头。{{para|id=166-676|title=majjhimanikāyapāḷi 676|style=reference}}{{para|id=164-1678|title=majjhimanikāyapāḷi 1678|style=reference}}
+《相应部义注》记载世尊三天都以[[dīghīti]]的故事劝诫他们，说“怨恨不能止息怨恨”，比库们仍然争吵，一位比库甚至请世尊不要过问；世尊于是想“我何必管这些人，我要独自生活”，在高赏比乞食后不告诉任何人，独自游行而去。{{para|id=135-261|title=sāratthappakāsinī 261|style=reference}}《相应部·巴利雷亚经》记述此事：世尊在高赏比乞食后，亲自收拾卧具，不招呼侍者，不告知比库僧团，独自一人游行而去。{{para|id=169-480|title=saṃyuttanikāyapāḷi 480|style=reference}}律藏也记载世尊在高赏比乞食后，站在僧团中说偈，然后离开。{{para|id=215-2630|title=vinayapitaka 2630|style=reference}}《中部·随烦恼经》《中部·拘睒弥经》都以高赏比比库“*bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṃ mukhasattīhi vitudantā viharanti*”（起争执、起冲突、陷入诤论，以口舌之矛互相刺伤）开头。{{para|id=166-676|title=majjhimanikāyapāḷi 676|style=reference}}{{para|id=164-1678|title=majjhimanikāyapāḷi 1678|style=reference}}
 
 ### 在此制定的学处
 

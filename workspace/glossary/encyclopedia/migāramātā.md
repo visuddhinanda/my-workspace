@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ### 出生与证果
 
-《显扬心髓》说，她在本佛时代生于跋提城（Bhaddiya）[[meṇḍaka@居士名]]之子[[dhanañcaya]]财官家，母亲是苏摩那天女（Sumanadevī），出生时取名维沙卡；佛陀来到跋提城时，她与五百少女一同出迎，初次见佛就证入流果。之后嫁到沙瓦提，入弥嘎勒财官之子满增（[[puṇṇavaḍḍhana]]）家，弥嘎勒财官把她置于母亲的地位。{{para|id=133-687|title=sāratthappakāsinī 687|style=reference}}《长部复注》（Līnatthappakāsanā）说她证入流果是因为过去曾作功德{{para|id=187-175|title=līnatthappakāsanā 175|style=reference}}，《相应部有偈品复注》（Līnatthappakāsanā）也说弥嘎勒是因看到她的帮助与可敬而认她为母。{{para|id=195-826|title=līnatthappakāsanā 826|style=reference}}
+《显扬心髓》说，她在本佛时代生于跋提城（Bhaddiya）[[meṇḍaka@居士名]]之子[[dhanañcaya]]财官家，母亲是苏摩那天女（Sumanadevī），出生时取名维沙卡；佛陀来到跋提城时，她与五百少女一同出迎，初次见佛就证入流果。之后嫁到沙瓦提，入弥嘎勒财官之子[[puṇṇavaḍḍhana]]家，弥嘎勒财官把她置于母亲的地位。{{para|id=133-687|title=sāratthappakāsinī 687|style=reference}}《长部复注》（Līnatthappakāsanā）说她证入流果是因为过去曾作功德{{para|id=187-175|title=līnatthappakāsanā 175|style=reference}}，《相应部有偈品复注》（Līnatthappakāsanā）也说弥嘎勒是因看到她的帮助与可敬而认她为母。{{para|id=195-826|title=līnatthappakāsanā 826|style=reference}}
 
 ### 公公的皈信
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 律藏说维沙卡“*bahuputtā hoti bahunattā arogaputtā aroganattā abhimaṅgalasammatā*”（子多、孙多，子孙无病，被视为极吉祥），所以人们在祭祀、节日、庆典时都先请她用餐。{{para|id=213-1854|title=vinayapitaka 1854|style=reference}}《法句义注》补充说，她众多子孙中没有一个中途夭亡。{{para|id=122-1145|title=dhammapada-aṭṭhakathā 1145|style=reference}}
 
-她的孙女死时，她湿衣湿发在白天来见佛陀。{{para|id=157-923|title=udānapāḷi 923|style=reference}}《自说义注》说这是她儿子的女儿，平时殷勤服侍来家中的比库、比库尼。{{para|id=123-1636|title=udāna-aṭṭhakathā 1636|style=reference}}律藏也记载她的孙子曾请求出家，因僧团有雨安居中不度人出家的约定而被推迟。{{para|id=215-1179|title=vinayapitaka 1179|style=reference}}比库尼分别第一巴拉基咖中的萨拉（[[sāḷha]]）被称为“弥伽罗之孙”，《一切善见律注》（Samantapāsādikā）说：“*migāramātuyā pana nattā hoti, tena vuttaṃ – ‘migāranattā’ ti*”（他是弥伽罗之母的孙子，所以称为“弥伽罗之孙”）。{{para|id=139-932|title=samantapāsādikā 932|style=reference}}《精义明灯》{{para|id=206-581|title=sāratthadīpanī-ṭīkā 581|style=reference}}、《除疑》{{para|id=210-1661|title=vimativinodanī-ṭīkā 1661|style=reference}}、《波逸提等文法解》{{para|id=202-674|title=pācityādiyojanā 674|style=reference}}都有解释。
+她的孙女死时，她湿衣湿发在白天来见佛陀。{{para|id=157-923|title=udānapāḷi 923|style=reference}}《自说义注》说这是她儿子的女儿，平时殷勤服侍来家中的比库、比库尼。{{para|id=123-1636|title=udāna-aṭṭhakathā 1636|style=reference}}律藏也记载她的孙子曾请求出家，因僧团有雨安居中不度人出家的约定而被推迟。{{para|id=215-1179|title=vinayapitaka 1179|style=reference}}比库尼分别第一巴拉基咖中的[[sāḷha]]被称为“弥伽罗之孙”，《一切善见律注》（Samantapāsādikā）说：“*migāramātuyā pana nattā hoti, tena vuttaṃ – ‘migāranattā’ ti*”（他是弥伽罗之母的孙子，所以称为“弥伽罗之孙”）。{{para|id=139-932|title=samantapāsādikā 932|style=reference}}《精义明灯》{{para|id=206-581|title=sāratthadīpanī-ṭīkā 581|style=reference}}、《除疑》{{para|id=210-1661|title=vimativinodanī-ṭīkā 1661|style=reference}}、《波逸提等文法解》{{para|id=202-674|title=pācityādiyojanā 674|style=reference}}都有解释。
 
 《界清净论》说，像[[ajātasattu]]王、[[jīvaka]]那样有福德的人，女人中如维沙卡·弥伽罗之母，都有五头象的力气。{{para|id=37-178|title=sīmavisodhanī 178|style=reference}}
 

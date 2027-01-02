@@ -1,12 +1,12 @@
 ---
 word: vesāli
 meaning: 韦萨离
-summary: 韦萨离（vesāli，又作 vesālī）是瓦吉（[[vajjī]]）地区离差维族（[[licchavī]]）的都城。注释书说它因城墙三次扩建而变得广大（visāla），所以得名。[[bhagavā]]在此多住城外大林（[[mahāvana]]）的重阁讲堂（[[kūṭāgārasālā]]）。第一、三、四条[[pārājika]]都在此制定，《附随》统计在此制定的[[sikkhāpada]]共十条；大波阇波提·[[gotamī]]曾来此请求女众出家。注释书记载城中饥荒疫病时[[bhagavā]]应请前来，[[ānanda]]诵《宝经》护城。[[bhagavā]]晚年在城郊贝卢瓦村过最后一次[[vassa]]，在[[cāpāla]]舍寿，离去时以“象视”回望此城。佛灭百年，[[vajjiputtakā]]在此提出“十事”，引发第二次结集。
+summary: 韦萨离（vesāli，又作 vesālī）是[[vajjī]]地区[[licchavī]]的都城。注释书说它因城墙三次扩建而变得广大（visāla），所以得名。[[bhagavā]]在此多住城外[[mahāvana]]的[[kūṭāgārasālā]]。第一、三、四条[[pārājika]]都在此制定，《附随》统计在此制定的[[sikkhāpada]]共十条；大波阇波提·[[gotamī]]曾来此请求女众出家。注释书记载城中饥荒疫病时[[bhagavā]]应请前来，[[ānanda]]诵《宝经》护城。[[bhagavā]]晚年在城郊贝卢瓦村过最后一次[[vassa]]，在[[cāpāla]]舍寿，离去时以“象视”回望此城。佛灭百年，[[vajjiputtakā]]在此提出“十事”，引发第二次结集。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-韦萨离（vesāli，变格形 vesāliyaṃ、vesāliṃ、vesāliyā 等；律藏叙事中常作 vesālī）是古印度瓦吉（[[vajjī]]）地区的城市，离差维族（[[licchavī]]）诸王的都城。它是[[bhagavā]]最常驻留的城市之一，城郊[[mahāvana]]中的[[kūṭāgārasālā]]是许多经与[[sikkhāpada]]的说法、制定之处。
+韦萨离（vesāli，变格形 vesāliyaṃ、vesāliṃ、vesāliyā 等；律藏叙事中常作 vesālī）是古印度[[vajjī]]地区的城市，[[licchavī]]诸王的都城。它是[[bhagavā]]最常驻留的城市之一，城郊[[mahāvana]]中的[[kūṭāgārasālā]]是许多经与[[sikkhāpada]]的说法、制定之处。
 
 {{toc}}
 

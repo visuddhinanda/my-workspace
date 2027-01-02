@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-阿拉汉果（arahattaphala）是四沙门果（[[sāmaññaphala]]）中的第四果，即阿拉汉（[[arahanta]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=171-151|title=saṃyuttanikāyapāḷi 151|style=reference}}
+阿拉汉果（arahattaphala）是四[[sāmaññaphala]]中的第四果，即[[arahanta]]所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=171-151|title=saṃyuttanikāyapāḷi 151|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ channels:
 
 [[līnatthappakāsanā]]解释“诸漏的灭尽”时说：“*Āsavānaṃ khayoti idha arahattaṃ adhippetaṃ, taṃ pana aggamaggānantaramevāti āha ‘ maggānantaraṃ arahattaphalan ’ ti*”（“诸漏的灭尽”这里指阿拉汉果位；它紧接在最上道之后，所以说“道无间的阿拉汉果”）。{{para|id=197-254|title=līnatthappakāsanā 254|style=reference}}
 
-[[saṃyuttanikāyapāḷi]]《具闻经》（Sutavantasutta）中，沙利子（[[sāriputta]]）说入流者如理作意五取蕴为无常乃至无我，就可能“*sakadāgāmiphalaṃ … anāgāmiphalaṃ … arahattaphalaṃ sacchikareyyā*”（证得一来果……不来果……阿拉汉果）。{{para|id=169-772|title=saṃyuttanikāyapāḷi 772|style=reference}}
+[[saṃyuttanikāyapāḷi]]《具闻经》（Sutavantasutta）中，[[sāriputta]]说入流者如理作意五取蕴为无常乃至无我，就可能“*sakadāgāmiphalaṃ … anāgāmiphalaṃ … arahattaphalaṃ sacchikareyyā*”（证得一来果……不来果……阿拉汉果）。{{para|id=169-772|title=saṃyuttanikāyapāḷi 772|style=reference}}
 
 [[sumaṅgalavilāsinī]]以道与果区分如来“正在出现”与“已出现”：“*tathāgato sujātāya dinnamadhupāyāsabhojanato yāva arahattamaggo, tāva uppajjati nāma, arahattaphale uppanno nāma*”（如来从〔受用〕善生女所施的乳糜起，直到阿拉汉道，名为正在出现；在阿拉汉果时，名为已出现）。{{para|id=103-777|title=sumaṅgalavilāsinī 777|style=reference}}
 

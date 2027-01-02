@@ -1,7 +1,7 @@
 ---
 word: sassatavāda
 meaning: 常论
-summary: 常论（sassatavāda）是主张“我与世间是常”的见解，也指持此见的沙门婆罗门（常论者）。《梵网经》把常论列为六十二见中的第一组，共四种：三种依宿住随念（分别忆起数十万生、十个坏成劫、四十个坏成劫），一种依推理；义注概括为“依证得者三种，依推理者一种”。经中说这些常论者所宣说的，不外乎无知无见者的感受、爱所生的战栗动摇，以触为缘。常论与断灭论（[[ucchedavāda]]）相对，经论常以两者并举；复注说，若我与世间是常，教导、业行、苦乐与解脱都无从成立，所以常论不合道理。
+summary: 常论（sassatavāda）是主张“我与世间是常”的见解，也指持此见的沙门婆罗门（常论者）。《梵网经》把常论列为六十二见中的第一组，共四种：三种依宿住随念（分别忆起数十万生、十个坏成劫、四十个坏成劫），一种依推理；义注概括为“依证得者三种，依推理者一种”。经中说这些常论者所宣说的，不外乎无知无见者的感受、爱所生的战栗动摇，以触为缘。常论与[[ucchedavāda]]相对，经论常以两者并举；复注说，若我与世间是常，教导、业行、苦乐与解脱都无从成立，所以常论不合道理。
 quality: draft
 content_type: markdown-e2
 ---
@@ -58,7 +58,7 @@ sassatavāda 由 sassata（常、永恒）与 vāda（论、说）组成。《�
 
 经论常把常论与[[ucchedavāda]]并举。《人施设论》（[[puggalapaññatti@书名]]）论三种导师：“*Tatra yvāyaṃ satthā diṭṭhe ceva dhamme attānaṃ saccato thetato paññapeti , abhisamparāyañca attānaṃ saccato thetato paññapeti , sassatavādo satthā tena daṭṭhabbo*”（其中，在现法与来世都宣说我为真实、坚实的导师，应视为常论导师）；只在现法宣说的，是断灭论导师；两者都不宣说的，是正自觉者。{{para|id=76-339|title=puggalapaññattipāḷi 339|style=reference}}《论事》（[[kathāvatthu]]）引同一段经文：“*ayaṃ vuccati , seniya , satthā sassatavādo*”（斯尼亚，这称为常论导师）。{{para|id=77-425|title=kathāvatthupāḷi 425|style=reference}}
 
-《相应部·阿难达经》（Ānandasutta）中，佛陀说明不回答婆蹉种（[[vacchagotta]]）“有我吗”的原因：“*Ahañcānanda , vacchagottassa paribbājakassa ‘ atthattā ’ ti puṭṭho samāno ‘ atthattā ’ ti byākareyyaṃ , ye te , ānanda , samaṇabrāhmaṇā sassatavādā tesametaṃ saddhiṃ abhavissa*”（阿难，如果我被游方者婆蹉种问“有我吗”而回答“有我”，那就会与那些常论沙门婆罗门〔的主张〕一致）；回答“无我”，就会与断灭论者一致。{{para|id=170-2005|title=saṃyuttanikāyapāḷi 2005|style=reference}}其复注说：“*Tesaṃ laddhiyāti tesaṃ sassatavādānaṃ laddhiyā saddhiṃ etaṃ ‘‘ atthattā ’’ ti vacanaṃ ekaṃ abhavissa*”（与他们的教义一致，即“有我”这句话会与那些常论者的教义一致）。{{para|id=198-722|title=līnatthappakāsanā 722|style=reference}}
+《相应部·阿难达经》（Ānandasutta）中，佛陀说明不回答[[vacchagotta]]“有我吗”的原因：“*Ahañcānanda , vacchagottassa paribbājakassa ‘ atthattā ’ ti puṭṭho samāno ‘ atthattā ’ ti byākareyyaṃ , ye te , ānanda , samaṇabrāhmaṇā sassatavādā tesametaṃ saddhiṃ abhavissa*”（阿难，如果我被游方者婆蹉种问“有我吗”而回答“有我”，那就会与那些常论沙门婆罗门〔的主张〕一致）；回答“无我”，就会与断灭论者一致。{{para|id=170-2005|title=saṃyuttanikāyapāḷi 2005|style=reference}}其复注说：“*Tesaṃ laddhiyāti tesaṃ sassatavādānaṃ laddhiyā saddhiṃ etaṃ ‘‘ atthattā ’’ ti vacanaṃ ekaṃ abhavissa*”（与他们的教义一致，即“有我”这句话会与那些常论者的教义一致）。{{para|id=198-722|title=līnatthappakāsanā 722|style=reference}}
 
 《长部义注》在《大因缘经》（[[mahānidānasutta]]）注中描写两派的争论：断灭论者想“*sassatavādañca jānāpetvā ucchedavādameva naṃ gāhessāmī*”（让他认识常论〔之非〕，使他接受断灭论），常论者也想“*ucchedavādañca jānāpetvā sassatavādameva naṃ gāhessāmī*”（让他认识断灭论〔之非〕，使他接受常论）。{{para|id=104-368|title=sumaṅgalavilāsinī 368|style=reference}}其复注解释此段。{{para|id=186-351|title=līnatthappakāsanā 351|style=reference}}《大义释义注》说：“*eke sassatavādā samaṇabrāhmaṇā paṇḍitamānino ettāvatāpi aggaṃ suddhiṃ vadanti . Tesaṃ paneke samayaṃ vadantīti tesaññeva eke ucchedavādā samayaṃ ucchedaṃ vadanti*”（有些自以为智者的常论沙门婆罗门，说到这里就是最上的清净；其中又有些断灭论者说断灭）。{{para|id=118-1363|title=mahāniddesa-aṭṭhakathā 1363|style=reference}}《经集义注》（suttanipāta-aṭṭhakathā）注《斗诤经》（[[kalahavivādasutta]]）所说全同。{{para|id=125-2360|title=suttanipāta-aṭṭhakathā 2360|style=reference}}《大义释》（mahāniddesapāḷi）解释此句说：“*Santeke samaṇabrāhmaṇā sassatavādā , etā arūpasamāpattiyo aggaṃ seṭṭhaṃ visiṭṭhaṃ pāmokkhaṃ uttamaṃ pavaraṃ vadanti*”（有些沙门婆罗门是常论者，他们说这些无色定是最上、最胜、殊胜、第一、最高、最妙）。{{para|id=149-1517|title=mahāniddesapāḷi 1517|style=reference}}
 

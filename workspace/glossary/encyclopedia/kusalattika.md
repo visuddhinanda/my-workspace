@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-善三法（kusalattika）是阿毗达摩论母（[[mātikā]]）中的第一个“三法”（tika），即把一切法分为[[kusala]]、[[akusala]]、[[abyākata]]三类的分类法。
+善三法（kusalattika）是阿毗达摩[[mātikā]]中的第一个“三法”（tika），即把一切法分为[[kusala]]、[[akusala]]、[[abyākata]]三类的分类法。
 
 {{toc}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-舍根（upekkhindriya）是二十二[[indriya]]之一，属五受根，指不苦不乐的受（[[adukkhamasukha]]）。五受根中，乐受分为乐根与[[somanassindriya]]，苦受分为苦根与忧根，唯有不苦不乐受只立舍根一根。
+舍根（upekkhindriya）是二十二[[indriya]]之一，属五受根，指[[adukkhamasukha]]的受。五受根中，乐受分为乐根与[[somanassindriya]]，苦受分为苦根与忧根，唯有不苦不乐受只立舍根一根。
 
 {{toc}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪业（micchākammanta）是八邪性（[[micchatta]]）的第四支。《中部·大四十经（Mahācattārīsakasutta）》界定：“*Katamo ca , bhikkhave , micchākammanto ? Pāṇātipāto , adinnādānaṃ , kāmesumicchācāro – ayaṃ , bhikkhave , micchākammanto*”（诸比库，什么是邪业？[[pāṇātipāta]]、[[adinnādāna]]、欲邪行——诸比库，这是邪业）。{{para|id=166-431|title=majjhimanikāyapāḷi 431|style=reference}}
+邪业（micchākammanta）是八[[micchatta]]的第四支。《中部·大四十经（Mahācattārīsakasutta）》界定：“*Katamo ca , bhikkhave , micchākammanto ? Pāṇātipāto , adinnādānaṃ , kāmesumicchācāro – ayaṃ , bhikkhave , micchākammanto*”（诸比库，什么是邪业？[[pāṇātipāta]]、[[adinnādāna]]、欲邪行——诸比库，这是邪业）。{{para|id=166-431|title=majjhimanikāyapāḷi 431|style=reference}}
 
 {{toc}}
 

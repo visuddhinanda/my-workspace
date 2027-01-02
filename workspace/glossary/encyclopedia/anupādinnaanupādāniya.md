@@ -1,14 +1,14 @@
 ---
 word: anupādinnaanupādāniya
 meaning: 非执受非取所缘
-summary: 非执受非取所缘（anupādinnaanupādāniya，《法集论》多拼作 anupādiṇṇaanupādāniya）是[[abhidhamma]]论母“执受三法”的第三项，与执受取所缘（[[upādinnupādāniya]]）、非执受取所缘（[[anupādinnupādāniya]]）相对。《法集论》界定为非所系的诸道、道果与无为界，即四道、四沙门果与涅槃。注释书说，这些出世间法不是有漏业所执受，也不成为取的所缘，好比烧热的铁丸不为苍蝇所沾。《分别论》据此判定四圣谛中的二谛、二十二根中的三根以及四道四果之慧属于此类。
+summary: 非执受非取所缘（anupādinnaanupādāniya，《法集论》多拼作 anupādiṇṇaanupādāniya）是[[abhidhamma]]论母“执受三法”的第三项，与[[upādinnupādāniya]]、[[anupādinnupādāniya]]相对。《法集论》界定为非所系的诸道、道果与无为界，即四道、四沙门果与涅槃。注释书说，这些出世间法不是有漏业所执受，也不成为取的所缘，好比烧热的铁丸不为苍蝇所沾。《分别论》据此判定四圣谛中的二谛、二十二根中的三根以及四道四果之慧属于此类。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-非执受非取所缘（anupādinnaanupādāniya）是阿毗达摩论母“执受三法”（upādinnattika）的第三项，指既不是由业执受为果报、也不能成为取（[[upādāna]]）的所缘的法。论中所指的就是出世间（[[lokuttara]]）的道、果与涅槃。
+非执受非取所缘（anupādinnaanupādāniya）是阿毗达摩论母“执受三法”（upādinnattika）的第三项，指既不是由业执受为果报、也不能成为[[upādāna]]的所缘的法。论中所指的就是[[lokuttara]]的道、果与涅槃。
 
 {{toc}}
 

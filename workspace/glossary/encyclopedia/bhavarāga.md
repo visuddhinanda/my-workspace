@@ -1,9 +1,11 @@
 ---
 word: bhavarāga
 meaning: 有贪
-summary: 有贪（bhavarāga）是对“有”（bhava，生存）的贪。《法集论》以“对诸有的有欲、有贪、有喜、有爱”等一串同义词界定有贪结与有漏，《分别论》以同一串词界定[[bhavataṇhā]]；《无碍解道义注》释为“于诸有的贪”。它列在七[[anusaya]]、十[[saṃyojana]]之中，与[[kāmarāga]]相对：《双论义注》说贪分为欲贪与有贪两种，有贪随眠只以色界、无色界之法为所缘。《导论》说第六处（意）是有贪的近因。《如是语义注》说有贪到第四道（[[arahattamagga]]）才断除，《长老偈义注》说断了有贪，慢等同处的烦恼也一并不存在。《相应部·无常想经》说修习无常想能尽除一切有贪。
+summary: 有贪（bhavarāga）是对“有”（bhava，生存）的贪。《法集论》以“对诸有的有欲、有贪、有喜、有爱”等一串同义词界定有贪结与有漏，《分别论》以同一串词界定[[bhavataṇhā]]；《无碍解道义注》释为“于诸有的贪”。它列在七[[anusaya]]、十[[saṃyojana]]之中，与[[kāmarāga]]相对：《双论义注》说贪分为欲贪与有贪两种，有贪随眠只以色界、无色界之法为所缘。《导论》说第六处（意）是有贪的近因。《如是语义注》说有贪到[[arahattamagga]]才断除，《长老偈义注》说断了有贪，慢等同处的烦恼也一并不存在。《相应部·无常想经》说修习无常想能尽除一切有贪。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 有贪（bhavarāga）是对诸有（bhava）的贪。[[paṭisambhidāmaggaaṭṭhakathā]]解释七[[anusaya]]时说：“*Bhavesu rāgo bhavarāgo*”（于诸有的贪，是有贪）。{{para|id=120-496|title=paṭisambhidāmagga-aṭṭhakathā 496|style=reference}}
@@ -12,7 +14,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串同义词界定它所在的几个法。《法集论》（Dhammasaṅgaṇī）在结组中说：“*Tattha katamaṃ bhavarāgasaṃyojanaṃ? Yo bhavesu bhavachando bhavarāgo bhavanandī bhavataṇhā bhavasineho bhavapariḷāho bhavamucchā bhavajjhosānaṃ – idaṃ vuccati bhavarāgasaṃyojanaṃ*”（其中，什么是有贪结？凡对诸有的有欲、有贪、有喜、有爱、有爱着、有热恼、有昏迷、有执取——这称为有贪结）。{{para|id=73-1904|title=dhammasaṅgaṇīpāḷi 1904|style=reference}}同书在漏组中以同样的词界定有漏（[[bhavāsava]]）{{para|id=73-1880|title=dhammasaṅgaṇīpāḷi 1880|style=reference}}；《分别论》（Vibhaṅga）以同样的词界定[[bhavataṇhā]]{{para|id=74-2658|title=vibhaṅgapāḷi 2658|style=reference}}，[[paṭisambhidāmaggaaṭṭhakathā]]亦引此文。{{para|id=120-490|title=paṭisambhidāmagga-aṭṭhakathā 490|style=reference}}《小义释》（Cūḷaniddesa）解释“*bhavarāgarattā*”（为有贪所染）时也说：“*bhavarāgo vuccati yo bhavesu bhavacchando bhavarāgo bhavanandī bhavataṇhā*”（所谓有贪，就是对诸有的有欲、有贪、有喜、有爱……）。{{para|id=150-875|title=cūḷaniddesapāḷi 875|style=reference}}《分别论随复注》（Vibhaṅga-anuṭīkā）则简释为：“*Bhavacchando bhavarāgo*”（有欲即有贪）。{{para|id=173-1648|title=anuṭīkā 1648|style=reference}}
+bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串同义词界定它所在的几个法。《法集论》（Dhammasaṅgaṇī）在结组中说：“*Tattha katamaṃ bhavarāgasaṃyojanaṃ? Yo bhavesu bhavachando bhavarāgo bhavanandī bhavataṇhā bhavasineho bhavapariḷāho bhavamucchā bhavajjhosānaṃ – idaṃ vuccati bhavarāgasaṃyojanaṃ*”（其中，什么是有贪结？凡对诸有的有欲、有贪、有喜、有爱、有爱着、有热恼、有昏迷、有执取——这称为有贪结）。{{para|id=73-1904|title=dhammasaṅgaṇīpāḷi 1904|style=reference}}同书在漏组中以同样的词界定[[bhavāsava]]{{para|id=73-1880|title=dhammasaṅgaṇīpāḷi 1880|style=reference}}；《分别论》（Vibhaṅga）以同样的词界定[[bhavataṇhā]]{{para|id=74-2658|title=vibhaṅgapāḷi 2658|style=reference}}，[[paṭisambhidāmaggaaṭṭhakathā]]亦引此文。{{para|id=120-490|title=paṭisambhidāmagga-aṭṭhakathā 490|style=reference}}《小义释》（Cūḷaniddesa）解释“*bhavarāgarattā*”（为有贪所染）时也说：“*bhavarāgo vuccati yo bhavesu bhavacchando bhavarāgo bhavanandī bhavataṇhā*”（所谓有贪，就是对诸有的有欲、有贪、有喜、有爱……）。{{para|id=150-875|title=cūḷaniddesapāḷi 875|style=reference}}《分别论随复注》（Vibhaṅga-anuṭīkā）则简释为：“*Bhavacchando bhavarāgo*”（有欲即有贪）。{{para|id=173-1648|title=anuṭīkā 1648|style=reference}}
 
 《藏释》（[[peṭakopadesa]]）从“期望未来之有”解释这个名称：“*so aññathā bhavameva santaṃ anāgataṃ bhavaṃ patthayati, tena vuccati ‘bhavarāgo’ti*”（他期望另一种状态的有，即未来的有，所以称为“有贪”）。{{para|id=155-1063|title=peṭakopadesapāḷi 1063|style=reference}}
 
@@ -32,7 +34,7 @@ bhavarāga 由 bhava（有、生存）与 rāga（贪）组成。论藏以一串
 
 ### 三求、四轭与诸贪
 
-《分别论》界定有求（[[bhavesanā]]）：“*tattha katamā bhavesanā, bhavarāgo tadekaṭṭhaṃ akusalaṃ kāyakammaṃ vacīkammaṃ manokammaṃ – ayaṃ vuccati ‘bhavesanā’*”（其中什么是有求？有贪及与之同处的不善身业、语业、意业——这称为有求）。{{para|id=74-2760|title=vibhaṅgapāḷi 2760|style=reference}}《如是语义注》{{para|id=124-945|title=itivuttaka-aṭṭhakathā 945|style=reference}}、[[sumaṅgalavilāsinī]]{{para|id=105-695|title=sumaṅgalavilāsinī 695|style=reference}}都引用这段话。
+《分别论》界定[[bhavesanā]]：“*tattha katamā bhavesanā, bhavarāgo tadekaṭṭhaṃ akusalaṃ kāyakammaṃ vacīkammaṃ manokammaṃ – ayaṃ vuccati ‘bhavesanā’*”（其中什么是有求？有贪及与之同处的不善身业、语业、意业——这称为有求）。{{para|id=74-2760|title=vibhaṅgapāḷi 2760|style=reference}}《如是语义注》{{para|id=124-945|title=itivuttaka-aṭṭhakathā 945|style=reference}}、[[sumaṅgalavilāsinī]]{{para|id=105-695|title=sumaṅgalavilāsinī 695|style=reference}}都引用这段话。
 
 《增支部·轭经（Yogasutta）》说，不如实了知诸有的集起、灭没、乐味、过患、出离的人，“*yo bhavesu bhavarāgo bhavanandī bhavasneho bhavamucchā bhavapipāsā bhavapariḷāho bhavajjhosānaṃ bhavataṇhā sānuseti. Ayaṃ vuccati, bhikkhave, bhavayogo*”（他对诸有的有贪、有喜……有爱潜伏着。诸比库，这称为有轭）{{para|id=87-115|title=catukkanipātapāḷi 115|style=reference}}；如实了知的人，这些不潜伏，称为离有轭。{{para|id=87-119|title=catukkanipātapāḷi 119|style=reference}}《导论义注》说：“*ayaṃ bhavarāgo ‘bhavayogo’ti vuccati*”（这有贪称为“有轭”）。{{para|id=121-782|title=nettippakaraṇa-aṭṭhakathā 782|style=reference}}
 

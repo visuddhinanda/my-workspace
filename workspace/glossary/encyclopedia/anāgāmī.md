@@ -1,7 +1,7 @@
 ---
 word: anāgāmī
 meaning: 不来者
-summary: 不来者（anāgāmī）是四双八辈中证得第三果的圣者。[[puggalapaññattipāḷi]]界定他是断尽五[[orambhāgiyasaṃyojana]]、化生（[[opapātika]]）于彼处、在彼处般涅槃、不再从那个世间回来的人；注释书解释“不来”是不再以结生的方式回到欲界。不来者以不来道无余断除[[kāmarāga]]与[[byāpāda]]，命终生于[[suddhāvāsa]]等梵天界。经与论依证得阿拉汉的时机与难易，把不来者分为中般涅槃、生般涅槃、无行般涅槃、有行般涅槃、上流至[[akaniṭṭha]]五种，注释书按五净居天再细分为四十八种。
+summary: 不来者（anāgāmī）是四双八辈中证得第三果的圣者。[[puggalapaññattipāḷi]]界定他是断尽五[[orambhāgiyasaṃyojana]]、[[opapātika]]于彼处、在彼处般涅槃、不再从那个世间回来的人；注释书解释“不来”是不再以结生的方式回到欲界。不来者以不来道无余断除[[kāmarāga]]与[[byāpāda]]，命终生于[[suddhāvāsa]]等梵天界。经与论依证得阿拉汉的时机与难易，把不来者分为中般涅槃、生般涅槃、无行般涅槃、有行般涅槃、上流至[[akaniṭṭha]]五种，注释书按五净居天再细分为四十八种。
 quality: draft
 content_type: markdown-e2
 channels:

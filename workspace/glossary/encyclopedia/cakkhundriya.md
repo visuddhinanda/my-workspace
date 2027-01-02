@@ -1,12 +1,12 @@
 ---
 word: cakkhundriya
 meaning: 眼根
-summary: 眼根（cakkhundriya）是二十二根（[[indriya]]）的第一根，即眼净色（[[cakkhupasāda]]）作为“根”的名称。阿毗达摩以“缘四大种的净色”界定它，注释书解释为“于眼门、于见的特相上行使主宰作用”，即眼识及其相应法随眼根的利钝而利钝。[[paṭṭhānapāḷi]]说眼根以根缘（[[indriyapaccaya]]）资助眼识界及其相应法。经中常说的“守护眼根”（cakkhundriyasaṃvara），注释书指出守护实际发生在速行（[[javana]]）阶段。
+summary: 眼根（cakkhundriya）是二十二[[indriya]]的第一根，即[[cakkhupasāda]]作为“根”的名称。阿毗达摩以“缘四大种的净色”界定它，注释书解释为“于眼门、于见的特相上行使主宰作用”，即眼识及其相应法随眼根的利钝而利钝。[[paṭṭhānapāḷi]]说眼根以[[indriyapaccaya]]资助眼识界及其相应法。经中常说的“守护眼根”（cakkhundriyasaṃvara），注释书指出守护实际发生在[[javana]]阶段。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-眼根（cakkhundriya）是阿毗达摩所说二十二根中的第一根。它与眼处（[[cakkhāyatana]]）、眼界所指为同一法，即缘四大种而有的眼净色；称为“根”，是就它对眼识的主宰（增上）作用而言。经藏多在“守护根门”的语境中提到眼根。
+眼根（cakkhundriya）是阿毗达摩所说二十二根中的第一根。它与[[cakkhāyatana]]、眼界所指为同一法，即缘四大种而有的眼净色；称为“根”，是就它对眼识的主宰（增上）作用而言。经藏多在“守护根门”的语境中提到眼根。
 
 {{toc}}
 

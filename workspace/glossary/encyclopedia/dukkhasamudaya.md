@@ -1,12 +1,12 @@
 ---
 word: dukkhasamudaya
 meaning: 苦集
-summary: 苦集（dukkhasamudaya）是四圣谛的第二谛，全称“苦集圣谛”，即[[samudayasacca]]。经中界定为导致再有、伴随喜贪、处处喜乐的渴爱（[[taṇhā]]），即欲爱、有爱、无有爱。义注依字源解释：saṃ 表示和合，u 表示生起，aya 表示原因，渴爱在其余诸缘和合时是苦生起的原因，所以叫苦集。初转法轮中说苦集圣谛应当断除。《分别论》的论分别以渐次扩大的范围说明苦集：渴爱，渴爱与其余烦恼，乃至一切有漏的善法。
+summary: 苦集（dukkhasamudaya）是四圣谛的第二谛，全称“苦集圣谛”，即[[samudayasacca]]。经中界定为导致再有、伴随喜贪、处处喜乐的[[taṇhā]]，即欲爱、有爱、无有爱。义注依字源解释：saṃ 表示和合，u 表示生起，aya 表示原因，渴爱在其余诸缘和合时是苦生起的原因，所以叫苦集。初转法轮中说苦集圣谛应当断除。《分别论》的论分别以渐次扩大的范围说明苦集：渴爱，渴爱与其余烦恼，乃至一切有漏的善法。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-苦集（dukkhasamudaya）指苦的集起、苦的原因，是四圣谛中的第二谛，又称集谛（[[samudayasacca]]）。它与苦（dukkha）、苦灭（[[dukkhanirodha]]）、导向苦灭之道一起构成四圣谛。
+苦集（dukkhasamudaya）指苦的集起、苦的原因，是四圣谛中的第二谛，又称[[samudayasacca]]。它与苦（dukkha）、[[dukkhanirodha]]、导向苦灭之道一起构成四圣谛。
 
 {{toc}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ## 《论事》：法爱是否苦集
 
-《论事》的《法爱非苦集论（Dhammataṇhā na dukkhasamudayotikathā）》驳斥“法爱（[[dhammataṇhā]]）不是苦集”的主张：“*Nanu taṇhā dukkhasamudayo vutto bhagavatāti? Āmantā. Hañci taṇhā dukkhasamudayo vutto bhagavatā, no ca vata re vattabbe – ‘ dhammataṇhā na dukkhasamudayo ’ ti*”（世尊不是说渴爱是苦集吗？——是的。如果世尊说渴爱是苦集，那么就不应说“法爱不是苦集”）。{{para|id=77-2635|title=kathāvatthupāḷi 2635|style=reference}}
+《论事》的《法爱非苦集论（Dhammataṇhā na dukkhasamudayotikathā）》驳斥“[[dhammataṇhā]]不是苦集”的主张：“*Nanu taṇhā dukkhasamudayo vutto bhagavatāti? Āmantā. Hañci taṇhā dukkhasamudayo vutto bhagavatā, no ca vata re vattabbe – ‘ dhammataṇhā na dukkhasamudayo ’ ti*”（世尊不是说渴爱是苦集吗？——是的。如果世尊说渴爱是苦集，那么就不应说“法爱不是苦集”）。{{para|id=77-2635|title=kathāvatthupāḷi 2635|style=reference}}
 
 {{ref}}
 

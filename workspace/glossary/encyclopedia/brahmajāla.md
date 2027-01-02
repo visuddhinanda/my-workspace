@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 ## 弘传
 
-《一切善见》记载第三结集后，须那（Soṇa）与伍达拉（Uttara）长老前往金地（[[suvaṇṇabhūmi]]）：“*Soṇa ttheropi saddhiṃ uttara ttherena suvaṇṇabhūmiṃ agamāsi*”（须那长老与伍达拉长老一同去了金地），那里有罗刹女从海中出来吃王族新生的婴儿{{para|id=138-379|title=samantapāsādikā 379|style=reference}}；偈说：“*Suvaṇṇabhūmiṃ gantvāna , soṇuttarā mahiddhikā*”（具大神通的须那与伍达拉去了金地）{{para|id=138-380|title=samantapāsādikā 380|style=reference}}，“*Pisāce niddhametvāna , brahmajālaṃ adesisunti*”（驱走恶鬼之后，宣说了梵网）。{{para|id=138-381|title=samantapāsādikā 381|style=reference}}《教史灯》（[[sāsanavaṃsappadīpikā]]）所载偈相同{{para|id=62-259|title=sāsanavaṃsappadīpikā 259|style=reference}}{{para|id=62-260|title=sāsanavaṃsappadīpikā 260|style=reference}}，并说长老们为集会的人们说了《梵网经》，“*Saṭṭhimattasahassā sotāpannādiparāyanā ahesuṃ*”（约六万人成为入流者等）。{{para|id=62-258|title=sāsanavaṃsappadīpikā 258|style=reference}}
+《一切善见》记载第三结集后，须那（Soṇa）与伍达拉（Uttara）长老前往[[suvaṇṇabhūmi]]：“*Soṇa ttheropi saddhiṃ uttara ttherena suvaṇṇabhūmiṃ agamāsi*”（须那长老与伍达拉长老一同去了金地），那里有罗刹女从海中出来吃王族新生的婴儿{{para|id=138-379|title=samantapāsādikā 379|style=reference}}；偈说：“*Suvaṇṇabhūmiṃ gantvāna , soṇuttarā mahiddhikā*”（具大神通的须那与伍达拉去了金地）{{para|id=138-380|title=samantapāsādikā 380|style=reference}}，“*Pisāce niddhametvāna , brahmajālaṃ adesisunti*”（驱走恶鬼之后，宣说了梵网）。{{para|id=138-381|title=samantapāsādikā 381|style=reference}}《教史灯》（[[sāsanavaṃsappadīpikā]]）所载偈相同{{para|id=62-259|title=sāsanavaṃsappadīpikā 259|style=reference}}{{para|id=62-260|title=sāsanavaṃsappadīpikā 260|style=reference}}，并说长老们为集会的人们说了《梵网经》，“*Saṭṭhimattasahassā sotāpannādiparāyanā ahesuṃ*”（约六万人成为入流者等）。{{para|id=62-258|title=sāsanavaṃsappadīpikā 258|style=reference}}
 
 ## 教法的隐没
 

@@ -1,7 +1,7 @@
 ---
 word: vivekaja
 meaning: 离生
-summary: 离生（vivekaja）意为“由远离（[[viveka]]）而生”，是初禅定型句“离生喜乐”（vivekajaṃ pītisukhaṃ）中的修饰语。[[vibhaṅga@分别论]]把它定义为寻、伺、喜、乐、心一境性五法生于此远离之中；义注把远离解释为盖的离去，或离开了盖的禅那相应法聚，并说“离生”既可修饰禅那，也可修饰喜乐。经中以浴工揉和浴粉为喻，说比库以离生喜乐浸润遍满全身。在[[vibhaṅga@分别论]]的五种禅法中，第二禅也称“离生喜乐”；四种禅法的第二禅则称“定生”（[[samādhija]]）。
+summary: 离生（vivekaja）意为“由[[viveka]]而生”，是初禅定型句“离生喜乐”（vivekajaṃ pītisukhaṃ）中的修饰语。[[vibhaṅga@分别论]]把它定义为寻、伺、喜、乐、心一境性五法生于此远离之中；义注把远离解释为盖的离去，或离开了盖的禅那相应法聚，并说“离生”既可修饰禅那，也可修饰喜乐。经中以浴工揉和浴粉为喻，说比库以离生喜乐浸润遍满全身。在[[vibhaṅga@分别论]]的五种禅法中，第二禅也称“离生喜乐”；四种禅法的第二禅则称“定生”（[[samādhija]]）。
 quality: draft
 content_type: markdown-e2
 ---
@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ### 义注：远离即盖的离去
 
-[[visuddhimagga]]《初禅论》解释：“*Vivekajan ti ettha vivitti viveko, nīvaraṇavigamoti attho. Vivittoti vā viveko, nīvaraṇavivitto jhānasampayuttadhammarāsīti attho. Tasmā vivekā, tasmiṃ vā viveke jātanti vivekajaṃ*”（“离生”：远离是 viveka，意为盖（[[nīvaraṇa]]）的离去；或者，已远离者是 viveka，意为已离开盖的禅那相应法聚。从那远离而生，或在那远离中生，所以是“离生”）。{{para|id=64-940|title=visuddhimagga 940|style=reference}}《法集论义注》{{para|id=96-1418|title=dhammasaṅgaṇī-aṭṭhakathā 1418|style=reference}}、《一切善见律注》{{para|id=138-655|title=samantapāsādikā 655|style=reference}}、《大义释义注》{{para|id=118-485|title=mahāniddesa-aṭṭhakathā 485|style=reference}}、《无碍解道义注》{{para|id=120-748|title=paṭisambhidāmagga-aṭṭhakathā 748|style=reference}}所说全同；《断痴论（Mohavicchedanī）》亦同。{{para|id=180-2021|title=mohavicchedanī 2021|style=reference}}
+[[visuddhimagga]]《初禅论》解释：“*Vivekajan ti ettha vivitti viveko, nīvaraṇavigamoti attho. Vivittoti vā viveko, nīvaraṇavivitto jhānasampayuttadhammarāsīti attho. Tasmā vivekā, tasmiṃ vā viveke jātanti vivekajaṃ*”（“离生”：远离是 viveka，意为[[nīvaraṇa]]的离去；或者，已远离者是 viveka，意为已离开盖的禅那相应法聚。从那远离而生，或在那远离中生，所以是“离生”）。{{para|id=64-940|title=visuddhimagga 940|style=reference}}《法集论义注》{{para|id=96-1418|title=dhammasaṅgaṇī-aṭṭhakathā 1418|style=reference}}、《一切善见律注》{{para|id=138-655|title=samantapāsādikā 655|style=reference}}、《大义释义注》{{para|id=118-485|title=mahāniddesa-aṭṭhakathā 485|style=reference}}、《无碍解道义注》{{para|id=120-748|title=paṭisambhidāmagga-aṭṭhakathā 748|style=reference}}所说全同；《断痴论（Mohavicchedanī）》亦同。{{para|id=180-2021|title=mohavicchedanī 2021|style=reference}}
 
 《无碍解道义注》在神变品中解释“离生地”：“*Vivekajā bhūmīti vivekato vā viveke vā jātā vivekajā bhūmi*”（离生地：从远离或在远离中所生之地）。{{para|id=120-2314|title=paṭisambhidāmagga-aṭṭhakathā 2314|style=reference}}《清净道论大复注》说明初禅为何称“离生”：“*Vivekajaṃ hi paṭhamaṃ jhānaṃ nīvaraṇavivekasambhūtattā*”（初禅是离生的，因为它从盖的远离而生）。{{para|id=67-54|title=visuddhimagga-mahāṭīkā 54|style=reference}}
 
@@ -50,7 +50,7 @@ content_type: markdown-e2
 
 《清净道论大复注》引五种禅法的第二禅时则作“*avitakkaṃ vicāramattaṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（无寻唯伺、定生喜乐的第二禅），并说：“*Paṭhamajjhānameva hi ‘kāmehi akusalehi ca vivittan’ti tadabhāvā na idha ‘vivicceva kāmehi vivicca akusalehī’ti sakkā vattuṃ, nāpi ‘vivekajan’ti*”（因为只有初禅是“远离欲与不善”的，此处没有这一点，所以不能说“离诸欲、离诸不善”，也不能说“离生”）。{{para|id=66-619|title=visuddhimagga-mahāṭīkā 619|style=reference}}
 
-《增支部·七集》难德母（[[nandamātā]]）自述证四禅，其中第二禅也作“*avitakkaṃ avicāraṃ vivekajaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（无寻无伺、离生喜乐的第二禅）。{{para|id=90-360|title=sattakanipātapāḷi 360|style=reference}}
+《增支部·七集》[[nandamātā]]自述证四禅，其中第二禅也作“*avitakkaṃ avicāraṃ vivekajaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（无寻无伺、离生喜乐的第二禅）。{{para|id=90-360|title=sattakanipātapāḷi 360|style=reference}}
 
 ## 与其他喜乐的对照
 
@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 ### 目犍连证初禅
 
-《相应部·摩嘎喇那相应》《初禅问经（Paṭhamajhānapañhāsutta）》中，摩嘎喇那（[[moggallāna]]）自述：“*So khvāhaṃ, āvuso, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharāmi. Tassa mayhaṃ, āvuso, iminā vihārena viharato kāmasahagatā saññāmanasikārā samudācaranti*”（贤友，我离诸欲……进入并安住离生喜乐的初禅；我以此住而住时，与欲相应的想与作意仍现起）。{{para|id=170-1583|title=saṃyuttanikāyapāḷi 1583|style=reference}}
+《相应部·摩嘎喇那相应》《初禅问经（Paṭhamajhānapañhāsutta）》中，[[moggallāna]]自述：“*So khvāhaṃ, āvuso, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharāmi. Tassa mayhaṃ, āvuso, iminā vihārena viharato kāmasahagatā saññāmanasikārā samudācaranti*”（贤友，我离诸欲……进入并安住离生喜乐的初禅；我以此住而住时，与欲相应的想与作意仍现起）。{{para|id=170-1583|title=saṃyuttanikāyapāḷi 1583|style=reference}}
 
 ### 受的乐味
 
@@ -78,7 +78,7 @@ content_type: markdown-e2
 
 ### 结集问答与后世著作
 
-缅甸第六次结集的《结集问答（Saṅgāyana-puccha vissajjanā）》在《长部》部分以初禅句答问{{para|id=39-146|title=(saṅgayana-puccha vissajjanā) dīghanikāye 146|style=reference}}，并说比库“*vivekajena pītisukhena attano kāyaṃ abhisandeyya*”（以离生喜乐浸润自身）{{para|id=39-149|title=(saṅgayana-puccha vissajjanā) dīghanikāye 149|style=reference}}；在《相应部》部分引质多居士（[[citta]]）的自述“*ahañhi bhante yāvadeva ākaṅkhāmi, vivicceva kāmehi*”（尊者，我随所欲，离诸欲……）{{para|id=41-1062|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1062|style=reference}}{{para|id=41-1058|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1058|style=reference}}；在论藏部分引[[dhammasaṅgaṇī]]的色界善心句{{para|id=44-37|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 37|style=reference}}；在义注部分引比库们的自述“*Idha mayaṃ bhante yāvadeva ākaṅkhāma*”（尊者，在此我们随所欲……）。{{para|id=45-327|title=(saṅgayana-puccha vissajjanā) aṭṭhakathā 327|style=reference}}
+缅甸第六次结集的《结集问答（Saṅgāyana-puccha vissajjanā）》在《长部》部分以初禅句答问{{para|id=39-146|title=(saṅgayana-puccha vissajjanā) dīghanikāye 146|style=reference}}，并说比库“*vivekajena pītisukhena attano kāyaṃ abhisandeyya*”（以离生喜乐浸润自身）{{para|id=39-149|title=(saṅgayana-puccha vissajjanā) dīghanikāye 149|style=reference}}；在《相应部》部分引[[citta@居士名]]居士的自述“*ahañhi bhante yāvadeva ākaṅkhāmi, vivicceva kāmehi*”（尊者，我随所欲，离诸欲……）{{para|id=41-1062|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1062|style=reference}}{{para|id=41-1058|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1058|style=reference}}；在论藏部分引[[dhammasaṅgaṇī]]的色界善心句{{para|id=44-37|title=(saṅgayana-puccha vissajjanā) abhidhammapiṭaka 37|style=reference}}；在义注部分引比库们的自述“*Idha mayaṃ bhante yāvadeva ākaṅkhāma*”（尊者，在此我们随所欲……）。{{para|id=45-327|title=(saṅgayana-puccha vissajjanā) aṭṭhakathā 327|style=reference}}
 
 《清净道论大复注》在《法随念》中引此句作为法的例子。{{para|id=66-948|title=visuddhimagga-mahāṭīkā 948|style=reference}}后世偈颂也用此词：《胜者史灯（Jinavaṃsadīpa）》说“*Vivekajaṃ jhānamagādhabuddhimā*”（深慧者〔证得〕离生之禅）{{para|id=59-2785|title=jinavaṃsadīpaṃ 2785|style=reference}}；《四护灯（Caturārakkhadīpanī）》说“*Iccuttaṃ dhammapāmojjaṃ, vivekajaṃ rasādhikaṃ*”（如是所说的法喜，离生而味最胜）。{{para|id=26-1455|title=caturārakkhadīpanī 1455|style=reference}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪念（micchāsati）是与正念（[[sammāsati]]）相对的不善法，在八邪性、十邪性中居第七位。《正法明（无碍解道义注，Saddhammappakāsinī）》说：“*Micchāsatīti satipaṭipakkhabhūto akusalacittuppādo*”（邪念：与念相对的不善心生起）。{{para|id=120-497|title=paṭisambhidāmagga-aṭṭhakathā 497|style=reference}}
+邪念（micchāsati）是与[[sammāsati]]相对的不善法，在八邪性、十邪性中居第七位。《正法明（无碍解道义注，Saddhammappakāsinī）》说：“*Micchāsatīti satipaṭipakkhabhūto akusalacittuppādo*”（邪念：与念相对的不善心生起）。{{para|id=120-497|title=paṭisambhidāmagga-aṭṭhakathā 497|style=reference}}
 
 {{toc}}
 
@@ -36,7 +36,7 @@ micchāsati 由 micchā（邪、错误）与 sati（念）组成。《正法明�
 
 经中说邪念由邪精进而来，又引生邪定。《相应部·道相应》的《无明经》（Avijjāsutta）说：“*micchāvāyāmassa micchāsati pahoti; micchāsatissa micchāsamādhi pahoti*”（邪精进者生起邪念；邪念者生起邪定）。{{para|id=171-8|title=saṃyuttanikāyapāḷi 8|style=reference}}《增支部》十集的《明经》（Vijjāsutta）在同一系列后接邪智、邪解脱，{{para|id=82-981|title=dasakanipātapāḷi 981|style=reference}}《邪性经》（Micchattasutta）亦同。{{para|id=82-973|title=dasakanipātapāḷi 973|style=reference}}
 
-《分别论》把八邪性称为邪道（[[kummagga]]）：“*Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi – ayaṃ vuccati ‘kummaggo’*”（邪见……邪念、邪定——这称为“邪道”）。{{para|id=74-2858|title=vibhaṅgapāḷi 2858|style=reference}}
+《分别论》把八邪性称为[[kummagga]]：“*Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi – ayaṃ vuccati ‘kummaggo’*”（邪见……邪念、邪定——这称为“邪道”）。{{para|id=74-2858|title=vibhaṅgapāḷi 2858|style=reference}}
 
 ## 非法、此岸与恶果
 
@@ -44,7 +44,7 @@ micchāsati 由 micchā（邪、错误）与 sati（念）组成。《正法明�
 
 《增支部》四集的《八支经》（Aṭṭhaṅgikasutta）把自己有邪念、又劝他人邪念的人列为比不善人更不善的人：“*attanā ca micchāsati hoti, parañca micchāsatiyā samādapeti*”（自己是邪念者，又劝导他人于邪念）。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}
 
-《相应部·入流相应》的《第一给孤独长者经》（Paṭhamaanāthapiṇḍikasutta）中，对给孤独长者（[[anāthapiṇḍika]]）说：“*Yathārūpāya kho, gahapati, micchāsatiyā samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpā te micchāsati natthi. Atthi ca kho te, gahapati, sammāsati*”（居士，无闻凡夫具足那样的邪念，身坏命终后生于苦界、恶趣、堕处、地狱；你没有那样的邪念，居士，你有正念）。{{para|id=171-2193|title=saṃyuttanikāyapāḷi 2193|style=reference}}
+《相应部·入流相应》的《第一给孤独长者经》（Paṭhamaanāthapiṇḍikasutta）中，对[[anāthapiṇḍika]]说：“*Yathārūpāya kho, gahapati, micchāsatiyā samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpā te micchāsati natthi. Atthi ca kho te, gahapati, sammāsati*”（居士，无闻凡夫具足那样的邪念，身坏命终后生于苦界、恶趣、堕处、地狱；你没有那样的邪念，居士，你有正念）。{{para|id=171-2193|title=saṃyuttanikāyapāḷi 2193|style=reference}}
 
 ## 被正念舍断
 

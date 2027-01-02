@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-散达咖（sandaka）是佛世时的游方者（[[paribbājaka]]），以《中部》（Majjhimanikāya）的[[sandakasutta]]著称。经中说：“*Tena kho pana samayena sandako paribbājako pilakkhaguhāyaṃ paṭivasati mahatiyā paribbājakaparisāya saddhiṃ pañcamattehi paribbājakasatehi*”（那时，游方者散达咖与约五百名游方者的大众一起住在无花果窟）。{{para|id=165-616|title=majjhimanikāyapāḷi 616|style=reference}}
+散达咖（sandaka）是佛世时的[[paribbājaka]]，以《中部》（Majjhimanikāya）的[[sandakasutta]]著称。经中说：“*Tena kho pana samayena sandako paribbājako pilakkhaguhāyaṃ paṭivasati mahatiyā paribbājakaparisāya saddhiṃ pañcamattehi paribbājakasatehi*”（那时，游方者散达咖与约五百名游方者的大众一起住在无花果窟）。{{para|id=165-616|title=majjhimanikāyapāḷi 616|style=reference}}
 
 {{toc}}
 

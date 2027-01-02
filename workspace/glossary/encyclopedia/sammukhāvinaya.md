@@ -1,12 +1,12 @@
 ---
 word: sammukhāvinaya
 meaning: 现前毗尼
-summary: 现前毗尼（sammukhāvinaya）是七灭诤（[[samatha@律学]]）的第一种，意为“在现前平息诤事”。律藏《灭诤犍度》以四种现前界定它：僧现前、法现前、律现前、人现前。四种诤事（[[adhikaraṇa]]）都要用到它：诤论诤事以现前毗尼与多觅毗尼平息，教诫诤事以现前毗尼配合忆念毗尼等平息，罪诤以现前毗尼配合自言治或如草覆地平息，事诤只用现前毗尼一种。《附随》说其余六种灭诤都要与现前毗尼结合，而现前毗尼本身不由任何灭诤平息。诤事已依现前毗尼平息后再翻案的，犯[[pācittiya]]。
+summary: 现前毗尼（sammukhāvinaya）是七[[samatha@律学]]的第一种，意为“在现前平息诤事”。律藏《灭诤犍度》以四种现前界定它：僧现前、法现前、律现前、人现前。四种[[adhikaraṇa]]都要用到它：诤论诤事以现前毗尼与多觅毗尼平息，教诫诤事以现前毗尼配合忆念毗尼等平息，罪诤以现前毗尼配合自言治或如草覆地平息，事诤只用现前毗尼一种。《附随》说其余六种灭诤都要与现前毗尼结合，而现前毗尼本身不由任何灭诤平息。诤事已依现前毗尼平息后再翻案的，犯[[pācittiya]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-现前毗尼（sammukhāvinaya）是律藏所说七种平息诤事的方法（[[samatha@律学]]）中的第一种，也是其余六种都离不开的一种。它的要求是平息诤事时僧团、法、律与当事人都“在现前”。
+现前毗尼（sammukhāvinaya）是律藏所说七种[[samatha@律学]]中的第一种，也是其余六种都离不开的一种。它的要求是平息诤事时僧团、法、律与当事人都“在现前”。
 
 {{toc}}
 
@@ -16,15 +16,15 @@ sammukhāvinaya 由 sammukhā（当面、现前）与 vinaya（调伏、平息�
 
 ## 四种现前
 
-[[cūḷavaggapāḷi]]《灭诤犍度》（Samathakkhandhaka）在讲诤论诤事（[[vivādādhikaraṇa]]）时给出现前毗尼的内容：“*Kiñca tattha sammukhāvinayasmiṃ? Saṅghasammukhatā, dhammasammukhatā, vinayasammukhatā, puggalasammukhatā*”（现前毗尼中有什么？僧现前、法现前、律现前、人现前）。随后逐一界定：“*Yāvatikā bhikkhū kammappattā te āgatā honti, chandārahānaṃ chando āhaṭo hoti, sammukhībhūtā na paṭikkosanti – ayaṃ tattha saṅghasammukhatā*”（凡有资格参与甘马的比库都已到来，应与欲者的欲已送来，在场者不反对——这是僧现前）；“*Yena dhammena yena vinayena yena satthusāsanena taṃ adhikaraṇaṃ vūpasammati – ayaṃ tattha dhammasammukhatā, vinayasammukhatā*”（以之平息该诤事的那法、那律、那导师之教——这是法现前、律现前）；“*Yo ca vivadati, yena ca vivadati, ubho atthapaccatthikā sammukhībhūtā honti – ayaṃ tattha puggalasammukhatā*”（争论者与被争论者，对立的双方都在现前——这是人现前）。{{para|id=216-1118|title=vinayapitaka 1118|style=reference}}
+[[cūḷavaggapāḷi]]《灭诤犍度》（Samathakkhandhaka）在讲[[vivādādhikaraṇa]]时给出现前毗尼的内容：“*Kiñca tattha sammukhāvinayasmiṃ? Saṅghasammukhatā, dhammasammukhatā, vinayasammukhatā, puggalasammukhatā*”（现前毗尼中有什么？僧现前、法现前、律现前、人现前）。随后逐一界定：“*Yāvatikā bhikkhū kammappattā te āgatā honti, chandārahānaṃ chando āhaṭo hoti, sammukhībhūtā na paṭikkosanti – ayaṃ tattha saṅghasammukhatā*”（凡有资格参与甘马的比库都已到来，应与欲者的欲已送来，在场者不反对——这是僧现前）；“*Yena dhammena yena vinayena yena satthusāsanena taṃ adhikaraṇaṃ vūpasammati – ayaṃ tattha dhammasammukhatā, vinayasammukhatā*”（以之平息该诤事的那法、那律、那导师之教——这是法现前、律现前）；“*Yo ca vivadati, yena ca vivadati, ubho atthapaccatthikā sammukhībhūtā honti – ayaṃ tattha puggalasammukhatā*”（争论者与被争论者，对立的双方都在现前——这是人现前）。{{para|id=216-1118|title=vinayapitaka 1118|style=reference}}
 
 [[kaṅkhāvitaraṇī]]对四者另作解释：“*kārakasaṅghassa saṅghasāmaggivasena sammukhībhāvo saṅghasammukhatā, sametabbassa vatthuno bhūtatā dhammasammukhatā, yathā taṃ sametabbaṃ, tathevassa samanaṃ vinayasammukhatā, yo ca vivadati, yena ca vivadati, tesaṃ ubhinnaṃ atthapaccatthikānaṃ sammukhībhāvo puggalasammukhatā*”（执行的僧团以和合的方式在现前，是僧现前；所要平息之事是真实的，是法现前；该怎样平息就怎样平息，是律现前；争论者与被争论者对立双方都在现前，是人现前）。{{para|id=207-2147|title=kaṅkhāvitaraṇī 2147|style=reference}}
 
-在不同诤事中，“人现前”的当事人随之而变。教诫诤事（[[anuvādādhikaraṇa]]）中：“*Yo ca anuvadati, yañca anuvadati, ubho sammukhībhūtā honti – ayaṃ tattha puggalasammukhatā*”（指责者与被指责者都在现前——这是人现前）。{{para|id=216-1157|title=vinayapitaka 1157|style=reference}}罪诤（[[āpattādhikaraṇa]]）向一位比库忏悔时：“*Yo ca deseti, yassa ca deseti, ubho sammukhībhūtā honti*”（忏悔者与受忏者都在现前），此时现前毗尼只具法、律、人三种现前。{{para|id=216-1175|title=vinayapitaka 1175|style=reference}}
+在不同诤事中，“人现前”的当事人随之而变。[[anuvādādhikaraṇa]]中：“*Yo ca anuvadati, yañca anuvadati, ubho sammukhībhūtā honti – ayaṃ tattha puggalasammukhatā*”（指责者与被指责者都在现前——这是人现前）。{{para|id=216-1157|title=vinayapitaka 1157|style=reference}}[[āpattādhikaraṇa]]向一位比库忏悔时：“*Yo ca deseti, yassa ca deseti, ubho sammukhībhūtā honti*”（忏悔者与受忏者都在现前），此时现前毗尼只具法、律、人三种现前。{{para|id=216-1175|title=vinayapitaka 1175|style=reference}}
 
 ## 在四种诤事中的运用
 
-**诤论诤事。** [[cūḷavaggapāḷi]]说：“*Vivādādhikaraṇaṃ dvīhi samathehi sammati – sammukhāvinayena ca, yebhuyyasikāya ca*”（诤论诤事以两种灭诤平息：现前毗尼与多觅毗尼）；并说有时不用多觅毗尼、只用现前毗尼就能平息，如比库们争论“是法或非法、是律或非律”等时。{{para|id=216-1117|title=vinayapitaka 1117|style=reference}}在本住处平息不了，可以前往比库较多的住处，“*Te ce, bhikkhave, bhikkhū taṃ āvāsaṃ gacchantā antarāmagge sakkonti taṃ adhikaraṇaṃ vūpasametuṃ, idaṃ vuccati, bhikkhave, adhikaraṇaṃ vūpasantaṃ. Kena vūpasantaṃ? Sammukhāvinayena*”（诸比库，如果那些比库在前往那住处的半路上能够平息该诤事，这称为诤事已平息。以什么平息？以现前毗尼）。{{para|id=216-1119|title=vinayapitaka 1119|style=reference}}交付断事人（[[ubbāhika]]）裁断的，也是以现前毗尼平息，但其中只有法、律、人三种现前：“*Kena vūpasantaṃ? Sammukhāvinayena. Kiñca tattha sammukhāvinayasmiṃ? Dhammasammukhatā, vinayasammukhatā, puggalasammukhatā*”（以什么平息？以现前毗尼。其中现前毗尼有什么？法现前、律现前、人现前）。{{para|id=216-1130|title=vinayapitaka 1130|style=reference}}[[kaṅkhāvitaraṇī]]说明：“*Ubbāhikāya vūpasamane panettha saṅghasammukhatā parihāyati*”（以断事人平息时，此中缺少僧现前）。{{para|id=207-2147|title=kaṅkhāvitaraṇī 2147|style=reference}}[[sumaṅgalavilāsinī]]列举的平息场合与此相同。{{para|id=105-948|title=sumaṅgalavilāsinī 948|style=reference}}
+**诤论诤事。** [[cūḷavaggapāḷi]]说：“*Vivādādhikaraṇaṃ dvīhi samathehi sammati – sammukhāvinayena ca, yebhuyyasikāya ca*”（诤论诤事以两种灭诤平息：现前毗尼与多觅毗尼）；并说有时不用多觅毗尼、只用现前毗尼就能平息，如比库们争论“是法或非法、是律或非律”等时。{{para|id=216-1117|title=vinayapitaka 1117|style=reference}}在本住处平息不了，可以前往比库较多的住处，“*Te ce, bhikkhave, bhikkhū taṃ āvāsaṃ gacchantā antarāmagge sakkonti taṃ adhikaraṇaṃ vūpasametuṃ, idaṃ vuccati, bhikkhave, adhikaraṇaṃ vūpasantaṃ. Kena vūpasantaṃ? Sammukhāvinayena*”（诸比库，如果那些比库在前往那住处的半路上能够平息该诤事，这称为诤事已平息。以什么平息？以现前毗尼）。{{para|id=216-1119|title=vinayapitaka 1119|style=reference}}交付[[ubbāhika]]裁断的，也是以现前毗尼平息，但其中只有法、律、人三种现前：“*Kena vūpasantaṃ? Sammukhāvinayena. Kiñca tattha sammukhāvinayasmiṃ? Dhammasammukhatā, vinayasammukhatā, puggalasammukhatā*”（以什么平息？以现前毗尼。其中现前毗尼有什么？法现前、律现前、人现前）。{{para|id=216-1130|title=vinayapitaka 1130|style=reference}}[[kaṅkhāvitaraṇī]]说明：“*Ubbāhikāya vūpasamane panettha saṅghasammukhatā parihāyati*”（以断事人平息时，此中缺少僧现前）。{{para|id=207-2147|title=kaṅkhāvitaraṇī 2147|style=reference}}[[sumaṅgalavilāsinī]]列举的平息场合与此相同。{{para|id=105-948|title=sumaṅgalavilāsinī 948|style=reference}}
 
 **教诫诤事。** “*Anuvādādhikaraṇaṃ catūhi samathehi sammati – sammukhāvinayena ca, sativinayena ca, amūḷhavinayena ca, tassapāpiyasikāya ca*”（教诫诤事以四种灭诤平息：现前毗尼、忆念毗尼、不痴维那亚、觅罪相）。{{para|id=216-1151|title=vinayapitaka 1151|style=reference}}
 

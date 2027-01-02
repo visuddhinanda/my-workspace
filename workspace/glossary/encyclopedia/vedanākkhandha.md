@@ -1,12 +1,12 @@
 ---
 word: vedanākkhandha
 meaning: 受蕴
-summary: 受蕴（vedanākkhandha）是五蕴的第二蕴，即一切受（[[vedanā]]）的聚合：过去、未来、现在、内、外、粗、细、劣、胜、远、近的一切受，合为一聚，名为受蕴。注释书解“蕴”为聚、分，受蕴即“受之聚、受之分”；其特相是感受（vedayita）。[[vibhaṅgapāḷi]]从一种（与触相应）到二十四种、三十种乃至多种分析受蕴；[[visuddhimagga]]按种类分为善、不善、无记三种，按自性分为乐、苦、喜、忧、舍五种。
+summary: 受蕴（vedanākkhandha）是五蕴的第二蕴，即一切[[vedanā]]的聚合：过去、未来、现在、内、外、粗、细、劣、胜、远、近的一切受，合为一聚，名为受蕴。注释书解“蕴”为聚、分，受蕴即“受之聚、受之分”；其特相是感受（vedayita）。[[vibhaṅgapāḷi]]从一种（与触相应）到二十四种、三十种乃至多种分析受蕴；[[visuddhimagga]]按种类分为善、不善、无记三种，按自性分为乐、苦、喜、忧、舍五种。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-受蕴（vedanākkhandha）是五蕴（[[pañcakkhandha]]）中的第二蕴，指一切以“感受”为特相的法，也就是种种受（[[vedanā]]）。它属于名法，与想蕴、行蕴、识蕴同为非色的四蕴。
+受蕴（vedanākkhandha）是[[pañcakkhandha]]中的第二蕴，指一切以“感受”为特相的法，也就是种种[[vedanā]]。它属于名法，与想蕴、行蕴、识蕴同为非色的四蕴。
 
 {{toc}}
 

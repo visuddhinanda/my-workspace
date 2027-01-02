@@ -32,7 +32,7 @@ kammasamādāna 由 kamma（业）与 samādāna（受持、承担）组成。
 
 《增支部六集·狮子吼经》说，他人以此智向如来提问时，如来依其所知回答{{para|id=89-671|title=chakkanipātapāḷi 671|style=reference}}，又说此智“*tampi samāhitassa vadāmi no asamāhitassa*”（我说这也属于入定者，不属于未入定者）。{{para|id=89-676|title=chakkanipātapāḷi 676|style=reference}}
 
-《相应部·阿那律相应》的《业受持经》（Kammasamādānasutta）中，阿那律（[[anuruddha]]）说：“*Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā atītānāgatapaccuppannānaṃ kammasamādānānaṃ ṭhānaso hetuso vipākaṃ yathābhūtaṃ pajānāmī*”（朋友们，由于修习、多修这四[[satipaṭṭhāna]]，我如实了知过去、未来、现在诸业受持依处所、依因的异熟）。{{para|id=171-1824|title=saṃyuttanikāyapāḷi 1824|style=reference}}
+《相应部·阿那律相应》的《业受持经》（Kammasamādānasutta）中，[[anuruddha]]说：“*Imesañca panāhaṃ, āvuso, catunnaṃ satipaṭṭhānānaṃ bhāvitattā bahulīkatattā atītānāgatapaccuppannānaṃ kammasamādānānaṃ ṭhānaso hetuso vipākaṃ yathābhūtaṃ pajānāmī*”（朋友们，由于修习、多修这四[[satipaṭṭhāna]]，我如实了知过去、未来、现在诸业受持依处所、依因的异熟）。{{para|id=171-1824|title=saṃyuttanikāyapāḷi 1824|style=reference}}
 
 《论事》（Kathāvatthu）在《力论》中讨论弟子是否也了知业受持的异熟：“*Hañci sāvako atītānāgatapaccuppannānaṃ kammasamādānānaṃ ṭhānaso hetuso vipākaṃ jānāti, tena vata re vattabbe – ‘… tathāgatabalaṃ sāvakasādhāraṇan’ ti*”（如果弟子了知过去、未来、现在诸业受持依处所、依因的异熟，那么就应说“……如来力与弟子共通”）。{{para|id=77-1249|title=kathāvatthupāḷi 1249|style=reference}}
 

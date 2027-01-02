@@ -1,12 +1,12 @@
 ---
 word: manoduccarita
 meaning: 意恶行
-summary: 意恶行（manoduccarita）是三恶行（[[duccarita]]）之一，与[[kāyaduccarita]]、[[vacīduccarita]]并列。[[vibhaṅgapāḷi]]定义为[[abhijjhā]]、[[byāpāda]]、[[micchādiṭṭhi]]三者，又说它就是不善的[[manokamma]]。义注另有“依学处”的讲法：身门、语门所制学处的违犯中，不由身语动作而犯的那一类称为意恶行。经中说意恶行不可能带来可爱的果报，造作者身坏命终堕入恶趣，事后会自我热恼；应当断除意恶行、修习[[manosucarita]]。
+summary: 意恶行（manoduccarita）是三[[duccarita]]之一，与[[kāyaduccarita]]、[[vacīduccarita]]并列。[[vibhaṅgapāḷi]]定义为[[abhijjhā]]、[[byāpāda]]、[[micchādiṭṭhi]]三者，又说它就是不善的[[manokamma]]。义注另有“依学处”的讲法：身门、语门所制学处的违犯中，不由身语动作而犯的那一类称为意恶行。经中说意恶行不可能带来可爱的果报，造作者身坏命终堕入恶趣，事后会自我热恼；应当断除意恶行、修习[[manosucarita]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-意恶行（manoduccarita）是三恶行（[[duccarita]]）之一，指以意所作的不善行，与身恶行（[[kāyaduccarita]]）、语恶行（[[vacīduccarita]]）并列，其对立面是意善行（[[manosucarita]]）。
+意恶行（manoduccarita）是三[[duccarita]]之一，指以意所作的不善行，与[[kāyaduccarita]]、[[vacīduccarita]]并列，其对立面是[[manosucarita]]。
 
 {{toc}}
 
@@ -34,7 +34,7 @@ manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesaa
 
 造作意恶行者来世堕入恶趣。如来以[[dibbacakkhu]]见到：“*ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṃ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā , te kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapannā*”（这些众生具足身恶行、语恶行、意恶行，诽谤圣者，持邪见，受持邪见业，他们身坏命终后生于苦界、恶趣、堕处、地狱）。{{para|id=164-458|title=majjhimanikāyapāḷi 458|style=reference}}[[vibhaṅgapāḷi]]所说全同{{para|id=74-2508|title=vibhaṅgapāḷi 2508|style=reference}}；《天使经》说有的众生因此生于饿鬼界。{{para|id=166-780|title=majjhimanikāyapāḷi 780|style=reference}}
 
-[[aṅguttaranikāya]]二集《罪经》说，有人因思惟来世的果报而生畏惧：“*manoduccaritassa pāpako dukkho vipāko abhisamparāyaṃ*”（意恶行在来世有恶劣、痛苦的果报）。{{para|id=85-10|title=dukanipātapāḷi 10|style=reference}}四集《自责经》以同样的思惟说明“恶趣怖畏”。{{para|id=87-1096|title=catukkanipātapāḷi 1096|style=reference}}四集《葛西经》中，世尊对驯马师葛西（[[kesi]]）说，自己以严厉的方法调御人时，就是说：“*iti manoduccaritaṃ iti manoduccaritassa vipāko , iti nirayo , iti tiracchānayoni , iti pettivisayo*”（这是意恶行，这是意恶行的果报；这是地狱，这是畜生界，这是饿鬼界）{{para|id=87-1040|title=catukkanipātapāḷi 1040|style=reference}}；柔和与严厉兼用时则善恶两边都说。{{para|id=87-1041|title=catukkanipātapāḷi 1041|style=reference}}
+[[aṅguttaranikāya]]二集《罪经》说，有人因思惟来世的果报而生畏惧：“*manoduccaritassa pāpako dukkho vipāko abhisamparāyaṃ*”（意恶行在来世有恶劣、痛苦的果报）。{{para|id=85-10|title=dukanipātapāḷi 10|style=reference}}四集《自责经》以同样的思惟说明“恶趣怖畏”。{{para|id=87-1096|title=catukkanipātapāḷi 1096|style=reference}}四集《葛西经》中，世尊对驯马师[[kesi]]说，自己以严厉的方法调御人时，就是说：“*iti manoduccaritaṃ iti manoduccaritassa vipāko , iti nirayo , iti tiracchānayoni , iti pettivisayo*”（这是意恶行，这是意恶行的果报；这是地狱，这是畜生界，这是饿鬼界）{{para|id=87-1040|title=catukkanipātapāḷi 1040|style=reference}}；柔和与严厉兼用时则善恶两边都说。{{para|id=87-1041|title=catukkanipātapāḷi 1041|style=reference}}
 
 ## 热恼与追悔
 
@@ -60,7 +60,7 @@ manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesaa
 
 ## 沙利子的“意恶行”
 
-义注记载，沙利子（[[sāriputta]]）尊者也曾有过被称为意恶行的念头。在 Cātumā 事件中，世尊遣走沙利子、摩嘎喇那（[[moggallāna]]）与五百比库，事后问沙利子当时作何想，他说：“*appossukko dāni bhagavā diṭṭhadhammasukhavihāraṃ anuyutto viharissati , mayampi dāni appossukkā diṭṭhadhammasukhavihāraṃ anuyuttā viharissāmā*”（现在世尊将少事而住于现法乐住，我们现在也将少事而住于现法乐住）。{{para|id=105-708|title=sumaṅgalavilāsinī 708|style=reference}}[[sumaṅgalavilāsinī]]说：“*Evaṃ paraṃ na ovadissāmi nānusāsissāmīti vitakkitamattampi therassa manoduccaritaṃ nāma jātaṃ*”（“我将不再教诫、教导他人”，长老仅仅这样寻思，也成了名为意恶行的〔过失〕），世尊因此呵责他。{{para|id=105-709|title=sumaṅgalavilāsinī 709|style=reference}}
+义注记载，[[sāriputta]]尊者也曾有过被称为意恶行的念头。在 Cātumā 事件中，世尊遣走沙利子、[[moggallāna]]与五百比库，事后问沙利子当时作何想，他说：“*appossukko dāni bhagavā diṭṭhadhammasukhavihāraṃ anuyutto viharissati , mayampi dāni appossukkā diṭṭhadhammasukhavihāraṃ anuyuttā viharissāmā*”（现在世尊将少事而住于现法乐住，我们现在也将少事而住于现法乐住）。{{para|id=105-708|title=sumaṅgalavilāsinī 708|style=reference}}[[sumaṅgalavilāsinī]]说：“*Evaṃ paraṃ na ovadissāmi nānusāsissāmīti vitakkitamattampi therassa manoduccaritaṃ nāma jātaṃ*”（“我将不再教诫、教导他人”，长老仅仅这样寻思，也成了名为意恶行的〔过失〕），世尊因此呵责他。{{para|id=105-709|title=sumaṅgalavilāsinī 709|style=reference}}
 
 [[līnatthappakāsanā]]说明，这里的“意恶行”不是本性上的恶行：“*Manoduccaritan ti manodvārikaṃ appasatthaṃ caritaṃ . Satthārā appasatthatāya hi taṃ duccaritaṃ nāma jātaṃ , na sabhāvato*”（意恶行：意门中不被称许的行为。因为导师不称许，所以它名为恶行，并非本性如此）{{para|id=187-733|title=līnatthappakāsanā 733|style=reference}}；又说：“*so therassa cittuppādo bhagavato na pāsaṃsoti katvā manoduccaritaṃ nāma jāto*”（长老那一念心不被世尊称许，所以名为意恶行）。{{para|id=187-734|title=līnatthappakāsanā 734|style=reference}}
 

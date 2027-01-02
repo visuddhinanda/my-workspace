@@ -1,9 +1,11 @@
 ---
 word: bahiddhārammaṇa
 meaning: 外所缘
-summary: 外所缘（bahiddhārammaṇa）是阿毗达摩“内所缘三法”的第二项，与内所缘（[[ajjhattārammaṇa]]）、内外所缘（[[ajjhattabahiddhārammaṇa]]）并列，指以外在之法为所缘而生起的心与心所。《法集论》义释分列出必定是外所缘的法：色界三、四种禅系统中的前几禅、第四禅异熟、[[ākāsānañcāyatana]]、四道四果；欲界法与第四禅善、唯作则三种都可能。注释书说，这些禅以外在的遍禅相、概念为所缘，出世间心以[[nibbāna]]为所缘，涅槃属外法，所以都是外所缘；[[cetopariyañāṇa]]只是外所缘；天耳、天眼等神通则随所缘是自身还是他人而定。
+summary: 外所缘（bahiddhārammaṇa）是阿毗达摩“内所缘三法”的第二项，与[[ajjhattārammaṇa]]、[[ajjhattabahiddhārammaṇa]]并列，指以外在之法为所缘而生起的心与心所。《法集论》义释分列出必定是外所缘的法：色界三、四种禅系统中的前几禅、第四禅异熟、[[ākāsānañcāyatana]]、四道四果；欲界法与第四禅善、唯作则三种都可能。注释书说，这些禅以外在的遍禅相、概念为所缘，出世间心以[[nibbāna]]为所缘，涅槃属外法，所以都是外所缘；[[cetopariyañāṇa]]只是外所缘；天耳、天眼等神通则随所缘是自身还是他人而定。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 外所缘（bahiddhārammaṇa）是阿毗达摩“内所缘三法”（ajjhattārammaṇattika）的第二项。《法集论》界定：“*Katame dhammā bahiddhārammaṇā? Bahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā bahiddhārammaṇā*”（哪些法是外所缘？以外在之法为所缘而生起的心与心所法——这些法是外所缘）。{{para|id=73-1822|title=dhammasaṅgaṇīpāḷi 1822|style=reference}}

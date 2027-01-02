@@ -1,14 +1,14 @@
 ---
 word: apacayagāmī
 meaning: 趣灭散
-summary: 趣灭散（apacayagāmī）是阿毗达摩论母“趣积集三法”的第二项，与趣积集（[[ācayagāmī]]）、非趣积集非趣灭散相对。[[dhammasaṅgaṇīpāḷi]]界定为“四种非所系的道”，即四出世间道。注释书解释说，“积集”指由业与烦恼积聚而成的结生、死亡、趣与转起，涅槃离于这一积集，所以称为“灭散”；诸圣道以涅槃为所缘而趣向它，所以名“趣灭散”；又譬喻为拆毁泥瓦匠所砌之墙的人。《增支部》以正见乃至正解脱为趣灭散法；《分别论》判定未知当知根是趣灭散。
+summary: 趣灭散（apacayagāmī）是阿毗达摩论母“趣积集三法”的第二项，与[[ācayagāmī]]、非趣积集非趣灭散相对。[[dhammasaṅgaṇīpāḷi]]界定为“四种非所系的道”，即四出世间道。注释书解释说，“积集”指由业与烦恼积聚而成的结生、死亡、趣与转起，涅槃离于这一积集，所以称为“灭散”；诸圣道以涅槃为所缘而趣向它，所以名“趣灭散”；又譬喻为拆毁泥瓦匠所砌之墙的人。《增支部》以正见乃至正解脱为趣灭散法；《分别论》判定未知当知根是趣灭散。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-趣灭散（apacayagāmī，复数 apacayagāmino）意为“趋向灭散的”，是论母三法中以“积集—灭散”为标准划分诸法的一项。世间的善与不善能积聚轮回，称为趣积集（[[ācayagāmī]]）；四出世间道（[[ariyamagga]]）以涅槃为所缘、拆解轮回，称为趣灭散；其余的异熟、唯作、色与涅槃则两者都不是。
+趣灭散（apacayagāmī，复数 apacayagāmino）意为“趋向灭散的”，是论母三法中以“积集—灭散”为标准划分诸法的一项。世间的善与不善能积聚轮回，称为[[ācayagāmī]]；四[[ariyamagga]]以涅槃为所缘、拆解轮回，称为趣灭散；其余的异熟、唯作、色与涅槃则两者都不是。
 
 {{toc}}
 
@@ -32,7 +32,7 @@ channels:
 
 ## 诸法的判定
 
-[[vibhaṅgapāḷi]]《根分别》依此三法判定二十二根：“*Domanassindriyaṃ ācayagāmi. Anaññātaññassāmītindriyaṃ apacayagāmi. Aññindriyaṃ siyā apacayagāmi, siyā nevācayagāmināpacayagāmi*”（忧根趣积集；未知当知根（[[anaññātaññassāmītindriya]]）趣灭散；已知根（[[aññindriya]]）或趣灭散，或非趣积集非趣灭散）。{{para|id=74-868|title=vibhaṅgapāḷi 868|style=reference}}
+[[vibhaṅgapāḷi]]《根分别》依此三法判定二十二根：“*Domanassindriyaṃ ācayagāmi. Anaññātaññassāmītindriyaṃ apacayagāmi. Aññindriyaṃ siyā apacayagāmi, siyā nevācayagāmināpacayagāmi*”（忧根趣积集；[[anaññātaññassāmītindriya]]趣灭散；[[aññindriya]]或趣灭散，或非趣积集非趣灭散）。{{para|id=74-868|title=vibhaṅgapāḷi 868|style=reference}}
 
 ## 经中的用法
 

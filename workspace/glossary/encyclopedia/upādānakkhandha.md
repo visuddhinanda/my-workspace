@@ -1,7 +1,7 @@
 ---
 word: upādānakkhandha
 meaning: 取蕴
-summary: 取蕴（upādānakkhandha）是作为[[upādāna]]之所缘、由取所生或能生取的[[khandha]]，经中一律列为色、受、想、行、识五取蕴（[[pañcupādānakkhandha]]）。注释书以“取的境界之蕴”为主要解释，并以“有漏、可取”区别取蕴与泛说的五蕴：蕴不分有漏无漏，取蕴只是有漏的世间法。经中说取蕴不即是取，也不离取，其中的[[chandarāga]]才是取；又以“略说五取蕴是苦”总结[[dukkhasacca]]。比库在五取蕴上观生灭，是[[dhammānupassanā]]的一门；圣弟子如实知五取蕴的集、灭、味、患、出离，经说为[[sotāpanna]]，由此不取而解脱，经说为[[arahanta]]。
+summary: 取蕴（upādānakkhandha）是作为[[upādāna]]之所缘、由取所生或能生取的[[khandha]]，经中一律列为色、受、想、行、识[[pañcupādānakkhandha]]。注释书以“取的境界之蕴”为主要解释，并以“有漏、可取”区别取蕴与泛说的五蕴：蕴不分有漏无漏，取蕴只是有漏的世间法。经中说取蕴不即是取，也不离取，其中的[[chandarāga]]才是取；又以“略说五取蕴是苦”总结[[dukkhasacca]]。比库在五取蕴上观生灭，是[[dhammānupassanā]]的一门；圣弟子如实知五取蕴的集、灭、味、患、出离，经说为[[sotāpanna]]，由此不取而解脱，经说为[[arahanta]]。
 quality: draft
 content_type: markdown-e2
 ---

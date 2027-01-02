@@ -1,7 +1,7 @@
 ---
 word: gilānapaccayabhesajjaparikkhāra
 meaning: 病者资具医药
-summary: 病者资具医药（gilānapaccayabhesajjaparikkhāra，异写 gilānappaccayabhesajjaparikkhāra）是比库四种资具中的第四种，经中常与衣（[[cīvara]]）、钵食（[[piṇḍapāta]]）、坐卧处（[[senāsana]]）并列。《清净道论》逐字解释：因能对治疾病，所以是“病者之缘”；因为医师所许可，所以是“药”；因为既能护卫生命、又能使生命延续，所以是“资具”；总之是指对病人适宜、医师许可的油、蜜、糖浆等。经中教导比库如理省思而受用它，只为消除已生的病苦、以至无苦为止；又以对任何病者资具医药都知足为圣种之一。经与《大义释》《小义释》把它列为贪求、诡诈、恐惧的对象；《增支部》说比库受用它而入无量心定，施者就得福德之流。律藏《上人法》等条文以“受用你的病者资具医药的比库”为妄称证得的一种说法。
+summary: 病者资具医药（gilānapaccayabhesajjaparikkhāra，异写 gilānappaccayabhesajjaparikkhāra）是比库四种资具中的第四种，经中常与[[cīvara]]、[[piṇḍapāta]]、[[senāsana]]并列。《清净道论》逐字解释：因能对治疾病，所以是“病者之缘”；因为医师所许可，所以是“药”；因为既能护卫生命、又能使生命延续，所以是“资具”；总之是指对病人适宜、医师许可的油、蜜、糖浆等。经中教导比库如理省思而受用它，只为消除已生的病苦、以至无苦为止；又以对任何病者资具医药都知足为圣种之一。经与《大义释》《小义释》把它列为贪求、诡诈、恐惧的对象；《增支部》说比库受用它而入无量心定，施者就得福德之流。律藏《上人法》等条文以“受用你的病者资具医药的比库”为妄称证得的一种说法。
 quality: draft
 content_type: markdown-e2
 ---
@@ -32,9 +32,9 @@ content_type: markdown-e2
 
 ## 知足：圣种之一
 
-《大义释》说比库：“*santuṭṭho hoti itarītarena gilānapaccayabhesajjaparikkhārena, itarītaragilānapaccayabhesajjaparikkhārasantuṭṭhiyā ca vaṇṇavādī, na ca gilānapaccayabhesajjaparikkhārahetu anesanaṃ appatirūpaṃ āpajjati*”（对任何病者资具医药都知足，称赞对任何病者资具医药的知足，不为病者资具医药而作不如法的寻求），得不到不烦恼，得到了也不贪著，见其过患、知其出离而受用。{{para|id=149-2833|title=mahāniddesapāḷi 2833|style=reference}}《小义释》所说相同。{{para|id=150-2378|title=cūḷaniddesapāḷi 2378|style=reference}}《相应部·知足经（Santuṭṭhasutta）》中，佛陀以同样的话称赞迦叶（[[kassapa@长老名]]）{{para|id=168-953|title=saṃyuttanikāyapāḷi 953|style=reference}}，并教比库们这样学：“*santuṭṭhā bhavissāma itarītarena gilānappaccayabhesajjaparikkhārena*”（我们要对任何病者资具医药都知足）。{{para|id=168-955|title=saṃyuttanikāyapāḷi 955|style=reference}}[[sāratthappakāsinī]]解释“任何”即“*yena kenaci gilānapaccayabhesajjaparikkhārenā*”（以任何一种病者资具医药）。{{para|id=134-658|title=sāratthappakāsinī 658|style=reference}}
+《大义释》说比库：“*santuṭṭho hoti itarītarena gilānapaccayabhesajjaparikkhārena, itarītaragilānapaccayabhesajjaparikkhārasantuṭṭhiyā ca vaṇṇavādī, na ca gilānapaccayabhesajjaparikkhārahetu anesanaṃ appatirūpaṃ āpajjati*”（对任何病者资具医药都知足，称赞对任何病者资具医药的知足，不为病者资具医药而作不如法的寻求），得不到不烦恼，得到了也不贪著，见其过患、知其出离而受用。{{para|id=149-2833|title=mahāniddesapāḷi 2833|style=reference}}《小义释》所说相同。{{para|id=150-2378|title=cūḷaniddesapāḷi 2378|style=reference}}《相应部·知足经（Santuṭṭhasutta）》中，佛陀以同样的话称赞[[kassapa@长老名]]{{para|id=168-953|title=saṃyuttanikāyapāḷi 953|style=reference}}，并教比库们这样学：“*santuṭṭhā bhavissāma itarītarena gilānappaccayabhesajjaparikkhārena*”（我们要对任何病者资具医药都知足）。{{para|id=168-955|title=saṃyuttanikāyapāḷi 955|style=reference}}[[sāratthappakāsinī]]解释“任何”即“*yena kenaci gilānapaccayabhesajjaparikkhārenā*”（以任何一种病者资具医药）。{{para|id=134-658|title=sāratthappakāsinī 658|style=reference}}
 
-《小义释义注》说，在说了衣、钵食、坐卧处三种知足的圣种（[[ariyavaṃsa]]）之后，“*idāni gilānapaccayasantosaṃ ariyavaṃsaṃ kathetuṃ ‘santuṭṭho hoti itarītarena gilānapaccayabhesajjaparikkhārenā’tiādimāha*”（现在为了说病者资具的知足圣种，而说“对任何病者资具医药知足”等），并说此处的知足与钵食的知足相同。{{para|id=119-609|title=cūḷaniddesa-aṭṭhakathā 609|style=reference}}
+《小义释义注》说，在说了衣、钵食、坐卧处三种知足的[[ariyavaṃsa]]之后，“*idāni gilānapaccayasantosaṃ ariyavaṃsaṃ kathetuṃ ‘santuṭṭho hoti itarītarena gilānapaccayabhesajjaparikkhārenā’tiādimāha*”（现在为了说病者资具的知足圣种，而说“对任何病者资具医药知足”等），并说此处的知足与钵食的知足相同。{{para|id=119-609|title=cūḷaniddesa-aṭṭhakathā 609|style=reference}}
 
 《增支部·五集》说，对任何衣、钵食、坐卧处、病者资具医药不知足，且不乐于梵行，是沙门五苦{{para|id=88-872|title=pañcakanipātapāḷi 872|style=reference}}；知足而乐于梵行，是沙门五乐。{{para|id=88-873|title=pañcakanipātapāḷi 873|style=reference}}《结集问答》亦记此经。{{para|id=42-830|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 830|style=reference}}同集《瓦巴卡沙经（Vapakāsasutta）》说，对四资具不知足、多欲寻的比库不宜离开僧团独住{{para|id=88-869|title=pañcakanipātapāḷi 869|style=reference}}，知足、多出离寻的比库则可以。{{para|id=88-870|title=pañcakanipātapāḷi 870|style=reference}}
 
@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 ### 供养僧团
 
-《增支部·四集·在家正行经（Gihisāmīcisutta）》说，圣弟子以衣、钵食、坐卧处、病者资具医药供养比库僧团，是在家人的正行，能得名声、导致生天。{{para|id=87-689|title=catukkanipātapāḷi 689|style=reference}}《结集问答》记载的《喜经（Pītisutta）》中，佛陀对给孤独长者（[[anāthapiṇḍika]]）说，不应只以供养比库僧团衣、钵食、坐卧处、病者资具医药为满足，还应时时修习远离之喜。{{para|id=42-870|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 870|style=reference}}
+《增支部·四集·在家正行经（Gihisāmīcisutta）》说，圣弟子以衣、钵食、坐卧处、病者资具医药供养比库僧团，是在家人的正行，能得名声、导致生天。{{para|id=87-689|title=catukkanipātapāḷi 689|style=reference}}《结集问答》记载的《喜经（Pītisutta）》中，佛陀对[[anāthapiṇḍika]]说，不应只以供养比库僧团衣、钵食、坐卧处、病者资具医药为满足，还应时时修习远离之喜。{{para|id=42-870|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 870|style=reference}}
 
 《增支部·四集·第一福德流经（Paṭhamapuññābhisandasutta）》说：“*Yassa, bhikkhave, bhikkhu gilānappaccayabhesajjaparikkhāraṃ paribhuñjamāno appamāṇaṃ cetosamādhiṃ upasampajja viharati, appamāṇo tassa puññābhisando kusalābhisando*”（诸比库，比库受用某人的病者资具医药而入住无量心定时，那人就有无量的福德之流、善之流）。{{para|id=87-576|title=catukkanipātapāḷi 576|style=reference}}《五集·福德流经（Puññābhisandasutta）》所说相同{{para|id=88-342|title=pañcakanipātapāḷi 342|style=reference}}，《论事》也引此经。{{para|id=77-1942|title=kathāvatthupāḷi 1942|style=reference}}《中部·愿经》（[[ākaṅkheyyasutta]]）说，比库若希望供给他衣、钵食、坐卧处、病者资具医药的人得大果报，就应圆满戒行。{{para|id=164-170|title=majjhimanikāyapāḷi 170|style=reference}}
 
@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 ## 律藏中的用例
 
-律藏第四[[pārājika]]解释妄称上人法（[[uttarimanussadhamma]]）的各种说法时，包括“*yo te gilānappaccayabhesajjaparikkhāraṃ paribhuñji so bhikkhu suññāgāre catutthaṃ jhānaṃ samāpajji*”（受用你的病者资具医药的那位比库，在空屋中入了第四禅）{{para|id=213-704|title=vinayapitaka 704|style=reference}}，以及“由谁受用了你的病者资具医药”{{para|id=213-705|title=vinayapitaka 705|style=reference}}、“你依靠他而布施了病者资具医药”{{para|id=213-706|title=vinayapitaka 706|style=reference}}等说法。巴吉帝亚（[[pācittiya]]）中的实说上人法学处有同样的三种说法。{{para|id=214-296|title=vinayapitaka 296|style=reference}}{{para|id=214-297|title=vinayapitaka 297|style=reference}}{{para|id=214-298|title=vinayapitaka 298|style=reference}}[[samantapāsādikā]]说明这是五种主格说法、五种具格说法与五种宾格说法。{{para|id=138-1969|title=samantapāsādikā 1969|style=reference}}
+律藏第四[[pārājika]]解释妄称[[uttarimanussadhamma]]的各种说法时，包括“*yo te gilānappaccayabhesajjaparikkhāraṃ paribhuñji so bhikkhu suññāgāre catutthaṃ jhānaṃ samāpajji*”（受用你的病者资具医药的那位比库，在空屋中入了第四禅）{{para|id=213-704|title=vinayapitaka 704|style=reference}}，以及“由谁受用了你的病者资具医药”{{para|id=213-705|title=vinayapitaka 705|style=reference}}、“你依靠他而布施了病者资具医药”{{para|id=213-706|title=vinayapitaka 706|style=reference}}等说法。[[pācittiya]]中的实说上人法学处有同样的三种说法。{{para|id=214-296|title=vinayapitaka 296|style=reference}}{{para|id=214-297|title=vinayapitaka 297|style=reference}}{{para|id=214-298|title=vinayapitaka 298|style=reference}}[[samantapāsādikā]]说明这是五种主格说法、五种具格说法与五种宾格说法。{{para|id=138-1969|title=samantapāsādikā 1969|style=reference}}
 
 [[sumaṅgalavilāsinī]]解释《沙门果经》中国王愿以衣、钵食、坐卧处、病者资具医药邀请出家人时，说明邀请有言语与身体两种方式。{{para|id=103-758|title=sumaṅgalavilāsinī 758|style=reference}}
 

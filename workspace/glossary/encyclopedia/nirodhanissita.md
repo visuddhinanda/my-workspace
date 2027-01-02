@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-依于灭（nirodhanissita）是经中描述如何修习觉支、道支、根、力等菩提分法的固定用语，与依于远离（[[vivekanissita]]）、依于离贪（[[virāganissita]]）、回向舍遣（[[vossaggapariṇāmī]]）连用。《中部·一切漏经》说：“*Idha , bhikkhave , bhikkhu paṭisaṅkhā yoniso satisambojjhaṅgaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ*”（诸比库，在此，比库如理省察而修习依于远离、依于离贪、依于灭、回向舍遣的念觉支）。{{para|id=164-90|title=majjhimanikāyapāḷi 90|style=reference}}语料中此词只以中性单数业格 nirodhanissitaṃ 出现，修饰所修之法。
+依于灭（nirodhanissita）是经中描述如何修习觉支、道支、根、力等菩提分法的固定用语，与[[vivekanissita]]、[[virāganissita]]、[[vossaggapariṇāmī]]连用。《中部·一切漏经》说：“*Idha , bhikkhave , bhikkhu paṭisaṅkhā yoniso satisambojjhaṅgaṃ bhāveti vivekanissitaṃ virāganissitaṃ nirodhanissitaṃ vossaggapariṇāmiṃ*”（诸比库，在此，比库如理省察而修习依于远离、依于离贪、依于灭、回向舍遣的念觉支）。{{para|id=164-90|title=majjhimanikāyapāḷi 90|style=reference}}语料中此词只以中性单数业格 nirodhanissitaṃ 出现，修饰所修之法。
 
 {{toc}}
 

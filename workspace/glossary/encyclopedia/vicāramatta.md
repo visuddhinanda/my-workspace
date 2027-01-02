@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-唯伺（vicāramatta）是“只有伺（[[vicāra]]）”的意思，在经论中几乎都与“无寻”（[[avitakka]]）连用，作“无寻唯伺”（[[avitakkavicāramatta]]），指离了寻（[[vitakka]]）而仍有伺的定或禅。《长部·十上经》的三法：“*Tayo samādhī – savitakko savicāro samādhi , avitakko vicāramatto samādhi , avitakko avicāro samādhi*”（三种定：有寻有伺定、无寻唯伺定、无寻无伺定）。{{para|id=95-1695|title=dīghanikāyapāḷi 1695|style=reference}}
+唯伺（vicāramatta）是“只有[[vicāra]]”的意思，在经论中几乎都与“无寻”（[[avitakka]]）连用，作“无寻唯伺”（[[avitakkavicāramatta]]），指离了[[vitakka]]而仍有伺的定或禅。《长部·十上经》的三法：“*Tayo samādhī – savitakko savicāro samādhi , avitakko vicāramatto samādhi , avitakko avicāro samādhi*”（三种定：有寻有伺定、无寻唯伺定、无寻无伺定）。{{para|id=95-1695|title=dīghanikāyapāḷi 1695|style=reference}}
 
 {{toc}}
 

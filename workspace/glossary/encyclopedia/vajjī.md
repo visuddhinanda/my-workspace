@@ -1,12 +1,12 @@
 ---
 word: vajjī
 meaning: 瓦吉
-summary: 瓦吉（vajjī，又作 vajji）是佛世十六大国之一，以韦萨离（[[vesāli]]）为城，由瓦吉诸王共治，离差维族（[[licchavī]]）是其中的主要王族。注释书以“应当避开”（vajjetabbā）的传说解释国名，又说此名本指王族，其住地随之得名。佛陀在韦萨离的萨兰达达支提为瓦吉人宣说七不衰法，后来又向摩揭陀大臣雨行（[[vassakāra]]）复述，使阿阇世王（[[ajātasattu]]）打消了武力攻打的念头；摩揭陀为防瓦吉而在巴达利村（[[pāṭaligāma]]）筑城。佛陀与弟子常在瓦吉境内的货物村、象村、拘利村、乌咖切拉等地游行说法；律中苏迪纳因瓦吉饥荒回乡，引出第一[[pārājika]]的制定；佛灭后瓦吉子比库在韦萨离引起第二次结集。
+summary: 瓦吉（vajjī，又作 vajji）是佛世十六大国之一，以[[vesāli]]为城，由瓦吉诸王共治，[[licchavī]]是其中的主要王族。注释书以“应当避开”（vajjetabbā）的传说解释国名，又说此名本指王族，其住地随之得名。佛陀在韦萨离的萨兰达达支提为瓦吉人宣说七不衰法，后来又向摩揭陀大臣[[vassakāra]]复述，使[[ajātasattu]]打消了武力攻打的念头；摩揭陀为防瓦吉而在[[pāṭaligāma]]筑城。佛陀与弟子常在瓦吉境内的货物村、象村、拘利村、乌咖切拉等地游行说法；律中苏迪纳因瓦吉饥荒回乡，引出第一[[pārājika]]的制定；佛灭后瓦吉子比库在韦萨离引起第二次结集。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-瓦吉（vajjī，又作 vajji）是佛世“十六大国”之一，位于恒河以北，城市韦萨离（[[vesāli]]），由瓦吉诸王共治。文献中这个词既指国土，也指其王族与人民。
+瓦吉（vajjī，又作 vajji）是佛世“十六大国”之一，位于恒河以北，城市[[vesāli]]，由瓦吉诸王共治。文献中这个词既指国土，也指其王族与人民。
 
 {{toc}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ### 境内地名
 
-经中提到的瓦吉境内地点有：货物村（[[bhaṇḍagāma]]）{{para|id=87-7|title=catukkanipātapāḷi 7|style=reference}}、象村（[[hatthigāma]]）{{para|id=91-274|title=aṭṭhakanipātapāḷi 274|style=reference}}、拘利村（[[koṭigāma]]）{{para|id=171-2534|title=saṃyuttanikāyapāḷi 2534|style=reference}}、恒河岸边的乌咖切拉（[[ukkācelā]]）{{para|id=164-1171|title=majjhimanikāyapāḷi 1171|style=reference}}，以及悦意河（[[vaggumudā]]）。{{para|id=157-242|title=udānapāḷi 242|style=reference}}
+经中提到的瓦吉境内地点有：[[bhaṇḍagāma]]{{para|id=87-7|title=catukkanipātapāḷi 7|style=reference}}、[[hatthigāma]]{{para|id=91-274|title=aṭṭhakanipātapāḷi 274|style=reference}}、[[koṭigāma]]{{para|id=171-2534|title=saṃyuttanikāyapāḷi 2534|style=reference}}、恒河岸边的[[ukkācelā]]{{para|id=164-1171|title=majjhimanikāyapāḷi 1171|style=reference}}，以及[[vaggumudā]]。{{para|id=157-242|title=udānapāḷi 242|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 饥荒与制戒
 
-律藏《巴拉吉卡》第一条的因缘始于瓦吉的饥荒：“*Tena kho pana samayena vajjī dubbhikkhā hoti dvīhitikā setaṭṭhikā salākāvuttā, na sukarā uñchena paggahena yāpetuṃ*”（那时，瓦吉饥荒，谷物歉收，白骨遍地，凭筹领食，难以靠乞食维生），苏迪纳（[[sudinna]]）因此回到韦萨离依靠亲族，后来犯了不净行。{{para|id=213-45|title=vinayapitaka 45|style=reference}}同一条中，佛陀说：“*Aṭṭhānametaṃ, ānanda, anavakāso yaṃ tathāgato vajjīnaṃ vā vajjiputtakānaṃ vā kāraṇā sāvakānaṃ pārājikaṃ sikkhāpadaṃ paññattaṃ samūhaneyyā*”（阿难，如来为了瓦吉人或瓦吉子而废除已为弟子制定的巴拉吉卡学处，这是不可能、没有余地的）。{{para|id=213-70|title=vinayapitaka 70|style=reference}}
+律藏《巴拉吉卡》第一条的因缘始于瓦吉的饥荒：“*Tena kho pana samayena vajjī dubbhikkhā hoti dvīhitikā setaṭṭhikā salākāvuttā, na sukarā uñchena paggahena yāpetuṃ*”（那时，瓦吉饥荒，谷物歉收，白骨遍地，凭筹领食，难以靠乞食维生），[[sudinna]]因此回到韦萨离依靠亲族，后来犯了不净行。{{para|id=213-45|title=vinayapitaka 45|style=reference}}同一条中，佛陀说：“*Aṭṭhānametaṃ, ānanda, anavakāso yaṃ tathāgato vajjīnaṃ vā vajjiputtakānaṃ vā kāraṇā sāvakānaṃ pārājikaṃ sikkhāpadaṃ paññattaṃ samūhaneyyā*”（阿难，如来为了瓦吉人或瓦吉子而废除已为弟子制定的巴拉吉卡学处，这是不可能、没有余地的）。{{para|id=213-70|title=vinayapitaka 70|style=reference}}
 
 ### 比库在瓦吉安居
 
@@ -132,7 +132,7 @@ content_type: markdown-e2
 
 ### 长老偈与长老尼偈
 
-阿那律长老偈说他将在瓦吉的竹林村（[[veḷuvagāma]]）寿尽：“*Vajjīnaṃ veḷuvagāme, ahaṃ jīvitasaṅkhayā*”（我将在瓦吉人的竹林村寿尽）。{{para|id=162-3499|title=theragāthāpāḷi 3499|style=reference}}巴达长老尼（[[bhaddā]]·[[kuṇḍalakesā]]）偈说她曾游历诸国：“*Ciṇṇā aṅgā ca magadhā, vajjī kāsī ca kosalā*”（鸯伽、摩揭陀、瓦吉、卡西、拘萨罗，我都游历过）。{{para|id=163-443|title=therīgāthāpāḷi 443|style=reference}}
+阿那律长老偈说他将在瓦吉的[[veḷuvagāma]]寿尽：“*Vajjīnaṃ veḷuvagāme, ahaṃ jīvitasaṅkhayā*”（我将在瓦吉人的竹林村寿尽）。{{para|id=162-3499|title=theragāthāpāḷi 3499|style=reference}}巴达长老尼（[[bhaddā]]·[[kuṇḍalakesā]]）偈说她曾游历诸国：“*Ciṇṇā aṅgā ca magadhā, vajjī kāsī ca kosalā*”（鸯伽、摩揭陀、瓦吉、卡西、拘萨罗，我都游历过）。{{para|id=163-443|title=therīgāthāpāḷi 443|style=reference}}
 
 ### 律藏：苏迪纳因缘与七百犍度
 

@@ -1,12 +1,12 @@
 ---
 word: sasaṅkhāraparinibbāyī
 meaning: 有行般涅槃者
-summary: 有行般涅槃者（sasaṅkhāraparinibbāyī）是五种[[anāgāmī]]之一，与无行般涅槃者（[[asaṅkhāraparinibbāyī]]）相对。《人施设论》说他断五下分结而化生，在那里“以有行”生起圣道、断上分诸结。义注把“有行”解释为“有加行”：费力、艰难、作了极大的努力，才以烦恼般涅槃而般涅槃。《增支部·人趣经》以迸出的火星落在大草堆、木柴堆上、把它烧尽才熄灭为喻。经中常把他列在修习觉支、诸根、神足、入出息念的七种果报之中，并说他的五根比无行般涅槃者更弱。义注以五净居天配五种不来者，计得四十八种不来者，其中有行般涅槃者占二十四种。《增支部·四集》的《有行经》另说“现法有行般涅槃者”与“身坏有行般涅槃者”，复注以随信行者与随法行者断烦恼的难易作解释。
+summary: 有行般涅槃者（sasaṅkhāraparinibbāyī）是五种[[anāgāmī]]之一，与[[asaṅkhāraparinibbāyī]]相对。《人施设论》说他断五下分结而化生，在那里“以有行”生起圣道、断上分诸结。义注把“有行”解释为“有加行”：费力、艰难、作了极大的努力，才以烦恼般涅槃而般涅槃。《增支部·人趣经》以迸出的火星落在大草堆、木柴堆上、把它烧尽才熄灭为喻。经中常把他列在修习觉支、诸根、神足、入出息念的七种果报之中，并说他的五根比无行般涅槃者更弱。义注以五净居天配五种不来者，计得四十八种不来者，其中有行般涅槃者占二十四种。《增支部·四集》的《有行经》另说“现法有行般涅槃者”与“身坏有行般涅槃者”，复注以随信行者与随法行者断烦恼的难易作解释。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有行般涅槃者（sasaṅkhāraparinibbāyī）是五种不来者（[[anāgāmī]]）之一。《人施设论》（[[puggalapaññatti@书名]]）定义说：“*Katamo ca puggalo sasaṅkhāraparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So sasaṅkhārena ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo “sasaṅkhāraparinibbāyī”*”（什么样的人是有行般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具不还法（[[anāvattidhamma]]），不从那世间返回。他以有行生起圣道，为了断除上分诸结——这样的人称为有行般涅槃者）。{{para|id=76-229|title=puggalapaññattipāḷi 229|style=reference}}此名在该论的《一法论母》中列为第 45 项。{{para|id=76-57|title=puggalapaññattipāḷi 57|style=reference}}
+有行般涅槃者（sasaṅkhāraparinibbāyī）是五种[[anāgāmī]]之一。《人施设论》（[[puggalapaññatti@书名]]）定义说：“*Katamo ca puggalo sasaṅkhāraparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So sasaṅkhārena ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo “sasaṅkhāraparinibbāyī”*”（什么样的人是有行般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具[[anāvattidhamma]]，不从那世间返回。他以有行生起圣道，为了断除上分诸结——这样的人称为有行般涅槃者）。{{para|id=76-229|title=puggalapaññattipāḷi 229|style=reference}}此名在该论的《一法论母》中列为第 45 项。{{para|id=76-57|title=puggalapaññattipāḷi 57|style=reference}}
 
 {{toc}}
 
@@ -26,13 +26,13 @@ content_type: markdown-e2
 
 ## 五种不来者中的位置
 
-五种不来者的标准排列是：中般涅槃者（[[antarāparinibbāyī]]）、中途般涅槃者（[[upahaccaparinibbāyī]]）、无行般涅槃者、有行般涅槃者、上流色究竟者（[[uddhaṃsota]] [[akaniṭṭhagāmī]]）。《长部·等诵经》说：“*Pañca anāgāmino – antarāparinibbāyī, upahaccaparinibbāyī, asaṅkhāraparinibbāyī, sasaṅkhāraparinibbāyī, uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}《清净道论》说这五种之分是由于诸根的差别：“*So indriyavemattatāvasena antarāparinibbāyī, upahaccaparinibbāyī, asaṅkhāraparinibbāyī, sasaṅkhāraparinibbāyī, uddhaṃsoto akaniṭṭhagāmīti pañcadhā*”（他由诸根的差别而分为五种）。{{para|id=65-2135|title=visuddhimagga 2135|style=reference}}《断痴论》在《人施设论》的论母中也这样排列。{{para|id=180-2348|title=mohavicchedanī 2348|style=reference}}
+五种不来者的标准排列是：[[antarāparinibbāyī]]、[[upahaccaparinibbāyī]]、无行般涅槃者、有行般涅槃者、上流色究竟者（[[uddhaṃsota]] [[akaniṭṭhagāmī]]）。《长部·等诵经》说：“*Pañca anāgāmino – antarāparinibbāyī, upahaccaparinibbāyī, asaṅkhāraparinibbāyī, sasaṅkhāraparinibbāyī, uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}《清净道论》说这五种之分是由于诸根的差别：“*So indriyavemattatāvasena antarāparinibbāyī, upahaccaparinibbāyī, asaṅkhāraparinibbāyī, sasaṅkhāraparinibbāyī, uddhaṃsoto akaniṭṭhagāmīti pañcadhā*”（他由诸根的差别而分为五种）。{{para|id=65-2135|title=visuddhimagga 2135|style=reference}}《断痴论》在《人施设论》的论母中也这样排列。{{para|id=180-2348|title=mohavicchedanī 2348|style=reference}}
 
 “于此舍离而究竟”的五种人，指的就是这五种不来者。《增支部·十集》的《究竟经》说：“*Katamesaṃ pañcannaṃ idha vihāya niṭṭhā? Antarāparinibbāyissa, upahaccaparinibbāyissa, asaṅkhāraparinibbāyissa, sasaṅkhāraparinibbāyissa, uddhaṃsotassa akaniṭṭhagāmino – imesaṃ pañcannaṃ idha vihāya niṭṭhā*”（哪五种人于此舍离而究竟？中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者——这五种人于此舍离而究竟）。{{para|id=82-486|title=dasakanipātapāḷi 486|style=reference}}同集《不坏信经》所说全同{{para|id=82-488|title=dasakanipātapāḷi 488|style=reference}}，《人施设论·十人施设》{{para|id=76-558|title=puggalapaññattipāḷi 558|style=reference}}与《无碍解道》（[[paṭisambhidāmagga]]）亦同。{{para|id=151-822|title=paṭisambhidāmaggapāḷi 822|style=reference}}{{para|id=151-825|title=paṭisambhidāmaggapāḷi 825|style=reference}}《断痴论》解释：“*imesaṃ pañcannaṃ idha kāmāvacare attabhāvaṃ vihāya vijahitvā brahmattabhāve ṭhitānaññeva niṭṭhāti attho*”（意思是：这五种人舍弃了此处欲界的自体，住于梵天的自体，才究竟）。{{para|id=180-2378|title=mohavicchedanī 2378|style=reference}}
 
 ### 与净居天的配合
 
-义注把五种不来者配到五净居天（[[suddhāvāsa]]）。《长部义注》说，除上流色究竟者外，“*Ime cattāro pañcasupi suddhāvāsesu labbhanti*”（这四种在五净居天中都有）。{{para|id=105-896|title=sumaṅgalavilāsinī 896|style=reference}}《人施设论义注》据此算出四十八种不来者：“*Avihe tāva tayo antarāparinibbāyino, eko upahaccaparinibbāyī, eko uddhaṃsoto te asaṅkhāraparinibbāyino pañca, sasaṅkhāraparinibbāyino pañcāti dasa honti*”（在无烦天，有三种中般涅槃者、一种中途般涅槃者、一种上流者；他们作为无行般涅槃者是五种，作为有行般涅槃者是五种，共十种）；色究竟天没有上流者，“*Te asaṅkhāraparinibbāyino cattāro, sasaṅkhāraparinibbāyino cattāroti aṭṭha. Evaṃ aṭṭhacattālīsaṃ honti*”（他们作为无行般涅槃者四种、作为有行般涅槃者四种，共八种；这样共有四十八种）。{{para|id=98-263|title=puggalapaññatti-aṭṭhakathā 263|style=reference}}
+义注把五种不来者配到五[[suddhāvāsa]]。《长部义注》说，除上流色究竟者外，“*Ime cattāro pañcasupi suddhāvāsesu labbhanti*”（这四种在五净居天中都有）。{{para|id=105-896|title=sumaṅgalavilāsinī 896|style=reference}}《人施设论义注》据此算出四十八种不来者：“*Avihe tāva tayo antarāparinibbāyino, eko upahaccaparinibbāyī, eko uddhaṃsoto te asaṅkhāraparinibbāyino pañca, sasaṅkhāraparinibbāyino pañcāti dasa honti*”（在无烦天，有三种中般涅槃者、一种中途般涅槃者、一种上流者；他们作为无行般涅槃者是五种，作为有行般涅槃者是五种，共十种）；色究竟天没有上流者，“*Te asaṅkhāraparinibbāyino cattāro, sasaṅkhāraparinibbāyino cattāroti aṭṭha. Evaṃ aṭṭhacattālīsaṃ honti*”（他们作为无行般涅槃者四种、作为有行般涅槃者四种，共八种；这样共有四十八种）。{{para|id=98-263|title=puggalapaññatti-aṭṭhakathā 263|style=reference}}
 
 按这一算法，“有行”“无行”不是与另三种并列的类别，而是贯穿其余三种的另一维度。《如是语义注》的算法相同{{para|id=124-254|title=itivuttaka-aṭṭhakathā 254|style=reference}}，《满足希求》{{para|id=100-834|title=manorathapūraṇī 834|style=reference}}、《显扬心髓》{{para|id=137-155|title=sāratthappakāsinī 155|style=reference}}、《胜义灯注》（[[paramatthadīpanī]]）{{para|id=23-1469|title=paramatthadīpanī 1469|style=reference}}亦同。《相应部复注》也说：“*Na vattabbanti dassento āha “asaṅkhāraparinibbāyissa sasaṅkhāraparinibbāyinopi eteva pañca janā” ti*”（为表明“〔无行、有行〕不须另说”，所以说“无行般涅槃者、有行般涅槃者也就是这五种人”）。{{para|id=199-477|title=līnatthappakāsanā 477|style=reference}}
 
@@ -58,7 +58,7 @@ content_type: markdown-e2
 
 《增支部·四集》的《有行经》（Sasaṅkhārasutta）不是在五种不来者的框架内使用此词，而是分四种人：“*Idha, bhikkhave, ekacco puggalo diṭṭheva dhamme sasaṅkhāraparinibbāyī hoti. Idha pana, bhikkhave, ekacco puggalo kāyassa bhedā sasaṅkhāraparinibbāyī hoti*”（诸比库，在此，某人于现法中是有行般涅槃者；又，某人于身坏后是有行般涅槃者），另两种是现法与身坏后的无行般涅槃者。{{para|id=87-1311|title=catukkanipātapāḷi 1311|style=reference}}两种有行般涅槃者修习同样的不净想等，差别在五根：“*So imesaṃ pañcannaṃ indriyānaṃ adhimattattā diṭṭheva dhamme sasaṅkhāraparinibbāyī hoti*”（他由于这五根强盛，于现法中是有行般涅槃者）{{para|id=87-1312|title=catukkanipātapāḷi 1312|style=reference}}；“*So imesaṃ pañcannaṃ indriyānaṃ muduttā kāyassa bhedā sasaṅkhāraparinibbāyī hoti*”（他由于这五根柔弱，于身坏后是有行般涅槃者）。{{para|id=87-1313|title=catukkanipātapāḷi 1313|style=reference}}
 
-《心义宝函》（[[sāratthamañjūsā]]）以随法行者（[[dhammānusārī]]）与随信行者（[[saddhānusārī]]）的差别解释有行与无行：“*Saddhānusārī puggalo pana dukkhena kasirena kilamanto hutvā vikkhambhetuṃ*”（随信行者则须苦、难、疲惫地镇伏〔烦恼〕），但又说：“*Evaṃ santepi nesaṃ kilesakkhaye nānattaṃ natthi, anavasesāva kilesā khīyanti*”（虽然如此，他们在烦恼的灭尽上并无差别，烦恼都无余地灭尽）。{{para|id=182-1686|title=catukkanipāta-ṭīkā 1686|style=reference}}
+《心义宝函》（[[sāratthamañjūsā]]）以[[dhammānusārī]]与[[saddhānusārī]]的差别解释有行与无行：“*Saddhānusārī puggalo pana dukkhena kasirena kilamanto hutvā vikkhambhetuṃ*”（随信行者则须苦、难、疲惫地镇伏〔烦恼〕），但又说：“*Evaṃ santepi nesaṃ kilesakkhaye nānattaṃ natthi, anavasesāva kilesā khīyanti*”（虽然如此，他们在烦恼的灭尽上并无差别，烦恼都无余地灭尽）。{{para|id=182-1686|title=catukkanipāta-ṭīkā 1686|style=reference}}
 
 ## 论藏中的讨论
 

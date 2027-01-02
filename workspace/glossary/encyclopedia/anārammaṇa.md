@@ -1,14 +1,14 @@
 ---
 word: anārammaṇa
 meaning: 无所缘
-summary: 无所缘（anārammaṇa）是阿毗达摩论母“有所缘二法”的后一项，与有所缘（[[sārammaṇa]]）相对，指没有所缘、不取所缘的法。[[dhammasaṅgaṇīpāḷi]]界定为“一切色与无为界”，即色与涅槃。[[vibhaṅgapāḷi]]据此判定：色蕴无所缘，十二处中十处无所缘，二十二根中七根无所缘，命根则或有或无，段食无所缘。《论事》多次破斥把随眠、智、缘过去的心等说成无所缘的主张；注释书说色只在“有缘”的意义上可称有所缘，不以他法为所缘。
+summary: 无所缘（anārammaṇa）是阿毗达摩论母“有所缘二法”的后一项，与[[sārammaṇa]]相对，指没有所缘、不取所缘的法。[[dhammasaṅgaṇīpāḷi]]界定为“一切色与无为界”，即色与涅槃。[[vibhaṅgapāḷi]]据此判定：色蕴无所缘，十二处中十处无所缘，二十二根中七根无所缘，命根则或有或无，段食无所缘。《论事》多次破斥把随眠、智、缘过去的心等说成无所缘的主张；注释书说色只在“有缘”的意义上可称有所缘，不以他法为所缘。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-无所缘（anārammaṇa）意为“没有所缘（[[ārammaṇa]]）的”，是阿毗达摩用来区分名法与色法、涅槃的一对概念中的后一项。凡不取所缘、不能“攀缘”对象的法，称为无所缘，即一切色与涅槃（[[nibbāna]]）；心与心所则称为有所缘（[[sārammaṇa]]）。
+无所缘（anārammaṇa）意为“没有[[ārammaṇa]]的”，是阿毗达摩用来区分名法与色法、涅槃的一对概念中的后一项。凡不取所缘、不能“攀缘”对象的法，称为无所缘，即一切色与[[nibbāna]]；心与心所则称为[[sārammaṇa]]。
 
 {{toc}}
 
@@ -26,11 +26,11 @@ channels:
 
 《法心分别》的“有所缘无所缘分”汇总诸门：“*Sattindriyā anārammaṇā. Cuddasindriyā sārammaṇā. Jīvitindriyaṃ siyā sārammaṇaṃ, siyā anārammaṇaṃ. Nava hetū sārammaṇā. Kabaḷīkāro āhāro anārammaṇo. Tayo āhārā sārammaṇā*”（七根无所缘；十四根有所缘；命根或有所缘，或无所缘；九因有所缘；段食无所缘；三食有所缘）。{{para|id=74-3359|title=vibhaṅgapāḷi 3359|style=reference}}
 
-[[vibhaṅgaaṭṭhakathā]]说明七根所指，以及命根为何不列入：“*sattindriyā anārammaṇāti cakkhusotaghānajivhākāyaitthipurisindriyāni sandhāya vuttaṃ. Jīvitindriyaṃ pana arūpamissakattā idha anābhaṭṭhaṃ*”（“七根无所缘”是就眼、耳、鼻、舌、身、女、男根而说；命根（[[jīvitindriya]]）因为混有非色的部分，这里没有列入）。{{para|id=97-574|title=vibhaṅga-aṭṭhakathā 574|style=reference}}[[mūlaṭīkā]]解释：“*Idha anābhaṭṭhan ti ekantānārammaṇattena bhāsitaṃ*”（“这里没有列入”，是说没有作为纯粹无所缘者而说）。{{para|id=173-323|title=mūlaṭīkā 323|style=reference}}
+[[vibhaṅgaaṭṭhakathā]]说明七根所指，以及命根为何不列入：“*sattindriyā anārammaṇāti cakkhusotaghānajivhākāyaitthipurisindriyāni sandhāya vuttaṃ. Jīvitindriyaṃ pana arūpamissakattā idha anābhaṭṭhaṃ*”（“七根无所缘”是就眼、耳、鼻、舌、身、女、男根而说；[[jīvitindriya]]因为混有非色的部分，这里没有列入）。{{para|id=97-574|title=vibhaṅga-aṭṭhakathā 574|style=reference}}[[mūlaṭīkā]]解释：“*Idha anābhaṭṭhan ti ekantānārammaṇattena bhāsitaṃ*”（“这里没有列入”，是说没有作为纯粹无所缘者而说）。{{para|id=173-323|title=mūlaṭīkā 323|style=reference}}
 
 ## 在发趣中
 
-[[paṭṭhānapāḷi]]《二法发趣》以有所缘二法为题。无所缘法可为有所缘法的生起之缘，如结生时：“*Anārammaṇaṃ dhammaṃ paṭicca sārammaṇo ca anārammaṇo ca dhammo uppajjanti hetupaccayā – paṭisandhikkhaṇe vatthuṃ paṭicca sārammaṇā khandhā, mahābhūte paṭicca kaṭattārūpaṃ*”（缘无所缘法，以因缘生起有所缘法与无所缘法——结生刹那，缘依处而有有所缘诸蕴，缘大种而有业生色）。{{para|id=70-3716|title=paṭṭhānapāḷi 3716|style=reference}}在否定的方面：“*Anārammaṇaṃ dhammaṃ paṭicca anārammaṇo dhammo uppajjati naārammaṇapaccayā*”（缘无所缘法，以非所缘缘（[[naārammaṇapaccaya]]）生起无所缘法）。{{para|id=70-3742|title=paṭṭhānapāḷi 3742|style=reference}}
+[[paṭṭhānapāḷi]]《二法发趣》以有所缘二法为题。无所缘法可为有所缘法的生起之缘，如结生时：“*Anārammaṇaṃ dhammaṃ paṭicca sārammaṇo ca anārammaṇo ca dhammo uppajjanti hetupaccayā – paṭisandhikkhaṇe vatthuṃ paṭicca sārammaṇā khandhā, mahābhūte paṭicca kaṭattārūpaṃ*”（缘无所缘法，以因缘生起有所缘法与无所缘法——结生刹那，缘依处而有有所缘诸蕴，缘大种而有业生色）。{{para|id=70-3716|title=paṭṭhānapāḷi 3716|style=reference}}在否定的方面：“*Anārammaṇaṃ dhammaṃ paṭicca anārammaṇo dhammo uppajjati naārammaṇapaccayā*”（缘无所缘法，以[[naārammaṇapaccaya]]生起无所缘法）。{{para|id=70-3742|title=paṭṭhānapāḷi 3742|style=reference}}
 
 ## 论事中的争论
 

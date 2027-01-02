@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-六处缘（saḷāyatanapaccaya）是“以六处（[[saḷāyatana]]）为缘”的意思，语料中几乎都出现在“六处缘触”（saḷāyatanapaccayā phasso）这一句中。《分别论》（Vibhaṅga）界定：“*Tattha katamo saḷāyatanapaccayā phasso? Cakkhusamphasso sotasamphasso ghānasamphasso jivhāsamphasso kāyasamphasso manosamphasso – ayaṃ vuccati ‘saḷāyatanapaccayā phasso’*”（其中什么是六处缘触？眼触、耳触、鼻触、舌触、身触、意触——这称为“六处缘触”）。{{para|id=74-915|title=vibhaṅgapāḷi 915|style=reference}}
+六处缘（saḷāyatanapaccaya）是“以[[saḷāyatana]]为缘”的意思，语料中几乎都出现在“六处缘触”（saḷāyatanapaccayā phasso）这一句中。《分别论》（Vibhaṅga）界定：“*Tattha katamo saḷāyatanapaccayā phasso? Cakkhusamphasso sotasamphasso ghānasamphasso jivhāsamphasso kāyasamphasso manosamphasso – ayaṃ vuccati ‘saḷāyatanapaccayā phasso’*”（其中什么是六处缘触？眼触、耳触、鼻触、舌触、身触、意触——这称为“六处缘触”）。{{para|id=74-915|title=vibhaṅgapāḷi 915|style=reference}}
 
 {{toc}}
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 菩萨的观察
 
-《长部·大本经》（[[mahāpadānasutta]]）记载维巴西（[[vipassī]]）菩萨逆推老死之缘，问到触时：“*kimhi nu kho sati phasso hoti, kiṃpaccayā phasso*”（有什么时有触？触以什么为缘？），以如理作意而以慧现观：“*saḷāyatane kho sati phasso hoti, saḷāyatanapaccayā phasso*”（有六处时有触，六处缘触）。{{para|id=94-133|title=dīghanikāyapāḷi 133|style=reference}}《相应部·维巴西经（Vipassīsutta）》所载相同。{{para|id=168-38|title=saṃyuttanikāyapāḷi 38|style=reference}}《大本经》又说，识从名色退回，不再超越，“*nāmarūpapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso*”（名色缘识，识缘名色，名色缘六处，六处缘触）{{para|id=94-137|title=dīghanikāyapāḷi 137|style=reference}}；《相应部·城邑经》（[[nagarasutta]]）中佛陀追述自己证悟前也是如此思惟。{{para|id=168-487|title=saṃyuttanikāyapāḷi 487|style=reference}}
+《长部·大本经》（[[mahāpadānasutta]]）记载[[vipassī]]菩萨逆推老死之缘，问到触时：“*kimhi nu kho sati phasso hoti, kiṃpaccayā phasso*”（有什么时有触？触以什么为缘？），以如理作意而以慧现观：“*saḷāyatane kho sati phasso hoti, saḷāyatanapaccayā phasso*”（有六处时有触，六处缘触）。{{para|id=94-133|title=dīghanikāyapāḷi 133|style=reference}}《相应部·维巴西经（Vipassīsutta）》所载相同。{{para|id=168-38|title=saṃyuttanikāyapāḷi 38|style=reference}}《大本经》又说，识从名色退回，不再超越，“*nāmarūpapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso*”（名色缘识，识缘名色，名色缘六处，六处缘触）{{para|id=94-137|title=dīghanikāyapāḷi 137|style=reference}}；《相应部·城邑经》（[[nagarasutta]]）中佛陀追述自己证悟前也是如此思惟。{{para|id=168-487|title=saṃyuttanikāyapāḷi 487|style=reference}}
 
 《譬喻义注》{{para|id=107-1113|title=apadāna-aṭṭhakathā 1113|style=reference}}与《小义释》{{para|id=150-2262|title=cūḷaniddesapāḷi 2262|style=reference}}讲述辟支佛觉悟时，都说他觉悟了“*saḷāyatanapaccayā phasso*”（六处缘触）等缘起各支。
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 《相应部·缘经（Paccayasutta）》说，“六处缘触”等，无论如来出世与否，此界常住，是法住性、法定性。{{para|id=168-136|title=saṃyuttanikāyapāḷi 136|style=reference}}佛陀说，不近两边而以中道说法：“六处缘触”等{{para|id=168-283|title=saṃyuttanikāyapāḷi 283|style=reference}}；对各支的智，也以“*saḷāyatanapaccayā phassoti ñāṇaṃ*”（“六处缘触”之智）的方式列出，见于《相应部·第二智事经（Dutiyañāṇavatthusutta）》{{para|id=168-279|title=saṃyuttanikāyapāḷi 279|style=reference}}、《分别论》{{para|id=74-2450|title=vibhaṅgapāḷi 2450|style=reference}}与[[paṭisambhidāmaggaaṭṭhakathā]]。{{para|id=120-2275|title=paṭisambhidāmagga-aṭṭhakathā 2275|style=reference}}《相应部·高赏比经（Kosambisutta）》中，穆西拉尊者（Musila）说他不依信仰等而自知“六处缘触”等{{para|id=168-518|title=saṃyuttanikāyapāḷi 518|style=reference}}；《须深经（Susimasutta）》中，佛陀问须深（Susima）是否见到“六处缘触”等。{{para|id=168-551|title=saṃyuttanikāyapāḷi 551|style=reference}}
 
-《相应部·芦束经（Naḷakalāpīsutta）》中，沙利子（[[sāriputta]]）以两束芦苇互相依靠为喻说名色与识互为缘，接着说“*nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso*”（名色缘六处，六处缘触）。{{para|id=168-515|title=saṃyuttanikāyapāḷi 515|style=reference}}
+《相应部·芦束经（Naḷakalāpīsutta）》中，[[sāriputta]]以两束芦苇互相依靠为喻说名色与识互为缘，接着说“*nāmarūpapaccayā saḷāyatanaṃ; saḷāyatanapaccayā phasso*”（名色缘六处，六处缘触）。{{para|id=168-515|title=saṃyuttanikāyapāḷi 515|style=reference}}
 
 《大义释》（Mahāniddesa）说圣者以如实知见“六处缘触”等而现观法{{para|id=149-455|title=mahāniddesapāḷi 455|style=reference}}；《小义释》说，知见“六处缘触”等的人，以慧关闭诸流。{{para|id=150-695|title=cūḷaniddesapāḷi 695|style=reference}}
 
@@ -52,9 +52,9 @@ content_type: markdown-e2
 
 ### 缘的方式
 
-《断痴论》（[[mohavicchedanī]]）说明六处如何为触之缘：第六处（[[chaṭṭhāyatana]]）不论是异熟或非异熟，对相应的触以俱生等九种或八种方式为缘；眼处等五处在生起时期以依止、前生、根、不相应、有、不离六种方式为缘；色处等五处以所缘、前生、有、不离三种方式为缘，“*Evaṃ chaṭṭhāyatanañca saḷāyatanañca chabbidhassāpi phassassa paccayo hotīti veditabbaṃ*”（应知第六处与六处就这样成为六种触之缘）。{{para|id=180-1911|title=mohavicchedanī 1911|style=reference}}
+《断痴论》（[[mohavicchedanī]]）说明六处如何为触之缘：[[chaṭṭhāyatana]]不论是异熟或非异熟，对相应的触以俱生等九种或八种方式为缘；眼处等五处在生起时期以依止、前生、根、不相应、有、不离六种方式为缘；色处等五处以所缘、前生、有、不离三种方式为缘，“*Evaṃ chaṭṭhāyatanañca saḷāyatanañca chabbidhassāpi phassassa paccayo hotīti veditabbaṃ*”（应知第六处与六处就这样成为六种触之缘）。{{para|id=180-1911|title=mohavicchedanī 1911|style=reference}}
 
-《清净道论大复注》记载，大寺（[[mahāvihāra]]）住的老师们认为，此处的缘与缘生都只是异熟；该注又说，阿毗达摩分别的“第六处缘触”一句是就无色界而说的。{{para|id=67-1054|title=visuddhimagga-mahāṭīkā 1054|style=reference}}
+《清净道论大复注》记载，[[mahāvihāra]]住的老师们认为，此处的缘与缘生都只是异熟；该注又说，阿毗达摩分别的“第六处缘触”一句是就无色界而说的。{{para|id=67-1054|title=visuddhimagga-mahāṭīkā 1054|style=reference}}
 
 ### “第六处缘触”与“名色缘触”
 

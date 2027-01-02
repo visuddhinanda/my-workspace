@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 每一支都分上、中、下三品，并有确定的破法，例如粪扫衣支：“*Tesu yassa kassaci attano ruciyā gihidinnakaṃ sāditakkhaṇe dhutaṅgaṃ bhijjati*”（三者中任何一位，随自己意愿接受了在家人所施的〔衣〕时，头陀支就破了）{{para|id=64-446|title=visuddhimagga 446|style=reference}}；三衣支是接受第四件衣时{{para|id=64-459|title=visuddhimagga 459|style=reference}}，常乞食支是接受僧食等额外所得时{{para|id=64-470|title=visuddhimagga 470|style=reference}}，次第乞食支是生起贪求而跳户时{{para|id=64-486|title=visuddhimagga 486|style=reference}}，一座食支是在不同座位上吃时{{para|id=64-501|title=visuddhimagga 501|style=reference}}，一钵食支是接受第二个器皿时{{para|id=64-516|title=visuddhimagga 516|style=reference}}，后不食支是已拒绝〔余食〕后又让人作净而吃时{{para|id=64-527|title=visuddhimagga 527|style=reference}}；树下住支是住进有覆处时{{para|id=64-559|title=visuddhimagga 559|style=reference}}，露地住支是为住宿进入有覆处或树下时。{{para|id=64-574|title=visuddhimagga 574|style=reference}}林野住支则有例外：为听法回到村边住处，“*aruṇe uṭṭhitepi dhutaṅgaṃ na bhijjati*”（即使明相出现，头陀支也不破）。{{para|id=64-544|title=visuddhimagga 544|style=reference}}{{para|id=66-281|title=visuddhimagga-mahāṭīkā 281|style=reference}}复注解释露地住支“*Paviṭṭhakkhaṇe dhutaṅgaṃ bhijjati*”（进入的那一刻头陀支就破）的意思。{{para|id=66-290|title=visuddhimagga-mahāṭīkā 290|style=reference}}
 
-[[manorathapūraṇī]]记载塔寺山（[[cetiyapabbata]]）两兄弟长老的事：弟弟送甘蔗给兄长，兄长已经吃完饭漱口，却为了隐藏自己的头陀支而吃了甘蔗——他持一座食已五十年——吃完后“*puna dhutaṅgaṃ adhiṭṭhāya gato*”（重新受持头陀支而去）。{{para|id=99-302|title=manorathapūraṇī 302|style=reference}}[[papañcasūdanī]]所述相同。{{para|id=130-2003|title=papañcasūdanī 2003|style=reference}}
+[[manorathapūraṇī]]记载[[cetiyapabbata]]两兄弟长老的事：弟弟送甘蔗给兄长，兄长已经吃完饭漱口，却为了隐藏自己的头陀支而吃了甘蔗——他持一座食已五十年——吃完后“*puna dhutaṅgaṃ adhiṭṭhāya gato*”（重新受持头陀支而去）。{{para|id=99-302|title=manorathapūraṇī 302|style=reference}}[[papañcasūdanī]]所述相同。{{para|id=130-2003|title=papañcasūdanī 2003|style=reference}}
 
 ## 头陀杂论
 
@@ -38,13 +38,13 @@ content_type: markdown-e2
 
 对于引“恶欲者也为林野住者”而主张有不善头陀支的人，[[visuddhimagga]]回答：住在林野的人是林野住者，他可能是恶欲的，也可能是少欲的；但“*Na ca akusalena koci dhuto nāma hoti*”（没有人以不善而成为抖落者）。{{para|id=64-632|title=visuddhimagga 632|style=reference}}复注评论“以不善心也有头陀支的修习”之说：“*Taṃ na yuttaṃ*”（那不合理）。{{para|id=66-308|title=visuddhimagga-mahāṭīkā 308|style=reference}}
 
-[[visuddhimagga]]又反驳另一种说法：“*Yesampi kusalattikavinimuttaṃ dhutaṅgaṃ , tesaṃ atthato dhutaṅgameva natthi . Asantaṃ kassa dhunanato dhutaṅgaṃ nāma bhavissati*”（对那些认为头陀支在善三法之外的人来说，头陀支实际上并不存在；不存在的东西，抖落什么而名为头陀支呢？）{{para|id=64-633|title=visuddhimagga 633|style=reference}}《大复注》指出这是针对无畏山寺（[[abhayagiri]]）住者：“*Yesan ti abhayagirivāsike sandhāyāha . Te hi dhutaṅgaṃ nāma paññattīti vadanti*”（“对那些人”：是指无畏山寺住者，他们说头陀支是施设）。{{para|id=66-309|title=visuddhimagga-mahāṭīkā 309|style=reference}}《清净道论》的缘起介绍也引用此说，用以比较《解脱道论》中的“施设头陀支”。{{para|id=68-365|title=visuddhimagga nidānakathā 365|style=reference}}
+[[visuddhimagga]]又反驳另一种说法：“*Yesampi kusalattikavinimuttaṃ dhutaṅgaṃ , tesaṃ atthato dhutaṅgameva natthi . Asantaṃ kassa dhunanato dhutaṅgaṃ nāma bhavissati*”（对那些认为头陀支在善三法之外的人来说，头陀支实际上并不存在；不存在的东西，抖落什么而名为头陀支呢？）{{para|id=64-633|title=visuddhimagga 633|style=reference}}《大复注》指出这是针对[[abhayagiri]]住者：“*Yesan ti abhayagirivāsike sandhāyāha . Te hi dhutaṅgaṃ nāma paññattīti vadanti*”（“对那些人”：是指无畏山寺住者，他们说头陀支是施设）。{{para|id=66-309|title=visuddhimagga-mahāṭīkā 309|style=reference}}《清净道论》的缘起介绍也引用此说，用以比较《解脱道论》中的“施设头陀支”。{{para|id=68-365|title=visuddhimagga nidānakathā 365|style=reference}}
 
 ### 头陀者、说头陀者、头陀法
 
 [[visuddhimagga]]说：“*Dhutādīnaṃ vibhāgatoti dhuto veditabbo . Dhutavādo veditabbo . Dhutadhammā veditabbā . Dhutaṅgāni veditabbāni . Kassa dhutaṅgasevanā sappāyāti veditabbaṃ*”（依头陀者等的区分：应知头陀者、说头陀者、头陀法、头陀支，以及头陀支的修习适合谁）。{{para|id=64-634|title=visuddhimagga 634|style=reference}}[[manorathapūraṇī]]在大迦叶“说头陀者第一”的解释中作同样区分，并说：“*Tattha dhutoti dhutakileso vā puggalo kilesadhunano vā dhammo*”（其中“头陀者”是已抖落烦恼的人，或抖落烦恼的法）。{{para|id=99-619|title=manorathapūraṇī 619|style=reference}}《自说义注》称大迦叶为“*sabbesaṃ dhutavādānaṃ aggo terasadhutaṅgadharo*”（一切说头陀者中最上、持十三头陀支者）。{{para|id=123-758|title=udāna-aṭṭhakathā 758|style=reference}}
 
-四种人是：“*yo dhutaṅgena attano kilese dhuni , paraṃ pana dhutaṅgena na ovadati , nānusāsati bākulatthero viya , ayaṃ dhuto na dhutavādo*”（以头陀支抖落自己的烦恼，却不以头陀支教诫他人，如巴古拉（Bākula）长老，这是头陀者而非说头陀者）；只教他人而自己不行的，如伍巴难达（[[upananda]]）长老，是说头陀者而非头陀者；两者都缺的，如拉卢陀夷（Lāḷudāyī）；两者兼备的，如法将（沙利子）。{{para|id=64-637|title=visuddhimagga 637|style=reference}}{{para|id=99-620|title=manorathapūraṇī 620|style=reference}}
+四种人是：“*yo dhutaṅgena attano kilese dhuni , paraṃ pana dhutaṅgena na ovadati , nānusāsati bākulatthero viya , ayaṃ dhuto na dhutavādo*”（以头陀支抖落自己的烦恼，却不以头陀支教诫他人，如巴古拉（Bākula）长老，这是头陀者而非说头陀者）；只教他人而自己不行的，如[[upananda]]长老，是说头陀者而非头陀者；两者都缺的，如拉卢陀夷（Lāḷudāyī）；两者兼备的，如法将（沙利子）。{{para|id=64-637|title=visuddhimagga 637|style=reference}}{{para|id=99-620|title=manorathapūraṇī 620|style=reference}}
 
 头陀法是：“*appicchatā , santuṭṭhitā , sallekhatā , pavivekatā , idamatthitāti ime dhutaṅgacetanāya parivārakā pañca dhammā*”（少欲、[[santuṭṭhitā]]、减损、远离、“这就够了”，这五法是头陀支之思的随从）；它们以无贪、无痴为体，以无贪抖落对被拒之物的贪与沉溺欲乐，以无痴抖落覆蔽过患的痴与过度自苦。{{para|id=64-638|title=visuddhimagga 638|style=reference}}{{para|id=99-621|title=manorathapūraṇī 621|style=reference}}
 
@@ -64,19 +64,19 @@ content_type: markdown-e2
 
 [[manorathapūraṇī]]总结：“*Imesu pana catūsu ariyavaṃsesu purimehi tīhi terasannaṃ dhutaṅgānaṃ catupaccayasantosassa ca vasena sakalaṃ vinayapiṭakaṃ kathitaṃ hoti , bhāvanārāmena avasesaṃ piṭakadvayaṃ*”（在这四圣种中，以前三种——依十三头陀支与四资具知足——说了整部律藏；以修行喜好说了其余两藏）。{{para|id=100-1158|title=manorathapūraṇī 1158|style=reference}}
 
-《经集义注》记载，罗睺罗（[[rāhula]]）听世尊说“不要对衣生贪爱”，就受持了与衣有关的两支；听“不要对钵食生贪爱”，受持了与食有关的五支；听“不要对住处生贪爱”，受持了与住处有关的六支（含常坐不卧支）。{{para|id=125-1531|title=suttanipāta-aṭṭhakathā 1531|style=reference}}
+《经集义注》记载，[[rāhula]]听世尊说“不要对衣生贪爱”，就受持了与衣有关的两支；听“不要对钵食生贪爱”，受持了与食有关的五支；听“不要对住处生贪爱”，受持了与住处有关的六支（含常坐不卧支）。{{para|id=125-1531|title=suttanipāta-aṭṭhakathā 1531|style=reference}}
 
 ## 经论中的头陀支
 
 ### 功德
 
-[[milindapañhapāḷi]]《头陀支问》中，弥兰陀王（[[milinda]]）问：如果在家人也能证得涅槃，“*atha imāni dhutaṅgāni kimatthaṃ sādhenti*”（这些头陀支成就什么呢？）{{para|id=152-1789|title=milindapañhapāḷi 1789|style=reference}}那先（[[nāgasena]]）回答，头陀支有二十八种真实功德，为一切佛所羡慕：“*Idha , mahārāja , dhutaṅgaṃ suddhājīvaṃ sukhaphalaṃ anavajjaṃ na paradukkhāpanaṃ abhayaṃ asampīḷanaṃ ekantavaḍḍhikaṃ aparihāniyaṃ*”（大王，头陀支是清净的生活，有乐果，无过失，不使他人痛苦，无怖畏，无压迫，只增长，不退失……）。{{para|id=152-1790|title=milindapañhapāḷi 1790|style=reference}}义注说，有人受持十三头陀支时烦恼没有机会生起，后来舍弃头陀支、四处游荡时，烦恼便因不如理作意而生起。{{para|id=97-1400|title=vibhaṅga-aṭṭhakathā 1400|style=reference}}《弥兰陀问复注》的偈说：“*Bujjheyya ce gihidhamme dhutaṅgaṃ nipphalaṃ siyā*”（如果在家之法中就能觉悟，头陀支便无果了）。{{para|id=46-1060|title=milidaṭīkā 1060|style=reference}}
+[[milindapañhapāḷi]]《头陀支问》中，[[milinda]]问：如果在家人也能证得涅槃，“*atha imāni dhutaṅgāni kimatthaṃ sādhenti*”（这些头陀支成就什么呢？）{{para|id=152-1789|title=milindapañhapāḷi 1789|style=reference}}[[nāgasena]]回答，头陀支有二十八种真实功德，为一切佛所羡慕：“*Idha , mahārāja , dhutaṅgaṃ suddhājīvaṃ sukhaphalaṃ anavajjaṃ na paradukkhāpanaṃ abhayaṃ asampīḷanaṃ ekantavaḍḍhikaṃ aparihāniyaṃ*”（大王，头陀支是清净的生活，有乐果，无过失，不使他人痛苦，无怖畏，无压迫，只增长，不退失……）。{{para|id=152-1790|title=milindapañhapāḷi 1790|style=reference}}义注说，有人受持十三头陀支时烦恼没有机会生起，后来舍弃头陀支、四处游荡时，烦恼便因不如理作意而生起。{{para|id=97-1400|title=vibhaṅga-aṭṭhakathā 1400|style=reference}}《弥兰陀问复注》的偈说：“*Bujjheyya ce gihidhamme dhutaṅgaṃ nipphalaṃ siyā*”（如果在家之法中就能觉悟，头陀支便无果了）。{{para|id=46-1060|title=milidaṭīkā 1060|style=reference}}
 
 [[visuddhimagga]]说：头陀支修持时业处增长的，应当修持。{{para|id=64-643|title=visuddhimagga 643|style=reference}}《大复注》说业处是否增长因人而异：“*Hāyati kammaṭṭhānaṃ sukumārabhāvenalūkhapaṭipattiṃ asahantassa*”（因为娇弱而不能忍受粗糙修行的人，业处会退减）。{{para|id=66-313|title=visuddhimagga-mahāṭīkā 313|style=reference}}[[līnatthappakāsanā]]说比库应选择“*Sappāyaṃ dhutaṅgan ti attano kilesaniggaṇhanayoggaṃ dhutaṅgaṃ*”（适合的头陀支，即适合压伏自己烦恼的头陀支）。{{para|id=194-698|title=līnatthappakāsanā 698|style=reference}}
 
 ### 以头陀支教人
 
-[[manorathapūraṇī]]说伍巴赛那（[[upasena]]）长老为人出家时，“*terasa dhutaṅgāni ācikkhitvā*”（讲说十三头陀支），对方说“能做到”才为他出家，于是许多青年各依能力受持头陀支。{{para|id=99-896|title=manorathapūraṇī 896|style=reference}}《法句义注》说三十位波婆（[[pāveyyaka@人]]）比库得善来比库身后“*terasa dhutaṅgāni samādāya vattamānā*”（受持十三头陀支而行）。{{para|id=122-1373|title=dhammapada-aṭṭhakathā 1373|style=reference}}
+[[manorathapūraṇī]]说[[upasena]]长老为人出家时，“*terasa dhutaṅgāni ācikkhitvā*”（讲说十三头陀支），对方说“能做到”才为他出家，于是许多青年各依能力受持头陀支。{{para|id=99-896|title=manorathapūraṇī 896|style=reference}}《法句义注》说三十位[[pāveyyaka@人]]比库得善来比库身后“*terasa dhutaṅgāni samādāya vattamānā*”（受持十三头陀支而行）。{{para|id=122-1373|title=dhammapada-aṭṭhakathā 1373|style=reference}}
 
 ### 不当的头陀
 

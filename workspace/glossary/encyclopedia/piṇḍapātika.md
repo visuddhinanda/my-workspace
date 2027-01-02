@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 ### 功德
 
-[[visuddhimagga]]列举常乞食支的功德，首先是“*‘‘ piṇḍiyālopabhojanaṃ nissāya pabbajjā ’’ ti vacanato nissayānurūpapaṭipattisabbhāvo , dutiye ariyavaṃse patiṭṭhānaṃ , aparāyattavuttitā*”（依“出家依乞食”之语，行持与依止相符；安住于第二圣种（[[ariyavaṃsa]]）；生活不依赖他人）等，并以偈结束：“*Piṇḍiyālopasantuṭṭho , aparāyattajīviko ; Pahīnāhāraloluppo , hoti cātuddiso yati*”（满足于乞得的食团，生活不依赖他人，断除对食的贪求，修行者成为四方者）。{{para|id=64-471|title=visuddhimagga 471|style=reference}}{{para|id=64-472|title=visuddhimagga 472|style=reference}}{{para|id=64-473|title=visuddhimagga 473|style=reference}}{{para|id=64-474|title=visuddhimagga 474|style=reference}}{{para|id=64-475|title=visuddhimagga 475|style=reference}}以上是“*Ayaṃ piṇḍapātikaṅge samādānavidhānappabhedabhedānisaṃsavaṇṇanā*”（这是常乞食支的受持、规则、品级、破法与功德的解说）。{{para|id=64-481|title=visuddhimagga 481|style=reference}}
+[[visuddhimagga]]列举常乞食支的功德，首先是“*‘‘ piṇḍiyālopabhojanaṃ nissāya pabbajjā ’’ ti vacanato nissayānurūpapaṭipattisabbhāvo , dutiye ariyavaṃse patiṭṭhānaṃ , aparāyattavuttitā*”（依“出家依乞食”之语，行持与依止相符；安住于第二[[ariyavaṃsa]]；生活不依赖他人）等，并以偈结束：“*Piṇḍiyālopasantuṭṭho , aparāyattajīviko ; Pahīnāhāraloluppo , hoti cātuddiso yati*”（满足于乞得的食团，生活不依赖他人，断除对食的贪求，修行者成为四方者）。{{para|id=64-471|title=visuddhimagga 471|style=reference}}{{para|id=64-472|title=visuddhimagga 472|style=reference}}{{para|id=64-473|title=visuddhimagga 473|style=reference}}{{para|id=64-474|title=visuddhimagga 474|style=reference}}{{para|id=64-475|title=visuddhimagga 475|style=reference}}以上是“*Ayaṃ piṇḍapātikaṅge samādānavidhānappabhedabhedānisaṃsavaṇṇanā*”（这是常乞食支的受持、规则、品级、破法与功德的解说）。{{para|id=64-481|title=visuddhimagga 481|style=reference}}
 
 ## 五种常乞食者
 
@@ -54,9 +54,9 @@ content_type: markdown-e2
 
 ### 与其他头陀并举
 
-经中常把常乞食与林野住、粪扫衣、三衣并举。大迦叶（Mahākassapa）对世尊说，自己长久以来“*piṇḍapātiko ceva*”（是常乞食者）等，是看到两种利益：自己的现法乐住，以及怜悯后人。{{para|id=168-980|title=saṃyuttanikāyapāḷi 980|style=reference}}[[sāratthappakāsinī]]解释说，有些利益只有常乞食者才有：“*Apiṇḍapātiko hi akālacārī hoti , turitacāraṃ gacchati*”（不常乞食者不按时游行，走路匆忙）{{para|id=134-689|title=sāratthappakāsinī 689|style=reference}}，而“*Piṇḍapātiko pana kālasseva vuṭṭhāya vattapaṭivattaṃ katvā*”（常乞食者一早起来，做完各种义务）后按时入村。{{para|id=134-691|title=sāratthappakāsinī 691|style=reference}}《牛角大林经》中，大迦叶说能庄严牛角娑罗林的比库是“*attanā ca piṇḍapātiko hoti*”（自己是常乞食者）〔并称赞常乞食〕等。{{para|id=164-1134|title=majjhimanikāyapāḷi 1134|style=reference}}三十位波婆（[[pāveyyaka@人]]）比库来见世尊，“*sabbe āraññikā sabbe piṇḍapātikā sabbe paṃsukūlikā sabbe tecīvarikā*”（全是林野住者、常乞食者、粪扫衣者、三衣者）{{para|id=168-916|title=saṃyuttanikāyapāḷi 916|style=reference}}；第二次结集时，六十位波婆比库也是如此，并且都是阿拉汉。{{para|id=216-2759|title=vinayapitaka 2759|style=reference}}
+经中常把常乞食与林野住、粪扫衣、三衣并举。大迦叶（Mahākassapa）对世尊说，自己长久以来“*piṇḍapātiko ceva*”（是常乞食者）等，是看到两种利益：自己的现法乐住，以及怜悯后人。{{para|id=168-980|title=saṃyuttanikāyapāḷi 980|style=reference}}[[sāratthappakāsinī]]解释说，有些利益只有常乞食者才有：“*Apiṇḍapātiko hi akālacārī hoti , turitacāraṃ gacchati*”（不常乞食者不按时游行，走路匆忙）{{para|id=134-689|title=sāratthappakāsinī 689|style=reference}}，而“*Piṇḍapātiko pana kālasseva vuṭṭhāya vattapaṭivattaṃ katvā*”（常乞食者一早起来，做完各种义务）后按时入村。{{para|id=134-691|title=sāratthappakāsinī 691|style=reference}}《牛角大林经》中，大迦叶说能庄严牛角娑罗林的比库是“*attanā ca piṇḍapātiko hoti*”（自己是常乞食者）〔并称赞常乞食〕等。{{para|id=164-1134|title=majjhimanikāyapāḷi 1134|style=reference}}三十位[[pāveyyaka@人]]比库来见世尊，“*sabbe āraññikā sabbe piṇḍapātikā sabbe paṃsukūlikā sabbe tecīvarikā*”（全是林野住者、常乞食者、粪扫衣者、三衣者）{{para|id=168-916|title=saṃyuttanikāyapāḷi 916|style=reference}}；第二次结集时，六十位波婆比库也是如此，并且都是阿拉汉。{{para|id=216-2759|title=vinayapitaka 2759|style=reference}}
 
-伍巴赛那（[[upasena]]）长老对世尊说，凡来求受具足戒的人，他都说：“*ahaṃ kho , āvuso , āraññiko piṇḍapātiko paṃsukūliko . Sace tvampi āraññiko bhavissasi piṇḍapātiko paṃsukūliko , evāhaṃ taṃ upasampādessāmī*”（贤友，我是林野住者、常乞食者、粪扫衣者；如果你也要作林野住者、常乞食者、粪扫衣者，我才为你授具足戒）。{{para|id=213-2203|title=vinayapitaka 2203|style=reference}}[[milindapañhapāḷi]]引述此事时加上了三衣者。{{para|id=152-1810|title=milindapañhapāḷi 1810|style=reference}}
+[[upasena]]长老对世尊说，凡来求受具足戒的人，他都说：“*ahaṃ kho , āvuso , āraññiko piṇḍapātiko paṃsukūliko . Sace tvampi āraññiko bhavissasi piṇḍapātiko paṃsukūliko , evāhaṃ taṃ upasampādessāmī*”（贤友，我是林野住者、常乞食者、粪扫衣者；如果你也要作林野住者、常乞食者、粪扫衣者，我才为你授具足戒）。{{para|id=213-2203|title=vinayapitaka 2203|style=reference}}[[milindapañhapāḷi]]引述此事时加上了三衣者。{{para|id=152-1810|title=milindapañhapāḷi 1810|style=reference}}
 
 [[majjhimanikāyapāḷi]]《大萨古鲁陀夷经》中世尊说：“*santi kho pana me , udāyi , sāvakā piṇḍapātikā sapadānacārino uñchāsake vate ratā , te antaragharaṃ paviṭṭhā samānā āsanenapi nimantiyamānā na sādiyanti*”（伍达夷，我有些弟子是常乞食者、次第乞食者，乐于拾穗般的誓行，他们进入村舍时，即使有人请坐也不接受），而世尊自己有时接受邀请。{{para|id=165-659|title=majjhimanikāyapāḷi 659|style=reference}}
 
@@ -72,7 +72,7 @@ content_type: markdown-e2
 
 ### 天赐的五事
 
-天赐（[[devadatta]]）向世尊要求制定五事，其中一事是：“*Yāvajīvaṃ piṇḍapātikā assu ; yo nimantanaṃ sādiyeyya , vajjaṃ naṃ phuseyya*”（比库应终身常乞食，接受请食者应获罪）。{{para|id=216-1903|title=vinayapitaka 1903|style=reference}}世尊不许，天赐便以此五事说服民众：“*Imāni pañca vatthūni samaṇo gotamo nānujānāti*”（沙门果德玛不允许这五事）。{{para|id=216-1904|title=vinayapitaka 1904|style=reference}}
+[[devadatta]]向世尊要求制定五事，其中一事是：“*Yāvajīvaṃ piṇḍapātikā assu ; yo nimantanaṃ sādiyeyya , vajjaṃ naṃ phuseyya*”（比库应终身常乞食，接受请食者应获罪）。{{para|id=216-1903|title=vinayapitaka 1903|style=reference}}世尊不许，天赐便以此五事说服民众：“*Imāni pañca vatthūni samaṇo gotamo nānujānāti*”（沙门果德玛不允许这五事）。{{para|id=216-1904|title=vinayapitaka 1904|style=reference}}
 
 ### 律中的限制
 

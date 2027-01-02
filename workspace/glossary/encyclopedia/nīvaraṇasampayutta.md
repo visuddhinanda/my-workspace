@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-与盖相应（nīvaraṇasampayutta）指与诸盖（[[nīvaraṇa]]）相应的法。《法集论》说：“*Katame dhammā nīvaraṇasampayuttā ? Tehi dhammehi ye dhammā sampayuttā vedanākkhandho … pe … viññāṇakkhandho – ime dhammā nīvaraṇasampayuttā*”（什么法是与盖相应？与那些法〔即诸盖〕相应的受蕴……识蕴——这些法是与盖相应）。{{para|id=73-1958|title=dhammasaṅgaṇīpāḷi 1958|style=reference}}
+与盖相应（nīvaraṇasampayutta）指与诸[[nīvaraṇa]]相应的法。《法集论》说：“*Katame dhammā nīvaraṇasampayuttā ? Tehi dhammehi ye dhammā sampayuttā vedanākkhandho … pe … viññāṇakkhandho – ime dhammā nīvaraṇasampayuttā*”（什么法是与盖相应？与那些法〔即诸盖〕相应的受蕴……识蕴——这些法是与盖相应）。{{para|id=73-1958|title=dhammasaṅgaṇīpāḷi 1958|style=reference}}
 
 {{toc}}
 

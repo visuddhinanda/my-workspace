@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-随观心者（cittānupassī）是修第三念处（[[satipaṭṭhāna]]）、“于心随观心而住”的比库。《大念处经》问：“*Kathañca pana , bhikkhave , bhikkhu citte cittānupassī viharati ? Idha , bhikkhave , bhikkhu sarāgaṃ vā cittaṃ ‘ sarāgaṃ cittan ’ ti pajānāti , vītarāgaṃ vā cittaṃ ‘ vītarāgaṃ cittan ’ ti pajānāti*”（诸比库，比库如何于心随观心而住？诸比库，在此，比库对有贪的心了知“有贪的心”，对离贪的心了知“离贪的心”）。{{para|id=94-1381|title=dīghanikāyapāḷi 1381|style=reference}}
+随观心者（cittānupassī）是修第[[satipaṭṭhāna]]、“于心随观心而住”的比库。《大念处经》问：“*Kathañca pana , bhikkhave , bhikkhu citte cittānupassī viharati ? Idha , bhikkhave , bhikkhu sarāgaṃ vā cittaṃ ‘ sarāgaṃ cittan ’ ti pajānāti , vītarāgaṃ vā cittaṃ ‘ vītarāgaṃ cittan ’ ti pajānāti*”（诸比库，比库如何于心随观心而住？诸比库，在此，比库对有贪的心了知“有贪的心”，对离贪的心了知“离贪的心”）。{{para|id=94-1381|title=dīghanikāyapāḷi 1381|style=reference}}
 
 {{toc}}
 

@@ -1,7 +1,7 @@
 ---
 word: vipañcitaññū
 meaning: 广开智者
-summary: 广开智者（vipañcitaññū）是《人施设论》与《增支部》所列四种人中的第二种：略说之后，经详细分析其义，才得法现观的人。四种人依次是[[ugghaṭitaññū]]、广开智者、[[neyya]]、[[padaparama]]。义注说这是能在纲目列出后、经详细分别时证得阿拉汉的人，并以“明天开放的莲花”比喻。《导论》说他有闻所成慧而无思所成慧，佛为他说过患与出离，以止观双运、利柔兼具的说法引导他；在苦道速通与乐道迟通两种行道中，以任一种出离者是广开智者。义注举布古萨帝（[[pukkusāti]]）为广开智者，并说《界分别经》即为广开智者而说。
+summary: 广开智者（vipañcitaññū）是《人施设论》与《增支部》所列四种人中的第二种：略说之后，经详细分析其义，才得法现观的人。四种人依次是[[ugghaṭitaññū]]、广开智者、[[neyya]]、[[padaparama]]。义注说这是能在纲目列出后、经详细分别时证得阿拉汉的人，并以“明天开放的莲花”比喻。《导论》说他有闻所成慧而无思所成慧，佛为他说过患与出离，以止观双运、利柔兼具的说法引导他；在苦道速通与乐道迟通两种行道中，以任一种出离者是广开智者。义注举[[pukkusāti]]为广开智者，并说《界分别经》即为广开智者而说。
 quality: draft
 content_type: markdown-e2
 ---
@@ -86,7 +86,7 @@ content_type: markdown-e2
 
 ### 自认非广开智者的人
 
-索那·郭利维沙（Soṇa Koḷivisa）精进经行至双脚流血仍不能证得道果，于是想：“*addhā nevāhaṃ ugghaṭitaññū, na vipañcitaññū, na neyyo, padaparamena mayā bhavitabbaṃ*”（我一定不是略开智者，不是广开智者，不是所引导者，我必是文句为最者）。{{para|id=99-793|title=manorathapūraṇī 793|style=reference}}《增支部》的《索那经》义注{{para|id=101-671|title=manorathapūraṇī 671|style=reference}}与[[sāratthadīpanī]]{{para|id=206-1429|title=sāratthadīpanī-ṭīkā 1429|style=reference}}记载相同。复注说赖吒和罗（[[raṭṭhapāla]]）出家后很久才证阿拉汉，是因为“*yasmā neyyo, na ugghaṭitaññū, na ca vipañcitaññū*”（他是所引导者，不是略开智者，也不是广开智者）。{{para|id=193-577|title=līnatthappakāsanā 577|style=reference}}
+索那·郭利维沙（Soṇa Koḷivisa）精进经行至双脚流血仍不能证得道果，于是想：“*addhā nevāhaṃ ugghaṭitaññū, na vipañcitaññū, na neyyo, padaparamena mayā bhavitabbaṃ*”（我一定不是略开智者，不是广开智者，不是所引导者，我必是文句为最者）。{{para|id=99-793|title=manorathapūraṇī 793|style=reference}}《增支部》的《索那经》义注{{para|id=101-671|title=manorathapūraṇī 671|style=reference}}与[[sāratthadīpanī]]{{para|id=206-1429|title=sāratthadīpanī-ṭīkā 1429|style=reference}}记载相同。复注说[[raṭṭhapāla]]出家后很久才证阿拉汉，是因为“*yasmā neyyo, na ugghaṭitaññū, na ca vipañcitaññū*”（他是所引导者，不是略开智者，也不是广开智者）。{{para|id=193-577|title=līnatthappakāsanā 577|style=reference}}
 
 {{ref}}
 

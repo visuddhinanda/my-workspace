@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正语（sammāvācā）是八圣道（[[ariyamagga]]）的第三支，指远离四种语恶行（[[vacīduccarita]]）。{{para|id=94-1462|title=dīghanikāyapāḷi 1462|style=reference}}{{para|id=74-760|title=vibhaṅgapāḷi 760|style=reference}}注释书把它归为三离（[[virati]]）之一。{{para|id=178-1055|title=abhidhammatthavibhāvinīṭīkā 1055|style=reference}}
+正语（sammāvācā）是八[[ariyamagga]]的第三支，指远离四种[[vacīduccarita]]。{{para|id=94-1462|title=dīghanikāyapāḷi 1462|style=reference}}{{para|id=74-760|title=vibhaṅgapāḷi 760|style=reference}}注释书把它归为三[[virati]]之一。{{para|id=178-1055|title=abhidhammatthavibhāvinīṭīkā 1055|style=reference}}
 
 {{toc}}
 

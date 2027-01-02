@@ -1,7 +1,7 @@
 ---
 word: vikālabhojana
 meaning: 非时食
-summary: 非时食（vikālabhojana）指在非时进食。律藏《经分别》说“非时”是从中午过后到明相出现；比库在非时吃硬食或软食，犯巴吉帝亚。复注说从明相出现到中午是诸佛与圣者奉行的进食时间，其余是非时；所食之物是时药（[[yāvakālika]]）。经中“一食者、离夜食、离非时食”是比库戒的一项，义注据“离夜食”之句把此处的非时解为中午到日落。离非时食是沙马内拉十学处之一、八支伍波萨他的一支，也是在学尼两年受持的六法之一。义注说佛陀并非一次要求断除日间与夜间的非时食，而是分两次。
+summary: 非时食（vikālabhojana）指在非时进食。律藏《经分别》说“非时”是从中午过后到明相出现；比库在非时吃硬食或软食，犯巴吉帝亚。复注说从明相出现到中午是诸佛与圣者奉行的进食时间，其余是非时；所食之物是[[yāvakālika]]。经中“一食者、离夜食、离非时食”是比库戒的一项，义注据“离夜食”之句把此处的非时解为中午到日落。离非时食是沙马内拉十学处之一、八支伍波萨他的一支，也是在学尼两年受持的六法之一。义注说佛陀并非一次要求断除日间与夜间的非时食，而是分两次。
 quality: draft
 content_type: markdown-e2
 ---
@@ -50,7 +50,7 @@ vikālabhojana 由 vikāla（非时）与 bhojana（食、进食）组成，是�
 
 《后抉择复注》（uttaravinicchaya-ṭīkā）列身门所犯的六种罪，其中有“*vikālabhojane pācittiyāpatti*”（非时食的巴吉帝亚罪）{{para|id=201-5042|title=uttaravinicchaya-ṭīkā 5042|style=reference}}；又把非时食列为在王舍城制定的学处之一。{{para|id=201-4979|title=uttaravinicchaya-ṭīkā 4979|style=reference}}《除疑》释七城所制学处偈中的“*Vikāleti vikālabhojanaṃ*”（“非时”，即非时食）。{{para|id=210-2937|title=vimativinodanī-ṭīkā 2937|style=reference}}《律抉择》（[[vinayavinicchaya]]）的偈说：“*Vikālabhojanā ceva , hoti pācittiyadvayaṃ*”（由非时食，有两条巴吉帝亚）{{para|id=200-4332|title=vinayavinicchayo 4332|style=reference}}；《后抉择》（[[uttaravinicchaya]]）的偈说某种情形“*Natthi tassa panāpatti , vikālabhojanena hi*”（对他而言，没有因非时食而〔犯〕的罪）。{{para|id=200-12403|title=uttaravinicchayo 12403|style=reference}}《结集问答·律藏》（Saṅgāyana-puccha vissajjanā, Vinayapiṭaka）也设有非时食学处的问答。{{para|id=43-666|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 666|style=reference}}
 
-《弥兰陀问经》（milindapañhapāḷi）以非时食为制定罪（[[paṇṇattivajja]]）的例子：“*Vikālabhojanaṃ , mahārāja , lokassa anavajjaṃ , taṃ jinasāsane vajjaṃ*”（大王，非时食在世间无罪，在胜者的教中是罪）。{{para|id=152-1399|title=milindapañhapāḷi 1399|style=reference}}
+《弥兰陀问经》（milindapañhapāḷi）以非时食为[[paṇṇattivajja]]的例子：“*Vikālabhojanaṃ , mahārāja , lokassa anavajjaṃ , taṃ jinasāsane vajjaṃ*”（大王，非时食在世间无罪，在胜者的教中是罪）。{{para|id=152-1399|title=milindapañhapāḷi 1399|style=reference}}
 
 律藏与注释的学处标题有：《经分别》的“*Vikālabhojanasikkhāpadaṃ niṭṭhitaṃ sattamaṃ*”（非时食学处第七完）{{para|id=214-824|title=vinayapitaka 824|style=reference}}{{para|id=214-813|title=vinayapitaka 813|style=reference}}，巴帝摩卡的比库部分{{para|id=207-218|title=pātimokkhapāḷi 218|style=reference}}与比库尼部分{{para|id=207-921|title=pātimokkhapāḷi 921|style=reference}}，《一切善见》{{para|id=139-430|title=samantapāsādikā 430|style=reference}}{{para|id=139-401|title=samantapāsādikā 401|style=reference}}、《度疑》{{para|id=207-1757|title=kaṅkhāvitaraṇī 1757|style=reference}}{{para|id=207-1754|title=kaṅkhāvitaraṇī 1754|style=reference}}、《精义明灯》{{para|id=206-287|title=sāratthadīpanī-ṭīkā 287|style=reference}}{{para|id=206-283|title=sāratthadīpanī-ṭīkā 283|style=reference}}、《金刚觉复注》{{para|id=209-1171|title=vajirabuddhi-ṭīkā 1171|style=reference}}{{para|id=209-1160|title=vajirabuddhi-ṭīkā 1160|style=reference}}、《除疑》{{para|id=210-1392|title=vimativinodanī-ṭīkā 1392|style=reference}}{{para|id=210-1387|title=vimativinodanī-ṭīkā 1387|style=reference}}、《度疑古复注》{{para|id=212-403|title=kaṅkhāvitaraṇī 403|style=reference}}{{para|id=212-401|title=kaṅkhāvitaraṇī 401|style=reference}}{{para|id=212-1658|title=kaṅkhāvitaraṇī 1658|style=reference}}{{para|id=212-1655|title=kaṅkhāvitaraṇī 1655|style=reference}}与《波逸提等文法解》{{para|id=202-306|title=pācityādiyojanā 306|style=reference}}的各章题。
 
@@ -70,9 +70,9 @@ vikālabhojana 由 vikāla（非时）与 bhojana（食、进食）组成，是�
 
 《增支部·晚食经》（Ussūrabhattasutta）说晚食之家的过患之一是：“*ye te samaṇabrāhmaṇā ekabhattikā rattūparatā viratā vikālabhojanā , te na kālena paṭipūjenti*”（对一食、离夜食、离非时食的沙门婆罗门，不能按时供养）{{para|id=88-1472|title=pañcakanipātapāḷi 1472|style=reference}}；准时用食之家则能按时供养。{{para|id=88-1473|title=pañcakanipātapāḷi 1473|style=reference}}
 
-律藏《药犍度》记载鸡尼耶（[[keṇiya]]）结发外道想：古代婆罗门仙人“*rattūparatā viratā vikālabhojanā , te evarūpāni pānāni sādiyiṃsu . Samaṇopi gotamo rattūparato virato vikālabhojanā , arahati samaṇopi gotamo evarūpāni pānāni sādiyitun*”（离夜食、离非时食，接受过这样的饮料；沙门乔达摩也离夜食、离非时食，沙门乔达摩也可以接受这样的饮料），于是备了饮料送去。{{para|id=215-1756|title=vinayapitaka 1756|style=reference}}《经集义注》与《中部义注》说他想到“*vikālabhojanā viratānampi pānakaṃ kappatī*”（饮料对离非时食者也是可以的）。{{para|id=125-1910|title=suttanipāta-aṭṭhakathā 1910|style=reference}}{{para|id=131-1170|title=papañcasūdanī 1170|style=reference}}《味流》（Rasavāhinī）记载一位商人傍晚请佛受食，佛陀说“*vikālabhojanā paṭiviratā tathāgatā*”（如来是离非时食的），并说如来在非时可饮八种饮料。{{para|id=36-593|title=rasavāhinī 593|style=reference}}
+律藏《药犍度》记载[[keṇiya]]结发外道想：古代婆罗门仙人“*rattūparatā viratā vikālabhojanā , te evarūpāni pānāni sādiyiṃsu . Samaṇopi gotamo rattūparato virato vikālabhojanā , arahati samaṇopi gotamo evarūpāni pānāni sādiyitun*”（离夜食、离非时食，接受过这样的饮料；沙门乔达摩也离夜食、离非时食，沙门乔达摩也可以接受这样的饮料），于是备了饮料送去。{{para|id=215-1756|title=vinayapitaka 1756|style=reference}}《经集义注》与《中部义注》说他想到“*vikālabhojanā viratānampi pānakaṃ kappatī*”（饮料对离非时食者也是可以的）。{{para|id=125-1910|title=suttanipāta-aṭṭhakathā 1910|style=reference}}{{para|id=131-1170|title=papañcasūdanī 1170|style=reference}}《味流》（Rasavāhinī）记载一位商人傍晚请佛受食，佛陀说“*vikālabhojanā paṭiviratā tathāgatā*”（如来是离非时食的），并说如来在非时可饮八种饮料。{{para|id=36-593|title=rasavāhinī 593|style=reference}}
 
-《经集义注》说难德母（[[nandamātā]]）近事女“*niccaṃ vikālabhojanā paṭiviratā*”（经常离非时食）。{{para|id=125-1639|title=suttanipāta-aṭṭhakathā 1639|style=reference}}《增支部·嘎韦西经》中，嘎韦西（[[gavesī@居士名]]）近事对五百近事说：“*ajjatagge maṃ āyasmanto ekabhattikaṃ dhāretha rattūparataṃ virataṃ vikālabhojanā*”（诸位，从今天起，请记住我是一食者、离夜食、离非时食者）。{{para|id=88-1245|title=pañcakanipātapāḷi 1245|style=reference}}
+《经集义注》说[[nandamātā]]近事女“*niccaṃ vikālabhojanā paṭiviratā*”（经常离非时食）。{{para|id=125-1639|title=suttanipāta-aṭṭhakathā 1639|style=reference}}《增支部·嘎韦西经》中，[[gavesī@居士名]]近事对五百近事说：“*ajjatagge maṃ āyasmanto ekabhattikaṃ dhāretha rattūparataṃ virataṃ vikālabhojanā*”（诸位，从今天起，请记住我是一食者、离夜食、离非时食者）。{{para|id=88-1245|title=pañcakanipātapāḷi 1245|style=reference}}
 
 ## 伍波萨他的一支
 

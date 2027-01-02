@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪定（micchāsamādhi）是与正定（[[sammāsamādhi]]）相对的不善之定，在八邪性、十邪性中居第八位。《正法明（无碍解道义注，Saddhammappakāsinī）》说：“*Micchāsamādhīti akusalasamādhi*”（邪定，即不善之定）。{{para|id=120-497|title=paṭisambhidāmagga-aṭṭhakathā 497|style=reference}}
+邪定（micchāsamādhi）是与[[sammāsamādhi]]相对的不善之定，在八邪性、十邪性中居第八位。《正法明（无碍解道义注，Saddhammappakāsinī）》说：“*Micchāsamādhīti akusalasamādhi*”（邪定，即不善之定）。{{para|id=120-497|title=paṭisambhidāmagga-aṭṭhakathā 497|style=reference}}
 
 {{toc}}
 
@@ -28,7 +28,7 @@ micchāsamādhi 由 micchā（邪、错误）与 samādhi（定）组成。《�
 
 ## 八邪性与十邪性
 
-《分别论》列八邪性：“*Tattha katame aṭṭha micchattā? Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi – ime aṭṭha micchattā*”（其中，什么是八邪性？邪见、邪思惟、邪语、邪业、邪命、邪精进、邪念、邪定——这是八邪性）{{para|id=74-3013|title=vibhaṅgapāḷi 3013|style=reference}}；十邪性再加邪智（[[micchāñāṇa]]）与邪解脱（[[micchāvimutti]]）。{{para|id=74-3052|title=vibhaṅgapāḷi 3052|style=reference}}《增支部·十集》亦列十邪性{{para|id=82-1158|title=dasakanipātapāḷi 1158|style=reference}}。《清净道论》说：“*Micchattāti micchāpavattanato micchādiṭṭhi … micchāsamādhīti ime aṭṭha dhammā. Micchāvimuttimicchāñāṇehi vā saddhiṃ dasa*”（邪性：因邪曲地转起，即邪见……邪定这八法；或连同邪解脱、邪智为十）。{{para|id=65-1950|title=visuddhimagga 1950|style=reference}}
+《分别论》列八邪性：“*Tattha katame aṭṭha micchattā? Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi – ime aṭṭha micchattā*”（其中，什么是八邪性？邪见、邪思惟、邪语、邪业、邪命、邪精进、邪念、邪定——这是八邪性）{{para|id=74-3013|title=vibhaṅgapāḷi 3013|style=reference}}；十邪性再加[[micchāñāṇa]]与[[micchāvimutti]]。{{para|id=74-3052|title=vibhaṅgapāḷi 3052|style=reference}}《增支部·十集》亦列十邪性{{para|id=82-1158|title=dasakanipātapāḷi 1158|style=reference}}。《清净道论》说：“*Micchattāti micchāpavattanato micchādiṭṭhi … micchāsamādhīti ime aṭṭha dhammā. Micchāvimuttimicchāñāṇehi vā saddhiṃ dasa*”（邪性：因邪曲地转起，即邪见……邪定这八法；或连同邪解脱、邪智为十）。{{para|id=65-1950|title=visuddhimagga 1950|style=reference}}
 
 《分别论》又以这八支为“邪道”（kummagga）：“*Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi – ayaṃ vuccati ‘kummaggo’*”（邪见……邪定——这称为“邪道”）。{{para|id=74-2858|title=vibhaṅgapāḷi 2858|style=reference}}
 
@@ -38,9 +38,9 @@ micchāsamādhi 由 micchā（邪、错误）与 samādhi（定）组成。《�
 
 《增支部·种子经（Bījasutta）》说具足邪定等的人，其身语意业、思、愿都导向苦：“*sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṃvattanti. Taṃ kissa hetu? Diṭṭhi hissa, bhikkhave, pāpikā*”（这一切法都导向不可爱、不可喜、不可意、无益与苦。为什么？诸比库，因为他的见是恶的）{{para|id=82-976|title=dasakanipātapāḷi 976|style=reference}}，如苦楝等苦种子种在湿地上，所吸取的地味水味都成为苦味。{{para|id=82-977|title=dasakanipātapāḷi 977|style=reference}}《第一退还经（Paṭhamapaccorohaṇīsutta）》说：“*Micchāsamādhissa kho pāpako vipāko – diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāsamādhiṃ pajahati; micchāsamādhimhā paccorohati*”（邪定在现法与来世都有恶的果报。他如此省察后舍断邪定，从邪定退还）{{para|id=82-1124|title=dasakanipātapāḷi 1124|style=reference}}；《第二退还经（Dutiyapaccorohaṇīsutta）》称之为圣者的退还。{{para|id=82-1129|title=dasakanipātapāḷi 1129|style=reference}}《论事》在《重复缘论（Āsevanapaccayakathā）》中引经文“*micchāsamādhi, bhikkhave, āsevito bhāvito … pe … pettivisayasaṃvattaniko*”（诸比库，邪定被习行、修习……导向饿鬼界），论证重复缘的存在。{{para|id=77-3403|title=kathāvatthupāḷi 3403|style=reference}}
 
-《相应部·第一给孤独经（Paṭhamaanāthapiṇḍikasutta）》中，沙利子（[[sāriputta]]）对病中的给孤独长者（[[anāthapiṇḍika]]）说：“*Yathārūpena kho, gahapati, micchāsamādhinā samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpo te micchāsamādhi natthi. Atthi ca kho te, gahapati, sammāsamādhi*”（居士，未闻法的凡夫具足那样的邪定，身坏死后生于苦界、恶趣、堕处、地狱；你没有那样的邪定。居士，你有正定）。{{para|id=171-2194|title=saṃyuttanikāyapāḷi 2194|style=reference}}
+《相应部·第一给孤独经（Paṭhamaanāthapiṇḍikasutta）》中，[[sāriputta]]对病中的[[anāthapiṇḍika]]说：“*Yathārūpena kho, gahapati, micchāsamādhinā samannāgato assutavā puthujjano kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati, tathārūpo te micchāsamādhi natthi. Atthi ca kho te, gahapati, sammāsamādhi*”（居士，未闻法的凡夫具足那样的邪定，身坏死后生于苦界、恶趣、堕处、地狱；你没有那样的邪定。居士，你有正定）。{{para|id=171-2194|title=saṃyuttanikāyapāḷi 2194|style=reference}}
 
-经中又以邪定说人与供养。《增支部·四集》说更劣于不善士的人，是自己有邪定，又劝他人入邪定：“*attanā ca micchāsamādhi hoti, parañca micchāsamādhimhi samādapeti*”（自己是邪定者，又劝导他人入邪定）。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部》说：“*micchāsamādhino micchāsamādhīhi saddhiṃ saṃsandanti samenti*”（邪定者与邪定者相投相合）。{{para|id=168-814|title=saṃyuttanikāyapāḷi 814|style=reference}}《十支经》所说相同。{{para|id=168-816|title=saṃyuttanikāyapāḷi 816|style=reference}}《长部·弊宿经（Pāyāsisutta）》中，鸠摩罗迦叶（Kumārakassapa）对弊宿（[[pāyāsi]]）说，受供者是邪见……邪定者的祭祀，不会有大果报：“*paṭiggāhakā ca honti micchādiṭṭhī micchāsaṅkappā micchāvācā micchākammantā micchāājīvā micchāvāyāmā micchāsatī micchāsamādhī, evarūpo kho, rājañña, yañño na mahapphalo hoti*”（受供者是邪见……邪定者，王族啊，这样的祭祀不会有大果报）。{{para|id=94-1545|title=dīghanikāyapāḷi 1545|style=reference}}《结集问答》在中部部分引《浮弥经（Bhūmijasutta）》：邪见……邪定的沙门婆罗门“*abhabbā phalassa adhigamāyā*”（不能获得果）。{{para|id=40-642|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 642|style=reference}}
+经中又以邪定说人与供养。《增支部·四集》说更劣于不善士的人，是自己有邪定，又劝他人入邪定：“*attanā ca micchāsamādhi hoti, parañca micchāsamādhimhi samādapeti*”（自己是邪定者，又劝导他人入邪定）。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}《相应部》说：“*micchāsamādhino micchāsamādhīhi saddhiṃ saṃsandanti samenti*”（邪定者与邪定者相投相合）。{{para|id=168-814|title=saṃyuttanikāyapāḷi 814|style=reference}}《十支经》所说相同。{{para|id=168-816|title=saṃyuttanikāyapāḷi 816|style=reference}}《长部·弊宿经（Pāyāsisutta）》中，鸠摩罗迦叶（Kumārakassapa）对[[pāyāsi]]说，受供者是邪见……邪定者的祭祀，不会有大果报：“*paṭiggāhakā ca honti micchādiṭṭhī micchāsaṅkappā micchāvācā micchākammantā micchāājīvā micchāvāyāmā micchāsatī micchāsamādhī, evarūpo kho, rājañña, yañño na mahapphalo hoti*”（受供者是邪见……邪定者，王族啊，这样的祭祀不会有大果报）。{{para|id=94-1545|title=dīghanikāyapāḷi 1545|style=reference}}《结集问答》在中部部分引《浮弥经（Bhūmijasutta）》：邪见……邪定的沙门婆罗门“*abhabbā phalassa adhigamāyā*”（不能获得果）。{{para|id=40-642|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 642|style=reference}}
 
 ## 法与非法
 

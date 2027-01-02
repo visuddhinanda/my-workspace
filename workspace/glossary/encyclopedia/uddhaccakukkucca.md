@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-掉举恶作（uddhaccakukkucca）是五盖（[[nīvaraṇa]]）中的第四盖，由掉举（[[uddhacca]]）与恶作（[[kukkucca@五盖]]）二法合成。《分别论》说：“*‘‘ Uddhaccakukkuccaṃ pahāyā ’’ ti atthi uddhaccaṃ , atthi kukkuccaṃ*”（“舍断掉举恶作”：有掉举，有恶作）。{{para|id=74-1696|title=vibhaṅgapāḷi 1696|style=reference}}
+掉举恶作（uddhaccakukkucca）是五[[nīvaraṇa]]中的第四盖，由[[uddhacca]]与[[kukkucca@五盖]]二法合成。《分别论》说：“*‘‘ Uddhaccakukkuccaṃ pahāyā ’’ ti atthi uddhaccaṃ , atthi kukkuccaṃ*”（“舍断掉举恶作”：有掉举，有恶作）。{{para|id=74-1696|title=vibhaṅgapāḷi 1696|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 断除
 
-**六法。** 注释书说：“*Apica cha dhammā uddhaccakukkuccassa pahānāya saṃvattanti – bahussutatā , paripucchakatā , vinaye pakataññutā , vuḍḍhasevitā , kalyāṇamittatā , sappāyakathāti*”（此外，六法导向掉举恶作的断除：多闻、多问、通晓律、亲近长老、善友、适宜的谈话）{{para|id=97-1310|title=vibhaṅga-aṭṭhakathā 1310|style=reference}}；无论学习一部或几部尼柯耶，多问如法不如法，熟悉律的制定，亲近年长的长老，与伍巴离（[[upāli]]）长老那样的持律者为善友，以及在坐卧等时谈论如法不如法之事，都能断除掉举恶作。{{para|id=97-1310|title=vibhaṅga-aṭṭhakathā 1310|style=reference}}《增支部义注》{{para|id=99-214|title=manorathapūraṇī 214|style=reference}}、《长部义注》{{para|id=104-1566|title=sumaṅgalavilāsinī 1566|style=reference}}、《中部义注》{{para|id=130-1371|title=papañcasūdanī 1371|style=reference}}、《如是语义注》{{para|id=124-1684|title=itivuttaka-aṭṭhakathā 1684|style=reference}}与《相应部义注》{{para|id=137-266|title=sāratthappakāsinī 266|style=reference}}所说全同。
+**六法。** 注释书说：“*Apica cha dhammā uddhaccakukkuccassa pahānāya saṃvattanti – bahussutatā , paripucchakatā , vinaye pakataññutā , vuḍḍhasevitā , kalyāṇamittatā , sappāyakathāti*”（此外，六法导向掉举恶作的断除：多闻、多问、通晓律、亲近长老、善友、适宜的谈话）{{para|id=97-1310|title=vibhaṅga-aṭṭhakathā 1310|style=reference}}；无论学习一部或几部尼柯耶，多问如法不如法，熟悉律的制定，亲近年长的长老，与[[upāli]]长老那样的持律者为善友，以及在坐卧等时谈论如法不如法之事，都能断除掉举恶作。{{para|id=97-1310|title=vibhaṅga-aṭṭhakathā 1310|style=reference}}《增支部义注》{{para|id=99-214|title=manorathapūraṇī 214|style=reference}}、《长部义注》{{para|id=104-1566|title=sumaṅgalavilāsinī 1566|style=reference}}、《中部义注》{{para|id=130-1371|title=papañcasūdanī 1371|style=reference}}、《如是语义注》{{para|id=124-1684|title=itivuttaka-aṭṭhakathā 1684|style=reference}}与《相应部义注》{{para|id=137-266|title=sāratthappakāsinī 266|style=reference}}所说全同。
 
 复注解释为何这六法有效：“*Bahussutassa ganthato ca atthato ca atthādīni vicinantassa cetaso vikkhepo na hoti*”（多闻者从文句与意义上审察义等，心不散乱），依法行事、适当处理，也就不会对已作未作之事忧恼，所以“*bāhusaccenapi uddhaccakukkuccaṃ pahīyatī*”（以多闻也能断除掉举恶作）。{{para|id=173-669|title=mūlaṭīkā 669|style=reference}}《增支部·一集复注》{{para|id=181-368|title=ekakanipāta-ṭīkā 368|style=reference}}、《长部复注》{{para|id=186-1336|title=līnatthappakāsanā 1336|style=reference}}、《中部复注》{{para|id=192-1209|title=līnatthappakāsanā 1209|style=reference}}与《相应部复注》{{para|id=199-261|title=līnatthappakāsanā 261|style=reference}}所说相同，后三者并说：“*Vikkhepo ca pabbajitānaṃ yebhuyyena kukkuccahetuko hotīti*”（出家人的散乱多半以恶作为因），所以以律的方式说明多问等。{{para|id=186-1336|title=līnatthappakāsanā 1336|style=reference}}
 

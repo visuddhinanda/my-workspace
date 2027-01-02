@@ -1,7 +1,7 @@
 ---
 word: sanidassanasappaṭigha
 meaning: 可见有对
-summary: 可见有对（sanidassanasappaṭigha）是阿毗达摩“可见三法”（sanidassanattika）的第一项，与不可见有对（[[anidassanasappaṭigha]]）、不可见无对（[[anidassanaappaṭigha]]）并列，意为既可见、又有撞击性。《法集论》只以色处（[[rūpāyatana]]）界定它；《长部·合诵经》以此三分色法。注释书解释：“可见”即是眼识的境界，“有对”即是相互撞击；复注说色处本身就是“可见性”，之所以说“与可见俱”，是为了把它与其他法区别开来。《界论》说它为一蕴、一处、一界所摄；《分别论》说十八界中只有色界是可见有对；《发趣论》以可见三法推演诸缘，注释书说没有可见有对的因。
+summary: 可见有对（sanidassanasappaṭigha）是阿毗达摩“可见三法”（sanidassanattika）的第一项，与[[anidassanasappaṭigha]]、[[anidassanaappaṭigha]]并列，意为既可见、又有撞击性。《法集论》只以[[rūpāyatana]]界定它；《长部·合诵经》以此三分色法。注释书解释：“可见”即是眼识的境界，“有对”即是相互撞击；复注说色处本身就是“可见性”，之所以说“与可见俱”，是为了把它与其他法区别开来。《界论》说它为一蕴、一处、一界所摄；《分别论》说十八界中只有色界是可见有对；《发趣论》以可见三法推演诸缘，注释书说没有可见有对的因。
 quality: draft
 content_type: markdown-e2
 ---

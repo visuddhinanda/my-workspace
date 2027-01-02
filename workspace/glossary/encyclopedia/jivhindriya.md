@@ -38,7 +38,7 @@ jivhindriya 由 jivhā（舌）与 indriya（根）组成。《无碍解道义�
 
 ### 五根的依归与依止
 
-《中部·大智得经》（Mahāvedallasutta）中，被问到五根各有不同境界、不互相领受，以什么为依归，答道：“*Imesaṃ kho, āvuso, pañcannaṃ indriyānaṃ nānāvisayānaṃ nānāgocarānaṃ, na aññamaññassa gocaravisayaṃ paccanubhontānaṃ, mano paṭisaraṇaṃ, mano ca nesaṃ gocaravisayaṃ paccanubhotī*”（朋友，这五根境界不同、行处不同，不互相领受彼此的行处境界，意是它们的依归，意领受它们的行处境界）。{{para|id=164-1530|title=majjhimanikāyapāḷi 1530|style=reference}}{{para|id=164-1531|title=majjhimanikāyapāḷi 1531|style=reference}}又问五根依何而住，答：“*Imāni kho, āvuso, pañcindriyāni āyuṃ paṭicca tiṭṭhantī*”（朋友，这五根依寿命而住）。{{para|id=164-1532|title=majjhimanikāyapāḷi 1532|style=reference}}{{para|id=164-1533|title=majjhimanikāyapāḷi 1533|style=reference}}《相应部·温那巴婆罗门经》（Uṇṇābhabrāhmaṇasutta）中，佛陀对婆罗门温那巴（[[uṇṇābha]]）的回答相同。{{para|id=171-1309|title=saṃyuttanikāyapāḷi 1309|style=reference}}{{para|id=171-1310|title=saṃyuttanikāyapāḷi 1310|style=reference}}
+《中部·大智得经》（Mahāvedallasutta）中，被问到五根各有不同境界、不互相领受，以什么为依归，答道：“*Imesaṃ kho, āvuso, pañcannaṃ indriyānaṃ nānāvisayānaṃ nānāgocarānaṃ, na aññamaññassa gocaravisayaṃ paccanubhontānaṃ, mano paṭisaraṇaṃ, mano ca nesaṃ gocaravisayaṃ paccanubhotī*”（朋友，这五根境界不同、行处不同，不互相领受彼此的行处境界，意是它们的依归，意领受它们的行处境界）。{{para|id=164-1530|title=majjhimanikāyapāḷi 1530|style=reference}}{{para|id=164-1531|title=majjhimanikāyapāḷi 1531|style=reference}}又问五根依何而住，答：“*Imāni kho, āvuso, pañcindriyāni āyuṃ paṭicca tiṭṭhantī*”（朋友，这五根依寿命而住）。{{para|id=164-1532|title=majjhimanikāyapāḷi 1532|style=reference}}{{para|id=164-1533|title=majjhimanikāyapāḷi 1533|style=reference}}《相应部·温那巴婆罗门经》（Uṇṇābhabrāhmaṇasutta）中，佛陀对婆罗门[[uṇṇābha]]的回答相同。{{para|id=171-1309|title=saṃyuttanikāyapāḷi 1309|style=reference}}{{para|id=171-1310|title=saṃyuttanikāyapāḷi 1310|style=reference}}
 
 ### 守护与观察
 

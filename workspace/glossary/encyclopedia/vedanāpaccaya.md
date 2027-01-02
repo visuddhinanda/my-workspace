@@ -1,7 +1,7 @@
 ---
 word: vedanāpaccaya
 meaning: 受缘
-summary: 受缘（vedanāpaccaya）意为“以受（[[vedanā]]）为缘”，通常以从格 vedanāpaccayā 出现，构成缘起支“受缘爱”（vedanāpaccayā taṇhā）。《分别论》经分别说受缘的爱是色爱乃至法爱六种；论分别以“贪、染、随顺……心的染着”界定一心刹那中的受缘爱，而在忧俱心、疑俱心、掉举俱心、善心、无记心中，紧接受之后的一支分别换成受缘瞋恚、受缘疑、受缘掉举、受缘净信、受缘胜解等。《清净道论》偈说三种受都以亲依止缘的方式作爱之缘，但“受缘爱”只在有随眠时成立，所以对已完成梵行的婆罗门，受不生爱。经中以眼与色缘生眼识至“受缘爱”说苦与世间的集，《经集》说一切苦都以受为缘而生。
+summary: 受缘（vedanāpaccaya）意为“以[[vedanā]]为缘”，通常以从格 vedanāpaccayā 出现，构成缘起支“受缘爱”（vedanāpaccayā taṇhā）。《分别论》经分别说受缘的爱是色爱乃至法爱六种；论分别以“贪、染、随顺……心的染着”界定一心刹那中的受缘爱，而在忧俱心、疑俱心、掉举俱心、善心、无记心中，紧接受之后的一支分别换成受缘瞋恚、受缘疑、受缘掉举、受缘净信、受缘胜解等。《清净道论》偈说三种受都以亲依止缘的方式作爱之缘，但“受缘爱”只在有随眠时成立，所以对已完成梵行的婆罗门，受不生爱。经中以眼与色缘生眼识至“受缘爱”说苦与世间的集，《经集》说一切苦都以受为缘而生。
 quality: draft
 content_type: markdown-e2
 ---
@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词义
 
-vedanāpaccayā 意为“以受为缘”，所接的果在缘起中是爱（[[taṇhā]]）。[[vibhaṅgapāḷi]]的《缘相分别》经分别说：“*Tattha katamā vedanāpaccayā taṇhā? Rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā – ayaṃ vuccati ‘vedanāpaccayā taṇhā’*”（其中，什么是受缘爱？色爱、声爱、香爱、味爱、触爱、法爱——这称为“受缘爱”）。{{para|id=74-917|title=vibhaṅgapāḷi 917|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释这是依所缘命名，就像依父亲之名称“长者之子、婆罗门之子”：“*Imasmiñhi vedanāpaccayā taṇhāniddese … imā rūpataṇhā … pe … dhammataṇhāti ārammaṇato nāmavasena cha taṇhā dīpitā*”（在这“受缘爱”的解说中……色爱……法爱，这六种爱是依所缘之名而显示的）。{{para|id=97-888|title=vibhaṅga-aṭṭhakathā 888|style=reference}}
+vedanāpaccayā 意为“以受为缘”，所接的果在缘起中是[[taṇhā]]。[[vibhaṅgapāḷi]]的《缘相分别》经分别说：“*Tattha katamā vedanāpaccayā taṇhā? Rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā – ayaṃ vuccati ‘vedanāpaccayā taṇhā’*”（其中，什么是受缘爱？色爱、声爱、香爱、味爱、触爱、法爱——这称为“受缘爱”）。{{para|id=74-917|title=vibhaṅgapāḷi 917|style=reference}}[[vibhaṅgaaṭṭhakathā]]解释这是依所缘命名，就像依父亲之名称“长者之子、婆罗门之子”：“*Imasmiñhi vedanāpaccayā taṇhāniddese … imā rūpataṇhā … pe … dhammataṇhāti ārammaṇato nāmavasena cha taṇhā dīpitā*”（在这“受缘爱”的解说中……色爱……法爱，这六种爱是依所缘之名而显示的）。{{para|id=97-888|title=vibhaṅga-aṭṭhakathā 888|style=reference}}
 
 [[anuṭīkā]]说“只以受为缘”中的“只”字：“*Vedanāpaccayā evāti ayaṃ niyamo niyamantaranivattanaparo*”（“只以受为缘”，这一限定是为了排除另一种限定），并不是说爱没有别的缘。{{para|id=173-1623|title=anuṭīkā 1623|style=reference}}[[suttanipātaaṭṭhakathā]]在一处把“受缘”解作“*kammasampayuttavedanāpaccayā*”（以与业相应的受为缘）。{{para|id=125-2155|title=suttanipāta-aṭṭhakathā 2155|style=reference}}
 

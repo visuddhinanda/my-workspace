@@ -1,12 +1,12 @@
 ---
 word: nevācayagāmināpacayagāmi
 meaning: 非趣积集非趣灭散
-summary: 非趣积集非趣灭散（nevācayagāmināpacayagāmi，复数 nevācayagāmināpacayagāmino，[[dhammasaṅgaṇīpāḷi]]又作 neva ācayagāmi na apacayagāmino）是阿毗达摩论母“趣积集三法”的第三项，与趣积集（[[ācayagāmī]]）、趣灭散（[[apacayagāmī]]）相对。注释书说此项是以否定前两项而立的。[[dhammasaṅgaṇīpāḷi]]界定为四地的异熟、三地的唯作无记、色与涅槃。[[vibhaṅgapāḷi]]判定十根属此，已知根等则或属此、或属他项。[[paṭṭhānapāḷi]]以此三法为题逐缘分析，例如阿拉汉省察果与涅槃，是非趣积集非趣灭散法以所缘缘为同类法之缘。
+summary: 非趣积集非趣灭散（nevācayagāmināpacayagāmi，复数 nevācayagāmināpacayagāmino，[[dhammasaṅgaṇīpāḷi]]又作 neva ācayagāmi na apacayagāmino）是阿毗达摩论母“趣积集三法”的第三项，与[[ācayagāmī]]、[[apacayagāmī]]相对。注释书说此项是以否定前两项而立的。[[dhammasaṅgaṇīpāḷi]]界定为四地的异熟、三地的唯作无记、色与涅槃。[[vibhaṅgapāḷi]]判定十根属此，已知根等则或属此、或属他项。[[paṭṭhānapāḷi]]以此三法为题逐缘分析，例如阿拉汉省察果与涅槃，是非趣积集非趣灭散法以所缘缘为同类法之缘。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-非趣积集非趣灭散（nevācayagāmināpacayagāmi）意为“既不趋向积集、也不趋向灭散的”，是论母三法中以“积集—灭散”为标准划分诸法的第三项。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}世间的善与不善名趣积集（[[ācayagāmī]]），四道名趣灭散（[[apacayagāmī]]），其余的异熟、果、唯作、色与涅槃都属此项。{{para|id=180-1559|title=mohavicchedanī 1559|style=reference}}
+非趣积集非趣灭散（nevācayagāmināpacayagāmi）意为“既不趋向积集、也不趋向灭散的”，是论母三法中以“积集—灭散”为标准划分诸法的第三项。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}世间的善与不善名[[ācayagāmī]]，四道名[[apacayagāmī]]，其余的异熟、果、唯作、色与涅槃都属此项。{{para|id=180-1559|title=mohavicchedanī 1559|style=reference}}
 
 {{toc}}
 

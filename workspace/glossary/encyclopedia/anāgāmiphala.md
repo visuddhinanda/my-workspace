@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-不来果（anāgāmiphala）是四沙门果（[[sāmaññaphala]]）中的第三果，即不来者（[[anāgāmī]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=120-442|title=paṭisambhidāmagga-aṭṭhakathā 442|style=reference}}
+不来果（anāgāmiphala）是四[[sāmaññaphala]]中的第三果，即[[anāgāmī]]所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=120-442|title=paṭisambhidāmagga-aṭṭhakathā 442|style=reference}}
 
 {{toc}}
 
@@ -60,7 +60,7 @@ channels:
 
 注释书记载了多位证得不来果的人。[[dhammapadaaṭṭhakathā]]记一位长老得不来果后，认为“*anāgāmiphalaṃ nāma gahaṭṭhāpi pāpuṇanti*”（不来果连在家人也能证得），羞于告诉弟子，未说就去世，生于[[suddhāvāsa]]，佛陀告诉弟子他已得不来果。{{para|id=122-3189|title=dhammapada-aṭṭhakathā 3189|style=reference}}
 
-[[therīgāthāaṭṭhakathā]]在法授尼（[[dhammadinnā]]）的偈颂注中引其所说：“*Anāgāmiphalaṃ patto, sāmiko me subuddhimā*”（我那极有智慧的丈夫，已证得不来果）。{{para|id=106-199|title=therīgāthā-aṭṭhakathā 199|style=reference}}
+[[therīgāthāaṭṭhakathā]]在[[dhammadinnā]]的偈颂注中引其所说：“*Anāgāmiphalaṃ patto, sāmiko me subuddhimā*”（我那极有智慧的丈夫，已证得不来果）。{{para|id=106-199|title=therīgāthā-aṭṭhakathā 199|style=reference}}
 
 [[sāratthadīpanīṭīkā]]解释《罗睺罗事》（Rāhulavatthu）时说，国王听了《大护法本生》（Mahādhammapālajātaka）后：“*Taṃ sutvā rājā anāgāmiphale patiṭṭhahi*”（国王听了之后，住立于不来果）。{{para|id=206-1237|title=sāratthadīpanī-ṭīkā 1237|style=reference}}
 

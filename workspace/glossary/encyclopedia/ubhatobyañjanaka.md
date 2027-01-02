@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-双性人（ubhatobyañjanaka）指兼具女相（[[itthinimitta]]）与男相（[[purisanimitta]]）两种性征的人。律藏《大品·大犍度》的《双性人事（Ubhatobyañjanakavatthu）》记载：“*Tena kho pana samayena aññataro ubhatobyañjanako bhikkhūsu pabbajito hoti . So karotipi kārāpetipi . Bhagavato etamatthaṃ ārocesuṃ . Ubhatobyañjanako , bhikkhave , anupasampanno na upasampādetabbo , upasampanno nāsetabboti*”（那时，有一位双性人在比库中出家，他既作也令作。〔比库们〕把此事告诉世尊。“诸比库，双性人未受达上的不应授予达上，已受达上的应予灭摈。”）。{{para|id=215-634|title=vinayapitaka 634|style=reference}}
+双性人（ubhatobyañjanaka）指兼具[[itthinimitta]]与[[purisanimitta]]两种性征的人。律藏《大品·大犍度》的《双性人事（Ubhatobyañjanakavatthu）》记载：“*Tena kho pana samayena aññataro ubhatobyañjanako bhikkhūsu pabbajito hoti . So karotipi kārāpetipi . Bhagavato etamatthaṃ ārocesuṃ . Ubhatobyañjanako , bhikkhave , anupasampanno na upasampādetabbo , upasampanno nāsetabboti*”（那时，有一位双性人在比库中出家，他既作也令作。〔比库们〕把此事告诉世尊。“诸比库，双性人未受达上的不应授予达上，已受达上的应予灭摈。”）。{{para|id=215-634|title=vinayapitaka 634|style=reference}}
 
 {{toc}}
 

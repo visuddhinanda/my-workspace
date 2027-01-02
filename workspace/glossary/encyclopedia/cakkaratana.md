@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-轮宝（cakkaratana）是转轮王（[[cakkavatti]]）七宝中的第一宝。注释书列举七宝：“*Cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, gahapatiratanaṃ, pariṇāyakaratananti imehi sattahi ratanehi samupetoti sattaratanasamannāgato*”（具足轮宝、象宝、马宝、宝珠、女宝、家主宝、将军宝这七宝，名为具足七宝）。{{para|id=124-352|title=itivuttaka-aṭṭhakathā 352|style=reference}}
+轮宝（cakkaratana）是[[cakkavatti]]七宝中的第一宝。注释书列举七宝：“*Cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, gahapatiratanaṃ, pariṇāyakaratananti imehi sattahi ratanehi samupetoti sattaratanasamannāgato*”（具足轮宝、象宝、马宝、宝珠、女宝、家主宝、将军宝这七宝，名为具足七宝）。{{para|id=124-352|title=itivuttaka-aṭṭhakathā 352|style=reference}}
 
 {{toc}}
 
@@ -26,7 +26,7 @@ cakkaratana 由 cakka（轮）与 ratana（宝）组成。[[sumaṅgalavilāsin�
 
 ## 转轮与征服四方
 
-经中说，王起座，偏袒一肩，“*vāmena hatthena suvaṇṇabhiṅkāraṃ gahetvā dakkhiṇena hatthena cakkaratanaṃ abbhukkiri – ‘pavattatu bhavaṃ cakkaratanaṃ, abhivijinātu bhavaṃ cakkaratanan’ti*”（左手持金瓶，右手向轮宝洒水，说：“愿尊贵的轮宝转动，愿尊贵的轮宝征服。”）轮宝便向东方转去，王与四军随行；东方的敌王前来归顺，王教导他们：“*pāṇo na hantabbo, adinnaṃ na ādātabbaṃ, kāmesu micchā na caritabbā, musā na bhaṇitabbā, majjaṃ na pātabbaṃ*”（不应杀生，不应不与取，不应欲邪行，不应妄语，不应饮酒）。轮宝随后依次没入东海，转向南、西、北方。{{para|id=94-671|title=dīghanikāyapāḷi 671|style=reference}}征服四方之后，轮宝回到都城古沙瓦蒂（[[kusāvatī]]），停在王宫内门前，“*akkhāhataṃ maññe aṭṭhāsi*”（如同轴被钉住一般停住）。{{para|id=94-672|title=dīghanikāyapāḷi 672|style=reference}}《中部·贤愚经（Bālapaṇḍitasutta）》以同样的文句描述转轮王的轮宝。{{para|id=166-758|title=majjhimanikāyapāḷi 758|style=reference}}
+经中说，王起座，偏袒一肩，“*vāmena hatthena suvaṇṇabhiṅkāraṃ gahetvā dakkhiṇena hatthena cakkaratanaṃ abbhukkiri – ‘pavattatu bhavaṃ cakkaratanaṃ, abhivijinātu bhavaṃ cakkaratanan’ti*”（左手持金瓶，右手向轮宝洒水，说：“愿尊贵的轮宝转动，愿尊贵的轮宝征服。”）轮宝便向东方转去，王与四军随行；东方的敌王前来归顺，王教导他们：“*pāṇo na hantabbo, adinnaṃ na ādātabbaṃ, kāmesu micchā na caritabbā, musā na bhaṇitabbā, majjaṃ na pātabbaṃ*”（不应杀生，不应不与取，不应欲邪行，不应妄语，不应饮酒）。轮宝随后依次没入东海，转向南、西、北方。{{para|id=94-671|title=dīghanikāyapāḷi 671|style=reference}}征服四方之后，轮宝回到都城[[kusāvatī]]，停在王宫内门前，“*akkhāhataṃ maññe aṭṭhāsi*”（如同轴被钉住一般停住）。{{para|id=94-672|title=dīghanikāyapāḷi 672|style=reference}}《中部·贤愚经（Bālapaṇḍitasutta）》以同样的文句描述转轮王的轮宝。{{para|id=166-758|title=majjhimanikāyapāḷi 758|style=reference}}
 
 注释书补充许多细节：轮宝在树梢之上、不太高也不太低的空中行进，好让人们采摘花果，地上的人也能认出“这是王，这是副王，这是将军”{{para|id=104-835|title=sumaṅgalavilāsinī 835|style=reference}}；轮宝没入大海时，海水退开一由旬，像墙一样立着，众人随意取七宝。{{para|id=116-845|title=khuddakapāṭha-aṭṭhakathā 845|style=reference}}轮宝回到宫中后，“*cakkaratanobhāsoyeva rattiṃ andhakāraṃ vidhamati*”（单是轮宝的光芒就驱散夜间的黑暗），宫中不须火把、灯烛。{{para|id=132-657|title=papañcasūdanī 657|style=reference}}{{para|id=104-848|title=sumaṅgalavilāsinī 848|style=reference}}
 
@@ -40,15 +40,15 @@ cakkaratana 由 cakka（轮）与 ratana（宝）组成。[[sumaṅgalavilāsin�
 
 ## 轮宝的退隐与圣转轮王义务
 
-《长部·转轮王狮子吼经（Cakkavattisutta）》说，坚辋王（[[daḷhanemi]]）吩咐侍从：看见天轮宝从原位退离，就来告诉他。多年后轮宝果然退离，王对长子说：“*yassa rañño cakkavattissa dibbaṃ cakkaratanaṃ osakkati ṭhānā cavati, na dāni tena raññā ciraṃ jīvitabbaṃ hotīti*”（转轮王的天轮宝若退离原位，那位王就活不久了），于是把国土交给王子，自己出家。{{para|id=95-197|title=dīghanikāyapāḷi 197|style=reference}}
+《长部·转轮王狮子吼经（Cakkavattisutta）》说，[[daḷhanemi]]吩咐侍从：看见天轮宝从原位退离，就来告诉他。多年后轮宝果然退离，王对长子说：“*yassa rañño cakkavattissa dibbaṃ cakkaratanaṃ osakkati ṭhānā cavati, na dāni tena raññā ciraṃ jīvitabbaṃ hotīti*”（转轮王的天轮宝若退离原位，那位王就活不久了），于是把国土交给王子，自己出家。{{para|id=95-197|title=dīghanikāyapāḷi 197|style=reference}}
 
 新王在位时，天轮宝消失，王很不高兴。出家的父王对他说：“*na hi te, tāta, dibbaṃ cakkaratanaṃ pettikaṃ dāyajjaṃ. Iṅgha tvaṃ, tāta, ariye cakkavattivatte vattāhi*”（孩子，天轮宝不是你父亲留下的遗产。来吧，你要奉行圣转轮王义务），奉行之后，在布萨日天轮宝就可能出现。{{para|id=95-199|title=dīghanikāyapāḷi 199|style=reference}}王依教奉行，轮宝果然出现。{{para|id=95-203|title=dīghanikāyapāḷi 203|style=reference}}他随即洒水转轮。{{para|id=95-204|title=dīghanikāyapāḷi 204|style=reference}}经中说，此后第二到第七位转轮王都同样在轮宝退离时把王位交给长子。{{para|id=95-210|title=dīghanikāyapāḷi 210|style=reference}}
 
 ## 其他记载
 
-[[sumaṅgalavilāsinī]]讲述曼达多王（Mandhātā）的故事：王想去天界，便向轮宝洒水，轮宝连同四军升到空中，降在两个天界之间，王独自前往三十三天（[[tāvatiṃsa]]），帝释分给他一半王位。{{para|id=104-286|title=sumaṅgalavilāsinī 286|style=reference}}
+[[sumaṅgalavilāsinī]]讲述曼达多王（Mandhātā）的故事：王想去天界，便向轮宝洒水，轮宝连同四军升到空中，降在两个天界之间，王独自前往[[tāvatiṃsa]]，帝释分给他一半王位。{{para|id=104-286|title=sumaṅgalavilāsinī 286|style=reference}}
 
-《弥兰陀问经》以轮宝比喻佛陀的一切知：“*Yathā, mahārāja, cakkavattī rājā yadā cakkaratanaṃ sarati ‘upetu me cakkaratanan’ti, sarite cakkaratanaṃ upeti, evameva kho, mahārāja, tathāgato āvajjetvā āvajjetvā yadicchakaṃ jānātī*”（大王，正如转轮王何时忆念轮宝，想“愿我的轮宝到来”，忆念时轮宝就来；同样，如来随所转向，就知道他想知道的）。{{para|id=152-719|title=milindapañhapāḷi 719|style=reference}}同书又记载，弥兰陀王（[[milinda]]）问菩萨出家第七天若有天轮宝出现，他会不会回头；那先（[[nāgasena]]）答：那是天神为诱惑而说的妄语，即使出现，菩萨也不会回头。{{para|id=152-1486|title=milindapañhapāḷi 1486|style=reference}}
+《弥兰陀问经》以轮宝比喻佛陀的一切知：“*Yathā, mahārāja, cakkavattī rājā yadā cakkaratanaṃ sarati ‘upetu me cakkaratanan’ti, sarite cakkaratanaṃ upeti, evameva kho, mahārāja, tathāgato āvajjetvā āvajjetvā yadicchakaṃ jānātī*”（大王，正如转轮王何时忆念轮宝，想“愿我的轮宝到来”，忆念时轮宝就来；同样，如来随所转向，就知道他想知道的）。{{para|id=152-719|title=milindapañhapāḷi 719|style=reference}}同书又记载，[[milinda]]问菩萨出家第七天若有天轮宝出现，他会不会回头；[[nāgasena]]答：那是天神为诱惑而说的妄语，即使出现，菩萨也不会回头。{{para|id=152-1486|title=milindapañhapāḷi 1486|style=reference}}
 
 {{ref}}
 

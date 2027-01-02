@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-瞋恚心（byāpannacitta）指心被瞋恚（[[byāpāda]]）败坏的人，是十不善业道中的一项。《中部·萨雷亚经》（[[sāleyyakasutta]]）在说明三种意的不如法行时说：“*Byāpannacitto kho pana hoti paduṭṭhamanasaṅkappo – ‘ ime sattā haññantu vā vajjhantu vā ucchijjantu vā vinassantu vā mā vā ahesun*”（又是心怀瞋恚、意念邪恶的：“愿这些有情被杀，或被缚，或被断，或被灭，或不存在”）。{{para|id=164-1439|title=majjhimanikāyapāḷi 1439|style=reference}}
+瞋恚心（byāpannacitta）指心被[[byāpāda]]败坏的人，是十不善业道中的一项。《中部·萨雷亚经》（[[sāleyyakasutta]]）在说明三种意的不如法行时说：“*Byāpannacitto kho pana hoti paduṭṭhamanasaṅkappo – ‘ ime sattā haññantu vā vajjhantu vā ucchijjantu vā vinassantu vā mā vā ahesun*”（又是心怀瞋恚、意念邪恶的：“愿这些有情被杀，或被缚，或被断，或被灭，或不存在”）。{{para|id=164-1439|title=majjhimanikāyapāḷi 1439|style=reference}}
 
 {{toc}}
 

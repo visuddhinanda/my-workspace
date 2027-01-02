@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-究罗檀头（kūṭadanta）是佛世时摩揭陀国卡努马达村（[[khāṇumata]]）的婆罗门，《长部》（Dīghanikāya）[[kūṭadantasutta]]的主角。《吉祥悦意》（Sumaṅgalavilāsinī）解释：“*Kūṭadantoti tassa brāhmaṇassa nāmaṃ*”（“究罗檀头”是那位婆罗门的名字）。{{para|id=103-1220|title=sumaṅgalavilāsinī 1220|style=reference}}
+究罗檀头（kūṭadanta）是佛世时摩揭陀国[[khāṇumata]]的婆罗门，《长部》（Dīghanikāya）[[kūṭadantasutta]]的主角。《吉祥悦意》（Sumaṅgalavilāsinī）解释：“*Kūṭadantoti tassa brāhmaṇassa nāmaṃ*”（“究罗檀头”是那位婆罗门的名字）。{{para|id=103-1220|title=sumaṅgalavilāsinī 1220|style=reference}}
 
 {{toc}}
 

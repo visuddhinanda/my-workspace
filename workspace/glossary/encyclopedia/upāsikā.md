@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-近事女（upāsikā）是女性在家佛弟子，以皈依三宝成为近事女。与之相对的男性在家弟子是近事男（[[upāsaka]]）。经中常把[[bhikkhu]]、[[bhikkhunī]]、近事男、近事女并称，作为佛陀的四众弟子。
+近事女（upāsikā）是女性在家佛弟子，以皈依三宝成为近事女。与之相对的男性在家弟子是[[upāsaka]]。经中常把[[bhikkhu]]、[[bhikkhunī]]、近事男、近事女并称，作为佛陀的四众弟子。
 
 {{toc}}
 

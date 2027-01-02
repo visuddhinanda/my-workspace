@@ -1,7 +1,7 @@
 ---
 word: upādinnupādāniya
 meaning: 执受取所缘
-summary: 执受取所缘（upādinnupādāniya，论藏原文多作 upādiṇṇupādāniya）是[[abhidhamma]]论母“执受三法”的第一项，与[[anupādinnupādāniya]]、[[anupādinnaanupādāniya]]并列。注释书解释：由带着渴爱与见的业作为果报所执取的，名为执受（[[upādinna]]）；作为取的所缘，名为取所缘（[[upādāniya]]）；两者兼具，即由有漏业所生的色、非色法。《法集论》界定为三界的果报心与心所，以及业所造的色；眼、耳、鼻、舌、身五处，女根、男根、命根等都属此类，一切内色都是执受取所缘。
+summary: 执受取所缘（upādinnupādāniya，论藏原文多作 upādiṇṇupādāniya）是[[abhidhamma]]论母“执受三法”的第一项，与[[anupādinnupādāniya]]、[[anupādinnaanupādāniya]]并列。注释书解释：由带着渴爱与见的业作为果报所执取的，名为[[upādinna]]；作为取的所缘，名为[[upādāniya]]；两者兼具，即由有漏业所生的色、非色法。《法集论》界定为三界的果报心与心所，以及业所造的色；眼、耳、鼻、舌、身五处，女根、男根、命根等都属此类，一切内色都是执受取所缘。
 quality: draft
 content_type: markdown-e2
 ---

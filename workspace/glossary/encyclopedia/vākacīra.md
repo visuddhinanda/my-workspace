@@ -1,7 +1,7 @@
 ---
 word: vākacīra
 meaning: 树皮衣
-summary: 树皮衣（vākacīra）是以树皮等纤维编成的衣，律注一律解释为“苦行者的树皮衣”。经中把它与吉祥草衣（[[kusacīra]]）、木板衣（[[phalakacīra]]）、发毯、兽皮等并列，作为外道裸行者、苦行者所穿的苦行衣。律藏《衣犍度》记载有比库穿树皮衣等来见佛陀，佛陀呵责；注释书把这类衣列为不如法的衣，说比库穿着犯[[thullaccaya]]。另一方面，树皮衣是出家仙人的标准装束：《佛种姓》中，须弥陀智者舍弃有九种过失的布衣，穿上有十二种功德的树皮衣，后来在燃灯佛面前把树皮衣铺在泥地上，让佛陀踏过。《譬喻》与本生故事中的仙人、苦行者也多穿树皮衣。
+summary: 树皮衣（vākacīra）是以树皮等纤维编成的衣，律注一律解释为“苦行者的树皮衣”。经中把它与[[kusacīra]]、[[phalakacīra]]、发毯、兽皮等并列，作为外道裸行者、苦行者所穿的苦行衣。律藏《衣犍度》记载有比库穿树皮衣等来见佛陀，佛陀呵责；注释书把这类衣列为不如法的衣，说比库穿着犯[[thullaccaya]]。另一方面，树皮衣是出家仙人的标准装束：《佛种姓》中，须弥陀智者舍弃有九种过失的布衣，穿上有十二种功德的树皮衣，后来在燃灯佛面前把树皮衣铺在泥地上，让佛陀踏过。《譬喻》与本生故事中的仙人、苦行者也多穿树皮衣。
 quality: draft
 content_type: markdown-e2
 ---
@@ -54,7 +54,7 @@ vākacīra 由 vāka（树皮、纤维）与 cīra（布条、衣）组成。注
 
 《佛种姓》中须弥陀说：“*Dhunanto vākacīrāni, gacchāmi ambare tadā*”（那时我抖着树皮衣，在空中行走）。{{para|id=145-365|title=buddhavaṃsapāḷi 365|style=reference}}《法集论义注》{{para|id=96-342|title=dhammasaṅgaṇī-aṭṭhakathā 342|style=reference}}、《清净人悦》{{para|id=107-141|title=apadāna-aṭṭhakathā 141|style=reference}}、《妙义悦》{{para|id=108-922|title=buddhavaṃsa-aṭṭhakathā 922|style=reference}}与《本生义注》{{para|id=110-140|title=jātaka-aṭṭhakathā 140|style=reference}}都引用此偈；语法书《声论》（[[saddanīti]]）的《词根鬘》{{para|id=16-2204|title=saddanītippakaraṇaṃ (dhātumālā) 2204|style=reference}}与《词释灯（Niruttidīpanī）》也引此偈为例。{{para|id=22-3670|title=niruttidīpanīpāṭha 3670|style=reference}}
 
-燃灯佛（[[dīpaṅkara]]）到来时，须弥陀把树皮衣铺在泥上让佛踏过：“*Kese muñcitvāhaṃ tattha, vākacīrañca cammakaṃ*”（我在那里解开头发，〔铺开〕树皮衣和皮）。{{para|id=145-411|title=buddhavaṃsapāḷi 411|style=reference}}《法集论义注》{{para|id=96-373|title=dhammasaṅgaṇī-aṭṭhakathā 373|style=reference}}、《清净人悦》{{para|id=107-174|title=apadāna-aṭṭhakathā 174|style=reference}}、《妙义悦》{{para|id=108-982|title=buddhavaṃsa-aṭṭhakathā 982|style=reference}}与《本生义注》{{para|id=110-171|title=jātaka-aṭṭhakathā 171|style=reference}}引用此偈。《所行藏义注》（Cariyāpiṭaka-aṭṭhakathā）叙述：须弥陀心想“愿正自觉者与弟子们不要踩在泥里”，“*attano vākacīrañca cammakhaṇḍañca jaṭākalāpañca pasāretvā*”（铺开自己的树皮衣、皮片和发髻）。{{para|id=109-85|title=cariyāpiṭaka-aṭṭhakathā 85|style=reference}}《塔史》（[[thūpavaṃsa]]）也说他“*kese mocetvā ajinajaṭā vākacīrāni kalela pattharitvā*”（解开头发，把羚羊皮、发髻、树皮衣铺在泥上）。{{para|id=53-27|title=thupavaṃsa 27|style=reference}}
+[[dīpaṅkara]]到来时，须弥陀把树皮衣铺在泥上让佛踏过：“*Kese muñcitvāhaṃ tattha, vākacīrañca cammakaṃ*”（我在那里解开头发，〔铺开〕树皮衣和皮）。{{para|id=145-411|title=buddhavaṃsapāḷi 411|style=reference}}《法集论义注》{{para|id=96-373|title=dhammasaṅgaṇī-aṭṭhakathā 373|style=reference}}、《清净人悦》{{para|id=107-174|title=apadāna-aṭṭhakathā 174|style=reference}}、《妙义悦》{{para|id=108-982|title=buddhavaṃsa-aṭṭhakathā 982|style=reference}}与《本生义注》{{para|id=110-171|title=jātaka-aṭṭhakathā 171|style=reference}}引用此偈。《所行藏义注》（Cariyāpiṭaka-aṭṭhakathā）叙述：须弥陀心想“愿正自觉者与弟子们不要踩在泥里”，“*attano vākacīrañca cammakhaṇḍañca jaṭākalāpañca pasāretvā*”（铺开自己的树皮衣、皮片和发髻）。{{para|id=109-85|title=cariyāpiṭaka-aṭṭhakathā 85|style=reference}}《塔史》（[[thūpavaṃsa]]）也说他“*kese mocetvā ajinajaṭā vākacīrāni kalela pattharitvā*”（解开头发，把羚羊皮、发髻、树皮衣铺在泥上）。{{para|id=53-27|title=thupavaṃsa 27|style=reference}}
 
 《妙义悦》在《帝思佛种姓》注中解释“抖着”为“*vākacīrāni vidhunamānova*”（正抖着树皮衣）。{{para|id=108-3196|title=buddhavaṃsa-aṭṭhakathā 3196|style=reference}}
 

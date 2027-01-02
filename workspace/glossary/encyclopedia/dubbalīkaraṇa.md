@@ -1,12 +1,12 @@
 ---
 word: dubbalīkaraṇa
 meaning: 令慧羸弱者
-summary: 令慧羸弱者（dubbalīkaraṇa）在经中几乎都以“paññāya dubbalīkaraṇa”（令慧羸弱者）的形式出现，是五盖（[[nīvaraṇa]]）的称呼，常与“心的随烦恼”（cetaso upakkilesa）并列。《分别论》说，由于五盖，未生的慧不生，已生的慧灭去，所以称为令慧羸弱者。义注解释：五盖生起时不让未生的世间、出世间慧生起，已生的八等至或五神通也被它们截断而退失；或者，与它们混杂而生的慧也被弄得羸弱。“舍断这五盖——心的随烦恼、令慧羸弱者”是经中禅那、梵住、念处修习的定型句，也用来描述过去、未来、现在诸佛证悟正觉的共同途径。《长部·教授尸伽罗越经》以“令慧羸弱”为饮酒的第六种过患，义注说酒能使业自性慧羸弱，却不能使道慧羸弱。
+summary: 令慧羸弱者（dubbalīkaraṇa）在经中几乎都以“paññāya dubbalīkaraṇa”（令慧羸弱者）的形式出现，是五[[nīvaraṇa]]的称呼，常与“心的随烦恼”（cetaso upakkilesa）并列。《分别论》说，由于五盖，未生的慧不生，已生的慧灭去，所以称为令慧羸弱者。义注解释：五盖生起时不让未生的世间、出世间慧生起，已生的八等至或五神通也被它们截断而退失；或者，与它们混杂而生的慧也被弄得羸弱。“舍断这五盖——心的随烦恼、令慧羸弱者”是经中禅那、梵住、念处修习的定型句，也用来描述过去、未来、现在诸佛证悟正觉的共同途径。《长部·教授尸伽罗越经》以“令慧羸弱”为饮酒的第六种过患，义注说酒能使业自性慧羸弱，却不能使道慧羸弱。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-令慧羸弱者（dubbalīkaraṇa）是“使变弱者”的意思，经中多作“paññāya dubbalīkaraṇa”（令慧羸弱者），用来称呼五盖（[[nīvaraṇa]]）。《分别论》（Vibhaṅga）解释：“*‘Paññāya dubbalīkaraṇe’ti imehi pañcahi nīvaraṇehi anuppannā ceva paññā na uppajjati uppannā ca paññā nirujjhati. Tena vuccati ‘paññāya dubbalīkaraṇe’ti*”（“令慧羸弱者”：由于这五盖，未生的慧不生，已生的慧灭去，所以称为“令慧羸弱者”）。{{para|id=74-1713|title=vibhaṅgapāḷi 1713|style=reference}}
+令慧羸弱者（dubbalīkaraṇa）是“使变弱者”的意思，经中多作“paññāya dubbalīkaraṇa”（令慧羸弱者），用来称呼五[[nīvaraṇa]]。《分别论》（Vibhaṅga）解释：“*‘Paññāya dubbalīkaraṇe’ti imehi pañcahi nīvaraṇehi anuppannā ceva paññā na uppajjati uppannā ca paññā nirujjhati. Tena vuccati ‘paññāya dubbalīkaraṇe’ti*”（“令慧羸弱者”：由于这五盖，未生的慧不生，已生的慧灭去，所以称为“令慧羸弱者”）。{{para|id=74-1713|title=vibhaṅgapāḷi 1713|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ dubbalīkaraṇa 由 dubbala（羸弱的）与 karaṇa（使成为）组成，�
 
 ### 阿毗达摩的论证
 
-《法集论义注》以此证明睡眠（[[middha]]）是非色法：“*Apica ‘pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe’ti vacanatopetaṃ arūpaṃ. Na hi rūpaṃ cittupakkileso, na paññāya dubbalīkaraṇaṃ hotīti*”（再者，依“舍断五盖——心的随烦恼、令慧羸弱者”这句话，它也是非色；因为色不会是心的随烦恼，也不会令慧羸弱）。{{para|id=96-2313|title=dhammasaṅgaṇī-aṭṭhakathā 2313|style=reference}}有人反驳说，酒也被称为令慧羸弱，义注回答：酒是因为饮后生起那些染心、令慧羸弱的随烦恼，才以“缘”的方式这样说，而睡眠本身就是心的染污与令慧羸弱者。{{para|id=96-2316|title=dhammasaṅgaṇī-aṭṭhakathā 2316|style=reference}}义注又引《障碍经》等经文作证。{{para|id=96-2320|title=dhammasaṅgaṇī-aṭṭhakathā 2320|style=reference}}
+《法集论义注》以此证明[[middha]]是非色法：“*Apica ‘pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe’ti vacanatopetaṃ arūpaṃ. Na hi rūpaṃ cittupakkileso, na paññāya dubbalīkaraṇaṃ hotīti*”（再者，依“舍断五盖——心的随烦恼、令慧羸弱者”这句话，它也是非色；因为色不会是心的随烦恼，也不会令慧羸弱）。{{para|id=96-2313|title=dhammasaṅgaṇī-aṭṭhakathā 2313|style=reference}}有人反驳说，酒也被称为令慧羸弱，义注回答：酒是因为饮后生起那些染心、令慧羸弱的随烦恼，才以“缘”的方式这样说，而睡眠本身就是心的染污与令慧羸弱者。{{para|id=96-2316|title=dhammasaṅgaṇī-aṭṭhakathā 2316|style=reference}}义注又引《障碍经》等经文作证。{{para|id=96-2320|title=dhammasaṅgaṇī-aṭṭhakathā 2320|style=reference}}
 
 [[udānaaṭṭhakathā]]说，涅槃“难见”，是因为众生长期修习“*paññāya dubbalīkaraṇehi rāgādikilesehi*”（令慧羸弱的贪等烦恼）。{{para|id=123-1505|title=udāna-aṭṭhakathā 1505|style=reference}}
 
@@ -42,7 +42,7 @@ dubbalīkaraṇa 由 dubbala（羸弱的）与 karaṇa（使成为）组成，�
 
 ### 证悟的共同途径
 
-沙利子（[[sāriputta]]）在佛陀面前作狮子吼，说过去、未来、现在诸佛都是“*pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe catūsu satipaṭṭhānesu supatiṭṭhitacittā sattabojjhaṅge yathābhūtaṃ bhāvetvā anuttaraṃ sammāsambodhiṃ abhisambujjhiṃsu*”（舍断五盖——心的随烦恼、令慧羸弱者，心善住于四念处，如实修习七觉支，而证悟无上正自觉）。此事见于《长部·大般涅槃经》{{para|id=94-346|title=dīghanikāyapāḷi 346|style=reference}}、《长部·自欢喜经》{{para|id=95-333|title=dīghanikāyapāḷi 333|style=reference}}与《相应部·那烂陀经》。{{para|id=171-949|title=saṃyuttanikāyapāḷi 949|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=105-255|title=sumaṅgalavilāsinī 255|style=reference}}与[[sāratthappakāsinī]]{{para|id=137-429|title=sāratthappakāsinī 429|style=reference}}在解释此处时给出上述定义。《增支部·十集·乌帝亚经（Uttiyasutta）》说，凡出离世间者都是这样出离的。{{para|id=82-887|title=dasakanipātapāḷi 887|style=reference}}《导论》（[[nettippakaraṇa]]）则说，虚伪、空谈的沙门或婆罗门不舍断五盖而证悟正自觉，是不可能的。{{para|id=153-660|title=nettippakaraṇapāḷi 660|style=reference}}
+[[sāriputta]]在佛陀面前作狮子吼，说过去、未来、现在诸佛都是“*pañca nīvaraṇe pahāya cetaso upakkilese paññāya dubbalīkaraṇe catūsu satipaṭṭhānesu supatiṭṭhitacittā sattabojjhaṅge yathābhūtaṃ bhāvetvā anuttaraṃ sammāsambodhiṃ abhisambujjhiṃsu*”（舍断五盖——心的随烦恼、令慧羸弱者，心善住于四念处，如实修习七觉支，而证悟无上正自觉）。此事见于《长部·大般涅槃经》{{para|id=94-346|title=dīghanikāyapāḷi 346|style=reference}}、《长部·自欢喜经》{{para|id=95-333|title=dīghanikāyapāḷi 333|style=reference}}与《相应部·那烂陀经》。{{para|id=171-949|title=saṃyuttanikāyapāḷi 949|style=reference}}[[sumaṅgalavilāsinī]]{{para|id=105-255|title=sumaṅgalavilāsinī 255|style=reference}}与[[sāratthappakāsinī]]{{para|id=137-429|title=sāratthappakāsinī 429|style=reference}}在解释此处时给出上述定义。《增支部·十集·乌帝亚经（Uttiyasutta）》说，凡出离世间者都是这样出离的。{{para|id=82-887|title=dasakanipātapāḷi 887|style=reference}}《导论》（[[nettippakaraṇa]]）则说，虚伪、空谈的沙门或婆罗门不舍断五盖而证悟正自觉，是不可能的。{{para|id=153-660|title=nettippakaraṇapāḷi 660|style=reference}}
 
 《增支部·六集·六生类经（Chaḷabhijātisutta）》说，生于黑或白生类的人出家后，舍断五盖、心善住于四念处、修习七觉支，便得生于非黑非白的涅槃。{{para|id=89-549|title=chakkanipātapāḷi 549|style=reference}}{{para|id=89-552|title=chakkanipātapāḷi 552|style=reference}}
 

@@ -4,6 +4,8 @@ meaning: 义注师
 summary: 义注师（aṭṭhakathācariyā，单数 aṭṭhakathācariya）是复注、语法书与藏外文献对义注作者的称呼，意为“义注的老师们”。所指随引用者而不同：觉音所作的义注中，“义注师”是被引述的前代注释家；复注与语法书中，“义注师”往往就是现存义注的作者，《礼敬复注》径称“觉音大德等义注师”，《摄义显扬复注》《长部复注》引作“义注师”的话出自《清净道论》。《小书史》则说古师（porāṇācariyā）就是义注师，即三次结集的阿拉汉。复注称“古人”为义注师，并以义注师为“了知佛陀意趣者”，在律学疑难处以其说为准。《清净道论》另以“义注师”指精通义注的在世老师，在佛陀与大弟子不在时，可在他面前受持头陀支。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 义注师（aṭṭhakathācariyā）是 aṭṭhakathā（义注）与 ācariya（老师）组成的复合词，常用复数，指义注的作者们；单数 aṭṭhakathācariya 也常见。{{para|id=201-1968|title=vinayavinicchaya-ṭīkā 1968|style=reference}}{{para|id=191-27|title=nettivibhāvinī 27|style=reference}}

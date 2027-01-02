@@ -1,7 +1,7 @@
 ---
 word: atītārammaṇa
 meaning: 过去所缘
-summary: 过去所缘（atītārammaṇa）意为“以过去为所缘的”，是阿毗达摩论母“过去所缘三法”的第一项，与未来所缘（[[anāgatārammaṇa]]）、现在所缘（[[paccuppannārammaṇa]]）相对。注释书解作“过去是它们的所缘，所以是过去所缘”。[[dhammasaṅgaṇīpāḷi]]界定为缘过去法而生起的心与心所，并说[[viññāṇañcāyatana]]与[[nevasaññānāsaññāyatana]]是纯过去所缘。注释书说宿住智、[[yathākammūpagañāṇa]]等以过去为所缘，九种欲界善趣死心与两种无色死心也是过去所缘。《论事》驳斥北道派“过去所缘心无所缘”之说；[[paṭṭhānapāḷi]]以此三法逐缘分析。
+summary: 过去所缘（atītārammaṇa）意为“以过去为所缘的”，是阿毗达摩论母“过去所缘三法”的第一项，与[[anāgatārammaṇa]]、[[paccuppannārammaṇa]]相对。注释书解作“过去是它们的所缘，所以是过去所缘”。[[dhammasaṅgaṇīpāḷi]]界定为缘过去法而生起的心与心所，并说[[viññāṇañcāyatana]]与[[nevasaññānāsaññāyatana]]是纯过去所缘。注释书说宿住智、[[yathākammūpagañāṇa]]等以过去为所缘，九种欲界善趣死心与两种无色死心也是过去所缘。《论事》驳斥北道派“过去所缘心无所缘”之说；[[paṭṭhānapāḷi]]以此三法逐缘分析。
 quality: draft
 content_type: markdown-e2
 channels:
@@ -46,7 +46,7 @@ channels:
 
 ## 论事中的辩论
 
-[[kathāvatthupāḷi]]《过去未来所缘论》中，论主驳斥“过去所缘的心无所缘”：“*Atītārammaṇaṃ cittaṃ anārammaṇanti? Āmantā. Nanu atītārammaṇanti? Āmantā. Hañci atītārammaṇaṃ, no ca vata re vattabbe – “ atītārammaṇaṃ cittaṃ anārammaṇan ” ti*”（“过去所缘的心是无所缘的吗？”“是的。”“它不是过去所缘吗？”“是的。”“如果是过去所缘，就不应说‘过去所缘的心是无所缘的’”）。{{para|id=77-2240|title=kathāvatthupāḷi 2240|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是针对北道派（[[uttarāpathaka]]）的主张：“*yasmā atītānāgatārammaṇaṃ nāma natthi, tasmā tadārammaṇena cittena ārammaṇassa natthitāya anārammaṇena bhavitabbanti atītaṃ anārammaṇanti yesaṃ laddhi, seyyathāpi uttarāpathakānaṃ*”（有人主张：因为过去、未来的所缘并不存在，以之为所缘的心既然所缘不存在，就应是无所缘的，所以过去〔所缘的心〕无所缘——例如北道派）。{{para|id=98-1156|title=kathāvatthu-aṭṭhakathā 1156|style=reference}}
+[[kathāvatthupāḷi]]《过去未来所缘论》中，论主驳斥“过去所缘的心无所缘”：“*Atītārammaṇaṃ cittaṃ anārammaṇanti? Āmantā. Nanu atītārammaṇanti? Āmantā. Hañci atītārammaṇaṃ, no ca vata re vattabbe – “ atītārammaṇaṃ cittaṃ anārammaṇan ” ti*”（“过去所缘的心是无所缘的吗？”“是的。”“它不是过去所缘吗？”“是的。”“如果是过去所缘，就不应说‘过去所缘的心是无所缘的’”）。{{para|id=77-2240|title=kathāvatthupāḷi 2240|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是针对[[uttarāpathaka]]的主张：“*yasmā atītānāgatārammaṇaṃ nāma natthi, tasmā tadārammaṇena cittena ārammaṇassa natthitāya anārammaṇena bhavitabbanti atītaṃ anārammaṇanti yesaṃ laddhi, seyyathāpi uttarāpathakānaṃ*”（有人主张：因为过去、未来的所缘并不存在，以之为所缘的心既然所缘不存在，就应是无所缘的，所以过去〔所缘的心〕无所缘——例如北道派）。{{para|id=98-1156|title=kathāvatthu-aṭṭhakathā 1156|style=reference}}
 
 ## 发趣论中的分析
 

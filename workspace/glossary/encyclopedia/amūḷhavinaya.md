@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-不痴维那亚（amūḷhavinaya）是七种灭诤（[[samatha@律学]]）之一。《满足希求（增支部义注）》列举七灭诤制定的目的时说：“*Ummattakassa bhikkhuno amūḷhavinayo paññatto*”（不痴维那亚是为癫狂的比库而制定的）。{{para|id=100-315|title=manorathapūraṇī 315|style=reference}}
+不痴维那亚（amūḷhavinaya）是七种[[samatha@律学]]之一。《满足希求（增支部义注）》列举七灭诤制定的目的时说：“*Ummattakassa bhikkhuno amūḷhavinayo paññatto*”（不痴维那亚是为癫狂的比库而制定的）。{{para|id=100-315|title=manorathapūraṇī 315|style=reference}}
 
 {{toc}}
 
@@ -22,7 +22,7 @@ amūḷhavinaya 由 amūḷha（不痴、不迷乱）与 vinaya（维那亚、�
 
 ## 缘起：嘎嘎比库
 
-律藏《灭诤犍度（Samathakkhandhaka）》在忆念毗尼（[[sativinaya]]）之后{{para|id=216-994|title=vinayapitaka 994|style=reference}}{{para|id=216-995|title=vinayapitaka 995|style=reference}}{{para|id=216-996|title=vinayapitaka 996|style=reference}}{{para|id=216-997|title=vinayapitaka 997|style=reference}}，以“*Amūḷhavinayo*”（不痴维那亚）为题{{para|id=216-998|title=vinayapitaka 998|style=reference}}，记载嘎嘎比库（[[gagga]]）的事：“*Tena kho pana samayena gaggo bhikkhu ummattako hoti, cittavipariyāsakato. Tena ummattakena cittavipariyāsakatena bahuṃ assāmaṇakaṃ ajjhāciṇṇaṃ hoti bhāsitaparikkantaṃ*”（那时，嘎嘎比库癫狂、心颠倒，在癫狂、心颠倒时做了、说了许多非沙门的事）。比库们以此指控他，他说：“*Nāhaṃ taṃ sarāmi. Mūḷhena me etaṃ katan*”（我不记得了，那是我迷乱时做的），他们仍继续指控。{{para|id=216-999|title=vinayapitaka 999|style=reference}}
+律藏《灭诤犍度（Samathakkhandhaka）》在[[sativinaya]]之后{{para|id=216-994|title=vinayapitaka 994|style=reference}}{{para|id=216-995|title=vinayapitaka 995|style=reference}}{{para|id=216-996|title=vinayapitaka 996|style=reference}}{{para|id=216-997|title=vinayapitaka 997|style=reference}}，以“*Amūḷhavinayo*”（不痴维那亚）为题{{para|id=216-998|title=vinayapitaka 998|style=reference}}，记载[[gagga]]比库的事：“*Tena kho pana samayena gaggo bhikkhu ummattako hoti, cittavipariyāsakato. Tena ummattakena cittavipariyāsakatena bahuṃ assāmaṇakaṃ ajjhāciṇṇaṃ hoti bhāsitaparikkantaṃ*”（那时，嘎嘎比库癫狂、心颠倒，在癫狂、心颠倒时做了、说了许多非沙门的事）。比库们以此指控他，他说：“*Nāhaṃ taṃ sarāmi. Mūḷhena me etaṃ katan*”（我不记得了，那是我迷乱时做的），他们仍继续指控。{{para|id=216-999|title=vinayapitaka 999|style=reference}}
 
 《波逸提等文法解》解释“说了、做了”（bhāsitaparikkanta）：“*vācāya bhāsitaṃ, kāyena parikantan*”（以语说的，以身越过而做的）。{{para|id=202-1992|title=pācityādiyojanā 1992|style=reference}}
 
@@ -34,7 +34,7 @@ amūḷhavinaya 由 amūḷha（不痴、不迷乱）与 vinaya（维那亚、�
 
 ### 白四甘马
 
-接着以提案（[[ñatti]]）开始：“*So amūḷho saṅghaṃ amūḷhavinayaṃ yācati. Yadi saṅghassa pattakallaṃ, saṅgho gaggassa bhikkhuno amūḷhassa amūḷhavinayaṃ dadeyya. Esā ñatti*”（他现已不痴，向僧团请求不痴维那亚。若僧团时机已到，僧团应给予已不痴的嘎嘎比库不痴维那亚。这是提案）。{{para|id=216-1001|title=vinayapitaka 1001|style=reference}}然后宣告：“*Saṅgho gaggassa bhikkhuno amūḷhassa amūḷhavinayaṃ deti*”（僧团给予已不痴的嘎嘎比库不痴维那亚）{{para|id=216-1002|title=vinayapitaka 1002|style=reference}}，“*Dutiyampi etamatthaṃ vadāmi … tatiyampi etamatthaṃ vadāmi*”（第二次说此事……第三次说此事）{{para|id=216-1003|title=vinayapitaka 1003|style=reference}}，最后结语：“*Dinno saṅghena gaggassa bhikkhuno amūḷhassa amūḷhavinayo*”（僧团已给予已不痴的嘎嘎比库不痴维那亚）。{{para|id=216-1004|title=vinayapitaka 1004|style=reference}}
+接着以[[ñatti]]开始：“*So amūḷho saṅghaṃ amūḷhavinayaṃ yācati. Yadi saṅghassa pattakallaṃ, saṅgho gaggassa bhikkhuno amūḷhassa amūḷhavinayaṃ dadeyya. Esā ñatti*”（他现已不痴，向僧团请求不痴维那亚。若僧团时机已到，僧团应给予已不痴的嘎嘎比库不痴维那亚。这是提案）。{{para|id=216-1001|title=vinayapitaka 1001|style=reference}}然后宣告：“*Saṅgho gaggassa bhikkhuno amūḷhassa amūḷhavinayaṃ deti*”（僧团给予已不痴的嘎嘎比库不痴维那亚）{{para|id=216-1002|title=vinayapitaka 1002|style=reference}}，“*Dutiyampi etamatthaṃ vadāmi … tatiyampi etamatthaṃ vadāmi*”（第二次说此事……第三次说此事）{{para|id=216-1003|title=vinayapitaka 1003|style=reference}}，最后结语：“*Dinno saṅghena gaggassa bhikkhuno amūḷhassa amūḷhavinayo*”（僧团已给予已不痴的嘎嘎比库不痴维那亚）。{{para|id=216-1004|title=vinayapitaka 1004|style=reference}}
 
 义注明言这是白四甘马。《吉祥悦意（长部义注）》说：“*saṅgho cassa ñatticatutthena kammena amūḷhavinayaṃ deti*”（僧团以白四甘马给予他不痴维那亚）。{{para|id=105-952|title=sumaṅgalavilāsinī 952|style=reference}}《破斥犹疑》{{para|id=132-111|title=papañcasūdanī 111|style=reference}}、《度疑》{{para|id=207-2149|title=kaṅkhāvitaraṇī 2149|style=reference}}与《增支部·七集》复注{{para|id=183-1018|title=sattakanipāta-ṭīkā 1018|style=reference}}所说全同。
 
@@ -60,7 +60,7 @@ amūḷhavinaya 由 amūḷha（不痴、不迷乱）与 vinaya（维那亚、�
 
 ### 四种灭诤之一
 
-律藏说教诫诤事（[[anuvādādhikaraṇa]]）以四种灭诤平息：“*Anuvādādhikaraṇaṃ catūhi samathehi sammati – sammukhāvinayena ca, sativinayena ca, amūḷhavinayena ca, tassapāpiyasikāya ca*”（教诫诤事以四种灭诤平息：现前毗尼、忆念毗尼、不痴维那亚、觅罪相）。{{para|id=216-1151|title=vinayapitaka 1151|style=reference}}其中由不痴维那亚平息的情形是：“*Siyā anuvādādhikaraṇaṃ dve samathe anāgamma – sativinayañca, tassapāpiyasikañca; dvīhi samathehi sammeyya – sammukhāvinayena ca, amūḷhavinayena cāti? Siyātissa vacanīyaṃ*”（教诫诤事能否不依忆念毗尼与觅罪相两种，而以现前毗尼与不痴维那亚两种平息？应说能）。{{para|id=216-1159|title=vinayapitaka 1159|style=reference}}律藏以“*Amūḷhavinayo*”为小标题{{para|id=216-1158|title=vinayapitaka 1158|style=reference}}，并重述其提案{{para|id=216-1161|title=vinayapitaka 1161|style=reference}}、宣告{{para|id=216-1162|title=vinayapitaka 1162|style=reference}}{{para|id=216-1163|title=vinayapitaka 1163|style=reference}}与结语。{{para|id=216-1164|title=vinayapitaka 1164|style=reference}}
+律藏说[[anuvādādhikaraṇa]]以四种灭诤平息：“*Anuvādādhikaraṇaṃ catūhi samathehi sammati – sammukhāvinayena ca, sativinayena ca, amūḷhavinayena ca, tassapāpiyasikāya ca*”（教诫诤事以四种灭诤平息：现前毗尼、忆念毗尼、不痴维那亚、觅罪相）。{{para|id=216-1151|title=vinayapitaka 1151|style=reference}}其中由不痴维那亚平息的情形是：“*Siyā anuvādādhikaraṇaṃ dve samathe anāgamma – sativinayañca, tassapāpiyasikañca; dvīhi samathehi sammeyya – sammukhāvinayena ca, amūḷhavinayena cāti? Siyātissa vacanīyaṃ*”（教诫诤事能否不依忆念毗尼与觅罪相两种，而以现前毗尼与不痴维那亚两种平息？应说能）。{{para|id=216-1159|title=vinayapitaka 1159|style=reference}}律藏以“*Amūḷhavinayo*”为小标题{{para|id=216-1158|title=vinayapitaka 1158|style=reference}}，并重述其提案{{para|id=216-1161|title=vinayapitaka 1161|style=reference}}、宣告{{para|id=216-1162|title=vinayapitaka 1162|style=reference}}{{para|id=216-1163|title=vinayapitaka 1163|style=reference}}与结语。{{para|id=216-1164|title=vinayapitaka 1164|style=reference}}
 
 义注说明结果：“*Dinne pana amūḷhavinaye puna tasmiṃ puggale kassaci tappaccayā anuvādo na ruhati*”（给予不痴维那亚之后，任何人再以此事指控此人都不成立）。{{para|id=105-952|title=sumaṅgalavilāsinī 952|style=reference}}《破斥犹疑》说教诫诤事以四种灭诤平息{{para|id=132-109|title=papañcasūdanī 109|style=reference}}，《增支部·七集》复注亦同。{{para|id=183-1017|title=sattakanipāta-ṭīkā 1017|style=reference}}
 
@@ -82,7 +82,7 @@ amūḷhavinaya 由 amūḷha（不痴、不迷乱）与 vinaya（维那亚、�
 
 ## 误用的后果
 
-律藏《瞻波犍度（Campeyyakkhandhaka）》中，伍巴离（[[upāli]]）问：“*Yo nu kho, bhante, samaggo saṅgho sativinayārahassa amūḷhavinayaṃ deti, amūḷhavinayārahassa sativinayaṃ deti, dhammakammaṃ nu kho taṃ, bhante, vinayakamman*”（尊者，和合的僧团给应得忆念毗尼者不痴维那亚，给应得不痴维那亚者忆念毗尼，这是如法甘马、如律甘马吗？），佛陀答：“*Adhammakammaṃ taṃ, upāli, avinayakamman*”（伍巴离，那是非法甘马、非律甘马）。{{para|id=215-2390|title=vinayapitaka 2390|style=reference}}{{para|id=215-2391|title=vinayapitaka 2391|style=reference}}反之，给应得者相应的维那亚，“*Dhammakammaṃ taṃ, upāli, vinayakamman*”（伍巴离，那是如法甘马、如律甘马）。{{para|id=215-2392|title=vinayapitaka 2392|style=reference}}{{para|id=215-2393|title=vinayapitaka 2393|style=reference}}
+律藏《瞻波犍度（Campeyyakkhandhaka）》中，[[upāli]]问：“*Yo nu kho, bhante, samaggo saṅgho sativinayārahassa amūḷhavinayaṃ deti, amūḷhavinayārahassa sativinayaṃ deti, dhammakammaṃ nu kho taṃ, bhante, vinayakamman*”（尊者，和合的僧团给应得忆念毗尼者不痴维那亚，给应得不痴维那亚者忆念毗尼，这是如法甘马、如律甘马吗？），佛陀答：“*Adhammakammaṃ taṃ, upāli, avinayakamman*”（伍巴离，那是非法甘马、非律甘马）。{{para|id=215-2390|title=vinayapitaka 2390|style=reference}}{{para|id=215-2391|title=vinayapitaka 2391|style=reference}}反之，给应得者相应的维那亚，“*Dhammakammaṃ taṃ, upāli, vinayakamman*”（伍巴离，那是如法甘马、如律甘马）。{{para|id=215-2392|title=vinayapitaka 2392|style=reference}}{{para|id=215-2393|title=vinayapitaka 2393|style=reference}}
 
 {{ref}}
 

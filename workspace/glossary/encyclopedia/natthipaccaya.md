@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-不存在缘（natthipaccaya）是《发趣论（Paṭṭhāna）》所说二十四缘中的第二十二缘，在存在缘（[[atthipaccaya]]）之后、离去缘（[[vigatapaccaya]]）之前。《发趣论》定义：“*Natthipaccayoti – samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ natthipaccayena paccayo*”（不存在缘：刚刚灭去的心、心所法，以不存在缘缘于现在的心、心所法）。{{para|id=81-59|title=paṭṭhānapāḷi 59|style=reference}}
+不存在缘（natthipaccaya）是《发趣论（Paṭṭhāna）》所说二十四缘中的第二十二缘，在[[atthipaccaya]]之后、[[vigatapaccaya]]之前。《发趣论》定义：“*Natthipaccayoti – samanantaraniruddhā cittacetasikā dhammā paṭuppannānaṃ cittacetasikānaṃ dhammānaṃ natthipaccayena paccayo*”（不存在缘：刚刚灭去的心、心所法，以不存在缘缘于现在的心、心所法）。{{para|id=81-59|title=paṭṭhānapāḷi 59|style=reference}}
 
 {{toc}}
 
@@ -26,9 +26,9 @@ natthipaccaya 由 natthi（不存在）与 paccaya（缘）组成。《阿毗达
 
 ## 与无间缘、离去缘的关系
 
-注释书认为不存在缘与无间缘（[[anantarapaccaya]]）所涉的法相同，差别只在缘的特相。《发趣论义注》说：“*Sesaṃ sabbaṃ anantarapaccaye vuttanayeneva veditabbaṃ. Paccayalakkhaṇameva hettha nānaṃ, paccayānaṃ pana paccayuppannānañca nānākaraṇaṃ natthi*”（其余一切都应依无间缘中所说的方式了解；这里不同的只是缘的特相，缘法与缘生法则没有差别）；只是无间缘处具体列出缘法与缘生法，此处则“*sabbepi te nirodhuppādavasena sāmaññato dassitā*”（把它们全部依灭与生总括地显示）。{{para|id=98-2075|title=paṭṭhānappakaraṇa-aṭṭhakathā 2075|style=reference}}《发趣论随复注（Paṭṭhānapakaraṇa-anuṭīkā）》解释“这里不同的只是缘的特相”一句：“*Etenāti anantarapaccayato natthipaccayassa visesamattadīpanena*”（“以此”：即以显示不存在缘与无间缘仅有的差别），所谓缘的特相，是指“*pavattiokāsadānena upakārakā arūpadhammā*”（以给予转起空间来资助的无色法）之类。{{para|id=176-1276|title=anuṭīkā 1276|style=reference}}《断痴论》也说：“*Sabbathā anantarapaccayasadisatāya tattha niddiṭṭhanayenevettha viseso ñātabbo*”（因为在各方面都与无间缘相似，此处的细节应依那里所说的方式了解）。{{para|id=180-2630|title=mohavicchedanī 2630|style=reference}}《阿毗达摩入门（Abhidhammāvatāra）》更直接说：“*Natthipaccayoti anantarapaccayova. Tathā vigatapaccayo ca*”（不存在缘就是无间缘，离去缘也是如此）。{{para|id=177-4715|title=abhidhammāvatāro 4715|style=reference}}
+注释书认为不存在缘与[[anantarapaccaya]]所涉的法相同，差别只在缘的特相。《发趣论义注》说：“*Sesaṃ sabbaṃ anantarapaccaye vuttanayeneva veditabbaṃ. Paccayalakkhaṇameva hettha nānaṃ, paccayānaṃ pana paccayuppannānañca nānākaraṇaṃ natthi*”（其余一切都应依无间缘中所说的方式了解；这里不同的只是缘的特相，缘法与缘生法则没有差别）；只是无间缘处具体列出缘法与缘生法，此处则“*sabbepi te nirodhuppādavasena sāmaññato dassitā*”（把它们全部依灭与生总括地显示）。{{para|id=98-2075|title=paṭṭhānappakaraṇa-aṭṭhakathā 2075|style=reference}}《发趣论随复注（Paṭṭhānapakaraṇa-anuṭīkā）》解释“这里不同的只是缘的特相”一句：“*Etenāti anantarapaccayato natthipaccayassa visesamattadīpanena*”（“以此”：即以显示不存在缘与无间缘仅有的差别），所谓缘的特相，是指“*pavattiokāsadānena upakārakā arūpadhammā*”（以给予转起空间来资助的无色法）之类。{{para|id=176-1276|title=anuṭīkā 1276|style=reference}}《断痴论》也说：“*Sabbathā anantarapaccayasadisatāya tattha niddiṭṭhanayenevettha viseso ñātabbo*”（因为在各方面都与无间缘相似，此处的细节应依那里所说的方式了解）。{{para|id=180-2630|title=mohavicchedanī 2630|style=reference}}《阿毗达摩入门（Abhidhammāvatāra）》更直接说：“*Natthipaccayoti anantarapaccayova. Tathā vigatapaccayo ca*”（不存在缘就是无间缘，离去缘也是如此）。{{para|id=177-4715|title=abhidhammāvatāro 4715|style=reference}}
 
-不存在缘与离去缘（[[vigatapaccaya]]）则只有字面上的差别。《发趣论义注》在《离去缘解说释》中说：“*Iti natthipaccayassa ca imassa ca byañjanamatteyeva nānattaṃ, na attheti*”（因此，不存在缘与此〔离去缘〕的差别只在文字，不在意义）。{{para|id=98-2078|title=paṭṭhānappakaraṇa-aṭṭhakathā 2078|style=reference}}
+不存在缘与[[vigatapaccaya]]则只有字面上的差别。《发趣论义注》在《离去缘解说释》中说：“*Iti natthipaccayassa ca imassa ca byañjanamatteyeva nānattaṃ, na attheti*”（因此，不存在缘与此〔离去缘〕的差别只在文字，不在意义）。{{para|id=98-2078|title=paṭṭhānappakaraṇa-aṭṭhakathā 2078|style=reference}}
 
 ## 在《发趣论》各分中的用例
 

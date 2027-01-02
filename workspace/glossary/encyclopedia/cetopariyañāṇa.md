@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-他心智（cetopariyañāṇa）是了知他人心的智，属于神通（[[abhiññā]]）的一种，常与神变智（[[iddhividhañāṇa]]）、天耳（[[dibbasota]]）、宿住随念智（[[pubbenivāsānussatiñāṇa]]）等并列。
+他心智（cetopariyañāṇa）是了知他人心的智，属于[[abhiññā]]的一种，常与[[iddhividhañāṇa]]、[[dibbasota]]、[[pubbenivāsānussatiñāṇa]]等并列。
 
 {{toc}}
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 ## 小部中的记载
 
-《长老尼譬喻》中，多位长老尼自述于诸神通得自在。《果德弥长老尼譬喻（Mahāpajāpatigotamītherīapadāna）》说：“*Cetopariyañāṇassa, vasī āsi ca gotamī*”（果德弥也于他心智得自在）。{{para|id=144-7785|title=therīapadānapāḷi 7785|style=reference}}凯玛（[[khemā]]）长老尼说：“*Cetopariyañāṇassa, vasī cāpi bhavāmahaṃ*”（我也于他心智得自在）{{para|id=144-8062|title=therīapadānapāḷi 8062|style=reference}}；莲华色（[[uppalavaṇṇā]]）长老尼说：“*Cetopariyañāṇassa, vasī homi mahāmune*”（大牟尼啊，我于他心智得自在）。{{para|id=144-8140|title=therīapadānapāḷi 8140|style=reference}}
+《长老尼譬喻》中，多位长老尼自述于诸神通得自在。《果德弥长老尼譬喻（Mahāpajāpatigotamītherīapadāna）》说：“*Cetopariyañāṇassa, vasī āsi ca gotamī*”（果德弥也于他心智得自在）。{{para|id=144-7785|title=therīapadānapāḷi 7785|style=reference}}[[khemā]]长老尼说：“*Cetopariyañāṇassa, vasī cāpi bhavāmahaṃ*”（我也于他心智得自在）{{para|id=144-8062|title=therīapadānapāḷi 8062|style=reference}}；[[uppalavaṇṇā]]长老尼说：“*Cetopariyañāṇassa, vasī homi mahāmune*”（大牟尼啊，我于他心智得自在）。{{para|id=144-8140|title=therīapadānapāḷi 8140|style=reference}}
 
 {{ref}}
 

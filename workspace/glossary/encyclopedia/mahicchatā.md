@@ -1,7 +1,7 @@
 ---
 word: mahicchatā
 meaning: 大欲
-summary: 大欲（mahicchatā）是贪的一种表现，意为“欲求大”，与少欲（[[appicchatā]]）相对。《分别论·小事分别》把它定义为对衣、食、住处、医药资具或五欲不知足者的“更多欲”，即贪、染著。义注说它是大贪，其特相是显扬自己确有的德行、在接受〔与受用〕资具上不知量，并把它与贪多（atricchatā）、恶欲（[[pāpicchatā]]）、少欲区分。经中说大欲令未生的不善法生起、已生的善法退失；律藏中世尊呵责比库时，常把大欲与难养、难护、不知足、群聚、懈怠并举。
+summary: 大欲（mahicchatā）是贪的一种表现，意为“欲求大”，与[[appicchatā]]相对。《分别论·小事分别》把它定义为对衣、食、住处、医药资具或五欲不知足者的“更多欲”，即贪、染著。义注说它是大贪，其特相是显扬自己确有的德行、在接受〔与受用〕资具上不知量，并把它与贪多（atricchatā）、[[pāpicchatā]]、少欲区分。经中说大欲令未生的不善法生起、已生的善法退失；律藏中世尊呵责比库时，常把大欲与难养、难护、不知足、群聚、懈怠并举。
 quality: draft
 content_type: markdown-e2
 ---
@@ -61,7 +61,7 @@ content_type: markdown-e2
 
 ## 法与非法的判准
 
-佛陀为果德弥（[[gotamī]]）说简略的判准：“*ime dhammā sarāgāya saṃvattanti, no virāgāya … mahicchatāya saṃvattanti, no appicchatāya*”（这些法导向有贪，不导向离贪……导向大欲，不导向少欲），凡此皆“*neso dhammo, neso vinayo, netaṃ satthusāsanan*”（不是法，不是律，不是导师的教导）。{{para|id=91-712|title=aṭṭhakanipātapāḷi 712|style=reference}}反之导向少欲而不导向大欲的，是法。{{para|id=91-713|title=aṭṭhakanipātapāḷi 713|style=reference}}律藏《比库尼犍度》载有同一段教导{{para|id=216-2465|title=vinayapitaka 2465|style=reference}}；义注多处引用：《吉祥悦意》{{para|id=104-616|title=sumaṅgalavilāsinī 616|style=reference}}、《迷惑冰消》{{para|id=97-1524|title=vibhaṅga-aṭṭhakathā 1524|style=reference}}、《满足希求》{{para|id=100-1537|title=manorathapūraṇī 1537|style=reference}}{{para|id=100-1538|title=manorathapūraṇī 1538|style=reference}}、《大义释义注》{{para|id=118-550|title=mahāniddesa-aṭṭhakathā 550|style=reference}}、《导论义注》。{{para|id=121-351|title=nettippakaraṇa-aṭṭhakathā 351|style=reference}}
+佛陀为[[gotamī]]说简略的判准：“*ime dhammā sarāgāya saṃvattanti, no virāgāya … mahicchatāya saṃvattanti, no appicchatāya*”（这些法导向有贪，不导向离贪……导向大欲，不导向少欲），凡此皆“*neso dhammo, neso vinayo, netaṃ satthusāsanan*”（不是法，不是律，不是导师的教导）。{{para|id=91-712|title=aṭṭhakanipātapāḷi 712|style=reference}}反之导向少欲而不导向大欲的，是法。{{para|id=91-713|title=aṭṭhakanipātapāḷi 713|style=reference}}律藏《比库尼犍度》载有同一段教导{{para|id=216-2465|title=vinayapitaka 2465|style=reference}}；义注多处引用：《吉祥悦意》{{para|id=104-616|title=sumaṅgalavilāsinī 616|style=reference}}、《迷惑冰消》{{para|id=97-1524|title=vibhaṅga-aṭṭhakathā 1524|style=reference}}、《满足希求》{{para|id=100-1537|title=manorathapūraṇī 1537|style=reference}}{{para|id=100-1538|title=manorathapūraṇī 1538|style=reference}}、《大义释义注》{{para|id=118-550|title=mahāniddesa-aṭṭhakathā 550|style=reference}}、《导论义注》。{{para|id=121-351|title=nettippakaraṇa-aṭṭhakathā 351|style=reference}}
 
 ## 其他用例
 

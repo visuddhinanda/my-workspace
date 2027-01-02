@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-瞋恚寻（byāpādavitakka）是与瞋恚（[[byāpāda]]）相关的寻（[[vitakka]]），属于三种不善寻之一。《分别论（Vibhaṅga）》在《小事分别》中列举：“*Tattha katame tayo akusalavitakkā? Kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（其中，什么是三种不善寻？欲寻、瞋恚寻、害寻）。{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}《长部·合诵经》的三法中也列出：“*Tayo akusalavitakkā – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（三不善寻：欲寻、瞋恚寻、害寻）。{{para|id=95-1347|title=dīghanikāyapāḷi 1347|style=reference}}
+瞋恚寻（byāpādavitakka）是与[[byāpāda]]相关的[[vitakka]]，属于三种不善寻之一。《分别论（Vibhaṅga）》在《小事分别》中列举：“*Tattha katame tayo akusalavitakkā? Kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（其中，什么是三种不善寻？欲寻、瞋恚寻、害寻）。{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}《长部·合诵经》的三法中也列出：“*Tayo akusalavitakkā – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（三不善寻：欲寻、瞋恚寻、害寻）。{{para|id=95-1347|title=dīghanikāyapāḷi 1347|style=reference}}
 
 {{toc}}
 
@@ -36,7 +36,7 @@ byāpādavitakka 由 byāpāda（瞋恚）与 vitakka（寻）组成。《分别
 
 ### 梅吉亚的三寻
 
-《自说·梅吉亚经》中，梅吉亚长老（[[meghiya]]）在芒果林中：“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti, seyyathidaṃ – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（大多被三种恶的不善寻所侵袭，即欲寻、瞋恚寻、害寻）。{{para|id=157-352|title=udānapāḷi 352|style=reference}}《增支部·九集》所载同。{{para|id=92-32|title=navakanipātapāḷi 32|style=reference}}{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}《满足希求（增支部义注）》说，他在那块石板上曾五百世为王，此时忆起前世下令处死他人，“*Tesu ekassa vadhaṃ āṇāpanavasenassa byāpādavitakko uppajji*”（其中因〔忆起〕下令处死一人而生起瞋恚寻）。{{para|id=102-286|title=manorathapūraṇī 286|style=reference}}《自说义注》引另一说：“*kharassarānaṃ pakkhiādīnaṃ saddassavanena byāpādavitakko*”（因听到鸟等刺耳的叫声而生瞋恚寻）。{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}《增支部·九集复注》所说相同。{{para|id=184-287|title=navakanipāta-ṭīkā 287|style=reference}}
+《自说·梅吉亚经》中，[[meghiya]]在芒果林中：“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti, seyyathidaṃ – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（大多被三种恶的不善寻所侵袭，即欲寻、瞋恚寻、害寻）。{{para|id=157-352|title=udānapāḷi 352|style=reference}}《增支部·九集》所载同。{{para|id=92-32|title=navakanipātapāḷi 32|style=reference}}{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}《满足希求（增支部义注）》说，他在那块石板上曾五百世为王，此时忆起前世下令处死他人，“*Tesu ekassa vadhaṃ āṇāpanavasenassa byāpādavitakko uppajji*”（其中因〔忆起〕下令处死一人而生起瞋恚寻）。{{para|id=102-286|title=manorathapūraṇī 286|style=reference}}《自说义注》引另一说：“*kharassarānaṃ pakkhiādīnaṃ saddassavanena byāpādavitakko*”（因听到鸟等刺耳的叫声而生瞋恚寻）。{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}《增支部·九集复注》所说相同。{{para|id=184-287|title=navakanipāta-ṭīkā 287|style=reference}}
 
 ### 不容忍已生的瞋恚寻
 

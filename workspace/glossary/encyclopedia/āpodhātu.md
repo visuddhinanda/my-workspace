@@ -1,12 +1,12 @@
 ---
 word: āpodhātu
 meaning: 水界
-summary: 水界（āpodhātu）是四大种（[[mahābhūta]]）之一，与地界（[[pathavīdhātu]]）、火界（[[tejodhātu]]）、风界（[[vāyodhātu]]）并列。《法集论》定义为“水、水性、湿、湿性、色的粘结性”；注释书说它以流动为相，以增长为作用，以摄持为现起，起着把其余色粘结在一起的作用。经中把水界分为内、外两种：内水界是身中的胆汁、痰、脓、血、汗、脂、泪、唾、尿等，外水界如根汁、乳、油、地上与空中的水；佛陀与沙利子教人如实观察内外水界都不是我、我所。论中说水界是无对的，不能以身触知，所以触处只有地、火、风三界。
+summary: 水界（āpodhātu）是四[[mahābhūta]]之一，与[[pathavīdhātu]]、[[tejodhātu]]、[[vāyodhātu]]并列。《法集论》定义为“水、水性、湿、湿性、色的粘结性”；注释书说它以流动为相，以增长为作用，以摄持为现起，起着把其余色粘结在一起的作用。经中把水界分为内、外两种：内水界是身中的胆汁、痰、脓、血、汗、脂、泪、唾、尿等，外水界如根汁、乳、油、地上与空中的水；佛陀与沙利子教人如实观察内外水界都不是我、我所。论中说水界是无对的，不能以身触知，所以触处只有地、火、风三界。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-水界（āpodhātu）是构成一切色法的四大种（[[mahābhūta]]）之一。经中多从身体的“内水界”与外界的“外水界”两方面讲，作为观察无我的业处；论中则以“湿、粘结”为它的本质，并说明它在诸色中的地位。
+水界（āpodhātu）是构成一切色法的四[[mahābhūta]]之一。经中多从身体的“内水界”与外界的“外水界”两方面讲，作为观察无我的业处；论中则以“湿、粘结”为它的本质，并说明它在诸色中的地位。
 
 {{toc}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ## 观水界为无我
 
-[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，沙利子（[[sāriputta]]）列出内水界之后说：“*Yā ceva kho pana ajjhattikā āpodhātu yā ca bāhirā āpodhātu, āpodhāturevesā. ‘ Taṃ netaṃ mama, nesohamasmi, na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内水界与外水界，都只是水界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1042|title=majjhimanikāyapāḷi 1042|style=reference}}佛陀在《教诫罗睺罗大经（Mahārāhulovādasutta）》中对罗睺罗（[[rāhula]]）说了相同的话{{para|id=165-328|title=majjhimanikāyapāḷi 328|style=reference}}，[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》亦同。{{para|id=87-1390|title=catukkanipātapāḷi 1390|style=reference}}
+[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，[[sāriputta]]列出内水界之后说：“*Yā ceva kho pana ajjhattikā āpodhātu yā ca bāhirā āpodhātu, āpodhāturevesā. ‘ Taṃ netaṃ mama, nesohamasmi, na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内水界与外水界，都只是水界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1042|title=majjhimanikāyapāḷi 1042|style=reference}}佛陀在《教诫罗睺罗大经（Mahārāhulovādasutta）》中对[[rāhula]]说了相同的话{{para|id=165-328|title=majjhimanikāyapāḷi 328|style=reference}}，[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》亦同。{{para|id=87-1390|title=catukkanipātapāḷi 1390|style=reference}}
 
 《象迹喻大经》又以外水界的变化显示其无常：“*Hoti kho so, āvuso, samayo yaṃ bāhirā āpodhātu pakuppati. Sā gāmampi vahati, nigamampi vahati, nagarampi vahati*”（贤友们，有时外水界会发作，冲走村庄、市镇、城市）；也有时大海的水少到不足以沾湿一个指节。“*Tassā hi nāma, āvuso, bāhirāya āpodhātuyā tāva mahallikāya aniccatā paññāyissati, khayadhammatā paññāyissati, vayadhammatā paññāyissati, vipariṇāmadhammatā paññāyissati*”（贤友们，那么巨大的外水界尚且显出无常性、灭尽性、衰败性、变易性），何况这个短暂的、被爱执取的身体。{{para|id=164-1043|title=majjhimanikāyapāḷi 1043|style=reference}}
 

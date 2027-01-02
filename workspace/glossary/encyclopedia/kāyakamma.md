@@ -1,12 +1,12 @@
 ---
 word: kāyakamma
 meaning: 身业
-summary: 身业（kāyakamma）是身业、语业（[[vacīkamma]]）、意业（[[manokamma]]）三业中的第一种。《分别论》以不善的[[kāyasañcetanā]]为不善身业；注释书说，在身门中达到取、握、放、动的二十种[[kāmāvacara]]善与不善[[cetanā]]名为身业，简要地说就是[[pāṇātipāta]]、[[adinnādāna]]、欲邪行三种[[kāyaduccarita]]，因为它多在身门转起而得名。经中[[bhagavā]]教[[rāhula]]在作身业之前、之中、之后都要省察；对同梵行者现起慈的身业是六可念法的第一项；[[buddha]]的一切身业都随[[ñāṇa]]而转。律注把一切[[āpatti]]分为身业、语业、两者兼具三类，在身门违犯的称为身业。《论事》判定身业是由[[citta]]等起的，并引经证明业是[[cetanā]]而不是[[rūpa]]。{{para|id=74-2726|title=vibhaṅgapāḷi 2726|style=reference}}{{para|id=131-169|title=papañcasūdanī 169|style=reference}}{{para|id=178-442|title=abhidhammatthasaṅgaho 442|style=reference}}{{para|id=165-313|title=majjhimanikāyapāḷi 313|style=reference}}{{para|id=164-1680|title=majjhimanikāyapāḷi 1680|style=reference}}{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}{{para|id=77-2272|title=kathāvatthupāḷi 2272|style=reference}}{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
+summary: 身业（kāyakamma）是身业、[[vacīkamma]]、[[manokamma]]三业中的第一种。《分别论》以不善的[[kāyasañcetanā]]为不善身业；注释书说，在身门中达到取、握、放、动的二十种[[kāmāvacara]]善与不善[[cetanā]]名为身业，简要地说就是[[pāṇātipāta]]、[[adinnādāna]]、欲邪行三种[[kāyaduccarita]]，因为它多在身门转起而得名。经中[[bhagavā]]教[[rāhula]]在作身业之前、之中、之后都要省察；对同梵行者现起慈的身业是六可念法的第一项；[[buddha]]的一切身业都随[[ñāṇa]]而转。律注把一切[[āpatti]]分为身业、语业、两者兼具三类，在身门违犯的称为身业。《论事》判定身业是由[[citta]]等起的，并引经证明业是[[cetanā]]而不是[[rūpa]]。{{para|id=74-2726|title=vibhaṅgapāḷi 2726|style=reference}}{{para|id=131-169|title=papañcasūdanī 169|style=reference}}{{para|id=178-442|title=abhidhammatthasaṅgaho 442|style=reference}}{{para|id=165-313|title=majjhimanikāyapāḷi 313|style=reference}}{{para|id=164-1680|title=majjhimanikāyapāḷi 1680|style=reference}}{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}{{para|id=77-2272|title=kathāvatthupāḷi 2272|style=reference}}{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-身业（kāyakamma）是“以身所作的业”，与语业（[[vacīkamma]]）、意业（[[manokamma]]）合称三业。[[bhagavā]]在《伍巴离经》中说：“*Tīṇi kho ahaṃ, tapassi, kammāni paññapemi pāpassa kammassa kiriyāya pāpassa kammassa pavattiyā, seyyathidaṃ – kāyakammaṃ, vacīkammaṃ, manokamman*”（长苦行者，我为恶业的造作与转起施设三业，即身业、[[vacīkamma]]、[[manokamma]]）。{{para|id=165-142|title=majjhimanikāyapāḷi 142|style=reference}}
+身业（kāyakamma）是“以身所作的业”，与[[vacīkamma]]、[[manokamma]]合称三业。[[bhagavā]]在《伍巴离经》中说：“*Tīṇi kho ahaṃ, tapassi, kammāni paññapemi pāpassa kammassa kiriyāya pāpassa kammassa pavattiyā, seyyathidaṃ – kāyakammaṃ, vacīkammaṃ, manokamman*”（长苦行者，我为恶业的造作与转起施设三业，即身业、[[vacīkamma]]、[[manokamma]]）。{{para|id=165-142|title=majjhimanikāyapāḷi 142|style=reference}}
 
 {{toc}}
 

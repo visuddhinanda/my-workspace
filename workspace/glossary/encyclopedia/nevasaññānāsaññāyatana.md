@@ -1,12 +1,12 @@
 ---
 word: nevasaññānāsaññāyatana
 meaning: 非想非非想处
-summary: 非想非非想处（nevasaññānāsaññāyatana）是四无色定（[[āruppa]]）的第四、最高一种，也指与之相应的无色界最高之处。修行者超越[[ākiñcaññāyatana]]，以“这寂静、这殊胜”作意前一定而证入。注释书解释其名：其中的想因极其微细，不能起想的明确作用，所以“非想”；又因作为残余的行而仍存在，所以“非非想”；受、心、触等也都是如此，只是以想为代表来命名。生于此处的天众寿八万四千劫。菩萨出家后曾从[[uddaka]]学到此定，认为它只导向生于此处而离去；佛陀般涅槃前从灭尽定出来，最先入的也是此定。
+summary: 非想非非想处（nevasaññānāsaññāyatana）是四[[āruppa]]的第四、最高一种，也指与之相应的无色界最高之处。修行者超越[[ākiñcaññāyatana]]，以“这寂静、这殊胜”作意前一定而证入。注释书解释其名：其中的想因极其微细，不能起想的明确作用，所以“非想”；又因作为残余的行而仍存在，所以“非非想”；受、心、触等也都是如此，只是以想为代表来命名。生于此处的天众寿八万四千劫。菩萨出家后曾从[[uddaka]]学到此定，认为它只导向生于此处而离去；佛陀般涅槃前从灭尽定出来，最先入的也是此定。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-非想非非想处（nevasaññānāsaññāyatana）是四无色定中最后、最微细的一种，位于空无边处（[[ākāsānañcāyatana]]）、识无边处（[[viññāṇañcāyatana]]）、无所有处（[[ākiñcaññāyatana]]）之后。这个词既指这种禅定，也指修此定而生的无色界之处（[[bhava]]）。
+非想非非想处（nevasaññānāsaññāyatana）是四无色定中最后、最微细的一种，位于[[ākāsānañcāyatana]]、[[viññāṇañcāyatana]]、[[ākiñcaññāyatana]]之后。这个词既指这种禅定，也指修此定而生的无色界[[bhava]]。
 
 {{toc}}
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 **外道的最高清净。** [[dasakanipātapāḷi]]《第一拘萨罗经》说：“*Etadaggaṃ, bhikkhave, paramatthavisuddhiṃ paññāpentānaṃ yadidaṃ sabbaso ākiñcaññāyatanaṃ samatikkamma nevasaññānāsaññāyatanaṃ upasampajja viharati*”（诸比库，在宣说最高清净的人之中，最上的是：超越一切无所有处，具足住于非想非非想处）；但它仍有变异，圣弟子对它也厌离。{{para|id=82-266|title=dasakanipātapāḷi 266|style=reference}}
 
-**菩萨与郁头蓝弗。** [[majjhimanikāyapāḷi]]《圣求经（Pāsarāsisutta）》记载，菩萨从郁头蓝弗（[[uddaka]]）学法并证得后，对方把他置于老师之位，请他带领僧众，菩萨却想：“*nāyaṃ dhammo nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati, yāvadeva nevasaññānāsaññāyatanūpapattiyā*”（这法不导向厌离、离贪、灭、寂静、证智、正觉、涅槃，只导向生于非想非非想处），于是离开，前往乌鲁韦拉。{{para|id=164-927|title=majjhimanikāyapāḷi 927|style=reference}}[[milindapañhapāḷi]]把郁头蓝弗列为菩萨的第五位老师：“*udako rāmaputto nevasaññānāsaññāyatanassa parikammaṃ ācikkhi, ayaṃ pañcamo ācariyo*”（郁头蓝弗教了非想非非想处的预备修习，这是第五位老师），并说这些都是世间法上的老师。{{para|id=152-1259|title=milindapañhapāḷi 1259|style=reference}}
+**菩萨与郁头蓝弗。** [[majjhimanikāyapāḷi]]《圣求经（Pāsarāsisutta）》记载，菩萨从[[uddaka]]学法并证得后，对方把他置于老师之位，请他带领僧众，菩萨却想：“*nāyaṃ dhammo nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṃvattati, yāvadeva nevasaññānāsaññāyatanūpapattiyā*”（这法不导向厌离、离贪、灭、寂静、证智、正觉、涅槃，只导向生于非想非非想处），于是离开，前往乌鲁韦拉。{{para|id=164-927|title=majjhimanikāyapāḷi 927|style=reference}}[[milindapañhapāḷi]]把郁头蓝弗列为菩萨的第五位老师：“*udako rāmaputto nevasaññānāsaññāyatanassa parikammaṃ ācikkhi, ayaṃ pañcamo ācariyo*”（郁头蓝弗教了非想非非想处的预备修习，这是第五位老师），并说这些都是世间法上的老师。{{para|id=152-1259|title=milindapañhapāḷi 1259|style=reference}}
 
 **佛陀般涅槃。** [[dīghanikāyapāḷi]]《大般涅槃经》记载，佛陀依次入诸禅与无色定，直到想受灭，然后“*Atha kho bhagavā saññāvedayitanirodhasamāpattiyā vuṭṭhahitvā nevasaññānāsaññāyatanaṃ samāpajji*”（于是世尊从想受灭等至出来，入非想非非想处），再逐层下降至初禅，又上升至第四禅，出第四禅后随即般涅槃。{{para|id=94-592|title=dīghanikāyapāḷi 592|style=reference}}
 

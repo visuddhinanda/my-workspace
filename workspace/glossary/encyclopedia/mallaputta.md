@@ -1,12 +1,12 @@
 ---
 word: mallaputta
 meaning: 末罗族之子
-summary: 末罗族之子（mallaputta）是“末罗人之子”的意思，注释书释为“末罗王之子”。语料中此名主要作两人的称号：一是佛陀的弟子、分配住处第一的阿拉汉达巴末罗子（[[dabbamallaputta]]），律藏与《自说》中屡见；二是《大般涅槃经》中向世尊献金色衣、皈依为近事男的阿罗逻迦兰弟子补羯娑末罗子（[[pukkusamallaputta]]）。此外，复数 mallaputtā 泛指末罗族的子弟；《譬喻》与复注所述世尊前生的业报故事中，也出现前生为末罗子的菩萨及被他伤害的另一名末罗子。
+summary: 末罗族之子（mallaputta）是“末罗人之子”的意思，注释书释为“末罗王之子”。语料中此名主要作两人的称号：一是佛陀的弟子、分配住处第一的阿拉汉[[dabbamallaputta]]，律藏与《自说》中屡见；二是《大般涅槃经》中向世尊献金色衣、皈依为近事男的阿罗逻迦兰弟子[[pukkusamallaputta]]。此外，复数 mallaputtā 泛指末罗族的子弟；《譬喻》与复注所述世尊前生的业报故事中，也出现前生为末罗子的菩萨及被他伤害的另一名末罗子。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身末罗（[[malla@族名]]）族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
+末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身[[malla@族名]]族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
 
 {{toc}}
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 补羯娑末罗子（Pukkusa Mallaputta）
 
-阿罗逻迦兰（[[āḷārakālāma]]）的弟子，佛陀最后游行途中在拘尸那罗至巴瓦的路上遇见佛陀，听法后皈依为近事男，献上一对金色衣。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}详见 [[pukkusamallaputta]]。
+[[āḷārakālāma]]的弟子，佛陀最后游行途中在拘尸那罗至巴瓦的路上遇见佛陀，听法后皈依为近事男，献上一对金色衣。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}详见 [[pukkusamallaputta]]。
 
 ## 世尊前生故事中的末罗子
 

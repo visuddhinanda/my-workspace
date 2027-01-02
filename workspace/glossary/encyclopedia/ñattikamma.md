@@ -1,12 +1,12 @@
 ---
 word: ñattikamma
 meaning: 单白甘马
-summary: 单白甘马（ñattikamma）是律藏四种[[saṅghakamma]]之一，排在求听甘马（[[apalokanakamma]]）之后、白二甘马（[[ñattidutiyakamma]]）与白四甘马（[[ñatticatutthakamma]]）之前。注释书定义为“和合僧同意之下，以一次提案而作的甘马”，复注说明它不作宣告（[[anussāvana]]），只以提案本身完成。《附随》说单白甘马用于九处：召入、遣出、伍波萨他、自恣、选定、给予、接受、延后、甘马相。注释书规定求听甘马与单白甘马各有其法，不可互相替代；因只有一次提案，单白甘马不会有“减少”或“颠倒”的过失。四种甘马合称事诤（[[kiccādhikaraṇa]]）。
+summary: 单白甘马（ñattikamma）是律藏四种[[saṅghakamma]]之一，排在[[apalokanakamma]]之后、[[ñattidutiyakamma]]与[[ñatticatutthakamma]]之前。注释书定义为“和合僧同意之下，以一次提案而作的甘马”，复注说明它不作[[anussāvana]]，只以提案本身完成。《附随》说单白甘马用于九处：召入、遣出、伍波萨他、自恣、选定、给予、接受、延后、甘马相。注释书规定求听甘马与单白甘马各有其法，不可互相替代；因只有一次提案，单白甘马不会有“减少”或“颠倒”的过失。四种甘马合称[[kiccādhikaraṇa]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-单白甘马（ñattikamma）是律藏所说四种僧团甘马（[[saṅghakamma]]）之一。《附随》（[[parivārapāḷi]]）说：“*Cattāri kammāni – apalokanakammaṃ, ñattikammaṃ, ñattidutiyakammaṃ, ñatticatutthakammaṃ*”（四种甘马：求听甘马、单白甘马、白二甘马、白四甘马）。{{para|id=217-3575|title=vinayapitaka 3575|style=reference}}
+单白甘马（ñattikamma）是律藏所说四种[[saṅghakamma]]之一。《附随》（[[parivārapāḷi]]）说：“*Cattāri kammāni – apalokanakammaṃ, ñattikammaṃ, ñattidutiyakammaṃ, ñatticatutthakammaṃ*”（四种甘马：求听甘马、单白甘马、白二甘马、白四甘马）。{{para|id=217-3575|title=vinayapitaka 3575|style=reference}}
 
 {{toc}}
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ## 在四种甘马中的位置
 
-四种甘马在律藏中多处并举。《小品·灭诤犍度》以四种甘马界定事诤（[[kiccādhikaraṇa]]）：“*Yā saṅghassa kiccayatā, karaṇīyatā, apalokanakammaṃ, ñattikammaṃ, ñattidutiyakammaṃ, ñatticatutthakammaṃ – idaṃ vuccati kiccādhikaraṇaṃ*”（僧团的应作之事、所作之事，即求听甘马、单白甘马、白二甘马、白四甘马——这称为事诤）。{{para|id=216-1072|title=vinayapitaka 1072|style=reference}}同一定义又见于该犍度{{para|id=216-1111|title=vinayapitaka 1111|style=reference}}与《附随》各处。{{para|id=217-1810|title=vinayapitaka 1810|style=reference}}{{para|id=217-2452|title=vinayapitaka 2452|style=reference}}{{para|id=217-2486|title=vinayapitaka 2486|style=reference}}《一切善见律注》{{para|id=138-2373|title=samantapāsādikā 2373|style=reference}}与《增支部复注》{{para|id=182-57|title=dukanipāta-ṭīkā 57|style=reference}}都引用了这一定义。同犍度又说，僧团以善心、不善心、无记心作这四种甘马，分别是善、不善、无记的事诤。{{para|id=216-1093|title=vinayapitaka 1093|style=reference}}{{para|id=216-1094|title=vinayapitaka 1094|style=reference}}{{para|id=216-1095|title=vinayapitaka 1095|style=reference}}
+四种甘马在律藏中多处并举。《小品·灭诤犍度》以四种甘马界定[[kiccādhikaraṇa]]：“*Yā saṅghassa kiccayatā, karaṇīyatā, apalokanakammaṃ, ñattikammaṃ, ñattidutiyakammaṃ, ñatticatutthakammaṃ – idaṃ vuccati kiccādhikaraṇaṃ*”（僧团的应作之事、所作之事，即求听甘马、单白甘马、白二甘马、白四甘马——这称为事诤）。{{para|id=216-1072|title=vinayapitaka 1072|style=reference}}同一定义又见于该犍度{{para|id=216-1111|title=vinayapitaka 1111|style=reference}}与《附随》各处。{{para|id=217-1810|title=vinayapitaka 1810|style=reference}}{{para|id=217-2452|title=vinayapitaka 2452|style=reference}}{{para|id=217-2486|title=vinayapitaka 2486|style=reference}}《一切善见律注》{{para|id=138-2373|title=samantapāsādikā 2373|style=reference}}与《增支部复注》{{para|id=182-57|title=dukanipāta-ṭīkā 57|style=reference}}都引用了这一定义。同犍度又说，僧团以善心、不善心、无记心作这四种甘马，分别是善、不善、无记的事诤。{{para|id=216-1093|title=vinayapitaka 1093|style=reference}}{{para|id=216-1094|title=vinayapitaka 1094|style=reference}}{{para|id=216-1095|title=vinayapitaka 1095|style=reference}}
 
 《附随》的《一法等》在“二法”中把单白甘马与求听甘马并列：“*Dve kammāni – apalokanakammaṃ, ñattikammaṃ*”（两种甘马：求听甘马、单白甘马），并列出两者各自的事、过失与具足。{{para|id=217-1948|title=vinayapitaka 1948|style=reference}}在“四法”中则列出全部四种。{{para|id=217-2011|title=vinayapitaka 2011|style=reference}}{{para|id=217-3568|title=vinayapitaka 3568|style=reference}}《附随·大战品》说要了知十六种甘马，其中“*cattāri ñattikammāni jānitabbāni*”（应了知四种单白甘马）。{{para|id=217-2686|title=vinayapitaka 2686|style=reference}}
 
@@ -41,7 +41,7 @@ content_type: markdown-e2
 - **召入（osāraṇa）**：《增支部复注》以召达上候选人入僧中为例：“*evaṃ upasampadāpekkhassa osāraṇā osāraṇā nāma*”（这样召入达上候选人，名为召入）。{{para|id=182-308|title=dukanipāta-ṭīkā 308|style=reference}}
 - **遣出（nissāraṇa）**：《律抉择复注》说，在断事委员会中遣出不懂经与经分别、只依文字表象而拒斥义理的说法比库，就是单白甘马所说的“遣出”。{{para|id=201-3995|title=vinayavinicchaya-ṭīkā 3995|style=reference}}
 - **伍波萨他与自恣**：《律抉择复注》说：“*uposathapavāraṇāvasena ñattiyā ṭhapitattā uposatho, pavāraṇā vāti imāni dve ñattikammāni*”（因为以伍波萨他、自恣的方式立提案，所以伍波萨他与自恣这两种是单白甘马）。{{para|id=201-3997|title=vinayavinicchaya-ṭīkā 3997|style=reference}}
-- **甘马相（kammalakkhaṇa）**：《律抉择复注》说，在如草覆地（[[tiṇavatthāraka]]）中，双方共同的一次提案与其后双方各立的两次提案，因为没有甘马文，在单白甘马中称为“甘马相”。{{para|id=201-4007|title=vinayavinicchaya-ṭīkā 4007|style=reference}}{{para|id=201-4002|title=vinayavinicchaya-ṭīkā 4002|style=reference}}
+- **甘马相（kammalakkhaṇa）**：《律抉择复注》说，在[[tiṇavatthāraka]]中，双方共同的一次提案与其后双方各立的两次提案，因为没有甘马文，在单白甘马中称为“甘马相”。{{para|id=201-4007|title=vinayavinicchaya-ṭīkā 4007|style=reference}}{{para|id=201-4002|title=vinayavinicchaya-ṭīkā 4002|style=reference}}
 
 《律抉择复注》在讲完单白甘马的九处后，转入白二甘马的七处。{{para|id=201-4003|title=vinayavinicchaya-ṭīkā 4003|style=reference}}《律抉择复注》又说讲完求听甘马的五处之后，才开始讲单白甘马的甘马相。{{para|id=201-3994|title=vinayavinicchaya-ṭīkā 3994|style=reference}}《精义明灯》{{para|id=206-2364|title=sāratthadīpanī-ṭīkā 2364|style=reference}}、[[vajirabuddhiṭīkā]]（《金刚觉复注》）{{para|id=209-2648|title=vajirabuddhi-ṭīkā 2648|style=reference}}与《律庄严复注》{{para|id=211-1888|title=vinayālaṅkāra-ṭīkā 1888|style=reference}}都把“单白甘马处的差别”解释为单白甘马的诸处的差别。
 

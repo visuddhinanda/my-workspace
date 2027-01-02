@@ -1,7 +1,7 @@
 ---
 word: gandhamādana
 meaning: 香醉山
-summary: 香醉山（gandhamādana）是雪山（[[himavā]]）中的一座山。义注说它在越过小黑山、大黑山等七座山之外，以香气令人陶醉而得名，山中有名为难陀根的岩窟，是独觉佛（[[paccekabuddha]]）的住处，独觉佛在曼珠沙树（[[mañjūsaka]]）下的宝亭中举行伍波萨他。义注所载的许多前世故事中，独觉佛从香醉山腾空而来受供，受供后又回到香醉山；义注解释仙人落处（[[isipatana]]）与波罗奈（[[bārāṇasī]]）的名称时，也说到从香醉山来去的独觉仙人。《本生》中香醉山是夜叉、紧那罗所住、遍生药草的山，维山达拉王子在山脚的净修林居住。
+summary: 香醉山（gandhamādana）是[[himavā]]中的一座山。义注说它在越过小黑山、大黑山等七座山之外，以香气令人陶醉而得名，山中有名为难陀根的岩窟，是[[paccekabuddha]]的住处，独觉佛在[[mañjūsaka]]下的宝亭中举行伍波萨他。义注所载的许多前世故事中，独觉佛从香醉山腾空而来受供，受供后又回到香醉山；义注解释[[isipatana]]与[[bārāṇasī]]的名称时，也说到从香醉山来去的独觉仙人。《本生》中香醉山是夜叉、紧那罗所住、遍生药草的山，维山达拉王子在山脚的净修林居住。
 quality: draft
 content_type: markdown-e2
 ---
@@ -32,13 +32,13 @@ content_type: markdown-e2
 
 ### 仙人落处与波罗奈
 
-义注解释仙人落处（[[isipatana]]）的名称时说，独觉仙人从难陀根岩窟出灭尽定后，在无热恼池洗面，从空中来到此地，“*gandhamādanaṃ paṭigacchantā ca tato ca uppatantīti*”（返回香醉山时也从这里飞起），所以称为“仙人落处”。{{para|id=120-2155|title=paṭisambhidāmagga-aṭṭhakathā 2155|style=reference}}《显扬心髓》所说相同。{{para|id=137-882|title=sāratthappakāsinī 882|style=reference}}《譬喻义注》解释波罗奈（[[bārāṇasī]]）的名称时也说，雪山的仙人与独觉仙人“*gandhamādanato ākāsenāgantvā ettha gacchanti otaranti pavisantīti bārāṇasī*”（从香醉山由空中来到此地降落进入，所以叫波罗奈）。{{para|id=107-3493|title=apadāna-aṭṭhakathā 3493|style=reference}}
+义注解释[[isipatana]]的名称时说，独觉仙人从难陀根岩窟出灭尽定后，在无热恼池洗面，从空中来到此地，“*gandhamādanaṃ paṭigacchantā ca tato ca uppatantīti*”（返回香醉山时也从这里飞起），所以称为“仙人落处”。{{para|id=120-2155|title=paṭisambhidāmagga-aṭṭhakathā 2155|style=reference}}《显扬心髓》所说相同。{{para|id=137-882|title=sāratthappakāsinī 882|style=reference}}《譬喻义注》解释[[bārāṇasī]]的名称时也说，雪山的仙人与独觉仙人“*gandhamādanato ākāsenāgantvā ettha gacchanti otaranti pavisantīti bārāṇasī*”（从香醉山由空中来到此地降落进入，所以叫波罗奈）。{{para|id=107-3493|title=apadāna-aṭṭhakathā 3493|style=reference}}
 
 ### 从香醉山来受供的独觉佛
 
 义注记载的许多前世故事，都说受供的独觉佛来自香醉山，受供后又回去。
 
-- 《法句义注》：乌巴利达（[[upariṭṭha]]）独觉佛在香醉山出灭尽定，前去接受安那巴拉（[[annabhāra]]）的供养{{para|id=122-4716|title=dhammapada-aṭṭhakathā 4716|style=reference}}；另一位独觉佛在香醉山出定后去受一位雇工的供养，受供后令众人看着他飞回香醉山{{para|id=122-2352|title=dhammapada-aṭṭhakathā 2352|style=reference}}{{para|id=122-2358|title=dhammapada-aṭṭhakathā 2358|style=reference}}；还有一位独觉佛受供甘蔗汁后，回香醉山把汁分给五百位独觉佛。{{para|id=122-5105|title=dhammapada-aṭṭhakathā 5105|style=reference}}{{para|id=122-5106|title=dhammapada-aṭṭhakathā 5106|style=reference}}
+- 《法句义注》：[[upariṭṭha]]在香醉山出灭尽定，前去接受[[annabhāra]]的供养{{para|id=122-4716|title=dhammapada-aṭṭhakathā 4716|style=reference}}；另一位独觉佛在香醉山出定后去受一位雇工的供养，受供后令众人看着他飞回香醉山{{para|id=122-2352|title=dhammapada-aṭṭhakathā 2352|style=reference}}{{para|id=122-2358|title=dhammapada-aṭṭhakathā 2358|style=reference}}；还有一位独觉佛受供甘蔗汁后，回香醉山把汁分给五百位独觉佛。{{para|id=122-5105|title=dhammapada-aṭṭhakathā 5105|style=reference}}{{para|id=122-5106|title=dhammapada-aṭṭhakathā 5106|style=reference}}
 - 《满足希求》：阿难长老前世为波罗奈王时，见八位独觉佛从香醉山由空中而来，便请来供养{{para|id=99-949|title=manorathapūraṇī 949|style=reference}}；摩诃巴阇巴提前世供养的五百位独觉佛，饭后回到香醉山{{para|id=99-1060|title=manorathapūraṇī 1060|style=reference}}，《长老尼偈义注》所记相同{{para|id=106-2161|title=therīgāthā-aṭṭhakathā 2161|style=reference}}；首楼那拘利毗沙长老前世供养的独觉佛安居结束后回到香醉山{{para|id=99-788|title=manorathapūraṇī 788|style=reference}}，《譬喻义注》所记相同。{{para|id=107-3288|title=apadāna-aṭṭhakathā 3288|style=reference}}
 - 《长老偈义注》：达萨咖长老在九十一劫前，向从香醉山下到人间乞食的阿逸多独觉佛供养芒果。{{para|id=128-712|title=theragāthā-aṭṭhakathā 712|style=reference}}
 - 《本生义注》：商卡本生中，一位独觉佛在香醉山见菩萨出海求财，前来受供后飞回香醉山{{para|id=113-133|title=jātaka-aṭṭhakathā 133|style=reference}}{{para|id=113-134|title=jātaka-aṭṭhakathā 134|style=reference}}，《所行藏义注》所记相同{{para|id=109-230|title=cariyāpiṭaka-aṭṭhakathā 230|style=reference}}{{para|id=109-236|title=cariyāpiṭaka-aṭṭhakathā 236|style=reference}}；恒河鬘本生中，独觉佛为国王说法后回到香醉山。{{para|id=112-4035|title=jātaka-aṭṭhakathā 4035|style=reference}}
@@ -71,7 +71,7 @@ content_type: markdown-e2
 
 ### 巴拉帝耶本生（Bhallātiyajātaka）
 
-巴拉帝耶（[[bhallātiya]]）王沿河岸登上香醉山，见到紧那罗在哭泣{{para|id=113-4554|title=jātaka-aṭṭhakathā 4554|style=reference}}；偈中说他“*Agamā girivaraṃ gandhamādanaṃ, supupphitaṃ kimpurisānuciṇṇaṃ*”（来到繁花盛开、紧那罗所往来的山王香醉山）。{{para|id=113-4557|title=jātaka-aṭṭhakathā 4557|style=reference}}{{para|id=148-8717|title=jātakapāḷi 8717|style=reference}}
+[[bhallātiya]]王沿河岸登上香醉山，见到紧那罗在哭泣{{para|id=113-4554|title=jātaka-aṭṭhakathā 4554|style=reference}}；偈中说他“*Agamā girivaraṃ gandhamādanaṃ, supupphitaṃ kimpurisānuciṇṇaṃ*”（来到繁花盛开、紧那罗所往来的山王香醉山）。{{para|id=113-4557|title=jātaka-aṭṭhakathā 4557|style=reference}}{{para|id=148-8717|title=jātakapāḷi 8717|style=reference}}
 
 ### 月紧那罗本生（Candakinnarījātaka）
 

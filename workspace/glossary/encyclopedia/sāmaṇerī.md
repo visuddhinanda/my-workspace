@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-沙马内莉（sāmaṇerī）是女性出家而尚未受[[upasampadā]]（达上）者，持十学处，属于[[anupasampanna]]（未受达上者）。她与[[sāmaṇera]]（沙马内拉）、[[sikkhamānā]]（在学尼）、[[bhikkhunī]]（比库尼）、[[bhikkhu]]（比库）合称五同法者（[[sahadhammika]]）。语料中词形有 sāmaṇerī、sāmaṇeriyā、sāmaṇeriyo、sāmaṇeriṃ 等，本词条合为一条。
+沙马内莉（sāmaṇerī）是女性出家而尚未受[[upasampadā]]（达上）者，持十学处，属于[[anupasampanna]]（未受达上者）。她与[[sāmaṇera]]（沙马内拉）、[[sikkhamānā]]（在学尼）、[[bhikkhunī]]（比库尼）、[[bhikkhu]]（比库）合称五[[sahadhammika]]。语料中词形有 sāmaṇerī、sāmaṇeriyā、sāmaṇeriyo、sāmaṇeriṃ 等，本词条合为一条。
 
 {{toc}}
 

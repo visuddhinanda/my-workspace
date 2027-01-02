@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-词无碍解（niruttipaṭisambhidā）是四无碍解（[[paṭisambhidā]]）的第三种，指通达表达法与义的“词”（nirutti，言说、语词）的分析之智。四无碍解另外三种是[[atthapaṭisambhidā]]（义无碍解）、[[dhammapaṭisambhidā]]（法无碍解）、[[paṭibhānapaṭisambhidā]]（辩无碍解）。
+词无碍解（niruttipaṭisambhidā）是四[[paṭisambhidā]]的第三种，指通达表达法与义的“词”（nirutti，言说、语词）的分析之智。四无碍解另外三种是[[atthapaṭisambhidā]]（义无碍解）、[[dhammapaṭisambhidā]]（法无碍解）、[[paṭibhānapaṭisambhidā]]（辩无碍解）。
 
 {{toc}}
 

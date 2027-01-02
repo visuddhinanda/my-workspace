@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-僧团甘马（saṅghakamma）是僧团（[[saṅgha]]）共同所作的甘马（[[kamma@律学]]）。《一切善见律注》说：“*apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammanti cattāri saṅghakammāni*”（求听甘马、单白甘马、白二甘马、白四甘马，这是四种僧团甘马）。{{para|id=139-687|title=samantapāsādikā 687|style=reference}}
+僧团甘马（saṅghakamma）是[[saṅgha]]共同所作的[[kamma@律学]]。《一切善见律注》说：“*apalokanakammaṃ ñattikammaṃ ñattidutiyakammaṃ ñatticatutthakammanti cattāri saṅghakammāni*”（求听甘马、单白甘马、白二甘马、白四甘马，这是四种僧团甘马）。{{para|id=139-687|title=samantapāsādikā 687|style=reference}}
 
 {{toc}}
 
@@ -22,7 +22,7 @@ saṅghakamma 由 saṅgha（僧团）与 kamma（甘马）组成，意为“僧
 
 ### 与事诤的关系
 
-律中四种诤事之一的事诤（[[kiccādhikaraṇa]]），就是僧团甘马。《一切善见律注》问：“*Kiṃ pana saṅghakammāni nissāya uppannaṃ adhikaraṇaṃ kiccādhikaraṇaṃ, udāhu saṅghakammānamevetaṃ adhivacananti? Saṅghakammānamevetaṃ adhivacanaṃ*”（依僧团甘马而生的诤事是事诤呢，还是这只是僧团甘马的名称？这只是僧团甘马的名称）。{{para|id=138-2394|title=samantapāsādikā 2394|style=reference}}《金刚觉复注》说：“*‘Kiccameva kiccādhikaraṇan’ti vuttattā saṅghakammānametaṃ adhivacanaṃ*”（因为说“事本身就是事诤”，所以这是僧团甘马的名称）。{{para|id=209-726|title=vajirabuddhi-ṭīkā 726|style=reference}}《精义明灯》说明为何又说“依僧团甘马而生”：“*Parivāsādisaṅghakammaṃ nissāya mānattādīnaṃ uppajjanato*”（因为依别住等僧团甘马而生起马那达等）。{{para|id=205-1318|title=sāratthadīpanī-ṭīkā 1318|style=reference}}《律抉择复注》说：“*kiccādhikaraṇaṃ nāma cattāri saṅghakammānīti attho*”（意思是：事诤就是四种僧团甘马）。{{para|id=201-3734|title=vinayavinicchaya-ṭīkā 3734|style=reference}}
+律中四种诤事之一的[[kiccādhikaraṇa]]，就是僧团甘马。《一切善见律注》问：“*Kiṃ pana saṅghakammāni nissāya uppannaṃ adhikaraṇaṃ kiccādhikaraṇaṃ, udāhu saṅghakammānamevetaṃ adhivacananti? Saṅghakammānamevetaṃ adhivacanaṃ*”（依僧团甘马而生的诤事是事诤呢，还是这只是僧团甘马的名称？这只是僧团甘马的名称）。{{para|id=138-2394|title=samantapāsādikā 2394|style=reference}}《金刚觉复注》说：“*‘Kiccameva kiccādhikaraṇan’ti vuttattā saṅghakammānametaṃ adhivacanaṃ*”（因为说“事本身就是事诤”，所以这是僧团甘马的名称）。{{para|id=209-726|title=vajirabuddhi-ṭīkā 726|style=reference}}《精义明灯》说明为何又说“依僧团甘马而生”：“*Parivāsādisaṅghakammaṃ nissāya mānattādīnaṃ uppajjanato*”（因为依别住等僧团甘马而生起马那达等）。{{para|id=205-1318|title=sāratthadīpanī-ṭīkā 1318|style=reference}}《律抉择复注》说：“*kiccādhikaraṇaṃ nāma cattāri saṅghakammānīti attho*”（意思是：事诤就是四种僧团甘马）。{{para|id=201-3734|title=vinayavinicchaya-ṭīkā 3734|style=reference}}
 
 律文“僧团的应作、所作”（kiccayatā karaṇīyatā）一语，《波逸提等文法解》说：“*kiccayatā karaṇīyatāti vutte saṅghakammaṃyeva labbhati*”（说“应作、所作”，所得的就是僧团甘马）。{{para|id=202-2007|title=pācityādiyojanā 2007|style=reference}}
 
@@ -50,7 +50,7 @@ saṅghakamma 由 saṅgha（僧团）与 kamma（甘马）组成，意为“僧
 
 ### 界限
 
-僧团甘马须在界限（[[sīmā]]）内作。《律庄严复注》说：“*Vīsativaggakaraṇīyaparamattā saṅghakammassa heṭṭhimantato yattha kammārahena saddhiṃ ekavīsati bhikkhū nisīdituṃ sakkonti, tattake padese sīmaṃ bandhituṃ vaṭṭati*”（因为僧团甘马最多须二十人作，所以界限最小须能容下连同受甘马者在内的二十一位比库）。{{para|id=211-893|title=vinayālaṅkāra-ṭīkā 893|style=reference}}《度疑》复注所说相同。{{para|id=212-20|title=kaṅkhāvitaraṇī 20|style=reference}}
+僧团甘马须在[[sīmā]]内作。《律庄严复注》说：“*Vīsativaggakaraṇīyaparamattā saṅghakammassa heṭṭhimantato yattha kammārahena saddhiṃ ekavīsati bhikkhū nisīdituṃ sakkonti, tattake padese sīmaṃ bandhituṃ vaṭṭati*”（因为僧团甘马最多须二十人作，所以界限最小须能容下连同受甘马者在内的二十一位比库）。{{para|id=211-893|title=vinayālaṅkāra-ṭīkā 893|style=reference}}《度疑》复注所说相同。{{para|id=212-20|title=kaṅkhāvitaraṇī 20|style=reference}}
 
 《一切善见律注》说，结共住界时，“*pabbajjupasampadādīnaṃ saṅghakammānaṃ sukhakaraṇatthaṃ paṭhamaṃ khaṇḍasīmā bandhitabbā*”（为便于作出家、达上等僧团甘马，应先结小界限）。{{para|id=140-405|title=samantapāsādikā 405|style=reference}}《界清净论（Sīmavisodhanī）》定义小界限时引用此说。{{para|id=37-117|title=sīmavisodhanī 117|style=reference}}在河流等自然形成的不结界中，“*Sabbamettha saṅghakammaṃ kātuṃ vaṭṭatī*”（在此可作一切僧团甘马）。{{para|id=210-2144|title=vimativinodanī-ṭīkā 2144|style=reference}}{{para|id=211-949|title=vinayālaṅkāra-ṭīkā 949|style=reference}}
 
@@ -72,11 +72,11 @@ saṅghakamma 由 saṅgha（僧团）与 kamma（甘马）组成，意为“僧
 
 ### 癫狂差定
 
-律藏记载，对于“*saratipi uposathaṃ napi sarati, saratipi saṅghakammaṃ napi sarati*”（有时记得伍波萨他、有时不记得，有时记得僧团甘马、有时不记得）的癫狂比库，佛陀允许给予癫狂差定（[[ummattakasammuti]]）。{{para|id=215-902|title=vinayapitaka 902|style=reference}}其提案以嘎嘎比库（[[gagga]]）为例。{{para|id=215-903|title=vinayapitaka 903|style=reference}}{{para|id=215-904|title=vinayapitaka 904|style=reference}}差定之后，“*saṅgho saha vā gaggena vinā vā gaggena uposathaṃ karissati, saṅghakammaṃ karissati*”（僧团无论有无嘎嘎在场，都将作伍波萨他、作僧团甘马）。{{para|id=215-905|title=vinayapitaka 905|style=reference}}
+律藏记载，对于“*saratipi uposathaṃ napi sarati, saratipi saṅghakammaṃ napi sarati*”（有时记得伍波萨他、有时不记得，有时记得僧团甘马、有时不记得）的癫狂比库，佛陀允许给予[[ummattakasammuti]]。{{para|id=215-902|title=vinayapitaka 902|style=reference}}其提案以[[gagga]]比库为例。{{para|id=215-903|title=vinayapitaka 903|style=reference}}{{para|id=215-904|title=vinayapitaka 904|style=reference}}差定之后，“*saṅgho saha vā gaggena vinā vā gaggena uposathaṃ karissati, saṅghakammaṃ karissati*”（僧团无论有无嘎嘎在场，都将作伍波萨他、作僧团甘马）。{{para|id=215-905|title=vinayapitaka 905|style=reference}}
 
 ### 应当出席
 
-律藏《伍波萨他犍度》记载，大卡比那（[[mahākappina]]）独处时想：“*gaccheyyaṃ vāhaṃ uposathaṃ na vā gaccheyyaṃ, gaccheyyaṃ vāhaṃ saṅghakammaṃ na vā gaccheyyaṃ, atha khvāhaṃ visuddho paramāya visuddhiyā*”（我去伍波萨他也好不去也好，去僧团甘马也好不去也好，我已是最极清净者），佛陀随即现身于他面前。{{para|id=215-778|title=vinayapitaka 778|style=reference}}
+律藏《伍波萨他犍度》记载，[[mahākappina]]独处时想：“*gaccheyyaṃ vāhaṃ uposathaṃ na vā gaccheyyaṃ, gaccheyyaṃ vāhaṃ saṅghakammaṃ na vā gaccheyyaṃ, atha khvāhaṃ visuddho paramāya visuddhiyā*”（我去伍波萨他也好不去也好，去僧团甘马也好不去也好，我已是最极清净者），佛陀随即现身于他面前。{{para|id=215-778|title=vinayapitaka 778|style=reference}}
 
 [[visuddhimagga]]讲入灭尽定的预备事项，其中之一是“*Saṅghapaṭimānanan ti saṅghassa paṭimānanaṃ udikkhanaṃ. Yāva eso bhikkhu āgacchati, tāva saṅghakammassa akaraṇanti attho*”（等候僧团：在这位比库到来之前，僧团不作僧团甘马），所以入定前要预作决意，僧团有甘马时便出定。{{para|id=65-2112|title=visuddhimagga 2112|style=reference}}《胜义灯注》讲灭尽定的决意时也提到“*ekasīmāyaṃ saṅghakamme karīyamāne saṅgho maṃ pabhimānessati*”（同一界内作僧团甘马时，僧团会等候我）。{{para|id=23-1469|title=paramatthadīpanī 1469|style=reference}}
 
@@ -94,7 +94,7 @@ saṅghakamma 由 saṅgha（僧团）与 kamma（甘马）组成，意为“僧
 
 ### 天赐破僧
 
-《自说》《破僧经（Saṅghabhedasutta）》记载，天赐（[[devadatta]]）对阿难说：“*ajjatagge dānāhaṃ, āvuso ānanda, aññatreva bhagavatā aññatra bhikkhusaṅghā uposathaṃ karissāmi saṅghakammāni cā*”（贤友阿难，从今天起，我要离开世尊、离开比库僧团，另作伍波萨他与僧团甘马）。阿难向佛陀报告：“*Ajja, bhante, devadatto saṅghaṃ bhindissati*”（尊者，今天天赐将破僧）。{{para|id=157-582|title=udānapāḷi 582|style=reference}}《自说义注》解释破僧的成立：“*salākaṃ gāhetvā visuṃ saṅghakamme kate saṅgho bhinno hoti*”（行筹之后另作僧团甘马，僧团就破了）。{{para|id=123-1246|title=udāna-aṭṭhakathā 1246|style=reference}}《精义明灯》所说相同。{{para|id=206-1973|title=sāratthadīpanī-ṭīkā 1973|style=reference}}《结集问答（Saṅgāyana-puccha vissajjanā）》也记载此事。{{para|id=43-1489|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1489|style=reference}}
+《自说》《破僧经（Saṅghabhedasutta）》记载，[[devadatta]]对阿难说：“*ajjatagge dānāhaṃ, āvuso ānanda, aññatreva bhagavatā aññatra bhikkhusaṅghā uposathaṃ karissāmi saṅghakammāni cā*”（贤友阿难，从今天起，我要离开世尊、离开比库僧团，另作伍波萨他与僧团甘马）。阿难向佛陀报告：“*Ajja, bhante, devadatto saṅghaṃ bhindissati*”（尊者，今天天赐将破僧）。{{para|id=157-582|title=udānapāḷi 582|style=reference}}《自说义注》解释破僧的成立：“*salākaṃ gāhetvā visuṃ saṅghakamme kate saṅgho bhinno hoti*”（行筹之后另作僧团甘马，僧团就破了）。{{para|id=123-1246|title=udāna-aṭṭhakathā 1246|style=reference}}《精义明灯》所说相同。{{para|id=206-1973|title=sāratthadīpanī-ṭīkā 1973|style=reference}}《结集问答（Saṅgāyana-puccha vissajjanā）》也记载此事。{{para|id=43-1489|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1489|style=reference}}
 
 ### 破僧的标准
 
@@ -104,7 +104,7 @@ saṅghakamma 由 saṅgha（僧团）与 kamma（甘马）组成，意为“僧
 
 ### 后世的僧团分立
 
-缅甸的《教史灯（Sāsanavaṃsappadīpikā）》记载，郁多罗耆婆（[[uttarājīva]]）长老等从斯里兰卡回来后，“*arimaddananagara vāsīhi bhikkhūhi visuṃ hutvā saṅghakammāni akāsi*”（与阿利摩陀那城（Arimaddananagara）的比库分开，另作僧团甘马）{{para|id=62-273|title=sāsanavaṃsappadīpikā 273|style=reference}}；后来又有长老从斯里兰卡重受学处回来，“*muttimanagaravāsīti bhikkhūhi visuṃ hutvā saṅghakammāni katvā sāsanaṃ paggahesuṃ*”（与穆提马城（Muttimanagara）的比库分开，另作僧团甘马，护持教法）。{{para|id=62-277|title=sāsanavaṃsappadīpikā 277|style=reference}}
+缅甸的《教史灯（Sāsanavaṃsappadīpikā）》记载，[[uttarājīva]]长老等从斯里兰卡回来后，“*arimaddananagara vāsīhi bhikkhūhi visuṃ hutvā saṅghakammāni akāsi*”（与阿利摩陀那城（Arimaddananagara）的比库分开，另作僧团甘马）{{para|id=62-273|title=sāsanavaṃsappadīpikā 273|style=reference}}；后来又有长老从斯里兰卡重受学处回来，“*muttimanagaravāsīti bhikkhūhi visuṃ hutvā saṅghakammāni katvā sāsanaṃ paggahesuṃ*”（与穆提马城（Muttimanagara）的比库分开，另作僧团甘马，护持教法）。{{para|id=62-277|title=sāsanavaṃsappadīpikā 277|style=reference}}
 
 ### 大寺的喧扰
 

@@ -4,6 +4,8 @@ meaning: 差次请食人
 summary: 差次请食人（bhattuddesaka）是僧团以甘马选定、负责分派饭食的比库。律藏记载，因六群比库自取好饭而把差饭给别人，世尊允许选定具五支的比库为差次请食人：不随欲、嗔、痴、怖四种不应行，并知道已派、未派。他以筹或签分派行筹食等，接受施主的请食通知。达巴末罗子曾被僧团选为敷坐具人兼差次请食人，大路长老也曾任此职。对僧团选定的差次请食人讥嫌、抱怨，律中有罪。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 差次请食人（bhattuddesaka）是僧团选定、负责分派饭食的比库。《满足希求》解释：“*bhattuddesakoti salākabhattādīnaṃ uddesako*”（差次请食人，是行筹食等的分派者）。{{para|id=100-1065|title=manorathapūraṇī 1065|style=reference}}
@@ -56,7 +58,7 @@ bhattuddesaka 由 bhatta（饭食）与 uddesaka（分派者、指派者）组�
 
 ### 达巴末罗子
 
-律藏记载，世尊命僧团选定达巴末罗子（[[dabba]]）为敷坐具人与差次请食人：“*tena hi, bhikkhave, saṅgho dabbaṃ mallaputtaṃ senāsanapaññāpakañca bhattuddesakañca sammannatu*”（那么，诸比库，让僧团选定达巴末罗子为敷坐具人与差次请食人）{{para|id=213-1609|title=vinayapitaka 1609|style=reference}}，羯磨文{{para|id=213-1610|title=vinayapitaka 1610|style=reference}}{{para|id=213-1611|title=vinayapitaka 1611|style=reference}}与结语“*Sammato saṅghena āyasmā dabbo mallaputto senāsanapaññāpako ca bhattuddesako ca*”（达巴末罗子尊者已被僧团选定为敷坐具人与差次请食人）。{{para|id=213-1612|title=vinayapitaka 1612|style=reference}}《小品·灭诤犍度》的忆念毗尼事中也有相同的记载。{{para|id=216-979|title=vinayapitaka 979|style=reference}}{{para|id=216-980|title=vinayapitaka 980|style=reference}}{{para|id=216-981|title=vinayapitaka 981|style=reference}}{{para|id=216-982|title=vinayapitaka 982|style=reference}}
+律藏记载，世尊命僧团选定[[dabba]]为敷坐具人与差次请食人：“*tena hi, bhikkhave, saṅgho dabbaṃ mallaputtaṃ senāsanapaññāpakañca bhattuddesakañca sammannatu*”（那么，诸比库，让僧团选定达巴末罗子为敷坐具人与差次请食人）{{para|id=213-1609|title=vinayapitaka 1609|style=reference}}，羯磨文{{para|id=213-1610|title=vinayapitaka 1610|style=reference}}{{para|id=213-1611|title=vinayapitaka 1611|style=reference}}与结语“*Sammato saṅghena āyasmā dabbo mallaputto senāsanapaññāpako ca bhattuddesako ca*”（达巴末罗子尊者已被僧团选定为敷坐具人与差次请食人）。{{para|id=213-1612|title=vinayapitaka 1612|style=reference}}《小品·灭诤犍度》的忆念毗尼事中也有相同的记载。{{para|id=216-979|title=vinayapitaka 979|style=reference}}{{para|id=216-980|title=vinayapitaka 980|style=reference}}{{para|id=216-981|title=vinayapitaka 981|style=reference}}{{para|id=216-982|title=vinayapitaka 982|style=reference}}
 
 《一切善见律注》说，达巴末罗子在莲华上佛时代见到获得此职位的比库的威德，发愿：“*ahampi itthannāmo tumhākaṃ sāvako viya senāsanapaññāpako ca bhattuddesako ca assan*”（愿我也像您的那位弟子一样，成为敷坐具人与差次请食人）。{{para|id=138-2306|title=samantapāsādikā 2306|style=reference}}《一升米本生》（Taṇḍulanāḷijātaka）的因缘说：“*Tasmiṃ samaye āyasmā dabbo mallaputto saṅghassa bhattuddesako hoti*”（那时达巴末罗子尊者是僧团的差次请食人）；拉卢达夷长老（Lāludāyī）不满分到差饭而扰乱筹堂，比库们便把筹篮交给他，他却分不清好饭差饭与次第。{{para|id=110-994|title=jātaka-aṭṭhakathā 994|style=reference}}
 

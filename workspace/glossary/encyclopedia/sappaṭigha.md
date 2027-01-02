@@ -1,12 +1,12 @@
 ---
 word: sappaṭigha
 meaning: 有对
-summary: 有对（sappaṭigha）是阿毗达摩对色法的一种分类，与无对（[[appaṭigha]]）相对。注释书释为“具有撞击，即具有撞击的性质”。[[dhammasaṅgaṇīpāḷi]]界定有对色为眼处、耳处、鼻处、舌处、身处五种净色，以及色处、声处、香处、味处、触处五种境色，共十处；其余的色与心、心所、涅槃都是无对。在“可见三法”中，色处是可见有对，其余九处是不可见有对。复注把“撞击”解释为根与境相互对向，以致有分心动摇。
+summary: 有对（sappaṭigha）是阿毗达摩对色法的一种分类，与[[appaṭigha]]相对。注释书释为“具有撞击，即具有撞击的性质”。[[dhammasaṅgaṇīpāḷi]]界定有对色为眼处、耳处、鼻处、舌处、身处五种净色，以及色处、声处、香处、味处、触处五种境色，共十处；其余的色与心、心所、涅槃都是无对。在“可见三法”中，色处是可见有对，其余九处是不可见有对。复注把“撞击”解释为根与境相互对向，以致有分心动摇。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有对（sappaṭigha）字面意为“具有撞击的”，是阿毗达摩论母中“有对二法”（Sappaṭighaduka）的第一项，与无对（[[appaṭigha]]）相对；又与可见（[[sanidassana]]）、不可见（[[anidassana]]）组合成“可见三法”（Sanidassanattika）。它只用于色法，指能与根或境相撞击的十种粗色。
+有对（sappaṭigha）字面意为“具有撞击的”，是阿毗达摩论母中“有对二法”（Sappaṭighaduka）的第一项，与[[appaṭigha]]相对；又与[[sanidassana]]、[[anidassana]]组合成“可见三法”（Sanidassanattika）。它只用于色法，指能与根或境相撞击的十种粗色。
 
 {{toc}}
 

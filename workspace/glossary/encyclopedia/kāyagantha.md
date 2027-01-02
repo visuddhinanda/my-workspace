@@ -1,7 +1,7 @@
 ---
 word: kāyagantha
 meaning: 身系
-summary: 身系（kāyagantha）是经论列举的四种系（[[gantha]]）的共同名称：[[abhijjhā]]身系、[[byāpāda]]身系、[[sīlabbataparāmāsa]]身系、[[idaṃsaccābhinivesa]]身系。注释书说它们以死与结生把名身系缚于轮转之中，所以称为“身系”。《法集论》说贪求身系起于八种贪俱心，瞋恚身系起于两种忧俱心，后两种起于四种见相应心；论书据此说四身系就实法只有贪、瞋、见三种。义注说后两种由入流道断除，瞋恚身系由不来道断除，贪求身系由阿拉汉道断除。
+summary: 身系（kāyagantha）是经论列举的四种[[gantha]]的共同名称：[[abhijjhā]]身系、[[byāpāda]]身系、[[sīlabbataparāmāsa]]身系、[[idaṃsaccābhinivesa]]身系。注释书说它们以死与结生把名身系缚于轮转之中，所以称为“身系”。《法集论》说贪求身系起于八种贪俱心，瞋恚身系起于两种忧俱心，后两种起于四种见相应心；论书据此说四身系就实法只有贪、瞋、见三种。义注说后两种由入流道断除，瞋恚身系由不来道断除，贪求身系由阿拉汉道断除。
 quality: draft
 content_type: markdown-e2
 ---

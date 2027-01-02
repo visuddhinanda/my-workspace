@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-逆顺（paccanīyānuloma）是《发趣论》（Paṭṭhāna）的一种说法方式，与顺（[[anuloma]]）、逆（paccanīya）、顺逆（[[anulomapaccanīya]]）并列。《发趣论》在略说时说：“*Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ evaṃ gaṇetabbaṃ*”（应如善三法中问答分的顺、逆、顺逆、逆顺那样计数）。{{para|id=72-948|title=paṭṭhānapāḷi 948|style=reference}}
+逆顺（paccanīyānuloma）是《发趣论》（Paṭṭhāna）的一种说法方式，与[[anuloma]]、逆（paccanīya）、[[anulomapaccanīya]]并列。《发趣论》在略说时说：“*Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ evaṃ gaṇetabbaṃ*”（应如善三法中问答分的顺、逆、顺逆、逆顺那样计数）。{{para|id=72-948|title=paṭṭhānapāḷi 948|style=reference}}
 
 {{toc}}
 
@@ -42,7 +42,7 @@ paccanīyānuloma 由 paccanīya（逆、否定）与 anuloma（顺、肯定）�
 
 ### 每一分以逆顺作结
 
-《发趣论》善三法（[[kusalattika]]）的七分，各以“逆顺”一节作结：缘起分以“*Paccanīyānulomaṃ*”（逆顺）{{para|id=81-635|title=paṭṭhānapāḷi 635|style=reference}}，此后即是“*Paṭiccavāro*”（缘起分〔完〕）{{para|id=81-636|title=paṭṭhānapāḷi 636|style=reference}}，接着是“*2. Sahajātavāro*”（二、俱生分）{{para|id=81-637|title=paṭṭhānapāḷi 637|style=reference}}及其“*1. Paccayānulomaṃ*”（一、缘顺）。{{para|id=81-638|title=paṭṭhānapāḷi 638|style=reference}}俱生分{{para|id=81-669|title=paṭṭhānapāḷi 669|style=reference}}、缘分“*Paccayavāre paccanīyānulomaṃ*”（缘分中的逆顺）{{para|id=81-1071|title=paṭṭhānapāḷi 1071|style=reference}}、依止分“*Nissayavāre paccanīyānulomaṃ*”（依止分中的逆顺）{{para|id=81-1113|title=paṭṭhānapāḷi 1113|style=reference}}、相杂分{{para|id=81-1353|title=paṭṭhānapāḷi 1353|style=reference}}、相应分{{para|id=81-1384|title=paṭṭhānapāḷi 1384|style=reference}}，以及问答分“*Pañhāvārassa paccanīyānulomaṃ*”（问答分的逆顺）{{para|id=81-2702|title=paṭṭhānapāḷi 2702|style=reference}}，都是如此。
+《发趣论》[[kusalattika]]的七分，各以“逆顺”一节作结：缘起分以“*Paccanīyānulomaṃ*”（逆顺）{{para|id=81-635|title=paṭṭhānapāḷi 635|style=reference}}，此后即是“*Paṭiccavāro*”（缘起分〔完〕）{{para|id=81-636|title=paṭṭhānapāḷi 636|style=reference}}，接着是“*2. Sahajātavāro*”（二、俱生分）{{para|id=81-637|title=paṭṭhānapāḷi 637|style=reference}}及其“*1. Paccayānulomaṃ*”（一、缘顺）。{{para|id=81-638|title=paṭṭhānapāḷi 638|style=reference}}俱生分{{para|id=81-669|title=paṭṭhānapāḷi 669|style=reference}}、缘分“*Paccayavāre paccanīyānulomaṃ*”（缘分中的逆顺）{{para|id=81-1071|title=paṭṭhānapāḷi 1071|style=reference}}、依止分“*Nissayavāre paccanīyānulomaṃ*”（依止分中的逆顺）{{para|id=81-1113|title=paṭṭhānapāḷi 1113|style=reference}}、相杂分{{para|id=81-1353|title=paṭṭhānapāḷi 1353|style=reference}}、相应分{{para|id=81-1384|title=paṭṭhānapāḷi 1384|style=reference}}，以及问答分“*Pañhāvārassa paccanīyānulomaṃ*”（问答分的逆顺）{{para|id=81-2702|title=paṭṭhānapāḷi 2702|style=reference}}，都是如此。
 
 ### 其他各三法、二法
 

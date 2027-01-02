@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-声所缘（saddārammaṇa）是阿毗达摩所说六种所缘（[[ārammaṇa]]）中的第二种。《发趣论略释灯（Paṭṭhānuddesa-dīpanī）》说：“*Saṅkhepato pana ārammaṇaṃ chabbidhaṃ hoti rūpārammaṇaṃ saddārammaṇaṃ gandhārammaṇaṃ rasārammaṇaṃ phoṭṭhabbārammaṇaṃ dhammārammaṇanti*”（略说所缘有六种：色所缘、声所缘、香所缘、味所缘、触所缘、法所缘）。{{para|id=25-15|title=paṭṭhānuddesa dīpanīpāṭha 15|style=reference}}
+声所缘（saddārammaṇa）是阿毗达摩所说六种[[ārammaṇa]]中的第二种。《发趣论略释灯（Paṭṭhānuddesa-dīpanī）》说：“*Saṅkhepato pana ārammaṇaṃ chabbidhaṃ hoti rūpārammaṇaṃ saddārammaṇaṃ gandhārammaṇaṃ rasārammaṇaṃ phoṭṭhabbārammaṇaṃ dhammārammaṇanti*”（略说所缘有六种：色所缘、声所缘、香所缘、味所缘、触所缘、法所缘）。{{para|id=25-15|title=paṭṭhānuddesa dīpanīpāṭha 15|style=reference}}
 
 {{toc}}
 
@@ -20,7 +20,7 @@ saddārammaṇa 由 sadda（声）与 ārammaṇa（所缘）组成。《摄义�
 
 ## 与耳识的关系
 
-现在的声所缘是耳识的所缘缘（[[ārammaṇapaccaya]]）。《发趣论略释灯》说：“*Paccuppannaṃ saddārammaṇaṃ duvidhassa sotaviññāṇa cittassa*”（现在的声所缘〔是〕两种耳识心〔的所缘缘〕）；五所缘又是三种[[manodhātu]]心的所缘缘，过去、未来、现在的五所缘以及法所缘，是意识心的所缘缘。{{para|id=25-17|title=paṭṭhānuddesa dīpanīpāṭha 17|style=reference}}
+现在的声所缘是耳识的[[ārammaṇapaccaya]]。《发趣论略释灯》说：“*Paccuppannaṃ saddārammaṇaṃ duvidhassa sotaviññāṇa cittassa*”（现在的声所缘〔是〕两种耳识心〔的所缘缘〕）；五所缘又是三种[[manodhātu]]心的所缘缘，过去、未来、现在的五所缘以及法所缘，是意识心的所缘缘。{{para|id=25-17|title=paṭṭhānuddesa dīpanīpāṭha 17|style=reference}}
 
 《法集论》说善业、不善业的异熟耳识以声为所缘：“*vipākaṃ sotaviññāṇaṃ uppannaṃ hoti upekkhāsahagataṃ saddārammaṇaṃ*”（异熟的耳识生起，与舍俱行，以声为所缘）。{{para|id=73-956|title=dhammasaṅgaṇīpāḷi 956|style=reference}}不善异熟的耳识也是如此。{{para|id=73-1109|title=dhammasaṅgaṇīpāḷi 1109|style=reference}}《分别论》的《缘起分别（Paṭiccasamuppādavibhaṅga）》与《无碍解分别（Paṭisambhidāvibhaṅga）》说法相同。{{para|id=74-1217|title=vibhaṅgapāḷi 1217|style=reference}}{{para|id=74-1251|title=vibhaṅgapāḷi 1251|style=reference}}{{para|id=74-1288|title=vibhaṅgapāḷi 1288|style=reference}}{{para|id=74-1300|title=vibhaṅgapāḷi 1300|style=reference}}{{para|id=74-2038|title=vibhaṅgapāḷi 2038|style=reference}}{{para|id=74-2053|title=vibhaṅgapāḷi 2053|style=reference}}异熟的意界、意识界则可以五所缘中的任何一种为所缘：“*vipākā manodhātu uppannā hoti upekkhāsahagatā rūpārammaṇā vā saddārammaṇā vā gandhārammaṇā vā rasārammaṇā vā phoṭṭhabbārammaṇā vā*”（异熟的意界生起，与舍俱行，以色或声或香或味或触为所缘）。{{para|id=74-1221|title=vibhaṅgapāḷi 1221|style=reference}}{{para|id=74-1227|title=vibhaṅgapāḷi 1227|style=reference}}{{para|id=74-1233|title=vibhaṅgapāḷi 1233|style=reference}}{{para|id=74-1256|title=vibhaṅgapāḷi 1256|style=reference}}
 

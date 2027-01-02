@@ -38,7 +38,7 @@ nimittaggāhī 由 nimitta（[[nimitta@根律仪相]]，相）与 gāhī（执�
 
 ## 发生在速行刹那
 
-义注认为，执取或不执取相，不在眼识生起之时，而在其后的速行（[[javana]]）。《法集论义注》以城门为喻：“*Yathā nagaradvāresu susaṃvutesu , kiñcāpi antogharādayo asaṃvutā honti , tathāpi antonagare sabbaṃ bhaṇḍaṃ surakkhitaṃ sugopitameva hoti*”（如同城门关好了，即使城内房舍等没有关上，城内一切财物也得到很好的保护与看守），同样，“*javane sīlādīsu uppannesu dvārampi guttaṃ hoti , bhavaṅgampi , āvajjanādīnipi vīthicittāni*”（速行中生起戒等时，门也得守护，有分以及转向等路心也得守护）。{{para|id=96-2382|title=dhammasaṅgaṇī-aṭṭhakathā 2382|style=reference}}
+义注认为，执取或不执取相，不在眼识生起之时，而在其后的[[javana]]。《法集论义注》以城门为喻：“*Yathā nagaradvāresu susaṃvutesu , kiñcāpi antogharādayo asaṃvutā honti , tathāpi antonagare sabbaṃ bhaṇḍaṃ surakkhitaṃ sugopitameva hoti*”（如同城门关好了，即使城内房舍等没有关上，城内一切财物也得到很好的保护与看守），同样，“*javane sīlādīsu uppannesu dvārampi guttaṃ hoti , bhavaṅgampi , āvajjanādīnipi vīthicittāni*”（速行中生起戒等时，门也得守护，有分以及转向等路心也得守护）。{{para|id=96-2382|title=dhammasaṅgaṇī-aṭṭhakathā 2382|style=reference}}
 
 《论事义注》说得更直接：“*Cakkhunā rūpaṃ disvā na nimittaggāhīti ettha javanakkhaṇe na nimittaggāhitā vuttā , na cakkhuviññāṇakkhaṇe*”（在“眼见色后，不是取总相者”这里，所说的不取总相是在速行刹那，而不是在眼识刹那）。{{para|id=98-1187|title=kathāvatthu-aṭṭhakathā 1187|style=reference}}
 

@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 [[mahāniddesaaṭṭhakathā]]说佛陀以阿拉汉道智破除了对一切法的迷惑，所以没有不知的：“*asammohato sabbadhammānaṃ ñātattā aññātaṃ nāma natthi*”（由于不迷惑而知一切法，所以没有未知的）。{{para|id=118-1121|title=mahāniddesa-aṭṭhakathā 1121|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]亦同。{{para|id=120-2288|title=paṭisambhidāmagga-aṭṭhakathā 2288|style=reference}}
 
-[[visuddhimagga]]解释明行足（[[vijjācaraṇasampanna]]）时，以一切知对应明、以大悲对应行：“*Tattha vijjāsampadā bhagavato sabbaññutaṃ pūretvā ṭhitā. Caraṇasampadā mahākāruṇikataṃ. So sabbaññutāya sabbasattānaṃ atthānatthaṃ ñatvā mahākāruṇikatāya anatthaṃ parivajjetvā atthe niyojeti*”（其中，明的具足圆满了世尊的一切知，行的具足〔圆满了〕大悲；他以一切知知道一切众生的利与不利，以大悲使他们远离不利而致力于利）。{{para|id=64-1222|title=visuddhimagga 1222|style=reference}}[[samantapāsādikā]]所说全同。{{para|id=138-531|title=samantapāsādikā 531|style=reference}}[[sāratthadīpanīṭīkā]]补充，这是因为由漏尽明成就一切知。{{para|id=204-957|title=sāratthadīpanī-ṭīkā 957|style=reference}}
+[[visuddhimagga]]解释[[vijjācaraṇasampanna]]时，以一切知对应明、以大悲对应行：“*Tattha vijjāsampadā bhagavato sabbaññutaṃ pūretvā ṭhitā. Caraṇasampadā mahākāruṇikataṃ. So sabbaññutāya sabbasattānaṃ atthānatthaṃ ñatvā mahākāruṇikatāya anatthaṃ parivajjetvā atthe niyojeti*”（其中，明的具足圆满了世尊的一切知，行的具足〔圆满了〕大悲；他以一切知知道一切众生的利与不利，以大悲使他们远离不利而致力于利）。{{para|id=64-1222|title=visuddhimagga 1222|style=reference}}[[samantapāsādikā]]所说全同。{{para|id=138-531|title=samantapāsādikā 531|style=reference}}[[sāratthadīpanīṭīkā]]补充，这是因为由漏尽明成就一切知。{{para|id=204-957|title=sāratthadīpanī-ṭīkā 957|style=reference}}
 
 [[līnatthappakāsanā]]说佛陀无与伦比、无上的地位以一切知为依据：“*Sā panāyaṃ asamatā, anuttaratā ca sabbaññutaṃ pūretvā ṭhitāti dassetuṃ “ sabbaññutan ” ti vuttaṃ*”（为了显示这无等、无上是圆满一切知而成立的，所以说“一切知”）。{{para|id=187-393|title=līnatthappakāsanā 393|style=reference}}[[mūlaṭīkā]]解释“自称牛王之位”时说：“*Seṭṭhaṭṭhānaṃ sabbaññutaṃ*”（最胜之位，即一切知）。{{para|id=173-892|title=mūlaṭīkā 892|style=reference}}[[anuṭīkā]]补充：“*Upagamanañcettha sabbaññutāya paṭijānanamevāti*”（此处的“趋向”，就是自称一切知）。{{para|id=173-2004|title=anuṭīkā 2004|style=reference}}
 
@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 ## 外道自称一切知
 
-[[suttanipātaaṭṭhakathā]]解释《萨比亚经》（Sabhiyasutta）时，记六师外道都自称一切知，如富兰那迦叶（[[pūraṇakassapa]]）：“*Palāyitvā pana naggesu pabbajitvā “ kassapo ahan ” ti gottaṃ uddisi, sabbaññutañca paccaññāsi*”（他逃走后在裸形者中出家，宣称“我是迦叶”的姓氏，并自称一切知）；[[makkhaligosāla]]、阿耆多、波拘陀、散若耶、尼乾陀若提子也都“*sabbaññutaṃ paccaññāsi*”（自称一切知）。{{para|id=125-1821|title=suttanipāta-aṭṭhakathā 1821|style=reference}}
+[[suttanipātaaṭṭhakathā]]解释《萨比亚经》（Sabhiyasutta）时，记六师外道都自称一切知，如[[pūraṇakassapa]]：“*Palāyitvā pana naggesu pabbajitvā “ kassapo ahan ” ti gottaṃ uddisi, sabbaññutañca paccaññāsi*”（他逃走后在裸形者中出家，宣称“我是迦叶”的姓氏，并自称一切知）；[[makkhaligosāla]]、阿耆多、波拘陀、散若耶、尼乾陀若提子也都“*sabbaññutaṃ paccaññāsi*”（自称一切知）。{{para|id=125-1821|title=suttanipāta-aṭṭhakathā 1821|style=reference}}
 
 ## 相关经文
 

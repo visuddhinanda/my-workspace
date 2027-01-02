@@ -4,9 +4,11 @@ meaning: 不如理作意
 summary: 不如理作意（ayonisomanasikāra，经中也分写作 ayoniso manasikāra）是与[[yonisomanasikāra]]相对的错误作意。《分别论》定义为：于无常作常、于苦作乐、于无我作我、于不净作净的作意，或违逆真谛的心的转向、注意。义注释为“非方法的作意、走错路的作意”。经中说，不如理作意使未生的诸漏生起、已生的增长；对净相不如理作意是欲欲的食，对瞋相、不乐等、心不寂静、疑处的法不如理作意，分别是其余四盖的食；它又是贪、瞋与邪见生起的缘，是导致大不利益、导致退失的一法。《无碍解道》把它列为八种见处之一。《导论》说它以“作意于乐味”为相，以无明为近因。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-不如理作意（ayonisomanasikāra）是“不依方法、不循正路”的作意（[[manasikāra]]），即把无常的当作常、苦的当作乐、无我的当作我、不净的当作净来注意。它与[[yonisomanasikāra]]（如理作意）相对，经中视为诸漏、诸盖与邪见生起的根源。经中常分写作 ayoniso manasikāro。
+不如理作意（ayonisomanasikāra）是“不依方法、不循正路”的[[manasikāra]]，即把无常的当作常、苦的当作乐、无我的当作我、不净的当作净来注意。它与[[yonisomanasikāra]]（如理作意）相对，经中视为诸漏、诸盖与邪见生起的根源。经中常分写作 ayoniso manasikāro。
 
 {{toc}}
 

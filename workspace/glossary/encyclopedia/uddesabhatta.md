@@ -78,7 +78,7 @@ uddesabhatta 由 uddesa（指定、差派）与 bhatta（饭食）组成。[[pā
 
 《论事（Kathāvatthu）》在《不应说僧团受食论》中有一问：“*Nanu atthi keci saṅghabhattāni karonti , uddesabhattāni karonti , yāgupānāni karontīti ?*”（岂不是有人作僧食、作差次食、作粥饮吗？）{{para|id=77-3009|title=kathāvatthupāḷi 3009|style=reference}}
 
-《法句经义注》记载，一位婆罗门妇人为四位比库准备差次食，叫丈夫去精舍请四位年长的婆罗门；结果派来的是[[saṅkicca@长老]]等四位七岁的漏尽沙马内拉：“*Ekā kira brāhmaṇī catunnaṃ bhikkhūnaṃ uddesabhattaṃ sajjetvā brāhmaṇaṃ āha – ‘‘ vihāraṃ gantvā cattāro mahallakabrāhmaṇe uddisāpetvā ānehī ’’ ti*”（据说一位婆罗门妇人为四位比库准备了差次食，对婆罗门说：“去精舍请人指派四位年长的婆罗门来”）。{{para|id=122-4996|title=dhammapada-aṭṭhakathā 4996|style=reference}}
+《法句经义注》记载，一位婆罗门妇人为四位比库准备差次食，叫丈夫去精舍请四位年长的婆罗门；结果派来的是[[saṅkicca@长老名]]等四位七岁的漏尽沙马内拉：“*Ekā kira brāhmaṇī catunnaṃ bhikkhūnaṃ uddesabhattaṃ sajjetvā brāhmaṇaṃ āha – ‘‘ vihāraṃ gantvā cattāro mahallakabrāhmaṇe uddisāpetvā ānehī ’’ ti*”（据说一位婆罗门妇人为四位比库准备了差次食，对婆罗门说：“去精舍请人指派四位年长的婆罗门来”）。{{para|id=122-4996|title=dhammapada-aṭṭhakathā 4996|style=reference}}
 
 {{ref}}
 

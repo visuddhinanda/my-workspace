@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-爱行（taṇhāvicarita）指爱（[[taṇhā]]）的种种现起方式。《分别论义注》（Vibhaṅga-aṭṭhakathā）解释：“*taṇhāvicaritānīti taṇhāsamudācārā taṇhāpavattiyo*”（爱行，即爱的现行、爱的转起）。{{para|id=97-2271|title=vibhaṅga-aṭṭhakathā 2271|style=reference}}
+爱行（taṇhāvicarita）指[[taṇhā]]的种种现起方式。《分别论义注》（Vibhaṅga-aṭṭhakathā）解释：“*taṇhāvicaritānīti taṇhāsamudācārā taṇhāpavattiyo*”（爱行，即爱的现行、爱的转起）。{{para|id=97-2271|title=vibhaṅga-aṭṭhakathā 2271|style=reference}}
 
 {{toc}}
 

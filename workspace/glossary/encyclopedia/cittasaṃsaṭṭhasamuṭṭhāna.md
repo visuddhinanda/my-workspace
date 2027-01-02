@@ -1,7 +1,7 @@
 ---
 word: cittasaṃsaṭṭhasamuṭṭhāna
 meaning: 心相杂等起
-summary: 心相杂等起（cittasaṃsaṭṭhasamuṭṭhāna）是阿毗达摩论母“大中间二法”之一，指既与心相杂（[[cittasaṃsaṭṭha]]）、又由心等起（[[cittasamuṭṭhāna]]）的法；与之相对的是“非心相杂等起”。[[dhammasaṅgaṇīpāḷi]]定义为[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]三蕴，非心相杂等起则是心、色与[[nibbāna]]。它与随后的[[cittasaṃsaṭṭhasamuṭṭhānasahabhū]]、“心相杂等起随转”合为三个二法，注释书说三者的范围都与心所二法相同，只是字义有别。
+summary: 心相杂等起（cittasaṃsaṭṭhasamuṭṭhāna）是阿毗达摩论母“大中间二法”之一，指既与[[cittasaṃsaṭṭha]]、又由[[cittasamuṭṭhāna]]的法；与之相对的是“非心相杂等起”。[[dhammasaṅgaṇīpāḷi]]定义为[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]三蕴，非心相杂等起则是心、色与[[nibbāna]]。它与随后的[[cittasaṃsaṭṭhasamuṭṭhānasahabhū]]、“心相杂等起随转”合为三个二法，注释书说三者的范围都与心所二法相同，只是字义有别。
 quality: draft
 content_type: markdown-e2
 ---

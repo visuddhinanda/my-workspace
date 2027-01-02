@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-苦谛（dukkhasacca）是四圣谛（[[ariyasacca]]）之首。四谛依次是苦谛、[[samudayasacca]]、[[nirodhasacca]]、[[maggasacca]]。经中多称“苦圣谛”（dukkhaṃ ariyasaccaṃ），论中多用复合词 dukkhasacca。它所指的范围，经说是五取蕴，论说是三界中除渴爱以外的一切法。
+苦谛（dukkhasacca）是四[[ariyasacca]]之首。四谛依次是苦谛、[[samudayasacca]]、[[nirodhasacca]]、[[maggasacca]]。经中多称“苦圣谛”（dukkhaṃ ariyasaccaṃ），论中多用复合词 dukkhasacca。它所指的范围，经说是五取蕴，论说是三界中除渴爱以外的一切法。
 
 {{toc}}
 

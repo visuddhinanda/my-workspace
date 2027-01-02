@@ -1,12 +1,12 @@
 ---
 word: suddhāvāsa
 meaning: 净居天
-summary: 净居天（suddhāvāsa）是色界最高的五层梵天界：无烦天（[[aviha]]）、无热天（[[atappa]]）、善现天（[[sudassa]]）、善见天（[[sudassī]]）、色究竟天（[[akaniṭṭha]]）。注释书解释其名为“清净者住处”，清净者指已离烦恼垢的[[anāgāmī]]与漏尽者；只有不来者生于此地，并在此般涅槃。义注说净居天并非一直存在，只在诸佛出世的时期才有人生起。经中记载佛陀曾逐层访问五净居天，天众向他讲述过去诸佛的事迹；《大会经》中四位净居天神来到咖毕拉瓦图大林，各以一偈赞叹僧团。
+summary: 净居天（suddhāvāsa）是色界最高的五层梵天界：[[aviha]]、[[atappa]]、[[sudassa]]、[[sudassī]]、[[akaniṭṭha]]。注释书解释其名为“清净者住处”，清净者指已离烦恼垢的[[anāgāmī]]与漏尽者；只有不来者生于此地，并在此般涅槃。义注说净居天并非一直存在，只在诸佛出世的时期才有人生起。经中记载佛陀曾逐层访问五净居天，天众向他讲述过去诸佛的事迹；《大会经》中四位净居天神来到咖毕拉瓦图大林，各以一偈赞叹僧团。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-净居天（suddhāvāsa，复数 suddhāvāsā）是巴利文献所说色界（[[rūpāvacara]]）诸梵天界中最上的五层天，属于第五禅（四禅法中的第四禅）果报之地。住在这里的天众称为净居天众（suddhāvāsakāyikā devatā）。
+净居天（suddhāvāsa，复数 suddhāvāsā）是巴利文献所说[[rūpāvacara]]诸梵天界中最上的五层天，属于第五禅（四禅法中的第四禅）果报之地。住在这里的天众称为净居天众（suddhāvāsakāyikā devatā）。
 
 {{toc}}
 
@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 **只有不来者生于此地。** 《摄阿毗达摩义论复注》说：“*anāgāminoyeva ariyā puthujjanādikāle, pacchāpi vā pañcamajjhānaṃ tividhampi bhāvetvā saddhādiindriyavemattatānukkamena pañcasu suddhāvāsesu uppajjanti*”（只有不来的圣者——无论在凡夫等阶段还是之后修习了三种第五禅——依信等诸根的差别次第，生于五净居天）。{{para|id=178-1388|title=abhidhammatthavibhāvinīṭīkā 1388|style=reference}}
 
-**在此般涅槃。** 《增支部复注》解释不来者的类别时说，中般涅槃者（[[antarāparinibbāyī]]）是生在五净居天某一天、在寿命中段之前就般涅槃的人；“*Paṭisandhivasena akaniṭṭhaṃ gacchatīti akaniṭṭhagāmī*”（以结生的方式去到色究竟天的，是至色究竟天者）。{{para|id=183-821|title=sattakanipāta-ṭīkā 821|style=reference}}[[yamakapāḷi]]在讨论五蕴的生灭时，单独列出“*Suddhāvāse parinibbantānaṃ*”（在净居天般涅槃者）这一类，并说对于往生净居天的人，“*tesaṃ tattha vedanākkhandho nuppajjittha*”（他们在那里过去未曾生起受蕴），意即此前从未生在那里。{{para|id=78-946|title=yamakapāḷi 946|style=reference}}
+**在此般涅槃。** 《增支部复注》解释不来者的类别时说，[[antarāparinibbāyī]]是生在五净居天某一天、在寿命中段之前就般涅槃的人；“*Paṭisandhivasena akaniṭṭhaṃ gacchatīti akaniṭṭhagāmī*”（以结生的方式去到色究竟天的，是至色究竟天者）。{{para|id=183-821|title=sattakanipāta-ṭīkā 821|style=reference}}[[yamakapāḷi]]在讨论五蕴的生灭时，单独列出“*Suddhāvāse parinibbantānaṃ*”（在净居天般涅槃者）这一类，并说对于往生净居天的人，“*tesaṃ tattha vedanākkhandho nuppajjittha*”（他们在那里过去未曾生起受蕴），意即此前从未生在那里。{{para|id=78-946|title=yamakapāḷi 946|style=reference}}
 
 ## 存续的时期
 

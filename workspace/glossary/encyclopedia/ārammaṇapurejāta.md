@@ -1,12 +1,12 @@
 ---
 word: ārammaṇapurejāta
 meaning: 所缘前生
-summary: 所缘前生（ārammaṇapurejāta）是前生缘（[[purejātapaccaya]]）的两种之一，与依处前生（[[vatthupurejāta]]）相对，指先已生起、到达住位而作为所缘助成心与心所的现在色法。《发趣论》缘分别只举出色处等五所缘对五识的前生缘，问答分则说有学、凡夫、阿拉汉观眼等为无常、以天眼见色、以天耳闻声时，也以所缘前生为缘，所以注释书说缘分别是“有余之说”，意门中也有所缘前生。注释书说所缘前生是除五净色与依处色以外的十二种色；藏外论书则说它是现在的十八种完成色。注释书又说所缘前生不得依止、根、不相应缘的身份。
+summary: 所缘前生（ārammaṇapurejāta）是[[purejātapaccaya]]的两种之一，与[[vatthupurejāta]]相对，指先已生起、到达住位而作为所缘助成心与心所的现在色法。《发趣论》缘分别只举出色处等五所缘对五识的前生缘，问答分则说有学、凡夫、阿拉汉观眼等为无常、以天眼见色、以天耳闻声时，也以所缘前生为缘，所以注释书说缘分别是“有余之说”，意门中也有所缘前生。注释书说所缘前生是除五净色与依处色以外的十二种色；藏外论书则说它是现在的十八种完成色。注释书又说所缘前生不得依止、根、不相应缘的身份。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-所缘前生（ārammaṇapurejāta）是前生缘（[[purejātapaccaya]]）的一种，指作为所缘而先于心生起、正处于住位的现在色法。{{para|id=98-2018|title=paṭṭhānappakaraṇa-aṭṭhakathā 2018|style=reference}}{{para|id=177-4712|title=abhidhammāvatāro 4712|style=reference}}
+所缘前生（ārammaṇapurejāta）是[[purejātapaccaya]]的一种，指作为所缘而先于心生起、正处于住位的现在色法。{{para|id=98-2018|title=paṭṭhānappakaraṇa-aṭṭhakathā 2018|style=reference}}{{para|id=177-4712|title=abhidhammāvatāro 4712|style=reference}}
 
 {{toc}}
 

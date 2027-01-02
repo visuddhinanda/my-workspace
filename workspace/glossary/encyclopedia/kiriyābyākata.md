@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-唯作无记（kiriyābyākata）是四种无记（[[abyākata]]）之一，指既非善、非不善，也不是异熟的“唯作”心与心所。《法集论义注》说：“*Tattha kiriyāti karaṇamattaṃ*”（其中“唯作”只是作用而已）。{{para|id=96-1952|title=dhammasaṅgaṇī-aṭṭhakathā 1952|style=reference}}
+唯作无记（kiriyābyākata）是四种[[abyākata]]之一，指既非善、非不善，也不是异熟的“唯作”心与心所。《法集论义注》说：“*Tattha kiriyāti karaṇamattaṃ*”（其中“唯作”只是作用而已）。{{para|id=96-1952|title=dhammasaṅgaṇī-aṭṭhakathā 1952|style=reference}}
 
 {{toc}}
 

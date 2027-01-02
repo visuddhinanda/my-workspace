@@ -4,9 +4,11 @@ meaning: 世尊
 summary: 世尊（bhagavā）是佛陀的称号，通用于诸佛，也是佛陀十号的最后一号。[[mahāniddesapāḷi]]说它是“尊重的称呼”，并说此名不是父母、亲族或天神所起，而是诸佛在菩提树下证得一切知智时所成立的称号。[[visuddhimagga]]把它归为“依因缘而立的名称”，并依“具福德”“破除烦恼”“分别诸法”等义作多种词源解释。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-世尊（bhagavā）是佛陀的称号，通用于诸佛。[[mahāniddesapāḷi]]称它是“*buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti*”（诸佛世尊在菩提树下证得一切知智的同时现证而成的施设）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}在随念佛陀（[[buddhānussati]]）的经文中，它与“阿拉汉”（[[arahanta]]）、“正自觉者”等并列，并作为十号的最后一号：“*sammāsambuddho vijjācaraṇasampanno … buddho bhagavā*”（正自觉者、明行具足……佛陀、世尊）。{{para|id=64-1186|title=visuddhimagga 1186|style=reference}}注释传统把它解释为表示尊重的称呼：“*Bhagavāti gāravādhivacanaṃ*”（“世尊”是尊重的称呼）{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}，而不是父母所起的名字：“*Bhagavāti netaṃ nāmaṃ mātarā kataṃ, na pitarā kataṃ*”（“世尊”这个名称，不是母亲所起，不是父亲所起）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}
+世尊（bhagavā）是佛陀的称号，通用于诸佛。[[mahāniddesapāḷi]]称它是“*buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti*”（诸佛世尊在菩提树下证得一切知智的同时现证而成的施设）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}在[[buddhānussati]]的经文中，它与“阿拉汉”（[[arahanta]]）、“正自觉者”等并列，并作为十号的最后一号：“*sammāsambuddho vijjācaraṇasampanno … buddho bhagavā*”（正自觉者、明行具足……佛陀、世尊）。{{para|id=64-1186|title=visuddhimagga 1186|style=reference}}注释传统把它解释为表示尊重的称呼：“*Bhagavāti gāravādhivacanaṃ*”（“世尊”是尊重的称呼）{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}，而不是父母所起的名字：“*Bhagavāti netaṃ nāmaṃ mātarā kataṃ, na pitarā kataṃ*”（“世尊”这个名称，不是母亲所起，不是父亲所起）。{{para|id=149-1168|title=mahāniddesapāḷi 1168|style=reference}}
 
 {{toc}}
 

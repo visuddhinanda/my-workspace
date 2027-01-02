@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 善三法的缘起分
 
-《发趣论·善三法》缘起分（Paṭiccavāra）的“缘的逆·分别分”中立有“非亲依止缘”一节{{para|id=81-306|title=paṭṭhānapāḷi 306|style=reference}}，其文为：“*Kusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati naupanissayapaccayā – kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpaṃ .( Naupanissayapaccayaṃ naārammaṇapaccayasadisaṃ .)*”（缘善法，以非亲依止缘生起无记法：缘善蕴而有心等起色。〔非亲依止缘与非所缘缘相同。〕）{{para|id=81-307|title=paṭṭhānapāḷi 307|style=reference}}即非亲依止缘的论文依非所缘缘（[[naārammaṇapaccaya]]）的格式展开。
+《发趣论·善三法》缘起分（Paṭiccavāra）的“缘的逆·分别分”中立有“非亲依止缘”一节{{para|id=81-306|title=paṭṭhānapāḷi 306|style=reference}}，其文为：“*Kusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati naupanissayapaccayā – kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpaṃ .( Naupanissayapaccayaṃ naārammaṇapaccayasadisaṃ .)*”（缘善法，以非亲依止缘生起无记法：缘善蕴而有心等起色。〔非亲依止缘与非所缘缘相同。〕）{{para|id=81-307|title=paṭṭhānapāḷi 307|style=reference}}即非亲依止缘的论文依[[naārammaṇapaccaya]]的格式展开。
 
 ### 依缘分
 

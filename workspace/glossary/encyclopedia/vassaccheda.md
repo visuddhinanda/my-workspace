@@ -46,7 +46,7 @@ vassaccheda 由 vassa（雨安居）与 cheda（断、切断）组成，意为�
 
 ## 随牧舍、商队、船而行
 
-律藏允许在牧舍（[[vaja]]）、商队、船上入安居。《一切善见（律注）》说：“*Yena vajoti ettha vajena saddhiṃ gatassa vassacchede anāpatti*”（“牧舍去哪里”：随牧舍而去者，破安居无罪）。{{para|id=140-544|title=samantapāsādikā 544|style=reference}}《律摄义注》所说相同。{{para|id=208-669|title=vinayasaṅgaha-aṭṭhakathā 669|style=reference}}《金刚觉复注》说：“*Vajena saddhiṃ gatassa vassacchede anāpattīti vassacchedo na hotīti kira adhippāyo*”（“随牧舍而去者破安居无罪”，据说意思是不成破安居）。{{para|id=209-2063|title=vajirabuddhi-ṭīkā 2063|style=reference}}
+律藏允许在[[vaja]]、商队、船上入安居。《一切善见（律注）》说：“*Yena vajoti ettha vajena saddhiṃ gatassa vassacchede anāpatti*”（“牧舍去哪里”：随牧舍而去者，破安居无罪）。{{para|id=140-544|title=samantapāsādikā 544|style=reference}}《律摄义注》所说相同。{{para|id=208-669|title=vinayasaṅgaha-aṭṭhakathā 669|style=reference}}《金刚觉复注》说：“*Vajena saddhiṃ gatassa vassacchede anāpattīti vassacchedo na hotīti kira adhippāyo*”（“随牧舍而去者破安居无罪”，据说意思是不成破安居）。{{para|id=209-2063|title=vajirabuddhi-ṭīkā 2063|style=reference}}
 
 《一切善见（律注）》区分两类情形：“*Iti vaje satthe nāvāyanti tīsu ṭhānesu natthi vassacchede āpatti, pavāretuñca labhati. Purimesu pana ‘ vāḷehi ubbāḷhā hontī ’ tiādīsu saṅghabhedapariyantesu vatthūsu kevalaṃ anāpatti hoti, pavāretuṃ pana na labhati*”（在牧舍、商队、船这三处，破安居没有罪，并且可以自恣；而在前面“被猛兽侵扰”乃至破僧为止的各事中，只是无罪，不得自恣）。{{para|id=140-547|title=samantapāsādikā 547|style=reference}}《律抉择复注》全文照录{{para|id=201-3443|title=vinayavinicchaya-ṭīkā 3443|style=reference}}，《律抉择》偈作：“*Vassacchede anāpatti, pavāretuñca vaṭṭati*”（破安居无罪，也可以自恣）。{{para|id=200-8374|title=vinayavinicchayo 8374|style=reference}}
 

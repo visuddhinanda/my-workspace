@@ -1,12 +1,12 @@
 ---
 word: ottappa
 meaning: 愧
-summary: 愧（ottappa）是对恶行的怖畏，与惭（[[hirī]]）并称“惭愧”。《法集论》定义为“对应愧之事而愧，对恶不善法的生起而愧”。注释书释为“因身恶行等而战栗”，以怖畏恶为相，以怖畏的方式不作恶为作用，以从恶退缩为现起，以敬重他人为近因；又说惭从内生、以自己为主、以羞耻为性，愧从外生、以世间为主、以怖畏为性，并以热铁丸作譬：人不触烫手的铁丸，是因为怕被烧伤。经中以愧为善法之一，说愧一旦消失、无愧占据心，不善便随之生起；经中说惭与愧是守护世间的两种白法。《法集论》列愧为善心生起时具有的法之一；注释书说它不为无愧所动摇，所以名为愧力。
+summary: 愧（ottappa）是对恶行的怖畏，与[[hirī]]并称“惭愧”。《法集论》定义为“对应愧之事而愧，对恶不善法的生起而愧”。注释书释为“因身恶行等而战栗”，以怖畏恶为相，以怖畏的方式不作恶为作用，以从恶退缩为现起，以敬重他人为近因；又说惭从内生、以自己为主、以羞耻为性，愧从外生、以世间为主、以怖畏为性，并以热铁丸作譬：人不触烫手的铁丸，是因为怕被烧伤。经中以愧为善法之一，说愧一旦消失、无愧占据心，不善便随之生起；经中说惭与愧是守护世间的两种白法。《法集论》列愧为善心生起时具有的法之一；注释书说它不为无愧所动摇，所以名为愧力。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-愧（ottappa）是对恶行的怖畏，常与惭（[[hirī]]）连用为“惭愧”（hirottappa）。《法集论》定义：“*Tattha katamaṃ ottappaṃ? Yaṃ ottappati ottappitabbena, ottappati pāpakānaṃ akusalānaṃ dhammānaṃ samāpattiyā – idaṃ vuccati ottappaṃ*”（其中，什么是愧？凡对应愧之事而愧，对恶不善法的生起而愧——这称为愧）。{{para|id=73-2128|title=dhammasaṅgaṇīpāḷi 2128|style=reference}}
+愧（ottappa）是对恶行的怖畏，常与[[hirī]]连用为“惭愧”（hirottappa）。《法集论》定义：“*Tattha katamaṃ ottappaṃ? Yaṃ ottappati ottappitabbena, ottappati pāpakānaṃ akusalānaṃ dhammānaṃ samāpattiyā – idaṃ vuccati ottappaṃ*”（其中，什么是愧？凡对应愧之事而愧，对恶不善法的生起而愧——这称为愧）。{{para|id=73-2128|title=dhammasaṅgaṇīpāḷi 2128|style=reference}}
 
 {{toc}}
 
@@ -62,7 +62,7 @@ content_type: markdown-e2
 
 ## 无愧
 
-与愧相对的是无愧（[[anottappa]]）。[[abhidhammāvatāraabhinavaṭīkā]]说：“*Na ottappan ti ottappassa paṭipakkhabhūtaṃ dhammamāha*”（“不愧”，是说与愧相对立的法），又说：“*Salabhassa viya aggito pāpato anuttāso anottappena hoti*”（如飞蛾不怕火，对恶不怖畏是由于无愧）。{{para|id=179-1353|title=abhidhammāvatāra-abhinavaṭīkā 1353|style=reference}}同书驳斥“惭强时愧不显、无惭强时无愧不显”的说法，认为由于愚痴，对恶既不厌恶也不怖畏，所以与痴相应的心中无惭与无愧都强：“*tasmā taṃsampayuttacittuppāde ubhayampi balavataraṃ hotīti*”（所以在与它相应的心生起中，两者都较强）。{{para|id=179-1356|title=abhidhammāvatāra-abhinavaṭīkā 1356|style=reference}}
+与愧相对的是[[anottappa]]。[[abhidhammāvatāraabhinavaṭīkā]]说：“*Na ottappan ti ottappassa paṭipakkhabhūtaṃ dhammamāha*”（“不愧”，是说与愧相对立的法），又说：“*Salabhassa viya aggito pāpato anuttāso anottappena hoti*”（如飞蛾不怕火，对恶不怖畏是由于无愧）。{{para|id=179-1353|title=abhidhammāvatāra-abhinavaṭīkā 1353|style=reference}}同书驳斥“惭强时愧不显、无惭强时无愧不显”的说法，认为由于愚痴，对恶既不厌恶也不怖畏，所以与痴相应的心中无惭与无愧都强：“*tasmā taṃsampayuttacittuppāde ubhayampi balavataraṃ hotīti*”（所以在与它相应的心生起中，两者都较强）。{{para|id=179-1356|title=abhidhammāvatāra-abhinavaṭīkā 1356|style=reference}}
 
 {{ref}}
 

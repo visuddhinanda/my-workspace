@@ -1,12 +1,12 @@
 ---
 word: vāsava
 meaning: 婆娑婆
-summary: 婆娑婆（vāsava）是帝释（[[sakka]]）的别名之一。佛陀在《相应部·帝释名经》中说，帝释前世为人时布施住处（āvasatha），所以称为婆娑婆；辞书另解为“拥有财宝（vasu）者”，《长部复注》则解为婆苏诸天（vasudevatā）的首领。这一称呼多见于偈颂：《大集会经》说“婆苏诸天中婆娑婆最胜”，《帝释问经》中佛陀以“婆娑婆，问我吧”允许帝释发问，《相应部·帝释相应》中摩多利、毗摩质多罗等都以此呼帝释。本生故事中，婆娑婆常现身试验、护持菩萨。《佛种姓》《譬喻》《长老偈》三书未见以婆娑婆为名的专章，《譬喻》中只以“如婆娑婆降雨”为喻。
+summary: 婆娑婆（vāsava）是[[sakka]]的别名之一。佛陀在《相应部·帝释名经》中说，帝释前世为人时布施住处（āvasatha），所以称为婆娑婆；辞书另解为“拥有财宝（vasu）者”，《长部复注》则解为婆苏诸天（vasudevatā）的首领。这一称呼多见于偈颂：《大集会经》说“婆苏诸天中婆娑婆最胜”，《帝释问经》中佛陀以“婆娑婆，问我吧”允许帝释发问，《相应部·帝释相应》中摩多利、毗摩质多罗等都以此呼帝释。本生故事中，婆娑婆常现身试验、护持菩萨。《佛种姓》《譬喻》《长老偈》三书未见以婆娑婆为名的专章，《譬喻》中只以“如婆娑婆降雨”为喻。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-婆娑婆（vāsava）是三十三天之王帝释（[[sakka]]）的称号，与[[purindada]]（曾施者）、[[maghavā]]（摩伽婆）、千眼（sahassakkha）等并列。《相应部·帝释名经》说：“*Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno āvasathaṃ adāsi, tasmā vāsavoti vuccati*”（诸比库，天帝帝释前世为人时布施住处，所以称为婆娑婆）。{{para|id=167-3343|title=saṃyuttanikāyapāḷi 3343|style=reference}}
+婆娑婆（vāsava）是三十三天之王[[sakka]]的称号，与[[purindada]]（曾施者）、[[maghavā]]（摩伽婆）、千眼（sahassakkha）等并列。《相应部·帝释名经》说：“*Sakko, bhikkhave, devānamindo pubbe manussabhūto samāno āvasathaṃ adāsi, tasmā vāsavoti vuccati*”（诸比库，天帝帝释前世为人时布施住处，所以称为婆娑婆）。{{para|id=167-3343|title=saṃyuttanikāyapāḷi 3343|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ### 帝释相应中的婆娑婆
 
-《相应部·帝释相应》中，帝释与阿修罗王毗摩质多罗（[[vepacitti]]）辩论忍辱时，毗摩质多罗说：“*Etadeva titikkhāya, vajjaṃ passāmi vāsava*”（婆娑婆，我认为忍辱正有这个过失）。{{para|id=167-3236|title=saṃyuttanikāyapāḷi 3236|style=reference}}《善说胜利经》所载相同。{{para|id=167-3260|title=saṃyuttanikāyapāḷi 3260|style=reference}}帝释欲出园林时向四方礼敬，御者摩多利问他礼敬的是谁，帝释说是持戒的在家人、佛陀与僧团；摩多利每次以“*Ahampi te namassāmi, ye namassasi vāsavā*”（婆娑婆，你所礼敬的人，我也礼敬）作答。{{para|id=167-3417|title=saṃyuttanikāyapāḷi 3417|style=reference}}在《礼敬导师经》中，摩多利问：“*Yañhi devā manussā ca, taṃ namassanti vāsava*”（婆娑婆，诸天与人都礼敬你）{{para|id=167-3422|title=saṃyuttanikāyapāḷi 3422|style=reference}}；在《礼敬僧伽经》中问：“*Kiṃ nu tesaṃ pihayasi, anāgārāna vāsava*”（婆娑婆，你为何羡慕那些出家无家者）。{{para|id=167-3439|title=saṃyuttanikāyapāḷi 3439|style=reference}}《断经》中，佛陀以偈答帝释：“*Kodhassa visamūlassa, madhuraggassa vāsava*”（婆娑婆，以毒为根、以甜为端的愤怒……）。{{para|id=167-3463|title=saṃyuttanikāyapāḷi 3463|style=reference}}
+《相应部·帝释相应》中，帝释与阿修罗王[[vepacitti]]辩论忍辱时，毗摩质多罗说：“*Etadeva titikkhāya, vajjaṃ passāmi vāsava*”（婆娑婆，我认为忍辱正有这个过失）。{{para|id=167-3236|title=saṃyuttanikāyapāḷi 3236|style=reference}}《善说胜利经》所载相同。{{para|id=167-3260|title=saṃyuttanikāyapāḷi 3260|style=reference}}帝释欲出园林时向四方礼敬，御者摩多利问他礼敬的是谁，帝释说是持戒的在家人、佛陀与僧团；摩多利每次以“*Ahampi te namassāmi, ye namassasi vāsavā*”（婆娑婆，你所礼敬的人，我也礼敬）作答。{{para|id=167-3417|title=saṃyuttanikāyapāḷi 3417|style=reference}}在《礼敬导师经》中，摩多利问：“*Yañhi devā manussā ca, taṃ namassanti vāsava*”（婆娑婆，诸天与人都礼敬你）{{para|id=167-3422|title=saṃyuttanikāyapāḷi 3422|style=reference}}；在《礼敬僧伽经》中问：“*Kiṃ nu tesaṃ pihayasi, anāgārāna vāsava*”（婆娑婆，你为何羡慕那些出家无家者）。{{para|id=167-3439|title=saṃyuttanikāyapāḷi 3439|style=reference}}《断经》中，佛陀以偈答帝释：“*Kodhassa visamūlassa, madhuraggassa vāsava*”（婆娑婆，以毒为根、以甜为端的愤怒……）。{{para|id=167-3463|title=saṃyuttanikāyapāḷi 3463|style=reference}}
 
 ### 降魔经中的婆娑婆
 

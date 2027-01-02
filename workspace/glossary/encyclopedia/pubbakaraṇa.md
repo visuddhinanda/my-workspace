@@ -1,12 +1,12 @@
 ---
 word: pubbakaraṇa
 meaning: 前行事
-summary: 前行事（pubbakaraṇa）意为“先要做的事”，律学中有两种用法。一是伍波萨他（[[uposatha]]）与自恣（[[pavāraṇā@自恣]]）的前行事，共四项：扫地、点灯、备水、设座。义注说它在僧团集会之前做，与集会时、伍波萨他甘马之前做的五项前作事（[[pubbakicca]]）——带来与欲、带来清净、说时节、计人数、教诫——相区别，两者合称九种前作事，不做就不应行伍波萨他。二是卡提那（kathina）的前行事，《附随》说它由七法所摄：洗、度量、裁、疏缝、缝、染、作净点，是能受卡提那者须知的八支之首。注释书也偶以此词泛指著作开头的礼敬等预备之事。
+summary: 前行事（pubbakaraṇa）意为“先要做的事”，律学中有两种用法。一是[[uposatha]]与[[pavāraṇā@自恣]]的前行事，共四项：扫地、点灯、备水、设座。义注说它在僧团集会之前做，与集会时、伍波萨他甘马之前做的五项[[pubbakicca]]——带来与欲、带来清净、说时节、计人数、教诫——相区别，两者合称九种前作事，不做就不应行伍波萨他。二是卡提那（kathina）的前行事，《附随》说它由七法所摄：洗、度量、裁、疏缝、缝、染、作净点，是能受卡提那者须知的八支之首。注释书也偶以此词泛指著作开头的礼敬等预备之事。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-前行事（pubbakaraṇa）意为“先要做的事”。巴帝摩卡（[[pātimokkha]]）开头的偈说：“*Sammajjanī padīpo ca, udakaṃ āsanena ca*”（扫帚、灯火、水与座具）{{para|id=207-5|title=pātimokkhapāḷi 5|style=reference}}，“*Uposathassa etāni, ‘pubbakaraṇan’ti vuccati*”（这些称为伍波萨他的前行事）。{{para|id=207-6|title=pātimokkhapāḷi 6|style=reference}}
+前行事（pubbakaraṇa）意为“先要做的事”。[[pātimokkha]]开头的偈说：“*Sammajjanī padīpo ca, udakaṃ āsanena ca*”（扫帚、灯火、水与座具）{{para|id=207-5|title=pātimokkhapāḷi 5|style=reference}}，“*Uposathassa etāni, ‘pubbakaraṇan’ti vuccati*”（这些称为伍波萨他的前行事）。{{para|id=207-6|title=pātimokkhapāḷi 6|style=reference}}
 
 {{toc}}
 

@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 缘起
 
-律藏记载，佛陀住在沙瓦提时，拘萨罗的近事男乌铁那（[[udena]]）为僧团建了一座精舍，派使者请比库们前来，说：“*āgacchantu bhadantā , icchāmi dānañca dātuṃ , dhammañca sotuṃ , bhikkhū ca passitun*”（请大德们来，我想布施、听法、见比库们）。比库们以佛陀所制“入雨安居后，前三个月或后三个月未住满，不可游行”为由，请他等到安居结束。乌铁那讥嫌说：“我是施主、建造者、护持僧团者，我派人请，大德们却不来。”佛陀因此开许为七种人受请时以七日法事前往。{{para|id=215-1074|title=vinayapitaka 1074|style=reference}}
+律藏记载，佛陀住在沙瓦提时，拘萨罗的近事男[[udena]]为僧团建了一座精舍，派使者请比库们前来，说：“*āgacchantu bhadantā , icchāmi dānañca dātuṃ , dhammañca sotuṃ , bhikkhū ca passitun*”（请大德们来，我想布施、听法、见比库们）。比库们以佛陀所制“入雨安居后，前三个月或后三个月未住满，不可游行”为由，请他等到安居结束。乌铁那讥嫌说：“我是施主、建造者、护持僧团者，我派人请，大德们却不来。”佛陀因此开许为七种人受请时以七日法事前往。{{para|id=215-1074|title=vinayapitaka 1074|style=reference}}
 
 ### 受请才可去：七种人的僧事
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 至于兄弟、姊妹与其他亲属，佛陀只允许受请时前往：“*Idha pana , bhikkhave , bhikkhussa bhātā gilāno hoti . So ce bhātuno santike dūtaṃ pahiṇeyya … gantabbaṃ , bhikkhave , sattāhakaraṇīyena , pahite , na tveva appahite*”（诸比库，比库的兄弟生病，若派人来……诸比库，应以七日法事前往，须受请，未受请则不可）。{{para|id=215-1123|title=vinayapitaka 1123|style=reference}}姊妹{{para|id=215-1124|title=vinayapitaka 1124|style=reference}}、其他亲属{{para|id=215-1125|title=vinayapitaka 1125|style=reference}}都是如此，《律摄》{{para|id=208-673|title=vinayasaṅgaha-aṭṭhakathā 673|style=reference}}与《律抉择复注》{{para|id=201-3437|title=vinayavinicchaya-ṭīkā 3437|style=reference}}所说相同。
 
-依比库住者（[[bhikkhugatika]]）也是受请才可去。《精义明灯》解释：“*Bhikkhugatikoti bhikkhunissitako*”（依比库住者：依止比库的人）。{{para|id=206-1389|title=sāratthadīpanī-ṭīkā 1389|style=reference}}《除疑》说：“*anupāsakehipi sāsanabhāvaṃ ñātukāmehi pahite tesaṃ pasādavaḍḍhiṃ sampassantehipi sattāhakaraṇīyena gantuṃ vaṭṭatīti gahetabbaṃ*”（应理解为：即使非近事男、想了解教法者派人来请，看到能增长他们的信心，也可以七日法事前往）。{{para|id=210-2207|title=vimativinodanī-ṭīkā 2207|style=reference}}
+[[bhikkhugatika]]也是受请才可去。《精义明灯》解释：“*Bhikkhugatikoti bhikkhunissitako*”（依比库住者：依止比库的人）。{{para|id=206-1389|title=sāratthadīpanī-ṭīkā 1389|style=reference}}《除疑》说：“*anupāsakehipi sāsanabhāvaṃ ñātukāmehi pahite tesaṃ pasādavaḍḍhiṃ sampassantehipi sattāhakaraṇīyena gantuṃ vaṭṭatīti gahetabbaṃ*”（应理解为：即使非近事男、想了解教法者派人来请，看到能增长他们的信心，也可以七日法事前往）。{{para|id=210-2207|title=vimativinodanī-ṭīkā 2207|style=reference}}
 
 缅甸第六次结集的问答问：“*sattāhakaraṇīyena āvuso sattannaṃ apahitepi gantuṃ bhagavatā kattha anuññātaṃ*”（贤友，世尊在何处开许为七种人未受请也可以七日法事前往？）{{para|id=43-1145|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1145|style=reference}}答文引出这条开许。{{para|id=43-1147|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1147|style=reference}}《附随》的七法中列有“*Sattannaṃ anāpatti sattāhakaraṇīyena gantuṃ*”（为七种人以七日法事前往不犯）{{para|id=217-2086|title=vinayapitaka 2086|style=reference}}，义注说明此条出自《入雨安居犍度》。{{para|id=142-176|title=samantapāsādikā 176|style=reference}}
 

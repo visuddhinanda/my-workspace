@@ -4,6 +4,8 @@ meaning: 有界界场
 summary: 有界界场（baddhasīmā，“已结的界”）是僧团以[[ñattidutiyakamma]]结成的[[sīmā]]，与不经结界而自然成立的[[abaddhasīmā]]相对。注释书说，有界界场须避开十一种[[vipattisīmā]]，具足界相、众、甘马文三种成就，以界相连接界相而结成。律藏规定结界时先称说界相，列出山、石、林、树、道路、蚁冢、河、水八种；注释书逐一规定每种界相的最低条件。有界界场分为[[khaṇḍasīmā]]、[[samānasaṃvāsasīmā]]、[[avippavāsasīmā]]三种。两个有界界场之间须留间隔，不得相互交叉或覆盖；河、海、天然湖中不能结有界界场。结新界之前要先清查所在的聚落界，并以[[sīmāsamūhana]]解除可能存在的旧界。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 有界界场（baddhasīmā，“已结的界”）是经僧团甘马结成的界。[[kaṅkhāvitaraṇī]]说：“*Sīmā ca nāmesā baddhasīmā abaddhasīmāti duvidhā hoti*”（界有两种：有界界场与无界界场）。{{para|id=207-1244|title=kaṅkhāvitaraṇī 1244|style=reference}}[[pācityādiyojanā]]解释复合词：“*baddhā sīmā etesūti baddhasīmā*”（界已结于其中的〔精舍〕，称为有界〔精舍〕）。{{para|id=202-1349|title=pācityādiyojanā 1349|style=reference}}
@@ -68,7 +70,7 @@ content_type: markdown-e2
 
 **解界。** 结新界前必须先解除旧界，因为旧界的范围难以知道。[[vinayālaṅkāraṭīkā]]说：“*yadi porāṇā baddhasīmā atthi , tadaṭṭhakasaṅghe hatthapāsagate aññesu bhikkhūsu gāmasīmaṃ paviṭṭhesupi kammabhedo natthi*”（如果有旧的有界界场，只要在其中的僧团都在伸手所及之内，即使其他比库进入聚落界，甘马也不破坏）；但若在大旧界的一处解界时，有比库进入同一旧界的另一处，即使不知道，甘马也无效，所以要大力清查。{{para|id=211-986|title=vinayālaṅkāra-ṭīkā 986|style=reference}}如果不解旧界就结新界，可能把旧界的界相包在里面，造成侵入或覆盖。{{para|id=211-987|title=vinayālaṅkāra-ṭīkā 987|style=reference}}
 
-**大界的问题。** [[vinayālaṅkāraṭīkā]]讨论三由旬的大界时说，佛世[[sāriputta]]在[[rājagaha]]把十八座大精舍结为一界，狮子洲（[[sīhaḷadīpa]]）[[mahāvihāra]]的界由[[mahāmahinda]]长老结成，包含[[anurādhapura]]；但在缅甸（Marammadesa）未见这样的大界，“*anekasataanekasahassavassakālato uppannā baddhasīmā pāsāṇathambhanimittena saha tasmiṃ tasmiṃ padese dissanti*”（数百、数千年来形成的有界界场，连同石柱界相，在各处都可以见到）。{{para|id=211-1001|title=vinayālaṅkāra-ṭīkā 1001|style=reference}}
+**大界的问题。** [[vinayālaṅkāraṭīkā]]讨论三由旬的大界时说，佛世[[sāriputta]]在[[rājagaha]]把十八座大精舍结为一界，[[sīhaḷadīpa]][[mahāvihāra]]的界由[[mahāmahinda]]长老结成，包含[[anurādhapura]]；但在缅甸（Marammadesa）未见这样的大界，“*anekasataanekasahassavassakālato uppannā baddhasīmā pāsāṇathambhanimittena saha tasmiṃ tasmiṃ padese dissanti*”（数百、数千年来形成的有界界场，连同石柱界相，在各处都可以见到）。{{para|id=211-1001|title=vinayālaṅkāra-ṭīkā 1001|style=reference}}
 
 ## 有界界场与僧团生活
 

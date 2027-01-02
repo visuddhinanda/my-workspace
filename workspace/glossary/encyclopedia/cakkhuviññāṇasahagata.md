@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-眼识俱（cakkhuviññāṇasahagata）意为“与眼识俱行的”，在《发趣论》中修饰“蕴”（khandha），与身识俱（[[kāyaviññāṇasahagata]]）等组成一组，常以“*cakkhuviññāṇasahagataṃ … pe … kāyaviññāṇasahagataṃ*”（眼识俱……身识俱）的方式略说五识。如《发趣论》说：“*Bāhiraṃ dhammaṃ paṭicca bāhiro dhammo uppajjati najhānapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā , dve khandhe … pe … kāyaviññāṇasahagataṃ*”（缘外法，以非禅那缘生起外法：缘眼识俱的一蕴，生起二蕴；〔缘〕二蕴……身识俱……）。{{para|id=70-4983|title=paṭṭhānapāḷi 4983|style=reference}}
+眼识俱（cakkhuviññāṇasahagata）意为“与眼识俱行的”，在《发趣论》中修饰“蕴”（khandha），与[[kāyaviññāṇasahagata]]等组成一组，常以“*cakkhuviññāṇasahagataṃ … pe … kāyaviññāṇasahagataṃ*”（眼识俱……身识俱）的方式略说五识。如《发趣论》说：“*Bāhiraṃ dhammaṃ paṭicca bāhiro dhammo uppajjati najhānapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā , dve khandhe … pe … kāyaviññāṇasahagataṃ*”（缘外法，以非禅那缘生起外法：缘眼识俱的一蕴，生起二蕴；〔缘〕二蕴……身识俱……）。{{para|id=70-4983|title=paṭṭhānapāḷi 4983|style=reference}}
 
 {{toc}}
 

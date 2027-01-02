@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ### 王舍城诸胜地之一
 
-《长部·大般涅槃经》中，佛陀对[[ānanda]]回忆自己曾住过的王舍城诸地，喂松鼠处与[[gijjhakūṭa]]、瞿昙尼拘律园、七叶窟、温泉园（[[tapodārāma]]）、耆婆庵罗林等并列，佛陀说：“*ramaṇīyo veḷuvane kalandakanivāpo*”（竹林喂松鼠处令人愉悦），并说曾在这里暗示阿难，阿难却未请佛住世。{{para|id=94-462|title=dīghanikāyapāḷi 462|style=reference}}
+《长部·大般涅槃经》中，佛陀对[[ānanda]]回忆自己曾住过的王舍城诸地，喂松鼠处与[[gijjhakūṭa]]、瞿昙尼拘律园、七叶窟、[[tapodārāma]]、耆婆庵罗林等并列，佛陀说：“*ramaṇīyo veḷuvane kalandakanivāpo*”（竹林喂松鼠处令人愉悦），并说曾在这里暗示阿难，阿难却未请佛住世。{{para|id=94-462|title=dīghanikāyapāḷi 462|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -38,12 +38,12 @@ content_type: markdown-e2
 
 律藏中许多学处的缘起发生在此。按律藏的叙述：
 
-- 达巴末罗子（[[dabba]]）七岁即证[[arahatta]]，独处时想到要为僧团服务；[[saṅghādisesa]]第八条恶意诽谤学处（Duṭṭhadosasikkhāpada）的缘起由此开始。{{para|id=213-1608|title=vinayapitaka 1608|style=reference}}
+- [[dabba]]七岁即证[[arahatta]]，独处时想到要为僧团服务；[[saṅghādisesa]]第八条恶意诽谤学处（Duṭṭhadosasikkhāpada）的缘起由此开始。{{para|id=213-1608|title=vinayapitaka 1608|style=reference}}
 - [[devadatta]]约[[kokālika]]等人图谋[[saṅghabheda]]，要向佛陀请求五事，这是[[saṅghādisesa]]破僧学处的缘起。{{para|id=213-1723|title=vinayapitaka 1723|style=reference}}
 - [[upananda]]是某家的常受供者，那家为他留下肉分，此事是[[nissaggiyapācittiya]]金钱学处（Rūpiyasikkhāpada）的缘起。{{para|id=213-2246|title=vinayapitaka 2246|style=reference}}
 - [[devadatta]]失去利养后，带领徒众在俗家乞索而食，人们讥嫌，由此制定[[gaṇabhojana]]学处。{{para|id=214-692|title=vinayapitaka 692|style=reference}}
 - 十七群比库去看王舍城的山顶节会，带回人们给的硬食，[[chabbaggiyā]]得知他们非时进食而讥嫌，由此引出[[vikālabhojana]]学处。{{para|id=214-814|title=vinayapitaka 814|style=reference}}
-- 比库们在温泉湖（[[tapodā@湖]]）中沐浴直到天黑，[[bimbisāra]]等候他们，以致非时洗头、城门关闭而在城外过夜，由此引出[[pācittiya]]沐浴学处。{{para|id=214-1112|title=vinayapitaka 1112|style=reference}}
+- 比库们在[[tapodā@湖]]中沐浴直到天黑，[[bimbisāra]]等候他们，以致非时洗头、城门关闭而在城外过夜，由此引出[[pācittiya]]沐浴学处。{{para|id=214-1112|title=vinayapitaka 1112|style=reference}}
 - 王舍城以[[upāli]]为首的十七个少年结为朋友，他们的事是未满二十岁不得受[[upasampadā]]学处的缘起。{{para|id=214-1239|title=vinayapitaka 1239|style=reference}}
 
 ### 雨安居与精舍的开许
@@ -58,7 +58,7 @@ content_type: markdown-e2
 
 《中部·瞿默摩嘎喇那经》记载，佛陀般涅槃后不久，[[ānanda]]住在王舍城竹林喂松鼠处，那时[[ajātasattu]]因防备波阇多王而修治王舍城。{{para|id=166-164|title=majjhimanikāyapāḷi 164|style=reference}}《中部·檀那阇尼经》记载，[[sāriputta]]从南山游行回到王舍城，住在竹林喂松鼠处。{{para|id=165-1438|title=majjhimanikāyapāḷi 1438|style=reference}}《增支部》记载大迦叶{{para|id=82-719|title=dasakanipātapāḷi 719|style=reference}}、沙利子与坎迪卡子长老{{para|id=92-209|title=navakanipātapāḷi 209|style=reference}}都曾住此。《中部·巴古拉经》记载巴古拉长老住于此地。{{para|id=166-596|title=majjhimanikāyapāḷi 596|style=reference}}
 
-律藏《巴拉基咖篇》的判例记载，佛陀住在竹林喂松鼠处时，拉卡那长老（[[lakkhaṇa]]）与大[[moggallāna]]住在[[gijjhakūṭa]]，大摩嘎喇那下山时在某处微笑，拉卡那问他微笑的缘故。{{para|id=213-768|title=vinayapitaka 768|style=reference}}
+律藏《巴拉基咖篇》的判例记载，佛陀住在竹林喂松鼠处时，勒叉那长老与大[[moggallāna]]住在[[gijjhakūṭa]]，大摩嘎喇那下山时在某处微笑，拉卡那问他微笑的缘故。{{para|id=213-768|title=vinayapitaka 768|style=reference}}
 
 ## 相关经文
 
@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 #### 教诫悉嘎拉经（Siṅgālasutta）
 
-辛嘎拉（[[siṅgāla@居士子名]]）清早出城，湿衣湿发，合掌礼拜六方，佛陀住在竹林喂松鼠处时为他说礼六方的真义。{{para|id=95-902|title=dīghanikāyapāḷi 902|style=reference}}义注说他的父母都是入流者，他本人却不信佛法。{{para|id=105-517|title=sumaṅgalavilāsinī 517|style=reference}}
+[[siṅgāla@居士子名]]清早出城，湿衣湿发，合掌礼拜六方，佛陀住在竹林喂松鼠处时为他说礼六方的真义。{{para|id=95-902|title=dīghanikāyapāḷi 902|style=reference}}义注说他的父母都是入流者，他本人却不信佛法。{{para|id=105-517|title=sumaṅgalavilāsinī 517|style=reference}}
 
 ### 中部
 
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 #### 无畏王子经（Abhayarājakumārasutta）
 
-[[nātaputta]]唆使无畏王子（[[abhaya@王子名]]）去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
+[[nātaputta]]唆使[[abhaya@王子名]]去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
 
 #### 庵婆罗林教诫罗睺罗经（Ambalaṭṭhikarāhulovādasutta）
 
@@ -90,7 +90,7 @@ content_type: markdown-e2
 
 #### 瞿尼师经（Goliyānisutta）
 
-林住比库古利萨尼（[[gulissāni]]）因事来到僧团中，沙利子以他为缘由对比库们说林住者应有的行为。{{para|id=165-461|title=majjhimanikāyapāḷi 461|style=reference}}
+林住比库[[gulissāni]]因事来到僧团中，沙利子以他为缘由对比库们说林住者应有的行为。{{para|id=165-461|title=majjhimanikāyapāḷi 461|style=reference}}
 
 #### 婆蹉种大经（Mahāvacchagottasutta）
 
@@ -98,7 +98,7 @@ content_type: markdown-e2
 
 #### 善生优陀夷大经（Mahāsakuludāyīsutta）
 
-佛陀到[[moranivāpa]]的游方者园，与住在那里的萨古鲁陀夷（[[sakuludāyī]]）等著名游方者谈话。{{para|id=165-646|title=majjhimanikāyapāḷi 646|style=reference}}
+佛陀到[[moranivāpa]]的游方者园，与住在那里的[[sakuludāyī]]等著名游方者谈话。{{para|id=165-646|title=majjhimanikāyapāḷi 646|style=reference}}
 
 #### 善生优陀夷小经（Cūḷasakuludāyīsutta）
 
@@ -106,31 +106,31 @@ content_type: markdown-e2
 
 #### 檀那阇尼经（Dhanañjānisutta）
 
-沙利子在南山游行时，一位在王舍城安居的比库来见他；沙利子后来回到王舍城，入城乞食时遇见檀那阇尼（[[dhanañjāni]]）婆罗门。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}{{para|id=165-1438|title=majjhimanikāyapāḷi 1438|style=reference}}
+沙利子在南山游行时，一位在王舍城安居的比库来见他；沙利子后来回到王舍城，入城乞食时遇见[[dhanañjāni]]婆罗门。{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}{{para|id=165-1438|title=majjhimanikāyapāḷi 1438|style=reference}}
 
 #### 瞿默摩嘎喇那经（Gopakamoggallānasutta）
 
-佛陀般涅槃后不久，阿难入王舍城乞食，觉得时候尚早，于是另往他处；经中的问者是瞿默摩嘎喇那（[[gopakamoggallāna]]）婆罗门。{{para|id=166-164|title=majjhimanikāyapāḷi 164|style=reference}}
+佛陀般涅槃后不久，阿难入王舍城乞食，觉得时候尚早，于是另往他处；经中的问者是[[gopakamoggallāna]]婆罗门。{{para|id=166-164|title=majjhimanikāyapāḷi 164|style=reference}}
 
 #### 巴古拉经（Bakkulasutta）
 
-巴古拉（[[bakkula]]）长老住在竹林喂松鼠处时，他出家前的旧友裸行迦叶来访。{{para|id=166-596|title=majjhimanikāyapāḷi 596|style=reference}}
+[[bakkula]]长老住在竹林喂松鼠处时，他出家前的旧友裸行迦叶来访。{{para|id=166-596|title=majjhimanikāyapāḷi 596|style=reference}}
 
 #### 调御地经（Dantabhūmisutta）
 
-沙马内拉阿吉拉瓦德（[[aciravata]]）住在林中小屋，胜军王子（[[jayasena]]）来访问道。{{para|id=166-612|title=majjhimanikāyapāḷi 612|style=reference}}
+沙马内拉[[aciravata]]住在林中小屋，[[jayasena]]王子来访问道。{{para|id=166-612|title=majjhimanikāyapāḷi 612|style=reference}}
 
 #### 地生经（Bhūmijasutta）
 
-菩提长老（[[bhūmija]]）到胜军王子府中，王子来与他交谈。{{para|id=166-639|title=majjhimanikāyapāḷi 639|style=reference}}
+[[bhūmija]]到胜军王子府中，王子来与他交谈。{{para|id=166-639|title=majjhimanikāyapāḷi 639|style=reference}}
 
 #### 大业分别经（Mahākammavibhaṅgasutta）
 
-萨米迪长老（[[samiddhi@人名]]）住在林中小屋，游方者布达利子（[[potaliputta]]）散步时来访，与他交谈。{{para|id=166-1019|title=majjhimanikāyapāḷi 1019|style=reference}}
+[[samiddhi@人名]]长老住在林中小屋，游方者[[potaliputta]]散步时来访，与他交谈。{{para|id=166-1019|title=majjhimanikāyapāḷi 1019|style=reference}}
 
 #### 教诫阐陀经（Channovādasutta）
 
-沙利子、大准德（Mahācunda）与阐陀长老（[[channa]]）住在[[gijjhakūṭa]]，阐陀病重，沙利子傍晚出定后去找大准德。{{para|id=166-1288|title=majjhimanikāyapāḷi 1288|style=reference}}
+沙利子、大准德（Mahācunda）与[[channa@长老名]]长老住在[[gijjhakūṭa]]，阐陀病重，沙利子傍晚出定后去找大准德。{{para|id=166-1288|title=majjhimanikāyapāḷi 1288|style=reference}}
 
 #### 乞食清净经（Piṇḍapātapārisuddhisutta）
 
@@ -156,7 +156,7 @@ content_type: markdown-e2
 
 #### 涅槃乐经（Nibbānasukhasutta）
 
-沙利子对比库们说“涅槃是乐”，伍达夷（[[udāyī]]）问：既然其中没有感受，乐从何来？{{para|id=92-256|title=navakanipātapāḷi 256|style=reference}}
+沙利子对比库们说“涅槃是乐”，[[udāyī]]问：既然其中没有感受，乐从何来？{{para|id=92-256|title=navakanipātapāḷi 256|style=reference}}
 
 ### 自说
 
@@ -174,7 +174,7 @@ content_type: markdown-e2
 
 #### 夜叉击打经（Yakkhapahārasutta）
 
-沙利子与大[[moggallāna]]住在鸽窟（[[kapotakandarā]]），沙利子在月夜新剃发后坐于露地入定。{{para|id=157-392|title=udānapāḷi 392|style=reference}}《无碍解道义注》在《神变论释》中引用此经。{{para|id=120-2362|title=paṭisambhidāmagga-aṭṭhakathā 2362|style=reference}}
+沙利子与大[[moggallāna]]住在[[kapotakandarā]]，沙利子在月夜新剃发后坐于露地入定。{{para|id=157-392|title=udānapāḷi 392|style=reference}}《无碍解道义注》在《神变论释》中引用此经。{{para|id=120-2362|title=paṭisambhidāmagga-aṭṭhakathā 2362|style=reference}}
 
 #### 伍巴赛那经（Upasenasutta）
 
@@ -182,7 +182,7 @@ content_type: markdown-e2
 
 #### 善觉麻风病人经（Suppabuddhakuṭṭhisutta）
 
-王舍城有一位名叫善觉（[[suppabuddha]]）的麻风病人，是人中极贫苦者，那时佛陀正被大众围绕说法。{{para|id=157-496|title=udānapāḷi 496|style=reference}}
+王舍城有一位名叫[[suppabuddha]]的麻风病人，是人中极贫苦者，那时佛陀正被大众围绕说法。{{para|id=157-496|title=udānapāḷi 496|style=reference}}
 
 #### 破僧经（Saṅghabhedasutta）
 
@@ -204,7 +204,7 @@ content_type: markdown-e2
 
 ### 义注中的故事
 
-《饿鬼事义注》记载，佛陀住在竹林喂松鼠处时，就某长者之子所生的饿鬼说《田喻饿鬼事》{{para|id=127-33|title=petavatthu-aṭṭhakathā 33|style=reference}}，就猪口饿鬼说《猪口饿鬼事（Sūkaramukhapetavatthu）》{{para|id=127-57|title=petavatthu-aṭṭhakathā 57|style=reference}}，就臭口饿鬼（[[pūtimukha]]）说《臭口饿鬼事（Pūtimukhapetavatthu）》。{{para|id=127-75|title=petavatthu-aṭṭhakathā 75|style=reference}}
+《饿鬼事义注》记载，佛陀住在竹林喂松鼠处时，就某长者之子所生的饿鬼说《田喻饿鬼事》{{para|id=127-33|title=petavatthu-aṭṭhakathā 33|style=reference}}，就猪口饿鬼说《猪口饿鬼事（Sūkaramukhapetavatthu）》{{para|id=127-57|title=petavatthu-aṭṭhakathā 57|style=reference}}，就[[pūtimukha]]饿鬼说《臭口饿鬼事（Pūtimukhapetavatthu）》。{{para|id=127-75|title=petavatthu-aṭṭhakathā 75|style=reference}}
 
 《天宫事义注》中以竹林喂松鼠处为缘起的有：《象天宫（Kuñjaravimāna）》{{para|id=126-195|title=vimānavatthu-aṭṭhakathā 195|style=reference}}、《伍塔拉天宫（Uttarāvimāna）》{{para|id=126-575|title=vimānavatthu-aṭṭhakathā 575|style=reference}}、《吉祥天宫（Sirimāvimāna）》{{para|id=126-646|title=vimānavatthu-aṭṭhakathā 646|style=reference}}、《施米汤女天宫（Ācāmadāyikāvimāna）》{{para|id=126-874|title=vimānavatthu-aṭṭhakathā 874|style=reference}}、《殊胜天宫（Uḷāravimāna）》{{para|id=126-1145|title=vimānavatthu-aṭṭhakathā 1145|style=reference}}与《第三象天宫（Tatiyanāgavimāna）》。{{para|id=126-2741|title=vimānavatthu-aṭṭhakathā 2741|style=reference}}
 

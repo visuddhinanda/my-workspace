@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-举罪甘马（ukkhepanīyakamma）是僧团对犯罪而不肯见罪、犯罪而不肯忏悔、或固执恶见而不舍的比库所作的惩治甘马。受者称为被举者（[[ukkhittaka]]），在甘马解除之前不得与僧团共住。
+举罪甘马（ukkhepanīyakamma）是僧团对犯罪而不肯见罪、犯罪而不肯忏悔、或固执恶见而不舍的比库所作的惩治甘马。受者称为[[ukkhittaka]]，在甘马解除之前不得与僧团共住。
 
 {{toc}}
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 不见罪举罪甘马
 
-因缘在高赏比（[[kosambī]]）的宏音僧园：“*Tena kho pana samayena āyasmā channo āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ*”（那时，具寿阐陀犯了罪却不肯承认自己犯罪）。{{para|id=216-248|title=vinayapitaka 248|style=reference}}佛陀呵责之后说：“*tena hi, bhikkhave, saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ karotu – asambhogaṃ saṅghena*”（那么，诸比库，僧团应对阐陀比库作不见罪的举罪甘马——僧团不与〔他〕共住）。{{para|id=216-249|title=vinayapitaka 249|style=reference}}作法是白四甘马，白文说：“*Suṇātu me, bhante, saṅgho. Ayaṃ channo bhikkhu āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ. Yadi saṅghassa pattakallaṃ, saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ kareyya – asambhogaṃ saṅghena. Esā ñatti*”（大德僧，请听。此阐陀比库犯了罪而不肯见罪。若僧团时机适宜，僧团应对阐陀比库作不见罪的举罪甘马——僧团不与共住。这是白）{{para|id=216-250|title=vinayapitaka 250|style=reference}}，最后宣告：“*Kataṃ saṅghena channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ – asambhogaṃ saṅghena*”（僧团已对阐陀比库作了不见罪的举罪甘马——僧团不与共住）。{{para|id=216-253|title=vinayapitaka 253|style=reference}}
+因缘在[[kosambī]]的宏音僧园：“*Tena kho pana samayena āyasmā channo āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ*”（那时，具寿阐陀犯了罪却不肯承认自己犯罪）。{{para|id=216-248|title=vinayapitaka 248|style=reference}}佛陀呵责之后说：“*tena hi, bhikkhave, saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ karotu – asambhogaṃ saṅghena*”（那么，诸比库，僧团应对阐陀比库作不见罪的举罪甘马——僧团不与〔他〕共住）。{{para|id=216-249|title=vinayapitaka 249|style=reference}}作法是白四甘马，白文说：“*Suṇātu me, bhante, saṅgho. Ayaṃ channo bhikkhu āpattiṃ āpajjitvā na icchati āpattiṃ passituṃ. Yadi saṅghassa pattakallaṃ, saṅgho channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ kareyya – asambhogaṃ saṅghena. Esā ñatti*”（大德僧，请听。此阐陀比库犯了罪而不肯见罪。若僧团时机适宜，僧团应对阐陀比库作不见罪的举罪甘马——僧团不与共住。这是白）{{para|id=216-250|title=vinayapitaka 250|style=reference}}，最后宣告：“*Kataṃ saṅghena channassa bhikkhuno, āpattiyā adassane, ukkhepanīyakammaṃ – asambhogaṃ saṅghena*”（僧团已对阐陀比库作了不见罪的举罪甘马——僧团不与共住）。{{para|id=216-253|title=vinayapitaka 253|style=reference}}
 
 ### 不忏罪举罪甘马
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 不舍恶见举罪甘马
 
-第三种因阿利咤（[[ariṭṭha]]）比库而制。地点在沙瓦提的揭德林：“*Tena kho pana samayena ariṭṭhassa nāma bhikkhuno gaddhabādhipubbassa evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ hoti – ‘tathāhaṃ bhagavatā dhammaṃ desitaṃ ājānāmi yathā yeme antarāyikā dhammā vuttā bhagavatā te paṭisevato nālaṃ antarāyāyā’ti*”（那时，名叫阿利咤、从前是捕鹫人的比库生起了这样的恶见：“据我所了解的世尊所说法，世尊所说的那些障碍法，从事它们并不足以成为障碍”）。{{para|id=216-356|title=vinayapitaka 356|style=reference}}比库们劝他：“*Māvuso ariṭṭha, evaṃ avaca. Mā bhagavantaṃ abbhācikkhi*”（贤友阿利咤，不要这样说，不要诽谤世尊）{{para|id=216-357|title=vinayapitaka 357|style=reference}}，他仍“*tatheva taṃ pāpakaṃ diṭṭhigataṃ thāmasā parāmāsā abhinivissa voharati*”（仍然顽固、执取、坚持地说那恶见）。{{para|id=216-358|title=vinayapitaka 358|style=reference}}于是僧团作白：“*So taṃ diṭṭhiṃ na paṭinissajjati. Yadi saṅghassa pattakallaṃ, saṅgho ariṭṭhassa bhikkhuno gaddhabādhipubbassa, pāpikāya diṭṭhiyā appaṭinissagge, ukkhepanīyakammaṃ kareyya – asambhogaṃ saṅghena*”（他不舍那见。若僧团时机适宜，僧团应对从前是捕鹫人的阿利咤比库作不舍恶见的举罪甘马——僧团不与共住）。{{para|id=216-360|title=vinayapitaka 360|style=reference}}
+第三种因[[ariṭṭha]]比库而制。地点在沙瓦提的揭德林：“*Tena kho pana samayena ariṭṭhassa nāma bhikkhuno gaddhabādhipubbassa evarūpaṃ pāpakaṃ diṭṭhigataṃ uppannaṃ hoti – ‘tathāhaṃ bhagavatā dhammaṃ desitaṃ ājānāmi yathā yeme antarāyikā dhammā vuttā bhagavatā te paṭisevato nālaṃ antarāyāyā’ti*”（那时，名叫阿利咤、从前是捕鹫人的比库生起了这样的恶见：“据我所了解的世尊所说法，世尊所说的那些障碍法，从事它们并不足以成为障碍”）。{{para|id=216-356|title=vinayapitaka 356|style=reference}}比库们劝他：“*Māvuso ariṭṭha, evaṃ avaca. Mā bhagavantaṃ abbhācikkhi*”（贤友阿利咤，不要这样说，不要诽谤世尊）{{para|id=216-357|title=vinayapitaka 357|style=reference}}，他仍“*tatheva taṃ pāpakaṃ diṭṭhigataṃ thāmasā parāmāsā abhinivissa voharati*”（仍然顽固、执取、坚持地说那恶见）。{{para|id=216-358|title=vinayapitaka 358|style=reference}}于是僧团作白：“*So taṃ diṭṭhiṃ na paṭinissajjati. Yadi saṅghassa pattakallaṃ, saṅgho ariṭṭhassa bhikkhuno gaddhabādhipubbassa, pāpikāya diṭṭhiyā appaṭinissagge, ukkhepanīyakammaṃ kareyya – asambhogaṃ saṅghena*”（他不舍那见。若僧团时机适宜，僧团应对从前是捕鹫人的阿利咤比库作不舍恶见的举罪甘马——僧团不与共住）。{{para|id=216-360|title=vinayapitaka 360|style=reference}}
 
 ## 如法与非法
 

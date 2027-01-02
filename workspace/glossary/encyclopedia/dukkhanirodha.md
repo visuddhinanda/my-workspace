@@ -1,12 +1,12 @@
 ---
 word: dukkhanirodha
 meaning: 苦灭
-summary: 苦灭（dukkhanirodha）是四圣谛的第三谛，全称“苦灭圣谛”（dukkhanirodhaṃ ariyasaccaṃ），即灭谛（[[nirodhasacca]]）。经中定义为“就是那[[taṇhā]]的无余离贪、灭、舍弃、断念、解脱、无执着”；《初转法轮经》说它是“应作证”的。注释书把 ni 解为“无”、rodha 解为“牢狱”，说苦灭是轮回牢狱之苦的不存在，或苦不再生起的缘；又说经文所列诸语都是[[nibbāna]]的异名，就胜义而言苦灭圣谛就是涅槃。佛陀以“集灭”来说“苦灭”，注释书说这是因为诸如来对治的是因而不是果。[[abhidhamma]]《分别论》另以舍断[[taṇhā]]、诸烦恼等逐层界定苦灭。
+summary: 苦灭（dukkhanirodha）是四圣谛的第三谛，全称“苦灭圣谛”（dukkhanirodhaṃ ariyasaccaṃ），即[[nirodhasacca]]。经中定义为“就是那[[taṇhā]]的无余离贪、灭、舍弃、断念、解脱、无执着”；《初转法轮经》说它是“应作证”的。注释书把 ni 解为“无”、rodha 解为“牢狱”，说苦灭是轮回牢狱之苦的不存在，或苦不再生起的缘；又说经文所列诸语都是[[nibbāna]]的异名，就胜义而言苦灭圣谛就是涅槃。佛陀以“集灭”来说“苦灭”，注释书说这是因为诸如来对治的是因而不是果。[[abhidhamma]]《分别论》另以舍断[[taṇhā]]、诸烦恼等逐层界定苦灭。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-苦灭（dukkhanirodha）是苦、苦集、苦灭、趣苦灭之道四圣谛中的第三谛，经中常称“苦灭圣谛”（dukkhanirodhaṃ ariyasaccaṃ），即灭谛（[[nirodhasacca]]）。它在四谛中的任务是“应作证”，与苦谛（[[dukkhasacca]]）的“应遍知”、苦集（[[dukkhasamudaya]]）的“应断”、趣苦灭之道（[[dukkhanirodhagāminī]] paṭipadā）的“应修习”并列。
+苦灭（dukkhanirodha）是苦、苦集、苦灭、趣苦灭之道四圣谛中的第三谛，经中常称“苦灭圣谛”（dukkhanirodhaṃ ariyasaccaṃ），即[[nirodhasacca]]。它在四谛中的任务是“应作证”，与[[dukkhasacca]]的“应遍知”、[[dukkhasamudaya]]的“应断”、趣苦灭之道（[[dukkhanirodhagāminī]] paṭipadā）的“应修习”并列。
 
 {{toc}}
 

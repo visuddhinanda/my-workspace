@@ -1,12 +1,12 @@
 ---
 word: sineru
 meaning: 须弥山
-summary: 须弥山（sineru，又作 meru、sumeru，常称“山王” pabbatarājā）是巴利文献中位于轮围世界（[[cakkavāḷa]]）中心的大山。《增支部·七日经》说它长、宽各八万四千由旬，没入大海八万四千由旬，高出海面八万四千由旬，并说劫末七日出现时它也会燃尽。注释书说它周围有持双山等七重山环绕，四天王天在其半腰，三十三天（[[tāvatiṃsa]]）在其顶上，阿修罗宫在其下层，日月绕它运行。经中佛陀多以须弥山与七粒绿豆大的石子作对比，譬喻已见道者所断之苦；注释书记载佛陀行双神变后一步踏持双山、一步踏须弥山顶而上天界，摩嘎喇那尊者在须弥山降伏南陀波难陀龙王。
+summary: 须弥山（sineru，又作 meru、sumeru，常称“山王” pabbatarājā）是巴利文献中位于[[cakkavāḷa]]中心的大山。《增支部·七日经》说它长、宽各八万四千由旬，没入大海八万四千由旬，高出海面八万四千由旬，并说劫末七日出现时它也会燃尽。注释书说它周围有持双山等七重山环绕，四天王天在其半腰，[[tāvatiṃsa]]在其顶上，阿修罗宫在其下层，日月绕它运行。经中佛陀多以须弥山与七粒绿豆大的石子作对比，譬喻已见道者所断之苦；注释书记载佛陀行双神变后一步踏持双山、一步踏须弥山顶而上天界，摩嘎喇那尊者在须弥山降伏南陀波难陀龙王。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-须弥山（sineru，又作 meru、sumeru，经中常称“须弥山王” sineru pabbatarājā）是巴利文献宇宙观中位于一个轮围世界（[[cakkavāḷa]]）中央的大山，三十三天（[[tāvatiṃsa]]）位于其顶。它不是实际地理中的山，文献中也没有佛陀或僧团在此居住、说法的记载；与佛教的关联主要见于譬喻和注释书的神通故事。
+须弥山（sineru，又作 meru、sumeru，经中常称“须弥山王” sineru pabbatarājā）是巴利文献宇宙观中位于一个[[cakkavāḷa]]中央的大山，[[tāvatiṃsa]]位于其顶。它不是实际地理中的山，文献中也没有佛陀或僧团在此居住、说法的记载；与佛教的关联主要见于譬喻和注释书的神通故事。
 
 {{toc}}
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 摩嘎喇那的神通
 
-《清净道论》记载，南陀波难陀龙王（[[nandopananda]]）不满比库们从它头上往来三十三天，“*sinerupādaṃ gantvā taṃ attabhāvaṃ vijahitvā sineruṃ sattakkhattuṃ bhogehi parikkhipitvā upari phaṇaṃ katvā tāvatiṃsabhavanaṃ avakujjena phaṇena gahetvā adassanaṃ gamesi*”（到须弥山脚，舍弃原来的身形，以身躯绕须弥山七匝，在上方张开蛇冠，用覆下的蛇冠罩住三十三天宫，使之不见）。{{para|id=65-124|title=visuddhimagga 124|style=reference}}赖吒和罗尊者对佛陀说：“*pubbe, bhante, imasmiṃ padese ṭhito sineruṃ passāmi, sineruparibhaṇḍaṃ passāmi, tāvatiṃsaṃ passāmi, vejayantaṃ passāmi*”（大德，以前站在这里，我能看到须弥山、须弥山的围带、三十三天、胜利宫）。{{para|id=65-125|title=visuddhimagga 125|style=reference}}最后佛陀允许摩嘎喇那尊者去调伏它，尊者化作更大的龙王，“*nandopanandaṃ cuddasakkhattuṃ bhogehi parikkhipitvā tassa phaṇamatthake attano phaṇaṃ ṭhapetvā sinerunā saddhiṃ abhinippīḷesi*”（以身躯绕南陀波难陀十四匝，把自己的蛇冠压在它的蛇冠上，将它与须弥山一起挤压）。{{para|id=65-126|title=visuddhimagga 126|style=reference}}
+《清净道论》记载，[[nandopananda]]不满比库们从它头上往来三十三天，“*sinerupādaṃ gantvā taṃ attabhāvaṃ vijahitvā sineruṃ sattakkhattuṃ bhogehi parikkhipitvā upari phaṇaṃ katvā tāvatiṃsabhavanaṃ avakujjena phaṇena gahetvā adassanaṃ gamesi*”（到须弥山脚，舍弃原来的身形，以身躯绕须弥山七匝，在上方张开蛇冠，用覆下的蛇冠罩住三十三天宫，使之不见）。{{para|id=65-124|title=visuddhimagga 124|style=reference}}赖吒和罗尊者对佛陀说：“*pubbe, bhante, imasmiṃ padese ṭhito sineruṃ passāmi, sineruparibhaṇḍaṃ passāmi, tāvatiṃsaṃ passāmi, vejayantaṃ passāmi*”（大德，以前站在这里，我能看到须弥山、须弥山的围带、三十三天、胜利宫）。{{para|id=65-125|title=visuddhimagga 125|style=reference}}最后佛陀允许摩嘎喇那尊者去调伏它，尊者化作更大的龙王，“*nandopanandaṃ cuddasakkhattuṃ bhogehi parikkhipitvā tassa phaṇamatthake attano phaṇaṃ ṭhapetvā sinerunā saddhiṃ abhinippīḷesi*”（以身躯绕南陀波难陀十四匝，把自己的蛇冠压在它的蛇冠上，将它与须弥山一起挤压）。{{para|id=65-126|title=visuddhimagga 126|style=reference}}
 
 同书还记载，佛陀在三十三天时，摩嘎喇那尊者受人们之请前去：“*Thero parisamajjheyeva mahāpathaviyaṃ nimujjitvā sinerupabbataṃ nibbijjhitvā tathāgatapādamūle bhagavato pāde vandamānova ummujjitvā*”（尊者就在大众之中没入大地，穿过须弥山，在如来足下顶礼世尊双足时冒出），佛陀因此约定在僧伽施城降下。{{para|id=65-90|title=visuddhimagga 90|style=reference}}
 

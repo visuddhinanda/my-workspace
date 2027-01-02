@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-定觉支（samādhisambojjhaṅga）是七觉支（[[bojjhaṅga]]）的第六支。[[sumaṅgalavilāsinī]]列举七觉支各自的相，说：“*avikkhepalakkhaṇo samādhisambojjhaṅgo*”（定觉支以不散乱为相）。{{para|id=104-469|title=sumaṅgalavilāsinī 469|style=reference}}
+定觉支（samādhisambojjhaṅga）是七[[bojjhaṅga]]的第六支。[[sumaṅgalavilāsinī]]列举七觉支各自的相，说：“*avikkhepalakkhaṇo samādhisambojjhaṅgo*”（定觉支以不散乱为相）。{{para|id=104-469|title=sumaṅgalavilāsinī 469|style=reference}}
 
 {{toc}}
 

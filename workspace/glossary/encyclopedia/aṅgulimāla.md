@@ -4,6 +4,8 @@ meaning: 央掘摩罗
 summary: 央掘摩罗（aṅgulimāla，意为“指鬘”）是佛世时拘萨罗国巴谢那地王境内的大盗，杀人后取其手指串成鬘戴在身上，所以得名；后来被世尊度化出家，证得阿拉汉。注释书说他是拘萨罗王的祭司之子，出生时城中兵器发光，取名“无害”（Ahiṃsaka），在德叉尸罗求学时遭同学离间，老师命他取一千根手指作为谢师礼，他因此在森林中杀人。《中部·指鬘经》记载世尊独自走向他，以神通使他追赶不上，说“我已住，你未住”，他弃刀礼佛，以“来，比库”出家；巴谢那地王率兵来捕，见他已出家而释然；他以“自从生于圣者之生，不曾故意杀生”的真实语使难产妇人平安，不久证阿拉汉，后来托钵时被人投石打破头，世尊说这是他本应在地狱多年受报的业，如今在现世受报。律藏因他而制定“不应度有旗标的盗贼出家”。《长老偈》有他的专章；本生义注说他过去曾是食人王等。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 央掘摩罗（aṅgulimāla，意为“指鬘”）是佛世时拘萨罗国的大盗，后被世尊度化出家，证得阿拉汉。《中部·指鬘经（Aṅgulimālasutta）》开头说：“*Tena kho pana samayena rañño pasenadissa kosalassa vijite coro aṅgulimālo nāma hoti luddo lohitapāṇi hatapahate niviṭṭho adayāpanno pāṇabhūtesu*”（那时，在拘萨罗国巴谢那地王的国土中，有一个名叫央掘摩罗的盗贼，凶暴，手染鲜血，专事杀戮，对众生毫无怜悯）；“*So manusse vadhitvā vadhitvā aṅgulīnaṃ mālaṃ dhāreti*”（他一再杀人，戴着手指串成的鬘）。{{para|id=165-1019|title=majjhimanikāyapāḷi 1019|style=reference}}

@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 《圣求经》此处的一条校勘夹注认为，所证的是罗摩，郁陀迦只是同梵行者：“*rāmo hi tattha gaṇācariyo bhaveyya, tadā ca kālaṅkato asanto*”（罗摩应是那里的众师，当时已经去世，不在了），“*udako ca rāmaputto mahāsattassa sabrahmacārītveva vutto, na ācariyoti*”（郁陀迦罗摩子被称为大士的同梵行者，而不是老师）。{{para|id=164-921|title=majjhimanikāyapāḷi 921|style=reference}}
 
-义注的佛传概述菩萨参访阿罗逻迦兰（[[āḷārakālāma]]）与郁陀迦罗摩子，“*aṭṭha samāpattiyo nibbattetvā*”（成就八等至）后，认为“*nāyaṃ maggo bodhiyā*”（这不是通向菩提之道），便往乌鲁韦拉去修大精勤。{{para|id=108-3969|title=buddhavaṃsa-aṭṭhakathā 3969|style=reference}}《譬喻义注》{{para|id=107-763|title=apadāna-aṭṭhakathā 763|style=reference}}与《本生义注》{{para|id=110-719|title=jātaka-aṭṭhakathā 719|style=reference}}所记相同。
+义注的佛传概述菩萨参访[[āḷārakālāma]]与郁陀迦罗摩子，“*aṭṭha samāpattiyo nibbattetvā*”（成就八等至）后，认为“*nāyaṃ maggo bodhiyā*”（这不是通向菩提之道），便往乌鲁韦拉去修大精勤。{{para|id=108-3969|title=buddhavaṃsa-aṭṭhakathā 3969|style=reference}}《譬喻义注》{{para|id=107-763|title=apadāna-aṭṭhakathā 763|style=reference}}与《本生义注》{{para|id=110-719|title=jātaka-aṭṭhakathā 719|style=reference}}所记相同。
 
 ### 佛陀欲先为他说法
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 萨迦格大经（Mahāsaccakasutta，《中部》）
 
-佛陀向阿吉韦思那（[[aggivessana]]）萨迦格讲述同一段求道经历。{{para|id=164-1231|title=majjhimanikāyapāḷi 1231|style=reference}}{{para|id=164-1232|title=majjhimanikāyapāḷi 1232|style=reference}}
+佛陀向[[aggivessana]]萨迦格讲述同一段求道经历。{{para|id=164-1231|title=majjhimanikāyapāḷi 1231|style=reference}}{{para|id=164-1232|title=majjhimanikāyapāḷi 1232|style=reference}}
 
 ### 菩提王子经（Bodhirājakumārasutta，《中部》）
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 桑嘎拉瓦经（Saṅgāravasutta，《中部》）
 
-佛陀向桑嘎拉瓦（[[saṅgārava@学童名]]）婆罗门讲述同一经历。{{para|id=165-1660|title=majjhimanikāyapāḷi 1660|style=reference}}{{para|id=165-1661|title=majjhimanikāyapāḷi 1661|style=reference}}
+佛陀向[[saṅgārava@学童名]]婆罗门讲述同一经历。{{para|id=165-1660|title=majjhimanikāyapāḷi 1660|style=reference}}{{para|id=165-1661|title=majjhimanikāyapāḷi 1661|style=reference}}
 
 ### 五比库论（Pañcavaggiyakathā，《律藏·大品》）
 
@@ -60,11 +60,11 @@ content_type: markdown-e2
 
 ### 雨行经（Vassakārasutta，《增支部·四集》）
 
-雨行（[[vassakāra]]）婆罗门转述兜提耶（[[todeyya]]）婆罗门的话：有人讥笑埃雷亚王（eḷeyya）及其随从对“沙门罗摩子”行礼、起迎、合掌，兜提耶反问，正因罗摩子比聪明的国王及其随从更聪明，他们才如此敬重他。{{para|id=87-1470|title=catukkanipātapāḷi 1470|style=reference}}{{para|id=87-1471|title=catukkanipātapāḷi 1471|style=reference}}{{para|id=87-1473|title=catukkanipātapāḷi 1473|style=reference}}《满足希求》说兜提耶以此称赞了国王、其随从与郁陀迦罗摩子。{{para|id=100-1557|title=manorathapūraṇī 1557|style=reference}}
+[[vassakāra]]婆罗门转述[[todeyya]]婆罗门的话：有人讥笑埃雷亚王（eḷeyya）及其随从对“沙门罗摩子”行礼、起迎、合掌，兜提耶反问，正因罗摩子比聪明的国王及其随从更聪明，他们才如此敬重他。{{para|id=87-1470|title=catukkanipātapāḷi 1470|style=reference}}{{para|id=87-1471|title=catukkanipātapāḷi 1471|style=reference}}{{para|id=87-1473|title=catukkanipātapāḷi 1473|style=reference}}《满足希求》说兜提耶以此称赞了国王、其随从与郁陀迦罗摩子。{{para|id=100-1557|title=manorathapūraṇī 1557|style=reference}}
 
 ### 清净经（Pāsādikasutta，《长部》）
 
-佛陀告诉准德（[[cunda@长老名]]）：郁陀迦罗摩子曾说“*passaṃ na passatī*”（见而不见），指的是见到磨利剃刀的刀面而不见刀刃；佛陀说这是低劣、凡俗之说，并以圆满梵行为“见而不见”的正确所指。{{para|id=95-417|title=dīghanikāyapāḷi 417|style=reference}}
+佛陀告诉[[cunda@长老名]]：郁陀迦罗摩子曾说“*passaṃ na passatī*”（见而不见），指的是见到磨利剃刀的刀面而不见刀刃；佛陀说这是低劣、凡俗之说，并以圆满梵行为“见而不见”的正确所指。{{para|id=95-417|title=dīghanikāyapāḷi 417|style=reference}}
 
 ### 郁陀迦经（Udakasutta，《相应部·六处相应》）
 

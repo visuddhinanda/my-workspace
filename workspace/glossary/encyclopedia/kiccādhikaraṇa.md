@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-事诤（kiccādhikaraṇa）是四种诤事（[[adhikaraṇa]]）中的第四种。律藏说：“*Cattārimāni, bhikkhave, adhikaraṇāni – vivādādhikaraṇaṃ, anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ*”（诸比库，有此四种诤事：诤论诤事、教诫诤事、罪诤、事诤）。{{para|id=216-1068|title=vinayapitaka 1068|style=reference}}另三种是[[vivādādhikaraṇa]]、[[anuvādādhikaraṇa]]、[[āpattādhikaraṇa]]。
+事诤（kiccādhikaraṇa）是四种[[adhikaraṇa]]中的第四种。律藏说：“*Cattārimāni, bhikkhave, adhikaraṇāni – vivādādhikaraṇaṃ, anuvādādhikaraṇaṃ, āpattādhikaraṇaṃ, kiccādhikaraṇaṃ*”（诸比库，有此四种诤事：诤论诤事、教诫诤事、罪诤、事诤）。{{para|id=216-1068|title=vinayapitaka 1068|style=reference}}另三种是[[vivādādhikaraṇa]]、[[anuvādādhikaraṇa]]、[[āpattādhikaraṇa]]。
 
 {{toc}}
 

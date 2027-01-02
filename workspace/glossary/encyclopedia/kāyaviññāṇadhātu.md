@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-身识界（kāyaviññāṇadhātu）是十八界（aṭṭhārasa dhātuyo）之一，在身界（[[kāyadhātu]]）、触界（[[phoṭṭhabbadhātu]]）之后，构成第五组“根—境—识”。《中部·多界经》列十八界时，这一组作：“*kāyadhātu , phoṭṭhabbadhātu , kāyaviññāṇadhātu*”（身界、触界、身识界）。{{para|id=166-344|title=majjhimanikāyapāḷi 344|style=reference}}
+身识界（kāyaviññāṇadhātu）是十八界（aṭṭhārasa dhātuyo）之一，在[[kāyadhātu]]、[[phoṭṭhabbadhātu]]之后，构成第五组“根—境—识”。《中部·多界经》列十八界时，这一组作：“*kāyadhātu , phoṭṭhabbadhātu , kāyaviññāṇadhātu*”（身界、触界、身识界）。{{para|id=166-344|title=majjhimanikāyapāḷi 344|style=reference}}
 
 {{toc}}
 

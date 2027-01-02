@@ -4,6 +4,8 @@ meaning: 增支部
 summary: 增支部（aṅguttaranikāya）是经藏五部之一，按法数从一到十一逐一递增编排，分为一集至十一集共十一集。义注说它以《心的遍取经》等为首，共九千五百五十七经，以“每次增加一支”的方式编成；第一次结集时，在长部、中部、相应部之后结集，篇幅为一百二十诵分，交给阿那律长老及其弟子传诵。义注又说，经藏消失时增支部最先消失，从十一集起直到一集。其义注为《满足希求》。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 增支部（aṅguttaranikāya）是经藏五部之一。《一切善见律注》说：“*Katamo aṅguttaranikāyo ? Ekekaaṅgātirekavasena ṭhitāni cittapariyādānādīni nava suttasahassāni pañca suttasatāni sattapaññāsañca suttāni*”（什么是增支部？以每次增加一支的方式编排、以《心的遍取经》等为首的九千五百五十七经）。{{para|id=138-198|title=samantapāsādikā 198|style=reference}}

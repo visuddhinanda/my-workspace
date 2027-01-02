@@ -4,9 +4,11 @@ meaning: 有缘
 summary: 有缘（bhavapaccaya）指[[paṭiccasamuppāda]]十二支中的第十一支关系“以有为缘而有生”（bhavapaccayā jāti）。经中佛陀以“若全无欲有、色有、无色有，还会有生吗”来说明有是生的因、缘。《分别论》在经分别中把“以有为缘之生”解释为众生在各类众生中的出生、入胎、诸蕴显现、诸处获得，在论分别中解释为诸法的生起。注释书一致说明，这里作为生之缘的“有”专指[[kammabhava]]，不是[[upapattibhava]]；业有以[[kammapaccaya]]和[[upanissayapaccaya]]两种方式为生之缘，其所生就是结生诸蕴的显现。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-有缘（bhavapaccaya）一词在语料中几乎都以从格形式 bhavapaccayā 出现，意为“以有（[[bhava]]）为缘”，最常见的就是缘起支“以有为缘而有生”（bhavapaccayā [[jāti]]）。
+有缘（bhavapaccaya）一词在语料中几乎都以从格形式 bhavapaccayā 出现，意为“以[[bhava]]为缘”，最常见的就是缘起支“以有为缘而有生”（bhavapaccayā [[jāti]]）。
 
 {{toc}}
 

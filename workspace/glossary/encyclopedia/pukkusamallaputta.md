@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-补羯娑末罗子（pukkusa mallaputta）是佛陀晚年皈依的近事男，原是阿罗逻迦兰（[[āḷārakālāma]]）的弟子。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}本条是 [[mallaputta]] 的分立词条之一。
+补羯娑末罗子（pukkusa mallaputta）是佛陀晚年皈依的近事男，原是[[āḷārakālāma]]的弟子。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}本条是 [[mallaputta]] 的分立词条之一。
 
 {{toc}}
 

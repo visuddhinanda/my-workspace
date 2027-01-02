@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-摩咖拉嘉（mogharāja）是佛陀时代的长老比库，原是婆罗门[[bāvarī]]的弟子，与阿逸多（[[ajita]]）等十五人一起被派到佛陀处提问，即《经集·彼岸道品》的十六学童之一。《增支部·一集·第一品（Etadaggavaggo）》说佛陀的比库弟子中“*Lūkhacīvaradharānaṃ yadidaṃ mogharājā*”（着粗衣者〔第一〕，即摩咖拉嘉）。{{para|id=84-216|title=ekakanipātapāḷi 216|style=reference}}文献中此名只指这一人。
+摩咖拉嘉（mogharāja）是佛陀时代的长老比库，原是婆罗门[[bāvarī]]的弟子，与[[ajita]]等十五人一起被派到佛陀处提问，即《经集·彼岸道品》的十六学童之一。《增支部·一集·第一品（Etadaggavaggo）》说佛陀的比库弟子中“*Lūkhacīvaradharānaṃ yadidaṃ mogharājā*”（着粗衣者〔第一〕，即摩咖拉嘉）。{{para|id=84-216|title=ekakanipātapāḷi 216|style=reference}}文献中此名只指这一人。
 
 {{toc}}
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 过去世
 
-《譬喻义注》说，他在莲花盛佛（[[padumuttara]]）时，见佛陀把一位比库立为着粗衣者第一，便发愿求得此位；义见佛（[[atthadassī]]）时生于婆罗门家，以六偈赞叹佛陀，以一器蜂蜜供养；迦叶佛（[[kassapa@佛名]]）时作运木王（[[kaṭṭhavāhana]]）的大臣，受王派遣去请佛陀，闻法后出家，修沙门法两万年。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《长老偈义注》所说的迦叶佛时以后的经历相同。{{para|id=128-4486|title=theragāthā-aṭṭhakathā 4486|style=reference}}
+《譬喻义注》说，他在[[padumuttara]]时，见佛陀把一位比库立为着粗衣者第一，便发愿求得此位；[[atthadassī]]时生于婆罗门家，以六偈赞叹佛陀，以一器蜂蜜供养；[[kassapa@佛名]]时作[[kaṭṭhavāhana]]的大臣，受王派遣去请佛陀，闻法后出家，修沙门法两万年。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《长老偈义注》所说的迦叶佛时以后的经历相同。{{para|id=128-4486|title=theragāthā-aṭṭhakathā 4486|style=reference}}
 
 《长老譬喻》第四品的摩咖拉嘉譬喻记他对义见佛的供养：“*Puṭakaṃ pūrayitvāna , madhukhuddamaneḷakaṃ*”（我把无蝇卵的小蜂蜜装满一器）{{para|id=143-3344|title=therāpadānapāḷi 3344|style=reference}}，“*Ubho hatthehi paggayha , upanesiṃ mahesino*”（双手捧着，献给大仙）。{{para|id=143-3345|title=therāpadānapāḷi 3345|style=reference}}义见佛预言他将来“*Ajjhāyako mantadharo , tiṇṇaṃ vedāna pāragū*”（是诵习者、持咒者、通达三吠陀）{{para|id=143-3362|title=therāpadānapāḷi 3362|style=reference}}，“*Gotamassa bhagavato , sāsane pabbajissati*”（将在乔达摩世尊的教中出家）{{para|id=143-3363|title=therāpadānapāḷi 3363|style=reference}}；“*Mogharājāti nāmena , hessati satthu sāvako*”（他将以摩咖拉嘉之名，成为导师的弟子）{{para|id=143-3366|title=therāpadānapāḷi 3366|style=reference}}{{para|id=128-4520|title=theragāthā-aṭṭhakathā 4520|style=reference}}，并且“*Gotamo satthavāhaggo , etadagge ṭhapessati*”（商队首领乔达摩将把他立于第一之位）。{{para|id=143-3368|title=therāpadānapāḷi 3368|style=reference}}{{para|id=143-3369|title=therāpadānapāḷi 3369|style=reference}}
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 ### 粗衣第一
 
-《满足希求》说，他从此以后穿着具备三种粗劣的衣；后来佛陀在揭德林（[[jetavana]]）依次为诸长老立位，说：“*etadaggaṃ , bhikkhave , mama sāvakānaṃ bhikkhūnaṃ lūkhacīvaradharānaṃ yadidaṃ mogharājā*”（诸比库，我的比库弟子中，着粗衣者第一，就是摩咖拉嘉）。{{para|id=99-1050|title=manorathapūraṇī 1050|style=reference}}同书解释这一称号：“*Ayaṃ hi thero satthalūkhaṃ suttalūkhaṃ rajanalūkhanti tividhenapi lūkhena samannāgataṃ paṃsukūlaṃ dhāresi*”（这位长老穿着具备刀裁粗、线粗、染色粗三种粗劣的粪扫衣）。{{para|id=99-1040|title=manorathapūraṇī 1040|style=reference}}《譬喻义注》所说相同。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《心义宝函》在此引了“观世间为空”一偈。{{para|id=181-766|title=ekakanipāta-ṭīkā 766|style=reference}}
+《满足希求》说，他从此以后穿着具备三种粗劣的衣；后来佛陀在[[jetavana]]依次为诸长老立位，说：“*etadaggaṃ , bhikkhave , mama sāvakānaṃ bhikkhūnaṃ lūkhacīvaradharānaṃ yadidaṃ mogharājā*”（诸比库，我的比库弟子中，着粗衣者第一，就是摩咖拉嘉）。{{para|id=99-1050|title=manorathapūraṇī 1050|style=reference}}同书解释这一称号：“*Ayaṃ hi thero satthalūkhaṃ suttalūkhaṃ rajanalūkhanti tividhenapi lūkhena samannāgataṃ paṃsukūlaṃ dhāresi*”（这位长老穿着具备刀裁粗、线粗、染色粗三种粗劣的粪扫衣）。{{para|id=99-1040|title=manorathapūraṇī 1040|style=reference}}《譬喻义注》所说相同。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《心义宝函》在此引了“观世间为空”一偈。{{para|id=181-766|title=ekakanipāta-ṭīkā 766|style=reference}}
 
 ## 相关经文
 
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 ## 以观为首
 
-义注以他为“以观为首而证出世间法”的典型。《迷惑冰消（Sammohavinodanī）》说：“*vīmaṃsaṃ jeṭṭhakaṃ vīmaṃsaṃ dhuraṃ vīmaṃsaṃ pubbaṅgamaṃ katvā lokuttaradhammanibbattako daṭṭhabbo , thero mogharājā viya*”（以观为长、以观为担、以观为先而生起出世间法的人，应视如摩咖拉嘉长老）。{{para|id=97-1433|title=vibhaṅga-aṭṭhakathā 1433|style=reference}}《吉祥悦意（Sumaṅgalavilāsinī）》{{para|id=104-936|title=sumaṅgalavilāsinī 936|style=reference}}与《显扬心髓》{{para|id=137-669|title=sāratthappakāsinī 669|style=reference}}在说四神足时，以赖吒和罗（[[raṭṭhapāla]]）为欲的例子、索那长老为精进的例子、桑布达（[[sambhūta@人名]]）长老为心的例子，“*āyasmā mogharājā vīmaṃsaṃ dhuraṃ katvā*”（摩咖拉嘉尊者以观为担）。{{para|id=137-669|title=sāratthappakāsinī 669|style=reference}}
+义注以他为“以观为首而证出世间法”的典型。《迷惑冰消（Sammohavinodanī）》说：“*vīmaṃsaṃ jeṭṭhakaṃ vīmaṃsaṃ dhuraṃ vīmaṃsaṃ pubbaṅgamaṃ katvā lokuttaradhammanibbattako daṭṭhabbo , thero mogharājā viya*”（以观为长、以观为担、以观为先而生起出世间法的人，应视如摩咖拉嘉长老）。{{para|id=97-1433|title=vibhaṅga-aṭṭhakathā 1433|style=reference}}《吉祥悦意（Sumaṅgalavilāsinī）》{{para|id=104-936|title=sumaṅgalavilāsinī 936|style=reference}}与《显扬心髓》{{para|id=137-669|title=sāratthappakāsinī 669|style=reference}}在说四神足时，以[[raṭṭhapāla]]为欲的例子、索那长老为精进的例子、[[sambhūta@人名]]长老为心的例子，“*āyasmā mogharājā vīmaṃsaṃ dhuraṃ katvā*”（摩咖拉嘉尊者以观为担）。{{para|id=137-669|title=sāratthappakāsinī 669|style=reference}}
 
 复注说明理由。《相应部》复注说：“*Mogharājā ‘‘ paññavato ce maggabhāvanā ijjheyya , mayhaṃ ijjheyyā ’’ ti paññāpubbaṅgamaṃ paññādhuraṃ paññājeṭṭhakaṃ katvā arahattaṃ pāpuṇī*”（摩咖拉嘉想：“若有慧者能成就道的修习，我就能成就”，以慧为先、以慧为担、以慧为长而证得阿拉汉）。{{para|id=199-582|title=līnatthappakāsanā 582|style=reference}}《长部》复注说：“*Moghatthero vīmaṃsaṃ avassayi , tasmā tassa bhagavā ‘‘ suññato lokaṃ avekkhassū ’’ ti suññatākathaṃ kathesi*”（摩咖长老依止观，所以世尊对他说“观世间为空”的空性之说）。{{para|id=186-825|title=līnatthappakāsanā 825|style=reference}}《心义宝函》说法相同。{{para|id=181-1031|title=ekakanipāta-ṭīkā 1031|style=reference}}
 

@@ -1,7 +1,7 @@
 ---
 word: pāpamittatā
 meaning: 恶友性
-summary: 恶友性（pāpamittatā）指以恶人为友的状态。论书定义为：对无信、恶戒、寡闻、悭吝、无慧之人的亲近、依止、信奉与倾向。义注解释“以无信等恶人为友者是恶友者，其状态是恶友性”，并说它是以此方式转起的四蕴的名称，复注或以贪根心解释其体性。经中说没有任何一法像恶友性那样导致大的不利；它常与[[dovacassatā]]并列，是比库衰退的法之一，须以[[kalyāṇamittatā]]对治。天赐（[[devadatta]]）因恶友性等八种非正法而堕地狱。
+summary: 恶友性（pāpamittatā）指以恶人为友的状态。论书定义为：对无信、恶戒、寡闻、悭吝、无慧之人的亲近、依止、信奉与倾向。义注解释“以无信等恶人为友者是恶友者，其状态是恶友性”，并说它是以此方式转起的四蕴的名称，复注或以贪根心解释其体性。经中说没有任何一法像恶友性那样导致大的不利；它常与[[dovacassatā]]并列，是比库衰退的法之一，须以[[kalyāṇamittatā]]对治。[[devadatta]]因恶友性等八种非正法而堕地狱。
 quality: draft
 content_type: markdown-e2
 ---
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ### 与难调教性并列
 
-经论常把恶友性与难调教性（[[dovacassatā]]）合为一对。《增支部二集》：“*Dveme, bhikkhave, dhammā. Katame dve? Dovacassatā ca pāpamittatā ca*”（诸比库，有这二法。哪二法？难调教性与恶友性）。{{para|id=85-187|title=dukanipātapāḷi 187|style=reference}}《长部·等诵经》（[[saṅgītisutta]]）的二法也是如此。{{para|id=95-1312|title=dīghanikāyapāḷi 1312|style=reference}}《分别论·小事分别》的论母与解释都把它们列在一起。{{para|id=74-2517|title=vibhaṅgapāḷi 2517|style=reference}}{{para|id=74-2674|title=vibhaṅgapāḷi 2674|style=reference}}
+经论常把恶友性与[[dovacassatā]]合为一对。《增支部二集》：“*Dveme, bhikkhave, dhammā. Katame dve? Dovacassatā ca pāpamittatā ca*”（诸比库，有这二法。哪二法？难调教性与恶友性）。{{para|id=85-187|title=dukanipātapāḷi 187|style=reference}}《长部·等诵经》（[[saṅgītisutta]]）的二法也是如此。{{para|id=95-1312|title=dīghanikāyapāḷi 1312|style=reference}}《分别论·小事分别》的论母与解释都把它们列在一起。{{para|id=74-2517|title=vibhaṅgapāḷi 2517|style=reference}}{{para|id=74-2674|title=vibhaṅgapāḷi 2674|style=reference}}
 
 ### 衰退之法
 
@@ -56,11 +56,11 @@ content_type: markdown-e2
 
 《增支部·天赐失败经》（Devadattavipattisutta）说：“*pāpamittatāya, bhikkhave, abhibhūto pariyādinnacitto devadatto āpāyiko nerayiko kappaṭṭho atekiccho*”（诸比库，天赐被恶友性所征服、心被占据，堕恶趣、地狱，住一劫，不可救治），这是八种非正法之一。{{para|id=91-84|title=aṭṭhakanipātapāḷi 84|style=reference}}佛陀教比库应克服已生的恶友性而住{{para|id=91-85|title=aṭṭhakanipātapāḷi 85|style=reference}}{{para|id=91-86|title=aṭṭhakanipātapāḷi 86|style=reference}}{{para|id=91-87|title=aṭṭhakanipātapāḷi 87|style=reference}}{{para|id=91-88|title=aṭṭhakanipātapāḷi 88|style=reference}}；《郁多罗失败经》（Uttaravipattisutta）重述同一教说。{{para|id=91-97|title=aṭṭhakanipātapāḷi 97|style=reference}}{{para|id=91-98|title=aṭṭhakanipātapāḷi 98|style=reference}}{{para|id=91-99|title=aṭṭhakanipātapāḷi 99|style=reference}}{{para|id=91-100|title=aṭṭhakanipātapāḷi 100|style=reference}}{{para|id=91-101|title=aṭṭhakanipātapāḷi 101|style=reference}}律藏《破僧犍度》也有相同的经文。{{para|id=216-1931|title=vinayapitaka 1931|style=reference}}
 
-《如是语义注》（Itivuttaka-aṭṭhakathā）解释《天赐经》说：“*Kokālikādayo pāpā lāmakā mittā etassāti pāpamitto, tassa bhāvo pāpamittatā, tāya*”（拘迦利迦（[[kokālika]]）等恶的、低劣的人是他的朋友，所以是恶友者；其状态是恶友性，〔天赐〕由于它〔而堕落〕）。{{para|id=124-1347|title=itivuttaka-aṭṭhakathā 1347|style=reference}}《精义明灯》（Sāratthadīpanī-ṭīkā）所说相同。{{para|id=206-1980|title=sāratthadīpanī-ṭīkā 1980|style=reference}}
+《如是语义注》（Itivuttaka-aṭṭhakathā）解释《天赐经》说：“*Kokālikādayo pāpā lāmakā mittā etassāti pāpamitto, tassa bhāvo pāpamittatā, tāya*”（[[kokālika]]等恶的、低劣的人是他的朋友，所以是恶友者；其状态是恶友性，〔天赐〕由于它〔而堕落〕）。{{para|id=124-1347|title=itivuttaka-aṭṭhakathā 1347|style=reference}}《精义明灯》（Sāratthadīpanī-ṭīkā）所说相同。{{para|id=206-1980|title=sāratthadīpanī-ṭīkā 1980|style=reference}}
 
 ### 证果的障碍
 
-《破斥犹疑》（Papañcasūdanī）在《甘达拉咖经释》中说，具足证道果因缘的人，即使在佛陀面前也可能遭遇障碍，“*kiriyaparihāniyā vā pāpamittatāya vā hoti*”（或由于〔说法者〕行为的缺失，或由于恶友性）。由于恶友性而受阻的例子是阿阇世王（[[ajātasattu]]）：“*sace hi ajātasattu devadattassa vacanaṃ gahetvā pitughātakammaṃ nākarissā, sāmaññaphalasuttakathitadivaseva sotāpanno abhavissā*”（如果阿阇世王没有听信天赐的话而犯下弑父之业，他在听闻《沙门果经》的那天就会成为入流者）。{{para|id=131-21|title=papañcasūdanī 21|style=reference}}《精义明灯》所说相同。{{para|id=205-8|title=sāratthadīpanī-ṭīkā 8|style=reference}}
+《破斥犹疑》（Papañcasūdanī）在《甘达拉咖经释》中说，具足证道果因缘的人，即使在佛陀面前也可能遭遇障碍，“*kiriyaparihāniyā vā pāpamittatāya vā hoti*”（或由于〔说法者〕行为的缺失，或由于恶友性）。由于恶友性而受阻的例子是[[ajātasattu]]：“*sace hi ajātasattu devadattassa vacanaṃ gahetvā pitughātakammaṃ nākarissā, sāmaññaphalasuttakathitadivaseva sotāpanno abhavissā*”（如果阿阇世王没有听信天赐的话而犯下弑父之业，他在听闻《沙门果经》的那天就会成为入流者）。{{para|id=131-21|title=papañcasūdanī 21|style=reference}}《精义明灯》所说相同。{{para|id=205-8|title=sāratthadīpanī-ṭīkā 8|style=reference}}
 
 ### 恶友的六种过患
 

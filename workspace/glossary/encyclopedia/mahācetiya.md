@@ -1,12 +1,12 @@
 ---
 word: mahācetiya
 meaning: 大塔
-summary: 大塔（mahācetiya），史书多称 mahāthūpa，是铜鍱洲阿努拉德城（[[anurādhapura]]）[[mahāvihāra]]中的大舍利塔，由[[duṭṭhagāmaṇī]]王兴建，高一百二十肘，号“金鬘”（hemamālī）。义注说佛陀临终时已预言一[[doṇa]]舍利将来安置于此塔，舍利入藏之日显现双神变；王在塔未完工时于塔旁去世，往生兜率天。义注所载许多锡兰僧人的事迹以礼拜大塔为背景：有人观塔起喜，有人在塔旁证阿拉汉，又说教法隐没时，铜鍱洲的舍利会先聚集于大塔，再经龙岛的罗阇耶多那塔前往菩提座，这就是“舍利般涅槃”。此名偶亦用于他处的大塔，如迦叶佛的大塔。
+summary: 大塔（mahācetiya），史书多称 mahāthūpa，是铜鍱洲[[anurādhapura]][[mahāvihāra]]中的大舍利塔，由[[duṭṭhagāmaṇī]]王兴建，高一百二十肘，号“金鬘”（hemamālī）。义注说佛陀临终时已预言一[[doṇa]]舍利将来安置于此塔，舍利入藏之日显现双神变；王在塔未完工时于塔旁去世，往生兜率天。义注所载许多锡兰僧人的事迹以礼拜大塔为背景：有人观塔起喜，有人在塔旁证阿拉汉，又说教法隐没时，铜鍱洲的舍利会先聚集于大塔，再经龙岛的罗阇耶多那塔前往菩提座，这就是“舍利般涅槃”。此名偶亦用于他处的大塔，如迦叶佛的大塔。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大塔（mahācetiya），史书中多作 mahāthūpa，是铜鍱洲（[[tambapaṇṇī]]）阿努拉德城（[[anurādhapura]]）[[mahāvihāra]]的大舍利塔。《善妙义复注（Sādhuvilāsinī）》说：“*Mahācetiyaṅgaṇeti duṭṭhagāmaṇiraññā katassa hemamālīnāmakassa mahācetiyassa aṅgaṇe*”（“在大塔庭院”，即在[[duṭṭhagāmaṇī]]王所造、名为金鬘的大塔的庭院）。{{para|id=189-276|title=sādhuvilāsinī 276|style=reference}}
+大塔（mahācetiya），史书中多作 mahāthūpa，是[[tambapaṇṇī]][[anurādhapura]][[mahāvihāra]]的大舍利塔。《善妙义复注（Sādhuvilāsinī）》说：“*Mahācetiyaṅgaṇeti duṭṭhagāmaṇiraññā katassa hemamālīnāmakassa mahācetiyassa aṅgaṇe*”（“在大塔庭院”，即在[[duṭṭhagāmaṇī]]王所造、名为金鬘的大塔的庭院）。{{para|id=189-276|title=sādhuvilāsinī 276|style=reference}}
 
 {{toc}}
 

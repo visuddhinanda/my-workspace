@@ -1,12 +1,12 @@
 ---
 word: vihiṃsāvitakka
 meaning: 害寻
-summary: 害寻（vihiṃsāvitakka）是三不善寻的第三种，与[[kāmavitakka]]、[[byāpādavitakka]]并列。《分别论》定义为“与害相关的推度、寻、[[micchāsaṅkappa]]”，并称之为害界（[[vihiṃsādhātu]]）。注释书说它是想以土块、棍棒等伤害有情的寻，与悲（[[karuṇā]]）相对；它只对有情生起，不对诸行生起。对治它的是不害寻（avihiṃsāvitakka）；经中反复教导比库不容忍已生的害寻，要断除、驱除、终结它。
+summary: 害寻（vihiṃsāvitakka）是三不善寻的第三种，与[[kāmavitakka]]、[[byāpādavitakka]]并列。《分别论》定义为“与害相关的推度、寻、[[micchāsaṅkappa]]”，并称之为[[vihiṃsādhātu]]。注释书说它是想以土块、棍棒等伤害有情的寻，与[[karuṇā]]相对；它只对有情生起，不对诸行生起。对治它的是不害寻（avihiṃsāvitakka）；经中反复教导比库不容忍已生的害寻，要断除、驱除、终结它。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-害寻（vihiṃsāvitakka）是与伤害有情的意图相关的寻（[[vitakka]]），属于三种不善寻之一。《分别论（Vibhaṅga）》在《小事分别》中列举：“*Tattha katame tayo akusalavitakkā? Kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（其中，什么是三种不善寻？欲寻、瞋恚寻、害寻）。{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}
+害寻（vihiṃsāvitakka）是与伤害有情的意图相关的[[vitakka]]，属于三种不善寻之一。《分别论（Vibhaṅga）》在《小事分别》中列举：“*Tattha katame tayo akusalavitakkā? Kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（其中，什么是三种不善寻？欲寻、瞋恚寻、害寻）。{{para|id=74-2705|title=vibhaṅgapāḷi 2705|style=reference}}
 
 {{toc}}
 
@@ -34,7 +34,7 @@ vihiṃsāvitakka 由 vihiṃsā（害、伤害）与 vitakka（寻）组成。�
 
 ### 梅吉亚的三寻
 
-《自说·梅吉亚经》中，梅吉亚长老（[[meghiya]]）在芒果林中禅修时：“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti, seyyathidaṃ – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（大多被三种恶的不善寻所侵袭，即欲寻、瞋恚寻、害寻）。{{para|id=157-352|title=udānapāḷi 352|style=reference}}《增支部·九集》所载同。{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}《自说义注》引另一说，以为他想用土块驱赶鸣声刺耳的鸟时生起害寻：“*leḍḍuādīhi tesaṃ paṭibāhanādhippāyena vihiṃsāvitakko*”（想用土块等把它们赶走，是害寻）。{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}
+《自说·梅吉亚经》中，[[meghiya]]在芒果林中禅修时：“*yebhuyyena tayo pāpakā akusalā vitakkā samudācaranti, seyyathidaṃ – kāmavitakko, byāpādavitakko, vihiṃsāvitakko*”（大多被三种恶的不善寻所侵袭，即欲寻、瞋恚寻、害寻）。{{para|id=157-352|title=udānapāḷi 352|style=reference}}《增支部·九集》所载同。{{para|id=92-30|title=navakanipātapāḷi 30|style=reference}}《自说义注》引另一说，以为他想用土块驱赶鸣声刺耳的鸟时生起害寻：“*leḍḍuādīhi tesaṃ paṭibāhanādhippāyena vihiṃsāvitakko*”（想用土块等把它们赶走，是害寻）。{{para|id=123-820|title=udāna-aṭṭhakathā 820|style=reference}}
 
 ### 不容忍已生的害寻
 

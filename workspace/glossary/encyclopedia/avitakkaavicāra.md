@@ -1,9 +1,11 @@
 ---
 word: avitakkaavicāra
 meaning: 无寻无伺
-summary: 无寻无伺（avitakkaavicāra，又作 avitakkāvicāra）意为“既无寻（[[vitakka]]）也无伺（[[vicāra]]）”，是阿毗达摩“寻三法”的第三项，与有寻有伺（[[savitakkasavicāra]]）、无寻唯伺（[[avitakkavicāramatta]]）并列。[[dhammasaṅgaṇīpāḷi]]列出的无寻无伺法包括：双五识，色界与出世间四分法第二禅以上（五分法第三禅以上）的禅，四无色定，五分法第二禅中所生的伺，以及一切色与涅槃。就定而言，它是三种定的第三种；义注说四分法第二禅以上、五分法第三禅以上的禅定都是无寻无伺定。
+summary: 无寻无伺（avitakkaavicāra，又作 avitakkāvicāra）意为“既无[[vitakka]]也无[[vicāra]]”，是阿毗达摩“寻三法”的第三项，与[[savitakkasavicāra]]、[[avitakkavicāramatta]]并列。[[dhammasaṅgaṇīpāḷi]]列出的无寻无伺法包括：双五识，色界与出世间四分法第二禅以上（五分法第三禅以上）的禅，四无色定，五分法第二禅中所生的伺，以及一切色与涅槃。就定而言，它是三种定的第三种；义注说四分法第二禅以上、五分法第三禅以上的禅定都是无寻无伺定。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无寻无伺（avitakkaavicāra）是描述法、心与定的复合形容词，指既不与寻相应、也不与伺相应。它是“寻三法”（vitakkattika）的第三类。论中这一类的范围很宽：不只是高层次的禅定，连只有微弱识知的双五识、不是心的色法，以及无为的涅槃，都属于无寻无伺。

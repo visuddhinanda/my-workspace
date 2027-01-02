@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-samaṇuddesa 是沙马内拉（[[sāmaṇera]]）的另一称呼。律藏《甘达咖学处（Kaṇṭakasikkhāpada）》的句义分别说：“*Samaṇuddeso nāma sāmaṇero vuccati*”（samaṇuddesa 称为沙马内拉）。{{para|id=214-1314|title=vinayapitaka 1314|style=reference}}{{para|id=214-1321|title=vinayapitaka 1321|style=reference}}语料中常见词形有 samaṇuddeso、samaṇuddesaṃ、samaṇuddesena 等；比库尼巴帝摩卡中另有阴性形 samaṇuddesā。{{para|id=207-981|title=pātimokkhapāḷi 981|style=reference}}
+samaṇuddesa 是[[sāmaṇera]]的另一称呼。律藏《甘达咖学处（Kaṇṭakasikkhāpada）》的句义分别说：“*Samaṇuddeso nāma sāmaṇero vuccati*”（samaṇuddesa 称为沙马内拉）。{{para|id=214-1314|title=vinayapitaka 1314|style=reference}}{{para|id=214-1321|title=vinayapitaka 1321|style=reference}}语料中常见词形有 samaṇuddeso、samaṇuddesaṃ、samaṇuddesena 等；比库尼巴帝摩卡中另有阴性形 samaṇuddesā。{{para|id=207-981|title=pātimokkhapāḷi 981|style=reference}}
 
 {{toc}}
 

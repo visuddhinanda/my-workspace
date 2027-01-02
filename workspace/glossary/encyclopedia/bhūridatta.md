@@ -1,7 +1,7 @@
 ---
 word: bhūridatta
 meaning: 布利达达
-summary: 布利达达（bhūridatta）是菩萨在《普利达塔本生》中的身份：龙王持国（[[dhataraṭṭha@龙王名]]）之子，母亲是人间女子，本名“达达”（Datta）。他在帝释天的集会中解答诸天无人能答的问题，帝释称赞他智慧广大如大地，赐名“布利达达”。他为求生天而在人间蚁冢上持伍波萨他，被捕蛇人阿蓝巴亚那捉去、到处表演，始终不起瞋心，后由兄长善见救回。《所行藏》以此为菩萨的持戒行，《清净道论》以此为忍辱的典范。本生结语说布利达达就是佛陀自己。
+summary: 布利达达（bhūridatta）是菩萨在《普利达塔本生》中的身份：龙王[[dhataraṭṭha@龙王名]]之子，母亲是人间女子，本名“达达”（Datta）。他在帝释天的集会中解答诸天无人能答的问题，帝释称赞他智慧广大如大地，赐名“布利达达”。他为求生天而在人间蚁冢上持伍波萨他，被捕蛇人阿蓝巴亚那捉去、到处表演，始终不起瞋心，后由兄长善见救回。《所行藏》以此为菩萨的持戒行，《清净道论》以此为忍辱的典范。本生结语说布利达达就是佛陀自己。
 quality: draft
 content_type: markdown-e2
 ---
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 他本名达达（Datta）。《所行藏义注》说：“*bhūridattoti bhūrisamadatto . Dattoti hi tadā bodhisattassa mātāpitūhi kataṃ nāmaṃ*”（布利达达：如大地般的达达。因为“达达”是当时菩萨父母所取的名字）。{{para|id=109-916|title=cariyāpiṭaka-aṭṭhakathā 916|style=reference}}《声律论·词根鬘品》也说：“*‘‘ Datto ’’ ti bhūridattassa , saññā paṇṇattiyaṃ gatā*”（“达达”是布利达达的名称）。{{para|id=16-677|title=saddanītippakaraṇaṃ (dhātumālā) 677|style=reference}}
 
-“布利达达”是帝释所赐的名。他随广目天王（[[virūpakkha]]）到三十三天，诸天之间生起一个问题，无人能答，由他解答。《本生义注》说：“*Atha naṃ devarājā dibbagandhapupphehi pūjetvā ‘‘ datta , tvaṃ pathavisamāya vipulāya paññāya samannāgato , ito paṭṭhāya bhūridatto nāma hohī ’’ ti ‘‘ bhūridatto ’’ tissa nāmaṃ akāsi*”（于是天王以天上的香与花供养他，说：“达达，你具有如大地般广大的智慧，从今以后名为布利达达吧”，就给他取名布利达达）。{{para|id=117-76|title=jātaka-aṭṭhakathā 76|style=reference}}《所行藏义注》所说相同，并解释：“*Bhūrīti hi pathaviyā nāmaṃ , tasmā bhūrisamatāya bhūte atthe ramatīti ca bhūrisaṅkhātāya mahatiyā paññāya samannāgatattā mahāsatto ‘‘ bhūridatto ’’ ti paññāyittha*”（bhūri 是大地之名；因为如同大地，又因为喜好真实之义，并具有称为 bhūri 的广大智慧，所以大士以“布利达达”为人所知）。{{para|id=109-916|title=cariyāpiṭaka-aṭṭhakathā 916|style=reference}}
+“布利达达”是帝释所赐的名。他随[[virūpakkha]]到三十三天，诸天之间生起一个问题，无人能答，由他解答。《本生义注》说：“*Atha naṃ devarājā dibbagandhapupphehi pūjetvā ‘‘ datta , tvaṃ pathavisamāya vipulāya paññāya samannāgato , ito paṭṭhāya bhūridatto nāma hohī ’’ ti ‘‘ bhūridatto ’’ tissa nāmaṃ akāsi*”（于是天王以天上的香与花供养他，说：“达达，你具有如大地般广大的智慧，从今以后名为布利达达吧”，就给他取名布利达达）。{{para|id=117-76|title=jātaka-aṭṭhakathā 76|style=reference}}《所行藏义注》所说相同，并解释：“*Bhūrīti hi pathaviyā nāmaṃ , tasmā bhūrisamatāya bhūte atthe ramatīti ca bhūrisaṅkhātāya mahatiyā paññāya samannāgatattā mahāsatto ‘‘ bhūridatto ’’ ti paññāyittha*”（bhūri 是大地之名；因为如同大地，又因为喜好真实之义，并具有称为 bhūri 的广大智慧，所以大士以“布利达达”为人所知）。{{para|id=109-916|title=cariyāpiṭaka-aṭṭhakathā 916|style=reference}}
 
 ## 家世
 
@@ -32,11 +32,11 @@ content_type: markdown-e2
 
 ### 婆罗门父子
 
-一个以猎为生的婆罗门与他的儿子月授（[[somadatta]]）来到龙宫，受到布利达达的款待。{{para|id=117-95|title=jātaka-aṭṭhakathā 95|style=reference}}婆罗门在龙宫住久了想回人间，盘算以出家为借口向布利达达辞行。{{para|id=117-111|title=jātaka-aṭṭhakathā 111|style=reference}}布利达达派四个龙子送他们回去{{para|id=117-175|title=jātaka-aṭṭhakathā 175|style=reference}}，偈云：“*Pesitā bhūridattena , khippaṃ pāpesu brāhmaṇan*”（受布利达达派遣，〔他们〕很快把婆罗门送到）。{{para|id=117-179|title=jātaka-aṭṭhakathā 179|style=reference}}父子在路上的池中沐浴，龙宫所赐的天衣天饰都消失了；月授后来对母亲说，布利达达曾把能满足一切愿望的宝珠给他父亲，父亲没有接受。{{para|id=117-181|title=jātaka-aṭṭhakathā 181|style=reference}}
+一个以猎为生的婆罗门与他的儿子[[somadatta]]来到龙宫，受到布利达达的款待。{{para|id=117-95|title=jātaka-aṭṭhakathā 95|style=reference}}婆罗门在龙宫住久了想回人间，盘算以出家为借口向布利达达辞行。{{para|id=117-111|title=jātaka-aṭṭhakathā 111|style=reference}}布利达达派四个龙子送他们回去{{para|id=117-175|title=jātaka-aṭṭhakathā 175|style=reference}}，偈云：“*Pesitā bhūridattena , khippaṃ pāpesu brāhmaṇan*”（受布利达达派遣，〔他们〕很快把婆罗门送到）。{{para|id=117-179|title=jātaka-aṭṭhakathā 179|style=reference}}父子在路上的池中沐浴，龙宫所赐的天衣天饰都消失了；月授后来对母亲说，布利达达曾把能满足一切愿望的宝珠给他父亲，父亲没有接受。{{para|id=117-181|title=jātaka-aṭṭhakathā 181|style=reference}}
 
 ### 被捕蛇人捉走
 
-后来，布利达达的侍女龙女们带着那颗宝珠到亚木那河（[[yamunā]]）边嬉戏，一个念着咒语的婆罗门走来，她们以为是金翅鸟，惊慌逃回龙宫，宝珠被那婆罗门拾去。猎人婆罗门认出宝珠，想骗取它，月授劝父亲不要这样做。{{para|id=117-187|title=jātaka-aṭṭhakathā 187|style=reference}}那持宝珠者就是捕蛇人阿蓝巴亚那（Alampāyana）。本生偈中有“*Sace tvaṃ dhanakāmosi , bhūridatto padassati*”（你若想要财富，布利达达会给你）之语{{para|id=117-261|title=jātaka-aṭṭhakathā 261|style=reference}}{{para|id=117-274|title=jātaka-aṭṭhakathā 274|style=reference}}；猎人婆罗门终于对阿蓝巴亚那说“我带你去见布利达达”，把他带到布利达达持伍波萨他之处。{{para|id=117-291|title=jātaka-aṭṭhakathā 291|style=reference}}
+后来，布利达达的侍女龙女们带着那颗宝珠到[[yamunā]]边嬉戏，一个念着咒语的婆罗门走来，她们以为是金翅鸟，惊慌逃回龙宫，宝珠被那婆罗门拾去。猎人婆罗门认出宝珠，想骗取它，月授劝父亲不要这样做。{{para|id=117-187|title=jātaka-aṭṭhakathā 187|style=reference}}那持宝珠者就是捕蛇人阿蓝巴亚那（Alampāyana）。本生偈中有“*Sace tvaṃ dhanakāmosi , bhūridatto padassati*”（你若想要财富，布利达达会给你）之语{{para|id=117-261|title=jātaka-aṭṭhakathā 261|style=reference}}{{para|id=117-274|title=jātaka-aṭṭhakathā 274|style=reference}}；猎人婆罗门终于对阿蓝巴亚那说“我带你去见布利达达”，把他带到布利达达持伍波萨他之处。{{para|id=117-291|title=jātaka-aṭṭhakathā 291|style=reference}}
 
 布利达达看到猎人婆罗门，心想自己若对这个背叛朋友的人发怒，戒就破了：“*Sacāhaṃ imassa mittadubbhino kujjheyyaṃ , sīlaṃ me khaṇḍaṃ bhavissati*”（我若对这个背叛朋友的人发怒，我的戒就残缺了），于是闭目不动，任由捕捉。{{para|id=109-928|title=cariyāpiṭaka-aṭṭhakathā 928|style=reference}}阿蓝巴亚那得手后把宝珠扔给猎人婆罗门，宝珠落地即回到龙宫，婆罗门“*maṇiratanato bhūridattena saddhiṃ mittabhāvato puttatoti tīhi parihāyi*”（失去了宝珠、与布利达达的友谊和儿子三样）。{{para|id=117-300|title=jātaka-aṭṭhakathā 300|style=reference}}{{para|id=109-928|title=cariyāpiṭaka-aṭṭhakathā 928|style=reference}}阿蓝巴亚那用药与咒制伏他，“*Sucijātiko nāgarājā sīlabhedabhayena akujjhitvā akkhīnipi na ummīlesi*”（品性清净的龙王怕破戒，不发怒，连眼睛也不睁开）{{para|id=117-300|title=jātaka-aṭṭhakathā 300|style=reference}}，之后把他装进竹箱，到各地村镇表演。{{para|id=109-927|title=cariyāpiṭaka-aṭṭhakathā 927|style=reference}}
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 布利达达被捉的那天，他的母亲梦见有人砍断她的右臂带走；过了半月、一月不见儿子，她忧伤憔悴，长子善见来探望时，她一言不发。{{para|id=117-309|title=jātaka-aṭṭhakathā 309|style=reference}}她又与儿媳们一起悲泣。{{para|id=117-342|title=jātaka-aṭṭhakathā 342|style=reference}}{{para|id=117-344|title=jātaka-aṭṭhakathā 344|style=reference}}{{para|id=117-345|title=jātaka-aṭṭhakathā 345|style=reference}}{{para|id=117-348|title=jātaka-aṭṭhakathā 348|style=reference}}{{para|id=117-350|title=jātaka-aṭṭhakathā 350|style=reference}}本生偈中，她反复哀叹：“*Ciraṃ dukkhena jhāyissaṃ , bhūridattaṃ apassatī*”（见不到布利达达，我将长久在痛苦中焦虑）{{para|id=117-353|title=jātaka-aṭṭhakathā 353|style=reference}}{{para|id=117-356|title=jātaka-aṭṭhakathā 356|style=reference}}{{para|id=117-359|title=jātaka-aṭṭhakathā 359|style=reference}}{{para|id=117-362|title=jātaka-aṭṭhakathā 362|style=reference}}{{para|id=117-379|title=jātaka-aṭṭhakathā 379|style=reference}}；她对善见说：“*Bhūridattaṃ apassantī , maññe hissāmi jīvitan*”（见不到布利达达，我想我会舍弃性命）。{{para|id=117-382|title=jātaka-aṭṭhakathā 382|style=reference}}{{para|id=117-383|title=jātaka-aṭṭhakathā 383|style=reference}}偈中又说：“*Hemajālappaṭicchannā , bhūridatto na dissati*”（覆着金网的〔宫殿里〕，不见布利达达）。{{para|id=117-334|title=jātaka-aṭṭhakathā 334|style=reference}}{{para|id=117-337|title=jātaka-aṭṭhakathā 337|style=reference}}{{para|id=117-341|title=jātaka-aṭṭhakathā 341|style=reference}}
 
-长兄善见于是派苏波伽去雪山与五大河寻找，派迦那利达（[[kāṇāriṭṭha]]）去天界寻找，自己扮作苦行者到人间寻找。{{para|id=117-392|title=jātaka-aṭṭhakathā 392|style=reference}}{{para|id=109-937|title=cariyāpiṭaka-aṭṭhakathā 937|style=reference}}他先到布利达达持伍波萨他之处，从血迹与竹箱的痕迹知道弟弟被捕蛇人捉走{{para|id=117-393|title=jātaka-aṭṭhakathā 393|style=reference}}，异母妹妹火口龙女（[[accimukhī]]）也一同前往。{{para|id=109-937|title=cariyāpiṭaka-aṭṭhakathā 937|style=reference}}
+长兄善见于是派苏波伽去雪山与五大河寻找，派[[kāṇāriṭṭha]]去天界寻找，自己扮作苦行者到人间寻找。{{para|id=117-392|title=jātaka-aṭṭhakathā 392|style=reference}}{{para|id=109-937|title=cariyāpiṭaka-aṭṭhakathā 937|style=reference}}他先到布利达达持伍波萨他之处，从血迹与竹箱的痕迹知道弟弟被捕蛇人捉走{{para|id=117-393|title=jātaka-aṭṭhakathā 393|style=reference}}，异母妹妹[[accimukhī]]也一同前往。{{para|id=109-937|title=cariyāpiṭaka-aṭṭhakathā 937|style=reference}}
 
 ### 获救与归来
 

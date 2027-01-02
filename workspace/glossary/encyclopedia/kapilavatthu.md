@@ -1,12 +1,12 @@
 ---
 word: kapilavatthu
 meaning: 咖毕拉瓦图
-summary: 咖毕拉瓦图（kapilavatthu）是释迦族的都城，净饭王所治，乔达摩佛的故乡，注释书中又称咖毕叻瓦图城（[[kapilapura]]）。注释书说城名来自曾住此地的咖毕拉仙人。佛陀成道后应净饭王之请回到此城，度化亲族，令难德、罗睺罗出家；城郊的尼拘律园与大林是佛陀常住之处，《大会经》在大林宣说。摩诃波阇波提·果德弥（Mahāpajāpatī Gotamī）在此请求女人出家，律中也有数条学处在此制定。佛陀般涅槃后，此城释迦族分得舍利建塔供养。
+summary: 咖毕拉瓦图（kapilavatthu）是释迦族的都城，净饭王所治，乔达摩佛的故乡，注释书中又称[[kapilapura]]。注释书说城名来自曾住此地的咖毕拉仙人。佛陀成道后应净饭王之请回到此城，度化亲族，令难德、罗睺罗出家；城郊的尼拘律园与大林是佛陀常住之处，《大会经》在大林宣说。摩诃波阇波提·果德弥（Mahāpajāpatī Gotamī）在此请求女人出家，律中也有数条学处在此制定。佛陀般涅槃后，此城释迦族分得舍利建塔供养。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-咖毕拉瓦图（kapilavatthu）是释迦族的都城，乔达摩佛的故乡。[[buddhavaṃsapāḷi]]记佛陀自述：“*Nagaraṃ kapilavatthu me, rājā suddhodano pitā*”（我的城是咖毕拉瓦图，父亲是[[suddhodana]]王）。{{para|id=145-3125|title=buddhavaṃsapāḷi 3125|style=reference}}注释书中常作咖毕叻瓦图城（[[kapilapura]]）{{para|id=122-2624|title=dhammapada-aṭṭhakathā 2624|style=reference}}，城民称为 kāpilavatthavā（咖毕拉瓦图人）。{{para|id=165-46|title=majjhimanikāyapāḷi 46|style=reference}}
+咖毕拉瓦图（kapilavatthu）是释迦族的都城，乔达摩佛的故乡。[[buddhavaṃsapāḷi]]记佛陀自述：“*Nagaraṃ kapilavatthu me, rājā suddhodano pitā*”（我的城是咖毕拉瓦图，父亲是[[suddhodana]]王）。{{para|id=145-3125|title=buddhavaṃsapāḷi 3125|style=reference}}注释书中常作[[kapilapura]]{{para|id=122-2624|title=dhammapada-aṭṭhakathā 2624|style=reference}}，城民称为 kāpilavatthavā（咖毕拉瓦图人）。{{para|id=165-46|title=majjhimanikāyapāḷi 46|style=reference}}
 
 {{toc}}
 
@@ -14,11 +14,11 @@ content_type: markdown-e2
 
 **城名由来。** 注释书一致说城名来自咖毕拉仙人（kapila）的住处。[[papañcasūdanī]]说：“*Tañhi kapilassa isino nivāsaṭṭhāne katattā kapilavatthūti vuttaṃ*”（因为此城建在咖毕拉仙人的住处，所以称为咖毕拉瓦图）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}[[abhidhānappadīpikāṭīkā]]（《名词灯明复注》）说：“*Ādikāle kapilanāmassa isino nivāsanaṭṭhānattā kapilavatthu*”（因为最初是名叫咖毕拉的仙人的住处，所以是咖毕拉瓦图）。{{para|id=9-593|title=abhidhānappadīpikāṭīkā 593|style=reference}}[[pācityādiyojanā]]进一步解释：“*kapiloti kaḷāravaṇṇo isi vuccati, so vasati etthāti kapilavatthu, assamo. Tasmiṃ ṭhāne māpitattā nagarampi kapilavatthūti vuccati*”（咖毕拉，是指一位黄褐肤色的仙人；他住在这里，所以〔这里〕是咖毕拉瓦图，即〔他的〕道院；城因建在那个地方，也称为咖毕拉瓦图）。{{para|id=202-1210|title=pācityādiyojanā 1210|style=reference}}[[sādhuvilāsinī]]所说相同。{{para|id=189-752|title=sādhuvilāsinī 752|style=reference}}[[līnatthappakāsanā]]则说城名是“*purimasaññāvasena*”（依先前的名称）而来。{{para|id=192-1443|title=līnatthappakāsanā 1443|style=reference}}
 
-**建城传说。** [[sumaṅgalavilāsinī]]在《安巴德经》注中记载，熔炉王（[[okkāka]]）的王子们被放逐后来到咖毕拉仙人处，仙人指示他们在自己道院旁建城，并以“咖毕拉瓦图”为城名，王子们照此建城定居。{{para|id=103-1092|title=sumaṅgalavilāsinī 1092|style=reference}}[[suttanipātaaṭṭhakathā]]的记载相同：王子们“*kapilassa vutthokāse katattā ‘kapilavatthū’ti nāmaṃ āropetvā tattha nivāsaṃ kappesuṃ*”（因为〔城〕建在咖毕拉住过的地方，便命名为“咖毕拉瓦图”，在那里定居）。{{para|id=125-1580|title=suttanipāta-aṭṭhakathā 1580|style=reference}}
+**建城传说。** [[sumaṅgalavilāsinī]]在《安巴德经》注中记载，[[okkāka]]的王子们被放逐后来到咖毕拉仙人处，仙人指示他们在自己道院旁建城，并以“咖毕拉瓦图”为城名，王子们照此建城定居。{{para|id=103-1092|title=sumaṅgalavilāsinī 1092|style=reference}}[[suttanipātaaṭṭhakathā]]的记载相同：王子们“*kapilassa vutthokāse katattā ‘kapilavatthū’ti nāmaṃ āropetvā tattha nivāsaṃ kappesuṃ*”（因为〔城〕建在咖毕拉住过的地方，便命名为“咖毕拉瓦图”，在那里定居）。{{para|id=125-1580|title=suttanipāta-aṭṭhakathā 1580|style=reference}}
 
 **释迦族之城。** [[mahāvaṃsapāḷi]]（《大史》）说：“*Ete kapilavatthusmiṃ, sakyarājāti vissutā*”（他们在咖毕拉瓦图，以释迦族诸王闻名）。{{para|id=63-314|title=mahāvaṃsapāḷi 314|style=reference}}[[papañcasūdanī]]说，城所在的地区称为“释迦”，因为是释迦族王子们的住处。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}经中多以“*sakkesu viharati kapilavatthusmiṃ*”（住在释迦族〔国〕的咖毕拉瓦图）称之。{{para|id=164-671|title=majjhimanikāyapāḷi 671|style=reference}}
 
-**城况。** 摩诃那马（Mahānāma）对佛陀说：“*idaṃ, bhante, kapilavatthu iddhañceva phītañca bāhujaññaṃ ākiṇṇamanussaṃ sambādhabyūhaṃ*”（大德，这咖毕拉瓦图富裕、繁荣、人口众多、人群拥挤、街巷狭窄）。{{para|id=171-2140|title=saṃyuttanikāyapāḷi 2140|style=reference}}城中有释迦族的议事堂：《安巴德经》中，安巴德青年随师巴客勒萨帝（[[pokkharasāti]]）有事来到此城，进入释迦族议事堂，抱怨受到冷落。{{para|id=93-386|title=dīghanikāyapāḷi 386|style=reference}}《有学经》记释迦族新建议事堂，请佛陀先用。{{para|id=165-46|title=majjhimanikāyapāḷi 46|style=reference}}
+**城况。** 摩诃那马（Mahānāma）对佛陀说：“*idaṃ, bhante, kapilavatthu iddhañceva phītañca bāhujaññaṃ ākiṇṇamanussaṃ sambādhabyūhaṃ*”（大德，这咖毕拉瓦图富裕、繁荣、人口众多、人群拥挤、街巷狭窄）。{{para|id=171-2140|title=saṃyuttanikāyapāḷi 2140|style=reference}}城中有释迦族的议事堂：《安巴德经》中，安巴德青年随师[[pokkharasāti]]有事来到此城，进入释迦族议事堂，抱怨受到冷落。{{para|id=93-386|title=dīghanikāyapāḷi 386|style=reference}}《有学经》记释迦族新建议事堂，请佛陀先用。{{para|id=165-46|title=majjhimanikāyapāḷi 46|style=reference}}
 
 **位置。** [[sīmavisodhanī]]说菩萨诞生于“*devadahanagarassa kapilavatthussa ca majjhe lumbinīvane*”（天臂城与咖毕拉瓦图之间的[[lumbinī]]林）。{{para|id=37-43|title=sīmavisodhanī 43|style=reference}}[[samantapāsādikā]]说此城距王舍城六十由旬：佛陀“*rājagahato saṭṭhiyojanikaṃ kapilavatthuṃ divase divase yojanaṃ gacchanto dvīhi māsehi pāpuṇissāmīti aturitacārikaṃ pakkāmi*”（想着每天走一由旬，两个月到达距王舍城六十由旬的咖毕拉瓦图，不急不缓地游行出发）。{{para|id=140-238|title=samantapāsādikā 238|style=reference}}
 
@@ -54,9 +54,9 @@ content_type: markdown-e2
 
 ### 常住之处：尼拘律园与大林
 
-佛陀在咖毕拉瓦图时多住尼拘律园（[[nigrodhārāma]]）。[[papañcasūdanī]]说：“*nigrodho nāma sakko, so ñātisamāgamakāle kapilavatthuṃ āgate bhagavati attano ārāme vihāraṃ kāretvā bhagavato niyyātesi*”（尼拘律是一位释迦族人，在亲族相会时佛陀来到咖毕拉瓦图，他在自己的园中建精舍献给佛陀）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}
+佛陀在咖毕拉瓦图时多住[[nigrodhārāma]]。[[papañcasūdanī]]说：“*nigrodho nāma sakko, so ñātisamāgamakāle kapilavatthuṃ āgate bhagavati attano ārāme vihāraṃ kāretvā bhagavato niyyātesi*”（尼拘律是一位释迦族人，在亲族相会时佛陀来到咖毕拉瓦图，他在自己的园中建精舍献给佛陀）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}
 
-城郊的大林（[[mahāvana]]）是佛陀午间静坐之处：佛陀入城乞食后，“*yena mahāvanaṃ tenupasaṅkami divāvihārāya*”（前往大林作午间静坐）。{{para|id=164-671|title=majjhimanikāyapāḷi 671|style=reference}}《大会经》也在大林宣说。{{para|id=94-966|title=dīghanikāyapāḷi 966|style=reference}}
+城郊的[[mahāvana]]是佛陀午间静坐之处：佛陀入城乞食后，“*yena mahāvanaṃ tenupasaṅkami divāvihārāya*”（前往大林作午间静坐）。{{para|id=164-671|title=majjhimanikāyapāḷi 671|style=reference}}《大会经》也在大林宣说。{{para|id=94-966|title=dīghanikāyapāḷi 966|style=reference}}
 
 ### 在此制定的学处
 
@@ -109,7 +109,7 @@ content_type: markdown-e2
 
 ### 蜜丸经（Madhupiṇḍikasutta）
 
-佛陀在咖毕拉瓦图乞食后到大林静坐，执杖释迦（[[daṇḍapāṇī]]）前来问“沙门主张什么、宣说什么”，佛陀以“不与世间任何人争执、诸想不随眠于离欲的婆罗门”作答{{para|id=164-671|title=majjhimanikāyapāḷi 671|style=reference}}；傍晚佛陀回到尼拘律园，向比库叙述此事。{{para|id=164-673|title=majjhimanikāyapāḷi 673|style=reference}}
+佛陀在咖毕拉瓦图乞食后到大林静坐，[[daṇḍapāṇī]]前来问“沙门主张什么、宣说什么”，佛陀以“不与世间任何人争执、诸想不随眠于离欲的婆罗门”作答{{para|id=164-671|title=majjhimanikāyapāḷi 671|style=reference}}；傍晚佛陀回到尼拘律园，向比库叙述此事。{{para|id=164-673|title=majjhimanikāyapāḷi 673|style=reference}}
 
 ### 有学经（Sekhasutta）
 
@@ -117,7 +117,7 @@ content_type: markdown-e2
 
 ### 空大经（Mahāsuññatasutta）
 
-佛陀在咖毕拉瓦图乞食后到黑凯马咖（[[kāḷakhemaka]]）释迦的精舍，见到许多卧具，心想此处是否住着许多比库。{{para|id=166-544|title=majjhimanikāyapāḷi 544|style=reference}}
+佛陀在咖毕拉瓦图乞食后到[[kāḷakhemaka]]释迦的精舍，见到许多卧具，心想此处是否住着许多比库。{{para|id=166-544|title=majjhimanikāyapāḷi 544|style=reference}}
 
 ### 罗马萨甘吉亚贤善一夜经（Lomasakaṅgiyabhaddekarattasutta）
 
@@ -141,7 +141,7 @@ content_type: markdown-e2
 
 ### 摩诃那马经等（预流相应）
 
-《第一摩诃那马经》：摩诃那马说咖毕拉瓦图人多拥挤，自己在城中遇象马车人时忘失念佛，担心死后去处，佛陀安慰他。{{para|id=171-2140|title=saṃyuttanikāyapāḷi 2140|style=reference}}《第二摩诃那马经》所述背景相同。{{para|id=171-2144|title=saṃyuttanikāyapāḷi 2144|style=reference}}另一部《摩诃那马经》也以摩诃那马在尼拘律园请问佛陀为缘起。{{para|id=171-2265|title=saṃyuttanikāyapāḷi 2265|style=reference}}《迦利果达经》：佛陀到释迦女迦利果达（[[kāḷigodhā]]）家中说预流支。{{para|id=171-2274|title=saṃyuttanikāyapāḷi 2274|style=reference}}《难提亚释迦经》：难提亚（[[nandiya]]）问预流支与放逸住。{{para|id=171-2278|title=saṃyuttanikāyapāḷi 2278|style=reference}}《雨安居经》：一位在沙瓦提雨安居的比库有事来到咖毕拉瓦图，咖毕拉瓦图的释迦族人听说了此事。{{para|id=171-2362|title=saṃyuttanikāyapāḷi 2362|style=reference}}《病经》：比库为佛陀缝衣时，摩诃那马问有智者应如何教导病重的有智者。{{para|id=171-2372|title=saṃyuttanikāyapāḷi 2372|style=reference}}
+《第一摩诃那马经》：摩诃那马说咖毕拉瓦图人多拥挤，自己在城中遇象马车人时忘失念佛，担心死后去处，佛陀安慰他。{{para|id=171-2140|title=saṃyuttanikāyapāḷi 2140|style=reference}}《第二摩诃那马经》所述背景相同。{{para|id=171-2144|title=saṃyuttanikāyapāḷi 2144|style=reference}}另一部《摩诃那马经》也以摩诃那马在尼拘律园请问佛陀为缘起。{{para|id=171-2265|title=saṃyuttanikāyapāḷi 2265|style=reference}}《迦利果达经》：佛陀到释迦女[[kāḷigodhā]]家中说预流支。{{para|id=171-2274|title=saṃyuttanikāyapāḷi 2274|style=reference}}《难提亚释迦经》：[[nandiya]]问预流支与放逸住。{{para|id=171-2278|title=saṃyuttanikāyapāḷi 2278|style=reference}}《雨安居经》：一位在沙瓦提雨安居的比库有事来到咖毕拉瓦图，咖毕拉瓦图的释迦族人听说了此事。{{para|id=171-2362|title=saṃyuttanikāyapāḷi 2362|style=reference}}《病经》：比库为佛陀缝衣时，摩诃那马问有智者应如何教导病重的有智者。{{para|id=171-2372|title=saṃyuttanikāyapāḷi 2372|style=reference}}
 
 ### 集会经（Samayasutta）
 

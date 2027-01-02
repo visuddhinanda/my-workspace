@@ -1,7 +1,7 @@
 ---
 word: upādārūpa
 meaning: 所造色
-summary: 所造色（upādārūpa）是依于四大种（[[mahābhūta]]）而转起的色法，与大种色（bhūtarūpa）合为一切色。经中说色是“四大种与四大种所造色”。《清净道论》列出二十四种所造色：眼、耳、鼻、舌、身五净色，色、声、香、味四境，女根、男根、命根，心所依处，身表、语表，空界，色的轻快性、柔软性、适业性、积集、相续、老性、无常性，以及段食；《法集论》义注则按该论所列说是二十三种。注释书解释“所造”是依于、不离四大种而转起；所造色依于大种，自己不被他色所依。
+summary: 所造色（upādārūpa）是依于四[[mahābhūta]]而转起的色法，与大种色（bhūtarūpa）合为一切色。经中说色是“四大种与四大种所造色”。《清净道论》列出二十四种所造色：眼、耳、鼻、舌、身五净色，色、声、香、味四境，女根、男根、命根，心所依处，身表、语表，空界，色的轻快性、柔软性、适业性、积集、相续、老性、无常性，以及段食；《法集论》义注则按该论所列说是二十三种。注释书解释“所造”是依于、不离四大种而转起；所造色依于大种，自己不被他色所依。
 quality: draft
 content_type: markdown-e2
 ---
@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-经中以“四大种与四大种所造色”界定色。[[majjhimanikāyapāḷi]]的《正见经（Sammādiṭṭhisutta）》中，沙利子（[[sāriputta]]）说：“*cattāri ca mahābhūtāni, catunnañca mahābhūtānaṃ upādāyarūpaṃ – idaṃ vuccatāvuso, rūpaṃ*”（四大种与四大种所造色——贤友们，这称为色）。{{para|id=164-267|title=majjhimanikāyapāḷi 267|style=reference}}《大牧牛者经（Mahāgopālakasutta）》说比库知色就是：“*yaṃ kiñci rūpaṃ sabbaṃ rūpaṃ ‘ cattāri mahābhūtāni, catunnañca mahābhūtānaṃ upādāyarūpan ’ ti yathābhūtaṃ pajānāti*”（如实了知一切色都是“四大种与四大种所造色”）。{{para|id=164-1156|title=majjhimanikāyapāḷi 1156|style=reference}}
+经中以“四大种与四大种所造色”界定色。[[majjhimanikāyapāḷi]]的《正见经（Sammādiṭṭhisutta）》中，[[sāriputta]]说：“*cattāri ca mahābhūtāni, catunnañca mahābhūtānaṃ upādāyarūpaṃ – idaṃ vuccatāvuso, rūpaṃ*”（四大种与四大种所造色——贤友们，这称为色）。{{para|id=164-267|title=majjhimanikāyapāḷi 267|style=reference}}《大牧牛者经（Mahāgopālakasutta）》说比库知色就是：“*yaṃ kiñci rūpaṃ sabbaṃ rūpaṃ ‘ cattāri mahābhūtāni, catunnañca mahābhūtānaṃ upādāyarūpan ’ ti yathābhūtaṃ pajānāti*”（如实了知一切色都是“四大种与四大种所造色”）。{{para|id=164-1156|title=majjhimanikāyapāḷi 1156|style=reference}}
 
 [[dhammasaṅgaṇīaṭṭhakathā]]解释这一用语：“*Catunnañca mahābhūtānaṃ upādāya rūpan ti upayogatthe sāmivacanaṃ. Cattāri mahābhūtāni upādāya, nissāya, amuñcitvā pavattarūpanti attho*”（“四大种所造色”中的属格用作业格义，意思是：取着、依止、不离四大种而转起的色）。{{para|id=96-2028|title=dhammasaṅgaṇī-aṭṭhakathā 2028|style=reference}}
 

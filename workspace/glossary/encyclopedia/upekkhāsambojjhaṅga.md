@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-舍觉支（upekkhāsambojjhaṅga）是七觉支（[[bojjhaṅga]]）的第七支。《分别论》论分别说：“*Yā upekkhā upekkhanā ajjhupekkhanā majjhattatā cittassa upekkhāsambojjhaṅgo – ayaṃ vuccati ‘upekkhāsambojjhaṅgo’. Ime vuccanti satta bojjhaṅgā*”（凡心的舍、舍置、旁观、中舍性，舍觉支——这称为舍觉支。这些称为七觉支）。{{para|id=74-1550|title=vibhaṅgapāḷi 1550|style=reference}}
+舍觉支（upekkhāsambojjhaṅga）是七[[bojjhaṅga]]的第七支。《分别论》论分别说：“*Yā upekkhā upekkhanā ajjhupekkhanā majjhattatā cittassa upekkhāsambojjhaṅgo – ayaṃ vuccati ‘upekkhāsambojjhaṅgo’. Ime vuccanti satta bojjhaṅgā*”（凡心的舍、舍置、旁观、中舍性，舍觉支——这称为舍觉支。这些称为七觉支）。{{para|id=74-1550|title=vibhaṅgapāḷi 1550|style=reference}}
 
 {{toc}}
 

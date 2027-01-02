@@ -1,12 +1,12 @@
 ---
 word: sotāpattiyaṅga
 meaning: 入流支
-summary: 入流支（sotāpattiyaṅga）是“入流（[[sotāpatti]]）的支分”，经中有两组，都是四支。一组是证得入流道之前的条件：亲近[[sappurisa]]、听闻正法、[[yonisomanasikāra]]、法随法行，见于《等诵经》和《相应部·入流相应》。另一组是已证入流者所具备的：对佛、法、僧的不坏净，以及圣者所爱的戒，见于《五怖畏经》《怨经》等；经中说具足这四支并止息五怖畏怨的圣弟子，可以自己记说是入流者。义注明确区分这两组，前者是“为了入流的支”，后者是“已入流者的支”，也称“入流者之支”。经中又说信根、信力应在四入流支中见到。
+summary: 入流支（sotāpattiyaṅga）是“[[sotāpatti]]的支分”，经中有两组，都是四支。一组是证得入流道之前的条件：亲近[[sappurisa]]、听闻正法、[[yonisomanasikāra]]、法随法行，见于《等诵经》和《相应部·入流相应》。另一组是已证入流者所具备的：对佛、法、僧的不坏净，以及圣者所爱的戒，见于《五怖畏经》《怨经》等；经中说具足这四支并止息五怖畏怨的圣弟子，可以自己记说是入流者。义注明确区分这两组，前者是“为了入流的支”，后者是“已入流者的支”，也称“入流者之支”。经中又说信根、信力应在四入流支中见到。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-入流支（sotāpattiyaṅga，又写作 sotāpattiaṅga）是“入流（[[sotāpatti]]）的支分”，经中有两组，都是四支。《等诵经》（Saṅgītisutta）列举四法时说：“*Cattāri sotāpattiyaṅgāni – sappurisasaṃsevo, saddhammassavanaṃ, yonisomanasikāro, dhammānudhammappaṭipatti*”（四入流支：亲近善士、听闻正法、如理作意、法随法行）。{{para|id=95-1428|title=dīghanikāyapāḷi 1428|style=reference}}
+入流支（sotāpattiyaṅga，又写作 sotāpattiaṅga）是“[[sotāpatti]]的支分”，经中有两组，都是四支。《等诵经》（Saṅgītisutta）列举四法时说：“*Cattāri sotāpattiyaṅgāni – sappurisasaṃsevo, saddhammassavanaṃ, yonisomanasikāro, dhammānudhammappaṭipatti*”（四入流支：亲近善士、听闻正法、如理作意、法随法行）。{{para|id=95-1428|title=dīghanikāyapāḷi 1428|style=reference}}
 
 {{toc}}
 
@@ -46,9 +46,9 @@ content_type: markdown-e2
 
 ## 经中的记说事例
 
-《相应部·入流相应》中，在家弟子常以具足四入流支来自述。迪伽育（[[dīghāvu]]）居士病中对佛说：“*Yānimāni, bhante, bhagavatā cattāri sotāpattiyaṅgāni desitāni, saṃvijjante te dhammā mayi, ahañca tesu dhammesu sandissāmi*”（世尊，世尊所说的四入流支，这些法在我身上都有，我也可见于这些法中），佛陀便教他“*imesu catūsu sotāpattiyaṅgesu patiṭṭhāya cha vijjābhāgiye dhamme uttari bhāveyyāsi*”（立足于这四入流支，进一步修习六种明分法）。{{para|id=171-2034|title=saṃyuttanikāyapāḷi 2034|style=reference}}[[sāratthappakāsinī]]说，这是为他讲上三道的观。{{para|id=137-770|title=sāratthappakāsinī 770|style=reference}}其复注解释佛陀为何说他“可见于四入流支中”：“*Yadaggena tasmiṃ upāsake yathāvuttāni sotāpattiyaṅgāni saṃvijjanti, tadaggena so tesu vattissatīti*”（在那位居士身上有多少所说的入流支，他就在多大程度上依于它们而行）。{{para|id=199-670|title=līnatthappakāsanā 670|style=reference}}
+《相应部·入流相应》中，在家弟子常以具足四入流支来自述。[[dīghāvu]]居士病中对佛说：“*Yānimāni, bhante, bhagavatā cattāri sotāpattiyaṅgāni desitāni, saṃvijjante te dhammā mayi, ahañca tesu dhammesu sandissāmi*”（世尊，世尊所说的四入流支，这些法在我身上都有，我也可见于这些法中），佛陀便教他“*imesu catūsu sotāpattiyaṅgesu patiṭṭhāya cha vijjābhāgiye dhamme uttari bhāveyyāsi*”（立足于这四入流支，进一步修习六种明分法）。{{para|id=171-2034|title=saṃyuttanikāyapāḷi 2034|style=reference}}[[sāratthappakāsinī]]说，这是为他讲上三道的观。{{para|id=137-770|title=sāratthappakāsinī 770|style=reference}}其复注解释佛陀为何说他“可见于四入流支中”：“*Yadaggena tasmiṃ upāsake yathāvuttāni sotāpattiyaṅgāni saṃvijjanti, tadaggena so tesu vattissatīti*”（在那位居士身上有多少所说的入流支，他就在多大程度上依于它们而行）。{{para|id=199-670|title=līnatthappakāsanā 670|style=reference}}
 
-[[dhammadinnasutta]]中，法授（[[dhammadinna@居士名]]）等居士以同样的话自述，佛陀说：“*Sotāpattiphalaṃ tumhehi byākatan*”（你们已记说了[[sotāpattiphala]]）。{{para|id=171-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}《迦利果达经》（Kāḷigodhasutta）中，[[kāḷigodhā]]自述的第四支不是圣者所爱的戒，而是“*yaṃ kho pana kiñci kule deyyadhammaṃ sabbaṃ taṃ appaṭivibhattaṃ sīlavantehi kalyāṇadhammehī*”（家中凡有可布施之物，都与具戒、善法者共享，不加分别），佛陀同样说她已记说入流果。{{para|id=171-2276|title=saṃyuttanikāyapāḷi 2276|style=reference}}
+[[dhammadinnasutta]]中，[[dhammadinna@居士名]]等居士以同样的话自述，佛陀说：“*Sotāpattiphalaṃ tumhehi byākatan*”（你们已记说了[[sotāpattiphala]]）。{{para|id=171-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}《迦利果达经》（Kāḷigodhasutta）中，[[kāḷigodhā]]自述的第四支不是圣者所爱的戒，而是“*yaṃ kho pana kiñci kule deyyadhammaṃ sabbaṃ taṃ appaṭivibhattaṃ sīlavantehi kalyāṇadhammehī*”（家中凡有可布施之物，都与具戒、善法者共享，不加分别），佛陀同样说她已记说入流果。{{para|id=171-2276|title=saṃyuttanikāyapāḷi 2276|style=reference}}
 
 《难提亚释迦经》（Nandiyasakkasutta）中，佛陀对[[nandiya]]说：“*Yassa kho, nandiya, cattāri sotāpattiyaṅgāni sabbena sabbaṃ sabbathā sabbaṃ natthi tamahaṃ bāhiro puthujjanapakkhe ṭhito’ ti vadāmi*”（难提亚，若人完全、全然没有四入流支，我说他是局外者，站在凡夫一边）。{{para|id=171-2279|title=saṃyuttanikāyapāḷi 2279|style=reference}}《第一给孤独经》（Paṭhamaanāthapiṇḍikasutta）记载佛陀称赞[[sāriputta]]能把四入流支“*dasahākārehi vibhajissatī*”（以十种方式加以分别）来教诫[[anāthapiṇḍika]]。{{para|id=171-2205|title=saṃyuttanikāyapāḷi 2205|style=reference}}
 

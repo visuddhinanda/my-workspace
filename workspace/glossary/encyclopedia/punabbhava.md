@@ -1,12 +1,12 @@
 ---
 word: punabbhava
 meaning: 再生
-summary: 再生（punabbhava）字面意为“再有”，指死后再度结生、再度受有。《小义释》把“有”分为业有（[[kammabhava]]）与结生的再生两种，后者即结生时的色、受、想、行、识。爱（[[taṇhā]]）被称为“导致再生的”（ponobbhavika），经中又说识食存在时便有名色的降入与再生。佛陀与诸阿拉汉证悟时宣说“今已无再生”，注释书以此表明轮回已尽、不再结生；四道依次断除再生。《论事》否认阿拉汉还有再生。
+summary: 再生（punabbhava）字面意为“再有”，指死后再度结生、再度受有。《小义释》把“有”分为[[kammabhava]]与结生的再生两种，后者即结生时的色、受、想、行、识。[[taṇhā]]被称为“导致再生的”（ponobbhavika），经中又说识食存在时便有名色的降入与再生。佛陀与诸阿拉汉证悟时宣说“今已无再生”，注释书以此表明轮回已尽、不再结生；四道依次断除再生。《论事》否认阿拉汉还有再生。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-再生（punabbhava）由 puna（再）与 bhava（[[bhava]]，有）组成，意为“再一次的有”，即一期生命结束后的再度结生（[[paṭisandhi]]）。在经中，它最常见于阿拉汉的证悟宣言“今已无再生”（natthi dāni punabbhavo）。
+再生（punabbhava）由 puna（再）与 bhava（[[bhava]]，有）组成，意为“再一次的有”，即一期生命结束后的再度[[paṭisandhi]]。在经中，它最常见于阿拉汉的证悟宣言“今已无再生”（natthi dāni punabbhavo）。
 
 {{toc}}
 

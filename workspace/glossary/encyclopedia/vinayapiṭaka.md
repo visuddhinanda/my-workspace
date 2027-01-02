@@ -1,7 +1,7 @@
 ---
 word: vinayapiṭaka
 meaning: 律藏
-summary: 律藏（vinayapiṭaka）是三藏（[[tipiṭaka]]）中的第一藏，与经藏（suttantapiṭaka）、[[abhidhammapiṭaka]]并列。注释书说它包括两部[[pātimokkha]]、两部分别、二十二犍度、十六[[parivāra]]；《小典籍史》（Cūḷaganthavaṃsa）则分为巴拉基咖、巴吉帝亚、大品、小品、附随五篇。注释书记载第一次[[saṅgīti]]时由[[upāli]]长老诵出律藏。“律”得名于方法多样、特殊，以及调伏身语；律藏被称为“命令的教说”，以增上戒学为主，断违犯烦恼，其说法以悲为主。注释书说律藏住世则教法住世，而教法衰隐时律藏从附随开始依次失传。
+summary: 律藏（vinayapiṭaka）是[[tipiṭaka]]中的第一藏，与经藏（suttantapiṭaka）、[[abhidhammapiṭaka]]并列。注释书说它包括两部[[pātimokkha]]、两部分别、二十二犍度、十六[[parivāra]]；《小典籍史》（Cūḷaganthavaṃsa）则分为巴拉基咖、巴吉帝亚、大品、小品、附随五篇。注释书记载第一次[[saṅgīti]]时由[[upāli]]长老诵出律藏。“律”得名于方法多样、特殊，以及调伏身语；律藏被称为“命令的教说”，以增上戒学为主，断违犯烦恼，其说法以悲为主。注释书说律藏住世则教法住世，而教法衰隐时律藏从附随开始依次失传。
 quality: draft
 content_type: markdown-e2
 ---

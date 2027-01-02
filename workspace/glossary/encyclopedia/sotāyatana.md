@@ -1,12 +1,12 @@
 ---
 word: sotāyatana
 meaning: 耳处
-summary: 耳处（sotāyatana）是十二处（[[āyatana]]）之一、六内处之一，即缘四大种的耳净色，是耳识（[[sotaviññāṇa]]）的依处与门，所对的境是声处（[[saddāyatana]]）。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]以“缘四大种的净色，属于自体，不可见而有对”定义它，并列出耳、耳处、耳界、耳根等十二个异名。注释书说耳净色位于耳孔内细赤毛环绕、形如指环之处，以适于声音撞击的大种净色为特相。《双论》区分耳处与天耳、爱流等名为“sota”而非耳处者；《发趣论》说耳处以前生缘资助耳识界。
+summary: 耳处（sotāyatana）是十二[[āyatana]]之一、六内处之一，即缘四大种的耳净色，是[[sotaviññāṇa]]的依处与门，所对的境是[[saddāyatana]]。[[vibhaṅgapāḷi]]与[[dhammasaṅgaṇīpāḷi]]以“缘四大种的净色，属于自体，不可见而有对”定义它，并列出耳、耳处、耳界、耳根等十二个异名。注释书说耳净色位于耳孔内细赤毛环绕、形如指环之处，以适于声音撞击的大种净色为特相。《双论》区分耳处与天耳、爱流等名为“sota”而非耳处者；《发趣论》说耳处以前生缘资助耳识界。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-耳处（sotāyatana）是经与论共用的十二处之一，属六内处，所指的法即耳净色（sotapasāda），与耳根（[[sotindriya]]）、耳界（sotadhātu）同体异名。它所对的外处是声处（[[saddāyatana]]），依它而生起的是耳识（[[sotaviññāṇa]]）。
+耳处（sotāyatana）是经与论共用的十二处之一，属六内处，所指的法即耳净色（sotapasāda），与[[sotindriya]]、耳界（sotadhātu）同体异名。它所对的外处是[[saddāyatana]]，依它而生起的是[[sotaviññāṇa]]。
 
 {{toc}}
 
@@ -36,9 +36,9 @@ content_type: markdown-e2
 
 ## 在双论与发趣中
 
-[[yamakapāḷi]]《处双论》区别“耳”（sota）与“耳处”的范围，因为 sota 一词也指天耳（[[dibbasota]]）与爱之流：“*Dibbasotaṃ taṇhāsotaṃ sotaṃ, na sotāyatanaṃ. Sotāyatanaṃ sotañceva sotāyatanañca*”（天耳、爱流是 sota，不是耳处；耳处既是 sota，又是耳处）。{{para|id=78-1670|title=yamakapāḷi 1670|style=reference}}同论在转起分中讨论结生时耳处与眼处的生起关系：“*Sasotakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati*”（有耳无眼者投生时，他们的耳处生起，眼处不生起）。{{para|id=78-1831|title=yamakapāḷi 1831|style=reference}}
+[[yamakapāḷi]]《处双论》区别“耳”（sota）与“耳处”的范围，因为 sota 一词也指[[dibbasota]]与爱之流：“*Dibbasotaṃ taṇhāsotaṃ sotaṃ, na sotāyatanaṃ. Sotāyatanaṃ sotañceva sotāyatanañca*”（天耳、爱流是 sota，不是耳处；耳处既是 sota，又是耳处）。{{para|id=78-1670|title=yamakapāḷi 1670|style=reference}}同论在转起分中讨论结生时耳处与眼处的生起关系：“*Sasotakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati*”（有耳无眼者投生时，他们的耳处生起，眼处不生起）。{{para|id=78-1831|title=yamakapāḷi 1831|style=reference}}
 
-[[paṭṭhānapāḷi]]的《缘分别》说耳处以前生缘（[[purejātapaccaya]]）资助耳识：“*Sotāyatanaṃ sotaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（耳处以前生缘为耳识界及其相应法之缘）。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}
+[[paṭṭhānapāḷi]]的《缘分别》说耳处以[[purejātapaccaya]]资助耳识：“*Sotāyatanaṃ sotaviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（耳处以前生缘为耳识界及其相应法之缘）。{{para|id=81-41|title=paṭṭhānapāḷi 41|style=reference}}
 
 [[dhātukathāaṭṭhakathā]]说明耳处在蕴、处、界中的摄属与眼处相同：“*cakkhāyatanaṃ ekena khandhenāti ekena rūpakkhandheneva, ekena cakkhāyataneneva ekāya cakkhudhātuyāva saṅgahitanti veditabbaṃ. Sotāyatanā dīsupi imināva nayena saṅgahāsaṅgaho veditabbo*”（眼处由一蕴即色蕴、一处即眼处、一界即眼界所摄；耳处等的摄与不摄也应依此理解）。{{para|id=98-28|title=dhātukathā-aṭṭhakathā 28|style=reference}}
 

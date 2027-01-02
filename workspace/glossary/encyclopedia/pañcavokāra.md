@@ -1,7 +1,7 @@
 ---
 word: pañcavokāra
 meaning: 五蕴有
-summary: 五蕴有（pañcavokāra，pañcavokārabhava）是九种生有（[[upapattibhava]]）之一，指由色、受、想、行、识五蕴交织而成的存在，与一蕴有（ekavokāra，即无想有）、四蕴有（catuvokāra，即无色有）相对。注释书说它包括欲有（[[kāmabhava]]）与色有（[[rūpabhava]]）的一部分。《发趣论义注》称之为“名色处”，结生时名与色必须同时生起；二十四缘在五蕴有中全部可得。《双论》大量以“生于五蕴有者”“从五蕴有死者”等句式区分有情。
+summary: 五蕴有（pañcavokāra，pañcavokārabhava）是九种[[upapattibhava]]之一，指由色、受、想、行、识五蕴交织而成的存在，与一蕴有（ekavokāra，即无想有）、四蕴有（catuvokāra，即无色有）相对。注释书说它包括[[kāmabhava]]与[[rūpabhava]]的一部分。《发趣论义注》称之为“名色处”，结生时名与色必须同时生起；二十四缘在五蕴有中全部可得。《双论》大量以“生于五蕴有者”“从五蕴有死者”等句式区分有情。
 quality: draft
 content_type: markdown-e2
 ---
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ## 诸缘在五蕴有中
 
-[[paṭṭhānappakaraṇaaṭṭhakathā]]依有的不同说明诸缘的可得：“*imesu pana catuvīsatiyā paccayesu pañcavokārabhave tāva na koci paccayo na labbhati nāma. Catuvokārabhave pana tayo purejātapacchājātavippayuttapaccaye apanetvā sesā ekavīsatimeva labbhanti*”（这二十四缘中，在五蕴有里没有哪一缘不可得；在四蕴有中则除去前生、后生、不相应三缘，只得其余二十一缘）。{{para|id=98-2102|title=paṭṭhānappakaraṇa-aṭṭhakathā 2102|style=reference}}不相应缘（[[vippayuttapaccaya]]）尤其以五蕴有为范围：“*Ayaṃ pana vippayuttapaccayo nāma saṅkhepato pañcavokārabhave vattamānā rūpārūpadhammā*”（这不相应缘，简要地说，就是在五蕴有中转起的色与无色法）。{{para|id=98-2063|title=paṭṭhānappakaraṇa-aṭṭhakathā 2063|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]依有的不同说明诸缘的可得：“*imesu pana catuvīsatiyā paccayesu pañcavokārabhave tāva na koci paccayo na labbhati nāma. Catuvokārabhave pana tayo purejātapacchājātavippayuttapaccaye apanetvā sesā ekavīsatimeva labbhanti*”（这二十四缘中，在五蕴有里没有哪一缘不可得；在四蕴有中则除去前生、后生、不相应三缘，只得其余二十一缘）。{{para|id=98-2102|title=paṭṭhānappakaraṇa-aṭṭhakathā 2102|style=reference}}[[vippayuttapaccaya]]尤其以五蕴有为范围：“*Ayaṃ pana vippayuttapaccayo nāma saṅkhepato pañcavokārabhave vattamānā rūpārūpadhammā*”（这不相应缘，简要地说，就是在五蕴有中转起的色与无色法）。{{para|id=98-2063|title=paṭṭhānappakaraṇa-aṭṭhakathā 2063|style=reference}}
 
 ## 《双论》中的用法
 

@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 [[paṭṭhānapāḷi]]的问答分以善、不善、无记三类说明所缘缘的种种组合。善法缘取不善法的例子：“*Akusalo dhammo kusalassa dhammassa ārammaṇapaccayena paccayo – sekkhā pahīne kilese paccavekkhanti, vikkhambhite kilese paccavekkhanti*”（不善法以所缘缘资助善法：有学者省察已断的烦恼，省察已镇伏的烦恼）。{{para|id=81-1399|title=paṭṭhānapāḷi 1399|style=reference}}不善法缘取不善法的例子：“*Akusalo dhammo akusalassa dhammassa ārammaṇapaccayena paccayo – rāgaṃ assādeti abhinandati; taṃ ārabbha rāgo uppajjati*”（不善法以所缘缘资助不善法：欣赏、喜爱贪，依此而贪生起）。{{para|id=81-1398|title=paṭṭhānapāḷi 1398|style=reference}}
 
-观（[[vipassanā]]）与省察也都依所缘缘而成立。如善法资助无记法：“*arahā maggā vuṭṭhahitvā maggaṃ paccavekkhati; pubbe suciṇṇāni paccavekkhati; kusalaṃ aniccato dukkhato anattato vippassati*”（阿拉汉出道后省察道，省察以前所善行的，观善法为无常、苦、无我）。{{para|id=81-1397|title=paṭṭhānapāḷi 1397|style=reference}}无记法资助无记法，包括以涅槃为所缘：“*arahā phalaṃ paccavekkhati, nibbānaṃ paccavekkhati. Nibbānaṃ phalassa āvajjanāya ārammaṇapaccayena paccayo*”（阿拉汉省察果，省察涅槃；涅槃以所缘缘资助果与转向）。{{para|id=81-1401|title=paṭṭhānapāḷi 1401|style=reference}}
+[[vipassanā]]与省察也都依所缘缘而成立。如善法资助无记法：“*arahā maggā vuṭṭhahitvā maggaṃ paccavekkhati; pubbe suciṇṇāni paccavekkhati; kusalaṃ aniccato dukkhato anattato vippassati*”（阿拉汉出道后省察道，省察以前所善行的，观善法为无常、苦、无我）。{{para|id=81-1397|title=paṭṭhānapāḷi 1397|style=reference}}无记法资助无记法，包括以涅槃为所缘：“*arahā phalaṃ paccavekkhati, nibbānaṃ paccavekkhati. Nibbānaṃ phalassa āvajjanāya ārammaṇapaccayena paccayo*”（阿拉汉省察果，省察涅槃；涅槃以所缘缘资助果与转向）。{{para|id=81-1401|title=paṭṭhānapāḷi 1401|style=reference}}
 
 ## 与其他缘的关系
 

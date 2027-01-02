@@ -1,12 +1,12 @@
 ---
 word: upādāniya
 meaning: 取所缘
-summary: 取所缘（upādāniya）是阿毗达摩论母“取组”（upādānagocchaka）中的用语，与非取所缘（[[anupādāniya]]）成对，指能成为[[upādāna]]所缘、因而为取所执取的法。《法集论》说它是三界的善、不善、无记诸法与一切色，即有漏的五蕴；出世间法与[[nibbāna]]不是取所缘。注释书解释为“成为所缘而与取相连、有益于取”，复注又补出“应被取所执取”“值得执取”“与取相连”等词义。经中“有漏、取所缘”是界定五取蕴的定语，《相应部》有数经以色等五蕴、六内处、六外境为取所缘，而以其中的欲贪为取。
+summary: 取所缘（upādāniya）是阿毗达摩论母“取组”（upādānagocchaka）中的用语，与[[anupādāniya]]成对，指能成为[[upādāna]]所缘、因而为取所执取的法。《法集论》说它是三界的善、不善、无记诸法与一切色，即有漏的五蕴；出世间法与[[nibbāna]]不是取所缘。注释书解释为“成为所缘而与取相连、有益于取”，复注又补出“应被取所执取”“值得执取”“与取相连”等词义。经中“有漏、取所缘”是界定五取蕴的定语，《相应部》有数经以色等五蕴、六内处、六外境为取所缘，而以其中的欲贪为取。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-取所缘（upādāniya）是阿毗达摩论母“取组”（upādānagocchaka）中的一个用语，与非取所缘（[[anupādāniya]]）成对。《论母》（Abhidhammamātikā）列出：“*Upādāniyā dhammā, anupādāniyā dhammā*”（取所缘诸法，非取所缘诸法）。{{para|id=180-30|title=abhidhammamātikāpāḷi 30|style=reference}}
+取所缘（upādāniya）是阿毗达摩论母“取组”（upādānagocchaka）中的一个用语，与[[anupādāniya]]成对。《论母》（Abhidhammamātikā）列出：“*Upādāniyā dhammā, anupādāniyā dhammā*”（取所缘诸法，非取所缘诸法）。{{para|id=180-30|title=abhidhammamātikāpāḷi 30|style=reference}}
 
 {{toc}}
 

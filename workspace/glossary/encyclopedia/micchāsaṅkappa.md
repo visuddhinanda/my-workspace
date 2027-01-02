@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-邪思惟（micchāsaṅkappa）由 micchā（邪、错误）与 saṅkappa（[[saṅkappa]]，思惟）组成，是“错误的思惟”，八邪性（[[micchatta]]）中排在[[micchādiṭṭhi]]（邪见）之后的第二支，构成与八圣道相对的“八支邪道”。它既可指法（邪思惟），也可作形容词指人（具邪思惟者，复数 micchāsaṅkappā）。
+邪思惟（micchāsaṅkappa）由 micchā（邪、错误）与 saṅkappa（[[saṅkappa]]，思惟）组成，是“错误的思惟”，八[[micchatta]]中排在[[micchādiṭṭhi]]（邪见）之后的第二支，构成与八圣道相对的“八支邪道”。它既可指法（邪思惟），也可作形容词指人（具邪思惟者，复数 micchāsaṅkappā）。
 
 {{toc}}
 

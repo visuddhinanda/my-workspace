@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正见（sammādiṭṭhi）是八支圣道（[[ariya aṭṭhaṅgika magga]]）的第一支，也是其余各支的先导。经论中所说的正见有深浅不同的层次：从相信业果的世间正见，到圣道刹那彻见四谛的出世间正见。
+正见（sammādiṭṭhi）是[[ariya aṭṭhaṅgika magga]]的第一支，也是其余各支的先导。经论中所说的正见有深浅不同的层次：从相信业果的世间正见，到圣道刹那彻见四谛的出世间正见。
 
 {{toc}}
 

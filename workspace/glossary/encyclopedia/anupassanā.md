@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-随观（anupassanā）指以慧对所缘一再观察，是[[satipaṭṭhāna]]与观禅（[[vipassanā]]）的核心用语。{{para|id=74-1323|title=vibhaṅgapāḷi 1323|style=reference}}{{para|id=130-807|title=papañcasūdanī 807|style=reference}}
+随观（anupassanā）指以慧对所缘一再观察，是[[satipaṭṭhāna]]与[[vipassanā]]的核心用语。{{para|id=74-1323|title=vibhaṅgapāḷi 1323|style=reference}}{{para|id=130-807|title=papañcasūdanī 807|style=reference}}
 
 {{toc}}
 

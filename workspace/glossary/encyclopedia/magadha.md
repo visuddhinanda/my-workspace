@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-摩揭陀国（magadha）是古印度恒河中游的国家，佛世十六大国之一，都城王舍城（[[rājagaha]]）。三藏中多以复数形式 magadhā、magadhesu（在摩揭陀人中，即在摩揭陀国）出现，形容词 māgadha 指“摩揭陀的”或“摩揭陀之主”，义注又称“摩揭陀地方”（magadharaṭṭha）。
+摩揭陀国（magadha）是古印度恒河中游的国家，佛世十六大国之一，都城[[rājagaha]]。三藏中多以复数形式 magadhā、magadhesu（在摩揭陀人中，即在摩揭陀国）出现，形容词 māgadha 指“摩揭陀的”或“摩揭陀之主”，义注又称“摩揭陀地方”（magadharaṭṭha）。
 
 {{toc}}
 
@@ -56,13 +56,13 @@ content_type: markdown-e2
 
 ### 宾比萨勒王
 
-佛陀在世时前期，摩揭陀王是宾比萨勒（[[bimbisāra]]）。律藏说：“*rājā māgadho seniyo bimbisāro asītiyā gāmasahassesu issariyādhipaccaṃ rajjaṃ kāreti*”（摩揭陀斯尼亚宾比萨勒王统治着八万个村庄）。{{para|id=215-1461|title=vinayapitaka 1461|style=reference}}他把瞻波赐给种德婆罗门{{para|id=93-471|title=dīghanikāyapāḷi 471|style=reference}}、把卡努马达村赐给究罗檀头婆罗门{{para|id=93-546|title=dīghanikāyapāḷi 546|style=reference}}，作为“王所赐、梵施之地”；巴提亚城的曼达咖居士也在他的领土之内。{{para|id=215-1746|title=vinayapitaka 1746|style=reference}}佛陀制定盗戒的数额时，问一位曾任法官的比库：“*kittakena kho bhikkhu rājā māgadho seniyo bimbisāro coraṃ gahetvā hanati vā bandhati vā pabbājeti vā*”（比库，摩揭陀斯尼亚宾比萨勒王捕到盗贼，〔盗〕多少会处死、监禁或驱逐？）{{para|id=138-1250|title=samantapāsādikā 1250|style=reference}}；义注说当时王舍城以二十摩沙咖为一咖哈巴那，五摩沙咖为一巴达。{{para|id=138-1251|title=samantapāsādikā 1251|style=reference}}
+佛陀在世时前期，摩揭陀王是[[bimbisāra]]。律藏说：“*rājā māgadho seniyo bimbisāro asītiyā gāmasahassesu issariyādhipaccaṃ rajjaṃ kāreti*”（摩揭陀斯尼亚宾比萨勒王统治着八万个村庄）。{{para|id=215-1461|title=vinayapitaka 1461|style=reference}}他把瞻波赐给种德婆罗门{{para|id=93-471|title=dīghanikāyapāḷi 471|style=reference}}、把卡努马达村赐给究罗檀头婆罗门{{para|id=93-546|title=dīghanikāyapāḷi 546|style=reference}}，作为“王所赐、梵施之地”；巴提亚城的曼达咖居士也在他的领土之内。{{para|id=215-1746|title=vinayapitaka 1746|style=reference}}佛陀制定盗戒的数额时，问一位曾任法官的比库：“*kittakena kho bhikkhu rājā māgadho seniyo bimbisāro coraṃ gahetvā hanati vā bandhati vā pabbājeti vā*”（比库，摩揭陀斯尼亚宾比萨勒王捕到盗贼，〔盗〕多少会处死、监禁或驱逐？）{{para|id=138-1250|title=samantapāsādikā 1250|style=reference}}；义注说当时王舍城以二十摩沙咖为一咖哈巴那，五摩沙咖为一巴达。{{para|id=138-1251|title=samantapāsādikā 1251|style=reference}}
 
 律藏《衣犍度》记王患瘘疮（bhagandala），王妃们取笑他，王便请无畏王子为他寻找医生，由此引出耆婆为王治病的故事。{{para|id=215-2042|title=vinayapitaka 2042|style=reference}}
 
 ### 阿阇世王
 
-宾比萨勒王之后是其子阿阇世（[[ajātasattu]]）。《沙门果经》开头说：“*Tena kho pana samayena rājā māgadho ajātasattu vedehiputto tadahuposathe pannarase komudiyā cātumāsiniyā puṇṇāya puṇṇamāya rattiyā rājāmaccaparivuto uparipāsādavaragato nisinno hoti*”（那时，在第十五日布萨、拘牟陀花开的第四月满月之夜，摩揭陀韦提希子阿阇世王在大臣环绕中坐在楼阁上）。{{para|id=93-219|title=dīghanikāyapāḷi 219|style=reference}}[[sumaṅgalavilāsinī]]解释其名：“*Ajātoyeva rañño sattu bhavissatīti nemittakehi niddiṭṭhoti ajātasattu*”（相师预言他未出生就将是国王的仇敌，所以叫阿阇世）。{{para|id=103-642|title=sumaṅgalavilāsinī 642|style=reference}}[[sādhuvilāsinī]]补充：也有人说，他未出生时王后就有想喝国王血的孕欲，所以说他未生即是王的仇敌。{{para|id=189-17|title=sādhuvilāsinī 17|style=reference}}经末，王对佛陀所说欢喜随喜，起座礼佛后离去。{{para|id=93-366|title=dīghanikāyapāḷi 366|style=reference}}{{para|id=103-772|title=sumaṅgalavilāsinī 772|style=reference}}
+宾比萨勒王之后是其子[[ajātasattu]]。《沙门果经》开头说：“*Tena kho pana samayena rājā māgadho ajātasattu vedehiputto tadahuposathe pannarase komudiyā cātumāsiniyā puṇṇāya puṇṇamāya rattiyā rājāmaccaparivuto uparipāsādavaragato nisinno hoti*”（那时，在第十五日布萨、拘牟陀花开的第四月满月之夜，摩揭陀韦提希子阿阇世王在大臣环绕中坐在楼阁上）。{{para|id=93-219|title=dīghanikāyapāḷi 219|style=reference}}[[sumaṅgalavilāsinī]]解释其名：“*Ajātoyeva rañño sattu bhavissatīti nemittakehi niddiṭṭhoti ajātasattu*”（相师预言他未出生就将是国王的仇敌，所以叫阿阇世）。{{para|id=103-642|title=sumaṅgalavilāsinī 642|style=reference}}[[sādhuvilāsinī]]补充：也有人说，他未出生时王后就有想喝国王血的孕欲，所以说他未生即是王的仇敌。{{para|id=189-17|title=sādhuvilāsinī 17|style=reference}}经末，王对佛陀所说欢喜随喜，起座礼佛后离去。{{para|id=93-366|title=dīghanikāyapāḷi 366|style=reference}}{{para|id=103-772|title=sumaṅgalavilāsinī 772|style=reference}}
 
 《大般涅槃经》记阿阇世王想攻打瓦吉：“*Tena kho pana samayena rājā māgadho ajātasattu vedehiputto vajjī abhiyātukāmo hoti*”（那时，摩揭陀韦提希子阿阇世王想进攻瓦吉人）。{{para|id=94-288|title=dīghanikāyapāḷi 288|style=reference}}他派大臣雨行婆罗门去请问佛陀；听了七不衰法后，雨行说：“*Akaraṇīyāva , bho gotama , vajjī raññā māgadhena ajātasattunā vedehiputtena yadidaṃ yuddhassa , aññatra upalāpanāya aññatra mithubhedā*”（乔达摩先生，瓦吉人是摩揭陀韦提希子阿阇世王用战争无法对付的，除非用笼络或离间）。{{para|id=94-302|title=dīghanikāyapāḷi 302|style=reference}}佛陀般涅槃后，阿阇世王遣使至拘尸那罗索取舍利：“*bhagavāpi khattiyo ahampi khattiyo , ahampi arahāmi bhagavato sarīrānaṃ bhāgaṃ*”（世尊是刹帝利，我也是刹帝利，我也应得世尊舍利的一份）{{para|id=94-627|title=dīghanikāyapāḷi 627|style=reference}}，后来“*rājagahe bhagavato sarīrānaṃ thūpañca mahañca akāsi*”（在王舍城为世尊舍利起塔、作供养）。{{para|id=94-647|title=dīghanikāyapāḷi 647|style=reference}}
 

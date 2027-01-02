@@ -1,7 +1,7 @@
 ---
 word: kāmupādāna
 meaning: 欲取
-summary: 欲取（kāmupādāna）是四取（[[upādāna]]）的第一种，另三种是[[diṭṭhupādāna]]、[[sīlabbatupādāna]]、[[attavādupādāna]]。[[dhammasaṅgaṇīpāḷi]]定义为“对诸欲的欲欲、欲贪、欲喜、欲爱……”，注释书概括为“爱的坚固”，即由前爱作亲依止缘而变得坚固的后爱；“取”指牢固的执取。它与八种贪俱心相应，范围最广、最为显著，所以在四取中最先说。其余三取由入流道断除，欲取则要到阿拉汉道才断尽。
+summary: 欲取（kāmupādāna）是四[[upādāna]]的第一种，另三种是[[diṭṭhupādāna]]、[[sīlabbatupādāna]]、[[attavādupādāna]]。[[dhammasaṅgaṇīpāḷi]]定义为“对诸欲的欲欲、欲贪、欲喜、欲爱……”，注释书概括为“爱的坚固”，即由前爱作亲依止缘而变得坚固的后爱；“取”指牢固的执取。它与八种贪俱心相应，范围最广、最为显著，所以在四取中最先说。其余三取由入流道断除，欲取则要到阿拉汉道才断尽。
 quality: draft
 content_type: markdown-e2
 ---

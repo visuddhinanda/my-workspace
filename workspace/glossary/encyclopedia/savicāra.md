@@ -1,12 +1,12 @@
 ---
 word: savicāra
 meaning: 有伺
-summary: 有伺（savicāra）意为“与伺（[[vicāra]]）俱的”，用来形容心、心所、禅那与定。最常见的是初禅定型句“有寻、有伺、离生喜乐”（savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ），注释书说初禅与寻、伺俱转，如树与花、果俱，所以称为有寻有伺。论母中它是“有寻有伺”三法的成分，又单独构成“有伺、无伺”二法：《法集论》说有伺法是在有伺地的欲界、色界与出世间心中，除伺本身之外的与之相应的四蕴，即欲界善与不善心、大部分欲界异熟与唯作心，以及初禅、二禅（五法）。经中佛陀说曾修有寻有伺、无寻唯伺、无寻无伺三种定。
+summary: 有伺（savicāra）意为“与[[vicāra]]俱的”，用来形容心、心所、禅那与定。最常见的是初禅定型句“有寻、有伺、离生喜乐”（savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ），注释书说初禅与寻、伺俱转，如树与花、果俱，所以称为有寻有伺。论母中它是“有寻有伺”三法的成分，又单独构成“有伺、无伺”二法：《法集论》说有伺法是在有伺地的欲界、色界与出世间心中，除伺本身之外的与之相应的四蕴，即欲界善与不善心、大部分欲界异熟与唯作心，以及初禅、二禅（五法）。经中佛陀说曾修有寻有伺、无寻唯伺、无寻无伺三种定。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有伺（savicāra）是“与伺（[[vicāra]]）俱的”。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*sampayogavasena vattamānena saha vitakkena savitakkā. Saha vicārena savicārā. Savitakkā ca te savicārā cāti savitakkasavicārā*”（与以相应的方式转起的寻同在的，是有寻；与伺同在的，是有伺；既有寻又有伺的，是有寻有伺）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}
+有伺（savicāra）是“与[[vicāra]]俱的”。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*sampayogavasena vattamānena saha vitakkena savitakkā. Saha vicārena savicārā. Savitakkā ca te savicārā cāti savitakkasavicārā*”（与以相应的方式转起的寻同在的，是有寻；与伺同在的，是有伺；既有寻又有伺的，是有寻有伺）。{{para|id=96-856|title=dhammasaṅgaṇī-aṭṭhakathā 856|style=reference}}
 
 {{toc}}
 

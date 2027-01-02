@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正业（sammākammanta）是八圣道（[[ariyamagga]]）的第四支，指远离三种身恶行（[[kāyaduccarita]]）。{{para|id=94-1463|title=dīghanikāyapāḷi 1463|style=reference}}{{para|id=74-761|title=vibhaṅgapāḷi 761|style=reference}}注释书把它归为离（[[virati]]）的一种。{{para|id=23-489|title=paramatthadīpanī 489|style=reference}}
+正业（sammākammanta）是八[[ariyamagga]]的第四支，指远离三种[[kāyaduccarita]]。{{para|id=94-1463|title=dīghanikāyapāḷi 1463|style=reference}}{{para|id=74-761|title=vibhaṅgapāḷi 761|style=reference}}注释书把它归为[[virati]]的一种。{{para|id=23-489|title=paramatthadīpanī 489|style=reference}}
 
 {{toc}}
 
@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ## 经中的界定
 
-[[dīghanikāyapāḷi]]《大念处经》（Mahāsatipaṭṭhānasutta）的道谛释说：“*Katamo ca, bhikkhave, sammākammanto? Pāṇātipātā veramaṇī adinnādānā veramaṇī kāmesumicchācārā veramaṇī, ayaṃ vuccati, bhikkhave, sammākammanto*”（诸比库，什么是正业？离杀生（[[pāṇātipāta]]）、离偷盗（[[adinnādāna]]）、离欲邪行（[[kāmesumicchācāra]]），诸比库，这称为正业）。{{para|id=94-1463|title=dīghanikāyapāḷi 1463|style=reference}}[[majjhimanikāyapāḷi]]《谛分别经》（Saccavibhaṅgasutta）{{para|id=166-1195|title=majjhimanikāyapāḷi 1195|style=reference}}与[[vibhaṅgapāḷi]]《谛分别》{{para|id=74-745|title=vibhaṅgapāḷi 745|style=reference}}所说全同。
+[[dīghanikāyapāḷi]]《大念处经》（Mahāsatipaṭṭhānasutta）的道谛释说：“*Katamo ca, bhikkhave, sammākammanto? Pāṇātipātā veramaṇī adinnādānā veramaṇī kāmesumicchācārā veramaṇī, ayaṃ vuccati, bhikkhave, sammākammanto*”（诸比库，什么是正业？离[[pāṇātipāta]]、离[[adinnādāna]]、离[[kāmesumicchācāra]]，诸比库，这称为正业）。{{para|id=94-1463|title=dīghanikāyapāḷi 1463|style=reference}}[[majjhimanikāyapāḷi]]《谛分别经》（Saccavibhaṅgasutta）{{para|id=166-1195|title=majjhimanikāyapāḷi 1195|style=reference}}与[[vibhaṅgapāḷi]]《谛分别》{{para|id=74-745|title=vibhaṅgapāḷi 745|style=reference}}所说全同。
 
 [[saṃyuttanikāyapāḷi]]《分别经》（Vibhaṅgasutta）的第三项不作离欲邪行，而作离非梵行：“*Yā kho, bhikkhave, pāṇātipātā veramaṇī, adinnādānā veramaṇī, abrahmacariyā veramaṇī – ayaṃ vuccati, bhikkhave, sammākammanto*”（诸比库，离杀生、离偷盗、离非梵行——诸比库，这称为正业）。{{para|id=171-53|title=saṃyuttanikāyapāḷi 53|style=reference}}
 

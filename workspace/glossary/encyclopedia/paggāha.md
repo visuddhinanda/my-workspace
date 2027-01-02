@@ -1,12 +1,12 @@
 ---
 word: paggāha
 meaning: 策励
-summary: 策励（paggāha）是精进（[[vīriya]]）的异名，意为“策举、扶起〔心〕”。《法集论》以精进的同义词串界定它：“凡在那时心所的发勤、奋起……精进、精进根、精进力、正精进，这在那时是策励”，并在多种善心、不善心的心所列举中，把它与止（[[samatha]]）、不散乱（[[avikkhepa]]）相连；只有在与疑相应的心中，不列止与不散乱而仍列策励。经中“策励与不散乱”是一对法，义注说策励就是精进，不散乱就是心一境性；“策励相”则与“止相”相对。语法书区分 paggaha（钵）与 paggāha（精进）。
+summary: 策励（paggāha）是[[vīriya]]的异名，意为“策举、扶起〔心〕”。《法集论》以精进的同义词串界定它：“凡在那时心所的发勤、奋起……精进、精进根、精进力、正精进，这在那时是策励”，并在多种善心、不善心的心所列举中，把它与[[samatha]]、[[avikkhepa]]相连；只有在与疑相应的心中，不列止与不散乱而仍列策励。经中“策励与不散乱”是一对法，义注说策励就是精进，不散乱就是心一境性；“策励相”则与“止相”相对。语法书区分 paggaha（钵）与 paggāha（精进）。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-策励（paggāha）是精进（[[vīriya]]）的异名。《法集论》界定：“*Katamo tasmiṃ samaye paggāho hoti? Yo tasmiṃ samaye cetasiko vīriyārambho nikkamo parakkamo uyyāmo vāyāmo ussāho ussoḷhī thāmo dhiti asithilaparakkamatā anikkhittachandatā anikkhittadhuratā dhurasampaggāho vīriyaṃ vīriyindriyaṃ vīriyabalaṃ sammāvāyāmo – ayaṃ tasmiṃ samaye paggāho hoti*”（什么是在那时的策励？凡在那时心所的发勤、奋起、勇猛、努力、精勤、勤奋、热忱、坚强、坚持、不松懈的勇猛、不舍弃的意欲、不放下的担当、担当的策持、精进、精进根、精进力、正精进——这在那时是策励）。{{para|id=73-446|title=dhammasaṅgaṇīpāḷi 446|style=reference}}
+策励（paggāha）是[[vīriya]]的异名。《法集论》界定：“*Katamo tasmiṃ samaye paggāho hoti? Yo tasmiṃ samaye cetasiko vīriyārambho nikkamo parakkamo uyyāmo vāyāmo ussāho ussoḷhī thāmo dhiti asithilaparakkamatā anikkhittachandatā anikkhittadhuratā dhurasampaggāho vīriyaṃ vīriyindriyaṃ vīriyabalaṃ sammāvāyāmo – ayaṃ tasmiṃ samaye paggāho hoti*”（什么是在那时的策励？凡在那时心所的发勤、奋起、勇猛、努力、精勤、勤奋、热忱、坚强、坚持、不松懈的勇猛、不舍弃的意欲、不放下的担当、担当的策持、精进、精进根、精进力、正精进——这在那时是策励）。{{para|id=73-446|title=dhammasaṅgaṇīpāḷi 446|style=reference}}
 
 {{toc}}
 
@@ -40,7 +40,7 @@ paggāha 来自动词 paggaṇhāti（策举、扶持）。义注据此解释。
 
 ## 观的染污
 
-策励若偏，会成为观的染污（[[vipassanūpakkilesa]]）之一。《无碍解道》的偈说：“*Adhimokkhe ca paggāhe, upaṭṭhāne ca kampati*”（于胜解、于策励、于现起而动摇）。{{para|id=151-1408|title=paṭisambhidāmaggapāḷi 1408|style=reference}}《清净道论》在观的染污一节引此偈。{{para|id=65-1638|title=visuddhimagga 1638|style=reference}}
+策励若偏，会成为[[vipassanūpakkilesa]]之一。《无碍解道》的偈说：“*Adhimokkhe ca paggāhe, upaṭṭhāne ca kampati*”（于胜解、于策励、于现起而动摇）。{{para|id=151-1408|title=paṭisambhidāmaggapāḷi 1408|style=reference}}《清净道论》在观的染污一节引此偈。{{para|id=65-1638|title=visuddhimagga 1638|style=reference}}
 
 {{ref}}
 

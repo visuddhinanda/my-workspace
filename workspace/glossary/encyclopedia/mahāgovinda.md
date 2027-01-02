@@ -1,18 +1,18 @@
 ---
 word: mahāgovinda
 meaning: 大果文达
-summary: 大果文达（mahāgovinda）是《长部·大典尊经》所载古代的婆罗门，本名护光（[[jotipāla]]），迪萨帕帝王（[[disampati]]）的国师果文达（[[govinda]]）之子。父亲去世后，他受灌顶继任国师之位，人们因他远胜其父而称他“大果文达”。他使雷努王（[[reṇu]]）与六位刹帝利和合，把大地平分为七国，担任七王的国师。后来他雨季四个月独居修悲禅，得见常童子梵天（[[sanaṅkumāra]]），听其教导后出家，七王、七位大富婆罗门、七百位学生与四十位妻子随之出家；他修四梵住，为弟子开示生于梵天界之道。经末佛陀说：“那时我就是大果文达婆罗门”，但那梵行只导向梵天界，不导向涅槃。复注明言他是国师而非国王，另记有人以为他是古代的摩揭陀国王。《所行藏》把他列为菩萨的所行之一。
+summary: 大果文达（mahāgovinda）是《长部·大典尊经》所载古代的婆罗门，本名[[jotipāla]]，[[disampati]]的国师[[govinda]]之子。父亲去世后，他受灌顶继任国师之位，人们因他远胜其父而称他“大果文达”。他使[[reṇu]]与六位刹帝利和合，把大地平分为七国，担任七王的国师。后来他雨季四个月独居修悲禅，得见[[sanaṅkumāra]]，听其教导后出家，七王、七位大富婆罗门、七百位学生与四十位妻子随之出家；他修四梵住，为弟子开示生于梵天界之道。经末佛陀说：“那时我就是大果文达婆罗门”，但那梵行只导向梵天界，不导向涅槃。复注明言他是国师而非国王，另记有人以为他是古代的摩揭陀国王。《所行藏》把他列为菩萨的所行之一。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大果文达（mahāgovinda）是《长部·大典尊经》（[[mahāgovindasutta]]）所载古代的婆罗门国师，即佛陀的前身。经末，五髻（[[pañcasikha]]）问佛陀：“*Sarati taṃ bhagavā*”（世尊记得那件事吗？）佛陀答：“*Sarāmahaṃ, pañcasikha. Ahaṃ tena samayena mahāgovindo brāhmaṇo ahosiṃ*”（五髻，我记得。那时我就是大果文达婆罗门）。{{para|id=94-960|title=dīghanikāyapāḷi 960|style=reference}}
+大果文达（mahāgovinda）是《长部·大典尊经》（[[mahāgovindasutta]]）所载古代的婆罗门国师，即佛陀的前身。经末，[[pañcasikha]]问佛陀：“*Sarati taṃ bhagavā*”（世尊记得那件事吗？）佛陀答：“*Sarāmahaṃ, pañcasikha. Ahaṃ tena samayena mahāgovindo brāhmaṇo ahosiṃ*”（五髻，我记得。那时我就是大果文达婆罗门）。{{para|id=94-960|title=dīghanikāyapāḷi 960|style=reference}}
 
 {{toc}}
 
 ## 名称
 
-他本名护光（[[jotipāla]]），“大果文达”是人们给他的称号。经中说，他继任父亲的国师之位后，凡父亲所教导、所筹办的事他都做，父亲没有做到的他也做到，于是“*Tamenaṃ manussā evamāhaṃsu – ‘govindo vata, bho, brāhmaṇo, mahāgovindo vata, bho, brāhmaṇo’*”（人们就这样称他：“诸位，真是果文达婆罗门！真是大果文达婆罗门！”）。{{para|id=94-864|title=dīghanikāyapāḷi 864|style=reference}}《吉祥悦意（长部义注）》解释：“*govindo vata, bho, brāhmaṇo ahosi etassa pitā; ayaṃ pana mahāgovindo vata, bho, brāhmaṇo*”（他的父亲是果文达婆罗门，而这位是大果文达婆罗门）。{{para|id=104-1023|title=sumaṅgalavilāsinī 1023|style=reference}}
+他本名[[jotipāla]]，“大果文达”是人们给他的称号。经中说，他继任父亲的国师之位后，凡父亲所教导、所筹办的事他都做，父亲没有做到的他也做到，于是“*Tamenaṃ manussā evamāhaṃsu – ‘govindo vata, bho, brāhmaṇo, mahāgovindo vata, bho, brāhmaṇo’*”（人们就这样称他：“诸位，真是果文达婆罗门！真是大果文达婆罗门！”）。{{para|id=94-864|title=dīghanikāyapāḷi 864|style=reference}}《吉祥悦意（长部义注）》解释：“*govindo vata, bho, brāhmaṇo ahosi etassa pitā; ayaṃ pana mahāgovindo vata, bho, brāhmaṇo*”（他的父亲是果文达婆罗门，而这位是大果文达婆罗门）。{{para|id=104-1023|title=sumaṅgalavilāsinī 1023|style=reference}}
 
 复注解释“果文达”的词义。《增支部六集复注》说：“*Gavaṃ paññañca vindati paṭilabhatīti govindo, mahanto govindoti mahāgovindo. Goti hi paññāyetaṃ adhivacanaṃ*”（获得 go 即智慧，所以是果文达；伟大的果文达，所以是大果文达。go 是智慧的同义词），并说他依家族世袭的职位而受“果文达灌顶”，所以说“依职位称大果文达”。{{para|id=183-655|title=chakkanipāta-ṭīkā 655|style=reference}}《长部大品复注》作：“*Bhavābhavaṃ, paññañca vindi paṭilabhīti govindo, mahanto govindo mahāgovindo*”（获得增长与智慧，所以是果文达；伟大的果文达，所以是大果文达）。{{para|id=186-894|title=līnatthappakāsanā 894|style=reference}}
 
@@ -70,7 +70,7 @@ content_type: markdown-e2
 
 ### 关于王舍城的名称
 
-注释书解释王舍城（[[rājagaha]]）的名称时说，它曾为曼达都王、大果文达等所据有。复注说明，大果文达是国师，他所据有的城也就是国王所据有的：“*Rājapurohitena pariggahitampi rājapariggahitamevāti*”（为王的国师所据有，也就是为王所据有——所以提到大果文达）。{{para|id=210-457|title=vimativinodanī-ṭīkā 457|style=reference}}《善妙义复注（Sādhuvilāsinī）》明言：“*Nanu mahāvagge mahāgovindasutte āgato esa purohito eva, na rājā*”（大品《大典尊经》中所说的这位不正是国师而非国王吗？），并说那城是由名为雷努的摩揭陀国王据有的。{{para|id=189-7|title=sādhuvilāsinī 7|style=reference}}
+注释书解释[[rājagaha]]的名称时说，它曾为曼达都王、大果文达等所据有。复注说明，大果文达是国师，他所据有的城也就是国王所据有的：“*Rājapurohitena pariggahitampi rājapariggahitamevāti*”（为王的国师所据有，也就是为王所据有——所以提到大果文达）。{{para|id=210-457|title=vimativinodanī-ṭīkā 457|style=reference}}《善妙义复注（Sādhuvilāsinī）》明言：“*Nanu mahāvagge mahāgovindasutte āgato esa purohito eva, na rājā*”（大品《大典尊经》中所说的这位不正是国师而非国王吗？），并说那城是由名为雷努的摩揭陀国王据有的。{{para|id=189-7|title=sādhuvilāsinī 7|style=reference}}
 
 另一说法见于复注：“*Mahāgovindoti purātano eko magadharājāti keci*”（有人说，大果文达是一位古代的摩揭陀国王）{{para|id=192-1643|title=līnatthappakāsanā 1643|style=reference}}；《长部戒蕴品复注》作“*Mahāgovindoti mahānubhāvo eko purātano rājāti keci*”（有人说，大果文达是一位有大威力的古代国王）{{para|id=185-652|title=līnatthappakāsanā 652|style=reference}}，《精义明灯》所载相同。{{para|id=205-417|title=sāratthadīpanī-ṭīkā 417|style=reference}}这些复注都以“有人说”（keci）引述此说，并以国师说为主。{{para|id=192-1643|title=līnatthappakāsanā 1643|style=reference}}{{para|id=205-417|title=sāratthadīpanī-ṭīkā 417|style=reference}}
 

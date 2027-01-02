@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-沙盖德（sāketa）是寇瑟拉国（[[kosala]]）的城市，与沙瓦提（[[sāvatthi]]）相近；佛陀常住城郊的安阇那林（[[añjanavana]]）。
+沙盖德（sāketa）是[[kosala]]的城市，与[[sāvatthi]]相近；佛陀常住城郊的[[añjanavana]]。
 
 {{toc}}
 
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 《本生义注》说：“*Atīte kosalaraṭṭhe sākete kosalarāje rajjaṃ kārente*”（过去，寇瑟拉王在寇瑟拉国的沙盖德治国时）。{{para|id=112-2432|title=jātaka-aṭṭhakathā 2432|style=reference}}《清净道论》说佛陀应小善贤之请，“*sāvatthito sattayojanabbhantaraṃ sāketaṃ gacchanto*”（从沙瓦提去往七由旬以内的沙盖德）。{{para|id=65-87|title=visuddhimagga 87|style=reference}}律藏《卡提那犍度》中，在沙盖德安居的比库们说：“*āsanneva no bhagavā viharati ito chasu yojanesu*”（世尊就住在离这里六由旬的近处）。{{para|id=215-1813|title=vinayapitaka 1813|style=reference}}
 
-两城之间有门楼地（[[toraṇavatthu]]）。《相应部·凯玛经》记载，凯玛长老尼游行到“*antarā ca sāvatthiṃ antarā ca sāketaṃ toraṇavatthusmiṃ*”（沙瓦提与沙盖德之间的门楼地）住下，巴谢那地王从沙盖德往沙瓦提途中在此过夜，向她请问。{{para|id=170-1930|title=saṃyuttanikāyapāḷi 1930|style=reference}}《结集问答》也记此经说于门楼地。{{para|id=41-1096|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1096|style=reference}}
+两城之间有[[toraṇavatthu]]。《相应部·凯玛经》记载，凯玛长老尼游行到“*antarā ca sāvatthiṃ antarā ca sāketaṃ toraṇavatthusmiṃ*”（沙瓦提与沙盖德之间的门楼地）住下，巴谢那地王从沙盖德往沙瓦提途中在此过夜，向她请问。{{para|id=170-1930|title=saṃyuttanikāyapāḷi 1930|style=reference}}《结集问答》也记此经说于门楼地。{{para|id=41-1096|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 1096|style=reference}}
 
 ### 大城之一
 

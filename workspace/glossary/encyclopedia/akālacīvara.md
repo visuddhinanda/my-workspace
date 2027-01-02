@@ -1,14 +1,14 @@
 ---
 word: akālacīvara
 meaning: 非时衣
-summary: 非时衣（akālacīvara）是在衣时（[[cīvarakāla]]）以外所得的衣，以及即使在衣时内、但施主指定给予的衣。律藏界定：未铺卡提那时，在〔衣时以外的〕十一个月所得的；已铺卡提那时，在〔衣时以外的〕七个月所得的；以及在衣时内指定给予的，都名为非时衣。比库的尼萨耆巴吉帝亚第三条规定：卡提那已出后得到非时衣，若衣料不足而有望补足，最多可保存一个月，超过即犯尼萨耆巴吉帝亚。比库尼另有一条：把非时衣当作时衣受持并分配，犯尼萨耆巴吉帝亚，起因是偷兰难陀比库尼。注释书又说明库房中的非时衣如何分给沙马内拉，以及为施非时衣而中途出卡提那等事。
+summary: 非时衣（akālacīvara）是在[[cīvarakāla]]以外所得的衣，以及即使在衣时内、但施主指定给予的衣。律藏界定：未铺卡提那时，在〔衣时以外的〕十一个月所得的；已铺卡提那时，在〔衣时以外的〕七个月所得的；以及在衣时内指定给予的，都名为非时衣。比库的尼萨耆巴吉帝亚第三条规定：卡提那已出后得到非时衣，若衣料不足而有望补足，最多可保存一个月，超过即犯尼萨耆巴吉帝亚。比库尼另有一条：把非时衣当作时衣受持并分配，犯尼萨耆巴吉帝亚，起因是偷兰难陀比库尼。注释书又说明库房中的非时衣如何分给沙马内拉，以及为施非时衣而中途出卡提那等事。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-非时衣（akālacīvara）是在衣时（[[cīvarakāla]]）之外所得的衣，与[[kālacīvara]]相对。律藏的界定是：“*Akālacīvaraṃ nāma anatthate kathine ekādasamāse uppannaṃ , atthate kathine sattamāse uppannaṃ , kālepi ādissa dinnaṃ , etaṃ akālacīvaraṃ nāma*”（非时衣，是未铺卡提那时在十一个月中所得的，已铺卡提那时在七个月中所得的，以及即使在〔衣〕时也指定而给予的，这名为非时衣）。{{para|id=213-1981|title=vinayapitaka 1981|style=reference}}
+非时衣（akālacīvara）是在[[cīvarakāla]]之外所得的衣，与[[kālacīvara]]相对。律藏的界定是：“*Akālacīvaraṃ nāma anatthate kathine ekādasamāse uppannaṃ , atthate kathine sattamāse uppannaṃ , kālepi ādissa dinnaṃ , etaṃ akālacīvaraṃ nāma*”（非时衣，是未铺卡提那时在十一个月中所得的，已铺卡提那时在七个月中所得的，以及即使在〔衣〕时也指定而给予的，这名为非时衣）。{{para|id=213-1981|title=vinayapitaka 1981|style=reference}}
 
 {{toc}}
 

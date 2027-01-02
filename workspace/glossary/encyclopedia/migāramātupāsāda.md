@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-鹿母殿堂（migāramātupāsāda）是[[visākhā]]所建的殿堂，位于[[sāvatthi]]东面的东园（[[pubbārāma]]）。《破斥犹疑》说：“*Migāramātupāsādoti visākhāya pāsādo*”（鹿母殿堂，即维沙卡的殿堂）。{{para|id=130-2084|title=papañcasūdanī 2084|style=reference}}经文多以“*sāvatthiyaṃ viharati pubbārāme migāramātupāsāde*”（住在沙瓦提东园鹿母殿堂）标示说法处。{{para|id=166-532|title=majjhimanikāyapāḷi 532|style=reference}}
+鹿母殿堂（migāramātupāsāda）是[[visākhā]]所建的殿堂，位于[[sāvatthi]]东面的[[pubbārāma]]。《破斥犹疑》说：“*Migāramātupāsādoti visākhāya pāsādo*”（鹿母殿堂，即维沙卡的殿堂）。{{para|id=130-2084|title=papañcasūdanī 2084|style=reference}}经文多以“*sāvatthiyaṃ viharati pubbārāme migāramātupāsāde*”（住在沙瓦提东园鹿母殿堂）标示说法处。{{para|id=166-532|title=majjhimanikāyapāḷi 532|style=reference}}
 
 {{toc}}
 

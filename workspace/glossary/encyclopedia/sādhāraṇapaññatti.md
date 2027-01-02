@@ -1,7 +1,7 @@
 ---
 word: sādhāraṇapaññatti
 meaning: 共通制定
-summary: 共通制定（sādhāraṇapaññatti）是律学“九种制定”之一，指比库与比库尼共同适用的学处；只为比库或只为比库尼制定的，称为[[asādhāraṇapaññatti]]。义注说共通制定与两方制定（[[ubhatopaññatti]]）只是用词不同，意义没有差别。《附随》的《十六大章》逐条以“共通制定还是非共通制定”发问；《度疑》解说比库巴帝摩卡时，在每条学处的“制定之法”中注明它是否共通制定，而到比库尼特有的学处则说全是非共通制定，不再逐条标注。复注说世尊在比库尼分别中也完整解说了共通学处，但结集者在那里只详述了非共通制定。
+summary: 共通制定（sādhāraṇapaññatti）是律学“九种制定”之一，指比库与比库尼共同适用的学处；只为比库或只为比库尼制定的，称为[[asādhāraṇapaññatti]]。义注说共通制定与[[ubhatopaññatti]]只是用词不同，意义没有差别。《附随》的《十六大章》逐条以“共通制定还是非共通制定”发问；《度疑》解说比库巴帝摩卡时，在每条学处的“制定之法”中注明它是否共通制定，而到比库尼特有的学处则说全是非共通制定，不再逐条标注。复注说世尊在比库尼分别中也完整解说了共通学处，但结集者在那里只详述了非共通制定。
 quality: draft
 content_type: markdown-e2
 ---
@@ -44,7 +44,7 @@ sādhāraṇapaññatti 由 sādhāraṇa（共通的）与 paññatti（[[pañ�
 
 《附随》的《十六大章》（Soḷasamahāvāra）在《何处制定章》（Katthapaññattivāra）中，对每一条学处都问：“*Sādhāraṇapaññatti , asādhāraṇapaññatti ?*”（是共通制定，还是非共通制定？）{{para|id=217-8|title=vinayapitaka 8|style=reference}}{{para|id=217-51|title=vinayapitaka 51|style=reference}}{{para|id=217-104|title=vinayapitaka 104|style=reference}}，比库尼部分也同样发问。{{para|id=217-830|title=vinayapitaka 830|style=reference}}
 
-对第一巴拉基咖，答以共通制定、两方制定：“*Sādhāraṇapaññatti , asādhāraṇapaññattīti ? Sādhāraṇapaññatti . Ekatopaññatti , ubhatopaññattīti ? Ubhatopaññatti*”（是共通制定还是非共通制定？共通制定。是单方制定还是两方制定？两方制定）。{{para|id=217-9|title=vinayapitaka 9|style=reference}}{{para|id=217-747|title=vinayapitaka 747|style=reference}}对因赛亚萨格（[[seyyasaka]]）而制定的第一桑咖地谢沙，则答：“*Sādhāraṇapaññatti , asādhāraṇapaññattīti ? Asādhāraṇapaññatti . Ekatopaññatti , ubhatopaññattīti ? Ekatopaññatti*”（非共通制定，单方制定）{{para|id=217-52|title=vinayapitaka 52|style=reference}}{{para|id=217-758|title=vinayapitaka 758|style=reference}}；因[[udāyī]]而制定的第一、第二不定法，也是非共通制定、单方制定。{{para|id=217-105|title=vinayapitaka 105|style=reference}}{{para|id=217-138|title=vinayapitaka 138|style=reference}}
+对第一巴拉基咖，答以共通制定、两方制定：“*Sādhāraṇapaññatti , asādhāraṇapaññattīti ? Sādhāraṇapaññatti . Ekatopaññatti , ubhatopaññattīti ? Ubhatopaññatti*”（是共通制定还是非共通制定？共通制定。是单方制定还是两方制定？两方制定）。{{para|id=217-9|title=vinayapitaka 9|style=reference}}{{para|id=217-747|title=vinayapitaka 747|style=reference}}对因[[seyyasaka]]而制定的第一桑咖地谢沙，则答：“*Sādhāraṇapaññatti , asādhāraṇapaññattīti ? Asādhāraṇapaññatti . Ekatopaññatti , ubhatopaññattīti ? Ekatopaññatti*”（非共通制定，单方制定）{{para|id=217-52|title=vinayapitaka 52|style=reference}}{{para|id=217-758|title=vinayapitaka 758|style=reference}}；因[[udāyī]]而制定的第一、第二不定法，也是非共通制定、单方制定。{{para|id=217-105|title=vinayapitaka 105|style=reference}}{{para|id=217-138|title=vinayapitaka 138|style=reference}}
 
 比库尼方面，因孙达利难达（Sundarīnandā）而制定的第五巴拉基咖{{para|id=217-831|title=vinayapitaka 831|style=reference}}{{para|id=217-1255|title=vinayapitaka 1255|style=reference}}、因朱拉难达（Thullanandā）而制定的“诉讼”桑咖地谢沙{{para|id=217-874|title=vinayapitaka 874|style=reference}}{{para|id=217-1266|title=vinayapitaka 1266|style=reference}}，都答以“*Asādhāraṇapaññatti*”（非共通制定）。
 

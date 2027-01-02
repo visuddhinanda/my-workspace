@@ -1,12 +1,12 @@
 ---
 word: āsavasampayutta
 meaning: 与漏相应
-summary: 与漏相应（āsavasampayutta）是阿毗达摩论母“漏组”（Āsavagocchaka）中“与漏相应、与漏不相应（[[āsavavippayutta]]）”二法的前一项，指与[[āsava]]相应俱起的法。[[dhammasaṅgaṇīpāḷi]]以与诸漏相应的受、想、行、识四蕴界定它，按心来说是除去忧俱、疑俱、掉举俱心中的痴以外的其余不善。漏组又把它与“漏”交叉，分出“是漏且与漏相应”与“与漏相应而非漏”两类。[[vibhaṅgapāḷi]]据此判定五蕴、十二处、十八界、四谛中哪些与漏相应；《发趣论》则以“与漏相应”二法为题展开诸缘。
+summary: 与漏相应（āsavasampayutta）是阿毗达摩论母“漏组”（Āsavagocchaka）中“与漏相应、[[āsavavippayutta]]”二法的前一项，指与[[āsava]]相应俱起的法。[[dhammasaṅgaṇīpāḷi]]以与诸漏相应的受、想、行、识四蕴界定它，按心来说是除去忧俱、疑俱、掉举俱心中的痴以外的其余不善。漏组又把它与“漏”交叉，分出“是漏且与漏相应”与“与漏相应而非漏”两类。[[vibhaṅgapāḷi]]据此判定五蕴、十二处、十八界、四谛中哪些与漏相应；《发趣论》则以“与漏相应”二法为题展开诸缘。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-与漏相应（āsavasampayutta）意为“与诸漏（[[āsava]]）相应”，是阿毗达摩论母“漏组”（Āsavagocchaka）所列的分类之一，与“与漏不相应”（[[āsavavippayutta]]）相对。它只涉及心与心所，范围限于不善心；色与涅槃以及善、无记心都属于与漏不相应。
+与漏相应（āsavasampayutta）意为“与诸[[āsava]]相应”，是阿毗达摩论母“漏组”（Āsavagocchaka）所列的分类之一，与“与漏不相应”（[[āsavavippayutta]]）相对。它只涉及心与心所，范围限于不善心；色与涅槃以及善、无记心都属于与漏不相应。
 
 {{toc}}
 

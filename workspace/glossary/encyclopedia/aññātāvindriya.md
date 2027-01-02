@@ -1,12 +1,14 @@
 ---
 word: aññātāvindriya
 meaning: 具知根
-summary: 具知根（aññātāvindriya）是二十二根（[[indriya]]）中最后一根，与未知当知根（[[anaññātaññassāmītindriya]]）、已知根（[[aññindriya]]）合称三种出世间根。经中只列其名；[[dhammasaṅgaṇīpāḷi]]在第四果的心中，把它界定为对“已了知之法”的了知、即[[paññā]]；注释书解释为对四谛已完成了知之作用的[[khīṇāsava]]之根，即阿拉汉果智的名称。《无碍解道》说阿拉汉果刹那有八根环绕此根；《双论》以“现证”论其所对的人。
+summary: 具知根（aññātāvindriya）是二十二[[indriya]]中最后一根，与[[anaññātaññassāmītindriya]]、[[aññindriya]]合称三种出世间根。经中只列其名；[[dhammasaṅgaṇīpāḷi]]在第四果的心中，把它界定为对“已了知之法”的了知、即[[paññā]]；注释书解释为对四谛已完成了知之作用的[[khīṇāsava]]之根，即阿拉汉果智的名称。《无碍解道》说阿拉汉果刹那有八根环绕此根；《双论》以“现证”论其所对的人。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-具知根（aññātāvindriya，或译“已知者根”）是二十二根中的第二十二根，指阿拉汉果心中的慧。它与未知当知根（[[anaññātaññassāmītindriya]]）、已知根（[[aññindriya]]）合为三种出世间根，分别对应初道、中间六位、阿拉汉果。
+具知根（aññātāvindriya，或译“已知者根”）是二十二根中的第二十二根，指阿拉汉果心中的慧。它与[[anaññātaññassāmītindriya]]、[[aññindriya]]合为三种出世间根，分别对应初道、中间六位、阿拉汉果。
 
 {{toc}}
 

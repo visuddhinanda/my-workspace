@@ -1,12 +1,12 @@
 ---
 word: satindriya
 meaning: 念根
-summary: 念根（satindriya）是五根（信、精进、念、定、慧）中的第三根，也是二十二根（[[indriya]]）之一，即念（[[sati]]）在“现起、不忘失”上起主宰作用的状态。经说念根应在四念处中见到，圣弟子具足念、能忆念久远所作所说；论说它与念力、正念为同一法。注释书说念根以现起为特相，能制伏失念，并以“守库官”譬喻其作用。
+summary: 念根（satindriya）是五根（信、精进、念、定、慧）中的第三根，也是二十二[[indriya]]之一，即[[sati]]在“现起、不忘失”上起主宰作用的状态。经说念根应在四念处中见到，圣弟子具足念、能忆念久远所作所说；论说它与念力、正念为同一法。注释书说念根以现起为特相，能制伏失念，并以“守库官”譬喻其作用。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-念根（satindriya）是念（[[sati]]）作为根的名称。它在五根中居中，与信根（[[saddhindriya]]）、精进根、定根（[[samādhindriya]]）、慧根（[[paññindriya]]）并列；同一个念，作为根叫念根，作为力叫念力（[[satibala]]），作为道支叫正念（[[sammāsati]]）。
+念根（satindriya）是[[sati]]作为根的名称。它在五根中居中，与[[saddhindriya]]、精进根、[[samādhindriya]]、[[paññindriya]]并列；同一个念，作为根叫念根，作为力叫[[satibala]]，作为道支叫[[sammāsati]]。
 
 {{toc}}
 

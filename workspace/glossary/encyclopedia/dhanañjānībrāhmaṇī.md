@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-婆罗门女檀那阇尼（dhanañjānī brāhmaṇī）是一位巴拉德瓦加族婆罗门之妻。《相应部·檀那阇尼经》（Dhanañjānīsutta）说：“*aññatarassa bhāradvājagottassa brāhmaṇassa dhanañjānī nāma brāhmaṇī abhippasannā hoti buddhe ca dhamme ca saṅghe ca*”（某巴拉德瓦加族婆罗门的妻子、名为檀那阇尼的婆罗门女，对佛、法、僧有净信）。{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}这一称呼与[[rājagaha]]的婆罗门檀那阇尼（[[dhanañjāni]]）不同，参见[[dhanañjāni]]。
+婆罗门女檀那阇尼（dhanañjānī brāhmaṇī）是一位巴拉德瓦加族婆罗门之妻。《相应部·檀那阇尼经》（Dhanañjānīsutta）说：“*aññatarassa bhāradvājagottassa brāhmaṇassa dhanañjānī nāma brāhmaṇī abhippasannā hoti buddhe ca dhamme ca saṅghe ca*”（某巴拉德瓦加族婆罗门的妻子、名为檀那阇尼的婆罗门女，对佛、法、僧有净信）。{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}这一称呼与[[rājagaha]]的婆罗门[[dhanañjāni]]不同，参见[[dhanañjāni]]。
 
 {{toc}}
 
@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ### 失足称念
 
-《相应部·檀那阇尼经》记载，佛陀住在王舍城竹林喂松鼠处（[[kalandakanivāpa]]）时，“*Atha kho dhanañjānī brāhmaṇī bhāradvājagottassa brāhmaṇassa bhattaṃ upasaṃharantī upakkhalitvā tikkhattuṃ udānaṃ udānesi*”（婆罗门女檀那阇尼给巴拉德瓦加族婆罗门端饭时失足，三次说出感叹语）{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}：“*Namo tassa bhagavato arahato sammāsambuddhassa*”（礼敬那位世尊、阿拉汉、正自觉者）。{{para|id=167-2371|title=saṃyuttanikāyapāḷi 2371|style=reference}}{{para|id=167-2372|title=saṃyuttanikāyapāḷi 2372|style=reference}}{{para|id=167-2373|title=saṃyuttanikāyapāḷi 2373|style=reference}}
+《相应部·檀那阇尼经》记载，佛陀住在王舍城竹林[[kalandakanivāpa]]时，“*Atha kho dhanañjānī brāhmaṇī bhāradvājagottassa brāhmaṇassa bhattaṃ upasaṃharantī upakkhalitvā tikkhattuṃ udānaṃ udānesi*”（婆罗门女檀那阇尼给巴拉德瓦加族婆罗门端饭时失足，三次说出感叹语）{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}：“*Namo tassa bhagavato arahato sammāsambuddhassa*”（礼敬那位世尊、阿拉汉、正自觉者）。{{para|id=167-2371|title=saṃyuttanikāyapāḷi 2371|style=reference}}{{para|id=167-2372|title=saṃyuttanikāyapāḷi 2372|style=reference}}{{para|id=167-2373|title=saṃyuttanikāyapāḷi 2373|style=reference}}
 
 丈夫骂她：“*evamevaṃ panāyaṃ vasalī yasmiṃ vā tasmiṃ vā tassa muṇḍakassa samaṇassa vaṇṇaṃ bhāsati. Idāni tyāhaṃ, vasali, tassa satthuno vādaṃ āropessāmī*”（这贱女人不论何时何地都在称赞那个秃头沙门；贱女人，我现在就去驳倒你那位导师）。她答：“*Na khvāhaṃ taṃ, brāhmaṇa, passāmi sadevake loke…yo tassa bhagavato vādaṃ āropeyya arahato sammāsambuddhassa. Api ca tvaṃ, brāhmaṇa, gaccha, gantvā vijānissasī*”（婆罗门，在有天神的世间……我看不到有谁能驳倒那位世尊、阿拉汉、正自觉者。不过，婆罗门，你去吧，去了就知道了）。{{para|id=167-2374|title=saṃyuttanikāyapāḷi 2374|style=reference}}
 
@@ -32,13 +32,13 @@ content_type: markdown-e2
 
 ### 《桑嘎拉瓦经》中的檀那阇尼
 
-《中部·桑嘎拉瓦经》（[[saṅgāravasutta@中部]]）记载，佛陀在寇瑟拉国（[[kosala]]）游行时，“*dhanañjānī nāma brāhmaṇī cañcalikappe paṭivasati abhippasannā buddhe ca dhamme ca saṅghe ca. Atha kho dhanañjānī brāhmaṇī upakkhalitvā tikkhattuṃ udānaṃ udānesi*”（名为檀那阇尼的婆罗门女住在 Cañcalikappa，对佛、法、僧有净信。婆罗门女檀那阇尼失足，三次说出感叹语）。{{para|id=165-1654|title=majjhimanikāyapāḷi 1654|style=reference}}青年[[saṅgārava@学童名]]听到后说她“*avabhūtāva ayaṃ dhanañjānī brāhmaṇī, parabhūtāva ayaṃ dhanañjānī brāhmaṇī*”（这婆罗门女檀那阇尼堕落了，这婆罗门女檀那阇尼败坏了），她回答：“*Na hi pana tvaṃ, tāta bhadramukha, tassa bhagavato sīlapaññāṇaṃ jānāsi*”（贤者，你不了解那位世尊的戒与慧），并答应在佛陀到来时告诉他。{{para|id=165-1655|title=majjhimanikāyapāḷi 1655|style=reference}}佛陀来到 Cañcalikappa，住在兜提耶（[[todeyya]]）婆罗门的芒果林，她便去告诉桑嘎拉瓦{{para|id=165-1656|title=majjhimanikāyapāḷi 1656|style=reference}}，桑嘎拉瓦于是去见佛陀问法。{{para|id=165-1657|title=majjhimanikāyapāḷi 1657|style=reference}}
+《中部·桑嘎拉瓦经》（[[saṅgāravasutta@中部]]）记载，佛陀在[[kosala]]游行时，“*dhanañjānī nāma brāhmaṇī cañcalikappe paṭivasati abhippasannā buddhe ca dhamme ca saṅghe ca. Atha kho dhanañjānī brāhmaṇī upakkhalitvā tikkhattuṃ udānaṃ udānesi*”（名为檀那阇尼的婆罗门女住在 Cañcalikappa，对佛、法、僧有净信。婆罗门女檀那阇尼失足，三次说出感叹语）。{{para|id=165-1654|title=majjhimanikāyapāḷi 1654|style=reference}}青年[[saṅgārava@学童名]]听到后说她“*avabhūtāva ayaṃ dhanañjānī brāhmaṇī, parabhūtāva ayaṃ dhanañjānī brāhmaṇī*”（这婆罗门女檀那阇尼堕落了，这婆罗门女檀那阇尼败坏了），她回答：“*Na hi pana tvaṃ, tāta bhadramukha, tassa bhagavato sīlapaññāṇaṃ jānāsi*”（贤者，你不了解那位世尊的戒与慧），并答应在佛陀到来时告诉他。{{para|id=165-1655|title=majjhimanikāyapāḷi 1655|style=reference}}佛陀来到 Cañcalikappa，住在[[todeyya]]婆罗门的芒果林，她便去告诉桑嘎拉瓦{{para|id=165-1656|title=majjhimanikāyapāḷi 1656|style=reference}}，桑嘎拉瓦于是去见佛陀问法。{{para|id=165-1657|title=majjhimanikāyapāḷi 1657|style=reference}}
 
 [[papañcasūdanī]]解释此经，说她“*Sā kira sotāpannā ariyasāvikā bhāradvājagottassa brāhmaṇassa bhariyā*”（据说她是入流的圣女弟子，巴拉德瓦加族婆罗门之妻），并讲述了丈夫请婆罗门、她在侍奉时失足称念、婆罗门们愤怒离去的故事{{para|id=131-1325|title=papañcasūdanī 1325|style=reference}}，丈夫因此骂她“*evameva panāyaṃ vasalī yasmiṃ vā tasmiṃ vā tassa muṇḍakassa samaṇassa vaṇṇaṃ bhāsati*”（这贱女人不论何时何地都在称赞那个秃头沙门）。{{para|id=131-1326|title=papañcasūdanī 1326|style=reference}}
 
 ### 家族
 
-《法句义注》（Dhammapada-aṭṭhakathā）讲辱骂者巴拉德瓦加（[[akkosakabhāradvāja]]）的故事时说：“*Tassa hi bhātu bhāradvājassa dhanañjānī nāma brāhmaṇī sotāpannā ahosi. Sā khīpitvāpi kāsitvāpi pakkhalitvāpi ‘‘namo tassa bhagavato arahato sammāsambuddhassā’’ ti imaṃ udānaṃ udānesi*”（他的兄长巴拉德瓦加的妻子、名为檀那阇尼的婆罗门女是入流者，她无论打喷嚏、咳嗽或失足，都说“礼敬那位世尊、阿拉汉、正自觉者”这一感叹语）。{{para|id=122-4921|title=dhammapada-aṭṭhakathā 4921|style=reference}}《相应部·婆罗门相应》的复注说，开头三经中的三位巴拉德瓦加是“*dhanañjāniyā sāmiko bhāradvājo, akkosakabhāradvājo, asundarikabhāradvājo*”（檀那阇尼之夫巴拉德瓦加、辱骂者巴拉德瓦加、asundarika 巴拉德瓦加）。{{para|id=195-1213|title=līnatthappakāsanā 1213|style=reference}}
+《法句义注》（Dhammapada-aṭṭhakathā）讲[[akkosakabhāradvāja]]的故事时说：“*Tassa hi bhātu bhāradvājassa dhanañjānī nāma brāhmaṇī sotāpannā ahosi. Sā khīpitvāpi kāsitvāpi pakkhalitvāpi ‘‘namo tassa bhagavato arahato sammāsambuddhassā’’ ti imaṃ udānaṃ udānesi*”（他的兄长巴拉德瓦加的妻子、名为檀那阇尼的婆罗门女是入流者，她无论打喷嚏、咳嗽或失足，都说“礼敬那位世尊、阿拉汉、正自觉者”这一感叹语）。{{para|id=122-4921|title=dhammapada-aṭṭhakathā 4921|style=reference}}《相应部·婆罗门相应》的复注说，开头三经中的三位巴拉德瓦加是“*dhanañjāniyā sāmiko bhāradvājo, akkosakabhāradvājo, asundarikabhāradvājo*”（檀那阇尼之夫巴拉德瓦加、辱骂者巴拉德瓦加、asundarika 巴拉德瓦加）。{{para|id=195-1213|title=līnatthappakāsanā 1213|style=reference}}
 
 ## 相关经文
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ## 小部中的记载
 
-《佛种姓》（Buddhavaṃsa）、《譬喻》（Apadāna）、《长老尼偈》（Therīgāthā）及其义注中，未见这位婆罗门女的专章。《长老尼譬喻》中，凯玛长老尼与须弥陀长老尼的前世偈提到一位拘那含（[[konāgamana]]）佛时的檀那阇尼，文献中未见她与本条婆罗门女的关系，见[[dhanañjāni]]。
+《佛种姓》（Buddhavaṃsa）、《譬喻》（Apadāna）、《长老尼偈》（Therīgāthā）及其义注中，未见这位婆罗门女的专章。《长老尼譬喻》中，凯玛长老尼与须弥陀长老尼的前世偈提到一位[[konāgamana]]时的檀那阇尼，文献中未见她与本条婆罗门女的关系，见[[dhanañjāni]]。
 
 {{ref}}
 

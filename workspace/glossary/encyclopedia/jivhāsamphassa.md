@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-舌触（jivhāsamphassa）是六种触（[[phassa]]）之一。《中部·正见经》说：“*Chayime , āvuso , phassakāyā – cakkhusamphasso , sotasamphasso , ghānasamphasso , jivhāsamphasso , kāyasamphasso , manosamphasso*”（贤友，有这六触身：眼触、耳触、鼻触、舌触、身触、意触）。{{para|id=164-263|title=majjhimanikāyapāḷi 263|style=reference}}
+舌触（jivhāsamphassa）是六种[[phassa]]之一。《中部·正见经》说：“*Chayime , āvuso , phassakāyā – cakkhusamphasso , sotasamphasso , ghānasamphasso , jivhāsamphasso , kāyasamphasso , manosamphasso*”（贤友，有这六触身：眼触、耳触、鼻触、舌触、身触、意触）。{{para|id=164-263|title=majjhimanikāyapāḷi 263|style=reference}}
 
 {{toc}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 ### 舌处与味处
 
-《法集论·色品》定义舌处（[[jivhāyatana]]）时说：“*Yā jivhā catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho , yaṃ jivhaṃ nissāya rasaṃ ārabbha jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（凡是依四大种而有的净色之舌，属于自体、不可见、有对，依此舌、缘味，舌触已生、正生、将生或可生）。{{para|id=73-1341|title=dhammasaṅgaṇīpāḷi 1341|style=reference}}定义味处（[[rasāyatana]]）时说根味、茎味、皮味、叶味、花味、果味，酸、甜、苦、辣、咸、碱、涩等，“*yaṃ rasaṃ ārabbha jivhaṃ nissāya jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（缘此味、依舌，舌触已生、正生、将生或可生）。{{para|id=73-1361|title=dhammasaṅgaṇīpāḷi 1361|style=reference}}
+《法集论·色品》定义[[jivhāyatana]]时说：“*Yā jivhā catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho , yaṃ jivhaṃ nissāya rasaṃ ārabbha jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（凡是依四大种而有的净色之舌，属于自体、不可见、有对，依此舌、缘味，舌触已生、正生、将生或可生）。{{para|id=73-1341|title=dhammasaṅgaṇīpāḷi 1341|style=reference}}定义[[rasāyatana]]时说根味、茎味、皮味、叶味、花味、果味，酸、甜、苦、辣、咸、碱、涩等，“*yaṃ rasaṃ ārabbha jivhaṃ nissāya jivhāsamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（缘此味、依舌，舌触已生、正生、将生或可生）。{{para|id=73-1361|title=dhammasaṅgaṇīpāḷi 1361|style=reference}}
 
 ### 依处与所缘的二法、三法
 

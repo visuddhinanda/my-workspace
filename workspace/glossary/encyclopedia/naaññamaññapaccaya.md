@@ -1,12 +1,12 @@
 ---
 word: naaññamaññapaccaya
 meaning: 非相互缘
-summary: 非相互缘（naaññamaññapaccaya）是《发趣论》逆（paccanīya）门中与相互缘（[[aññamaññapaccaya]]）相对的否定项，用来列出“不以相互缘”而生起的法。《发趣论》善三法的依缘分以五问作答，所举都是诸蕴或大种生起心生色、业所造色、所造色等情形。义注解释此语的意思是“不以归入相互缘的那些法为缘”。在《发趣论》的计数分、逆顺分中，它作为一个项目与其他缘组合计数。
+summary: 非相互缘（naaññamaññapaccaya）是《发趣论》逆（paccanīya）门中与[[aññamaññapaccaya]]相对的否定项，用来列出“不以相互缘”而生起的法。《发趣论》善三法的依缘分以五问作答，所举都是诸蕴或大种生起心生色、业所造色、所造色等情形。义注解释此语的意思是“不以归入相互缘的那些法为缘”。在《发趣论》的计数分、逆顺分中，它作为一个项目与其他缘组合计数。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-非相互缘（naaññamaññapaccaya）是《发趣论》中相互缘（[[aññamaññapaccaya]]）的否定形式。《发趣论》善三法依缘分的“缘之逆”（paccayapaccanīya）中，列有标题“*Naaññamaññapaccayo*”（非相互缘）。{{para|id=81-300|title=paṭṭhānapāḷi 300|style=reference}}
+非相互缘（naaññamaññapaccaya）是《发趣论》中[[aññamaññapaccaya]]的否定形式。《发趣论》善三法依缘分的“缘之逆”（paccayapaccanīya）中，列有标题“*Naaññamaññapaccayo*”（非相互缘）。{{para|id=81-300|title=paṭṭhānapāḷi 300|style=reference}}
 
 {{toc}}
 
@@ -48,7 +48,7 @@ naaññamaññapaccaya 由否定词 na 与相互缘（aññamaññapaccaya）组
 
 ### 逆顺分
 
-逆顺分（[[paccanīyānuloma]]）中，问题分以非相互缘为首的一组说：“*Naaññamaññapaccayā hetuyā tīṇi, ārammaṇe nava, adhipatiyā aṭṭha*”（在非相互缘中，配因缘三，配所缘缘九，配增上缘八……）。{{para|id=81-2581|title=paṭṭhānapāḷi 2581|style=reference}}《发趣论义注》解释这一组：“*naaññamaññamūlake naaññamaññapaccayā hetuyā tīṇīti kusalādīni cittasamuṭṭhānānaṃ*”（以非相互缘为根的一组中，“非相互缘，配因缘三”，是善等对心生色），并说配增上缘八，是从增上缘所说的十种中除去“善对善与无记、不善对不善与无记”二种。{{para|id=98-2473|title=paṭṭhānappakaraṇa-aṭṭhakathā 2473|style=reference}}《根本复注》补充此处还应包括结生时的业所造色。{{para|id=174-1380|title=mūlaṭīkā 1380|style=reference}}
+[[paccanīyānuloma]]中，问题分以非相互缘为首的一组说：“*Naaññamaññapaccayā hetuyā tīṇi, ārammaṇe nava, adhipatiyā aṭṭha*”（在非相互缘中，配因缘三，配所缘缘九，配增上缘八……）。{{para|id=81-2581|title=paṭṭhānapāḷi 2581|style=reference}}《发趣论义注》解释这一组：“*naaññamaññamūlake naaññamaññapaccayā hetuyā tīṇīti kusalādīni cittasamuṭṭhānānaṃ*”（以非相互缘为根的一组中，“非相互缘，配因缘三”，是善等对心生色），并说配增上缘八，是从增上缘所说的十种中除去“善对善与无记、不善对不善与无记”二种。{{para|id=98-2473|title=paṭṭhānappakaraṇa-aṭṭhakathā 2473|style=reference}}《根本复注》补充此处还应包括结生时的业所造色。{{para|id=174-1380|title=mūlaṭīkā 1380|style=reference}}
 
 问题分逆顺分中，以非相互缘为首{{para|id=81-2583|title=paṭṭhānapāḷi 2583|style=reference}}{{para|id=81-2585|title=paṭṭhānapāḷi 2585|style=reference}}或含有非相互缘的各组{{para|id=81-2543|title=paṭṭhānapāḷi 2543|style=reference}}{{para|id=81-2545|title=paṭṭhānapāḷi 2545|style=reference}}{{para|id=81-2562|title=paṭṭhānapāḷi 2562|style=reference}}{{para|id=81-2571|title=paṭṭhānapāḷi 2571|style=reference}}{{para|id=81-2578|title=paṭṭhānapāḷi 2578|style=reference}}{{para|id=81-2592|title=paṭṭhānapāḷi 2592|style=reference}}{{para|id=81-2604|title=paṭṭhānapāḷi 2604|style=reference}}{{para|id=81-2609|title=paṭṭhānapāḷi 2609|style=reference}}{{para|id=81-2611|title=paṭṭhānapāḷi 2611|style=reference}}{{para|id=81-2616|title=paṭṭhānapāḷi 2616|style=reference}}{{para|id=81-2621|title=paṭṭhānapāḷi 2621|style=reference}}{{para|id=81-2652|title=paṭṭhānapāḷi 2652|style=reference}}{{para|id=81-2654|title=paṭṭhānapāḷi 2654|style=reference}}{{para|id=81-2665|title=paṭṭhānapāḷi 2665|style=reference}}{{para|id=81-2667|title=paṭṭhānapāḷi 2667|style=reference}}{{para|id=81-2686|title=paṭṭhānapāḷi 2686|style=reference}}{{para|id=81-2688|title=paṭṭhānapāḷi 2688|style=reference}}，都以同样的格式计数。
 

@@ -1,12 +1,12 @@
 ---
 word: paṭiññātakaraṇa
 meaning: 自言治
-summary: 自言治（paṭiññātakaraṇa）是七种灭诤（[[samatha@律学]]）之一，指依当事比库自己承认所犯之罪来处理。律藏《灭诤犍度》的制戒因缘是六群比库不经当事人承认就对比库作[[tajjanīyakamma]]等甘马，佛陀规定不得如此，作者犯[[dukkaṭa]]。所犯与所承认相符而依所承认处理的，是如法的自言治；不相符的，是非法的自言治。罪诤（[[āpattādhikaraṇa]]）以[[sammukhāvinaya]]、自言治、[[tiṇavatthāraka]]三种灭诤平息；发露轻罪时说“你见〔此罪〕吗？”“是，我见”，“将来应当防护”，就是现前毗尼与自言治并用。注释书又以桑咖地谢沙的请求别住等与授予别住等为自言治。
+summary: 自言治（paṭiññātakaraṇa）是七种[[samatha@律学]]之一，指依当事比库自己承认所犯之罪来处理。律藏《灭诤犍度》的制戒因缘是六群比库不经当事人承认就对比库作[[tajjanīyakamma]]等甘马，佛陀规定不得如此，作者犯[[dukkaṭa]]。所犯与所承认相符而依所承认处理的，是如法的自言治；不相符的，是非法的自言治。[[āpattādhikaraṇa]]以[[sammukhāvinaya]]、自言治、[[tiṇavatthāraka]]三种灭诤平息；发露轻罪时说“你见〔此罪〕吗？”“是，我见”，“将来应当防护”，就是现前毗尼与自言治并用。注释书又以桑咖地谢沙的请求别住等与授予别住等为自言治。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-自言治（paṭiññātakaraṇa）是七种灭诤（[[samatha@律学]]）之一。《增支部·灭诤经》列出七灭诤：“*Sammukhāvinayo dātabbo, sativinayo dātabbo, amūḷhavinayo dātabbo, paṭiññātakaraṇaṃ dātabbaṃ, yebhuyyasikā dātabbā, tassapāpiyasikā dātabbā, tiṇavatthārako dātabbo*”（应给予[[sammukhāvinaya]]，应给予[[sativinaya]]，应给予[[amūḷhavinaya]]，应给予自言治，应给予多觅毗尼，应给予[[tassapāpiyasikā]]，应给予[[tiṇavatthāraka]]）。{{para|id=90-727|title=sattakanipātapāḷi 727|style=reference}}
+自言治（paṭiññātakaraṇa）是七种[[samatha@律学]]之一。《增支部·灭诤经》列出七灭诤：“*Sammukhāvinayo dātabbo, sativinayo dātabbo, amūḷhavinayo dātabbo, paṭiññātakaraṇaṃ dātabbaṃ, yebhuyyasikā dātabbā, tassapāpiyasikā dātabbā, tiṇavatthārako dātabbo*”（应给予[[sammukhāvinaya]]，应给予[[sativinaya]]，应给予[[amūḷhavinaya]]，应给予自言治，应给予多觅毗尼，应给予[[tassapāpiyasikā]]，应给予[[tiṇavatthāraka]]）。{{para|id=90-727|title=sattakanipātapāḷi 727|style=reference}}
 
 {{toc}}
 

@@ -34,7 +34,7 @@ channels:
 
 ### 相色
 
-[[abhidhammatthavibhāvinīṭīkā]]把无常性与积集（[[upacaya]]）、相续（[[santati]]）、老性并列为相色：“*Lakkhaṇarūpaṃ nāma dhammānaṃ taṃtaṃavatthāvasena lakkhaṇahetuttā*”（称为相色，是因为它们依各个阶段而为诸法之标识的原因）。{{para|id=178-1460|title=abhidhammatthavibhāvinīṭīkā 1460|style=reference}}
+[[abhidhammatthavibhāvinīṭīkā]]把无常性与[[upacaya]]、[[santati]]、老性并列为相色：“*Lakkhaṇarūpaṃ nāma dhammānaṃ taṃtaṃavatthāvasena lakkhaṇahetuttā*”（称为相色，是因为它们依各个阶段而为诸法之标识的原因）。{{para|id=178-1460|title=abhidhammatthavibhāvinīṭīkā 1460|style=reference}}
 
 [[paramatthadīpanī]]讨论老性与无常性为何不从任何因生起：“*Jātā pana dhammā paccaye sati jiyyanti, miyyanti. Asati najiyyanti namiyyantīti natthi, tasmā purimānaṃ dvinnaṃ pavatti ekantena paccayāyattā hoti. Pacchimānaṃ dvinnaṃ pavatti pana ekantena paccaya nirapekkhā hotī*”（已生的法，有缘时老、死，无缘时就不老、不死——没有这回事；所以前两者〔积集、相续〕的转起必定依于缘，后两者〔老性、无常性〕的转起则必定不待于缘）。{{para|id=23-1114|title=paramatthadīpanī 1114|style=reference}}
 
@@ -70,7 +70,7 @@ channels:
 
 [[kathāvatthupāḷi]]《无常性论》中，论主驳斥“无常性是完成法”：“*Aniccatā parinipphannāti? Āmantā. Tāya aniccatāya aniccatā parinipphannāti? Na hevaṃ vattabbe*”（“无常性是完成的吗？”“是的。”“那无常性的无常性也是完成的吗？”“不应这样说。”）。{{para|id=77-2467|title=kathāvatthupāḷi 2467|style=reference}}又问：“*Rūpaṃ parinipphannaṃ, rūpassa aniccatā atthīti? Āmantā. Aniccatā parinipphannā, aniccatāya aniccatā atthīti? Na hevaṃ vattabbe*”（“色是完成的，色有无常性吗？”“是的。”“无常性是完成的，无常性有无常性吗？”“不应这样说。”）。{{para|id=77-2470|title=kathāvatthupāḷi 2470|style=reference}}
 
-[[kathāvatthuaṭṭhakathā]]说这是针对案达派（[[andhakā]]）的主张：“*‘ aniccānaṃ rūpādīnaṃ aniccatāpi rūpādayo viya parinipphannā ’ ti yesaṃ laddhi, seyyathāpi andhakānaṃ*”（有人主张“无常的色等的无常性，也像色等一样是完成的”，例如案达派），并说论主以此指出无穷后退的过失。{{para|id=98-1242|title=kathāvatthu-aṭṭhakathā 1242|style=reference}}[[anuṭīkā]]补充说，无常性之名可通用于生、住、灭三相：“*evaṃ jātijarāmaraṇadhammo na nicco anicco, tassa jātiādipakatitā aniccatāsaddena vuccatī*”（如此，具生、老、死法性者不是常，所以是无常；它具有生等的本性，以“无常性”一词来称说）。{{para|id=176-699|title=anuṭīkā 699|style=reference}}
+[[kathāvatthuaṭṭhakathā]]说这是针对[[andhakā]]的主张：“*‘ aniccānaṃ rūpādīnaṃ aniccatāpi rūpādayo viya parinipphannā ’ ti yesaṃ laddhi, seyyathāpi andhakānaṃ*”（有人主张“无常的色等的无常性，也像色等一样是完成的”，例如案达派），并说论主以此指出无穷后退的过失。{{para|id=98-1242|title=kathāvatthu-aṭṭhakathā 1242|style=reference}}[[anuṭīkā]]补充说，无常性之名可通用于生、住、灭三相：“*evaṃ jātijarāmaraṇadhammo na nicco anicco, tassa jātiādipakatitā aniccatāsaddena vuccatī*”（如此，具生、老、死法性者不是常，所以是无常；它具有生等的本性，以“无常性”一词来称说）。{{para|id=176-699|title=anuṭīkā 699|style=reference}}
 
 {{ref}}
 

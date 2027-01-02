@@ -48,7 +48,7 @@ uddhaṃsota 由 uddhaṃ（向上）与 sota（流）组成。注释书有两�
 
 ## 根的利钝
 
-[[peṭakopadesapāḷi]]把五种不来者与略开智者（[[ugghaṭitaññū]]）、广开智者（[[vipañcitaññū]]）、所引导者（[[neyya]]）及根的利钝相配：“*ugghaṭitaññū mudindriyo uddhaṃsoto akaniṭṭhagāmī hoti*”（根钝的略开智者，成为上流往色究竟者）；又说：“*neyyo uddhaṃsoto akaniṭṭhagāmī hoti*”（所引导者成为上流往色究竟者）。{{para|id=155-265|title=peṭakopadesapāḷi 265|style=reference}}
+[[peṭakopadesapāḷi]]把五种不来者与[[ugghaṭitaññū]]、[[vipañcitaññū]]、[[neyya]]及根的利钝相配：“*ugghaṭitaññū mudindriyo uddhaṃsoto akaniṭṭhagāmī hoti*”（根钝的略开智者，成为上流往色究竟者）；又说：“*neyyo uddhaṃsoto akaniṭṭhagāmī hoti*”（所引导者成为上流往色究竟者）。{{para|id=155-265|title=peṭakopadesapāḷi 265|style=reference}}
 
 ## 论事中的讨论
 

@@ -1,12 +1,12 @@
 ---
 word: tejodhātu
 meaning: 火界
-summary: 火界（tejodhātu）是四大种（[[mahābhūta]]）之一，与地界（[[pathavīdhātu]]）、水界（[[āpodhātu]]）、风界（[[vāyodhātu]]）并列。《法集论》定义为“火、火性、暖、暖性、热、热性”；注释书说它以热为相，以成熟为作用，以给予柔软为现起，并把它称为“成熟界”。经中把火界分为内、外两种：内火界是使身体发热、衰老、烧灼以及消化饮食者，外火界是柴火、草火、牛粪火、日光之热等；佛陀与沙利子教人如实观察内外火界都不是我、我所。注释书又说，作为色之生因的“时节”就是火界。经中另有“入火界定”的用法，指依火遍而现的神通。
+summary: 火界（tejodhātu）是四[[mahābhūta]]之一，与[[pathavīdhātu]]、[[āpodhātu]]、[[vāyodhātu]]并列。《法集论》定义为“火、火性、暖、暖性、热、热性”；注释书说它以热为相，以成熟为作用，以给予柔软为现起，并把它称为“成熟界”。经中把火界分为内、外两种：内火界是使身体发热、衰老、烧灼以及消化饮食者，外火界是柴火、草火、牛粪火、日光之热等；佛陀与沙利子教人如实观察内外火界都不是我、我所。注释书又说，作为色之生因的“时节”就是火界。经中另有“入火界定”的用法，指依火遍而现的神通。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-火界（tejodhātu）是构成一切色法的四大种（[[mahābhūta]]）之一。经中多从身体的“内火界”与外界的“外火界”两方面讲，作为观察无我的业处；论中以“热、成熟”为它的本质，并以它说明色的时节等起。
+火界（tejodhātu）是构成一切色法的四[[mahābhūta]]之一。经中多从身体的“内火界”与外界的“外火界”两方面讲，作为观察无我的业处；论中以“热、成熟”为它的本质，并以它说明色的时节等起。
 
 {{toc}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ## 观火界为无我
 
-[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，沙利子（[[sāriputta]]）列出内火界之后说：“*Yā ceva kho pana ajjhattikā tejodhātu yā ca bāhirā tejodhātu, tejodhāturevesā. ‘ Taṃ netaṃ mama, nesohamasmi, na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内火界与外火界，都只是火界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1044|title=majjhimanikāyapāḷi 1044|style=reference}}[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》中佛陀对罗睺罗（[[rāhula]]）所说相同。{{para|id=87-1391|title=catukkanipātapāḷi 1391|style=reference}}
+[[majjhimanikāyapāḷi]]的《象迹喻大经（Mahāhatthipadopamasutta）》中，[[sāriputta]]列出内火界之后说：“*Yā ceva kho pana ajjhattikā tejodhātu yā ca bāhirā tejodhātu, tejodhāturevesā. ‘ Taṃ netaṃ mama, nesohamasmi, na meso attā ’ ti evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ*”（内火界与外火界，都只是火界。应以正慧如实观察它：“这不是我的，我不是这个，这不是我的自我。”）{{para|id=164-1044|title=majjhimanikāyapāḷi 1044|style=reference}}[[catukkanipātapāḷi]]的《罗睺罗经（Rāhulasutta）》中佛陀对[[rāhula]]所说相同。{{para|id=87-1391|title=catukkanipātapāḷi 1391|style=reference}}
 
 《象迹喻大经》又以外火界的变化显示其无常：“*Hoti kho so, āvuso, samayo yaṃ bāhirā tejodhātu pakuppati. Sā gāmampi dahati, nigamampi dahati, nagarampi dahati*”（贤友们，有时外火界会发作，烧毁村庄、市镇、城市）；它烧到青草边、路边、岩边、水边或空旷之地，就因无燃料而熄灭；也有时人们要用鸡毛、皮屑来取火。那么巨大的外火界尚且显出无常性、灭尽性、衰败性、变易性，何况这个短暂的、被爱执取的身体。{{para|id=164-1045|title=majjhimanikāyapāḷi 1045|style=reference}}
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ## 入火界定
 
-经中有“入火界定”（tejodhātuṃ samāpajjati）的说法。《自说》（Udāna）《第一达巴经》（Paṭhamadabbasutta）记载，达巴末罗子（[[dabba]]）升到空中，结跏趺坐，“*tejodhātuṃ samāpajjitvā vuṭṭhahitvā parinibbutassa sarīrassa jhāyamānassa ḍayhamānassa neva chārikā paññāyittha na masi*”（入火界定后出定般涅槃，其身燃烧时，既不见灰也不见烟），就像酥油或油燃烧时那样。{{para|id=157-940|title=udānapāḷi 940|style=reference}}《第二达巴经》中佛陀对比库们说了相同的话。{{para|id=157-948|title=udānapāḷi 948|style=reference}}
+经中有“入火界定”（tejodhātuṃ samāpajjati）的说法。《自说》（Udāna）《第一达巴经》（Paṭhamadabbasutta）记载，[[dabba]]升到空中，结跏趺坐，“*tejodhātuṃ samāpajjitvā vuṭṭhahitvā parinibbutassa sarīrassa jhāyamānassa ḍayhamānassa neva chārikā paññāyittha na masi*”（入火界定后出定般涅槃，其身燃烧时，既不见灰也不见烟），就像酥油或油燃烧时那样。{{para|id=157-940|title=udānapāḷi 940|style=reference}}《第二达巴经》中佛陀对比库们说了相同的话。{{para|id=157-948|title=udānapāḷi 948|style=reference}}
 
 [[sāratthappakāsinī]]解释“入火界定”：“*tejokasiṇaparikammaṃ katvā pādakajjhānato vuṭṭhāya, “ sarīrato jālā nikkhamantū ” ti adhiṭṭhahanto adhiṭṭhānacittānubhāvena sakalasarīrato jālā nikkhamanti, evaṃ tejodhātuṃ samāpanno nāma hoti*”（作了火遍的预备，从基础禅出定，决意“让火焰从身体发出”，以决意心的威力，火焰从全身发出，这样就叫入火界定）。{{para|id=133-955|title=sāratthappakāsinī 955|style=reference}}[[samantapāsādikā]]也说，达巴末罗子“*tejokasiṇacatutthajjhānaṃ samāpajjitvā vuṭṭhāya abhiññāñāṇena aṅgulijalanaṃ adhiṭṭhāya*”（入火遍第四禅后出定，以神通智决意让手指发光），以此光明为夜来的比库引路。{{para|id=138-2310|title=samantapāsādikā 2310|style=reference}}
 

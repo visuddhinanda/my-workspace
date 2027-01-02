@@ -1,7 +1,7 @@
 ---
 word: maggasacca
 meaning: 道谛
-summary: 道谛（maggasacca）是四谛中的第四谛，经中称为“导向苦灭之道圣谛”（dukkhanirodhagāminī paṭipadā ariyasaccaṃ），即八支圣道（[[ariyamagga]]）。经分别以正见、正思惟、正语、正业、正命、正精进、正念、正定界定它；论分别则以出世间禅那刹那俱起的八支道为道谛。《清净道论》说它以出离为特相，以断烦恼为作用，以出起为现起；四谛中它最后说出，是为了显示证得灭的方法。论中判定道谛是善、出世间、正性决定、应修习的，与[[nirodhasacca]]同属不系属三界之法。
+summary: 道谛（maggasacca）是四谛中的第四谛，经中称为“导向苦灭之道圣谛”（dukkhanirodhagāminī paṭipadā ariyasaccaṃ），即八支[[ariyamagga]]。经分别以正见、正思惟、正语、正业、正命、正精进、正念、正定界定它；论分别则以出世间禅那刹那俱起的八支道为道谛。《清净道论》说它以出离为特相，以断烦恼为作用，以出起为现起；四谛中它最后说出，是为了显示证得灭的方法。论中判定道谛是善、出世间、正性决定、应修习的，与[[nirodhasacca]]同属不系属三界之法。
 quality: draft
 content_type: markdown-e2
 ---

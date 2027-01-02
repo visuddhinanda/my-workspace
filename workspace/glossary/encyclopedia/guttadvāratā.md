@@ -1,7 +1,7 @@
 ---
 word: guttadvāratā
 meaning: 守护根门
-summary: 守护根门（guttadvāratā，经中多作 indriyesu guttadvāratā，“于诸根守护门”）指眼、耳、鼻、舌、身、意六根的守护与防护。论藏三书以同一段文字定义它：见色等时不取总相、不取细相，防护那些会令贪忧等恶不善法流入的根，“这六根的守护、保护、看护、防护”就叫守护根门。义注说“诸根”指守护之处，“守护门”指在六门设置守护；又说它就是根律仪（[[indriyasaṃvara]]），而防护与不防护都发生在[[javana]]的刹那，好比城门守住，城内财物就安全。经中守护根门常与饮食知量（[[bhojanemattaññutā]]）成对，也列入有学不退之法、舍断欲欲之法、明行足的十五种“行”以及菩提的随法。佛陀称难德（[[nanda]]）长老为守护根门第一。
+summary: 守护根门（guttadvāratā，经中多作 indriyesu guttadvāratā，“于诸根守护门”）指眼、耳、鼻、舌、身、意六根的守护与防护。论藏三书以同一段文字定义它：见色等时不取总相、不取细相，防护那些会令贪忧等恶不善法流入的根，“这六根的守护、保护、看护、防护”就叫守护根门。义注说“诸根”指守护之处，“守护门”指在六门设置守护；又说它就是[[indriyasaṃvara]]，而防护与不防护都发生在[[javana]]的刹那，好比城门守住，城内财物就安全。经中守护根门常与[[bhojanemattaññutā]]成对，也列入有学不退之法、舍断欲欲之法、明行足的十五种“行”以及菩提的随法。佛陀称[[nanda]]长老为守护根门第一。
 quality: draft
 content_type: markdown-e2
 ---
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 舍断欲欲之法
 
-义注说有六法有助于舍断欲欲（[[kāmacchanda]]）：“*asubhanimittassa uggaho, asubhabhāvanānuyogo, indriyesu guttadvāratā, bhojane mattaññutā, kalyāṇamittatā, sappāyakathāti*”（取不净相、勤修不净、守护根门、饮食知量、善友、适宜的谈话）。{{para|id=97-1292|title=vibhaṅga-aṭṭhakathā 1292|style=reference}}这一组见于《吉祥悦意》{{para|id=104-1554|title=sumaṅgalavilāsinī 1554|style=reference}}、《破斥犹疑》{{para|id=130-1359|title=papañcasūdanī 1359|style=reference}}、《满足希求》{{para|id=99-204|title=manorathapūraṇī 204|style=reference}}、《显扬心髓》{{para|id=137-257|title=sāratthappakāsinī 257|style=reference}}与《如是语义注》{{para|id=124-1666|title=itivuttaka-aṭṭhakathā 1666|style=reference}}，《如是语义注》在《贪经释》中作“舍断欲贪”{{para|id=124-198|title=itivuttaka-aṭṭhakathā 198|style=reference}}；复注亦同。{{para|id=185-828|title=līnatthappakāsanā 828|style=reference}}{{para|id=189-371|title=sādhuvilāsinī 371|style=reference}}
+义注说有六法有助于舍断[[kāmacchanda]]：“*asubhanimittassa uggaho, asubhabhāvanānuyogo, indriyesu guttadvāratā, bhojane mattaññutā, kalyāṇamittatā, sappāyakathāti*”（取不净相、勤修不净、守护根门、饮食知量、善友、适宜的谈话）。{{para|id=97-1292|title=vibhaṅga-aṭṭhakathā 1292|style=reference}}这一组见于《吉祥悦意》{{para|id=104-1554|title=sumaṅgalavilāsinī 1554|style=reference}}、《破斥犹疑》{{para|id=130-1359|title=papañcasūdanī 1359|style=reference}}、《满足希求》{{para|id=99-204|title=manorathapūraṇī 204|style=reference}}、《显扬心髓》{{para|id=137-257|title=sāratthappakāsinī 257|style=reference}}与《如是语义注》{{para|id=124-1666|title=itivuttaka-aṭṭhakathā 1666|style=reference}}，《如是语义注》在《贪经释》中作“舍断欲贪”{{para|id=124-198|title=itivuttaka-aṭṭhakathā 198|style=reference}}；复注亦同。{{para|id=185-828|title=līnatthappakāsanā 828|style=reference}}{{para|id=189-371|title=sādhuvilāsinī 371|style=reference}}
 
 ### 十五种“行”
 

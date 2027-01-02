@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-定根（samādhindriya）是佛教修行所说“五根”的第四根，在信根（[[saddhindriya]]）、精进根、念根（[[satindriya]]）之后，慧根（[[paññindriya]]）之前。定根就是定（[[samādhi]]）本身，以“根”称之，是就它在不散乱上起主导作用而言。
+定根（samādhindriya）是佛教修行所说“五根”的第四根，在[[saddhindriya]]、精进根、[[satindriya]]之后，[[paññindriya]]之前。定根就是[[samādhi]]本身，以“根”称之，是就它在不散乱上起主导作用而言。
 
 {{toc}}
 
@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 《法集论》以同义词界定定根：“*Katamaṃ tasmiṃ samaye samādhindriyaṃ hoti? Yā tasmiṃ samaye cittassa ṭhiti saṇṭhiti avaṭṭhiti avisāhāro avikkhepo avisāhaṭamānasatā samatho samādhindriyaṃ samādhibalaṃ sammāsamādhi – idaṃ tasmiṃ samaye samādhindriyaṃ hoti*”（那时的定根是什么？那时心的住立、安住、确立、不散失、不散乱、不散失之意、止、定根、定力、正定——这就是那时的定根）。{{para|id=73-405|title=dhammasaṅgaṇīpāḷi 405|style=reference}}《分别论》的《根分别》所说相同。{{para|id=74-852|title=vibhaṅgapāḷi 852|style=reference}}
 
-在不善心的列举中，同样的同义词也出现，只是末项换成邪定（[[micchāsamādhi]]）：“*samatho samādhindriyaṃ samādhibalaṃ micchāsamādhi – idaṃ tasmiṃ samaye samādhindriyaṃ hoti*”（止、定根、定力、邪定——这就是那时的定根）。{{para|id=73-879|title=dhammasaṅgaṇīpāḷi 879|style=reference}}
+在不善心的列举中，同样的同义词也出现，只是末项换成[[micchāsamādhi]]：“*samatho samādhindriyaṃ samādhibalaṃ micchāsamādhi – idaṃ tasmiṃ samaye samādhindriyaṃ hoti*”（止、定根、定力、邪定——这就是那时的定根）。{{para|id=73-879|title=dhammasaṅgaṇīpāḷi 879|style=reference}}
 
 ## 味与患
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 定根与身证者
 
-《无碍解道》说，以定根为主导而证道的人称为身证者（[[kāyasakkhī]]）：“*Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti. Samādhindriyassa adhimattattā kāyasakkhī hoti*”（以苦作意者，定根增上；因定根增上，他是身证者）；以无我、无常作意者也是如此：“*Evaṃ ime tayo puggalā samādhindriyassa vasena kāyasakkhī*”（如此，这三种人依定根而为身证者）。{{para|id=151-1206|title=paṭisambhidāmaggapāḷi 1206|style=reference}}
+《无碍解道》说，以定根为主导而证道的人称为[[kāyasakkhī]]：“*Dukkhato manasikaroto samādhindriyaṃ adhimattaṃ hoti. Samādhindriyassa adhimattattā kāyasakkhī hoti*”（以苦作意者，定根增上；因定根增上，他是身证者）；以无我、无常作意者也是如此：“*Evaṃ ime tayo puggalā samādhindriyassa vasena kāyasakkhī*”（如此，这三种人依定根而为身证者）。{{para|id=151-1206|title=paṭisambhidāmaggapāḷi 1206|style=reference}}
 
 《清净道论》说：“*Yo pana dukkhato manasikaronto passaddhibahulo samādhindriyaṃ paṭilabhati, so sabbattha kāyasakkhi nāma hoti. Arūpajjhānaṃ pana patvā aggaphalappatto ubhatobhāgavimutto nāma hoti*”（以苦作意、多轻安而获得定根的人，在一切处都名为身证者；但若得无色禅而证最上果，则名为俱分解脱者）。{{para|id=65-1796|title=visuddhimagga 1796|style=reference}}
 

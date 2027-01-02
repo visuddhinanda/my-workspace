@@ -1,12 +1,12 @@
 ---
 word: suddhantaparivāsa
 meaning: 清净边际别住
-summary: 清净边际别住（suddhantaparivāsa）是犯[[saṅghādisesa]]后所行[[parivāsa]]的一种，由律藏《小品·集犍度》为不知、不记得或怀疑所犯罪数与覆藏夜数的比库而开许。义注把它与覆藏别住（[[paṭicchannaparivāsa]]）、合并别住（[[samodhānaparivāsa]]）合称三种别住，并分为小清净边际别住（[[cūḷasuddhanta]]）与大清净边际别住（[[mahāsuddhanta]]）：能说出自己清净多久的，扣除清净的时间而别住；完全说不出的，从受别住之日起算到受达上之日。义注说是否知道罪数并不相干，决定的是夜数；其特点是“可上可下”。复注批评以此别住只住五天、十天就求马那达的做法。
+summary: 清净边际别住（suddhantaparivāsa）是犯[[saṅghādisesa]]后所行[[parivāsa]]的一种，由律藏《小品·集犍度》为不知、不记得或怀疑所犯罪数与覆藏夜数的比库而开许。义注把它与[[paṭicchannaparivāsa]]、[[samodhānaparivāsa]]合称三种别住，并分为[[cūḷasuddhanta]]与[[mahāsuddhanta]]：能说出自己清净多久的，扣除清净的时间而别住；完全说不出的，从受别住之日起算到受达上之日。义注说是否知道罪数并不相干，决定的是夜数；其特点是“可上可下”。复注批评以此别住只住五天、十天就求马那达的做法。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-清净边际别住（suddhantaparivāsa）是犯[[saṅghādisesa]]而覆藏后所行别住（[[parivāsa]]）的一种。律藏《小品·集犍度（Samuccayakkhandhaka）》规定：“*Kathañca , bhikkhave , suddhantaparivāso dātabbo ? Āpattipariyantaṃ na jānāti , rattipariyantaṃ na jānāti ; āpattipariyantaṃ nassarati , rattipariyantaṃ nassarati ; āpattipariyante vematiko , rattipariyante vematiko – suddhantaparivāso dātabbo*”（诸比库，应如何给予清净边际别住？不知罪的边际、不知夜的边际，不记得罪的边际、不记得夜的边际，对罪的边际有疑、对夜的边际有疑——应给予清净边际别住）。{{para|id=216-813|title=vinayapitaka 813|style=reference}}
+清净边际别住（suddhantaparivāsa）是犯[[saṅghādisesa]]而覆藏后所行[[parivāsa]]的一种。律藏《小品·集犍度（Samuccayakkhandhaka）》规定：“*Kathañca , bhikkhave , suddhantaparivāso dātabbo ? Āpattipariyantaṃ na jānāti , rattipariyantaṃ na jānāti ; āpattipariyantaṃ nassarati , rattipariyantaṃ nassarati ; āpattipariyante vematiko , rattipariyante vematiko – suddhantaparivāso dātabbo*”（诸比库，应如何给予清净边际别住？不知罪的边际、不知夜的边际，不记得罪的边际、不记得夜的边际，对罪的边际有疑、对夜的边际有疑——应给予清净边际别住）。{{para|id=216-813|title=vinayapitaka 813|style=reference}}
 
 {{toc}}
 

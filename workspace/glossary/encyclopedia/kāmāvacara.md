@@ -1,7 +1,7 @@
 ---
 word: kāmāvacara
 meaning: 欲界
-summary: 欲界（kāmāvacara）字面意为“欲行于其中的”，既指下起[[avīci]]地狱、上至他化自在天的地域，也指属于这一地域的法。[[dhammasaṅgaṇīpāḷi]]与[[paṭisambhidāmaggapāḷi]]以“下以无间地狱为边，上至他化自在天，其间在此行、属于此的蕴、界、处”界定它，与色界（[[rūpāvacara]]）、无色界（[[arūpāvacara]]）、不系属（apariyāpanna）并列为四地。注释书把“欲”分为烦恼欲与事欲，说此地域由四恶趣、人与六欲天共十一处组成；属欲界的法包括五十四种欲界心与一切色。
+summary: 欲界（kāmāvacara）字面意为“欲行于其中的”，既指下起[[avīci]]地狱、上至他化自在天的地域，也指属于这一地域的法。[[dhammasaṅgaṇīpāḷi]]与[[paṭisambhidāmaggapāḷi]]以“下以无间地狱为边，上至他化自在天，其间在此行、属于此的蕴、界、处”界定它，与[[rūpāvacara]]、[[arūpāvacara]]、不系属（apariyāpanna）并列为四地。注释书把“欲”分为烦恼欲与事欲，说此地域由四恶趣、人与六欲天共十一处组成；属欲界的法包括五十四种欲界心与一切色。
 quality: draft
 content_type: markdown-e2
 ---

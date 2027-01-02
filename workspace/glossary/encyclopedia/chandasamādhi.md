@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲定（chandasamādhi）是以欲（[[chanda]]）为增上而得的定。[[vibhaṅga@分别论]]在《神足分别》中说：“*Chandaṃ ce bhikkhu adhipatiṃ karitvā labhati samādhiṃ , labhati cittassekaggataṃ – ayaṃ vuccati ‘‘ chandasamādhi ’’*”（若比库以欲为增上而得定、得心一境性，这称为“欲定”）。{{para|id=74-1437|title=vibhaṅgapāḷi 1437|style=reference}}
+欲定（chandasamādhi）是以[[chanda]]为增上而得的定。[[vibhaṅga@分别论]]在《神足分别》中说：“*Chandaṃ ce bhikkhu adhipatiṃ karitvā labhati samādhiṃ , labhati cittassekaggataṃ – ayaṃ vuccati ‘‘ chandasamādhi ’’*”（若比库以欲为增上而得定、得心一境性，这称为“欲定”）。{{para|id=74-1437|title=vibhaṅgapāḷi 1437|style=reference}}
 
 {{toc}}
 

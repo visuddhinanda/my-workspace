@@ -1,7 +1,7 @@
 ---
 word: paññāvimutti
 meaning: 慧解脱
-summary: 慧解脱（paññāvimutti）是“由慧而得的解脱”，经中常与心解脱（[[cetovimutti]]）并举。《增支部》说修观则慧得修习、无明得断，“离无明故慧解脱”。注释书多解作阿拉汉果相应的慧，即果慧，与果定（心解脱）相对；又说心解脱是止的果，慧解脱是观的果。“诸漏尽故，于现法中自证知、作证、具足而住无漏心解脱、慧解脱”是经中描述阿拉汉果的定型句，也是如来十力的第十力。由此又有“慧解脱者”（[[paññāvimutta]]）这一圣者类别，指未以身触证八解脱、以慧见而漏尽的人。
+summary: 慧解脱（paññāvimutti）是“由慧而得的解脱”，经中常与[[cetovimutti]]并举。《增支部》说修观则慧得修习、无明得断，“离无明故慧解脱”。注释书多解作阿拉汉果相应的慧，即果慧，与果定（心解脱）相对；又说心解脱是止的果，慧解脱是观的果。“诸漏尽故，于现法中自证知、作证、具足而住无漏心解脱、慧解脱”是经中描述阿拉汉果的定型句，也是如来十力的第十力。由此又有“慧解脱者”（[[paññāvimutta]]）这一圣者类别，指未以身触证八解脱、以慧见而漏尽的人。
 quality: draft
 content_type: markdown-e2
 ---
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 由慧解脱一语又有“慧解脱者”（[[paññāvimutta]]）这一圣者类别。[[puggalapaññattipāḷi]]界定：“*Katamo ca puggalo paññāvimutto? Idhekacco puggalo na heva kho aṭṭha vimokkhe kāyena phusitvā viharati; paññāya cassa disvā āsavā parikkhīṇā honti*”（哪种人是慧解脱者？这里，有人未以身触证八解脱而住，但他以慧见〔四谛〕后诸漏已尽）。{{para|id=76-215|title=puggalapaññattipāḷi 215|style=reference}}[[majjhimanikāyapāḷi]]《枳吒山经》（Kīṭāgirisutta）的说法相近，并说对这样的比库，佛陀“*‘ na appamādena karaṇīyan ’ ti vadāmi*”（我说他“不须再以不放逸而作”），因为他已经以不放逸作完了。{{para|id=165-494|title=majjhimanikāyapāḷi 494|style=reference}}《增支部》九集有《慧解脱者经》（Paññāvimuttasutta），以“*Kittāvatā nu kho, āvuso, paññāvimutto vutto bhagavatā*”（贤友，世尊说到什么程度才叫慧解脱者？）发问。{{para|id=92-374|title=navakanipātapāḷi 374|style=reference}}
 
-[[puggalapaññattiaṭṭhakathā]]说：“*paññāya vimuttoti paññāvimutto. So sukkhavipassako catūhi jhānehi vuṭṭhāya arahattaṃ pattā cattāro cāti pañcavidho hoti*”（以慧解脱，所以是慧解脱者；他有五种：纯观者，以及从四禅出起而证得阿拉汉果位的四种人），又说若得任何一种无色禅，就成为俱分解脱者（[[ubhatobhāgavimutta]]）。{{para|id=98-239|title=puggalapaññatti-aṭṭhakathā 239|style=reference}}
+[[puggalapaññattiaṭṭhakathā]]说：“*paññāya vimuttoti paññāvimutto. So sukkhavipassako catūhi jhānehi vuṭṭhāya arahattaṃ pattā cattāro cāti pañcavidho hoti*”（以慧解脱，所以是慧解脱者；他有五种：纯观者，以及从四禅出起而证得阿拉汉果位的四种人），又说若得任何一种无色禅，就成为[[ubhatobhāgavimutta]]。{{para|id=98-239|title=puggalapaññatti-aṭṭhakathā 239|style=reference}}
 
 [[papañcasūdanī]]说明心解脱者与慧解脱者的分别：“*Samathavasena gacchato cittekaggatā dhuraṃ hoti, so cetovimutto nāma. Vipassanāvasena gacchato paññā dhuraṃ hoti, so paññāvimutto nāmā*”（以止而行者，以心一境性为主，名为心解脱者；以观而行者，以慧为主，名为慧解脱者）。{{para|id=131-477|title=papañcasūdanī 477|style=reference}}
 

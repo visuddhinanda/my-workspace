@@ -18,7 +18,7 @@ channels:
 
 “四无色蕴”的内容，义注一般以心与心所来说。[[manorathapūraṇī]]说：“*viññāṇakkhandho hoti, tena sampayuttā vedanā vedanākkhandho, tena sampayuttā saññā saññākkhandho, sahajātā phassādayo saṅkhārakkhandhoti ime cattāro arūpakkhandhā hontī*”（〔心〕是识蕴，与它相应的受是受蕴，相应的想是想蕴，俱生的触等是行蕴，这些是四无色蕴）。{{para|id=99-1421|title=manorathapūraṇī 1421|style=reference}}复注说行蕴中特别举出触与思，是“*mahābhūmakattā tesaṃ tappadhānattā ca saṅkhārakkhandhassa*”（因为它们属于〔遍一切心的〕大地法，行蕴以它们为主）。{{para|id=182-663|title=tikanipāta-ṭīkā 663|style=reference}}[[līnatthappakāsanā]]说四无色蕴也称为“名身”：“*Nāmakāyassāti vedanādīnaṃ catunnaṃ arūpakkhandhānaṃ*”（名身，即受等四无色蕴）。{{para|id=199-120|title=līnatthappakāsanā 120|style=reference}}
 
-《法集论根本复注》（Dhammasaṅgaṇī-mūlaṭīkā）{{para|id=172-706|title=mūlaṭīkā 706|style=reference}}与《法集论随复注》{{para|id=175-713|title=anuṭīkā 713|style=reference}}说，“自己的蕴等”中“蕴”指无色蕴，“等”字包括色。[[visuddhimagga]]说法界（[[dhammadhātu]]）的二十法是“*tiṇṇaṃ arūpakkhandhānaṃ soḷasannaṃ sukhumarūpānaṃ asaṅkhatāya ca dhātuyā vasena*”（依三无色蕴、十六细色与无为界而计）{{para|id=65-577|title=visuddhimagga 577|style=reference}}；[[sammohavinodanī]]所说相同。{{para|id=97-300|title=vibhaṅga-aṭṭhakathā 300|style=reference}}
+《法集论根本复注》（Dhammasaṅgaṇī-mūlaṭīkā）{{para|id=172-706|title=mūlaṭīkā 706|style=reference}}与《法集论随复注》{{para|id=175-713|title=anuṭīkā 713|style=reference}}说，“自己的蕴等”中“蕴”指无色蕴，“等”字包括色。[[visuddhimagga]]说[[dhammadhātu]]的二十法是“*tiṇṇaṃ arūpakkhandhānaṃ soḷasannaṃ sukhumarūpānaṃ asaṅkhatāya ca dhātuyā vasena*”（依三无色蕴、十六细色与无为界而计）{{para|id=65-577|title=visuddhimagga 577|style=reference}}；[[sammohavinodanī]]所说相同。{{para|id=97-300|title=vibhaṅga-aṭṭhakathā 300|style=reference}}
 
 ### 为何称“名”
 
@@ -68,7 +68,7 @@ channels:
 
 ## 灭尽定与涅槃
 
-关于想受灭（[[saññāvedayitanirodha]]），复注说：“*Na hi catunnaṃ arūpakkhandhānaṃ ekadesopi tattha avasissati*”（因为在那里四无色蕴连一部分也不剩余）。{{para|id=184-214|title=aṭṭhakanipāta-ṭīkā 214|style=reference}}{{para|id=186-383|title=līnatthappakāsanā 383|style=reference}}{{para|id=193-496|title=līnatthappakāsanā 496|style=reference}}复注又说灭尽定是“*Catunnaṃ arūpakkhandhānaṃ tajjā parikammasiddhā yā appavatti*”（以相应的准备所成就的四无色蕴的不起）{{para|id=198-620|title=līnatthappakāsanā 620|style=reference}}，以及“*arūpakkhandhānaṃ pavattamānānaṃ samathavipassanānukkamena appavatti sādhīyatī*”（以止观的次第使正在起作用的无色蕴不起）{{para|id=174-494|title=mūlaṭīkā 494|style=reference}}；非想非非想处只是灭的近前，不像无色蕴那样是灭的无间缘。{{para|id=172-469|title=mūlaṭīkā 469|style=reference}}[[manorathapūraṇī]]说，非想非非想处的四无色蕴太细微，不是观察的对象。{{para|id=102-373|title=manorathapūraṇī 373|style=reference}}
+关于[[saññāvedayitanirodha]]，复注说：“*Na hi catunnaṃ arūpakkhandhānaṃ ekadesopi tattha avasissati*”（因为在那里四无色蕴连一部分也不剩余）。{{para|id=184-214|title=aṭṭhakanipāta-ṭīkā 214|style=reference}}{{para|id=186-383|title=līnatthappakāsanā 383|style=reference}}{{para|id=193-496|title=līnatthappakāsanā 496|style=reference}}复注又说灭尽定是“*Catunnaṃ arūpakkhandhānaṃ tajjā parikammasiddhā yā appavatti*”（以相应的准备所成就的四无色蕴的不起）{{para|id=198-620|title=līnatthappakāsanā 620|style=reference}}，以及“*arūpakkhandhānaṃ pavattamānānaṃ samathavipassanānukkamena appavatti sādhīyatī*”（以止观的次第使正在起作用的无色蕴不起）{{para|id=174-494|title=mūlaṭīkā 494|style=reference}}；非想非非想处只是灭的近前，不像无色蕴那样是灭的无间缘。{{para|id=172-469|title=mūlaṭīkā 469|style=reference}}[[manorathapūraṇī]]说，非想非非想处的四无色蕴太细微，不是观察的对象。{{para|id=102-373|title=manorathapūraṇī 373|style=reference}}
 
 [[sāratthappakāsinī]]解释“由于喜与有的灭尽”说：“*anupādiṇṇakānaṃ catunnaṃ arūpakkhandhānaṃ appavattivasena saupādisesaṃ nibbānaṃ kathitaṃ hoti*”（以非执受的四无色蕴的不起，说的是有余依涅槃），而以执受的五蕴不起说无余依涅槃。{{para|id=133-124|title=sāratthappakāsinī 124|style=reference}}复注解释为何这里只说四无色蕴、不说色蕴。{{para|id=195-224|title=līnatthappakāsanā 224|style=reference}}
 
@@ -88,7 +88,7 @@ channels:
 
 ### 其他
 
-复注说忍（[[khanti]]）“*atthato adosappadhānā cattāro arūpakkhandhā*”（就实义是以无瞋为主的四无色蕴）{{para|id=66-1259|title=visuddhimagga-mahāṭīkā 1259|style=reference}}；“恶友性”是“*catunnaṃ arūpakkhandhānaṃ*”（四无色蕴）的名称{{para|id=181-462|title=ekakanipāta-ṭīkā 462|style=reference}}；“增语触”的增语指无色蕴{{para|id=173-52|title=mūlaṭīkā 52|style=reference}}{{para|id=173-1206|title=anuṭīkā 1206|style=reference}}{{para|id=173-1207|title=anuṭīkā 1207|style=reference}}；《入阿毗达摩新复注》说受、想、思、识是无色蕴，触是其缘{{para|id=179-1300|title=abhidhammāvatāra-abhinavaṭīkā 1300|style=reference}}；《分别论义注》说欲等神足支中“受蕴等”把四蕴都说了{{para|id=97-1429|title=vibhaṅga-aṭṭhakathā 1429|style=reference}}；《清净道论大复注》说“法”指受等无色蕴。{{para|id=67-239|title=visuddhimagga-mahāṭīkā 239|style=reference}}
+复注说[[khanti]]“*atthato adosappadhānā cattāro arūpakkhandhā*”（就实义是以无瞋为主的四无色蕴）{{para|id=66-1259|title=visuddhimagga-mahāṭīkā 1259|style=reference}}；“恶友性”是“*catunnaṃ arūpakkhandhānaṃ*”（四无色蕴）的名称{{para|id=181-462|title=ekakanipāta-ṭīkā 462|style=reference}}；“增语触”的增语指无色蕴{{para|id=173-52|title=mūlaṭīkā 52|style=reference}}{{para|id=173-1206|title=anuṭīkā 1206|style=reference}}{{para|id=173-1207|title=anuṭīkā 1207|style=reference}}；《入阿毗达摩新复注》说受、想、思、识是无色蕴，触是其缘{{para|id=179-1300|title=abhidhammāvatāra-abhinavaṭīkā 1300|style=reference}}；《分别论义注》说欲等神足支中“受蕴等”把四蕴都说了{{para|id=97-1429|title=vibhaṅga-aṭṭhakathā 1429|style=reference}}；《清净道论大复注》说“法”指受等无色蕴。{{para|id=67-239|title=visuddhimagga-mahāṭīkā 239|style=reference}}
 
 {{ref}}
 

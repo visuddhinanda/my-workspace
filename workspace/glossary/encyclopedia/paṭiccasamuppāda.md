@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-缘起（paṭiccasamuppāda）指诸法依缘而生起的道理，经中通常以无明（[[avijjā]]）至老死（[[jarāmaraṇa]]）的十二支来表述。与它相对的是缘生（[[paṭiccasamuppanna]]）法，即由这些缘所生的法。
+缘起（paṭiccasamuppāda）指诸法依缘而生起的道理，经中通常以[[avijjā]]至[[jarāmaraṇa]]的十二支来表述。与它相对的是[[paṭiccasamuppanna]]法，即由这些缘所生的法。
 
 {{toc}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 《中部》的《圣求经》记载佛陀成道后的思惟：“*Ālayarāmā kho panāyaṃ pajā ālayaratāya ālayasammuditāya duddasaṃ idaṃ ṭhānaṃ yadidaṃ – idappaccayatā paṭiccasamuppādo*”（众生好乐执着、喜爱执着、欣喜执着，对于好乐执着的众生来说，这一处是难见的，即此缘性、缘起）。{{para|id=164-930|title=majjhimanikāyapāḷi 930|style=reference}}
 
-《中部》的《象迹喻大经》中，沙利子（[[sāriputta]]）引述佛语：“*yo paṭiccasamuppādaṃ passati so dhammaṃ passati; yo dhammaṃ passati so paṭiccasamuppādaṃ passatīti*”（见缘起者见法，见法者见缘起），并说：“*Paṭiccasamuppannā kho panime yadidaṃ pañcupādānakkhandhā*”（这五取蕴是缘生的）。{{para|id=164-1052|title=majjhimanikāyapāḷi 1052|style=reference}}
+《中部》的《象迹喻大经》中，[[sāriputta]]引述佛语：“*yo paṭiccasamuppādaṃ passati so dhammaṃ passati; yo dhammaṃ passati so paṭiccasamuppādaṃ passatīti*”（见缘起者见法，见法者见缘起），并说：“*Paṭiccasamuppannā kho panime yadidaṃ pañcupādānakkhandhā*”（这五取蕴是缘生的）。{{para|id=164-1052|title=majjhimanikāyapāḷi 1052|style=reference}}
 
 ## 成道时的作意
 
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 ## 三时与二十行相
 
-《无碍解道》在《法住智释》中把十二支配于过去、现在、未来：“*Purimakammabhavasmiṃ moho avijjā, āyūhanā saṅkhārā, nikanti taṇhā, upagamanaṃ upādānaṃ, cetanā bhavo. Ime pañca dhammā purimakammabhavasmiṃ idha paṭisandhiyā paccayā*”（在过去的业有中，痴是无明，造作是行，欲求是爱，趣取是取，思是有，这五法在过去业有中，是此世结生的缘）；“*Itime catusaṅkhepe tayo addhe tisandhiṃ vīsatiyā ākārehi paṭiccasamuppādaṃ jānāti passati aññāti paṭivijjhati*”（如此，以四摄、三时、三连结、二十行相来知、见、了解、通达缘起），这称为法住智（[[dhammaṭṭhitiñāṇa]]）。{{para|id=151-271|title=paṭisambhidāmaggapāḷi 271|style=reference}}
+《无碍解道》在《法住智释》中把十二支配于过去、现在、未来：“*Purimakammabhavasmiṃ moho avijjā, āyūhanā saṅkhārā, nikanti taṇhā, upagamanaṃ upādānaṃ, cetanā bhavo. Ime pañca dhammā purimakammabhavasmiṃ idha paṭisandhiyā paccayā*”（在过去的业有中，痴是无明，造作是行，欲求是爱，趣取是取，思是有，这五法在过去业有中，是此世结生的缘）；“*Itime catusaṅkhepe tayo addhe tisandhiṃ vīsatiyā ākārehi paṭiccasamuppādaṃ jānāti passati aññāti paṭivijjhati*”（如此，以四摄、三时、三连结、二十行相来知、见、了解、通达缘起），这称为[[dhammaṭṭhitiñāṇa]]。{{para|id=151-271|title=paṭisambhidāmaggapāḷi 271|style=reference}}
 
 ## 缘起是否无为
 

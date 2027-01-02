@@ -1,12 +1,12 @@
 ---
 word: pakatūpanissaya
 meaning: 自然亲依止
-summary: 自然亲依止（pakatūpanissaya）是亲依止缘（[[upanissayapaccaya]]）的三种之一，另两种是所缘亲依止（[[ārammaṇūpanissaya]]）与无间亲依止（[[anantarūpanissaya]]）。注释书把 pakata 解释为“自己相续中造就的”（如信、戒等）或“习用的”（如时节、食物等），又解释为“自然地”、不与所缘、无间相混的亲依止。《发趣论》以“依止信而布施、持戒……”“依止贪而杀生……”“前道是后道的亲依止”等大量句式说明它，涵盖善、不善、无记一切法，注释书称亲依止缘为“诸缘中的大概括”。
+summary: 自然亲依止（pakatūpanissaya）是[[upanissayapaccaya]]的三种之一，另两种是[[ārammaṇūpanissaya]]与[[anantarūpanissaya]]。注释书把 pakata 解释为“自己相续中造就的”（如信、戒等）或“习用的”（如时节、食物等），又解释为“自然地”、不与所缘、无间相混的亲依止。《发趣论》以“依止信而布施、持戒……”“依止贪而杀生……”“前道是后道的亲依止”等大量句式说明它，涵盖善、不善、无记一切法，注释书称亲依止缘为“诸缘中的大概括”。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-自然亲依止（pakatūpanissaya）是《发趣论》（[[paṭṭhānapāḷi]]）二十四缘中亲依止缘（[[upanissayapaccaya]]）的一个分支。亲依止缘分为所缘亲依止（[[ārammaṇūpanissaya]]）、无间亲依止（[[anantarūpanissaya]]）与自然亲依止三种；前两种分别与所缘增上、无间缘无别{{para|id=98-2013|title=paṭṭhānappakaraṇa-aṭṭhakathā 2013|style=reference}}，自然亲依止则是不与所缘、无间相混、以强有力之因的意义而起作用的亲依止{{para|id=65-931|title=visuddhimagga 931|style=reference}}，范围最广。
+自然亲依止（pakatūpanissaya）是《发趣论》（[[paṭṭhānapāḷi]]）二十四缘中[[upanissayapaccaya]]的一个分支。亲依止缘分为[[ārammaṇūpanissaya]]、[[anantarūpanissaya]]与自然亲依止三种；前两种分别与所缘增上、无间缘无别{{para|id=98-2013|title=paṭṭhānappakaraṇa-aṭṭhakathā 2013|style=reference}}，自然亲依止则是不与所缘、无间相混、以强有力之因的意义而起作用的亲依止{{para|id=65-931|title=visuddhimagga 931|style=reference}}，范围最广。
 
 {{toc}}
 

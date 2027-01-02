@@ -1,14 +1,14 @@
 ---
 word: asura
 meaning: 阿修罗
-summary: 阿修罗（asura）是与诸天（[[deva]]）对立的一类有情。注释书释其名为“不像天那样嬉戏、自在、光耀者”，或“诸天（sura）的对手”，以毗摩质多罗（[[vepacitti]]）、帕哈拉达（[[pahārāda]]）等为首。注释书传说他们原住三十三天（[[tāvatiṃsa]]），被帝释（[[sakka]]）灌醉后抛到须弥山（[[sineru]]）下，从此住在山底的阿修罗宫，时常上山与诸天交战。经中多次讲述“天与阿修罗之战”，并记载罗睺（[[rāhu]]）、毗卢遮那（[[verocana@阿修罗名]]）、商波罗（[[sambara]]）等阿修罗王的事迹。注释书又把“阿修罗身”列为四恶趣（[[apāya]]）之一；《论事》讨论是否应立“六趣”。
+summary: 阿修罗（asura）是与诸[[deva]]对立的一类有情。注释书释其名为“不像天那样嬉戏、自在、光耀者”，或“诸天（sura）的对手”，以[[vepacitti]]、[[pahārāda]]等为首。注释书传说他们原住[[tāvatiṃsa]]，被[[sakka]]灌醉后抛到[[sineru]]下，从此住在山底的阿修罗宫，时常上山与诸天交战。经中多次讲述“天与阿修罗之战”，并记载[[rāhu]]、[[verocana@阿修罗名]]、[[sambara]]等阿修罗王的事迹。注释书又把“阿修罗身”列为四[[apāya]]之一；《论事》讨论是否应立“六趣”。
 quality: draft
 content_type: markdown-e2
 channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-阿修罗（asura）是巴利文献中与诸天对立、屡与诸天交战的一类有情。经藏多在“天与阿修罗之战”（devāsurasaṅgāma）的叙事里提到他们；注释书进一步讲述他们的来历、住处与诸王，并把“阿修罗身”（asurakāya）列入恶趣（[[apāya]]）。
+阿修罗（asura）是巴利文献中与诸天对立、屡与诸天交战的一类有情。经藏多在“天与阿修罗之战”（devāsurasaṅgāma）的叙事里提到他们；注释书进一步讲述他们的来历、住处与诸王，并把“阿修罗身”（asurakāya）列入[[apāya]]。
 
 {{toc}}
 
@@ -44,7 +44,7 @@ channels:
 
 帕哈拉达曾在毗兰若拜见佛陀。{{para|id=91-227|title=aṭṭhakanipātapāḷi 227|style=reference}}佛陀问他：“*Api pana, pahārāda, asurā mahāsamudde abhiramantī*”（帕哈拉达，阿修罗喜爱大海吗？），他答“*Abhiramanti, bhante, asurā mahāsamudde*”（尊者，阿修罗喜爱大海），并说大海有八种稀有未曾有法，例如大海渐次低下、不陡然而深。{{para|id=91-228|title=aṭṭhakanipātapāḷi 228|style=reference}}
 
-毗卢遮那曾与帝释一同来到揭德林（[[jetavana]]），各倚一边门柱，在佛前说偈。{{para|id=167-3292|title=saṃyuttanikāyapāḷi 3292|style=reference}}《海边经》（Samuddakasutta）中，海边的仙人们认为“*dhammikā kho devā, adhammikā asurā*”（诸天如法，阿修罗不如法），前往阿修罗王商波罗处请求无畏。{{para|id=167-3315|title=saṃyuttanikāyapāḷi 3315|style=reference}}
+毗卢遮那曾与帝释一同来到[[jetavana]]，各倚一边门柱，在佛前说偈。{{para|id=167-3292|title=saṃyuttanikāyapāḷi 3292|style=reference}}《海边经》（Samuddakasutta）中，海边的仙人们认为“*dhammikā kho devā, adhammikā asurā*”（诸天如法，阿修罗不如法），前往阿修罗王商波罗处请求无畏。{{para|id=167-3315|title=saṃyuttanikāyapāḷi 3315|style=reference}}
 
 ## 阿修罗趣
 

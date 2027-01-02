@@ -1,7 +1,7 @@
 ---
 word: abhidhammapiṭaka
 meaning: 论藏
-summary: 论藏（abhidhammapiṭaka）是三藏（[[tipiṭaka]]）之一，与[[vinayapiṭaka]]、经藏（suttantapiṭaka）并列。注释书说它由《法集论》《分别论》《界论》《人施设论》《论事》《双论》《发趣论》七部论组成，按五部分则属[[khuddakanikāya]]，按九分教则属“记说”。注释书称论藏为“胜义的教说”，以增上慧学为主，断随眠烦恼。据注释书记载，[[buddha]]成道后第四周在宝屋中思惟[[abhidhammapiṭaka]]，后来在三十三天为母亲及诸天宣说[[abhidhammapiṭaka]]三个月，并每日把所说的部分交给[[sāriputta]][[thera]]；第一次[[saṅgīti]]时，五百[[arahanta]]诵出[[abhidhammapiṭaka]]。注释书又说[[sāsana]]衰隐时，论藏最先消失，其中《发趣论》最先。
+summary: 论藏（abhidhammapiṭaka）是[[tipiṭaka]]之一，与[[vinayapiṭaka]]、经藏（suttantapiṭaka）并列。注释书说它由《法集论》《分别论》《界论》《人施设论》《论事》《双论》《发趣论》七部论组成，按五部分则属[[khuddakanikāya]]，按九分教则属“记说”。注释书称论藏为“胜义的教说”，以增上慧学为主，断随眠烦恼。据注释书记载，[[buddha]]成道后第四周在宝屋中思惟[[abhidhammapiṭaka]]，后来在三十三天为母亲及诸天宣说[[abhidhammapiṭaka]]三个月，并每日把所说的部分交给[[sāriputta]][[thera]]；第一次[[saṅgīti]]时，五百[[arahanta]]诵出[[abhidhammapiṭaka]]。注释书又说[[sāsana]]衰隐时，论藏最先消失，其中《发趣论》最先。
 quality: draft
 content_type: markdown-e2
 channels:

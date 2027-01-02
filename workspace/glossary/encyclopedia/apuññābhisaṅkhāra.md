@@ -1,7 +1,7 @@
 ---
 word: apuññābhisaṅkhāra
 meaning: 非福行
-summary: 非福行（apuññābhisaṅkhāra）是三种行作（[[abhisaṅkhāra]]）之一，与福行（[[puññābhisaṅkhāra]]）、不动行（āneñjābhisaṅkhāra）并列。《分别论》在“无明缘行”中界定：欲界的不善思称为非福行。义注说它就是与十二种不善心相应的十二种思，以杀生等方式转起；名称的意思是“与福相对的非福，造作果报，所以是行作”。它可以是身行、语行或心行，属于业有（[[kammabhava]]）；在结生时只在欲界的恶趣产生果报，在生起时期则在欲界善趣、色界也产生不善果报识。《清净道论》说，愚人看不见欲乐的过患，为乐想与烦恼所制而造非福行，好比小孩玩粪、想死的人吃毒。经与《大义释》说，福行、非福行、不动行被断除时，便不再造作行。
+summary: 非福行（apuññābhisaṅkhāra）是三种[[abhisaṅkhāra]]之一，与[[puññābhisaṅkhāra]]、不动行（āneñjābhisaṅkhāra）并列。《分别论》在“无明缘行”中界定：欲界的不善思称为非福行。义注说它就是与十二种不善心相应的十二种思，以杀生等方式转起；名称的意思是“与福相对的非福，造作果报，所以是行作”。它可以是身行、语行或心行，属于[[kammabhava]]；在结生时只在欲界的恶趣产生果报，在生起时期则在欲界善趣、色界也产生不善果报识。《清净道论》说，愚人看不见欲乐的过患，为乐想与烦恼所制而造非福行，好比小孩玩粪、想死的人吃毒。经与《大义释》说，福行、非福行、不动行被断除时，便不再造作行。
 quality: draft
 content_type: markdown-e2
 channels:
@@ -48,7 +48,7 @@ channels:
 
 ### 业有
 
-《分别论》界定业有（[[kammabhava]]）：“*Tattha katamo kammabhavo? Puññābhisaṅkhāro, apuññābhisaṅkhāro, āneñjābhisaṅkhāro – ayaṃ vuccati ‘kammabhavo’*”（其中什么是业有？福行、非福行、不动行——这称为业有）。{{para|id=74-919|title=vibhaṅgapāḷi 919|style=reference}}[[visuddhimagga]]引此文{{para|id=65-1216|title=visuddhimagga 1216|style=reference}}；《分别论义注》说：“*apuññābhisaṅkhāro dvādasa*”（非福行〔就法而言〕是十二种〔思〕）。{{para|id=97-921|title=vibhaṅga-aṭṭhakathā 921|style=reference}}
+《分别论》界定[[kammabhava]]：“*Tattha katamo kammabhavo? Puññābhisaṅkhāro, apuññābhisaṅkhāro, āneñjābhisaṅkhāro – ayaṃ vuccati ‘kammabhavo’*”（其中什么是业有？福行、非福行、不动行——这称为业有）。{{para|id=74-919|title=vibhaṅgapāḷi 919|style=reference}}[[visuddhimagga]]引此文{{para|id=65-1216|title=visuddhimagga 1216|style=reference}}；《分别论义注》说：“*apuññābhisaṅkhāro dvādasa*”（非福行〔就法而言〕是十二种〔思〕）。{{para|id=97-921|title=vibhaṅga-aṭṭhakathā 921|style=reference}}
 
 ## 果报
 

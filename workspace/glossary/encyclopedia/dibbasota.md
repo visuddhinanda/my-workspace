@@ -1,12 +1,12 @@
 ---
 word: dibbasota
 meaning: 天耳
-summary: 天耳（dibbasota）是六神通（[[abhiññā]]）中的第二种，经中常作“天耳界”（dibbā sotadhātu）：以清净、超越人的天耳界，听到天与人两种声音，远的和近的。《清净道论》说它“似天的”，因为诸天由善业所生的耳净色不被胆、痰、血等障碍，远处也能取所缘，而比库以精进修习所生的智耳界与之相似；又因依天住（禅那）而得，所以称“天”。修法是从第四禅出起，先注意粗声，再渐次注意细声，在十方作声相，待与第四禅安止心俱起的智生起，即是天耳界，再逐步扩展听闻的范围。论书说它的所缘只是现在的声处。《论事》辩驳“依法支持的肉耳就成为天耳”的主张，《双论》则说天耳是“耳”而非耳处、耳界、耳根。义注常说佛陀以天耳听到远处的谈话。
+summary: 天耳（dibbasota）是六[[abhiññā]]中的第二种，经中常作“天耳界”（dibbā sotadhātu）：以清净、超越人的天耳界，听到天与人两种声音，远的和近的。《清净道论》说它“似天的”，因为诸天由善业所生的耳净色不被胆、痰、血等障碍，远处也能取所缘，而比库以精进修习所生的智耳界与之相似；又因依天住（禅那）而得，所以称“天”。修法是从第四禅出起，先注意粗声，再渐次注意细声，在十方作声相，待与第四禅安止心俱起的智生起，即是天耳界，再逐步扩展听闻的范围。论书说它的所缘只是现在的声处。《论事》辩驳“依法支持的肉耳就成为天耳”的主张，《双论》则说天耳是“耳”而非耳处、耳界、耳根。义注常说佛陀以天耳听到远处的谈话。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-天耳（dibbasota）是六神通（[[abhiññā]]）中的第二种。《双论义注》说：“*Dibbasotan ti dutiyaabhiññāñāṇaṃ*”（天耳：第二神通智）。{{para|id=98-1717|title=yamakappakaraṇa-aṭṭhakathā 1717|style=reference}}经中描述它的定型句是：“*dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāti dibbe ca mānuse ca, ye dūre santike ca*”（以清净、超越人的天耳界，听到两种声音——天的与人的，远的与近的）。{{para|id=93-349|title=dīghanikāyapāḷi 349|style=reference}}
+天耳（dibbasota）是六[[abhiññā]]中的第二种。《双论义注》说：“*Dibbasotan ti dutiyaabhiññāñāṇaṃ*”（天耳：第二神通智）。{{para|id=98-1717|title=yamakappakaraṇa-aṭṭhakathā 1717|style=reference}}经中描述它的定型句是：“*dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāti dibbe ca mānuse ca, ye dūre santike ca*”（以清净、超越人的天耳界，听到两种声音——天的与人的，远的与近的）。{{para|id=93-349|title=dīghanikāyapāḷi 349|style=reference}}
 
 {{toc}}
 

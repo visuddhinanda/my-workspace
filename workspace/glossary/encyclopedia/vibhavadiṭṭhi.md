@@ -1,12 +1,12 @@
 ---
 word: vibhavadiṭṭhi
 meaning: 无有见
-summary: 无有见（vibhavadiṭṭhi）是与有见（[[bhavadiṭṭhi]]）成对的一种见。《法集论》定义为“我与世间将不存在”这样的见；义注释“无有”（vibhava）为断灭，所以无有见即依断灭而起的见，也就是断见（[[ucchedadiṭṭhi]]）。《无碍解道》把它列为十六种见的最后一种，称之为“过度的执取”，并分析其他各种见中哪些属有见、哪些属无有见。义注说一切见都可归入有见与无有见两类，执取其中之一的众生彼此对立。
+summary: 无有见（vibhavadiṭṭhi）是与[[bhavadiṭṭhi]]成对的一种见。《法集论》定义为“我与世间将不存在”这样的见；义注释“无有”（vibhava）为断灭，所以无有见即依断灭而起的见，也就是[[ucchedadiṭṭhi]]。《无碍解道》把它列为十六种见的最后一种，称之为“过度的执取”，并分析其他各种见中哪些属有见、哪些属无有见。义注说一切见都可归入有见与无有见两类，执取其中之一的众生彼此对立。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-无有见（vibhavadiṭṭhi）是与有见（[[bhavadiṭṭhi]]）成对出现的一种见。《法集论》的经论母二法中列有“*vibhavadiṭṭhi ca*”（以及无有见）一项{{para|id=73-323|title=dhammasaṅgaṇīpāḷi 323|style=reference}}，并定义：“*Tattha katamā vibhavadiṭṭhi? Na bhavissati attā ca loko cāti, yā evarūpā diṭṭhi diṭṭhigataṃ … pe … vipariyāsaggāho – ayaṃ vuccati vibhavadiṭṭhi*”（其中什么是无有见？“我与世间将不存在”，这样的见、见趣……颠倒执取，这称为无有见）。{{para|id=73-2118|title=dhammasaṅgaṇīpāḷi 2118|style=reference}}
+无有见（vibhavadiṭṭhi）是与[[bhavadiṭṭhi]]成对出现的一种见。《法集论》的经论母二法中列有“*vibhavadiṭṭhi ca*”（以及无有见）一项{{para|id=73-323|title=dhammasaṅgaṇīpāḷi 323|style=reference}}，并定义：“*Tattha katamā vibhavadiṭṭhi? Na bhavissati attā ca loko cāti, yā evarūpā diṭṭhi diṭṭhigataṃ … pe … vipariyāsaggāho – ayaṃ vuccati vibhavadiṭṭhi*”（其中什么是无有见？“我与世间将不存在”，这样的见、见趣……颠倒执取，这称为无有见）。{{para|id=73-2118|title=dhammasaṅgaṇīpāḷi 2118|style=reference}}
 
 {{toc}}
 

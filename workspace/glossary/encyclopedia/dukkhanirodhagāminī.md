@@ -1,12 +1,12 @@
 ---
 word: dukkhanirodhagāminī
 meaning: 趣苦灭
-summary: 趣苦灭（dukkhanirodhagāminī）是修饰“道”（paṭipadā）的形容词，“趣苦灭之道”（dukkhanirodhagāminī paṭipadā）是四圣谛的第四谛，即道谛（[[maggasacca]]）。《转法轮经》等经与《分别论》都说趣苦灭之道就是八支圣道：正见、正思惟、正语、正业、正命、正精进、正念、正定。注释书解释“趣苦灭”的意义：此道以苦灭为所缘、面向苦灭而行，又是证得苦灭的途径。对趣苦灭之道，佛陀说应当修习、已经修习；了知它的智是正见的一部分。
+summary: 趣苦灭（dukkhanirodhagāminī）是修饰“道”（paṭipadā）的形容词，“趣苦灭之道”（dukkhanirodhagāminī paṭipadā）是四圣谛的第四谛，即[[maggasacca]]。《转法轮经》等经与《分别论》都说趣苦灭之道就是八支圣道：正见、正思惟、正语、正业、正命、正精进、正念、正定。注释书解释“趣苦灭”的意义：此道以苦灭为所缘、面向苦灭而行，又是证得苦灭的途径。对趣苦灭之道，佛陀说应当修习、已经修习；了知它的智是正见的一部分。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-趣苦灭（dukkhanirodhagāminī）意为“趣向苦之灭的”，在经论中几乎都与 paṭipadā（道、行道）连用，构成四圣谛第四谛的名称“趣苦灭之道”（dukkhanirodhagāminī paṭipadā），也就是道谛（[[maggasacca]]）。
+趣苦灭（dukkhanirodhagāminī）意为“趣向苦之灭的”，在经论中几乎都与 paṭipadā（道、行道）连用，构成四圣谛第四谛的名称“趣苦灭之道”（dukkhanirodhagāminī paṭipadā），也就是[[maggasacca]]。
 
 {{toc}}
 
@@ -18,7 +18,7 @@ dukkhanirodhagāminī 由 dukkhanirodha（苦灭）与 gāminī（趣向的，�
 
 [[saṃyuttanikāyapāḷi]]的《转法轮经（Dhammacakkappavattanasutta）》说：“*Idaṃ kho pana, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṃ – ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṃ – sammādiṭṭhi … pe … sammāsamādhi*”（诸比库，这是趣苦灭之道圣谛，就是此八支圣道，即正见……正定）。{{para|id=171-2477|title=saṃyuttanikāyapāḷi 2477|style=reference}}同经在此之前说中道（majjhimā paṭipadā）也是这八支圣道。{{para|id=171-2476|title=saṃyuttanikāyapāḷi 2476|style=reference}}
 
-[[majjhimanikāyapāḷi]]的《正见经（Sammādiṭṭhisutta）》中，沙利子（[[sāriputta]]）说：“*Katamā cāvuso, dukkhanirodhagāminī paṭipadā? Ayameva ariyo aṭṭhaṅgiko maggo*”（贤友们，什么是趣苦灭之道？就是此八支圣道）。{{para|id=164-248|title=majjhimanikāyapāḷi 248|style=reference}}[[saṃyuttanikāyapāḷi]]的《苦经（Dukkhasutta）》{{para|id=169-722|title=saṃyuttanikāyapāḷi 722|style=reference}}、[[tikanipātapāḷi]]的《外道处经（Titthāyatanasutta）》{{para|id=86-551|title=tikanipātapāḷi 551|style=reference}}所说相同。
+[[majjhimanikāyapāḷi]]的《正见经（Sammādiṭṭhisutta）》中，[[sāriputta]]说：“*Katamā cāvuso, dukkhanirodhagāminī paṭipadā? Ayameva ariyo aṭṭhaṅgiko maggo*”（贤友们，什么是趣苦灭之道？就是此八支圣道）。{{para|id=164-248|title=majjhimanikāyapāḷi 248|style=reference}}[[saṃyuttanikāyapāḷi]]的《苦经（Dukkhasutta）》{{para|id=169-722|title=saṃyuttanikāyapāḷi 722|style=reference}}、[[tikanipātapāḷi]]的《外道处经（Titthāyatanasutta）》{{para|id=86-551|title=tikanipātapāḷi 551|style=reference}}所说相同。
 
 [[vibhaṅgapāḷi]]的《谛分别》在经分别中也以八支圣道界定：“*Tattha katamaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ? Ayameva ariyo aṭṭhaṅgiko maggo*”（此中什么是趣苦灭之道圣谛？就是此八支圣道）。{{para|id=74-741|title=vibhaṅgapāḷi 741|style=reference}}在论分别中则限定为出世间道：“*Idha bhikkhu yasmiṃ samaye lokuttaraṃ jhānaṃ bhāveti niyyānikaṃ apacayagāmiṃ diṭṭhigatānaṃ pahānāya paṭhamāya bhūmiyā pattiyā … tasmiṃ samaye aṭṭhaṅgiko maggo hoti*”（在此，比库在为断除诸见、为证得初地而修习出世间的、导向出离的、导向减损的禅时……那时有八支道）。{{para|id=74-757|title=vibhaṅgapāḷi 757|style=reference}}
 

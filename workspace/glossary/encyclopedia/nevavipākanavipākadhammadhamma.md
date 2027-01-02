@@ -1,12 +1,12 @@
 ---
 word: nevavipākanavipākadhammadhamma
 meaning: 非异熟非异熟法法
-summary: 非异熟非异熟法法（nevavipākanavipākadhammadhamma）是阿毗达摩论母“异熟三法”（vipākattika）的第三项，与异熟（[[vipāka]]）、异熟法法（[[vipākadhammadhamma]]）并列，指既不是异熟、也不能生异熟的法。《法集论》说它包括既非善、非不善、也非业异熟的唯作法，一切色，以及无为界；义疏改称三地的唯作无记、色与涅槃。破痴论数为三地的二十种唯作心、一切色与涅槃。复注说它的相与异熟、异熟法法二者都相反。
+summary: 非异熟非异熟法法（nevavipākanavipākadhammadhamma）是阿毗达摩论母“异熟三法”（vipākattika）的第三项，与[[vipāka]]、[[vipākadhammadhamma]]并列，指既不是异熟、也不能生异熟的法。《法集论》说它包括既非善、非不善、也非业异熟的唯作法，一切色，以及无为界；义疏改称三地的唯作无记、色与涅槃。破痴论数为三地的二十种唯作心、一切色与涅槃。复注说它的相与异熟、异熟法法二者都相反。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-非异熟非异熟法法（nevavipākanavipākadhammadhamma）是阿毗达摩“异熟三法”（vipākattika）的第三类。异熟三法把一切法按与业果的关系分为三类：是业的异熟的（vipāka），能生异熟的（vipākadhammadhamma，即善与不善），以及两者都不是的。本词指第三类，即唯作（[[kiriya@唯作]]）、色与涅槃。
+非异熟非异熟法法（nevavipākanavipākadhammadhamma）是阿毗达摩“异熟三法”（vipākattika）的第三类。异熟三法把一切法按与业果的关系分为三类：是业的异熟的（vipāka），能生异熟的（vipākadhammadhamma，即善与不善），以及两者都不是的。本词指第三类，即[[kiriya@唯作]]、色与涅槃。
 
 {{toc}}
 

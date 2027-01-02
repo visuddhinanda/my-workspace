@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大义释（mahāniddesa）是小部所收的一部义释（[[niddesa]]），逐词解释《经集》（Suttanipāta）的经文。《正法光明》（Saddhammappajjotikā，大义释义注）解释其名：“*yo atiaggaṃ katvā kathitattā mahāsamuddamahāpathavī viya mahā ca so niddeso cāti mahāniddeso, taṃ mahāniddesaṃ vaṇṇayissāmi*”（由于是极尽殊胜地说出的，它像大海、大地一样“大”，又是“义释”，所以称为大义释；我将解释这部大义释）。{{para|id=118-56|title=mahāniddesa-aṭṭhakathā 56|style=reference}}
+大义释（mahāniddesa）是小部所收的一部[[niddesa]]，逐词解释《经集》（Suttanipāta）的经文。《正法光明》（Saddhammappajjotikā，大义释义注）解释其名：“*yo atiaggaṃ katvā kathitattā mahāsamuddamahāpathavī viya mahā ca so niddeso cāti mahāniddeso, taṃ mahāniddesaṃ vaṇṇayissāmi*”（由于是极尽殊胜地说出的，它像大海、大地一样“大”，又是“义释”，所以称为大义释；我将解释这部大义释）。{{para|id=118-56|title=mahāniddesa-aṭṭhakathā 56|style=reference}}
 
 {{toc}}
 

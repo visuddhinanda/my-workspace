@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-伍波萨他堂（uposathāgāra）是僧团选定用来举行伍波萨他（[[uposatha]]）的建筑。律藏《大品（Mahāvagga）》的《伍波萨他犍度》说：“*Anujānāmi, bhikkhave, uposathāgāraṃ sammannitvā uposathaṃ kātuṃ, yaṃ saṅgho ākaṅkhati vihāraṃ vā aḍḍhayogaṃ vā pāsādaṃ vā hammiyaṃ vā guhaṃ vā*”（诸比库，我允许选定伍波萨他堂后举行伍波萨他，僧团想要的精舍、半覆屋、殿楼、楼阁或窟都可以）。{{para|id=215-786|title=vinayapitaka 786|style=reference}}
+伍波萨他堂（uposathāgāra）是僧团选定用来举行[[uposatha]]的建筑。律藏《大品（Mahāvagga）》的《伍波萨他犍度》说：“*Anujānāmi, bhikkhave, uposathāgāraṃ sammannitvā uposathaṃ kātuṃ, yaṃ saṅgho ākaṅkhati vihāraṃ vā aḍḍhayogaṃ vā pāsādaṃ vā hammiyaṃ vā guhaṃ vā*”（诸比库，我允许选定伍波萨他堂后举行伍波萨他，僧团想要的精舍、半覆屋、殿楼、楼阁或窟都可以）。{{para|id=215-786|title=vinayapitaka 786|style=reference}}
 
 {{toc}}
 
@@ -34,13 +34,13 @@ content_type: markdown-e2
 
 律藏记载，某住处的伍波萨他堂很脏，来访比库抱怨，佛陀说：“*Anujānāmi, bhikkhave, uposathāgāraṃ sammajjitun*”（诸比库，我允许清扫伍波萨他堂）{{para|id=215-864|title=vinayapitaka 864|style=reference}}；又说由上座指派新比库来做：“*Anujānāmi, bhikkhave, therena bhikkhunā navaṃ bhikkhuṃ āṇāpetun*”。{{para|id=215-865|title=vinayapitaka 865|style=reference}}同样，伍波萨他堂里没有座位、比库坐在地上弄脏衣服，佛陀允许敷设座位{{para|id=215-867|title=vinayapitaka 867|style=reference}}{{para|id=215-868|title=vinayapitaka 868|style=reference}}；没有灯、比库在黑暗中踩到别人的身体和衣服，佛陀允许点灯。{{para|id=215-870|title=vinayapitaka 870|style=reference}}{{para|id=215-871|title=vinayapitaka 871|style=reference}}
 
-这些就是伍波萨他前的前行事（[[pubbakaraṇa]]）。《度疑（Kaṅkhāvitaraṇī）》说，僧团的前作事是“*‘anujānāmi, bhikkhave, uposathāgāraṃ sammajjitun’tiādinā nayena pāḷiyaṃ āgataṃ*”（以“诸比库，我允许清扫伍波萨他堂”等方式在律文中出现的）{{para|id=207-1260|title=kaṅkhāvitaraṇī 1260|style=reference}}，并说：“*Na hi taṃ akatvā uposathaṃ kātuṃ vaṭṭati, tasmā therena āṇattena agilānena bhikkhunā uposathāgāraṃ sammajjitabbaṃ, pānīyaṃ paribhojanīyaṃ upaṭṭhāpetabbaṃ, āsanaṃ paññāpetabbaṃ, padīpo kātabbo, akaronto dukkaṭaṃ āpajjati*”（不做这些就不可举行伍波萨他。所以受上座指派、无病的比库应清扫伍波萨他堂，备好饮用水与洗用水，敷设座位，点灯；不做的犯恶作）。{{para|id=207-1265|title=kaṅkhāvitaraṇī 1265|style=reference}}《增支部·二集》复注所说相同{{para|id=182-218|title=dukanipāta-ṭīkā 218|style=reference}}{{para|id=182-223|title=dukanipāta-ṭīkā 223|style=reference}}，并说正在做其他事务的、经常承担事务的、以及诵经者、说法者等，不应被派去清扫伍波萨他堂，其余的人轮流指派。{{para|id=182-224|title=dukanipāta-ṭīkā 224|style=reference}}《律摄（Vinayasaṅgaha）》也引“*Anujānāmi, bhikkhave, uposathāgāraṃ sammajjitun*”一语。{{para|id=208-644|title=vinayasaṅgaha-aṭṭhakathā 644|style=reference}}
+这些就是伍波萨他前的[[pubbakaraṇa]]。《度疑（Kaṅkhāvitaraṇī）》说，僧团的前作事是“*‘anujānāmi, bhikkhave, uposathāgāraṃ sammajjitun’tiādinā nayena pāḷiyaṃ āgataṃ*”（以“诸比库，我允许清扫伍波萨他堂”等方式在律文中出现的）{{para|id=207-1260|title=kaṅkhāvitaraṇī 1260|style=reference}}，并说：“*Na hi taṃ akatvā uposathaṃ kātuṃ vaṭṭati, tasmā therena āṇattena agilānena bhikkhunā uposathāgāraṃ sammajjitabbaṃ, pānīyaṃ paribhojanīyaṃ upaṭṭhāpetabbaṃ, āsanaṃ paññāpetabbaṃ, padīpo kātabbo, akaronto dukkaṭaṃ āpajjati*”（不做这些就不可举行伍波萨他。所以受上座指派、无病的比库应清扫伍波萨他堂，备好饮用水与洗用水，敷设座位，点灯；不做的犯恶作）。{{para|id=207-1265|title=kaṅkhāvitaraṇī 1265|style=reference}}《增支部·二集》复注所说相同{{para|id=182-218|title=dukanipāta-ṭīkā 218|style=reference}}{{para|id=182-223|title=dukanipāta-ṭīkā 223|style=reference}}，并说正在做其他事务的、经常承担事务的、以及诵经者、说法者等，不应被派去清扫伍波萨他堂，其余的人轮流指派。{{para|id=182-224|title=dukanipāta-ṭīkā 224|style=reference}}《律摄（Vinayasaṅgaha）》也引“*Anujānāmi, bhikkhave, uposathāgāraṃ sammajjitun*”一语。{{para|id=208-644|title=vinayasaṅgaha-aṭṭhakathā 644|style=reference}}
 
 关于敷座，《一切善见律注》说：“*sace uposathāgāre āsanāni natthi, saṅghikāvāsatopi āharitvā paññapetvā puna āharitabbāni*”（如果伍波萨他堂里没有座位，也可以从僧团的住处搬来敷设，事后再搬回去），没有座位时可用草席、席子乃至树枝。{{para|id=140-473|title=samantapāsādikā 473|style=reference}}《律抉择复注（Vinayavinicchaya-ṭīkā）》{{para|id=201-3384|title=vinayavinicchaya-ṭīkā 3384|style=reference}}、《律摄》{{para|id=208-648|title=vinayasaṅgaha-aṭṭhakathā 648|style=reference}}与《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》{{para|id=212-802|title=kaṅkhāvitaraṇī 802|style=reference}}所说相同。
 
 ## 义注中作为僧团建筑的伍波萨他堂
 
-义注解释其他学处时，常把伍波萨他堂与食堂、火堂（[[aggisālā]]）等并列为僧团的公共建筑。
+义注解释其他学处时，常把伍波萨他堂与食堂、[[aggisālā]]等并列为僧团的公共建筑。
 
 ### 造房学处
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ### 求索与迂回说
 
-关于住处资具的求索，《一切善见律注》说，想要伍波萨他堂、食堂或其他住处时，可以用迂回说（[[parikathā]]）：“*Tattha uposathāgāraṃ vā bhojanasālaṃ vā aññaṃ vā yaṃkiñci senāsanaṃ icchato ‘imasmiṃ vata okāse evarūpaṃ senāsanaṃ kātuṃ vaṭṭatī’ti vā … vacanaṃ parikathā nāma*”（想要伍波萨他堂、食堂或其他任何住处的人，说“在这个地方真适合建这样的住处”……这样的话叫迂回说）。{{para|id=138-2251|title=samantapāsādikā 2251|style=reference}}《律摄》所说相同。{{para|id=208-74|title=vinayasaṅgaha-aṭṭhakathā 74|style=reference}}
+关于住处资具的求索，《一切善见律注》说，想要伍波萨他堂、食堂或其他住处时，可以用[[parikathā]]：“*Tattha uposathāgāraṃ vā bhojanasālaṃ vā aññaṃ vā yaṃkiñci senāsanaṃ icchato ‘imasmiṃ vata okāse evarūpaṃ senāsanaṃ kātuṃ vaṭṭatī’ti vā … vacanaṃ parikathā nāma*”（想要伍波萨他堂、食堂或其他任何住处的人，说“在这个地方真适合建这样的住处”……这样的话叫迂回说）。{{para|id=138-2251|title=samantapāsādikā 2251|style=reference}}《律摄》所说相同。{{para|id=208-74|title=vinayasaṅgaha-aṭṭhakathā 74|style=reference}}
 
 ### 媒嫁学处
 
@@ -68,15 +68,15 @@ content_type: markdown-e2
 
 ### 禅修
 
-《清净道论（Visuddhimagga）》说，露地住者（[[abbhokāsika]]）“*dhammassavanāya vā uposathatthāya vā uposathāgāraṃ pavisituṃ vaṭṭati*”（为听法或为伍波萨他可以进入伍波萨他堂）。{{para|id=64-572|title=visuddhimagga 572|style=reference}}讲火遍时说，质多古达（[[cittagutta@遍处长老名]]）长老“*dhammassavanadivase uposathāgāraṃ paviṭṭhassa dīpasikhaṃ olokentasseva nimittaṃ uppajji*”（在听法日进入伍波萨他堂，看着灯焰就生起了相）。{{para|id=64-1055|title=visuddhimagga 1055|style=reference}}讲僧随念时说，修此随念者的身体“*sannipatitasaṅghamiva uposathāgāraṃ pūjārahaṃ hoti*”（如僧众集会的伍波萨他堂一样值得供养）。{{para|id=64-1351|title=visuddhimagga 1351|style=reference}}
+《清净道论（Visuddhimagga）》说，[[abbhokāsika]]“*dhammassavanāya vā uposathatthāya vā uposathāgāraṃ pavisituṃ vaṭṭati*”（为听法或为伍波萨他可以进入伍波萨他堂）。{{para|id=64-572|title=visuddhimagga 572|style=reference}}讲火遍时说，[[cittagutta@遍处长老名]]长老“*dhammassavanadivase uposathāgāraṃ paviṭṭhassa dīpasikhaṃ olokentasseva nimittaṃ uppajji*”（在听法日进入伍波萨他堂，看着灯焰就生起了相）。{{para|id=64-1055|title=visuddhimagga 1055|style=reference}}讲僧随念时说，修此随念者的身体“*sannipatitasaṅghamiva uposathāgāraṃ pūjārahaṃ hoti*”（如僧众集会的伍波萨他堂一样值得供养）。{{para|id=64-1351|title=visuddhimagga 1351|style=reference}}
 
 ### 长老尼
 
-莲华色（[[uppalavaṇṇā]]）出家不久，轮到她值伍波萨他堂，“*Sā dīpaṃ jāletvā uposathāgāraṃ sammajjitvā dīpasikhāya nimittaṃ gaṇhitvā punappunaṃ olokayamānā tejokasiṇārammaṇaṃ jhānaṃ nibbattetvā tadeva pādakaṃ katvā arahattaṃ pāpuṇi*”（她点灯、清扫伍波萨他堂，取灯焰为相，反复观看，生起以火遍为所缘的禅那，以之为基础证得阿拉汉）。{{para|id=99-1091|title=manorathapūraṇī 1091|style=reference}}《长老尼偈义注》{{para|id=106-2964|title=therīgāthā-aṭṭhakathā 2964|style=reference}}与《法句义注》{{para|id=122-1425|title=dhammapada-aṭṭhakathā 1425|style=reference}}记载相同。
+[[uppalavaṇṇā]]出家不久，轮到她值伍波萨他堂，“*Sā dīpaṃ jāletvā uposathāgāraṃ sammajjitvā dīpasikhāya nimittaṃ gaṇhitvā punappunaṃ olokayamānā tejokasiṇārammaṇaṃ jhānaṃ nibbattetvā tadeva pādakaṃ katvā arahattaṃ pāpuṇi*”（她点灯、清扫伍波萨他堂，取灯焰为相，反复观看，生起以火遍为所缘的禅那，以之为基础证得阿拉汉）。{{para|id=99-1091|title=manorathapūraṇī 1091|style=reference}}《长老尼偈义注》{{para|id=106-2964|title=therīgāthā-aṭṭhakathā 2964|style=reference}}与《法句义注》{{para|id=122-1425|title=dhammapada-aṭṭhakathā 1425|style=reference}}记载相同。
 
-吉萨果德弥（[[kisāgotamī]]）“*ekadivasaṃ uposathāgāre vāraṃ patvā dīpaṃ jāletvā nisinnā*”（一天轮值伍波萨他堂，点灯而坐），见灯焰生灭而取为所缘。{{para|id=122-2041|title=dhammapada-aṭṭhakathā 2041|style=reference}}
+[[kisāgotamī]]“*ekadivasaṃ uposathāgāre vāraṃ patvā dīpaṃ jāletvā nisinnā*”（一天轮值伍波萨他堂，点灯而坐），见灯焰生灭而取为所缘。{{para|id=122-2041|title=dhammapada-aṭṭhakathā 2041|style=reference}}
 
-《迷惑冰消（Sammohavinodanī）》讲贪火时说，吉达拉山（[[cittalapabbata]]）精舍一位年轻比库尼“*uposathāgāraṃ gantvā dvārapālakarūpaṃ olokayamānā ṭhitā*”（到伍波萨他堂，站着看守门像），贪欲生起，因而烧尽身亡。{{para|id=97-2199|title=vibhaṅga-aṭṭhakathā 2199|style=reference}}《吉祥悦意（Sumaṅgalavilāsinī）》{{para|id=105-714|title=sumaṅgalavilāsinī 714|style=reference}}与《精义明灯》{{para|id=206-1044|title=sāratthadīpanī-ṭīkā 1044|style=reference}}记载相同。
+《迷惑冰消（Sammohavinodanī）》讲贪火时说，[[cittalapabbata]]精舍一位年轻比库尼“*uposathāgāraṃ gantvā dvārapālakarūpaṃ olokayamānā ṭhitā*”（到伍波萨他堂，站着看守门像），贪欲生起，因而烧尽身亡。{{para|id=97-2199|title=vibhaṅga-aṭṭhakathā 2199|style=reference}}《吉祥悦意（Sumaṅgalavilāsinī）》{{para|id=105-714|title=sumaṅgalavilāsinī 714|style=reference}}与《精义明灯》{{para|id=206-1044|title=sāratthadīpanī-ṭīkā 1044|style=reference}}记载相同。
 
 ### 长老
 
@@ -84,17 +84,17 @@ content_type: markdown-e2
 
 巴古拉（bākula）长老前世在一座破旧大寺“*uposathāgāraṃ kāresi*”（建了伍波萨他堂），又建了食堂、火堂等。{{para|id=99-981|title=manorathapūraṇī 981|style=reference}}跋提亚（bhaddiya）长老前世造法座、布施说法者的供养等，“*uposathāgāre padīpateladānanti evaṃ yāvajīvaṃ bahuvidhaṃ kalyāṇakammaṃ katvā*”（在伍波萨他堂布施灯油——如此终身做了多种善业）。{{para|id=99-689|title=manorathapūraṇī 689|style=reference}}
 
-《经集义注》记载针毛夜叉（[[sūciloma]]）的前世：在迦叶佛时是近事男，一次身体肮脏就“*uposathāgāraṃ pavisitvā mahagghe bhummattharaṇe anādarena nipajjitvā supi*”（进入伍波萨他堂，不恭敬地躺在贵重的地毯上睡了）。{{para|id=125-1406|title=suttanipāta-aṭṭhakathā 1406|style=reference}}
+《经集义注》记载[[sūciloma]]的前世：在迦叶佛时是近事男，一次身体肮脏就“*uposathāgāraṃ pavisitvā mahagghe bhummattharaṇe anādarena nipajjitvā supi*”（进入伍波萨他堂，不恭敬地躺在贵重的地毯上睡了）。{{para|id=125-1406|title=suttanipāta-aṭṭhakathā 1406|style=reference}}
 
 《显扬心髓（Sāratthappakāsinī）》记载一位年轻比库在村中建寺，长老问他：“*Ayaṃ bodhi, ayaṃ maṇḍapo, idaṃ uposathāgāraṃ, esā aggisālā, ayaṃ caṅkamo tayā kārito*”（这菩提树、这亭子、这伍波萨他堂、这火堂、这经行处是你建的吗？）{{para|id=136-421|title=sāratthappakāsinī 421|style=reference}}；村民挽留他时说：“*amhehi kassa uposathāgāraṃ kāritaṃ*”（我们是为谁建的伍波萨他堂？）。{{para|id=136-423|title=sāratthappakāsinī 423|style=reference}}
 
-《显隐义复注（Līnatthappakāsanā）》记载周拉那嘎（cūḷanāga）长老在卡利亚尼（[[kalyāṇi@地名]]）大寺的伍波萨他堂说法：“*kalyāṇiyamahāvihāre uposathāgāre heṭṭhāpāsāde ekadā uparipāsāde ekadā, kathesī*”（在卡利亚尼大寺伍波萨他堂，有时在下层殿楼，有时在上层殿楼说）。{{para|id=194-823|title=līnatthappakāsanā 823|style=reference}}
+《显隐义复注（Līnatthappakāsanā）》记载周拉那嘎（cūḷanāga）长老在[[kalyāṇi@地名]]大寺的伍波萨他堂说法：“*kalyāṇiyamahāvihāre uposathāgāre heṭṭhāpāsāde ekadā uparipāsāde ekadā, kathesī*”（在卡利亚尼大寺伍波萨他堂，有时在下层殿楼，有时在上层殿楼说）。{{para|id=194-823|title=līnatthappakāsanā 823|style=reference}}
 
 ## 斯里兰卡史书中的伍波萨他堂
 
-《一切善见律注》记载，国王随长老前往塔园（[[thūpārāma]]），到铜殿（[[lohapāsāda]]）所在地时，长老以花供养，大地震动。长老说：“*Ismiṃ, mahārāja, okāse saṅghassa anāgate uposathāgāraṃ bhavissati, tassetaṃ pubbanimittan*”（大王，将来此处会有僧团的伍波萨他堂，这是它的前兆）。{{para|id=138-468|title=samantapāsādikā 468|style=reference}}《塔史（Thūpavaṃsa）》记载相同。{{para|id=53-350|title=thupavaṃsa 350|style=reference}}
+《一切善见律注》记载，国王随长老前往[[thūpārāma]]，到[[lohapāsāda]]所在地时，长老以花供养，大地震动。长老说：“*Ismiṃ, mahārāja, okāse saṅghassa anāgate uposathāgāraṃ bhavissati, tassetaṃ pubbanimittan*”（大王，将来此处会有僧团的伍波萨他堂，这是它的前兆）。{{para|id=138-468|title=samantapāsādikā 468|style=reference}}《塔史（Thūpavaṃsa）》记载相同。{{para|id=53-350|title=thupavaṃsa 350|style=reference}}
 
-《塔史》又记载，国王到大云林（[[mahāmeghavana]]）对比库僧团说：“*Bhante bhikkhusaṅghassa uposathāgāraṃ katvā devavimāna sadisaṃ pāsādaṃ kāressāmi*”（尊者，我要为比库僧团建伍波萨他堂，建一座如天宫的殿楼）。{{para|id=53-435|title=thupavaṃsa 435|style=reference}}《大史（Mahāvaṃsa）》铜殿庆典一章说：“*Puno uposathāgāraṃ, nānāratanamaṇḍitaṃ*”（又〔见〕伍波萨他堂，以种种宝装饰）。{{para|id=63-6091|title=mahāvaṃsapāḷi 6091|style=reference}}《舍利史（Dhātuvaṃsa）》记载一位国王建寺时“*tibhūmakaṃ uposathāgāraṃ kārāpetvā*”（建了三层的伍波萨他堂）。{{para|id=56-430|title=dhātuvaṃsa 430|style=reference}}
+《塔史》又记载，国王到[[mahāmeghavana]]对比库僧团说：“*Bhante bhikkhusaṅghassa uposathāgāraṃ katvā devavimāna sadisaṃ pāsādaṃ kāressāmi*”（尊者，我要为比库僧团建伍波萨他堂，建一座如天宫的殿楼）。{{para|id=53-435|title=thupavaṃsa 435|style=reference}}《大史（Mahāvaṃsa）》铜殿庆典一章说：“*Puno uposathāgāraṃ, nānāratanamaṇḍitaṃ*”（又〔见〕伍波萨他堂，以种种宝装饰）。{{para|id=63-6091|title=mahāvaṃsapāḷi 6091|style=reference}}《舍利史（Dhātuvaṃsa）》记载一位国王建寺时“*tibhūmakaṃ uposathāgāraṃ kārāpetvā*”（建了三层的伍波萨他堂）。{{para|id=56-430|title=dhātuvaṃsa 430|style=reference}}
 
 {{ref}}
 

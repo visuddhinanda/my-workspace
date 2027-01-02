@@ -1,7 +1,7 @@
 ---
 word: sāmāvatī
 meaning: 沙玛瓦蒂
-summary: 沙玛瓦蒂（sāmāvatī）是高赏比（[[kosambī]]）乌铁那王（[[udena]]）的王后，佛陀在家女弟子中“慈住第一”。注释书说她本名沙玛，是跋答瓦帝亚（[[bhaddavatiya]]）财官之女，因饥荒随父母投奔高赏比的瞿沙咖（[[ghosaka]]）财官，父母死后被瞿沙咖收为长女；她教人以围栏分道施食，因此得名沙玛瓦蒂。乌铁那王娶她为王后，与五百侍女同住。侍女库竹答拉（[[khujjuttarā]]）听佛说法证入流后，转述给她们，她与五百侍女都证得入流。另一位王后摩犍提亚（Māgaṇḍiyā）因怨恨佛陀而屡次陷害她：国王被激怒，以毒箭射她，她与侍女以慈心遍满国王，箭不能射出，国王因而请求宽恕并皈依。后来摩犍提亚使人纵火，她与五百侍女在宫中被烧死。《自说·乌铁那经》记载此事，佛陀说她们之中有入流、一来、不还者，都不是无果而死。
+summary: 沙玛瓦蒂（sāmāvatī）是[[kosambī]][[udena]]的王后，佛陀在家女弟子中“慈住第一”。注释书说她本名沙玛，是[[bhaddavatiya]]财官之女，因饥荒随父母投奔高赏比的[[ghosaka]]财官，父母死后被瞿沙咖收为长女；她教人以围栏分道施食，因此得名沙玛瓦蒂。乌铁那王娶她为王后，与五百侍女同住。侍女[[khujjuttarā]]听佛说法证入流后，转述给她们，她与五百侍女都证得入流。另一位王后摩犍提亚（Māgaṇḍiyā）因怨恨佛陀而屡次陷害她：国王被激怒，以毒箭射她，她与侍女以慈心遍满国王，箭不能射出，国王因而请求宽恕并皈依。后来摩犍提亚使人纵火，她与五百侍女在宫中被烧死。《自说·乌铁那经》记载此事，佛陀说她们之中有入流、一来、不还者，都不是无果而死。
 quality: draft
 content_type: markdown-e2
 ---
@@ -14,13 +14,13 @@ content_type: markdown-e2
 
 ### 出身与得名
 
-《满足希求（增支部义注）》说，她在莲花盛佛（[[padumuttara]]）时见佛陀立一位近事女为慈住第一，便发愿求此地位。{{para|id=99-1266|title=manorathapūraṇī 1266|style=reference}}后来她生于跋答瓦帝亚城的跋答瓦帝亚财官家，“*sāmātissā nāmaṃ akaṃsu*”（给她取名沙玛）。因城中饥荒，财官带着妻女投奔从未见过面的朋友——高赏比的瞿沙咖财官。{{para|id=99-1285|title=manorathapūraṇī 1285|style=reference}}
+《满足希求（增支部义注）》说，她在[[padumuttara]]时见佛陀立一位近事女为慈住第一，便发愿求此地位。{{para|id=99-1266|title=manorathapūraṇī 1266|style=reference}}后来她生于跋答瓦帝亚城的跋答瓦帝亚财官家，“*sāmātissā nāmaṃ akaṃsu*”（给她取名沙玛）。因城中饥荒，财官带着妻女投奔从未见过面的朋友——高赏比的瞿沙咖财官。{{para|id=99-1285|title=manorathapūraṇī 1285|style=reference}}
 
 《法句义注·沙玛瓦蒂事》说，她在瞿沙咖的施食处见人们争抢喧闹，便教人用围栏围起施食处、设两道门，一进一出；“*Sāpi pubbe sāmā nāma. Vatiyā pana kāritattā sāmāvatī nāma jātā*”（她原名沙玛，因为设了围栏，所以名为沙玛瓦蒂）。瞿沙咖得知她是朋友的女儿，就把她收为长女，并给她五百侍女。{{para|id=122-610|title=dhammapada-aṭṭhakathā 610|style=reference}}《无碍解道义注》说她是跋答瓦帝亚城跋答瓦帝亚财官之女，父亲死后在父亲的朋友瞿沙咖家长大。{{para|id=120-2386|title=paṭisambhidāmagga-aṭṭhakathā 2386|style=reference}}《自说义注》同样说她是“*bhaddavatiyaṃ seṭṭhino dhītā ghosakaseṭṭhinā dhītuṭṭhāne ṭhapitā*”（跋答瓦帝亚财官之女，被瞿沙咖财官立为女儿）。{{para|id=123-1463|title=udāna-aṭṭhakathā 1463|style=reference}}
 
 ### 成为王后
 
-《法句义注》说，节日时她带着五百侍女去河边沐浴，乌铁那王从窗中看见，问知是瞿沙咖之女，便要娶她；财官不肯，国王就封了他的家。{{para|id=122-611|title=dhammapada-aṭṭhakathā 611|style=reference}}《满足希求》说她让父母回复国王：若让五百侍女随行，她才肯去；国王说“一千个也可以”，于是为她行灌顶，让她与五百侍女住在一座宫殿中。{{para|id=99-1290|title=manorathapūraṇī 1290|style=reference}}《无碍解道义注》说，国王有三位王后，各有五百侍女，另两位是旃陀钵祖陀王之女娲苏拉达答（[[vāsuladattā]]）与摩犍提亚婆罗门之女摩犍提亚。{{para|id=120-2386|title=paṭisambhidāmagga-aṭṭhakathā 2386|style=reference}}《法句义注》说国王轮流在三位王后的宫中各住七日。{{para|id=122-652|title=dhammapada-aṭṭhakathā 652|style=reference}}
+《法句义注》说，节日时她带着五百侍女去河边沐浴，乌铁那王从窗中看见，问知是瞿沙咖之女，便要娶她；财官不肯，国王就封了他的家。{{para|id=122-611|title=dhammapada-aṭṭhakathā 611|style=reference}}《满足希求》说她让父母回复国王：若让五百侍女随行，她才肯去；国王说“一千个也可以”，于是为她行灌顶，让她与五百侍女住在一座宫殿中。{{para|id=99-1290|title=manorathapūraṇī 1290|style=reference}}《无碍解道义注》说，国王有三位王后，各有五百侍女，另两位是旃陀钵祖陀王之女[[vāsuladattā]]与摩犍提亚婆罗门之女摩犍提亚。{{para|id=120-2386|title=paṭisambhidāmagga-aṭṭhakathā 2386|style=reference}}《法句义注》说国王轮流在三位王后的宫中各住七日。{{para|id=122-652|title=dhammapada-aṭṭhakathā 652|style=reference}}
 
 ### 证入流
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 《清净道论》记载结果：“*Sāmāvatī saparivārā rājānaṃ mettāya phari. Rājā neva saraṃ khipituṃ na oropetuṃ sakkonto vedhamāno aṭṭhāsi*”（沙玛瓦蒂与侍女以慈心遍满国王，国王既不能射出箭，也不能放下，颤抖着站在那里）；她劝国王放下弓，箭落在国王脚边，她又劝告说：“*mahārāja, appaduṭṭhassa nappadussitabban*”（大王，不应对无过者起恶意）。{{para|id=65-47|title=visuddhimagga 47|style=reference}}《满足希求》说国王随即入水沐浴，湿着头发衣服跪在她脚下请求宽恕。{{para|id=99-1314|title=manorathapūraṇī 1314|style=reference}}《法句义注》则说箭射出后又折回，国王因而说偈。{{para|id=122-654|title=dhammapada-aṭṭhakathā 654|style=reference}}偈中国王对她说：“*Sāmāvati maṃ tāyassu, tvañca me saraṇaṃ bhavā*”（沙玛瓦蒂，救救我，请做我的皈依处）。{{para|id=122-656|title=dhammapada-aṭṭhakathā 656|style=reference}}{{para|id=122-663|title=dhammapada-aṭṭhakathā 663|style=reference}}{{para|id=120-2394|title=paṭisambhidāmagga-aṭṭhakathā 2394|style=reference}}{{para|id=120-2395|title=paṭisambhidāmagga-aṭṭhakathā 2395|style=reference}}
 
-她回答：“*yamahaṃ, mahārāja, saraṇaṃ gatā, tameva tvampi saraṇaṃ gacchāhī*”（大王，我所皈依的，你也去皈依吧）。{{para|id=122-657|title=dhammapada-aṭṭhakathā 657|style=reference}}国王于是皈依佛陀，并赐她一愿；她请求佛陀常来宫中说法，佛陀派阿难（[[ānanda]]）长老前往。{{para|id=122-664|title=dhammapada-aṭṭhakathā 664|style=reference}}{{para|id=120-2398|title=paṭisambhidāmagga-aṭṭhakathā 2398|style=reference}}《满足希求》说，此后她们从阿难长老学法。{{para|id=99-1314|title=manorathapūraṇī 1314|style=reference}}
+她回答：“*yamahaṃ, mahārāja, saraṇaṃ gatā, tameva tvampi saraṇaṃ gacchāhī*”（大王，我所皈依的，你也去皈依吧）。{{para|id=122-657|title=dhammapada-aṭṭhakathā 657|style=reference}}国王于是皈依佛陀，并赐她一愿；她请求佛陀常来宫中说法，佛陀派[[ānanda]]长老前往。{{para|id=122-664|title=dhammapada-aṭṭhakathā 664|style=reference}}{{para|id=120-2398|title=paṭisambhidāmagga-aṭṭhakathā 2398|style=reference}}《满足希求》说，此后她们从阿难长老学法。{{para|id=99-1314|title=manorathapūraṇī 1314|style=reference}}
 
 ### 被焚而死
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 国王得知后，查明是摩犍提亚所为，处死了她与她的亲族。{{para|id=122-671|title=dhammapada-aṭṭhakathā 671|style=reference}}{{para|id=123-1478|title=udāna-aṭṭhakathā 1478|style=reference}}
 
-《满足希求》说，这是她们的宿业所致：佛陀尚未出世时，她们在恒河边因寒冷纵火，烧了一位正入灭尽定的辟支佛（[[paccekabuddha]]）的草庵，以为烧死了他，又添柴再烧。{{para|id=99-1318|title=manorathapūraṇī 1318|style=reference}}《胜义灯注（Paramatthadīpanī）》在论断业时也提到“沙玛瓦蒂事”。{{para|id=23-812|title=paramatthadīpanī 812|style=reference}}
+《满足希求》说，这是她们的宿业所致：佛陀尚未出世时，她们在恒河边因寒冷纵火，烧了一位正入灭尽定的[[paccekabuddha]]的草庵，以为烧死了他，又添柴再烧。{{para|id=99-1318|title=manorathapūraṇī 1318|style=reference}}《胜义灯注（Paramatthadīpanī）》在论断业时也提到“沙玛瓦蒂事”。{{para|id=23-812|title=paramatthadīpanī 812|style=reference}}
 
 ## 慈住第一
 

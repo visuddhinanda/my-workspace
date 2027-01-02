@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-行灭（saṅkhāranirodha）即“行（[[saṅkhāra@缘起]]）的灭”，在经中主要出现在[[paṭiccasamuppāda]]的还灭门：[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭，乃至整个苦蕴灭。
+行灭（saṅkhāranirodha）即“[[saṅkhāra@缘起]]的灭”，在经中主要出现在[[paṭiccasamuppāda]]的还灭门：[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭，乃至整个苦蕴灭。
 
 {{toc}}
 
@@ -70,7 +70,7 @@ saṅkhāranirodha 由 saṅkhāra（行）与 nirodha（灭）组成，意为�
 
 ### 导论的解读
 
-《导论》在《入门方式分别（Otaraṇahāravibhaṅga）》中，以明（[[vijjā]]）为还灭的起点：“*Tāniyeva asekkhāni pañcindriyāni vijjā, vijjuppādā avijjānirodho, avijjānirodhā saṅkhāranirodho*”（那些无学的五根就是明；明生故无明灭，无明灭故行灭）。{{para|id=153-491|title=nettippakaraṇapāḷi 491|style=reference}}《入门方式总合（Otaraṇahārasampāta）》所说相同{{para|id=153-735|title=nettippakaraṇapāḷi 735|style=reference}}；同章又以观为明：“*Yā vipassanā ayaṃ vijjā, vijjuppādā avijjānirodho, avijjānirodhā saṅkhāranirodho*”（凡是观，就是明；明生故无明灭，无明灭故行灭）。{{para|id=153-507|title=nettippakaraṇapāḷi 507|style=reference}}
+《导论》在《入门方式分别（Otaraṇahāravibhaṅga）》中，以[[vijjā]]为还灭的起点：“*Tāniyeva asekkhāni pañcindriyāni vijjā, vijjuppādā avijjānirodho, avijjānirodhā saṅkhāranirodho*”（那些无学的五根就是明；明生故无明灭，无明灭故行灭）。{{para|id=153-491|title=nettippakaraṇapāḷi 491|style=reference}}《入门方式总合（Otaraṇahārasampāta）》所说相同{{para|id=153-735|title=nettippakaraṇapāḷi 735|style=reference}}；同章又以观为明：“*Yā vipassanā ayaṃ vijjā, vijjuppādā avijjānirodho, avijjānirodhā saṅkhāranirodho*”（凡是观，就是明；明生故无明灭，无明灭故行灭）。{{para|id=153-507|title=nettippakaraṇapāḷi 507|style=reference}}
 
 ## 语法书中的例句
 

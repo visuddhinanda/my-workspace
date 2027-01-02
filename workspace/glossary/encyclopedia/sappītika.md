@@ -1,12 +1,12 @@
 ---
 word: sappītika
 meaning: 有喜
-summary: 有喜（sappītika）意为“与喜（[[pīti]]）俱行”，与无喜（nippītika，论中作 appītika）相对。经中说乐有有喜乐与无喜乐两种，以无喜乐为最上；佛陀自述证悟前修习了有喜定与无喜定等三类定。注释书说有喜乐、有喜定指第一、第二禅（五分法则第一至第三禅）。《法集论》在“有喜二法”中界定有喜法为有喜地中除喜本身以外的四蕴，并列出四种悦俱欲界善心等；《分别论》用它分析诸蕴、觉支与慧；《发趣论》以有喜二法推演诸缘；入出息念中“觉知喜”也是依两种有喜禅来解释。
+summary: 有喜（sappītika）意为“与[[pīti]]俱行”，与无喜（nippītika，论中作 appītika）相对。经中说乐有有喜乐与无喜乐两种，以无喜乐为最上；佛陀自述证悟前修习了有喜定与无喜定等三类定。注释书说有喜乐、有喜定指第一、第二禅（五分法则第一至第三禅）。《法集论》在“有喜二法”中界定有喜法为有喜地中除喜本身以外的四蕴，并列出四种悦俱欲界善心等；《分别论》用它分析诸蕴、觉支与慧；《发趣论》以有喜二法推演诸缘；入出息念中“觉知喜”也是依两种有喜禅来解释。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有喜（sappītika）意为“与喜俱行”，即与喜（[[pīti]]）相应的。《增支部复注》解释：“*saha pītiyā vattatīti sappītikaṃ, pītisahagataṃ sukhaṃ. Sabhāvato virāgato ca natthi etassa pītīti nippītikaṃ sukhaṃ*”（与喜一起转起，所以是有喜，即与喜俱行的乐；从自性上或因离染而没有喜，所以是无喜乐）。{{para|id=182-194|title=dukanipāta-ṭīkā 194|style=reference}}
+有喜（sappītika）意为“与喜俱行”，即与[[pīti]]相应的。《增支部复注》解释：“*saha pītiyā vattatīti sappītikaṃ, pītisahagataṃ sukhaṃ. Sabhāvato virāgato ca natthi etassa pītīti nippītikaṃ sukhaṃ*”（与喜一起转起，所以是有喜，即与喜俱行的乐；从自性上或因离染而没有喜，所以是无喜乐）。{{para|id=182-194|title=dukanipāta-ṭīkā 194|style=reference}}
 
 {{toc}}
 

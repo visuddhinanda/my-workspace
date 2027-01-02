@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-法爱（dhammataṇhā）是六爱身（cha taṇhākāyā）中的第六种，即对法所缘的渴爱（[[taṇhā]]）。《分别论》在《小事分别》中列出：“*Rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā – ime cha taṇhākāyā*”（色爱、声爱、香爱、味爱、触爱、法爱——这是六爱身）。{{para|id=74-2951|title=vibhaṅgapāḷi 2951|style=reference}}
+法爱（dhammataṇhā）是六爱身（cha taṇhākāyā）中的第六种，即对法所缘的[[taṇhā]]。《分别论》在《小事分别》中列出：“*Rūpataṇhā, saddataṇhā, gandhataṇhā, rasataṇhā, phoṭṭhabbataṇhā, dhammataṇhā – ime cha taṇhākāyā*”（色爱、声爱、香爱、味爱、触爱、法爱——这是六爱身）。{{para|id=74-2951|title=vibhaṅgapāḷi 2951|style=reference}}
 
 {{toc}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-处摄（āyatanasaṅgaha）是阿毗达摩《界论》（[[dhātukathā]]）所用的三种摄（[[saṅgaha]]）之一，即以十二处归摄诸法，与蕴摄（[[khandhasaṅgaha]]）、界摄（[[dhātusaṅgaha]]）并列。《界论》的问句以三者连用：“*Cakkhāyatanena ye dhammā … phoṭṭhabbāyatanena ye dhammā … cakkhudhātuyā ye dhammā … phoṭṭhabbadhātuyā ye dhammā khandhasaṅgahena saṅgahitā āyatanasaṅgahena asaṅgahitā dhātusaṅgahena asaṅgahitā , te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi asaṅgahitā ? Te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā*”（凡是与眼处……触处、眼界……触界以蕴摄而被摄、以处摄而不被摄、以界摄而不被摄的诸法，这些法不被几蕴、几处、几界所摄？这些法不被四蕴、二处、八界所摄）。{{para|id=75-210|title=dhātukathāpāḷi 210|style=reference}}
+处摄（āyatanasaṅgaha）是阿毗达摩《界论》（[[dhātukathā]]）所用的三种[[saṅgaha]]之一，即以十二处归摄诸法，与[[khandhasaṅgaha]]、[[dhātusaṅgaha]]并列。《界论》的问句以三者连用：“*Cakkhāyatanena ye dhammā … phoṭṭhabbāyatanena ye dhammā … cakkhudhātuyā ye dhammā … phoṭṭhabbadhātuyā ye dhammā khandhasaṅgahena saṅgahitā āyatanasaṅgahena asaṅgahitā dhātusaṅgahena asaṅgahitā , te dhammā katihi khandhehi katihāyatanehi katihi dhātūhi asaṅgahitā ? Te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi asaṅgahitā*”（凡是与眼处……触处、眼界……触界以蕴摄而被摄、以处摄而不被摄、以界摄而不被摄的诸法，这些法不被几蕴、几处、几界所摄？这些法不被四蕴、二处、八界所摄）。{{para|id=75-210|title=dhātukathāpāḷi 210|style=reference}}
 
 {{toc}}
 

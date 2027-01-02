@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-净饭王（suddhodana）是释迦族（[[sakyā]]）的国王，乔达摩佛（[[gotama]]）的父亲。《长部·大譬喻经》中，佛陀说：“*Mayhaṃ, bhikkhave, etarahi suddhodano nāma rājā pitā ahosi. Māyā nāma devī mātā ahosi janetti. Kapilavatthu nāma nagaraṃ rājadhānī ahosī*”（诸比库，如今，我的父亲是名为净饭的国王，生我的母亲是名为摩耶的王后，王都是名为咖毕拉瓦图的城）。{{para|id=94-30|title=dīghanikāyapāḷi 30|style=reference}}
+净饭王（suddhodana）是[[sakyā]]的国王，[[gotama]]的父亲。《长部·大譬喻经》中，佛陀说：“*Mayhaṃ, bhikkhave, etarahi suddhodano nāma rājā pitā ahosi. Māyā nāma devī mātā ahosi janetti. Kapilavatthu nāma nagaraṃ rājadhānī ahosī*”（诸比库，如今，我的父亲是名为净饭的国王，生我的母亲是名为摩耶的王后，王都是名为咖毕拉瓦图的城）。{{para|id=94-30|title=dīghanikāyapāḷi 30|style=reference}}
 
 {{toc}}
 
@@ -18,9 +18,9 @@ content_type: markdown-e2
 
 ## 家世
 
-注释书说他是狮颊王（[[sīhahanu]]）的长子。《经集义注》（Suttanipāta-aṭṭhakathā）说：“*sīhahanurañño kira pañca puttā ahesuṃ – suddhodano, amitodano, dhotodano, sakkodano, sukkodanoti*”（据说狮颊王有五个儿子：净饭、甘露饭、白饭、释饭、斛饭）。{{para|id=125-1587|title=suttanipāta-aṭṭhakathā 1587|style=reference}}《破斥犹疑》（[[papañcasūdanī]]）说：“*Tathāgato ca nandatthero ca suddhodanassa puttā, mahānāmo ca anuruddhatthero ca sukkodanassa*”（如来与难德长老是净饭的儿子，马哈那马与阿那律长老是斛饭的儿子）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}《精义明灯》（[[sāratthadīpanīṭīkā]]）补充：“*ānandatthero amitodanassa*”（阿难长老是甘露饭的〔儿子〕）{{para|id=206-338|title=sāratthadīpanī-ṭīkā 338|style=reference}}；《波逸提等文法解》说净饭是长兄，阿难是幼弟甘露饭之子{{para|id=202-413|title=pācityādiyojanā 413|style=reference}}；[[vimativinodanī]]（《除疑》）也说难德长老是净饭之子。{{para|id=210-1442|title=vimativinodanī-ṭīkā 1442|style=reference}}《大史》（[[mahāvaṃsa]]）的列举次序作“*Suddhodano dhotodano, sakkasukkamitodano*”{{para|id=63-329|title=mahāvaṃsapāḷi 329|style=reference}}，《善妙义复注》（[[sādhuvilāsinī]]）所引相同。{{para|id=188-224|title=sādhuvilāsinī 224|style=reference}}
+注释书说他是[[sīhahanu]]的长子。《经集义注》（Suttanipāta-aṭṭhakathā）说：“*sīhahanurañño kira pañca puttā ahesuṃ – suddhodano, amitodano, dhotodano, sakkodano, sukkodanoti*”（据说狮颊王有五个儿子：净饭、甘露饭、白饭、释饭、斛饭）。{{para|id=125-1587|title=suttanipāta-aṭṭhakathā 1587|style=reference}}《破斥犹疑》（[[papañcasūdanī]]）说：“*Tathāgato ca nandatthero ca suddhodanassa puttā, mahānāmo ca anuruddhatthero ca sukkodanassa*”（如来与难德长老是净饭的儿子，马哈那马与阿那律长老是斛饭的儿子）。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}《精义明灯》（[[sāratthadīpanīṭīkā]]）补充：“*ānandatthero amitodanassa*”（阿难长老是甘露饭的〔儿子〕）{{para|id=206-338|title=sāratthadīpanī-ṭīkā 338|style=reference}}；《波逸提等文法解》说净饭是长兄，阿难是幼弟甘露饭之子{{para|id=202-413|title=pācityādiyojanā 413|style=reference}}；[[vimativinodanī]]（《除疑》）也说难德长老是净饭之子。{{para|id=210-1442|title=vimativinodanī-ṭīkā 1442|style=reference}}《大史》（[[mahāvaṃsa]]）的列举次序作“*Suddhodano dhotodano, sakkasukkamitodano*”{{para|id=63-329|title=mahāvaṃsapāḷi 329|style=reference}}，《善妙义复注》（[[sādhuvilāsinī]]）所引相同。{{para|id=188-224|title=sādhuvilāsinī 224|style=reference}}
 
-《大史》说：“*Māyā mahāpajāpati ceva, suddhodana mahesīyo*”（摩耶与摩诃波阇波提，是净饭的王后）{{para|id=63-335|title=mahāvaṃsapāḷi 335|style=reference}}；“*Suddhodana mahārañño, putto māyāya so jino*”（那位胜者是净饭大王与摩耶之子）。{{para|id=63-336|title=mahāvaṃsapāḷi 336|style=reference}}《经集义注》说，净饭在位时，菩萨在他的王后——安迦那（[[añjana]]）王之女摩耶夫人——的胎中结生。{{para|id=125-1587|title=suttanipāta-aṭṭhakathā 1587|style=reference}}
+《大史》说：“*Māyā mahāpajāpati ceva, suddhodana mahesīyo*”（摩耶与摩诃波阇波提，是净饭的王后）{{para|id=63-335|title=mahāvaṃsapāḷi 335|style=reference}}；“*Suddhodana mahārañño, putto māyāya so jino*”（那位胜者是净饭大王与摩耶之子）。{{para|id=63-336|title=mahāvaṃsapāḷi 336|style=reference}}《经集义注》说，净饭在位时，菩萨在他的王后——[[añjana@人名]]王之女摩耶夫人——的胎中结生。{{para|id=125-1587|title=suttanipāta-aṭṭhakathā 1587|style=reference}}
 
 《经集义注》在《纳拉咖经》注中说，阿私陀仙人原是净饭的父亲狮颊王的宫廷祭司，在净饭未灌顶时是他的技艺老师，灌顶后仍任祭司；后来因国王不再向他行礼而出家，净饭请他住在自己的园中，以便时常见到他。{{para|id=125-2080|title=suttanipāta-aṭṭhakathā 2080|style=reference}}
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 《弥兰陀问经》（[[milindapañha]]）说，菩萨的第二位老师，是净饭王请来的出身高贵的婆罗门萨巴密达（Sabbamitta），国王以金瓶注水把太子交给他：“*imaṃ kumāraṃ sikkhāpehī*”（请教导这位太子）。{{para|id=152-1256|title=milindapañhapāḷi 1256|style=reference}}
 
-《经集·纳拉咖经》记载，阿私陀仙人听见天神欢呼菩萨诞生，急忙下来，进入净饭的宫殿。{{para|id=159-2358|title=suttanipātapāḷi 2358|style=reference}}《天宫事》中，菩萨的马犍陟（[[kaṇḍaka@马名]]）自称：“*Suddhodanassa puttassa, kaṇḍako sahajo ahaṃ*”（我是净饭之子的同生者犍陟）。{{para|id=160-2929|title=vimānavatthupāḷi 2929|style=reference}}{{para|id=126-3507|title=vimānavatthu-aṭṭhakathā 3507|style=reference}}
+《经集·纳拉咖经》记载，阿私陀仙人听见天神欢呼菩萨诞生，急忙下来，进入净饭的宫殿。{{para|id=159-2358|title=suttanipātapāḷi 2358|style=reference}}《天宫事》中，菩萨的马[[kaṇḍaka@马名]]自称：“*Suddhodanassa puttassa, kaṇḍako sahajo ahaṃ*”（我是净饭之子的同生者犍陟）。{{para|id=160-2929|title=vimānavatthupāḷi 2929|style=reference}}{{para|id=126-3507|title=vimānavatthu-aṭṭhakathā 3507|style=reference}}
 
 《经集义注》在《出家经》注中说，菩萨在王舍城想到：若把自己到来的事报告频婆娑罗王，说“净饭之子悉达多太子来了”，他就会供给许多资具。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}经中菩萨对频婆娑罗王说自己的家乡“*kosalesu niketino*”（住在寇瑟拉国），注释书说这指的就是净饭王。{{para|id=125-1688|title=suttanipāta-aṭṭhakathā 1688|style=reference}}
 
@@ -50,13 +50,13 @@ content_type: markdown-e2
 
 ### 求愿与制戒
 
-律藏《大品·罗睺罗事》记载，佛陀让罗睺罗（[[rāhula]]）出家后，到净饭的宅中坐下。{{para|id=215-598|title=vinayapitaka 598|style=reference}}净饭王向佛陀请求一愿，说：“*Bhagavati me, bhante, pabbajite anappakaṃ dukkhaṃ ahosi, tathā nande, adhimattaṃ rāhule. Puttapemaṃ, bhante, chaviṃ chindati*”（大德，世尊出家时我有不少的痛苦，难德出家时也是，罗睺罗出家时更甚。大德，爱子之情割破皮肤），一直割到骨髓；“*Sādhu, bhante, ayyā ananuññātaṃ mātāpitūhi puttaṃ na pabbājeyyun*”（大德，愿诸尊者不剃度未经父母许可的儿子）。佛陀为他说法后，制定：“*na, bhikkhave, ananuññāto mātāpitūhi putto pabbājetabbo. Yo pabbājeyya, āpatti dukkaṭassā*”（诸比库，未经父母许可的儿子不应剃度；剃度者犯恶作）。{{para|id=215-599|title=vinayapitaka 599|style=reference}}《第六结集问答》（Saṅgāyana-pucchā-vissajjanā）也说此戒是因净饭王请愿而制。{{para|id=43-1108|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1108|style=reference}}
+律藏《大品·罗睺罗事》记载，佛陀让[[rāhula]]出家后，到净饭的宅中坐下。{{para|id=215-598|title=vinayapitaka 598|style=reference}}净饭王向佛陀请求一愿，说：“*Bhagavati me, bhante, pabbajite anappakaṃ dukkhaṃ ahosi, tathā nande, adhimattaṃ rāhule. Puttapemaṃ, bhante, chaviṃ chindati*”（大德，世尊出家时我有不少的痛苦，难德出家时也是，罗睺罗出家时更甚。大德，爱子之情割破皮肤），一直割到骨髓；“*Sādhu, bhante, ayyā ananuññātaṃ mātāpitūhi puttaṃ na pabbājeyyun*”（大德，愿诸尊者不剃度未经父母许可的儿子）。佛陀为他说法后，制定：“*na, bhikkhave, ananuññāto mātāpitūhi putto pabbājetabbo. Yo pabbājeyya, āpatti dukkaṭassā*”（诸比库，未经父母许可的儿子不应剃度；剃度者犯恶作）。{{para|id=215-599|title=vinayapitaka 599|style=reference}}《第六结集问答》（Saṅgāyana-pucchā-vissajjanā）也说此戒是因净饭王请愿而制。{{para|id=43-1108|title=(saṅgayana-puccha vissajjanā) vinayapiṭaka 1108|style=reference}}
 
 《一切善见律注》（[[samantapāsādikā]]）解释，占相者曾预言菩萨、难德、罗睺罗都将成为转轮王；国王的希望一次次落空，到罗睺罗出家时想到“如今连家族的传承也断了，哪里还有转轮王的荣耀”，所以痛苦更甚；并说：“*Rañño pana ito pacchā anāgāmiphalappatti veditabbā*”（应当了解，国王在此之后证得了不来果）。{{para|id=140-257|title=samantapāsādikā 257|style=reference}}《经集义注》则说佛陀到咖毕拉瓦图时，使净饭大王等人安住于圣果。{{para|id=125-1587|title=suttanipāta-aṭṭhakathā 1587|style=reference}}
 
 ## 授记中的净饭
 
-在诸佛为未来的乔达摩佛授记时，都提到他的父亲是净饭。《佛种姓》（[[buddhavaṃsa]]）中燃灯佛（[[dīpaṅkara]]）为须弥陀（[[sumedha]]）授记：“*Pitā suddhodano nāma, ayaṃ hessati gotamo*”（父亲名为净饭，此人将是乔达摩）。{{para|id=145-455|title=buddhavaṃsapāḷi 455|style=reference}}憍陈如佛{{para|id=145-961|title=buddhavaṃsapāḷi 961|style=reference}}、维巴西佛{{para|id=145-2520|title=buddhavaṃsapāḷi 2520|style=reference}}与迦叶佛{{para|id=145-2993|title=buddhavaṃsapāḷi 2993|style=reference}}的授记也有这一句；《佛种姓·乔达摩佛种姓》中佛陀自述：“*Nagaraṃ kapilavatthu me, rājā suddhodano pitā*”（我的城是咖毕拉瓦图，父亲是净饭王）。{{para|id=145-3125|title=buddhavaṃsapāḷi 3125|style=reference}}
+在诸佛为未来的乔达摩佛授记时，都提到他的父亲是净饭。《佛种姓》（[[buddhavaṃsa]]）中[[dīpaṅkara]]为[[sumedha]]授记：“*Pitā suddhodano nāma, ayaṃ hessati gotamo*”（父亲名为净饭，此人将是乔达摩）。{{para|id=145-455|title=buddhavaṃsapāḷi 455|style=reference}}憍陈如佛{{para|id=145-961|title=buddhavaṃsapāḷi 961|style=reference}}、维巴西佛{{para|id=145-2520|title=buddhavaṃsapāḷi 2520|style=reference}}与迦叶佛{{para|id=145-2993|title=buddhavaṃsapāḷi 2993|style=reference}}的授记也有这一句；《佛种姓·乔达摩佛种姓》中佛陀自述：“*Nagaraṃ kapilavatthu me, rājā suddhodano pitā*”（我的城是咖毕拉瓦图，父亲是净饭王）。{{para|id=145-3125|title=buddhavaṃsapāḷi 3125|style=reference}}
 
 这些偈句在义注中多次被引用：《法集论义注》{{para|id=96-400|title=dhammasaṅgaṇī-aṭṭhakathā 400|style=reference}}、《清净人悦》{{para|id=107-209|title=apadāna-aṭṭhakathā 209|style=reference}}、《妙义悦》{{para|id=108-1047|title=buddhavaṃsa-aṭṭhakathā 1047|style=reference}}{{para|id=108-1757|title=buddhavaṃsa-aṭṭhakathā 1757|style=reference}}{{para|id=108-3363|title=buddhavaṃsa-aṭṭhakathā 3363|style=reference}}{{para|id=108-4046|title=buddhavaṃsa-aṭṭhakathā 4046|style=reference}}、《本生义注》{{para|id=110-206|title=jātaka-aṭṭhakathā 206|style=reference}}与《塔史》（[[thūpavaṃsa]]）{{para|id=53-40|title=thupavaṃsa 40|style=reference}}。《清净人悦》以散文复述燃灯佛的授记，说“*suddhodano nāma rājā pitā*”（名为净饭的国王是父亲）{{para|id=107-195|title=apadāna-aṭṭhakathā 195|style=reference}}，《妙义悦》{{para|id=108-1026|title=buddhavaṃsa-aṭṭhakathā 1026|style=reference}}与《本生义注》{{para|id=110-192|title=jātaka-aṭṭhakathā 192|style=reference}}所说相同。
 
@@ -96,7 +96,7 @@ content_type: markdown-e2
 
 ## 其他文献中的记载
 
-《本生义注》中，《智者本生》的结语把菩萨的父亲认定为净饭：“*pitā suddhodano ahu*”（父亲就是净饭）。{{para|id=115-3678|title=jātaka-aṭṭhakathā 3678|style=reference}}《本生义注》的《沙计多本生》{{para|id=110-1960|title=jātaka-aṭṭhakathā 1960|style=reference}}与《法句义注》的《佛父婆罗门事》{{para|id=122-3273|title=dhammapada-aṭṭhakathā 3273|style=reference}}记载，比库们议论一位婆罗门明知“如来的父亲是净饭、母亲是摩诃摩耶”，仍称佛陀为“我们的儿子”。《经集义注》说佛陀对父亲净饭与对善觉（[[suppabuddha]]）一样平等。{{para|id=125-784|title=suttanipāta-aṭṭhakathā 784|style=reference}}《精义明灯》把“释迦子”解释为释迦人净饭之子。{{para|id=204-678|title=sāratthadīpanī-ṭīkā 678|style=reference}}
+《本生义注》中，《智者本生》的结语把菩萨的父亲认定为净饭：“*pitā suddhodano ahu*”（父亲就是净饭）。{{para|id=115-3678|title=jātaka-aṭṭhakathā 3678|style=reference}}《本生义注》的《沙计多本生》{{para|id=110-1960|title=jātaka-aṭṭhakathā 1960|style=reference}}与《法句义注》的《佛父婆罗门事》{{para|id=122-3273|title=dhammapada-aṭṭhakathā 3273|style=reference}}记载，比库们议论一位婆罗门明知“如来的父亲是净饭、母亲是摩诃摩耶”，仍称佛陀为“我们的儿子”。《经集义注》说佛陀对父亲净饭与对[[suppabuddha]]一样平等。{{para|id=125-784|title=suttanipāta-aṭṭhakathā 784|style=reference}}《精义明灯》把“释迦子”解释为释迦人净饭之子。{{para|id=204-678|title=sāratthadīpanī-ṭīkā 678|style=reference}}
 
 后世的佛传诗与史书也多处提到他：《胜者庄严》（[[jinālaṅkāra]]）{{para|id=5-561|title=jinālaṅkāra 561|style=reference}}、《胜者行传》（[[jinacarita]]）{{para|id=58-237|title=jinacaritaya 237|style=reference}}{{para|id=58-1167|title=jinacaritaya 1167|style=reference}}{{para|id=58-1217|title=jinacaritaya 1217|style=reference}}、《胜者史灯（Jinavaṃsadīpa）》{{para|id=59-5455|title=jinavaṃsadīpaṃ 5455|style=reference}}。《塔史》的《十塔论》记载，〔造塔者〕以黄金造了五百五十本生、八十大长老、净饭大王、摩诃摩耶王后与七同生等像{{para|id=53-253|title=thupavaṃsa 253|style=reference}}；《造塔论》也记载造出了菩萨入胎、摩诃摩耶王后、净饭大王、蓝毗尼诞生处等场景。{{para|id=53-519|title=thupavaṃsa 519|style=reference}}《大史》以“*Siddhatthaṃ lumbinījātaṃ, rājā suddhodano viya*”（如同净饭王〔对待〕生于蓝毗尼的悉达多）为喻。{{para|id=63-12952|title=mahāvaṃsapāḷi 12952|style=reference}}
 

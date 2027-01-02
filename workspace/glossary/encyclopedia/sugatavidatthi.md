@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-佛搩手（sugatavidatthi）是律藏中以善逝（[[sugata]]）的一搩手为准的长度单位，用于规定[[bhikkhu]]所造小屋与几种衣物的尺寸。《一切善见律注》释为：“*sugatavidatthi nāma idāni majjhimassa purisassa tisso vidatthiyo vaḍḍhakīhatthena diyaḍḍho hattho hoti*”（佛搩手是现今中等身材的人的三搩手，按木匠肘量是一肘半）。{{para|id=138-2265|title=samantapāsādikā 2265|style=reference}}
+佛搩手（sugatavidatthi）是律藏中以[[sugata]]的一搩手为准的长度单位，用于规定[[bhikkhu]]所造小屋与几种衣物的尺寸。《一切善见律注》释为：“*sugatavidatthi nāma idāni majjhimassa purisassa tisso vidatthiyo vaḍḍhakīhatthena diyaḍḍho hattho hoti*”（佛搩手是现今中等身材的人的三搩手，按木匠肘量是一肘半）。{{para|id=138-2265|title=samantapāsādikā 2265|style=reference}}
 
 {{toc}}
 
@@ -42,13 +42,13 @@ sugatavidatthi 由 sugata（善逝，即佛陀）与 vidatthi（搩手）组成�
 
 ### 覆疮衣、雨浴衣与比库尼浴衣
 
-覆疮衣（[[kaṇḍupaṭicchādi]]）：“*dīghaso catasso vidatthiyo , sugatavidatthiyā ; tiriyaṃ dve vidatthiyo*”（长四佛搩手，宽二搩手）。{{para|id=214-1607|title=vinayapitaka 1607|style=reference}}文句分别{{para|id=214-1609|title=vinayapitaka 1609|style=reference}}、《巴帝摩卡》{{para|id=207-330|title=pātimokkhapāḷi 330|style=reference}}、比库尼巴帝摩卡{{para|id=207-1016|title=pātimokkhapāḷi 1016|style=reference}}、《答抉择复注（Uttaravinicchaya-ṭīkā）》{{para|id=201-4517|title=uttaravinicchaya-ṭīkā 4517|style=reference}}所说全同；《律抉择复注》说此衣用于有疥疮、疱疹等病时。{{para|id=201-2405|title=vinayavinicchaya-ṭīkā 2405|style=reference}}
+[[kaṇḍupaṭicchādi]]：“*dīghaso catasso vidatthiyo , sugatavidatthiyā ; tiriyaṃ dve vidatthiyo*”（长四佛搩手，宽二搩手）。{{para|id=214-1607|title=vinayapitaka 1607|style=reference}}文句分别{{para|id=214-1609|title=vinayapitaka 1609|style=reference}}、《巴帝摩卡》{{para|id=207-330|title=pātimokkhapāḷi 330|style=reference}}、比库尼巴帝摩卡{{para|id=207-1016|title=pātimokkhapāḷi 1016|style=reference}}、《答抉择复注（Uttaravinicchaya-ṭīkā）》{{para|id=201-4517|title=uttaravinicchaya-ṭīkā 4517|style=reference}}所说全同；《律抉择复注》说此衣用于有疥疮、疱疹等病时。{{para|id=201-2405|title=vinayavinicchaya-ṭīkā 2405|style=reference}}
 
 《金刚觉》在这里提出疑问：若覆疮衣只遮脐下膝上，那么“*idampi atimahantaṃ pamāṇaṃ dissati*”（这个尺寸看来太大了），因为“*Sabbo hi puriso attano attano vidatthiyā sattavidatthiko hoti , sugatassa ca ekāvidatthi majjhimassa purisassa tisso vidatthiyo honti*”（一切人以各自的搩手计都是七搩手高，而善逝的一搩手是中等人的三搩手）。{{para|id=209-1372|title=vajirabuddhi-ṭīkā 1372|style=reference}}
 
-雨浴衣（[[vassikasāṭika]]）：“*dīghaso cha vidatthiyo , sugatavidatthiyā ; tiriyaṃ aḍḍhateyyā*”（长六佛搩手，宽二搩手半）。{{para|id=214-1616|title=vinayapitaka 1616|style=reference}}《巴帝摩卡》{{para|id=207-332|title=pātimokkhapāḷi 332|style=reference}}、《度疑新复注》{{para|id=212-1216|title=kaṅkhāvitaraṇī 1216|style=reference}}、《精义明灯》{{para|id=205-1414|title=sāratthadīpanī-ṭīkā 1414|style=reference}}、《律抉择复注》{{para|id=201-2407|title=vinayavinicchaya-ṭīkā 2407|style=reference}}所说全同。
+[[vassikasāṭika]]：“*dīghaso cha vidatthiyo , sugatavidatthiyā ; tiriyaṃ aḍḍhateyyā*”（长六佛搩手，宽二搩手半）。{{para|id=214-1616|title=vinayapitaka 1616|style=reference}}《巴帝摩卡》{{para|id=207-332|title=pātimokkhapāḷi 332|style=reference}}、《度疑新复注》{{para|id=212-1216|title=kaṅkhāvitaraṇī 1216|style=reference}}、《精义明灯》{{para|id=205-1414|title=sāratthadīpanī-ṭīkā 1414|style=reference}}、《律抉择复注》{{para|id=201-2407|title=vinayavinicchaya-ṭīkā 2407|style=reference}}所说全同。
 
-[[bhikkhunī]]的浴衣（[[udakasāṭikā]]）：“*dīghaso catasso vidatthiyo sugatavidatthiyā , tiriyaṃ dve vidatthiyo*”（长四佛搩手，宽二搩手）。{{para|id=207-717|title=pātimokkhapāḷi 717|style=reference}}
+[[bhikkhunī]]的[[udakasāṭikā]]：“*dīghaso catasso vidatthiyo sugatavidatthiyā , tiriyaṃ dve vidatthiyo*”（长四佛搩手，宽二搩手）。{{para|id=207-717|title=pātimokkhapāḷi 717|style=reference}}
 
 ### 善逝衣
 

@@ -1,12 +1,12 @@
 ---
 word: pabbajjā
 meaning: 出家
-summary: 出家（pabbajjā）本义是离开家而过无家的生活；在律中专指进入僧团的初步仪式：剃除须发、披袈裟、受三归依，由此成为沙马内拉（[[sāmaṇera]]）或沙马内莉。僧团初期，三归依同时用于出家与受达上；其后世尊废止以三归依受达上，改为白四甘马（[[ñatticatutthakamma]]），三归依只用于出家。律藏另列出不应令出家的人，如患五种病者、王臣、未得父母允许者等。
+summary: 出家（pabbajjā）本义是离开家而过无家的生活；在律中专指进入僧团的初步仪式：剃除须发、披袈裟、受三归依，由此成为[[sāmaṇera]]或沙马内莉。僧团初期，三归依同时用于出家与受达上；其后世尊废止以三归依受达上，改为[[ñatticatutthakamma]]，三归依只用于出家。律藏另列出不应令出家的人，如患五种病者、王臣、未得父母允许者等。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-出家（pabbajjā）一词在经中泛指舍家修行，在律中则是成为沙马内拉（[[sāmaṇera]]）的仪式，并为日后受达上（[[upasampadā]]）作准备。律注说，“令出家”就是剃发、披袈裟、授三归依这三件事。
+出家（pabbajjā）一词在经中泛指舍家修行，在律中则是成为[[sāmaṇera]]的仪式，并为日后受[[upasampadā]]作准备。律注说，“令出家”就是剃发、披袈裟、授三归依这三件事。
 
 {{toc}}
 
@@ -48,7 +48,7 @@ content_type: markdown-e2
 
 ## 外道的出家与别住
 
-曾是外道的人求出家、求受达上时，律藏规定要先给予四个月的别住（[[parivāsa]]）：“*Yo so, bhikkhave, aññopi aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhati pabbajjaṃ, ākaṅkhati upasampadaṃ, tassa cattāro māse parivāso dātabbo*”（诸比库，其他曾为外道者，在此法律中希求出家、希求受达上的，应给予四个月的别住）。{{para|id=215-509|title=vinayapitaka 509|style=reference}}但注释书说，别住实际只针对受达上；[[sumaṅgalavilāsinī]]说：“*aparivasitvāyeva hi pabbajjaṃ labhati. Upasampadatthikena pana nātikālena gāmappavesanādīni aṭṭha vattāni pūrentena parivasitabbaṃ*”（不必行别住就能得出家；求受达上者则须行别住，履行不过早入村等八项义务）。{{para|id=103-1353|title=sumaṅgalavilāsinī 1353|style=reference}}
+曾是外道的人求出家、求受达上时，律藏规定要先给予四个月的[[parivāsa]]：“*Yo so, bhikkhave, aññopi aññatitthiyapubbo imasmiṃ dhammavinaye ākaṅkhati pabbajjaṃ, ākaṅkhati upasampadaṃ, tassa cattāro māse parivāso dātabbo*”（诸比库，其他曾为外道者，在此法律中希求出家、希求受达上的，应给予四个月的别住）。{{para|id=215-509|title=vinayapitaka 509|style=reference}}但注释书说，别住实际只针对受达上；[[sumaṅgalavilāsinī]]说：“*aparivasitvāyeva hi pabbajjaṃ labhati. Upasampadatthikena pana nātikālena gāmappavesanādīni aṭṭha vattāni pūrentena parivasitabbaṃ*”（不必行别住就能得出家；求受达上者则须行别住，履行不过早入村等八项义务）。{{para|id=103-1353|title=sumaṅgalavilāsinī 1353|style=reference}}
 
 ## 出家者的四依止
 

@@ -24,7 +24,7 @@ content_type: markdown-e2
 
 ### 与舍卫城的距离
 
-《法句义注》（Dhammapada-aṭṭhakathā）记载，佛陀在揭德林（[[jetavana]]）观察世间，见阿罗毘有一贫穷人可度，便率五百比库前往；说法前佛陀心想：“*yaṃ nissāya ahaṃ tiṃsayojanamaggaṃ āgato*”（我为了他走了三十由旬的路）。{{para|id=122-3044|title=dhammapada-aṭṭhakathā 3044|style=reference}}
+《法句义注》（Dhammapada-aṭṭhakathā）记载，佛陀在[[jetavana]]观察世间，见阿罗毘有一贫穷人可度，便率五百比库前往；说法前佛陀心想：“*yaṃ nissāya ahaṃ tiṃsayojanamaggaṃ āgato*”（我为了他走了三十由旬的路）。{{para|id=122-3044|title=dhammapada-aṭṭhakathā 3044|style=reference}}
 
 ### 城内外的处所
 
@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 ### 国王
 
-义注提到阿罗毘有国王。哈特格（[[hatthaka]]）“*āḷaviraṭṭhe āḷavinagare āḷavakassa rañño gehe paṭisandhiṃ gaṇhi*”（在阿罗毘国阿罗毘城阿拉瓦咖王的宫中结生）{{para|id=99-1195|title=manorathapūraṇī 1195|style=reference}}；塞拉（[[selā]]）比库尼“*āḷavīraṭṭhe āḷavikassa rañño dhītā hutvā nibbatti*”（生为阿罗毘国阿拉维咖王之女）。{{para|id=106-864|title=therīgāthā-aṭṭhakathā 864|style=reference}}
+义注提到阿罗毘有国王。[[hatthaka]]“*āḷaviraṭṭhe āḷavinagare āḷavakassa rañño gehe paṭisandhiṃ gaṇhi*”（在阿罗毘国阿罗毘城阿拉瓦咖王的宫中结生）{{para|id=99-1195|title=manorathapūraṇī 1195|style=reference}}；[[selā]]比库尼“*āḷavīraṭṭhe āḷavikassa rañño dhītā hutvā nibbatti*”（生为阿罗毘国阿拉维咖王之女）。{{para|id=106-864|title=therīgāthā-aṭṭhakathā 864|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -46,11 +46,11 @@ content_type: markdown-e2
 
 ### 调伏阿罗婆迦夜叉
 
-佛陀住在阿罗婆迦夜叉（[[āḷavaka]]）的住处，夜叉四次令佛陀出入，然后以问题相逼；经文见下节。{{para|id=159-617|title=suttanipātapāḷi 617|style=reference}}{{para|id=167-3142|title=saṃyuttanikāyapāḷi 3142|style=reference}}义注详述此事：夜叉以风、雨等神力攻击，“*āḷavīnagaraṃ pakkhantā*”（〔狂风〕冲入阿罗毘城），毁坏旧象舍等，却不能动佛陀衣角。{{para|id=125-839|title=suttanipāta-aṭṭhakathā 839|style=reference}}{{para|id=133-1344|title=sāratthappakāsinī 1344|style=reference}}{{para|id=181-839|title=ekakanipāta-ṭīkā 839|style=reference}}夜叉受调伏后，原本要献给夜叉的王子从王臣手中到夜叉手中、再到佛陀手中、又回到王臣手中，因此得名“哈特格·阿拉维咖”（hatthako āḷavako）。{{para|id=125-895|title=suttanipāta-aṭṭhakathā 895|style=reference}}{{para|id=133-1394|title=sāratthappakāsinī 1394|style=reference}}《满足希求》记载，哈特格本应次日随饭桶一起送给阿罗婆迦。{{para|id=99-1195|title=manorathapūraṇī 1195|style=reference}}
+佛陀住在[[āḷavaka]]的住处，夜叉四次令佛陀出入，然后以问题相逼；经文见下节。{{para|id=159-617|title=suttanipātapāḷi 617|style=reference}}{{para|id=167-3142|title=saṃyuttanikāyapāḷi 3142|style=reference}}义注详述此事：夜叉以风、雨等神力攻击，“*āḷavīnagaraṃ pakkhantā*”（〔狂风〕冲入阿罗毘城），毁坏旧象舍等，却不能动佛陀衣角。{{para|id=125-839|title=suttanipāta-aṭṭhakathā 839|style=reference}}{{para|id=133-1344|title=sāratthappakāsinī 1344|style=reference}}{{para|id=181-839|title=ekakanipāta-ṭīkā 839|style=reference}}夜叉受调伏后，原本要献给夜叉的王子从王臣手中到夜叉手中、再到佛陀手中、又回到王臣手中，因此得名“哈特格·阿拉维咖”（hatthako āḷavako）。{{para|id=125-895|title=suttanipāta-aṭṭhakathā 895|style=reference}}{{para|id=133-1394|title=sāratthappakāsinī 1394|style=reference}}《满足希求》记载，哈特格本应次日随饭桶一起送给阿罗婆迦。{{para|id=99-1195|title=manorathapūraṇī 1195|style=reference}}
 
 ### 佛陀往来阿罗毘
 
-律藏记载佛陀多次来到阿罗毘。佛陀从王舍城（[[rājagaha]]）游行到阿罗毘，住在阿迦罗婆支提耶。{{para|id=213-1462|title=vinayapitaka 1462|style=reference}}另一次从鸡吒山（[[kīṭāgiri]]）来到阿罗毘。{{para|id=216-1682|title=vinayapitaka 1682|style=reference}}佛陀在阿罗毘随意住后，曾前往高赏比（[[kosambī]]）{{para|id=214-177|title=vinayapitaka 177|style=reference}}，也曾前往王舍城。{{para|id=216-1716|title=vinayapitaka 1716|style=reference}}
+律藏记载佛陀多次来到阿罗毘。佛陀从[[rājagaha]]游行到阿罗毘，住在阿迦罗婆支提耶。{{para|id=213-1462|title=vinayapitaka 1462|style=reference}}另一次从[[kīṭāgiri]]来到阿罗毘。{{para|id=216-1682|title=vinayapitaka 1682|style=reference}}佛陀在阿罗毘随意住后，曾前往[[kosambī]]{{para|id=214-177|title=vinayapitaka 177|style=reference}}，也曾前往王舍城。{{para|id=216-1716|title=vinayapitaka 1716|style=reference}}
 
 大迦叶（Mahākassapa）在王舍城安居后也来到阿罗毘，住在阿迦罗婆支提耶，入城乞食时，人们见他便惊惶逃避；他对比库们说：“*pubbāyaṃ, āvuso, āḷavī subhikkhā ahosi sulabhapiṇḍā … etarahi panāyaṃ āḷavī dubbhikkhā dullabhapiṇḍā*”（朋友们，从前阿罗毘丰饶，容易乞食……现在阿罗毘却饥荒，难以乞食）。{{para|id=213-1461|title=vinayapitaka 1461|style=reference}}
 
@@ -61,7 +61,7 @@ content_type: markdown-e2
 六条的缘起如下：
 
 1. **造小屋**（[[saṅghādisesa]]第六）：阿拉维比库以自乞的材料造小屋{{para|id=217-89|title=vinayapitaka 89|style=reference}}{{para|id=217-767|title=vinayapitaka 767|style=reference}}；《度疑》（Kaṅkhāvitaraṇī）说：“*Āḷaviyaṃ āḷavike bhikkhū ārabbha saññācikāya kuṭikaraṇavatthusmiṃ paññattaṃ*”（在阿罗毘，因阿拉维比库以自乞造小屋之事而制定）。{{para|id=207-1397|title=kaṅkhāvitaraṇī 1397|style=reference}}
-2. **憍赏耶混合敷具**（[[nissaggiyapācittiya]]第十一）：六群比库（[[chabbaggiyā]]）到养蚕人那里要蚕丝做敷具。{{para|id=213-2145|title=vinayapitaka 2145|style=reference}}{{para|id=217-157|title=vinayapitaka 157|style=reference}}{{para|id=207-1510|title=kaṅkhāvitaraṇī 1510|style=reference}}
+2. **憍赏耶混合敷具**（[[nissaggiyapācittiya]]第十一）：[[chabbaggiyā]]到养蚕人那里要蚕丝做敷具。{{para|id=213-2145|title=vinayapitaka 2145|style=reference}}{{para|id=217-157|title=vinayapitaka 157|style=reference}}{{para|id=207-1510|title=kaṅkhāvitaraṇī 1510|style=reference}}
 3. **与未受具足戒者同宿**（[[pācittiya]]第五）：近事男来寺听法，年轻比库与他们同宿于讲堂，举止失念，受到批评。{{para|id=214-174|title=vinayapitaka 174|style=reference}}{{para|id=217-194|title=vinayapitaka 194|style=reference}}{{para|id=207-1614|title=kaṅkhāvitaraṇī 1614|style=reference}}
 4. **掘地**（[[pācittiya]]第十）：阿拉维比库营建时掘地，人们批评他们伤害一根的生命。{{para|id=214-328|title=vinayapitaka 328|style=reference}}{{para|id=217-199|title=vinayapitaka 199|style=reference}}{{para|id=207-1634|title=kaṅkhāvitaraṇī 1634|style=reference}}
 5. **伤害草木**（[[pācittiya]]第十一）：阿拉维比库营建时砍树，一比库砍断树神的居所并伤及其子的手臂。{{para|id=214-348|title=vinayapitaka 348|style=reference}}{{para|id=217-202|title=vinayapitaka 202|style=reference}}{{para|id=207-1640|title=kaṅkhāvitaraṇī 1640|style=reference}}
@@ -71,7 +71,7 @@ content_type: markdown-e2
 
 ### 其他律事
 
-《卧坐具犍度》记载阿拉维比库滥授营事（[[navakamma]]），只抹一块泥、只装一扇门也交给人作营事。{{para|id=216-1682|title=vinayapitaka 1682|style=reference}}该犍度的摄颂作：“*Āḷavī piṇḍakakuṭṭehi*”（阿罗毘：以泥块墙等）。{{para|id=216-1789|title=vinayapitaka 1789|style=reference}}《巴拉基咖》第三条的判例摄颂有“*Āḷaviyā tayo rukkhā*”（在阿罗毘的三棵树）。{{para|id=213-452|title=vinayapitaka 452|style=reference}}
+《卧坐具犍度》记载阿拉维比库滥授[[navakamma]]，只抹一块泥、只装一扇门也交给人作营事。{{para|id=216-1682|title=vinayapitaka 1682|style=reference}}该犍度的摄颂作：“*Āḷavī piṇḍakakuṭṭehi*”（阿罗毘：以泥块墙等）。{{para|id=216-1789|title=vinayapitaka 1789|style=reference}}《巴拉基咖》第三条的判例摄颂有“*Āḷaviyā tayo rukkhā*”（在阿罗毘的三棵树）。{{para|id=213-452|title=vinayapitaka 452|style=reference}}
 
 ### 与阿罗毘有关的弟子
 

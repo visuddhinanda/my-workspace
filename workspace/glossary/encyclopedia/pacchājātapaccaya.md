@@ -1,7 +1,7 @@
 ---
 word: pacchājātapaccaya
 meaning: 后生缘
-summary: 后生缘（pacchājātapaccaya）是[[paṭṭhāna]]二十四缘的第十一缘。《发趣论》说：“后生的心、心所法，以后生缘资助先生的此身。”注释书解释为：后生的名法以支持的方式资助先已生起、已到住位的色法，譬如雏鹫的食欲之思支持其身体。后生缘只资助色法，不资助名法；对色法也只是支持者而不是令生者。作为缘的是除无色界异熟之外的四地名蕴；在五蕴有中生起的善、不善、唯作和除结生以外的异熟，资助由四种或三种等起所生的色身。后生缘与前生缘（[[purejātapaccaya]]）性质相反，在归摄诸缘时，后生不相应缘、后生有缘、后生不离去缘都归入后生缘。
+summary: 后生缘（pacchājātapaccaya）是[[paṭṭhāna]]二十四缘的第十一缘。《发趣论》说：“后生的心、心所法，以后生缘资助先生的此身。”注释书解释为：后生的名法以支持的方式资助先已生起、已到住位的色法，譬如雏鹫的食欲之思支持其身体。后生缘只资助色法，不资助名法；对色法也只是支持者而不是令生者。作为缘的是除无色界异熟之外的四地名蕴；在五蕴有中生起的善、不善、唯作和除结生以外的异熟，资助由四种或三种等起所生的色身。后生缘与[[purejātapaccaya]]性质相反，在归摄诸缘时，后生不相应缘、后生有缘、后生不离去缘都归入后生缘。
 quality: draft
 content_type: markdown-e2
 ---
@@ -18,7 +18,7 @@ pacchājāta 意为“后生的”，paccaya 为“缘”。[[paṭṭhānapā�
 
 ## 论文各词的解释
 
-[[paṭṭhānappakaraṇaaṭṭhakathā]]逐词解释《缘释》的论文：“*pacchājātāti yassa kāyassa paccayā honti, tasmiṃ uppajjitvā ṭhite jātā. Purejātassāti tesaṃ uppādato paṭhamataraṃ jātassa jātikkhaṇaṃ atikkamitvā ṭhitippattassa. Imassa kāyassāti imassa catusamuṭṭhānikatisamuṭṭhānikabhūtaupādārūpasaṅkhātassa kāyassa*”（“后生的”：在它们所资助的身生起并住立之后才生；“先生的”：比它们的生起更早生起、已过生的刹那而到达住位的；“此身”：即由四种等起或三种等起所生、称为大种与所造色的身）。同段说三种等起的身指梵众天（[[brahmapārisajja]]）等的身，因为他们没有食生色。{{para|id=98-2022|title=paṭṭhānappakaraṇa-aṭṭhakathā 2022|style=reference}}
+[[paṭṭhānappakaraṇaaṭṭhakathā]]逐词解释《缘释》的论文：“*pacchājātāti yassa kāyassa paccayā honti, tasmiṃ uppajjitvā ṭhite jātā. Purejātassāti tesaṃ uppādato paṭhamataraṃ jātassa jātikkhaṇaṃ atikkamitvā ṭhitippattassa. Imassa kāyassāti imassa catusamuṭṭhānikatisamuṭṭhānikabhūtaupādārūpasaṅkhātassa kāyassa*”（“后生的”：在它们所资助的身生起并住立之后才生；“先生的”：比它们的生起更早生起、已过生的刹那而到达住位的；“此身”：即由四种等起或三种等起所生、称为大种与所造色的身）。同段说三种等起的身指[[brahmapārisajja]]等的身，因为他们没有食生色。{{para|id=98-2022|title=paṭṭhānappakaraṇa-aṭṭhakathā 2022|style=reference}}
 
 ## 哪些法是后生缘
 

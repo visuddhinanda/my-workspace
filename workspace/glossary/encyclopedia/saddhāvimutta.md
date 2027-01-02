@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-信解脱者（saddhāvimutta）是以信为主导而证得圣果的人，七种圣者（[[ariyapuggala]]）之一，与[[diṭṭhippatta]]（见至者）、[[kāyasakkhī]]（身证者）常并列，入流道时的前身是[[saddhānusārī]]（随信行者）。《无碍解道》有异读 saddhādhimutta。
+信解脱者（saddhāvimutta）是以信为主导而证得圣果的人，七种[[ariyapuggala]]之一，与[[diṭṭhippatta]]（见至者）、[[kāyasakkhī]]（身证者）常并列，入流道时的前身是[[saddhānusārī]]（随信行者）。《无碍解道》有异读 saddhādhimutta。
 
 {{toc}}
 

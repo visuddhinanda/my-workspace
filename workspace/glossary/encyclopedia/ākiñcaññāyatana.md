@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-无所有处（ākiñcaññāyatana）是四无色定中的第三定，次于识无边处（[[viññāṇañcāyatana]]），先于非想非非想处（[[nevasaññānāsaññāyatana]]）。修成此定而命终者，生于无所有处天。
+无所有处（ākiñcaññāyatana）是四无色定中的第三定，次于[[viññāṇañcāyatana]]，先于[[nevasaññānāsaññāyatana]]。修成此定而命终者，生于无所有处天。
 
 {{toc}}
 
@@ -28,13 +28,13 @@ content_type: markdown-e2
 
 《增支部·九集》的《达巴苏经（Tapussasutta）》中，佛陀自述成道前的经历：起初“*ākiñcaññāyatane cittaṃ na pakkhandati nappasīdati na santiṭṭhati na vimuccati etaṃ santanti passato*”（虽然看到“这是寂静的”，心却不跃入、不明净、不安住、不倾向无所有处），原因是“*viññāṇañcāyatane kho me ādīnavo adiṭṭho, so ca me abahulīkato, ākiñcaññāyatane ca ānisaṃso anadhigato*”（我没有见到识无边处的过患，也没有多修；没有得到无所有处的利益），后来见过患、得利益，才得以证入。{{para|id=92-345|title=navakanipātapāḷi 345|style=reference}}
 
-《相应部》的《无所有处问经》记载，摩嘎喇那（[[moggallāna]]）尊者住于无所有处时，与识无边处俱行的想与作意现起{{para|id=170-1601|title=saṃyuttanikāyapāḷi 1601|style=reference}}，佛陀以神通前来教诫：“*Mā, brāhmaṇa, ākiñcaññāyatanaṃ pamādo, ākiñcaññāyatane cittaṃ saṇṭhapehi, ākiñcaññāyatane cittaṃ ekodiṃ karohi, ākiñcaññāyatane cittaṃ samādahā*”（婆罗门啊，对无所有处不要放逸，把心安住于无所有处，令心专一于无所有处，令心入定于无所有处）。{{para|id=170-1602|title=saṃyuttanikāyapāḷi 1602|style=reference}}
+《相应部》的《无所有处问经》记载，[[moggallāna]]尊者住于无所有处时，与识无边处俱行的想与作意现起{{para|id=170-1601|title=saṃyuttanikāyapāḷi 1601|style=reference}}，佛陀以神通前来教诫：“*Mā, brāhmaṇa, ākiñcaññāyatanaṃ pamādo, ākiñcaññāyatane cittaṃ saṇṭhapehi, ākiñcaññāyatane cittaṃ ekodiṃ karohi, ākiñcaññāyatane cittaṃ samādahā*”（婆罗门啊，对无所有处不要放逸，把心安住于无所有处，令心专一于无所有处，令心入定于无所有处）。{{para|id=170-1602|title=saṃyuttanikāyapāḷi 1602|style=reference}}
 
 ## 解脱、识住与有情居
 
-《分别论》把它列为八解脱（[[vimokkha]]）的第六：“*Sabbaso viññāṇañcāyatanaṃ samatikkamma ‘ natthi kiñci ’ ti ākiñcaññāyatanaṃ upasampajja viharati – ayaṃ chaṭṭho vimokkho*”（完全超越识无边处，作意“没有任何东西”，具足无所有处而住——这是第六解脱）。{{para|id=74-2501|title=vibhaṅgapāḷi 2501|style=reference}}
+《分别论》把它列为八[[vimokkha]]的第六：“*Sabbaso viññāṇañcāyatanaṃ samatikkamma ‘ natthi kiñci ’ ti ākiñcaññāyatanaṃ upasampajja viharati – ayaṃ chaṭṭho vimokkho*”（完全超越识无边处，作意“没有任何东西”，具足无所有处而住——这是第六解脱）。{{para|id=74-2501|title=vibhaṅgapāḷi 2501|style=reference}}
 
-《增支部·七集》的《七识住经》说：“*Santi, bhikkhave, sattā sabbaso viññāṇañcāyatanaṃ samatikkamma ‘ natthi kiñcī ’ ti ākiñcaññāyatanūpagā. Ayaṃ sattamā viññāṇaṭṭhiti*”（诸比库，有些众生完全超越识无边处，作意“没有任何东西”，生于无所有处，这是第七识住）。{{para|id=90-283|title=sattakanipātapāḷi 283|style=reference}}《九集》的《有情居经》以同一句为“*Ayaṃ aṭṭhamo sattāvāso*”（这是第八有情居（[[sattāvāsa]]））。{{para|id=92-203|title=navakanipātapāḷi 203|style=reference}}
+《增支部·七集》的《七识住经》说：“*Santi, bhikkhave, sattā sabbaso viññāṇañcāyatanaṃ samatikkamma ‘ natthi kiñcī ’ ti ākiñcaññāyatanūpagā. Ayaṃ sattamā viññāṇaṭṭhiti*”（诸比库，有些众生完全超越识无边处，作意“没有任何东西”，生于无所有处，这是第七识住）。{{para|id=90-283|title=sattakanipātapāḷi 283|style=reference}}《九集》的《有情居经》以同一句为“*Ayaṃ aṭṭhamo sattāvāso*”（这是第八[[sattāvāsa]]）。{{para|id=92-203|title=navakanipātapāḷi 203|style=reference}}
 
 ## 无所有处天
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 ## 阿罗逻迦兰的教法
 
-《中部》的《圣求经》记载，菩萨出家后向阿罗逻迦兰（[[āḷārakālāma]]）请教其法所达的境界：“*Evaṃ vutte, bhikkhave, āḷāro kālāmo ākiñcaññāyatanaṃ pavedesi*”（诸比库，这样问时，阿罗逻迦兰宣说了无所有处）；菩萨想到自己也有信、精进、念、定、慧，“*nacirasseva khippameva taṃ dhammaṃ sayaṃ abhiññā sacchikatvā upasampajja vihāsiṃ*”（不久就迅速地自己证知、作证、具足了那法而住）。{{para|id=164-915|title=majjhimanikāyapāḷi 915|style=reference}}
+《中部》的《圣求经》记载，菩萨出家后向[[āḷārakālāma]]请教其法所达的境界：“*Evaṃ vutte, bhikkhave, āḷāro kālāmo ākiñcaññāyatanaṃ pavedesi*”（诸比库，这样问时，阿罗逻迦兰宣说了无所有处）；菩萨想到自己也有信、精进、念、定、慧，“*nacirasseva khippameva taṃ dhammaṃ sayaṃ abhiññā sacchikatvā upasampajja vihāsiṃ*”（不久就迅速地自己证知、作证、具足了那法而住）。{{para|id=164-915|title=majjhimanikāyapāḷi 915|style=reference}}
 
 {{ref}}
 

@@ -72,7 +72,7 @@ content_type: markdown-e2
 
 关于界与界之间以树木等相连的过失，《除疑》说，律文与义注在树木茂密的旷野中也规定了七阿邦塔那界，所以此界与作为其依处的旷野界以树木等相连并无过失。{{para|id=210-2142|title=vimativinodanī-ṭīkā 2142|style=reference}}{{para|id=211-947|title=vinayālaṅkāra-ṭīkā 947|style=reference}}但七阿邦塔那界与村、河等界以树木等相连则不可以；有界界场、七阿邦塔那界、投水界彼此之间，以及与非其依处的界相连，都会犯混杂的过失。{{para|id=210-2148|title=vimativinodanī-ṭīkā 2148|style=reference}}{{para|id=210-2149|title=vimativinodanī-ṭīkā 2149|style=reference}}{{para|id=211-955|title=vinayālaṅkāra-ṭīkā 955|style=reference}}{{para|id=211-956|title=vinayālaṅkāra-ṭīkā 956|style=reference}}
 
-在无村落的旷野中结有界界场，《除疑》认为毫无意义：因为“*Sīmāpekkhānantarameva sattabbhantarasīmāya sambhavato*”（对界的意向一起，七阿邦塔那界就成立了）；站在村界中把一部分无村旷野包进来结界，虽然结界有效，但世尊在无村旷野所规定的七阿邦塔那界并不因此退去，在其中与在其外的纯旷野作甘马的人之间，要留出三个七阿邦塔那。{{para|id=210-2153|title=vimativinodanī-ṭīkā 2153|style=reference}}《律庄严复注》所说相同，并说否则会成为无效界（[[vipattisīmā]]）。{{para|id=211-960|title=vinayālaṅkāra-ṭīkā 960|style=reference}}《除疑》在《村界等论释》中说明聚落界“类似有界界场”时，也预先指出七阿邦塔那界与有界界场有相似之处。{{para|id=210-2134|title=vimativinodanī-ṭīkā 2134|style=reference}}
+在无村落的旷野中结有界界场，《除疑》认为毫无意义：因为“*Sīmāpekkhānantarameva sattabbhantarasīmāya sambhavato*”（对界的意向一起，七阿邦塔那界就成立了）；站在村界中把一部分无村旷野包进来结界，虽然结界有效，但世尊在无村旷野所规定的七阿邦塔那界并不因此退去，在其中与在其外的纯旷野作甘马的人之间，要留出三个七阿邦塔那。{{para|id=210-2153|title=vimativinodanī-ṭīkā 2153|style=reference}}《律庄严复注》所说相同，并说否则会成为[[vipattisīmā]]。{{para|id=211-960|title=vinayālaṅkāra-ṭīkā 960|style=reference}}《除疑》在《村界等论释》中说明聚落界“类似有界界场”时，也预先指出七阿邦塔那界与有界界场有相似之处。{{para|id=210-2134|title=vimativinodanī-ṭīkā 2134|style=reference}}
 
 ## 与离衣宿的七阿邦塔那
 

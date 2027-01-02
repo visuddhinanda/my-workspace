@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-粪扫物（paṃsukūla）是从冢间、道路、垃圾堆等处拾取的布帛，也指用它做成的衣（粪扫衣）。{{para|id=124-1539|title=itivuttaka-aṭṭhakathā 1539|style=reference}}它是出家人四依之一{{para|id=215-690|title=vinayapitaka 690|style=reference}}，奉行粪扫衣支（[[paṃsukūlikaṅga]]）者只穿这种衣。{{para|id=64-424|title=visuddhimagga 424|style=reference}}
+粪扫物（paṃsukūla）是从冢间、道路、垃圾堆等处拾取的布帛，也指用它做成的衣（粪扫衣）。{{para|id=124-1539|title=itivuttaka-aṭṭhakathā 1539|style=reference}}它是出家人四依之一{{para|id=215-690|title=vinayapitaka 690|style=reference}}，奉行[[paṃsukūlikaṅga]]者只穿这种衣。{{para|id=64-424|title=visuddhimagga 424|style=reference}}
 
 {{toc}}
 

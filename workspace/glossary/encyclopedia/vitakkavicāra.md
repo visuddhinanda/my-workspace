@@ -1,12 +1,12 @@
 ---
 word: vitakkavicāra
 meaning: 寻伺
-summary: 寻伺（vitakkavicāra）是寻（[[vitakka]]）与伺（[[vicāra]]）两个心所的合称，论书与经中常以复数 vitakkavicārā 并举。初禅有寻伺；第二禅的定义语“寻伺寂止故”（vitakkavicārānaṃ vūpasamā）表示越过寻伺这两个粗的禅支而证得第二禅。《有明小经》说“先寻、先伺，然后才发语”，所以寻伺称为语行（[[vacīsaṅkhāra]]），《双论》据此讨论语行与心行的生灭；《相应部》说第二禅中寻伺已灭、已寂止、已平息。
+summary: 寻伺（vitakkavicāra）是[[vitakka]]与[[vicāra]]两个心所的合称，论书与经中常以复数 vitakkavicārā 并举。初禅有寻伺；第二禅的定义语“寻伺寂止故”（vitakkavicārānaṃ vūpasamā）表示越过寻伺这两个粗的禅支而证得第二禅。《有明小经》说“先寻、先伺，然后才发语”，所以寻伺称为[[vacīsaṅkhāra]]，《双论》据此讨论语行与心行的生灭；《相应部》说第二禅中寻伺已灭、已寂止、已平息。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-寻伺（vitakkavicāra）是寻（[[vitakka]]）与伺（[[vicāra]]）两法的并列合称。经论里它主要出现在三个地方：禅那次第中，初禅有寻伺，第二禅以“寻伺寂止”来界定；三行说中，寻伺是语行（[[vacīsaṅkhāra]]）；《双论》的行双论以有无寻伺分别讨论语行与心行。
+寻伺（vitakkavicāra）是[[vitakka]]与[[vicāra]]两法的并列合称。经论里它主要出现在三个地方：禅那次第中，初禅有寻伺，第二禅以“寻伺寂止”来界定；三行说中，寻伺是[[vacīsaṅkhāra]]；《双论》的行双论以有无寻伺分别讨论语行与心行。
 
 {{toc}}
 
@@ -42,7 +42,7 @@ vitakkavicāra 是 vitakka（寻）与 vicāra（伺）组成的并列复合词�
 
 ## 寻伺是语行
 
-[[majjhimanikāyapāḷi]]的《有明小经（Cūḷavedallasutta）》中，法授尼（[[dhammadinnā]]）答维沙卡（[[visākha]]）说三行：“*Assāsapassāsā kho, āvuso visākha, kāyasaṅkhāro, vitakkavicārā vacīsaṅkhāro, saññā ca vedanā ca cittasaṅkhāro*”（维沙卡贤友，入出息是身行，寻伺是语行，想与受是心行）。{{para|id=164-1589|title=majjhimanikāyapāḷi 1589|style=reference}}理由是：“*Pubbe kho, āvuso visākha, vitakketvā vicāretvā pacchā vācaṃ bhindati, tasmā vitakkavicārā vacīsaṅkhāro*”（维沙卡贤友，先寻、先伺，然后才发语，所以寻伺是语行）。{{para|id=164-1591|title=majjhimanikāyapāḷi 1591|style=reference}}
+[[majjhimanikāyapāḷi]]的《有明小经（Cūḷavedallasutta）》中，[[dhammadinnā]]答[[visākha]]说三行：“*Assāsapassāsā kho, āvuso visākha, kāyasaṅkhāro, vitakkavicārā vacīsaṅkhāro, saññā ca vedanā ca cittasaṅkhāro*”（维沙卡贤友，入出息是身行，寻伺是语行，想与受是心行）。{{para|id=164-1589|title=majjhimanikāyapāḷi 1589|style=reference}}理由是：“*Pubbe kho, āvuso visākha, vitakketvā vicāretvā pacchā vācaṃ bhindati, tasmā vitakkavicārā vacīsaṅkhāro*”（维沙卡贤友，先寻、先伺，然后才发语，所以寻伺是语行）。{{para|id=164-1591|title=majjhimanikāyapāḷi 1591|style=reference}}
 
 [[yamakappakaraṇaaṭṭhakathā]]据此解释“语行”的构词：“*saṅkharotīti saṅkhāro. Kiṃ saṅkharoti? Vaciṃ. Vaciyā saṅkhāroti vacīsaṅkhāro. Vacībhedasamuṭṭhāpakassa vitakkavicāradvayassetaṃ nāmaṃ*”（造作，所以是行。造作什么？语言。语言的行，所以是语行。这是令发语的寻、伺二者的名称）；也因为寻伺另作语行，心行的范围要说“*ṭhapetvā vitakkavicāre*”（除了寻伺）。{{para|id=98-1748|title=yamakappakaraṇa-aṭṭhakathā 1748|style=reference}}[[visuddhimaggamahāṭīkā]]说，寻伺作为语行，在第二禅中寂止，入出息在第四禅中寂止，想与受在灭尽定中寂止。{{para|id=67-1785|title=visuddhimagga-mahāṭīkā 1785|style=reference}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-生有（upapattibhava）是阿毗达摩与注释书解说缘起（[[paṭiccasamuppāda]]）时使用的术语，指由业所生的果报性存在，与作为其因的业有（[[kammabhava]]）合为“有”（[[bhava]]）的两种。此词在根本典籍中只见于论藏《分别论》《界论》与《无碍解道》，其余用例几乎全在义注、复注和后代论书中。
+生有（upapattibhava）是阿毗达摩与注释书解说[[paṭiccasamuppāda]]时使用的术语，指由业所生的果报性存在，与作为其因的[[kammabhava]]合为“有”（[[bhava]]）的两种。此词在根本典籍中只见于论藏《分别论》《界论》与《无碍解道》，其余用例几乎全在义注、复注和后代论书中。
 
 {{toc}}
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 [[visuddhimagga]]说明“取缘有”与“行”的区别时指出：“*‘‘ Upādānapaccayā bhavo ’’ ti idha pana upapattibhavassāpi saṅgahitattā kusalākusalābyākatā dhammā vuttā*”（在“取缘有”这里，因为也包括生有，所以说的是善、不善、无记诸法）。{{para|id=65-1218|title=visuddhimagga 1218|style=reference}}[[abhidhammatthavibhāvinīṭīkā]]亦说：“*Upādānapaccayā bhavoti cettha upapattibhavopi adhippeto*”（这里“取缘有”也指生有）。{{para|id=178-1646|title=abhidhammatthavibhāvinīṭīkā 1646|style=reference}}
 
-取对两种有的缘力不同。[[papañcasūdanī]]说：“*Upapattibhavassa pana sabbassāpi upanissayavaseneva*”（对一切生有，〔取〕只以亲依止的方式为缘）。{{para|id=130-1035|title=papañcasūdanī 1035|style=reference}}[[mohavicchedanī]]{{para|id=180-1918|title=mohavicchedanī 1918|style=reference}}与[[vibhaṅgaaṭṭhakathā]]{{para|id=97-934|title=vibhaṅga-aṭṭhakathā 934|style=reference}}也说四取对生有是亲依止缘（[[upanissayapaccaya]]）。[[līnatthappakāsanā]]在《梵网经》复注中说明理由：“*tesaṃ upapattibhavassa catubbidhampi upādānaṃ upapattibhavakāraṇakammabhavakāraṇabhāvato , tassa ca sahāyabhāvūpagamanato pakatūpanissayavasena paccayo hoti*”（对其中的生有，四种取因为是生有之因——业有——的因，又成为它的助伴，所以以自然亲依止的方式为生有之缘）；在以业为所缘时，与业俱生的取则以所缘缘为生有之缘。{{para|id=185-558|title=līnatthappakāsanā 558|style=reference}}[[sādhuvilāsinī]]所说相同。{{para|id=188-1427|title=sādhuvilāsinī 1427|style=reference}}[[līnatthappakāsanā]]在《大因缘经》复注中说：“*Yasmā kammabhavassa paccayabhāvamukheneva upādānaṃ upapattibhavassa paccayo nāma hoti , na aññathā*”（因为取只是经由作为业有之缘这一途径，才称为生有之缘，别无他途）。{{para|id=186-326|title=līnatthappakāsanā 326|style=reference}}
+取对两种有的缘力不同。[[papañcasūdanī]]说：“*Upapattibhavassa pana sabbassāpi upanissayavaseneva*”（对一切生有，〔取〕只以亲依止的方式为缘）。{{para|id=130-1035|title=papañcasūdanī 1035|style=reference}}[[mohavicchedanī]]{{para|id=180-1918|title=mohavicchedanī 1918|style=reference}}与[[vibhaṅgaaṭṭhakathā]]{{para|id=97-934|title=vibhaṅga-aṭṭhakathā 934|style=reference}}也说四取对生有是[[upanissayapaccaya]]。[[līnatthappakāsanā]]在《梵网经》复注中说明理由：“*tesaṃ upapattibhavassa catubbidhampi upādānaṃ upapattibhavakāraṇakammabhavakāraṇabhāvato , tassa ca sahāyabhāvūpagamanato pakatūpanissayavasena paccayo hoti*”（对其中的生有，四种取因为是生有之因——业有——的因，又成为它的助伴，所以以自然亲依止的方式为生有之缘）；在以业为所缘时，与业俱生的取则以所缘缘为生有之缘。{{para|id=185-558|title=līnatthappakāsanā 558|style=reference}}[[sādhuvilāsinī]]所说相同。{{para|id=188-1427|title=sādhuvilāsinī 1427|style=reference}}[[līnatthappakāsanā]]在《大因缘经》复注中说：“*Yasmā kammabhavassa paccayabhāvamukheneva upādānaṃ upapattibhavassa paccayo nāma hoti , na aññathā*”（因为取只是经由作为业有之缘这一途径，才称为生有之缘，别无他途）。{{para|id=186-326|title=līnatthappakāsanā 326|style=reference}}
 
 ### 有缘生：此“有”专指业有
 

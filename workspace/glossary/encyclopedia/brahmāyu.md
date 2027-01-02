@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-梵寿（brahmāyu）是住在毗提诃国（[[videha]]）弥提罗城（[[mithilā]]）的婆罗门，《中部·婆罗门品》第一经《梵寿经（Brahmāyusutta）》的主角。经文说：“*Tena kho pana samayena brahmāyu brāhmaṇo mithilāyaṃ paṭivasati jiṇṇo vuḍḍho mahallako addhagato vayoanuppatto, vīsavassasatiko jātiyā*”（那时，婆罗门梵寿住在弥提罗，年老、年长、高龄、已度过人生、达到晚年，从出生算起一百二十岁）。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}《结集问答（saṅgayana-puccha vissajjanā）》说此经是“*videhesu bhante mithilāyaṃ maghadevaambavane brahmāyuṃ brāhmaṇaṃ ārabbha bhāsitaṃ*”（尊者，在毗提诃国弥提罗的摩迦提婆芒果林，为婆罗门梵寿而说的）。{{para|id=40-453|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 453|style=reference}}
+梵寿（brahmāyu）是住在[[videha]]国[[mithilā]]城的婆罗门，《中部·婆罗门品》第一经《梵寿经（Brahmāyusutta）》的主角。经文说：“*Tena kho pana samayena brahmāyu brāhmaṇo mithilāyaṃ paṭivasati jiṇṇo vuḍḍho mahallako addhagato vayoanuppatto, vīsavassasatiko jātiyā*”（那时，婆罗门梵寿住在弥提罗，年老、年长、高龄、已度过人生、达到晚年，从出生算起一百二十岁）。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}《结集问答（saṅgayana-puccha vissajjanā）》说此经是“*videhesu bhante mithilāyaṃ maghadevaambavane brahmāyuṃ brāhmaṇaṃ ārabbha bhāsitaṃ*”（尊者，在毗提诃国弥提罗的摩迦提婆芒果林，为婆罗门梵寿而说的）。{{para|id=40-453|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 453|style=reference}}
 
 {{toc}}
 
@@ -16,11 +16,11 @@ content_type: markdown-e2
 
 《梵寿经》说他“*tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ, padako, veyyākaraṇo, lokāyatamahāpurisalakkhaṇesu anavayo*”（通达三吠陀及其词汇、仪轨、音韵、以史传为第五者，通晓字句与文法，对世间论与大人相无所欠缺）。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}[[papañcasūdanī]]解释“一百二十岁”为“*vīsādhikavassasatiko*”（一百又二十岁）。{{para|id=131-1088|title=papañcasūdanī 1088|style=reference}}他派人问候佛陀时自称：“*Yāvatā, bho, brāhmaṇagahapatikā mithilāyaṃ paṭivasanti, brahmāyu tesaṃ brāhmaṇo aggamakkhāyati – yadidaṃ bhogehi*”（凡住在弥提罗的婆罗门居士中，婆罗门梵寿被称为第一——就财富而言），咒文、寿命与名声也是第一。{{para|id=165-1219|title=majjhimanikāyapāḷi 1219|style=reference}}
 
-[[sumaṅgalavilāsinī]]列举罕见的长寿者，说他与维沙卡近事女（[[visākhā]]）、巴客勒萨帝（[[pokkharasāti]]）、塞拉（[[sela]]）、巴瓦利（[[bāvarī]]）等同样活到一百二十岁。{{para|id=104-21|title=sumaṅgalavilāsinī 21|style=reference}}
+[[sumaṅgalavilāsinī]]列举罕见的长寿者，说他与[[visākhā]]近事女、[[pokkharasāti]]、[[sela]]、[[bāvarī]]等同样活到一百二十岁。{{para|id=104-21|title=sumaṅgalavilāsinī 21|style=reference}}
 
 ### 派遣伍达拉
 
-梵寿听说佛陀带着五百位比库游行毗提诃国，有“世尊、阿拉汉、正自觉者”的美名。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}他的弟子青年伍达拉（[[uttara@梵寿学童名]]）也精通吠陀，梵寿叫他去查明佛陀是否名副其实，并说他们的咒文中记载着三十二大人相，具足者只有成为转轮王或成为佛陀两条路。{{para|id=165-1173|title=majjhimanikāyapāḷi 1173|style=reference}}[[papañcasūdanī]]说，他因年老不能亲往，又想到世间有许多人自称是佛，单凭传闻不宜前去，所以先派弟子查明。{{para|id=131-1089|title=papañcasūdanī 1089|style=reference}}
+梵寿听说佛陀带着五百位比库游行毗提诃国，有“世尊、阿拉汉、正自觉者”的美名。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}他的弟子青年[[uttara@梵寿学童名]]也精通吠陀，梵寿叫他去查明佛陀是否名副其实，并说他们的咒文中记载着三十二大人相，具足者只有成为转轮王或成为佛陀两条路。{{para|id=165-1173|title=majjhimanikāyapāḷi 1173|style=reference}}[[papañcasūdanī]]说，他因年老不能亲往，又想到世间有许多人自称是佛，单凭传闻不宜前去，所以先派弟子查明。{{para|id=131-1089|title=papañcasūdanī 1089|style=reference}}
 
 伍达拉见到佛陀，看见三十二相中的三十相，对阴藏相与广长舌相有疑；佛陀以神通显示阴藏，又以舌覆面，于是伍达拉跟随佛陀七个月，观察他的威仪。{{para|id=165-1174|title=majjhimanikāyapāḷi 1174|style=reference}}七个月后伍达拉回到弥提罗，向梵寿报告：佛陀名副其实，具足三十二大人相。{{para|id=165-1175|title=majjhimanikāyapāḷi 1175|style=reference}}《结集问答》以问答的方式记述伍达拉所报告的大人相{{para|id=40-454|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 454|style=reference}}{{para|id=40-455|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 455|style=reference}}、行走{{para|id=40-456|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 456|style=reference}}{{para|id=40-457|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 457|style=reference}}、进入人家{{para|id=40-458|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 458|style=reference}}{{para|id=40-459|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 459|style=reference}}、进食{{para|id=40-460|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 460|style=reference}}{{para|id=40-461|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 461|style=reference}}、食后{{para|id=40-462|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 462|style=reference}}{{para|id=40-463|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 463|style=reference}}以及穿衣、在园中、说法与一切威仪中的样子。{{para|id=40-464|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 464|style=reference}}{{para|id=40-465|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 465|style=reference}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ### 拜见佛陀
 
-佛陀来到弥提罗，住在摩迦提婆（[[maghadeva]]）芒果林。梵寿带着许多弟子前往，在芒果林附近想到，事先不通报就去见沙门乔达摩不合适，于是派一名青年去问候并说明自己的身份。{{para|id=165-1219|title=majjhimanikāyapāḷi 1219|style=reference}}佛陀说请梵寿自己斟酌时间，青年回报已得允许。{{para|id=165-1220|title=majjhimanikāyapāḷi 1220|style=reference}}在场的人看见梵寿远远走来，便让出位子，梵寿请他们坐回原位，自己坐在佛陀旁边。{{para|id=165-1221|title=majjhimanikāyapāḷi 1221|style=reference}}他观察佛陀身上的三十二相，同样对阴藏与广长舌两相有疑，便以偈向佛陀发问{{para|id=165-1222|title=majjhimanikāyapāḷi 1222|style=reference}}；佛陀以神通显示两相，并以偈回答他。{{para|id=165-1231|title=majjhimanikāyapāḷi 1231|style=reference}}
+佛陀来到弥提罗，住在[[maghadeva]]芒果林。梵寿带着许多弟子前往，在芒果林附近想到，事先不通报就去见沙门乔达摩不合适，于是派一名青年去问候并说明自己的身份。{{para|id=165-1219|title=majjhimanikāyapāḷi 1219|style=reference}}佛陀说请梵寿自己斟酌时间，青年回报已得允许。{{para|id=165-1220|title=majjhimanikāyapāḷi 1220|style=reference}}在场的人看见梵寿远远走来，便让出位子，梵寿请他们坐回原位，自己坐在佛陀旁边。{{para|id=165-1221|title=majjhimanikāyapāḷi 1221|style=reference}}他观察佛陀身上的三十二相，同样对阴藏与广长舌两相有疑，便以偈向佛陀发问{{para|id=165-1222|title=majjhimanikāyapāḷi 1222|style=reference}}；佛陀以神通显示两相，并以偈回答他。{{para|id=165-1231|title=majjhimanikāyapāḷi 1231|style=reference}}
 
 梵寿想到自己善于现世之事，别人也常来问他现世之事，于是决定只问来世之事，以偈发问。{{para|id=165-1238|title=majjhimanikāyapāḷi 1238|style=reference}}《结集问答》问梵寿如何发问{{para|id=40-466|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 466|style=reference}}，答语记录他所问：“*kathaṃ kho brāhmaṇo hoti, kathaṃ bhavati vedagū. Tevijjo bho kathaṃ hoti, sottiyo kinti vuccati*”（如何是婆罗门？如何成为吠陀通达者？如何是三明者？什么称为博学者？）等。{{para|id=40-467|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 467|style=reference}}佛陀以偈回答。{{para|id=165-1243|title=majjhimanikāyapāḷi 1243|style=reference}}{{para|id=40-473|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 473|style=reference}}[[papañcasūdanī]]说，佛陀一偈中的各句依次回答了这八个问题，例如以“心清净、从诸贪解脱”回答何为婆罗门。{{para|id=131-1165|title=papañcasūdanī 1165|style=reference}}
 

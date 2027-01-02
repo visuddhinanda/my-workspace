@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正念（sammāsati）是八支圣道（ariya aṭṭhaṅgika magga）的第七支，排在正精进（[[sammāvāyāma]]）之后、正定（[[sammāsamādhi]]）之前。它的内容就是四念处（[[satipaṭṭhāna]]）；在阿毗达摩中，它是念心所在道支意义上的名称，与念根（[[satindriya]]）、念力（[[satibala]]）同属一法。
+正念（sammāsati）是八支圣道（ariya aṭṭhaṅgika magga）的第七支，排在[[sammāvāyāma]]之后、[[sammāsamādhi]]之前。它的内容就是四[[satipaṭṭhāna]]；在阿毗达摩中，它是念心所在道支意义上的名称，与[[satindriya]]、[[satibala]]同属一法。
 
 {{toc}}
 

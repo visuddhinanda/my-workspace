@@ -14,7 +14,7 @@ channels:
 
 ## 词源与定义
 
-ajjhattabahiddhārammaṇa 由 ajjhatta（内）、bahiddhā（外）与 ārammaṇa（所缘）组成。在《法集论》中，它紧接在内所缘（[[ajjhattārammaṇa]]）与外所缘（[[bahiddhārammaṇa]]）之后：内所缘是“*Ajjhatte dhamme ārabbha ye uppajjanti cittacetasikā dhammā*”（以内在之法为所缘而生起的心与心所法），{{para|id=73-1821|title=dhammasaṅgaṇīpāḷi 1821|style=reference}}外所缘是“*Bahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā*”（以外在之法为所缘而生起的心与心所法）。{{para|id=73-1822|title=dhammasaṅgaṇīpāḷi 1822|style=reference}}
+ajjhattabahiddhārammaṇa 由 ajjhatta（内）、bahiddhā（外）与 ārammaṇa（所缘）组成。在《法集论》中，它紧接在[[ajjhattārammaṇa]]与[[bahiddhārammaṇa]]之后：内所缘是“*Ajjhatte dhamme ārabbha ye uppajjanti cittacetasikā dhammā*”（以内在之法为所缘而生起的心与心所法），{{para|id=73-1821|title=dhammasaṅgaṇīpāḷi 1821|style=reference}}外所缘是“*Bahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā*”（以外在之法为所缘而生起的心与心所法）。{{para|id=73-1822|title=dhammasaṅgaṇīpāḷi 1822|style=reference}}
 
 《分别论》在《智分别》中把这三项用于慧：“*Ajjhattārammaṇā paññā, bahiddhārammaṇā paññā, ajjhattabahiddhārammaṇā paññā*”（内所缘慧、外所缘慧、内外所缘慧），{{para|id=74-2170|title=vibhaṅgapāḷi 2170|style=reference}}并界定：“*Ajjhattabahiddhā dhamme ārabbha yā uppajjati paññā pajānanā…pe…amoho dhammavicayo sammādiṭṭhi – ayaṃ vuccati ‘ajjhattabahiddhārammaṇā paññā’*”（以内外之法为所缘而生起的慧、了知……无痴、择法、正见——这称为“内外所缘慧”）。{{para|id=74-2396|title=vibhaṅgapāḷi 2396|style=reference}}
 

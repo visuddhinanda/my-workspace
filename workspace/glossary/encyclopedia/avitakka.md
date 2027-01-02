@@ -1,9 +1,11 @@
 ---
 word: avitakka
 meaning: 无寻
-summary: 无寻（avitakka）意为“没有寻（[[vitakka]]）”，用来形容心、法、禅与定。在论母的“有寻二法”中，无寻法与有寻（[[savitakka]]）法相对，包括双五识、第二禅以上的禅、四无色心、寻本身、一切色与涅槃；《发趣论》据此二法展开诸缘的分析。在禅那方面，第二禅定义中的“无寻无伺”，注释书解释为因修习而断除了寻，所以其中没有寻；经中又把“无寻唯伺”“无寻无伺”列为三种定中的两种。
+summary: 无寻（avitakka）意为“没有[[vitakka]]”，用来形容心、法、禅与定。在论母的“有寻二法”中，无寻法与[[savitakka]]法相对，包括双五识、第二禅以上的禅、四无色心、寻本身、一切色与涅槃；《发趣论》据此二法展开诸缘的分析。在禅那方面，第二禅定义中的“无寻无伺”，注释书解释为因修习而断除了寻，所以其中没有寻；经中又把“无寻唯伺”“无寻无伺”列为三种定中的两种。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无寻（avitakka）是 vitakka（寻）加否定前缀 a- 构成的形容词，意为“无寻的”。它在论藏中作为“有寻二法”（savitakkaduka）的一方，用来分类一切法；在经中多用于禅定，如第二禅的“无寻无伺”和三种定中的“无寻唯伺定”“无寻无伺定”。
@@ -34,7 +36,7 @@ content_type: markdown-e2
 
 ### 三种定
 
-[[majjhimanikāyapāḷi]]的《随烦恼经（Upakkilesasutta）》中，世尊对阿那律（[[anuruddha]]）等说，断了心的随烦恼后修三种定：“*savitakkampi savicāraṃ samādhiṃ bhāvesiṃ, avitakkampi vicāramattaṃ samādhiṃ bhāvesiṃ, avitakkampi avicāraṃ samādhiṃ bhāvesiṃ*”（我修有寻有伺定，也修无寻唯伺定，也修无寻无伺定）。{{para|id=166-727|title=majjhimanikāyapāḷi 727|style=reference}}[[papañcasūdanī]]解释：“*Avitakkampi vicāramattan ti pañcakanaye dutiyajjhānasamādhiṃ. Avitakkampi avicāran ti catukkanayepi pañcakanayepi jhānattayasamādhiṃ*”（“无寻唯伺”，是五分法第二禅的定；“无寻无伺”，是四分法与五分法中〔后〕三禅的定）。{{para|id=132-613|title=papañcasūdanī 613|style=reference}}
+[[majjhimanikāyapāḷi]]的《随烦恼经（Upakkilesasutta）》中，世尊对[[anuruddha]]等说，断了心的随烦恼后修三种定：“*savitakkampi savicāraṃ samādhiṃ bhāvesiṃ, avitakkampi vicāramattaṃ samādhiṃ bhāvesiṃ, avitakkampi avicāraṃ samādhiṃ bhāvesiṃ*”（我修有寻有伺定，也修无寻唯伺定，也修无寻无伺定）。{{para|id=166-727|title=majjhimanikāyapāḷi 727|style=reference}}[[papañcasūdanī]]解释：“*Avitakkampi vicāramattan ti pañcakanaye dutiyajjhānasamādhiṃ. Avitakkampi avicāran ti catukkanayepi pañcakanayepi jhānattayasamādhiṃ*”（“无寻唯伺”，是五分法第二禅的定；“无寻无伺”，是四分法与五分法中〔后〕三禅的定）。{{para|id=132-613|title=papañcasūdanī 613|style=reference}}
 
 [[kathāvatthupāḷi]]以无寻定驳斥“一切心都随寻而转”的主张：“*Sabbaṃ cittaṃ vitakkānupatitanti? Āmantā. Nanu atthi avitakko avicāro samādhīti? Āmantā*”（一切心都随寻而转吗？是的。难道没有无寻无伺定吗？有的）。{{para|id=77-2253|title=kathāvatthupāḷi 2253|style=reference}}同论又驳“两禅之间有无寻唯伺定作为禅间”之说：“*Nanu avitakke vicāramatte samādhimhi vattamāne paṭhamaṃ jhānaṃ niruddhaṃ dutiyaṃ jhānaṃ paṭuppannanti? Āmantā*”（无寻唯伺定现起时，初禅不是已灭、第二禅不是已现起吗？是的）。{{para|id=77-3131|title=kathāvatthupāḷi 3131|style=reference}}
 

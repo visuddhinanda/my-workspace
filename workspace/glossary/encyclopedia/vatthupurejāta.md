@@ -1,12 +1,12 @@
 ---
 word: vatthupurejāta
 meaning: 依处前生
-summary: 依处前生（vatthupurejāta）是前生缘（[[purejātapaccaya]]）的两种之一，与所缘前生（[[ārammaṇapurejāta]]）相对，指先于心生起、已到住位而作为依处助成心与心所的色法，即眼、耳、鼻、舌、身五净色与依处色。《发趣论》缘分别说五处以前生缘为五识及其相应法之缘，心所依的色为意界之缘，对意识界则“有时是、有时不是”前生缘；注释书说“有时不是”指结生之时。《发趣论》问答分以“依处前生：眼处为眼识……依处为诸蕴”的固定格式在各种三法、二法中推演。藏外论书说依处前生能兼具依止、根、不相应、有、不离等缘的身份，并以母子、树与树神作譬。
+summary: 依处前生（vatthupurejāta）是[[purejātapaccaya]]的两种之一，与[[ārammaṇapurejāta]]相对，指先于心生起、已到住位而作为依处助成心与心所的色法，即眼、耳、鼻、舌、身五净色与依处色。《发趣论》缘分别说五处以前生缘为五识及其相应法之缘，心所依的色为意界之缘，对意识界则“有时是、有时不是”前生缘；注释书说“有时不是”指结生之时。《发趣论》问答分以“依处前生：眼处为眼识……依处为诸蕴”的固定格式在各种三法、二法中推演。藏外论书说依处前生能兼具依止、根、不相应、有、不离等缘的身份，并以母子、树与树神作譬。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-依处前生（vatthupurejāta）是前生缘（[[purejātapaccaya]]）的一种，指作为依处而先于心生起的色法。[[abhidhammāvatāro]]说：“*Purejātapaccayoti vatthārammaṇavasena duvidho. Tattha vatthupurejāto nāma vatthurūpāni, ārammaṇapurejāto nāma paccuppannarūpādīneva*”（前生缘依依处与所缘分为两种：其中依处前生是诸依处色，所缘前生则只是现在的色等）。{{para|id=177-4712|title=abhidhammāvatāro 4712|style=reference}}
+依处前生（vatthupurejāta）是[[purejātapaccaya]]的一种，指作为依处而先于心生起的色法。[[abhidhammāvatāro]]说：“*Purejātapaccayoti vatthārammaṇavasena duvidho. Tattha vatthupurejāto nāma vatthurūpāni, ārammaṇapurejāto nāma paccuppannarūpādīneva*”（前生缘依依处与所缘分为两种：其中依处前生是诸依处色，所缘前生则只是现在的色等）。{{para|id=177-4712|title=abhidhammāvatāro 4712|style=reference}}
 
 {{toc}}
 

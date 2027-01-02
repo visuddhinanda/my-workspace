@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-一种者（ekabījī，又作 ekabīji）是入流者（[[sotāpanna]]）的三类之一，与家家者（[[kolaṅkola]]）、极七返者（[[sattakkhattuṃparama]]）并列。《人施设论（Puggalapaññatti）》定义：“*Katamo ca puggalo ekabījī? Idhekacco puggalo tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpanno hoti avinipātadhammo niyato sambodhiparāyano. So ekaṃyeva mānusakaṃ bhavaṃ nibbattetvā dukkhassantaṃ karoti – ayaṃ vuccati puggalo ‘‘ekabījī’’*”（什么人是一种者？在此，某人因三结遍尽而成为入流者，不堕恶趣、决定、趣向正觉；他只再生一次人间之有，便作苦边——这人称为“一种者”）。{{para|id=76-223|title=puggalapaññattipāḷi 223|style=reference}}
+一种者（ekabījī，又作 ekabīji）是[[sotāpanna]]的三类之一，与[[kolaṅkola]]、[[sattakkhattuṃparama]]并列。《人施设论（Puggalapaññatti）》定义：“*Katamo ca puggalo ekabījī? Idhekacco puggalo tiṇṇaṃ saṃyojanānaṃ parikkhayā sotāpanno hoti avinipātadhammo niyato sambodhiparāyano. So ekaṃyeva mānusakaṃ bhavaṃ nibbattetvā dukkhassantaṃ karoti – ayaṃ vuccati puggalo ‘‘ekabījī’’*”（什么人是一种者？在此，某人因三结遍尽而成为入流者，不堕恶趣、决定、趣向正觉；他只再生一次人间之有，便作苦边——这人称为“一种者”）。{{para|id=76-223|title=puggalapaññattipāḷi 223|style=reference}}
 
 {{toc}}
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 《分别论义注》（《迷惑冰消（Sammohavinodanī）》）在《智分别》的第一力解释中说，导师以一切知智衡量后，“*‘ayaṃ puggalo sabbamahāpañño tikkhavipassako ekameva bhavaṃ nibbattetvā arahattaṃ gaṇhissatī’ti ‘ekabījī’ti nāmaṃ akāsi*”（〔认定〕“此人慧最大、观锐利，将只再生一有便证得阿拉汉果”，就为他立名为“一种者”）。{{para|id=97-1934|title=vibhaṅga-aṭṭhakathā 1934|style=reference}}
 
-注释书又按行道与“所重”（dhura）把三类再细分。《人施设论义注》说：“*Saddhādhureneva cattāro sattakkhattuparamā, cattāro kolaṃkolā, cattāro ekabījinoti dvādasa honti*”（仅以信为重的，就有四类极七返者、四类家家者、四类一种者，共十二类）。{{para|id=98-255|title=puggalapaññatti-aṭṭhakathā 255|style=reference}}《清净道论大复注》总计：“*cattāro ekabījinoti saddhādhurena paṭipannā dvādasa, tathā paññādhurenāti catuvīsati*”（……四类一种者，以信为重而行道的有十二类，以慧为重的也是如此，共二十四类）。{{para|id=67-1817|title=visuddhimagga-mahāṭīkā 1817|style=reference}}《导论义注》说，以信为重而生起入流道者，道刹那名随信行者（[[saddhānusārī]]），“*Phalakkhaṇe pana saddhāvimutto nāma hutvā vuttanayena ekabījiādibhedo hoti*”（在果刹那则名为信解脱者，并依前述方式分为一种者等）；以慧为重者道刹那名随法行者（[[dhammānusārī]]），果刹那名见至者，同样分为一种者等。{{para|id=121-1059|title=nettippakaraṇa-aṭṭhakathā 1059|style=reference}}
+注释书又按行道与“所重”（dhura）把三类再细分。《人施设论义注》说：“*Saddhādhureneva cattāro sattakkhattuparamā, cattāro kolaṃkolā, cattāro ekabījinoti dvādasa honti*”（仅以信为重的，就有四类极七返者、四类家家者、四类一种者，共十二类）。{{para|id=98-255|title=puggalapaññatti-aṭṭhakathā 255|style=reference}}《清净道论大复注》总计：“*cattāro ekabījinoti saddhādhurena paṭipannā dvādasa, tathā paññādhurenāti catuvīsati*”（……四类一种者，以信为重而行道的有十二类，以慧为重的也是如此，共二十四类）。{{para|id=67-1817|title=visuddhimagga-mahāṭīkā 1817|style=reference}}《导论义注》说，以信为重而生起入流道者，道刹那名[[saddhānusārī]]，“*Phalakkhaṇe pana saddhāvimutto nāma hutvā vuttanayena ekabījiādibhedo hoti*”（在果刹那则名为信解脱者，并依前述方式分为一种者等）；以慧为重者道刹那名[[dhammānusārī]]，果刹那名见至者，同样分为一种者等。{{para|id=121-1059|title=nettippakaraṇa-aṭṭhakathā 1059|style=reference}}
 
 《小诵义注》（《胜义光明（Paramatthajotikā）》）在《宝经释》中计算一百零八种圣者时，开头即说：“*Te hi ekabījī kolaṃkolo sattakkhattuparamoti tayo sotāpannā*”（他们是一种者、家家者、极七返者这三类入流者）。{{para|id=116-862|title=khuddakapāṭha-aṭṭhakathā 862|style=reference}}同释另一处也以这三者作为三类入流者。{{para|id=116-877|title=khuddakapāṭha-aṭṭhakathā 877|style=reference}}
 
@@ -50,7 +50,7 @@ content_type: markdown-e2
 
 ## 在圣者次第中的位置
 
-《相应部·根相应》的《一种子经（Ekabījīsutta）》以五根是否圆满排列圣者：“*tato mudutarehi sakadāgāmī hoti, tato mudutarehi ekabījī hoti, tato mudutarehi kolaṃkolo hoti*”（比那更软的〔根〕成为一来者，比那更软的成为一种者，比那更软的成为家家者）。{{para|id=171-1225|title=saṃyuttanikāyapāḷi 1225|style=reference}}《心义宝函》说明一种者与一来者（[[sakadāgāmī]]）的差别：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo, idaṃ tesaṃ nānākaraṇaṃ*”（一种者只有一次结生，一来者有两次结生，这是他们的差别）。{{para|id=182-846|title=tikanipāta-ṭīkā 846|style=reference}}
+《相应部·根相应》的《一种子经（Ekabījīsutta）》以五根是否圆满排列圣者：“*tato mudutarehi sakadāgāmī hoti, tato mudutarehi ekabījī hoti, tato mudutarehi kolaṃkolo hoti*”（比那更软的〔根〕成为一来者，比那更软的成为一种者，比那更软的成为家家者）。{{para|id=171-1225|title=saṃyuttanikāyapāḷi 1225|style=reference}}《心义宝函》说明一种者与[[sakadāgāmī]]的差别：“*Ekabījissa ekāva paṭisandhi, sakadāgāmissa dve paṭisandhiyo, idaṃ tesaṃ nānākaraṇaṃ*”（一种者只有一次结生，一来者有两次结生，这是他们的差别）。{{para|id=182-846|title=tikanipāta-ṭīkā 846|style=reference}}
 
 《增支部》十集的《究竟经》（Niṭṭhaṅgatasutta）把一种者列为“在此〔欲界〕究竟”的五种具见者之一：“*Katamesaṃ pañcannaṃ idha niṭṭhā? Sattakkhattuparamassa, kolaṃkolassa, ekabījissa, sakadāgāmissa, yo ca diṭṭheva dhamme arahā*”（哪五种人在此究竟？极七返者、家家者、一种者、一来者，以及现法中的阿拉汉）。{{para|id=82-486|title=dasakanipātapāḷi 486|style=reference}}《人施设论》十法人施设所列全同。{{para|id=76-557|title=puggalapaññattipāḷi 557|style=reference}}《增支部》九集的《有余依经》（Saupādisesasutta）以一种者为有余依而命终仍脱离地狱等恶趣的第七种人：“*So tiṇṇaṃ saṃyojanānaṃ parikkhayā ekabījī hoti, ekaṃyeva mānusakaṃ bhavaṃ nibbattetvā dukkhassantaṃ karoti. Ayaṃ, sāriputta, sattamo puggalo saupādiseso*”（他因三结遍尽而成为一种者，只再生一次人间之有便作苦边。沙利子，这是第七种有余依者）。{{para|id=92-115|title=navakanipātapāḷi 115|style=reference}}
 

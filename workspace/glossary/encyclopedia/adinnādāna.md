@@ -8,7 +8,7 @@ channels:
 - 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-偷盗（adinnādāna）由 adinna（未给予的）与 ādāna（拿取）组成，字面意为“拿取未给予之物”。在经藏中它是十不善业道之一：[[papañcasūdanī]]把《正见经》所说的“不善”解释为“*dasākusalakammapathasaṅkhātaṃ*”（称为十不善业道的〔不善〕）{{para|id=130-938|title=papañcasūdanī 938|style=reference}}，并对“*dasannaṃ akusalakammapathānaṃ*”（十不善业道）作总的抉择。{{para|id=130-953|title=papañcasūdanī 953|style=reference}}[[majjhimanikāyapāḷi]]《萨勒耶卡经（Sāleyyakasuttaṃ）》把它与杀生（[[pāṇātipāta]]）等并列为身体方面的非法行：“*Kathañca, gahapatayo, tividhaṃ kāyena adhammacariyāvisamacariyā hoti?*”（居士们，身体的三种非法、不正之行是怎样的？）{{para|id=164-1431|title=majjhimanikāyapāḷi 1431|style=reference}}“*Adinnādāyī kho pana hoti*”（又是不与取者）{{para|id=164-1432|title=majjhimanikāyapāḷi 1432|style=reference}}。在律藏中，比库以盗心取一定价值以上的他人财物，是第二条[[pārājika]]。
+偷盗（adinnādāna）由 adinna（未给予的）与 ādāna（拿取）组成，字面意为“拿取未给予之物”。在经藏中它是十不善业道之一：[[papañcasūdanī]]把《正见经》所说的“不善”解释为“*dasākusalakammapathasaṅkhātaṃ*”（称为十不善业道的〔不善〕）{{para|id=130-938|title=papañcasūdanī 938|style=reference}}，并对“*dasannaṃ akusalakammapathānaṃ*”（十不善业道）作总的抉择。{{para|id=130-953|title=papañcasūdanī 953|style=reference}}[[majjhimanikāyapāḷi]]《萨勒耶卡经（Sāleyyakasuttaṃ）》把它与[[pāṇātipāta]]等并列为身体方面的非法行：“*Kathañca, gahapatayo, tividhaṃ kāyena adhammacariyāvisamacariyā hoti?*”（居士们，身体的三种非法、不正之行是怎样的？）{{para|id=164-1431|title=majjhimanikāyapāḷi 1431|style=reference}}“*Adinnādāyī kho pana hoti*”（又是不与取者）{{para|id=164-1432|title=majjhimanikāyapāḷi 1432|style=reference}}。在律藏中，比库以盗心取一定价值以上的他人财物，是第二条[[pārājika]]。
 
 {{toc}}
 

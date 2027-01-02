@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-身触（kāyasamphassa）是六种触（[[phassa]]）之一。《中部·正见经》说：“*Chayime, āvuso, phassakāyā – cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manosamphasso*”（贤友，有这六触身：眼触、耳触、鼻触、舌触、身触、意触）。{{para|id=164-263|title=majjhimanikāyapāḷi 263|style=reference}}
+身触（kāyasamphassa）是六种[[phassa]]之一。《中部·正见经》说：“*Chayime, āvuso, phassakāyā – cakkhusamphasso, sotasamphasso, ghānasamphasso, jivhāsamphasso, kāyasamphasso, manosamphasso*”（贤友，有这六触身：眼触、耳触、鼻触、舌触、身触、意触）。{{para|id=164-263|title=majjhimanikāyapāḷi 263|style=reference}}
 
 {{toc}}
 
@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 身处与触处
 
-《法集论》定义身处（[[kāyāyatana]]）时说：“*yaṃ kāyaṃ nissāya phoṭṭhabbaṃ ārabbha kāyasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（依此身、缘所触，身触已生、正生、将生或可生）。{{para|id=73-1345|title=dhammasaṅgaṇīpāḷi 1345|style=reference}}定义触处（[[phoṭṭhabbāyatana]]）时说地界、火界、风界，坚、软、滑、粗、乐触、苦触、重、轻，“*yaṃ phoṭṭhabbaṃ ārabbha kāyaṃ nissāya kāyasamphasso uppajji vā*”（缘此所触、依身，身触已生……）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}
+《法集论》定义[[kāyāyatana]]时说：“*yaṃ kāyaṃ nissāya phoṭṭhabbaṃ ārabbha kāyasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā*”（依此身、缘所触，身触已生、正生、将生或可生）。{{para|id=73-1345|title=dhammasaṅgaṇīpāḷi 1345|style=reference}}定义[[phoṭṭhabbāyatana]]时说地界、火界、风界，坚、软、滑、粗、乐触、苦触、重、轻，“*yaṃ phoṭṭhabbaṃ ārabbha kāyaṃ nissāya kāyasamphasso uppajji vā*”（缘此所触、依身，身触已生……）。{{para|id=73-1383|title=dhammasaṅgaṇīpāḷi 1383|style=reference}}
 
 ### 依处与所缘的二法、三法
 
@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 律藏《大品》所载的燃烧法门说：“*Kāyo āditto, phoṭṭhabbā ādittā, kāyaviññāṇaṃ ādittaṃ kāyasamphasso āditto*”（身在燃烧，所触在燃烧，身识在燃烧，身触在燃烧），以贪火、瞋火、痴火燃烧。{{para|id=215-260|title=vinayapitaka 260|style=reference}}《相应部·燃烧法门经》说：“*iti kāyo anicco, phoṭṭhabbā aniccā, kāyaviññāṇaṃ aniccaṃ, kāyasamphasso anicco*”（如此，身无常，所触无常，身识无常，身触无常）。{{para|id=170-1140|title=saṃyuttanikāyapāḷi 1140|style=reference}}
 
-《相应部·罗睺罗相应》中，佛陀问罗睺罗（[[rāhula]]）六触是常还是无常，结论是多闻圣弟子“*kāyasamphassasmimpi nibbindati*”（对身触也厌离）。{{para|id=168-1185|title=saṃyuttanikāyapāḷi 1185|style=reference}}同相应以同样的方式列举六触。{{para|id=168-1208|title=saṃyuttanikāyapāḷi 1208|style=reference}}《入相应·触经》说：“*Cakkhusamphasso, bhikkhave, anicco vipariṇāmī aññathābhāvī; … kāyasamphasso … manosamphasso anicco vipariṇāmī aññathābhāvī*”（诸比库，眼触……身触……意触无常、变坏、变异），信解此者称为随信行者。{{para|id=169-1146|title=saṃyuttanikāyapāḷi 1146|style=reference}}《烦恼相应·触经》说：“*yo kāyasamphassasmiṃ … chandarāgo, cittasseso upakkileso*”（对身触的欲贪，是心的杂染）。{{para|id=169-1198|title=saṃyuttanikāyapāḷi 1198|style=reference}}
+《相应部·罗睺罗相应》中，佛陀问[[rāhula]]六触是常还是无常，结论是多闻圣弟子“*kāyasamphassasmimpi nibbindati*”（对身触也厌离）。{{para|id=168-1185|title=saṃyuttanikāyapāḷi 1185|style=reference}}同相应以同样的方式列举六触。{{para|id=168-1208|title=saṃyuttanikāyapāḷi 1208|style=reference}}《入相应·触经》说：“*Cakkhusamphasso, bhikkhave, anicco vipariṇāmī aññathābhāvī; … kāyasamphasso … manosamphasso anicco vipariṇāmī aññathābhāvī*”（诸比库，眼触……身触……意触无常、变坏、变异），信解此者称为随信行者。{{para|id=169-1146|title=saṃyuttanikāyapāḷi 1146|style=reference}}《烦恼相应·触经》说：“*yo kāyasamphassasmiṃ … chandarāgo, cittasseso upakkileso*”（对身触的欲贪，是心的杂染）。{{para|id=169-1198|title=saṃyuttanikāyapāḷi 1198|style=reference}}
 
 ### 不执取
 

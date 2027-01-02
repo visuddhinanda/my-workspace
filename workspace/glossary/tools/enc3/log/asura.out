@@ -1,0 +1,19 @@
+**Files written**
+- The entry: `scratchpad/enc3_verify/asura.md`. It is rewritten in the new term-mark style and cites 37 passages.
+  - A program confirmed every Pali quote is an exact substring of the `wikipali get` text.
+  - I ran `term_lookup.py --md` on the finished entry, and `check_marks.py` prints OK.
+- Intermediate files are in `tools/enc_work/asura/`.
+- Two verdict lines were appended to `tools/enc_verdicts.tsv`.
+
+**Sense decision:** asura has one term sense: a class of beings opposed to the devas. I sampled 100 of the 272 hits across sutta, vinaya and abhidhamma, in the root texts, commentaries and sub-commentaries. They cover:
+- the etymology (123-1181, 204-1091, 16-1329);
+- the war between devas and asuras (92-317, 167-3227);
+- asuras living in the ocean (vinaya 216-2293, 91-228);
+- the asura-body as one of the four bad destinations (120-1451, 77-2032);
+- rebirth by spontaneous arising (abhidhamma 74-3231).
+
+No separate ordinary-language sense exists, so the entry has no 非术语 section. The Asurasutta in the Book of Fours uses "asura" for an immoral person (87-918/919). That is a figure of speech built on the same sense, and the entry covers it under 比喻用法. The one other odd hit is a line of verse, "asuraṃ vāsaraṃ" (51-630), which is not enough to call a second sense. The category stays 1, with no disambiguation page or hatnote.
+
+**Verdict lines: 2**
+- **OK:** the row is confirmed as category 1 with an empty tag.
+- **EX (low confidence):** the 简要解释 「恶趣之一」 is too narrow. One commentary counts Vepacitti, Pahārāda and the other asura kings among the Tāvatiṃsa devas. It says only the peta-asuras (Kālakañcika and the like) are the "asura-body" that counts as a bad destination (23-778). I left the confidence low because you have already reviewed this row.

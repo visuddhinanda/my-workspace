@@ -1,7 +1,7 @@
 ---
 word: diṭṭhānusaya
 meaning: 见随眠
-summary: 见随眠（diṭṭhānusaya）是七[[anusaya]]之一，即以“未断”之义潜伏在相续中的邪见（[[diṭṭhi]]）；义注说它就是六十二种见。[[paṭisambhidāmaggapāḷi]]把它列为十八种“见缠”之一。[[yamakapāḷi]]《随眠双论》说它随眠于一切有身所摄之法，注释书解释为除出世间法以外的一切三界法，并说它以俱生方式存在于四种与见相应的心中。见随眠与[[vicikicchānusaya]]一起由入流道断除，所以入流者、一来者已断见随眠。
+summary: 见随眠（diṭṭhānusaya）是七[[anusaya]]之一，即以“未断”之义潜伏在相续中的[[diṭṭhi]]；义注说它就是六十二种见。[[paṭisambhidāmaggapāḷi]]把它列为十八种“见缠”之一。[[yamakapāḷi]]《随眠双论》说它随眠于一切有身所摄之法，注释书解释为除出世间法以外的一切三界法，并说它以俱生方式存在于四种与见相应的心中。见随眠与[[vicikicchānusaya]]一起由入流道断除，所以入流者、一来者已断见随眠。
 quality: draft
 content_type: markdown-e2
 ---

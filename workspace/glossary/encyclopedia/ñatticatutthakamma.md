@@ -1,12 +1,12 @@
 ---
 word: ñatticatutthakamma
 meaning: 白四甘马
-summary: 白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，由一次提案（[[ñatti]]）加三次宣告（anussāvanā）作成；因提案连同三次宣告共为四，故名“白四”。《律藏·附随》说它用于七处：解罪（[[osāraṇā@律学]]）、摈出（[[nissāraṇā]]）、选定（[[sammuti@律学]]）、给予、制伏、劝谏、甘马相。义注逐一说明：呵责等七种甘马及其解除、[[bhikkhunovādaka]]的选定、[[parivāsa]]与[[mānatta]]的给予、[[mūlāyapaṭikassana]]、十一种劝谏，以及[[upasampadā]]与[[abbhāna]]。现今比库的[[upasampadā]]即以白四甘马作成，律中“比库”一词的正式定义也以此为准。白四甘马与其他甘马一样，会因事、提案、宣告、界、众五方面而失坏。
+summary: 白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，由一次[[ñatti]]加三次宣告（anussāvanā）作成；因提案连同三次宣告共为四，故名“白四”。《律藏·附随》说它用于七处：[[osāraṇā@律学]]、[[nissāraṇā]]、[[sammuti@律学]]、给予、制伏、劝谏、甘马相。义注逐一说明：呵责等七种甘马及其解除、[[bhikkhunovādaka]]的选定、[[parivāsa]]与[[mānatta]]的给予、[[mūlāyapaṭikassana]]、十一种劝谏，以及[[upasampadā]]与[[abbhāna]]。现今比库的[[upasampadā]]即以白四甘马作成，律中“比库”一词的正式定义也以此为准。白四甘马与其他甘马一样，会因事、提案、宣告、界、众五方面而失坏。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，以一次提案（[[ñatti]]）和三次宣告（anussāvanā）作成。《度疑》在《拒甘马学处释（Kammappaṭibāhanasikkhāpadavaṇṇanā）》中说：“*Ekāya pana ñattiyā tīhi ca anussāvanāhi kattabbaṃ kammaṃ ñatticatutthakammaṃ nāma*”（以一次提案和三次宣告所作的甘马，名为白四甘马）。{{para|id=207-1927|title=kaṅkhāvitaraṇī 1927|style=reference}}
+白四甘马（ñatticatutthakamma）是律中四种[[saṅghakamma]]之一，以一次[[ñatti]]和三次宣告（anussāvanā）作成。《度疑》在《拒甘马学处释（Kammappaṭibāhanasikkhāpadavaṇṇanā）》中说：“*Ekāya pana ñattiyā tīhi ca anussāvanāhi kattabbaṃ kammaṃ ñatticatutthakammaṃ nāma*”（以一次提案和三次宣告所作的甘马，名为白四甘马）。{{para|id=207-1927|title=kaṅkhāvitaraṇī 1927|style=reference}}
 
 {{toc}}
 

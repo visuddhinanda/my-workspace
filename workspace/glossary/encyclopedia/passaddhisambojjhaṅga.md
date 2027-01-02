@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-轻安觉支（passaddhisambojjhaṅga）是七觉支（[[bojjhaṅga]]）的第五支。[[visuddhimaggamahāṭīkā]]说：“*Kāyacittadarathavūpasamalakkhaṇā passaddhiyeva sambojjhaṅgo passaddhisambojjhaṅgo*”（以身与心的不安平息为相的[[passaddhi]]本身就是觉支，即轻安觉支）。{{para|id=66-495|title=visuddhimagga-mahāṭīkā 495|style=reference}}
+轻安觉支（passaddhisambojjhaṅga）是七[[bojjhaṅga]]的第五支。[[visuddhimaggamahāṭīkā]]说：“*Kāyacittadarathavūpasamalakkhaṇā passaddhiyeva sambojjhaṅgo passaddhisambojjhaṅgo*”（以身与心的不安平息为相的[[passaddhi]]本身就是觉支，即轻安觉支）。{{para|id=66-495|title=visuddhimagga-mahāṭīkā 495|style=reference}}
 
 {{toc}}
 

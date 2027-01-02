@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-果等至（phalasamāpatti）指已证道果的圣者（[[ariya]]）以[[nibbāna]]为所缘，令自己所证的果心相续生起、安住其中的[[samāpatti]]。它与[[maggavīthi]]中紧随道心生起的果心同属出世间果，但不经由道而独立进入，所以注释书把果分为“道路中的果”与“果等至中的果”两类。
+果等至（phalasamāpatti）指已证道果的[[ariya]]以[[nibbāna]]为所缘，令自己所证的果心相续生起、安住其中的[[samāpatti]]。它与[[maggavīthi]]中紧随道心生起的果心同属出世间果，但不经由道而独立进入，所以注释书把果分为“道路中的果”与“果等至中的果”两类。
 
 {{toc}}
 

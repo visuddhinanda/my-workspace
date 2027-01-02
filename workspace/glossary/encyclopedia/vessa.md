@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-吠舍（vessa）是四种姓（vaṇṇa）之一。《长部》《起世因本经》（[[aggaññasutta]]）中，佛陀对婆塞特（[[vāseṭṭha]]）说：“*Cattārome, vāseṭṭha, vaṇṇā – khattiyā, brāhmaṇā, vessā, suddā*”（婆塞特，有此四种姓：刹帝利、婆罗门、吠舍、首陀罗）。{{para|id=95-266|title=dīghanikāyapāḷi 266|style=reference}}
+吠舍（vessa）是四种姓（vaṇṇa）之一。《长部》《起世因本经》（[[aggaññasutta]]）中，佛陀对[[vāseṭṭha]]说：“*Cattārome, vāseṭṭha, vaṇṇā – khattiyā, brāhmaṇā, vessā, suddā*”（婆塞特，有此四种姓：刹帝利、婆罗门、吠舍、首陀罗）。{{para|id=95-266|title=dīghanikāyapāḷi 266|style=reference}}
 
 {{toc}}
 
@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ### 义注：商人
 
-义注把吠舍解为商人。《所行藏义注》说：“*Vessānan ti vāṇijānaṃ*”（吠舍们的：商人们的）。{{para|id=109-602|title=cariyāpiṭaka-aṭṭhakathā 602|style=reference}}《毗舍浮佛譬喻》的义注解释佛名毗舍浮（[[vessabhū]]）：“*vesse vāṇijakamme vā kāmarāgādike vā … bhunāti abhibhavatīti vessabhū*”（胜过吠舍即商业，或欲贪等……所以是毗舍浮）{{para|id=107-2631|title=apadāna-aṭṭhakathā 2631|style=reference}}；另一处说：“*vesse vessajane bhunāti abhibhavatīti vessabhū*”（胜过吠舍即吠舍之人，所以是毗舍浮）。{{para|id=107-3095|title=apadāna-aṭṭhakathā 3095|style=reference}}
+义注把吠舍解为商人。《所行藏义注》说：“*Vessānan ti vāṇijānaṃ*”（吠舍们的：商人们的）。{{para|id=109-602|title=cariyāpiṭaka-aṭṭhakathā 602|style=reference}}《毗舍浮佛譬喻》的义注解释佛名[[vessabhū]]：“*vesse vāṇijakamme vā kāmarāgādike vā … bhunāti abhibhavatīti vessabhū*”（胜过吠舍即商业，或欲贪等……所以是毗舍浮）{{para|id=107-2631|title=apadāna-aṭṭhakathā 2631|style=reference}}；另一处说：“*vesse vessajane bhunāti abhibhavatīti vessabhū*”（胜过吠舍即吠舍之人，所以是毗舍浮）。{{para|id=107-3095|title=apadāna-aṭṭhakathā 3095|style=reference}}
 
 《本生义注》在一则鹦鹉与八哥的故事中说：“*Vesseti vessike vessajātike. Sāḷikā kira sakuṇesu vessajātikā nāma, tena taṃ evaṃ ālapati*”（“吠舍女”：吠舍出身的女子。据说八哥在鸟类中属于吠舍种，所以〔鹦鹉〕这样称呼她）。{{para|id=115-2876|title=jātaka-aṭṭhakathā 2876|style=reference}}
 
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 《分别论义注》解释“我是刹帝利”等慢时说：“*abhisekasenāmaccādinā ‘khattiyo ahaṃ’, mantajjhena porohiccādinā ‘brāhmaṇo ahaṃ’, kasigorakkhādinā ‘vesso ahaṃ’, asitabyābhaṅgitāya ‘suddo ahaṃ’*”（以灌顶、军队、大臣等而“我是刹帝利”；以诵咒、任祭司等而“我是婆罗门”；以农耕、畜牧等而“我是吠舍”；以镰刀、扁担而“我是首陀罗”）。{{para|id=97-2277|title=vibhaṅga-aṭṭhakathā 2277|style=reference}}
 
-《中部》《埃苏咖利经》（[[esukārīsutta]]）中，婆罗门埃苏咖利（[[esukārī@婆罗门名]]）说婆罗门为四种姓各立“本财”：“*brāhmaṇā vessassa sandhanaṃ paññapenti kasigorakkhaṃ*”（婆罗门为吠舍立农耕畜牧为本财），轻视此本财的吠舍，“*akiccakārī hoti gopova adinnaṃ ādiyamāno*”（就是做不该做的事，如牧牛人取不与之物）。{{para|id=165-1420|title=majjhimanikāyapāḷi 1420|style=reference}}
+《中部》《埃苏咖利经》（[[esukārīsutta]]）中，婆罗门[[esukārī@婆罗门名]]说婆罗门为四种姓各立“本财”：“*brāhmaṇā vessassa sandhanaṃ paññapenti kasigorakkhaṃ*”（婆罗门为吠舍立农耕畜牧为本财），轻视此本财的吠舍，“*akiccakārī hoti gopova adinnaṃ ādiyamāno*”（就是做不该做的事，如牧牛人取不与之物）。{{para|id=165-1420|title=majjhimanikāyapāḷi 1420|style=reference}}
 
 《本生》的偈说：“*Nāññatra vessehi kasiṃ kareyya, suddo na mucce parapesanāya*”（除吠舍外，无人应耕种；首陀罗不得免于受人差遣）{{para|id=147-6812|title=jātakapāḷi 6812|style=reference}}，《本生义注》所载相同。{{para|id=117-669|title=jātaka-aṭṭhakathā 669|style=reference}}《本生义注》记载一种说法，梵天创造四种姓时对吠舍说：“*tumhe kasiṃyeva upetha*”（你们只去从事农耕），“*Tato paṭṭhāya ariyā ajjhenaṃ, janindā pathaviṃ, vessā kasiṃ, suddā pāricariyaṃ upāgatāti vadanti*”（他们说，从此婆罗门从事诵读，刹帝利统治大地，吠舍从事农耕，首陀罗从事侍奉）。{{para|id=117-564|title=jātaka-aṭṭhakathā 564|style=reference}}另一偈则说：“*Khatyā hi vessānaṃ baliṃ haranti*”（刹帝利向吠舍收取赋税）。{{para|id=147-6817|title=jātakapāḷi 6817|style=reference}}
 
@@ -44,25 +44,25 @@ content_type: markdown-e2
 
 ### 业报平等
 
-《起世因本经》说，四种姓中都有人杀生、偷盗等，“*vessopi kho, vāseṭṭha*”（婆塞特，吠舍也是如此）。{{para|id=95-266|title=dīghanikāyapāḷi 266|style=reference}}《中部》《阿萨拉亚那经》（[[assalāyanasutta]]）中，佛陀问：“*Vessova nu kho … suddova nu kho pāṇātipātī … nirayaṃ upapajjeyya, no brāhmaṇo*”（难道只有吠舍……只有首陀罗杀生……会堕地狱，而婆罗门不会吗？），阿萨拉亚那（[[assalāyana]]）答：“*No hidaṃ, bho gotama*”（乔达摩，不是这样）。{{para|id=165-1330|title=majjhimanikāyapāḷi 1330|style=reference}}行善生天{{para|id=165-1331|title=majjhimanikāyapāḷi 1331|style=reference}}、修慈心{{para|id=165-1332|title=majjhimanikāyapāḷi 1332|style=reference}}、入河洗垢{{para|id=165-1333|title=majjhimanikāyapāḷi 1333|style=reference}}，也同样四种姓都能。《埃苏咖利经》中，佛陀对修慈心{{para|id=165-1427|title=majjhimanikāyapāḷi 1427|style=reference}}与入河洗垢作同样的问答：“*brāhmaṇova nu kho pahoti sottisināniṃ ādāya nadiṃ gantvā rajojallaṃ pavāhetuṃ, no khattiyo no vesso no suddo*”（难道只有婆罗门能拿着洗澡用具到河边洗去尘垢，刹帝利、吠舍、首陀罗就不能吗？）。{{para|id=165-1429|title=majjhimanikāyapāḷi 1429|style=reference}}
+《起世因本经》说，四种姓中都有人杀生、偷盗等，“*vessopi kho, vāseṭṭha*”（婆塞特，吠舍也是如此）。{{para|id=95-266|title=dīghanikāyapāḷi 266|style=reference}}《中部》《阿萨拉亚那经》（[[assalāyanasutta]]）中，佛陀问：“*Vessova nu kho … suddova nu kho pāṇātipātī … nirayaṃ upapajjeyya, no brāhmaṇo*”（难道只有吠舍……只有首陀罗杀生……会堕地狱，而婆罗门不会吗？），[[assalāyana]]答：“*No hidaṃ, bho gotama*”（乔达摩，不是这样）。{{para|id=165-1330|title=majjhimanikāyapāḷi 1330|style=reference}}行善生天{{para|id=165-1331|title=majjhimanikāyapāḷi 1331|style=reference}}、修慈心{{para|id=165-1332|title=majjhimanikāyapāḷi 1332|style=reference}}、入河洗垢{{para|id=165-1333|title=majjhimanikāyapāḷi 1333|style=reference}}，也同样四种姓都能。《埃苏咖利经》中，佛陀对修慈心{{para|id=165-1427|title=majjhimanikāyapāḷi 1427|style=reference}}与入河洗垢作同样的问答：“*brāhmaṇova nu kho pahoti sottisināniṃ ādāya nadiṃ gantvā rajojallaṃ pavāhetuṃ, no khattiyo no vesso no suddo*”（难道只有婆罗门能拿着洗澡用具到河边洗去尘垢，刹帝利、吠舍、首陀罗就不能吗？）。{{para|id=165-1429|title=majjhimanikāyapāḷi 1429|style=reference}}
 
 《阿萨拉亚那经》还记载，阿私陀·提婆罗仙人问七位婆罗门仙人：“*Jānanti pana bhonto – taggha, so gandhabbo khattiyo vā brāhmaṇo vā vesso vā suddo vā*”（诸位可知道，入胎的乾达婆是刹帝利、婆罗门、吠舍还是首陀罗？），他们答不知道。{{para|id=165-1349|title=majjhimanikāyapāḷi 1349|style=reference}}
 
 ### 财富面前的平等
 
-《中部》《摩偷罗经（Madhurasutta）》中，大咖吒那（[[mahākaccāna]]）问摩偷罗王：“*vessassa cepi ijjheyya dhanena vā dhaññena vā rajatena vā jātarūpena vā vessopissāssa pubbuṭṭhāyī pacchānipātī*”（若吠舍富有财物、谷物、银、金，吠舍也会比他早起晚睡〔地侍奉他〕吗？），王答会，刹帝利、婆罗门、首陀罗也会。{{para|id=165-924|title=majjhimanikāyapāḷi 924|style=reference}}
+《中部》《摩偷罗经（Madhurasutta）》中，[[mahākaccāna]]问摩偷罗王：“*vessassa cepi ijjheyya dhanena vā dhaññena vā rajatena vā jātarūpena vā vessopissāssa pubbuṭṭhāyī pacchānipātī*”（若吠舍富有财物、谷物、银、金，吠舍也会比他早起晚睡〔地侍奉他〕吗？），王答会，刹帝利、婆罗门、首陀罗也会。{{para|id=165-924|title=majjhimanikāyapāḷi 924|style=reference}}
 
 ### 精勤支与种姓
 
-《中部》《甘那咖塔拉经》（[[kaṇṇakatthalasutta]]）中，巴谢那地王（[[pasenadi]]）问四种姓的差别。佛陀说，就世间的礼敬而言，“*dve vaṇṇā aggamakkhāyanti – khattiyā ca brāhmaṇā ca*”（两种姓被称为最上：刹帝利与婆罗门）{{para|id=165-1155|title=majjhimanikāyapāḷi 1155|style=reference}}；但若四种姓都具足五精勤支，“*ettha pana nesaṃ assa dīgharattaṃ hitāya sukhāyā*”（这对他们会有长久的利益与安乐）。{{para|id=165-1156|title=majjhimanikāyapāḷi 1156|style=reference}}
+《中部》《甘那咖塔拉经》（[[kaṇṇakatthalasutta]]）中，[[pasenadi]]问四种姓的差别。佛陀说，就世间的礼敬而言，“*dve vaṇṇā aggamakkhāyanti – khattiyā ca brāhmaṇā ca*”（两种姓被称为最上：刹帝利与婆罗门）{{para|id=165-1155|title=majjhimanikāyapāḷi 1155|style=reference}}；但若四种姓都具足五精勤支，“*ettha pana nesaṃ assa dīgharattaṃ hitāya sukhāyā*”（这对他们会有长久的利益与安乐）。{{para|id=165-1156|title=majjhimanikāyapāḷi 1156|style=reference}}
 
 ### 出家后不分种姓
 
-律藏《小品》说比库法律的第四种稀有法：“*cattārome vaṇṇā – khattiyā, brāhmaṇā, vessā, suddā. Te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyā tveva saṅkhaṃ gacchanti*”（这四种姓：刹帝利、婆罗门、吠舍、首陀罗，在如来所说的法与律中从在家出家后，舍弃原来的名姓，都只称为释迦子沙门），如同大河流入大海后都只称为大海。{{para|id=216-2299|title=vinayapitaka 2299|style=reference}}《增支部·八集》对帕哈拉达（[[pahārāda]]）所说{{para|id=91-240|title=aṭṭhakanipātapāḷi 240|style=reference}}与《自说》《伍波萨他经》所说相同。{{para|id=157-540|title=udānapāḷi 540|style=reference}}
+律藏《小品》说比库法律的第四种稀有法：“*cattārome vaṇṇā – khattiyā, brāhmaṇā, vessā, suddā. Te tathāgatappavedite dhammavinaye agārasmā anagāriyaṃ pabbajitvā jahanti purimāni nāmagottāni, samaṇā sakyaputtiyā tveva saṅkhaṃ gacchanti*”（这四种姓：刹帝利、婆罗门、吠舍、首陀罗，在如来所说的法与律中从在家出家后，舍弃原来的名姓，都只称为释迦子沙门），如同大河流入大海后都只称为大海。{{para|id=216-2299|title=vinayapitaka 2299|style=reference}}《增支部·八集》对[[pahārāda]]所说{{para|id=91-240|title=aṭṭhakanipātapāḷi 240|style=reference}}与《自说》《伍波萨他经》所说相同。{{para|id=157-540|title=udānapāḷi 540|style=reference}}
 
 ### 《弥兰陀问经》
 
-《弥兰陀问经》记载，末伽梨瞿舍利（[[makkhaligosāla]]）主张：“*ye te brāhmaṇā vessā suddā caṇḍālā pukkusā, te paralokaṃ gantvāpi puna brāhmaṇā vessā suddā caṇḍālā pukkusāva bhavissanti*”（那些婆罗门、吠舍、首陀罗、旃陀罗、补羯娑，到了来世也仍是婆罗门、吠舍……），弥兰陀王（[[milinda]]）以断手者来世也应断手相驳。{{para|id=152-28|title=milindapañhapāḷi 28|style=reference}}
+《弥兰陀问经》记载，[[makkhaligosāla]]主张：“*ye te brāhmaṇā vessā suddā caṇḍālā pukkusā, te paralokaṃ gantvāpi puna brāhmaṇā vessā suddā caṇḍālā pukkusāva bhavissanti*”（那些婆罗门、吠舍、首陀罗、旃陀罗、补羯娑，到了来世也仍是婆罗门、吠舍……），[[milinda]]以断手者来世也应断手相驳。{{para|id=152-28|title=milindapañhapāḷi 28|style=reference}}
 
 ## 论藏中的用例
 
@@ -70,7 +70,7 @@ content_type: markdown-e2
 
 [[vibhaṅga@分别论]]《小事分别》的爱行（taṇhāvicarita）以种姓为例：“*yathā so vesso tathāhaṃ vessosmīti vā*”（如他是吠舍，我也是吠舍）{{para|id=74-3063|title=vibhaṅgapāḷi 3063|style=reference}}；“*vesso bhavissanti vā*”（〔想〕“我将是吠舍”）{{para|id=74-3066|title=vibhaṅgapāḷi 3066|style=reference}}；“*vesso siyanti vā*”（〔想〕“我或许是吠舍”）。{{para|id=74-3072|title=vibhaṅgapāḷi 3072|style=reference}}
 
-《分别论义注》说出身骄慢（[[jātimada]]）“*khattiyādīnaṃ catunnampi vaṇṇānaṃ uppajjati*”（四种姓都会生起），“*Vessopi suddopi attano attano kulagottaṃ nissāya mānaṃ karoti*”（吠舍、首陀罗也依自己的家族姓氏而起慢）。{{para|id=97-2063|title=vibhaṅga-aṭṭhakathā 2063|style=reference}}
+《分别论义注》说[[jātimada]]“*khattiyādīnaṃ catunnampi vaṇṇānaṃ uppajjati*”（四种姓都会生起），“*Vessopi suddopi attano attano kulagottaṃ nissāya mānaṃ karoti*”（吠舍、首陀罗也依自己的家族姓氏而起慢）。{{para|id=97-2063|title=vibhaṅga-aṭṭhakathā 2063|style=reference}}
 
 ### 疑
 
@@ -96,7 +96,7 @@ content_type: markdown-e2
 
 《本生》中被射中的苏宛纳沙摩问：“*Khattiyo brāhmaṇo vesso, ko maṃ viddhā nilīyasi*”（是刹帝利、婆罗门还是吠舍，射了我又躲起来？）。{{para|id=147-4816|title=jātakapāḷi 4816|style=reference}}《本生义注》{{para|id=115-1192|title=jātaka-aṭṭhakathā 1192|style=reference}}与《所行藏义注》{{para|id=109-1776|title=cariyāpiṭaka-aṭṭhakathā 1776|style=reference}}引此偈。
 
-《所行藏》中，韦山德勒（Vessantara）自述出生：“*Vessānaṃ vīthiyā majjhe, janesi phussatī mamaṃ*”（普沙蒂（[[phusatī@王后名]]）在吠舍街中生下了我）。{{para|id=146-251|title=cariyāpiṭakapāḷi 251|style=reference}}《所行藏义注》{{para|id=109-599|title=cariyāpiṭaka-aṭṭhakathā 599|style=reference}}与《本生义注》{{para|id=117-3588|title=jātaka-aṭṭhakathā 3588|style=reference}}引此偈，《韦山德勒歌（Vessantarāgīti）》亦用此语。{{para|id=38-324|title=vessantarāgīti 324|style=reference}}
+《所行藏》中，韦山德勒（Vessantara）自述出生：“*Vessānaṃ vīthiyā majjhe, janesi phussatī mamaṃ*”（[[phusatī@王后名]]在吠舍街中生下了我）。{{para|id=146-251|title=cariyāpiṭakapāḷi 251|style=reference}}《所行藏义注》{{para|id=109-599|title=cariyāpiṭaka-aṭṭhakathā 599|style=reference}}与《本生义注》{{para|id=117-3588|title=jātaka-aṭṭhakathā 3588|style=reference}}引此偈，《韦山德勒歌（Vessantarāgīti）》亦用此语。{{para|id=38-324|title=vessantarāgīti 324|style=reference}}
 
 《本生》的一偈说：“*Pukkusakulesu vā vessesu vā jāyeyyaṃ*”（或生于补羯娑家，或生于吠舍家）。{{para|id=147-7141|title=jātakapāḷi 7141|style=reference}}{{para|id=117-1083|title=jātaka-aṭṭhakathā 1083|style=reference}}《长老偈》说：“*Vessā ca suddā ca bhavāma ekadā*”（我们有时也成为吠舍与首陀罗）。{{para|id=162-4163|title=theragāthāpāḷi 4163|style=reference}}
 

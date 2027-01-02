@@ -905,3 +905,62 @@
 2027-01-01	saccakāli	*	addto saccakāla		用户：误合并/误重定向的不同所指改回	1
 2027-01-01	hāritā	*	addto hārita		用户：误合并/误重定向的不同所指改回	1
 2027-01-01	gavaccha	*	cat	DEL	用户规则：语料查不到的专名直接删	1
+2027-01-02	saccatapāvī	*	moveto	saccatapāpī	底本 saccatapāpī 6 次（147-3246、114-4183、114-4213），-pāvī 为 sī. pī. 异读 1 次	1
+2027-01-02	saccatapāpī	*	zh	萨加达巴比	随词头改译	1
+2027-01-02	saccatapāpī	*	ex	鸠那拉本生中住墓地的白衣女沙门	114-4183	1
+2027-01-02	sajjanela	*	moveto	pajjanika	底本 pajjanika（87-658、100-1273），sajjanela 为 sī. pī. 异读	1
+2027-01-02	pajjanika	*	zh	巴遮尼迦	随词头改译	1
+2027-01-02	pajjanika	*	ex	拘利族市镇，苏巴瓦萨住处	87-658	1
+2027-01-02	varaṇavagga	*	moveto	varuṇavagga	148-451 底本 varuṇavaggo，varaṇa- 为 sī. pī. 异读	1
+2027-01-02	varuṇavagga	*	zh	瓦卢那品	随词头改译	1
+2027-01-02	vehaḷiṅga	*	moveto	vegaḷiṅga	中部 165-803 等底本 vegaḷiṅga 12 次；vehaḷiṅga 为 sī. 异读	1
+2027-01-02	vegaḷiṅga	*	zh	维嘎林嘎	随词头改译	1
+2027-01-02	vegaḷiṅga	*	ex	迦叶佛时陶师伽帝迦罗所住村镇	165-803、167-640	1
+2027-01-02	vebhaḷiṅga	*	redir	vegaḷiṅga	重定向改指主词头	1
+2027-01-02	vekaḷiṅga	*	addrow	||vegaḷiṅga||异体拼写（相应部底本 167-640 等 4 次），见 vegaḷiṅga	相应部底本拼写	1
+2027-01-02	vekhanassa	*	moveto	vekhanasa	中部 165-781 等底本 vekhanasa，vekhanassa 为 sī. pī. 异读	1
+2027-01-02	yameḷutekulā	*	moveto	yameḷakekuṭā	216-1387 底本 yameḷakekuṭā，yameḷutekulā 为锡兰本异读	1
+2027-01-02	yameḷakekuṭā	*	zh	亚梅拉与格古塔	随词头改译	1
+2027-01-02	nāgasamāla	*	addrow	1|||那嘎萨马拉|长老，乔达摩佛的侍者（自说·歧路经 157-914）	语料拼写 nāgasamāla 46 次；原义项误挂在 nāgasamālā 下	1
+2027-01-02	cūḷanī	*	addrow	1|||朱拉尼王|北般遮罗国王，大隧道本生中与大药为敌	115-3583、115-3680	1
+2027-01-02	cūlani	*	redir	cūḷanī	cūlani 为 cūḷanī 异读，原误指 cūḷaniddesa	1
+2027-01-02	siṅgālaka	*	addrow	1|||辛嘎拉|王舍城居士子，佛为说教授辛嘎拉经	95-902、95-903、105-517；sī. 作 sigālaka	1
+2027-01-02	kakkaṭa	比库	cat	DEL	82-554 底本 kukkuṭena，kakkaṭena 为 sī. syā. 异读：移至 kukkuṭa	1
+2027-01-02	kukkuṭa	*	addrow	4|比库||古古达|增支部刺经中与查拉等并提的长老（82-554；sī. syā. 作 kakkaṭa）	从 kakkaṭa 移来	1
+2027-01-02	kukkuṭa	*	addrow	4|非术语||鸡|作普通词时义为鸡	普通义	1
+2027-01-02	pāvārika	国王	cat	DEL	正文作 bāvarika，pāvārika 为锡兰本异读：移至 bāvarika	1
+2027-01-02	bāvarika	*	addrow	1|||巴瓦利咖王|鸠那罗本生等列举恶妇时的国王	从 pāvārika 移来	1
+2027-01-02	pupphaka	宫殿	cat	DEL	147-701 底本 pubbakamhi，pupphaka 为 sī. pī. 异读：移至 pubbaka	1
+2027-01-02	pubbaka	*	addrow	4|宫殿||布巴咖宫|小须陀须摩本生中须陀须摩的宫殿（147-701；sī. pī. 作 pupphaka）	从 pupphaka 移来	1
+2027-01-02	pubbaka	*	addrow	4|非术语||以前的|作普通词时义为以前的、先前的	普通义	1
+2027-01-02	kundi	*	cat	DEL	语料无据：3 处为 kunda／kundeti，无俱卢国衮迪村	1
+2027-01-02	sumā	*	cat	DEL	语料无据：3 处为 sumato／sumeva／sudaṃ 异读，无长老尼苏玛	1
+2027-01-02	ariyakoti	*	cat	DEL	语料检索 0 段，无大达达长老所住精舍	1
+2027-01-02	brahmana	*	cat	DEL	唯一用例 127-947 brahmanā 为 brahman 具格，非独立词头	1
+2027-01-02	mahāpajāpatī	*	addrow	1|||摩诃波阇波提|佛的姨母与养母，首位比库尼（cūḷavagga 比库尼犍度）	pajāpati 复核 #37 指向此词头；语料 184 次	1
+2027-01-02	aḍḍhakāsī	*	addrow	1|||阿达迦西|妓女出家的长老尼，由使者传授具足戒（216-2558、106-358）	kāsi 复核 #30 指向此词头；语料 22 次	1
+2027-01-02	devā	*	cat	DEL	用户 2027-01-02：devā 只是阳性 deva 的复数主格，非独立阴性词；6042 次均为 deva 变格	2
+2027-01-02	deva	经	tag		用户 2027-01-02：主义项天人去 tag	1
+2027-01-02	deva	称呼	tag	对国王的称呼	用户 2027-01-02：陛下算术语，tag 为「对国王的称呼」	1
+2027-01-02	padumaniraya	*	addrow	1|||红莲地狱|科迦利咖经所说地狱苦期之一，二十白莲地狱为一红莲地狱；义注说并无独立的红莲地狱，而是阿鼻大地狱中按红莲数计算受苦之处（82-788、133-975）	注释书复合词 17 段，黑体词条	1
+2027-01-02	paduma	地狱	redir	padumaniraya	根本经典作 padumo nirayo，简写重定向到复合词	1
+2027-01-02	paduma	地狱	zh		改为重定向行	1
+2027-01-02	paduma	地狱	ex	简写，见 padumaniraya	改为重定向行	1
+2027-01-02	paduma	地狱	cat		重定向行类留空	1
+2027-01-02	nirabbudaniraya	*	addrow	1|||尼罗浮陀地狱|科迦利咖经所说地狱苦期之一，二十阿浮陀地狱为一尼罗浮陀地狱	相应部 1.181 作 nirabbudanirayo	1
+2027-01-02	nirabbuda	地狱	redir	nirabbudaniraya	简写重定向到复合词	1
+2027-01-02	nirabbuda	地狱	zh		改为重定向行	1
+2027-01-02	nirabbuda	地狱	ex	简写，见 nirabbudaniraya	改为重定向行	1
+2027-01-02	nirabbuda	地狱	cat		重定向行类留空	1
+2027-01-02	kumuda	地狱	zh	拘牟陀地狱	用户 2027-01-02：与 puṇḍarīka 白莲地狱区分	1
+2027-01-02	mahāpadumatthera	*	addrow	1|||大红莲长老|锡兰律师，律注等中常与大须摩长老并举、持异说（mahāpadumatthero panāha）	语料 76 次、黑体 28；138-1115、138-2379、200-4033	1
+2027-01-02	mahāpaduma		tag	长老	先给主行加 tag 以便改重定向	1
+2027-01-02	mahāpaduma	长老	redir	mahāpadumatthera	短词单用指此长老：律传承 tassa sisso mahāpadumo, tassa sisso mahāsīvo	1
+2027-01-02	mahāpaduma	长老	zh		改为重定向行	1
+2027-01-02	mahāpaduma	长老	ex	简写，见 mahāpadumatthera	改为重定向行	1
+2027-01-02	mahāpaduma	长老	cat		重定向行类留空	1
+2027-01-02	kumuda	地狱	zh	白睡莲地狱	用户 2027-01-02：意译，与红莲/白莲/香莲地狱一致	1
+2027-01-02	bhūripañña	*	REDIR	bhūripaññā	用户：阴阳性同义，阴性作主词头，两套 tag 相同	3
+2027-01-02	kassapa	*	addrow	小史诸迦叶 8 行	用户同意子代理提案	8
+2027-01-02	hārita	*	addrow	法见佛弟子、非术语	用户同意	2
+2027-01-02	paññākkhandha	*	addrow	1|||慧蕴|戒定慧三蕴之一。	用户 2027-01-02：加入总表（ENC3 试写 khandha 时发现缺）	1

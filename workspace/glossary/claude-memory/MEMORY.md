@@ -3,3 +3,7 @@
 - [术语总表方案](glossary-master-table-plan.md) — 871 条百科后改用总表：宽收、500 一组按词频、百科定分类/tag/异读
 - [百科术语标记 TODO](encyclopedia-term-marking-todo.md) — 引文巴利→原型→总表候选→LLM 替换；书名入总表已同意
 - [术语总表换机状态 2027-01-02](glossary-status-2027-01-02.md) — 快照按拼写拆分(snap.py)、tc/重做已完成、待确认项与待办
+- [词头拼写规则](headword-spelling-rule.md) — 语料词头优先：异读→重定向，拼写错→直接替换，不用问
+- [其他行拆分自动同意](reconfirm-split-other-auto.md) — 复核中拆「其他」的直接落表，其余交用户
+- [复合词作主词头](compound-main-headword.md) — 无歧义复合词为主，简写@tag 重定向
+- [阴性 -paññā 作主词头](feminine-pañña-main.md) — 阳性 -pañña 同 tag 重定向到阴性

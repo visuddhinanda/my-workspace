@@ -1,7 +1,7 @@
 ---
 word: khandha
 meaning: 蕴
-summary: 蕴（khandha）指把同类诸法按“聚”归为一组，最主要的是[[rūpakkhandha]]、[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]、[[viññāṇakkhandha]]五蕴。[[sammohavinodanī]]说 khandha 一词可用于聚、德、[[paññatti@论]]、惯用四处，五蕴取“聚”义，也可说是“部分”义。经中把过去、未来、现在，内、外等一切[[rūpa@论]]乃至[[viññāṇa]]各称为一蕴，又以“诸蕴显现”说[[jāti@经]]、以“诸蕴破坏”说[[maraṇa@经论]]；义注说在[[paramattha]]上显现的只是诸蕴，不是[[satta@经]]。阿毗达摩以蕴为单位分类诸法，[[paṭṭhānapāḷi]]以“缘一蕴生三蕴”等句式说明诸法相互为缘；[[nibbāna]]不属五蕴。观禅中观五蕴的生灭与[[anicca]]等相，阿拉汉偈说“诸蕴已遍知”。经中“三蕴”指圣[[sīlakkhandha]]、[[samādhikkhandha]]、慧蕴，复注称之为“德”义的蕴。律注也说诸罪“以聚之义”称为蕴。指肩膀、树干时，此词是普通词。
+summary: 蕴（khandha）指把同类诸法按“聚”归为一组，最主要的是[[rūpakkhandha]]、[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]、[[viññāṇakkhandha]]五蕴。[[sammohavinodanī]]说 khandha 一词可用于聚、德、[[paññatti@论]]、惯用四处，五蕴取“聚”义，也可说是“部分”义。经中把过去、未来、现在，内、外等一切[[rūpa@论]]乃至[[viññāṇa]]各称为一蕴，又以“诸蕴显现”说[[jāti@经]]、以“诸蕴破坏”说[[maraṇa@经论]]；义注说在[[paramattha]]上显现的只是诸蕴，不是[[satta@经]]。阿毗达摩以蕴为单位分类诸法，[[paṭṭhānapāḷi]]以“缘一蕴生三蕴”等句式说明诸法相互为缘；[[nibbāna]]不属五蕴。观禅中观五蕴的生灭与[[anicca]]等相，阿拉汉偈说“诸蕴已遍知”。经中“三蕴”指圣[[sīlakkhandha]]、[[samādhikkhandha]]、[[paññākkhandha]]，复注称之为“德”义的蕴。律注也说诸罪“以聚之义”称为蕴。指肩膀、树干时，此词是普通词。
 quality: draft
 content_type: markdown-e2
 ---
@@ -46,9 +46,9 @@ content_type: markdown-e2
 
 ## 戒、定、慧三蕴
 
-经中也单用“蕴”指戒、定、慧三组德目，即上述“德”义的蕴。[[dīghanikāyapāḷi]]的《须跋经（Subhasutta）》说：“*Tiṇṇaṃ kho, māṇava, khandhānaṃ so bhagavā vaṇṇavādī ahosi … Katamesaṃ tiṇṇaṃ? Ariyassa sīlakkhandhassa, ariyassa samādhikkhandhassa, ariyassa paññākkhandhassa*”（学童啊，那位[[bhagavā]]称赞三蕴……哪三种？[[ariya@经]]的[[sīlakkhandha]]、[[ariya@经]]的[[samādhikkhandha]]、[[ariya@经]]的慧蕴）。{{para|id=93-861|title=dīghanikāyapāḷi 861|style=reference}}
+经中也单用“蕴”指戒、定、慧三组德目，即上述“德”义的蕴。[[dīghanikāyapāḷi]]的《须跋经（Subhasutta）》说：“*Tiṇṇaṃ kho, māṇava, khandhānaṃ so bhagavā vaṇṇavādī ahosi … Katamesaṃ tiṇṇaṃ? Ariyassa sīlakkhandhassa, ariyassa samādhikkhandhassa, ariyassa paññākkhandhassa*”（学童啊，那位[[bhagavā]]称赞三蕴……哪三种？[[ariya@经]]的[[sīlakkhandha]]、[[ariya@经]]的[[samādhikkhandha]]、[[ariya@经]]的[[paññākkhandha]]）。{{para|id=93-861|title=dīghanikāyapāḷi 861|style=reference}}
 
-[[majjhimanikāyapāḷi]]的《小有明经（Cūḷavedallasutta）》说这三蕴与八圣道的关系：“*Na kho, āvuso visākha, ariyena aṭṭhaṅgikena maggena tayo khandhā saṅgahitā; tīhi ca kho, āvuso visākha, khandhehi ariyo aṭṭhaṅgiko maggo saṅgahito*”（维沙卡贤友，三蕴不被[[ariya@经]][[aṭṭhaṅgika]][[magga]]所摄，而是[[ariya@经]][[aṭṭhaṅgika]][[magga]]被三蕴所摄）：[[sammāvācā]]、[[sammākammanta]]、正命摄于[[sīlakkhandha]]，[[sammāvāyāma]]、[[sammāsati]]、[[sammāsamādhi]]摄于[[samādhikkhandha]]，[[sammādiṭṭhi]]、[[sammāsaṅkappa]]摄于慧蕴。{{para|id=164-1583|title=majjhimanikāyapāḷi 1583|style=reference}}[[nettippakaraṇapāḷi]]也说：“*Tāniyeva asekkhāni pañcindriyāni tīhi khandhehi saṅgahitāni – sīlakkhandhena samādhikkhandhena paññākkhandhena*”（那些[[asekkha]]的[[pañcindriya]]被三蕴所摄：[[sīlakkhandha]]、[[samādhikkhandha]]、慧蕴）。{{para|id=153-492|title=nettippakaraṇapāḷi 492|style=reference}}
+[[majjhimanikāyapāḷi]]的《小有明经（Cūḷavedallasutta）》说这三蕴与八圣道的关系：“*Na kho, āvuso visākha, ariyena aṭṭhaṅgikena maggena tayo khandhā saṅgahitā; tīhi ca kho, āvuso visākha, khandhehi ariyo aṭṭhaṅgiko maggo saṅgahito*”（维沙卡贤友，三蕴不被[[ariya@经]][[aṭṭhaṅgika]][[magga]]所摄，而是[[ariya@经]][[aṭṭhaṅgika]][[magga]]被三蕴所摄）：[[sammāvācā]]、[[sammākammanta]]、正命摄于[[sīlakkhandha]]，[[sammāvāyāma]]、[[sammāsati]]、[[sammāsamādhi]]摄于[[samādhikkhandha]]，[[sammādiṭṭhi]]、[[sammāsaṅkappa]]摄于[[paññākkhandha]]。{{para|id=164-1583|title=majjhimanikāyapāḷi 1583|style=reference}}[[nettippakaraṇapāḷi]]也说：“*Tāniyeva asekkhāni pañcindriyāni tīhi khandhehi saṅgahitāni – sīlakkhandhena samādhikkhandhena paññākkhandhena*”（那些[[asekkha]]的[[pañcindriya]]被三蕴所摄：[[sīlakkhandha]]、[[samādhikkhandha]]、[[paññākkhandha]]）。{{para|id=153-492|title=nettippakaraṇapāḷi 492|style=reference}}
 
 [[pāthikavaggaṭīkā]]解释这一用法：“*Dussīlyādipāpadhammānaṃ khambhanaṃ paṭibandhanaṃ khandhaṭṭho, so pana sīlādi evāti āha guṇaṭṭho khandhaṭṭho ti. Guṇavisayatāya khandha-saddassa guṇatthatā veditabbā*”（遏止、阻挡破戒等恶法，是蕴之义；而那就是[[sīla@经律论]]等，所以说“蕴之义是德之义”。应知由于以德为境，khandha 一词有德之义）。{{para|id=187-878|title=līnatthappakāsanā 878|style=reference}}
 
@@ -72,6 +72,7 @@ content_type: markdown-e2
 - [[pañcupādānakkhandha]]
 - [[sīlakkhandha]]
 - [[samādhikkhandha]]
+- [[paññākkhandha]]
 - [[khandhakā]]
 
 # 分类标签

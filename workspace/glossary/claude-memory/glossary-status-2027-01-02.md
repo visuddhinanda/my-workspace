@@ -38,3 +38,5 @@ Lines also carry `_n`, the line number in the original file. Use tools/snap.py f
 4. gandhabba 的「入胎」义项是否成立（见 tools/enc_verdicts.tsv）。
 
 **How to apply:** on the new machine, pull first and read this note together with [[glossary-master-table-plan]] and [[encyclopedia-term-marking-todo]]. Then give the user the pending reconfirm items, 5 per page.
+
+**进展（2027-01-02 换机后当天）：** 复核全部结案（仅 97 mahinda 待子代理提案 tools/spell2027/mahinda_proposal.tsv 给用户看）；用户采用 ENC3，khandha、āpatti 已移入 encyclopedia/；paññākkhandha 已加入总表。仍待：gandhabba「入胎」义项（gandhabba 四文件留在 tools/enc3_test/）。新百科写作仍暂停；恢复时 run_encworker.sh / run_enc2.sh 改用 ENC3。新规则见 headword-spelling-rule、reconfirm-split-other-auto、compound-main-headword、feminine-pañña-main。

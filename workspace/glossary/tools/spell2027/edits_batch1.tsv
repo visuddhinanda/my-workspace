@@ -1,0 +1,33 @@
+# 2027-01-02 用户：语料词头优先；异读留重定向，拼写错直接替换。范围：tc 剩余 ASK + tc_redo ASK/复核中的拼写问题
+saccatapāvī	*	moveto	saccatapāpī	底本 saccatapāpī 6 次（147-3246、114-4183、114-4213），-pāvī 为 sī. pī. 异读 1 次
+saccatapāpī	*	zh	萨加达巴比	随词头改译
+saccatapāpī	*	ex	鸠那拉本生中住墓地的白衣女沙门	114-4183
+sajjanela	*	moveto	pajjanika	底本 pajjanika（87-658、100-1273），sajjanela 为 sī. pī. 异读
+pajjanika	*	zh	巴遮尼迦	随词头改译
+pajjanika	*	ex	拘利族市镇，苏巴瓦萨住处	87-658
+varaṇavagga	*	moveto	varuṇavagga	148-451 底本 varuṇavaggo，varaṇa- 为 sī. pī. 异读
+varuṇavagga	*	zh	瓦卢那品	随词头改译
+vehaḷiṅga	*	moveto	vegaḷiṅga	中部 165-803 等底本 vegaḷiṅga 12 次；vehaḷiṅga 为 sī. 异读
+vegaḷiṅga	*	zh	维嘎林嘎	随词头改译
+vegaḷiṅga	*	ex	迦叶佛时陶师伽帝迦罗所住村镇	165-803、167-640
+vebhaḷiṅga	*	redir	vegaḷiṅga	重定向改指主词头
+vekaḷiṅga	*	addrow	||vegaḷiṅga||异体拼写（相应部底本 167-640 等 4 次），见 vegaḷiṅga	相应部底本拼写
+vekhanassa	*	moveto	vekhanasa	中部 165-781 等底本 vekhanasa，vekhanassa 为 sī. pī. 异读
+yameḷutekulā	*	moveto	yameḷakekuṭā	216-1387 底本 yameḷakekuṭā，yameḷutekulā 为锡兰本异读
+yameḷakekuṭā	*	zh	亚梅拉与格古塔	随词头改译
+nāgasamāla	*	addrow	1|||那嘎萨马拉|长老，乔达摩佛的侍者（自说·歧路经 157-914）	语料拼写 nāgasamāla 46 次；原义项误挂在 nāgasamālā 下
+cūḷanī	*	addrow	1|||朱拉尼王|北般遮罗国王，大隧道本生中与大药为敌	115-3583、115-3680
+cūlani	*	redir	cūḷanī	cūlani 为 cūḷanī 异读，原误指 cūḷaniddesa
+siṅgālaka	*	addrow	1|||辛嘎拉|王舍城居士子，佛为说教授辛嘎拉经	95-902、95-903、105-517；sī. 作 sigālaka
+kakkaṭa	比库	cat	DEL	82-554 底本 kukkuṭena，kakkaṭena 为 sī. syā. 异读：移至 kukkuṭa
+kukkuṭa	*	addrow	4|比库||古古达|增支部刺经中与查拉等并提的长老（82-554；sī. syā. 作 kakkaṭa）	从 kakkaṭa 移来
+kukkuṭa	*	addrow	4|非术语||鸡|作普通词时义为鸡	普通义
+pāvārika	国王	cat	DEL	正文作 bāvarika，pāvārika 为锡兰本异读：移至 bāvarika
+bāvarika	*	addrow	1|||巴瓦利咖王|鸠那罗本生等列举恶妇时的国王	从 pāvārika 移来
+pupphaka	宫殿	cat	DEL	147-701 底本 pubbakamhi，pupphaka 为 sī. pī. 异读：移至 pubbaka
+pubbaka	*	addrow	4|宫殿||布巴咖宫|小须陀须摩本生中须陀须摩的宫殿（147-701；sī. pī. 作 pupphaka）	从 pupphaka 移来
+pubbaka	*	addrow	4|非术语||以前的|作普通词时义为以前的、先前的	普通义
+kundi	*	cat	DEL	语料无据：3 处为 kunda／kundeti，无俱卢国衮迪村
+sumā	*	cat	DEL	语料无据：3 处为 sumato／sumeva／sudaṃ 异读，无长老尼苏玛
+ariyakoti	*	cat	DEL	语料检索 0 段，无大达达长老所住精舍
+brahmana	*	cat	DEL	唯一用例 127-947 brahmanā 为 brahman 具格，非独立词头

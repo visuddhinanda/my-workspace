@@ -74,7 +74,7 @@ adinnādāyī 由 adinna（未给予的）与 ādāyin（取者）组成。注�
 
 《增支部·四集》的《第一同住经》{{para|id=87-601|title=catukkanipātapāḷi 601|style=reference}}{{para|id=87-602|title=catukkanipātapāḷi 602|style=reference}}与《第二同住经》{{para|id=87-621|title=catukkanipātapāḷi 621|style=reference}}以夫妻是否为[[adinnādāyī]]等，说“死尸与死尸同住”等四种同住。《长部·究罗檀头经》说，前来参加祭祀的人中有[[adinnādāyī]]，也有离[[adinnādāna]]者。{{para|id=93-615|title=dīghanikāyapāḷi 615|style=reference}}《弥兰陀问经》中，弥兰王以[[pāṇātipāta]]者、[[adinnādāyī]]等今生即受刑罚为例，质疑“[[kusala]]比[[akusala]]更有力”的说法。{{para|id=152-1497|title=milindapañhapāḷi 1497|style=reference}}
 
-《论事》在破斥“天界没有[[saṃvara]]”之说时反问：“*Sabbe devā pāṇātipātino adinnādāyino kāmesumicchācārino musāvādino surāmerayamajjapamādaṭṭhāyinoti*”（那么一切[[devā]]都是[[pāṇātipāta]]者、[[adinnādāyī]]、[[kāmesumicchācāra]]者、[[musāvāda]]者、饮酒放逸者吗）？{{para|id=77-1433|title=kathāvatthupāḷi 1433|style=reference}}在《清净梵行论》中也有同类的问答。{{para|id=77-586|title=kathāvatthupāḷi 586|style=reference}}{{para|id=77-587|title=kathāvatthupāḷi 587|style=reference}}
+《论事》在破斥“天界没有[[saṃvara]]”之说时反问：“*Sabbe devā pāṇātipātino adinnādāyino kāmesumicchācārino musāvādino surāmerayamajjapamādaṭṭhāyinoti*”（那么一切[[deva]]都是[[pāṇātipāta]]者、[[adinnādāyī]]、[[kāmesumicchācāra]]者、[[musāvāda]]者、饮酒放逸者吗）？{{para|id=77-1433|title=kathāvatthupāḷi 1433|style=reference}}在《清净梵行论》中也有同类的问答。{{para|id=77-586|title=kathāvatthupāḷi 586|style=reference}}{{para|id=77-587|title=kathāvatthupāḷi 587|style=reference}}
 
 ## 律藏：沙马内拉的灭摈
 

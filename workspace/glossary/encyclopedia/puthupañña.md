@@ -60,7 +60,7 @@ puthupañña 由 puthu（广、种种）与 paññā（慧）组成，作形容�
 - [[avakujjapañña]]
 - [[ucchaṅgapañña]]
 - [[sāriputta]]
-- [[bhūripañña]]
+- [[bhūripaññā@慧]]
 
 # 分类标签
 

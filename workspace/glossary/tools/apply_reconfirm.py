@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""用户再确认：python3 apply_reconfirm.py 同意的序号,…   （序号同 show_reconfirm.py）
+"""用户再确认（TC_DIR=tc_redo 处理重做的）：python3 apply_reconfirm.py 同意的序号,…   （序号同 show_reconfirm.py）
 同意的条目按「建议」行集替换总表该词全部行，状态设为「用户已审」；决定记入 tc/reconfirm_decisions.tsv。"""
 import sys,os,fcntl,datetime
 T=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,T); import master_edit as M
-C=T+'/tc'
+C=T+'/'+os.environ.get('TC_DIR','tc')
 L=[l.rstrip('\n').split('\t') for l in open(C+'/reconfirm.tsv',encoding='utf-8')]
 ok=[int(x) for x in sys.argv[1].split(',') if x]
 lk=open('/tmp/master_edit.lock','w'); fcntl.flock(lk,fcntl.LOCK_EX)

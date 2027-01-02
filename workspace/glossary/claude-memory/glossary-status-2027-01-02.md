@@ -31,4 +31,10 @@ Lines also carry `_n`, the line number in the original file. Use tools/snap.py f
   - Should samaṇī (吉吉王长女) become a new headword?
   - Fix 6 dangling redirects: pārājikā→pārājikapāḷi, paranimmita vasavattī, tudu→turū, sāhuviriyakusala, viriyasamādhipadhānasaṅkhāra, and one more.
 
+**换机后先办的四件事（用户 2027-01-02 指定）：**
+1. 复核项：tc_redo/reconfirm.tsv 约 91 条 + tc/reconfirm.tsv 剩余项，5 条一页给用户，用户说「下一页」即视为本页未答项同意。
+2. 新百科流程 ENC3 是否采用（试写 khandha / āpatti / gandhabba 在 tools/enc3_test/，同意则移入 encyclopedia/）。
+3. 慧蕴 paññākkhandha 要不要加进总表。
+4. gandhabba 的「入胎」义项是否成立（见 tools/enc_verdicts.tsv）。
+
 **How to apply:** on the new machine, pull first and read this note together with [[glossary-master-table-plan]] and [[encyclopedia-term-marking-todo]]. Then give the user the pending reconfirm items, 5 per page.

@@ -63,7 +63,7 @@ dhammasaṅgaṇī 由 dhamma（法）与 saṅgaṇī（集合、汇集）组�
 ## 相关条目
 
 - [[abhidhammapiṭaka]]
-- [[vibhaṅga]]
+- [[vibhaṅga@分别论]]
 - [[dhātukathā]]
 - [[paṭṭhāna]]
 - [[atthasālinī]]

@@ -55,7 +55,7 @@ content_type: markdown-e2
 ### 其他提及
 
 - 《如是语义注》说，佛陀所说的《寻经》，是针对萨迦格心想“沙门乔达摩容貌端正……以此取悦大众，心中却没有一境性”而说的。{{para|id=124-737|title=itivuttaka-aṭṭhakathā 737|style=reference}}
-- 《破斥犹疑》注[[mahāsakuludāyīsutta]]时说，佛陀在与“*ambaṭṭhasoṇadaṇḍakūṭadantasaccakanigaṇṭhādīhi*”（安巴塔、索纳丹达、古达丹达、尼干陀萨迦格等）大辩论时，并不期待弟子提供譬喻或理由；同一段又以萨迦格为例，说他强调了导致自己被驳倒的理由却没有看清：“*yathā saccako nigaṇṭho attano niggahaṇatthaṃ āgatakāraṇaṃ visesetvā vadanto na addasa*”（如尼干陀萨迦格强调了为驳倒自己而来的理由，却没有看见）。{{para|id=131-746|title=papañcasūdanī 746|style=reference}}
+- 《破斥犹疑》注[[mahāsakuludāyisutta]]时说，佛陀在与“*ambaṭṭhasoṇadaṇḍakūṭadantasaccakanigaṇṭhādīhi*”（安巴塔、索纳丹达、古达丹达、尼干陀萨迦格等）大辩论时，并不期待弟子提供譬喻或理由；同一段又以萨迦格为例，说他强调了导致自己被驳倒的理由却没有看清：“*yathā saccako nigaṇṭho attano niggahaṇatthaṃ āgatakāraṇaṃ visesetvā vadanto na addasa*”（如尼干陀萨迦格强调了为驳倒自己而来的理由，却没有看见）。{{para|id=131-746|title=papañcasūdanī 746|style=reference}}
 - 《本生义注》的《小羯陵伽本生（Cūḷakāliṅgajātaka）》因萨迦格的四位姐姐出家而说。{{para|id=112-9|title=jātaka-aṭṭhakathā 9|style=reference}}
 
 ## 小部中的记载
@@ -72,7 +72,7 @@ content_type: markdown-e2
 
 - [[mahāsaccakasutta]]
 - [[assaji]]
-- [[dummukha]]
+- [[dummukha@人名]]
 - [[vajirapāṇi]]
 - [[aggivessana]]
 - [[vesāli]]

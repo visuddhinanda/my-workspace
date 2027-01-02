@@ -1,7 +1,7 @@
 ---
 word: gandhakuṭi
 meaning: 香室
-summary: 香室（gandhakuṭi，又作 gandhakuṭī）是佛陀居住的房舍。辞书释为“胜者的住所”，注释书说它因以四种香熏染而得名。揭德林（[[jetavana]]）中的香室是寺内四座大屋之一，又称卡雷利屋。注释书描述佛陀饭后在香室门前教诫比库，入室作狮子卧、入果定、观察世间，再出室说法；香室门闭时，比库们便知佛陀要独自入村。佛般涅槃后，[[ānanda]]礼敬香室、照常打扫，复注说这是因为香室是“受用支提”。注释书还记载过去佛时代施主以七宝建造香室、[[khadiravaniya]]以神通化作香室迎佛等事。
+summary: 香室（gandhakuṭi，又作 gandhakuṭī）是佛陀居住的房舍。辞书释为“胜者的住所”，注释书说它因以四种香熏染而得名。揭德林（[[jetavana]]）中的香室是寺内四座大屋之一，又称卡雷利屋。注释书描述佛陀饭后在香室门前教诫比库，入室作狮子卧、入果定、观察世间，再出室说法；香室门闭时，比库们便知佛陀要独自入村。佛般涅槃后，[[ānanda]]礼敬香室、照常打扫，复注说这是因为香室是“受用支提”。注释书还记载过去佛时代施主以七宝建造香室、[[khadiravaniya@长老]]以神通化作香室迎佛等事。
 quality: draft
 content_type: markdown-e2
 ---
@@ -34,7 +34,7 @@ gandhakuṭi 由 gandha（香）与 kuṭi（小屋、房舍）组成。《名�
 
 《法句义注》说诸佛每天两次观察世间：“*Paccūsakāle lokaṃ volokentā cakkavāḷamukhavaṭṭito paṭṭhāya gandhakuṭiabhimukhaṃ ñāṇaṃ katvā olokenti, sāyaṃ olokentā gandhakuṭito paṭṭhāya bāhirābhimukhaṃ ñāṇaṃ katvā olokenti*”（清晨观察时，从轮围山边缘开始，把智向着香室方向观察；傍晚观察时，从香室开始，把智向外观察）。{{para|id=122-944|title=dhammapada-aṭṭhakathā 944|style=reference}}
 
-香室的门也向比库传递信息。《经集义注》记载，佛陀要独自去度化某位婆罗门时，清早就进入香室：“*Bhikkhū pihitadvāraṃ gandhakuṭiṃ disvā – ‘ajja bhagavā ekakova gāmaṃ pavisitukāmo’ti ñatvā bhikkhācāravelāya gandhakuṭiṃ padakkhiṇaṃ katvā*”（比库们看到香室门关着，知道“今天世尊想独自入村”，到乞食时便右绕香室〔而去〕）。{{para|id=125-983|title=suttanipāta-aṭṭhakathā 983|style=reference}}同书记述迦叶佛（[[kassapa]]）的事迹时，也有同样的情节。{{para|id=125-1120|title=suttanipāta-aṭṭhakathā 1120|style=reference}}
+香室的门也向比库传递信息。《经集义注》记载，佛陀要独自去度化某位婆罗门时，清早就进入香室：“*Bhikkhū pihitadvāraṃ gandhakuṭiṃ disvā – ‘ajja bhagavā ekakova gāmaṃ pavisitukāmo’ti ñatvā bhikkhācāravelāya gandhakuṭiṃ padakkhiṇaṃ katvā*”（比库们看到香室门关着，知道“今天世尊想独自入村”，到乞食时便右绕香室〔而去〕）。{{para|id=125-983|title=suttanipāta-aṭṭhakathā 983|style=reference}}同书记述迦叶佛（[[kassapa@佛]]）的事迹时，也有同样的情节。{{para|id=125-1120|title=suttanipāta-aṭṭhakathā 1120|style=reference}}
 
 ## 受用支提
 
@@ -46,11 +46,11 @@ gandhakuṭi 由 gandha（香）与 kuṭi（小屋、房舍）组成。《名�
 
 注释书多处记载为佛陀建造香室的功德。《法句义注》说，过去佛时代，一位名叫阿跋罗吉多（Aparājita）的居士受其出家的兄长劝告：“*sādhu sādhu, paṇḍita, satthu gandhakuṭiṃ karohī*”（好啊，贤者，为导师建造香室吧）。他用七宝镶嵌的木料建成香室，又以七宝砖覆顶{{para|id=122-5108|title=dhammapada-aṭṭhakathā 5108|style=reference}}；香室有三扇七宝大窗，窗下掘三座注满四种香水的莲池，屋顶的尖顶以赤金、珊瑚、宝石装饰，他还用七宝把香室周围的庭院铺到齐膝深。{{para|id=122-5109|title=dhammapada-aṭṭhakathā 5109|style=reference}}香室建成后，居士请佛陀受用，佛陀却在门楼前站着不进；义注解释，佛陀担心来访者取走满地宝物时居士会对自己生怨，直到居士说“*mameva rakkhā bhavissati, tumhe yathāsukhaṃ vasathā*”（由我来守护，您安心住吧）才进去。{{para|id=122-5110|title=dhammapada-aṭṭhakathā 5110|style=reference}}同书说，维巴西佛（[[vipassī]]）时代也有一位居士为佛陀建造香室。{{para|id=122-3502|title=dhammapada-aṭṭhakathā 3502|style=reference}}
 
-《法句义注》又记载，迦叶佛（[[kassapa]]）时代，有人为了报复一位长者，打听到“*gandhakuṭito aññaṃ tassa piyataraṃ natthī*”（对他来说，没有比香室更珍爱的了），便趁佛陀入村乞食时放火烧了香室。{{para|id=122-2268|title=dhammapada-aṭṭhakathā 2268|style=reference}}
+《法句义注》又记载，迦叶佛（[[kassapa@佛]]）时代，有人为了报复一位长者，打听到“*gandhakuṭito aññaṃ tassa piyataraṃ natthī*”（对他来说，没有比香室更珍爱的了），便趁佛陀入村乞食时放火烧了香室。{{para|id=122-2268|title=dhammapada-aṭṭhakathā 2268|style=reference}}
 
 [[sumaṅgalavilāsinī]]记载，须摩那王子（Sumana）请佛陀到其城中安居，在城中买下一座园林建寺，“*Tattha bhagavato gandhakuṭiṃ sesabhikkhūnañca rattiṭṭhānadivāṭṭhānatthāya kuṭileṇamaṇḍape kārāpetvā*”（在那里为世尊建了香室，为其余比库建了作日住处、夜住处的小屋、洞窟和亭子）。{{para|id=104-312|title=sumaṅgalavilāsinī 312|style=reference}}[[papañcasūdanī]]记载，〔国王〕把外衣献给佛陀之后，“*gandhakuṭiyaṃ vitānaṃ katvā bandhi. Tato paṭṭhāya gandhakuṭi bhiyyosomattāya sobhi*”（把它做成天篷系在香室中，从此香室更加庄严）。{{para|id=131-1051|title=papañcasūdanī 1051|style=reference}}
 
-佛陀游行在外时，香室也可以以神通化作。[[manorathapūraṇī]]记载佛陀前往[[khadiravaniya]]离婆多长老的住处时，长老“*dasabalassa gandhakuṭiṃ rattiṭṭhānadivāṭṭhānādīni ca iddhiyā māpetvā*”（以神通为十力化作香室，以及日住处、夜住处等）。{{para|id=99-773|title=manorathapūraṇī 773|style=reference}}《譬喻义注》所述相同。{{para|id=107-3530|title=apadāna-aṭṭhakathā 3530|style=reference}}
+佛陀游行在外时，香室也可以以神通化作。[[manorathapūraṇī]]记载佛陀前往[[khadiravaniya@长老]]离婆多长老的住处时，长老“*dasabalassa gandhakuṭiṃ rattiṭṭhānadivāṭṭhānādīni ca iddhiyā māpetvā*”（以神通为十力化作香室，以及日住处、夜住处等）。{{para|id=99-773|title=manorathapūraṇī 773|style=reference}}《譬喻义注》所述相同。{{para|id=107-3530|title=apadāna-aṭṭhakathā 3530|style=reference}}
 
 ## 弟子与香室
 

@@ -47,7 +47,7 @@ avijjā 由否定前缀 a- 与 vijjā（明、知）组成。[[visuddhimagga]]�
 - [[moha]]
 - [[vijjā]]
 - [[paṭiccasamuppāda]]
-- [[saṅkhāra]]
+- [[saṅkhāra@缘起]]
 - [[āsava]]
 - [[ariyasacca]]
 

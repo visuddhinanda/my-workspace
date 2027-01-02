@@ -1,7 +1,7 @@
 ---
 word: ācāragocarasampanna
 meaning: 具足正行与行处
-summary: 具足正行与行处（ācāragocarasampanna）是经中描述持戒[[bhikkhu]]的定型句“住于[[pātimokkhasaṃvara]]，[[ācāragocarasampanna]]，于微小[[vajja]]见怖畏，受持学习诸[[sikkhāpada]]”中的一语。《分别论》逐一解释：身、语、身语[[avītikkama]]，一切[[sīlasaṃvara]]，以及不以[[veḷudāna]]、送花果等佛陀所斥的[[micchājīvā]]谋生，是正行（[[ācāra]]）；不以妓女、寡妇、大龄少女、[[paṇḍaka]]、[[bhikkhunī]]、酒馆为行处，不与国王大臣、[[titthiya]]及[[titthiyasāvaka]]作不随顺的交往，而亲近有信、有净信的[[kula]]，是行处（[[gocara]]）。《清净道论》另把正行说为对[[thera]]的恭敬与威仪，把行处分为亲依止、守护、系缚三种。义注说这一语表明的是[[pātimokkhasaṃvara]]与上位功德的助缘。经中常把它列为[[bhikkhu]]的基本资格，如十种作依怙法、受持断事的资格、授达上的资格等。
+summary: 具足正行与行处（ācāragocarasampanna）是经中描述持戒[[bhikkhu]]的定型句“住于[[pātimokkhasaṃvara]]，[[ācāragocarasampanna]]，于微小[[vajja]]见怖畏，受持学习诸[[sikkhāpada]]”中的一语。《分别论》逐一解释：身、语、身语[[avītikkama]]，一切[[sīlasaṃvara]]，以及不以[[veḷudāna]]、送花果等佛陀所斥的[[micchājīvā]]谋生，是正行（[[ācāra]]）；不以妓女、寡妇、大龄少女、[[paṇḍaka]]、[[bhikkhunī]]、酒馆为行处，不与国王大臣、[[titthiya]]及[[titthiyasāvaka]]作不随顺的交往，而亲近有信、有净信的[[kula]]，是行处（[[gocara@律学]]）。《清净道论》另把正行说为对[[thera]]的恭敬与威仪，把行处分为亲依止、守护、系缚三种。义注说这一语表明的是[[pātimokkhasaṃvara]]与上位功德的助缘。经中常把它列为[[bhikkhu]]的基本资格，如十种作依怙法、受持断事的资格、授达上的资格等。
 quality: draft
 content_type: markdown-e2
 ---
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ### 《清净道论》的补充
 
-[[visuddhimagga]]又说：“*Api cettha imināpi nayena ācāragocarā veditabbā. Duvidho hi anācāro kāyiko vācasiko ca*”（此外，正行与行处也可以这样理解：非行有身、语两种）。身的非行，如在僧团中对[[thera]]不恭敬，挤着[[thera]]站、坐，坐在高座上，[[thera]]赤脚经行时自己穿鞋经行等{{para|id=64-148|title=visuddhimagga 148|style=reference}}；语的非行，如不问[[thera]]就说[[dhamma@教法]]、答问、诵[[pātimokkha]]，进入俗家对妇女女孩说“有[[yāgu]]吗？有饭吗？……你们要给我什么？”之类的话。{{para|id=64-149|title=visuddhimagga 149|style=reference}}与此相反就是正行：“*Apica bhikkhu sagāravo sappatisso hirottappasampanno sunivattho supāruto pāsādikena abhikkantena paṭikkantena…ābhisamācārikesu sakkaccakārī garucittīkārabahulo viharati, ayaṃ vuccati ācāro*”（又，[[bhikkhu]]恭敬、顺从，具足惭愧，穿着整齐、披着整齐，以端庄的前进、[[paṭikkanta]]……对行仪恭谨，多所恭敬而住，这称为正行）。{{para|id=64-150|title=visuddhimagga 150|style=reference}}《大义释义注》{{para|id=118-1275|title=mahāniddesa-aṭṭhakathā 1275|style=reference}}与[[mohavicchedanī]]{{para|id=180-2005|title=mohavicchedanī 2005|style=reference}}所说相同。
+[[visuddhimagga]]又说：“*Api cettha imināpi nayena ācāragocarā veditabbā. Duvidho hi anācāro kāyiko vācasiko ca*”（此外，正行与行处也可以这样理解：非行有身、语两种）。身的非行，如在僧团中对[[thera]]不恭敬，挤着[[thera]]站、坐，坐在高座上，[[thera]]赤脚经行时自己穿鞋经行等{{para|id=64-148|title=visuddhimagga 148|style=reference}}；语的非行，如不问[[thera]]就说[[dhamma]]、答问、诵[[pātimokkha]]，进入俗家对妇女女孩说“有[[yāgu]]吗？有饭吗？……你们要给我什么？”之类的话。{{para|id=64-149|title=visuddhimagga 149|style=reference}}与此相反就是正行：“*Apica bhikkhu sagāravo sappatisso hirottappasampanno sunivattho supāruto pāsādikena abhikkantena paṭikkantena…ābhisamācārikesu sakkaccakārī garucittīkārabahulo viharati, ayaṃ vuccati ācāro*”（又，[[bhikkhu]]恭敬、顺从，具足惭愧，穿着整齐、披着整齐，以端庄的前进、[[paṭikkanta]]……对行仪恭谨，多所恭敬而住，这称为正行）。{{para|id=64-150|title=visuddhimagga 150|style=reference}}《大义释义注》{{para|id=118-1275|title=mahāniddesa-aṭṭhakathā 1275|style=reference}}与[[mohavicchedanī]]{{para|id=180-2005|title=mohavicchedanī 2005|style=reference}}所说相同。
 
 ## 行处与非行处
 
@@ -70,7 +70,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[ācāra]]
-- [[gocara]]
+- [[gocara@律学]]
 - [[anācāra]]
 - [[agocara]]
 - [[pātimokkhasaṃvara]]

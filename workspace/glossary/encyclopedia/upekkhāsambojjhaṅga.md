@@ -60,7 +60,7 @@ upekkhāsambojjhaṅga 由 upekkhā（舍）与 sambojjhaṅga（觉支）组成
 - [[satisambojjhaṅga]]
 - [[samādhisambojjhaṅga]]
 - [[passaddhisambojjhaṅga]]
-- [[upekkhā]]
+- [[upekkhā@心所]]
 - [[tatramajjhattatā]]
 
 # 分类标签

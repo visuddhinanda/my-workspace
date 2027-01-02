@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 ## 在律藏中的位置
 
-[[samantapāsādikā]]按三藏分类时这样列律藏的内容：“*ubhayāni pātimokkhāni, dve vibhaṅgāni, dvāvīsati khandhakāni, soḷasaparivārāti idaṃ vinayapiṭakaṃ nāma*”（两部[[pātimokkha]]、两部分别、二十二[[khandhaka]]、十六附随，这名为律藏）。{{para|id=138-131|title=samantapāsādikā 131|style=reference}}其中两部分别注释书又称为“经”：“*Suttaṃ na jānātīti ubhatovibhaṅgaṃ na jānāti*”（“不知经”：不知两分别）。{{para|id=142-382|title=samantapāsādikā 382|style=reference}}
+[[samantapāsādikā]]按三藏分类时这样列律藏的内容：“*ubhayāni pātimokkhāni, dve vibhaṅgāni, dvāvīsati khandhakāni, soḷasaparivārāti idaṃ vinayapiṭakaṃ nāma*”（两部[[pātimokkha]]、两部分别、二十二[[khandhakā]]、十六附随，这名为律藏）。{{para|id=138-131|title=samantapāsādikā 131|style=reference}}其中两部分别注释书又称为“经”：“*Suttaṃ na jānātīti ubhatovibhaṅgaṃ na jānāti*”（“不知经”：不知两分别）。{{para|id=142-382|title=samantapāsādikā 382|style=reference}}
 
 两分别在书册上分装为两部，分界不在比库与比库尼之间，而在[[nissaggiyapācittiya]]篇与[[pācittiya]]篇之间。本书止于“*Nissaggiyakaṇḍaṃ niṭṭhitaṃ*”（舍心巴吉帝亚篇完）{{para|id=213-2476|title=vinayapitaka 2476|style=reference}}；下一部以“*Pācittiyapāḷi*”为题{{para|id=214-3|title=vinayapitaka 3|style=reference}}，篇号接续本书，首篇是“*5. Pācittiyakaṇḍaṃ*”（第五 巴吉帝亚篇）{{para|id=214-4|title=vinayapitaka 4|style=reference}}，到比库部分结束才说“*Mahāvibhaṅgo niṭṭhito*”（大分别完）{{para|id=214-2160|title=vinayapitaka 2160|style=reference}}，全书以“*Pācittiyapāḷi niṭṭhitā*”（巴吉帝亚巴利完）作结。{{para|id=214-3690|title=(VN)Bhikkhunīvibhaṅgo 3690|style=reference}}
 

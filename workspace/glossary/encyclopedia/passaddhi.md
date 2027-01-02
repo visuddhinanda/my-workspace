@@ -67,11 +67,11 @@ passaddhi 来自动词 passambhati（平息）。[[dhammasaṅgaṇīaṭṭhaka
 - [[passaddhisambojjhaṅga]]
 - [[bojjhaṅga]]
 - [[pīti]]
-- [[sukha]]
+- [[sukha@禅支]]
 - [[samādhi]]
 - [[uddhacca]]
 - [[upakkilesa]]
-- [[paṭippassaddhi]]
+- [[paṭippassaddhi@经论]]
 
 # 分类标签
 

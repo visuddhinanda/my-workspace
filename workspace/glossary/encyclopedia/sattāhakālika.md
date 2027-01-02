@@ -1,7 +1,7 @@
 ---
 word: sattāhakālika
 meaning: 七日药
-summary: 七日药（sattāhakālika，“以七日为期的”）是律学四种时分物（kālika）之一，指熟酥、生酥、油、蜂蜜、糖五种药。律藏的[[bhesajja@律学]]学处规定，病比库可以受取这五种药，贮存最多七日服用；超过七日，犯[[nissaggiyapācittiya]]。注释书说它“可以贮存七日，以七日为期，所以称七日药”，并说它要在有可由它平息的病时服用，可在中午前后服用。它与[[yāvakālika]]、[[yāmakālika]]相混时，随较短的一方；与[[yāvajīvika]]相混时，尽形寿药随它以七日为限。七日药与尽形寿药可以放在非净地的房舍中，不构成内宿、残宿。为食物而受取七日药，犯[[dukkaṭa]]。
+summary: 七日药（sattāhakālika，“以七日为期的”）是律学四种时分物（kālika）之一，指熟酥、生酥、油、蜂蜜、糖五种药。律藏的[[bhesajja]]学处规定，病比库可以受取这五种药，贮存最多七日服用；超过七日，犯[[nissaggiyapācittiya]]。注释书说它“可以贮存七日，以七日为期，所以称七日药”，并说它要在有可由它平息的病时服用，可在中午前后服用。它与[[yāvakālika]]、[[yāmakālika]]相混时，随较短的一方；与[[yāvajīvika]]相混时，尽形寿药随它以七日为限。七日药与尽形寿药可以放在非净地的房舍中，不构成内宿、残宿。为食物而受取七日药，犯[[dukkaṭa]]。
 quality: draft
 content_type: markdown-e2
 ---
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ## 五种药
 
-**律藏的规定。** 律藏《经分别》的[[bhesajja@律学]]学处说：“*Yāni kho pana tāni gilānānaṃ bhikkhūnaṃ paṭisāyanīyāni bhesajjāni , seyyathidaṃ – sappi navanītaṃ telaṃ madhu phāṇitaṃ , tāni paṭiggahetvā sattāhaparamaṃ sannidhikārakaṃ paribhuñjitabbāni . Taṃ atikkāmayato nissaggiyaṃ pācittiyan*”（凡是病比库应服用的药，即熟酥、生酥、油、蜂蜜、糖，受取之后，最多可贮存七日服用；超过者，犯尼萨耆巴吉帝亚）{{para|id=213-2352|title=vinayapitaka 2352|style=reference}}；其解释说：“*sattāhaparamatā paribhuñjitabbāni*”（应以七日为最多期限服用）。{{para|id=213-2354|title=vinayapitaka 2354|style=reference}}[[pātimokkhapāḷi]]的比库[[nissaggiyapācittiya]]第二十三条{{para|id=207-122|title=pātimokkhapāḷi 122|style=reference}}与比库尼第二十五条{{para|id=207-655|title=pātimokkhapāḷi 655|style=reference}}文句相同。[[mūlasikkhā]]说：“*Yo sappitelādikaṃ pana bhesajjaṃ paṭiggahetvā sattāhaparamaṃ sannidhikārakaṃ bhuñjanto sattāhaṃ atikkāmeti , tassa nissaggiyaṃ siyā*”（受取熟酥、油等药，贮存服用而超过七日的，犯尼萨耆）。{{para|id=203-3535|title=mūlasikkhā 3535|style=reference}}
+**律藏的规定。** 律藏《经分别》的[[bhesajja]]学处说：“*Yāni kho pana tāni gilānānaṃ bhikkhūnaṃ paṭisāyanīyāni bhesajjāni , seyyathidaṃ – sappi navanītaṃ telaṃ madhu phāṇitaṃ , tāni paṭiggahetvā sattāhaparamaṃ sannidhikārakaṃ paribhuñjitabbāni . Taṃ atikkāmayato nissaggiyaṃ pācittiyan*”（凡是病比库应服用的药，即熟酥、生酥、油、蜂蜜、糖，受取之后，最多可贮存七日服用；超过者，犯尼萨耆巴吉帝亚）{{para|id=213-2352|title=vinayapitaka 2352|style=reference}}；其解释说：“*sattāhaparamatā paribhuñjitabbāni*”（应以七日为最多期限服用）。{{para|id=213-2354|title=vinayapitaka 2354|style=reference}}[[pātimokkhapāḷi]]的比库[[nissaggiyapācittiya]]第二十三条{{para|id=207-122|title=pātimokkhapāḷi 122|style=reference}}与比库尼第二十五条{{para|id=207-655|title=pātimokkhapāḷi 655|style=reference}}文句相同。[[mūlasikkhā]]说：“*Yo sappitelādikaṃ pana bhesajjaṃ paṭiggahetvā sattāhaparamaṃ sannidhikārakaṃ bhuñjanto sattāhaṃ atikkāmeti , tassa nissaggiyaṃ siyā*”（受取熟酥、油等药，贮存服用而超过七日的，犯尼萨耆）。{{para|id=203-3535|title=mūlasikkhā 3535|style=reference}}
 
 **因缘。** 律藏《药犍度》记载，比库们患秋季病，喝的粥、吃的饭都吐出来，身体消瘦，佛陀因此思量允许何种药。{{para|id=215-1565|title=vinayapitaka 1565|style=reference}}起初比库们只在时内受取、时内服用这五种药，连平常的粗食也不能消化，病更重，佛陀于是允许它们可以在时内、时外服用。{{para|id=215-1566|title=vinayapitaka 1566|style=reference}}[[vinayālaṅkāraṭīkā]]据此说：“*kālepi vikālepīti anuññātattā vikālepi paribhuñjituṃ vaṭṭati*”（因为允许“时内、时外”，所以时外也可以服用）。{{para|id=211-2225|title=vinayālaṅkāra-ṭīkā 2225|style=reference}}另一段说，毕陵伽婆蹉（[[pilindavaccha]]）显示神通后，人们供养他五种药，“*seyyathidaṃ – sappiṃ , navanītaṃ , telaṃ , madhuṃ , phāṇitaṃ*”（即熟酥、生酥、油、蜂蜜、糖），他的徒众把所得装满瓶罐、挂在窗上，以致渗漏、招鼠，引来人们讥嫌。{{para|id=215-1613|title=vinayapitaka 1613|style=reference}}
 
@@ -73,10 +73,10 @@ content_type: markdown-e2
 - [[yāvakālika]]
 - [[yāmakālika]]
 - [[yāvajīvika]]
-- [[bhesajja@律学]]
-- [[sappi@律学]]
+- [[bhesajja]]
+- [[sappi]]
 - [[navanīta]]
-- [[tela@律学]]
+- [[tela]]
 - [[madhu@律学]]
 - [[phāṇita@律学]]
 - [[nissaggiyapācittiya]]

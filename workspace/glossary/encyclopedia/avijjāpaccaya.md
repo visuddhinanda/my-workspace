@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-无明缘（avijjāpaccaya）是“无明”（[[avijjā]]）与“缘”（paccaya）组成的复合词，通常以从格 avijjāpaccayā（由于以无明为缘）出现，构成缘起支第一句“无明缘行”。它所说的是缘起的第一环：以无明为缘，诸行（[[saṅkhāra]]）得以生起。
+无明缘（avijjāpaccaya）是“无明”（[[avijjā]]）与“缘”（paccaya）组成的复合词，通常以从格 avijjāpaccayā（由于以无明为缘）出现，构成缘起支第一句“无明缘行”。它所说的是缘起的第一环：以无明为缘，诸行（[[saṅkhāra@缘起]]）得以生起。
 
 {{toc}}
 
@@ -45,7 +45,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[avijjā]]
-- [[saṅkhāra]]
+- [[saṅkhāra@缘起]]
 - [[paṭiccasamuppāda]]
 - [[puññābhisaṅkhāra]]
 - [[apuññābhisaṅkhāra]]

@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sādhāraṇapaññatti 由 sādhāraṇa（共通的）与 paññatti（[[paññatti]]、制定）组成。《度疑新复注》（Kaṅkhāvitaraṇī-abhinavaṭīkā）解释九种制定时说：“*Bhikkhūnañceva bhikkhunīnañca sādhāraṇabhūtā paññatti sādhāraṇapaññatti . Suddhabhikkhūnameva , suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti . Ubhinnampi paññatti ubhatopaññatti*”（比库与比库尼共通的制定，是共通制定；只为比库、或只为比库尼制定的学处，是非共通制定；为两方都制定的，是两方制定）。{{para|id=212-909|title=kaṅkhāvitaraṇī 909|style=reference}}《波逸提等文法解》（[[pācityādiyojanā]]）补充：“*ettha sādhāraṇā nāma bhikkhubhikkhunīnamevāti āha ‘‘ bhikkhūnañceva bhikkhunīnañcā ’’ ti*”（这里的“共通”只是指比库与比库尼之间，所以说“比库与比库尼的”）。{{para|id=202-2436|title=pācityādiyojanā 2436|style=reference}}
+sādhāraṇapaññatti 由 sādhāraṇa（共通的）与 paññatti（[[paññatti@十七特征]]、制定）组成。《度疑新复注》（Kaṅkhāvitaraṇī-abhinavaṭīkā）解释九种制定时说：“*Bhikkhūnañceva bhikkhunīnañca sādhāraṇabhūtā paññatti sādhāraṇapaññatti . Suddhabhikkhūnameva , suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti . Ubhinnampi paññatti ubhatopaññatti*”（比库与比库尼共通的制定，是共通制定；只为比库、或只为比库尼制定的学处，是非共通制定；为两方都制定的，是两方制定）。{{para|id=212-909|title=kaṅkhāvitaraṇī 909|style=reference}}《波逸提等文法解》（[[pācityādiyojanā]]）补充：“*ettha sādhāraṇā nāma bhikkhubhikkhunīnamevāti āha ‘‘ bhikkhūnañceva bhikkhunīnañcā ’’ ti*”（这里的“共通”只是指比库与比库尼之间，所以说“比库与比库尼的”）。{{para|id=202-2436|title=pācityādiyojanā 2436|style=reference}}
 
 ## 九种制定中的位置
 
@@ -80,7 +80,7 @@ sādhāraṇapaññatti 由 sādhāraṇa（共通的）与 paññatti（[[pañ�
 - [[asādhāraṇapaññatti]]
 - [[ubhatopaññatti]]
 - [[ekatopaññatti]]
-- [[paññatti]]
+- [[paññatti@十七特征]]
 - [[anupaññatti]]
 - [[sikkhāpada]]
 

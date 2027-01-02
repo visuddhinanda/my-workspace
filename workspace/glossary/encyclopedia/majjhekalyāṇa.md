@@ -1,7 +1,7 @@
 ---
 word: majjhekalyāṇa
 meaning: 中善
-summary: 中善（majjhekalyāṇa）意为“在中间是善的”，是经中称叹佛法的定型句“初善、中善、后善”的第二项，与[[ādikalyāṇa]]（初善）、[[pariyosānakalyāṇa]]（后善）连用。经文以此句形容佛陀与弟子所说的法、多闻比库所持的法。注释书从两个层面解释“中”：就一次说法而言，指偈颂的中间两句、经的正文；就整个教法而言，指[[samatha]]、[[vipassanā]]、道与果，或[[samādhi]]，或“法善法性”。
+summary: 中善（majjhekalyāṇa）意为“在中间是善的”，是经中称叹佛法的定型句“初善、中善、后善”的第二项，与[[ādikalyāṇa]]（初善）、[[pariyosānakalyāṇa]]（后善）连用。经文以此句形容佛陀与弟子所说的法、多闻比库所持的法。注释书从两个层面解释“中”：就一次说法而言，指偈颂的中间两句、经的正文；就整个教法而言，指[[samatha@经论]]、[[vipassanā]]、道与果，或[[samādhi]]，或“法善法性”。
 quality: draft
 content_type: markdown-e2
 ---
@@ -56,7 +56,7 @@ majjhekalyāṇa 由 majjhe（在中间，处格）与 kalyāṇa（善、好）
 
 ### 法善法性
 
-另一种配法以三宝配三善。《清净道论》说：“*Buddhasubodhitāya vā ādikalyāṇo , dhammasudhammatāya majjhekalyāṇo , saṅghasuppaṭippattiyā pariyosānakalyāṇo*”（或者以佛的善觉为初善，以法的善法性为中善，以僧的善行道为后善）。{{para|id=64-1314|title=visuddhimagga 1314|style=reference}}《清净道论大复注》解释“法善法性”：“*Sabbaso saṃkilesappahānaṃ vodānaṃ , pāripūrī ca dhammasudhammatā , tāya majjhekalyāṇo taṃsarīrattā*”（完全断除杂染、[[vodāna]]与圆满，是法善法性；以此为中善，因为〔教法〕以它为本体）。{{para|id=66-943|title=visuddhimagga-mahāṭīkā 943|style=reference}}《精义明灯》所说全同。{{para|id=204-1255|title=sāratthadīpanī-ṭīkā 1255|style=reference}}
+另一种配法以三宝配三善。《清净道论》说：“*Buddhasubodhitāya vā ādikalyāṇo , dhammasudhammatāya majjhekalyāṇo , saṅghasuppaṭippattiyā pariyosānakalyāṇo*”（或者以佛的善觉为初善，以法的善法性为中善，以僧的善行道为后善）。{{para|id=64-1314|title=visuddhimagga 1314|style=reference}}《清净道论大复注》解释“法善法性”：“*Sabbaso saṃkilesappahānaṃ vodānaṃ , pāripūrī ca dhammasudhammatā , tāya majjhekalyāṇo taṃsarīrattā*”（完全断除杂染、[[vodāna@经论]]与圆满，是法善法性；以此为中善，因为〔教法〕以它为本体）。{{para|id=66-943|title=visuddhimagga-mahāṭīkā 943|style=reference}}《精义明灯》所说全同。{{para|id=204-1255|title=sāratthadīpanī-ṭīkā 1255|style=reference}}
 
 ### 三种菩提
 
@@ -82,7 +82,7 @@ majjhekalyāṇa 由 majjhe（在中间，处格）与 kalyāṇa（善、好）
 - [[pariyosānakalyāṇa]]
 - [[brahmacariya]]
 - [[dhammānussati]]
-- [[samatha]]
+- [[samatha@经论]]
 - [[vipassanā]]
 - [[ariyamagga]]
 

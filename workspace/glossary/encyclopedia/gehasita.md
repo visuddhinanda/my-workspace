@@ -42,7 +42,7 @@ gehasita 由 geha（家）与 sita（依止的）组成。义注把此词释为�
 
 ### 小事分别
 
-《分别论》（[[vibhaṅga]]）的《小事分别》（Khuddakavatthuvibhaṅga）在六法中列出“*(11) cha gehasitāni somanassāni (12) cha gehasitāni domanassāni (13) cha gehasitā upekkhā*”（六种依家的喜、六种依家的忧、六种依家的舍）{{para|id=74-2529|title=vibhaṅgapāḷi 2529|style=reference}}，《论母》（abhidhammamātikāpāḷi）所列相同。{{para|id=180-131|title=abhidhammamātikāpāḷi 131|style=reference}}其释文以心所受界定：“*Manāpiyesu rūpesu gehasitaṃ cetasikaṃ sātaṃ cetasikaṃ sukhaṃ*”（对合意的诸色，依家的心所的愉快、心所的乐）{{para|id=74-2965|title=vibhaṅgapāḷi 2965|style=reference}}；对不合意的诸色则是依家的心所的不愉快、苦{{para|id=74-2967|title=vibhaṅgapāḷi 2967|style=reference}}；对应舍的诸色则是依家的不苦不乐受。{{para|id=74-2969|title=vibhaṅgapāḷi 2969|style=reference}}同一节又说六种欲贪是依家之法：“*Chandarāgā gehasitā dhammā . Manāpiyesu rūpesu gehasito rāgo sārāgo cittassa sārāgo*”（欲贪是依家之法：对合意诸色的依家的贪、染著、心的染著）。{{para|id=74-2947|title=vibhaṅgapāḷi 2947|style=reference}}《断痴论》释为：“*Manāpiyesu rūpādīsu chasu ārammaṇesu chandarāgoti ime cha chandarāgā gehasitā dhammā nāma*”（对合意的色等六所缘的欲贪，这六种欲贪名为依家之法）。{{para|id=180-2184|title=mohavicchedanī 2184|style=reference}}
+《分别论》（[[vibhaṅga@分别论]]）的《小事分别》（Khuddakavatthuvibhaṅga）在六法中列出“*(11) cha gehasitāni somanassāni (12) cha gehasitāni domanassāni (13) cha gehasitā upekkhā*”（六种依家的喜、六种依家的忧、六种依家的舍）{{para|id=74-2529|title=vibhaṅgapāḷi 2529|style=reference}}，《论母》（abhidhammamātikāpāḷi）所列相同。{{para|id=180-131|title=abhidhammamātikāpāḷi 131|style=reference}}其释文以心所受界定：“*Manāpiyesu rūpesu gehasitaṃ cetasikaṃ sātaṃ cetasikaṃ sukhaṃ*”（对合意的诸色，依家的心所的愉快、心所的乐）{{para|id=74-2965|title=vibhaṅgapāḷi 2965|style=reference}}；对不合意的诸色则是依家的心所的不愉快、苦{{para|id=74-2967|title=vibhaṅgapāḷi 2967|style=reference}}；对应舍的诸色则是依家的不苦不乐受。{{para|id=74-2969|title=vibhaṅgapāḷi 2969|style=reference}}同一节又说六种欲贪是依家之法：“*Chandarāgā gehasitā dhammā . Manāpiyesu rūpesu gehasito rāgo sārāgo cittassa sārāgo*”（欲贪是依家之法：对合意诸色的依家的贪、染著、心的染著）。{{para|id=74-2947|title=vibhaṅgapāḷi 2947|style=reference}}《断痴论》释为：“*Manāpiyesu rūpādīsu chasu ārammaṇesu chandarāgoti ime cha chandarāgā gehasitā dhammā nāma*”（对合意的色等六所缘的欲贪，这六种欲贪名为依家之法）。{{para|id=180-2184|title=mohavicchedanī 2184|style=reference}}
 
 《断痴论》（[[mohavicchedanī]]）解释这三组：“*Iṭṭhāniṭṭhamajjhattesu chasu ārammaṇesu yathākkamaṃ uppannā vedanā ‘‘ cha gehasitāni somanassānī ’’ tiādinā chakkattayena vuttā*”（在可意、不可意、中性的六所缘上依次生起的受，以“六种依家的喜”等三组六法来说）。{{para|id=180-2185|title=mohavicchedanī 2185|style=reference}}
 
@@ -88,7 +88,7 @@ gehasita 由 geha（家）与 sita（依止的）组成。义注把此词释为�
 - [[kāmaguṇa]]
 - [[somanassa]]
 - [[domanassa]]
-- [[upekkhā]]
+- [[upekkhā@受]]
 - [[saḷāyatanavibhaṅgasutta]]
 - [[micchāsaṅkappa]]
 

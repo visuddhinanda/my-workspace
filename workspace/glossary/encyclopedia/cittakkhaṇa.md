@@ -70,7 +70,7 @@ cittakkhaṇa 由 citta（心）与 khaṇa（刹那）组成。《摄义显扬�
 
 ## 相关条目
 
-[[khaṇa]]、[[javana]]、[[bhavaṅga]]、[[cuticitta]]、[[viññatti]]、[[parittārammaṇa]]、[[jīvita]]、[[appanā]]
+[[khaṇa]]、[[javana]]、[[bhavaṅga]]、[[cuticitta]]、[[viññatti@身语表]]、[[parittārammaṇa]]、[[jīvita]]、[[appanā]]
 
 # 分类标签
 

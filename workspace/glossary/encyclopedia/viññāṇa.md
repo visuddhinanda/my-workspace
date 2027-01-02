@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-识（viññāṇa）是以了别为相的心法：“*Viññāṇaṃ cittaṃ manoti atthato ekaṃ*”（识、心、意，意义是一）。{{para|id=65-370|title=visuddhimagga 370|style=reference}}在五蕴中它是识蕴（viññāṇakkhandha）：“*yaṃkiñci vijānanalakkhaṇaṃ, sabbaṃ taṃ ekato katvā viññāṇakkhandho veditabbo*”（凡以了别为相的，全部合为一聚，应知为识蕴）。{{para|id=65-369|title=visuddhimagga 369|style=reference}}在十二缘起中它是第三支，由“行”（[[saṅkhāra]]）缘生，又缘生“名色”（[[nāmarūpa]]）：“*Avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ*”（诸比库，无明缘行，行缘识，识缘名色）。{{para|id=168-12|title=saṃyuttanikāyapāḷi 12|style=reference}}经中依所依的根把识分为六种，称为六识身：“*Chayime, bhikkhave, viññāṇakāyā*”（诸比库，有这六识身）。{{para|id=168-22|title=saṃyuttanikāyapāḷi 22|style=reference}}
+识（viññāṇa）是以了别为相的心法：“*Viññāṇaṃ cittaṃ manoti atthato ekaṃ*”（识、心、意，意义是一）。{{para|id=65-370|title=visuddhimagga 370|style=reference}}在五蕴中它是识蕴（viññāṇakkhandha）：“*yaṃkiñci vijānanalakkhaṇaṃ, sabbaṃ taṃ ekato katvā viññāṇakkhandho veditabbo*”（凡以了别为相的，全部合为一聚，应知为识蕴）。{{para|id=65-369|title=visuddhimagga 369|style=reference}}在十二缘起中它是第三支，由“行”（[[saṅkhāra@缘起]]）缘生，又缘生“名色”（[[nāmarūpa]]）：“*Avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṃ; viññāṇapaccayā nāmarūpaṃ*”（诸比库，无明缘行，行缘识，识缘名色）。{{para|id=168-12|title=saṃyuttanikāyapāḷi 12|style=reference}}经中依所依的根把识分为六种，称为六识身：“*Chayime, bhikkhave, viññāṇakāyā*”（诸比库，有这六识身）。{{para|id=168-22|title=saṃyuttanikāyapāḷi 22|style=reference}}
 
 {{toc}}
 
@@ -42,7 +42,7 @@ content_type: markdown-e2
 - [[mano]]
 - [[khandha]]
 - [[paṭiccasamuppāda]]
-- [[saṅkhāra]]
+- [[saṅkhāra@缘起]]
 - [[nāmarūpa]]
 
 # 分类标签

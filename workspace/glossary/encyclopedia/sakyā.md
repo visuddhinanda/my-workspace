@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 佛陀的出身
 
-《经集》的《出家经》中，菩萨自述：“*Ādiccā nāma gottena, sākiyā nāma jātiyā*”（姓为日种，族为释迦）。{{para|id=159-1441|title=suttanipātapāḷi 1441|style=reference}}菩萨出生时，阿私陀（[[asita]]）仙人来到释迦族那里，“*idamavocāsi sakye, ‘‘kuhiṃ kumāro ahamapi daṭṭhukāmo’’*”（对释迦人说：“王子在哪里？我也想见他。”）{{para|id=159-2359|title=suttanipātapāḷi 2359|style=reference}}他看了王子后哭泣，释迦人问他是否预见王子有灾难{{para|id=159-2377|title=suttanipātapāḷi 2377|style=reference}}，他说不是。{{para|id=159-2380|title=suttanipātapāḷi 2380|style=reference}}他离开王宫时，“*So sākiyānaṃ vipulaṃ janetvā pītiṃ*”（他使释迦人生起了广大的喜悦）。{{para|id=159-2389|title=suttanipātapāḷi 2389|style=reference}}
+《经集》的《出家经》中，菩萨自述：“*Ādiccā nāma gottena, sākiyā nāma jātiyā*”（姓为日种，族为释迦）。{{para|id=159-1441|title=suttanipātapāḷi 1441|style=reference}}菩萨出生时，阿私陀（[[asita@人名]]）仙人来到释迦族那里，“*idamavocāsi sakye, ‘‘kuhiṃ kumāro ahamapi daṭṭhukāmo’’*”（对释迦人说：“王子在哪里？我也想见他。”）{{para|id=159-2359|title=suttanipātapāḷi 2359|style=reference}}他看了王子后哭泣，释迦人问他是否预见王子有灾难{{para|id=159-2377|title=suttanipātapāḷi 2377|style=reference}}，他说不是。{{para|id=159-2380|title=suttanipātapāḷi 2380|style=reference}}他离开王宫时，“*So sākiyānaṃ vipulaṃ janetvā pītiṃ*”（他使释迦人生起了广大的喜悦）。{{para|id=159-2389|title=suttanipātapāḷi 2389|style=reference}}
 
 《破斥犹疑》记载佛陀的近亲：净饭王（[[suddhodana]]）等五兄弟与姊妹阿米达；佛陀与[[nanda]]是净饭王之子，摩诃那马与阿那律是苏寇达那之子，阿难是阿米陀达那之子。{{para|id=130-1716|title=papañcasūdanī 1716|style=reference}}义注又记载，净饭王为太子立宫时，释迦族把自己的女儿们打扮后送来{{para|id=108-3929|title=buddhavaṃsa-aṭṭhakathā 3929|style=reference}}；《满足希求》另记释迦族起初以太子不习技艺为由不肯送女。{{para|id=100-541|title=manorathapūraṇī 541|style=reference}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲贪与瞋恚（kāmarāgabyāpāda）是[[kāmarāga]]（欲贪）与[[byāpāda]]（瞋恚）的并称。[[puggalapaññatti]]以它们界定二种圣者：“*Yassa puggalassa kāmarāgabyāpādā tanubhūtā – ayaṃ vuccati puggalo ‘‘ sakadāgāmī ’’*”（欲贪与瞋恚已变薄的人，称为[[sakadāgāmī]]）{{para|id=76-232|title=puggalapaññattipāḷi 232|style=reference}}；“*Yassa puggalassa kāmarāgabyāpādā anavasesā pahīnā – ayaṃ vuccati puggalo ‘‘ anāgāmī ’’*”（欲贪与瞋恚已无余断除的人，称为[[anāgāmī]]）。{{para|id=76-233|title=puggalapaññattipāḷi 233|style=reference}}
+欲贪与瞋恚（kāmarāgabyāpāda）是[[kāmarāga]]（欲贪）与[[byāpāda]]（瞋恚）的并称。[[puggalapaññatti@书名]]以它们界定二种圣者：“*Yassa puggalassa kāmarāgabyāpādā tanubhūtā – ayaṃ vuccati puggalo ‘‘ sakadāgāmī ’’*”（欲贪与瞋恚已变薄的人，称为[[sakadāgāmī]]）{{para|id=76-232|title=puggalapaññattipāḷi 232|style=reference}}；“*Yassa puggalassa kāmarāgabyāpādā anavasesā pahīnā – ayaṃ vuccati puggalo ‘‘ anāgāmī ’’*”（欲贪与瞋恚已无余断除的人，称为[[anāgāmī]]）。{{para|id=76-233|title=puggalapaññattipāḷi 233|style=reference}}
 
 {{toc}}
 

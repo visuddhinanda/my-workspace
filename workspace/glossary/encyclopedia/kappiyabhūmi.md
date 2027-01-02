@@ -71,7 +71,7 @@ content_type: markdown-e2
 - [[sannidhikāraka]]
 - [[sattāhakālika]]
 - [[yāvajīvika]]
-- [[sammuti]]
+- [[sammuti@律学]]
 
 # 分类标签
 

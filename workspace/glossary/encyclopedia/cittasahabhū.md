@@ -47,7 +47,7 @@ cittasahabhū 由 citta（心）、saha（一起）与 bhū（有、存在）组
 - [[cittānuparivatti]]
 - [[cittasamuṭṭhāna]]
 - [[cittasaṃsaṭṭha]]
-- [[viññatti]]
+- [[viññatti@身语表]]
 - [[cetasika]]
 
 # 分类标签

@@ -62,7 +62,7 @@ bhikkhusammuti 由 bhikkhu（比库）与 sammuti（差定、同意）组成。�
 
 ## 相关条目
 
-- [[sammuti]]
+- [[sammuti@律学]]
 - [[nissaggiyapācittiya]]
 - [[duṭṭhullāpatti]]
 - [[anupaññatti]]

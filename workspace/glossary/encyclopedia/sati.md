@@ -1,7 +1,7 @@
 ---
 word: sati
 meaning: 念
-summary: 念（sati）是忆念、不忘失所缘的法。[[dhammasaṅgaṇīpāḷi]]用“[[sati]]、[[anussati]]、忆持、不漂浮、不忘失、[[satindriya]]、[[satibala]]、[[sammāsati]]”一串同义词界定它；[[visuddhimagga]]说它以不漂浮为[[lakkhaṇa]]、以不忘失为[[rasa@论]]、以守护为现起、以坚固的[[saññā]]或身等[[satipaṭṭhāna]]为近因。[[milindapañhapāḷi]]另举“策举”为第二种特相。[[saṃyuttanikāyapāḷi]]以“久远以前所作、所说都能忆起”和四[[satipaṭṭhāna]]解说[[satindriya]]，并说念“在一切处都有用”。同形的 sati 还是“存在的”（santa）的处格，意为“有……时”，律藏里的 sati 绝大多数是这个用法，不是本词；叙事中“过了很久才想起”“失去知觉”一类说法里的 sati 也只是日常用语。
+summary: 念（sati）是忆念、不忘失所缘的法。[[dhammasaṅgaṇīpāḷi]]用“[[sati]]、[[anussati]]、忆持、不漂浮、不忘失、[[satindriya]]、[[satibala]]、[[sammāsati]]”一串同义词界定它；[[visuddhimagga]]说它以不漂浮为[[lakkhaṇa]]、以不忘失为[[rasa@作用]]、以守护为现起、以坚固的[[saññā]]或身等[[satipaṭṭhāna]]为近因。[[milindapañhapāḷi]]另举“策举”为第二种特相。[[saṃyuttanikāyapāḷi]]以“久远以前所作、所说都能忆起”和四[[satipaṭṭhāna]]解说[[satindriya]]，并说念“在一切处都有用”。同形的 sati 还是“存在的”（santa）的处格，意为“有……时”，律藏里的 sati 绝大多数是这个用法，不是本词；叙事中“过了很久才想起”“失去知觉”一类说法里的 sati 也只是日常用语。
 quality: draft
 content_type: markdown-e2
 ---
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 特相、作用、现起、近因
 
-[[visuddhimagga]]给出词义和四项界定：“*Saranti tāya, sayaṃ vā sarati saraṇamattameva vā esāti sati. Sā apilāpanalakkhaṇā, asammosarasā, ārakkhapaccupaṭṭhānā, visayābhimukhabhāvapaccupaṭṭhānā vā, thirasaññāpadaṭṭhānā, kāyādisatipaṭṭhānapadaṭṭhānā vā. Ārammaṇe daḷhapatiṭṭhitattā pana esikā viya, cakkhudvārādirakkhaṇato dovāriko viya ca daṭṭhabbā*”（人们藉它而忆念，或它自己忆念，或它只是忆念本身，所以是[[sati]]。它以不漂浮为[[lakkhaṇa]]，以不忘失为[[rasa@论]]，以守护为现起，或以面向境为现起；以坚固的[[saññā]]为近因，或以身等[[satipaṭṭhāna]]为近因。因为在[[ārammaṇa]]上牢固地站住，应视它如门柱；因为守护眼门等，应视它如守门人）。{{para|id=65-437|title=visuddhimagga 437|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]作为“另一种说法”所列的四项与此相同。{{para|id=96-1207|title=dhammasaṅgaṇī-aṭṭhakathā 1207|style=reference}}[[nettippakaraṇapāḷi]]也说：“*Apilāpanalakkhaṇā sati, tassā satipaṭṭhānaṃ padaṭṭhānaṃ*”（[[sati]]以不漂浮为[[lakkhaṇa]]，[[satipaṭṭhāna]]是它的近因）。{{para|id=153-295|title=nettippakaraṇapāḷi 295|style=reference}}
+[[visuddhimagga]]给出词义和四项界定：“*Saranti tāya, sayaṃ vā sarati saraṇamattameva vā esāti sati. Sā apilāpanalakkhaṇā, asammosarasā, ārakkhapaccupaṭṭhānā, visayābhimukhabhāvapaccupaṭṭhānā vā, thirasaññāpadaṭṭhānā, kāyādisatipaṭṭhānapadaṭṭhānā vā. Ārammaṇe daḷhapatiṭṭhitattā pana esikā viya, cakkhudvārādirakkhaṇato dovāriko viya ca daṭṭhabbā*”（人们藉它而忆念，或它自己忆念，或它只是忆念本身，所以是[[sati]]。它以不漂浮为[[lakkhaṇa]]，以不忘失为[[rasa@作用]]，以守护为现起，或以面向境为现起；以坚固的[[saññā]]为近因，或以身等[[satipaṭṭhāna]]为近因。因为在[[ārammaṇa]]上牢固地站住，应视它如门柱；因为守护眼门等，应视它如守门人）。{{para|id=65-437|title=visuddhimagga 437|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]作为“另一种说法”所列的四项与此相同。{{para|id=96-1207|title=dhammasaṅgaṇī-aṭṭhakathā 1207|style=reference}}[[nettippakaraṇapāḷi]]也说：“*Apilāpanalakkhaṇā sati, tassā satipaṭṭhānaṃ padaṭṭhānaṃ*”（[[sati]]以不漂浮为[[lakkhaṇa]]，[[satipaṭṭhāna]]是它的近因）。{{para|id=153-295|title=nettippakaraṇapāḷi 295|style=reference}}
 
 [[abhidhammāvatāraabhinavaṭīkā]]解释“不漂浮”：“*Udake alābu viya pilavitvā gantuṃ adatvā pāsāṇassa viya niccalassa ārammaṇassa ṭhapanaṃ asammuṭṭhatākaraṇaṃ apilāpanaṃ*”（不让[[ārammaṇa]]像水上的葫芦那样漂走，而把它像石头一样不动地安放住、使它不被忘失，这是不漂浮）；又辨别念与[[saññā]]的差别：“*Atha satisaññānaṃ kiṃ nānākaraṇanti? Saññā tāva paṭhamaṃ aggahitanimittaṃ sañjānāti*”（那么[[sati]]与[[saññā]]有什么不同？[[saññā]]先是认知此前未曾取过的相），而“*sati pana paṭhamaṃ aggahitanimittampi sarati gahitanimittampi*”（[[sati]]则对先前未取过的相也忆念，对已取过的相也忆念）。{{para|id=179-1318|title=abhidhammāvatāra-abhinavaṭīkā 1318|style=reference}}
 
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 ### 日常的“想起”“知觉”
 
-叙事文里，sati 常只表示日常的记起或神志，并不是在说修行上的念。律藏记载[[bimbisāra]]王许诺给[[pilindavaccha]]尊者一名园民，“*ārāmikaṃ paṭissuṇitvā vissaritvā cirena satiṃ paṭilabhitvā*”（答应给园民之后忘了，过了很久才想起来）。{{para|id=213-2349|title=vinayapitaka 2349|style=reference}}[[manorathapūraṇī]]讲[[sāgata@长老]]挨家喝了酒，“*anāhārikabhāvena satiṃ vissajjetvā saṅkāraṭṭhāne pati*”（因为没有进食而失去知觉，倒在垃圾堆上）{{para|id=99-1024|title=manorathapūraṇī 1024|style=reference}}，“*So punadivase satiṃ labhitvā attanā katakāraṇaṃ sutvā*”（他第二天恢复神志，听说了自己所做的事）。{{para|id=99-1025|title=manorathapūraṇī 1025|style=reference}}[[sāratthappakāsinī]]的一则故事说某财主之子“*tassa taṃ ārabbha sati udapādi*”（想起了她）。{{para|id=134-727|title=sāratthappakāsinī 727|style=reference}}
+叙事文里，sati 常只表示日常的记起或神志，并不是在说修行上的念。律藏记载[[bimbisāra]]王许诺给[[pilindavaccha]]尊者一名园民，“*ārāmikaṃ paṭissuṇitvā vissaritvā cirena satiṃ paṭilabhitvā*”（答应给园民之后忘了，过了很久才想起来）。{{para|id=213-2349|title=vinayapitaka 2349|style=reference}}[[manorathapūraṇī]]讲[[sāgata]]挨家喝了酒，“*anāhārikabhāvena satiṃ vissajjetvā saṅkāraṭṭhāne pati*”（因为没有进食而失去知觉，倒在垃圾堆上）{{para|id=99-1024|title=manorathapūraṇī 1024|style=reference}}，“*So punadivase satiṃ labhitvā attanā katakāraṇaṃ sutvā*”（他第二天恢复神志，听说了自己所做的事）。{{para|id=99-1025|title=manorathapūraṇī 1025|style=reference}}[[sāratthappakāsinī]]的一则故事说某财主之子“*tassa taṃ ārabbha sati udapādi*”（想起了她）。{{para|id=134-727|title=sāratthappakāsinī 727|style=reference}}
 
 ### “有……时”：santa 的处格
 

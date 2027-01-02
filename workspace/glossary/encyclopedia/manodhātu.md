@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 ## 依处
 
-意界依于色而转。[[paṭṭhānapāḷi]]说：“*Yaṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti, taṃ rūpaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（意界与意识界所依而转的那个色，以[[purejātapaccaya]]缘于意界及其相应诸法）；对意识界则是“*kiñci kāle purejātapaccayena paccayo, kiñci kāle na purejātapaccayena paccayo*”（有时以前生缘为缘，有时不以前生缘为缘）。{{para|id=81-43|title=paṭṭhānapāḷi 43|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]明说：“*Imassa cittassa vatthu nibaddhaṃ hadayavatthumeva hoti*”（这种心的[[vatthu]]固定是心所依处）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[visuddhimaggamahāṭīkā]]自问自答：“*Manodhātumanoviññāṇadhātūnaṃ nissayalakkhaṇaṃ hadayavatthūti kathametaṃ viññātabbanti? Āgamato, yuttito ca*”（意界与意识界以心所依处为依止之相，这如何得知？由圣典，也由道理）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
+意界依于色而转。[[paṭṭhānapāḷi]]说：“*Yaṃ rūpaṃ nissāya manodhātu ca manoviññāṇadhātu ca vattanti, taṃ rūpaṃ manodhātuyā taṃsampayuttakānañca dhammānaṃ purejātapaccayena paccayo*”（意界与意识界所依而转的那个色，以[[purejātapaccaya]]缘于意界及其相应诸法）；对意识界则是“*kiñci kāle purejātapaccayena paccayo, kiñci kāle na purejātapaccayena paccayo*”（有时以前生缘为缘，有时不以前生缘为缘）。{{para|id=81-43|title=paṭṭhānapāḷi 43|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]明说：“*Imassa cittassa vatthu nibaddhaṃ hadayavatthumeva hoti*”（这种心的[[vatthu@依处]]固定是心所依处）。{{para|id=96-1841|title=dhammasaṅgaṇī-aṭṭhakathā 1841|style=reference}}[[visuddhimaggamahāṭīkā]]自问自答：“*Manodhātumanoviññāṇadhātūnaṃ nissayalakkhaṇaṃ hadayavatthūti kathametaṃ viññātabbanti? Āgamato, yuttito ca*”（意界与意识界以心所依处为依止之相，这如何得知？由圣典，也由道理）。{{para|id=67-318|title=visuddhimagga-mahāṭīkā 318|style=reference}}
 
 ## 论中的分类
 

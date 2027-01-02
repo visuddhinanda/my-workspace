@@ -62,7 +62,7 @@ content_type: markdown-e2
 
 - [[pātimokkha]]
 - [[saṃvara]]
-- [[sīla@经律论]]
+- [[sīla]]
 - [[sikkhāpada]]
 - [[indriyasaṃvara]]
 

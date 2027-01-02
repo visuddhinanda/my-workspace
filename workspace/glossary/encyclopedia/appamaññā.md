@@ -1,7 +1,7 @@
 ---
 word: appamaññā
 meaning: 无量
-summary: 无量（appamaññā）指[[mettā]]（慈）、[[karuṇā]]（悲）、[[muditā]]（喜）、[[upekkhā]]（舍）四法，经中称“四无量”，与四梵住（brahmavihāra）所指相同。注释书说它们因所缘的众生无量、遍满而不取限量，所以称为无量。《分别论》有《无量分别》专章；阿毗达摩纲要书又把悲与喜两个心所单独称为“无量心所”。
+summary: 无量（appamaññā）指[[mettā]]（慈）、[[karuṇā]]（悲）、[[muditā]]（喜）、[[upekkhā@心所]]（舍）四法，经中称“四无量”，与四梵住（brahmavihāra）所指相同。注释书说它们因所缘的众生无量、遍满而不取限量，所以称为无量。《分别论》有《无量分别》专章；阿毗达摩纲要书又把悲与喜两个心所单独称为“无量心所”。
 quality: draft
 content_type: markdown-e2
 ---
@@ -69,7 +69,7 @@ appamaññā 与 appamāṇa（无量、无限量）同义。《长部复注》�
 - [[mettā]]
 - [[karuṇā]]
 - [[muditā]]
-- [[upekkhā]]
+- [[upekkhā@心所]]
 - [[brahmavihāra]]
 - [[brahmaloka]]
 - [[adosa]]

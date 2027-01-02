@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是达摩长老尼（沙瓦提良家女出家）。关于本词的其他义项参阅 [[dhammā@消歧义]]
+
 达摩长老尼（Dhammā）是[[bhagavā]]时代[[sāvatthi]]的[[bhikkhunī]]，[[therīgāthā]]一集收有她的一首偈。文献中关于她的记载只有这首偈和义注对它的解释。
 
 {{toc}}

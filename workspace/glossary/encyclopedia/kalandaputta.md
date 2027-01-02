@@ -1,7 +1,7 @@
 ---
 word: kalandaputta
 meaning: 迦兰陀子
-summary: 迦兰陀子（kalandaputta）是比库苏迪纳（[[sudinna]]）的称号，意为“迦兰陀长者之子”。他是韦萨离附近迦兰陀村的长者独子，听佛说法后绝食七餐，才得到父母允许出家；后来在饥荒时回到韦萨离，在母亲“留下种子，免得无子的家产被离差维族收走”的请求下，与旧日妻子行淫，生子比阇咖（[[bījaka]]）。佛陀因此制定第一条[[pārājika]]学处，所以律藏与义注在问答中都说第一巴拉基咖是“因迦兰陀子苏迪纳而制”。
+summary: 迦兰陀子（kalandaputta）是比库苏迪纳（[[sudinna]]）的称号，意为“迦兰陀长者之子”。他是韦萨离附近迦兰陀村的长者独子，听佛说法后绝食七餐，才得到父母允许出家；后来在饥荒时回到韦萨离，在母亲“留下种子，免得无子的家产被离差维族收走”的请求下，与旧日妻子行淫，生子比阇咖（[[bījaka@人名]]）。佛陀因此制定第一条[[pārājika]]学处，所以律藏与义注在问答中都说第一巴拉基咖是“因迦兰陀子苏迪纳而制”。
 quality: draft
 content_type: markdown-e2
 ---
@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 母亲于是说：“*Tena hi, tāta sudinna, bījakampi dehi – mā no aputtakaṃ sāpateyyaṃ licchavayo atiharāpesun*”（那么，苏迪纳儿啊，至少留下种子吧，不要让离差维人把我们无后的家产收走）。他说“这我能做到”，便在学处尚未制定、不见过患的情况下，带着旧妻进入大林，与她行淫三次，她因此怀孕。地神高声宣告：“*nirabbudo vata, bho, bhikkhusaṅgho nirādīnavo; sudinnena kalandaputtena abbudaṃ uppāditaṃ, ādīnavo uppādito*”（比库僧团本来没有污点、没有过患，迦兰陀子苏迪纳生起了污点、生起了过患），声音一直传到梵天界。{{para|id=213-52|title=vinayapitaka 52|style=reference}}
 
-孩子出生后，朋友们给他取名比阇咖（[[bījaka]]，“种子”），称其母为“比阇咖之母”，称苏迪纳为“比阇咖之父”；后来母子二人都出家，证得阿拉汉。{{para|id=213-53|title=vinayapitaka 53|style=reference}}
+孩子出生后，朋友们给他取名比阇咖（[[bījaka@人名]]，“种子”），称其母为“比阇咖之母”，称苏迪纳为“比阇咖之父”；后来母子二人都出家，证得阿拉汉。{{para|id=213-53|title=vinayapitaka 53|style=reference}}
 
 ### 悔恨与制戒
 
@@ -85,7 +85,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[sudinna]]
-- [[bījaka]]
+- [[bījaka@人名]]
 - [[pārājika]]
 - [[sudinnabhāṇavāra]]
 - [[kalandakagāma]]

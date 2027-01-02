@@ -30,7 +30,7 @@ cittasaṃsaṭṭha 由 citta（心）与 saṃsaṭṭha（混合、结合）�
 
 ## 《分别论》的判定
 
-《分别论》（[[vibhaṅga]]）各分别的“问答”部分，都以这一组二法判定所分别的法。
+《分别论》（[[vibhaṅga@分别论]]）各分别的“问答”部分，都以这一组二法判定所分别的法。
 
 **蕴。**“*Tayo khandhā cittasaṃsaṭṭhā*”（三蕴是心相杂的）；在三个复合项上，也是三蕴属之、二蕴不属。{{para|id=74-531|title=vibhaṅgapāḷi 531|style=reference}}
 

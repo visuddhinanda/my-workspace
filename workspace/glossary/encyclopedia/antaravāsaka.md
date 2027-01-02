@@ -76,7 +76,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[cīvara@律学]]
+- [[cīvara]]
 - [[saṅghāṭi]]
 - [[uttarāsaṅga]]
 - [[adhiṭṭhāna@律学]]

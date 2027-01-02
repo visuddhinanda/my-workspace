@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-《经集》（Suttanipāta）是[[khuddakanikāya]]所收的一部经典。其义注开篇说：“*Ayaṃ suttanipāto ca, khuddakesveva ogadho*”（这部经集也收在小〔部〕之中）{{para|id=125-10|title=suttanipāta-aṭṭhakathā 10|style=reference}}，“*Gāthāsatasamākiṇṇo, geyyabyākaraṇaṅkito*”（充满数以百计的偈颂，以[[geyya]]与[[veyyākaraṇa]]为标志）。{{para|id=125-12|title=suttanipāta-aṭṭhakathā 12|style=reference}}
+《经集》（Suttanipāta）是[[khuddakanikāya]]所收的一部经典。其义注开篇说：“*Ayaṃ suttanipāto ca, khuddakesveva ogadho*”（这部经集也收在小〔部〕之中）{{para|id=125-10|title=suttanipāta-aṭṭhakathā 10|style=reference}}，“*Gāthāsatasamākiṇṇo, geyyabyākaraṇaṅkito*”（充满数以百计的偈颂，以[[geyya]]与[[veyyākaraṇa@九分教]]为标志）。{{para|id=125-12|title=suttanipāta-aṭṭhakathā 12|style=reference}}
 
 {{toc}}
 
@@ -20,14 +20,14 @@ content_type: markdown-e2
 
 ## 结构
 
-《经集义注》的《结语》（Nigamanakathā）说明全书的构成：“*Ettha uragavaggādipañcavaggasaṅgahitassa uragasuttādisattatisuttappabhedassa suttanipātassa atthavaṇṇanā katā hoti*”（至此，对蛇品等五品所收、分为蛇经等七十部经的《经集》，已作了义释）。{{para|id=125-2678|title=suttanipāta-aṭṭhakathā 2678|style=reference}}义注正文从第一品[[uragavagga]]开始。{{para|id=125-22|title=suttanipāta-aṭṭhakathā 22|style=reference}}
+《经集义注》的《结语》（Nigamanakathā）说明全书的构成：“*Ettha uragavaggādipañcavaggasaṅgahitassa uragasuttādisattatisuttappabhedassa suttanipātassa atthavaṇṇanā katā hoti*”（至此，对蛇品等五品所收、分为蛇经等七十部经的《经集》，已作了义释）。{{para|id=125-2678|title=suttanipāta-aṭṭhakathā 2678|style=reference}}义注正文从第一品[[uragavagga@经集]]开始。{{para|id=125-22|title=suttanipāta-aṭṭhakathā 22|style=reference}}
 
 注释书提到书中的若干品与经：
 - 第四品八颂品（Aṭṭhakavagga）。律藏中佛陀让索那诵出的“*aṭṭhakavaggikānī*”，《除疑》（Vimativinodanī）解释为“*suttanipāte aṭṭhakavaggabhūtāni soḷasa suttāni*”（经集中属于八颂品的十六部经）。{{para|id=210-2267|title=vimativinodanī-ṭīkā 2267|style=reference}}《中部复注》说，“长老问经”（Therapañhasutta）就是“*suttanipāte aṭṭhakavagge āgataṃ sāriputtasuttaṃ*”（经集八颂品中的[[sāriputtasutta]]）。{{para|id=192-1928|title=līnatthappakāsanā 1928|style=reference}}
 - [[nālakasutta]]。《善妙义复注》说：“*Nālakasuttaṃ nāma dhammacakkappavattita divasato sattame divase nālakattherassa ‘moneyyaṃ te upaññissan’tiādinā bhagavatā bhāsitaṃ moneyya paṭipadāparidīpakaṃ suttaṃ*”（纳拉咖经，是转法轮之日后第七天，世尊以“我将为你说牟尼行”等语为纳拉咖长老所说、阐明牟尼行道的经）。{{para|id=188-406|title=sādhuvilāsinī 406|style=reference}}《除疑》说“纳拉咖行道”是“*suttanipāte nālakattherassa desitaṃ moneyyapaṭipadaṃ*”（经集中为纳拉咖长老所说的牟尼行道）{{para|id=210-458|title=vimativinodanī-ṭīkā 458|style=reference}}；《长部复注》以纳拉咖长老为知足而不赞叹知足者之例，“*suttanipāte nālakasutte vitthāro*”（详见经集的纳拉咖经）。{{para|id=187-844|title=līnatthappakāsanā 844|style=reference}}《善妙义复注》又说，经中“*suvaṇṇadaṇḍā vītipatanti cāmarā*”一句是阿难长老在纳拉咖经中所说的缘起偈。{{para|id=188-990|title=sādhuvilāsinī 990|style=reference}}
 - [[tuvaṭakasutta]]。《善妙义复注》说，它是在《大集会经》说法时，佛陀为解答部分天神“如何证得阿拉汉”的疑问，令化佛发问，以“*mūlaṃ papañcasaṅkhāyā*”开头而说的经。{{para|id=188-406|title=sādhuvilāsinī 406|style=reference}}
 - 斗诤经与自调经。《增支部复注》记载，关于摩诃巴阇巴蒂乔达弥（Mahāpajāpatī Gotamī）的出家因缘，增支部诵者说是在“*suttanipāte āgatassa kalahavivādasuttassa*”（经集中的斗诤经）结束时，另一些人说是在同一部经集的自调经结束时。{{para|id=181-776|title=ekakanipāta-ṭīkā 776|style=reference}}
-- 其他：[[āḷavaka]]经{{para|id=189-478|title=sādhuvilāsinī 478|style=reference}}、[[vāseṭṭhasutta]]{{para|id=189-569|title=sādhuvilāsinī 569|style=reference}}、罗睺罗经（Rāhulasutta）{{para|id=193-232|title=līnatthappakāsanā 232|style=reference}}、迦毗罗经（Kapilasutta）{{para|id=122-4268|title=dhammapada-aṭṭhakathā 4268|style=reference}}{{para|id=202-1611|title=pācityādiyojanā 1611|style=reference}}、塞拉经（Selasutta）{{para|id=188-306|title=sādhuvilāsinī 306|style=reference}}、[[kokālikasutta]]{{para|id=15-1896|title=saddanītippakaraṇaṃ (padamālā) 1896|style=reference}}{{para|id=15-1901|title=saddanītippakaraṇaṃ (padamālā) 1901|style=reference}}、婆罗门法经（Brāhmaṇadhammikasutta）{{para|id=189-813|title=sādhuvilāsinī 813|style=reference}}，以及[[dhaniya]]牧牛者经。{{para|id=152-1963|title=milindapañhapāḷi 1963|style=reference}}《善妙义复注》还说，郁多罗青年等人的事迹“*suttanipātato gahetabbaṃ*”（应从经集中了解）。{{para|id=189-820|title=sādhuvilāsinī 820|style=reference}}
+- 其他：[[āḷavaka]]经{{para|id=189-478|title=sādhuvilāsinī 478|style=reference}}、[[vāseṭṭhasutta]]{{para|id=189-569|title=sādhuvilāsinī 569|style=reference}}、罗睺罗经（Rāhulasutta）{{para|id=193-232|title=līnatthappakāsanā 232|style=reference}}、迦毗罗经（Kapilasutta）{{para|id=122-4268|title=dhammapada-aṭṭhakathā 4268|style=reference}}{{para|id=202-1611|title=pācityādiyojanā 1611|style=reference}}、塞拉经（Selasutta）{{para|id=188-306|title=sādhuvilāsinī 306|style=reference}}、[[kokālikasutta]]{{para|id=15-1896|title=saddanītippakaraṇaṃ (padamālā) 1896|style=reference}}{{para|id=15-1901|title=saddanītippakaraṇaṃ (padamālā) 1901|style=reference}}、婆罗门法经（Brāhmaṇadhammikasutta）{{para|id=189-813|title=sādhuvilāsinī 813|style=reference}}，以及[[dhaniya@牧牛人]]牧牛者经。{{para|id=152-1963|title=milindapañhapāḷi 1963|style=reference}}《善妙义复注》还说，郁多罗青年等人的事迹“*suttanipātato gahetabbaṃ*”（应从经集中了解）。{{para|id=189-820|title=sādhuvilāsinī 820|style=reference}}
 
 ## 在三藏中的位置
 
@@ -78,7 +78,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[khuddakanikāya]]
-- [[uragavagga]]
+- [[uragavagga@经集]]
 - [[nālakasutta]]
 - [[tuvaṭakasutta]]
 - [[niddesa]]

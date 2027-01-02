@@ -81,7 +81,7 @@ bhattuddesaka 由 bhatta（饭食）与 uddesaka（分派者、指派者）组�
 - [[senāsanapaññāpaka]]
 - [[salākabhatta]]
 - [[uddesabhatta]]
-- [[sammuti]]
+- [[sammuti@律学]]
 - [[dabba]]
 - [[agati]]
 

@@ -60,7 +60,7 @@ content_type: markdown-e2
 - [[paṭisāraṇīyakamma]]
 - [[ukkhepanīyakamma]]
 - [[saṅghakamma]]
-- [[paṭippassaddhi]]
+- [[paṭippassaddhi@律]]
 
 # 分类标签
 

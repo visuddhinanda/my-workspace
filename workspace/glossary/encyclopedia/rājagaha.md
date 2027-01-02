@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 ### 在此制定的学处
 
-律藏多条学处在王舍城制定。第二[[pārājika]]的缘起即在此：“*Tena samayena buddho bhagavā rājagahe viharati gijjhakūṭe pabbate*”（那时，[[buddha]][[bhagavant]]住在王舍城耆阇崛山）；当时达尼迦陶师子在仙人掘山旁结草屋安居，草屋三次被取草、取柴的人拆走。{{para|id=213-186|title=vinayapitaka 186|style=reference}}[[parivārapāḷi]]的偈颂列出在王舍城制定的学处：“*Ye rājagahe paññattā, te suṇohi yathātathaṃ*”（在王舍城所制定的，你如实听）{{para|id=217-2234|title=vinayapitaka 2234|style=reference}}，“*Adinnādānaṃ rājagahe, dve anuddhaṃsanā dvepi ca bhedā*”（王舍城的不与取，两条毁谤、两条破僧）{{para|id=217-2235|title=vinayapitaka 2235|style=reference}}，“*Antaravāsakaṃ rūpiyaṃ suttaṃ, ujjhāpanena ca pācitapiṇḍaṃ*”（下衣、金银、线、讥嫌、〔比库尼〕劝化所得的食）{{para|id=217-2236|title=vinayapitaka 2236|style=reference}}，“*Gaṇabhojanaṃ vikāle ca, cārittaṃ nahānaṃ ūnavīsati*”（别众食、非时〔食〕、〔不告而〕往访、洗浴、未满二十〔岁受达上〕）。{{para|id=217-2237|title=vinayapitaka 2237|style=reference}}
+律藏多条学处在王舍城制定。第二[[pārājika]]的缘起即在此：“*Tena samayena buddho bhagavā rājagahe viharati gijjhakūṭe pabbate*”（那时，[[buddha]][[bhagavā]]住在王舍城耆阇崛山）；当时达尼迦陶师子在仙人掘山旁结草屋安居，草屋三次被取草、取柴的人拆走。{{para|id=213-186|title=vinayapitaka 186|style=reference}}[[parivārapāḷi]]的偈颂列出在王舍城制定的学处：“*Ye rājagahe paññattā, te suṇohi yathātathaṃ*”（在王舍城所制定的，你如实听）{{para|id=217-2234|title=vinayapitaka 2234|style=reference}}，“*Adinnādānaṃ rājagahe, dve anuddhaṃsanā dvepi ca bhedā*”（王舍城的不与取，两条毁谤、两条破僧）{{para|id=217-2235|title=vinayapitaka 2235|style=reference}}，“*Antaravāsakaṃ rūpiyaṃ suttaṃ, ujjhāpanena ca pācitapiṇḍaṃ*”（下衣、金银、线、讥嫌、〔比库尼〕劝化所得的食）{{para|id=217-2236|title=vinayapitaka 2236|style=reference}}，“*Gaṇabhojanaṃ vikāle ca, cārittaṃ nahānaṃ ūnavīsati*”（别众食、非时〔食〕、〔不告而〕往访、洗浴、未满二十〔岁受达上〕）。{{para|id=217-2237|title=vinayapitaka 2237|style=reference}}
 
 ### 天赐放醉象
 

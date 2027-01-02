@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 - [[sutta]]
 - [[geyya]]
-- [[veyyākaraṇa]]
+- [[veyyākaraṇa@九分教]]
 - [[udāna]]
 - [[itivuttaka]]
 - [[jātaka]]

@@ -1,7 +1,7 @@
 ---
 word: saṅkhatadhamma
 meaning: 有为法
-summary: 有为法（saṅkhatadhamma）指由众缘和合所造作的法，与[[asaṅkhata]]的涅槃相对。《法集论》说有缘的法就是有为法，列举为四地的善、不善、果报、三地的唯作与一切色；注释书释为“诸缘聚合所作”。经中说有为有生、灭、住异三种有为相；注释书多以“有为法”解释[[saṅkhāra]]，并说一切有为法都是无常、终归坏灭的，唯有涅槃不是有为。
+summary: 有为法（saṅkhatadhamma）指由众缘和合所造作的法，与[[asaṅkhata]]的涅槃相对。《法集论》说有缘的法就是有为法，列举为四地的善、不善、果报、三地的唯作与一切色；注释书释为“诸缘聚合所作”。经中说有为有生、灭、住异三种有为相；注释书多以“有为法”解释[[saṅkhāra@有为]]，并说一切有为法都是无常、终归坏灭的，唯有涅槃不是有为。
 quality: draft
 content_type: markdown-e2
 ---
@@ -16,7 +16,7 @@ saṅkhata 是 saṃ-√kar 的过去分词，意为“被造作的”，与 dha
 
 《法集论》在《义注品》中列出有为法的范围：“*Katame dhammā saṅkhatā? Catūsu bhūmīsu kusalaṃ, akusalaṃ, catūsu bhūmīsu vipāko, tīsu bhūmīsu kiriyābyākataṃ, sabbañca rūpaṃ – ime dhammā saṅkhatā*”（什么法是有为？四地的善、不善，四地的果报，三地的唯作无记，以及一切色——这些法是有为）。{{para|id=73-2262|title=dhammasaṅgaṇīpāḷi 2262|style=reference}}
 
-注释书常以“有为法”解释“行”（[[saṅkhāra]]）。《长老尼偈义注》说：“*Saṅkhārāti saṅkhatadhammā*”（“行”即有为法）。{{para|id=106-2788|title=therīgāthā-aṭṭhakathā 2788|style=reference}}《礼敬复注（Namakkāraṭīkā）》说：“*sabbe saṅkhatadhammā saṅkharā nāma sakasakapaccayehi saṅkhariyantīti katvā*”（一切有为法名为行，因为它们被各自的缘所造作）。{{para|id=1-335|title=namakkāraṭīkā 335|style=reference}}《导论义注》说：“*Saṅkhāradhātūti sabbe saṅkhatadhammā*”（“行界”即一切有为法）。{{para|id=121-636|title=nettippakaraṇa-aṭṭhakathā 636|style=reference}}《双论义注》说《行双论》中，行蕴以外的其余诸行是有为法。{{para|id=98-1662|title=yamakappakaraṇa-aṭṭhakathā 1662|style=reference}}《断痴论》所说相同。{{para|id=180-2482|title=mohavicchedanī 2482|style=reference}}
+注释书常以“有为法”解释“行”（[[saṅkhāra@有为]]）。《长老尼偈义注》说：“*Saṅkhārāti saṅkhatadhammā*”（“行”即有为法）。{{para|id=106-2788|title=therīgāthā-aṭṭhakathā 2788|style=reference}}《礼敬复注（Namakkāraṭīkā）》说：“*sabbe saṅkhatadhammā saṅkharā nāma sakasakapaccayehi saṅkhariyantīti katvā*”（一切有为法名为行，因为它们被各自的缘所造作）。{{para|id=1-335|title=namakkāraṭīkā 335|style=reference}}《导论义注》说：“*Saṅkhāradhātūti sabbe saṅkhatadhammā*”（“行界”即一切有为法）。{{para|id=121-636|title=nettippakaraṇa-aṭṭhakathā 636|style=reference}}《双论义注》说《行双论》中，行蕴以外的其余诸行是有为法。{{para|id=98-1662|title=yamakappakaraṇa-aṭṭhakathā 1662|style=reference}}《断痴论》所说相同。{{para|id=180-2482|title=mohavicchedanī 2482|style=reference}}
 
 ## 有为相
 
@@ -79,7 +79,7 @@ saṅkhata 是 saṃ-√kar 的过去分词，意为“被造作的”，与 dha
 ## 相关条目
 
 - [[asaṅkhata]]
-- [[saṅkhāra]]
+- [[saṅkhāra@有为]]
 - [[nibbāna]]
 - [[sappaccaya]]
 - [[aniccānupassanā]]

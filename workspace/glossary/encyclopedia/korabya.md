@@ -1,12 +1,12 @@
 ---
 word: korabya
 meaning: 拘罗毗耶王
-summary: 拘罗毗耶（korabya）是对[[kuru]]国王的称呼。语法书说它是由 kuru 加表示后裔的 ṇya 词缀构成，意为“俱卢王的后裔”或“俱卢国人的王”。经中最著名的拘罗毗耶王见于《中部·赖吒和罗经》，他在[[thullakoṭṭhita]]的鹿苑会见[[raṭṭhapāla]]长老，问他为何没有遭遇任何衰损却出家。《增支部·达弥咖经》讲述过去一位拘罗毗耶王与善住榕树的故事。《本生》中，俱卢国因陀巴达城的几位国王也称拘罗毗耶。
+summary: 拘罗毗耶（korabya）是对[[kuru@专名]]国王的称呼。语法书说它是由 kuru 加表示后裔的 ṇya 词缀构成，意为“俱卢王的后裔”或“俱卢国人的王”。经中最著名的拘罗毗耶王见于《中部·赖吒和罗经》，他在[[thullakoṭṭhita]]的鹿苑会见[[raṭṭhapāla]]长老，问他为何没有遭遇任何衰损却出家。《增支部·达弥咖经》讲述过去一位拘罗毗耶王与善住榕树的故事。《本生》中，俱卢国因陀巴达城的几位国王也称拘罗毗耶。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-拘罗毗耶（korabya）是对[[kuru]]国王的称呼。《词源灯》（Niruttidīpanī）说：“*Kururañño apaccaṃ korabyo, kururaṭṭhavāsīnaṃ rājā korabyo*”（俱卢王的后裔是 korabya；俱卢国居民的王是 korabya）。{{para|id=22-2941|title=niruttidīpanīpāṭha 2941|style=reference}}经与《本生》中有数位国王以此为称。
+拘罗毗耶（korabya）是对[[kuru@专名]]国王的称呼。《词源灯》（Niruttidīpanī）说：“*Kururañño apaccaṃ korabyo, kururaṭṭhavāsīnaṃ rājā korabyo*”（俱卢王的后裔是 korabya；俱卢国居民的王是 korabya）。{{para|id=22-2941|title=niruttidīpanīpāṭha 2941|style=reference}}经与《本生》中有数位国王以此为称。
 
 {{toc}}
 
@@ -70,7 +70,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[kuru]]
+- [[kuru@专名]]
 - [[raṭṭhapāla]]
 - [[thullakoṭṭhita]]
 - [[vidhura]]

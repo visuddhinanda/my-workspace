@@ -1,7 +1,7 @@
 ---
 word: baddhasīmā
 meaning: 有界界场
-summary: 有界界场（baddhasīmā，“已结的界”）是僧团以[[ñattidutiyakamma]]结成的[[sīmā@律学]]，与不经结界而自然成立的[[abaddhasīmā]]相对。注释书说，有界界场须避开十一种[[vipattisīmā]]，具足界相、众、甘马文三种成就，以界相连接界相而结成。律藏规定结界时先称说界相，列出山、石、林、树、道路、蚁冢、河、水八种；注释书逐一规定每种界相的最低条件。有界界场分为[[khaṇḍasīmā]]、[[samānasaṃvāsasīmā]]、[[avippavāsasīmā]]三种。两个有界界场之间须留间隔，不得相互交叉或覆盖；河、海、天然湖中不能结有界界场。结新界之前要先清查所在的聚落界，并以[[sīmāsamūhana]]解除可能存在的旧界。
+summary: 有界界场（baddhasīmā，“已结的界”）是僧团以[[ñattidutiyakamma]]结成的[[sīmā]]，与不经结界而自然成立的[[abaddhasīmā]]相对。注释书说，有界界场须避开十一种[[vipattisīmā]]，具足界相、众、甘马文三种成就，以界相连接界相而结成。律藏规定结界时先称说界相，列出山、石、林、树、道路、蚁冢、河、水八种；注释书逐一规定每种界相的最低条件。有界界场分为[[khaṇḍasīmā]]、[[samānasaṃvāsasīmā]]、[[avippavāsasīmā]]三种。两个有界界场之间须留间隔，不得相互交叉或覆盖；河、海、天然湖中不能结有界界场。结新界之前要先清查所在的聚落界，并以[[sīmāsamūhana]]解除可能存在的旧界。
 quality: draft
 content_type: markdown-e2
 ---
@@ -86,7 +86,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[sīmā@律学]]
+- [[sīmā]]
 - [[abaddhasīmā]]
 - [[samānasaṃvāsasīmā]]
 - [[avippavāsasīmā]]

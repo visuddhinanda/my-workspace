@@ -35,7 +35,10 @@ Sample the hits across sutta, vinaya and abhidhamma, and across mūla, aṭṭha
 - **Single term sense:** write one entry, `{OUTDIR}/{WORD}.md`.
 - **Two or more term senses (ambiguous):**
   - Write one entry per sense, `{OUTDIR}/{WORD}@<tag>.md`.
-  - Also write a disambiguation page, `{OUTDIR}/{WORD}@消歧义.md`. It lists each sense as `[[{WORD}@tag]]`, with a one-line sourced description.
+  - If there are **more than two** term senses, also write a disambiguation page, `{OUTDIR}/{WORD}@消歧义.md`, in the Wikipedia disambiguation-page style defined in `tools/DISAMBIG_PROMPT.md` (navigation only: grouped `*` list of `[[{WORD}@tag]]：中文，一句说明`, no citations, ends with `{{disambig}}`).
+  - **Hatnote (user rule 2027-01-02):** whenever the word has a disambiguation page (`{WORD}@消歧义.md`, existing or written now), every sense entry of the word starts its body, right after `{{ai}}`, with one line:
+    `> 该词是<中文>（<一句说明这个义项>）。关于本词的其他义项参阅 [[{WORD}@消歧义]]`
+    followed by a blank line. `tools/hatnote.py` adds it automatically if you forget, but write it yourself.
   - Reuse the existing tags when they fit. Create a new tag only for a sense that is clearly real but missing from the table.
 - **No term use at all (ordinary word):** write no entry, and record NONTERM with the evidence.
 - In **every** case, state whether a non-term use exists and give evidence.

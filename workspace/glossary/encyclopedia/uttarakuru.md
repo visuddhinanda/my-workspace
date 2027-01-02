@@ -102,7 +102,7 @@ content_type: markdown-e2
 
 《法句义注》记载光明财官（[[jotika]]）的妻子是与他同造福业的女人，生在北俱卢洲，由天神带来，带着一筒米和三块光石{{para|id=122-5116|title=dhammapada-aṭṭhakathā 5116|style=reference}}；光明长老证得阿拉汉时，天神又把她带回北俱卢洲。{{para|id=122-5138|title=dhammapada-aṭṭhakathā 5138|style=reference}}[[paṭisambhidāmaggaaṭṭhakathā]]亦记此事。{{para|id=120-2403|title=paṭisambhidāmagga-aṭṭhakathā 2403|style=reference}}
 
-《佛种姓义注》说，在那勒德佛（[[nārada]]）时，菩萨为仙人，前往北俱卢洲取来食物，七日供养佛陀与随从。{{para|id=108-2491|title=buddhavaṃsa-aṭṭhakathā 2491|style=reference}}《本生义注》说，有神通的仙人们乞食时有的前往北俱卢洲{{para|id=115-1739|title=jātaka-aṭṭhakathā 1739|style=reference}}；《索那难陀本生》说难陀智者在北俱卢洲乞食。{{para|id=114-2645|title=jātaka-aṭṭhakathā 2645|style=reference}}[[manorathapūraṇī]]说赤马（[[rohitassa]]）在乞食时到北俱卢洲乞食，在世界边缘进食。{{para|id=100-1241|title=manorathapūraṇī 1241|style=reference}}《导论义注》解释某人的偈说，他曾生在长寿的北俱卢人中。{{para|id=121-906|title=nettippakaraṇa-aṭṭhakathā 906|style=reference}}
+《佛种姓义注》说，在那勒德佛（[[nārada@佛]]）时，菩萨为仙人，前往北俱卢洲取来食物，七日供养佛陀与随从。{{para|id=108-2491|title=buddhavaṃsa-aṭṭhakathā 2491|style=reference}}《本生义注》说，有神通的仙人们乞食时有的前往北俱卢洲{{para|id=115-1739|title=jātaka-aṭṭhakathā 1739|style=reference}}；《索那难陀本生》说难陀智者在北俱卢洲乞食。{{para|id=114-2645|title=jātaka-aṭṭhakathā 2645|style=reference}}[[manorathapūraṇī]]说赤马（[[rohitassa]]）在乞食时到北俱卢洲乞食，在世界边缘进食。{{para|id=100-1241|title=manorathapūraṇī 1241|style=reference}}《导论义注》解释某人的偈说，他曾生在长寿的北俱卢人中。{{para|id=121-906|title=nettippakaraṇa-aṭṭhakathā 906|style=reference}}
 
 《弥兰陀问经》中，弥兰陀王（[[milinda]]）问是否有人能以这个身体前往北俱卢洲、梵天界或其他洲，那先（[[nāgasena]]）回答：“*Atthi, mahārāja, yo iminā cātummahābhūtikena kāyena uttarakuruṃ vā gaccheyya*”（大王，有能以这四大所成之身前往北俱卢洲的人）。{{para|id=152-593|title=milindapañhapāḷi 593|style=reference}}
 

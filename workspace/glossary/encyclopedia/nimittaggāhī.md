@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-nimittaggāhī 由 nimitta（[[nimitta]]，相）与 gāhī（执取者，有执取习性者）组成。义注的标准释义见于《法集论义注》：“*Nimittaggāhīti itthipurisanimittaṃ vā subhanimittādikaṃ vā kilesavatthubhūtaṃ nimittaṃ chandarāgavasena gaṇhāti , diṭṭhamatteyeva na saṇṭhāti*”（“取总相者”：以[[chandarāga]]执取成为烦恼依处的相——男女之相或净相等，不停留于仅仅所见）。{{para|id=96-2377|title=dhammasaṅgaṇī-aṭṭhakathā 2377|style=reference}}《正法光明（大义释义注）》释《迅速经》{{para|id=118-1498|title=mahāniddesa-aṭṭhakathā 1498|style=reference}}所说全同；《正法光明（小义释义注）》释《犀牛角经》作“*diṭṭhamattavasena na saṇṭhāti*”（不停留于仅见的程度），余同。{{para|id=119-679|title=cūḷaniddesa-aṭṭhakathā 679|style=reference}}
+nimittaggāhī 由 nimitta（[[nimitta@根律仪相]]，相）与 gāhī（执取者，有执取习性者）组成。义注的标准释义见于《法集论义注》：“*Nimittaggāhīti itthipurisanimittaṃ vā subhanimittādikaṃ vā kilesavatthubhūtaṃ nimittaṃ chandarāgavasena gaṇhāti , diṭṭhamatteyeva na saṇṭhāti*”（“取总相者”：以[[chandarāga]]执取成为烦恼依处的相——男女之相或净相等，不停留于仅仅所见）。{{para|id=96-2377|title=dhammasaṅgaṇī-aṭṭhakathā 2377|style=reference}}《正法光明（大义释义注）》释《迅速经》{{para|id=118-1498|title=mahāniddesa-aṭṭhakathā 1498|style=reference}}所说全同；《正法光明（小义释义注）》释《犀牛角经》作“*diṭṭhamattavasena na saṇṭhāti*”（不停留于仅见的程度），余同。{{para|id=119-679|title=cūḷaniddesa-aṭṭhakathā 679|style=reference}}
 
 与之相对的“随相”，同书说：“*Anubyañjanaggāhīti kilesānaṃ anubyañjanato pākaṭabhāvakaraṇato anubyañjananti laddhavohāraṃ hatthapādasitahasitakathitaālokitavilokitādibhedaṃ ākāraṃ gaṇhāti*”（“取随相者”：执取手、足、微笑、大笑、言谈、前视、旁视等种种形态，这些因为随之显现烦恼、使之明显，所以称为“随相”）。{{para|id=96-2377|title=dhammasaṅgaṇī-aṭṭhakathā 2377|style=reference}}
 
@@ -57,7 +57,7 @@ nimittaggāhī 由 nimitta（[[nimitta]]，相）与 gāhī（执取者，有执
 - [[guttadvāratā]]
 - [[aguttadvāratā]]
 - [[chandarāga]]
-- [[nimitta]]
+- [[nimitta@根律仪相]]
 - [[asaṃvara]]
 
 本词条基于前 60 / 共 83 段命中撰写；工作集中其余多为根律仪定型句的重复出现。

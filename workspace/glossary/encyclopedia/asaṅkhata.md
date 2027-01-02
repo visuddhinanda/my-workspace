@@ -55,7 +55,7 @@ content_type: markdown-e2
 - [[nibbāna]]
 - [[saṅkhata]]
 - [[asaṅkhatadhātu]]
-- [[appaccaya]]
+- [[appaccaya@无缘]]
 - [[lokuttara]]
 - [[virāga]]
 

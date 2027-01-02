@@ -4,6 +4,8 @@ meaning: 无瞋恚
 summary: 无瞋恚（abyāpāda）是[[byāpāda]]的对立面。《法集论》把它列为[[adosa]]的同义词之一，又列为十善业道中意业的一项；注释书多把它解作[[mettā]]或[[mettā]]的前分。作为思惟，[[abyāpādasaṅkappa]]与[[nekkhammasaṅkappa]]、[[avihiṃsāsaṅkappa]]合为[[sammāsaṅkappa]]；作为界，有[[abyāpādadhātu]]；经中又把它列为四法句之一。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无瞋恚（abyāpāda）是[[byāpāda]]的反面，指心不怀恶意、不损害他人的状态，在阿毗达摩中即[[adosa]]。
@@ -24,9 +26,9 @@ abyāpāda 由否定前缀 a- 与 byāpāda（瞋恚）组成。《法集论义�
 
 ## 十善业道之一
 
-无瞋恚是十善业道中意业的第二项。《长部·等诵经》列十善业道：“*Dasa kusalakammapathā – pāṇātipātā veramaṇī , adinnādānā veramaṇī*”（十善业道：[[veramaṇī]][[pāṇātipāta]]、[[veramaṇī]][[adinnādāna]]）……{{para|id=95-1646|title=dīghanikāyapāḷi 1646|style=reference}}《增支部·十集》的《第二非法经》说：“*Byāpādo , āvuso , adhammo ; abyāpādo dhammo*”（学友们，[[byāpāda]]是[[adhamma]]；[[abyāpāda]]是法），并说：“*abyāpādapaccayā ca aneke kusalā dhammā bhāvanāpāripūriṃ gacchanti , ayaṃ attho*”（以[[abyāpāda]]为缘，许多[[kusala]][[dhamma@论]]达到[[bhāvanāpāripūri]]，这是利益）。{{para|id=82-1301|title=dasakanipātapāḷi 1301|style=reference}}
+无瞋恚是十善业道中意业的第二项。《长部·等诵经》列十善业道：“*Dasa kusalakammapathā – pāṇātipātā veramaṇī , adinnādānā veramaṇī*”（十善业道：[[veramaṇī]][[pāṇātipāta]]、[[veramaṇī]][[adinnādāna]]）……{{para|id=95-1646|title=dīghanikāyapāḷi 1646|style=reference}}《增支部·十集》的《第二非法经》说：“*Byāpādo , āvuso , adhammo ; abyāpādo dhammo*”（学友们，[[byāpāda]]是[[adhamma]]；[[abyāpāda]]是法），并说：“*abyāpādapaccayā ca aneke kusalā dhammā bhāvanāpāripūriṃ gacchanti , ayaṃ attho*”（以[[abyāpāda]]为缘，许多[[kusala]][[dhamma@诸法]]达到[[bhāvanāpāripūri]]，这是利益）。{{para|id=82-1301|title=dasakanipātapāḷi 1301|style=reference}}
 
-《增支部·三集》的《萨拉经（Sāḷhasutta）》中，佛陀说明[[abyāpāda]]的利益：“*Aduṭṭho kho ayaṃ , sāḷhā , abyāpannacitto neva pāṇaṃ hanati , na adinnaṃ ādiyati*”（[[sāḷha@人名]]们，这个不瞋、[[abyāpannacitta]]的人不杀生、不取[[adinna]]）。{{para|id=86-672|title=tikanipātapāḷi 672|style=reference}}经中又有自己[[abyāpāda]]并劝人[[abyāpāda]]者：“*Attanā ca abyāpannacitto hoti , parañca abyāpāde samādapeti , abyāpāde ca samanuñño hoti , abyāpādassa ca vaṇṇaṃ bhāsati*”（自己[[abyāpannacitta]]，又劝导他人[[abyāpāda]]，赞同[[abyāpāda]]，称赞[[abyāpāda]]）。{{para|id=87-1933|title=catukkanipātapāḷi 1933|style=reference}}
+《增支部·三集》的《萨拉经（Sāḷhasutta）》中，佛陀说明[[abyāpāda]]的利益：“*Aduṭṭho kho ayaṃ , sāḷhā , abyāpannacitto neva pāṇaṃ hanati , na adinnaṃ ādiyati*”（[[sāḷha]]们，这个不瞋、[[abyāpannacitta]]的人不杀生、不取[[adinna]]）。{{para|id=86-672|title=tikanipātapāḷi 672|style=reference}}经中又有自己[[abyāpāda]]并劝人[[abyāpāda]]者：“*Attanā ca abyāpannacitto hoti , parañca abyāpāde samādapeti , abyāpāde ca samanuñño hoti , abyāpādassa ca vaṇṇaṃ bhāsati*”（自己[[abyāpannacitta]]，又劝导他人[[abyāpāda]]，赞同[[abyāpāda]]，称赞[[abyāpāda]]）。{{para|id=87-1933|title=catukkanipātapāḷi 1933|style=reference}}
 
 ## 正思惟三种之一
 

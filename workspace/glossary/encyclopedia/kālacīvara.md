@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-kālacīvara 由 kāla（时）与 cīvara（衣）组成。注释书多从它的反面“非时衣”来界定。《戒训精要新复注（Khuddasikkhā-abhinavaṭīkā）》说：“*akālacīvaran ti anatthate kathine vassānassa pacchimamāsaṃ ṭhapetvā sese ekādasamāse, atthate kathine tañca māsaṃ hemantike cattāro māse ca ṭhapetvā sese sattamāse uppannaṃ, kālepi saṅghassa vā ‘idaṃ akālacīvaran’ti ekapuggalassa vā ‘idaṃ tuyhaṃ dammī’ti uddisitvā dinnaṃ. Itaraṃ pana kālacīvaraṃ*”（“非时衣”，是未敷[[kaṭhina]]（卡提那）时，除雨季最后一个月以外的其余十一个月中，已敷卡提那时，除那个月与冬季四个月以外的其余七个月中所得的衣；以及即使在时中，指明“这是非时衣”而给僧团，或指明“这给你”而给某一人的衣。其余的则是时衣）。{{para|id=203-2907|title=khuddasikkhā 2907|style=reference}}
+kālacīvara 由 kāla（时）与 cīvara（衣）组成。注释书多从它的反面“非时衣”来界定。《戒训精要新复注（Khuddasikkhā-abhinavaṭīkā）》说：“*akālacīvaran ti anatthate kathine vassānassa pacchimamāsaṃ ṭhapetvā sese ekādasamāse, atthate kathine tañca māsaṃ hemantike cattāro māse ca ṭhapetvā sese sattamāse uppannaṃ, kālepi saṅghassa vā ‘idaṃ akālacīvaran’ti ekapuggalassa vā ‘idaṃ tuyhaṃ dammī’ti uddisitvā dinnaṃ. Itaraṃ pana kālacīvaraṃ*”（“非时衣”，是未敷[[kaṭhina@律学]]（卡提那）时，除雨季最后一个月以外的其余十一个月中，已敷卡提那时，除那个月与冬季四个月以外的其余七个月中所得的衣；以及即使在时中，指明“这是非时衣”而给僧团，或指明“这给你”而给某一人的衣。其余的则是时衣）。{{para|id=203-2907|title=khuddasikkhā 2907|style=reference}}
 
 《度疑》的说法相同：“*akālacīvaran ti atthate kathine kathinamāsehi, anatthate cīvaramāsato aññasmiṃ kāle uppannaṃ, yaṃ vā pana kālepi ādissa dinnaṃ*”（“非时衣”，是已敷卡提那时在卡提那诸月以外、未敷时在衣月以外的时候所得的，或即使在时中而指明给予的）。{{para|id=207-2258|title=kaṅkhāvitaraṇī 2258|style=reference}}
 
@@ -54,7 +54,7 @@ kālacīvara 由 kāla（时）与 cīvara（衣）组成。注释书多从它�
 
 - [[akālacīvara]]
 - [[cīvarakāla]]
-- [[kaṭhina]]
+- [[kaṭhina@律学]]
 - [[nissaggiyapācittiya]]
 - [[accekacīvara]]
 

@@ -1,7 +1,7 @@
 ---
 word: paramparabhojana
 meaning: 展转食
-summary: 展转食（paramparabhojana）是律藏比库[[pācittiya]]第三十三条（食品第三）所禁止的行为。《巴吉帝亚》定义为：以五种[[bhojana]]之一受请之后，把那一请放在一边，另吃五种正食中的别的正食。学处在[[vesālī]]制定，起因是比库们受了一位穷苦雇工的邀请，却先去乞食吃过，赴请时只受少许；其后佛陀陆续开许病时、[[cīvaradānasamaya]]、作衣时可以展转食，又开许以“把我的应得之食给某某”的方式[[vikappanā]]之后受食。义注说展转食只由受请而生，不由乞求而生；复注列其三支为：是展转食、非开许之时、吞咽。不犯的情形包括按受请次序吃、把两三处请食混在一起吃、[[niccabhatta]]与[[salākabhatta]]等，以及五种正食以外的一切食物。
+summary: 展转食（paramparabhojana）是律藏比库[[pācittiya]]第三十三条（食品第三）所禁止的行为。《巴吉帝亚》定义为：以五种[[bhojana]]之一受请之后，把那一请放在一边，另吃五种正食中的别的正食。学处在[[vesāli]]制定，起因是比库们受了一位穷苦雇工的邀请，却先去乞食吃过，赴请时只受少许；其后佛陀陆续开许病时、[[cīvaradānasamaya]]、作衣时可以展转食，又开许以“把我的应得之食给某某”的方式[[vikappanā]]之后受食。义注说展转食只由受请而生，不由乞求而生；复注列其三支为：是展转食、非开许之时、吞咽。不犯的情形包括按受请次序吃、把两三处请食混在一起吃、[[niccabhatta]]与[[salākabhatta]]等，以及五种正食以外的一切食物。
 quality: draft
 content_type: markdown-e2
 ---
@@ -22,7 +22,7 @@ paramparabhojana 由 parampara（一个接一个、辗转）与 bhojana（[[bhoj
 
 《巴帝摩卡》第三十三条巴吉帝亚说：“*Paramparabhojane aññatra samayā pācittiyaṃ . Tatthāyaṃ samayo , gilānasamayo , cīvaradānasamayo , cīvarakārasamayo , ayaṃ tattha samayo*”（展转食，除开许之时以外，巴吉帝亚。其中开许之时是：病时、施衣时、作衣时，这是其中的开许之时）。{{para|id=207-211|title=pātimokkhapāḷi 211|style=reference}}
 
-**最初制定。** 《巴吉帝亚》记载，佛陀住在[[vesālī]]大林重阁讲堂时，当地正轮流供养上好的饭食，一位穷苦雇工向雇主要了工钱，邀请以佛为首的比库僧团次日受食。{{para|id=214-730|title=vinayapitaka 730|style=reference}}比库们听说他要以掺枣的粥饮补足，便“*kālasseva piṇḍāya caritvā bhuñjiṃsu*”（一早就去乞食吃过了）。{{para|id=214-731|title=vinayapitaka 731|style=reference}}次日雇工备了丰盛的饮食，比库们却只说“*thokaṃ , āvuso , dehi*”（贤友，给少许吧）{{para|id=214-732|title=vinayapitaka 732|style=reference}}，并说明“*kālasseva piṇḍāya caritvā bhuñjimhā*”（我们一早已乞食吃过了）。{{para|id=214-733|title=vinayapitaka 733|style=reference}}雇工抱怨：“*kathañhi nāma bhadantā mayā nimantitā aññatra bhuñjissanti*”（尊者们怎么受了我的请，却在别处吃）。佛陀呵责后制定学处。{{para|id=214-734|title=vinayapitaka 734|style=reference}}最初的学处是：“*Paramparabhojane pācittiyan*”（展转食，巴吉帝亚）。{{para|id=214-735|title=vinayapitaka 735|style=reference}}{{para|id=214-736|title=vinayapitaka 736|style=reference}}《附随》说明此学处“*Vesāliyaṃ paññattaṃ*”（在韦萨离制定），对象是“*Sambahulā bhikkhū aññatra nimantitā aññatra bhuñjiṃsu*”（多位比库在一处受请，在另一处吃）。{{para|id=217-228|title=vinayapitaka 228|style=reference}}
+**最初制定。** 《巴吉帝亚》记载，佛陀住在[[vesāli]]大林重阁讲堂时，当地正轮流供养上好的饭食，一位穷苦雇工向雇主要了工钱，邀请以佛为首的比库僧团次日受食。{{para|id=214-730|title=vinayapitaka 730|style=reference}}比库们听说他要以掺枣的粥饮补足，便“*kālasseva piṇḍāya caritvā bhuñjiṃsu*”（一早就去乞食吃过了）。{{para|id=214-731|title=vinayapitaka 731|style=reference}}次日雇工备了丰盛的饮食，比库们却只说“*thokaṃ , āvuso , dehi*”（贤友，给少许吧）{{para|id=214-732|title=vinayapitaka 732|style=reference}}，并说明“*kālasseva piṇḍāya caritvā bhuñjimhā*”（我们一早已乞食吃过了）。{{para|id=214-733|title=vinayapitaka 733|style=reference}}雇工抱怨：“*kathañhi nāma bhadantā mayā nimantitā aññatra bhuñjissanti*”（尊者们怎么受了我的请，却在别处吃）。佛陀呵责后制定学处。{{para|id=214-734|title=vinayapitaka 734|style=reference}}最初的学处是：“*Paramparabhojane pācittiyan*”（展转食，巴吉帝亚）。{{para|id=214-735|title=vinayapitaka 735|style=reference}}{{para|id=214-736|title=vinayapitaka 736|style=reference}}《附随》说明此学处“*Vesāliyaṃ paññattaṃ*”（在韦萨离制定），对象是“*Sambahulā bhikkhū aññatra nimantitā aññatra bhuñjiṃsu*”（多位比库在一处受请，在另一处吃）。{{para|id=217-228|title=vinayapitaka 228|style=reference}}
 
 **三次补充。** 此后学处有三次放宽。一位病比库因“*atthi me bhattapaccāsā*”（我还有期待的饭食）而拒绝送来的食物，后来饭食送到太晚，吃得不满意，佛陀于是开许：“*anujānāmi , bhikkhave , gilānena bhikkhunā paramparabhojanaṃ bhuñjituṃ*”（诸比库，我允许病比库吃展转食）。{{para|id=214-737|title=vinayapitaka 737|style=reference}}学处改为“*Paramparabhojane ,V0.107 aññatra samayā , pācittiyaṃ . Tatthāyaṃ samayo . Gilānasamayo*”（展转食，除开许之时以外，巴吉帝亚。其中开许之时是：病时）。{{para|id=214-738|title=vinayapitaka 738|style=reference}}
 
@@ -66,7 +66,7 @@ paramparabhojana 由 parampara（一个接一个、辗转）与 bhojana（[[bhoj
 
 ## 学处的归类
 
-**与比库尼的关系。** 《答抉择复注》在《共与不共论（Sādhāraṇāsādhāraṇakathā）》中列举三十二条小罪时，在[[vesālī]]制定的一组里列有“*paramparabhojanaṃ*”（展转食）。{{para|id=201-4979|title=uttaravinicchaya-ṭīkā 4979|style=reference}}《一切善见律注》说，从比库尼与比库的小罪合计一百八十八条中，要去掉“*sakalaṃ bhikkhunīvaggaṃ , paramparabhojanaṃ , anatirittabhojanaṃ*”（整个比库尼品、展转食、非余食）等二十二条学处，其余一百六十六条才是按巴帝摩卡诵出的〔比库尼巴吉帝亚〕。{{para|id=139-1443|title=samantapāsādikā 1443|style=reference}}《律抉择复注》所说相同。{{para|id=201-3134|title=vinayavinicchaya-ṭīkā 3134|style=reference}}
+**与比库尼的关系。** 《答抉择复注》在《共与不共论（Sādhāraṇāsādhāraṇakathā）》中列举三十二条小罪时，在[[vesāli]]制定的一组里列有“*paramparabhojanaṃ*”（展转食）。{{para|id=201-4979|title=uttaravinicchaya-ṭīkā 4979|style=reference}}《一切善见律注》说，从比库尼与比库的小罪合计一百八十八条中，要去掉“*sakalaṃ bhikkhunīvaggaṃ , paramparabhojanaṃ , anatirittabhojanaṃ*”（整个比库尼品、展转食、非余食）等二十二条学处，其余一百六十六条才是按巴帝摩卡诵出的〔比库尼巴吉帝亚〕。{{para|id=139-1443|title=samantapāsādikā 1443|style=reference}}《律抉择复注》所说相同。{{para|id=201-3134|title=vinayavinicchaya-ṭīkā 3134|style=reference}}
 
 **七城制定的学处。** 《精义明灯》解释《附随》偈中的“*Paramparabhattan ti paramparabhojanaṃ*”（“展转饭”就是展转食）。{{para|id=206-2294|title=sāratthadīpanī-ṭīkā 2294|style=reference}}《金刚觉复注》亦同。{{para|id=209-2546|title=vajirabuddhi-ṭīkā 2546|style=reference}}
 

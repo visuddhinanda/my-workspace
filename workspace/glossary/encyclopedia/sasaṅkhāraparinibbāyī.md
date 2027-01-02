@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-有行般涅槃者（sasaṅkhāraparinibbāyī）是五种不来者（[[anāgāmī]]）之一。《人施设论》（[[puggalapaññatti]]）定义说：“*Katamo ca puggalo sasaṅkhāraparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So sasaṅkhārena ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo “sasaṅkhāraparinibbāyī”*”（什么样的人是有行般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具不还法（[[anāvattidhamma]]），不从那世间返回。他以有行生起圣道，为了断除上分诸结——这样的人称为有行般涅槃者）。{{para|id=76-229|title=puggalapaññattipāḷi 229|style=reference}}此名在该论的《一法论母》中列为第 45 项。{{para|id=76-57|title=puggalapaññattipāḷi 57|style=reference}}
+有行般涅槃者（sasaṅkhāraparinibbāyī）是五种不来者（[[anāgāmī]]）之一。《人施设论》（[[puggalapaññatti@书名]]）定义说：“*Katamo ca puggalo sasaṅkhāraparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So sasaṅkhārena ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo “sasaṅkhāraparinibbāyī”*”（什么样的人是有行般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具不还法（[[anāvattidhamma]]），不从那世间返回。他以有行生起圣道，为了断除上分诸结——这样的人称为有行般涅槃者）。{{para|id=76-229|title=puggalapaññattipāḷi 229|style=reference}}此名在该论的《一法论母》中列为第 45 项。{{para|id=76-57|title=puggalapaññattipāḷi 57|style=reference}}
 
 {{toc}}
 

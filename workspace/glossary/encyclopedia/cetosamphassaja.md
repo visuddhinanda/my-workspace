@@ -73,7 +73,7 @@ content_type: markdown-e2
 - [[somanassa]]
 - [[domanassa]]
 - [[upekkhā@受]]
-- [[vedanā@论]]
+- [[vedanā]]
 - [[phassa]]
 
 # 分类标签

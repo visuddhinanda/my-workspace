@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-正自觉者（sammāsambuddha）是对佛陀的尊称，常与“世尊”（[[bhagavant]]）、“阿拉汉”（[[arahanta]]）连用，如礼敬文“*Namo tassa bhagavato arahato sammāsambuddhassa*”（礼敬彼世尊、阿拉汉、正自觉者）{{para|id=78-308|title=yamakapāḷi 308|style=reference}}。注释书把这一称号解释为“正确地、自己觉悟一切法”，以此区别于须由他人教导而觉悟的弟子，以及虽自觉而不得一切知智的辟支佛（[[paccekabuddha]]）。
+正自觉者（sammāsambuddha）是对佛陀的尊称，常与“世尊”（[[bhagavā]]）、“阿拉汉”（[[arahanta]]）连用，如礼敬文“*Namo tassa bhagavato arahato sammāsambuddhassa*”（礼敬彼世尊、阿拉汉、正自觉者）{{para|id=78-308|title=yamakapāḷi 308|style=reference}}。注释书把这一称号解释为“正确地、自己觉悟一切法”，以此区别于须由他人教导而觉悟的弟子，以及虽自觉而不得一切知智的辟支佛（[[paccekabuddha]]）。
 
 {{toc}}
 
@@ -45,7 +45,7 @@ sammāsambuddha 由 sammā（正确地）、saṃ（自己）与 buddha（已觉
 ## 相关条目
 
 - [[buddha]]
-- [[bhagavant]]
+- [[bhagavā]]
 - [[arahanta]]
 - [[paccekabuddha]]
 - [[sabbaññutaññāṇa]]

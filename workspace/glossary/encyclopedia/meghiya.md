@@ -99,7 +99,7 @@ content_type: markdown-e2
 - [[jantugāma]]
 - [[kimikālā]]
 - [[kalyāṇamittatā]]
-- [[buddhasaññaka]]
+- [[buddhasaññaka@第12品]]
 
 # 分类标签
 

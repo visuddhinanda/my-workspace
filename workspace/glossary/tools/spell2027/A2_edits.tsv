@@ -1,0 +1,60 @@
+# tatha KEEP 166:369 吞仙经 tatho nāma paccekasambuddho；tatha 多为普通义，保留 tag
+# udaka KEEP 164:957、164:1231 udako rāmaputto；udaka 多指水，保留 tag
+# pavattā KEEP 166:391 吞仙经偈 Satthā pavattā sarabhaṅgo… 辟支佛名（施动名词主格，非 pavatta 复数）
+# saccā KEEP 130:2397 尼干陀夫妇四女 ekā saccā nāma…；112:9；女性人名，独立词
+kāḷivāpi	*	addrow	1|||迦利池|瓦萨巴王所建十一池之一	63:8459 大史 Kehālaṃ kāḷivāpiñca…iccekādasa vāpiyo；语料拼写为 kāḷivāpi
+kāli	*	cat	DEL	kāli 语料 0 次（count 3444 来自 kāla 屈折）；池名义项已移 kāḷivāpi，「黑女」见 kālī
+# ānandā KEEP 103:1088 Pañca dhītaro – piyā, suppiyā, ānandā, vijitā, vijitasenā；女性人名，独立词
+# manu KEEP 187:412 Manu nāma paṭhamakappiko lokamariyādāya ādibhūto
+dīpa	比库	cat	DEL	「附随作者迪巴」语料中查无（dīpanāmo/dīpanāmena/mahāpañño/sutadharo 律藏均无此作者偈）
+dīpa	非术语	cat	0	只剩普通词行
+ayyauttiya	*	addrow	1|||阿耶乌帝耶|卡利亚尼王帝须之弟，与王后私通事泄后出逃，所居地区以其名命名	63:4884 Bhīto tato palāyitvā, ayyauttiya nāmako；语料人名为 ayyauttiya，非 ayya
+ayya	专名	cat	DEL	人名义项移 ayyauttiya（63:4884）
+ayya	非术语	cat	0	只剩普通词行
+# pabbata KEEP 53:153 bodhisatto pabbato nāma rājā hutvā（拘那含佛时）；pabbata 多指山，保留 tag
+# sahajāti KEEP 82:185 mahācundo cetīsu viharati sahajātiyaṃ；216:2761 七百结集
+sakā	*	cat	DEL	「塞种」部族义项语料查无（sakayavana/yavanā 等均 0）；sakā 其余只是 saka 阴性/复数，非独立词
+# dasama KEEP 40:259 Dasamo gahapati aṭṭhakanāgaro（中部 52 经）
+mahā	比库	cat	DEL	「比库摩诃」语料查无（mahā nāma bhikkhu、sukkhabhatta 故事均无此人）
+mahā	非术语	cat	0	只剩普通词行
+# saṅkha KEEP 146:458 Akittibrāhmaṇo saṅkho（所行藏）；长部转轮王 saṅkho nāma rājā
+samāna	*	cat	3	加入天众义项后为有时术语
+samāna	*	addrow	3|天众||等天|大会经集会的天众（复数 samānā，与 mahāsamānā 并列）	104:1174 Samānā mahāsamānāti samānā ca mahāsamānā ca…devā āgatā；samānā 为 samāna 复数
+samānā	*	cat	DEL	只是 samāna 复数／atthi 分词阴性，非独立词；天众义项已移 samāna
+# piyā KEEP 103:1088 甘蔗王五女之首 piyā；女性人名，独立词
+# bhiyya KEEP 145:1562 附近 帕杜马佛 Bhiyyo ceva asamo ca, ahesuṃ aggupaṭṭhakā
+# sudanta KEEP 128:1114 Sudantotissa nāmaṃ ahosi…kumāputtassa piyasahāyo
+sīlavati	*	moveto	sīlavatī	114:2257 Kusa 本生 sīlavatī nāma aggamahesī；语料人名拼 sīlavatī（112 次），sīlavati 为拼写错误
+sīlavati		cat	DEL	拼写错误直接替换，不留重定向
+miga	国王	cat	DEL	「二劫前弥嘎王」语料查无（migo nāma rājā/khattiyo、譬喻经 migo 均无）
+miga	非术语	cat	0	只剩普通词行
+# bhaṇḍa KEEP 168:983 章（相应部 16.6 Ovādasuttaṃ）bhaṇḍañca nāma bhikkhuṃ ānandassa saddhivihāriṃ abhijikañca…
+# cetiyā KEEP 63:2348 Carate vaḷavā rupā, yakkhī cetiyanāmikā；阴性专名，独立词
+jīvā	公主	moveto	jīvantī	106:726 Tassā jīvantīti nāmaṃ akaṃsu；语料本名 jīvantī，偈中呼格 amma jīvā（106:727）为异读，留重定向
+jīvā	非术语	cat	DEL	只是 jīva 屈折／jīvati 变位，非独立词
+jīvantī	公主	zh	吉万蒂	语料本名 jīvantī（106:726）
+jīvantī	公主	ex	长老尼乌比利与拘萨罗王之女，早夭；偈中呼为 jīvā	106:726、106:727
+jīvantī	*	addrow	3|非术语||活着的|作普通词时为 jīvati 现在分词阴性「活着的」	jīvantī 196 次，多为分词
+# āgantuka KEEP 112:2643 Sāvatthiyañhi āgantukaseṭṭhi nāma aḍḍho…（Mayhaka 本生）
+# maṇi KEEP 95:1153 Dadhimukho maṇi māṇivaro dīgho；105:624 yakkhasenāpati
+# bhuñjatī 已处理，跳过
+# cakkhumā KEEP cakkhumant 主格，佛陀称号常见；「cakkhumā puriso」普通义亦多，保留 tag
+# andhakāra KEEP 63:11562 Andhakāraṃ antureḷiṃ…（阿嘎菩提四世所施村）
+# somanassā KEEP 108:3122 somanassā nāma aggamahesī（悉达多佛）；女性人名，独立词
+# sā KEEP 无术语义项
+# tathā KEEP 无术语义项
+aññā		tag	智	aññā 词形绝大多数为 añña（其他）阴性/复数，术语义（74:855 aññindriya、aññaṃ byākaroti）非主导，留 tag 防误读
+satthā	*	addrow	4|辟支佛||萨塔辟支佛|吞仙经所列辟支佛之一	166:391 Satthā pavattā sarabhaṅgo lomahaṃso（辟支佛名录）
+satthā	*	cat	4	同名异指后为有时术语、有歧义；佛陀称号仍占绝对多数，不加 tag
+saṅghā		tag	长老尼	saṅghā 词形多为 saṅgha 复数/从格，长老尼名零星，留 tag
+saṅghā	长老尼	cat	3	加非本词行后为有时术语
+saṅghā	*	addrow	3|非术语||僧团（屈折形）|作普通词时为 saṅgha 的复数或从格，非本词，见 saṅgha	163:92 Saṅghātherīgāthā；106:267 Tassā vatthu dhīrātheriyā vatthusadisaṃ
+# saddhā KEEP 阴性名词，语料绝大多数即「信」
+saṅkhā		tag	论	77:798 ‘ahosī’ti tassa saṅkhā…samaññā…paññatti；saṅkhā 多为 saṅkhaṃ gacchati 等普通义，留 tag
+nāgā		tag	女弟子	nāgā 词形多为 nāga 复数，女名零星，留 tag
+nāgā	女弟子	cat	3	加非本词行后为有时术语
+nāgā	*	addrow	3|非术语||龙、象（复数）|作普通词时为 nāga 的复数，非本词，见 nāga	145:1961 Nāgā ca nāgasamālā ca, ahesuṃ aggasāvikā（须阇多佛）
+# muttā KEEP 阴性名词「珍珠」，无术语义项
+# seyyā KEEP 214:183 Seyyā nāma sabbacchannā…；216:1654 seyyā gaṇetuṃ；阴性名词
+khemā	法见佛女弟子	ex	法见佛（dhammadassī）的上首女弟子，与萨加娜玛（saccanāmā）并称。	145:2210 Khemā ca saccanāmā ca, ahesuṃ aggasāvikā；原「萨巴娜玛」误
+khemā	近事女	ex	增支部八集沙门品所列伍巴西卡之一。	91:1031 …muttā, khemā, rucī…（根本经，非义注）

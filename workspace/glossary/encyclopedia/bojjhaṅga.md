@@ -1,12 +1,12 @@
 ---
 word: bojjhaṅga
 meaning: 觉支
-summary: 觉支（bojjhaṅga）是“觉悟的支分”，共七种：念、择法、精进、喜、轻安、定、舍觉支。注释书作两解：一是“觉”（bodhi）指圣弟子借以觉悟的七法和合，觉支即此和合的支分；二是“觉”指觉悟的圣弟子本人，觉支即其支分。《无碍解道》说它们“导向觉悟”“觉悟”，所以名觉支。七觉支属于[[bodhipakkhiyadhamma]]，阿毗达摩就出世间道说，经中也说世间、出世间相杂的觉支；修习时要依心的沉、掉分时而修。
+summary: 觉支（bojjhaṅga）是“觉悟的支分”，共七种：念、择法、精进、喜、轻安、定、舍觉支。注释书作两解：一是“觉”（bodhi）指圣弟子借以觉悟的七法和合，觉支即此和合的支分；二是“觉”指觉悟的圣弟子本人，觉支即其支分。《无碍解道》说它们“导向觉悟”“觉悟”，所以名觉支。七觉支属于[[bodhipakkhiyadhammā]]，阿毗达摩就出世间道说，经中也说世间、出世间相杂的觉支；修习时要依心的沉、掉分时而修。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-觉支（bojjhaṅga）意为“觉悟的支分”，经论一律列为七种，称“七觉支”：念觉支（satisambojjhaṅga）、择法觉支（dhammavicayasambojjhaṅga）、精进觉支（vīriyasambojjhaṅga）、喜觉支（pītisambojjhaṅga）、轻安觉支（passaddhisambojjhaṅga）、定觉支（samādhisambojjhaṅga）、舍觉支（upekkhāsambojjhaṅga）。它是三十七[[bodhipakkhiyadhamma]]中的一组。
+觉支（bojjhaṅga）意为“觉悟的支分”，经论一律列为七种，称“七觉支”：念觉支（satisambojjhaṅga）、择法觉支（dhammavicayasambojjhaṅga）、精进觉支（vīriyasambojjhaṅga）、喜觉支（pītisambojjhaṅga）、轻安觉支（passaddhisambojjhaṅga）、定觉支（samādhisambojjhaṅga）、舍觉支（upekkhāsambojjhaṅga）。它是三十七[[bodhipakkhiyadhammā]]中的一组。
 
 {{toc}}
 
@@ -56,7 +56,7 @@ bojjhaṅga 是 bodhi（觉）与 aṅga（支）的复合。[[vibhaṅgaaṭṭ
 
 ## 相关条目
 
-- [[bodhipakkhiyadhamma]]
+- [[bodhipakkhiyadhammā]]
 - [[satipaṭṭhāna]]
 - [[nīvaraṇa]]
 - [[maggaṅga]]

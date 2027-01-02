@@ -99,7 +99,7 @@ content_type: markdown-e2
 - [[gotama]]
 - [[vessabhū]]
 - [[sañjīva@弟子]]
-- [[vidhura@其他]]
+- [[vidhura@长老]]
 - [[buddhija]]
 - [[dūsī@专名]]
 - [[ojadīpa]]

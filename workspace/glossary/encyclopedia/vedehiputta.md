@@ -1,7 +1,7 @@
 ---
 word: vedehiputta
 meaning: 韦提希子
-summary: 韦提希子（vedehiputta）是摩揭陀国[[ajātasattu]]（阿阇世王）的称号，经中固定作“摩揭陀王阿阇世韦提希子”（rājā māgadho ajātasattu vedehiputto）。注释书说他是寇瑟拉王之女所生，不是毗提诃王之女所生；“韦提希”是称呼智者的用语，意为以智慧努力者，韦提希子即“智慧之女的儿子”。经中带此称号出现的事迹有：在基瓦芒果园问佛沙门果，皈依并悔杀父之罪；为夺迦尸村与[[pasenadi]]（巴谢那地王）交战；欲攻[[vajjī]]（瓦吉），派[[vassakāra]]（雨行）问佛；佛陀般涅槃后分得舍利，在[[rājagaha]]（王舍城）起塔；因防备[[pajjota]]（旃陀钵殊多）而修治王舍城。第一次结集时，阿难答大迦叶说《沙门果经》是“与阿阇世韦提希子”一同说的。
+summary: 韦提希子（vedehiputta）是摩揭陀国[[ajātasattu]]（阿阇世王）的称号，经中固定作“摩揭陀王阿阇世韦提希子”（rājā māgadho ajātasattu vedehiputto）。注释书说他是寇瑟拉王之女所生，不是毗提诃王之女所生；“韦提希”是称呼智者的用语，意为以智慧努力者，韦提希子即“智慧之女的儿子”。经中带此称号出现的事迹有：在基瓦芒果园问佛沙门果，皈依并悔杀父之罪；为夺迦尸村与[[pasenadi]]（巴谢那地王）交战；欲攻[[vajjī]]（瓦吉），派[[vassakāra]]（雨行）问佛；佛陀般涅槃后分得舍利，在[[rājagaha]]（王舍城）起塔；因防备[[pajjota@人名]]（旃陀钵殊多）而修治王舍城。第一次结集时，阿难答大迦叶说《沙门果经》是“与阿阇世韦提希子”一同说的。
 quality: draft
 content_type: markdown-e2
 ---
@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 ### 修治王舍城
 
-佛陀般涅槃后不久，阿难住在王舍城竹林喂松鼠处，当时阿阇世王因为提防[[pajjota]]（旃陀钵殊多）王，正在修治王舍城。{{para|id=166-164|title=majjhimanikāyapāḷi 164|style=reference}}
+佛陀般涅槃后不久，阿难住在王舍城竹林喂松鼠处，当时阿阇世王因为提防[[pajjota@人名]]（旃陀钵殊多）王，正在修治王舍城。{{para|id=166-164|title=majjhimanikāyapāḷi 164|style=reference}}
 
 ### 其他事迹
 

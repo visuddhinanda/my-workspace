@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[pācityādiyojanā]]解释其名：“*Pasenadissāti paccuṭṭhaṃ, paṭipakkhaṃ vā senaṃ jinātīti pasenadi jakārassa dakāraṃ katvā*”（巴谢那地：战胜迎面而来的军队或敌对的军队，所以名 pasenadi，是把 ja 音变为 da 音）。{{para|id=202-1693|title=pācityādiyojanā 1693|style=reference}}
 
-[[sādhuvilāsinī]]说他的父亲是大拘萨罗王：“*Kosalaraññoti pasenadikosalassa pitu mahākosalarañño*”（拘萨罗王，即巴谢那地拘萨罗的父亲大拘萨罗王）。{{para|id=189-31|title=sādhuvilāsinī 31|style=reference}}[[manorathapūraṇī]]记载，大拘萨罗王把女儿嫁给宾比萨勒王（[[bimbisāra]]）时，以两国之间一个年收入十万的卡西村作为女儿的嫁资；阿阇世王（[[ajātasattu]]）弑父后，母亲也因悲伤而死，巴谢那地王便要收回这个村，阿阇世王则说那是他母亲的产业，舅甥二人因此交战。{{para|id=102-499|title=manorathapūraṇī 499|style=reference}}[[therīgāthāaṭṭhakathā]]说，长老尼须摩那（[[sumanā]]）生为大拘萨罗王的姊妹，听了佛陀为巴谢那地王所说的“四种不可轻视的年少者”之法而生信，后来在祖母去世后随国王到精舍布施，证不来果而出家。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
+[[sādhuvilāsinī]]说他的父亲是大拘萨罗王：“*Kosalaraññoti pasenadikosalassa pitu mahākosalarañño*”（拘萨罗王，即巴谢那地拘萨罗的父亲大拘萨罗王）。{{para|id=189-31|title=sādhuvilāsinī 31|style=reference}}[[manorathapūraṇī]]记载，大拘萨罗王把女儿嫁给宾比萨勒王（[[bimbisāra]]）时，以两国之间一个年收入十万的卡西村作为女儿的嫁资；阿阇世王（[[ajātasattu]]）弑父后，母亲也因悲伤而死，巴谢那地王便要收回这个村，阿阇世王则说那是他母亲的产业，舅甥二人因此交战。{{para|id=102-499|title=manorathapūraṇī 499|style=reference}}[[therīgāthāaṭṭhakathā]]说，长老尼须摩那（[[sumanā@公主]]）生为大拘萨罗王的姊妹，听了佛陀为巴谢那地王所说的“四种不可轻视的年少者”之法而生信，后来在祖母去世后随国王到精舍布施，证不来果而出家。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
 
 ## 生平
 
@@ -234,7 +234,7 @@ content_type: markdown-e2
 
 - [[apadānaaṭṭhakathā]]《须曼伽罗长老譬喻释》说，须曼伽罗（Sumaṅgala）见到巴谢那地王对佛陀与僧团的大布施，心生出家之念。{{para|id=107-2312|title=apadāna-aṭṭhakathā 2312|style=reference}}
 - [[apadānaaṭṭhakathā]]《童子迦叶长老譬喻释》说国王抚养了童子迦叶。{{para|id=107-3451|title=apadāna-aṭṭhakathā 3451|style=reference}}
-- [[theragāthāaṭṭhakathā]]说，勇长老（[[vīra]]）生于巴谢那地王的大臣之家{{para|id=128-509|title=theragāthā-aṭṭhakathā 509|style=reference}}；渔夫之子耶输阇（Yasoja）等人在暂具河捕到一条金色大鱼，献给国王，国王带去请问佛陀，佛陀因此说《迦毗罗经》{{para|id=128-4944|title=theragāthā-aṭṭhakathā 4944|style=reference}}；童子迦叶由国王抚养。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
+- [[theragāthāaṭṭhakathā]]说，勇长老（[[vīra@长老]]）生于巴谢那地王的大臣之家{{para|id=128-509|title=theragāthā-aṭṭhakathā 509|style=reference}}；渔夫之子耶输阇（Yasoja）等人在暂具河捕到一条金色大鱼，献给国王，国王带去请问佛陀，佛陀因此说《迦毗罗经》{{para|id=128-4944|title=theragāthā-aṭṭhakathā 4944|style=reference}}；童子迦叶由国王抚养。{{para|id=128-4385|title=theragāthā-aṭṭhakathā 4385|style=reference}}
 - 《长老尼偈》的注释说，须摩那长老尼听了佛陀为巴谢那地王说的法而生信。{{para|id=106-251|title=therīgāthā-aṭṭhakathā 251|style=reference}}
 
 {{ref}}

@@ -1,7 +1,7 @@
 ---
 word: migāramātā
 meaning: 弥伽罗之母
-summary: 弥伽罗之母（migāramātā）是佛世沙瓦提女护法[[visākhā]]的称号，经律中常称“维沙卡·弥伽罗之母”（visākhā migāramātā）。义注说，她生于跋提城财官[[dhanañcaya]]之家，初见佛陀即证入流果，后嫁到沙瓦提财官[[migāra]]之子[[puṇṇavaḍḍhana]]家；弥嘎勒财官听佛说法证入流果后，认她为“母亲”，她因此得名。她舍出大蔓饰，在[[pubbārāma]]建[[migāramātupāsāda]]；佛陀立她为女护法中布施第一。律藏记载她请求八种恩许、供养各种用具、两次劝告伍达夷尊者等事，经中有佛陀为她说伍波萨他等的多部经。
+summary: 弥伽罗之母（migāramātā）是佛世沙瓦提女护法[[visākhā]]的称号，经律中常称“维沙卡·弥伽罗之母”（visākhā migāramātā）。义注说，她生于跋提城财官[[dhanañcaya]]之家，初见佛陀即证入流果，后嫁到沙瓦提财官[[migāra@财官]]之子[[puṇṇavaḍḍhana]]家；弥嘎勒财官听佛说法证入流果后，认她为“母亲”，她因此得名。她舍出大蔓饰，在[[pubbārāma]]建[[migāramātupāsāda]]；佛陀立她为女护法中布施第一。律藏记载她请求八种恩许、供养各种用具、两次劝告伍达夷尊者等事，经中有佛陀为她说伍波萨他等的多部经。
 quality: draft
 content_type: markdown-e2
 ---
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ### 出生与证果
 
-《显扬心髓》说，她在本佛时代生于跋提城（Bhaddiya）[[meṇḍaka]]之子[[dhanañcaya]]财官家，母亲是苏摩那天女（Sumanadevī），出生时取名维沙卡；佛陀来到跋提城时，她与五百少女一同出迎，初次见佛就证入流果。之后嫁到沙瓦提，入弥嘎勒财官之子满增（[[puṇṇavaḍḍhana]]）家，弥嘎勒财官把她置于母亲的地位。{{para|id=133-687|title=sāratthappakāsinī 687|style=reference}}《长部复注》（Līnatthappakāsanā）说她证入流果是因为过去曾作功德{{para|id=187-175|title=līnatthappakāsanā 175|style=reference}}，《相应部有偈品复注》（Līnatthappakāsanā）也说弥嘎勒是因看到她的帮助与可敬而认她为母。{{para|id=195-826|title=līnatthappakāsanā 826|style=reference}}
+《显扬心髓》说，她在本佛时代生于跋提城（Bhaddiya）[[meṇḍaka@居士]]之子[[dhanañcaya]]财官家，母亲是苏摩那天女（Sumanadevī），出生时取名维沙卡；佛陀来到跋提城时，她与五百少女一同出迎，初次见佛就证入流果。之后嫁到沙瓦提，入弥嘎勒财官之子满增（[[puṇṇavaḍḍhana]]）家，弥嘎勒财官把她置于母亲的地位。{{para|id=133-687|title=sāratthappakāsinī 687|style=reference}}《长部复注》（Līnatthappakāsanā）说她证入流果是因为过去曾作功德{{para|id=187-175|title=līnatthappakāsanā 175|style=reference}}，《相应部有偈品复注》（Līnatthappakāsanā）也说弥嘎勒是因看到她的帮助与可敬而认她为母。{{para|id=195-826|title=līnatthappakāsanā 826|style=reference}}
 
 ### 公公的皈信
 
@@ -104,7 +104,7 @@ content_type: markdown-e2
 - [[visākhā]]
 - [[migāramātupāsāda]]
 - [[pubbārāma]]
-- [[migāra]]
+- [[migāra@财官]]
 - [[puṇṇavaḍḍhana]]
 - [[sāvatthi]]
 - [[anāthapiṇḍika]]

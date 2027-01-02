@@ -211,7 +211,7 @@ content_type: markdown-e2
 - [[rājagaha]]
 - [[bimbisāra]]
 - [[ajātasattu]]
-- [[aṅga]]
+- [[aṅga@国名]]
 - [[vajjī]]
 - [[uruvelā]]
 - [[gijjhakūṭa]]

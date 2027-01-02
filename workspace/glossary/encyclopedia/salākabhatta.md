@@ -99,7 +99,7 @@ salākabhatta 由 salākā（筹）与 bhatta（饭食）组成。注释书的�
 - [[bhattuddesaka]]
 - [[pakkhikabhatta]]
 - [[uposathikabhatta]]
-- [[pāṭipadika]]
+- [[pāṭipadika@律学]]
 - [[gaṇabhojana]]
 - [[piṇḍapātika]]
 

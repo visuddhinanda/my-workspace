@@ -1,7 +1,7 @@
 ---
 word: khaṇḍahāla
 meaning: 骞陀诃罗
-summary: 骞陀诃罗（khaṇḍahāla）是《月王子本生》（[[candakumārajātaka]]）中的婆罗门国师，在花城（[[pupphavatī]]）辅佐独王（[[ekarāja]]）。他断案受贿，被[[candakumāra]]纠正后怀恨在心，借国王求生天之道，教国王以王子、王后、长者及象马等“一切四数”杀祭，企图借此除掉月王子；最终在祭场上被众人以土块击毙。本生结语说，那时的骞陀诃罗就是[[devadatta]]。《弥兰陀问经》把这一世列为天赐胜过菩萨的例子之一。
+summary: 骞陀诃罗（khaṇḍahāla）是《月王子本生》（[[candakumārajātaka]]）中的婆罗门国师，在花城（[[pupphavatī@专名]]）辅佐独王（[[ekarāja@月王子之父]]）。他断案受贿，被[[candakumāra]]纠正后怀恨在心，借国王求生天之道，教国王以王子、王后、长者及象马等“一切四数”杀祭，企图借此除掉月王子；最终在祭场上被众人以土块击毙。本生结语说，那时的骞陀诃罗就是[[devadatta]]。《弥兰陀问经》把这一世列为天赐胜过菩萨的例子之一。
 quality: draft
 content_type: markdown-e2
 ---
@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 断案受贿
 
-过去，波罗奈名为[[pupphavatī]]，[[ekarāja]]在位，其子[[candakumāra]]任副王。骞陀诃罗任国师，国王认为他是贤者，让他主持审判；他却收受贿赂，把物主判为非物主、把非物主判为物主。一个败诉的人向月王子哭诉：“*Sāmi , khaṇḍahālo vinicchaye vilopaṃ khādati*”（主人，骞陀诃罗在审判中贪赃枉法）。月王子重新审理，判归原主，国王便把审判之职交给了月王子。{{para|id=117-850|title=jātaka-aṭṭhakathā 850|style=reference}}《所行藏义注》的叙述相同。{{para|id=109-414|title=cariyāpiṭaka-aṭṭhakathā 414|style=reference}}{{para|id=109-415|title=cariyāpiṭaka-aṭṭhakathā 415|style=reference}}
+过去，波罗奈名为[[pupphavatī@专名]]，[[ekarāja@月王子之父]]在位，其子[[candakumāra]]任副王。骞陀诃罗任国师，国王认为他是贤者，让他主持审判；他却收受贿赂，把物主判为非物主、把非物主判为物主。一个败诉的人向月王子哭诉：“*Sāmi , khaṇḍahālo vinicchaye vilopaṃ khādati*”（主人，骞陀诃罗在审判中贪赃枉法）。月王子重新审理，判归原主，国王便把审判之职交给了月王子。{{para|id=117-850|title=jātaka-aṭṭhakathā 850|style=reference}}《所行藏义注》的叙述相同。{{para|id=109-414|title=cariyāpiṭaka-aṭṭhakathā 414|style=reference}}{{para|id=109-415|title=cariyāpiṭaka-aṭṭhakathā 415|style=reference}}
 
 ### 献“一切四数”之祭
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 死于祭场
 
-祭场诸事完毕，王子被按着低头坐下，骞陀诃罗捧来金盘、手持刀剑，要砍月王子的头；月王子之妃[[candā]]合掌在大众中行走，作真实语。{{para|id=117-1413|title=jātaka-aṭṭhakathā 1413|style=reference}}偈云：“*Yena saccena khaṇḍahālo , pāpakammaṃ karoti dummedho*”（以此真实——愚昧的骞陀诃罗在作恶业）。{{para|id=147-7428|title=jātakapāḷi 7428|style=reference}}{{para|id=117-1418|title=jātaka-aṭṭhakathā 1418|style=reference}}于是[[sakka]]现身，骞陀诃罗与国王见此未曾有之事，众人解开一切被缚者，“*Sabbe ekekaleḍḍukamadaṃsu , esa vadho khaṇḍahālassa*”（众人每人掷了一块土块，这就是骞陀诃罗之死）。{{para|id=147-7446|title=jātakapāḷi 7446|style=reference}}{{para|id=117-1438|title=jātaka-aṭṭhakathā 1438|style=reference}}{{para|id=147-7450|title=jātakapāḷi 7450|style=reference}}{{para|id=117-1442|title=jātaka-aṭṭhakathā 1442|style=reference}}义注说，在场的人齐声喧哗，各给骞陀诃罗一记土块，当场将他打死。{{para|id=117-1443|title=jātaka-aṭṭhakathā 1443|style=reference}}《所行藏义注》也记载众人以土块打死骞陀诃罗，又要杀国王，被菩萨抱住父亲阻止，国王被贬为旃陀罗。{{para|id=109-416|title=cariyāpiṭaka-aṭṭhakathā 416|style=reference}}{{para|id=109-420|title=cariyāpiṭaka-aṭṭhakathā 420|style=reference}}
+祭场诸事完毕，王子被按着低头坐下，骞陀诃罗捧来金盘、手持刀剑，要砍月王子的头；月王子之妃[[candā@王子妃]]合掌在大众中行走，作真实语。{{para|id=117-1413|title=jātaka-aṭṭhakathā 1413|style=reference}}偈云：“*Yena saccena khaṇḍahālo , pāpakammaṃ karoti dummedho*”（以此真实——愚昧的骞陀诃罗在作恶业）。{{para|id=147-7428|title=jātakapāḷi 7428|style=reference}}{{para|id=117-1418|title=jātaka-aṭṭhakathā 1418|style=reference}}于是[[sakka]]现身，骞陀诃罗与国王见此未曾有之事，众人解开一切被缚者，“*Sabbe ekekaleḍḍukamadaṃsu , esa vadho khaṇḍahālassa*”（众人每人掷了一块土块，这就是骞陀诃罗之死）。{{para|id=147-7446|title=jātakapāḷi 7446|style=reference}}{{para|id=117-1438|title=jātaka-aṭṭhakathā 1438|style=reference}}{{para|id=147-7450|title=jātakapāḷi 7450|style=reference}}{{para|id=117-1442|title=jātaka-aṭṭhakathā 1442|style=reference}}义注说，在场的人齐声喧哗，各给骞陀诃罗一记土块，当场将他打死。{{para|id=117-1443|title=jātaka-aṭṭhakathā 1443|style=reference}}《所行藏义注》也记载众人以土块打死骞陀诃罗，又要杀国王，被菩萨抱住父亲阻止，国王被贬为旃陀罗。{{para|id=109-416|title=cariyāpiṭaka-aṭṭhakathā 416|style=reference}}{{para|id=109-420|title=cariyāpiṭaka-aṭṭhakathā 420|style=reference}}
 
 ### 本生的结语
 
@@ -87,8 +87,8 @@ content_type: markdown-e2
 - [[devadatta]]
 - [[candakumāra]]
 - [[candakumārajātaka]]
-- [[ekarāja]]
-- [[pupphavatī]]
+- [[ekarāja@月王子之父]]
+- [[pupphavatī@专名]]
 
 # 分类标签
 

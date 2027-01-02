@@ -1,0 +1,14 @@
+dukkha	谛	tag		语料样本 谛11/受1：主义项去 tag
+pada	语法	tag		样本 语法15/经0：主义项去 tag
+dutiyā	语法	tag		语法~45/伴侣~6：主义项去 tag
+dīgha	语法	tag		术语用法几乎全是语法长音：主义项去 tag
+garuka	律学	tag		律学11/论1：主义项去 tag
+obhāsa	禅修	tag		禅修7/邪命1：主义项去 tag
+rūpī	律	cat	DEL	律义实为同形异词 rūpiya（金钱），移到 rūpiya 词头
+rūpī	论	tag		只剩一个术语义项
+rūpī	*	cat	1	只剩有色一义
+rūpiya	*	addrow	1|||金银钱|律中指金银、钱币（rūpiyaṃ nāma satthuvaṇṇo kahāpaṇo）	语料 253 次、黑体 35；原误挂在 rūpī 下
+dhammā	法义	redir	dhamma@论	dhammā 作诸法时只是 dhamma 的复数（同 devā 先例），改为带 tag 重定向
+dhammā	法义	zh	
+dhammā	法义	ex	dhamma 的复数，见 dhamma@论
+dhammā	法义	cat	

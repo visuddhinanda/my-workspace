@@ -49,7 +49,7 @@ content_type: markdown-e2
 - [[ārammaṇapaccaya]]
 - [[ārammaṇūpanissaya]]
 - [[adhipati]]
-- [[paccavekkhaṇa]]
+- [[paccavekkhaṇā]]
 
 # 分类标签
 

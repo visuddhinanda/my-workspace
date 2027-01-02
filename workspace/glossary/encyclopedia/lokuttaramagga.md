@@ -90,7 +90,7 @@ content_type: markdown-e2
 
 ### 证得者
 
-《人施设论》（[[puggalapaññatti]]）以是否证得出世间道区分人：“*Idhekacco puggalo lābhī hoti rūpasahagatānaṃ vā arūpasahagatānaṃ vā samāpattīnaṃ , na lābhī lokuttaramaggassa vā phalassa vā*”（在此，某人得色界或无色界的等至，但未得出世间道或果），这样的人得内心的止，未得增上慧法观。{{para|id=76-471|title=puggalapaññattipāḷi 471|style=reference}}另三种人依次是：得出世间道或果而未得等至的{{para|id=76-472|title=puggalapaññattipāḷi 472|style=reference}}、两者都得的{{para|id=76-473|title=puggalapaññattipāḷi 473|style=reference}}、两者都未得的。{{para|id=76-474|title=puggalapaññattipāḷi 474|style=reference}}
+《人施设论》（[[puggalapaññatti@书名]]）以是否证得出世间道区分人：“*Idhekacco puggalo lābhī hoti rūpasahagatānaṃ vā arūpasahagatānaṃ vā samāpattīnaṃ , na lābhī lokuttaramaggassa vā phalassa vā*”（在此，某人得色界或无色界的等至，但未得出世间道或果），这样的人得内心的止，未得增上慧法观。{{para|id=76-471|title=puggalapaññattipāḷi 471|style=reference}}另三种人依次是：得出世间道或果而未得等至的{{para|id=76-472|title=puggalapaññattipāḷi 472|style=reference}}、两者都得的{{para|id=76-473|title=puggalapaññattipāḷi 473|style=reference}}、两者都未得的。{{para|id=76-474|title=puggalapaññattipāḷi 474|style=reference}}
 
 《入阿毗达摩论新复注》说破戒者“*Natthi jhānan ti lokiyajjhānampi tāva natthi . Kuto maggoti lokuttaramaggo kuto*”（“没有禅那”，连世间禅那都没有，哪里会有道——出世间道呢）。{{para|id=179-2099|title=abhidhammāvatāra-abhinavaṭīkā 2099|style=reference}}《经集义注》解释“坏道者”：外表行持如头陀者而实为恶行的人，“*attano lokuttaramaggassa , paresaṃ sugatimaggassa ca dūsanato ‘‘ maggadūsī ’’ ti veditabbo*”（因为败坏了自己的出世间道与他人的善趣之道，应知为“坏道者”）。{{para|id=125-591|title=suttanipāta-aṭṭhakathā 591|style=reference}}
 

@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-修行者（yogāvacara）指致力于修习止（[[samatha]]）与观（[[vipassanā]]）的人。这个词主要见于注释书、复注、《清净道论》和《弥兰陀问经》，常与 yogī（瑜伽士）连用。
+修行者（yogāvacara）指致力于修习止（[[samatha@经论]]）与观（[[vipassanā]]）的人。这个词主要见于注释书、复注、《清净道论》和《弥兰陀问经》，常与 yogī（瑜伽士）连用。
 
 {{toc}}
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[samatha]]
+- [[samatha@经论]]
 - [[vipassanā]]
 - [[kammaṭṭhāna]]
 - [[upakkilesa]]

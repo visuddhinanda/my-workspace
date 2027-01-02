@@ -30,7 +30,7 @@ content_type: markdown-e2
 
 ### 登上菩提场
 
-[[papañcasūdanī]]叙述菩萨成道当天：“*Mahāsatto vanasaṇḍe divāvihāraṃ katvā sāyanhasamaye sottiyena dinnā aṭṭha tiṇamuṭṭhiyo gahetvā bodhimaṇḍaṃ āruyha dakkhiṇadisābhāge aṭṭhāsi*”（大士在林中度过白天，傍晚拿着[[sotthiya]]所施的八把草，登上菩提场，站在南方）；南方、西方、北方都像莲叶上的水滴一样动摇，只有东方安住不动，大士于是认定“这是一切佛破除烦恼之处”，铺草结跏趺坐，发四支精进而坐。{{para|id=130-2132|title=papañcasūdanī 2132|style=reference}}[[sādhuvilāsinī]]记载相同的叙述，并讨论“由南北方进入”的方位问题。{{para|id=188-718|title=sādhuvilāsinī 718|style=reference}}[[manorathapūraṇī]]说，此时大地以六种方式震动：菩萨登上菩提场南方时，南方像要下沉到[[avīci]]，北方像要升到[[bhavagga]]，其余各方亦然。{{para|id=100-932|title=manorathapūraṇī 932|style=reference}}
+[[papañcasūdanī]]叙述菩萨成道当天：“*Mahāsatto vanasaṇḍe divāvihāraṃ katvā sāyanhasamaye sottiyena dinnā aṭṭha tiṇamuṭṭhiyo gahetvā bodhimaṇḍaṃ āruyha dakkhiṇadisābhāge aṭṭhāsi*”（大士在林中度过白天，傍晚拿着[[sotthiya@割草人]]所施的八把草，登上菩提场，站在南方）；南方、西方、北方都像莲叶上的水滴一样动摇，只有东方安住不动，大士于是认定“这是一切佛破除烦恼之处”，铺草结跏趺坐，发四支精进而坐。{{para|id=130-2132|title=papañcasūdanī 2132|style=reference}}[[sādhuvilāsinī]]记载相同的叙述，并讨论“由南北方进入”的方位问题。{{para|id=188-718|title=sādhuvilāsinī 718|style=reference}}[[manorathapūraṇī]]说，此时大地以六种方式震动：菩萨登上菩提场南方时，南方像要下沉到[[avīci]]，北方像要升到[[bhavagga]]，其余各方亦然。{{para|id=100-932|title=manorathapūraṇī 932|style=reference}}
 
 [[theragāthāaṭṭhakathā]]说菩萨登上菩提场，立誓“*na tāvimaṃ pallaṅkaṃ bhindissāmi , yāva na me anupādāya āsavehi cittaṃ vimuccissatī*”（只要我的心尚未无取而从诸漏解脱，我就不解开这结跏趺坐），坐在不败座上。{{para|id=128-64|title=theragāthā-aṭṭhakathā 64|style=reference}}[[dhammapadaaṭṭhakathā]]所说相同。{{para|id=122-339|title=dhammapada-aṭṭhakathā 339|style=reference}}[[manorathapūraṇī]]叙述菩萨受[[sujātā]]的乳糜后，在[[nerañjarā]]河岸进食，然后登上菩提场。{{para|id=99-1229|title=manorathapūraṇī 1229|style=reference}}
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 成道后的七个七日
 
-成道后，佛陀在菩提场附近度过七个七日。[[manorathapūraṇī]]说：“*Eteneva upāyena sattasattāhaṃ bodhimaṇḍe viharitvā rājāyatanamūle madhupiṇḍikabhojanaṃ paribhuñjitvā puna ajapālanigrodhamūlaṃ āgantvā*”（以此方式在菩提场住了七个七日，在王处树下吃了蜜丸食，再回到[[ajapāla]]榕树下），在那里应大梵天之请决定说法。{{para|id=99-576|title=manorathapūraṇī 576|style=reference}}{{para|id=100-1196|title=manorathapūraṇī 1196|style=reference}}{{para|id=99-675|title=manorathapūraṇī 675|style=reference}}[[apadānaaṭṭhakathā]]所说相同。{{para|id=107-1893|title=apadāna-aṭṭhakathā 1893|style=reference}}[[līnatthappakāsanā]]说《蛇譬喻经》义注中的“在大菩提场”一语，“*bodhimaṇḍa ggahaṇena sattasattāhamāha*”（以“菩提场”一语指七个七日）。{{para|id=192-1610|title=līnatthappakāsanā 1610|style=reference}}[[dhammapadaaṭṭhakathā]]说《法句》“其胜无能败”一偈，是佛陀住在菩提场时因魔女而说的。{{para|id=122-2742|title=dhammapada-aṭṭhakathā 2742|style=reference}}
+成道后，佛陀在菩提场附近度过七个七日。[[manorathapūraṇī]]说：“*Eteneva upāyena sattasattāhaṃ bodhimaṇḍe viharitvā rājāyatanamūle madhupiṇḍikabhojanaṃ paribhuñjitvā puna ajapālanigrodhamūlaṃ āgantvā*”（以此方式在菩提场住了七个七日，在王处树下吃了蜜丸食，再回到[[ajapāla@树名]]榕树下），在那里应大梵天之请决定说法。{{para|id=99-576|title=manorathapūraṇī 576|style=reference}}{{para|id=100-1196|title=manorathapūraṇī 1196|style=reference}}{{para|id=99-675|title=manorathapūraṇī 675|style=reference}}[[apadānaaṭṭhakathā]]所说相同。{{para|id=107-1893|title=apadāna-aṭṭhakathā 1893|style=reference}}[[līnatthappakāsanā]]说《蛇譬喻经》义注中的“在大菩提场”一语，“*bodhimaṇḍa ggahaṇena sattasattāhamāha*”（以“菩提场”一语指七个七日）。{{para|id=192-1610|title=līnatthappakāsanā 1610|style=reference}}[[dhammapadaaṭṭhakathā]]说《法句》“其胜无能败”一偈，是佛陀住在菩提场时因魔女而说的。{{para|id=122-2742|title=dhammapada-aṭṭhakathā 2742|style=reference}}
 
 ### 前往仙人落处
 
@@ -124,7 +124,7 @@ content_type: markdown-e2
 - [[nerañjarā]]
 - [[ajapāla@树名]]
 - [[isipatana]]
-- [[māra@魔]]
+- [[māra]]
 
 # 分类标签
 

@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 《相应部复注》在《绳系经（Gaddulabaddhasutta）》的注释中说明譬喻：“*Sunakho viya vaṭṭanissito bālo asavasabhāvato . Gaddulo viya diṭṭhi bandho*”（依止轮回的愚人如狗，因为不能自主；见如绳索、束缚），而“*Puthujjanassa sakkāyānuparivattanan*”（凡夫随有身打转）是〔经文的主旨〕。{{para|id=197-327|title=līnatthappakāsanā 327|style=reference}}
 
-《长老尼偈》中，[[sīsūpacālā]]长老尼对魔说诸天“*Avītivattā sakkāyaṃ , jātimaraṇasārino*”（未越过有身，随生死而流转）。{{para|id=163-754|title=therīgāthāpāḷi 754|style=reference}}义注解释：“*Sakkāyasmin ti khandhapañcake*”（“于有身”即于五蕴中）。{{para|id=106-2754|title=therīgāthā-aṭṭhakathā 2754|style=reference}}[[subhā]]长老尼说：“*Sakkāyasmiṃ bhayaṃ disvā , nekkhammameva pīhaye*”（见有身中的怖畏，唯求出离）。{{para|id=163-1215|title=therīgāthāpāḷi 1215|style=reference}}义注解释：“*Sakkāyasmiṃ upādānakkhandhapañcake , bhayaṃ sappaṭibhayabhāvaṃ ñāṇacakkhunā disvā*”（以智眼见于有身即五取蕴中的怖畏、可怖性）。{{para|id=106-3780|title=therīgāthā-aṭṭhakathā 3780|style=reference}}
+《长老尼偈》中，[[sīsūpacālā]]长老尼对魔说诸天“*Avītivattā sakkāyaṃ , jātimaraṇasārino*”（未越过有身，随生死而流转）。{{para|id=163-754|title=therīgāthāpāḷi 754|style=reference}}义注解释：“*Sakkāyasmin ti khandhapañcake*”（“于有身”即于五蕴中）。{{para|id=106-2754|title=therīgāthā-aṭṭhakathā 2754|style=reference}}[[subhā@人名]]长老尼说：“*Sakkāyasmiṃ bhayaṃ disvā , nekkhammameva pīhaye*”（见有身中的怖畏，唯求出离）。{{para|id=163-1215|title=therīgāthāpāḷi 1215|style=reference}}义注解释：“*Sakkāyasmiṃ upādānakkhandhapañcake , bhayaṃ sappaṭibhayabhāvaṃ ñāṇacakkhunā disvā*”（以智眼见于有身即五取蕴中的怖畏、可怖性）。{{para|id=106-3780|title=therīgāthā-aṭṭhakathā 3780|style=reference}}
 
 ## 有身与有身见
 

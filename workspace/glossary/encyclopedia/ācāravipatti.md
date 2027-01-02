@@ -1,7 +1,7 @@
 ---
 word: ācāravipatti
 meaning: 行失坏
-summary: 行失坏（ācāravipatti）是律藏所说四种[[vipatti]]之一，与[[sīlavipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]并列。律注说七罪聚中前两聚（[[pārājika]]、[[saṅghādisesa]]）是[[sīlavipatti]]，其余五聚是[[ācāravipatti]]；律抉择复注说是从[[thullaccaya]]到[[dubbhāsita]]这五种可以忏悔出罪的[[āpatti]]。《度疑》说两部[[pātimokkha]]中，除[[pārājika]]与[[saṅghādisesa]]外的[[āpatti]]都是[[ācāravipatti]]，并逐条注明各[[sikkhāpada]]属[[ācāravipatti]]。律藏中，行失坏是[[codanā]]、[[pātimokkhaṭṭhapana]]、遮[[pavāraṇā]]、[[anuvādādhikaraṇa]]所依的四（或三）种[[vipatti]]之一：[[anuvijjaka]]要问[[codaka@律]]是以哪种[[vipatti]]举罪；以无根据的[[ācāravipatti]]诽谤[[bhikkhu]]，犯[[dukkaṭa]]；覆藏他人的[[ācāravipatti]]，也犯[[dukkaṭa]]。经部注释以戒、见、行失坏为三种杂染。
+summary: 行失坏（ācāravipatti）是律藏所说四种[[vipatti]]之一，与[[sīlavipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]并列。律注说七罪聚中前两聚（[[pārājika]]、[[saṅghādisesa]]）是[[sīlavipatti]]，其余五聚是[[ācāravipatti]]；律抉择复注说是从[[thullaccaya]]到[[dubbhāsita]]这五种可以忏悔出罪的[[āpatti]]。《度疑》说两部[[pātimokkha]]中，除[[pārājika]]与[[saṅghādisesa]]外的[[āpatti]]都是[[ācāravipatti]]，并逐条注明各[[sikkhāpada]]属[[ācāravipatti]]。律藏中，行失坏是[[codanā]]、[[pātimokkhaṭṭhapana]]、遮[[pavāraṇā]]、[[anuvādādhikaraṇa]]所依的四（或三）种[[vipatti]]之一：[[anuvijjaka]]要问[[codaka]]是以哪种[[vipatti]]举罪；以无根据的[[ācāravipatti]]诽谤[[bhikkhu]]，犯[[dukkaṭa]]；覆藏他人的[[ācāravipatti]]，也犯[[dukkaṭa]]。经部注释以戒、见、行失坏为三种杂染。
 quality: draft
 content_type: markdown-e2
 ---
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ### 举罪与审问
 
-律藏《附随》规定，[[anuvijjaka]]应先问[[codaka@律]]：“*yaṃ kho tvaṃ , āvuso , imaṃ bhikkhuṃ codesi , kimhi naṃ codesi , sīlavipattiyā vā codesi , ācāravipattiyā vā codesi , diṭṭhivipattiyā vā codesī*”（贤友，你举此[[bhikkhu]]的罪，是以什么举他？以[[sīlavipatti]]、以[[ācāravipatti]]，还是以[[diṭṭhivipatti]]？），并进一步问他是否知道什么是[[sīlavipatti]]、[[ācāravipatti]]、[[diṭṭhivipatti]]。{{para|id=217-2555|title=vinayapitaka 2555|style=reference}}《律摄》引此段。{{para|id=208-1003|title=vinayasaṅgaha-aṭṭhakathā 1003|style=reference}}《附随·四法》列“四种[[codanā]]”：“*sīlavipattiyā codeti , ācāravipattiyā codeti , diṭṭhivipattiyā codeti , ājīvavipattiyā codeti*”（以[[sīlavipatti]]举罪、以[[ācāravipatti]]举罪、以[[diṭṭhivipatti]]举罪、以[[ājīvavipatti]]举罪）。{{para|id=217-2011|title=vinayapitaka 2011|style=reference}}
+律藏《附随》规定，[[anuvijjaka]]应先问[[codaka]]：“*yaṃ kho tvaṃ , āvuso , imaṃ bhikkhuṃ codesi , kimhi naṃ codesi , sīlavipattiyā vā codesi , ācāravipattiyā vā codesi , diṭṭhivipattiyā vā codesī*”（贤友，你举此[[bhikkhu]]的罪，是以什么举他？以[[sīlavipatti]]、以[[ācāravipatti]]，还是以[[diṭṭhivipatti]]？），并进一步问他是否知道什么是[[sīlavipatti]]、[[ācāravipatti]]、[[diṭṭhivipatti]]。{{para|id=217-2555|title=vinayapitaka 2555|style=reference}}《律摄》引此段。{{para|id=208-1003|title=vinayasaṅgaha-aṭṭhakathā 1003|style=reference}}《附随·四法》列“四种[[codanā]]”：“*sīlavipattiyā codeti , ācāravipattiyā codeti , diṭṭhivipattiyā codeti , ājīvavipattiyā codeti*”（以[[sīlavipatti]]举罪、以[[ācāravipatti]]举罪、以[[diṭṭhivipatti]]举罪、以[[ājīvavipatti]]举罪）。{{para|id=217-2011|title=vinayapitaka 2011|style=reference}}
 
 《一切善见律注》解释：“*Ācāravipattiyā codento pañcahāpattikkhandhehi codeti*”（以[[ācāravipatti]]举罪者，以五个罪聚举罪）。{{para|id=142-309|title=samantapāsādikā 309|style=reference}}《金刚觉》指出，审问时没有问到[[ājīvavipatti]]，因为它包含在[[ācāravipatti]]的五罪聚中：“*Pañcāpattikkhandhavasena ācāravipatti pucchitā*”（依五罪聚问[[ācāravipatti]]）。{{para|id=209-2579|title=vajirabuddhi-ṭīkā 2579|style=reference}}
 

@@ -1,12 +1,12 @@
 ---
 word: sammohavinodanī
 meaning: 迷惑冰消
-summary: 迷惑冰消（sammohavinodanī）是论藏《[[vibhaṅga]]》（分别论）的义注，卷末说它因能驱除迷惑而得名。卷末题记说它是觉音长老所作，应与作者同名的比库觉音之请而写，取古义注的精要而成。全书依《分别论》各分别逐一注释，各分别注末题“迷惑冰消·分别论义注之……”。它有《根本复注》与《随复注》两层复注；《清净道论大复注》、诸部复注、《断痴论》、《声论》等常引用它的释义，或把详细的抉择指向它。
+summary: 迷惑冰消（sammohavinodanī）是论藏《[[vibhaṅga@分别论]]》（分别论）的义注，卷末说它因能驱除迷惑而得名。卷末题记说它是觉音长老所作，应与作者同名的比库觉音之请而写，取古义注的精要而成。全书依《分别论》各分别逐一注释，各分别注末题“迷惑冰消·分别论义注之……”。它有《根本复注》与《随复注》两层复注；《清净道论大复注》、诸部复注、《断痴论》、《声论》等常引用它的释义，或把详细的抉择指向它。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-迷惑冰消（sammohavinodanī）是论藏《分别论》（[[vibhaṅga]]）的义注。全书卷首题作“*Sammohavinodanī nāma*”（名为迷惑冰消）{{para|id=97-3|title=vibhaṅga-aṭṭhakathā 3|style=reference}}，卷末作：“*Sammohavinodanī nāma vibhaṅga-aṭṭhakathā niṭṭhitā*”（名为迷惑冰消的分别论义注完）。{{para|id=97-2346|title=vibhaṅga-aṭṭhakathā 2346|style=reference}}
+迷惑冰消（sammohavinodanī）是论藏《分别论》（[[vibhaṅga@分别论]]）的义注。全书卷首题作“*Sammohavinodanī nāma*”（名为迷惑冰消）{{para|id=97-3|title=vibhaṅga-aṭṭhakathā 3|style=reference}}，卷末作：“*Sammohavinodanī nāma vibhaṅga-aṭṭhakathā niṭṭhitā*”（名为迷惑冰消的分别论义注完）。{{para|id=97-2346|title=vibhaṅga-aṭṭhakathā 2346|style=reference}}
 
 {{toc}}
 
@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[vibhaṅga]]
+- [[vibhaṅga@分别论]]
 - [[atthasālinī]]
 - [[visuddhimagga]]
 - [[mohavicchedanī]]

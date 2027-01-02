@@ -1,7 +1,7 @@
 ---
 word: uposathāgāra
 meaning: 伍波萨他堂
-summary: 伍波萨他堂（uposathāgāra）是僧团为举行[[uposatha]]而以[[ñattidutiyakamma]]选定的建筑。律藏《大品·伍波萨他犍度》规定：不得无约定地在各自房舍诵[[pātimokkha]]，应选定一座[[vihāra@律学]]、[[aḍḍhayoga]]、[[pāsāda]]、[[hammiya]]或[[guhā]]作伍波萨他堂；一处住处不得选定两座；伍波萨他前要清扫、敷座、点灯，由上座指派新比库去做。义注在多条学处的解释中把它与食堂、火堂并列为僧团的公共建筑，并记载多位长老、长老尼在伍波萨他堂中修行证果的事迹。
+summary: 伍波萨他堂（uposathāgāra）是僧团为举行[[uposatha]]而以[[ñattidutiyakamma]]选定的建筑。律藏《大品·伍波萨他犍度》规定：不得无约定地在各自房舍诵[[pātimokkha]]，应选定一座[[vihāra]]、[[aḍḍhayoga]]、[[pāsāda]]、[[hammiya]]或[[guhā]]作伍波萨他堂；一处住处不得选定两座；伍波萨他前要清扫、敷座、点灯，由上座指派新比库去做。义注在多条学处的解释中把它与食堂、火堂并列为僧团的公共建筑，并记载多位长老、长老尼在伍波萨他堂中修行证果的事迹。
 quality: draft
 content_type: markdown-e2
 ---
@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 ### 禅修
 
-《清净道论（Visuddhimagga）》说，露地住者（[[abbhokāsika]]）“*dhammassavanāya vā uposathatthāya vā uposathāgāraṃ pavisituṃ vaṭṭati*”（为听法或为伍波萨他可以进入伍波萨他堂）。{{para|id=64-572|title=visuddhimagga 572|style=reference}}讲火遍时说，质多古达（[[cittagutta]]）长老“*dhammassavanadivase uposathāgāraṃ paviṭṭhassa dīpasikhaṃ olokentasseva nimittaṃ uppajji*”（在听法日进入伍波萨他堂，看着灯焰就生起了相）。{{para|id=64-1055|title=visuddhimagga 1055|style=reference}}讲僧随念时说，修此随念者的身体“*sannipatitasaṅghamiva uposathāgāraṃ pūjārahaṃ hoti*”（如僧众集会的伍波萨他堂一样值得供养）。{{para|id=64-1351|title=visuddhimagga 1351|style=reference}}
+《清净道论（Visuddhimagga）》说，露地住者（[[abbhokāsika]]）“*dhammassavanāya vā uposathatthāya vā uposathāgāraṃ pavisituṃ vaṭṭati*”（为听法或为伍波萨他可以进入伍波萨他堂）。{{para|id=64-572|title=visuddhimagga 572|style=reference}}讲火遍时说，质多古达（[[cittagutta@遍处长老]]）长老“*dhammassavanadivase uposathāgāraṃ paviṭṭhassa dīpasikhaṃ olokentasseva nimittaṃ uppajji*”（在听法日进入伍波萨他堂，看着灯焰就生起了相）。{{para|id=64-1055|title=visuddhimagga 1055|style=reference}}讲僧随念时说，修此随念者的身体“*sannipatitasaṅghamiva uposathāgāraṃ pūjārahaṃ hoti*”（如僧众集会的伍波萨他堂一样值得供养）。{{para|id=64-1351|title=visuddhimagga 1351|style=reference}}
 
 ### 长老尼
 
@@ -88,7 +88,7 @@ content_type: markdown-e2
 
 《显扬心髓（Sāratthappakāsinī）》记载一位年轻比库在村中建寺，长老问他：“*Ayaṃ bodhi, ayaṃ maṇḍapo, idaṃ uposathāgāraṃ, esā aggisālā, ayaṃ caṅkamo tayā kārito*”（这菩提树、这亭子、这伍波萨他堂、这火堂、这经行处是你建的吗？）{{para|id=136-421|title=sāratthappakāsinī 421|style=reference}}；村民挽留他时说：“*amhehi kassa uposathāgāraṃ kāritaṃ*”（我们是为谁建的伍波萨他堂？）。{{para|id=136-423|title=sāratthappakāsinī 423|style=reference}}
 
-《显隐义复注（Līnatthappakāsanā）》记载周拉那嘎（cūḷanāga）长老在卡利亚尼（[[kalyāṇi]]）大寺的伍波萨他堂说法：“*kalyāṇiyamahāvihāre uposathāgāre heṭṭhāpāsāde ekadā uparipāsāde ekadā, kathesī*”（在卡利亚尼大寺伍波萨他堂，有时在下层殿楼，有时在上层殿楼说）。{{para|id=194-823|title=līnatthappakāsanā 823|style=reference}}
+《显隐义复注（Līnatthappakāsanā）》记载周拉那嘎（cūḷanāga）长老在卡利亚尼（[[kalyāṇi@专名]]）大寺的伍波萨他堂说法：“*kalyāṇiyamahāvihāre uposathāgāre heṭṭhāpāsāde ekadā uparipāsāde ekadā, kathesī*”（在卡利亚尼大寺伍波萨他堂，有时在下层殿楼，有时在上层殿楼说）。{{para|id=194-823|title=līnatthappakāsanā 823|style=reference}}
 
 ## 斯里兰卡史书中的伍波萨他堂
 
@@ -104,7 +104,7 @@ content_type: markdown-e2
 - [[uposathagga]]
 - [[pātimokkha]]
 - [[pubbakaraṇa]]
-- [[sīmā@律学]]
+- [[sīmā]]
 - [[lohapāsāda]]
 
 # 分类标签

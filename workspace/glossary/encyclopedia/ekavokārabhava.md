@@ -64,7 +64,7 @@ ekavokārabhava 由 eka（一）、vokāra（蕴）与 bhava（有）组成。�
 - [[catuvokārabhava]]
 - [[pañcavokārabhava]]
 - [[upapattibhava]]
-- [[vokāra]]
+- [[vokāra@蕴]]
 
 # 分类标签
 

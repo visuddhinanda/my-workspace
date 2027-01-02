@@ -76,9 +76,9 @@ samaṇuddesa 是沙马内拉（[[sāmaṇera]]）的另一称呼。律藏《甘
 
 - [[sāmaṇera]]
 - [[kaṇṭaka]]
-- [[cunda]]
+- [[cunda@长老]]
 - [[aciravata]]
-- [[nāsana]]
+- [[nāsanā]]
 - [[sikkhāpaccakkhāna]]
 
 # 分类标签

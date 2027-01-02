@@ -1,7 +1,7 @@
 ---
 word: aggivessana
 meaning: 阿吉韦思那
-summary: 阿吉韦思那（aggivessana）是经中用来称呼数位人物的名号，[[buddha]]与他人以此称呼对方，而非这些人的本名。见于《中部》的有：在[[vesāli]]与[[buddha]]论辩的尼干陀子萨迦格（[[saccaka]]），在[[gijjhakūṭa]]野猪洞向[[buddha]]自陈“一切我都不认可”的[[paribbājaka]][[dīghanakha]]，在竹林与[[jayasena@王子]]谈论心一境性的[[samaṇuddesa]][[aciravata]]；《长部·沙门果经》中，阿阇世王（[[ajātasattu]]）也以此称呼尼干陀·纳塔子。[[buddha]]对[[saccaka]]讲述自己[[pabbajjā]]、[[dukkarakārika]]与成道的经过，对[[dīghanakha]]讲三[[vedanā]][[anicca]]，都以“阿吉韦思那”相称。《佛种姓》《譬喻》《长老偈》三书未见以此为名的专章。
+summary: 阿吉韦思那（aggivessana）是经中用来称呼数位人物的名号，[[buddha]]与他人以此称呼对方，而非这些人的本名。见于《中部》的有：在[[vesāli]]与[[buddha]]论辩的尼干陀子萨迦格（[[saccaka]]），在[[gijjhakūṭa]]野猪洞向[[buddha]]自陈“一切我都不认可”的[[paribbājaka]][[dīghanakha]]，在竹林与[[jayasena]]谈论心一境性的[[samaṇuddesa]][[aciravata]]；《长部·沙门果经》中，阿阇世王（[[ajātasattu]]）也以此称呼尼干陀·纳塔子。[[buddha]]对[[saccaka]]讲述自己[[pabbajjā]]、[[dukkarakārika]]与成道的经过，对[[dīghanakha]]讲三[[vedanā]][[anicca]]，都以“阿吉韦思那”相称。《佛种姓》《譬喻》《长老偈》三书未见以此为名的专章。
 quality: draft
 content_type: markdown-e2
 ---
@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 ### 小萨迦格经（Cūḷasaccakasuttaṃ）
 
-[[saccaka]]问[[buddha]]如何教导[[sāvaka]]，[[buddha]]答以五蕴[[anicca]]、[[anatta]]：“*Evaṃ kho ahaṃ, aggivessana, sāvake vinemi*”（阿吉韦思那，我就是这样教导[[sāvaka]]的）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}[[saccaka]]问[[bhikkhu]]如何成为[[arahanta]]，[[buddha]]答：“*Idha, aggivessana, bhikkhu yaṃ kiñci rūpaṃ … sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti*”（阿吉韦思那，在此，[[bhikkhu]]以正慧如实见一切[[rūpa@论]]“这不是我的，我不是这个，这不是我的[[atta]]”，不执取而解脱）。{{para|id=164-1213|title=majjhimanikāyapāḷi 1213|style=reference}}[[papañcasūdanī]]说，[[buddha]]先让尼干陀立定论点，再以“*tena hi, aggivessanā*”（那么，阿吉韦思那）开始发问。{{para|id=130-2432|title=papañcasūdanī 2432|style=reference}}
+[[saccaka]]问[[buddha]]如何教导[[sāvaka]]，[[buddha]]答以五蕴[[anicca]]、[[anatta]]：“*Evaṃ kho ahaṃ, aggivessana, sāvake vinemi*”（阿吉韦思那，我就是这样教导[[sāvaka]]的）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}[[saccaka]]问[[bhikkhu]]如何成为[[arahanta]]，[[buddha]]答：“*Idha, aggivessana, bhikkhu yaṃ kiñci rūpaṃ … sabbaṃ rūpaṃ ‘netaṃ mama, nesohamasmi, na meso attā’ti evametaṃ yathābhūtaṃ sammappaññāya disvā anupādā vimutto hoti*”（阿吉韦思那，在此，[[bhikkhu]]以正慧如实见一切[[rūpa]]“这不是我的，我不是这个，这不是我的[[atta]]”，不执取而解脱）。{{para|id=164-1213|title=majjhimanikāyapāḷi 1213|style=reference}}[[papañcasūdanī]]说，[[buddha]]先让尼干陀立定论点，再以“*tena hi, aggivessanā*”（那么，阿吉韦思那）开始发问。{{para|id=130-2432|title=papañcasūdanī 2432|style=reference}}
 
 ### 大萨迦格经（Mahāsaccakasuttaṃ）
 
@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 调御地经（Dantabhūmisuttaṃ）
 
-[[buddha]]对[[aciravata]]以调象为喻：“*Seyyathāpissu, aggivessana, dve hatthidammā vā assadammā vā godammā vā sudantā suvinītā*”（阿吉韦思那，譬如两头已善调伏的象、马或牛），说明沉溺于欲乐的[[jayasena@王子]]不可能证知须以[[nekkhamma]]才能证知的境界。{{para|id=166-617|title=majjhimanikāyapāḷi 617|style=reference}}
+[[buddha]]对[[aciravata]]以调象为喻：“*Seyyathāpissu, aggivessana, dve hatthidammā vā assadammā vā godammā vā sudantā suvinītā*”（阿吉韦思那，譬如两头已善调伏的象、马或牛），说明沉溺于欲乐的[[jayasena]]不可能证知须以[[nekkhamma]]才能证知的境界。{{para|id=166-617|title=majjhimanikāyapāḷi 617|style=reference}}
 
 ### 沙门果经（Sāmaññaphalasuttaṃ）
 

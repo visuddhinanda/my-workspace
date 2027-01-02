@@ -1,12 +1,12 @@
 ---
 word: anupaññatti
 meaning: 补充条款
-summary: 补充条款（anupaññatti）是律学用语，指一条[[sikkhāpada]]在最初[[paññatti]]之后，又因新的事件而追加的规定，与最初制戒、[[anuppannapaññatti]]并列。[[parivārapāḷi]]对每条学处都问它有几个补充条款；注释书说明补充条款有使人犯罪、使人不犯、扩大犯罪范围三种作用，在[[lokavajja]]与[[paṇṇattivajja]]中的走向也不同。律藏还把「知不知补充条款」列为判别持律者贤愚的条件之一。
+summary: 补充条款（anupaññatti）是律学用语，指一条[[sikkhāpada]]在最初[[paññatti@十七特征]]之后，又因新的事件而追加的规定，与最初制戒、[[anuppannapaññatti]]并列。[[parivārapāḷi]]对每条学处都问它有几个补充条款；注释书说明补充条款有使人犯罪、使人不犯、扩大犯罪范围三种作用，在[[lokavajja]]与[[paṇṇattivajja]]中的走向也不同。律藏还把「知不知补充条款」列为判别持律者贤愚的条件之一。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-补充条款（anupaññatti）是律学用语，指佛陀为一条[[sikkhāpada]]作出最初[[paññatti]]之后，又因新发生的事件而追加的规定。律藏与注释书常把它与最初制戒、[[anuppannapaññatti]]并举，用来说明一条学处的形成过程和适用范围。
+补充条款（anupaññatti）是律学用语，指佛陀为一条[[sikkhāpada]]作出最初[[paññatti@十七特征]]之后，又因新发生的事件而追加的规定。律藏与注释书常把它与最初制戒、[[anuppannapaññatti]]并举，用来说明一条学处的形成过程和适用范围。
 
 {{toc}}
 
@@ -62,7 +62,7 @@ anupaññatti 由前缀 anu-（随后、再）与 paññatti（制定）构成�
 
 ## 相关条目
 
-- [[paññatti]]
+- [[paññatti@十七特征]]
 - [[anuppannapaññatti]]
 - [[sikkhāpada]]
 - [[lokavajja]]

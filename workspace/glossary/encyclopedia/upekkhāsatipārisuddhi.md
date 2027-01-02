@@ -67,7 +67,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[catutthajjhāna]]
-- [[upekkhā]]
+- [[upekkhā@心所]]
 - [[tatramajjhattatā]]
 - [[sati]]
 - [[jhānaṅga]]

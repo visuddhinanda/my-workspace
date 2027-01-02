@@ -108,7 +108,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[ukkaṭṭhā]]
+- [[ukkaṭṭhā@专名]]
 - [[pasenadi]]
 - [[tārukkha]]
 - [[caṅkī]]

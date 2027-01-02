@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-中般涅槃者（antarāparinibbāyī）是五种不来者之一。《人施设论》（[[puggalapaññatti]]）说：“*Katamo ca puggalo antarāparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So upapannaṃ vā samanantarā appattaṃ vā vemajjhaṃ āyuppamāṇaṃ ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo ‘‘ antarāparinibbāyī ’’*”（什么样的人是中般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具[[anāvattidhamma]]，不从那世间返回。他在化生后不久，或未到寿量的中间，就为了断除上分诸结而生起圣道——这样的人称为中般涅槃者）。{{para|id=76-226|title=puggalapaññattipāḷi 226|style=reference}}
+中般涅槃者（antarāparinibbāyī）是五种不来者之一。《人施设论》（[[puggalapaññatti@书名]]）说：“*Katamo ca puggalo antarāparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So upapannaṃ vā samanantarā appattaṃ vā vemajjhaṃ āyuppamāṇaṃ ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo ‘‘ antarāparinibbāyī ’’*”（什么样的人是中般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具[[anāvattidhamma]]，不从那世间返回。他在化生后不久，或未到寿量的中间，就为了断除上分诸结而生起圣道——这样的人称为中般涅槃者）。{{para|id=76-226|title=puggalapaññattipāḷi 226|style=reference}}
 
 {{toc}}
 

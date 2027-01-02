@@ -12,11 +12,11 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ## 术语义项
 
-### [[dhamma@教法]]
+### [[dhamma]]
 
 所说、所学的教法，以及依教所证的[[lokuttaradhamma]]。[[pācittiyapāḷi]]界定：“*Dhammo nāma buddhabhāsito, sāvakabhāsito, isibhāsito, devatābhāsito, atthūpasañhito, dhammūpasañhito*”（法，即[[buddha]]所说、弟子所说、仙人所说、天所说，与义相应、与法相应的）。{{para|id=214-167|title=vinayapitaka 167|style=reference}}律藏根本前 30 条抽样中约占四分之一（7 条）；经藏根本前 30 条抽样中未见。
 
-### [[dhamma@论]]
+### [[dhamma@诸法]]
 
 持有各自自性的诸法，[[abhidhamma]]分别的对象。[[dhammasaṅgaṇīaṭṭhakathā]]定义：“*Attano pana sabhāvaṃ dhārentīti dhammā*”（持有各自的自性，所以叫 dhammā）。{{para|id=96-846|title=dhammasaṅgaṇī-aṭṭhakathā 846|style=reference}}这是数量最多的用法：论藏根本前 30 条抽样全部属于这一义，经藏根本前 30 条抽样也几乎全部属于这一义（指被列举、被修习或被断除的各种法）。
 
@@ -24,7 +24,7 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 与[[mano]]相对的第六种外境。[[saṃyuttanikāyapāḷi]]说：“*Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ*”（缘[[mano]]与诸法而生起[[manoviññāṇa]]）。{{para|id=170-459|title=saṃyuttanikāyapāḷi 459|style=reference}}[[saddanīti]]把这个例句归为“境”：“*‘Manañca paṭicca dhamme ca uppajjati manoviññāṇan’tiādīsu visaye*”（在“缘[[mano]]与诸法而生起[[manoviññāṇa]]”等处，用于境）。{{para|id=16-2924|title=saddanītippakaraṇaṃ (dhātumālā) 2924|style=reference}}
 
-### [[dhamma@律学]]
+### [[dhamma@罪类]]
 
 [[pātimokkha]]里成类的罪。[[pātimokkhapāḷi]]说：“*Tatrime cattāro pārājikā dhammā uddesaṃ āgacchanti*”（这里，这四[[pārājika]]法来到诵出）。{{para|id=207-21|title=pātimokkhapāḷi 21|style=reference}}[[kaṅkhāvitaraṇī]]解释：“*Dhammāti āpattiyo*”（“法”是诸[[āpatti]]）。{{para|id=207-1298|title=kaṅkhāvitaraṇī 1298|style=reference}}律藏根本前 30 条抽样中约占一成（3 条）。
 
@@ -32,7 +32,7 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ### 复合词后分：有……性质的
 
-[[papañcasūdanī]]把这一用法称为“本性”：“*‘Jātidhammā jarādhammā, atho maraṇadhammino’tiādīsu pakatiyaṃ*”（在“有生的性质、有老的性质，又有死的性质”等处，用于本性）。{{para|id=130-121|title=papañcasūdanī 121|style=reference}}[[saṃyuttanikāyapāḷi]]的《缘经》有一串这样的复合词：“*khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ*”（有灭尽的性质、有衰灭的性质、有离贪的性质、有灭的性质）。{{para|id=168-137|title=saṃyuttanikāyapāḷi 137|style=reference}}[[dīghanikāyapāḷi]]说三种[[vedanā@论]]时句式相同：“*aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā*”（是[[anicca]]的、有为的、[[paṭiccasamuppanna]]的，有灭尽、衰灭、离贪、灭的性质）。{{para|id=94-276|title=dīghanikāyapāḷi 276|style=reference}}
+[[papañcasūdanī]]把这一用法称为“本性”：“*‘Jātidhammā jarādhammā, atho maraṇadhammino’tiādīsu pakatiyaṃ*”（在“有生的性质、有老的性质，又有死的性质”等处，用于本性）。{{para|id=130-121|title=papañcasūdanī 121|style=reference}}[[saṃyuttanikāyapāḷi]]的《缘经》有一串这样的复合词：“*khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ*”（有灭尽的性质、有衰灭的性质、有离贪的性质、有灭的性质）。{{para|id=168-137|title=saṃyuttanikāyapāḷi 137|style=reference}}[[dīghanikāyapāḷi]]说三种[[vedanā]]时句式相同：“*aniccā saṅkhatā paṭiccasamuppannā khayadhammā vayadhammā virāgadhammā nirodhadhammā*”（是[[anicca]]的、有为的、[[paṭiccasamuppanna]]的，有灭尽、衰灭、离贪、灭的性质）。{{para|id=94-276|title=dīghanikāyapāḷi 276|style=reference}}
 
 ### 善行、功德
 
@@ -48,7 +48,7 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ### 如法、事实、原因
 
-[[cūḷavaggapāḷi]]列举如法的驱出甘马的条件，其中有：“*sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti*”（当面而作，依法而作，和合而作）。{{para|id=216-155|title=vinayapitaka 155|style=reference}}律藏根本前 30 条抽样中，这类 dhammena 约占三分之一（11 条）。[[parivārapāḷi]]解释“以法、以律平息[[adhikaraṇa@律学]]”的“法”：“*Yena dhammenāti bhūtena vatthunā*”（“以法”：以真实的事）。{{para|id=217-2713|title=vinayapitaka 2713|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]说它也用于“因”：“*‘Hetumhi ñāṇaṃ dhammapaṭisambhidā’tiādīsu hetumhi*”（在“对因的智是[[dhammapaṭisambhidā]]”等处，用于因）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}
+[[cūḷavaggapāḷi]]列举如法的驱出甘马的条件，其中有：“*sammukhā kataṃ hoti, dhammena kataṃ hoti, samaggena kataṃ hoti*”（当面而作，依法而作，和合而作）。{{para|id=216-155|title=vinayapitaka 155|style=reference}}律藏根本前 30 条抽样中，这类 dhammena 约占三分之一（11 条）。[[parivārapāḷi]]解释“以法、以律平息[[adhikaraṇa]]”的“法”：“*Yena dhammenāti bhūtena vatthunā*”（“以法”：以真实的事）。{{para|id=217-2713|title=vinayapitaka 2713|style=reference}}[[dhammasaṅgaṇīaṭṭhakathā]]说它也用于“因”：“*‘Hetumhi ñāṇaṃ dhammapaṭisambhidā’tiādīsu hetumhi*”（在“对因的智是[[dhammapaṭisambhidā]]”等处，用于因）。{{para|id=96-842|title=dhammasaṅgaṇī-aṭṭhakathā 842|style=reference}}
 
 本页基于抽样撰写：dhamma 各词形共 82725 词次，取释义段落与经、律、论根本各前 30 条命中中的 20 段。
 
@@ -56,10 +56,10 @@ dhamma 是多义词，注释书多次专门列举它的用法。[[dhammasaṅga�
 
 ## 相关条目
 
-- [[dhamma@教法]]
-- [[dhamma@论]]
+- [[dhamma]]
+- [[dhamma@诸法]]
 - [[dhamma@所缘]]
-- [[dhamma@律学]]
+- [[dhamma@罪类]]
 - [[dhammāyatana]]
 - [[dhammārammaṇa]]
 - [[dhammavinaya]]

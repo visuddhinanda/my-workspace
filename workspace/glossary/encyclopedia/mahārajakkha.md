@@ -1,7 +1,7 @@
 ---
 word: mahārajakkha
 meaning: 多尘者
-summary: 多尘者（mahārajakkha）指慧眼中贪等尘垢多的众生，与[[apparajakkha]]相对。经中说佛陀成道后受梵天劝请，以佛眼观察世间，见到有少尘者、有多尘者，有利根者、有钝根者等。[[vibhaṅga]]以十种烦恼事习行而增盛者界定多尘者；[[paṭisambhidāmagga]]以无信、懈怠、失念、不定、劣慧界定。义注说这是如来的根上下智（佛眼）所了知的众生差别之一。
+summary: 多尘者（mahārajakkha）指慧眼中贪等尘垢多的众生，与[[apparajakkha]]相对。经中说佛陀成道后受梵天劝请，以佛眼观察世间，见到有少尘者、有多尘者，有利根者、有钝根者等。[[vibhaṅga@分别论]]以十种烦恼事习行而增盛者界定多尘者；[[paṭisambhidāmagga]]以无信、懈怠、失念、不定、劣慧界定。义注说这是如来的根上下智（佛眼）所了知的众生差别之一。
 quality: draft
 content_type: markdown-e2
 ---
@@ -24,7 +24,7 @@ mahārajakkha 由 mahā（大、多）、raja（尘）与 akkha（眼）组成�
 
 ### 以十烦恼事界定
 
-[[vibhaṅga]]在《智分别》中说：“*Katame te sattā mahārajakkhā ? Dasa kilesavatthūni – lobho , doso , moho , māno , diṭṭhi , vicikicchā , thinaṃ , uddhaccaṃ , ahirikaṃ , anottappaṃ . Yesaṃ sattānaṃ imāni dasa kilesavatthūni āsevitāni bhāvitāni bahulīkatāni ussadagatāni , ime te sattā mahārajakkhā*”（哪些众生是多尘者？十种烦恼事：贪、瞋、痴、慢、见、疑、昏沉、掉举、无惭、无愧。这十种烦恼事被习行、修习、多作、增盛的众生，就是多尘者）。{{para|id=74-2483|title=vibhaṅgapāḷi 2483|style=reference}}同书又以多尘者等界定“恶相者”：“*Ye te sattā pāpāsayā pāpānusayā pāpacaritā pāpādhimuttikā mahārajakkhā mudindriyā , ime te sattā dvākārā*”（意乐恶、随眠恶、行恶、胜解恶、多尘、钝根的众生，就是恶相者）。{{para|id=74-2487|title=vibhaṅgapāḷi 2487|style=reference}}
+[[vibhaṅga@分别论]]在《智分别》中说：“*Katame te sattā mahārajakkhā ? Dasa kilesavatthūni – lobho , doso , moho , māno , diṭṭhi , vicikicchā , thinaṃ , uddhaccaṃ , ahirikaṃ , anottappaṃ . Yesaṃ sattānaṃ imāni dasa kilesavatthūni āsevitāni bhāvitāni bahulīkatāni ussadagatāni , ime te sattā mahārajakkhā*”（哪些众生是多尘者？十种烦恼事：贪、瞋、痴、慢、见、疑、昏沉、掉举、无惭、无愧。这十种烦恼事被习行、修习、多作、增盛的众生，就是多尘者）。{{para|id=74-2483|title=vibhaṅgapāḷi 2483|style=reference}}同书又以多尘者等界定“恶相者”：“*Ye te sattā pāpāsayā pāpānusayā pāpacaritā pāpādhimuttikā mahārajakkhā mudindriyā , ime te sattā dvākārā*”（意乐恶、随眠恶、行恶、胜解恶、多尘、钝根的众生，就是恶相者）。{{para|id=74-2487|title=vibhaṅgapāḷi 2487|style=reference}}
 
 ### 以五根的有无界定
 
@@ -42,7 +42,7 @@ mahārajakkha 由 mahā（大、多）、raja（尘）与 akkha（眼）组成�
 
 ## 如来智所知
 
-经论把了知多尘者等列为如来的一种智。[[vibhaṅga]]在说如来第六力时说：“*Idha tathāgato sattānaṃ āsayaṃ pajānāti , anusayaṃ pajānāti , caritaṃ pajānāti , adhimuttiṃ pajānāti , apparajakkhe mahārajakkhe tikkhindriye mudindriye svākāre dvākāre suviññāpaye duviññāpaye bhabbābhabbe satte pajānāti*”（在此，如来了知众生的意乐、随眠、行、胜解，了知少尘与多尘、利根与钝根、善相与恶相、易教与难教、可能与不可能的众生）。{{para|id=74-2476|title=vibhaṅgapāḷi 2476|style=reference}}[[mahāniddesa]]{{para|id=149-964|title=mahāniddesapāḷi 964|style=reference}}{{para|id=149-2010|title=mahāniddesapāḷi 2010|style=reference}}{{para|id=149-2571|title=mahāniddesapāḷi 2571|style=reference}}、《小义释》{{para|id=150-1833|title=cūḷaniddesapāḷi 1833|style=reference}}与[[paṭisambhidāmagga]]{{para|id=151-1838|title=paṭisambhidāmaggapāḷi 1838|style=reference}}有同样的说法。
+经论把了知多尘者等列为如来的一种智。[[vibhaṅga@分别论]]在说如来第六力时说：“*Idha tathāgato sattānaṃ āsayaṃ pajānāti , anusayaṃ pajānāti , caritaṃ pajānāti , adhimuttiṃ pajānāti , apparajakkhe mahārajakkhe tikkhindriye mudindriye svākāre dvākāre suviññāpaye duviññāpaye bhabbābhabbe satte pajānāti*”（在此，如来了知众生的意乐、随眠、行、胜解，了知少尘与多尘、利根与钝根、善相与恶相、易教与难教、可能与不可能的众生）。{{para|id=74-2476|title=vibhaṅgapāḷi 2476|style=reference}}[[mahāniddesa]]{{para|id=149-964|title=mahāniddesapāḷi 964|style=reference}}{{para|id=149-2010|title=mahāniddesapāḷi 2010|style=reference}}{{para|id=149-2571|title=mahāniddesapāḷi 2571|style=reference}}、《小义释》{{para|id=150-1833|title=cūḷaniddesapāḷi 1833|style=reference}}与[[paṭisambhidāmagga]]{{para|id=151-1838|title=paṭisambhidāmaggapāḷi 1838|style=reference}}有同样的说法。
 
 义注据此说明佛陀“世间解”中的有情世间。[[visuddhimagga]]说：“*Yasmā panesa sabbesampi sattānaṃ āsayaṃ jānāti , anusayaṃ jānāti , caritaṃ jānāti , adhimuttiṃ jānāti , apparajakkhe mahārajakkhe*”（因为他了知一切众生的意乐、随眠、行、胜解，了知少尘者与多尘者）……{{para|id=64-1235|title=visuddhimagga 1235|style=reference}}《一切善见律注》{{para|id=138-545|title=samantapāsādikā 545|style=reference}}、《小义释义注》{{para|id=119-223|title=cūḷaniddesa-aṭṭhakathā 223|style=reference}}、《经集义注》{{para|id=125-1875|title=suttanipāta-aṭṭhakathā 1875|style=reference}}与《增支部复注》{{para|id=181-1153|title=ekakanipāta-ṭīkā 1153|style=reference}}所说相同。
 

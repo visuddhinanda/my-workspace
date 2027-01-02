@@ -121,7 +121,7 @@ content_type: markdown-e2
 - [[añjanavana]]
 - [[kāḷakārāma]]
 - [[toraṇavatthu]]
-- [[sāketajātaka]]
+- [[sāketajātaka@第68]]
 - [[rathavinītasutta]]
 
 # 分类标签

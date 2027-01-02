@@ -43,7 +43,7 @@ content_type: markdown-e2
 - [[upananda]]是某家的常受供者，那家为他留下肉分，此事是[[nissaggiyapācittiya]]金钱学处（Rūpiyasikkhāpada）的缘起。{{para|id=213-2246|title=vinayapitaka 2246|style=reference}}
 - [[devadatta]]失去利养后，带领徒众在俗家乞索而食，人们讥嫌，由此制定[[gaṇabhojana]]学处。{{para|id=214-692|title=vinayapitaka 692|style=reference}}
 - 十七群比库去看王舍城的山顶节会，带回人们给的硬食，[[chabbaggiyā]]得知他们非时进食而讥嫌，由此引出[[vikālabhojana]]学处。{{para|id=214-814|title=vinayapitaka 814|style=reference}}
-- 比库们在温泉湖（[[tapodā]]）中沐浴直到天黑，[[bimbisāra]]等候他们，以致非时洗头、城门关闭而在城外过夜，由此引出[[pācittiya]]沐浴学处。{{para|id=214-1112|title=vinayapitaka 1112|style=reference}}
+- 比库们在温泉湖（[[tapodā@湖]]）中沐浴直到天黑，[[bimbisāra]]等候他们，以致非时洗头、城门关闭而在城外过夜，由此引出[[pācittiya]]沐浴学处。{{para|id=214-1112|title=vinayapitaka 1112|style=reference}}
 - 王舍城以[[upāli]]为首的十七个少年结为朋友，他们的事是未满二十岁不得受[[upasampadā]]学处的缘起。{{para|id=214-1239|title=vinayapitaka 1239|style=reference}}
 
 ### 雨安居与精舍的开许
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 #### 无畏王子经（Abhayarājakumārasutta）
 
-[[nātaputta]]唆使无畏王子（[[abhaya]]）去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
+[[nātaputta]]唆使无畏王子（[[abhaya@王子]]）去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
 
 #### 庵婆罗林教诫罗睺罗经（Ambalaṭṭhikarāhulovādasutta）
 
@@ -126,7 +126,7 @@ content_type: markdown-e2
 
 #### 大业分别经（Mahākammavibhaṅgasutta）
 
-萨米迪长老（[[samiddhi]]）住在林中小屋，游方者布达利子（[[potaliputta]]）散步时来访，与他交谈。{{para|id=166-1019|title=majjhimanikāyapāḷi 1019|style=reference}}
+萨米迪长老（[[samiddhi@人名]]）住在林中小屋，游方者布达利子（[[potaliputta]]）散步时来访，与他交谈。{{para|id=166-1019|title=majjhimanikāyapāḷi 1019|style=reference}}
 
 #### 教诫阐陀经（Channovādasutta）
 

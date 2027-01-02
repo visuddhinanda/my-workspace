@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 《满足希求》释《柔软经（Sukhumālasutta）》时说，帝释认为人间的享用不配菩萨，派毗首羯磨在菩萨游戏之地造莲池：“*‘‘ Sādhu , devā ’’ ti vissakammadevaputto sakkassa paṭissutvā rattibhāge otaritvā rañño gāhāpitapokkharaṇiṭṭhānesuyeva teneva niyāmena pokkharaṇiyo māpesi*”（毗首羯磨天子应诺帝释，夜里下来，就在国王令人挖莲池的地方照同样的样式造了莲池）{{para|id=100-534|title=manorathapūraṇī 534|style=reference}}，造好后便回天城。{{para|id=100-535|title=manorathapūraṇī 535|style=reference}}
 
-佛陀前往输那巴兰达（[[sunāparanta]]）时，帝释命毗首羯磨造五百座尖顶屋，见《破斥犹疑》{{para|id=132-1008|title=papañcasūdanī 1008|style=reference}}与《显扬心髓》。{{para|id=136-140|title=sāratthappakāsinī 140|style=reference}}佛陀去沙盖德（[[sāketa]]）见小善贤（[[cūḷasubhaddā]]）时也是如此。{{para|id=100-1107|title=manorathapūraṇī 1107|style=reference}}沙利子（[[sāriputta]]）般涅槃时，帝释说：“*tāta dhammasenāpati parinibbuto , pañca kūṭāgārasatāni pañca agghikasatāni ca māpehī*”（贤儿，法将般涅槃了，造五百座尖顶屋、五百座拱门）。{{para|id=137-452|title=sāratthappakāsinī 452|style=reference}}阿若憍陈如（[[koṇḍañña]]）般涅槃时，帝释命他造九由旬、全由宝石所成的尖顶屋。{{para|id=133-1211|title=sāratthappakāsinī 1211|style=reference}}
+佛陀前往输那巴兰达（[[sunāparanta]]）时，帝释命毗首羯磨造五百座尖顶屋，见《破斥犹疑》{{para|id=132-1008|title=papañcasūdanī 1008|style=reference}}与《显扬心髓》。{{para|id=136-140|title=sāratthappakāsinī 140|style=reference}}佛陀去沙盖德（[[sāketa]]）见小善贤（[[cūḷasubhaddā]]）时也是如此。{{para|id=100-1107|title=manorathapūraṇī 1107|style=reference}}沙利子（[[sāriputta]]）般涅槃时，帝释说：“*tāta dhammasenāpati parinibbuto , pañca kūṭāgārasatāni pañca agghikasatāni ca māpehī*”（贤儿，法将般涅槃了，造五百座尖顶屋、五百座拱门）。{{para|id=137-452|title=sāratthappakāsinī 452|style=reference}}阿若憍陈如（[[koṇḍañña@长老]]）般涅槃时，帝释命他造九由旬、全由宝石所成的尖顶屋。{{para|id=133-1211|title=sāratthappakāsinī 1211|style=reference}}
 
 ### 守护舍利
 

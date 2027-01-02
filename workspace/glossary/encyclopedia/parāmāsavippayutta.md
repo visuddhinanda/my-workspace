@@ -1,7 +1,7 @@
 ---
 word: parāmāsavippayutta
 meaning: 与执取不相应
-summary: 与执取不相应（parāmāsavippayutta）是阿毗达摩论母“执取组”（parāmāsagocchaka）中的一项，与[[parāmāsasampayutta]]（与执取相应）构成一对。《法集论》中的执取即[[micchādiṭṭhi]]（见执取），与执取不相应的是与它不相应的受蕴至识蕴、一切色与无为界；《义释篇》具体列为[[diṭṭhigatavippayutta]]的四种贪俱心、二种忧俱心、疑俱心、掉举俱心，四地的善与异熟，三地的唯作，色与涅槃。它又分为“与执取不相应而[[parāmaṭṭha]]”的世间法和“与执取不相应而[[aparāmaṭṭha]]”的出世间法。《断痴论》指出，见本身不能说是与执取相应或不相应。
+summary: 与执取不相应（parāmāsavippayutta）是阿毗达摩论母“执取组”（parāmāsagocchaka）中的一项，与[[parāmāsasampayutta]]（与执取相应）构成一对。《法集论》中的执取即[[micchādiṭṭhi]]（见执取），与执取不相应的是与它不相应的受蕴至识蕴、一切色与无为界；《义释篇》具体列为[[diṭṭhigatavippayutta]]的四种贪俱心、二种忧俱心、疑俱心、掉举俱心，四地的善与异熟，三地的唯作，色与涅槃。它又分为“与执取不相应而[[parāmaṭṭha]]”的世间法和“与执取不相应而[[aparāmaṭṭha@非所执取]]”的出世间法。《断痴论》指出，见本身不能说是与执取相应或不相应。
 quality: draft
 content_type: markdown-e2
 ---
@@ -75,7 +75,7 @@ parāmāsavippayutta 由 parāmāsa（执取）与 vippayutta（不相应）组�
 - [[parāmāsa]]
 - [[parāmāsasampayutta]]
 - [[parāmaṭṭha]]
-- [[aparāmaṭṭha]]
+- [[aparāmaṭṭha@非所执取]]
 - [[micchādiṭṭhi]]
 - [[diṭṭhigatavippayutta]]
 

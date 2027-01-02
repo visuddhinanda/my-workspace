@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-asādhāraṇapaññatti 由 asādhāraṇa（非共通、不共）与 paññatti（[[paññatti]]，制戒、制定）组成，是 [[sādhāraṇapaññatti]]（共通制定）的否定。《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》在解释诸种制定时说：“*Bhikkhūnañceva bhikkhunīnañca sādhāraṇabhūtā paññatti sādhāraṇapaññatti . Suddhabhikkhūnameva , suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti . Ubhinnampi paññatti ubhatopaññatti*”（对比库与比库尼共通的制定，是共通制定；只为比库或只为比库尼制定的学处，是非共通制定；对两者的制定，是两方制定）。{{para|id=212-909|title=kaṅkhāvitaraṇī 909|style=reference}}
+asādhāraṇapaññatti 由 asādhāraṇa（非共通、不共）与 paññatti（[[paññatti@十七特征]]，制戒、制定）组成，是 [[sādhāraṇapaññatti]]（共通制定）的否定。《度疑新复注（Kaṅkhāvitaraṇī-abhinavaṭīkā）》在解释诸种制定时说：“*Bhikkhūnañceva bhikkhunīnañca sādhāraṇabhūtā paññatti sādhāraṇapaññatti . Suddhabhikkhūnameva , suddhabhikkhunīnaṃ vā paññattaṃ sikkhāpadaṃ asādhāraṇapaññatti . Ubhinnampi paññatti ubhatopaññatti*”（对比库与比库尼共通的制定，是共通制定；只为比库或只为比库尼制定的学处，是非共通制定；对两者的制定，是两方制定）。{{para|id=212-909|title=kaṅkhāvitaraṇī 909|style=reference}}
 
 《一切善见律注》以第一巴拉基咖说明共通制定：此学处虽因比库而起，但比库尼也有“*yā pana bhikkhunī chandaso methunaṃ dhammaṃ paṭiseveyya*”（若比库尼自愿行淫法）的学处，所以称为共通制定；两方制定也依此理解。{{para|id=142-12|title=samantapāsādikā 12|style=reference}}
 
@@ -66,7 +66,7 @@ asādhāraṇapaññatti 由 asādhāraṇa（非共通、不共）与 paññatt
 - [[ekatopaññatti]]
 - [[ubhatopaññatti]]
 - [[anupaññatti]]
-- [[paññatti]]
+- [[paññatti@十七特征]]
 - [[sikkhāpada]]
 
 # 分类标签

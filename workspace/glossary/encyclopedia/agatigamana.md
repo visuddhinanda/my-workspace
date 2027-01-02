@@ -46,7 +46,7 @@ agatigamana 由 agati（不应去处）与 gamana（去、行）组成。《断�
 
 《清净道论》在说明随顺智时，以舍弃[[agatigamana]]的法官为喻：“*Yathā hi dhammiko rājā vinicchayaṭṭhāne nisinno vohārikamahāmattānaṃ vinicchayaṃ sutvā agatigamanaṃ pahāya majjhatto hutvā ‘evaṃ hotū’ti anumodamāno*”（譬如如法的[[rājā]]坐在判决处，听了司法大臣们的判决，舍弃[[agatigamana]]，保持中立，随喜说“就这样吧”）。{{para|id=65-1857|title=visuddhimagga 1857|style=reference}}其大复注说：“*aṭṭhannaṃ vohārikamahāmattānaṃ agatigamanaṃ pahāya taṃtaṃvinicchayakaraṇaṃ viya aṭṭhannaṃ ñāṇānaṃ yathāsakaṃ paṭipakkhaṃ pahāya saṅkhāresu udayabbayādipaṭipatti*”（八[[ñāṇa]]各自舍弃其对立面而对[[saṅkhāra@有为]]作生灭等观，就像八位司法大臣舍弃[[agatigamana]]而作各自的判决）。{{para|id=67-1605|title=visuddhimagga-mahāṭīkā 1605|style=reference}}
 
-诸佛没有[[agatigamana]]。《譬喻义注》说：“*tesaṃ buddhānaṃ khantānaṃ khantiyā yuttānaṃ khamitānaṃ parāparādhakhamitānaṃ sahitānañca gamanaṃ chandādīhi agatigamanaṃ na vijjatī*”（那些具[[khanti@忍耐]]、忍受他人过犯的诸佛，没有由欲等而来的[[agatigamana]]）。{{para|id=107-2022|title=apadāna-aṭṭhakathā 2022|style=reference}}
+诸佛没有[[agatigamana]]。《譬喻义注》说：“*tesaṃ buddhānaṃ khantānaṃ khantiyā yuttānaṃ khamitānaṃ parāparādhakhamitānaṃ sahitānañca gamanaṃ chandādīhi agatigamanaṃ na vijjatī*”（那些具[[khanti]]、忍受他人过犯的诸佛，没有由欲等而来的[[agatigamana]]）。{{para|id=107-2022|title=apadāna-aṭṭhakathā 2022|style=reference}}
 
 《吉祥悦意》在《等诵经》的四法中只说：“*Agatigamanāni vitthāritāneva*”（[[agatigamana]]已经详说过了）。{{para|id=105-847|title=sumaṅgalavilāsinī 847|style=reference}}
 

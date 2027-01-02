@@ -1,7 +1,7 @@
 ---
 word: kāyakamma
 meaning: 身业
-summary: 身业（kāyakamma）是身业、语业（[[vacīkamma]]）、意业（[[manokamma]]）三业中的第一种。《分别论》以不善的[[kāyasañcetanā]]为不善身业；注释书说，在身门中达到取、握、放、动的二十种[[kāmāvacara]]善与不善[[cetanā]]名为身业，简要地说就是[[pāṇātipāta]]、[[adinnādāna]]、欲邪行三种[[kāyaduccarita]]，因为它多在身门转起而得名。经中[[bhagavā]]教[[rāhula]]在作身业之前、之中、之后都要省察；对同梵行者现起慈的身业是六可念法的第一项；[[buddha]]的一切身业都随[[ñāṇa]]而转。律注把一切[[āpatti]]分为身业、语业、两者兼具三类，在身门违犯的称为身业。《论事》判定身业是由[[citta]]等起的，并引经证明业是[[cetanā]]而不是[[rūpa@论]]。{{para|id=74-2726|title=vibhaṅgapāḷi 2726|style=reference}}{{para|id=131-169|title=papañcasūdanī 169|style=reference}}{{para|id=178-442|title=abhidhammatthasaṅgaho 442|style=reference}}{{para|id=165-313|title=majjhimanikāyapāḷi 313|style=reference}}{{para|id=164-1680|title=majjhimanikāyapāḷi 1680|style=reference}}{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}{{para|id=77-2272|title=kathāvatthupāḷi 2272|style=reference}}{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
+summary: 身业（kāyakamma）是身业、语业（[[vacīkamma]]）、意业（[[manokamma]]）三业中的第一种。《分别论》以不善的[[kāyasañcetanā]]为不善身业；注释书说，在身门中达到取、握、放、动的二十种[[kāmāvacara]]善与不善[[cetanā]]名为身业，简要地说就是[[pāṇātipāta]]、[[adinnādāna]]、欲邪行三种[[kāyaduccarita]]，因为它多在身门转起而得名。经中[[bhagavā]]教[[rāhula]]在作身业之前、之中、之后都要省察；对同梵行者现起慈的身业是六可念法的第一项；[[buddha]]的一切身业都随[[ñāṇa]]而转。律注把一切[[āpatti]]分为身业、语业、两者兼具三类，在身门违犯的称为身业。《论事》判定身业是由[[citta]]等起的，并引经证明业是[[cetanā]]而不是[[rūpa]]。{{para|id=74-2726|title=vibhaṅgapāḷi 2726|style=reference}}{{para|id=131-169|title=papañcasūdanī 169|style=reference}}{{para|id=178-442|title=abhidhammatthasaṅgaho 442|style=reference}}{{para|id=165-313|title=majjhimanikāyapāḷi 313|style=reference}}{{para|id=164-1680|title=majjhimanikāyapāḷi 1680|style=reference}}{{para|id=149-963|title=mahāniddesapāḷi 963|style=reference}}{{para|id=207-1332|title=kaṅkhāvitaraṇī 1332|style=reference}}{{para|id=77-2272|title=kathāvatthupāḷi 2272|style=reference}}{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
 quality: draft
 content_type: markdown-e2
 ---
@@ -96,11 +96,11 @@ content_type: markdown-e2
 
 ### 身业可见吗
 
-[[kathāvatthupāḷi]]记载一种主张：因为看得见人前进、后退、屈伸，所以“*kāyakammaṃ sanidassanan*”（身业是[[sanidassana]]的）。{{para|id=77-1867|title=kathāvatthupāḷi 1867|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是[[andhakā@部派]]的主张，他们见到身表时手足等的[[rūpa@所缘]]，便执取地界等是[[sanidassana]]的：“*kāyaviññattikāle hatthapādādirūpañca disvā ‘pathavīdhātuādayo sanidassanā’ti laddhi, seyyathāpi andhakānaṃ*”（见到身表时手足等的色，而有“地界等是[[sanidassana]]的”这种见解，如[[andhakā@部派]]）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}
+[[kathāvatthupāḷi]]记载一种主张：因为看得见人前进、后退、屈伸，所以“*kāyakammaṃ sanidassanan*”（身业是[[sanidassana]]的）。{{para|id=77-1867|title=kathāvatthupāḷi 1867|style=reference}}[[kathāvatthuaṭṭhakathā]]说这是[[andhakā]]的主张，他们见到身表时手足等的[[rūpa@所缘]]，便执取地界等是[[sanidassana]]的：“*kāyaviññattikāle hatthapādādirūpañca disvā ‘pathavīdhātuādayo sanidassanā’ti laddhi, seyyathāpi andhakānaṃ*”（见到身表时手足等的色，而有“地界等是[[sanidassana]]的”这种见解，如[[andhakā]]）。{{para|id=98-1041|title=kathāvatthu-aṭṭhakathā 1041|style=reference}}
 
 ### 色是业吗
 
-《色是业论》中，论主先顺着对方承认“身是色，身业是色”，再以意对照：“*Kāyo rūpaṃ, kāyakammaṃ rūpanti? Āmantā. Mano rūpaṃ, manokammaṃ rūpanti? Na hevaṃ vattabbe*”（“身是[[rūpa@论]]，身业是[[rūpa@论]]吗？”“是的。”“意是[[rūpa@论]]，[[manokamma]]是[[rūpa@论]]吗？”“不应这样说。”）{{para|id=77-2148|title=kathāvatthupāḷi 2148|style=reference}}最后引经证明业是[[cetanā]]：“*tividhā, bhikkhave, kāyasañcetanā akusalaṃ kāyakammaṃ dukkhudrayaṃ dukkhavipākaṃ*”（诸[[bhikkhu]]，三种[[kāyasañcetanā]]是不善身业，以苦为果，以苦为异熟），“*tividhā, bhikkhave, kāyasañcetanā kusalaṃ kāyakammaṃ sukhudrayaṃ sukhavipākaṃ*”（诸[[bhikkhu]]，三种[[kāyasañcetanā]]是善身业，以乐为果，以乐为异熟），所以不应说“[[rūpa@论]]是业”。{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
+《色是业论》中，论主先顺着对方承认“身是色，身业是色”，再以意对照：“*Kāyo rūpaṃ, kāyakammaṃ rūpanti? Āmantā. Mano rūpaṃ, manokammaṃ rūpanti? Na hevaṃ vattabbe*”（“身是[[rūpa]]，身业是[[rūpa]]吗？”“是的。”“意是[[rūpa]]，[[manokamma]]是[[rūpa]]吗？”“不应这样说。”）{{para|id=77-2148|title=kathāvatthupāḷi 2148|style=reference}}最后引经证明业是[[cetanā]]：“*tividhā, bhikkhave, kāyasañcetanā akusalaṃ kāyakammaṃ dukkhudrayaṃ dukkhavipākaṃ*”（诸[[bhikkhu]]，三种[[kāyasañcetanā]]是不善身业，以苦为果，以苦为异熟），“*tividhā, bhikkhave, kāyasañcetanā kusalaṃ kāyakammaṃ sukhudrayaṃ sukhavipākaṃ*”（诸[[bhikkhu]]，三种[[kāyasañcetanā]]是善身业，以乐为果，以乐为异熟），所以不应说“[[rūpa]]是业”。{{para|id=77-2152|title=kathāvatthupāḷi 2152|style=reference}}
 
 ### 身业随心吗
 

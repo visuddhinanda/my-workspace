@@ -4,6 +4,8 @@ meaning: 非梵行者
 summary: 非梵行者（abrahmacārī）指不行梵行的人，是 brahmacārī（梵行者）的否定。义注有两种解释：一是“行卑劣之法者”，即行淫欲法的人，与远离[[methuna]]的梵行者相对；二是“不行殊胜之行者”。在经中，它一方面出现在五戒式的恶行列举里，与[[pāṇātipāta]]、不与取、[[musāvāda]]并列；另一方面出现在描写破戒[[bhikkhu]]的固定语句“[[abrahmacārī]]而[[brahmacāripaṭiñña]]”之中，这种人被说成会堕[[apāya]]、[[saṅgha]]不与他[[saṃvāsa]]。《鹿萨拉经》里也用来指有妻室、对妻子知足的在家人。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 非梵行者（abrahmacārī）指不行[[brahmacariya]]的人，是 brahmacārī（梵行者）加否定前缀 a- 而成。《中部·削减经》以它与梵行者对举：“*Pare abrahmacārī bhavissanti , mayamettha brahmacārī bhavissāmā*”（他人将成为[[abrahmacārī]]，我们在此要成为梵行者）。{{para|id=164-224|title=majjhimanikāyapāḷi 224|style=reference}}
@@ -30,9 +32,9 @@ content_type: markdown-e2
 
 ### 在家人的非梵行
 
-《增支部·六集》的《鹿萨拉经》中，非梵行者指有妻室的在家人。鹿萨拉[[upāsikā]]对[[ānanda]]尊者说：“*Pitā me , bhante , purāṇo brahmacārī ahosi ārācārī virato methunā gāmadhammā . So kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti . Petteyyopi me , bhante , isidatto abrahmacārī ahosi sadārasantuṭṭho . Sopi kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti*”（尊者，我父亲普拉纳是梵行者，远离而行，远离[[methuna]]的[[gāmadhamma]]；他死后，[[bhagavā]]记说他证得一来、生于[[tusitā]]。尊者，我叔父[[isidatta@其他]]是[[abrahmacārī]]，对自己的妻子知足；他死后，[[bhagavā]]也记说他证得一来、生于[[tusitā]]）。{{para|id=89-338|title=chakkanipātapāḷi 338|style=reference}}她因此疑问：“*yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāyaṃ*”（梵行者与[[abrahmacārī]]两人[[abhisamparāya]]竟有同样的去处）。{{para|id=89-336|title=chakkanipātapāḷi 336|style=reference}}《增支部·十集》的《鹿萨拉经》所载相同{{para|id=82-577|title=dasakanipātapāḷi 577|style=reference}}{{para|id=82-578|title=dasakanipātapāḷi 578|style=reference}}{{para|id=82-581|title=dasakanipātapāḷi 581|style=reference}}{{para|id=82-582|title=dasakanipātapāḷi 582|style=reference}}。
+《增支部·六集》的《鹿萨拉经》中，非梵行者指有妻室的在家人。鹿萨拉[[upāsikā]]对[[ānanda]]尊者说：“*Pitā me , bhante , purāṇo brahmacārī ahosi ārācārī virato methunā gāmadhammā . So kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti . Petteyyopi me , bhante , isidatto abrahmacārī ahosi sadārasantuṭṭho . Sopi kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti*”（尊者，我父亲普拉纳是梵行者，远离而行，远离[[methuna]]的[[gāmadhamma]]；他死后，[[bhagavā]]记说他证得一来、生于[[tusitā]]。尊者，我叔父[[isidatta@侍从官]]是[[abrahmacārī]]，对自己的妻子知足；他死后，[[bhagavā]]也记说他证得一来、生于[[tusitā]]）。{{para|id=89-338|title=chakkanipātapāḷi 338|style=reference}}她因此疑问：“*yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāyaṃ*”（梵行者与[[abrahmacārī]]两人[[abhisamparāya]]竟有同样的去处）。{{para|id=89-336|title=chakkanipātapāḷi 336|style=reference}}《增支部·十集》的《鹿萨拉经》所载相同{{para|id=82-577|title=dasakanipātapāḷi 577|style=reference}}{{para|id=82-578|title=dasakanipātapāḷi 578|style=reference}}{{para|id=82-581|title=dasakanipātapāḷi 581|style=reference}}{{para|id=82-582|title=dasakanipātapāḷi 582|style=reference}}。
 
-《胜义灯注》讨论此事时认为：“*Yañca chakkanipāte migāsālavatthumhi abrahmacārinopi isidattassa brāhmaṇassa sakadāgāmittaṃ bhagavatā byākataṃ , taṃpi tassa āsannamaraṇakāle adhigamavasena byākatanti veditabbaṃ*”（六集鹿萨拉事中，[[bhagavā]]记说[[abrahmacārī]][[isidatta@其他]][[brāhmaṇa]]是[[sakadāgāmī]]，应理解为是就他临终时的证得而记说的）。{{para|id=23-1469|title=paramatthadīpanī 1469|style=reference}}
+《胜义灯注》讨论此事时认为：“*Yañca chakkanipāte migāsālavatthumhi abrahmacārinopi isidattassa brāhmaṇassa sakadāgāmittaṃ bhagavatā byākataṃ , taṃpi tassa āsannamaraṇakāle adhigamavasena byākatanti veditabbaṃ*”（六集鹿萨拉事中，[[bhagavā]]记说[[abrahmacārī]][[isidatta@侍从官]][[brāhmaṇa]]是[[sakadāgāmī]]，应理解为是就他临终时的证得而记说的）。{{para|id=23-1469|title=paramatthadīpanī 1469|style=reference}}
 
 ## “非梵行者而自称梵行者”
 

@@ -62,7 +62,7 @@ content_type: markdown-e2
 - [[pathavīdhātu]]
 - [[āpodhātu]]
 - [[tejodhātu]]
-- [[viññatti]]
+- [[viññatti@身语表]]
 - [[phoṭṭhabba]]
 
 # 分类标签

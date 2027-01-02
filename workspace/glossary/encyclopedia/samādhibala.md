@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 - [[samādhi]]
 - [[samādhindriya]]
-- [[bala@经论]]
+- [[bala]]
 - [[saddhābala]]
 - [[satibala]]
 - [[paññābala]]

@@ -78,7 +78,7 @@ content_type: markdown-e2
 - [[domanassindriya]]
 - [[upekkhindriya]]
 - [[kāyaviññāṇa]]
-- [[vedanā@论]]
+- [[vedanā]]
 
 # 分类标签
 

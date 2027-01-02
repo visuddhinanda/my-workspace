@@ -63,11 +63,11 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[samādhi]]
-- [[ekaggatā@论]]
+- [[ekaggatā]]
 - [[sampasādana]]
 - [[dutiyajjhāna]]
-- [[vitakka@论]]
-- [[vicāra@论]]
+- [[vitakka]]
+- [[vicāra]]
 
 # 分类标签
 

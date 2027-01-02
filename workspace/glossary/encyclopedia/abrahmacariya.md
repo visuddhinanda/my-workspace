@@ -4,6 +4,8 @@ meaning: 非梵行
 summary: 非梵行（abrahmacariya）字面是“非最胜之行”，义注一致释为“不殊胜的行为”（aseṭṭhacariya），指[[methuna]]，即男女二人相交。复注从行为本质上界定它为：以行不正法之意、经身门而起、引发“以[[magga@律]]入[[magga@律]]”的[[cetanā]]。离[[abrahmacariya]]是[[sāmaṇera]]十[[sikkhāpada]]、[[uposatha]]八支、[[sikkhamānā]]六法之一，也是经中“小戒”所说[[bhikkhu]]的戒行；[[sāmaṇera]]犯此须被驱出。另一方面，《相应部》中[[ānanda]]尊者说，八支邪道就是“[[abrahmacariya]]”。经律中又以“无根据的[[abrahmacariya]]”指诬谤他人犯[[pārājika]]。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 非梵行（abrahmacariya）是“[[brahmacariya]]”的否定，在经律中主要指[[methuna]]。长部“小戒”说：“*Abrahmacariyaṃ pahāya brahmacārī samaṇo gotamo ārācārī virato methunā gāmadhammā*”（[[samaṇa]][[gotama]]舍弃[[abrahmacariya]]，是梵行者，远离〔它〕而行，离于[[methuna]]、[[gāmadhamma]]）。{{para|id=93-16|title=dīghanikāyapāḷi 16|style=reference}}
@@ -24,7 +26,7 @@ content_type: markdown-e2
 
 ### 构成要件
 
-《小诵义注》说非梵行有四支：“*Abrahmacariyassa pana cattāri aṅgāni bhavanti – ajjhācariyavatthu ca hoti , tattha ca sevanacittaṃ paccupaṭṭhitaṃ hoti , sevanapaccayā payogañca samāpajjati , sādiyati cāti*”（非梵行有四支：有可行淫的对象；对它生起行淫之心；为行淫而作加行；并且[[sādiyati]]）。{{para|id=116-139|title=khuddakapāṭha-aṭṭhakathā 139|style=reference}}长部新复注则说：“*Tassa pana abrahmacariyassa dve sambhārā sevetukāmatācittaṃ , maggenamaggapaṭipattīti*”（非梵行有两个要素：想要行淫之心，以及以[[magga@律]]入[[magga@律]]），并与[[micchācāra]]的四要素对比。{{para|id=188-1088|title=sādhuvilāsinī 1088|style=reference}}《小诵义注》又说：“*Abrahmacariyaṃ kāyacittavasena ekasamuṭṭhānameva*”（非梵行只有[[kāya]]与[[citta]]一种[[samuṭṭhāna]]）{{para|id=116-140|title=khuddakapāṭha-aṭṭhakathā 140|style=reference}}；“*Abrahmacariyampi sattārammaṇanti eke*”（有人说非梵行也以[[satta]]为[[ārammaṇa]]）{{para|id=116-126|title=khuddakapāṭha-aṭṭhakathā 126|style=reference}}，另有人说离[[pāṇātipāta]]与离[[abrahmacariya]]都只以[[satta]]为[[ārammaṇa]]。{{para|id=116-144|title=khuddakapāṭha-aṭṭhakathā 144|style=reference}}长部复注引此说{{para|id=189-974|title=sādhuvilāsinī 974|style=reference}}。《小诵义注》又说非梵行以[[lobha]]、[[moha]]为[[mūla@论]]：“*Yathā ca tattha abrahmacariyaṃ lobhamohamūlaṃ , evamidha vikālabhojanaṃ*”（如同在那里非梵行以[[lobha]]、[[moha]]为[[mūla@论]]，这里[[vikālabhojana]]也是如此）。{{para|id=116-159|title=khuddakapāṭha-aṭṭhakathā 159|style=reference}}
+《小诵义注》说非梵行有四支：“*Abrahmacariyassa pana cattāri aṅgāni bhavanti – ajjhācariyavatthu ca hoti , tattha ca sevanacittaṃ paccupaṭṭhitaṃ hoti , sevanapaccayā payogañca samāpajjati , sādiyati cāti*”（非梵行有四支：有可行淫的对象；对它生起行淫之心；为行淫而作加行；并且[[sādiyati@律学]]）。{{para|id=116-139|title=khuddakapāṭha-aṭṭhakathā 139|style=reference}}长部新复注则说：“*Tassa pana abrahmacariyassa dve sambhārā sevetukāmatācittaṃ , maggenamaggapaṭipattīti*”（非梵行有两个要素：想要行淫之心，以及以[[magga@律]]入[[magga@律]]），并与[[micchācāra]]的四要素对比。{{para|id=188-1088|title=sādhuvilāsinī 1088|style=reference}}《小诵义注》又说：“*Abrahmacariyaṃ kāyacittavasena ekasamuṭṭhānameva*”（非梵行只有[[kāya]]与[[citta]]一种[[samuṭṭhāna]]）{{para|id=116-140|title=khuddakapāṭha-aṭṭhakathā 140|style=reference}}；“*Abrahmacariyampi sattārammaṇanti eke*”（有人说非梵行也以[[satta]]为[[ārammaṇa]]）{{para|id=116-126|title=khuddakapāṭha-aṭṭhakathā 126|style=reference}}，另有人说离[[pāṇātipāta]]与离[[abrahmacariya]]都只以[[satta]]为[[ārammaṇa]]。{{para|id=116-144|title=khuddakapāṭha-aṭṭhakathā 144|style=reference}}长部复注引此说{{para|id=189-974|title=sādhuvilāsinī 974|style=reference}}。《小诵义注》又说非梵行以[[lobha]]、[[moha]]为[[mūla@善恶根]]：“*Yathā ca tattha abrahmacariyaṃ lobhamohamūlaṃ , evamidha vikālabhojanaṃ*”（如同在那里非梵行以[[lobha]]、[[moha]]为[[mūla@善恶根]]，这里[[vikālabhojana]]也是如此）。{{para|id=116-159|title=khuddakapāṭha-aṭṭhakathā 159|style=reference}}
 
 ## 戒律中的离非梵行
 
@@ -66,7 +68,7 @@ content_type: markdown-e2
 
 ## 其他用例
 
-中部复注释《蛇喻经》时，把[[ariṭṭha@比库]][[bhikkhu]]违背的“命令之轮”解释为第一巴拉基咖[[sikkhāpada]]与“舍弃[[abrahmacariya]]”等教说{{para|id=192-1570|title=līnatthappakāsanā 1570|style=reference}}，[[sāratthadīpanī]]释[[ariṭṭha@比库]][[sikkhāpada]]时所说相同。{{para|id=206-414|title=sāratthadīpanī-ṭīkā 414|style=reference}}《本生义注》释《身毛竖立本生（Lomahaṃsajātaka）》时说，修苦行者“*abrahmacariyepi tasmiṃ brahmacariyasaññī hutvā*”（对那[[abrahmacariya]]也认作[[brahmacariya]]）。{{para|id=110-2376|title=jātaka-aṭṭhakathā 2376|style=reference}}《经集义注》与《小诵义注》释《吉祥经》时说，[[brahmacariya]]是离[[methuna]]、[[samaṇa]]法、[[sāsana]]、[[magga]]的同义词，并说：“*Tathā hi ‘‘ abrahmacariyaṃ pahāya brahmacārī hotī ’’ ti evamādīsu methunavirati brahmacariyanti vuccati*”（例如在“舍弃[[abrahmacariya]]，是梵行者”等句中，离[[methuna]]称为[[brahmacariya@不淫]]）。{{para|id=125-1378|title=suttanipāta-aṭṭhakathā 1378|style=reference}}{{para|id=116-750|title=khuddakapāṭha-aṭṭhakathā 750|style=reference}}
+中部复注释《蛇喻经》时，把[[ariṭṭha]][[bhikkhu]]违背的“命令之轮”解释为第一巴拉基咖[[sikkhāpada]]与“舍弃[[abrahmacariya]]”等教说{{para|id=192-1570|title=līnatthappakāsanā 1570|style=reference}}，[[sāratthadīpanī]]释[[ariṭṭha]][[sikkhāpada]]时所说相同。{{para|id=206-414|title=sāratthadīpanī-ṭīkā 414|style=reference}}《本生义注》释《身毛竖立本生（Lomahaṃsajātaka）》时说，修苦行者“*abrahmacariyepi tasmiṃ brahmacariyasaññī hutvā*”（对那[[abrahmacariya]]也认作[[brahmacariya]]）。{{para|id=110-2376|title=jātaka-aṭṭhakathā 2376|style=reference}}《经集义注》与《小诵义注》释《吉祥经》时说，[[brahmacariya]]是离[[methuna]]、[[samaṇa]]法、[[sāsana]]、[[magga]]的同义词，并说：“*Tathā hi ‘‘ abrahmacariyaṃ pahāya brahmacārī hotī ’’ ti evamādīsu methunavirati brahmacariyanti vuccati*”（例如在“舍弃[[abrahmacariya]]，是梵行者”等句中，离[[methuna]]称为[[brahmacariya@不淫]]）。{{para|id=125-1378|title=suttanipāta-aṭṭhakathā 1378|style=reference}}{{para|id=116-750|title=khuddakapāṭha-aṭṭhakathā 750|style=reference}}
 
 {{ref}}
 

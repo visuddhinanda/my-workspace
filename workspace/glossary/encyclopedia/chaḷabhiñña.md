@@ -45,7 +45,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[abhiññā]]
-- [[tevijja]]
+- [[tevijja@佛教]]
 - [[khīṇāsava]]
 - [[āsavakkhayañāṇa]]
 - [[paṭisambhidā]]

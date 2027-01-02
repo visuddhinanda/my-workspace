@@ -1,7 +1,7 @@
 ---
 word: vivekaja
 meaning: 离生
-summary: 离生（vivekaja）意为“由远离（[[viveka]]）而生”，是初禅定型句“离生喜乐”（vivekajaṃ pītisukhaṃ）中的修饰语。[[vibhaṅga]]把它定义为寻、伺、喜、乐、心一境性五法生于此远离之中；义注把远离解释为盖的离去，或离开了盖的禅那相应法聚，并说“离生”既可修饰禅那，也可修饰喜乐。经中以浴工揉和浴粉为喻，说比库以离生喜乐浸润遍满全身。在[[vibhaṅga]]的五种禅法中，第二禅也称“离生喜乐”；四种禅法的第二禅则称“定生”（[[samādhija]]）。
+summary: 离生（vivekaja）意为“由远离（[[viveka]]）而生”，是初禅定型句“离生喜乐”（vivekajaṃ pītisukhaṃ）中的修饰语。[[vibhaṅga@分别论]]把它定义为寻、伺、喜、乐、心一境性五法生于此远离之中；义注把远离解释为盖的离去，或离开了盖的禅那相应法聚，并说“离生”既可修饰禅那，也可修饰喜乐。经中以浴工揉和浴粉为喻，说比库以离生喜乐浸润遍满全身。在[[vibhaṅga@分别论]]的五种禅法中，第二禅也称“离生喜乐”；四种禅法的第二禅则称“定生”（[[samādhija]]）。
 quality: draft
 content_type: markdown-e2
 ---
@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 论藏的定义
 
-[[vibhaṅga]]《禅那分别》解释初禅定型句时说：“*‘Vivekajan’ti vitakko, vicāro, pīti, sukhaṃ, cittassekaggatā – te imasmiṃ viveke jātā honti sañjātā nibbattā abhinibbattā pātubhūtā. Tena vuccati ‘vivekajan’ti*”（“离生”：寻、伺、喜、乐、心一境性，它们在此远离中生、已生、生起、出生、显现，所以称为“离生”）。{{para|id=74-1719|title=vibhaṅgapāḷi 1719|style=reference}}
+[[vibhaṅga@分别论]]《禅那分别》解释初禅定型句时说：“*‘Vivekajan’ti vitakko, vicāro, pīti, sukhaṃ, cittassekaggatā – te imasmiṃ viveke jātā honti sañjātā nibbattā abhinibbattā pātubhūtā. Tena vuccati ‘vivekajan’ti*”（“离生”：寻、伺、喜、乐、心一境性，它们在此远离中生、已生、生起、出生、显现，所以称为“离生”）。{{para|id=74-1719|title=vibhaṅgapāḷi 1719|style=reference}}
 
 ### 义注：远离即盖的离去
 
@@ -42,11 +42,11 @@ content_type: markdown-e2
 
 “离生喜乐”是初禅定型句的固定部分。[[visuddhimagga]]说，以此方式，“*pañcaṅgavippahīnaṃ pañcaṅgasamannāgataṃ tividhakalyāṇaṃ dasalakkhaṇasampannaṃ paṭhamaṃ jhānaṃ adhigataṃ hoti*”（就证得了舍离五支、具足五支、三种善、十相圆满的初禅）。{{para|id=64-928|title=visuddhimagga 928|style=reference}}
 
-在论藏中，[[dhammasaṅgaṇī]]以此句说明色界善心：“*Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati pathavīkasiṇaṃ*”（在为生于色界而修道、离诸欲……由离生喜乐进入并安住地遍初禅之时）。{{para|id=73-585|title=dhammasaṅgaṇīpāḷi 585|style=reference}}[[vibhaṅga]]的《谛分别》以四禅定义正定，初禅即“*vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ*”（离生喜乐的初禅），第二禅则是“*samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（定生喜乐的第二禅）。{{para|id=74-749|title=vibhaṅgapāḷi 749|style=reference}}[[puggalapaññatti]]{{para|id=76-513|title=puggalapaññattipāḷi 513|style=reference}}与《论母（Abhidhammamātikā）》{{para|id=180-74|title=abhidhammamātikāpāḷi 74|style=reference}}的四禅次第相同。
+在论藏中，[[dhammasaṅgaṇī]]以此句说明色界善心：“*Yasmiṃ samaye rūpūpapattiyā maggaṃ bhāveti vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati pathavīkasiṇaṃ*”（在为生于色界而修道、离诸欲……由离生喜乐进入并安住地遍初禅之时）。{{para|id=73-585|title=dhammasaṅgaṇīpāḷi 585|style=reference}}[[vibhaṅga@分别论]]的《谛分别》以四禅定义正定，初禅即“*vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ*”（离生喜乐的初禅），第二禅则是“*samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（定生喜乐的第二禅）。{{para|id=74-749|title=vibhaṅgapāḷi 749|style=reference}}[[puggalapaññatti@书名]]{{para|id=76-513|title=puggalapaññattipāḷi 513|style=reference}}与《论母（Abhidhammamātikā）》{{para|id=180-74|title=abhidhammamātikāpāḷi 74|style=reference}}的四禅次第相同。
 
 ## 五种禅法中的第二禅
 
-在论藏的五种禅法中，具伺无寻的第二禅也说是离生的。[[vibhaṅga]]说：“*vivicceva kāmehi vivicca akusalehi dhammehi avitakkaṃ vicāramattaṃ vivekajaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati pathavīkasiṇaṃ, tasmiṃ samaye caturaṅgikaṃ jhānaṃ hoti – vicāro, pīti, sukhaṃ, cittassekaggatā*”（离诸欲……无寻唯伺，由离生喜乐，进入并安住地遍第二禅，那时禅那有四支：伺、喜、乐、心一境性）。{{para|id=74-1804|title=vibhaṅgapāḷi 1804|style=reference}}出世间禅{{para|id=74-1819|title=vibhaṅgapāḷi 1819|style=reference}}与慈{{para|id=74-1919|title=vibhaṅgapāḷi 1919|style=reference}}、悲{{para|id=74-1926|title=vibhaṅgapāḷi 1926|style=reference}}、喜{{para|id=74-1933|title=vibhaṅgapāḷi 1933|style=reference}}无量心的第二禅也同样这样描述。
+在论藏的五种禅法中，具伺无寻的第二禅也说是离生的。[[vibhaṅga@分别论]]说：“*vivicceva kāmehi vivicca akusalehi dhammehi avitakkaṃ vicāramattaṃ vivekajaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati pathavīkasiṇaṃ, tasmiṃ samaye caturaṅgikaṃ jhānaṃ hoti – vicāro, pīti, sukhaṃ, cittassekaggatā*”（离诸欲……无寻唯伺，由离生喜乐，进入并安住地遍第二禅，那时禅那有四支：伺、喜、乐、心一境性）。{{para|id=74-1804|title=vibhaṅgapāḷi 1804|style=reference}}出世间禅{{para|id=74-1819|title=vibhaṅgapāḷi 1819|style=reference}}与慈{{para|id=74-1919|title=vibhaṅgapāḷi 1919|style=reference}}、悲{{para|id=74-1926|title=vibhaṅgapāḷi 1926|style=reference}}、喜{{para|id=74-1933|title=vibhaṅgapāḷi 1933|style=reference}}无量心的第二禅也同样这样描述。
 
 《清净道论大复注》引五种禅法的第二禅时则作“*avitakkaṃ vicāramattaṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ*”（无寻唯伺、定生喜乐的第二禅），并说：“*Paṭhamajjhānameva hi ‘kāmehi akusalehi ca vivittan’ti tadabhāvā na idha ‘vivicceva kāmehi vivicca akusalehī’ti sakkā vattuṃ, nāpi ‘vivekajan’ti*”（因为只有初禅是“远离欲与不善”的，此处没有这一点，所以不能说“离诸欲、离诸不善”，也不能说“离生”）。{{para|id=66-619|title=visuddhimagga-mahāṭīkā 619|style=reference}}
 

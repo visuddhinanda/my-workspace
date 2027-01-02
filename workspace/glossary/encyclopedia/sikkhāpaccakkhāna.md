@@ -91,7 +91,7 @@ sikkhāpaccakkhāna 由 sikkhā（学）与 paccakkhāna（拒斥、舍弃）组
 - [[pārājika]]
 - [[sikkhāsājīvasamāpanna]]
 - [[sikkhāpada]]
-- [[adhiṭṭhāna]]
+- [[adhiṭṭhāna@律学]]
 - [[upasampadā]]
 - [[bhikkhunī]]
 

@@ -1,18 +1,20 @@
 ---
 word: sattu
 meaning: 麨
-summary: 麨（sattu）是把谷物炒过、舂成的粉，律藏把它与饭、酸粥、[[maccha@律学]]、[[maṃsa@律学]]并列为五种[[bhojana@律学]]之一，吃这五种之一而拒绝再递来的食物即成[[pavārita@巴吉帝亚]]。[[samantapāsādikā]]说它是用稻、谷、大麦做成的；诸复注补充说七种谷炒过做成的都算，并分出成团的与散的两种。[[dhammasaṅgaṇīpāḷi]]把它列在[[kabaḷīkārāhāra]]的例子中。律藏与本生故事里，它常是行路人带的[[pātheyya]]。
+summary: 麨（sattu）是把谷物炒过、舂成的粉，律藏把它与饭、酸粥、[[maccha@律学]]、[[maṃsa]]并列为五种[[bhojana]]之一，吃这五种之一而拒绝再递来的食物即成[[pavārita@巴吉帝亚]]。[[samantapāsādikā]]说它是用稻、谷、大麦做成的；诸复注补充说七种谷炒过做成的都算，并分出成团的与散的两种。[[dhammasaṅgaṇīpāḷi]]把它列在[[kabaḷīkārāhāra]]的例子中。律藏与本生故事里，它常是行路人带的[[pātheyya]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-麨（sattu）是炒过的谷物舂成的粉，在律藏中是五种[[bhojana@律学]]之一。[[vinayavinicchaya@专名]]一句话定义：“*Bhajjitānaṃ tu dhaññānaṃ, cuṇṇaṃ ‘‘sattū’’ti vuccati*”（炒过的谷物的粉，称为“麨”）。{{para|id=200-3911|title=vinayavinicchayo 3911|style=reference}}同一词形另有两种用法：在[[cūḷavaggapāḷi]]中指填针筒的粉（见[[sattu@器具]]），在偈颂和叙事中又是普通词“敌人”（见[[sattu@消歧义]]）。
+> 该词是麨（谷粉制成的干粮）。关于本词的其他义项参阅 [[sattu@消歧义]]
+
+麨（sattu）是炒过的谷物舂成的粉，在律藏中是五种[[bhojana]]之一。[[vinayavinicchaya]]一句话定义：“*Bhajjitānaṃ tu dhaññānaṃ, cuṇṇaṃ ‘‘sattū’’ti vuccati*”（炒过的谷物的粉，称为“麨”）。{{para|id=200-3911|title=vinayavinicchayo 3911|style=reference}}同一词形另有两种用法：在[[cūḷavaggapāḷi]]中指填针筒的粉（见[[sattu@器具]]），在偈颂和叙事中又是普通词“敌人”（见[[sattu@消歧义]]）。
 
 {{toc}}
 
 ## 词源与定义
 
-语法书从词根 saca（聚合）解释此词。《摩嘎喇那语法（Moggallānabyākaraṇa）》说：“*sacati sametīti sattu = yavādicuṇṇaṃ*”（聚合、会合，故名 sattu，即大麦等的粉）。{{para|id=13-2916|title=moggallānabyākaraṇaṃ 2916|style=reference}}[[pācityādiyojanā]]解释五种[[bhojana@律学]]的名称时所说相近：“*Sacati samavāyo hutvā bhavatīti sattu*”（聚合、成为一团而有，故名 sattu）。{{para|id=202-282|title=pācityādiyojanā 282|style=reference}}
+语法书从词根 saca（聚合）解释此词。《摩嘎喇那语法（Moggallānabyākaraṇa）》说：“*sacati sametīti sattu = yavādicuṇṇaṃ*”（聚合、会合，故名 sattu，即大麦等的粉）。{{para|id=13-2916|title=moggallānabyākaraṇaṃ 2916|style=reference}}[[pācityādiyojanā]]解释五种[[bhojana]]的名称时所说相近：“*Sacati samavāyo hutvā bhavatīti sattu*”（聚合、成为一团而有，故名 sattu）。{{para|id=202-282|title=pācityādiyojanā 282|style=reference}}
 
 [[samantapāsādikā]]在《第一足食学处注（Paṭhamapavāraṇasikkhāpadavaṇṇanā）》中定义：“*Sattu nāma sālivīhiyavehi katasattu. Kaṅguvarakakudrūsakasīsānipi bhajjitvā īsakaṃ koṭṭetvā thuse palāpetvā puna daḷhaṃ koṭṭetvā cuṇṇaṃ karonti. Sacepi taṃ allattā ekābaddhaṃ hoti, sattusaṅgahameva gacchati*”（麨，是用稻、谷、大麦做的麨。也有把黍、稗、俱陀罗婆谷的穗炒过，稍舂，簸去糠，再用力舂成粉的；即使它因潮湿而结成一块，也归入麨）。{{para|id=139-376|title=samantapāsādikā 376|style=reference}}[[mahāniddesaaṭṭhakathā]]说得更简：“*Sattūti sāliādīhi katasattu*”（“麨”：用稻等做的麨）。{{para|id=118-1516|title=mahāniddesa-aṭṭhakathā 1516|style=reference}}
 
@@ -22,9 +24,9 @@ content_type: markdown-e2
 
 ## 五种正食之一
 
-[[pācittiyapāḷi]]在食品中多条[[sikkhāpada]]的词解里重复同一定义：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana@律学]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa@律学]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[parivārapāḷi]]中[[bhagavā]]答[[upāli]]说：“*Pañcime, upāli, bhojanā. Katame pañca? Odano, kummāso, sattu, maccho, maṃsaṃ*”（[[upāli]]，有这五种[[bhojana@律学]]。哪五种？饭、酸粥、麨、[[maccha@律学]]、[[maṃsa@律学]]）。{{para|id=217-2912|title=vinayapitaka 2912|style=reference}}
+[[pācittiyapāḷi]]在食品中多条[[sikkhāpada]]的词解里重复同一定义：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[parivārapāḷi]]中[[bhagavā]]答[[upāli]]说：“*Pañcime, upāli, bhojanā. Katame pañca? Odano, kummāso, sattu, maccho, maṃsaṃ*”（[[upāli]]，有这五种[[bhojana]]。哪五种？饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=217-2912|title=vinayapitaka 2912|style=reference}}
 
-[[samantapāsādikā]]据此裁定足食：“*yañca asnāti yañca bhojanaṃ hatthapāse ṭhitena abhihaṭaṃ paṭikkhipati, taṃ ‘‘odano, kummāso, sattu, maccho, maṃsan’’ti imesaṃ aññatarameva veditabbaṃ*”（他所吃的，以及他拒绝的、由站在伸手所及处的人递来的食物，应知都只是“饭、酸粥、麨、[[maccha@律学]]、[[maṃsa@律学]]”这几种之一）。{{para|id=139-372|title=samantapāsādikā 372|style=reference}}
+[[samantapāsādikā]]据此裁定足食：“*yañca asnāti yañca bhojanaṃ hatthapāse ṭhitena abhihaṭaṃ paṭikkhipati, taṃ ‘‘odano, kummāso, sattu, maccho, maṃsan’’ti imesaṃ aññatarameva veditabbaṃ*”（他所吃的，以及他拒绝的、由站在伸手所及处的人递来的食物，应知都只是“饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]”这几种之一）。{{para|id=139-372|title=samantapāsādikā 372|style=reference}}
 
 ### 哪些算麨
 
@@ -38,7 +40,7 @@ content_type: markdown-e2
 
 [[jātakaaṭṭhakathā]]的[[sattubhastajātaka]]以一袋麨为线索：婆罗门出门乞财，妻子“*baddhasattūnañca abaddhasattūnañca cammapasibbakaṃ pūretvā adāsi*”（把成团的麨和散的麨装满皮袋给他）；归途中他“*sattuṃ khāditvā pasibbakamukhaṃ abandhitvāva pānīyaṃ pivituṃ otiṇṇo*”（吃了麨，没扎袋口就下去喝水），一条黑蛇闻到麨的气味钻进袋里。{{para|id=112-3137|title=jātaka-aṭṭhakathā 3137|style=reference}}智者凭问话推知此事：“*ajānantasseva te sattugandhena pasibbakaṃ sappo paviṭṭhoti maññāmi*”（我想是在你不知道的时候，蛇因麨的气味钻进了袋子）。{{para|id=112-3155|title=jātaka-aṭṭhakathā 3155|style=reference}}
 
-[[petavatthupāḷi]]有布施麨的记载：“*Sattuṃ bhattañca petassa, pītakañca yugaṃ adā*”（他给了那[[peta@经]]麨和饭，还有一对黄衣）。{{para|id=161-1270|title=petavatthupāḷi 1270|style=reference}}义注解释：“*Sattuṃ bhattañcāti sattuñceva bhattañca*”（“麨和饭”：既有麨又有饭）。{{para|id=127-1732|title=petavatthu-aṭṭhakathā 1732|style=reference}}
+[[petavatthupāḷi]]有布施麨的记载：“*Sattuṃ bhattañca petassa, pītakañca yugaṃ adā*”（他给了那[[peta]]麨和饭，还有一对黄衣）。{{para|id=161-1270|title=petavatthupāḷi 1270|style=reference}}义注解释：“*Sattuṃ bhattañcāti sattuñceva bhattañca*”（“麨和饭”：既有麨又有饭）。{{para|id=127-1732|title=petavatthu-aṭṭhakathā 1732|style=reference}}
 
 麨也可以调水喝。[[līnatthappakāsanā]]解释“麨水”：“*Sattupānīyenāti sattuṃ pakkhipitvā ālolitapānīyena*”（“以麨水”：以放入麨搅匀的水）。{{para|id=196-430|title=līnatthappakāsanā 430|style=reference}}
 
@@ -56,7 +58,7 @@ content_type: markdown-e2
 
 - [[sattu@消歧义]]
 - [[sattu@器具]]
-- [[bhojana@律学]]
+- [[bhojana]]
 - [[khādanīya]]
 - [[pavārita@巴吉帝亚]]
 - [[pātheyya]]

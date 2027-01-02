@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-种德（soṇadaṇḍa）是住在[[aṅga]]国[[campā]]城的婆罗门，《长部》第四经《种德经（Soṇadaṇḍasutta）》的对论者。经文开头说：“*Tena kho pana samayena soṇadaṇḍo brāhmaṇo campaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ raññā māgadhena seniyena bimbisārena dinnaṃ rājadāyaṃ brahmadeyyaṃ*”（那时，婆罗门种德统领瞻波城，那里人口稠密，有草、木、水，有谷物，是摩揭陀的宾比萨勒王所赐的王家封地、梵施之地）。{{para|id=93-471|title=dīghanikāyapāḷi 471|style=reference}}《结集问答（saṅgayana-puccha vissajjanā）》问此经在何处、为谁而说{{para|id=39-185|title=(saṅgayana-puccha vissajjanā) dīghanikāye 185|style=reference}}，答：“*aṅgesu bhante janapade campāyaṃ soṇadaṇḍaṃ brāhmaṇaṃ ārabbha bhāsitaṃ*”（尊者，是在鸯伽国瞻波城，为婆罗门种德而说的）。{{para|id=39-186|title=(saṅgayana-puccha vissajjanā) dīghanikāye 186|style=reference}}
+种德（soṇadaṇḍa）是住在[[aṅga@国名]]国[[campā]]城的婆罗门，《长部》第四经《种德经（Soṇadaṇḍasutta）》的对论者。经文开头说：“*Tena kho pana samayena soṇadaṇḍo brāhmaṇo campaṃ ajjhāvasati sattussadaṃ satiṇakaṭṭhodakaṃ sadhaññaṃ rājabhoggaṃ raññā māgadhena seniyena bimbisārena dinnaṃ rājadāyaṃ brahmadeyyaṃ*”（那时，婆罗门种德统领瞻波城，那里人口稠密，有草、木、水，有谷物，是摩揭陀的宾比萨勒王所赐的王家封地、梵施之地）。{{para|id=93-471|title=dīghanikāyapāḷi 471|style=reference}}《结集问答（saṅgayana-puccha vissajjanā）》问此经在何处、为谁而说{{para|id=39-185|title=(saṅgayana-puccha vissajjanā) dīghanikāye 185|style=reference}}，答：“*aṅgesu bhante janapade campāyaṃ soṇadaṇḍaṃ brāhmaṇaṃ ārabbha bhāsitaṃ*”（尊者，是在鸯伽国瞻波城，为婆罗门种德而说的）。{{para|id=39-186|title=(saṅgayana-puccha vissajjanā) dīghanikāye 186|style=reference}}
 
 {{toc}}
 
@@ -69,7 +69,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[campā]]
-- [[aṅga]]
+- [[aṅga@国名]]
 - [[bimbisāra]]
 - [[pokkharasāti]]
 - [[kūṭadanta]]

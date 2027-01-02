@@ -43,7 +43,7 @@ sikkhāpada 由 sikkhā（学）与 pada（处、部分、方法）组成。[[sa
 - [[sikkhā]]
 - [[pātimokkha]]
 - [[sīla]]
-- [[paññatti]]
+- [[paññatti@十七特征]]
 - [[atthavasa]]
 - [[adhikaraṇasamatha]]
 

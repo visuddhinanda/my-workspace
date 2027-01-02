@@ -36,7 +36,7 @@ content_type: markdown-e2
 
 ### 摩哂陀长老传法
 
-《一切善见律注》的外缘论记载，帝释劝[[mahinda]]长老前往铜鍱洲，长老一行七人从韦提萨山腾空，“*anurādhapurassa puratthimadisāya missakapabbate patiṭṭhahi*”（降立于阿努拉德城东方的弥萨咖山）。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}《塔史》{{para|id=53-292|title=thupavaṃsa 292|style=reference}}、《味流》{{para|id=36-2322|title=rasavāhinī 2322|style=reference}}、《教史灯》{{para|id=62-136|title=sāsanavaṃsappadīpikā 136|style=reference}}所记相同。长老一行后来又从空中降到城东第一塔址{{para|id=138-429|title=samantapāsādikā 429|style=reference}}，《塔史》作城西。{{para|id=53-308|title=thupavaṃsa 308|style=reference}}长老让[[sumana]]沙马内拉向全铜鍱洲宣告听法时间。{{para|id=138-429|title=samantapāsādikā 429|style=reference}}
+《一切善见律注》的外缘论记载，帝释劝[[mahinda]]长老前往铜鍱洲，长老一行七人从韦提萨山腾空，“*anurādhapurassa puratthimadisāya missakapabbate patiṭṭhahi*”（降立于阿努拉德城东方的弥萨咖山）。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}《塔史》{{para|id=53-292|title=thupavaṃsa 292|style=reference}}、《味流》{{para|id=36-2322|title=rasavāhinī 2322|style=reference}}、《教史灯》{{para|id=62-136|title=sāsanavaṃsappadīpikā 136|style=reference}}所记相同。长老一行后来又从空中降到城东第一塔址{{para|id=138-429|title=samantapāsādikā 429|style=reference}}，《塔史》作城西。{{para|id=53-308|title=thupavaṃsa 308|style=reference}}长老让[[sumana@阿育王孙]]沙马内拉向全铜鍱洲宣告听法时间。{{para|id=138-429|title=samantapāsādikā 429|style=reference}}
 
 ### 迎请大菩提树
 
@@ -73,7 +73,7 @@ content_type: markdown-e2
 
 ### 一切善见律注·外缘论（Bāhiranidānakathā）
 
-记摩哂陀长老降临、[[sumana]]宣告、舍利神变与迎请大菩提树。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}{{para|id=138-429|title=samantapāsādikā 429|style=reference}}{{para|id=138-446|title=samantapāsādikā 446|style=reference}}{{para|id=138-465|title=samantapāsādikā 465|style=reference}}复注见《精义明灯》{{para|id=204-774|title=sāratthadīpanī-ṭīkā 774|style=reference}}{{para|id=204-779|title=sāratthadīpanī-ṭīkā 779|style=reference}}{{para|id=204-783|title=sāratthadīpanī-ṭīkā 783|style=reference}}{{para|id=204-660|title=sāratthadīpanī-ṭīkā 660|style=reference}}与《除疑》。{{para|id=210-113|title=vimativinodanī-ṭīkā 113|style=reference}}
+记摩哂陀长老降临、[[sumana@阿育王孙]]宣告、舍利神变与迎请大菩提树。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}{{para|id=138-429|title=samantapāsādikā 429|style=reference}}{{para|id=138-446|title=samantapāsādikā 446|style=reference}}{{para|id=138-465|title=samantapāsādikā 465|style=reference}}复注见《精义明灯》{{para|id=204-774|title=sāratthadīpanī-ṭīkā 774|style=reference}}{{para|id=204-779|title=sāratthadīpanī-ṭīkā 779|style=reference}}{{para|id=204-783|title=sāratthadīpanī-ṭīkā 783|style=reference}}{{para|id=204-660|title=sāratthadīpanī-ṭīkā 660|style=reference}}与《除疑》。{{para|id=210-113|title=vimativinodanī-ṭīkā 113|style=reference}}
 
 ### 清净道论
 

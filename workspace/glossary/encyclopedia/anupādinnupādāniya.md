@@ -48,8 +48,8 @@ anupādinnupādāniya 由 anupādinna（非执受的）与 upādāniya（取所�
 - [[anupādinnaanupādāniya]]
 - [[upādinna]]
 - [[upādāniya]]
-- [[viññatti]]
-- [[kiriya]]
+- [[viññatti@身语表]]
+- [[kiriya@唯作]]
 
 # 分类标签
 

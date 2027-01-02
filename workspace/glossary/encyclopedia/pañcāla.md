@@ -107,9 +107,9 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[uttarapañcāla]]
-- [[kuru]]
+- [[kuru@专名]]
 - [[brahmadatta]]
-- [[kampilla]]
+- [[kampilla@般遮罗]]
 - [[kosalā]]
 
 本词条基于前 60 / 共 112 段命中撰写，另据补充检索的经藏与义注段落；工作集中其余多为本生偈颂与文法书例句。

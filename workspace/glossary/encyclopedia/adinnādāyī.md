@@ -4,6 +4,8 @@ meaning: 偷盗者
 summary: 偷盗者（adinnādāyī）意为“取未给予之物者”，注释书解释为“夺取他人〔财物〕者”。经中的标准定义是：对他人的财物与资具，不论在村里或在林中，以盗心取走未给予之物。偷盗者常与[[pāṇātipāta]]者、[[kāmesumicchācāra]]者、[[musāvāda]]者等并列，出现在五种恶行与十不善业道的列举中：经中说具此等法者如被放下般堕[[niraya]]，为[[asappurisa]]，生起现世与来世的怖畏与怨仇；自己[[adinnādāna]]又劝他人[[adinnādāna]]、赞同[[adinnādāna]]、称赞[[adinnādāna]]者，更甚。《中部·大业分别经》等则讨论[[adinnādāyī]]死后未必都堕[[apāya]]，因为[[vipāka]]还取决于先前与临终的业。律藏规定[[sāmaṇera]]若是[[adinnādāyī]]，可予灭摈。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 偷盗者（adinnādāyī）指取未给予之物的人，即行[[adinnādāna]]者。《中部·萨雷亚经（Sāleyyakasutta）》界定：“*Adinnādāyī kho pana hoti. Yaṃ taṃ parassa paravittūpakaraṇaṃ, gāmagataṃ vā araññagataṃ vā, taṃ adinnaṃ theyyasaṅkhātaṃ ādātā hoti*”（他是[[adinnādāyī]]：对他人的财物与资具，不论在村里或在林中，以盗心取走那[[adinna]]）。{{para|id=164-1432|title=majjhimanikāyapāḷi 1432|style=reference}}
@@ -68,7 +70,7 @@ adinnādāyī 由 adinna（未给予的）与 ādāyin（取者）组成。注�
 
 ### 其他论辩
 
-《长部·弊宿经》中，弊宿王说他的亲友是[[pāṇātipāta]]者、[[adinnādāyī]]……临终时他请他们死后回来报告，却没有人回来{{para|id=94-1487|title=dīghanikāyapāḷi 1487|style=reference}}；[[kassapa@其他]]以盗贼之喻回答：被押到刑场的盗贼，尚且不能请求刽子手“等我去向村里的亲友交代后再回来”，那些[[adinnādāyī]]等堕入[[niraya]]后，又怎能请求狱卒放他们回来报告。{{para|id=94-1489|title=dīghanikāyapāḷi 1489|style=reference}}《增支部·三集·外道处经》说，若一切都是宿作因或自在天创造所致，人们就会因宿作因而成为[[adinnādāyī]]等。{{para|id=86-536|title=tikanipātapāḷi 536|style=reference}}{{para|id=86-538|title=tikanipātapāḷi 538|style=reference}}
+《长部·弊宿经》中，弊宿王说他的亲友是[[pāṇātipāta]]者、[[adinnādāyī]]……临终时他请他们死后回来报告，却没有人回来{{para|id=94-1487|title=dīghanikāyapāḷi 1487|style=reference}}；[[kassapa@童子迦叶]]以盗贼之喻回答：被押到刑场的盗贼，尚且不能请求刽子手“等我去向村里的亲友交代后再回来”，那些[[adinnādāyī]]等堕入[[niraya]]后，又怎能请求狱卒放他们回来报告。{{para|id=94-1489|title=dīghanikāyapāḷi 1489|style=reference}}《增支部·三集·外道处经》说，若一切都是宿作因或自在天创造所致，人们就会因宿作因而成为[[adinnādāyī]]等。{{para|id=86-536|title=tikanipātapāḷi 536|style=reference}}{{para|id=86-538|title=tikanipātapāḷi 538|style=reference}}
 
 《相应部·刀匠之子经》说，[[adinnādāyī]]等即使众人祈祷他生[[sagga]]，死后仍堕[[apāya]]，就像投入深湖的大石，不会因众人祈祷而浮起。{{para|id=170-1769|title=saṃyuttanikāyapāḷi 1769|style=reference}}{{para|id=170-1770|title=saṃyuttanikāyapāḷi 1770|style=reference}}《导论》引用此经。{{para|id=153-399|title=nettippakaraṇapāḷi 399|style=reference}}《相应部·吹螺经》问：[[adinnādāyī]]日夜之中，偷盗的时候多，还是不偷盗的时候多？{{para|id=170-1781|title=saṃyuttanikāyapāḷi 1781|style=reference}}《相应部·巴达利亚经》说[[bhagavā]]了知[[adinnādāna]]与[[adinnādāna]]的[[vipāka]]，也了知[[adinnādāyī]]以何种行为而堕[[apāya]]。{{para|id=170-1834|title=saṃyuttanikāyapāḷi 1834|style=reference}}
 

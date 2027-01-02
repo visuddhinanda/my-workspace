@@ -76,7 +76,7 @@ content_type: markdown-e2
 
 ### 以头陀支教人
 
-[[manorathapūraṇī]]说伍巴赛那（[[upasena]]）长老为人出家时，“*terasa dhutaṅgāni ācikkhitvā*”（讲说十三头陀支），对方说“能做到”才为他出家，于是许多青年各依能力受持头陀支。{{para|id=99-896|title=manorathapūraṇī 896|style=reference}}《法句义注》说三十位波婆（[[pāveyyaka]]）比库得善来比库身后“*terasa dhutaṅgāni samādāya vattamānā*”（受持十三头陀支而行）。{{para|id=122-1373|title=dhammapada-aṭṭhakathā 1373|style=reference}}
+[[manorathapūraṇī]]说伍巴赛那（[[upasena]]）长老为人出家时，“*terasa dhutaṅgāni ācikkhitvā*”（讲说十三头陀支），对方说“能做到”才为他出家，于是许多青年各依能力受持头陀支。{{para|id=99-896|title=manorathapūraṇī 896|style=reference}}《法句义注》说三十位波婆（[[pāveyyaka@人]]）比库得善来比库身后“*terasa dhutaṅgāni samādāya vattamānā*”（受持十三头陀支而行）。{{para|id=122-1373|title=dhammapada-aṭṭhakathā 1373|style=reference}}
 
 ### 不当的头陀
 

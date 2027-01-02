@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是檀那阇尼（王舍城婆罗门，沙利子临终为说梵住）。关于本词的其他义项参阅 [[dhanañjāni@消歧义]]
+
 檀那阇尼（dhanañjāni，阴性 dhanañjānī；巴利各版本有异读 dhānañjāni）在巴利文献中有数位所指。[[sāratthappakāsinī]]说这是族姓名：“*dhanañjānīti dhanañjānigottā. Ukkaṭṭhagottā kiresā*”（檀那阇尼，即属于檀那阇尼族姓的女子；据说这是高贵的族姓），并记载该族的说法：“*Sesabrāhmaṇā kira brahmuno mukhato jātā, dhanañjānigottā matthakaṃ bhinditvā nikkhantāti tesaṃ laddhi*”（据说其余婆罗门从梵天的口中生出，檀那阇尼族则是破开〔梵天的〕头顶而出，这是他们的主张）。{{para|id=133-1007|title=sāratthappakāsinī 1007|style=reference}}
 
 {{toc}}
@@ -18,7 +20,7 @@ content_type: markdown-e2
 
 ### 婆罗门女檀那阇尼
 
-巴拉德瓦加族婆罗门之妻，《相应部·檀那阇尼经》（Dhanañjānīsutta）的主角：“*aññatarassa bhāradvājagottassa brāhmaṇassa dhanañjānī nāma brāhmaṇī abhippasannā hoti buddhe ca dhamme ca saṅghe ca*”（某巴拉德瓦加族婆罗门的妻子、名为檀那阇尼的婆罗门女，对佛、法、僧有净信）。{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}《中部·桑嘎拉瓦经》（[[saṅgāravasutta]]）中住在 Cañcalikappa 的婆罗门女檀那阇尼{{para|id=165-1654|title=majjhimanikāyapāḷi 1654|style=reference}}，[[papañcasūdanī]]也说她是“*sotāpannā ariyasāvikā bhāradvājagottassa brāhmaṇassa bhariyā*”（入流的圣女弟子，巴拉德瓦加族婆罗门之妻），并讲述了同一故事。{{para|id=131-1325|title=papañcasūdanī 1325|style=reference}}详见[[dhanañjānībrāhmaṇī]]。
+巴拉德瓦加族婆罗门之妻，《相应部·檀那阇尼经》（Dhanañjānīsutta）的主角：“*aññatarassa bhāradvājagottassa brāhmaṇassa dhanañjānī nāma brāhmaṇī abhippasannā hoti buddhe ca dhamme ca saṅghe ca*”（某巴拉德瓦加族婆罗门的妻子、名为檀那阇尼的婆罗门女，对佛、法、僧有净信）。{{para|id=167-2370|title=saṃyuttanikāyapāḷi 2370|style=reference}}《中部·桑嘎拉瓦经》（[[saṅgāravasutta@中部]]）中住在 Cañcalikappa 的婆罗门女檀那阇尼{{para|id=165-1654|title=majjhimanikāyapāḷi 1654|style=reference}}，[[papañcasūdanī]]也说她是“*sotāpannā ariyasāvikā bhāradvājagottassa brāhmaṇassa bhariyā*”（入流的圣女弟子，巴拉德瓦加族婆罗门之妻），并讲述了同一故事。{{para|id=131-1325|title=papañcasūdanī 1325|style=reference}}详见[[dhanañjānībrāhmaṇī]]。
 
 ### 拘那含佛时的檀那阇尼
 

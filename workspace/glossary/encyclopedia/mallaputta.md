@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身末罗（[[malla@人名]]）族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
+末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身末罗（[[malla@专名]]）族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
 
 {{toc}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 - [[dabbamallaputta]]
 - [[pukkusamallaputta]]
-- [[malla@人名]]
+- [[malla@专名]]
 - [[kusinārā]]
 
 # 分类标签

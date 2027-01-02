@@ -104,7 +104,7 @@ content_type: markdown-e2
 - [[vepacitti]]
 - [[pahārāda]]
 - [[rāhula]]
-- [[candimā]]
+- [[candimā@天子]]
 - [[upakkilesa]]
 
 # 分类标签

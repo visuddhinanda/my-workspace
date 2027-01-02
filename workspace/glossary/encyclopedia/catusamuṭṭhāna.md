@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是四重等起（有四种等起途径的罪）。关于本词的其他义项参阅 [[catusamuṭṭhāna@消歧义]]
+
 四重等起（catusamuṭṭhāna）是律注用来标示[[āpatti]]生起途径的术语，指有四种[[samuṭṭhāna]]（等起）的[[āpatti]]；义注常把它放在一条[[sikkhāpada]]注释的末尾，与“由做”“[[acittaka]]”“[[paṇṇattivajja]]”等特征并列。[[vinayavinicchaya]]的复注解释词义说：“*Catūhi samuṭṭhāti, cattāri vā samuṭṭhānāni etassāti catusamuṭṭhānaṃ*”（从四者生起，或者说它有四种[[samuṭṭhāna]]，所以叫[[catusamuṭṭhāna]]）。{{para|id=201-3079|title=vinayavinicchaya-ṭīkā 3079|style=reference}}
 
 {{toc}}
@@ -48,14 +50,14 @@ content_type: markdown-e2
 
 ## 另一义项与非术语用法
 
-同一个词在论书与经注中另指由业、[[citta]]、[[utu]]、[[āhāra]]四因生起的[[rūpa@论]]，见[[catusamuṭṭhāna@论]]。所检 74 段中，律学义约 23 段，色法义约 51 段；没有发现作普通词使用的例子。
+同一个词在论书与经注中另指由业、[[citta]]、[[utu]]、[[āhāra]]四因生起的[[rūpa]]，见[[catusamuṭṭhāna@四因生色]]。所检 74 段中，律学义约 23 段，色法义约 51 段；没有发现作普通词使用的例子。
 
 {{ref}}
 
 ## 相关条目
 
 - [[catusamuṭṭhāna@消歧义]]
-- [[catusamuṭṭhāna@论]]
+- [[catusamuṭṭhāna@四因生色]]
 - [[samuṭṭhāna]]
 - [[chasamuṭṭhāna]]
 - [[dvisamuṭṭhāna]]

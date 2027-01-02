@@ -54,7 +54,7 @@ content_type: markdown-e2
 
 《瞻波犍度》中，迦叶族比库（[[kassapagotta]]）不知自己是否被如法举罪：“*dhammikena vā adhammikena vā , kuppena vā akuppena vā , ṭhānārahena vā aṭṭhānārahena vā*”（是如法还是不如法，可推翻还是不可推翻，具备条件还是不具备条件），佛陀判定：“*Adhammikenāsi kammena ukkhitto kuppena aṭṭhānārahena*”（你是被不如法、可推翻、不具备条件的甘马举罪的）。{{para|id=215-2323|title=vinayapitaka 2323|style=reference}}
 
-《憍赏弥犍度》中，被举罪的比库先说自己是被不如法的甘马举罪{{para|id=215-2605|title=vinayapitaka 2605|style=reference}}{{para|id=215-2606|title=vinayapitaka 2606|style=reference}}，后来反省承认：“*Dhammikenamhi kammena ukkhitto akuppena ṭhānārahenā*”（我是被如法、不可推翻、具备条件的甘马举罪的），于是请求解罪（[[osāraṇā]]）。{{para|id=215-2690|title=vinayapitaka 2690|style=reference}}佛陀又说，双方若在界内依佛所制的提案与宣告作布萨与僧团甘马，“*tesaṃ tāni kammāni dhammikāni kammāni bhavissan ’’ ti akuppāni ṭhānārahāni*”（他们的那些甘马将是如法的甘马，不可推翻、具备条件）。{{para|id=215-2613|title=vinayapitaka 2613|style=reference}}
+《憍赏弥犍度》中，被举罪的比库先说自己是被不如法的甘马举罪{{para|id=215-2605|title=vinayapitaka 2605|style=reference}}{{para|id=215-2606|title=vinayapitaka 2606|style=reference}}，后来反省承认：“*Dhammikenamhi kammena ukkhitto akuppena ṭhānārahenā*”（我是被如法、不可推翻、具备条件的甘马举罪的），于是请求解罪（[[osāraṇā@律学]]）。{{para|id=215-2690|title=vinayapitaka 2690|style=reference}}佛陀又说，双方若在界内依佛所制的提案与宣告作布萨与僧团甘马，“*tesaṃ tāni kammāni dhammikāni kammāni bhavissan ’’ ti akuppāni ṭhānārahāni*”（他们的那些甘马将是如法的甘马，不可推翻、具备条件）。{{para|id=215-2613|title=vinayapitaka 2613|style=reference}}
 
 ### 别住的退回原本
 
@@ -75,7 +75,7 @@ content_type: markdown-e2
 - [[upasampadā]]
 - [[ñatticatutthakamma]]
 - [[kammavācā]]
-- [[osāraṇā]]
+- [[osāraṇā@律学]]
 
 # 分类标签
 

@@ -26,7 +26,7 @@ content_type: markdown-e2
 
 《格瓦达经》中，佛陀说无信者会把神通神变说成咒术：“*atthi kho, bho, gandhārī nāma vijjā. Tāya so bhikkhu anekavihitaṃ iddhividhaṃ paccanubhoti*”（“先生，有一种叫健陀梨的咒术，那位比库是以它体验多种神通的”）{{para|id=93-925|title=dīghanikāyapāḷi 925|style=reference}}；因此说：“*Imaṃ kho ahaṃ, kevaṭṭa, iddhipāṭihāriye ādīnavaṃ sampassamāno iddhipāṭihāriyena aṭṭīyāmi harāyāmi jigucchāmi*”（格瓦达，我见到神通神变的这种过患，所以对神通神变感到困扰、羞惭、厌恶）。{{para|id=93-926|title=dīghanikāyapāḷi 926|style=reference}}
 
-《桑嘎拉瓦经》中，桑嘎拉瓦（[[saṅgārava]]）婆罗门认为教诫神变最为殊胜：“*Idameva, bho gotama, pāṭihāriyaṃ khamati imesaṃ tiṇṇaṃ pāṭihāriyānaṃ abhikkantatarañca paṇītatarañca*”（乔达摩先生，三种神变之中，我认可这一种为更殊胜、更上妙）。{{para|id=86-524|title=tikanipātapāḷi 524|style=reference}}他又问是否另有比库具足三种神变，佛陀答：“*Na kho, brāhmaṇa, ekaṃyeva sataṃ na dve satāni na tīṇi satāni na cattāri satāni na pañca satāni, atha kho bhiyyova, ye bhikkhū imehi tīhi pāṭihāriyehi samannāgatā*”（婆罗门，具足这三种神变的比库，不止一百、二百、三百、四百、五百，而是更多）。{{para|id=86-527|title=tikanipātapāḷi 527|style=reference}}
+《桑嘎拉瓦经》中，桑嘎拉瓦（[[saṅgārava@王舍城婆罗门]]）婆罗门认为教诫神变最为殊胜：“*Idameva, bho gotama, pāṭihāriyaṃ khamati imesaṃ tiṇṇaṃ pāṭihāriyānaṃ abhikkantatarañca paṇītatarañca*”（乔达摩先生，三种神变之中，我认可这一种为更殊胜、更上妙）。{{para|id=86-524|title=tikanipātapāḷi 524|style=reference}}他又问是否另有比库具足三种神变，佛陀答：“*Na kho, brāhmaṇa, ekaṃyeva sataṃ na dve satāni na tīṇi satāni na cattāri satāni na pañca satāni, atha kho bhiyyova, ye bhikkhū imehi tīhi pāṭihāriyehi samannāgatā*”（婆罗门，具足这三种神变的比库，不止一百、二百、三百、四百、五百，而是更多）。{{para|id=86-527|title=tikanipātapāḷi 527|style=reference}}
 
 ## 《无碍解道》的修行义神变
 

@@ -4,6 +4,8 @@ meaning: 裸形外道
 summary: 裸形外道（acelaka）指不穿衣服、裸身修行的[[titthiya]]出家人。律藏界定为“任何已入[[paribbājaka]]出家而裸身者”，注释书释为“无衣、裸身”。注释书把裸身的[[paribbājaka]]分为[[acelaka]]与[[ājīvaka]]两种：[[acelaka]]全身赤裸，[[ājīvaka]]则在上身披一件衣。经中常以“[[acelaka]]、行为放纵、[[hatthāvalekhana]]……”一套[[tapa]]描述[[attantapa]]，[[buddha]]说这些[[tapa]]若缺少戒、心、慧的成就，就远离沙门性与婆罗门性。律中《裸形外道学处》规定[[bhikkhu]]亲手把食物给[[acelaka]]、[[paribbājaka]]或游方女的，犯[[pācittiya]]。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 裸形外道（acelaka）是不着衣、裸身修行的[[titthiya]]出家人。律藏《巴吉帝亚巴利（Pācittiyapāḷi）》的《裸形外道学处（Acelakasikkhāpada）》定义说：“*Acelako nāma yo koci paribbājakasamāpanno naggo*”（[[acelaka]]：任何已入[[paribbājaka]]〔出家〕而裸身者）。{{para|id=214-887|title=vinayapitaka 887|style=reference}}经中描述[[acelaka]]时，常以“*acelako hoti muttācāro hatthāpalekhano*”（是[[acelaka]]、行为放纵、[[hatthāvalekhana]]）开头，列出一整套饮食上的禁戒。{{para|id=93-717|title=dīghanikāyapāḷi 717|style=reference}}
@@ -32,7 +34,7 @@ acelaka 由否定前缀 a- 与 cela（衣）构成，再加 -ka 尾。《名词�
 
 ### 经中的苦行套语
 
-《长部·迦叶狮子吼经（Mahāsīhanādasutta）》中，[[acela@人名]]向[[buddha]]列举被视为沙门行与婆罗门行的[[tapa]]：“*Acelako hoti, muttācāro, hatthāpalekhano, na ehibhaddantiko, na tiṭṭhabhaddantiko, nābhihaṭaṃ, na uddissakataṃ, na nimantanaṃ sādiyati*”（是[[acelaka]]、行为放纵、[[hatthāvalekhana]]，〔叫他〕“请来，尊者”不来，“请停，尊者”不停，不接受预先拿来的、特为他做的食物，不接受[[nimantana]]）。{{para|id=93-717|title=dīghanikāyapāḷi 717|style=reference}}同一套语见于《长部·优昙婆罗园经》中[[buddha]]对[[paribbājaka]]尼拘律所说的“*Idha, nigrodha, tapassī acelako hoti muttācāro*”（尼拘律，在此，苦行者是[[acelaka]]、行为放纵）{{para|id=95-129|title=dīghanikāyapāḷi 129|style=reference}}，《增支部·三集·裸行者品》以之为“焦灼之道”（nijjhāmā paṭipadā）{{para|id=86-1278|title=tikanipātapāḷi 1278|style=reference}}，《增支部·四集·自苦者经（Attantapasutta）》与《人施设论》以之为[[attantapa]]的行相{{para|id=87-1587|title=catukkanipātapāḷi 1587|style=reference}}{{para|id=76-445|title=puggalapaññattipāḷi 445|style=reference}}，《大义释》则说为“被[[diṭṭhisalla]]射中”者的行为。{{para|id=149-2330|title=mahāniddesapāḷi 2330|style=reference}}
+《长部·迦叶狮子吼经（Mahāsīhanādasutta）》中，[[acela@外道]]向[[buddha]]列举被视为沙门行与婆罗门行的[[tapa]]：“*Acelako hoti, muttācāro, hatthāpalekhano, na ehibhaddantiko, na tiṭṭhabhaddantiko, nābhihaṭaṃ, na uddissakataṃ, na nimantanaṃ sādiyati*”（是[[acelaka]]、行为放纵、[[hatthāvalekhana]]，〔叫他〕“请来，尊者”不来，“请停，尊者”不停，不接受预先拿来的、特为他做的食物，不接受[[nimantana]]）。{{para|id=93-717|title=dīghanikāyapāḷi 717|style=reference}}同一套语见于《长部·优昙婆罗园经》中[[buddha]]对[[paribbājaka]]尼拘律所说的“*Idha, nigrodha, tapassī acelako hoti muttācāro*”（尼拘律，在此，苦行者是[[acelaka]]、行为放纵）{{para|id=95-129|title=dīghanikāyapāḷi 129|style=reference}}，《增支部·三集·裸行者品》以之为“焦灼之道”（nijjhāmā paṭipadā）{{para|id=86-1278|title=tikanipātapāḷi 1278|style=reference}}，《增支部·四集·自苦者经（Attantapasutta）》与《人施设论》以之为[[attantapa]]的行相{{para|id=87-1587|title=catukkanipātapāḷi 1587|style=reference}}{{para|id=76-445|title=puggalapaññattipāḷi 445|style=reference}}，《大义释》则说为“被[[diṭṭhisalla]]射中”者的行为。{{para|id=149-2330|title=mahāniddesapāḷi 2330|style=reference}}
 
 《吉祥悦意》说四种人中：“*Attantapā dīsu paṭhamo acelako*”（[[attantapa]]等〔四种人〕中，第一种是[[acelaka]]）。{{para|id=105-873|title=sumaṅgalavilāsinī 873|style=reference}}
 
@@ -46,9 +48,9 @@ acelaka 由否定前缀 a- 与 cela（衣）构成，再加 -ka 尾。《名词�
 
 ### 佛陀的评判
 
-在《迦叶狮子吼经》中，[[buddha]]指出这些[[tapa]]本身没有意义：“*Acelako cepi, kassapa, hoti, muttācāro, hatthāpalekhano … pe … iti evarūpaṃ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharati. Tassa cāyaṃ sīlasampadā cittasampadā paññāsampadā abhāvitā hoti asacchikatā. Atha kho so ārakāva sāmaññā ārakāva brahmaññā*”（[[kassapa@其他]]，即使是[[acelaka]]、行为放纵、[[hatthāvalekhana]]……乃至致力于半月一食的轮流进食而住，如果他没有修习、没有证得[[sīlasampadā]]、心成就、[[paññāsampadā]]，那么他远离沙门性，远离婆罗门性）。{{para|id=93-721|title=dīghanikāyapāḷi 721|style=reference}}《吉祥悦意》说：“*Atha bhagavā sīlasampadādīhi vinā tesaṃ tapopakkamānaṃ niratthakataṃ dassento – ‘acelako cepi kassapa hotī’tiādimāha*”（于是[[bhagavā]]为了显示缺少[[sīlasampadā]]等的这些[[tapa]]是无意义的，说了“[[kassapa@其他]]，即使是[[acelaka]]”等语）。{{para|id=103-1339|title=sumaṅgalavilāsinī 1339|style=reference}}
+在《迦叶狮子吼经》中，[[buddha]]指出这些[[tapa]]本身没有意义：“*Acelako cepi, kassapa, hoti, muttācāro, hatthāpalekhano … pe … iti evarūpaṃ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharati. Tassa cāyaṃ sīlasampadā cittasampadā paññāsampadā abhāvitā hoti asacchikatā. Atha kho so ārakāva sāmaññā ārakāva brahmaññā*”（[[kassapa@裸行者]]，即使是[[acelaka]]、行为放纵、[[hatthāvalekhana]]……乃至致力于半月一食的轮流进食而住，如果他没有修习、没有证得[[sīlasampadā]]、心成就、[[paññāsampadā]]，那么他远离沙门性，远离婆罗门性）。{{para|id=93-721|title=dīghanikāyapāḷi 721|style=reference}}《吉祥悦意》说：“*Atha bhagavā sīlasampadādīhi vinā tesaṃ tapopakkamānaṃ niratthakataṃ dassento – ‘acelako cepi kassapa hotī’tiādimāha*”（于是[[bhagavā]]为了显示缺少[[sīlasampadā]]等的这些[[tapa]]是无意义的，说了“[[kassapa@裸行者]]，即使是[[acelaka]]”等语）。{{para|id=103-1339|title=sumaṅgalavilāsinī 1339|style=reference}}
 
-[[buddha]]又说，若只看这类[[tapa]]，连家婢也做得到：“*handāhaṃ acelako homi, muttācāro, hatthāpalekhano … pe … iti evarūpaṃ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharāmī*”（“来，我要做[[acelaka]]、行为放纵、[[hatthāvalekhana]]……致力于半月一食的轮流进食而住”）{{para|id=93-725|title=dīghanikāyapāḷi 725|style=reference}}；也说若只看这些，“[[samaṇa]]难知、[[brāhmaṇa@经]]难知”一语就不成立。{{para|id=93-733|title=dīghanikāyapāḷi 733|style=reference}}{{para|id=93-734|title=dīghanikāyapāḷi 734|style=reference}}[[kassapa@其他]]由此先后说出“沙门性难行”与“[[samaṇa]]难知”。{{para|id=93-724|title=dīghanikāyapāḷi 724|style=reference}}
+[[buddha]]又说，若只看这类[[tapa]]，连家婢也做得到：“*handāhaṃ acelako homi, muttācāro, hatthāpalekhano … pe … iti evarūpaṃ addhamāsikampi pariyāyabhattabhojanānuyogamanuyutto viharāmī*”（“来，我要做[[acelaka]]、行为放纵、[[hatthāvalekhana]]……致力于半月一食的轮流进食而住”）{{para|id=93-725|title=dīghanikāyapāḷi 725|style=reference}}；也说若只看这些，“[[samaṇa]]难知、[[brāhmaṇa@经]]难知”一语就不成立。{{para|id=93-733|title=dīghanikāyapāḷi 733|style=reference}}{{para|id=93-734|title=dīghanikāyapāḷi 734|style=reference}}[[kassapa@裸行者]]由此先后说出“沙门性难行”与“[[samaṇa]]难知”。{{para|id=93-724|title=dīghanikāyapāḷi 724|style=reference}}
 
 《吉祥悦意》在《优昙婆罗园经》的注释中说苦行者的[[upakkilesa]]：“*Tapaṃ samādiyatīti acelakabhāvādikaṃ tapaṃ sammā ādiyati, daḷhaṃ gaṇhāti*”（“受持[[tapa]]”：好好地受持裸形等[[tapa]]，牢牢执取）。{{para|id=105-79|title=sumaṅgalavilāsinī 79|style=reference}}又说这类人听说某处有[[acelaka]]，就说：“*amhākaṃ esa tapo, amhākaṃ so antevāsiko*”（这是我们的[[tapa]]，他是我们的弟子）。{{para|id=105-86|title=sumaṅgalavilāsinī 86|style=reference}}
 
@@ -68,7 +70,7 @@ acelaka 由否定前缀 a- 与 cela（衣）构成，再加 -ka 尾。《名词�
 
 ### 维沙卡与小善贤
 
-《法句义注》记载，弥嘎勒长者为儿子办婚礼，请了五百个[[acelaka]]来家中：“*pañcasate acelake nimantāpetvā antogehaṃ pavesetvā, ‘āgacchatu me suṇisā, arahante vandatū’ti visākhāya sāsanaṃ pahiṇi*”（请了五百个[[acelaka]]进入内宅，派人给[[visākhā@其他]]传话：“让我的儿媳来礼敬[[arahanta]]”）。[[visākhā@其他]]见他们无惭无愧，斥之而去，[[acelaka]]们便要长者把她赶出家门。{{para|id=122-1122|title=dhammapada-aṭṭhakathā 1122|style=reference}}
+《法句义注》记载，弥嘎勒长者为儿子办婚礼，请了五百个[[acelaka]]来家中：“*pañcasate acelake nimantāpetvā antogehaṃ pavesetvā, ‘āgacchatu me suṇisā, arahante vandatū’ti visākhāya sāsanaṃ pahiṇi*”（请了五百个[[acelaka]]进入内宅，派人给[[visākhā]]传话：“让我的儿媳来礼敬[[arahanta]]”）。[[visākhā]]见他们无惭无愧，斥之而去，[[acelaka]]们便要长者把她赶出家门。{{para|id=122-1122|title=dhammapada-aṭṭhakathā 1122|style=reference}}
 
 《满足希求》在《迦罗咖园经》的注释中记载了相似的事：[[anāthapiṇḍika]]之女[[cūḷasubhaddā]]嫁到[[sāketa]]，公公请了五百个[[acelaka]]，她不肯礼敬，[[acelaka]]们责骂长者：“*mahāseṭṭhi kuto te evarūpā kālakaṇṇī laddhā*”（大长者，你从哪里娶来这样一个不祥的女人）。{{para|id=100-1094|title=manorathapūraṇī 1094|style=reference}}{{para|id=100-1095|title=manorathapūraṇī 1095|style=reference}}后来长者成为[[sotāpanna]]，把自己的园施给[[buddha]]，“*Acelakā ‘amhākaṃ paṭhamaṃ dinnan’ti nikkhamituṃ na icchanti*”（[[acelaka]]们说“是先施给我们的”，不肯离开），长者把他们全部请了出去。{{para|id=100-1108|title=manorathapūraṇī 1108|style=reference}}
 

@@ -12,7 +12,7 @@ paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*�
 
 ## 术语义项
 
-### [[paccaya@论]]
+### [[paccaya]]
 
 缘：一法对另一法的住立或生起起助成作用。[[paṭṭhānappakaraṇaaṭṭhakathā]]定义：“*Lakkhaṇato pana upakārakalakkhaṇo paccayo*”（从相来说，缘以助成为相）。{{para|id=98-1918|title=paṭṭhānappakaraṇa-aṭṭhakathā 1918|style=reference}}[[paṭṭhānapāḷi]]中的缘句占该词命中的大多数，论藏根本前 20 条抽样全部属于这一义：“*Abyākato dhammo abyākatassa dhammassa sahajātapaccayena paccayo*”（[[abyākata]]法以[[sahajātapaccaya]]为[[abyākata]]法之缘）。{{para|id=81-1438|title=paṭṭhānapāḷi 1438|style=reference}}经藏根本前 30 条抽样中约三分之二（[[paṭisambhidāmaggapāḷi]]、[[nettippakaraṇapāḷi]]等）也属于这一义。{{para|id=151-270|title=paṭisambhidāmaggapāḷi 270|style=reference}}
 
@@ -20,7 +20,7 @@ paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*�
 
 资具：[[cīvara]]等出家人赖以维生之物。[[visuddhimagga]]说：“*cīvarādayo hi yasmā te paṭicca nissāya paribhuñjamānā pāṇino ayanti pavattanti, tasmā paccayāti vuccanti*”（[[cīvara]]等，众生依之、靠之、受用之而得以转起，所以称为 paccaya）。{{para|id=64-201|title=visuddhimagga 201|style=reference}}这一义主要见于义注，律藏义注前 30 条抽样中约占四成；根本典籍中少见，如[[parivārapāḷi]]的“*Nimantito paccayehi*”（受资具的邀请）。{{para|id=217-311|title=vinayapitaka 311|style=reference}}
 
-### [[paccaya@语法]]
+### [[paccaya@后缀]]
 
 后缀：语法书中接在词根或词干之后的成分。[[padarūpasiddhi]]说：“*Dhātūhi, liṅgehi ca paccayā parāva hontīti paribhāsato*”（根据“后缀总是接在[[dhātu@语法]]与名词词干之后”这条通则）。{{para|id=17-2295|title=padarūpasiddhi 2295|style=reference}}这一义集中在语法书，如[[mahākaccāyanasaddāpāṭha]]的“*Avaṇṇo ye paccaye pare lopamāpajjate*”（后缀 ya 在后时，a 类元音脱落）。{{para|id=14-1846|title=mahākaccāyanasaddāpāṭha 1846|style=reference}}
 
@@ -52,10 +52,10 @@ paccaya 是多义词。辞书[[abhidhānappadīpikā]]列举它的意义：“*�
 
 ## 相关条目
 
-- [[paccaya@论]]
+- [[paccaya]]
 - [[paccaya@资具]]
-- [[paccaya@语法]]
-- [[hetu@论]]
+- [[paccaya@后缀]]
+- [[hetu]]
 
 # 分类标签
 

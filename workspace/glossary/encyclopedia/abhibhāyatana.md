@@ -4,6 +4,8 @@ meaning: 胜处
 summary: 胜处（abhibhāyatana）指以遍（[[kasiṇa]]）为[[ārammaṇa]]、能“胜伏”[[ārammaṇa]]而入的色界[[jhāna]]，经中列为八种：内有[[rūpasaññā]]而外见小、无量之[[rūpa@所缘]]，内[[arūpasaññī]]而外见小、无量之[[rūpa@所缘]]，以及内[[arūpasaññī]]而外见青、黄、赤、白四种色，各以“胜伏之后，我知、我见”为想。义注释为“胜伏之因”：以对立性胜伏相反之法，以行者[[ñāṇa]]的殊胜胜伏[[ārammaṇa]]；具殊胜[[ñāṇa]]者不须久修，[[nimitta@禅修]]一生起即证[[appanā]]。《法集论》只说内[[arūpasaññī]]的四种，义注解释是因为内色不可胜伏，“内[[arūpasaññī]]”（ajjhattaṃ arūpasaññī）只是导师说法的变化。复注又说，胜处是未得自在的初得之[[jhāna]]。《相应部》另以“六胜处”称根门中不生恶[[akusala]][[saṅkappa]]的已胜伏之处，与此不同。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 胜处（abhibhāyatana）是“胜伏的处所”，指修习者以遍（[[kasiṇa]]）为[[ārammaṇa]]，凭殊胜的[[ñāṇa]]胜伏[[ārammaṇa]]而迅速证得的色界[[jhāna]]。经中称为“八[[abhibhāyatana]]”，与八[[vimokkha]]（解脱）、九次第住等并列为禅修的成就。

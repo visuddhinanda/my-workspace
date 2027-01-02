@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-欲界善（kāmāvacarakusala）由 kāmāvacara（欲界的、行于欲界的）与 kusala（[[kusala@论]]，善）组成，指属于欲界的善心。《胜义抉择（Paramatthavinicchaya）》的偈颂说：“*Kāmāvacarakusalaṃ , kāme sugatisādhakaṃ*”（欲界善，在欲〔界〕成就善趣）。{{para|id=177-10661|title=paramatthavinicchayo 10661|style=reference}}
+欲界善（kāmāvacarakusala）由 kāmāvacara（欲界的、行于欲界的）与 kusala（[[kusala]]，善）组成，指属于欲界的善心。《胜义抉择（Paramatthavinicchaya）》的偈颂说：“*Kāmāvacarakusalaṃ , kāme sugatisādhakaṃ*”（欲界善，在欲〔界〕成就善趣）。{{para|id=177-10661|title=paramatthavinicchayo 10661|style=reference}}
 
 {{toc}}
 
@@ -66,11 +66,11 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[kusala@论]]
+- [[kusala]]
 - [[kāmāvacara]]
 - [[kusalacitta]]
 - [[lokuttara]]
-- [[mahaggata@论]]
+- [[mahaggata]]
 - [[anantarapaccaya]]
 
 # 分类标签

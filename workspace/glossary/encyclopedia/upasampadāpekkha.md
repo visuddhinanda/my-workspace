@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 教导者须经指定，指定的提案以“*Itthannāmo itthannāmassa āyasmato upasampadāpekkho. Yadi saṅghassa pattakallaṃ, ahaṃ itthannāmaṃ anusāseyyan*”（某甲是尊者某甲的达上候选人。若僧团认为时机合适，我来教导某甲）为句式。{{para|id=215-675|title=vinayapitaka 675|style=reference}}被指定的比库走到候选人那里说：“*suṇasi, itthannāma, ayaṃ te saccakālo bhūtakālo. Yaṃ jātaṃ taṃ saṅghamajjhe pucchante santaṃ atthīti vattabbaṃ, asantaṃ natthī’ti vattabbaṃ*”（某甲，你听着，现在是你说真话、说实话的时候。在僧团中问到时，有就说有，没有就说没有）。{{para|id=215-677|title=vinayapitaka 677|style=reference}}教导完毕回到僧团，以“*Anusiṭṭho so mayā*”（他已由我教导）报告，让候选人进来。{{para|id=215-678|title=vinayapitaka 678|style=reference}}然后在僧团中问遮难，提案作“*ahaṃ itthannāmaṃ antarāyike dhamme puccheyyan*”（我来问某甲遮难）。{{para|id=215-680|title=vinayapitaka 680|style=reference}}
 
-《律抉择复注》把这一节分为两项：教导者“*‘Āgacchāhī’ti vacanapaṭisaṃyuttassa saṅghassa sammukhānayanaṃ, sā osāraṇā nāma*”（以“进来”一语带候选人来到僧团面前，名为[[osāraṇā]]（接纳））{{para|id=201-3996|title=vinayavinicchaya-ṭīkā 3996|style=reference}}，“*ahaṃ itthannāmaṃ anusāseyyan*”（我来教导某甲）则是另一个提案。{{para|id=201-3998|title=vinayavinicchaya-ṭīkā 3998|style=reference}}《律摄义注》也说：“*Evaṃ upasampadāpekkhassa osāraṇā osāraṇā nāma*”（如此〔带〕达上候选人〔进来〕，名为接纳）。{{para|id=208-1394|title=vinayasaṅgaha-aṭṭhakathā 1394|style=reference}}
+《律抉择复注》把这一节分为两项：教导者“*‘Āgacchāhī’ti vacanapaṭisaṃyuttassa saṅghassa sammukhānayanaṃ, sā osāraṇā nāma*”（以“进来”一语带候选人来到僧团面前，名为[[osāraṇā@达上]]（接纳））{{para|id=201-3996|title=vinayavinicchaya-ṭīkā 3996|style=reference}}，“*ahaṃ itthannāmaṃ anusāseyyan*”（我来教导某甲）则是另一个提案。{{para|id=201-3998|title=vinayavinicchaya-ṭīkā 3998|style=reference}}《律摄义注》也说：“*Evaṃ upasampadāpekkhassa osāraṇā osāraṇā nāma*”（如此〔带〕达上候选人〔进来〕，名为接纳）。{{para|id=208-1394|title=vinayasaṅgaha-aṭṭhakathā 1394|style=reference}}
 
 ### 白四甘马
 
@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 合格与不合格的候选人
 
-注释书把甘马成就的五项条件中的“事”（[[vatthu]]）解释为达上候选人。《度疑》说：“*Tattha vatthūti upasampadāpekkho puggalo, so ṭhapetvā ūnavīsativassaṃ antimavatthuajjhāpannapubbaṃ, paṇḍakādayo ca ekādasa abhabbapuggale veditabbo*”（这里的“事”是达上候选人，应知是除去未满二十岁者、曾犯根本罪者，以及[[paṇḍaka]]（般达咖）等十一种不能者之外的人）。{{para|id=207-1301|title=kaṅkhāvitaraṇī 1301|style=reference}}《精义明灯》所说相同。{{para|id=205-160|title=sāratthadīpanī-ṭīkā 160|style=reference}}这十三种人“*upasampadāya avatthū, ime pana ṭhapetvā aññasmiṃ upasampadāpekkhe sati upasampadākammaṃ vatthusampattivasena akuppaṃ hoti*”（不是达上的事；除去他们，有其他达上候选人时，达上甘马在事成就这一点上是不可动摇的）。{{para|id=207-1307|title=kaṅkhāvitaraṇī 1307|style=reference}}《度疑新复注》解释：“*Vasati etthāti vatthu, ādhāro patiṭṭhā. Tenāha ‘upasampadāpekkho puggalo’ti*”（〔甘马〕住于其中，所以是“事”，即所依、立足处；所以说“达上候选人”）。{{para|id=212-843|title=kaṅkhāvitaraṇī 843|style=reference}}
+注释书把甘马成就的五项条件中的“事”（[[vatthu@律学]]）解释为达上候选人。《度疑》说：“*Tattha vatthūti upasampadāpekkho puggalo, so ṭhapetvā ūnavīsativassaṃ antimavatthuajjhāpannapubbaṃ, paṇḍakādayo ca ekādasa abhabbapuggale veditabbo*”（这里的“事”是达上候选人，应知是除去未满二十岁者、曾犯根本罪者，以及[[paṇḍaka]]（般达咖）等十一种不能者之外的人）。{{para|id=207-1301|title=kaṅkhāvitaraṇī 1301|style=reference}}《精义明灯》所说相同。{{para|id=205-160|title=sāratthadīpanī-ṭīkā 160|style=reference}}这十三种人“*upasampadāya avatthū, ime pana ṭhapetvā aññasmiṃ upasampadāpekkhe sati upasampadākammaṃ vatthusampattivasena akuppaṃ hoti*”（不是达上的事；除去他们，有其他达上候选人时，达上甘马在事成就这一点上是不可动摇的）。{{para|id=207-1307|title=kaṅkhāvitaraṇī 1307|style=reference}}《度疑新复注》解释：“*Vasati etthāti vatthu, ādhāro patiṭṭhā. Tenāha ‘upasampadāpekkho puggalo’ti*”（〔甘马〕住于其中，所以是“事”，即所依、立足处；所以说“达上候选人”）。{{para|id=212-843|title=kaṅkhāvitaraṇī 843|style=reference}}
 
 ### 提案中的过失
 
@@ -80,7 +80,7 @@ content_type: markdown-e2
 - [[ñatticatutthakamma]]
 - [[kammavācā]]
 - [[antarāyika]]
-- [[osāraṇā]]
+- [[osāraṇā@达上]]
 - [[upajjhāya]]
 - [[pavattinī]]
 - [[ñattidosa]]

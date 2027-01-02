@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 **过去的愿。** [[manorathapūraṇī]]说，他在莲花盛佛（[[padumuttara]]）时生于大富之家，见佛陀把一位比库立于“略说之义广为分别者第一”的位置，便发愿，佛陀授记他将在乔达摩佛的教法中得此位。{{para|id=99-716|title=manorathapūraṇī 716|style=reference}}在迦叶佛时，他以价值十万的金砖供养金塔，愿“*bhagavā mayhaṃ nibbattanibbattaṭṭhāne sarīraṃ suvaṇṇavaṇṇaṃ hotū*”（世尊，愿我每次投生之处身体都是金色）。{{para|id=99-717|title=manorathapūraṇī 717|style=reference}}[[theragāthāaṭṭhakathā]]所说相同，并说他在须弥陀佛时曾以迦尼迦罗花供佛。{{para|id=129-1804|title=theragāthā-aṭṭhakathā 1804|style=reference}}{{para|id=129-1805|title=theragāthā-aṭṭhakathā 1805|style=reference}}
 
-**出身与出家。** 在此佛出世时，他生于优禅尼（[[ujjenī]]）国师之家，父亲去世后继任国师。{{para|id=99-717|title=manorathapūraṇī 717|style=reference}}旃陀钵殊多王（[[pajjota]]）派他去请佛陀，他带七人前往，听法后与七人一同证得阿拉汉，以“善来比库”的方式出家：“*Desanāpariyosāne saddhiṃ sattahi janehi saha paṭisambhidāhi arahattaṃ pāpuṇi*”（说法结束时，他与七人一起连同无碍解证得阿拉汉）。{{para|id=99-718|title=manorathapūraṇī 718|style=reference}}[[theragāthāaṭṭhakathā]]亦记此事。{{para|id=129-1806|title=theragāthā-aṭṭhakathā 1806|style=reference}}《藏外·小典籍史（Cūḷaganthavaṃsa）》说他“*avantiraṭṭhe ujjenī nagare candapajjotassa nāma rañño purohito hutvā kāmānaṃ ādīnavaṃ disvā, gharāvāsaṃ pahāya satthusāsane pabbajjitvā*”（在阿槃提国优禅尼城做旃陀钵殊多王的国师，见到欲的过患，舍弃居家生活，在导师的教法中出家）。{{para|id=61-38|title=cūḷaganthavaṃsapāḷi 38|style=reference}}
+**出身与出家。** 在此佛出世时，他生于优禅尼（[[ujjenī]]）国师之家，父亲去世后继任国师。{{para|id=99-717|title=manorathapūraṇī 717|style=reference}}旃陀钵殊多王（[[pajjota@人名]]）派他去请佛陀，他带七人前往，听法后与七人一同证得阿拉汉，以“善来比库”的方式出家：“*Desanāpariyosāne saddhiṃ sattahi janehi saha paṭisambhidāhi arahattaṃ pāpuṇi*”（说法结束时，他与七人一起连同无碍解证得阿拉汉）。{{para|id=99-718|title=manorathapūraṇī 718|style=reference}}[[theragāthāaṭṭhakathā]]亦记此事。{{para|id=129-1806|title=theragāthā-aṭṭhakathā 1806|style=reference}}《藏外·小典籍史（Cūḷaganthavaṃsa）》说他“*avantiraṭṭhe ujjenī nagare candapajjotassa nāma rañño purohito hutvā kāmānaṃ ādīnavaṃ disvā, gharāvāsaṃ pahāya satthusāsane pabbajjitvā*”（在阿槃提国优禅尼城做旃陀钵殊多王的国师，见到欲的过患，舍弃居家生活，在导师的教法中出家）。{{para|id=61-38|title=cūḷaganthavaṃsapāḷi 38|style=reference}}
 
 **教化优禅尼。** 佛陀说“*tvaṃyeva bhikkhu gaccha, tayi gatepi rājā pasīdissatī*”（比库，你自己去吧，你去了国王也会生信），他便与七位比库回优禅尼。{{para|id=99-719|title=manorathapūraṇī 719|style=reference}}途中在 Telapanāḷi 镇，一位贫家女剪下长发卖得八个咖哈巴那供养他们{{para|id=99-720|title=manorathapūraṇī 720|style=reference}}{{para|id=99-721|title=manorathapūraṇī 721|style=reference}}；国王得知后迎她为第一王后，即后来的果巴拉之母（[[gopālamātā]]）。{{para|id=99-722|title=manorathapūraṇī 722|style=reference}}此后“*sakalanagaraṃ ekakāsāvapajjotaṃ isivātapaṭivātaṃ ahosi*”（全城被袈裟映照，仙人的风吹来吹去），王后在金林园为长老建精舍；佛陀后来以《蜜丸经》等三经为因缘，立他为略说广释第一。{{para|id=99-723|title=manorathapūraṇī 723|style=reference}}此章以“*Paṭhamavaggavaṇṇanā*”结束。{{para|id=99-724|title=manorathapūraṇī 724|style=reference}}{{para|id=99-714|title=manorathapūraṇī 714|style=reference}}{{para|id=99-725|title=manorathapūraṇī 725|style=reference}}《弥兰陀问经》也说果巴拉之母“*attano kese vikkiṇitvā laddhehi aṭṭhahi kahāpaṇehi therassa mahākaccāyanassa attaṭṭhamakassa piṇḍapātaṃ datvā tadaheva rañño candapajjotassa aggamahesiṭṭhānaṃ pattā*”（卖掉自己的头发，以所得八个咖哈巴那供养大咖吒亚那长老一行八人，当天就得到旃陀钵殊多王第一王后之位）。{{para|id=152-1499|title=milindapañhapāḷi 1499|style=reference}}
 
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 **住于阿槃提。** [[dhammapadaaṭṭhakathā]]说：“*Tasmiṃ samaye mahākaccāyanatthero avantīsu viharati. So panāyasmā dūratopi āgantvā dhammassavanaṃ paggaṇhātiyeva*”（那时大咖吒亚那长老住在阿槃提，这位尊者即使从远方也会来听法），所以大长老们入座时总为他留座；帝释见他到来，特别礼敬，佛陀说他守护根门。{{para|id=122-1769|title=dhammapada-aṭṭhakathā 1769|style=reference}}{{para|id=122-1767|title=dhammapada-aṭṭhakathā 1767|style=reference}}{{para|id=122-1768|title=dhammapada-aṭṭhakathā 1768|style=reference}}
 
-**佛灭之后。** [[petavatthuaṭṭhakathā]]说佛陀般涅槃、第一次结集之后，“*āyasmā mahākaccāyano dvādasahi bhikkhūhi saddhiṃ kosambiyā avidūre aññatarasmiṃ araññāyatane vihāsi*”（大咖吒亚那尊者与十二位比库住在高赏比附近的林中）。{{para|id=127-1434|title=petavatthu-aṭṭhakathā 1434|style=reference}}[[vimānavatthuaṭṭhakathā]]说那时他住在边地林中；阿湿波国（[[assaka]]）王子苏阇多（Sujāta）后来在林中追逐一头鹿，来到长老的住处。{{para|id=126-2769|title=vimānavatthu-aṭṭhakathā 2769|style=reference}}{{para|id=126-2771|title=vimānavatthu-aṭṭhakathā 2771|style=reference}}
+**佛灭之后。** [[petavatthuaṭṭhakathā]]说佛陀般涅槃、第一次结集之后，“*āyasmā mahākaccāyano dvādasahi bhikkhūhi saddhiṃ kosambiyā avidūre aññatarasmiṃ araññāyatane vihāsi*”（大咖吒亚那尊者与十二位比库住在高赏比附近的林中）。{{para|id=127-1434|title=petavatthu-aṭṭhakathā 1434|style=reference}}[[vimānavatthuaṭṭhakathā]]说那时他住在边地林中；阿湿波国（[[assaka@国名]]）王子苏阇多（Sujāta）后来在林中追逐一头鹿，来到长老的住处。{{para|id=126-2769|title=vimānavatthu-aṭṭhakathā 2769|style=reference}}{{para|id=126-2771|title=vimānavatthu-aṭṭhakathā 2771|style=reference}}
 
 ## 略说广释第一
 
@@ -104,7 +104,7 @@ content_type: markdown-e2
 
 **《佛种姓》与《长老尼偈》。** 检索两书均未见其名，三书中《佛种姓》未见专章。
 
-**其他。** 《长老偈义注》说伊西达达长老（[[isidatta]]）生于阿槃提，“*therassa mahākaccānassa santike pabbajitvā vipassanaṃ ārabhitvā nacirasseva chaḷabhiñño ahosi*”（在大咖吒那长老座下出家，修观，不久即具六神通）。{{para|id=128-3017|title=theragāthā-aṭṭhakathā 3017|style=reference}}《弥兰陀问经》引“*Bhāsitampetaṃ, mahārāja, therena mahākaccāyanena*”（大王，大咖吒亚那长老也这样说过）以说明守护根门。{{para|id=152-1947|title=milindapañhapāḷi 1947|style=reference}}
+**其他。** 《长老偈义注》说伊西达达长老（[[isidatta@长老]]）生于阿槃提，“*therassa mahākaccānassa santike pabbajitvā vipassanaṃ ārabhitvā nacirasseva chaḷabhiñño ahosi*”（在大咖吒那长老座下出家，修观，不久即具六神通）。{{para|id=128-3017|title=theragāthā-aṭṭhakathā 3017|style=reference}}《弥兰陀问经》引“*Bhāsitampetaṃ, mahārāja, therena mahākaccāyanena*”（大王，大咖吒亚那长老也这样说过）以说明守护根门。{{para|id=152-1947|title=milindapañhapāḷi 1947|style=reference}}
 
 ## 所说与所传的论著
 
@@ -122,7 +122,7 @@ content_type: markdown-e2
 - [[avanti]]
 - [[ujjenī]]
 - [[kuraraghara]]
-- [[pajjota]]
+- [[pajjota@人名]]
 - [[avantiputta]]
 - [[madhupiṇḍikasutta]]
 - [[mahākaccānabhaddekarattasutta]]

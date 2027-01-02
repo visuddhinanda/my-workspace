@@ -107,7 +107,7 @@ udakukkhepasīmā 由 udaka（水）、ukkhepa（抛、泼）与 sīmā（界）
 - [[gāmasīmā]]
 - [[sattabbhantarasīmā]]
 - [[baddhasīmā]]
-- [[sīmā@律学]]
+- [[sīmā]]
 
 # 分类标签
 

@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 《波逸提等文法解（Pācityādiyojanā）》从“排除无穷言论”解释：“*Anantāni bhassāni dhammakathikaṃ uddharitvā bāhati paṭisedheti imāya sammutiyāti ubbāhikā*”（以这一选定，提出说法者，排除、遮止无穷的言论，所以叫 ubbāhikā）。{{para|id=202-2020|title=pācityādiyojanā 2020|style=reference}}
 
-《除疑（Vimativinodanī）》则说它是僧团的一种选定（[[sammuti]]）：“*Ubbāhikāyāti ubbahanti viyojenti etāya alajjīnaṃ tajjaniṃ vā kalahaṃ vāti ubbāhikā, saṅghasammuti, tāya*”（“以断事人”：以此提出、除去无耻者的呵斥或斗诤，所以叫 ubbāhikā，即僧团的选定；“以”此）。{{para|id=210-864|title=vimativinodanī-ṭīkā 864|style=reference}}《律庄严复注（Vinayālaṅkāra-ṭīkā）》所说全同。{{para|id=211-1594|title=vinayālaṅkāra-ṭīkā 1594|style=reference}}
+《除疑（Vimativinodanī）》则说它是僧团的一种选定（[[sammuti@律学]]）：“*Ubbāhikāyāti ubbahanti viyojenti etāya alajjīnaṃ tajjaniṃ vā kalahaṃ vāti ubbāhikā, saṅghasammuti, tāya*”（“以断事人”：以此提出、除去无耻者的呵斥或斗诤，所以叫 ubbāhikā，即僧团的选定；“以”此）。{{para|id=210-864|title=vimativinodanī-ṭīkā 864|style=reference}}《律庄严复注（Vinayālaṅkāra-ṭīkā）》所说全同。{{para|id=211-1594|title=vinayālaṅkāra-ṭīkā 1594|style=reference}}
 
 所以 ubbāhikā 本义是这一交付裁断的做法；受选的比库在文献中称为“*ubbāhikāya sammatapuggalehi*”（以断事人〔之法〕选定的人们）。{{para|id=207-2147|title=kaṅkhāvitaraṇī 2147|style=reference}}
 

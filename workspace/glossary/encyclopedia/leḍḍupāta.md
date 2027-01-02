@@ -113,7 +113,7 @@ content_type: markdown-e2
 - [[gāmūpacāra]]
 - [[gharūpacāra]]
 - [[gāma]]
-- [[upacāra]]
+- [[upacāra@律学]]
 - [[upacārasīmā]]
 - [[nissaya]]
 - [[parivāsa]]

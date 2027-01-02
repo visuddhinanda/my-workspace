@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是法（意门的所缘，法处）。关于本词的其他义项参阅 [[dhamma@消歧义]]
+
 法（dhamma）与[[mano]]相对时，指六种外境中的第六种，即[[manoviññāṇa]]的对象，排在色、声、香、味、触之后。[[saṃyuttanikāyapāḷi]]的《第二双经（Dutiyadvayasutta）》说：“*Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ. Mano anicco vipariṇāmī aññathābhāvī. Dhammā aniccā vipariṇāmino aññathābhāvino*”（缘[[mano]]与诸法而生起[[manoviññāṇa]]。[[mano]]是[[anicca]]的、变易的、会变异的；诸法是[[anicca]]的、变易的、会变异的）。{{para|id=170-459|title=saṃyuttanikāyapāḷi 459|style=reference}}
 
 {{toc}}
@@ -37,9 +39,9 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[dhamma@消歧义]]
-- [[dhamma@教法]]
-- [[dhamma@论]]
-- [[dhamma@律学]]
+- [[dhamma]]
+- [[dhamma@诸法]]
+- [[dhamma@罪类]]
 - [[dhammāyatana]]
 - [[dhammārammaṇa]]
 - [[mano]]

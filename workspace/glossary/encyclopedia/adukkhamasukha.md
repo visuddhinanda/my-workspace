@@ -34,7 +34,7 @@ adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的
 
 ## 应以无常观察
 
-同相应的《应见经》说三[[vedanā]]各有其观察方式：“*Sukhā, bhikkhave, vedanā dukkhato daṭṭhabbā, dukkhā vedanā sallato daṭṭhabbā, adukkhamasukhā vedanā aniccato daṭṭhabbā*”（诸[[bhikkhu]]，乐受应视为[[dukkha@谛]]，[[dukkha@受]]应视为箭，[[adukkhamasukha]][[vedanā]]应视为[[anicca]]）。{{para|id=170-1289|title=saṃyuttanikāyapāḷi 1289|style=reference}}经末偈颂说：“*Adukkhamasukhaṃ santaṃ, addakkhi naṃ aniccato*”（[[adukkhamasukha]]虽寂静，他视之为[[anicca]]）。{{para|id=170-1291|title=saṃyuttanikāyapāḷi 1291|style=reference}}
+同相应的《应见经》说三[[vedanā]]各有其观察方式：“*Sukhā, bhikkhave, vedanā dukkhato daṭṭhabbā, dukkhā vedanā sallato daṭṭhabbā, adukkhamasukhā vedanā aniccato daṭṭhabbā*”（诸[[bhikkhu]]，乐受应视为[[dukkha]]，[[dukkha@受]]应视为箭，[[adukkhamasukha]][[vedanā]]应视为[[anicca]]）。{{para|id=170-1289|title=saṃyuttanikāyapāḷi 1289|style=reference}}经末偈颂说：“*Adukkhamasukhaṃ santaṃ, addakkhi naṃ aniccato*”（[[adukkhamasukha]]虽寂静，他视之为[[anicca]]）。{{para|id=170-1291|title=saṃyuttanikāyapāḷi 1291|style=reference}}
 
 [[vibhaṅgaaṭṭhakathā]]注受随观时，又把[[adukkhamasukha]]分为有味、无味两类：“*sāmisā adukkhamasukhā nāma cha gehasitaupekkhāvedanā; nirāmisā adukkhamasukhā nāma cha nekkhammassitaupekkhāvedanā*”（[[sāmisa@经论]]的[[adukkhamasukha]]是六种依家的舍受，无味的[[adukkhamasukha]]是六种依出离的舍受）。{{para|id=97-1279|title=vibhaṅga-aṭṭhakathā 1279|style=reference}}
 
@@ -53,8 +53,8 @@ adukkhamasukha 由 a-dukkha（不苦）与 a-sukha（不乐）组成，中间的
 ## 相关条目
 
 - [[vedanā]]
-- [[upekkhā]]
-- [[sukha]]
+- [[upekkhā@受]]
+- [[sukha@受]]
 - [[dukkha]]
 - [[avijjānusaya]]
 - [[catutthajjhāna]]

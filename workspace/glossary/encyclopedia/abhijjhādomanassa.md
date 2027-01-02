@@ -1,9 +1,11 @@
 ---
 word: abhijjhādomanassa
 meaning: 贪忧
-summary: 贪忧（abhijjhādomanassa）是[[abhijjhā]]与[[domanassa]]的并列复合词，最常见于四[[satipaṭṭhāna]]的定型句“调伏[[loka]]的[[abhijjhādomanassa]]”。《分别论》把“[[loka]]”解为[[kāya]]乃至五[[upādānakkhandha]]，把“[[abhijjhā]]”解为贪着，把“[[domanassa]]”解为心的不适、苦受。义注说“调伏”是以彼分调伏或镇伏调伏，并指出这里以“[[abhijjhā]]”摄[[kāmacchanda]]、以“[[domanassa]]”摄[[byāpāda]]，显示[[pahāna]]诸[[nīvaraṇa]]。此词也见于根律仪的定型句：不守护根门的人，[[abhijjhādomanassa]]等恶[[akusala]][[dhamma@论]]会流入。
+summary: 贪忧（abhijjhādomanassa）是[[abhijjhā]]与[[domanassa]]的并列复合词，最常见于四[[satipaṭṭhāna]]的定型句“调伏[[loka]]的[[abhijjhādomanassa]]”。《分别论》把“[[loka]]”解为[[kāya]]乃至五[[upādānakkhandha]]，把“[[abhijjhā]]”解为贪着，把“[[domanassa]]”解为心的不适、苦受。义注说“调伏”是以彼分调伏或镇伏调伏，并指出这里以“[[abhijjhā]]”摄[[kāmacchanda]]、以“[[domanassa]]”摄[[byāpāda]]，显示[[pahāna]]诸[[nīvaraṇa]]。此词也见于根律仪的定型句：不守护根门的人，[[abhijjhādomanassa]]等恶[[akusala]][[dhamma@诸法]]会流入。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 贪忧（abhijjhādomanassa）由 abhijjhā（[[abhijjhā]]，贪求）与 domanassa（[[domanassa]]，忧）并列组成，在三藏中几乎都出现在两种定型句里：一是四[[satipaṭṭhāna]]的“调伏[[loka]]的[[abhijjhādomanassa]]”（vineyya loke abhijjhādomanassaṃ），二是关于守护根门的经文。
@@ -12,7 +14,7 @@ content_type: markdown-e2
 
 ## 念处定型句
 
-[[dīghanikāyapāḷi]]的《大念处经（Mahāsatipaṭṭhānasutta）》列举四[[satipaṭṭhāna]]，每一处都以“调伏[[loka]]的[[abhijjhādomanassa]]”收尾：“*Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ, vedanāsu vedanānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ*”（诸[[bhikkhu]]，在此，[[bhikkhu]]于[[kāya]]随观身而住，热诚、[[sampajāna]]、[[satimā]]，调伏[[loka]]的[[abhijjhādomanassa]]；于[[vedanā]]随观受而住，热诚、[[sampajāna]]、[[satimā]]，调伏[[loka]]的[[abhijjhādomanassa]]），[[citta]]、[[dhamma@论]]亦同。{{para|id=94-1345|title=dīghanikāyapāḷi 1345|style=reference}}同经在道谛的解说中，以同一句式定义[[sammāsati]]：“*Ayaṃ vuccati, bhikkhave, sammāsati*”（诸[[bhikkhu]]，这称为[[sammāsati]]）。{{para|id=94-1466|title=dīghanikāyapāḷi 1466|style=reference}}
+[[dīghanikāyapāḷi]]的《大念处经（Mahāsatipaṭṭhānasutta）》列举四[[satipaṭṭhāna]]，每一处都以“调伏[[loka]]的[[abhijjhādomanassa]]”收尾：“*Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ, vedanāsu vedanānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ*”（诸[[bhikkhu]]，在此，[[bhikkhu]]于[[kāya]]随观身而住，热诚、[[sampajāna]]、[[satimā]]，调伏[[loka]]的[[abhijjhādomanassa]]；于[[vedanā]]随观受而住，热诚、[[sampajāna]]、[[satimā]]，调伏[[loka]]的[[abhijjhādomanassa]]），[[citta]]、[[dhamma@诸法]]亦同。{{para|id=94-1345|title=dīghanikāyapāḷi 1345|style=reference}}同经在道谛的解说中，以同一句式定义[[sammāsati]]：“*Ayaṃ vuccati, bhikkhave, sammāsati*”（诸[[bhikkhu]]，这称为[[sammāsati]]）。{{para|id=94-1466|title=dīghanikāyapāḷi 1466|style=reference}}
 
 ## 《分别论》的解释
 
@@ -36,11 +38,11 @@ content_type: markdown-e2
 
 ## 入出息念中的贪忧之断
 
-[[majjhimanikāyapāḷi]]的《入出息念经（Ānāpānassatisutta）》说，修习随观无常、离贪、灭、舍遣的[[bhikkhu]]，“*So yaṃ taṃ abhijjhādomanassānaṃ pahānaṃ taṃ paññāya disvā sādhukaṃ ajjhupekkhitā hoti*”（他以[[paññā]]见到那[[abhijjhādomanassa]]的[[pahāna]]，善加旁观），所以那时他是于[[dhamma@论]]随观法而住。{{para|id=166-454|title=majjhimanikāyapāḷi 454|style=reference}}[[saṃyuttanikāyapāḷi]]的《金毗罗经》对[[ānanda]]说法，文句相同。{{para|id=171-1938|title=saṃyuttanikāyapāḷi 1938|style=reference}}
+[[majjhimanikāyapāḷi]]的《入出息念经（Ānāpānassatisutta）》说，修习随观无常、离贪、灭、舍遣的[[bhikkhu]]，“*So yaṃ taṃ abhijjhādomanassānaṃ pahānaṃ taṃ paññāya disvā sādhukaṃ ajjhupekkhitā hoti*”（他以[[paññā]]见到那[[abhijjhādomanassa]]的[[pahāna]]，善加旁观），所以那时他是于[[dhamma@诸法]]随观法而住。{{para|id=166-454|title=majjhimanikāyapāḷi 454|style=reference}}[[saṃyuttanikāyapāḷi]]的《金毗罗经》对[[ānanda]]说法，文句相同。{{para|id=171-1938|title=saṃyuttanikāyapāḷi 1938|style=reference}}
 
 ## 根律仪句中的贪忧
 
-贪忧也是“流入”不守护根门者的恶法。[[vibhaṅgapāḷi]]界定“[[aguttadvāratā]]”：“*Idhekacco cakkhunā rūpaṃ disvā nimittaggāhī hoti anubyañjanaggāhī. Yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya na paṭipajjati*”（在此，有人以眼见色后，执取其相、执取其细相；由于他不守护[[cakkhundriya]]而住，[[abhijjhādomanassa]]等恶[[akusala]][[dhamma@论]]会流入，他却不为守护它而行），耳、鼻、舌、身、意亦同。{{para|id=74-1645|title=vibhaṅgapāḷi 1645|style=reference}}
+贪忧也是“流入”不守护根门者的恶法。[[vibhaṅgapāḷi]]界定“[[aguttadvāratā]]”：“*Idhekacco cakkhunā rūpaṃ disvā nimittaggāhī hoti anubyañjanaggāhī. Yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya na paṭipajjati*”（在此，有人以眼见色后，执取其相、执取其细相；由于他不守护[[cakkhundriya]]而住，[[abhijjhādomanassa]]等恶[[akusala]][[dhamma@诸法]]会流入，他却不为守护它而行），耳、鼻、舌、身、意亦同。{{para|id=74-1645|title=vibhaṅgapāḷi 1645|style=reference}}
 
 {{ref}}
 

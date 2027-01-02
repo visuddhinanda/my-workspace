@@ -1,12 +1,12 @@
 ---
 word: atimāna
 meaning: 过慢
-summary: 过慢（atimāna）是[[māna@经论]]（慢）的一种。《分别论》界定为：某人依出身、种姓、家世等任何一事，自认为超过他人，这样的慢就是过慢；《大义释》则说是依这些事轻视他人。义注以“超越而思量”“高涨”解释，说慢以高举为特相，过慢以过度高举为特相；又说过慢是认为“在出身等方面没有人与我相同”而生起的慢。经中常把过慢与慢、骄慢、放逸等并列为心的随烦恼；《增支部》说不断慢、卑慢、过慢、增上慢、顽固、过卑六法，不能证阿拉汉；《中部·哺多利经》说应依不过慢而断过慢。
+summary: 过慢（atimāna）是[[māna]]（慢）的一种。《分别论》界定为：某人依出身、种姓、家世等任何一事，自认为超过他人，这样的慢就是过慢；《大义释》则说是依这些事轻视他人。义注以“超越而思量”“高涨”解释，说慢以高举为特相，过慢以过度高举为特相；又说过慢是认为“在出身等方面没有人与我相同”而生起的慢。经中常把过慢与慢、骄慢、放逸等并列为心的随烦恼；《增支部》说不断慢、卑慢、过慢、增上慢、顽固、过卑六法，不能证阿拉汉；《中部·哺多利经》说应依不过慢而断过慢。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-过慢（atimāna）由前缀 ati-（超过、过度）与 [[māna@经论]]（慢）组成，是慢的一种。《分别论·小事分别》说：“*Tattha katamo atimāno ? Idhekacco jātiyā vā gottena vā kolaputtiyena vā … pe … aññataraññatarena vatthunā parehi attānaṃ atimaññati . Yo evarūpo māno maññanā maññitattaṃ unnati unnāmo dhajo sampaggāho ketukamyatā cittassa – ayaṃ vuccati ‘‘ atimāno ’’*”（其中，什么是过慢？在此，某人依出身、种姓、家世……或任何一事，认为自己超过他人。凡是这样的慢、思量、自恃、高举、高涨、旗帜、抬举、心欲为幢，这称为“过慢”）。{{para|id=74-2619|title=vibhaṅgapāḷi 2619|style=reference}}
+过慢（atimāna）由前缀 ati-（超过、过度）与 [[māna]]（慢）组成，是慢的一种。《分别论·小事分别》说：“*Tattha katamo atimāno ? Idhekacco jātiyā vā gottena vā kolaputtiyena vā … pe … aññataraññatarena vatthunā parehi attānaṃ atimaññati . Yo evarūpo māno maññanā maññitattaṃ unnati unnāmo dhajo sampaggāho ketukamyatā cittassa – ayaṃ vuccati ‘‘ atimāno ’’*”（其中，什么是过慢？在此，某人依出身、种姓、家世……或任何一事，认为自己超过他人。凡是这样的慢、思量、自恃、高举、高涨、旗帜、抬举、心欲为幢，这称为“过慢”）。{{para|id=74-2619|title=vibhaṅgapāḷi 2619|style=reference}}
 
 {{toc}}
 
@@ -60,11 +60,11 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[māna@经论]]
+- [[māna]]
 - [[omāna]]
 - [[adhimāna]]
 - [[mānātimāna]]
-- [[upakkilesa@法义]]
+- [[upakkilesa]]
 
 # 分类标签
 

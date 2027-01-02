@@ -55,7 +55,7 @@ arahatta 是 arahant（阿拉汉）加表示抽象性质的后缀 -tta 所成。
 - [[arahanta]]
 - [[arahattamagga]]
 - [[arahattaphala]]
-- [[aññā]]
+- [[aññā@智]]
 - [[sāmaññaphala]]
 - [[vimutti]]
 

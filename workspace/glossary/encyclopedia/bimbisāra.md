@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 初见佛陀与献竹林
 
-律藏《大犍度》记载，佛陀成道后，带着一千名原为结发外道的比库来到王舍城，住在杖林（[[laṭṭhivana]]）的善住支提。{{para|id=215-266|title=vinayapitaka 266|style=reference}}宾比萨勒王听说后，“*dvādasanahutehi māgadhikehi brāhmaṇagahapatikehi parivuto yena bhagavā tenupasaṅkami*”（由十二万摩揭陀婆罗门、居士围绕，前往佛陀处）。{{para|id=215-267|title=vinayapitaka 267|style=reference}}众人不知是大沙门随优楼频螺迦叶（[[uruvela]]）修梵行，还是反之；迦叶当众表明自己是佛陀的弟子。佛陀为众人次第说法，“*ekādasanahutānaṃ māgadhikānaṃ brāhmaṇagahapatikānaṃ bimbisārappamukhānaṃ tasmiṃ yeva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi*”（以宾比萨勒为首的十一万摩揭陀婆罗门、居士，就在座上生起了远尘离垢的法眼），“*Ekanahutaṃ upāsakattaṃ paṭivedesi*”（一万人宣告成为近事男）。{{para|id=215-282|title=vinayapitaka 282|style=reference}}
+律藏《大犍度》记载，佛陀成道后，带着一千名原为结发外道的比库来到王舍城，住在杖林（[[laṭṭhivana]]）的善住支提。{{para|id=215-266|title=vinayapitaka 266|style=reference}}宾比萨勒王听说后，“*dvādasanahutehi māgadhikehi brāhmaṇagahapatikehi parivuto yena bhagavā tenupasaṅkami*”（由十二万摩揭陀婆罗门、居士围绕，前往佛陀处）。{{para|id=215-267|title=vinayapitaka 267|style=reference}}众人不知是大沙门随优楼频螺迦叶（[[uruvela@结发外道]]）修梵行，还是反之；迦叶当众表明自己是佛陀的弟子。佛陀为众人次第说法，“*ekādasanahutānaṃ māgadhikānaṃ brāhmaṇagahapatikānaṃ bimbisārappamukhānaṃ tasmiṃ yeva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi*”（以宾比萨勒为首的十一万摩揭陀婆罗门、居士，就在座上生起了远尘离垢的法眼），“*Ekanahutaṃ upāsakattaṃ paṭivedesi*”（一万人宣告成为近事男）。{{para|id=215-282|title=vinayapitaka 282|style=reference}}
 
 得法眼后，国王对佛陀说，他少年时有五个愿望，如今都实现了：“*‘aho vata maṃ rajje abhisiñceyyun’ti, ayaṃ kho me, bhante, paṭhamo assāsako ahosi*”（“愿人们为我灌顶为王”，这是我的第一个愿望），其余是愿阿拉汉、正自觉者来到他的国土，愿他亲近世尊，愿世尊为他说法，愿他了解世尊的法。他随即皈依三宝。{{para|id=215-283|title=vinayapitaka 283|style=reference}}
 
@@ -36,13 +36,13 @@ content_type: markdown-e2
 
 **延期安居与守园人。** 国王曾想推迟雨安居，派人请比库们在下一个月安居，佛陀说：“*Anujānāmi, bhikkhave, rājūnaṃ anuvattitun*”（诸比库，我允许随顺国王）。{{para|id=215-1071|title=vinayapitaka 1071|style=reference}}{{para|id=215-1070|title=vinayapitaka 1070|style=reference}}他又想送一名守园人给毕陵伽婆蹉（[[pilindavaccha]]），佛陀因此开许比库受守园人。{{para|id=215-1609|title=vinayapitaka 1609|style=reference}}{{para|id=213-2349|title=vinayapitaka 2349|style=reference}}
 
-**耆婆。** 国王患痔疮，由王子无畏（[[abhaya]]）推荐的年轻医师耆婆（[[jīvaka]]）治愈。{{para|id=215-2042|title=vinayapitaka 2042|style=reference}}其后国王派耆婆为王舍城长者{{para|id=215-2046|title=vinayapitaka 2046|style=reference}}、波罗奈长者子{{para|id=215-2051|title=vinayapitaka 2051|style=reference}}等人治病。
+**耆婆。** 国王患痔疮，由王子无畏（[[abhaya@王子]]）推荐的年轻医师耆婆（[[jīvaka]]）治愈。{{para|id=215-2042|title=vinayapitaka 2042|style=reference}}其后国王派耆婆为王舍城长者{{para|id=215-2046|title=vinayapitaka 2046|style=reference}}、波罗奈长者子{{para|id=215-2051|title=vinayapitaka 2051|style=reference}}等人治病。
 
 ### 其他事迹
 
 律藏记载，陶师之子达尼亚比库擅取国王储备修城的木材，国王召他来问：“*saccaṃ kira mayā, bhante, devagahadārūni nagarapaṭisaṅkhārikāni āpadatthāya*”（尊者，听说我为修城、为应急而储存的王家木材……是真的吗），此事引出第二[[pārājika]]。{{para|id=213-191|title=vinayapitaka 191|style=reference}}[[samantapāsādikā]]解释其中“摩揭陀王斯尼亚·宾比萨勒”的意思。{{para|id=138-1251|title=samantapāsādikā 1251|style=reference}}
 
-律藏记载，给孤独长者（[[anāthapiṇḍika]]）在王舍城请佛陀与僧团应供时，宾比萨勒王表示愿意资助费用，被长者谢绝。{{para|id=216-1595|title=vinayapitaka 1595|style=reference}}国王听说跋提城曼达咖（[[meṇḍaka]]）居士一家具有神通，派大臣前去查看。{{para|id=215-1746|title=vinayapitaka 1746|style=reference}}
+律藏记载，给孤独长者（[[anāthapiṇḍika]]）在王舍城请佛陀与僧团应供时，宾比萨勒王表示愿意资助费用，被长者谢绝。{{para|id=216-1595|title=vinayapitaka 1595|style=reference}}国王听说跋提城曼达咖（[[meṇḍaka@居士]]）居士一家具有神通，派大臣前去查看。{{para|id=215-1746|title=vinayapitaka 1746|style=reference}}
 
 《法句义注》说宾比萨勒王与巴谢那地王（[[pasenadi]]）“*aññamaññaṃ bhaginipatikā honti*”（互为姊妹之夫）；巴谢那地王曾向他求一位大福德的长者，他与大臣商议后，说要与曼达咖之子陀南阇耶（Dhanañcaya）长者商量再作答复。{{para|id=122-1108|title=dhammapada-aṭṭhakathā 1108|style=reference}}
 
@@ -100,7 +100,7 @@ content_type: markdown-e2
 - [[jīvaka]]
 - [[janavasabha]]
 - [[khemā]]
-- [[abhaya]]
+- [[abhaya@王子]]
 - [[pasenadi]]
 
 # 分类标签

@@ -56,7 +56,7 @@ content_type: markdown-e2
 
 - [[upajjhāya]]
 - [[antevāsika]]
-- [[ācariya]]
+- [[ācariya@律]]
 - [[upasampadā]]
 - [[pabbajjā]]
 - [[vattakkhandhaka]]

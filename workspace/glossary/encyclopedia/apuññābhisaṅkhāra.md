@@ -72,7 +72,7 @@ content_type: markdown-e2
 
 - [[puññābhisaṅkhāra]]
 - [[abhisaṅkhāra]]
-- [[saṅkhāra]]
+- [[saṅkhāra@缘起]]
 - [[kammabhava]]
 - [[cetanā]]
 - [[avijjā]]

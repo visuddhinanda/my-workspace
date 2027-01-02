@@ -1,7 +1,7 @@
 ---
 word: dhammārammaṇa
 meaning: 法所缘
-summary: 法所缘（dhammārammaṇa）是六种[[ārammaṇa]]（所缘）中的第六种，排在[[rūpārammaṇa]]、[[saddārammaṇa]]、[[gandhārammaṇa]]、[[rasārammaṇa]]、[[phoṭṭhabbārammaṇa]]之后。复注解释：法本身就是所缘，所以名法所缘。《法集论义注》说，五种所缘以外、作为心之行境的诸法，就是法所缘；《摄阿毗达摩义论》把它分为净色、细色、心、心所、[[nibbāna]]与[[paññatti]]六类。注释家明确反对“未进入五门的色等也算法所缘”的说法，认为过去、未来或远、细的色等仍是色所缘等。在无色界只有法所缘。《法集论》以“色所缘……或法所缘，或缘任何〔所缘〕”的句式界定欲界的善心与不善心。
+summary: 法所缘（dhammārammaṇa）是六种[[ārammaṇa]]（所缘）中的第六种，排在[[rūpārammaṇa]]、[[saddārammaṇa]]、[[gandhārammaṇa]]、[[rasārammaṇa]]、[[phoṭṭhabbārammaṇa]]之后。复注解释：法本身就是所缘，所以名法所缘。《法集论义注》说，五种所缘以外、作为心之行境的诸法，就是法所缘；《摄阿毗达摩义论》把它分为净色、细色、心、心所、[[nibbāna]]与[[paññatti@施设]]六类。注释家明确反对“未进入五门的色等也算法所缘”的说法，认为过去、未来或远、细的色等仍是色所缘等。在无色界只有法所缘。《法集论》以“色所缘……或法所缘，或缘任何〔所缘〕”的句式界定欲界的善心与不善心。
 quality: draft
 content_type: markdown-e2
 ---
@@ -94,7 +94,7 @@ content_type: markdown-e2
 - [[dhammāyatana]]
 - [[rūpārammaṇa]]
 - [[phoṭṭhabbārammaṇa]]
-- [[paññatti]]
+- [[paññatti@施设]]
 - [[ārammaṇapaccaya]]
 
 # 分类标签

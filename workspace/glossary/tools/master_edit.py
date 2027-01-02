@@ -40,7 +40,9 @@ def apply(rows, w, t, f, v):
     """返回受影响行数。"""
     w = N(w)
     if f == 'addrow':
-        p = (v.split('|') + [''] * 5)[:5]
+        p = v.split('|')
+        if len(p) > 5: raise SystemExit(f'addrow 字段多于 5 个（类|tag|重定向|中文|解释）：{w} {v}')
+        p = (p + [''] * 5)[:5]
         idx = [i for i, r in enumerate(rows) if r[1] == w]
         base = rows[idx[0]] if idx else ['', w, '', '', '', '', '', '', '', '', '未核']
         new = ['', w] + p + base[7:11]

@@ -53,7 +53,7 @@ samayavimutta 由 samaya（时、时机）与 vimutta（解脱者）组成。它
 ## 相关条目
 
 - [[asamayavimutta]]
-- [[puggalapaññatti]]
+- [[puggalapaññatti@书名]]
 - [[vimokkha]]
 - [[sekkha]]
 - [[kuppadhamma]]

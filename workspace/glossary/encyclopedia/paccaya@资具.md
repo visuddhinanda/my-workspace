@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是资具（衣、食、住、药四资具）。关于本词的其他义项参阅 [[paccaya@消歧义]]
+
 资具（paccaya）指出家人赖以维生的[[cīvara]]、[[piṇḍapāta]]、[[senāsana]]与[[gilānapaccaya]]等物，注释书中常说“四资具”。[[visuddhimagga]]解释得名的缘由：“*cīvarādayo hi yasmā te paṭicca nissāya paribhuñjamānā pāṇino ayanti pavattanti, tasmā paccayāti vuccanti*”（[[cīvara]]等，众生依之、靠之、受用之而得以行、得以转起，所以称为 paccaya）。{{para|id=64-201|title=visuddhimagga 201|style=reference}}
 
 {{toc}}

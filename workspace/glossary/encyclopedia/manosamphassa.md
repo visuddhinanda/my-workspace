@@ -74,7 +74,7 @@ content_type: markdown-e2
 - [[cakkhusamphassa]]
 - [[manoviññāṇa]]
 - [[manodhātu]]
-- [[manosamphassajā]]
+- [[manosamphassaja]]
 - [[adhivacanasamphassa]]
 
 # 分类标签

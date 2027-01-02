@@ -1,7 +1,7 @@
 ---
 word: pāvacana
 meaning: 圣言
-summary: 圣言（pāvacana）义为“殊胜的言说”，指佛陀的教法。义注解释为“受称赞的言说”“以种种方式所说者”，即三藏、[[sāsana]]；复注解释为“主要的言说”，即[[dhammavinaya]]（法与律）。在《分别论》《义释》等对“此中”（idha）的标准解释里，它与见、忍、喜好、所取、法、律、法与律、[[brahmacariya]]、[[satthusāsana]]并列为教法的诸名。《大般涅槃经》中世尊说，不应认为“圣言的大师已逝，我们没有大师”，所说的法与律就是大师；义注据此说第一次结集的目的是使圣言不成为“大师已逝”。经中也说“迦叶佛的圣言”等过去佛的教法；婆罗门的三吠陀则被称为“三明圣言”。
+summary: 圣言（pāvacana）义为“殊胜的言说”，指佛陀的教法。义注解释为“受称赞的言说”“以种种方式所说者”，即三藏、[[sāsana]]；复注解释为“主要的言说”，即[[dhammavinaya]]（法与律）。在《分别论》《义释》等对“此中”（idha）的标准解释里，它与见、忍、喜好、所取、法、律、法与律、[[brahmacariya]]、[[satthusāsana@经论]]并列为教法的诸名。《大般涅槃经》中世尊说，不应认为“圣言的大师已逝，我们没有大师”，所说的法与律就是大师；义注据此说第一次结集的目的是使圣言不成为“大师已逝”。经中也说“迦叶佛的圣言”等过去佛的教法；婆罗门的三吠陀则被称为“三明圣言”。
 quality: draft
 content_type: markdown-e2
 ---
@@ -42,7 +42,7 @@ content_type: markdown-e2
 
 ### 迦叶佛的圣言
 
-经中多次说到过去佛迦叶佛（[[kassapa]]）的圣言。《相应部·勒叉那相应》中，摩嘎喇那尊者从灵鹫山下来时见到各种饿鬼，世尊解释其前生，如“*So kassapassa sammāsambuddhassa pāvacane bhikkhusaṅghaṃ bhattena nimantetvā doṇiyo gūthassa pūrāpetvā*”（他在迦叶正自觉者的圣言中，邀请比库僧团用餐，却在槽中装满粪便）{{para|id=168-1263|title=saṃyuttanikāyapāḷi 1263|style=reference}}；“*eso, bhikkhave, bhikkhu kassapassa sammāsambuddhassa pāvacane pāpabhikkhu ahosi*”（诸比库，这位比库在迦叶正自觉者的圣言中曾是恶比库）{{para|id=168-1273|title=saṃyuttanikāyapāḷi 1273|style=reference}}；“*Esā, bhikkhave, sāmaṇerī kassapassa sammāsambuddhassa pāvacane pāpasāmaṇerī ahosi*”（诸比库，这位沙马内莉在迦叶正自觉者的圣言中曾是恶沙马内莉）。{{para|id=168-1282|title=saṃyuttanikāyapāḷi 1282|style=reference}}律藏《巴拉基咖》的《律例》所载相同{{para|id=213-779|title=vinayapitaka 779|style=reference}}{{para|id=213-784|title=vinayapitaka 784|style=reference}}{{para|id=213-786|title=vinayapitaka 786|style=reference}}，第六次结集的问答亦引。{{para|id=41-787|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 787|style=reference}}
+经中多次说到过去佛迦叶佛（[[kassapa@佛]]）的圣言。《相应部·勒叉那相应》中，摩嘎喇那尊者从灵鹫山下来时见到各种饿鬼，世尊解释其前生，如“*So kassapassa sammāsambuddhassa pāvacane bhikkhusaṅghaṃ bhattena nimantetvā doṇiyo gūthassa pūrāpetvā*”（他在迦叶正自觉者的圣言中，邀请比库僧团用餐，却在槽中装满粪便）{{para|id=168-1263|title=saṃyuttanikāyapāḷi 1263|style=reference}}；“*eso, bhikkhave, bhikkhu kassapassa sammāsambuddhassa pāvacane pāpabhikkhu ahosi*”（诸比库，这位比库在迦叶正自觉者的圣言中曾是恶比库）{{para|id=168-1273|title=saṃyuttanikāyapāḷi 1273|style=reference}}；“*Esā, bhikkhave, sāmaṇerī kassapassa sammāsambuddhassa pāvacane pāpasāmaṇerī ahosi*”（诸比库，这位沙马内莉在迦叶正自觉者的圣言中曾是恶沙马内莉）。{{para|id=168-1282|title=saṃyuttanikāyapāḷi 1282|style=reference}}律藏《巴拉基咖》的《律例》所载相同{{para|id=213-779|title=vinayapitaka 779|style=reference}}{{para|id=213-784|title=vinayapitaka 784|style=reference}}{{para|id=213-786|title=vinayapitaka 786|style=reference}}，第六次结集的问答亦引。{{para|id=41-787|title=(saṅgayana-puccha vissajjanā) saṃyuttanikāye 787|style=reference}}
 
 ### 论事：菩萨在迦叶佛圣言中
 
@@ -86,9 +86,9 @@ content_type: markdown-e2
 
 - [[sāsana]]
 - [[dhammavinaya]]
-- [[satthusāsana]]
+- [[satthusāsana@经论]]
 - [[brahmacariya]]
-- [[kassapa]]
+- [[kassapa@佛]]
 
 # 分类标签
 

@@ -96,7 +96,7 @@ content_type: markdown-e2
 
 ## 义注故事中的邪命外道
 
-- 瞻部格：《法句义注》说，[[jambuka]]自幼裸身、食粪，父母认为“*kevalaṃ alajjanako ājīvakānaṃ esa anucchaviko*”（这个无耻的人只适合邪命外道），把他交给邪命外道出家{{para|id=122-1438|title=dhammapada-aṭṭhakathā 1438|style=reference}}{{para|id=122-1441|title=dhammapada-aṭṭhakathā 1441|style=reference}}；邪命外道发现他食粪，怕被佛弟子宣扬，便把他赶走。{{para|id=122-1442|title=dhammapada-aṭṭhakathā 1442|style=reference}}{{para|id=122-1443|title=dhammapada-aṭṭhakathā 1443|style=reference}}
+- 瞻部格：《法句义注》说，[[jambuka@长老]]自幼裸身、食粪，父母认为“*kevalaṃ alajjanako ājīvakānaṃ esa anucchaviko*”（这个无耻的人只适合邪命外道），把他交给邪命外道出家{{para|id=122-1438|title=dhammapada-aṭṭhakathā 1438|style=reference}}{{para|id=122-1441|title=dhammapada-aṭṭhakathā 1441|style=reference}}；邪命外道发现他食粪，怕被佛弟子宣扬，便把他赶走。{{para|id=122-1442|title=dhammapada-aṭṭhakathā 1442|style=reference}}{{para|id=122-1443|title=dhammapada-aṭṭhakathā 1443|style=reference}}
 - 波婆邪命外道：沙瓦提一位妇人把名为波婆的邪命外道当作儿子供养{{para|id=122-1081|title=dhammapada-aṭṭhakathā 1081|style=reference}}{{para|id=122-1082|title=dhammapada-aṭṭhakathā 1082|style=reference}}，后来的事中，“*Ājīvakopi pacchāgabbhe nisinnova tassā sādhukāraṃ datvā dhammaṃ suṇantiyā saddaṃ sutvā sandhāretuṃ nāsakkhi*”（那邪命外道坐在后室，听到她在听法时称“善哉”的声音，忍耐不住）。{{para|id=122-1083|title=dhammapada-aṭṭhakathā 1083|style=reference}}
 - 维沙卡的公公：维沙卡请佛到家中时，“*ājīvakā ‘‘ mā kho tvaṃ , gahapati , samaṇassa gotamassa santikaṃ gacchā ’’ ti nivāresuṃ*”（邪命外道阻止他说：“居士，你不要到沙门乔达摩那里去”）。{{para|id=122-1136|title=dhammapada-aṭṭhakathā 1136|style=reference}}
 - 《法句义注》说心不安住的人“*kadāci buddhasāvako hoti , kadāci ājīvako , kadāci nigaṇṭho*”（时而是佛弟子，时而是邪命外道，时而是尼干陀）。{{para|id=122-916|title=dhammapada-aṭṭhakathā 916|style=reference}}

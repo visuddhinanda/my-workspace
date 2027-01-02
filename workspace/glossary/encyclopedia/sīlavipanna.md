@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-sīlavipanna 由 sīla（戒）与 vipanna（失坏的）组成。《人施设论》（[[puggalapaññatti]]）在二法人施设中列出“*Sīlavipanno ca, diṭṭhivipanno ca*”（戒失坏者与见失坏者）{{para|id=76-78|title=puggalapaññattipāḷi 78|style=reference}}，并界定：“*Katamo ca puggalo sīlavipanno? Tattha katamā sīlavipatti? Kāyiko vītikkamo vācasiko vītikkamo kāyikavācasiko vītikkamo – ayaṃ vuccati sīlavipatti. Sabbampi dussilyaṃ sīlavipatti. Imāya sīlavipattiyā samannāgato puggalo ‘sīlavipanno’*”（什么人是戒失坏者？其中什么是戒失坏？身的违犯、语的违犯、身语的违犯——这称为戒失坏；一切恶戒都是戒失坏。具有这戒失坏的人，就是“戒失坏者”）。{{para|id=76-253|title=puggalapaññattipāḷi 253|style=reference}}
+sīlavipanna 由 sīla（戒）与 vipanna（失坏的）组成。《人施设论》（[[puggalapaññatti@书名]]）在二法人施设中列出“*Sīlavipanno ca, diṭṭhivipanno ca*”（戒失坏者与见失坏者）{{para|id=76-78|title=puggalapaññattipāḷi 78|style=reference}}，并界定：“*Katamo ca puggalo sīlavipanno? Tattha katamā sīlavipatti? Kāyiko vītikkamo vācasiko vītikkamo kāyikavācasiko vītikkamo – ayaṃ vuccati sīlavipatti. Sabbampi dussilyaṃ sīlavipatti. Imāya sīlavipattiyā samannāgato puggalo ‘sīlavipanno’*”（什么人是戒失坏者？其中什么是戒失坏？身的违犯、语的违犯、身语的违犯——这称为戒失坏；一切恶戒都是戒失坏。具有这戒失坏的人，就是“戒失坏者”）。{{para|id=76-253|title=puggalapaññattipāḷi 253|style=reference}}
 
 义注对这个词的解释一致：[[manorathapūraṇī]]说：“*Sīlavipannoti vipannasīlo bhinnasaṃvaro*”（“戒失坏者”，即戒已失坏、律仪已破的人）{{para|id=101-442|title=manorathapūraṇī 442|style=reference}}；[[udānaaṭṭhakathā]]{{para|id=123-1594|title=udāna-aṭṭhakathā 1594|style=reference}}与《精义明灯》（[[sāratthadīpanīṭīkā]]）所说全同。{{para|id=206-1543|title=sāratthadīpanī-ṭīkā 1543|style=reference}}[[manorathapūraṇī]]另一处解释属格形式：“*Sīlavipannassāti vipannasīlassa*”（“戒失坏者的”，即戒已失坏者的）。{{para|id=101-647|title=manorathapūraṇī 647|style=reference}}
 

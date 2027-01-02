@@ -1,12 +1,14 @@
 ---
 word: adhipaññādhammavipassanā
 meaning: 增上慧法观
-summary: 增上慧法观（adhipaññādhammavipassanā）在经论中有两种用法。经中它与[[cetosamatha]]（内心寂止）对举，依是否获得二者把人分为四类，并教导缺一者依已得的一方修习另一方；[[puggalapaññatti]]以获得出世间道果界定“得增上慧法观者”，义注释为观察诸蕴法为[[anicca]]等的[[vipassanā]]、摄取[[saṅkhāra@有为]]之观智。在[[paṭisambhidāmagga]]与[[visuddhimagga]]中，它是十八大观之一，义注说是见[[saṅkhāra@有为]]坏灭、以坏灭而把握[[suññata]]的[[vipassanā]]，能断执取实质的[[abhinivesa]]。
+summary: 增上慧法观（adhipaññādhammavipassanā）在经论中有两种用法。经中它与[[cetosamatha]]（内心寂止）对举，依是否获得二者把人分为四类，并教导缺一者依已得的一方修习另一方；[[puggalapaññatti@书名]]以获得出世间道果界定“得增上慧法观者”，义注释为观察诸蕴法为[[anicca]]等的[[vipassanā]]、摄取[[saṅkhāra@有为]]之观智。在[[paṭisambhidāmagga]]与[[visuddhimagga]]中，它是十八大观之一，义注说是见[[saṅkhāra@有为]]坏灭、以坏灭而把握[[suññata]]的[[vipassanā]]，能断执取实质的[[abhinivesa]]。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
-增上慧法观（adhipaññādhammavipassanā）是对诸[[dhamma@论]]的[[vipassanā]]，这[[vipassanā]]即是增上慧。《清净道论》说：“*Sā adhipaññā ca dhammesu ca vipassanāti katvā adhipaññādhammavipassanāti vuccati*”（它既是增上慧，又是对诸[[dhamma@论]]的[[vipassanā]]，所以称为[[adhipaññādhammavipassanā]]）。{{para|id=65-2035|title=visuddhimagga 2035|style=reference}}
+增上慧法观（adhipaññādhammavipassanā）是对诸[[dhamma@诸法]]的[[vipassanā]]，这[[vipassanā]]即是增上慧。《清净道论》说：“*Sā adhipaññā ca dhammesu ca vipassanāti katvā adhipaññādhammavipassanāti vuccati*”（它既是增上慧，又是对诸[[dhamma@诸法]]的[[vipassanā]]，所以称为[[adhipaññādhammavipassanā]]）。{{para|id=65-2035|title=visuddhimagga 2035|style=reference}}
 
 {{toc}}
 
@@ -16,9 +18,9 @@ content_type: markdown-e2
 
 ### 观察诸蕴法为无常等
 
-《人施设论义注》说：“*Adhipaññādhammavipassanāyāti adhipaññāsaṅkhātāya khandhadhammesu aniccādivasena pavattāya vipassanāya*”（“[[adhipaññādhammavipassanā]]”：称为增上慧的、对诸蕴法以[[anicca]]等方式而转起的[[vipassanā]]）。{{para|id=98-414|title=puggalapaññatti-aṭṭhakathā 414|style=reference}}《满足希求》注《第一定经》时说：“*Adhipaññādhammavipassanāyāti saṅkhārapariggāhakavipassanāñāṇassa . Tañhi adhipaññāsaṅkhātañca , pañcakkhandhasaṅkhātesu ca dhammesu vipassanābhūtaṃ , tasmā ‘‘ adhipaññādhammavipassanā ’’ ti vuccatī*”（“[[adhipaññādhammavipassanā]]”即摄取[[saṅkhāra@有为]]的观智；因为它称为增上慧，又是对五蕴诸[[dhamma@论]]的[[vipassanā]]，所以称为[[adhipaññādhammavipassanā]]）。{{para|id=100-1351|title=manorathapūraṇī 1351|style=reference}}注[[nandaka]]经{{para|id=102-289|title=manorathapūraṇī 289|style=reference}}与《自心经》等{{para|id=102-551|title=manorathapūraṇī 551|style=reference}}所说相同。
+《人施设论义注》说：“*Adhipaññādhammavipassanāyāti adhipaññāsaṅkhātāya khandhadhammesu aniccādivasena pavattāya vipassanāya*”（“[[adhipaññādhammavipassanā]]”：称为增上慧的、对诸蕴法以[[anicca]]等方式而转起的[[vipassanā]]）。{{para|id=98-414|title=puggalapaññatti-aṭṭhakathā 414|style=reference}}《满足希求》注《第一定经》时说：“*Adhipaññādhammavipassanāyāti saṅkhārapariggāhakavipassanāñāṇassa . Tañhi adhipaññāsaṅkhātañca , pañcakkhandhasaṅkhātesu ca dhammesu vipassanābhūtaṃ , tasmā ‘‘ adhipaññādhammavipassanā ’’ ti vuccatī*”（“[[adhipaññādhammavipassanā]]”即摄取[[saṅkhāra@有为]]的观智；因为它称为增上慧，又是对五蕴诸[[dhamma@诸法]]的[[vipassanā]]，所以称为[[adhipaññādhammavipassanā]]）。{{para|id=100-1351|title=manorathapūraṇī 1351|style=reference}}注[[nandaka]]经{{para|id=102-289|title=manorathapūraṇī 289|style=reference}}与《自心经》等{{para|id=102-551|title=manorathapūraṇī 551|style=reference}}所说相同。
 
-复注多释为以[[anicca]]、苦等衡量一切[[dhamma@论]]。《增支部复注》说：“*Aniccadukkhādivasena sabbadhammatīraṇaṃ adhipaññādhammavipassanā*”（以[[anicca]]、苦等衡量一切[[dhamma@论]]，是[[adhipaññādhammavipassanā]]）。{{para|id=181-512|title=ekakanipāta-ṭīkā 512|style=reference}}《增支部复注》注《圣种经》{{para|id=182-1282|title=catukkanipāta-ṭīkā 1282|style=reference}}、《中部复注》{{para|id=192-335|title=līnatthappakāsanā 335|style=reference}}、《长部复注》{{para|id=185-326|title=līnatthappakāsanā 326|style=reference}}所说全同；《善妙义复注》作“*Aniccādivasena sabbadhammatīraṇaṃ*”（以[[anicca]]等衡量一切[[dhamma@论]]）{{para|id=188-997|title=sādhuvilāsinī 997|style=reference}}；《清净道论大复注》作“*Aniccadukkhādivasena sabbatebhūmakadhammatiraṇā adhipaññādhammavipassanā*”（以[[anicca]]、苦等衡量一切三地之[[dhamma@论]]，是[[adhipaññādhammavipassanā]]）。{{para|id=66-222|title=visuddhimagga-mahāṭīkā 222|style=reference}}
+复注多释为以[[anicca]]、苦等衡量一切[[dhamma@诸法]]。《增支部复注》说：“*Aniccadukkhādivasena sabbadhammatīraṇaṃ adhipaññādhammavipassanā*”（以[[anicca]]、苦等衡量一切[[dhamma@诸法]]，是[[adhipaññādhammavipassanā]]）。{{para|id=181-512|title=ekakanipāta-ṭīkā 512|style=reference}}《增支部复注》注《圣种经》{{para|id=182-1282|title=catukkanipāta-ṭīkā 1282|style=reference}}、《中部复注》{{para|id=192-335|title=līnatthappakāsanā 335|style=reference}}、《长部复注》{{para|id=185-326|title=līnatthappakāsanā 326|style=reference}}所说全同；《善妙义复注》作“*Aniccādivasena sabbadhammatīraṇaṃ*”（以[[anicca]]等衡量一切[[dhamma@诸法]]）{{para|id=188-997|title=sādhuvilāsinī 997|style=reference}}；《清净道论大复注》作“*Aniccadukkhādivasena sabbatebhūmakadhammatiraṇā adhipaññādhammavipassanā*”（以[[anicca]]、苦等衡量一切三地之[[dhamma@诸法]]，是[[adhipaññādhammavipassanā]]）。{{para|id=66-222|title=visuddhimagga-mahāṭīkā 222|style=reference}}
 
 ### 以坏灭把握空性的观
 
@@ -26,7 +28,7 @@ content_type: markdown-e2
 
 ### 道果智
 
-《人施设论根本复注》另有一说：“*maggaphalañāṇameva ca adhikapaññābhāvato catusaccadhamme sabbadhammassa vare nibbāne eva vā visiṭṭhadassanabhāvato ca adhipaññādhammavipassanāti daṭṭhabbā*”（道果智因为是增上的[[paññā]]，又因为是对四谛法、或对一切[[dhamma@论]]中最胜的[[nibbāna]]的殊胜之见，应理解为[[adhipaññādhammavipassanā]]）。{{para|id=174-182|title=mūlaṭīkā 182|style=reference}}
+《人施设论根本复注》另有一说：“*maggaphalañāṇameva ca adhikapaññābhāvato catusaccadhamme sabbadhammassa vare nibbāne eva vā visiṭṭhadassanabhāvato ca adhipaññādhammavipassanāti daṭṭhabbā*”（道果智因为是增上的[[paññā]]，又因为是对四谛法、或对一切[[dhamma@诸法]]中最胜的[[nibbāna]]的殊胜之见，应理解为[[adhipaññādhammavipassanā]]）。{{para|id=174-182|title=mūlaṭīkā 182|style=reference}}
 
 ## 经中与心寂止对举
 
@@ -34,11 +36,11 @@ content_type: markdown-e2
 
 《增支部·四集》的《第一定经》说世间有四种[[puggala]]：“*Idha , bhikkhave , ekacco puggalo lābhī hoti ajjhattaṃ cetosamathassa , na lābhī adhipaññādhammavipassanāya*”（诸[[bhikkhu]]，在此，有一类人获得内[[cetosamatha]]，但未获得[[adhipaññādhammavipassanā]]）；其次是得[[adhipaññādhammavipassanā]]而未得[[cetosamatha]]者，二者皆未得者，二者皆得者。{{para|id=87-924|title=catukkanipātapāḷi 924|style=reference}}《第二定经》{{para|id=87-926|title=catukkanipātapāḷi 926|style=reference}}、《第三定经》{{para|id=87-932|title=catukkanipātapāḷi 932|style=reference}}以同样的四种[[puggala]]开头。《结集问答》引述此经。{{para|id=42-676|title=(saṅgayana-puccha vissajjanā) aṅguttaranikāye 676|style=reference}}
 
-[[puggalapaññatti]]列出这四种[[puggala]]{{para|id=76-145|title=puggalapaññattipāḷi 145|style=reference}}，并逐一界定。得[[cetosamatha]]而未得[[adhipaññādhammavipassanā]]者，是得色界、无色界定而未得出世间道果者{{para|id=76-471|title=puggalapaññattipāḷi 471|style=reference}}；得[[adhipaññādhammavipassanā]]而未得[[cetosamatha]]者：“*Idhekacco puggalo lābhī hoti lokuttaramaggassa vā phalassa vā , na lābhī rūpasahagatānaṃ vā arūpasahagatānaṃ vā samāpattīnaṃ*”（在此，某人获得[[lokuttaramagga]]或[[phala]]，但未获得[[rūpasahagata]]、[[arūpasahagata]]的诸[[samāpatti]]）。{{para|id=76-472|title=puggalapaññattipāḷi 472|style=reference}}二者皆得{{para|id=76-473|title=puggalapaññattipāḷi 473|style=reference}}与二者皆未得{{para|id=76-474|title=puggalapaññattipāḷi 474|style=reference}}依此类推。《人施设论义注》把四种[[puggala]]对应为：“*paṭhamo aṭṭhasamāpattilābhī puthujjano . Dutiyo sukkhavipassakaariyasāvako . Tatiyo aṭṭhasamāpattilābhī ariyasāvako . Catuttho lokiyamahājano*”（第一是得八定的[[puthujjana]]，第二是纯观的[[ariyasāvaka]]，第三是得八定的[[ariyasāvaka]]，第四是世间的大众）。{{para|id=98-414|title=puggalapaññatti-aṭṭhakathā 414|style=reference}}
+[[puggalapaññatti@书名]]列出这四种[[puggala]]{{para|id=76-145|title=puggalapaññattipāḷi 145|style=reference}}，并逐一界定。得[[cetosamatha]]而未得[[adhipaññādhammavipassanā]]者，是得色界、无色界定而未得出世间道果者{{para|id=76-471|title=puggalapaññattipāḷi 471|style=reference}}；得[[adhipaññādhammavipassanā]]而未得[[cetosamatha]]者：“*Idhekacco puggalo lābhī hoti lokuttaramaggassa vā phalassa vā , na lābhī rūpasahagatānaṃ vā arūpasahagatānaṃ vā samāpattīnaṃ*”（在此，某人获得[[lokuttaramagga]]或[[phala]]，但未获得[[rūpasahagata]]、[[arūpasahagata]]的诸[[samāpatti]]）。{{para|id=76-472|title=puggalapaññattipāḷi 472|style=reference}}二者皆得{{para|id=76-473|title=puggalapaññattipāḷi 473|style=reference}}与二者皆未得{{para|id=76-474|title=puggalapaññattipāḷi 474|style=reference}}依此类推。《人施设论义注》把四种[[puggala]]对应为：“*paṭhamo aṭṭhasamāpattilābhī puthujjano . Dutiyo sukkhavipassakaariyasāvako . Tatiyo aṭṭhasamāpattilābhī ariyasāvako . Catuttho lokiyamahājano*”（第一是得八定的[[puthujjana]]，第二是纯观的[[ariyasāvaka]]，第三是得八定的[[ariyasāvaka]]，第四是世间的大众）。{{para|id=98-414|title=puggalapaññatti-aṭṭhakathā 414|style=reference}}
 
 ### 互相依止而修
 
-《第二定经》教导：得[[cetosamatha]]而未得[[adhipaññādhammavipassanā]]者，“*ajjhattaṃ cetosamathe patiṭṭhāya adhipaññādhammavipassanāya yogo karaṇīyo*”（应立足于内[[cetosamatha]]，致力于[[adhipaññādhammavipassanā]]）{{para|id=87-927|title=catukkanipātapāḷi 927|style=reference}}；反之，得[[adhipaññādhammavipassanā]]者“*adhipaññādhammavipassanāya patiṭṭhāya ajjhattaṃ cetosamathe yogo karaṇīyo*”（应立足于[[adhipaññādhammavipassanā]]，致力于内[[cetosamatha]]）{{para|id=87-928|title=catukkanipātapāḷi 928|style=reference}}；二者皆未得者应生起强烈的意欲、精进、[[sati]]与[[sampajañña]]以获得这些[[kusala]][[dhamma@论]]{{para|id=87-929|title=catukkanipātapāḷi 929|style=reference}}；二者皆得者应立足于这些[[kusala]][[dhamma@论]]，进一步致力于诸[[āsava]]的[[khaya]]。{{para|id=87-930|title=catukkanipātapāḷi 930|style=reference}}
+《第二定经》教导：得[[cetosamatha]]而未得[[adhipaññādhammavipassanā]]者，“*ajjhattaṃ cetosamathe patiṭṭhāya adhipaññādhammavipassanāya yogo karaṇīyo*”（应立足于内[[cetosamatha]]，致力于[[adhipaññādhammavipassanā]]）{{para|id=87-927|title=catukkanipātapāḷi 927|style=reference}}；反之，得[[adhipaññādhammavipassanā]]者“*adhipaññādhammavipassanāya patiṭṭhāya ajjhattaṃ cetosamathe yogo karaṇīyo*”（应立足于[[adhipaññādhammavipassanā]]，致力于内[[cetosamatha]]）{{para|id=87-928|title=catukkanipātapāḷi 928|style=reference}}；二者皆未得者应生起强烈的意欲、精进、[[sati]]与[[sampajañña]]以获得这些[[kusala]][[dhamma@诸法]]{{para|id=87-929|title=catukkanipātapāḷi 929|style=reference}}；二者皆得者应立足于这些[[kusala]][[dhamma@诸法]]，进一步致力于诸[[āsava]]的[[khaya]]。{{para|id=87-930|title=catukkanipātapāḷi 930|style=reference}}
 
 《第三定经》则教人向已得者请教：未得[[adhipaññādhammavipassanā]]者应去问已得者“*kathaṃ nu kho , āvuso , saṅkhārā daṭṭhabbā ? Kathaṃ saṅkhārā sammasitabbā ? Kathaṃ saṅkhārā vipassitabbā*”（贤友，[[saṅkhāra@有为]]应如何看？[[saṅkhāra@有为]]应如何触察？[[saṅkhāra@有为]]应如何观察？）{{para|id=87-933|title=catukkanipātapāḷi 933|style=reference}}；未得[[cetosamatha]]者应问“*kathaṃ nu kho , āvuso , cittaṃ saṇṭhapetabbaṃ*”（贤友，[[citta]]应如何安住？）{{para|id=87-934|title=catukkanipātapāḷi 934|style=reference}}。二者皆未得者应问二者皆得者{{para|id=87-935|title=catukkanipātapāḷi 935|style=reference}}；二者皆得者应进一步致力于诸[[āsava]]的[[khaya]]。{{para|id=87-936|title=catukkanipātapāḷi 936|style=reference}}
 
@@ -76,7 +78,7 @@ content_type: markdown-e2
 - [[cetosamatha]]
 - [[aniccānupassanā]]
 - [[suññatānupassanā]]
-- [[puggalapaññatti]]
+- [[puggalapaññatti@书名]]
 
 # 分类标签
 

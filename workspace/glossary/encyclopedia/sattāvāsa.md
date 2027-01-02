@@ -43,7 +43,7 @@ sattāvāsa 由 satta（有情）与 āvāsa（住处）组成。《满足希求
 
 义注说净居天（[[suddhāvāsa]]）不列入九有情居：“*Tattha suddhāvāsāpi sattāvāsova, asabbakālikattā pana na gahitā. Suddhāvāsā hi buddhānaṃ khandhāvāraṭṭhānasadisā*”（其中，净居天也是有情居，但因为不是一切时都有，所以未列入；因为净居天如同诸佛的军营），在无佛的阿僧祇劫中是空的。{{para|id=102-349|title=manorathapūraṇī 349|style=reference}}《吉祥悦意》所说全同。{{para|id=105-977|title=sumaṅgalavilāsinī 977|style=reference}}复注引经为证：“*na so, bhikkhave, sattāvāso sulabharūpo, yo mayā anāvutthapubbo iminā dīghena addhunā aññatra suddhāvāsehi devehī*”（诸比库，在这漫长的时间中，除了净居天，不容易找到我未曾住过的有情居），并说：“*Vehapphalā pana catuttheyeva sattāvāse bhajantīti daṭṭhabbaṃ*”（广果天则应知属于第四有情居）。{{para|id=184-395|title=navakanipāta-ṭīkā 395|style=reference}}
 
-《无碍解道义注》记载另一种看法：一般说净居天“*neva viññāṇaṭṭhitiṃ, na ca sattāvāsaṃ bhajanti*”（既不属识住，也不属有情居），但大湿婆长老（[[mahāsīva]]）依上引经文，认为“*suddhāvāsāpi catutthaṃ viññāṇaṭṭhitiṃ catutthaṃ sattāvāsañca bhajantīti*”（净居天也属第四识住、第四有情居），“*taṃ appaṭibāhitattā suttassa anuññātaṃ*”（因为经文不能否定，此说被认可）。{{para|id=120-467|title=paṭisambhidāmagga-aṭṭhakathā 467|style=reference}}《吉祥悦意》所说全同。{{para|id=104-400|title=sumaṅgalavilāsinī 400|style=reference}}
+《无碍解道义注》记载另一种看法：一般说净居天“*neva viññāṇaṭṭhitiṃ, na ca sattāvāsaṃ bhajanti*”（既不属识住，也不属有情居），但大湿婆长老（[[mahāsīva@异说长老]]）依上引经文，认为“*suddhāvāsāpi catutthaṃ viññāṇaṭṭhitiṃ catutthaṃ sattāvāsañca bhajantīti*”（净居天也属第四识住、第四有情居），“*taṃ appaṭibāhitattā suttassa anuññātaṃ*”（因为经文不能否定，此说被认可）。{{para|id=120-467|title=paṭisambhidāmagga-aṭṭhakathā 467|style=reference}}《吉祥悦意》所说全同。{{para|id=104-400|title=sumaṅgalavilāsinī 400|style=reference}}
 
 ## 应遍知的九法
 

@@ -4,6 +4,8 @@ meaning: 应出罪者
 summary: 应出罪者（abbhānāraha）是犯[[saṅghādisesa]]、已行毕[[mānatta]]、等待[[saṅgha]]为其作[[abbhāna]]的[[bhikkhu]]。律藏《别住犍度》为[[abbhānāraha]]制定专门的行法：不得接受本住[[bhikkhu]]的礼拜、起迎等，只在同类之间依长幼相待，不得与[[pārivāsika]]等同住一处。[[abbhānāraha]]若在期间再犯[[saṅghādisesa]]，须[[mūlāyapaṭikassana]]，重新授[[mānatta]]。义注说放下了行法的人须先重新受持行法，才成为[[abbhānāraha]]；律注又说没有行毕[[mānatta]]就不是[[abbhānāraha]]，对非[[abbhānāraha]]所作的[[abbhāna]]不成立。律藏把[[abbhānāraha]]列为十种[[avandiya]]之一。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 应出罪者（abbhānāraha）是已行毕[[mānatta]]、应受[[abbhāna]]的[[bhikkhu]]。《律庄严复注》（Vinayālaṅkāra-ṭīkā）解释：“*Abbhānārahan ti ciṇṇamānattaṃ bhikkhuṃ*”（[[abbhānāraha]]，即已行毕[[mānatta]]的[[bhikkhu]]）。{{para|id=211-1828|title=vinayālaṅkāra-ṭīkā 1828|style=reference}}
@@ -40,7 +42,7 @@ abbhānāraha 由 abbhāna（[[abbhāna]]）与 araha（应得、值得）组成
 
 ### 退回原本
 
-《小品·集犍度》中，[[udāyī@长老]]已行毕[[mānatta]]、成为[[abbhānāraha]]，期间又犯一次故意泄精（[[sukkavissaṭṭhi]]）而未[[paṭicchanna]]：“*So ciṇṇamānatto abbhānāraho antarā ekaṃ āpattiṃ āpajji sañcetanikaṃ sukkavissaṭṭhiṃ appaṭicchannaṃ*”（他已行毕[[mānatta]]、应出罪，期间又犯了一次[[sukkavissaṭṭhi]]，未[[paṭicchanna]]）。[[buddha]]令[[saṅgha]]“*mūlāya paṭikassitvā chārattaṃ mānattaṃ detu*”（退回原本，授六夜[[mānatta]]）。{{para|id=216-697|title=vinayapitaka 697|style=reference}}同犍度还有[[abbhānāraha]]期间犯[[āpatti]]而[[paṭicchanna]]的范例。{{para|id=216-746|title=vinayapitaka 746|style=reference}}在《含退回原本的合并别住》（Samūlāyasamodhānaparivāsa）一章中，[[abbhānāraha]]期间多次犯[[āpatti]]而还俗的情况，也依[[parivāsa]]的方式推演。{{para|id=216-895|title=vinayapitaka 895|style=reference}}
+《小品·集犍度》中，[[udāyī]]已行毕[[mānatta]]、成为[[abbhānāraha]]，期间又犯一次故意泄精（[[sukkavissaṭṭhi]]）而未[[paṭicchanna]]：“*So ciṇṇamānatto abbhānāraho antarā ekaṃ āpattiṃ āpajji sañcetanikaṃ sukkavissaṭṭhiṃ appaṭicchannaṃ*”（他已行毕[[mānatta]]、应出罪，期间又犯了一次[[sukkavissaṭṭhi]]，未[[paṭicchanna]]）。[[buddha]]令[[saṅgha]]“*mūlāya paṭikassitvā chārattaṃ mānattaṃ detu*”（退回原本，授六夜[[mānatta]]）。{{para|id=216-697|title=vinayapitaka 697|style=reference}}同犍度还有[[abbhānāraha]]期间犯[[āpatti]]而[[paṭicchanna]]的范例。{{para|id=216-746|title=vinayapitaka 746|style=reference}}在《含退回原本的合并别住》（Samūlāyasamodhānaparivāsa）一章中，[[abbhānāraha]]期间多次犯[[āpatti]]而还俗的情况，也依[[parivāsa]]的方式推演。{{para|id=216-895|title=vinayapitaka 895|style=reference}}
 
 ### 义注的抉择
 
@@ -58,7 +60,7 @@ abbhānāraha 由 abbhāna（[[abbhāna]]）与 araha（应得、值得）组成
 
 ### 师徒之间
 
-《大品·大犍度》规定，[[upajjhāya]]是[[abbhānāraha]]时，[[saddhivihārika]]应尽力：“*Sace upajjhāyo abbhānāraho hoti, saddhivihārikena ussukkaṃ kātabbaṃ – kinti nu kho saṅgho upajjhāyaṃ abbheyyāti*”（若[[upajjhāya]]是[[abbhānāraha]]，[[saddhivihārika]]应尽力，〔心想〕“[[saṅgha]]如何才能为[[upajjhāya]]出罪？”）。{{para|id=215-367|title=vinayapitaka 367|style=reference}}反之亦然：[[saddhivihārika]]{{para|id=215-384|title=vinayapitaka 384|style=reference}}、[[ācariya]]{{para|id=215-432|title=vinayapitaka 432|style=reference}}、[[antevāsika]]{{para|id=215-450|title=vinayapitaka 450|style=reference}}是[[abbhānāraha]]时，对方也应同样尽力。《律摄义注》{{para|id=208-698|title=vinayasaṅgaha-aṭṭhakathā 698|style=reference}}与《律抉择复注》{{para|id=201-3204|title=vinayavinicchaya-ṭīkā 3204|style=reference}}引述了这些规定。
+《大品·大犍度》规定，[[upajjhāya]]是[[abbhānāraha]]时，[[saddhivihārika]]应尽力：“*Sace upajjhāyo abbhānāraho hoti, saddhivihārikena ussukkaṃ kātabbaṃ – kinti nu kho saṅgho upajjhāyaṃ abbheyyāti*”（若[[upajjhāya]]是[[abbhānāraha]]，[[saddhivihārika]]应尽力，〔心想〕“[[saṅgha]]如何才能为[[upajjhāya]]出罪？”）。{{para|id=215-367|title=vinayapitaka 367|style=reference}}反之亦然：[[saddhivihārika]]{{para|id=215-384|title=vinayapitaka 384|style=reference}}、[[ācariya@律]]{{para|id=215-432|title=vinayapitaka 432|style=reference}}、[[antevāsika]]{{para|id=215-450|title=vinayapitaka 450|style=reference}}是[[abbhānāraha]]时，对方也应同样尽力。《律摄义注》{{para|id=208-698|title=vinayasaṅgaha-aṭṭhakathā 698|style=reference}}与《律抉择复注》{{para|id=201-3204|title=vinayavinicchaya-ṭīkā 3204|style=reference}}引述了这些规定。
 
 ## 如法与非法甘马
 

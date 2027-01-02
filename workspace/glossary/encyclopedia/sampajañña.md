@@ -44,7 +44,7 @@ sampajañña 是 sampajāna（正知者）的抽象名词。[[sādhuvilāsinī]]
 
 ## 第三禅中的正知
 
-[[abhidhammāvatāraabhinavaṭīkā]]解释第三禅“具足念与正知”：“*Kāmaṃ purimajjhānesupi satisampajaññaṃ atthi, na hi muṭṭhassatissa, asampajānato ca upacāramattampi sampajjati, pageva appanā*”（前面的禅那固然也有念与正知，因为失念者、不正知者连[[upacāra]]都不能成就，更不必说[[appanā]]），但在第三禅中，舍去粗的喜而〔令乐〕微细，念与正知的作用特别突出，所以只在这里说。{{para|id=179-2237|title=abhidhammāvatāra-abhinavaṭīkā 2237|style=reference}}
+[[abhidhammāvatāraabhinavaṭīkā]]解释第三禅“具足念与正知”：“*Kāmaṃ purimajjhānesupi satisampajaññaṃ atthi, na hi muṭṭhassatissa, asampajānato ca upacāramattampi sampajjati, pageva appanā*”（前面的禅那固然也有念与正知，因为失念者、不正知者连[[upacāra@近行]]都不能成就，更不必说[[appanā]]），但在第三禅中，舍去粗的喜而〔令乐〕微细，念与正知的作用特别突出，所以只在这里说。{{para|id=179-2237|title=abhidhammāvatāra-abhinavaṭīkā 2237|style=reference}}
 
 ## 不正知与正知的层次
 

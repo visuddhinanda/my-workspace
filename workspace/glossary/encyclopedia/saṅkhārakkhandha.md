@@ -1,7 +1,7 @@
 ---
 word: saṅkhārakkhandha
 meaning: 行蕴
-summary: 行蕴（saṅkhārakkhandha）是五蕴（[[khandha]]）中的第四蕴，即一切行（[[saṅkhāra]]）的总聚。[[vibhaṅgapāḷi]]《蕴分别》以“凡是过去、未来、现在，内或外，粗或细，劣或胜，远或近的诸行，总括为一”界定它；论分别说它“与心相应”，并从一种到多种分析。在阿毗达摩中，行蕴指除受、想以外的一切心所，注释书说是触等五十种心所。经中说“造作有为，所以名行”，以芭蕉干比喻行；《清净道论》说行以造作为特相、以策动为作用。
+summary: 行蕴（saṅkhārakkhandha）是五蕴（[[khandha]]）中的第四蕴，即一切行（[[saṅkhāra@蕴]]）的总聚。[[vibhaṅgapāḷi]]《蕴分别》以“凡是过去、未来、现在，内或外，粗或细，劣或胜，远或近的诸行，总括为一”界定它；论分别说它“与心相应”，并从一种到多种分析。在阿毗达摩中，行蕴指除受、想以外的一切心所，注释书说是触等五十种心所。经中说“造作有为，所以名行”，以芭蕉干比喻行；《清净道论》说行以造作为特相、以策动为作用。
 quality: draft
 content_type: markdown-e2
 ---
@@ -52,7 +52,7 @@ saṅkhārakkhandha 由 saṅkhāra（行）与 khandha（蕴、聚）组成。[
 
 ## 相关条目
 
-- [[saṅkhāra]]
+- [[saṅkhāra@蕴]]
 - [[khandha]]
 - [[rūpakkhandha]]
 - [[vedanākkhandha]]

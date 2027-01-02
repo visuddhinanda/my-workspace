@@ -75,8 +75,8 @@ kiriyābyākata 由 kiriyā（作用、唯作）与 abyākata（无记）组成�
 ## 相关条目
 
 - [[abyākata]]
-- [[vipākābyākata]]
-- [[kiriya]]
+- [[vipākabyākata]]
+- [[kiriya@唯作]]
 - [[khīṇāsava]]
 - [[āsevanapaccaya]]
 

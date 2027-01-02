@@ -47,7 +47,7 @@ content_type: markdown-e2
 - [[hetupaccaya]]
 - [[adhipatipaccaya]]
 - [[upanissayapaccaya]]
-- [[paccavekkhaṇa]]
+- [[paccavekkhaṇā]]
 
 # 分类标签
 

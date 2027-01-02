@@ -45,7 +45,7 @@ upekkhindriya 由 upekkhā（舍）与 indriya（根）组成，是持业释。[
 ## 相关条目
 
 - [[indriya]]
-- [[upekkhā]]
+- [[upekkhā@受]]
 - [[adukkhamasukha]]
 - [[somanassindriya]]
 - [[sukhindriya]]

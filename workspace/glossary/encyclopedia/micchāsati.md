@@ -40,7 +40,7 @@ micchāsati 由 micchā（邪、错误）与 sati（念）组成。《正法明�
 
 ## 非法、此岸与恶果
 
-《增支部》十集多经以正、邪对举。《第二非法经》（Dutiyaadhammasutta）说：“*Micchāsati, bhikkhave, adhammo*”（诸比库，邪念是非法），并说“*ye ca micchāsatipaccayā aneke pāpakā akusalā dhammā sambhavanti, ayaṃ anattho*”（以邪念为缘而生起的许多恶不善法，这是无益）。{{para|id=82-1043|title=dasakanipātapāḷi 1043|style=reference}}《桑嘎拉瓦经》（[[saṅgāravasutta]]）说：“*micchāsati orimaṃ tīraṃ, sammāsati pārimaṃ tīraṃ*”（邪念是此岸，正念是彼岸）。{{para|id=82-1085|title=dasakanipātapāḷi 1085|style=reference}}《第一下降经》（Paṭhamapaccorohaṇīsutta）说：“*Micchāsatiyā kho pāpako vipāko – diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāsatiṃ pajahati; micchāsatiyā paccorohati*”（“邪念的果报是恶的，在现法与来世都是。”他如此省察后舍断邪念，从邪念下降〔退出〕）。{{para|id=82-1123|title=dasakanipātapāḷi 1123|style=reference}}
+《增支部》十集多经以正、邪对举。《第二非法经》（Dutiyaadhammasutta）说：“*Micchāsati, bhikkhave, adhammo*”（诸比库，邪念是非法），并说“*ye ca micchāsatipaccayā aneke pāpakā akusalā dhammā sambhavanti, ayaṃ anattho*”（以邪念为缘而生起的许多恶不善法，这是无益）。{{para|id=82-1043|title=dasakanipātapāḷi 1043|style=reference}}《桑嘎拉瓦经》（[[saṅgāravasutta@增支10.117]]）说：“*micchāsati orimaṃ tīraṃ, sammāsati pārimaṃ tīraṃ*”（邪念是此岸，正念是彼岸）。{{para|id=82-1085|title=dasakanipātapāḷi 1085|style=reference}}《第一下降经》（Paṭhamapaccorohaṇīsutta）说：“*Micchāsatiyā kho pāpako vipāko – diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāsatiṃ pajahati; micchāsatiyā paccorohati*”（“邪念的果报是恶的，在现法与来世都是。”他如此省察后舍断邪念，从邪念下降〔退出〕）。{{para|id=82-1123|title=dasakanipātapāḷi 1123|style=reference}}
 
 《增支部》四集的《八支经》（Aṭṭhaṅgikasutta）把自己有邪念、又劝他人邪念的人列为比不善人更不善的人：“*attanā ca micchāsati hoti, parañca micchāsatiyā samādapeti*”（自己是邪念者，又劝导他人于邪念）。{{para|id=87-1661|title=catukkanipātapāḷi 1661|style=reference}}
 

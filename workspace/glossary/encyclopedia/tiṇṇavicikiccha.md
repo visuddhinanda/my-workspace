@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-度疑者（tiṇṇavicikiccha）是已度过疑（[[vicikicchā]]）的人。[[vibhaṅga]]说：“*‘‘ Tiṇṇavicikiccho ’’ ti , imaṃ vicikicchaṃ tiṇṇo hoti uttiṇṇo nittiṇṇo pāraṅgato pāramanuppatto . Tena vuccati ‘‘ tiṇṇavicikiccho ’’ ti*”（“度疑者”：他度过、越过、渡尽这疑，到达彼岸、抵达彼岸，所以称为“度疑者”）。{{para|id=74-1707|title=vibhaṅgapāḷi 1707|style=reference}}
+度疑者（tiṇṇavicikiccha）是已度过疑（[[vicikicchā]]）的人。[[vibhaṅga@分别论]]说：“*‘‘ Tiṇṇavicikiccho ’’ ti , imaṃ vicikicchaṃ tiṇṇo hoti uttiṇṇo nittiṇṇo pāraṅgato pāramanuppatto . Tena vuccati ‘‘ tiṇṇavicikiccho ’’ ti*”（“度疑者”：他度过、越过、渡尽这疑，到达彼岸、抵达彼岸，所以称为“度疑者”）。{{para|id=74-1707|title=vibhaṅgapāḷi 1707|style=reference}}
 
 {{toc}}
 

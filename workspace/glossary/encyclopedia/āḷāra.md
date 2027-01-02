@@ -44,7 +44,7 @@ content_type: markdown-e2
 
 ### 入定不闻车声
 
-《长部·大般涅槃经》记载，阿拉拉·卡拉玛的弟子补羯娑（[[pukkusa]]）在拘尸那罗往巴瓦的路上遇见佛陀，讲述其师的一件事：“*Bhūtapubbaṃ , bhante , āḷāro kālāmo addhānamaggappaṭippanno maggā okkamma avidūre aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi . Atha kho , bhante , pañcamattāni sakaṭasatāni āḷāraṃ kālāmaṃ nissāya nissāya atikkamiṃsu*”（尊者，从前阿拉拉·卡拉玛在旅途中离开道路，在不远处一棵树下坐着作日间住；那时约五百辆车紧挨着阿拉拉·卡拉玛经过）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}佛陀反问：醒着而有想时不见五百车经过，与在雷雨闪电中不见不闻，何者更难{{para|id=94-507|title=dīghanikāyapāḷi 507|style=reference}}，并讲述自己在阿头摩（[[ātumā]]）谷仓的经历。{{para|id=94-508|title=dīghanikāyapāḷi 508|style=reference}}补羯娑听后说：“*esāhaṃ , bhante , yo me āḷāre kālāme pasādo taṃ mahāvāte vā ophuṇāmi sīghasotāya vā nadiyā pavāhemi*”（尊者，我对阿拉拉·卡拉玛的信心，我把它扬入大风，或投入急流冲走），并归依三宝。{{para|id=94-510|title=dīghanikāyapāḷi 510|style=reference}}《吉祥悦意》释此段。{{para|id=104-633|title=sumaṅgalavilāsinī 633|style=reference}}
+《长部·大般涅槃经》记载，阿拉拉·卡拉玛的弟子补羯娑（[[pukkusa@末罗子]]）在拘尸那罗往巴瓦的路上遇见佛陀，讲述其师的一件事：“*Bhūtapubbaṃ , bhante , āḷāro kālāmo addhānamaggappaṭippanno maggā okkamma avidūre aññatarasmiṃ rukkhamūle divāvihāraṃ nisīdi . Atha kho , bhante , pañcamattāni sakaṭasatāni āḷāraṃ kālāmaṃ nissāya nissāya atikkamiṃsu*”（尊者，从前阿拉拉·卡拉玛在旅途中离开道路，在不远处一棵树下坐着作日间住；那时约五百辆车紧挨着阿拉拉·卡拉玛经过）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}佛陀反问：醒着而有想时不见五百车经过，与在雷雨闪电中不见不闻，何者更难{{para|id=94-507|title=dīghanikāyapāḷi 507|style=reference}}，并讲述自己在阿头摩（[[ātumā@专名]]）谷仓的经历。{{para|id=94-508|title=dīghanikāyapāḷi 508|style=reference}}补羯娑听后说：“*esāhaṃ , bhante , yo me āḷāre kālāme pasādo taṃ mahāvāte vā ophuṇāmi sīghasotāya vā nadiyā pavāhemi*”（尊者，我对阿拉拉·卡拉玛的信心，我把它扬入大风，或投入急流冲走），并归依三宝。{{para|id=94-510|title=dīghanikāyapāḷi 510|style=reference}}《吉祥悦意》释此段。{{para|id=104-633|title=sumaṅgalavilāsinī 633|style=reference}}
 
 《清净道论》以此说明无色等至的“不动”：“*Āḷāro ca kālāmo arūpasamāpanno pañcamattāni sakaṭasatāni nissāya nissāya atikkamantāni neva addasa , na pana saddaṃ assosīti*”（阿拉拉·卡拉玛入于无色等至时，约五百辆车紧挨着经过，他既未看见，也未听到声音）。{{para|id=64-1993|title=visuddhimagga 1993|style=reference}}《法集论义注》{{para|id=96-1586|title=dhammasaṅgaṇī-aṭṭhakathā 1586|style=reference}}与《小义释义注》{{para|id=119-345|title=cūḷaniddesa-aṭṭhakathā 345|style=reference}}所说全同。
 
@@ -105,7 +105,7 @@ content_type: markdown-e2
 - [[āḷārakālāma]]
 - [[rāmaputta]]
 - [[ākiñcaññāyatana]]
-- [[pukkusa]]
+- [[pukkusa@末罗子]]
 - [[pañcavaggiyā]]
 - [[saṅkhapālajātaka]]
 

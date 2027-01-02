@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 ### 《人施设论》与《鸡吒山经》
 
-《人施设论》（[[puggalapaññatti]]）定义：“*Katamo ca puggalo dhammānusārī? Yassa puggalassa sotāpattiphalasacchikiriyāya paṭipannassa paññindriyaṃ adhimattaṃ hoti, paññāvāhiṃ paññāpubbaṅgamaṃ ariyamaggaṃ bhāveti – ayaṃ vuccati puggalo ‘‘dhammānusārī’’. Sotāpattiphalasacchikiriyāya paṭipanno puggalo dhammānusārī phale ṭhito diṭṭhippatto*”（什么人是随法行者？为证入流果而行道的人，[[paññindriya]]增上，修习以慧为载具、以慧为前导的圣道，这称为“随法行者”。为证入流果而行道的人是随法行者，住于果时是见至者）。{{para|id=76-219|title=puggalapaññattipāḷi 219|style=reference}}
+《人施设论》（[[puggalapaññatti@书名]]）定义：“*Katamo ca puggalo dhammānusārī? Yassa puggalassa sotāpattiphalasacchikiriyāya paṭipannassa paññindriyaṃ adhimattaṃ hoti, paññāvāhiṃ paññāpubbaṅgamaṃ ariyamaggaṃ bhāveti – ayaṃ vuccati puggalo ‘‘dhammānusārī’’. Sotāpattiphalasacchikiriyāya paṭipanno puggalo dhammānusārī phale ṭhito diṭṭhippatto*”（什么人是随法行者？为证入流果而行道的人，[[paññindriya]]增上，修习以慧为载具、以慧为前导的圣道，这称为“随法行者”。为证入流果而行道的人是随法行者，住于果时是见至者）。{{para|id=76-219|title=puggalapaññattipāḷi 219|style=reference}}
 
 [[majjhimanikāyapāḷi]]的《鸡吒山经》（Kīṭāgirisutta）从另一角度定义：“*Idha, bhikkhave, ekacco puggalo ye te santā vimokkhā atikkamma rūpe āruppā te na kāyena phusitvā viharati, paññāya cassa disvā ekacce āsavā parikkhīṇā honti, tathāgatappaveditā cassa dhammā paññāya mattaso nijjhānaṃ khamanti, api cassa ime dhammā honti, seyyathidaṃ – saddhindriyaṃ, vīriyindriyaṃ, satindriyaṃ, samādhindriyaṃ, paññindriyaṃ. Ayaṃ vuccati, bhikkhave, puggalo dhammānusārī*”（诸比库，在此，某人对超越色界的寂静无色解脱，不以身触证而住；以慧见后，某些漏已尽；如来所说的诸法，他以慧有相当的审察认可；并且他有这些法：信根、精进根、念根、定根、慧根。诸比库，这称为随法行者），佛陀说对这样的比库仍“*appamādena karaṇīyan*”（应以不放逸去做）。{{para|id=165-498|title=majjhimanikāyapāḷi 498|style=reference}}
 

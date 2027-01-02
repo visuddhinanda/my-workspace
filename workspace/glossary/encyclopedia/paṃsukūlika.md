@@ -24,7 +24,7 @@ paṃsukūla 本身的词源，[[visuddhimagga]]说：“*paṃsūnaṃ upari �
 
 ### 另一用法：指粪扫衣本身
 
-在《譬喻》佛想长老（[[buddhasaññaka]]）的偈中，paṃsukūlika 是中性名词，指粪扫衣本身。《譬喻义注》说：“*paṃsukūlameva paṃsukūlikaṃ, satthuno paṃsukūlaṃ dumagge laggitaṃ disvā ahaṃ añjaliṃ paggahetvā taṃ paṃsukūlaṃ avandiṃ*”（粪扫衣就是 paṃsukūlika；见到导师的粪扫衣挂在树梢，我合掌礼敬那件粪扫衣）。{{para|id=107-2671|title=apadāna-aṭṭhakathā 2671|style=reference}}义注记载此长老前世在帝思佛时“*dumagge laggitaṃ bhagavato paṃsukūlacīvaraṃ disvā pasannamānaso*”（见到挂在树梢的世尊粪扫衣，心生净信）。{{para|id=107-2670|title=apadāna-aṭṭhakathā 2670|style=reference}}
+在《譬喻》佛想长老（[[buddhasaññaka@第8品]]）的偈中，paṃsukūlika 是中性名词，指粪扫衣本身。《譬喻义注》说：“*paṃsukūlameva paṃsukūlikaṃ, satthuno paṃsukūlaṃ dumagge laggitaṃ disvā ahaṃ añjaliṃ paggahetvā taṃ paṃsukūlaṃ avandiṃ*”（粪扫衣就是 paṃsukūlika；见到导师的粪扫衣挂在树梢，我合掌礼敬那件粪扫衣）。{{para|id=107-2671|title=apadāna-aṭṭhakathā 2671|style=reference}}义注记载此长老前世在帝思佛时“*dumagge laggitaṃ bhagavato paṃsukūlacīvaraṃ disvā pasannamānaso*”（见到挂在树梢的世尊粪扫衣，心生净信）。{{para|id=107-2670|title=apadāna-aṭṭhakathā 2670|style=reference}}
 
 ## 自愿受持，不作强制
 
@@ -88,7 +88,7 @@ paṃsukūla 本身的词源，[[visuddhimagga]]说：“*paṃsūnaṃ upari �
 
 ### 佛陀与弟子
 
-《中部》《大萨古鲁陀夷经》中，佛陀对萨古鲁陀夷（[[sakuludāyī]]）说，若弟子因他知足于衣而恭敬他，那就不对，因为“*santi kho pana me, udāyi, sāvakā paṃsukūlikā lūkhacīvaradharā te susānā vā saṅkārakūṭā vā pāpaṇikā vā nantakāni uccinitvā saṅghāṭiṃ karitvā dhārenti*”（伍达夷，我有些弟子是粪扫衣者、穿粗衣者，他们从冢间、垃圾堆、店铺拾取布片，做成僧伽梨来穿），而佛陀自己有时穿居士衣。{{para|id=165-658|title=majjhimanikāyapāḷi 658|style=reference}}《破斥犹疑》说，佛陀拾取包裹婢女富那（[[puṇṇā]]）尸体的麻布粪扫衣之日，“*mahāpathavī akampi*”（大地震动）；此处要说的是：“*ahaṃ ekasmiṃyeva kāle paṃsukūlaṃ gaṇhiṃ, mayhaṃ pana sāvakā dhutaṅgasamādānato paṭṭhāya yāvajīvaṃ dhutaṅgaṃ na bhindantī*”（我只在一段时间拾取粪扫衣，而我的弟子从受持头陀支起，终身不破头陀支）。{{para|id=131-741|title=papañcasūdanī 741|style=reference}}
+《中部》《大萨古鲁陀夷经》中，佛陀对萨古鲁陀夷（[[sakuludāyī]]）说，若弟子因他知足于衣而恭敬他，那就不对，因为“*santi kho pana me, udāyi, sāvakā paṃsukūlikā lūkhacīvaradharā te susānā vā saṅkārakūṭā vā pāpaṇikā vā nantakāni uccinitvā saṅghāṭiṃ karitvā dhārenti*”（伍达夷，我有些弟子是粪扫衣者、穿粗衣者，他们从冢间、垃圾堆、店铺拾取布片，做成僧伽梨来穿），而佛陀自己有时穿居士衣。{{para|id=165-658|title=majjhimanikāyapāḷi 658|style=reference}}《破斥犹疑》说，佛陀拾取包裹婢女富那（[[puṇṇā@女奴]]）尸体的麻布粪扫衣之日，“*mahāpathavī akampi*”（大地震动）；此处要说的是：“*ahaṃ ekasmiṃyeva kāle paṃsukūlaṃ gaṇhiṃ, mayhaṃ pana sāvakā dhutaṅgasamādānato paṭṭhāya yāvajīvaṃ dhutaṅgaṃ na bhindantī*”（我只在一段时间拾取粪扫衣，而我的弟子从受持头陀支起，终身不破头陀支）。{{para|id=131-741|title=papañcasūdanī 741|style=reference}}
 
 ### 大迦叶
 

@@ -1,7 +1,7 @@
 ---
 word: khuddakanikāya
 meaning: 小部
-summary: 小部（khuddakanikāya）是五部（pañca nikāyā）的第五部。义注的界定有宽窄两种：就经藏而言，小部是[[khuddakapāṭha]]、[[dhammapada]]、自说经、[[itivuttaka]]、[[suttanipāta]]、[[vimānavatthu]]、[[petavatthu]]、[[theragāthā]]、[[therīgāthā]]、[[jātaka]]、义释、[[paṭisambhidāmagga]]、[[apadāna]]、[[buddhavaṃsa]]、[[cariyāpiṭaka]]十五部；就“五部”涵盖全部佛语而言，小部是除长、中、相应、增支四部以外的其余佛语，连律藏与论藏也包括在内。《小诵义注》说，因为它是许多小法蕴的聚集，所以名为小部。第一次结集时，律由伍巴离长老诵出，其余小部与四部由阿难长老诵出。
+summary: 小部（khuddakanikāya）是五部（pañca nikāyā）的第五部。义注的界定有宽窄两种：就经藏而言，小部是[[khuddakapāṭha]]、[[dhammapada@书名]]、自说经、[[itivuttaka]]、[[suttanipāta]]、[[vimānavatthu]]、[[petavatthu]]、[[theragāthā]]、[[therīgāthā]]、[[jātaka]]、义释、[[paṭisambhidāmagga]]、[[apadāna]]、[[buddhavaṃsa]]、[[cariyāpiṭaka]]十五部；就“五部”涵盖全部佛语而言，小部是除长、中、相应、增支四部以外的其余佛语，连律藏与论藏也包括在内。《小诵义注》说，因为它是许多小法蕴的聚集，所以名为小部。第一次结集时，律由伍巴离长老诵出，其余小部与四部由阿难长老诵出。
 quality: draft
 content_type: markdown-e2
 ---
@@ -67,7 +67,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[khuddakapāṭha]]
-- [[dhammapada]]
+- [[dhammapada@书名]]
 - [[jātaka]]
 - [[suttanipāta]]
 - [[theragāthā]]

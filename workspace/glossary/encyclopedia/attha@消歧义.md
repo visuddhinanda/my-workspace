@@ -1,7 +1,7 @@
 ---
 word: attha@消歧义
 meaning: 义
-summary: attha 是多义词。[[suttanipātaaṭṭhakathā]]说它用于圣典文句、需要、增长、财富、利益、原因等义；语法书[[saddanīti]]说它作[[nibbāna]]讲时是中性，作所指、财富、原因、目的、止息、意图等讲时是阳性；[[abhidhānappadīpikā]]又列出事物、损失、西山等义。其中成为术语的有两项：与作为[[hetu@论]]的法相对、作为[[atthapaṭisambhidā]]对象的“义”；以及分为自利、利他、俱利等的“利益”。作“需要”“为了”、注释中的“意思是”、财富、事务、案件讲时是普通用法；atthaṃ（没落）是同形的另一个词。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}{{para|id=65-302|title=visuddhimagga 302|style=reference}}{{para|id=175-60|title=anuṭīkā 60|style=reference}}
+summary: attha 是多义词。[[suttanipātaaṭṭhakathā]]说它用于圣典文句、需要、增长、财富、利益、原因等义；语法书[[saddanīti]]说它作[[nibbāna]]讲时是中性，作所指、财富、原因、目的、止息、意图等讲时是阳性；[[abhidhānappadīpikā]]又列出事物、损失、西山等义。其中成为术语的有两项：与作为[[hetu]]的法相对、作为[[atthapaṭisambhidā]]对象的“义”；以及分为自利、利他、俱利等的“利益”。作“需要”“为了”、注释中的“意思是”、财富、事务、案件讲时是普通用法；atthaṃ（没落）是同形的另一个词。{{para|id=125-884|title=suttanipāta-aṭṭhakathā 884|style=reference}}{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}{{para|id=21-2600|title=abhidhānappadīpikā 2600|style=reference}}{{para|id=21-2601|title=abhidhānappadīpikā 2601|style=reference}}{{para|id=65-302|title=visuddhimagga 302|style=reference}}{{para|id=175-60|title=anuṭīkā 60|style=reference}}
 quality: draft
 content_type: markdown-e2
 ---
@@ -12,11 +12,11 @@ attha 是多义词，注释书和语法书多次列举它的用法。[[suttanip�
 
 ## 术语义项
 
-### [[attha@论]]
+### [[attha@果义]]
 
-与作为[[hetu@论]]的“法”相对的“义”，是[[atthapaṭisambhidā]]的对象。[[visuddhimagga]]定义：“*Tattha atthoti saṅkhepato hetuphalassetaṃ adhivacanaṃ*”（其中，“义”简略地说是[[hetuphala]]的名称），细分为缘所生的、[[nibbāna]]、所说之义、[[vipāka]]、唯作五种。{{para|id=65-302|title=visuddhimagga 302|style=reference}}经藏根本典籍前 30 条命中里约 12 条属于这一义，多在[[paṭisambhidāmaggapāḷi]]。{{para|id=151-1616|title=paṭisambhidāmaggapāḷi 1616|style=reference}}
+与作为[[hetu]]的“法”相对的“义”，是[[atthapaṭisambhidā]]的对象。[[visuddhimagga]]定义：“*Tattha atthoti saṅkhepato hetuphalassetaṃ adhivacanaṃ*”（其中，“义”简略地说是[[hetuphala]]的名称），细分为缘所生的、[[nibbāna]]、所说之义、[[vipāka]]、唯作五种。{{para|id=65-302|title=visuddhimagga 302|style=reference}}经藏根本典籍前 30 条命中里约 12 条属于这一义，多在[[paṭisambhidāmaggapāḷi]]。{{para|id=151-1616|title=paṭisambhidāmaggapāḷi 1616|style=reference}}
 
-### [[attha@经]]
+### [[attha]]
 
 自利、利他、俱利，以及现世、来世、最高的“利益”。复注[[anuṭīkā]]把[[mahāniddesapāḷi]]所列的 attha 分成两类：“*Purimakā hi pañca atthappabhedā hitapariyāyā, tato pare cha bhāsitatthappabhedā*”（前五种 attha 是“利益”的同义词，其后六种是所说之义的种类）。{{para|id=175-60|title=anuṭīkā 60|style=reference}}经藏根本典籍前 30 条命中里约 9 条属于这一义。{{para|id=82-1080|title=dasakanipātapāḷi 1080|style=reference}}
 
@@ -52,8 +52,8 @@ atthaṃ 与 gacchati、paleti 等连用时是“没落、消失”。[[cūḷan
 
 ## 相关条目
 
-- [[attha@论]]
-- [[attha@经]]
+- [[attha@果义]]
+- [[attha]]
 - [[atthapaṭisambhidā]]
 - [[paramattha@经]]
 

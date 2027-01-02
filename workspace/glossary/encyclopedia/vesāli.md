@@ -1,7 +1,7 @@
 ---
 word: vesāli
 meaning: 韦萨离
-summary: 韦萨离（vesāli，又作 vesālī）是瓦吉（[[vajjī]]）地区离差维族（[[licchavī]]）的都城。注释书说它因城墙三次扩建而变得广大（visāla），所以得名。[[bhagavā]]在此多住城外大林（[[mahāvana]]）的重阁讲堂（[[kūṭāgārasālā]]）。第一、三、四条[[pārājika]]都在此制定，《附随》统计在此制定的[[sikkhāpada]]共十条；大波阇波提·[[gotamī@佛姨母]]曾来此请求女众出家。注释书记载城中饥荒疫病时[[bhagavā]]应请前来，[[ānanda]]诵《宝经》护城。[[bhagavā]]晚年在城郊贝卢瓦村过最后一次[[vassa]]，在[[cāpāla@塔]]舍寿，离去时以“象视”回望此城。佛灭百年，[[vajjiputtakā]]在此提出“十事”，引发第二次结集。
+summary: 韦萨离（vesāli，又作 vesālī）是瓦吉（[[vajjī]]）地区离差维族（[[licchavī]]）的都城。注释书说它因城墙三次扩建而变得广大（visāla），所以得名。[[bhagavā]]在此多住城外大林（[[mahāvana]]）的重阁讲堂（[[kūṭāgārasālā]]）。第一、三、四条[[pārājika]]都在此制定，《附随》统计在此制定的[[sikkhāpada]]共十条；大波阇波提·[[gotamī]]曾来此请求女众出家。注释书记载城中饥荒疫病时[[bhagavā]]应请前来，[[ānanda]]诵《宝经》护城。[[bhagavā]]晚年在城郊贝卢瓦村过最后一次[[vassa]]，在[[cāpāla]]舍寿，离去时以“象视”回望此城。佛灭百年，[[vajjiputtakā]]在此提出“十事”，引发第二次结集。
 quality: draft
 content_type: markdown-e2
 ---
@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ### 城周的支提
 
-韦萨离四周有多座[[cetiya]]。《长部·波梨经》记载，[[acela@外道]]咖拉马答咖立誓不越过城东的乌铁那[[cetiya]]、城南的乔达摩咖[[cetiya]]、城西的[[sattamba]]和城北的多子[[cetiya]]。{{para|id=95-24|title=dīghanikāyapāḷi 24|style=reference}}[[bhagavā]]晚年曾对[[ānanda]]称叹：“*Ramaṇīyā, ānanda, vesālī; ramaṇīyaṃ udenaṃ cetiyaṃ; ramaṇīyaṃ gotamakaṃ cetiyaṃ; ramaṇīyaṃ sattambaṃ cetiyaṃ; ramaṇīyaṃ bahuputtaṃ cetiyaṃ; ramaṇīyaṃ sārandadaṃ cetiyaṃ; ramaṇīyaṃ cāpālaṃ cetiyaṃ*”（[[ānanda]]，韦萨离可爱，乌铁那[[cetiya]]可爱，乔达摩咖[[cetiya]]可爱，[[sattamba]]可爱，多子[[cetiya]]可爱，萨兰达达[[cetiya]]可爱，[[cāpāla@塔]]可爱）。{{para|id=157-609|title=udānapāḷi 609|style=reference}}
+韦萨离四周有多座[[cetiya]]。《长部·波梨经》记载，[[acela@外道]]咖拉马答咖立誓不越过城东的乌铁那[[cetiya]]、城南的乔达摩咖[[cetiya]]、城西的[[sattamba]]和城北的多子[[cetiya]]。{{para|id=95-24|title=dīghanikāyapāḷi 24|style=reference}}[[bhagavā]]晚年曾对[[ānanda]]称叹：“*Ramaṇīyā, ānanda, vesālī; ramaṇīyaṃ udenaṃ cetiyaṃ; ramaṇīyaṃ gotamakaṃ cetiyaṃ; ramaṇīyaṃ sattambaṃ cetiyaṃ; ramaṇīyaṃ bahuputtaṃ cetiyaṃ; ramaṇīyaṃ sārandadaṃ cetiyaṃ; ramaṇīyaṃ cāpālaṃ cetiyaṃ*”（[[ānanda]]，韦萨离可爱，乌铁那[[cetiya]]可爱，乔达摩咖[[cetiya]]可爱，[[sattamba]]可爱，多子[[cetiya]]可爱，萨兰达达[[cetiya]]可爱，[[cāpāla]]可爱）。{{para|id=157-609|title=udānapāḷi 609|style=reference}}
 
 ## 与佛陀及僧团的关系
 
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 ### 比库尼的出家
 
-[[bhagavā]]从[[kapilavatthu]]来到[[vesāli]]，住在[[mahāvana]][[kūṭāgārasālā]]。大波阇波提·[[gotamī@佛姨母]]剃发、穿上[[kāsāya]]，与众多释迦族女子步行来到[[vesāli]]，双足肿胀、满身尘土，哭着站在门外；[[ānanda]]见到后问明缘由，代她向[[bhagavā]]请求女众出家。{{para|id=216-2423|title=vinayapitaka 2423|style=reference}}
+[[bhagavā]]从[[kapilavatthu]]来到[[vesāli]]，住在[[mahāvana]][[kūṭāgārasālā]]。大波阇波提·[[gotamī]]剃发、穿上[[kāsāya]]，与众多释迦族女子步行来到[[vesāli]]，双足肿胀、满身尘土，哭着站在门外；[[ānanda]]见到后问明缘由，代她向[[bhagavā]]请求女众出家。{{para|id=216-2423|title=vinayapitaka 2423|style=reference}}
 
 ### 离差维人、庵婆婆梨与饥荒后的开许
 
@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 [[bhagavā]]晚年住在[[vesāli]]近郊的贝卢瓦村（Veḷuvagāmaka），吩咐[[bhikkhu]]们“*samantā vesāliyā yathāmittaṃ yathāsandiṭṭhaṃ yathāsambhattaṃ vassaṃ upetha*”（在[[vesāli]]周围，各依朋友、熟人、知交处入[[vassa]]），自己在贝卢瓦村安居。{{para|id=171-918|title=saṃyuttanikāyapāḷi 918|style=reference}}
 
-其后某日，[[bhagavā]]在[[vesāli]]乞食后，与[[ānanda]]到[[cāpāla@塔]]昼住。{{para|id=157-607|title=udānapāḷi 607|style=reference}}[[māra]]前来请[[bhagavā]][[parinibbāna]]，[[bhagavā]]答：“*Ito tiṇṇaṃ māsānaṃ accayena tathāgato parinibbāyissatī*”（从现在起三个月后，[[tathāgata]]将[[parinibbāna]]）。{{para|id=157-620|title=udānapāḷi 620|style=reference}}随即“*bhagavā cāpāle cetiye sato sampajāno āyusaṅkhāraṃ ossajji*”（[[bhagavā]]在[[cāpāla@塔]]正念正知地舍弃了寿行），大地随之震动。{{para|id=157-621|title=udānapāḷi 621|style=reference}}
+其后某日，[[bhagavā]]在[[vesāli]]乞食后，与[[ānanda]]到[[cāpāla]]昼住。{{para|id=157-607|title=udānapāḷi 607|style=reference}}[[māra]]前来请[[bhagavā]][[parinibbāna]]，[[bhagavā]]答：“*Ito tiṇṇaṃ māsānaṃ accayena tathāgato parinibbāyissatī*”（从现在起三个月后，[[tathāgata]]将[[parinibbāna]]）。{{para|id=157-620|title=udānapāḷi 620|style=reference}}随即“*bhagavā cāpāle cetiye sato sampajāno āyusaṅkhāraṃ ossajji*”（[[bhagavā]]在[[cāpāla]]正念正知地舍弃了寿行），大地随之震动。{{para|id=157-621|title=udānapāḷi 621|style=reference}}
 
 ### 最后一瞥
 
@@ -86,7 +86,7 @@ content_type: markdown-e2
 
 ### 婆蹉种三明经（Tevijjavacchasuttaṃ）
 
-《中部》第七十一经。[[bhagavā]]在[[vesāli]]乞食，时间尚早，便到一白莲[[paribbājaka]]园拜访[[paribbājaka]][[vacchagotta@游方者]]。{{para|id=165-510|title=majjhimanikāyapāḷi 510|style=reference}}
+《中部》第七十一经。[[bhagavā]]在[[vesāli]]乞食，时间尚早，便到一白莲[[paribbājaka]]园拜访[[paribbājaka]][[vacchagotta]]。{{para|id=165-510|title=majjhimanikāyapāḷi 510|style=reference}}
 
 ### 阿达咖那嘎拉经（Aṭṭhakanāgarasuttaṃ）
 
@@ -110,7 +110,7 @@ content_type: markdown-e2
 
 ### 狮子经（Sīhasuttaṃ）
 
-《增支部·八集》。众多知名的[[licchavī]]人在议事堂中称赞[[buddha]]、[[dhamma@教法]]、[[saṅgha]]，事情由此展开。{{para|id=91-155|title=aṭṭhakanipātapāḷi 155|style=reference}}
+《增支部·八集》。众多知名的[[licchavī]]人在议事堂中称赞[[buddha]]、[[dhamma]]、[[saṅgha]]，事情由此展开。{{para|id=91-155|title=aṭṭhakanipātapāḷi 155|style=reference}}
 
 ### 离差维童子经（Licchavikumārakasuttaṃ）
 

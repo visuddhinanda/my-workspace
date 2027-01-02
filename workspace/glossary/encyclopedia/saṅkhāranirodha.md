@@ -1,12 +1,12 @@
 ---
 word: saṅkhāranirodha
 meaning: 行灭
-summary: 行灭（saṅkhāranirodha）指[[saṅkhāra]]（行）的灭，是[[paṭiccasamuppāda]]还灭门“[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭”的第一环。经中说圣弟子了知行、行集、行灭、趣行灭之道，即是[[sammādiṭṭhi]]；增支部把以“[[avijjā]]无余离贪灭故行灭”开头的整条还灭系列称为苦灭圣谛。义注把行灭解释为“诸行的不生之灭”（anuppādanirodha），即由圣道断除、不再生起；《满足希求》并说此类“某某灭”实际上是以[[nibbāna]]为所指。复注又指出，《思察经》“为了行灭”一句中的“行”指一切有为法，不限于缘起支的行。
+summary: 行灭（saṅkhāranirodha）指[[saṅkhāra@缘起]]（行）的灭，是[[paṭiccasamuppāda]]还灭门“[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭”的第一环。经中说圣弟子了知行、行集、行灭、趣行灭之道，即是[[sammādiṭṭhi]]；增支部把以“[[avijjā]]无余离贪灭故行灭”开头的整条还灭系列称为苦灭圣谛。义注把行灭解释为“诸行的不生之灭”（anuppādanirodha），即由圣道断除、不再生起；《满足希求》并说此类“某某灭”实际上是以[[nibbāna]]为所指。复注又指出，《思察经》“为了行灭”一句中的“行”指一切有为法，不限于缘起支的行。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-行灭（saṅkhāranirodha）即“行（[[saṅkhāra]]）的灭”，在经中主要出现在[[paṭiccasamuppāda]]的还灭门：[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭，乃至整个苦蕴灭。
+行灭（saṅkhāranirodha）即“行（[[saṅkhāra@缘起]]）的灭”，在经中主要出现在[[paṭiccasamuppāda]]的还灭门：[[avijjā]]灭则行灭，行灭则[[viññāṇa]]灭，乃至整个苦蕴灭。
 
 {{toc}}
 
@@ -82,7 +82,7 @@ saṅkhāranirodha 由 saṅkhāra（行）与 nirodha（灭）组成，意为�
 
 ## 相关条目
 
-- [[saṅkhāra]]
+- [[saṅkhāra@缘起]]
 - [[nirodha]]
 - [[avijjā]]
 - [[paṭiccasamuppāda]]

@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 摩伽青年成为帝释
 
-《法句》第三十偈说：“*Appamādena maghavā, devānaṃ seṭṭhataṃ gato*”（摩伽婆以不放逸，成为诸天之首）。{{para|id=156-101|title=dhammapadapāḷi 101|style=reference}}{{para|id=122-822|title=dhammapada-aṭṭhakathā 822|style=reference}}其义注《摩伽事》说，此偈是佛陀住在[[vesālī]]的[[kūṭāgārasālā]]时，就天帝帝释而说的。{{para|id=122-788|title=dhammapada-aṭṭhakathā 788|style=reference}}起因是离车人[[mahāli]]听了《帝释问经》，想问佛陀是否真的见过帝释。{{para|id=122-789|title=dhammapada-aṭṭhakathā 789|style=reference}}
+《法句》第三十偈说：“*Appamādena maghavā, devānaṃ seṭṭhataṃ gato*”（摩伽婆以不放逸，成为诸天之首）。{{para|id=156-101|title=dhammapadapāḷi 101|style=reference}}{{para|id=122-822|title=dhammapada-aṭṭhakathā 822|style=reference}}其义注《摩伽事》说，此偈是佛陀住在[[vesāli]]的[[kūṭāgārasālā]]时，就天帝帝释而说的。{{para|id=122-788|title=dhammapada-aṭṭhakathā 788|style=reference}}起因是离车人[[mahāli]]听了《帝释问经》，想问佛陀是否真的见过帝释。{{para|id=122-789|title=dhammapada-aṭṭhakathā 789|style=reference}}
 
 佛陀告诉他，帝释前世为人时受持并圆满七种誓愿（vatapada），因此得到帝释之位：“*Yāvajīvaṃ mātāpettibharo assaṃ, yāvajīvaṃ kule jeṭṭhāpacāyī assaṃ, yāvajīvaṃ saṇhavāco assaṃ, yāvajīvaṃ apisuṇavāco assaṃ*”（终生奉养父母，终生恭敬家中长者，终生说柔和语，终生不说离间语），以及终生离悭吝、乐于布施，终生说实语，终生不忿怒。{{para|id=122-797|title=dhammapada-aṭṭhakathā 797|style=reference}}并以偈总结：“*Mātāpettibharaṃ jantuṃ, kule jeṭṭhāpacāyinaṃ*”{{para|id=122-798|title=dhammapada-aṭṭhakathā 798|style=reference}}“*Saṇhaṃ sakhilasambhāsaṃ, pesuṇeyyappahāyinaṃ*”{{para|id=122-799|title=dhammapada-aṭṭhakathā 799|style=reference}}“*Maccheravinaye yuttaṃ, saccaṃ kodhābhibhuṃ naraṃ*”{{para|id=122-800|title=dhammapada-aṭṭhakathā 800|style=reference}}“*Taṃ ve devā tāvatiṃsā, āhu sappuriso itī*”（奉养父母、恭敬家中长者、言语柔和友善、断离间语、致力于去除悭吝、真实、克服忿怒的人，三十三天的诸天称他为善人）。{{para|id=122-801|title=dhammapada-aṭṭhakathā 801|style=reference}}
 

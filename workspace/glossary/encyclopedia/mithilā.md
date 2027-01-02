@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 地理与沿革
 
-《长部·大典尊经（Mahāgovindasutta）》在大果文达（[[mahāgovinda]]）为七王分国建城的偈中说：“*Mithilā ca videhānaṃ , campā aṅgesu māpitā*”（弥提罗属毗提诃人，[[campā]]建于[[aṅga]]国）。{{para|id=94-871|title=dīghanikāyapāḷi 871|style=reference}}《吉祥悦意（长部义注）》引同一偈。{{para|id=104-1030|title=sumaṅgalavilāsinī 1030|style=reference}}
+《长部·大典尊经（Mahāgovindasutta）》在大果文达（[[mahāgovinda]]）为七王分国建城的偈中说：“*Mithilā ca videhānaṃ , campā aṅgesu māpitā*”（弥提罗属毗提诃人，[[campā]]建于[[aṅga@国名]]国）。{{para|id=94-871|title=dīghanikāyapāḷi 871|style=reference}}《吉祥悦意（长部义注）》引同一偈。{{para|id=104-1030|title=sumaṅgalavilāsinī 1030|style=reference}}
 
 本生义注描述城的规模。《大那罗陀迦叶本生》的义注说：“*Mahāsattassānubhāvena tadā sattayojanikāya mithilāya tassa dhammadesanaṃ assuṇanto nāma nāhosi*”（由于大士的威力，那时在方圆七由旬的弥提罗，没有人听不到他的说法）。{{para|id=117-2048|title=jātaka-aṭṭhakathā 2048|style=reference}}《隧道本生（Umaṅgajātaka）》的义注说：“*Mithilāyaṃ pana catūsu dvāresu pācīnayavamajjhako , dakkhiṇayavamajjhako , pacchimayavamajjhako , uttarayavamajjhakoti cattāro gāmā ahesuṃ*”（在弥提罗的四门有四个村：东麦中村、南麦中村、西麦中村、北麦中村）。{{para|id=115-2327|title=jātaka-aṭṭhakathā 2327|style=reference}}《本生·大阇那咖本生》的偈颂以城的繁华为题：“*Kadāhaṃ mithilaṃ phītaṃ , vibhattaṃ bhāgaso mitaṃ*”（我何时〔能舍弃〕繁荣的弥提罗，它规划整齐、分区丈量）{{para|id=147-4332|title=jātakapāḷi 4332|style=reference}}；“*Kadāhaṃ mithilaṃ phītaṃ , tipuraṃ rājabandhuniṃ*”（我何时〔能舍弃〕繁荣的弥提罗，那三重城、王族所居之处）。{{para|id=147-4362|title=jātakapāḷi 4362|style=reference}}
 

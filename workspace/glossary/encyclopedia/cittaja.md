@@ -95,7 +95,7 @@ cittaja 由 citta（心）与 ja（生）构成。语法书把它作为从格依
 - [[cittasamuṭṭhāna]]
 - [[cittasamuṭṭhānarūpa]]
 - [[kaṭattārūpa]]
-- [[viññatti]]
+- [[viññatti@身语表]]
 - [[kalāpa]]
 - [[middha]]
 

@@ -1,12 +1,12 @@
 ---
 word: takkasilā
 meaning: 德叉尸罗
-summary: 德叉尸罗（takkasilā，又拼 takkasīlā）是[[gandhāra]]（犍陀罗国）的都城，在注释书中是“名闻四方的老师”（disāpāmokkha ācariya）所在之地，波罗奈等地的王子、婆罗门青年常被送到这里学习三吠陀与各种技艺。律藏记载[[jīvaka]]（耆婆）在此随名医学医七年；中部义注记载此城国王[[pukkusāti]]（布古萨帝）与[[bimbisāra]]（宾比萨勒王）结交，后为佛出家，在王舍城陶师家听佛说法而证不来果。[[aṅgulimāla]]（央掘摩罗）、[[pasenadi]]（巴谢那地王）、[[mahāli]]（马哈离）、[[bandhula]]（班度拉）也都被说成曾到此求学。语料中未见佛陀亲至德叉尸罗的记载；佛陀与此城的关联主要是经由弟子、施主以及他所讲的前生故事。
+summary: 德叉尸罗（takkasilā，又拼 takkasīlā）是[[gandhāra@国]]（犍陀罗国）的都城，在注释书中是“名闻四方的老师”（disāpāmokkha ācariya）所在之地，波罗奈等地的王子、婆罗门青年常被送到这里学习三吠陀与各种技艺。律藏记载[[jīvaka]]（耆婆）在此随名医学医七年；中部义注记载此城国王[[pukkusāti]]（布古萨帝）与[[bimbisāra]]（宾比萨勒王）结交，后为佛出家，在王舍城陶师家听佛说法而证不来果。[[aṅgulimāla]]（央掘摩罗）、[[pasenadi]]（巴谢那地王）、[[mahāli]]（马哈离）、[[bandhula]]（班度拉）也都被说成曾到此求学。语料中未见佛陀亲至德叉尸罗的记载；佛陀与此城的关联主要是经由弟子、施主以及他所讲的前生故事。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-德叉尸罗（takkasilā）是[[gandhāra]]（犍陀罗国）的都城，地处[[majjhimadesa]]（中部地区）之外的边地。在注释书与本生故事里，它首先是一座求学之城：各地青年到这里跟随“名闻四方的老师”学习吠陀与技艺。语料中有 takkasilā 与 takkasīlā 两种拼写，律藏本文作 takkasilāyaṃ，异读注作 takkasīlāyaṃ，本词条合为一条。
+德叉尸罗（takkasilā）是[[gandhāra@国]]（犍陀罗国）的都城，地处[[majjhimadesa]]（中部地区）之外的边地。在注释书与本生故事里，它首先是一座求学之城：各地青年到这里跟随“名闻四方的老师”学习吠陀与技艺。语料中有 takkasilā 与 takkasīlā 两种拼写，律藏本文作 takkasilāyaṃ，异读注作 takkasīlāyaṃ，本词条合为一条。
 
 {{toc}}
 
@@ -124,7 +124,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[gandhāra]]
+- [[gandhāra@国]]
 - [[pukkusāti]]
 - [[jīvaka]]
 - [[aṅgulimāla]]

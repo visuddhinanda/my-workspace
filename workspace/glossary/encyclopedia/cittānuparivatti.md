@@ -55,7 +55,7 @@ cittānuparivatti 由 citta（心）、anu（随）与 parivatti（转）组成�
 - [[cittasahabhū]]
 - [[cittasamuṭṭhāna]]
 - [[cittasaṃsaṭṭha]]
-- [[viññatti]]
+- [[viññatti@身语表]]
 - [[dhammasaṅgaṇī]]
 
 # 分类标签

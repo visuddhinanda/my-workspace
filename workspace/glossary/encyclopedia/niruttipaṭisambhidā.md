@@ -78,7 +78,7 @@ content_type: markdown-e2
 - [[atthapaṭisambhidā]]
 - [[dhammapaṭisambhidā]]
 - [[paṭibhānapaṭisambhidā]]
-- [[paññatti]]
+- [[paññatti@施设]]
 - [[dibbasota]]
 
 # 分类标签

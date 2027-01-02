@@ -60,7 +60,7 @@ paṇṇattivajja 由 paṇṇatti（制定）与 vajja（应避免的、过失�
 - [[acittaka]]
 - [[samuṭṭhāna]]
 - [[sikkhāpada]]
-- [[paññatti]]
+- [[paññatti@十七特征]]
 - [[khīṇāsava]]
 
 # 分类标签

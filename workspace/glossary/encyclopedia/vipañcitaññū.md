@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-广开智者（vipañcitaññū）是依领悟方式所分的四种人之一。《人施设论》（[[puggalapaññatti]]）说：“*Katamo ca puggalo vipañcitaññū? Yassa puggalassa saṃkhittena bhāsitassa vitthārena atthe vibhajiyamāne dhammābhisamayo hoti – ayaṃ vuccati puggalo ‘‘ vipañcitaññū ’’*”（什么样的人是广开智者？对略说之法，在详细分别其义时，得[[dhammābhisamaya]]的人，称为广开智者）。{{para|id=76-359|title=puggalapaññattipāḷi 359|style=reference}}
+广开智者（vipañcitaññū）是依领悟方式所分的四种人之一。《人施设论》（[[puggalapaññatti@书名]]）说：“*Katamo ca puggalo vipañcitaññū? Yassa puggalassa saṃkhittena bhāsitassa vitthārena atthe vibhajiyamāne dhammābhisamayo hoti – ayaṃ vuccati puggalo ‘‘ vipañcitaññū ’’*”（什么样的人是广开智者？对略说之法，在详细分别其义时，得[[dhammābhisamaya]]的人，称为广开智者）。{{para|id=76-359|title=puggalapaññattipāḷi 359|style=reference}}
 
 {{toc}}
 
@@ -96,7 +96,7 @@ content_type: markdown-e2
 - [[neyya]]
 - [[padaparama]]
 - [[dhammābhisamaya]]
-- [[puggalapaññatti]]
+- [[puggalapaññatti@书名]]
 - [[nettippakaraṇa]]
 
 # 分类标签

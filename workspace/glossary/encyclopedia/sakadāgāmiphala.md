@@ -52,7 +52,7 @@ sakadāgāmiphala 由 sakadāgāmī（一来者）与 phala（果）组成。《
 
 ## 论藏中的地位
 
-[[vibhaṅga]]列八种出世间慧时，把一来果之慧列为第四：“*Sotāpattimagge paññā, sotāpattiphale paññā, sakadāgāmimagge paññā, sakadāgāmiphale paññā*”（入流道之慧、入流果之慧、一来道之慧、一来果之慧）。{{para|id=74-2453|title=vibhaṅgapāḷi 2453|style=reference}}
+[[vibhaṅga@分别论]]列八种出世间慧时，把一来果之慧列为第四：“*Sotāpattimagge paññā, sotāpattiphale paññā, sakadāgāmimagge paññā, sakadāgāmiphale paññā*”（入流道之慧、入流果之慧、一来道之慧、一来果之慧）。{{para|id=74-2453|title=vibhaṅgapāḷi 2453|style=reference}}
 
 《阿毗达摩入门古复注》说一来者所生起的心，是入流者的心除去入流果、加上自己的一来果：“*attano sakadāgāmino phalena sakadāgāmiphalena saha sakadāgāmipuggalassa siyuṃ*”（连同一来者自己的果——一来果，是一来者的〔心〕）{{para|id=179-322|title=abhidhammāvatāra-purāṇaṭīkā 322|style=reference}}；其偈也说：“*Sotāpattiphalañceva, sakadāgāmiphalampi ca*”（入流果以及一来果）。{{para|id=179-260|title=abhidhammāvatāra-purāṇaṭīkā 260|style=reference}}
 

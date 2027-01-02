@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 - [[lobha]]
 - [[chandarāga]]
-- [[pariggaha]]
+- [[pariggaha@经]]
 - [[abhinivesa]]
 - [[taṇhā]]
 

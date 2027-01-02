@@ -70,7 +70,7 @@ content_type: markdown-e2
 - [[rūpāvacara]]
 - [[lokuttara]]
 - [[arūpabhava]]
-- [[āneñjābhisaṅkhāra]]
+- [[āneñjābhisaṅkhārā]]
 - [[jhāna]]
 
 # 分类标签

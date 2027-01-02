@@ -91,7 +91,7 @@ content_type: markdown-e2
 - [[isipatana]]
 - [[kāsi]]
 - [[dhammacakkappavattanasutta]]
-- [[pañcavaggiya]]
+- [[pañcavaggiyā]]
 - [[yasa]]
 - [[kassapabuddha]]
 

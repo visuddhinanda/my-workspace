@@ -57,7 +57,7 @@ content_type: markdown-e2
 - [[kammasamuṭṭhāna]]
 - [[utusamuṭṭhāna]]
 - [[āhārasamuṭṭhāna]]
-- [[viññatti]]
+- [[viññatti@身语表]]
 
 # 分类标签
 

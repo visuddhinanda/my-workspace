@@ -6,6 +6,8 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
+> 该词是防锈粉（拌姜黄、用来防缝衣针生锈的粉）。关于本词的其他义项参阅 [[sattu@消歧义]]
+
 sattu 在[[cūḷavaggapāḷi]]的《小事篇（Khuddakavatthukkhandhaka）》中指填在针筒里保护[[sūci]]的粉，与作为食物的[[sattu]]（麨）是同一个词，用途不同。
 
 {{toc}}

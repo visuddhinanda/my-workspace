@@ -20,7 +20,7 @@ uddesabhatta 由 uddesa（指定、差派）与 bhatta（饭食）组成。[[pā
 
 ## 开许的因缘
 
-律藏《卧坐具犍度》记载，佛陀住王舍城竹林时，“*rājagahaṃ dubbhikkhaṃ hoti . Manussā na sakkonti saṅghabhattaṃ kātuṃ ; icchanti uddesabhattaṃ nimantanaṃ salākabhattaṃ pakkhikaṃ uposathikaṃ pāṭipadikaṃ kātuṃ*”（王舍城发生饥荒，人们无力作僧食，希望作差次食、请食、行筹食、半月食、伍波萨他食、[[pāṭipadika]]），佛陀于是开许：“*Anujānāmi , bhikkhave , saṅghabhattaṃ uddesabhattaṃ nimantanaṃ salākabhattaṃ pakkhikaṃ uposathikaṃ pāṭipadikan*”（诸比库，我允许僧食、差次食、请食、行筹食、半月食、伍波萨他食、伍波萨他后日食）。{{para|id=216-1716|title=vinayapitaka 1716|style=reference}}
+律藏《卧坐具犍度》记载，佛陀住王舍城竹林时，“*rājagahaṃ dubbhikkhaṃ hoti . Manussā na sakkonti saṅghabhattaṃ kātuṃ ; icchanti uddesabhattaṃ nimantanaṃ salākabhattaṃ pakkhikaṃ uposathikaṃ pāṭipadikaṃ kātuṃ*”（王舍城发生饥荒，人们无力作僧食，希望作差次食、请食、行筹食、半月食、伍波萨他食、[[pāṭipadika@律学]]），佛陀于是开许：“*Anujānāmi , bhikkhave , saṅghabhattaṃ uddesabhattaṃ nimantanaṃ salākabhattaṃ pakkhikaṃ uposathikaṃ pāṭipadikan*”（诸比库，我允许僧食、差次食、请食、行筹食、半月食、伍波萨他食、伍波萨他后日食）。{{para|id=216-1716|title=vinayapitaka 1716|style=reference}}
 
 [[samantapāsādikā]]解释为什么在开许差次食等的同时也开许僧食：“*Yasmā pana te sacepi dubbhikkhe na sakkonti , subhikkhe jāte pana puna saṅghabhattaṃ kātuṃ sakkhissanti , tasmā bhagavā tampi anto katvā ‘‘ anujānāmi , bhikkhave , saṅghabhattaṃ uddesabhattan ’’ tiādimāha*”（因为他们即使在饥荒时做不到，到了丰年还是能再作僧食，所以世尊把它也包括进去，说“诸比库，我允许僧食、差次食”等）。{{para|id=141-411|title=samantapāsādikā 411|style=reference}}[[pācityādiyojanā]]也解释了这一句。{{para|id=202-2200|title=pācityādiyojanā 2200|style=reference}}[[sāratthadīpanī]]说明“差次食、请食”的“等”字：“*‘‘ uddesabhattaṃ nimantanan ’’ tiādivohāraṃ pattānīti ayamettha attho*”（意思是得到“差次食、请食”等名称）{{para|id=206-1936|title=sāratthadīpanī-ṭīkā 1936|style=reference}}；[[vimativinodanī]]所说相同。{{para|id=210-2642|title=vimativinodanī-ṭīkā 2642|style=reference}}中部义注说，比库们正因为佛陀在王舍城这样开许，才得到美食。{{para|id=130-501|title=papañcasūdanī 501|style=reference}}律藏义注也把这段开许列为“饭食论”的开端。{{para|id=138-1560|title=samantapāsādikā 1560|style=reference}}
 
@@ -78,7 +78,7 @@ uddesabhatta 由 uddesa（指定、差派）与 bhatta（饭食）组成。[[pā
 
 《论事（Kathāvatthu）》在《不应说僧团受食论》中有一问：“*Nanu atthi keci saṅghabhattāni karonti , uddesabhattāni karonti , yāgupānāni karontīti ?*”（岂不是有人作僧食、作差次食、作粥饮吗？）{{para|id=77-3009|title=kathāvatthupāḷi 3009|style=reference}}
 
-《法句经义注》记载，一位婆罗门妇人为四位比库准备差次食，叫丈夫去精舍请四位年长的婆罗门；结果派来的是[[saṅkicca]]等四位七岁的漏尽沙马内拉：“*Ekā kira brāhmaṇī catunnaṃ bhikkhūnaṃ uddesabhattaṃ sajjetvā brāhmaṇaṃ āha – ‘‘ vihāraṃ gantvā cattāro mahallakabrāhmaṇe uddisāpetvā ānehī ’’ ti*”（据说一位婆罗门妇人为四位比库准备了差次食，对婆罗门说：“去精舍请人指派四位年长的婆罗门来”）。{{para|id=122-4996|title=dhammapada-aṭṭhakathā 4996|style=reference}}
+《法句经义注》记载，一位婆罗门妇人为四位比库准备差次食，叫丈夫去精舍请四位年长的婆罗门；结果派来的是[[saṅkicca@长老]]等四位七岁的漏尽沙马内拉：“*Ekā kira brāhmaṇī catunnaṃ bhikkhūnaṃ uddesabhattaṃ sajjetvā brāhmaṇaṃ āha – ‘‘ vihāraṃ gantvā cattāro mahallakabrāhmaṇe uddisāpetvā ānehī ’’ ti*”（据说一位婆罗门妇人为四位比库准备了差次食，对婆罗门说：“去精舍请人指派四位年长的婆罗门来”）。{{para|id=122-4996|title=dhammapada-aṭṭhakathā 4996|style=reference}}
 
 {{ref}}
 
@@ -89,7 +89,7 @@ uddesabhatta 由 uddesa（指定、差派）与 bhatta（饭食）组成。[[pā
 - [[salākabhatta]]
 - [[bhattuddesaka]]
 - [[piṇḍapātika]]
-- [[pāṭipadika]]
+- [[pāṭipadika@律学]]
 
 # 分类标签
 

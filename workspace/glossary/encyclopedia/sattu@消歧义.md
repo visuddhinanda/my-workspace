@@ -1,7 +1,7 @@
 ---
 word: sattu@消歧义
 meaning: 麨
-summary: sattu 有两个术语义项：一是炒谷舂成的粉“麨”，律藏五种[[bhojana@律学]]之一；二是[[cūḷavaggapāḷi]]中填在针筒里保护[[sūci]]的粉，义注说是掺了姜黄的细粉。此外，同形的 sattu 又是普通词“敌人”，多见于本生偈颂、叙事和格言书，义注以“怨敌”解释，并用它说明[[ajātasattu]]的名字；这一用法不是术语。
+summary: sattu 有两个术语义项：一是炒谷舂成的粉“麨”，律藏五种[[bhojana]]之一；二是[[cūḷavaggapāḷi]]中填在针筒里保护[[sūci]]的粉，义注说是掺了姜黄的细粉。此外，同形的 sattu 又是普通词“敌人”，多见于本生偈颂、叙事和格言书，义注以“怨敌”解释，并用它说明[[ajātasattu]]的名字；这一用法不是术语。
 quality: draft
 content_type: markdown-e2
 ---
@@ -14,7 +14,7 @@ sattu 是多义词。词典[[abhidhānappadīpikā]]的多义品说：“*sattu 
 
 ### [[sattu]]
 
-麨：炒过的谷物舂成的粉，五种[[bhojana@律学]]之一。[[pācittiyapāḷi]]说：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana@律学]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa@律学]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[samantapāsādikā]]定义：“*Sattu nāma sālivīhiyavehi katasattu*”（麨，是用稻、谷、大麦做的麨）。{{para|id=139-376|title=samantapāsādikā 376|style=reference}}所取 174 条命中里，这一义约占四成。
+麨：炒过的谷物舂成的粉，五种[[bhojana]]之一。[[pācittiyapāḷi]]说：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[samantapāsādikā]]定义：“*Sattu nāma sālivīhiyavehi katasattu*”（麨，是用稻、谷、大麦做的麨）。{{para|id=139-376|title=samantapāsādikā 376|style=reference}}所取 174 条命中里，这一义约占四成。
 
 ### [[sattu@器具]]
 
@@ -39,7 +39,7 @@ sattu 是多义词。词典[[abhidhānappadīpikā]]的多义品说：“*sattu 
 - [[sattu]]
 - [[sattu@器具]]
 - [[ajātasattu]]
-- [[bhojana@律学]]
+- [[bhojana]]
 
 # 分类标签
 

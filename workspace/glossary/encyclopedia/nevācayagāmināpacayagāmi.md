@@ -51,7 +51,7 @@ content_type: markdown-e2
 - [[ācayagāmī]]
 - [[apacayagāmī]]
 - [[vipāka]]
-- [[kiriya]]
+- [[kiriya@唯作]]
 - [[nibbāna]]
 
 # 分类标签

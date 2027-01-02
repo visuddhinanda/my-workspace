@@ -66,8 +66,8 @@ content_type: markdown-e2
 - [[uposatha]]
 - [[pavāraṇā]]
 - [[pattakalla]]
-- [[kathina]]
-- [[palibodha]]
+- [[kaṭhina@律学]]
+- [[palibodha@律学]]
 
 # 分类标签
 

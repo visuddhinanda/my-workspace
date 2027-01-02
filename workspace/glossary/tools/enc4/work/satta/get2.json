@@ -1,0 +1,101 @@
+[
+  {
+    "id": "c5d690c5-acd5-4412-bb2d-b18b0c00b411",
+    "content": "<span>Suddhasaṅkhārapuñjoyaṃ , nayidha sattupalabbhati .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Suddhasaṅkhārapuñjoyaṃ , nayidha sattupalabbhati .</span></span></span>\n",
+    "book": 167,
+    "paragraph": 2085,
+    "word_start": 2,
+    "word_end": 6,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:36:43.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "ecbcf0ec-ce31-44a5-80dc-d26ab8714c56",
+    "content": "<span>‘‘ Yathā hi aṅgasambhārā , hoti saddo ratho iti ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Yathā hi aṅgasambhārā , hoti saddo ratho iti ;</span></span></span>\n",
+    "book": 167,
+    "paragraph": 2086,
+    "word_start": 2,
+    "word_end": 12,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:36:43.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "d037f25d-554e-4f25-ba72-5756e0810017",
+    "content": "<span>Evaṃ khandhesu santesu , hoti sattoti sammuti [ sammati ( syā . kaṃ .)].</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Evaṃ khandhesu santesu , hoti sattoti sammuti [ sammati ( syā . kaṃ .)].</span></span></span>\n",
+    "book": 167,
+    "paragraph": 2087,
+    "word_start": 2,
+    "word_end": 18,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:36:43.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

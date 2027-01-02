@@ -1,0 +1,34 @@
+I wrote one entry for `buddha`, with no disambiguation page or hatnote. All 36 Pali quote segments match the `wikipali get` text exactly, and `check_marks.py` prints OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/buddha.md`
+- `workspace/glossary/tools/enc4/prop/buddha.tsv`
+- `workspace/glossary/tools/enc4/newterms/buddha.tsv`
+- Intermediate files in `tools/enc4/work/buddha/`
+
+**Sense decision: one term sense**
+- The term sense (佛陀) covers all sampled hits in sutta, vinaya and abhidhamma, across mūla, aṭṭhakathā and ṭīkā. That includes:
+  - Gotama Buddha and past Buddhas (213-25, 98-1552).
+  - The four kinds of Buddha in the commentaries: 多闻佛, 四谛佛, paccekabuddha and 一切知佛 (99-447, 181-549). 多闻佛 is a learned bhikkhu and 四谛佛 is one whose taints are destroyed (khīṇāsava).
+  - "Buddha" including paccekabuddhas (97-2205).
+  - The three refuges and renouncing the Buddha in the Vinaya (215-186, 213-80, 214-2391).
+- **Non-term use exists, but it is rare.** In grammar books and commentaries, neuter `buddhaṃ` means "understanding", a synonym of buddhi and bodha (16-2021, 15-1099, 107-902). `buddhā` can also be an absolutive, "having awakened" (16-2029).
+- **Khuddaka chapters on the Buddha:**
+  - Buddhavaṃsa: yes, it has a chapter on Gotama Buddha (145-3089).
+  - Apadāna: yes, the Buddhaapadāna (143-9, 143-255) and the Pubbakammapilotika Buddhāpadāna (143-11241).
+  - Thera- and Therīgāthā: no chapter on the Buddha. This line sits in the entry's closing note without a citation, because it is a negative finding I did not verify with a search. Remove it if every sentence must be cited.
+
+**Proposals: 4 lines (2 AUTO / 2 REVIEW)**
+- AUTO:
+  - Rewrite the 简要解释 of `buddha` (currently 正自觉者, which is sammāsambuddha's meaning).
+  - Delete the `buddhā` redirect row: it is only the plural of buddha, or an absolutive.
+- REVIEW:
+  - Change the category from 1 to 3.
+  - Add a 非术语 row with the Chinese 觉知.
+
+**Missing terms: 5**
+- sabbaññubuddha (一切知佛)
+- sutabuddha (多闻佛)
+- catusaccabuddha (四谛佛)
+- mahākaruṇā (大悲)
+- sambuddha (等觉者)

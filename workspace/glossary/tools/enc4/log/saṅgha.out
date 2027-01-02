@@ -1,0 +1,36 @@
+我写好了 saṅgha 的词条，并提交了表格修正建议；引文和术语标记都已检查通过。
+
+**写入的文件**
+- `workspace/glossary/encyclopedia/saṅgha.md`
+- `workspace/glossary/tools/enc4/prop/saṅgha.tsv`
+- `workspace/glossary/tools/enc4/newterms/saṅgha.tsv`
+- 中间文件放在 `tools/enc4/work/saṅgha/`
+
+**义项判定：只有一个术语义项**
+- 语料里只有一个术语义项，即佛教僧团，所以只写了一篇 `saṅgha.md`，不拆分，也不需要消歧义页。
+- 这个义项分两层，都写在同一篇里：
+  - 应施僧（dakkhiṇeyyasaṅgha），即八圣者之众（207-1235、98-1434、89-40）；
+  - 认定僧（sammutisaṅgha），即比库之众。律中按人数分五种（215-2344、207-1235）；在比库尼学处中，“僧团”指比库尼僧团（214-2300）。
+- 非术语用法存在，但很少：
+  - 外道的“僧团”只是出家者的集合，义注还说世间惯用这个词指一般群体（185-670：*pabbajitasamūhatāmattena saṅgho … gaṇe eva loke saṅgha-saddassa nirūḷhattā*）；
+  - 有情之众（126-3897：*saṅgheti sattasamūhe*）；
+  - 128-2237 对同一处经文并列了“比库僧团”和“集合”两种解释。
+
+**检查结果**
+- 所有巴利引文都用程序对照 `wikipali get` 的原文核过，全部是原文子串。
+- `check_marks.py` 输出 OK。
+- 词条末尾注明了“基于前 250 / 共 5414 条命中（另取黑体 80 条）”。
+- 有三个词在总表里有，但 `term_lookup` 没有打印出来：upasampadā（达上）、pavāraṇā（自恣）、sīmā（界）。按规则我写成普通中文，没有加标记。正文里的 ubhatosaṅgha（两部僧）也因为同样原因改成了普通中文，但“相关条目”里仍保留了它的标记。
+
+**表格修正建议：3 行（1 AUTO / 2 REVIEW）**
+
+| 字段 | 建议 | 类型 |
+|---|---|---|
+| `ex` | 主行简要解释改为“应施僧 / 认定僧、五种僧团、比库尼学处中指比库尼僧团” | AUTO |
+| `cat` | 类别 1 → 3（有时是术语、无歧义） | REVIEW |
+| `addrow` | 新增非术语行：`群体`，作普通词时指一般的集合 | REVIEW |
+
+**缺失术语：3 个**
+- saṅgharatana（僧宝）
+- sāvakasaṅgha（弟子僧团）
+- saṅghānussati（随念僧）

@@ -1,0 +1,15 @@
+**Files written**
+- `workspace/glossary/encyclopedia/atthi.md`
+- `workspace/glossary/tools/enc4/prop/atthi.tsv`
+- `workspace/glossary/tools/enc4/newterms/atthi.tsv`
+- Intermediate files are in `tools/enc4/work/atthi/`.
+
+**Sense decision:** one term sense, so I wrote a single entry, `atthi.md`, with no disambiguation page. The term use is atthi as the short name for 存在缘 (atthipaccaya). It shows up in the counting sections of the Paṭṭhāna (69-984 *atthiyā nava, natthiyā tīṇi…*) and in its commentary (98-2389 *Avigate terasa atthisadisānīti*, 98-2471).
+
+There is also a non-term use, and it is by far the most common one: atthi as the ordinary verb "有、存在". The evidence is 138-883 *atthīti vijjamānatthe* and 118-1488 *vattamānakālikaṃ ākhyātapadaṃ*, where it is also called an indeclinable. The term sense is small by comparison: only about 490 hits for atthiyā in abhidhamma, against 20,799 occurrences of atthi overall. The snapshot's search results were mostly attha-forms, so I ran a separate `atthiyā` search in abhidhamma.
+
+The entry uses 6 citations. All Pali quotes passed the substring check, and `check_marks.py` printed OK.
+
+**Proposals:** 2 lines, both AUTO, none for REVIEW. Both rewrite the 简要解释 (`ex`) field, one for the main row and one for the 非术语 row. The category stays 3 and the tags are unchanged.
+
+**Missing terms:** 2, avigata (不离去) and paṭṭhānappakaraṇaaṭṭhakathā (发趣论义注).

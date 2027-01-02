@@ -1,0 +1,22 @@
+**Files written**
+- `workspace/glossary/encyclopedia/puggala.md`: one entry with 29 citations. A script confirmed every Pali quote appears exactly in the `wikipali get` text, and `check_marks.py` prints OK.
+- `workspace/glossary/tools/enc4/prop/puggala.tsv`
+- `workspace/glossary/tools/enc4/newterms/puggala.tsv`
+- Intermediate files are in `tools/enc4/work/puggala/`.
+
+**Sense decision:** there is a single term sense, so the word stays in category 3 and needs no disambiguation page.
+- **Term sense, "人":** the commentaries call it a conventional way of speaking, not ultimate truth (99-369, 124-375, 130-743, 65-1342). The same sense covers:
+  - the person-types listed in the Puggalapaññatti (76-6, 76-12);
+  - the person-doctrine debated in the Kathāvatthu (77-7, 98-558);
+  - the eight persons of the Saṅgha (116-861, 66-987);
+  - in the Vinaya, a single individual set beside the saṅgha and the gaṇa (217-2782, 216-1669, 214-1476).
+  
+  The commentaries also gloss the word as `sattā` (116-861, 130-728). I did not make the Vinaya use a separate sense, because the saṅgha row's explanation already includes "一人称个人".
+- **Ordinary use exists:** the word simply means "some person" in passages like "Puggaloti māretabbo puggalo" (the person to be killed, 212-981) and "ūnavīsativassaṃ puggalaṃ" (a person under twenty, 214-1242). The entry covers this in a 非术语 section.
+
+**Proposals:** 3 lines, all AUTO, none for REVIEW.
+- Revise the main row's 简要解释.
+- Change the 非术语 row's Chinese from 个人/某人 to 某人, so it no longer overlaps with the Vinaya term sense "个人".
+- Revise the 非术语 row's 简要解释.
+
+**Missing terms:** 3 — puggalavādī, sammutidesanā, paramatthadesanā.

@@ -1,0 +1,18 @@
+I wrote one entry for anāthapiṇḍika and added two verdict lines.
+
+**Files written**
+- `/tmp/claude-1002/-mnt-visuddhinanda-workspace-my-workspace/6b19af9d-c034-44aa-9bb6-f29c9951a11d/scratchpad/enc3_verify/anāthapiṇḍika.md`: the entry, with 86 cited paragraphs. A program confirmed every Pali quote is an exact substring of the `wikipali get` text. `check_marks.py` prints OK.
+- Working files are in `tools/enc_work/anāthapiṇḍika/`.
+- `tools/enc_verdicts.tsv`: 2 lines appended.
+
+**Sense decision:** one term sense, the person. I checked the top 100 of 838 hits across sutta, vinaya and abhidhamma and across mūla, aṭṭhakathā and ṭīkā. Every hit refers to this householder, either as a character in a story or in the set phrase naming the park after him (*jetavane anāthapiṇḍikassa ārāme*). There is no ordinary-word use.
+
+In the Khuddaka books, Buddhavaṃsa, Apadāna, Theragāthā and Therīgāthā have no chapter on him. He appears only in their commentaries. The Sudatta who appears in the Buddhavaṃsa is a different person, the chief attendant in the chapter on the Buddha Sujāta. No disambiguation page or hatnote was needed.
+
+**Differences from your instructions**
+- **Citation format:** `check_marks.py` rejects the `title=` parameter, so the templates are written as `{{para|id=…|style=reference}}`. This differs from the format in your instructions.
+- **Old entry:** an entry already exists at `encyclopedia/anāthapiṇḍika.md`. I reused its paragraph list as a starting point, but fetched and checked every paragraph again. The text was rewritten from scratch.
+
+**Verdict lines (2)**
+- `OK` (HIGH): the row stays as it is.
+- `EX` (LOW): the 简要解释 says 祇园精舍, while the jetavana row uses 揭德林. I proposed a wording that matches.

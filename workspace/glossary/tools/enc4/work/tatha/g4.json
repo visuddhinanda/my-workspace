@@ -1,0 +1,68 @@
+[
+  {
+    "id": "63319a6c-da6c-42ba-a54e-ff84f81a5413",
+    "content": "<span><strong>Sacco</strong> <strong>nu</strong> <strong>vādo</strong> <strong>katamo</strong> <strong>imesan</strong> ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Sacco</strong> <strong>nu</strong> <strong>vādo</strong> <strong>katamo</strong> <strong>imesan</strong> ti .</span></span></span>\n",
+    "book": 149,
+    "paragraph": 1549,
+    "word_start": 2,
+    "word_end": 8,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:21:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "14714144-77d7-4b59-92ff-39039c3110ce",
+    "content": "<span>Imesaṃ samaṇabrāhmaṇānaṃ vādo katamo sacco taccho tatho bhūto yāthāvo aviparītoti – sacco nu vādo katamo imesaṃ .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Imesaṃ samaṇabrāhmaṇānaṃ vādo katamo sacco taccho tatho bhūto yāthāvo aviparītoti – sacco nu vādo katamo imesaṃ .</span></span></span>\n",
+    "book": 149,
+    "paragraph": 1549,
+    "word_start": 9,
+    "word_end": 25,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:21:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

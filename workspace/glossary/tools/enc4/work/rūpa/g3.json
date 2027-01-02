@@ -1,0 +1,68 @@
+[
+  {
+    "id": "d72ae976-71f5-4dff-bae8-7c7700ecafca",
+    "content": "<span> 642. Katamaṃ taṃ rūpaṃ rūpassa santati ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 642. Katamaṃ taṃ rūpaṃ rūpassa santati ?</span></span></span>\n",
+    "book": 73,
+    "paragraph": 1372,
+    "word_start": 2,
+    "word_end": 10,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:39:54.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "774f7e6a-9a64-4a89-8e00-89e78fda4532",
+    "content": "<span>Yo rūpassa upacayo , sā rūpassa santati – idaṃ taṃ rūpaṃ rūpassa santati .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Yo rūpassa upacayo , sā rūpassa santati – idaṃ taṃ rūpaṃ rūpassa santati .</span></span></span>\n",
+    "book": 73,
+    "paragraph": 1372,
+    "word_start": 11,
+    "word_end": 24,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:39:54.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

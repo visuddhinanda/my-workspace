@@ -1,0 +1,51 @@
+{
+  "id": "3965f6a5-6f0a-43ed-bb1c-ade08889aecb",
+  "word": "cittā",
+  "tag": "消歧义",
+  "meaning": "吉达（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "cittā 在语料中有 3 个术语义项：吉达长老尼、摩伽青年之妻吉达、星宿角宿；绝大多数用例是 citta（心）的变化形或阴性形容词“杂色的”，不是术语。",
+  "note": "{{ai}}\n**cittā**（吉达）可以指：\n\n## 比库、比库尼、沙马内拉\n* 吉达长老尼（cittā@长老尼名，义项待加入总表）：长老尼偈二集所载、年老时在灵鹫山证阿拉汉的长老尼\n\n## 本生与经典人物\n* [[cittā@人名]]：吉达，摩伽青年四妻之一，种植花园，其福果生出姬达蔓林\n\n## 其他专名\n* [[cittā@星宿]]：角宿，二十七星宿之一，制呾罗月依它命名\n\n## 普通词义\n* 作普通词时多为 citta（心）的复数主格、从格等变化形，或阴性形容词“杂色的、有彩饰的”（非术语）\n\n## 参见\n* [[citta]]\n* [[citta@星宿]]\n* [[cittalatāvana]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T075528Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=656a4b0bae99558c4c81fa6f4925c56f307ae9eb85989802365f645d61c372e7"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798876523000\"",
+  "created_at": "2027-01-02T07:55:23Z",
+  "updated_at": "2027-01-02T07:55:23Z",
+  "deleted_at": null
+}

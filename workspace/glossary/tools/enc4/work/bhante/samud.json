@@ -1,0 +1,191 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 94,
+      "paragraph": 586,
+      "rank": 2020,
+      "paliTitle": "Tathāgatapacchimavācā",
+      "path": [
+        {
+          "book": 100,
+          "paragraph": 100,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 94,
+          "paragraph": 3,
+          "title": "(DN) Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 94,
+          "paragraph": 287,
+          "title": "3. Mahāparinibbānasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 94,
+          "paragraph": 585,
+          "title": "Tathāgatapacchimavācā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 154,
+          "title": "Dn II"
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 127,
+          "title": "dī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 586,
+          "title": "dī.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/94-585/read#586",
+      "highlight": "216. Atha  kho bhagavā āyasmantaṃ ānandaṃ āmantesi – ‘‘siyā kho panānanda, tumhākaṃ evamassa – ‘atītasatthukaṃ pāvacanaṃ, natthi no satthā’ti. Na kho panetaṃ, ānanda, evaṃ daṭṭhabbaṃ. Yo vo, ānanda, mayā dhammo ca vinayo  ca desito paññatto, so vo mamaccayena satthā. Yathā kho panānanda, etarahi bhikkhū aññamaññaṃ āvusovādena samudācaranti, na kho mamaccayena evaṃ samudācaritabbaṃ. Theratarena, ānanda, bhikkhunā navakataro bhikkhu nāmena vā gottena vā āvusovādena vā <mark>samudācaritabbo</mark>. Navakatarena bhikkhunā therataro bhikkhu ‘bhante’ti vā ‘āyasmā’ti vā <mark>samudācaritabbo</mark>. Ākaṅkhamāno, ānanda, saṅgho mamaccayena khuddānukhuddakāni sikkhāpadāni samūhanatu. Channassa, ānanda, bhikkhuno mamaccayena brahmadaṇḍo dātabbo’’ti. ‘‘Katamo pana, bhante, brahmadaṇḍo’’ti? ‘‘Channo, ānanda, bhikkhu yaṃ iccheyya, taṃ vadeyya. So bhikkhūhi neva vattabbo, na ovaditabbo, na anusāsitabbo’’ti."
+    },
+    {
+      "book": 104,
+      "paragraph": 730,
+      "rank": 2020,
+      "paliTitle": "Tathāgatapacchimavācāvaṇṇanā",
+      "path": [
+        {
+          "book": 121,
+          "paragraph": 121,
+          "title": "sumaṅgalavilāsinī",
+          "level": 0
+        },
+        {
+          "book": 104,
+          "paragraph": 3,
+          "title": "(DN) Mahāvaggaṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 104,
+          "paragraph": 420,
+          "title": "3. Mahāparinibbānasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 104,
+          "paragraph": 726,
+          "title": "Tathāgatapacchimavācāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 184,
+          "title": "dī-ṭṭha 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 165,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 730,
+          "title": "dī.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/104-726/read#730",
+      "highlight": "Tattha  <b>samudācarantī</b>ti kathenti voharanti. <b>Nāmena vā gottena vā</b>ti navakāti avatvā ‘‘tissa, nāgā’’ti evaṃ nāmena vā, ‘‘kassapa, gotamā’’ti evaṃ gottena vā, ‘‘āvuso tissa, āvuso kassapā’’ti evaṃ āvusovādena vā <mark>samudācaritabbo</mark>. <b>Bhanteti vā āyasmāti vā</b>ti bhante tissa, āyasmā tissāti evaṃ <mark>samudācaritabbo</mark>. <b>Samūhanatū</b>ti ākaṅkhamāno samūhanatu, yadi icchati samūhaneyyāti attho. Kasmā pana samūhanathāti ekaṃseneva avatvā vikappavacaneneva ṭhapesīti? Mahākassapassa balaṃ diṭṭhattā. Passati hi bhagavā  – ‘‘samūhanathāti vuttepi saṅgītikāle kassapo na samūhanissatī’’ti. Tasmā vikappeneva ṭhapesi."
+    },
+    {
+      "book": 142,
+      "paragraph": 122,
+      "rank": 1010,
+      "paliTitle": "Tikavāravaṇṇanā",
+      "path": [
+        {
+          "book": 160,
+          "paragraph": 160,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 142,
+          "paragraph": 3,
+          "title": "(SP) Parivāra-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 142,
+          "paragraph": 100,
+          "title": "Ekuttarikanayo",
+          "level": 2
+        },
+        {
+          "book": 142,
+          "paragraph": 121,
+          "title": "Tikavāravaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 122,
+          "title": "pari.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/142-121/read#122",
+      "highlight": "323. Tikesu <b>atthāpatti tiṭṭhante bhagavati āpajjatī</b>ti atthi āpatti, yaṃ tiṭṭhante bhagavati āpajjatīti attho. Eseva nayo sabbattha. Tattha lohituppādāpattiṃ tiṭṭhante āpajjati. ‘‘Etarahi kho panānanda, bhikkhū aññamaññaṃ āvusovādena samudācaranti, na vo mamaccayena evaṃ samudācaritabbaṃ, navakena, ānanda, bhikkhunā thero bhikkhū ‘bhante’ti vā ‘āyasmā’ti vā <mark>samudācaritabbo</mark>’’ti vacanato theraṃ āvusovādena samudācaraṇapaccayā āpattiṃ parinibbute bhagavati āpajjati, no tiṭṭhante. Imā dve āpattiyo ṭhapetvā avasesā dharantepi bhagavati āpajjati, parinibbutepi."
+    },
+    {
+      "book": 201,
+      "paragraph": 4754,
+      "rank": 1010,
+      "paliTitle": "Ekuttaranayakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 244,
+          "paragraph": 244,
+          "title": "uttaravinicchaya-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 201,
+          "paragraph": 4270,
+          "title": "Uttaravinicchaya-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 201,
+          "paragraph": 4716,
+          "title": "Ekuttaranayakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 4754,
+          "title": "uttaravinicchaya.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/201-4716/read#4754",
+      "highlight": "479. Sā katamāti āha <b>‘‘ruhiruppādanāpattī’’</b>tiādi. Tattha <b>theramāvusavādena, vadato parinibbute</b>ti ‘‘yathā kho panānanda, etarahi bhikkhū aññamaññaṃ āvusovādena samudācaranti, na kho mamaccayena evaṃ samudācaritabbaṃ…pe… navakatarena bhikkhunā therataro bhikkhu ‘bhante’ti vā ‘āyasmā’ti vā <mark>samudācaritabbo</mark>’’ti (dī. ni. 2.216) vacanato theraṃ āvusovādena samudācaraṇapaccayā āpattiṃ parinibbute bhagavati āpajjati, no tiṭṭhanteti attho."
+    }
+  ]
+}

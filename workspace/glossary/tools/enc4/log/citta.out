@@ -1,0 +1,45 @@
+I wrote 9 entries for `citta` (8 sense entries and a disambiguation page). Every Pali quote was checked by a script as an exact substring of the `wikipali get` text for its cited paragraph, and `check_marks.py` prints OK on all nine files. The table proposals have 13 lines (10 AUTO, 3 REVIEW), and there are 7 missing terms.
+
+**Files written**
+- `encyclopedia/citta.md`, the main sense 心.
+- The rest of `encyclopedia/`:
+  - `citta@居士名.md`
+  - `citta@比库名.md`
+  - `citta@贤者名.md`
+  - `citta@老比库名.md`
+  - `citta@缅甸长老名.md`
+  - `citta@星宿.md`
+  - `citta@历法.md`
+  - `citta@消歧义.md`
+- Each sense entry starts with the hatnote pointing to `citta@消歧义`.
+- `tools/enc4/prop/citta.tsv` (proposals) and `tools/enc4/newterms/citta.tsv` (missing terms).
+- Working files are in `tools/enc4/work/citta/`.
+
+**Sense decision: ambiguous, 8 term senses plus a non-term use, so category 4 stays.** All 9 existing rows are confirmed by the corpus and keep their tags.
+- **心 (the untagged main row):** the overwhelming majority of the ~12,100 paragraph hits, across sutta, vinaya and abhidhamma and all layers (mūla, aṭṭhakathā, ṭīkā). Key passages: 96-945, 73-396, 178-8, 84-62 and 99-248, 94-1381, 138-1027.
+- **居士名:** 84-236 and the SN Cittasaṃyutta; the Vinaya Sudhamma case is at 216-196 to 230.
+- **比库名:** 93-803 to 850, 89-574 to 584, 103-1396.
+- **贤者名:** 113-3918 to 4034.
+- **老比库名:** one passage only, 99-106.
+- **缅甸长老名:** one passage only, 62-690.
+- **星宿:** only in a lexicon commentary, 9-2177.
+- **历法:** 16-3270, 21-282, 54-344, 63-144.
+- **Non-term use exists:** citta as an adjective meaning 斑斓/彩饰, and also 彩画 and 稀奇. Evidence: 16-2656, 122-2649, 126-2148, 131-891. It is a small share of the hits.
+- **Khuddaka check:** none of the persons has an Apadāna or Theragāthā chapter. The householder has stories in the Dhammapada commentary (122-3933), and the sage appears in Jātaka 498.
+
+**Proposal lines: 13 (10 AUTO, 3 REVIEW)**
+- **AUTO:** 简要解释 fixes for all 9 rows. They also correct the place and sutta names to the glossary's forms (摩奢止迦山陀, 布达巴达经). The 非术语 row also gets 其他释义 `彩画,稀奇`.
+- **REVIEW 1:** add a new headword `cittamāsa` (制呾罗月).
+- **REVIEW 2:** make `citta@历法` redirect to `cittamāsa`, following your compound-main-headword rule from memory.
+- **REVIEW 3:** rename the tag 老比库名 to 锡兰长老名, because the story is set at Cetiyagiri in Sri Lanka.
+
+**Missing terms: 7**
+- mahānāma
+- mahākoṭṭhika
+- haṃsavatī
+- migapathaka
+- adhicitta
+- mahādāṭhikanāga
+- ekaṃsikagaṇa
+
+Where no glossary name exists, the entries use plain Chinese or the Pali form. For example, the Burmese elders' town and village names stay in Pali rather than getting invented Chinese names.

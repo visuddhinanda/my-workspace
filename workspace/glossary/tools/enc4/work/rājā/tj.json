@@ -1,0 +1,137 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "book": 95,
+      "paragraph": 1118,
+      "rank": 2009,
+      "paliTitle": "Paṭhamabhāṇavāro",
+      "path": [
+        {
+          "book": 101,
+          "paragraph": 101,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 95,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 95,
+          "paragraph": 1022,
+          "title": "9. Āṭānāṭiyasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 95,
+          "paragraph": 1023,
+          "title": "Paṭhamabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1118,
+          "title": "dī.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/95-1023/read#1118",
+      "highlight": "Ojasi tejasi <mark>tatojasī</mark>, sūro rājā ariṭṭho nemi."
+    },
+    {
+      "book": 95,
+      "paragraph": 1254,
+      "rank": 2009,
+      "paliTitle": "Dutiyabhāṇavāro",
+      "path": [
+        {
+          "book": 101,
+          "paragraph": 101,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 95,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 95,
+          "paragraph": 1022,
+          "title": "9. Āṭānāṭiyasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 95,
+          "paragraph": 1158,
+          "title": "Dutiyabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1254,
+          "title": "dī.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/95-1158/read#1254",
+      "highlight": "Ojasi tejasi <mark>tatojasī</mark>, sūro rājā ariṭṭho nemi."
+    },
+    {
+      "book": 105,
+      "paragraph": 612,
+      "rank": 1010,
+      "paliTitle": "Paṭhamabhāṇavāravaṇṇanā",
+      "path": [
+        {
+          "book": 122,
+          "paragraph": 122,
+          "title": "sumaṅgalavilāsinī",
+          "level": 0
+        },
+        {
+          "book": 105,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggaṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 105,
+          "paragraph": 583,
+          "title": "9. Āṭānāṭiyasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 105,
+          "paragraph": 584,
+          "title": "Paṭhamabhāṇavāravaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 967,
+          "title": "DnA III"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 612,
+          "title": "dī.ni.aṭṭha.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/105-584/read#612",
+      "highlight": "<b>Paccesanto pakāsentī</b>ti paṭiesanto visuṃ visuṃ atthe upaparikkhamānā  anusāsamānā aññe dvādasa yakkharaṭṭhikā pakāsenti. Te kira yakkharaṭṭhikā sāsanaṃ gahetvā dvādasannaṃ yakkhadovārikānaṃ nivedenti. Yakkhadovārikā taṃ sāsanaṃ mahārājassa nivedenti. Idāni tesaṃ yakkharaṭṭhikānaṃ nāmaṃ dassento <b>tatolā</b>tiādimāha. Tesu kira eko tatolā nāma, eko tattalā nāma, eko tatotalā nāma, eko ojasi nāma, eko tejasi nāma, eko <mark>tatojasī</mark> nāma. <b>Sūro rājā</b>ti eko sūro nāma, eko rājā nāma, eko sūrorājā nāma, <b>ariṭṭho nemī</b>ti eko ariṭṭho nāma, eko nemi nāma, eko ariṭṭhanemi nāma."
+    }
+  ]
+}

@@ -20,7 +20,7 @@ for sp in sorted(glob.glob(SN + '/*.json')):
     fn = os.path.join(ENC, name + '.md')
     if not os.path.exists(fn): log(name, 'NOFILE'); continue
     base = TS.load_snapshot(sp); hd, bd = TS.read_md(fn)
-    diff = [f for f in TS.local_changes(hd, bd, base) if f in ('note', 'summary', 'meaning')]
+    diff = [f for f in TS.local_changes(hd, bd, base) if f in ('note', 'summary', 'meaning', 'other_meaning')]
     if not diff: continue
     if dry: print(name, diff); n += 1; continue
     cur = mine(base['word'], base.get('tag'))
@@ -30,6 +30,7 @@ for sp in sorted(glob.glob(SN + '/*.json')):
     if 'note' in diff: cmd += ['--note', bd.strip('\n')]
     if 'summary' in diff: cmd += ['--summary', hd.get('summary') or '']
     if 'meaning' in diff: cmd += ['--meaning', hd.get('meaning') or '']
+    if 'other_meaning' in diff: cmd += ['--other-meaning', hd.get('other_meaning') or '']
     r = subprocess.run(cmd, capture_output=True, text=True); time.sleep(2)
     rec = mine(base['word'], base.get('tag'))
     if r.returncode or not rec: log(name, 'FAIL', (r.stdout + r.stderr).strip().replace('\n', ' ')[-300:]); continue

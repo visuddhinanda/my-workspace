@@ -69,6 +69,8 @@ def apply(rows, w, t, f, v):
     return len(hit)
 
 if __name__ == '__main__':
+    import fcntl
+    _lk = open('/tmp/master_edit.lock', 'w'); fcntl.flock(_lk, fcntl.LOCK_EX)  # 与 retag.py 及并行的落表程序互斥
     dry = '--dry' in sys.argv
     head, rows, tail = load(); log = []; bad = 0
     for l in open(sys.argv[1], encoding='utf-8'):

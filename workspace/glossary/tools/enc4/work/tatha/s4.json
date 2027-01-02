@@ -1,0 +1,65 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 107,
+      "paragraph": 1097,
+      "rank": 2020,
+      "paliTitle": "2.Paccekabuddhaapadānavaṇṇanā",
+      "path": [
+        {
+          "book": 124,
+          "paragraph": 124,
+          "title": "apadāna-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 107,
+          "paragraph": 3,
+          "title": "Apadāna-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 107,
+          "paragraph": 889,
+          "title": "Therāpadānaṃ",
+          "level": 2
+        },
+        {
+          "book": 107,
+          "paragraph": 890,
+          "title": "1. Buddhavaggo",
+          "level": 3
+        },
+        {
+          "book": 107,
+          "paragraph": 1091,
+          "title": "2.Paccekabuddhaapadānavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 144,
+          "title": "apadāna-ṭṭha 1"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 130,
+          "title": "ApA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1097,
+          "title": "apa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/107-1091/read#1097",
+      "highlight": "88-89. <b>Paccekabuddhānaṃ samāgatāna</b>nti rāsibhūtānaṃ uppannānaṃ paccekabuddhānaṃ. Ariṭṭho, upariṭṭho, tagarasikhi, yasassī, sudassano, piyadassī, gandhāro, piṇḍolo, upāsabho, nitho, <mark>tatho</mark>, sutavā, bhāvitatto, sumbho, subho, methulo, aṭṭhamo, sumedho, anīgho, sudāṭho, hiṅgu, hiṅgo, dvejālino, aṭṭhako, kosalo, subāhu, upanemiso, nemiso, santacitto, sacco, <mark>tatho</mark>, virajo, paṇḍito, kālo, upakālo, vijito, jito, aṅgo, paṅgo, guttijjito, passī, jahī, upadhiṃ, dukkhamūlaṃ, aparājito, sarabhaṅgo, lomahaṃso, uccaṅgamāyo, asito, anāsavo, manomayo, mānacchido, bandhumā, tadādhimutto, vimalo, ketumā, kotumbaraṅgo, mātaṅgo, ariyo, accuto, accutagāmi, byāmako, sumaṅgalo, dibbilo cātiādīnaṃ paccekabuddhasatānaṃ <b>yāni</b> apadānāni <b>paramparaṃ</b> paccekaṃ <b>byākaraṇāni</b> yo ca <b>ādīnavo yañca virāgavatthuṃ</b> anallīyanakāraṇaṃ <b>yathā ca</b> yena kāraṇena <b>bodhiṃ anupāpuṇiṃsu</b> catumaggañāṇaṃ paccakkhaṃ kariṃsu. <b>Sarāgavatthusū</b>ti suṭṭhu allīyitabbavatthūsu vatthukāmakilesakāmesu <b>virāgasaññī</b> virattasaññavanto <b>rattamhi lokamhi</b> allīyanasabhāvaloke <b>viratacittā</b> anallīyanamanā <b>hitvā papañce</b>ti rāgo papañcaṃ doso papañcaṃ sabbakilesā papañcāti papañcasaṅkhāte kilese hitvā <b>jiya phanditānī</b>ti phanditāni dvāsaṭṭhi diṭṭhigatāni  jinitvā <b>tatheva</b> tena kāraṇena evaṃ <b>bodhiṃ anupāpuṇiṃsu</b> paccekabodhiñāṇaṃ paccakkhaṃ kariṃsūti attho."
+    }
+  ]
+}

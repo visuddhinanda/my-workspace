@@ -1,0 +1,15 @@
+I wrote one entry for `jāti`: 生 is its only term sense, and it also has a clear non-term use.
+
+**Files written**
+- `workspace/glossary/encyclopedia/jāti.md`: every quote matches the `wikipali get` text when checked by a program (47 quote segments, 0 mismatches), and `check_marks.py` prints OK.
+- `workspace/glossary/tools/enc4/prop/jāti.tsv`: the table proposals.
+- `workspace/glossary/tools/enc4/newterms/jāti.tsv`: the missing terms.
+- Working files are in `tools/enc4/work/jāti/`.
+
+**Sense decision**
+- **Term sense (生), by far the most common:** the word means a being's birth, defined as the appearance of the aggregates and the getting of the sense bases (164-355, 74-698). It opens the list of sufferings in the truth of suffering (97-379, 97-383). In dependent origination, birth has becoming as its condition and is the condition for ageing-and-death (94-243, 94-242). The Vibhaṅga's Abhidhamma section also uses it for the arising of dhammas within one mind-moment (74-971). Related uses are folded into this one entry: the start of a life at the first mind in the womb (215-667), "birth is destroyed" (215-152, 138-729), and "one birth, two births" in recollecting past lives (213-18). A wikipali sample of 80 hits from the sutta root texts gives roughly 70% for this sense. No tagged second term sense is needed, so there are no `@tag` pages and no disambiguation page.
+- **Non-term use:** caste, birth status or kind. Examples are the low and high castes in the insult rule (214-45), the Vāseṭṭhasutta question "a brahmin by birth?" (165-1481), pride of birth (97-2063), and jāti meaning a general kind or class (201-1050). This is about 15% of the same sample.
+
+**Proposals:** 2 lines, both AUTO, 0 REVIEW. Each rewrites the 简要解释 (`ex`) of one row: the main row and the 非术语 row. 类 stays 3.
+
+**Missing terms:** 4. kumārakassapa (库马拉咖沙巴), gabbhavīsa (连胎满二十), caṇḍāla (旃陀罗) and saṅkhatalakkhaṇa (有为相). The entry writes them as plain Chinese.

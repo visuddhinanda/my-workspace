@@ -1,0 +1,13 @@
+I wrote one entry for bimbisāra, because the corpus shows only one sense. It passes `check_marks.py` (OK), and a script found every Pali quotation word-for-word in the `wikipali get` text.
+
+**Files written**
+- `/tmp/claude-1002/-mnt-visuddhinanda-workspace-my-workspace/6b19af9d-c034-44aa-9bb6-f29c9951a11d/scratchpad/enc3_verify3/bimbisāra.md`
+- Working files are in `tools/enc_work/bimbisāra/`: search and distribution results, the fetched paragraphs, both term-lookup outputs, and the quote-check script.
+
+**Sense decision:** single term sense (a person, the king of Magadha).
+- I read the first 100 of 200 hits. They span sutta, vinaya and abhidhamma, and mūla, aṭṭhakathā and ṭīkā. Every one refers to this king, usually in the set phrase *rājā māgadho seniyo bimbisāro*.
+- There is no non-term use. A grammar book (15-2493) uses his title only to show the case endings. *bimbi* ("gold") appears only in the commentary's explanation of the name (123-358).
+- Khuddaka check: Buddhavaṃsa, Apadāna, Theragāthā and Therīgāthā have no chapter on him. He appears only inside other people's stories: Abhaya in 144-5630, Khemā in 144-7917 and 144-7922, and Subhūti in the Theragāthā commentary (128-212).
+- A few words are written in plain Chinese because the term lookup didn't return a row for them: 法眼 (dhammacakkhu), 凯玛 (khemā), 优楼频螺迦叶, 须菩提.
+
+**Verdict lines:** 1 (`OK`, confidence HIGH), appended to `tools/enc_verdicts.tsv`.

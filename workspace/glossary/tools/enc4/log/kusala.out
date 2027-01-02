@@ -1,0 +1,22 @@
+I wrote one entry for `kusala`. It cites 23 paragraphs. I checked all 45 quoted Pali segments against the `wikipali get` text with a script and every one matched. `check_marks.py` prints OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/kusala.md`
+- `workspace/glossary/tools/enc4/prop/kusala.tsv`
+- Working files in `tools/enc4/work/kusala/`
+
+**Sense decision: one term sense.** I kept category 3, with one untagged 善 row and the 非术语 row, so there is no `@tag` split and no disambiguation page.
+- **Term sense (善, a kind of dharma):** this is nearly all of the about 6,833 hits.
+  - Suttas: the ten wholesome courses of action and the three wholesome roots (164-242, 165-552, 86-730); "develop the wholesome" (85-56).
+  - Abhidhamma: the first item of the Dhammasaṅgaṇī mātikā, *kusalā dhammā* (73-6), and the wholesome mind with its mental factors (73-557). The commentaries say it covers all four planes (204-422, 96-2414).
+  - Vinaya: a dispute (*vivādādhikaraṇa*) can be wholesome (216-1085).
+- **Non-term uses exist, but they are rare:**
+  - "Well, healthy", as in the greeting *kacci nu bhoto kusalaṃ* (147-2150, 113-4416, 96-841).
+  - "Skilled, expert", as in *kusalo tvaṃ rathassa aṅgapaccaṅgānaṃ* (165-254, 113-6247, 118-893).
+
+**Proposals:** 2 lines, both AUTO, and no REVIEW.
+- They rewrite the 简要解释 of the main row and of the 非术语 row, with evidence.
+
+**Missing terms:** 0, so I did not create a newterms file.
+
+**Marks not listed by the lookup:** the Pali of the cited paragraphs contains four terms only inside compounds, which `term_lookup` does not list: `kilesa`, `pāpa`, `adinnādāna` and `dasakusalakammapatha`. They are all master-table headwords, so I marked them, and `check_marks` accepts them.

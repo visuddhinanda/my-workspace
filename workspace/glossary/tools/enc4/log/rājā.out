@@ -1,0 +1,21 @@
+I wrote two entries for `rājā`, one per sense. Both pass `check_marks.py` (it printed OK), and a script confirmed that every Pali quote appears exactly in the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/rājā.md` (国王)
+- `workspace/glossary/encyclopedia/rājā@夜叉名.md` (罗阇夜叉)
+- `workspace/glossary/tools/enc4/prop/rājā.tsv`
+- `workspace/glossary/tools/enc4/newterms/rājā.tsv`
+- Intermediate files are in `tools/enc4/work/rājā/`.
+
+**Sense decision: two term senses, so two entries and no disambiguation page or hatnote.**
+- **国王 (untagged main row):** this is almost every hit, in all three piṭakas and at mūla, aṭṭhakathā and ṭīkā level.
+  - The vinaya defines it: 213-2123 *Rājā nāma yo koci rajjaṃ kāreti*.
+  - Commentaries explain the name by the four saṅgahavatthu: 123-358 and 103-642.
+  - The abhidhamma uses it for the cakkavatti (74-2462, 77-781) and for paññatti (77-263).
+  - It also names kings of gods, Vessavaṇa as lord of the yakkhas, and the lion as king of beasts (104-1144, 125-1636, 150-2732). I treated these as extended uses of the same sense.
+- **夜叉名:** this sense is real but very rare. It only occurs in the *sūro rājā ariṭṭho nemi* line of the Āṭānāṭiya Sutta (95-1118, repeated at 95-1254) and in its commentary 105-612. The commentary lists Rājā as one of Kuvera's twelve yakkharaṭṭhikā (yakkha officials who pass orders to the yakkha doorkeepers). I found no Khuddaka chapter on this yakkha.
+- **Non-term use:** I found no ordinary use unrelated to "ruler". The forms *rājiyo* / *rājiyoti* in the snapshot belong to a different word (*rāji*, "row").
+
+**Proposals: 3 lines, all AUTO, 0 REVIEW.** They correct the 简要解释 of both rows and add 其他释义 `王,统治者` to the main row. The table's 俱毗罗的使者 was only roughly right: the commentary calls him one of Kuvera's yakkha officials.
+
+**Missing terms: 8.** tattalā, tatotalā, sūra (as a yakkha name), sūrorājā, ariṭṭhanemi, yakkharaṭṭhika, yakkhadovārika and mahārājā. They are written as plain Chinese in the entries until you approve them.

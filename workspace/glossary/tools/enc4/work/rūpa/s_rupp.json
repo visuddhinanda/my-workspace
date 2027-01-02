@@ -1,0 +1,161 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "book": 149,
+      "paragraph": 31,
+      "rank": 25010,
+      "paliTitle": "2.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 5,
+          "title": "1. Kāmasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 21,
+          "title": "2.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 6,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 31,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-21/read#31",
+      "highlight": "<b>Sallaviddhova <mark>ruppatī</mark></b>ti. Yathā ayomayena vā sallena viddho, aṭṭhimayena vā sallena dantamayena vā sallena visāṇamayena vā  sallena kaṭṭhamayena vā sallena viddho ruppati kuppati ghaṭṭīyati pīḷīyati, byādhito domanassito hoti, evameva vatthukāmānaṃ vipariṇāmaññathābhāvā uppajjanti sokaparidevadukkhadomanassupāyāsā. So kāmasallena ca sokasallena ca viddho, ruppati kuppati ghaṭṭīyati pīḷīyati byādhito domanassito hotīti – sallaviddhova ruppati."
+    },
+    {
+      "book": 169,
+      "paragraph": 453,
+      "rank": 2020,
+      "paliTitle": "7. Khajjanīyasuttaṃ",
+      "path": [
+        {
+          "book": 188,
+          "paragraph": 188,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 169,
+          "paragraph": 3,
+          "title": "(SN)Khandhavaggo",
+          "level": 1
+        },
+        {
+          "book": 169,
+          "paragraph": 4,
+          "title": "1. Khandhasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 169,
+          "paragraph": 410,
+          "title": "8. Khajjanīyavaggo",
+          "level": 3
+        },
+        {
+          "book": 169,
+          "paragraph": 451,
+          "title": "7. Khajjanīyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 81,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 453,
+          "title": "saṃ.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/169-451/read#453",
+      "highlight": "‘‘Kiñca, bhikkhave, rūpaṃ vadetha? <mark>Ruppatīti</mark> kho, bhikkhave, tasmā ‘rūpa’nti vuccati. Kena ruppati? Sītenapi ruppati, uṇhenapi ruppati, jighacchāyapi ruppati, pipāsāyapi  ruppati, ḍaṃsamakasavātātapasarīsapasamphassenapi [… siriṃsapasamphassenapi (sī. pī.)] ruppati. <mark>Ruppatīti</mark> kho, bhikkhave, tasmā ‘rūpa’nti vuccati."
+    },
+    {
+      "book": 153,
+      "paragraph": 537,
+      "rank": 1010,
+      "paliTitle": "44.",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 486,
+          "title": "12. Otaraṇahāravibhaṅgo",
+          "level": 4
+        },
+        {
+          "book": 153,
+          "paragraph": 514,
+          "title": "44.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 537,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-514/read#537",
+      "highlight": "Tattha yā pītimanatā, ayaṃ anunayo. Yadāha sallaviddhova <mark>ruppatīti</mark>, idaṃ paṭighaṃ. Anunayaṃ paṭighañca pana taṇhāpakkho, taṇhāya ca pana dasarūpīni āyatanāni padaṭṭhānaṃ. Ayaṃ āyatanehi otaraṇā."
+    }
+  ]
+}

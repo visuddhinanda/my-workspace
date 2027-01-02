@@ -1,0 +1,101 @@
+[
+  {
+    "id": "d8017b1a-dc2f-431e-b2aa-561806c24d9a",
+    "content": "<span>‘‘ Kacci nu bhoto kusalaṃ , kacci bhoto anāmayaṃ ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Kacci nu bhoto kusalaṃ , kacci bhoto anāmayaṃ ;</span></span></span>\n",
+    "book": 147,
+    "paragraph": 2150,
+    "word_start": 2,
+    "word_end": 12,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:17:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "3a27fe27-c27b-4c78-a6ff-ca903ac52956",
+    "content": "<span>‘‘ Tena hi , rājakumāra , taññevettha paṭipucchissāmi , yathā te khameyya tathā naṃ byākareyyāsi .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Tena hi , rājakumāra , taññevettha paṭipucchissāmi , yathā te khameyya tathā naṃ byākareyyāsi .</span></span></span>\n",
+    "book": 165,
+    "paragraph": 254,
+    "word_start": 2,
+    "word_end": 18,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:33:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "50df6e2a-11dd-47bb-ae0e-ed1aacfd3349",
+    "content": "<span>Taṃ kiṃ maññasi , rājakumāra , kusalo tvaṃ rathassa aṅgapaccaṅgānan ’’ ti ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Taṃ kiṃ maññasi , rājakumāra , kusalo tvaṃ rathassa aṅgapaccaṅgānan ’’ ti ?</span></span></span>\n",
+    "book": 165,
+    "paragraph": 254,
+    "word_start": 19,
+    "word_end": 32,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:33:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

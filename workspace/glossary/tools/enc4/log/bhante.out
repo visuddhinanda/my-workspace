@@ -1,0 +1,20 @@
+I wrote one entry for bhante. There was no corpus snapshot for the word, so I ran the wikipali searches myself.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bhante.md`: 20 Pali quotes from 10 passages. A script confirmed every quote is an exact substring of the `wikipali get` text, and `check_marks.py` prints OK. The entry closes with 「本词条基于前 150 / 共 10394 条命中撰写」.
+- `workspace/glossary/tools/enc4/prop/bhante.tsv`: table proposal.
+- `workspace/glossary/tools/enc4/newterms/bhante.tsv`: missing terms.
+- Intermediate files are in `tools/enc4/work/bhante/`.
+
+**Sense decision:** one term sense, so there is a single entry and no disambiguation page. bhante is always a respectful vocative, "尊者". I found no separate non-term use:
+- Monks use it to address the Buddha, e.g. *Aniccaṃ, bhante* (215-150).
+- A junior monk uses it to address a senior monk. This is the Buddha's rule at his passing (94-586), and the Vinaya commentary says addressing a thera as āvuso after the Buddha's passing is an offence (142-122).
+- Lay followers use it to address monks (213-1803).
+- In saṅgha procedures it addresses the saṅgha, as in the ordination request and *Suṇātu me, bhante, saṅgho* (215-679, 215-680).
+- The Petavatthu commentary uses it once to address a lay follower (127-2089).
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the 简要解释. The current text says bhante is for addressing monks only, but the corpus shows it also addresses the Buddha, the saṅgha and, in one commentary, a lay follower. Category 1 and the Chinese 尊者 stay as they are.
+
+**Missing terms:** 2, written as plain Chinese in the entry:
+- devatā 天神 (66-1338)
+- theratara 资历较深者 (94-586)

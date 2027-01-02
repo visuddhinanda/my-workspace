@@ -1,0 +1,25 @@
+I wrote one encyclopedia entry for `sāti`. `check_marks.py` prints OK, and a script confirmed all 34 Pali quotes are exact substrings of the `wikipali get` text.
+
+There was no corpus snapshot for `sāti`, so I ran the searches myself. The results are saved in `enc4/work/sāti/` (searches, fetched text and term lookups).
+
+**Files written**
+- `workspace/glossary/encyclopedia/sāti.md`
+- `workspace/glossary/tools/enc4/prop/sāti.tsv`
+- `workspace/glossary/tools/enc4/newterms/sāti.tsv`
+
+**Sense decision: one term sense, so a single entry (no disambiguation page, no hatnote).**
+- **The term sense:** 沙帝 is a monk, the son of a fisherman, whose wrong view occasions the Mahātaṇhāsaṅkhaya sutta (MN 38). The main evidence is 164-1274 to 164-1278, the commentary at 130-2503 to 130-2507, and the subcommentary at 192-2066, 192-2071 and 192-2080. He is also cited at 190-558, and 188-370 spells his name *sādhi*.
+- **Khuddaka books:** the Buddhavaṃsa, Apadāna, Thera-/Therīgāthā and their commentaries have no chapter on him.
+- **Non-term use exists and is the large majority.** Of the 192 hits for the spelling `sāti`:
+  - about 11 refer to the monk;
+  - about 163 are the pronoun *sā* joined with *iti* (for example 202-2847 *Sāti bhikkhunī*, 113-5797 *sāti sā ahaṃ*);
+  - about 18 are in grammar books, where *sāti* is also the present-tense form of the root *sā* (22-3972).
+- The current 类 of 3 is correct.
+
+**Proposal lines: 2 (2 AUTO / 0 REVIEW)**
+- Rewrite the 简要解释 of the main row from the corpus (164-1274 and 130-2503).
+- Rewrite the 简要解释 of the 非术语 row to cover both the *sā + iti* joining and the grammar-book verb form.
+
+**Missing terms: 2.** Both are written as plain Chinese in the entry:
+- `jātakabhāṇaka` 本生诵者 (130-2503)
+- `apuñña` 非福 (164-1276)

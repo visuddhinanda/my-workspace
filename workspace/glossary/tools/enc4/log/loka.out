@@ -1,0 +1,26 @@
+I wrote one entry for `loka`, and `check_marks.py` prints OK on it.
+
+**Files written**
+- `workspace/glossary/encyclopedia/loka.md`
+- `workspace/glossary/tools/enc4/prop/loka.tsv`
+- `workspace/glossary/tools/enc4/newterms/loka.tsv`
+- Intermediate files are in `tools/enc4/work/loka/` (search results, fetched texts, term-lookup output).
+
+**Sense decision:** one term sense, 世间, so one entry and no disambiguation page. Category 3 stays.
+- **Term sense:** the Saṃyutta explains the word as "what crumbles" (170-351). The commentaries split it into three kinds of world — 行世间, 有情世间, 空间世间 — and choose one from context (64-1231, 124-1268, 99-386, 121-50).
+- **Context readings:** in the satipaṭṭhāna formula it means the body and the five aggregates (74-1328). In the Lokasutta the commentary reads it as the truth of suffering (100-1088). In views like "the world is eternal" it means the self (123-1324, 118-906). Supramundane dhammas are not "world" (186-208). These are readings of the same sense, so I did not make separate rows for them.
+- **Non-term use exists:**
+  - The Pali dictionary gives "bhuvane ca jane loko": world, and people (21-3374; also 16-119).
+  - A commentary reads "lokoti paro", i.e. other people (123-1340).
+  - Another glosses "lokassa" as a flock of geese, "haṃsalokassa" (114-3446).
+  
+  The existing 非术语 row covers these.
+
+**Proposal lines:** 3, all AUTO, no REVIEW.
+- Main row 简要解释: replaces "三界…", which the corpus does not support.
+- 非术语 row 简要解释: updated.
+- 非术语 row 其他释义: 他人,群类.
+
+**Missing terms:** 1. bhājanaloka 器世间 (16-119), written as plain Chinese in the entry.
+
+I marked 世间的三种 as `[[sattaloka]]`, `[[saṅkhāraloka]]` and `[[okāsaloka]]`. They are master-table rows (14340, 14200, 14201), but `term_lookup` did not print them, so this goes beyond the rule of using only printed marks. The likely cause is that their word forms are missing from `term_forms_all.tsv`; that file may need those forms added.

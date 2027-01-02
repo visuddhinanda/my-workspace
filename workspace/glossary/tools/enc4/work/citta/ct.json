@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 99,
+      "paragraph": 106,
+      "rank": 1010,
+      "paliTitle": "Rūpādivaṇṇanā",
+      "path": [
+        {
+          "book": 109,
+          "paragraph": 109,
+          "title": "manorathapūraṇī",
+          "level": 0
+        },
+        {
+          "book": 99,
+          "paragraph": 3,
+          "title": "Ekakanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 99,
+          "paragraph": 44,
+          "title": "1. Rūpādivaggavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 99,
+          "paragraph": 102,
+          "title": "Rūpādivaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 17,
+          "title": "aṃ-ṭṭha 1"
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 23,
+          "title": "AnA I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 106,
+          "title": "a.ni.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/99-102/read#106",
+      "highlight": "Tatridaṃ itthirūpassa pariyādānānubhāve vatthu – mahādāṭhikanāgarājā kira cetiyagirimhi ambatthale mahāthūpaṃ kārāpetvā giribhaṇḍapūjaṃ nāma katvā kālena kālaṃ orodhagaṇaparivuto cetiyagiriṃ gantvā bhikkhusaṅghassa mahādānaṃ deti. Bahūnaṃ sannipātaṭṭhāne nāma na sabbesaṃ sati sūpaṭṭhitā hoti, rañño ca damiḷadevī nāma mahesī paṭhamavaye ṭhitā dassanīyā pāsādikā. Atheko <mark>cittatthero</mark> nāma vuḍḍhapabbajito asaṃvaraniyāmena olokento tassā rūpārammaṇe nimittaṃ gahetvā ummādappatto viya ṭhitanisinnaṭṭhānesu ‘‘handa damiḷadevī, handa damiḷadevī’’ti vadanto  vicarati. Tato paṭṭhāya cassa daharasāmaṇerā ummattakacittattherotveva nāmaṃ katvā vohariṃsu. Atha sā devī nacirasseva kālamakāsi. Bhikkhusaṅghe sivathikadassanaṃ gantvā āgate daharasāmaṇerā tassa santikaṃ gantvā evamāhaṃsu – ‘‘bhante cittatthera, yassatthāya tvaṃ vilapasi, mayaṃ tassā deviyā sivathikadassanaṃ gantvā āgatā’’ti. Evaṃ vuttepi assaddahanto ‘‘yassā vā tassā vā tumhe sivathikadassanatthāya gatā, mukhaṃ tumhākaṃ dhūmaṇṇa’’nti. Ummattakavacanameva avoca. Evaṃ ummattakacittattherassa cittaṃ pariyādāya aṭṭhāsi idaṃ itthirūpaṃ."
+    }
+  ]
+}

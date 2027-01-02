@@ -56,7 +56,7 @@ quality: draft
 content_type: markdown-e2
 ---
 ```
-The body starts with `{{ai}}`. Put intermediate files in `enc_work/{WORD}/`.
+Do not write `other_meaning` yourself: it is filled from the table's 其他释义 column by `set_other_meaning.py`. The body starts with `{{ai}}`. Put intermediate files in `enc_work/{WORD}/`.
 
 ## Table verdict (required)
 Append TSV lines to `enc_verdicts.tsv`, one per finding, without a header:

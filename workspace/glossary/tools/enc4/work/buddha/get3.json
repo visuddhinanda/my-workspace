@@ -1,0 +1,134 @@
+[
+  {
+    "id": "48eb2a2d-9b63-490f-95b6-771896cbbab0",
+    "content": "<span>1. Buddhaapadānaṃ</span>",
+    "content_type": "html",
+    "html": "<span><span><span>1. Buddhaapadānaṃ</span></span></span>\n",
+    "book": 143,
+    "paragraph": 6,
+    "word_start": 2,
+    "word_end": 4,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:11:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "b574e071-7783-4618-93ce-2c751b32df2a",
+    "content": "<span> 1.</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 1.</span></span></span>\n",
+    "book": 143,
+    "paragraph": 7,
+    "word_start": 2,
+    "word_end": 5,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:11:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "c2bd511c-a9ee-46a2-a6de-515dc5281287",
+    "content": "<span>Tathāgataṃ<code>T1.1</code><code>M1.1</code><code>V1.1</code> jetavane vasantaṃ , apucchi vedehamunī nataṅgo ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Tathāgataṃ<code>T1.1</code><code>M1.1</code><code>V1.1</code> jetavane vasantaṃ , apucchi vedehamunī nataṅgo ;</span></span></span>\n",
+    "book": 143,
+    "paragraph": 8,
+    "word_start": 2,
+    "word_end": 12,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:11:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "44eb4d1c-c7c3-43d3-85ae-f0fbecda3230",
+    "content": "<span>‘‘ Sabbaññubuddhā kira nāma honti , bhavanti te hetubhi kehi vīra ’’.</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Sabbaññubuddhā kira nāma honti , bhavanti te hetubhi kehi vīra ’’.</span></span></span>\n",
+    "book": 143,
+    "paragraph": 9,
+    "word_start": 2,
+    "word_end": 16,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:11:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

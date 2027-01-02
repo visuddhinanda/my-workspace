@@ -14,7 +14,8 @@ skip = set()
 if '--skip' in args: skip = {l.strip() for l in open(args[args.index('--skip') + 1], encoding='utf-8') if l.strip()}
 limit = int(args[args.index('--limit') + 1]) if '--limit' in args else 10**9
 dry = '--dry' in args
-if os.path.exists(os.path.join(LOG, 'STOP')): sys.exit('STOP')
+only = {l.strip() for l in open(args[args.index('--only') + 1], encoding='utf-8') if l.strip()} if '--only' in args else None
+if '--only' not in args and os.path.exists(os.path.join(LOG, 'STOP')): sys.exit('STOP')
 
 def split(s):
     m = re.match(r'---\n(.*?)\n---\n', s, re.S)
@@ -37,8 +38,10 @@ n = 0
 for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
     name = os.path.basename(fn)[:-3]
     if name in skip: continue
+    if only is not None and name not in only: continue
+    if only is None and os.path.exists(os.path.join(D, 'enc4', 'hold', name.split('@')[0])): continue  # ENC4 新写、修正未落表
     if os.path.exists(os.path.join(ENC, '.snapshots', CH[:8], name + '.json')): continue
-    if os.path.exists(os.path.join(LOG, 'STOP')): break
+    if only is None and os.path.exists(os.path.join(LOG, 'STOP')): break
     if n >= limit: break
     s = open(fn, encoding='utf-8').read()
     head, body = split(s)
@@ -58,6 +61,7 @@ for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
            '--quality', H.get('quality', 'draft'), '--content-type', H.get('content_type', 'markdown-e2'), '-y']
     if t: cmd += ['--tag', t]
     if H.get('summary'): cmd += ['--summary', H['summary']]
+    if H.get('other_meaning'): cmd += ['--other-meaning', H['other_meaning']]
     if dry: cmd.insert(2, '--dry-run') if False else cmd.append('--dry-run')
     r = subprocess.run(cmd, capture_output=True, text=True); time.sleep(2)
     out = r.stdout + r.stderr

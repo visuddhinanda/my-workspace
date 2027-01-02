@@ -1,0 +1,51 @@
+{
+  "id": "8e673b3c-ffed-4d87-a725-aa3062337b79",
+  "word": "citta",
+  "tag": "消歧义",
+  "meaning": "心（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "citta 在语料中有 8 个术语义项：心（主义项）、质多居士、象舍利子质多比库、本生中的质多贤者、义注故事中发狂的质多老长老、缅甸史书中的质多长老、角宿、制呾罗月；作形容词时义为斑斓、彩饰（非术语）。",
+  "note": "{{ai}}\n**citta** 通常指 [[citta]]：心，认知所缘的识，经论通用的术语。citta 也可以指：\n\n## 比库\n* [[citta@比库名]]：质多，象舍利子质多比库，多次还俗，后来证得阿拉汉\n* [[citta@老比库名]]：质多，增支部义注故事中因见王后而发狂的老出家长老\n* [[citta@缅甸长老名]]：质多，缅甸史书中住在计都末底城的长老\n\n## 在家人\n* [[citta@居士名]]：质多，摩奢止迦山陀的居士，说法的近事男中第一\n\n## 本生与经典人物\n* [[citta@贤者名]]：质多，《质多桑布达本生》中的菩萨质多贤者\n\n## 其他专名\n* [[citta@星宿]]：角宿，二十七星宿之一\n* [[citta@历法]]：制呾罗月，以角宿命名的月份，十二月之首（cittamāsa）\n\n## 普通词义\n* 作普通词时义为斑斓、彩饰，也指彩画、稀奇（非术语）\n\n## 参见\n* [[macchikāsaṇḍa]]\n* [[cittasaṃyutta]]\n* [[hatthisāriputta]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T075412Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=54f37ff34510b4435218a831513d100085b1cd94da192d983d673cf0e082b4ae"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798876445000\"",
+  "created_at": "2027-01-02T07:54:05Z",
+  "updated_at": "2027-01-02T07:54:05Z",
+  "deleted_at": null
+}

@@ -1,0 +1,239 @@
+{
+  "count": 5,
+  "rows": [
+    {
+      "book": 214,
+      "paragraph": 1562,
+      "rank": 232010,
+      "paliTitle": "4. Sūcigharasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1484,
+          "title": "9. Ratanavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 1557,
+          "title": "4. Sūcigharasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1562,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1557/read#1562",
+      "highlight": "<b><mark>Danto</mark></b> nāma hatthidanto vuccati."
+    },
+    {
+      "book": 215,
+      "paragraph": 285,
+      "rank": 1010,
+      "paliTitle": "13. Bimbisārasamāgamakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 265,
+          "title": "13. Bimbisārasamāgamakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 285,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-265/read#285",
+      "highlight": "‘‘<mark>Danto</mark> dantehi saha purāṇajaṭilehi, vippamutto vippamuttehi;"
+    },
+    {
+      "book": 215,
+      "paragraph": 300,
+      "rank": 1010,
+      "paliTitle": "13. Bimbisārasamāgamakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 265,
+          "title": "13. Bimbisārasamāgamakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 300,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-265/read#300",
+      "highlight": "‘‘Yo dhīro sabbadhi <mark>danto</mark>, suddho appaṭipuggalo;"
+    },
+    {
+      "book": 216,
+      "paragraph": 1896,
+      "rank": 1010,
+      "paliTitle": "Nāḷāgiripesanaṃ",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 1823,
+          "title": "7. Saṅghabhedakakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 1889,
+          "title": "Nāḷāgiripesanaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 335,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 196,
+          "title": "Vin II"
+        },
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 190,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1896,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-1889/read#1896",
+      "highlight": "Atha  kho nāḷāgiri hatthī soṇḍāya bhagavato pādapaṃsūni gahetvā uparimuddhani ākiritvā paṭikuṭiyova [paṭikuṭito paṭisakki (sī. syā.)] osakki, yāva bhagavantaṃ addakkhi. Atha kho nāḷāgiri hatthī hatthisālaṃ gantvā sake ṭhāne aṭṭhāsi. Tathā <mark>danto</mark> ca pana nāḷāgiri  hatthī ahosi. Tena  kho pana samayena manussā imaṃ gāthaṃ gāyanti –"
+    },
+    {
+      "book": 216,
+      "paragraph": 1898,
+      "rank": 1010,
+      "paliTitle": "Nāḷāgiripesanaṃ",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 1823,
+          "title": "7. Saṅghabhedakakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 1889,
+          "title": "Nāḷāgiripesanaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1898,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-1889/read#1898",
+      "highlight": "Adaṇḍena asatthena, nāgo <mark>danto</mark> mahesinā’’ti."
+    }
+  ]
+}

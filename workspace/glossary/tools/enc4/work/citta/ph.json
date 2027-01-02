@@ -1,0 +1,61 @@
+{
+  "count": 10000,
+  "rows": [
+    {
+      "book": 64,
+      "paragraph": 1382,
+      "score": 44.695663,
+      "paliTitle": "Pakiṇṇakakathā",
+      "bold": [],
+      "highlight": "<mark>Yaṃ</mark> pana etāsaṃ vitthāradesanāyaṃ ‘‘ujugatamevassa <mark>tasmiṃ</mark> <mark>samaye</mark> <mark>cittaṃ</mark> <mark>hoti</mark> tathāgataṃ ārabbhā’’tiādīni vatvā ‘‘ujugatacitto kho pana, mahānāma, ariyasāvako labhati atthavedaṃ, labhati dhammavedaṃ, labhati",
+      "text": null
+    },
+    {
+      "book": 64,
+      "paragraph": 893,
+      "score": 42.403667,
+      "paliTitle": "Dasavidhaappanākosallaṃ",
+      "bold": [],
+      "highlight": "Kathaṃ yasmiṃ <mark>samaye</mark> <mark>cittaṃ</mark> ajjhupekkhitabbaṃ, <mark>tasmiṃ</mark> <mark>samaye</mark> <mark>cittaṃ</mark> ajjhupekkhati?",
+      "text": null
+    },
+    {
+      "book": 64,
+      "paragraph": 872,
+      "score": 42.391125,
+      "paliTitle": "Dasavidhaappanākosallaṃ",
+      "bold": [],
+      "highlight": "Kathañca yasmiṃ <mark>samaye</mark> <mark>cittaṃ</mark> paggahetabbaṃ, <mark>tasmiṃ</mark> <mark>samaye</mark> <mark>cittaṃ</mark> paggaṇhāti?",
+      "text": null
+    },
+    {
+      "book": 64,
+      "paragraph": 882,
+      "score": 42.391125,
+      "paliTitle": "Dasavidhaappanākosallaṃ",
+      "bold": [],
+      "highlight": "Kathaṃ yasmiṃ <mark>samaye</mark> <mark>cittaṃ</mark> niggahetabbaṃ, <mark>tasmiṃ</mark> <mark>samaye</mark> <mark>cittaṃ</mark> niggaṇhāti?",
+      "text": null
+    },
+    {
+      "book": 64,
+      "paragraph": 892,
+      "score": 42.383137,
+      "paliTitle": "Dasavidhaappanākosallaṃ",
+      "bold": [],
+      "highlight": "Kathaṃ yasmiṃ <mark>samaye</mark> <mark>cittaṃ</mark> sampahaṃsitabbaṃ, <mark>tasmiṃ</mark> <mark>samaye</mark> <mark>cittaṃ</mark> sampahaṃseti?",
+      "text": null
+    },
+    {
+      "book": 64,
+      "paragraph": 1727,
+      "score": 42.370255,
+      "paliTitle": "Upasamānussatikathā",
+      "bold": [
+        "upasamaṃ"
+      ],
+      "highlight": "Tassevaṃ madanimmadanatādiguṇavasena upasamaṃ anussarato neva <mark>tasmiṃ</mark> <mark>samaye</mark> rāgapariyuṭṭhitaṃ <mark>cittaṃ</mark> <mark>hoti</mark>, na dosa … na mohapariyuṭṭhitaṃ <mark>cittaṃ</mark> <mark>hoti</mark>.",
+      "text": null
+    }
+  ]
+}

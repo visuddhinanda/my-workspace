@@ -1,0 +1,743 @@
+{
+  "count": 26,
+  "rows": [
+    {
+      "book": 150,
+      "paragraph": 2331,
+      "rank": 2240,
+      "paliTitle": "124.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 2239,
+          "title": "Khaggavisāṇasutto",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 2240,
+          "title": "Khaggavisāṇasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 150,
+          "paragraph": 2241,
+          "title": "Paṭhamavaggo",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 2330,
+          "title": "124.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2331,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-2330/read#2331",
+      "highlight": "<b>Vaṃso visālova yathā <mark>visatto</mark>,</b> <b>puttesu dāresu ca yā apekkhā;</b>"
+    },
+    {
+      "book": 64,
+      "paragraph": 1886,
+      "rank": 2020,
+      "paliTitle": "Mettābhāvanākathā",
+      "path": [
+        {
+          "book": 70,
+          "paragraph": 70,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 64,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 64,
+          "paragraph": 1736,
+          "title": "9. Brahmavihāraniddeso",
+          "level": 2
+        },
+        {
+          "book": 64,
+          "paragraph": 1737,
+          "title": "Mettābhāvanākathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1886,
+          "title": "visuddhi.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/64-1737/read#1886",
+      "highlight": "‘‘Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra <mark>visatto</mark>, tasmā sattoti vuccati… vedanāya… saññāya… saṅkhāresu… viññāṇe yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra <mark>visatto</mark>, tasmā sattoti vuccatī’’ti (saṃ. ni. 3.161)."
+    },
+    {
+      "book": 119,
+      "paragraph": 315,
+      "rank": 2020,
+      "paliTitle": "14. Posālamāṇavasuttaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 137,
+          "paragraph": 137,
+          "title": "cūḷaniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 119,
+          "paragraph": 3,
+          "title": "Cūḷaniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 119,
+          "paragraph": 4,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 119,
+          "paragraph": 302,
+          "title": "14. Posālamāṇavasuttaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 50,
+          "title": "cūḷani-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 315,
+          "title": "cūḷani.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/119-302/read#315",
+      "highlight": "‘‘Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, tatra satto tatra <mark>visatto</mark>, tasmā ‘satto’ti vuccati. Vedanāya… saññāya… saṅkhāresu… viññāṇe yo chando yo rāgo yā nandī yā taṇhā, tatra satto tatra <mark>visatto</mark>, tasmā ‘satto’ti vuccatī’’ti (saṃ. ni. 3.161; mahāni. 7)."
+    },
+    {
+      "book": 120,
+      "paragraph": 253,
+      "rank": 2020,
+      "paliTitle": "16.",
+      "path": [
+        {
+          "book": 138,
+          "paragraph": 138,
+          "title": "paṭisambhidāmagga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 120,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 120,
+          "paragraph": 72,
+          "title": "(1) Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 120,
+          "paragraph": 73,
+          "title": "1. Ñāṇakathā",
+          "level": 3
+        },
+        {
+          "book": 120,
+          "paragraph": 74,
+          "title": "Mātikāvaṇṇanā",
+          "level": 5
+        },
+        {
+          "book": 120,
+          "paragraph": 180,
+          "title": "16.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 49,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 253,
+          "title": "paṭi.ma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/120-180/read#253",
+      "highlight": "‘‘Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, tatra satto tatra <mark>visatto</mark>, tasmā ‘satto’ti vuccati. Vedanāya saññāya saṅkhāresu viññāṇe yo chando yo  rāgo yā nandī yā taṇhā, tatra satto tatra <mark>visatto</mark>, tasmā ‘satto’ti vuccatī’’ti (saṃ. ni. 3.161)."
+    },
+    {
+      "book": 149,
+      "paragraph": 126,
+      "rank": 2020,
+      "paliTitle": "7.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 121,
+          "title": "2. Guhaṭṭhakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 123,
+          "title": "7.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 18,
+          "title": "mahāni"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 126,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-123/read#126",
+      "highlight": "<b>Satto guhāyaṃ bahunābhichanno</b>ti. Sattoti hi kho vuttaṃ, api ca guhā tāva vattabbā. <b>Guhā</b> vuccati kāyo. Kāyoti vā guhāti vā dehoti  vā sandehoti vā nāvāti vā rathoti vā dhajoti vā vammikoti vā nagaranti vā niḍḍanti vā kuṭīti vā gaṇḍoti vā kumbhoti vā nāgoti vā kāyassetaṃ adhivacanaṃ. <b>Satto guhāya</b>nti guhāyaṃ satto <mark>visatto</mark> āsatto laggo laggito palibuddho. Yathā bhittikhile vā nāgadante vā gaṇḍaṃ sattaṃ visattaṃ āsattaṃ laggaṃ laggitaṃ palibuddhaṃ; evameva guhāyaṃ satto <mark>visatto</mark> āsatto laggo laggito palibuddho. Vuttañhetaṃ bhagavatā –"
+    },
+    {
+      "book": 149,
+      "paragraph": 127,
+      "rank": 2020,
+      "paliTitle": "7.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 121,
+          "title": "2. Guhaṭṭhakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 123,
+          "title": "7.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 24,
+          "title": "Mnd I"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 27,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 127,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-123/read#127",
+      "highlight": "‘‘Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā ye upayūpādānā cetaso  adhiṭṭhānābhinivesānusayā, tatra satto tatra <mark>visatto</mark>; tasmā sattoti vuccati. Vedanāya kho, rādha…pe… saññāya kho, rādha… saṅkhāresu kho, rādha… viññāṇe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā ye upayūpādānā cetaso adhiṭṭhānābhinivesānusayā, tatra satto tatra <mark>visatto</mark>; tasmā sattoti vuccati. Sattoti lagganādhivacana’’nti – satto guhāyaṃ. <b>Bahunābhichanno</b>ti bahukehi kilesehi channo, rāgena channo dosena channo mohena channo  kodhena channo upanāhena channo makkhena channo paḷāsena channo issāya channo macchariyena channo māyāya channo sāṭheyyena channo thambhena channo sārambhena channo mānena channo atimānena channo madena channo pamādena channo. Sabbakilesehi sabbaduccaritehi sabbadarathehi sabbapariḷāhehi sabbasantāpehi sabbākusalābhisaṅkhārehi channo vichanno ucchanno āvuto nivuto ovuto [ophuto (syā.)] pihito paṭicchanno paṭikujjitoti – satto guhāyaṃ bahunābhichanno."
+    },
+    {
+      "book": 149,
+      "paragraph": 450,
+      "rank": 2020,
+      "paliTitle": "27.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 395,
+          "title": "4. Suddhaṭṭhakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 446,
+          "title": "27.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 450,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-446/read#450",
+      "highlight": "<b>Uccāvacaṃ gacchati saññasatto</b>ti satthārato satthāraṃ gacchati; dhammakkhānato dhammakkhānaṃ gacchati; gaṇato gaṇaṃ gacchati; diṭṭhiyā diṭṭhiṃ gacchati; paṭipadāya paṭipadaṃ gacchati; maggato maggaṃ gacchati. <b>Saññasatto</b>ti kāmasaññāya byāpādasaññāya vihiṃsāsaññāya diṭṭhisaññāya satto <mark>visatto</mark> āsatto laggo laggito palibuddho. Yathā bhittikhile vā nāgadante vā bhaṇḍaṃ sattaṃ visattaṃ āsattaṃ laggaṃ laggitaṃ palibuddhaṃ, evameva kāmasaññāya byāpādasaññāya vihiṃsāsaññāya diṭṭhisaññāya satto <mark>visatto</mark> āsatto laggo laggito palibuddhoti – uccāvacaṃ gacchati saññasatto."
+    },
+    {
+      "book": 155,
+      "paragraph": 1034,
+      "rank": 2020,
+      "paliTitle": "7. Hārasampātabhūmi",
+      "path": [
+        {
+          "book": 174,
+          "paragraph": 174,
+          "title": "peṭakopadesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 155,
+          "paragraph": 3,
+          "title": "Peṭakopadesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 155,
+          "paragraph": 826,
+          "title": "7. Hārasampātabhūmi",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 217,
+          "title": "Peṭ"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1034,
+          "title": "peṭako."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/155-826/read#1034",
+      "highlight": "Tattha katamo lakkhaṇo? Sārattacitto maṇikuṇḍalesu yo ahaṃkāre <mark>visatto</mark> mamaṃkāre <mark>visatto</mark>, yo puttadāre sāratto. Khettavatthusmiṃ sāratto. Ayaṃ  lakkhaṇo hāro."
+    },
+    {
+      "book": 169,
+      "paragraph": 898,
+      "rank": 2020,
+      "paliTitle": "2. Sattasuttaṃ",
+      "path": [
+        {
+          "book": 188,
+          "paragraph": 188,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 169,
+          "paragraph": 3,
+          "title": "(SN)Khandhavaggo",
+          "level": 1
+        },
+        {
+          "book": 169,
+          "paragraph": 891,
+          "title": "2. Rādhasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 169,
+          "paragraph": 892,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 169,
+          "paragraph": 897,
+          "title": "2. Sattasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 190,
+          "title": "Sn III"
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 155,
+          "title": "saṃ 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 898,
+          "title": "saṃ.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/169-897/read#898",
+      "highlight": "161. Sāvatthinidānaṃ. Ekamantaṃ nisinno kho āyasmā rādho bhagavantaṃ  etadavoca – ‘‘‘satto, satto’ti, bhante, vuccati. Kittāvatā nu kho, bhante, sattoti vuccatī’’ti? ‘‘Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra <mark>visatto</mark>, tasmā sattoti vuccati. Vedanāya… saññāya… saṅkhāresu… viññāṇe yo chando yo rāgo yā nandī yā taṇhā, tatra satto, tatra <mark>visatto</mark>, tasmā sattoti vuccati’’."
+    },
+    {
+      "book": 26,
+      "paragraph": 1862,
+      "rank": 2009,
+      "paliTitle": "84.",
+      "path": [
+        {
+          "book": 31,
+          "paragraph": 31,
+          "title": "caturārakkhadīpanī",
+          "level": 0
+        },
+        {
+          "book": 26,
+          "paragraph": 2,
+          "title": "Caturārakkhadīpanī",
+          "level": 1
+        },
+        {
+          "book": 26,
+          "paragraph": 1564,
+          "title": "Kāyapaccavekkhaṇā",
+          "level": 2
+        },
+        {
+          "book": 26,
+          "paragraph": 1861,
+          "title": "84.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 337,
+          "title": "caturārakkhadīpanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1862,
+          "title": "caturārakkhadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/26-1861/read#1862",
+      "highlight": "Vaṃso  visāloyathā <mark>visatto</mark>,"
+    },
+    {
+      "book": 159,
+      "paragraph": 136,
+      "rank": 2009,
+      "paliTitle": "38.",
+      "path": [
+        {
+          "book": 178,
+          "paragraph": 178,
+          "title": "suttanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 159,
+          "paragraph": 3,
+          "title": "Suttanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 159,
+          "paragraph": 4,
+          "title": "1. Uragavaggo",
+          "level": 2
+        },
+        {
+          "book": 159,
+          "paragraph": 125,
+          "title": "3. Khaggavisāṇasuttaṃ",
+          "level": 4
+        },
+        {
+          "book": 159,
+          "paragraph": 135,
+          "title": "38.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 136,
+          "title": "suttani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/159-135/read#136",
+      "highlight": "Vaṃso visālova yathā <mark>visatto</mark>, puttesu dāresu ca yā apekkhā;"
+    },
+    {
+      "book": 22,
+      "paragraph": 5194,
+      "rank": 1010,
+      "paliTitle": "Sadisasaṃyogarūparāsi",
+      "path": [
+        {
+          "book": 27,
+          "paragraph": 27,
+          "title": "niruttidīpanīpāṭha",
+          "level": 0
+        },
+        {
+          "book": 22,
+          "paragraph": 2,
+          "title": "Niruttidīpanīpāṭha",
+          "level": 1
+        },
+        {
+          "book": 22,
+          "paragraph": 5030,
+          "title": "7. Kitakaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 22,
+          "paragraph": 5152,
+          "title": "Sadisasaṃyogarūparāsi",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5194,
+          "title": "niruttidīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/22-5152/read#5194",
+      "highlight": "Sanja-saṅge, sañjatīti satto, āsatto, <mark>visatto</mark>."
+    },
+    {
+      "book": 23,
+      "paragraph": 1139,
+      "rank": 1010,
+      "paliTitle": "Rūpa saṅgaha paramatthadīpanī",
+      "path": [
+        {
+          "book": 28,
+          "paragraph": 28,
+          "title": "paramatthadīpanī",
+          "level": 0
+        },
+        {
+          "book": 23,
+          "paragraph": 2,
+          "title": "Paramatthadīpanī",
+          "level": 1
+        },
+        {
+          "book": 23,
+          "paragraph": 987,
+          "title": "Rūpa saṅgaha paramatthadīpanī",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1139,
+          "title": "paramatthadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/23-987/read#1139",
+      "highlight": "Okāsavāre hi ekantasahacāritā vuttamattena puggalesu ekantasahacāritā na sakkā vattunti. Gabbhe mātukucchimhi sentīti gabbhaseyyakā. Rūpādīsu khandhesu sañjanti laggantīti sattā. Yathāha-rūpe kho rādha yo chando, yo rāgo, yā nandi, yā taṇhā, tatra satto, tatra <mark>visatto</mark>, tena sattoti vuccatītiādi. Gabbhaseyyāca te sattācāti samāso. Aṇḍajāceva jalābujāca. <b>Tīṇidasakāni pātu bhavanti</b>. Yāni kalalanti vuccanti. <b>Bhāvadasakaṃ kadāci nalabbhati</b> napuṃsakassāti adhippāyo. Evañcakatvā dhammahadayavibhaṅge gabbhaseyyakānaṃ sattānaṃ ahetukānaṃ napuṃsakānaṃ upapattikkhaṇe cattārindriyāni pātubhavanti kāyindriyaṃ manindriyaṃ jīvitindriyaṃ upekkhindriyanti vuttaṃ. <b>Tatopara</b>nti gabbhaseyyakānaṃ paṭisandhikkhaṇato paraṃ. <b>Pavattikāle</b>ti ekadasame sattāhe. Tathā hi kathāvatthuaṭṭhakathāyaṃ sesāni cattāri sattasattati rattimhi jāyantīti vuttaṃ. Tattha sesānīti kāyāyatana manāyatanato avasesāni cattāri cakkhusotaghānajivhā yatanāni. Sattasattatirattimhīti ekādasamasattāhassa pariyosānarattimhi. Ayañca attho yamakaṭīkāya dīpetabbo. Vuttañhi tattha –"
+    },
+    {
+      "book": 41,
+      "paragraph": 896,
+      "rank": 1010,
+      "paliTitle": "Sattasutta",
+      "path": [
+        {
+          "book": 47,
+          "paragraph": 47,
+          "title": "(saṅgayana-puccha vissajjanā) saṃyuttanikāye",
+          "level": 0
+        },
+        {
+          "book": 41,
+          "paragraph": 3,
+          "title": "(saṅgayana-puccha vissajjanā) Saṃyuttanikāye",
+          "level": 1
+        },
+        {
+          "book": 41,
+          "paragraph": 807,
+          "title": "Khandhavaggasaṃyuttapāḷi",
+          "level": 2
+        },
+        {
+          "book": 41,
+          "paragraph": 893,
+          "title": "Rādhasaṃyutta",
+          "level": 3
+        },
+        {
+          "book": 41,
+          "paragraph": 894,
+          "title": "Sattasutta",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 896,
+          "title": "saṅgāyana.saṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/41-894/read#896",
+      "highlight": "<b>Vissajjanā –</b> sāvatthiyaṃ bhante āyasmantaṃ rādhattheraṃ ārabbha bhāsitaṃ. Āyasmā bhante rādhatthero bhagavantaṃ etadavoca ‘‘satto sattoti bhante vuccati, kittāvatā nu kho bhante sattoti vuccatī’’ti. Tasmiṃ bhante vatthusmiṃ ‘‘rūpe kho rādha yo chando yo rāgo yā nandī yā taṇhā, tatra satto tatra <mark>visatto</mark>, tasmā sattoti vuccatī’’ti evamādinā bhagavatā bhāsitaṃ."
+    },
+    {
+      "book": 107,
+      "paragraph": 1126,
+      "rank": 1010,
+      "paliTitle": "2.Paccekabuddhaapadānavaṇṇanā",
+      "path": [
+        {
+          "book": 124,
+          "paragraph": 124,
+          "title": "apadāna-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 107,
+          "paragraph": 3,
+          "title": "Apadāna-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 107,
+          "paragraph": 889,
+          "title": "Therāpadānaṃ",
+          "level": 2
+        },
+        {
+          "book": 107,
+          "paragraph": 890,
+          "title": "1. Buddhavaggo",
+          "level": 3
+        },
+        {
+          "book": 107,
+          "paragraph": 1091,
+          "title": "2.Paccekabuddhaapadānavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1126,
+          "title": "apa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/107-1091/read#1126",
+      "highlight": "‘‘Vaṃso visālova yathā <mark>visatto</mark>, puttesu dāresu ca yā apekkhā;"
+    }
+  ]
+}

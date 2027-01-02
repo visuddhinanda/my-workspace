@@ -1,0 +1,16 @@
+I wrote one entry for `tatha`. It has a single term sense, the paccekabuddha's name, and the word is also used as an ordinary adjective.
+
+**Files written**
+- `workspace/glossary/encyclopedia/tatha.md`
+- `workspace/glossary/tools/enc4/prop/tatha.tsv`
+- Search and fetch results are in `tools/enc4/work/tatha/`. No disambiguation page was needed.
+
+**Sense decision:** category 3, with one term sense (`辟支佛名`) and one non-term row. Both rows are confirmed.
+- **Term use (a small share):** 如实辟支佛 (Tatha) is one of the thirteen paccekabuddhas the Buddha names in prose in the Isigili sutta (MN 116) (166-369 *tatho nāma, bhikkhave, paccekasambuddho*). The same sutta's verses list the name twice (166-378 and 166-386). The Papañcasūdanī commentary on that sutta (132-360) and the paccekabuddha name list in the Apadāna commentary (107-1097) also give it, twice in the latter. The corpus doesn't say whether the two mentions are the same person. The Apadāna has no chapter on him.
+- **Non-term use (the great majority):** the adjective "true, real" (149-1549 *sacco taccho tatho bhūto*; 130-314 *tatho avitatho anaññatho*, in the explanation of tathāgata). The entry has a short section on this use.
+
+Every Pali quote was checked by a script as an exact substring of the `wikipali get` output, and `check_marks.py` printed OK.
+
+**Proposal lines:** 1 AUTO, 0 REVIEW. The AUTO line rewrites the 简要解释 of the `辟支佛名` row to say he is one of the paccekabuddhas listed in the Isigili sutta as long-time residents of the mountain.
+
+**Missing terms:** 0, so I didn't create `newterms/tatha.tsv`. The other paccekabuddha names in the verse quotes (Sacca, Viraja, Paṇḍita and so on) are left as plain Pali in the translations rather than marked.

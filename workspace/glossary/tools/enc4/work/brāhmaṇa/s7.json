@@ -1,0 +1,1259 @@
+{
+  "count": 25,
+  "rows": [
+    {
+      "book": 88,
+      "paragraph": 1290,
+      "rank": 2020,
+      "paliTitle": "2. Doṇabrāhmaṇasuttaṃ",
+      "path": [
+        {
+          "book": 94,
+          "paragraph": 94,
+          "title": "pañcakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 88,
+          "paragraph": 3,
+          "title": "Pañcakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 88,
+          "paragraph": 1281,
+          "title": "(20) 5. Brāhmaṇavaggo",
+          "level": 2
+        },
+        {
+          "book": 88,
+          "paragraph": 1288,
+          "title": "2. Doṇabrāhmaṇasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 197,
+          "title": "aṃ 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 3,
+          "page": 250,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1290,
+          "title": "a.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/88-1288/read#1290",
+      "highlight": "‘‘Sutaṃ  metaṃ, bho gotama – ‘na samaṇo gotamo brāhmaṇe jiṇṇe vuḍḍhe mahallake addhagate vayoanuppatte abhivādeti vā paccuṭṭheti vā āsanena vā nimantetī’ti. Tayidaṃ, bho gotama, tatheva. Na hi bhavaṃ gotamo brāhmaṇe jiṇṇe vuḍḍhe mahallake addhagate vayoanuppatte abhivādeti vā paccuṭṭheti vā  āsanena vā nimanteti. Tayidaṃ, bho gotama, na sampannamevā’’ti. ‘‘Tvampi no, doṇa, brāhmaṇo paṭijānāsī’’ti? ‘‘Yañhi taṃ, bho gotama, sammā vadamāno vadeyya – ‘brāhmaṇo ubhato sujāto – mātito ca pitito ca, saṃsuddhagahaṇiko, yāva sattamā pitāmahayugā akkhito anupakkuṭṭho jātivādena, ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ, padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo’ti, mameva taṃ, bho gotama, sammā vadamāno vadeyya. Ahañhi, bho gotama, brāhmaṇo ubhato sujāto – mātito ca pitito ca, saṃsuddhagahaṇiko, yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena, ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ, padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo’’ti."
+    },
+    {
+      "book": 143,
+      "paragraph": 10058,
+      "rank": 2009,
+      "paliTitle": "90.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 9769,
+          "title": "34. Gandhodakavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 10055,
+          "title": "8. Uttareyyadāyakattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 10056,
+          "title": "90.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 10058,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-10056/read#10058",
+      "highlight": "Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū."
+    },
+    {
+      "book": 145,
+      "paragraph": 268,
+      "rank": 2009,
+      "paliTitle": "5.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 252,
+          "title": "2. Sumedhapatthanākathā",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 267,
+          "title": "5.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 307,
+          "title": "buddhavaṃsa 2"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 7,
+          "title": "Bv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 268,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-267/read#268",
+      "highlight": "Ajjhāyako  <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 145,
+      "paragraph": 1070,
+      "rank": 2009,
+      "paliTitle": "10.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 1040,
+          "title": "5. Maṅgalabuddhavaṃso",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 1068,
+          "title": "10.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1070,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-1068/read#1070",
+      "highlight": "Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū."
+    },
+    {
+      "book": 145,
+      "paragraph": 2021,
+      "rank": 2009,
+      "paliTitle": "9.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 1994,
+          "title": "15. Piyadassībuddhavaṃso",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 2019,
+          "title": "9.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2021,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-2019/read#2021",
+      "highlight": "Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū."
+    },
+    {
+      "book": 145,
+      "paragraph": 2959,
+      "rank": 2009,
+      "paliTitle": "10.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 2928,
+          "title": "26. Kassapabuddhavaṃso",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 2957,
+          "title": "10.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2959,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-2957/read#2959",
+      "highlight": "Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū."
+    },
+    {
+      "book": 86,
+      "paragraph": 475,
+      "rank": 1010,
+      "paliTitle": "8. Tikaṇṇasuttaṃ",
+      "path": [
+        {
+          "book": 92,
+          "paragraph": 92,
+          "title": "tikanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 86,
+          "paragraph": 3,
+          "title": "Tikanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 86,
+          "paragraph": 400,
+          "title": "2. Dutiyapaṇṇāsakaṃ",
+          "level": 2
+        },
+        {
+          "book": 86,
+          "paragraph": 401,
+          "title": "(6) 1. Brāhmaṇavaggo",
+          "level": 3
+        },
+        {
+          "book": 86,
+          "paragraph": 473,
+          "title": "8. Tikaṇṇasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 475,
+          "title": "a.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/86-473/read#475",
+      "highlight": "‘‘Yathā kathaṃ pana, brāhmaṇa, brāhmaṇā brāhmaṇaṃ tevijjaṃ paññāpentī’’ti? ‘‘Idha, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā, akkhitto anupakkuṭṭho jātivādena, ajjhāyako, <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ, padako, veyyākaraṇo, lokāyatamahāpurisalakkhaṇesu anavayoti. Evaṃ kho, bho gotama, brāhmaṇā tevijjaṃ paññāpentī’’ti."
+    },
+    {
+      "book": 86,
+      "paragraph": 494,
+      "rank": 1010,
+      "paliTitle": "9. Jāṇussoṇisuttaṃ",
+      "path": [
+        {
+          "book": 92,
+          "paragraph": 92,
+          "title": "tikanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 86,
+          "paragraph": 3,
+          "title": "Tikanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 86,
+          "paragraph": 400,
+          "title": "2. Dutiyapaṇṇāsakaṃ",
+          "level": 2
+        },
+        {
+          "book": 86,
+          "paragraph": 401,
+          "title": "(6) 1. Brāhmaṇavaggo",
+          "level": 3
+        },
+        {
+          "book": 86,
+          "paragraph": 493,
+          "title": "9. Jāṇussoṇisuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 494,
+          "title": "a.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/86-493/read#494",
+      "highlight": "60. Atha kho jāṇussoṇi brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṃ…pe… ekamantaṃ nisinno kho jāṇussoṇi brāhmaṇo bhagavantaṃ etadavoca – ‘‘yassassu, bho gotama, yañño vā saddhaṃ vā thālipāko vā deyyadhammaṃ vā, tevijjesu brāhmaṇesu dānaṃ dadeyyā’’ti. ‘‘Yathā kathaṃ pana, brāhmaṇa, brāhmaṇā tevijjaṃ paññapentī’’ti? ‘‘Idha kho, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena, ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ, padako, veyyākaraṇo, lokāyatamahāpurisalakkhaṇesu anavayoti. Evaṃ kho, bho gotama, brāhmaṇā tevijjaṃ paññapentī’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 374,
+      "rank": 1010,
+      "paliTitle": "Ambaṭṭhamāṇavo",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 369,
+          "title": "3. Ambaṭṭhasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 373,
+          "title": "Ambaṭṭhamāṇavo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 77,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 83,
+          "title": "dī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 374,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-373/read#374",
+      "highlight": "256. Tena kho pana samayena brāhmaṇassa pokkharasātissa ambaṭṭho nāma māṇavo antevāsī hoti ajjhāyako <mark>mantadharo</mark> tiṇṇaṃ vedānaṃ [bedānaṃ (ka.)] pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ  itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo anuññātapaṭiññāto sake ācariyake tevijjake pāvacane  – ‘‘yamahaṃ jānāmi, taṃ tvaṃ jānāsi; yaṃ tvaṃ jānāsi tamahaṃ jānāmī’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 479,
+      "rank": 1010,
+      "paliTitle": "Soṇadaṇḍaguṇakathā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 474,
+          "title": "Soṇadaṇḍaguṇakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 114,
+          "title": "Dn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 479,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-474/read#479",
+      "highlight": "‘‘Bhavañhi soṇadaṇḍo ajjhāyako, <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo, lokāyatamahāpurisalakkhaṇesu anavayo…pe…"
+    },
+    {
+      "book": 93,
+      "paragraph": 527,
+      "rank": 1010,
+      "paliTitle": "Brāhmaṇapaññatti",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 524,
+          "title": "Brāhmaṇapaññatti",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 106,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 154,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 527,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-524/read#527",
+      "highlight": "311. Atha kho soṇadaṇḍo brāhmaṇo abbhunnāmetvā kāyaṃ anuviloketvā parisaṃ bhagavantaṃ etadavoca – ‘‘pañcahi, bho gotama, aṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti; ‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyya. Katamehi pañcahi? Idha, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca, saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena; ajjhāyako hoti <mark>mantadharo</mark> tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo; abhirūpo hoti  dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato brahmavaṇṇī brahmavacchasī akhuddāvakāso dassanāya; sīlavā hoti vuddhasīlī vuddhasīlena samannāgato; paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ. Imehi kho, bho gotama, pañcahi aṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti; ‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 528,
+      "rank": 1010,
+      "paliTitle": "Brāhmaṇapaññatti",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 524,
+          "title": "Brāhmaṇapaññatti",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 114,
+          "title": "dī 1"
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 121,
+          "title": "Dn I"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 155,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 528,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-524/read#528",
+      "highlight": "‘‘Imesaṃ pana, brāhmaṇa, pañcannaṃ aṅgānaṃ sakkā ekaṃ aṅgaṃ ṭhapayitvā catūhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapetuṃ; ‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā’’ti? ‘‘Sakkā, bho gotama. Imesañhi, bho gotama, pañcannaṃ aṅgānaṃ vaṇṇaṃ ṭhapayāma. Kiñhi vaṇṇo karissati? Yato kho, bho gotama, brāhmaṇo ubhato sujāto hoti mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā  akkhitto anupakkuṭṭho jātivādena; ajjhāyako ca hoti <mark>mantadharo</mark> ca tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo; sīlavā ca hoti vuddhasīlī vuddhasīlena samannāgato; paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ. Imehi kho bho gotama catūhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti; ‘brāhmaṇosmī’ti ca vadamāno  sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 534,
+      "rank": 1010,
+      "paliTitle": "Brāhmaṇapaññatti",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 524,
+          "title": "Brāhmaṇapaññatti",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 116,
+          "title": "dī 1"
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 108,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 158,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 534,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-524/read#534",
+      "highlight": "316. Tena  kho pana samayena soṇadaṇḍassa brāhmaṇassa bhāgineyyo aṅgako nāma māṇavako tassaṃ parisāyaṃ nisinno hoti. Atha kho soṇadaṇḍo brāhmaṇo te brāhmaṇe etadavoca  – ‘‘passanti no bhonto imaṃ aṅgakaṃ māṇavakaṃ amhākaṃ bhāgineyya’’nti? ‘‘Evaṃ, bho’’. ‘‘Aṅgako kho, bho, māṇavako abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato brahmavaṇṇī brahmavacchasī akhuddāvakāso dassanāya, nāssa imissaṃ parisāyaṃ samasamo atthi vaṇṇena ṭhapetvā samaṇaṃ gotamaṃ. Aṅgako kho māṇavako ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo. Ahamassa mante vācetā. Aṅgako kho māṇavako ubhato sujāto mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena. Ahamassa mātāpitaro jānāmi. Aṅgako kho māṇavako pāṇampi haneyya, adinnampi ādiyeyya, paradārampi gaccheyya, musāvādampi bhaṇeyya, majjampi piveyya, ettha dāni, bho, kiṃ vaṇṇo karissati, kiṃ mantā, kiṃ jāti? Yato kho, bho, brāhmaṇo sīlavā ca hoti vuddhasīlī vuddhasīlena samannāgato, paṇḍito ca hoti medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ. Imehi kho, bho, dvīhaṅgehi samannāgataṃ brāhmaṇā brāhmaṇaṃ paññapenti; ‘brāhmaṇosmī’ti ca vadamāno sammā vadeyya, na ca pana musāvādaṃ āpajjeyyā’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 559,
+      "rank": 1010,
+      "paliTitle": "Kūṭadantaguṇakathā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 544,
+          "title": "5. Kūṭadantasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 553,
+          "title": "Kūṭadantaguṇakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 559,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-553/read#559",
+      "highlight": "‘‘Bhavañhi kūṭadanto ajjhāyako <mark>mantadharo</mark> tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo…pe…"
+    },
+    {
+      "book": 93,
+      "paragraph": 611,
+      "rank": 1010,
+      "paliTitle": "Catuparikkhāraṃ",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 544,
+          "title": "5. Kūṭadantasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 610,
+          "title": "Catuparikkhāraṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 138,
+          "title": "Dn I"
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 131,
+          "title": "dī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 611,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-610/read#611",
+      "highlight": "341. ‘‘Purohito  [purohitopi (ka. sī. ka.)] brāhmaṇo catuhaṅgehi samannāgato. Ubhato sujāto mātito ca pitito ca saṃsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena; ajjhāyako <mark>mantadharo</mark> tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo; sīlavā vuddhasīlī vuddhasīlena  samannāgato; paṇḍito viyatto medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ. Purohito brāhmaṇo imehi catūhaṅgehi samannāgato. Iti imāni cattāri aṅgāni tasseva yaññassa parikkhārā bhavanti."
+    },
+    {
+      "book": 93,
+      "paragraph": 622,
+      "rank": 1010,
+      "paliTitle": "Soḷasa ākārā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 544,
+          "title": "5. Kūṭadantasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 616,
+          "title": "Soḷasa ākārā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 182,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 622,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-616/read#622",
+      "highlight": "‘‘Siyā kho pana bhoto rañño mahāyaññaṃ yajamānassa kocideva vattā – ‘rājā kho mahāvijito mahāyaññaṃ yajati. No ca khvassa purohito brāhmaṇo ajjhāyako <mark>mantadharo</mark> tiṇṇaṃ vedānaṃ pāragū sanighaṇḍukeṭubhānaṃ sākkharappabhedānaṃ itihāsapañcamānaṃ padako veyyākaraṇo lokāyatamahāpurisalakkhaṇesu anavayo…pe… no ca khvassa purohito brāhmaṇo sīlavā vuddhasīlī vuddhasīlena samannāgato…pe… no ca khvassa purohito brāhmaṇo paṇḍito viyatto medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ, atha ca pana bhavaṃ rājā  evarūpaṃ mahāyaññaṃ yajatī’ti. Evampi bhoto rañño vattā dhammato natthi. Bhoto kho pana rañño purohito brāhmaṇo paṇḍito viyatto medhāvī paṭhamo vā dutiyo vā sujaṃ paggaṇhantānaṃ. Imināpetaṃ bhavaṃ rājā jānātu, yajataṃ bhavaṃ, sajjataṃ bhavaṃ, modataṃ bhavaṃ, cittameva bhavaṃ antaraṃ pasādetūti. Imehi kho, brāhmaṇa, purohito brāhmaṇo rañño mahāvijitassa mahāyaññaṃ yajamānassa soḷasahi ākārehi cittaṃ sandassesi samādapesi samuttejesi sampahaṃsesi."
+    },
+    {
+      "book": 143,
+      "paragraph": 839,
+      "rank": 1010,
+      "paliTitle": "275.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 433,
+          "title": "3-1. Sāriputtattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 838,
+          "title": "275.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 839,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-838/read#839",
+      "highlight": "‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 1331,
+      "rank": 1010,
+      "paliTitle": "434.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 1329,
+          "title": "3-5. Puṇṇamantāṇiputtattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 1330,
+          "title": "434.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1331,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-1330/read#1331",
+      "highlight": "‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 1360,
+      "rank": 1010,
+      "paliTitle": "442.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 1355,
+          "title": "3-6. Upālittheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 1359,
+          "title": "442.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1360,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-1359/read#1360",
+      "highlight": "‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 3362,
+      "rank": 1010,
+      "paliTitle": "79.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 3116,
+          "title": "4. Kuṇḍadhānavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 3315,
+          "title": "5. Mogharājattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 3361,
+          "title": "79.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3362,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-3361/read#3362",
+      "highlight": "‘‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 5681,
+      "rank": 1010,
+      "paliTitle": "1.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5678,
+          "title": "13. Sereyyavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 5679,
+          "title": "1. Sereyyakattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 5680,
+          "title": "1.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 170,
+          "title": "apadān 1"
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 156,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 155,
+          "title": "Ap I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5681,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-5680/read#5681",
+      "highlight": "‘‘Ajjhāyako  <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 5916,
+      "rank": 1010,
+      "paliTitle": "75.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5678,
+          "title": "13. Sereyyavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 5914,
+          "title": "7. Phaladāyakattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 5915,
+          "title": "75.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5916,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-5915/read#5916",
+      "highlight": "‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 12963,
+      "rank": 1010,
+      "paliTitle": "23.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 12894,
+          "title": "41. Metteyyavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 12895,
+          "title": "1. Tissametteyyattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 12962,
+          "title": "23.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 12963,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-12962/read#12963",
+      "highlight": "‘‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 143,
+      "paragraph": 13711,
+      "rank": 1010,
+      "paliTitle": "269.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 12894,
+          "title": "41. Metteyyavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 13572,
+          "title": "8. Todeyyattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 13710,
+          "title": "269.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 13711,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-13710/read#13711",
+      "highlight": "‘‘‘Ajjhāyako <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    },
+    {
+      "book": 144,
+      "paragraph": 1870,
+      "rank": 1010,
+      "paliTitle": "9.",
+      "path": [
+        {
+          "book": 162,
+          "paragraph": 162,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 1839,
+          "title": "49. Paṃsukūlavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 1868,
+          "title": "2. Buddhasaññakattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 1869,
+          "title": "9.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 56,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1870,
+          "title": "apa.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-1869/read#1870",
+      "highlight": "‘‘Ajjhāyako  <mark>mantadharo</mark>, tiṇṇaṃ vedāna pāragū;"
+    }
+  ]
+}

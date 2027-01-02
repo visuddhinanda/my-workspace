@@ -1,0 +1,21 @@
+I wrote two entries for dukkha. `check_marks.py` prints OK on both, and a script confirmed every Pali quote appears exactly in the text fetched with `wikipali get`.
+
+**Sense decision:** dukkha has two term senses and also an ordinary use. That makes it category 4, as the table already says.
+- **苦 (main sense, no tag):** most of the hits. It is the suffering of the first noble truth (苦谛) and the 苦 among the three characteristics. Key passages: 74-697, 97-324 (the du/kha etymology), 169-118, 65-1657, and the three kinds of dukkhatā at 95-1369 and 153-210.
+- **受 (苦受):** painful feeling, one of the three feelings. In the suttas it covers both body and mind (164-1603). The Abhidhamma limits it to the body (73-1112, 74-703, 74-618), and mental pain is called 忧 (domanassa) instead (153-210).
+- **Ordinary use exists:** fingers that will hurt (139-622), Sudinna who "knows no hardship" (213-39, 209-302), and the adverb in "sleeps badly" (206-1658).
+
+With only two term senses there is no disambiguation page, so the entries have no hatnote. The snapshot had only 18 hits out of about 13,532 occurrences, so I looked up 9 more passages myself. Each entry's closing line says so.
+
+I also marked three terms that term_lookup didn't print for these passages, because they do have master-table rows: [[anatta]], [[dukkhasamudaya]] and [[anupādisesanibbānadhātu]]. `check_marks.py` accepts them.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It rewrites the 简要解释 of the 受 row: the current "身苦" is too narrow, because the suttas include mental pain as well.
+
+**Missing terms:** 4. They are 苦苦 (dukkhadukkhatā), 行苦 (saṅkhāradukkhatā), 坏苦 (vipariṇāmadukkhatā) and 苦相 (dukkhalakkhaṇa). The entries write them as plain Chinese for now.
+
+Files are in `/mnt/visuddhinanda/workspace/my-workspace/workspace/glossary/`:
+- encyclopedia/dukkha.md
+- encyclopedia/dukkha@受.md
+- tools/enc4/prop/dukkha.tsv
+- tools/enc4/newterms/dukkha.tsv
+- tools/enc4/work/dukkha/ (intermediate files)

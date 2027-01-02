@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 9,
+      "paragraph": 2177,
+      "rank": 1010,
+      "paliTitle": "783.",
+      "path": [
+        {
+          "book": 12,
+          "paragraph": 12,
+          "title": "abhidhānappadīpikāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 9,
+          "paragraph": 2,
+          "title": "Abhidhānappadīpikāṭīkā",
+          "level": 1
+        },
+        {
+          "book": 9,
+          "paragraph": 1869,
+          "title": "3. Sāmaññakaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 9,
+          "paragraph": 2085,
+          "title": "3. Anekatthavaggavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 9,
+          "paragraph": 2096,
+          "title": "783.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2177,
+          "title": "abhidhāna.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/9-2096/read#2177",
+      "highlight": "838. <b>Cittakammaṃ</b> cittakārānaṃ kammaṃ. <b>Vicitte</b> nānāvidhe. <b>Paññattiyaṃ</b> citto dhanudharoyeva. <b>Cittamāso</b> puṇṇenduyuttena cittena nakkhattena lakkhito māso. <b>Tārantare</b> <mark>cittanakkhatte</mark>. <b>Thiyaṃ</b> nāriyaṃ."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 148,
+      "paragraph": 772,
+      "rank": 2009,
+      "paliTitle": "138.",
+      "path": [
+        {
+          "book": 167,
+          "paragraph": 167,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 148,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 148,
+          "paragraph": 5,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 148,
+          "paragraph": 734,
+          "title": "14. Asampadānavaggo",
+          "level": 3
+        },
+        {
+          "book": 148,
+          "paragraph": 770,
+          "title": "138. Godhajātakaṃ",
+          "level": 4
+        },
+        {
+          "book": 148,
+          "paragraph": 771,
+          "title": "138.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 772,
+          "title": "jā.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/148-771/read#772",
+      "highlight": "Kiṃ te <mark>jaṭāhi</mark> dummedha, kiṃ te ajinasāṭiyā;"
+    },
+    {
+      "book": 148,
+      "paragraph": 2684,
+      "rank": 2009,
+      "paliTitle": "98.",
+      "path": [
+        {
+          "book": 167,
+          "paragraph": 167,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 148,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 148,
+          "paragraph": 2326,
+          "title": "4. Catukkanipāto",
+          "level": 2
+        },
+        {
+          "book": 148,
+          "paragraph": 2622,
+          "title": "3. Kuṭidūsakavaggo",
+          "level": 3
+        },
+        {
+          "book": 148,
+          "paragraph": 2679,
+          "title": "325. Godharājajātakaṃ (4-3-5)",
+          "level": 4
+        },
+        {
+          "book": 148,
+          "paragraph": 2683,
+          "title": "98.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 106,
+          "title": "jātaka 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2684,
+          "title": "jā.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/148-2683/read#2684",
+      "highlight": "Kiṃ  te <mark>jaṭāhi</mark> dummedha, kiṃ te ajinasāṭiyā;"
+    },
+    {
+      "book": 156,
+      "paragraph": 1271,
+      "rank": 2009,
+      "paliTitle": "393.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 1238,
+          "title": "26. Brāhmaṇavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 1270,
+          "title": "393.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1271,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-1270/read#1271",
+      "highlight": "Na <mark>jaṭāhi</mark> na gottena, na jaccā hoti brāhmaṇo;"
+    },
+    {
+      "book": 156,
+      "paragraph": 1274,
+      "rank": 2009,
+      "paliTitle": "394.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 1238,
+          "title": "26. Brāhmaṇavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 1273,
+          "title": "394.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 70,
+          "title": "dhammapada"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1274,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-1273/read#1274",
+      "highlight": "Kiṃ  te <mark>jaṭāhi</mark> dummedha, kiṃ te ajinasāṭiyā;"
+    }
+  ]
+}

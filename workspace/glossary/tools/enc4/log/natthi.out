@@ -1,0 +1,18 @@
+**Files written**
+- `workspace/glossary/encyclopedia/natthi.md` (`check_marks.py` prints OK; a program confirmed all 22 Pali quotes are exact substrings of the `wikipali get` text)
+- `workspace/glossary/tools/enc4/prop/natthi.tsv`
+- `workspace/glossary/tools/enc4/newterms/natthi.tsv`
+- Working files in `tools/enc4/work/natthi/`
+
+**Sense decision:** one term sense, so a single entry (类 3 confirmed).
+- **Term sense:** in the 《发趣论》 counting sentences, `natthiyā` is the condition name and is short for natthipaccaya. Evidence: 69-115 "atthiyā sattatiṃsa, natthiyā ekavīsa, vigate ekavīsa"; 69-316; 44-275. 《声论》 discusses this feminine form and whether such condition names count as the Buddha's words (15-2834, 15-2841, 15-2842). There are 358 hits for `natthiyā`, almost all in 《发趣论》.
+- **Non-term sense:** this is the overwhelming majority of about 12,000 hits, meaning "没有、不存在". Evidence: 165-744 (中部, 小善生优陀夷经), 152-270 (弥兰陀问经, 时问), and 96-2329 (the wrong-view formula "natthi dinnaṃ"). None of the 18 snapshot hits, spread across sutta, vinaya and abhidhamma, uses the term sense.
+- The entry is based on the first 58 of 12,505 hits.
+
+**Proposals:** 3 lines, 2 AUTO and 1 REVIEW.
+- **AUTO:** new 简要解释 text for the main row and for the 非术语 row.
+- **REVIEW:** redirect the main row to natthipaccaya, because the term sense is only its abbreviation.
+
+**Missing terms:** 2
+- avigata (不离去, short for the 不离去缘 condition)
+- nipāta (不变词, the grammatical term for an indeclinable word)

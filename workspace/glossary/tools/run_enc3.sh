@@ -15,3 +15,4 @@ dur=$(( $(date +%s) - start ))
 chk=$(python3 $T/check_marks.py $OUT/$w*.md 2>&1 | tail -1)
 echo "$w	rc=$rc	${dur}s	$(ls $OUT/$w*.md 2>/dev/null | wc -l) files	marks:$chk	$(date '+%F %T')" >> $W/status.tsv
 python3 $T/hatnote.py >/dev/null 2>&1
+python3 $T/set_other_meaning.py >/dev/null 2>&1

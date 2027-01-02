@@ -1,0 +1,51 @@
+{
+  "id": "cff49149-3a64-4f8a-844e-1d6ae93735df",
+  "word": "rūpa",
+  "tag": "消歧义",
+  "meaning": "色（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "rūpa 在语料中有 3 个术语义项：色（色法、色蕴）、颜色（色所缘）、色界（色界禅那、色有）。",
+  "note": "{{ai}}\n**rūpa** 通常指 [[rūpa]]：四大种及四大种所造色，五蕴中的色法。rūpa 也可以指：\n\n## 术语\n* [[rūpa@所缘]]：颜色，眼所见的色所缘，即色处\n* rūpa@色界：色界，色界禅那及色界之有，如“超越诸色”\n\n## 普通词义\n* 作普通词时义为容貌、外形、形状、图像、物品特征，或 piyarūpa 等中的“性质”（非术语）\n\n## 参见\n* [[rūpakkhandha]]\n* [[rūpāyatana]]\n* [[rūpabhava]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T075632Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=0817f972f4fa5385667df76cc16d07a757c4cb491a04070e46aed46f03a459cc"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798876586000\"",
+  "created_at": "2027-01-02T07:56:26Z",
+  "updated_at": "2027-01-02T07:56:26Z",
+  "deleted_at": null
+}

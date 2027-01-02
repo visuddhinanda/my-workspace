@@ -1,0 +1,926 @@
+[
+  {
+    "id": "b8a43e16-4262-46d3-b972-3baae58365da",
+    "content": "<span><strong>Jāti</strong> nāma dve jātiyo – hīnā ca jāti ukkaṭṭhā ca jāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Jāti</strong> nāma dve jātiyo – hīnā ca jāti ukkaṭṭhā ca jāti .</span></span></span>\n",
+    "book": 214,
+    "paragraph": 45,
+    "word_start": 2,
+    "word_end": 13,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:45:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "0e21cd0d-c3f3-4f15-b98f-4b5384603750",
+    "content": "<span><strong>Hīnā</strong> nāma jāti – caṇḍālajāti , venajāti , nesādajāti , rathakārajāti , pukkusajāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Hīnā</strong> nāma jāti – caṇḍālajāti , venajāti , nesādajāti , rathakārajāti , pukkusajāti .</span></span></span>\n",
+    "book": 214,
+    "paragraph": 45,
+    "word_start": 14,
+    "word_end": 27,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:45:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "517f4b38-2658-44ab-b47d-5382a918f355",
+    "content": "<span>Esā hīnā nāma jāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Esā hīnā nāma jāti .</span></span></span>\n",
+    "book": 214,
+    "paragraph": 45,
+    "word_start": 28,
+    "word_end": 32,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:45:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "457624ce-2baa-4069-83e8-f9891d43eb16",
+    "content": "<span><strong>Ukkaṭṭhā</strong> nāma jāti – khattiyajāti , brāhmaṇajāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Ukkaṭṭhā</strong> nāma jāti – khattiyajāti , brāhmaṇajāti .</span></span></span>\n",
+    "book": 214,
+    "paragraph": 45,
+    "word_start": 33,
+    "word_end": 40,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:45:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "a325db96-018e-4fd5-8801-3da016303bdd",
+    "content": "<span>Esā ukkaṭṭhā nāma jāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Esā ukkaṭṭhā nāma jāti .</span></span></span>\n",
+    "book": 214,
+    "paragraph": 45,
+    "word_start": 41,
+    "word_end": 45,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:45:02.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "4ce04812-df93-457d-b150-0060ebbb73df",
+    "content": "<span> 12.‘‘ So evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivāsānussatiñāṇāya cittaṃ abhininnāmesiṃ .</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 12.‘‘ So evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivāsānussatiñāṇāya cittaṃ abhininnāmesiṃ .</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 2,
+    "word_end": 23,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "132908ba-b33d-4c17-a861-a75fa2818788",
+    "content": "<span>So anekavihitaṃ pubbenivāsaṃ anussarāmi<code>T1.7</code> , seyyathidaṃ – ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattālīsampi jātiyo paññāsampi jātiyo jātisatampi , jātisahassampi jātisatasahassampi , anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe –</span>",
+    "content_type": "html",
+    "html": "<span><span><span>So anekavihitaṃ pubbenivāsaṃ anussarāmi<code>T1.7</code> , seyyathidaṃ – ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattālīsampi jātiyo paññāsampi jātiyo jātisatampi , jātisahassampi jātisatasahassampi , anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe –</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 24,
+    "word_end": 63,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "53fbb95e-3fe3-46d5-9c09-661231626d1c",
+    "content": "<span>‘ amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘ amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto ;</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 64,
+    "word_end": 72,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "35b93a75-80f9-44fa-99e5-2f36bb13e932",
+    "content": "<span>so tato cuto amutra udapādiṃ ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>so tato cuto amutra udapādiṃ ;</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 73,
+    "word_end": 78,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "98413ebb-f8c5-4b44-81f0-c09a1d9330a8",
+    "content": "<span>tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto ;</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 79,
+    "word_end": 86,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "44e7abce-0caa-4cee-a46a-6b3cd82764f4",
+    "content": "<span>so tato cuto idhūpapannoti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>so tato cuto idhūpapannoti .</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 87,
+    "word_end": 91,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "283b1de4-103d-4133-8532-36774f40083a",
+    "content": "<span>Iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmi .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmi .</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 92,
+    "word_end": 98,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "9c21d04a-de0d-444a-af9c-c7c9375a1ef0",
+    "content": "<span>Ayaṃ kho me , brāhmaṇa , rattiyā paṭhame yāme paṭhamā vijjā adhigatā , avijjā vihatā , vijjā uppannā , tamo vihato , āloko uppanno – yathā taṃ appamattassa ātāpino pahitattassa viharato .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Ayaṃ kho me , brāhmaṇa , rattiyā paṭhame yāme paṭhamā vijjā adhigatā , avijjā vihatā , vijjā uppannā , tamo vihato , āloko uppanno – yathā taṃ appamattassa ātāpino pahitattassa viharato .</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 99,
+    "word_end": 130,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "b602c9be-6962-4506-ba48-991f00b8993c",
+    "content": "<span>Ayaṃ kho me , brāhmaṇa , paṭhamābhinibbhidā ahosi kukkuṭacchāpakasseva aṇḍakosamhā .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Ayaṃ kho me , brāhmaṇa , paṭhamābhinibbhidā ahosi kukkuṭacchāpakasseva aṇḍakosamhā .</span></span></span>\n",
+    "book": 213,
+    "paragraph": 18,
+    "word_start": 131,
+    "word_end": 141,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:43:25.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "74dd9a7b-4459-4292-9689-b7140bf4925b",
+    "content": "<span> 23.‘‘ Evaṃ<code>V0.19</code> passaṃ , bhikkhave , sutavā ariyasāvako rūpasmimpi nibbindati , vedanāyapi nibbindati , saññāyapi nibbindati , saṅkhāresupi nibbindati , viññāṇasmimpi nibbindati ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 23.‘‘ Evaṃ<code>V0.19</code> passaṃ , bhikkhave , sutavā ariyasāvako rūpasmimpi nibbindati , vedanāyapi nibbindati , saññāyapi nibbindati , saṅkhāresupi nibbindati , viññāṇasmimpi nibbindati ;</span></span></span>\n",
+    "book": 215,
+    "paragraph": 152,
+    "word_start": 2,
+    "word_end": 30,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "48bd8522-d146-4766-8f4a-3c556d9e9f3e",
+    "content": "<span>nibbindaṃ virajjati ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>nibbindaṃ virajjati ;</span></span></span>\n",
+    "book": 215,
+    "paragraph": 152,
+    "word_start": 31,
+    "word_end": 33,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "d8491874-3d99-4660-a98e-59a211e36a8c",
+    "content": "<span>virāgā vimuccati ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>virāgā vimuccati ;</span></span></span>\n",
+    "book": 215,
+    "paragraph": 152,
+    "word_start": 34,
+    "word_end": 36,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "5e89178b-4cf7-4fe3-b76a-1e12f16c089e",
+    "content": "<span>vimuttasmiṃ vimuttamiti ñāṇaṃ hoti ,‘ khīṇā jāti , vusitaṃ brahmacariyaṃ , kataṃ karaṇīyaṃ , nāparaṃ itthattāyā ’ ti pajānātī ’’ ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>vimuttasmiṃ vimuttamiti ñāṇaṃ hoti ,‘ khīṇā jāti , vusitaṃ brahmacariyaṃ , kataṃ karaṇīyaṃ , nāparaṃ itthattāyā ’ ti pajānātī ’’ ti .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 152,
+    "word_start": 37,
+    "word_end": 60,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "d8d49d07-8685-44e2-ab46-c72e36f39e30",
+    "content": "<span> 124. Tena kho pana samayena āyasmā kumārakassapo gabbhavīso upasampanno ahosi .</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 124. Tena kho pana samayena āyasmā kumārakassapo gabbhavīso upasampanno ahosi .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 2,
+    "word_end": 15,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "da3ed513-f23f-4f82-af41-bb56641dc776",
+    "content": "<span>Atha kho āyasmato kumārakassapassa etadahosi –</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Atha kho āyasmato kumārakassapassa etadahosi –</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 16,
+    "word_end": 21,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "e39332bb-b532-4498-9423-fbf9f8089ac7",
+    "content": "<span>‘‘ bhagavatā paññattaṃ ‘ na ūnavīsativasso puggalo upasampādetabbo ’ ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ bhagavatā paññattaṃ ‘ na ūnavīsativasso puggalo upasampādetabbo ’ ti .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 22,
+    "word_end": 33,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "c42e3896-ce3d-4e53-b90c-5567e884b046",
+    "content": "<span>Ahañcamhi gabbhavīso upasampanno .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Ahañcamhi gabbhavīso upasampanno .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 34,
+    "word_end": 37,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "ffb6a1ef-3feb-44af-909e-e0310bf1a93b",
+    "content": "<span>Upasampanno nu khomhi , nanu kho upasampanno ’’ ti ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Upasampanno nu khomhi , nanu kho upasampanno ’’ ti ?</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 38,
+    "word_end": 48,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "833217b0-c54d-4822-8e8c-d4f51a93d728",
+    "content": "<span>Bhagavato etamatthaṃ ārocesuṃ .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Bhagavato etamatthaṃ ārocesuṃ .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 49,
+    "word_end": 52,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "4be61673-c188-483a-9ff3-17056a2bf6ce",
+    "content": "<span>Yaṃ , bhikkhave , mātukucchismiṃ paṭhamaṃ cittaṃ uppannaṃ , paṭhamaṃ viññāṇaṃ pātubhūtaṃ<code>T1.188</code> , tadupādāya sāvassa jāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Yaṃ , bhikkhave , mātukucchismiṃ paṭhamaṃ cittaṃ uppannaṃ , paṭhamaṃ viññāṇaṃ pātubhūtaṃ<code>T1.188</code> , tadupādāya sāvassa jāti .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 53,
+    "word_end": 70,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "ac36559c-ce0f-413e-9d43-ebba3b3259a5",
+    "content": "<span>Anujānāmi , bhikkhave , gabbhavīsaṃ upasampādetunti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Anujānāmi , bhikkhave , gabbhavīsaṃ upasampādetunti .</span></span></span>\n",
+    "book": 215,
+    "paragraph": 667,
+    "word_start": 71,
+    "word_end": 77,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:26.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "738d120f-75e7-4d7e-84f8-fb34beef0d00",
+    "content": "<span> 121.‘‘ Katamā ca , bhikkhave , jāti ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 121.‘‘ Katamā ca , bhikkhave , jāti ?</span></span></span>\n",
+    "book": 164,
+    "paragraph": 355,
+    "word_start": 2,
+    "word_end": 14,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:51.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "0768dc89-69c3-42e3-95d2-fa32627c46b2",
+    "content": "<span>Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti sañjāti okkanti abhinibbatti khandhānaṃ pātubhāvo āyatanānaṃ paṭilābho , ayaṃ vuccati , bhikkhave , jāti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti sañjāti okkanti abhinibbatti khandhānaṃ pātubhāvo āyatanānaṃ paṭilābho , ayaṃ vuccati , bhikkhave , jāti .</span></span></span>\n",
+    "book": 164,
+    "paragraph": 355,
+    "word_start": 15,
+    "word_end": 37,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:51.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

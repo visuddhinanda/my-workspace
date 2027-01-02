@@ -1,0 +1,20 @@
+`anta` has only one term sense, so I wrote a single entry. Every quote was checked by a program as an exact match of the `wikipali get` text, and `check_marks.py` prints OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/anta.md`
+- `workspace/glossary/tools/enc4/prop/anta.tsv`
+- `workspace/glossary/tools/enc4/newterms/anta.tsv`
+- Intermediate files are in `tools/enc4/work/anta/`.
+
+**Sense decision:** one term sense, 边 (extreme, "one of two sides"). There is no disambiguation page.
+- **The term sense:** the corpus uses it for pairs of extremes to avoid:
+  - 欲乐耽着 and 自苦耽着 (215-134, 171-2475)
+  - "一切有 / 一切无", which the commentary reads as 常 and 断 (168-105, 134-126)
+  - pairs such as 触 / 触集, 过去 / 未来 and 乐受 / 苦受 in the 中间经 (89-589 to 591)
+
+  The 有身四边 passage (169-717), where the commentary reads anta as "部分", is covered in its own section of the same entry.
+- **The non-term use exists and covers most hits:** anta as 肠 (97-1191), as 尽头 (107-1700), and `anto` as "在……之内" (202-1356, 210-2103). The entry is based on 16 of 2125 hits.
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the 简要解释 of the main row. Category 3 and both rows' Chinese stay as they are.
+
+**Missing terms:** 1. `attakilamathānuyoga` (自苦耽着) is not in the master table, so the entry writes it in plain Chinese.

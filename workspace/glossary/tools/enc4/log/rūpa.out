@@ -1,0 +1,24 @@
+**Files written**
+- `encyclopedia/rūpa.md`: the main sense, 色 (matter, the form aggregate)
+- `encyclopedia/rūpa@所缘.md`: 颜色 (visible form, the visible-form base)
+- `encyclopedia/rūpa@色界.md`: 色界 (fine-material jhāna or existence). This is a new sense and still needs your approval.
+- `encyclopedia/rūpa@消歧义.md`: the disambiguation page
+- `tools/enc4/prop/rūpa.tsv`
+- `tools/enc4/newterms/rūpa.tsv`
+- Working files in `tools/enc4/work/rūpa/`
+
+All Pali quotes were checked by a script as exact matches against the `wikipali get` text. `check_marks.py` prints OK for all four files.
+
+**Sense decision: three term senses plus an ordinary use**
+- **色 (untagged main sense):** matter, i.e. the four great elements and the form derived from them; the form aggregate. This is the dominant sense (169-453, 215-149, 96-1972, 179-1566).
+- **所缘:** visible form, the object of eye-consciousness. It is common in the five-cords-of-sensual-pleasure and sense-restraint formulas and in the Vinaya (73-1346, 92-310, 66-112, 213-429).
+- **色界 (new):** fine-material jhāna or existence, as in "atikkamma rūpe āruppā" and "rūpī rūpāni passati". The Visuddhimagga and Saddanīti state this sense directly (64-1989, 130-823, 16-2065).
+- **Ordinary use exists:** appearance, shape, body, images on objects, the look of goods, and "nature" in piyarūpa. The Yamaka commentary says this rūpa is not the form aggregate (163-315, 100-1296, 214-1530, 203-1950, 98-1662).
+
+**Links to the new sense:** `check_marks.py` has to print OK, and the 色界 tag isn't in the table yet. So no page links to `[[rūpa@色界]]` for now: the other entries and the disambiguation page name it as plain text. Once you approve the new row, those should become links.
+
+**Proposals: 6 lines (5 AUTO, 1 REVIEW)**
+- REVIEW: add the new row `rūpa@色界`.
+- AUTO: new 简要解释 for all three existing rows, the ordinary-use row's Chinese changed to 容貌/外形, and 其他释义 for that row.
+
+**Missing terms: 1.** rūpāvacarajjhāna (色界禅那).

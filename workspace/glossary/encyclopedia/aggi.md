@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ### 应断的三火
 
-《第二火经》中，佛陀对一位准备大祭祀的[[brāhmaṇa]]说：“*Tayome, brāhmaṇa, aggī pahātabbā parivajjetabbā, na sevitabbā. Katame tayo? Rāgaggi, dosaggi, mohaggi*”（[[brāhmaṇa]]，这三火是[[pahātabba]]、应当避开、不应亲近。哪三种？[[rāgaggi]]、[[dosaggi]]、[[mohaggi]]）。({{para|id=90-296|style=reference}})理由是：“*Ratto kho, brāhmaṇa, rāgena abhibhūto pariyādinnacitto kāyena duccaritaṃ carati, vācāya duccaritaṃ carati, manasā duccaritaṃ carati*”（[[brāhmaṇa]]，染着的人被[[rāga]]征服、[[citta]]被占据，以身行[[duccarita]]，以语行[[duccarita]]，以意行[[duccarita]]），因此“*kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati*”（身坏命终后，生于[[apāya]]、[[duggati@经论]]、[[vinipāta]]、[[niraya]]）。({{para|id=90-297|style=reference}})
+《第二火经》中，佛陀对一位准备大祭祀的[[brāhmaṇa]]说：“*Tayome, brāhmaṇa, aggī pahātabbā parivajjetabbā, na sevitabbā. Katame tayo? Rāgaggi, dosaggi, mohaggi*”（[[brāhmaṇa]]，这三火是[[pahātabba]]、应当避开、不应亲近。哪三种？[[rāgaggi]]、[[dosaggi]]、[[mohaggi]]）。({{para|id=90-296|style=reference}})理由是：“*Ratto kho, brāhmaṇa, rāgena abhibhūto pariyādinnacitto kāyena duccaritaṃ carati, vācāya duccaritaṃ carati, manasā duccaritaṃ carati*”（[[brāhmaṇa]]，染着的人被[[rāga]]征服、[[citta]]被占据，以身行[[duccarita]]，以语行[[duccarita]]，以意行[[duccarita]]），因此“*kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati*”（身坏命终后，生于[[apāya]]、[[duggati]]、[[vinipāta]]、[[niraya]]）。({{para|id=90-297|style=reference}})
 
 ### 应奉事的三火
 

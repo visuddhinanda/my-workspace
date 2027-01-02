@@ -4,6 +4,8 @@ meaning: 语
 summary: 语（vācā）在经论中指作为[[kamma]]之门、业道与道支来分析的言语。[[dhammasaṅgaṇīpāḷi]]以 vācā、girā、byappatho 等同义词界定语，并说由这语而有的表示就是[[vacīviññatti]]({{para|id=73-1366|style=reference}})；义注与复注把[[musāvāda]]定义中的“语”解为发起言语的[[cetanā]]({{para|id=139-11|style=reference}}{{para|id=206-10|style=reference}})，复注并列举声、[[viññatti@身语表]]、[[virati]]、[[cetanā]]都可称为语({{para|id=195-1369|style=reference}})。经中把[[musāvāda]]、[[pisuṇavācā]]、[[pharusavācā]]、[[samphappalāpa]]列为四种[[vacīduccarita]]({{para|id=87-1729|style=reference}})，也列入十[[akusala]][[kammapatha]]({{para|id=74-3048|style=reference}})；离此四者就是[[sammāvācā]]({{para|id=94-1462|style=reference}}{{para|id=74-760|style=reference}})。“以语”又与身、意并列，指造业之门({{para|id=165-316|style=reference}}{{para|id=164-1475|style=reference}})。[[kathāvatthupāḷi]]讨论语由[[citta]]等起({{para|id=77-2264|style=reference}})、入初[[jhāna]]者语已灭({{para|id=77-1105|style=reference}})。此词也常作普通的“话、言词”，如词典释为“言说”({{para|id=9-2226|style=reference}})、律中“我们会给、会做”这句话({{para|id=213-2465|style=reference}})，这些用法不是术语。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 语（vācā）在三藏及注释中有两类用法：一是作为法义分析对象的“语”，即[[kamma]]之门、恶行与善行、业道与道支中的语；二是日常所说的“话、言词”。本词条以前者为主，末节说明普通用法。

@@ -12,13 +12,13 @@ content_type: markdown-e2
 
 ## 词源与定义
 
-### 《大义释》的十义
+### [[mahāniddesapāḷi]]的十义
 
 [[mahāniddesapāḷi]]在解释“*Hīnamāhu puthujjanan*”（说凡夫是低劣的）一句时问道：“*Puthujjanāti kenaṭṭhena puthujjanā? Puthu kilese janentīti puthujjanā, puthu avihatasakkāyadiṭṭhikāti puthujjanā, puthu satthārānaṃ mukhullokikāti puthujjanā, puthu sabbagatīhi avuṭṭhitāti puthujjanā*”（“凡夫”：以什么意义为凡夫？生起种种[[kilesa]]，故为凡夫；种种[[sakkāyadiṭṭhi]]未破除，故为凡夫；仰望种种老师的面孔，故为凡夫；未从一切[[gati]]出离，故为凡夫），其后又说造作种种[[abhisaṅkhāra]]、被种种[[ogha]]所漂、被种种热恼所烧、贪着五[[kāmaguṇa]]，最后是：“*puthu pañcahi nīvaraṇehi āvutā nivutā ovutā pihitā paṭicchannā paṭikujjitāti puthujjanā*”（被五[[nīvaraṇa]]所缠、所覆、所盖、所闭、所遮、所蔽，故为凡夫）。同段把“低劣”解释为：“*Puthujjanaṃ hīnaṃ nihīnaṃ omakaṃ lāmakaṃ chatukkaṃ parittan ti evamāhaṃsu*”（他们这样说凡夫是低劣、卑下、次等、鄙劣、低贱、微小的）。({{para|id=149-773|style=reference}})
 
 ### 义注的补充
 
-[[papañcasūdanī]]先说“*So hi puthūnaṃ nānappakārānaṃ kilesādīnaṃ jananādīhi kāraṇehi puthujjano*”（因为生起种种各类[[kilesa]]等缘故，他是凡夫），引上述《大义释》之文，再补两义：“*Puthūnaṃ vā gaṇanapathamatītānaṃ ariyadhammaparammukhānaṃ nīcadhammasamācārānaṃ janānaṃ antogadhattāpi puthujjanā*”（或者，因为包含在超出计数、背离[[ariyadhamma]]、行卑劣之法的众多人之中，也是凡夫）；“*Puthu vā ayaṃ, visuṃyeva saṅkhaṃ gato, visaṃsaṭṭho sīlasutādiguṇayuttehi ariyehi janotipi puthujjano*”（或者，这人是各别的，另算一类，与具足[[sīla]]、[[suta]]等德的诸[[ariya]]不相混，所以也是凡夫）。({{para|id=130-139|style=reference}})[[dhammasaṅgaṇī-aṭṭhakathā]]有相同的解释。({{para|id=96-2212|style=reference}})
+[[papañcasūdanī]]先说“*So hi puthūnaṃ nānappakārānaṃ kilesādīnaṃ jananādīhi kāraṇehi puthujjano*”（因为生起种种各类[[kilesa]]等缘故，他是凡夫），引上述[[mahāniddesapāḷi]]之文，再补两义：“*Puthūnaṃ vā gaṇanapathamatītānaṃ ariyadhammaparammukhānaṃ nīcadhammasamācārānaṃ janānaṃ antogadhattāpi puthujjanā*”（或者，因为包含在超出计数、背离[[ariyadhamma]]、行卑劣之法的众多人之中，也是凡夫）；“*Puthu vā ayaṃ, visuṃyeva saṅkhaṃ gato, visaṃsaṭṭho sīlasutādiguṇayuttehi ariyehi janotipi puthujjano*”（或者，这人是各别的，另算一类，与具足[[sīla]]、[[suta]]等德的诸[[ariya]]不相混，所以也是凡夫）。({{para|id=130-139|style=reference}})[[dhammasaṅgaṇī-aṭṭhakathā]]有相同的解释。({{para|id=96-2212|style=reference}})
 
 ## 两种凡夫
 
@@ -71,6 +71,6 @@ content_type: markdown-e2
 
 # 分类标签
 
-{{category|人}} {{category|阿毗达摩}}
+{{category|经藏教义}} {{category|涅槃与解脱}} {{category|凡夫}}
 
 本词条基于前 98 / 共 1354 条命中（另取黑体 40 / 110 条）撰写。

@@ -1,0 +1,101 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 216,
+      "paragraph": 1669,
+      "rank": 1010,
+      "paliTitle": "Avissajjiyavatthu",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 1505,
+          "title": "6. Senāsanakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 1667,
+          "title": "Avissajjiyavatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1669,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-1667/read#1669",
+      "highlight": "‘‘Pañcimāni, bhikkhave, <mark>avissajjiyāni</mark>, na vissajjetabbāni [na vissajjitabbāni (ka.)], saṅghena vā gaṇena vā puggalena vā. Vissajjitānipi avissajjitāni honti. Yo vissajjeyya, āpatti thullaccayassa. Katamāni pañca? Ārāmo, ārāmavatthu – idaṃ paṭhamaṃ avissajjiyaṃ, na vissajjetabbaṃ, saṅghena vā gaṇena vā puggalena vā. Vissajjitampi avissajjitaṃ hoti. Yo vissajjeyya, āpatti thullaccayassa."
+    },
+    {
+      "book": 216,
+      "paragraph": 1673,
+      "rank": 1010,
+      "paliTitle": "Avissajjiyavatthu",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 1505,
+          "title": "6. Senāsanakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 1667,
+          "title": "Avissajjiyavatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 134,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 301,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1673,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-1667/read#1673",
+      "highlight": "‘‘Valli, veḷu, muñjaṃ, pabbajaṃ  [babbajaṃ (sī.)], tiṇaṃ, mattikā, dārubhaṇḍaṃ, mattikābhaṇḍaṃ – idaṃ pañcamaṃ  avissajjiyaṃ, na vissajjetabbaṃ, saṅghena vā gaṇena vā puggalena vā. Vissajjitampi avissajjitaṃ hoti. Yo vissajjeyya, āpatti thullaccayassa. Imāni kho, bhikkhave, pañca <mark>avissajjiyāni</mark>, na vissajjetabbāni, saṅghena vā gaṇena vā puggalena vā. Vissajjitānipi avissajjitāni honti. Yo vissajjeyya, āpatti thullaccayassā’’ti."
+    }
+  ]
+}

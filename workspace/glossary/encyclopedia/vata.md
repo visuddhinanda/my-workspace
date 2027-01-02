@@ -4,6 +4,8 @@ meaning: 禁戒
 summary: vata（禁戒）是以“受持”为义的修行规约。[[mahāniddesapāḷi]]说：“受持就是禁戒”，以防护之义为[[sīla]]、以受持之义为禁戒，并把八[[dhutaṅga]]和[[vīriya]]的受持称为“是禁戒、不是[[sīla]]”({{para|id=149-324|style=reference}})。经中所说的禁戒多指[[samaṇabrāhmaṇā]]的象禁、马禁、牛禁、狗禁等，他们以禁戒求清净、求[[vimutti]]({{para|id=149-1737|style=reference}}{{para|id=149-428|style=reference}})；义注把这类禁戒解为牛禁、羊禁等({{para|id=96-2242|style=reference}}{{para|id=97-2163|style=reference}})。《心荒芜经》中以“我以此[[sīla]]、禁戒、[[tapa]]或[[brahmacariya]]将成为[[deva]]”为心缚之一，义注解为禁戒的受持或[[dhutaṅga]]({{para|id=164-643|style=reference}}{{para|id=130-1746|style=reference}}{{para|id=173-1081|style=reference}})。本生等处也把布施、国王的行持、奉养父母等受持的善行称为禁戒({{para|id=189-211|style=reference}}{{para|id=114-58|style=reference}}{{para|id=195-642|style=reference}})。同形的 vata 更常作语气词，义注解为“确定”“思量”或仅是虚词，那时不是术语({{para|id=98-561|style=reference}}{{para|id=138-2670|style=reference}}{{para|id=117-4115|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 vata（禁戒）指受持而行的修行规约。经中多用于[[samaṇabrāhmaṇā]]的种种禁戒，注释也用它称[[dhutaṅga]]、[[vīriya]]的受持，乃至布施等受持的善行。同一拼写更常见的是语气词 vata（确实、真是），那是普通用法，不是术语。

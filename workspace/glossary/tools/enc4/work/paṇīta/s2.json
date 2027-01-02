@@ -1,0 +1,1349 @@
+{
+  "count": 24,
+  "rows": [
+    {
+      "book": 73,
+      "paragraph": 1802,
+      "rank": 557620,
+      "paliTitle": "Tikanikkhepaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1751,
+          "title": "3. Nikkhepakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1752,
+          "title": "Tikanikkhepaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1802,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1752/read#1802",
+      "highlight": "1034. Katame dhammā <mark>paṇītā</mark>? Apariyāpannā maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu – ime dhammā <mark>paṇītā</mark>."
+    },
+    {
+      "book": 73,
+      "paragraph": 2225,
+      "rank": 557620,
+      "paliTitle": "Tikaatthuddhāro",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 2182,
+          "title": "4. Aṭṭhakathākaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 2183,
+          "title": "Tikaatthuddhāro",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2225,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-2183/read#2225",
+      "highlight": "1425. Katame dhammā <mark>paṇītā</mark>? Cattāro maggā apariyāpannā, cattāri ca sāmaññaphalāni, nibbānañca – ime dhammā <mark>paṇītā</mark>."
+    },
+    {
+      "book": 74,
+      "paragraph": 28,
+      "rank": 489600,
+      "paliTitle": "2. Vedanākkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 20,
+          "title": "2. Vedanākkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 5,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 5,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 28,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-20/read#28",
+      "highlight": "12. Tattha  katamā vedanā hīnā <mark>paṇītā</mark>? Akusalā vedanā hīnā, kusalābyākatā  vedanā <mark>paṇītā</mark>. Kusalākusalā vedanā hīnā, abyākatā vedanā <mark>paṇītā</mark>. Dukkhā vedanā hīnā, sukhā ca adukkhamasukhā ca vedanā <mark>paṇītā</mark>. Sukhadukkhā vedanā hīnā, adukkhamasukhā vedanā <mark>paṇītā</mark>. Asamāpannassa vedanā hīnā, samāpannassa vedanā <mark>paṇītā</mark>. Sāsavā vedanā hīnā, anāsavā vedanā <mark>paṇītā</mark>. Taṃ taṃ vā pana vedanaṃ upādāyupādāya vedanā hīnā <mark>paṇītā</mark> daṭṭhabbā."
+    },
+    {
+      "book": 74,
+      "paragraph": 39,
+      "rank": 489600,
+      "paliTitle": "3. Saññākkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 31,
+          "title": "3. Saññākkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 39,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-31/read#39",
+      "highlight": "18. Tattha katamā saññā hīnā <mark>paṇītā</mark>? Akusalā saññā hīnā, kusalābyākatā saññā <mark>paṇītā</mark>. Kusalākusalā saññā hīnā, abyākatā saññā <mark>paṇītā</mark>. Dukkhāya vedanāya sampayuttā saññā hīnā, sukhāya ca adukkhamasukhāya ca vedanāhi sampayuttā saññā <mark>paṇītā</mark>. Sukhadukkhāhi vedanāhi sampayuttā saññā hīnā, adukkhamasukhāya vedanāya sampayuttā saññā <mark>paṇītā</mark>. Asamāpannassa saññā hīnā, samāpannassa saññā <mark>paṇītā</mark>. Sāsavā saññā hīnā, anāsavā saññā <mark>paṇītā</mark>. Taṃ taṃ vā pana saññaṃ upādāyupādāya saññā hīnā <mark>paṇītā</mark> daṭṭhabbā."
+    },
+    {
+      "book": 74,
+      "paragraph": 50,
+      "rank": 489600,
+      "paliTitle": "4. Saṅkhārakkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 42,
+          "title": "4. Saṅkhārakkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 12,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 50,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-42/read#50",
+      "highlight": "24. Tattha katame saṅkhārā hīnā <mark>paṇītā</mark>? Akusalā saṅkhārā hīnā, kusalābyākatā saṅkhārā <mark>paṇītā</mark>. Kusalākusalā saṅkhārā hīnā, abyākatā saṅkhārā <mark>paṇītā</mark>. Dukkhāya vedanāya sampayuttā saṅkhārā hīnā, sukhāya ca adukkhamasukhāya ca vedanāhi sampayuttā saṅkhārā <mark>paṇītā</mark>. Sukhadukkhāhi vedanāhi sampayuttā saṅkhārā hīnā, adukkhamasukhāya vedanāya sampayuttā saṅkhārā <mark>paṇītā</mark>. Asamāpannassa saṅkhārā hīnā, samāpannassa saṅkhārā <mark>paṇītā</mark>. Sāsavā saṅkhārā hīnā, anāsavā saṅkhārā <mark>paṇītā</mark>. Te te vā pana saṅkhāre upādāyupādāya saṅkhārā hīnā <mark>paṇītā</mark> daṭṭhabbā."
+    },
+    {
+      "book": 74,
+      "paragraph": 870,
+      "rank": 3030,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 829,
+          "title": "5. Indriyavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 858,
+          "title": "2. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 861,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 127,
+          "title": "Vibh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 870,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-861/read#870",
+      "highlight": "Navindriyā majjhimā. Domanassindriyaṃ hīnaṃ. Tīṇindriyā <mark>paṇītā</mark>. Tīṇindriyā siyā majjhimā, siyā <mark>paṇītā</mark>. Cha indriyā siyā hīnā, siyā majjhimā, siyā <mark>paṇītā</mark>. Dasindriyā aniyatā. Anaññātaññassāmītindriyaṃ sammattaniyataṃ. Cattārindriyā siyā sammattaniyatā, siyā aniyatā. Domanassindriyaṃ siyā micchattaniyataṃ, siyā aniyataṃ. Cha indriyā siyā micchattaniyatā, siyā sammattaniyatā, siyā aniyatā. Sattindriyā anārammaṇā. Cattārindriyā na vattabbā – ‘‘maggārammaṇā’’tipi, ‘‘maggahetukā’’tipi, ‘‘maggādhipatino’’tipi. Anaññātaññassāmītindriyaṃ na maggārammaṇaṃ, siyā maggahetukaṃ, siyā maggādhipati, siyā na vattabbaṃ – ‘‘maggahetuka’’ntipi, ‘‘maggādhipatī’’tipi. Aññindriyaṃ na maggārammaṇaṃ, siyā maggahetukaṃ, siyā maggādhipati, siyā na vattabbaṃ – ‘‘maggahetuka’’ntipi, ‘‘maggādhipatī’’tipi. Navindriyā siyā maggārammaṇā, siyā maggahetukā, siyā maggādhipatino, siyā na vattabbā – ‘‘maggārammaṇā’’tipi, ‘‘maggahetukā’’tipi, ‘‘maggādhipatino’’tipi."
+    },
+    {
+      "book": 74,
+      "paragraph": 61,
+      "rank": 2020,
+      "paliTitle": "5. Viññāṇakkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 53,
+          "title": "5. Viññāṇakkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 11,
+          "title": "Vibh"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 12,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 61,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-53/read#61",
+      "highlight": "30. Tattha katamaṃ viññāṇaṃ hīnaṃ paṇītaṃ? Akusalaṃ viññāṇaṃ hīnaṃ, kusalābyākatā viññāṇā <mark>paṇītā</mark>. Kusalākusalā viññāṇā hīnā, abyākataṃ viññāṇaṃ paṇītaṃ. Dukkhāya vedanāya sampayuttaṃ viññāṇaṃ hīnaṃ, sukhāya ca adukkhamasukhāya ca vedanāhi sampayuttā viññāṇā <mark>paṇītā</mark>. Sukhadukkhāhi vedanāhi sampayuttā viññāṇā hīnā, adukkhamasukhāya vedanāya  sampayuttaṃ viññāṇaṃ paṇītaṃ. Asamāpannassa viññāṇaṃ hīnaṃ, samāpannassa viññāṇaṃ paṇītaṃ. Sāsavaṃ viññāṇaṃ hīnaṃ, anāsavaṃ viññāṇaṃ paṇītaṃ. Taṃ taṃ vā pana viññāṇaṃ upādāyupādāya viññāṇaṃ hīnaṃ paṇītaṃ daṭṭhabbaṃ."
+    },
+    {
+      "book": 73,
+      "paragraph": 47,
+      "rank": 1010,
+      "paliTitle": "1. Tikamātikā",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 4,
+          "title": "Mātikā",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 5,
+          "title": "1. Tikamātikā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 47,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-5/read#47",
+      "highlight": "(Ga) <mark>paṇītā</mark> dhammā."
+    },
+    {
+      "book": 74,
+      "paragraph": 21,
+      "rank": 1010,
+      "paliTitle": "2. Vedanākkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 20,
+          "title": "2. Vedanākkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 21,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-20/read#21",
+      "highlight": "8. Tattha katamo vedanākkhandho? Yā kāci vedanā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā <mark>paṇītā</mark> vā yā dūre santike vā, tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati vedanākkhandho."
+    },
+    {
+      "book": 74,
+      "paragraph": 32,
+      "rank": 1010,
+      "paliTitle": "3. Saññākkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 31,
+          "title": "3. Saññākkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 6,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 32,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-31/read#32",
+      "highlight": "14. Tattha  katamo saññākkhandho? Yā kāci saññā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā <mark>paṇītā</mark> vā yā dūre santike vā tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati saññākkhandho."
+    },
+    {
+      "book": 74,
+      "paragraph": 43,
+      "rank": 1010,
+      "paliTitle": "4. Saṅkhārakkhandho",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 5,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 42,
+          "title": "4. Saṅkhārakkhandho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 8,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 43,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-42/read#43",
+      "highlight": "20. Tattha katamo saṅkhārakkhandho? Ye keci saṅkhārā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā  vā <mark>paṇītā</mark> vā ye dūre santike vā, tadekajjhaṃ abhisaññūhitvā abhisaṅkhipitvā – ayaṃ vuccati saṅkhārakkhandho."
+    },
+    {
+      "book": 74,
+      "paragraph": 520,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 4,
+          "title": "1. Khandhavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 514,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 517,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 63,
+          "title": "Vibh"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 61,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 520,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-517/read#520",
+      "highlight": "Rūpakkhandho neva dassanena na bhāvanāya pahātabbo. Cattāro khandhā siyā dassanena pahātabbā, siyā bhāvanāya pahātabbā, siyā neva dassanena na bhāvanāya pahātabbā. Rūpakkhandho neva dassanena na bhāvanāya pahātabbahetuko. Cattāro khandhā siyā dassanena pahātabbahetukā, siyā bhāvanāya pahātabbahetukā, siyā neva dassanena na bhāvanāya pahātabbahetukā. Rūpakkhandho nevācayagāmināpacayagāmī. Cattāro khandhā siyā ācayagāmino, siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Rūpakkhandho nevasekkhanāsekkho. Cattāro khandhā siyā sekkhā, siyā asekkhā, siyā nevasekkhanāsekkhā. Rūpakkhandho paritto. Cattāro khandhā siyā parittā, siyā mahaggatā, siyā appamāṇā. Rūpakkhandho anārammaṇo. Cattāro khandhā siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā, siyā na vattabbā – ‘‘parittārammaṇā’’tipi, ‘‘mahaggatārammaṇā’’tipi, ‘‘appamāṇārammaṇā’’tipi. Rūpakkhandho majjhimo. Cattāro khandhā siyā hīnā, siyā majjhimā, siyā <mark>paṇītā</mark>. Rūpakkhandho aniyato. Cattāro khandhā siyā micchattaniyatā, siyā sammattaniyatā, siyā aniyatā."
+    },
+    {
+      "book": 74,
+      "paragraph": 583,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 539,
+          "title": "2. Āyatanavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 577,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 580,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 89,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 76,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 583,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-580/read#583",
+      "highlight": "Dasāyatanā neva dassanena na bhāvanāya pahātabbā. Dvāyatanā siyā dassanena pahātabbā, siyā bhāvanāya pahātabbā, siyā neva dassanena na bhāvanāya pahātabbā. Dasāyatanā neva dassanena na bhāvanāya pahātabbahetukā. Dvāyatanā siyā dassanena pahātabbahetukā, siyā bhāvanāya pahātabbahetukā, siyā neva dassanena na bhāvanāya pahātabbahetukā. Dasāyatanā nevācayagāmināpacayagāmino. Dvāyatanā siyā ācayagāmino, siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Dasāyatanā  nevasekkhanāsekkhā. Dvāyatanā siyā sekkhā, siyā asekkhā, siyā nevasekkhanāsekkhā. Dasāyatanā parittā. Dvāyatanā siyā parittā, siyā mahaggatā, siyā appamāṇā. Dasāyatanā anārammaṇā. Dvāyatanā siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā, siyā na vattabbā – ‘‘parittārammaṇā’’tipi, ‘‘mahaggatārammaṇā’’tipi, ‘‘appamāṇārammaṇā’’tipi. Dasāyatanā majjhimā. Dvāyatanā siyā hīnā, siyā majjhimā, siyā <mark>paṇītā</mark>. Dasāyatanā aniyatā. Dvāyatanā siyā micchattaniyatā, siyā sammattaniyatā, siyā aniyatā."
+    },
+    {
+      "book": 74,
+      "paragraph": 669,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 601,
+          "title": "3. Dhātuvibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 660,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 663,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 92,
+          "title": "Vibh"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 115,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 669,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-663/read#669",
+      "highlight": "Soḷasa dhātuyo parittā. Dve dhātuyo siyā parittā, siyā mahaggatā, siyā appamāṇā. Dasa  dhātuyo anārammaṇā. Cha dhātuyo parittārammaṇā. Dve dhātuyo siyā parittārammaṇā, siyā mahaggatārammaṇā, siyā appamāṇārammaṇā, siyā na vattabbā – ‘‘parittārammaṇā’’tipi, ‘‘mahaggatārammaṇā’’tipi, ‘‘appamāṇārammaṇā’’tipi. Soḷasa dhātuyo majjhimā. Dve dhātuyo siyā hīnā, siyā majjhimā, siyā <mark>paṇītā</mark>. Soḷasa dhātuyo aniyatā. Dve  dhātuyo siyā micchattaniyatā, siyā sammattaniyatā, siyā aniyatā."
+    },
+    {
+      "book": 74,
+      "paragraph": 813,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 693,
+          "title": "4. Saccavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 806,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 809,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 130,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 151,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 115,
+          "title": "Vibh"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 121,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 813,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-809/read#813",
+      "highlight": "Samudayasaccaṃ  hīnaṃ. Dve saccā <mark>paṇītā</mark>. Dukkhasaccaṃ siyā hīnaṃ, siyā majjhimaṃ. Nirodhasaccaṃ aniyataṃ. Maggasaccaṃ sammattaniyataṃ. Dve saccā siyā micchattaniyatā, siyā aniyatā. Nirodhasaccaṃ anārammaṇaṃ. Samudayasaccaṃ na vattabbaṃ – ‘‘maggārammaṇa’’ntipi, ‘‘maggahetuka’’ntipi, ‘‘maggādhipatī’’tipi. Maggasaccaṃ na maggārammaṇaṃ maggahetukaṃ, siyā maggādhipati, siyā na vattabbaṃ – ‘‘maggādhipatī’’ti. Dukkhasaccaṃ siyā maggārammaṇaṃ na maggahetukaṃ, siyā maggādhipati, siyā na vattabbaṃ – ‘‘maggārammaṇa’’ntipi, ‘‘maggādhipatī’’tipi. Dve saccā siyā uppannā, siyā anuppannā, na vattabbā – ‘‘uppādino’’ti. Nirodhasaccaṃ na vattabbaṃ – ‘‘uppanna’’ntipi, ‘‘anuppanna’’ntipi, ‘‘uppādī’’tipi. Dukkhasaccaṃ siyā uppannaṃ, siyā anuppannaṃ, siyā uppādi. Tīṇi saccāni siyā atītā, siyā anāgatā, siyā paccuppannā. Nirodhasaccaṃ na vattabbaṃ – ‘‘atīta’’ntipi, ‘‘anāgata’’ntipi, ‘‘paccuppanna’’ntipi. Nirodhasaccaṃ anārammaṇaṃ. Maggasaccaṃ na vattabbaṃ – ‘‘atītārammaṇa’’ntipi,  ‘‘anāgatārammaṇa’’ntipi, ‘‘paccuppannārammaṇa’’ntipi. Dve saccā siyā atītārammaṇā, siyā anāgatārammaṇā, siyā paccuppannārammaṇā, siyā na vattabbā – ‘‘atītārammaṇā’’tipi, ‘‘anāgatārammaṇā’’tipi, ‘‘paccuppannārammaṇā’’tipi. Nirodhasaccaṃ  bahiddhā. Tīṇi saccāni siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Nirodhasaccaṃ anārammaṇaṃ. Maggasaccaṃ bahiddhārammaṇaṃ. Samudayasaccaṃ siyā ajjhattārammaṇaṃ, siyā bahiddhārammaṇaṃ, siyā ajjhattabahiddhārammaṇaṃ. Dukkhasaccaṃ siyā ajjhattārammaṇaṃ, siyā bahiddhārammaṇaṃ, siyā ajjhattabahiddhārammaṇaṃ, siyā na vattabbaṃ – ‘‘ajjhattārammaṇa’’ntipi, ‘‘bahiddhārammaṇa’’ntipi, ‘‘ajjhattabahiddhārammaṇa’’ntipi. Tīṇi saccāni anidassanaappaṭighā. Dukkhasaccaṃ siyā sanidassanasappaṭighaṃ, siyā anidassanasappaṭighaṃ, siyā anidassanaappaṭighaṃ."
+    },
+    {
+      "book": 74,
+      "paragraph": 1375,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1316,
+          "title": "7. Satipaṭṭhānavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1371,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1374,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 278,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1375,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1374/read#1375",
+      "highlight": "388. Siyā kusalā, siyā abyākatā. Siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Siyā vipākā siyā vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṃkiliṭṭhaasaṃkilesikā. Siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Siyā sekkhā, siyā asekkhā. Appamāṇā. Appamāṇārammaṇā. <mark>Paṇītā</mark>. Siyā sammattaniyatā, siyā aniyatā. Na maggārammaṇā, siyā maggahetukā, siyā maggādhipatino, siyā na vattabbā maggahetukātipi, maggādhipatinotipi. Siyā uppannā, siyā anuppannā, siyā uppādino. Siyā atītā, siyā anāgatā, siyā paccuppannā. Na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 1428,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1382,
+          "title": "8. Sammappadhānavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1424,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1427,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 241,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 215,
+          "title": "Vibh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1428,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1427/read#1428",
+      "highlight": "429. Kusalāyeva. Siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṃkiliṭṭhaasaṃkilesikā. Siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Apacayagāmino. Sekkhā. Appamāṇā. Appamāṇārammaṇā. <mark>Paṇītā</mark>. Sammattaniyatā. Na maggārammaṇā. Maggahetukā. Siyā maggādhipatino, siyā na vattabbā maggādhipatinoti. Siyā uppannā, siyā anuppannā, na vattabbā uppādinoti. Siyā atītā, siyā anāgatā, siyā paccuppannā. Na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 1513,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1433,
+          "title": "9. Iddhipādavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1509,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1512,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 234,
+          "title": "abhi 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 254,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 304,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1513,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1512/read#1513",
+      "highlight": "464. Kusalāyeva. Siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṃkiliṭṭhaasaṃkilesikā. Siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Siyā  pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Apacayagāmino. Sekkhā. Appamāṇā. Appamāṇārammaṇā. <mark>Paṇītā</mark>. Sammattaniyatā. Na maggārammaṇā, maggahetukā, na maggādhipatino. Siyā uppannā, siyā anuppannā, na vattabbā uppādinoti. Siyā atītā, siyā anāgatā, siyā paccuppannā. Na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 1566,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1520,
+          "title": "10. Bojjhaṅgavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1562,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1565,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 263,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 233,
+          "title": "Vibh"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 315,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1566,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1565/read#1566",
+      "highlight": "484. Siyā kusalā, siyā abyākatā. Pītisambojjhaṅgo sukhāya vedanāya sampayutto; cha bojjhaṅgā siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Siyā vipākā, siyā vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṃkiliṭṭhaasaṃkilesikā. Siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Pītisambojjhaṅgo na pītisahagato, sukhasahagato, na upekkhāsahagato; cha bojjhaṅgā siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena  na bhāvanāya pahātabbahetukā. Siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Siyā sekkhā, siyā asekkhā. Appamāṇā. Appamāṇārammaṇā. <mark>Paṇītā</mark>. Siyā sammattaniyatā, siyā aniyatā. Na maggārammaṇā, siyā maggahetukā, siyā maggādhipatino; siyā na vattabbā maggahetukātipi, maggādhipatinotipi. Siyā uppannā, siyā  anuppannā, siyā uppādino. Siyā atītā, siyā anāgatā, siyā paccuppannā. Na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 1619,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1572,
+          "title": "11. Maggaṅgavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1615,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1618,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 326,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 251,
+          "title": "abhi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1619,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1618/read#1619",
+      "highlight": "506. Siyā kusalā, siyā abyākatā. Sammāsaṅkappo sukhāya vedanāya sampayutto; satta maggaṅgā siyā sukhāya vedanāya sampayuttā, siyā adukkhamasukhāya vedanāya sampayuttā. Siyā vipākā, siyā vipākadhammadhammā. Anupādinnaanupādāniyā. Asaṃkiliṭṭhaasaṃkilesikā. Sammāsaṅkappo avitakkavicāramatto; satta maggaṅgā siyā savitakkasavicārā, siyā avitakkavicāramattā, siyā avitakkaavicārā. Sammāsaṅkappo pītisahagato, sukhasahagato, na upekkhāsahagato; satta maggaṅgā siyā pītisahagatā, siyā sukhasahagatā, siyā upekkhāsahagatā. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Siyā sekkhā, siyā asekkhā. Appamāṇā. Appamāṇārammaṇā. <mark>Paṇītā</mark>. Siyā sammattaniyatā, siyā aniyatā. Na maggārammaṇā, siyā maggahetukā, siyā maggādhipatino; siyā na vattabbā maggahetukātipi, maggādhipatinotipi. Siyā uppannā, siyā anuppannā, siyā uppādino. Siyā atītā, siyā anāgatā, siyā  paccuppannā. Na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Bahiddhārammaṇā. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 1844,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 1628,
+          "title": "12. Jhānavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 1840,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 1843,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 270,
+          "title": "Vibh"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 282,
+          "title": "abhi 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 305,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 367,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1844,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-1843/read#1844",
+      "highlight": "640. Siyā kusalā, siyā abyākatā. Tīṇi jhānāni – etthuppannaṃ sukhaṃ vedanaṃ ṭhapetvā sukhāya vedanāya sampayuttā, catutthaṃ jhānaṃ – etthuppannaṃ adukkhamasukhaṃ vedanaṃ ṭhapetvā adukkhamasukhāya vedanāya sampayuttaṃ. Siyā vipākā, siyā vipākadhammadhammā, siyā nevavipākanavipākadhammadhammā. Siyā upādinnupādāniyā, siyā anupādinnupādāniyā, siyā anupādinnaanupādāniyā. Siyā asaṃkiliṭṭhasaṃkilesikā, siyā asaṃkiliṭṭhaasaṃkilesikā. Paṭhamaṃ  jhānaṃ – etthuppanne vitakkavicāre ṭhapetvā savitakkaṃ savicāraṃ, tīṇi jhānāni avitakkaavicārā. Dve jhānāni – etthuppannaṃ pītiṃ ṭhapetvā pītisahagatā, tīṇi jhānāni – etthuppannaṃ sukhaṃ ṭhapetvā sukhasahagatā, catutthaṃ jhānaṃ – etthuppannaṃ upekkhaṃ ṭhapetvā upekkhāsahagataṃ. Neva dassanena na bhāvanāya pahātabbā. Neva dassanena na bhāvanāya pahātabbahetukā. Siyā ācayagāmino, siyā apacayagāmino, siyā nevācayagāmināpacayagāmino. Siyā sekkhā, siyā asekkhā, siyā nevasekkhanāsekkhā. Siyā mahaggatā, siyā appamāṇā. Tīṇi jhānāni na vattabbā parittārammaṇātipi, mahaggatārammaṇātipi, siyā appamāṇārammaṇā, siyā na vattabbā appamāṇārammaṇāti; catutthaṃ  jhānaṃ siyā parittārammaṇaṃ, siyā mahaggatārammaṇaṃ, siyā appamāṇārammaṇaṃ; siyā na vattabbaṃ parittārammaṇantipi, mahaggatārammaṇantipi, appamāṇārammaṇantipi. Siyā majjhimā, siyā <mark>paṇītā</mark>. Siyā sammattaniyatā, siyā aniyatā. Tīṇi jhānāni na maggārammaṇā, siyā maggahetukā, siyā maggādhipatino, siyā na vattabbā maggahetukātipi, maggādhipatinotipi; catutthaṃ jhānaṃ siyā maggārammaṇaṃ, siyā maggahetukaṃ, siyā maggādhipati, siyā na vattabbaṃ maggārammaṇantipi, maggahetukantipi maggādhipatītipi. Siyā uppannā, siyā anuppannā, siyā uppādino. Siyā atītā, siyā anāgatā, siyā paccuppannā. Tīṇi jhānāni na vattabbā atītārammaṇātipi, anāgatārammaṇātipi, paccuppannārammaṇātipi; catutthaṃ jhānaṃ siyā atītārammaṇaṃ, siyā anāgatārammaṇaṃ, siyā paccuppannārammaṇaṃ, siyā na vattabbaṃ atītārammaṇantipi, anāgatārammaṇantipi, paccuppannāramaṇantipi. Siyā ajjhattā, siyā bahiddhā, siyā ajjhattabahiddhā. Tīṇi jhānāni bahiddhārammaṇā, catutthaṃ jhānaṃ siyā ajjhattārammaṇaṃ, siyā bahiddhārammaṇaṃ, siyā ajjhattabahiddhārammaṇaṃ, siyā na vattabbaṃ ajjhattārammaṇantipi, bahiddhārammaṇantipi, ajjhattabahiddhārammaṇantipi. Anidassanaappaṭighā."
+    },
+    {
+      "book": 74,
+      "paragraph": 2073,
+      "rank": 1010,
+      "paliTitle": "1. Tikaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 2000,
+          "title": "15. Paṭisambhidāvibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 2065,
+          "title": "3. Pañhāpucchakaṃ",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 2068,
+          "title": "1. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2073,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-2068/read#2073",
+      "highlight": "Tisso paṭisambhidā majjhimā; atthapaṭisambhidā siyā majjhimā, siyā <mark>paṇītā</mark>. Tisso paṭisambhidā aniyatā; atthapaṭisambhidā siyā sammattaniyatā, siyā aniyatā. Niruttipaṭisambhidā na vattabbā – maggārammaṇātipi, maggahetukātipi, maggādhipatinītipi; atthapaṭisambhidā na maggārammaṇā, siyā maggahetukā, siyā maggādhipatinī, siyā na vattabbā maggahetukātipi, maggādhipatinītipi; dve paṭisambhidā siyā maggārammaṇā, na maggahetukā, siyā maggādhipatino, siyā na vattabbā maggārammaṇātipi, maggādhipatinotipi."
+    },
+    {
+      "book": 75,
+      "paragraph": 131,
+      "rank": 1010,
+      "paliTitle": "7. Tikaṃ",
+      "path": [
+        {
+          "book": 81,
+          "paragraph": 81,
+          "title": "dhātukathāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 75,
+          "paragraph": 3,
+          "title": "Dhātukathāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 75,
+          "paragraph": 15,
+          "title": "1. Paṭhamanayo",
+          "level": 2
+        },
+        {
+          "book": 75,
+          "paragraph": 16,
+          "title": "1. Saṅgahāsaṅgahapadaniddeso",
+          "level": 3
+        },
+        {
+          "book": 75,
+          "paragraph": 111,
+          "title": "7. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 17,
+          "title": "abhi 3"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 20,
+          "title": "Dhātuk"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 131,
+          "title": "dhātu.kathā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/75-111/read#131",
+      "highlight": "96. Appamāṇā  dhammā… <mark>paṇītā</mark> dhammā asaṅkhataṃ khandhato ṭhapetvā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā. Katihi  asaṅgahitā? Ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā."
+    },
+    {
+      "book": 75,
+      "paragraph": 345,
+      "rank": 1010,
+      "paliTitle": "5. Tikaṃ",
+      "path": [
+        {
+          "book": 81,
+          "paragraph": 81,
+          "title": "dhātukathāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 75,
+          "paragraph": 3,
+          "title": "Dhātukathāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 75,
+          "paragraph": 296,
+          "title": "6. Chaṭṭhanayo",
+          "level": 2
+        },
+        {
+          "book": 75,
+          "paragraph": 297,
+          "title": "6. Sampayogavippayogapadaniddeso",
+          "level": 3
+        },
+        {
+          "book": 75,
+          "paragraph": 331,
+          "title": "5. Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 345,
+          "title": "dhātu.kathā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/75-331/read#345",
+      "highlight": "270. Appamāṇā dhammā… <mark>paṇītā</mark> dhammā…pe… sampayuttāti? Natthi. Katihi vippayuttā? Na kehici khandhehi na kehici āyatanehi chahi dhātūhi vippayuttā."
+    }
+  ]
+}

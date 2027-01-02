@@ -1,0 +1,761 @@
+{
+  "count": 176,
+  "rows": [
+    {
+      "book": 73,
+      "paragraph": 1333,
+      "rank": 6060,
+      "paliTitle": "Upādābhājanīyaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1164,
+          "title": "2. Rūpakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1318,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 1324,
+          "title": "Upādābhājanīyaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 136,
+          "title": "Dhs"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 159,
+          "title": "abhi 1"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 199,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1333,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1324/read#1333",
+      "highlight": "603. Katamaṃ taṃ rūpaṃ sotāyatanaṃ? Yaṃ  <mark>sotaṃ</mark> catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yaṃ <mark>sotaṃ</mark> nissāya saddaṃ ārabbha sotasamphasso uppajji vā uppajjati vā uppajjissati  vā uppajje vā…pe… yaṃ <mark>sotaṃ</mark> nissāya saddaṃ ārabbha sotasamphassajā vedanā…pe… saññā…pe… cetanā…pe… sotaviññāṇaṃ uppajji vā uppajjati vā uppajjissati vā uppajje vā…pe… yaṃ <mark>sotaṃ</mark> nissāya saddārammaṇo sotasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā…pe… yaṃ <mark>sotaṃ</mark> nissāya saddārammaṇā sotasamphassajā vedanā…pe… saññā…pe… cetanā…pe… sotaviññāṇaṃ uppajji vā uppajjati vā uppajjissati vā uppajje vā, <mark>sotaṃ</mark> petaṃ sotāyatanaṃ petaṃ sotadhātu pesā sotindriyaṃ petaṃ loko  peso dvārā pesā samuddo peso paṇḍaraṃ petaṃ khettaṃ petaṃ vatthuṃ petaṃ orimaṃ tīraṃ petaṃ suñño gāmo peso – idaṃ taṃ rūpaṃ sotāyatanaṃ."
+    },
+    {
+      "book": 80,
+      "paragraph": 2144,
+      "rank": 5028,
+      "paliTitle": "(Kha) paccanīkaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2069,
+          "title": "3. Suddhindriyavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2139,
+          "title": "(Kha) paccanīkaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2144,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2139/read#2144",
+      "highlight": "<mark>Sotaṃ</mark> ṭhapetvā avasesā indriyā na <mark>sotaṃ</mark>, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva <mark>sotaṃ</mark> na ca indriyā."
+    },
+    {
+      "book": 80,
+      "paragraph": 2361,
+      "rank": 5028,
+      "paliTitle": "(Kha) paccanīkaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2205,
+          "title": "4. Suddhindriyamūlacakkavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2353,
+          "title": "(Kha) paccanīkaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2361,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2353/read#2361",
+      "highlight": "<mark>Sotaṃ</mark> ṭhapetvā avasesā indriyā na <mark>sotaṃ</mark>, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva <mark>sotaṃ</mark> na ca indriyā."
+    },
+    {
+      "book": 80,
+      "paragraph": 2364,
+      "rank": 5028,
+      "paliTitle": "(Kha) paccanīkaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2205,
+          "title": "4. Suddhindriyamūlacakkavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2353,
+          "title": "(Kha) paccanīkaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2364,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2353/read#2364",
+      "highlight": "<mark>Sotaṃ</mark> ṭhapetvā avasesā indriyā na <mark>sotaṃ</mark>, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva <mark>sotaṃ</mark> na ca indriyā."
+    },
+    {
+      "book": 73,
+      "paragraph": 1353,
+      "rank": 4040,
+      "paliTitle": "Upādābhājanīyaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1164,
+          "title": "2. Rūpakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1318,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 1324,
+          "title": "Upādābhājanīyaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 179,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 209,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1353,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1324/read#1353",
+      "highlight": "623. Katamaṃ taṃ rūpaṃ saddāyatanaṃ? Yo saddo catunnaṃ mahābhūtānaṃ upādāya anidassano sappaṭigho bherisaddo mudiṅgasaddo saṅkhasaddo paṇavasaddo gītasaddo vāditasaddo sammasaddo pāṇisaddo sattānaṃ nigghosasaddo dhātūnaṃ sannighātasaddo vātasaddo udakasaddo manussasaddo amanussasaddo, yo vā panaññopi atthi saddo catunnaṃ mahābhūtānaṃ upādāya anidassano sappaṭigho, yaṃ saddaṃ ārabbha <mark>sotaṃ</mark> nissāya sotasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā…pe… yaṃ saddaṃ ārabbha <mark>sotaṃ</mark> nissāya sotasamphassajā vedanā…pe… saññā…pe… cetanā…pe… sotaviññāṇaṃ uppajji vā uppajjati vā uppajjissati vā uppajje vā…pe… yaṃ saddārammaṇo <mark>sotaṃ</mark> nissāya sotasamphasso uppajji vā uppajjati vā uppajjissati vā uppajje vā…pe… yaṃ saddārammaṇā  <mark>sotaṃ</mark> nissāya sotasamphassajā vedanā…pe… saññā…pe… cetanā…pe… sotaviññāṇaṃ uppajji vā uppajjati vā uppajjissati vā uppajje vā, saddo peso saddāyatanaṃ petaṃ saddadhātu pesā – idaṃ  taṃ rūpaṃ saddāyatanaṃ."
+    },
+    {
+      "book": 73,
+      "paragraph": 1332,
+      "rank": 3030,
+      "paliTitle": "Upādābhājanīyaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1164,
+          "title": "2. Rūpakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1318,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 1324,
+          "title": "Upādābhājanīyaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 172,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1332,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1324/read#1332",
+      "highlight": "602. Katamaṃ  taṃ rūpaṃ sotāyatanaṃ? Yaṃ <mark>sotaṃ</mark> catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yaṃ <mark>sotaṃ</mark> anidassanaṃ sappaṭighaṃ saddamhi anidassanamhi sappaṭighamhi paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā, <mark>sotaṃ</mark> petaṃ sotāyatanaṃ petaṃ sotadhātu pesā sotindriyaṃ petaṃ loko peso dvārā pesā samuddo peso paṇḍaraṃ petaṃ khettaṃ petaṃ vatthuṃ petaṃ orimaṃ tīraṃ petaṃ suñño gāmo peso – idaṃ taṃ rūpaṃ sotāyatanaṃ."
+    },
+    {
+      "book": 80,
+      "paragraph": 2075,
+      "rank": 3019,
+      "paliTitle": "(Ka) anulomaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2069,
+          "title": "3. Suddhindriyavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2070,
+          "title": "(Ka) anulomaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2075,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2070/read#2075",
+      "highlight": "Yaṃ <mark>sotaṃ</mark> indriyaṃ taṃ sotañceva indriyañca. Avasesaṃ <mark>sotaṃ</mark> na indriyaṃ."
+    },
+    {
+      "book": 80,
+      "paragraph": 2271,
+      "rank": 3019,
+      "paliTitle": "(Ka) anulomaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2205,
+          "title": "4. Suddhindriyamūlacakkavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2206,
+          "title": "(Ka) anulomaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2271,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2206/read#2271",
+      "highlight": "Yaṃ <mark>sotaṃ</mark> indriyaṃ taṃ sotañceva indriyañca. Avasesaṃ <mark>sotaṃ</mark> na indriyaṃ."
+    },
+    {
+      "book": 80,
+      "paragraph": 2275,
+      "rank": 3019,
+      "paliTitle": "(Ka) anulomaṃ",
+      "path": [
+        {
+          "book": 86,
+          "paragraph": 86,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 80,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 80,
+          "paragraph": 1122,
+          "title": "10. Indriyayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 80,
+          "paragraph": 2205,
+          "title": "4. Suddhindriyamūlacakkavāro",
+          "level": 3
+        },
+        {
+          "book": 80,
+          "paragraph": 2206,
+          "title": "(Ka) anulomaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2275,
+          "title": "yama.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/80-2206/read#2275",
+      "highlight": "Yaṃ <mark>sotaṃ</mark> indriyaṃ taṃ sotañceva indriyañca. Avasesaṃ <mark>sotaṃ</mark> na indriyaṃ."
+    },
+    {
+      "book": 73,
+      "paragraph": 1330,
+      "rank": 2020,
+      "paliTitle": "Upādābhājanīyaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1164,
+          "title": "2. Rūpakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1318,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 1324,
+          "title": "Upādābhājanīyaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1330,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1324/read#1330",
+      "highlight": "600. Katamaṃ taṃ rūpaṃ sotāyatanaṃ? Yaṃ <mark>sotaṃ</mark> catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yena sotena anidassanena sappaṭighena saddaṃ anidassanaṃ sappaṭighaṃ suṇi vā suṇāti vā suṇissati vā suṇe vā, <mark>sotaṃ</mark> petaṃ sotāyatanaṃ petaṃ sotadhātu pesā sotindriyaṃ petaṃ loko peso dvārā pesā samuddo peso paṇḍaraṃ petaṃ khettaṃ petaṃ vatthuṃ petaṃ orimaṃ tīraṃ petaṃ suñño gāmo peso – idaṃ taṃ rūpaṃ sotāyatanaṃ."
+    },
+    {
+      "book": 73,
+      "paragraph": 1331,
+      "rank": 2020,
+      "paliTitle": "Upādābhājanīyaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1164,
+          "title": "2. Rūpakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 1318,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 1324,
+          "title": "Upādābhājanīyaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 198,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1331,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-1324/read#1331",
+      "highlight": "601. Katamaṃ taṃ rūpaṃ sotāyatanaṃ? Yaṃ <mark>sotaṃ</mark> catunnaṃ mahābhūtānaṃ upādāya pasādo attabhāvapariyāpanno anidassano sappaṭigho, yamhi sotamhi anidassanamhi sappaṭighamhi saddo anidassano sappaṭigho paṭihaññi vā paṭihaññati vā paṭihaññissati vā paṭihaññe vā, <mark>sotaṃ</mark> petaṃ sotāyatanaṃ petaṃ sotadhātu pesā sotindriyaṃ petaṃ  loko peso dvārā pesā samuddo peso paṇḍaraṃ petaṃ khettaṃ petaṃ vatthuṃ petaṃ orimaṃ tīraṃ petaṃ suñño gāmo peso – idaṃ taṃ rūpaṃ sotāyatanaṃ."
+    },
+    {
+      "book": 77,
+      "paragraph": 1079,
+      "rank": 2020,
+      "paliTitle": "(14) 5. Vacībhedakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 891,
+          "title": "2. Dutiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1063,
+          "title": "(14) 5. Vacībhedakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 217,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1079,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1063/read#1079",
+      "highlight": "Samāpannassa atthi vacībhedoti? Āmantā. <mark>Sotaṃ</mark> kiṃ gocaranti? <mark>Sotaṃ</mark> saddagocaranti. Ñāṇaṃ saddagocaranti? Na hevaṃ  vattabbe."
+    },
+    {
+      "book": 77,
+      "paragraph": 1080,
+      "rank": 2020,
+      "paliTitle": "(14) 5. Vacībhedakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 891,
+          "title": "2. Dutiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1063,
+          "title": "(14) 5. Vacībhedakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1080,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1063/read#1080",
+      "highlight": "Samāpannassa atthi vacībhedo ñāṇaṃ saccagocaraṃ, <mark>sotaṃ</mark> saddagocaranti? Āmantā. Hañci ñāṇaṃ saccagocaraṃ, <mark>sotaṃ</mark> saddagocaraṃ, no ca vata re vattabbe – ‘‘samāpannassa atthi vacībhedo’’ti."
+    },
+    {
+      "book": 77,
+      "paragraph": 1860,
+      "rank": 2020,
+      "paliTitle": "(61) 9. Cakkhundriyaṃ sanidassanantiādikathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1777,
+          "title": "6. Chaṭṭhavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1856,
+          "title": "(61) 9. Cakkhundriyaṃ sanidassanantiādikathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 361,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1860,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1856/read#1860",
+      "highlight": "468. Na  vattabbaṃ – ‘‘pañcindriyāni sanidassanānī’’ti? Āmantā. Nanu passati cakkhuṃ <mark>sotaṃ</mark> ghānaṃ jivhaṃ kāyanti? Āmantā. Hañci passati cakkhuṃ <mark>sotaṃ</mark> ghānaṃ jivhaṃ kāyaṃ, tena vata re vattabbe – ‘‘pañcindriyāni sanidassanānī’’ti…pe…."
+    },
+    {
+      "book": 78,
+      "paragraph": 1703,
+      "rank": 2020,
+      "paliTitle": "(Kha) paccanīkaṃ",
+      "path": [
+        {
+          "book": 84,
+          "paragraph": 84,
+          "title": "yamakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 78,
+          "paragraph": 3,
+          "title": "Yamakapāḷi (paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 78,
+          "paragraph": 1463,
+          "title": "3. Āyatanayamakaṃ",
+          "level": 2
+        },
+        {
+          "book": 78,
+          "paragraph": 1664,
+          "title": "1. Padasodhanavāro",
+          "level": 3
+        },
+        {
+          "book": 78,
+          "paragraph": 1697,
+          "title": "(Kha) paccanīkaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1703,
+          "title": "yama.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/78-1697/read#1703",
+      "highlight": "Dibbasotaṃ taṇhāsotaṃ na sotāyatanaṃ, <mark>sotaṃ</mark>. Sotañca sotāyatanañca ṭhapetvā avasesaṃ na ceva <mark>sotaṃ</mark> na ca sotāyatanaṃ."
+    }
+  ]
+}

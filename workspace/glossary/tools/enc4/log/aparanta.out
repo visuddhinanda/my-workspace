@@ -1,0 +1,22 @@
+I wrote two entries for aparanta. Both pass `check_marks` (OK) and `check_table` (表一致 OK), and a script confirmed every Pali quote is an exact match in the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/aparanta.md` — 后际 (the untagged main row)
+- `workspace/glossary/encyclopedia/aparanta@地名.md` — 阿波兰多
+- `workspace/glossary/tools/enc4/prop/aparanta.tsv`
+- `workspace/glossary/tools/enc4/newterms/aparanta.tsv`
+- Intermediate files are in `tools/enc4/work/aparanta/`
+
+**Sense decision:** two term senses, so there is no disambiguation page and no hatnote.
+- **后际 (future part), the dominant sense.** It means the future time and the future khandha / dhātu / āyatana, always paired with pubbanta. Main evidence: 97-628, 96-2241, 73-1834, 73-1839, 73-1776, 93-128, 73-2124, 203-2335. Some commentaries also use it for "after a dhamma dissolves" (67-578, 173-1282).
+- **地名 (a western region).** Dhammarakkhita went there to teach (138-367, 138-368). The Sāsanavaṃsappadīpikā says it is Sunāparanta, in the Burma region (62-109, 62-369). It also appears in the Apadāna (143-13784) and the Milindapañha (152-1502).
+- **Non-term use exists**, and the 后际 entry has a section on it: the other end of an object in the Vinaya commentary (138-1349, 138-1351), the later end of a period of time (201-980), and the general "west" in the Jātaka commentary (110-890). It is a small share of the hits.
+
+**Proposal lines: 6 (4 AUTO / 2 REVIEW)**
+- AUTO: rewrite the 简要解释 of the main row, the 地名 row and the 非术语 row, and change the 非术语 row's Chinese to 另一端/后端/西方.
+- REVIEW:
+  - Point the redirect `aparantā` to `aparanta@地名`: in 143-13784 it means the people of Aparanta.
+  - Point `aparantaka` to `aparanta@地名`: 138-367 and 138-368 describe the same place and event under both spellings.
+
+**Missing terms: 1**
+- `moggaliputtatissa` 目犍连子帝须 (62-369). The table's only row for this spelling describes a different person (布达帝须, an envoy), so I wrote the name as plain Chinese in the entry.

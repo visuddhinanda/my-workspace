@@ -1,0 +1,101 @@
+[
+  {
+    "id": "96901054-6b0e-461e-b63b-4d1221de2621",
+    "content": "<span>Kathaṃ<code>M0.268</code> so paccekasambuddho na āgacchatīti nāgo ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Kathaṃ<code>M0.268</code> so paccekasambuddho na āgacchatīti nāgo ?</span></span></span>\n",
+    "book": 150,
+    "paragraph": 2528,
+    "word_start": 2,
+    "word_end": 9,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:22:57.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "42f4b2b6-9feb-4c95-95d2-06d44ab8a0e7",
+    "content": "<span>Sotāpattimaggena ye kilesā pahīnā te kilese na puneti na pacceti na paccāgacchati , sakadāgāmimaggena … pe … anāgāmimaggena … pe … arahattamaggena ye kilesā pahīnā te kilese na puneti na pacceti na paccāgacchati .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Sotāpattimaggena ye kilesā pahīnā te kilese na puneti na pacceti na paccāgacchati , sakadāgāmimaggena … pe … anāgāmimaggena … pe … arahattamaggena ye kilesā pahīnā te kilese na puneti na pacceti na paccāgacchati .</span></span></span>\n",
+    "book": 150,
+    "paragraph": 2528,
+    "word_start": 10,
+    "word_end": 43,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:22:57.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "ff85525f-ff98-4775-ad58-9b61a8d08312",
+    "content": "<span>Evaṃ so paccekasambuddho na āgacchatīti nāgo .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Evaṃ so paccekasambuddho na āgacchatīti nāgo .</span></span></span>\n",
+    "book": 150,
+    "paragraph": 2528,
+    "word_start": 44,
+    "word_end": 50,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:22:57.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

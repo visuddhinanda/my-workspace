@@ -1,0 +1,30 @@
+I wrote one entry for ākāra. It passes check_marks.py ("OK") and check_table.py ("表一致 OK"), and a script confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ākāra.md` (行相, untagged main row)
+- `tools/enc4/prop/ākāra.tsv` (6 lines)
+- `tools/enc4/newterms/ākāra.tsv` (3 lines)
+- Working files are in `tools/enc4/work/ākāra/`.
+
+**Sense decision**
+- **Mostly not a term.** Most uses are ordinary. The commentaries usually gloss it as 原因 (kāraṇa), 方式 (pakāra) or 部分 (koṭṭhāsa); the word-list abhidhānappadīpikā gives 原因, 形状 and 表情. Evidence: 21-3194, 185-1098, 138-1524, 66-1560, 111-800, 140-514.
+- **Term sense 行相:** the aspect in which things occur or are known. Examples are the twelve aspects of the four truths (171-2482, 137-887), the twenty aspects of dependent origination (120-1001, 67-1113), anuṭīkā's definition "dhammānaṃ pavattibhedo" (176-1159, 176-1283), and the aspects in insight practice (151-1106). The entry covers this sense.
+- **Second term sense (proposed, not yet written):** in the Netti, ākāra is one of six parts of the wording ("akkharaṃ padaṃ byañjanaṃ ākāro nirutti niddeso", 153-370), glossed "padehi vākyassa vibhāgo ākāro" (121-156). The table has no row for it, so the entry only describes it in one section and I proposed a new row. There are only two term senses, so no disambiguation page is needed.
+- **Non-term use exists** and is by far the largest share. The entry has a 普通用法 section with evidence.
+
+**Proposal lines: 3 AUTO, 3 REVIEW**
+- AUTO:
+  - Rewrite the 简要解释 of the main row.
+  - Rewrite the 简要解释 of the 非术语 row.
+  - Set 其他释义 of the 非术语 row to 原因,样子,部分,表情.
+- REVIEW:
+  - Add a tag to the main row (suggested: 诸法行相), because ordinary use dominates; this follows your note on tagging term rows when the non-term use is in the majority.
+  - Add the row `4|文句六分||句分|…` for the Netti sense.
+  - Change the category from 3 to 4 if that row is added.
+
+**Missing terms: 3**
+- kiccañāṇa 作智 (137-887)
+- katañāṇa 已作智 (137-887)
+- theyyacitta 盗心 (138-1524)
+
+I used `[[ñāṇadassana]]` and `[[akkhara]]` as marks although term_lookup didn't print them. Both are reviewed rows in master-terms.md, and the final checks pass.

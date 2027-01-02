@@ -1,0 +1,113 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 166,
+      "paragraph": 410,
+      "rank": 2009,
+      "paliTitle": "135.",
+      "path": [
+        {
+          "book": 185,
+          "paragraph": 185,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 166,
+          "paragraph": 3,
+          "title": "(MN)Uparipaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 166,
+          "paragraph": 235,
+          "title": "2. Anupadavaggo",
+          "level": 2
+        },
+        {
+          "book": 166,
+          "paragraph": 361,
+          "title": "6. Isigilisuttaṃ",
+          "level": 4
+        },
+        {
+          "book": 166,
+          "paragraph": 370,
+          "title": "135.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 410,
+          "title": "ma.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/166-370/read#410",
+      "highlight": "<mark>Uposatho</mark> sundaro saccanāmo."
+    },
+    {
+      "book": 166,
+      "paragraph": 762,
+      "rank": 1010,
+      "paliTitle": "9. Bālapaṇḍitasuttaṃ",
+      "path": [
+        {
+          "book": 185,
+          "paragraph": 185,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 166,
+          "paragraph": 3,
+          "title": "(MN)Uparipaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 166,
+          "paragraph": 530,
+          "title": "3. Suññatavaggo",
+          "level": 2
+        },
+        {
+          "book": 166,
+          "paragraph": 730,
+          "title": "9. Bālapaṇḍitasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 3,
+          "page": 327,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 174,
+          "title": "Mn II"
+        },
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 213,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 762,
+          "title": "ma.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/166-730/read#762",
+      "highlight": "258. ‘‘Puna caparaṃ, bhikkhave, rañño cakkavattissa hatthiratanaṃ pātubhavati – sabbaseto sattappatiṭṭho iddhimā vehāsaṅgamo <mark>uposatho</mark>  nāma nāgarājā. Taṃ disvāna rañño cakkavattissa cittaṃ pasīdati – ‘bhaddakaṃ vata, bho, hatthiyānaṃ, sace damathaṃ upeyyā’ti. Atha kho taṃ, bhikkhave, hatthiratanaṃ  seyyathāpi nāma bhaddo hatthājānīyo dīgharattaṃ suparidanto evameva damathaṃ upeti. Bhūtapubbaṃ, bhikkhave, rājā cakkavattī tameva hatthiratanaṃ vīmaṃsamāno pubbaṇhasamayaṃ  abhiruhitvā samuddapariyantaṃ pathaviṃ anusaṃyāyitvā tameva rājadhāniṃ paccāgantvā pātarāsamakāsi. Rañño, bhikkhave, cakkavattissa evarūpaṃ hatthiratanaṃ pātubhavati."
+    }
+  ]
+}

@@ -144,3 +144,19 @@ garu	*	addrow	4|重音节||重音节|诗律中的重音节，符号 g，与 lahu
 bala		retag	五力等诸力	抽样 380/1425 条命中中体力、军队、能力等普通用法多于术语用法（130-1863 kāyabalaṃ；63-8273 balaṃ rājā；21-2929 Senāyaṃ…balaṃ），按「非术语占多数则术语行加 tag」规则，术语行应带 tag	REVIEW
 arañña		cat	3	168-491 puriso araññe pavane caramāno; 77-1129 makkaṭo araññe pavane caramāno; 147-9558 Dukkho vāso araññasmiṃ（故事比喻中泛指森林，为普通用法）	REVIEW
 arañña		addrow	3|非术语||森林、荒野|故事、比喻、偈颂中泛指森林、荒野，不涉律中地界或修行住处的界定时不是术语。	168-491 puriso araññe pavane caramāno; 147-9558 Dukkho vāso araññasmiṃ	REVIEW
+aparantā	*	redir	aparanta@地名	143-13784 Suraṭṭhā aparantā ca, āgacchanti mamaṃ gharaṃ（复数，指阿波兰多人，属地名义）	REVIEW
+aparantaka	*	redir	aparanta@地名	138-367 Yonakadhammarakkhitattheropi aparantakaṃ gantvā 与 138-368 Aparantaṃ vigāhitvā, yonako dhammarakkhito 同指一事一地；62-109 aparantaṃ nāma sunāparantaraṭṭhameva	REVIEW
+sikkhā	*	addrow	4|语音学||语音学|吠陀六支之一，讲 a 等字母的发音部位、发音器官与发音方法的学问；义注以 sikkhā 与 nirutti 解释婆罗门所通的“字母分别”。	103-1053 Akkharappabhedoti sikkhā ca nirutti ca；189-591 sikkhā, akārādivaṇṇānaṃ ṭhānakaraṇapayatanapaṭipādakasatthaṃ；9-393 chaḷaṅgāni	REVIEW
+sikkhā	*	addrow	4|非术语||训练|指象术、马术、车术、弓术、医术等世间技艺的学习时不是术语。	149-2348 Sikkhāti hatthisikkhā assasikkhā rathasikkhā dhanusikkhā	REVIEW
+sikkhā		cat	4	加上语音学（吠陀）义项与世间技艺的非术语用法后，本词成为有时是术语、有歧义；佛教三学/戒学义占绝大多数（103-1053、149-2348 为少数他义）	REVIEW
+okāsa		cat	3	律中请求许可的用法只有一个术语义（215-838 karotu āyasmā okāsaṃ, ahaṃ taṃ vattukāmo；214-3606 anokāsakataṃ bhikkhuṃ pañhaṃ puccheyya），其余为普通义处所、机会（214-2764 Paṭicchanno nāma okāso；214-2166 dūsetuṃ okāsaṃ alabhamāno）→ 有时术语、无歧义	REVIEW
+okāsa		retag	许可	普通用法占绝大多数（律根本典 87 段中请求许可义约 25 段，律义注 60 段中约 10 段；经论注疏几乎全是处所、机会、空间义，如 216-1599 thokassa okāsassa、97-1141 imasmiṃ nāma okāse patiṭṭhito），按「非术语占多数则术语行加 tag」规则术语行加 tag	REVIEW
+okāsa	*	addrow	3|非术语||处所、机会|作普通词时指处所、空间、地方，或机会、时机（含注疏中喻指禅那），不涉律中请求许可时不是术语；这是绝大多数用例。	214-2764 Paṭicchanno nāma okāso kuṭṭena vā…；216-1599 thokassa okāsassa；214-2166 dūsetuṃ okāsaṃ alabhamāno；184-460 Okāsoti jhānassetaṃ nāmaṃ	REVIEW
+sampatti		retag	与失坏相对	普通义（荣华、富盛）占多数，依用户规则术语行应带自解释 tag：108-901 mahatiyā sampattiyā paricāriyamāno; 104-278 bhavasampattiyā; 术语义见 180-2143 catūhi sampattīhi, vipattīhi ca	REVIEW
+kicca	律	retag	僧团事务	216-1111 Yā saṅghassa kiccayatā, karaṇīyatā, apalokanakammaṃ…idaṃ kiccaṃ kiccādhikaraṇaṃ（tag「律」是领域标签，看不出义项）	REVIEW
+kicca	*	addrow	4|语法||义务分词词缀|语法书中 tabba、anīya、ṇya、teyya、ricca 五种表示“应作”的词缀称为 kicca（kiccappaccaya）。	14-3044 Ye paccayā tabbādayo riccantā, te kiccasaññāti veditabbā；17-3403 tabbānīyaṇya teyya riccappaccayā, te kiccasaññā；12-659 Tabba, anīya, ṇya, teyya, riccappaccayā kiccā	REVIEW
+viññāṇakicca	*	redir	kicca@作用	181-152 sutanti viññāṇakiccaniddeso…visesato viññāṇabyāpāro（识的作用，属作用义；kicca 没有无 tag 主行）	REVIEW
+ākāra		retag	诸法行相	非术语用法占绝大多数（黑体释义多为 kāraṇa/pakāra/koṭṭhāsa：185-1098, 138-1524, 66-1560, 111-800），按非术语占多数须带 tag 的规则；术语义见 176-1159 dhammānaṃ pavattibhedo	REVIEW
+ākāra	*	addrow	4|文句六分||句分|《导论》文句（byañjana）六分之一：以词对句子所作的分解。	153-370 akkharaṃ padaṃ byañjanaṃ ākāro nirutti niddeso; 121-156 Padehi vākyassa vibhāgo ākāro	REVIEW
+ākāra	*	cat	4	若增文句六分行，则有行相、句分两个术语义项且非术语为主（153-370, 176-1159）	REVIEW
+duggati	*	cat	1	删去误混的 duggata 行后无非术语用法，恒为术语、无歧义：86-1083、88-162 sugatiṃyeva upapajjati, no duggatiṃ；148-6051/113-1071 tiracchānabhūtā duggati；191-771 cattāro apāyā…duggati	REVIEW

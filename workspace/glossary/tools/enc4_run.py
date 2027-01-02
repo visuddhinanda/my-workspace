@@ -12,6 +12,7 @@ N = lambda s: unicodedata.normalize('NFC', s)
 done = {l.split('\t')[0] for l in open(os.path.join(W, 'status.tsv'), encoding='utf-8')} if os.path.exists(os.path.join(W, 'status.tsv')) else set()
 queue = [l.split('\t')[0] for l in open(os.path.join(D, 'enc4_queue.txt'), encoding='utf-8') if l.strip()]
 queue = [w for w in queue if w not in done and not glob.glob(os.path.join(ENC, glob.escape(w) + '.md')) and not glob.glob(os.path.join(ENC, glob.escape(w) + '@*.md'))][:limit]
+PSEN = {tuple((l.rstrip('\n') + '\t').split('\t')[:2]) for l in open(os.path.join(W, 'patimokkha_senses.tsv'), encoding='utf-8') if l.strip()}  # 用户 2027-01-02：patimokkha 已写好的百科不重写
 TPL = open(os.path.join(D, 'ENC4_PROMPT.md'), encoding='utf-8').read()
 lock = threading.Lock()
 def rows_of(w):
@@ -26,13 +27,18 @@ def rows_of(w):
 def work(w):
     rows, redirs = rows_of(w)
     prop, newt = os.path.join(W, 'prop', w + '.tsv'), os.path.join(W, 'newterms', w + '.tsv')
+    skip = sorted(t for (x, t) in PSEN if x == w)
     P = TPL.replace('{ROWS}', rows).replace('{REDIRS}', redirs).replace('{OUTDIR}', ENC).replace('{PROP}', prop).replace('{NEWT}', newt).replace('{WORD}', w)
+    if skip: P += '\n\n**Skip these senses** — the patimokkha project already has encyclopedia entries for them; do not write files for: ' + ', '.join(f'{w}@{t}' if t else w for t in skip) + '\n'
     open(os.path.join(W, 'hold', w), 'w').close()
     before = set(glob.glob(os.path.join(ENC, '*.md')))
     t0 = time.time()
     with open(os.path.join(W, 'log', w + '.out'), 'w') as lo:
         rc = subprocess.run(['timeout', '3600', 'claude', '-p', P, '--model', MODEL, '--permission-mode', 'bypassPermissions'], cwd=D, stdout=lo, stderr=subprocess.STDOUT).returncode
     new = sorted(set(glob.glob(os.path.join(ENC, glob.escape(w) + '.md')) + glob.glob(os.path.join(ENC, glob.escape(w) + '@*.md'))))
+    for f in list(new):
+        b = os.path.basename(f)[:-3]; x, _, t = b.partition('@')
+        if (N(x), t) in PSEN: os.makedirs(os.path.join(W, 'retired', 'patimokkha'), exist_ok=True); os.replace(f, os.path.join(W, 'retired', 'patimokkha', os.path.basename(f))); new.remove(f)
     with lock:
         subprocess.run(['python3', os.path.join(D, 'fix_heads.py')], capture_output=True)
         if new: subprocess.run(['python3', os.path.join(D, 'fix_format.py')] + new, capture_output=True)
@@ -48,15 +54,32 @@ def work(w):
         ap = subprocess.run(['python3', os.path.join(D, 'enc4_apply.py')], capture_output=True, text=True).stdout.strip().replace('\n', ' | ')
         open(os.path.join(W, 'apply.log'), 'a', encoding='utf-8').write(f'{w}\t{ap}\n')
 os.makedirs(os.path.join(W, 'claim'), exist_ok=True)
-it = iter(queue)
+import fcntl
+import master_edit as MM
+_h, _rows, _t = MM.load(); _T = {}
+for _r in _rows:
+    if _r[2] not in ('', '0') and _r[3] != '非术语' and not _r[4]: _T.setdefault(_r[1], set()).add(_r[3])
+FULL = {w for w, ts in _T.items() if ts <= {t for (x, t) in PSEN if x == w}}
+taken = [0]
+def next_word():
+    """每次领词都重读队列（queue_add.py 随时按词频插入新词，不用重启）。"""
+    if taken[0] >= limit: return None
+    with open('/tmp/enc4_queue.lock', 'w') as lk:
+        fcntl.flock(lk, fcntl.LOCK_SH)
+        q = [l.split('\t')[0] for l in open(os.path.join(D, 'enc4_queue.txt'), encoding='utf-8') if l.strip()]
+    st = os.path.join(W, 'status.tsv')
+    dn = {l.split('\t')[0] for l in open(st, encoding='utf-8')} if os.path.exists(st) else set()
+    for w in q:
+        if w in FULL: continue
+        if w in dn or glob.glob(os.path.join(ENC, glob.escape(w) + '.md')) or glob.glob(os.path.join(ENC, glob.escape(w) + '@*.md')): continue
+        try: os.close(os.open(os.path.join(W, 'claim', w), os.O_CREAT | os.O_EXCL))
+        except FileExistsError: continue
+        taken[0] += 1; return w
+    return None
 def loop():
     while not os.path.exists(os.path.join(W, 'STOP')):
         with lock:
-            while True:
-                w = next(it, None)
-                if w is None: break
-                try: os.close(os.open(os.path.join(W, 'claim', w), os.O_CREAT | os.O_EXCL)); break
-                except FileExistsError: continue
+            w = next_word()
         if w is None: return
         try: work(w)
         except Exception as e:

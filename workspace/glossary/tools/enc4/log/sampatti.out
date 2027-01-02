@@ -1,0 +1,19 @@
+**Files written**
+- `workspace/glossary/encyclopedia/sampatti.md`. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. A program checked every quoted Pali passage word for word against the `wikipali get` text.
+- `tools/enc4/prop/sampatti.tsv`
+- `tools/enc4/newterms/sampatti.tsv`
+- Working files are in `tools/enc4/work/sampatti/`.
+
+**Sense decision:** there is one term sense, so I wrote a single entry, `sampatti` = 成就, with no disambiguation page. Its term uses are:
+- **Four 成就, the conditions for kamma to ripen:** gati/upadhi/kāla/payoga-sampatti, the opposite of vipatti (74-2467, 74-2470, 180-2143, 173-966, 97-1971).
+- **Three 成就:** human, heavenly and nibbāna (116-1113, 181-1061, 194-22).
+- **A lay follower's 成就:** sīlasampadā and ājīvasampadā (130-720).
+- **成就 as a meaning of rasa in Abhidhamma sub-commentaries:** rasa is either kicca or sampatti (179-1818, 179-578, 66-1376).
+
+A non-term use does exist, and it is the majority: prosperity or splendour (108-901, 104-278, 21-3230). Many of the search hits are really forms of sampatta, "arrived" (182-1420, 107-2309). The entry covers the first 60 of 1307 hits.
+
+**Proposals: 2 lines, 1 AUTO and 1 REVIEW**
+- **AUTO:** rewrite the main row's 简要解释 (`ex`) to match the corpus. It should cover the four 成就, the three 成就, the lay follower's 成就 and the rasa meaning.
+- **REVIEW, for you to decide:** give the main row the tag 与失坏相对. Your rule says a term row needs a tag when the ordinary use is the majority, and that is the case here. One drawback: the rasa meaning is not really "the opposite of vipatti". If you prefer 四成就, the tag is simpler, but it leaves out the three 成就.
+
+**Missing terms: 5.** These are not in the master table, so the entry writes them in plain Chinese: kālasampatti 时成就, manussasampatti 人成就, dibbasampatti 天成就, nibbānasampatti 涅槃成就 and ājīvasampadā 活命具足.

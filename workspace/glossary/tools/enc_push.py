@@ -35,6 +35,7 @@ def find_rec(w, t):
     for x in L:
         if x.get('word') == w and (x.get('tag') or '') == t: return x
 
+PSEN = {tuple((l.rstrip('\n') + '\t').split('\t')[:2]) for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'enc4', 'patimokkha_senses.tsv'), encoding='utf-8') if l.strip()}
 n = 0
 for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
     name = os.path.basename(fn)[:-3]
@@ -60,6 +61,7 @@ for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
     newhead = yaml.safe_dump(NH, allow_unicode=True, sort_keys=False, width=10 ** 6).rstrip('\n').split('\n')
     ce = CT.check(w, t, H.get('meaning', ''), H.get('other_meaning', ''))
     if ce: log(name, 'MISMATCH', '；'.join(ce)); continue  # 与总表不一致的不推
+    if (w, t) in PSEN: log(name, 'SKIP_PATIMOKKHA', '', 'patimokkha 已写'); continue
     pre = find_rec(w, t)
     if pre: log(name, 'EXISTS', pre['id'], '线上已有同名术语（多为 patimokkha 所写），不覆盖，等用户定'); n += 1; continue
     cmd = ['wikipali', 'term-add', w, H['meaning'], '--channel', CH, '--note', body.strip('\n'),

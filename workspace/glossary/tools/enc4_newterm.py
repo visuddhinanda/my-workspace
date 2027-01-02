@@ -46,6 +46,7 @@ def one_round():
         f = os.path.join(W, f'newterm_edit_{stamp}.tsv'); open(f, 'w', encoding='utf-8').write('\n'.join(ed) + '\n')
         r = subprocess.run(['python3', os.path.join(D, 'master_edit.py'), f], capture_output=True, text=True).stdout.strip()
     else: r = '无'
+    if words: subprocess.run(['python3', os.path.join(D, 'queue_add.py')] + words, capture_output=True)  # 用户 2027-01-02：总表术语都写百科
     if zero: open(os.path.join(W, 'newterms_nonterm.tsv'), 'a', encoding='utf-8').writelines(zero)
     open(seenf, 'a', encoding='utf-8').write(''.join(w + '\n' for w in batch))
     open(os.path.join(W, 'newterm.log'), 'a', encoding='utf-8').write(f'{stamp}\t{len(batch)} 候选\t{len(words)} 词落表\t{len(zero)} 非术语\t{r}\n')

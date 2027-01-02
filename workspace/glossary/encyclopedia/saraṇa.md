@@ -1,7 +1,7 @@
 ---
 word: saraṇa
 meaning: 皈依处
-summary: saraṇa 作皈依处时指[[buddha]]、[[dhamma]]、[[saṅgha]]这[[ratanattaya]]：经中以“皈依佛、皈依法、皈依僧”的定型句表达以它们为皈依处，[[aṭṭhakanipātapāḷi]]说这样就成为[[upāsaka]]({{para|id=91-298|style=reference}})；律中佛陀先允许以三皈依授[[pabbajjā]]与[[upasampadā]]({{para|id=215-186|style=reference}})，后来废止以三皈依授[[upasampadā]]，改以[[ñatticatutthakamma]]授之({{para|id=215-398|style=reference}})。义注以“摧破”释词义：[[ratanattaya]]以皈依本身为皈依者摧破怖畏、战栗、[[dukkha]]、[[duggati@经论]]与杂染({{para|id=124-1099|style=reference}}{{para|id=211-48|style=reference}})；复注把皈依分为[[lokuttara]]与[[lokiya]]两种({{para|id=209-220|style=reference}})。[[dhammapadapāḷi]]把人们在怖畏中投奔的山林、塔庙与[[ratanattaya]]对照，说只有后者是安稳、最上的皈依处({{para|id=156-617|style=reference}}{{para|id=156-626|style=reference}})。
+summary: saraṇa 作皈依处时指[[buddha]]、[[dhamma]]、[[saṅgha]]这[[ratanattaya]]：经中以“皈依佛、皈依法、皈依僧”的定型句表达以它们为皈依处，[[aṭṭhakanipātapāḷi]]说这样就成为[[upāsaka]]({{para|id=91-298|style=reference}})；律中佛陀先允许以三皈依授[[pabbajjā]]与[[upasampadā]]({{para|id=215-186|style=reference}})，后来废止以三皈依授[[upasampadā]]，改以[[ñatticatutthakamma]]授之({{para|id=215-398|style=reference}})。义注以“摧破”释词义：[[ratanattaya]]以皈依本身为皈依者摧破怖畏、战栗、[[dukkha]]、[[duggati]]与杂染({{para|id=124-1099|style=reference}}{{para|id=211-48|style=reference}})；复注把皈依分为[[lokuttara]]与[[lokiya]]两种({{para|id=209-220|style=reference}})。[[dhammapadapāḷi]]把人们在怖畏中投奔的山林、塔庙与[[ratanattaya]]对照，说只有后者是安稳、最上的皈依处({{para|id=156-617|style=reference}}{{para|id=156-626|style=reference}})。
 quality: draft
 content_type: markdown-e2
 ---
@@ -12,7 +12,7 @@ saraṇa 在三藏中最常见的术语用法是“皈依处”，即[[buddha]]�
 
 ## 词源与定义
 
-[[itivuttaka-aṭṭhakathā]]解释词义说：“*hiṃsatīti saraṇaṃ, saraṇagatānaṃ teneva saraṇagamanena bhayaṃ santāsaṃ dukkhaṃ duggatiṃ parikilesaṃ hanati vināsetīti attho, ratanattayassetaṃ adhivacanaṃ*”（因“摧破”而为皈依处：意思是，以那皈依本身，为已皈依者破除、毁灭怖畏、战栗、[[dukkha]]、[[duggati@经论]]与杂染；这是[[ratanattaya]]的名称）。同段又分别说明三者如何摧破怖畏：“*hite pavattanena ahitā nivattanena ca sattānaṃ bhayaṃ hiṃsatīti buddho saraṇaṃ, bhavakantārato uttāraṇena assāsadānena ca dhammo, appakānampi kārānaṃ vipulaphalapaṭilābhakaraṇena saṅgho*”（[[buddha]]令[[satta]]趋向利益、远离不利益，以此摧破其怖畏，所以是皈依处；[[dhamma]]令其度出[[bhava]]的旷野、给予安慰；[[saṅgha]]令微小的供养也得到广大的果报）。({{para|id=124-1099|style=reference}})[[sāratthadīpanī-ṭīkā]]所说相同。({{para|id=204-678|style=reference}})
+[[itivuttaka-aṭṭhakathā]]解释词义说：“*hiṃsatīti saraṇaṃ, saraṇagatānaṃ teneva saraṇagamanena bhayaṃ santāsaṃ dukkhaṃ duggatiṃ parikilesaṃ hanati vināsetīti attho, ratanattayassetaṃ adhivacanaṃ*”（因“摧破”而为皈依处：意思是，以那皈依本身，为已皈依者破除、毁灭怖畏、战栗、[[dukkha]]、[[duggati]]与杂染；这是[[ratanattaya]]的名称）。同段又分别说明三者如何摧破怖畏：“*hite pavattanena ahitā nivattanena ca sattānaṃ bhayaṃ hiṃsatīti buddho saraṇaṃ, bhavakantārato uttāraṇena assāsadānena ca dhammo, appakānampi kārānaṃ vipulaphalapaṭilābhakaraṇena saṅgho*”（[[buddha]]令[[satta]]趋向利益、远离不利益，以此摧破其怖畏，所以是皈依处；[[dhamma]]令其度出[[bhava]]的旷野、给予安慰；[[saṅgha]]令微小的供养也得到广大的果报）。({{para|id=124-1099|style=reference}})[[sāratthadīpanī-ṭīkā]]所说相同。({{para|id=204-678|style=reference}})
 
 [[vinayālaṅkāra-ṭīkā]]把 sarati 解为 hiṃsati（摧破）：“*Sarati hiṃsatīti saraṇaṃ. Kiṃ taṃ? Buddhādiratanattayaṃ*”（sarati 即摧破，所以是皈依处。那是什么？是[[buddha]]等[[ratanattaya]]）。({{para|id=211-48|style=reference}})[[saddanītidhātumālā]]在 sara 词根下先举同样的“摧破”解，再给另一解：“*saddhā pasannā manussā ‘‘amhākaṃ saraṇamidan’’ti saranti cintenti, taṃ tattha ca vācaṃ niccharanti gacchanti cātipi saraṇaṃ*”（具[[saddhā]]、净信的人们忆念、思惟“这是我们的皈依处”，在那里发出那句话并趋向它，所以也称皈依处）。({{para|id=16-1284|style=reference}})
 

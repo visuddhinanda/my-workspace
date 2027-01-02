@@ -16,7 +16,7 @@ channels:
 
 ### 词源
 
-[[abhidhānappadīpikāṭīkā]]为 pāpa 给出两种词源：“*Pānti rakkhanti attānamasmāti pāpaṃ, pakāravaṇṇāgamo, duggatiṃ pāpanato vā pāpaṃ*”（人们要保护自己远离它，所以叫 pāpa，加了字母 pa；或者因为它把人带到[[duggati@经论]]，所以叫 pāpa）。同一段列出的同义词有 kibbisa、vera、agha、[[duccarita]]、dukkaṭa、[[apuñña]]、[[akusala]]、kaṇha、kalusa、durita、āgu，并解释“*Na punātīti apuññaṃ. Kusalānaṃ paṭipakkhaṃ akusalaṃ*”（不能净化，所以是[[apuñña]]；与诸[[kusala]]相对，所以是[[akusala]]）。({{para|id=9-223|style=reference}})
+[[abhidhānappadīpikāṭīkā]]为 pāpa 给出两种词源：“*Pānti rakkhanti attānamasmāti pāpaṃ, pakāravaṇṇāgamo, duggatiṃ pāpanato vā pāpaṃ*”（人们要保护自己远离它，所以叫 pāpa，加了字母 pa；或者因为它把人带到[[duggati]]，所以叫 pāpa）。同一段列出的同义词有 kibbisa、vera、agha、[[duccarita]]、dukkaṭa、[[apuñña]]、[[akusala]]、kaṇha、kalusa、durita、āgu，并解释“*Na punātīti apuññaṃ. Kusalānaṃ paṭipakkhaṃ akusalaṃ*”（不能净化，所以是[[apuñña]]；与诸[[kusala]]相对，所以是[[akusala]]）。({{para|id=9-223|style=reference}})
 
 ### 恶即不善业
 

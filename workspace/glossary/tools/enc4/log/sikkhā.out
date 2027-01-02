@@ -1,0 +1,24 @@
+I wrote the sikkhā entry and the table proposals. `check_marks` prints OK, `check_table` prints 「表一致 OK」, and a script confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/sikkhā.md`: the main entry (学). It covers the word's origin and definition, the three trainings (sutta, commentary, and how they relate to sekkha/asekkha), its meaning in the vinaya, the abhidhamma use, and a section on non-term uses. It ends with 「本词条基于前 235 条黑体命中与前 100 / 共 1353 条命中撰写」.
+- `tools/enc4/prop/sikkhā.tsv`: 4 proposal lines.
+- Working files are in `tools/enc4/work/sikkhā/`.
+
+**Sense decision**
+- **Main term sense 学 (about 98% of hits):** one sense, the untagged row. It covers:
+  - the three trainings (adhisīla-, adhicitta-, adhipaññāsikkhā) (89-805, 149-1431);
+  - in the vinaya, the monk's higher-virtue training; the word also stands for sikkhāpada, closes each sekhiya rule as "sikkhā karaṇīyā", and appears in renouncing the training (sikkhaṃ paccakkhāti) (213-75, 210-2947, 214-1728, 213-77);
+  - in the Vibhaṅga, wholesome states of all four planes are called sikkhā (74-1984, 97-1759).
+- **Second term sense, not yet in the table (about 10 hits):** 语音学 (phonetics), one of the six Vedic auxiliary sciences (103-1053, 189-591). I proposed it as a new row rather than writing an entry for it, because the row doesn't exist yet.
+- **Non-term use exists:** training in worldly skills such as elephant-riding, horsemanship, archery and medicine (149-2348).
+- The verb forms in the search results (sikkhe, sikkhanti, sikkhato) belong to sikkhati, not to this word.
+- I did not write a disambiguation page. It is only needed with more than two term senses.
+
+**Proposals: 4 lines (1 AUTO, 3 REVIEW)**
+- AUTO: `ex`, a rewritten 简要解释.
+- REVIEW: `addrow` for the 语音学 row.
+- REVIEW: `addrow` for a 非术语 row, 训练.
+- REVIEW: `cat` 1 → 4.
+
+**Missing terms:** 0.

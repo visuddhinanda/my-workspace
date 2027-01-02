@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 98,
+      "paragraph": 342,
+      "rank": 1010,
+      "paliTitle": "4. Catukkaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 105,
+          "paragraph": 105,
+          "title": "puggalapaññatti-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 173,
+          "title": "Puggalapaññatti-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 196,
+          "title": "2. Niddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 334,
+          "title": "4. Catukkaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 73,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 342,
+          "title": "puggala.paññatti.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-334/read#342",
+      "highlight": "145. <b>Sāvajjena bahula</b>nti yassa sāvajjameva kāyakammaṃ bahu hoti, appaṃ anavajjaṃ; so sāvajjena bahulaṃ kāyakammena samannāgato, appaṃ anavajjenāti vuccati. Itaresupi eseva nayo. Ko pana evarūpo hotīti? Yo gāmadhammatāya vā nigamadhammatāya vā kadāci karahaci <mark>uposathaṃ</mark> samādiyati, sīlāni pūreti. <b>Ayaṃ vuccatī</b>ti ayaṃ evarūpo puggalo  tīhi dvārehi āyūhanakammesu sāvajjasseva bahulatāya anavajjassa appatāya <b>vajjabahulo</b>ti vuccati."
+    }
+  ]
+}

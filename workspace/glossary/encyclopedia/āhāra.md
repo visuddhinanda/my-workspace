@@ -4,6 +4,8 @@ meaning: 食
 summary: 食（āhāra）作术语时指使[[satta]]得以住立、生起的四种食：[[kabaḷīkārāhāra]]、[[phassāhāra]]、[[manosañcetanāhāra]]、[[viññāṇāhāra]]；经中说四食以[[taṇhā]]为因缘，知食、食集、食灭、食灭之道即是[[sammādiṭṭhi]]。义注把 āhāra 解为[[paccaya]]，因为诸缘“带来”自己的果；段食是使[[ojā]]带来色的食物，触带来三[[vedanā]]，意思带来三有，识带来结生[[nāmarūpa]]。[[vibhaṅgapāḷi]]说欲界投生刹那四食俱现、色界只有三食。[[paṭṭhānapāḷi]]立[[āhārapaccaya]]：段食为此身之缘，无色诸食为相应法及其所生色之缘。经中也以“食”泛说盖与[[bojjhaṅga]]生起增长的缘。作日常词时指饮食，律中则指除水与齿木之外一切可咽之物，这时是普通词。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 食（āhāra）在经论中作术语时，指使[[satta]]住立、使求生者得到资助的四种食。[[saṃyuttanikāyapāḷi]]的《食经》说：“*cattārome, bhikkhave, āhārā bhūtānaṃ vā sattānaṃ ṭhitiyā sambhavesīnaṃ vā anuggahāya. Katame cattāro? Kabaḷīkāro āhāro – oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ*”（诸[[bhikkhu]]，有这四食，为[[bhūta]]的住立，或为求生者的资助。哪四种？[[kabaḷīkārāhāra]]——或粗或细，第二是[[phassa]]，第三是[[manosañcetanā]]，第四是[[viññāṇa]]）。({{para|id=168-83|style=reference}}{{para|id=95-1432|style=reference}})

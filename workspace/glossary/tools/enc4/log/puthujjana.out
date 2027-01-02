@@ -1,0 +1,19 @@
+I wrote one entry for `puthujjana` (凡夫), one proposed table fix and three new terms. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/puthujjana.md`
+- `workspace/glossary/tools/enc4/prop/puthujjana.tsv`
+- `workspace/glossary/tools/enc4/newterms/puthujjana.tsv`
+- Working files in `tools/enc4/work/puthujjana/`
+
+**Sense decision:** one term sense, the untagged main row 凡夫. Class 1 is correct: it is always a term and has only one meaning. I found no everyday use in the sutta, vinaya or abhidhamma texts, or in their commentaries. The word always means a person who is not yet an ariya. Examples:
+- 76-199, 149-773 and 130-139/96-2212 define it.
+- 103-354 splits it into 盲凡夫 and 善凡夫.
+- Sutta passages set it against the 多闻圣弟子: 170-1296, 168-456, 87-1104, 166-353, 84-66.
+- 140-794 and 151-339 show worldlings practising jhāna and insight.
+
+All 26 Pali quotes were checked by a program as exact substrings of `wikipali get` output. The entry says it is based on 98 of 1354 hits, plus 40 of the 110 bold hits.
+
+**Proposal lines:** 1 in total, 1 AUTO and 0 REVIEW. It rewrites the 简要解释 (`ex`) from the definition at 76-199 and the 无闻凡夫 / 多闻圣弟子 contrast. The row's 来源 column also lists 专名, which looks wrong, but the proposal format has no field for 来源, so I left it.
+
+**Missing terms:** 3 — andhaputhujjana 盲凡夫, kalyāṇaputhujjana 善凡夫 and saṅkhārupekkhā 行舍. The table only has saṅkhārupekkhāñāṇa 行舍智.

@@ -4,6 +4,8 @@ meaning: 所造
 summary: 所造（upādā）是[[abhidhamma]]对[[rūpa]]的分类用语，指执取[[mahābhūta]]、依止[[mahābhūta]]而转起的[[rūpa]]({{para|id=96-2048|style=reference}})；[[mohavicchedanī]]说所造就是二十四种[[upādārūpa]]，而四[[mahābhūta]]、[[citta]]、[[cetasika]]、[[nibbāna]]是非所造({{para|id=180-1667|style=reference}})。[[dhammasaṅgaṇīpāḷi]]列出[[cakkhāyatana]]乃至[[kabaḷīkārāhāra]]为所造[[rūpa]]({{para|id=73-1325|style=reference}})，并以“所造法、非所造法”为论母的一对二法({{para|id=73-2004|style=reference}}{{para|id=73-2005|style=reference}})；[[vibhaṅgapāḷi]]、[[dhātukathāpāḷi]]、[[paṭṭhānapāḷi]]都用这对分类分析诸[[khandha]]、诸[[āyatana]]与诸法间的缘({{para|id=74-532|style=reference}}{{para|id=75-185|style=reference}}{{para|id=70-5298|style=reference}})。语法书中 upādā 也作为普通的独立式词形出现，不是术语({{para|id=22-5505|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 所造（upādā）是[[abhidhamma]]分类[[rūpa]]时的用语：依止[[mahābhūta]]而转起的[[rūpa]]称为所造，与之相对的是“非所造”（no upādā）({{para|id=96-2048|style=reference}}{{para|id=73-1174|style=reference}})。

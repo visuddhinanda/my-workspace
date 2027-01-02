@@ -1,0 +1,29 @@
+I wrote one entry for okāsa: the permission sense (许可) used in the Vinaya. Most of the word's uses in the corpus are ordinary, not the term. `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a program confirmed every Pali quote appears in the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/okāsa.md`
+- `tools/enc4/prop/okāsa.tsv`
+- `tools/enc4/newterms/okāsa.tsv`
+- Working files are in `tools/enc4/work/okāsa/`.
+
+**Sense decision**
+- **Term sense, "permission" (许可):** a bhikkhu must ask the other person to grant permission before accusing them of an offence. The set phrase is *karotu āyasmā okāsaṃ, ahaṃ taṃ vattukāmo* (215-838). The sense appears in:
+  - the rules on accusing and on *pavāraṇā* (215-838/839/840, 215-1404/1405);
+  - the bhikkhunī rule against asking a bhikkhu questions without permission (214-3606/3608/3611);
+  - the commentary on the malice rule (207-1405, 213-1658);
+  - the restrictions on punished monks and on bhikkhunīs (216-51, 216-2553/2554);
+  - the commentaries, which call it the first step of an accusation (138-2363, 142-133).
+  
+  It makes up roughly 25 of the 87 Vinaya-canon paragraphs I sampled and about 10 of the 60 Vinaya-commentary hits I sampled. It is rare elsewhere.
+- **Non-term use (the large majority):** "place / space" (214-2764, 216-1599, 97-1141), "opportunity" (214-2166), and "space" as a figure for jhāna (184-460).
+- Because the word is mostly ordinary, it has only one term sense. I wrote no disambiguation page.
+- The entry is named `okāsa.md` after the current untagged row. If you approve the retag proposal below, it will need to be renamed to `okāsa@许可.md`.
+
+**Proposals: 4 lines (1 AUTO / 3 REVIEW)**
+- AUTO: rewrite the 简要解释 from the corpus.
+- REVIEW:
+  - change 类 from 2 to 3;
+  - add the tag `许可` to the term row, under your rule that a word used mostly in its ordinary sense gets a tagged term row;
+  - add a 非术语 row: 处所、机会.
+
+**Missing terms: 4** — okāsakamma, pakatatta, savacanīya and anuvāda. They are written as plain Chinese in the entry.

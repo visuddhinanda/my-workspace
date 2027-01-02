@@ -1,0 +1,24 @@
+I wrote one entry for duggati (single sense: 恶趣), plus the proposal and new-term files; `check_marks` printed OK and `check_table` printed 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/duggati@经论.md`: named after the current table row. Once the AUTO retag below runs, `retag.py` is expected to rename it to `duggati.md`.
+- `tools/enc4/prop/duggati.tsv`
+- `tools/enc4/newterms/duggati.tsv`
+- Fetched Pali text is in `tools/enc4/work/duggati/`.
+
+**Sense decision**
+- **One term sense, 恶趣 (bad destination).** It appears in all three piṭakas and at every layer:
+  - sutta formula: `apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjanti` (86-1083), and `sugatiṃyeva upapajjati, no duggatiṃ` (88-162);
+  - commentary definitions (118-1471 / 138-723) and the spelling note dugati → duggati (205-501);
+  - sub-commentaries: the four apāyas, and all rebirths in the sense of suffering (191-771); defiled practice called duggati (192-865);
+  - abhidhamma: Kathāvatthu 77-2546/2547, and Paramatthadīpanī 23-762.
+- **No non-term use of duggati itself.** The 非术语 row "贫困者" comes from forms of a different word, duggata (`Duggatāti daliddā`, 138-2199; also 138-717). duggata already has its own 非术语 row, 贫苦的. I checked the Jātaka hits as well, and there duggati also means 恶趣.
+- The quotes were checked against the fetched text by a program. The entry ends with 「本词条基于快照前 21 条与补查 30 余条命中 / 共约 1439 条命中撰写」.
+
+**Proposals: 3 lines (2 AUTO, 1 REVIEW)**
+- AUTO: `retag 经论 →` empty. It is the only term sense, and 经论 is a domain label, which the tag rules don't allow.
+- AUTO: `cat DEL` on the 非术语 row, because the corpus doesn't support it for duggati.
+- REVIEW: change 类 from 3 to 1 (always a term, unambiguous).
+
+**Missing terms: 5**
+cittavipatti 心失坏, dukkhadukkha 苦苦, saṅkhāradukkha 行苦, vipariṇāmadukkha 坏苦, mahāvipāka 大异熟. The entry writes these as plain Chinese for now.

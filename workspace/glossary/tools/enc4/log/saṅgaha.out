@@ -1,0 +1,18 @@
+**Files written**
+- `encyclopedia/saṅgaha.md`: one entry, `word: saṅgaha`, `meaning: 摄`. All 31 Pali quotes were checked by a script as exact substrings of the `wikipali get` text, after stripping page anchors and spacing. `check_table.py` printed 表一致 OK and `check_marks.py` printed OK.
+- `tools/enc4/prop/saṅgaha.tsv`: table corrections.
+- `tools/enc4/newterms/saṅgaha.tsv`: missing terms.
+- Working files are in `tools/enc4/work/saṅgaha/`.
+
+**Sense decision:** there is one term sense, so I wrote one entry with no disambiguation page. Class 3 stays, and the untagged main row stays.
+- **Term sense, 摄:** a dhamma is included or counted in a class. It is the first item of the 论母 in [[dhātukathāpāḷi]] ("Saṅgaho asaṅgaho", 75-6). The ways of counting are 蕴, 处 and 界 (75-10, 98-15, 75-22). The sutta phrase "归入某取蕴" (saṅgahaṃ gacchati, 164-1053) is explained by the 义注 as counting (130-2272). The 义注 also name four kinds of 摄 (130-2237, 105-724). In the 107 hits I sampled (out of 1644), this sense was about 60%, so it stays the untagged main row.
+- **Non-term use exists:**
+  - Supporting or helping people, about a quarter of the sample, mostly in the suttas: 85-255 Āmisasaṅgaho ca dhammasaṅgaho ca; 82-370 saṅgahāya avivādāya.
+  - A collection or compiled text: 190-91 aṭṭhakathā "saṅgahā" ti vuttā.
+
+**Proposal lines:** 3 AUTO, 0 REVIEW.
+- A new 简要解释 for the main row. The current one limits the sense to 《界论》.
+- A new 简要解释 for the 非术语 row.
+- 其他释义 for the 非术语 row: 扶助,汇集,集本.
+
+**Missing terms: 4**, all from 130-2237: sajātisaṅgaha 同类摄, sañjātisaṅgaha 同生处摄, kiriyasaṅgaha 同作摄, gaṇanasaṅgaha 计数摄. The entry writes them as plain Chinese.

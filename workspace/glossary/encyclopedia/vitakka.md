@@ -4,6 +4,8 @@ meaning: 寻
 summary: 寻（vitakka）是把[[citta]]安置到[[ārammaṇa]]上的心法。[[vibhaṅgapāḷi]]以 takko、saṅkappo、appanā、byappanā、abhiniropanā、sammāsaṅkappo 等同义词界定它({{para|id=74-1717|style=reference}})；义注说它以令[[citta]]安于[[ārammaṇa]]为相、以撞击为作用、以把[[citta]]引向[[ārammaṇa]]为现起({{para|id=96-1177|style=reference}}{{para|id=64-936|style=reference}})。经中初[[jhāna]]是[[savitakka]]、[[savicāra]]的，第二[[jhāna]]则由[[vitakkavicāra]]的止息而成为[[avitakka]]、[[avicāra]]({{para|id=168-1012|style=reference}}{{para|id=168-1013|style=reference}})；[[visuddhimagga]]以敲钟的初击与余音分别比喻寻与[[vicāra]]({{para|id=64-938|style=reference}})。经中又说[[kāmavitakka]]、[[byāpādavitakka]]、[[vihiṃsāvitakka]]三种[[akusala]]寻({{para|id=169-476|style=reference}})，[[cūḷaniddesapāḷi]]列出九种寻({{para|id=150-1724|style=reference}})，《寻止息经》教[[bhikkhu]]以五种方法去除恶寻({{para|id=164-708|style=reference}}{{para|id=164-713|style=reference}})。寻也是八种[[diṭṭhiṭṭhāna]]之一({{para|id=192-1589|style=reference}})。指某人心中生起的一个具体念头时，此词是普通词({{para|id=209-250|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 寻（vitakka）是把[[citta]]安置到[[ārammaṇa]]上的心法，是初[[jhāna]]的[[jhānaṅga]]之一。[[vibhaṅgapāḷi]]界定说：“*Tattha katamo vitakko? Yo takko vitakko saṅkappo appanā byappanā cetaso abhiniropanā sammāsaṅkappo – ayaṃ vuccati vitakko*”（其中什么是寻？凡是[[takka]]、寻、[[saṅkappa]]、[[appanā]]、[[byappanā]]、[[ceta]]的[[abhiniropanā]]、[[sammāsaṅkappa]]，这称为“寻”）。({{para|id=74-1717|style=reference}})

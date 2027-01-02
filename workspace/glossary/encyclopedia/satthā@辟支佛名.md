@@ -1,9 +1,12 @@
 ---
-word: satthā@辟支佛名
+word: satthā
+tag: 辟支佛名
 meaning: 萨塔辟支佛
 summary: 萨塔（Satthā）是[[majjhimanikāyapāḷi]]《[[isigilisutta]]》偈中列名的一位[[paccekabuddha]]，与[[pavattā@辟支佛名]]、[[sarabhaṅga@辟支佛名]]等并举；[[papañcasūdanī]]说偈中“Satthā、Pavattā、Sarabhaṅga、Lomahaṃsa、Uccaṅgamāya”是五个人。[[apadāna-aṭṭhakathā]]所列辟支佛名中未见此名。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 萨塔（Satthā）是[[paccekabuddha]]的名字，见于[[majjhimanikāyapāḷi]][[isigilisutta]]的辟支佛名录偈。({{para|id=166-391|style=reference}}{{para|id=132-362|style=reference}})

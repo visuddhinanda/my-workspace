@@ -1,0 +1,22 @@
+I wrote entries for both term senses of dāna, plus the table proposals and the missing-term list. `check_table.py` prints 表一致 OK, `check_marks.py` prints OK, and a script confirmed every Pali quotation is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/dāna.md`: word `dāna`, meaning 布施
+- `workspace/glossary/encyclopedia/dāna@律.md`: word `dāna@律`, meaning 授予
+- `tools/enc4/prop/dāna.tsv`
+- `tools/enc4/newterms/dāna.tsv`
+- Working files in `tools/enc4/work/dāna/`
+
+**Sense decision: two term senses, so no disambiguation page and no hatnote**
+- **布施 (main row, no tag):** the great majority of hits, across sutta, abhidhamma, aṭṭhakathā and ṭīkā. Key citations: 182-248 and 1-721 for the definitions, 179-1058 for the ten puññakiriyavatthu, 166-1210 and 85-248 for the suttas.
+- **律 授予:** the saṅgha grants something by a kamma. This sense is in the mūla, the aṭṭhakathā and later Vinaya handbooks. Key citations: 217-3582 ("dāna" is one of the places for ñatti-, ñattidutiya- and ñatticatuttha-kamma), 207-1929 and 208-1404 (returning a forfeited robe), 216-997 and 216-1005 (sativinaya and amūḷhavinaya), 214-1674, and 200-9550.
+- **Non-term use exists:** ordinary giving or handing over, e.g. 201-1068 "aññassa dānena" and 213-360 "gopakassa dāne". The dictionaries also give other senses, such as an elephant's ichor (颞液) and cutting (21-3291, 9-1045). Category 4 stays correct.
+
+**Proposals: 3 lines (2 AUTO / 1 REVIEW)**
+- **AUTO:** rewrite 简要解释 for `dāna@律`. The current text names 授予摩那埵 as an example, but I found no dāna usage for it; the new text uses the examples the corpus supports.
+- **AUTO:** set 其他释义 of the 非术语 row to 颞液,切断.
+- **REVIEW:** rename tag 律 → 甘马授予, because 律 is a domain label. Your memory note says to leave the 律-type tags alone for now, so decline this if that still holds. Because it is a REVIEW line, the word may be held from pushing until you decide.
+
+**Missing terms: 4**, written as plain Chinese in the entries and listed for your approval: kathina 卡提那衣, āmisadāna 财施, dhammadāna 法施, deyyadhamma 施物.
+
+Both entries end with 「本词条基于前 80 / 共 4953 条命中撰写」.

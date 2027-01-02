@@ -1,0 +1,19 @@
+Both `moha` entries are written and pass the checks. Quotes match the `wikipali get` text (0 misses), and `check_marks` and `check_table` both print OK.
+
+**Files written**
+- `encyclopedia/moha.md`: the main sense, 痴.
+- `encyclopedia/moha@律.md`: the Vinaya sense, 佯痴.
+- `tools/enc4/prop/moha.tsv`: table proposals.
+- `tools/enc4/newterms/moha.tsv`: missing terms.
+- Intermediate files are in `tools/enc4/work/moha/`.
+
+**Sense decision:** two term senses (category 2). Both rows are kept, and there is no disambiguation page or hatnote.
+- **痴 (untagged row)** covers almost all hits. It is one of the three unwholesome roots and is defined with the same synonyms as avijjā (`65-464`, `150-2048`, `150-667`, `151-271`). It is abandoned by the arahattamagga (`138-633`). It is also one of the four wrong courses, mohā agati (`153-391`).
+- **佯痴 (tag 律)** is supported. The Saṅgha imposes "moha" with a ñattidutiyakamma on a bhikkhu who claims not to know a rule during the pātimokkha recitation (`207-295`, `214-1370`–`1372`, `207-1904`). Pretending ignorance after that is pācittiya, and before it dukkaṭa (`214-1373`).
+- **A rare non-term use exists.** Dictionaries and poetics use moha for fainting or stupor: "moho ’vijjāya mucchane" (`21-3529`) and "Moho bhayādīhi…" (`11-2613`).
+
+**Proposals: 5 lines (2 AUTO / 3 REVIEW)**
+- AUTO: rewrite the 简要解释 of both rows.
+- REVIEW: rename tag 律 → 加痴; add a 非术语 row 昏迷; change the category from 2 to 4.
+
+**Missing terms: 5.** vāyosaṃvaṭṭa, tejosaṃvaṭṭa, āposaṃvaṭṭa, mohāropana and mohanaka. The entries write them as plain Chinese.

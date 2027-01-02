@@ -1,0 +1,22 @@
+I wrote one entry for pahātabba, with no table changes that need your review.
+
+**Files written**
+- `encyclopedia/pahātabba.md` — the untagged main row, 应断. `check_marks` printed OK and `check_table` printed 表一致 OK. A program confirmed every Pali quote is an exact substring of the `wikipali get` text.
+- `tools/enc4/prop/pahātabba.tsv`
+- `tools/enc4/newterms/pahātabba.tsv`
+- Intermediate files are in `enc4/work/pahātabba/`.
+
+**Sense decision**
+- **One term sense, 应断 ("to be abandoned" in the path sense).** This covers:
+  - the four noble truths: the origin of suffering is to be abandoned (215-138, 131-1181, 210-157);
+  - the one-to-ten lists in the Dasuttara sutta and Paṭisambhidāmagga (95-1671, 151-174);
+  - the Netti, which says the things to be abandoned are the unwholesome (153-263);
+  - the seven ways of abandoning the āsavas (164-58, 130-423);
+  - the Abhidhamma split into "abandoned by seeing" and "abandoned by development" (73-2399, 73-2401, 174-1415).
+
+  Most hits fall here; the Paṭṭhāna alone has about 1,590 of the 3,041 occurrences. No disambiguation page is needed.
+- **A non-term use exists but is rare.** The clear case is the Laṭukikopama sutta, where it means some small, trivial thing one is told to give up (165-412, with the commentary at 131-528). So category 3 and the 非术语 row both stand.
+
+**Proposals: 2 lines, both AUTO, none REVIEW.** They only rewrite the 简要解释 of the main row and of the 非术语 row.
+
+**Missing terms: 2.** pahānānupassanā (断随观) and rāgānusaya (贪随眠) are not in the master table. They appear as plain Chinese in the entry.

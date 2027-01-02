@@ -1,0 +1,27 @@
+我写了一篇词条，即表中唯一的术语行 pavatti@转起；另一个可能的术语义项（「流转」）已作为 REVIEW 提案交给你决定。
+
+**写入的文件**
+- `workspace/glossary/encyclopedia/pavatti@转起.md`（`word: pavatti@转起`，`meaning: 转起`）
+- `workspace/glossary/tools/enc4/prop/pavatti.tsv`
+- `workspace/glossary/tools/enc4/newterms/pavatti.tsv`
+- 中间文件放在 `workspace/glossary/tools/enc4/work/pavatti/`
+
+**核对结果**
+- 全部巴利引文都用程序比对过 `wikipali get` 原文，没有不符的。
+- `check_marks.py` 输出 OK，`check_table.py` 输出「表一致 OK」。
+- `term_lookup.py --md` 没有列出十来个标记（如 bhavaṅga、cuti、saṃsāra、vipāka、tadārammaṇa、vatthu@依处），原因是这些词在引文里只出现在复合词中。我逐个 grep 过，它们都是总表里现有的术语行。
+
+**义项判断**（基于前 150 / 共 2245 条命中，比例为粗估）
+- **转起（术语，约三成）**：只在注疏层使用，主要见于清净道论、阿毗达摩注疏和复注；根本经论里只找到发趣论一处（69-256）。指结生之后的生命进程，与结生相对。清净道论 65-999、65-1003 说明它一直延续到死殁作用为止，所以我提议把简要解释里的「死亡之前」改为「直到死殁」。
+- **流转（约 5%）**：导论、藏释、金刚觉复注等经论方法论著作里，pavatti 指轮回和苦的持续运行，与还灭（nivatti）相对，例如「Tattha pavatti dukkhaṃ」（153-769）。总表里没有这个义项，按规则我没有为它另写词条，只在「转起」词条中用一节说明，并提议新增一行。
+- **非术语用法存在，约占六成多**：指发生、运作，如《优波离经》「pāpassa kammassa pavattiyā」（165-145）、《马哈离经》（82-360）；也指消息、事情经过，如「taṃ pavattiṃ ārocetvā」（65-91）和长老尼譬喻（144-7653）。
+- 目前只有一个术语义项，所以没有写消歧义页，也没有加顶注。
+
+**提案：3 行（AUTO 1 / REVIEW 2）**
+- AUTO：修改「转起」行的简要解释。
+- REVIEW：新增「流转」行（类 4）。
+- REVIEW：若新增「流转」，本词类由 3 改为 4。
+
+**缺失术语：2 个**
+- nivatti（还灭）
+- paṭisandhiviññāṇa（结生识）

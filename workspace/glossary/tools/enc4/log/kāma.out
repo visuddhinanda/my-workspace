@@ -1,0 +1,19 @@
+**Files written**
+- `workspace/glossary/encyclopedia/kāma.md`: main sense, 欲
+- `workspace/glossary/encyclopedia/kāma@界.md`: 欲界
+- `workspace/glossary/tools/enc4/prop/kāma.tsv`: table proposals
+- `workspace/glossary/tools/enc4/newterms/kāma.tsv`: created empty; no missing terms
+- Working files are in `workspace/glossary/tools/enc4/work/kāma/`
+
+Both entries pass the checks: `check_marks` prints OK, `check_table` prints 表一致 OK, and a script confirmed every Pali quote appears in the `wikipali get` text.
+
+**Sense decision:** kāma has two term senses, and category 4 is correct. With only two term senses, no disambiguation page or hatnote was written.
+- **Main row (empty tag), 欲:** this is the dominant sense in sutta, vinaya and abhidhamma. It covers 事欲 and 烦恼欲 (149-9, 149-10, 149-11), the Vibhaṅga definition in the first-jhāna formula (74-1714, 138-652), and the statement that the anāgāmī has lost passion for kāma (76-312). In the vinaya commentary it narrows to methuna, sexual intercourse (212-1047). I treated that as part of this row, not a new sense.
+- **界, 欲界:** in abhidhamma sub-commentaries and the Abhidhammāvatāra commentaries, the form kāme is a shortened kāmabhava. The texts say so directly: "kāmeti kāmabhave" (179-1191) and "kāmabhavo kāmoti vuccati uttarapadalopena" (180-1687); see also 178-1005 and 179-324.
+- **Non-term use exists:** the adverb kāmaṃ, "let it be / even if" (85-19), and yena kāmaṃ, "wherever one wishes" (165-412). The entry says these are not marked.
+
+**Proposals:** 4 lines, all AUTO, 0 REVIEW.
+- New 简要解释 for the main row and for the 界 row.
+- The 非术语 row: Chinese changed to 任凭/随意, with a new 简要解释. The current 爱欲/贪爱 wording actually describes the term sense.
+
+**Missing terms:** 0.

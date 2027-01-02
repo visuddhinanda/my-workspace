@@ -1,0 +1,21 @@
+I wrote two entries for abhiññā. The program check confirms every Pali quote against the `wikipali get` text, `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/abhiññā.md`: 神通, the untagged main row
+- `workspace/glossary/encyclopedia/abhiññā@证知.md`: 证智, the 证知 row
+- `workspace/glossary/tools/enc4/prop/abhiññā.tsv`: one proposal line
+- `workspace/glossary/tools/enc4/newterms/abhiññā.tsv`: two missing terms
+- Intermediate files are in `tools/enc4/work/abhiññā/`.
+
+**Sense decision:** two term senses and one non-term use, so the table's three rows and 类 4 stand. With only two term senses there is no disambiguation page and no hatnote.
+- **神通 (six supernormal knowledges):** mostly in abhidhamma and commentaries. Key passages are 74-2447 (chasu abhiññāsu paññā), 69-2741 and 74-2344 (abhiññaṃ uppādeti), 179-2275, 201-4192 and 107-960.
+- **证知 (direct knowledge):** 153-261 lists it as the first of five kinds of knowledge (abhiññā pariññā pahānaṃ…). It is frequent in sutta mūla in the dative phrase abhiññāya sambodhāya nibbānāya (164-104, with commentaries 137-886 and 97-1463). In meditation texts it is the slow or quick direct knowledge (64-668, 179-1091).
+- **Non-term use exists:** the absolutive "having directly known" (sayaṃ abhiññā sacchikatvā; dhammā abhiññā pariññeyyā), which the commentaries gloss as "abhiññāti abhiññāya, adhikena ñāṇena ñatvā" (103-782, 192-1809, 171-340). This is very common in sutta mūla.
+
+**Proposal lines:** 1 AUTO, 0 REVIEW. The AUTO line rewrites the 简要解释 of the 证知 row from the corpus evidence.
+
+**Missing terms:** 2.
+- paritta (小), from 69-2741
+- aggamagga (最上道), from 193-478
+
+I did not re-run `term_lookup.py --md` on the finished entries, because every coordinate cited is one I had already passed to `term_lookup.py`.

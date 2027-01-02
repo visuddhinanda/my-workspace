@@ -1,0 +1,4568 @@
+{
+  "rows": [
+    {
+      "pcdBookId": 76,
+      "count": 259,
+      "paragraphs": 100,
+      "book": 70,
+      "paragraph": 3,
+      "paliTitle": "Paṭṭhānapāḷi(Tatiyo bhāgo)",
+      "tags": [
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhānapāḷi"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 75,
+      "count": 259,
+      "paragraphs": 81,
+      "book": 69,
+      "paragraph": 3,
+      "paliTitle": "Paṭṭhānapāḷi(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhānapāḷi"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 77,
+      "count": 161,
+      "paragraphs": 49,
+      "book": 71,
+      "paragraph": 3,
+      "paliTitle": "Paṭṭhānapāḷi(Catuttho bhāgo)",
+      "tags": [
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhānapāḷi"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 21,
+      "count": 42,
+      "paragraphs": 34,
+      "book": 16,
+      "paragraph": 2,
+      "paliTitle": "Saddanītippakaraṇaṃ (dhātumālā)",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "saddanītippakaraṇa"
+        },
+        {
+          "name": "dhātumālā"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 87,
+      "count": 119,
+      "paragraphs": 32,
+      "book": 81,
+      "paragraph": 3,
+      "paliTitle": "Paṭṭhānapāḷi(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhānapāḷi"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 53,
+      "count": 25,
+      "paragraphs": 25,
+      "book": 47,
+      "paragraph": 1,
+      "paliTitle": "Padamañjarī ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        },
+        {
+          "name": "padamañjarī"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 20,
+      "count": 36,
+      "paragraphs": 24,
+      "book": 15,
+      "paragraph": 2,
+      "paliTitle": "Saddanītippakaraṇaṃ (padamālā)",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "saddanītippakaraṇa"
+        },
+        {
+          "name": "padamālā"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 94,
+      "count": 38,
+      "paragraphs": 24,
+      "book": 88,
+      "paragraph": 3,
+      "paliTitle": "Pañcakanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "pañcakanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 184,
+      "count": 70,
+      "paragraphs": 23,
+      "book": 165,
+      "paragraph": 3,
+      "paliTitle": "(MN)Majjhimapaṇṇāsapāḷi",
+      "tags": [
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimapaṇṇāsa"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 148,
+      "count": 24,
+      "paragraphs": 19,
+      "book": 130,
+      "paragraph": 3,
+      "paliTitle": "(MN) Mūlapaṇṇāsa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "papañcasūdanī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "mūlapaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 25,
+      "count": 17,
+      "paragraphs": 17,
+      "book": 20,
+      "paragraph": 2,
+      "paliTitle": "Vuttodayaṃ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "vuttodaya"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 27,
+      "count": 20,
+      "paragraphs": 17,
+      "book": 22,
+      "paragraph": 2,
+      "paliTitle": "Niruttidīpanīpāṭha",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "niruttidīpanīpāṭha"
+        },
+        {
+          "name": "nirutti"
+        },
+        {
+          "name": "leḍī sayādo"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 96,
+      "count": 29,
+      "paragraphs": 17,
+      "book": 90,
+      "paragraph": 3,
+      "paliTitle": "Sattakanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "sattakanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 97,
+      "count": 21,
+      "paragraphs": 17,
+      "book": 91,
+      "paragraph": 3,
+      "paliTitle": "Aṭṭhakanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṭṭhakanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 242,
+      "count": 16,
+      "paragraphs": 16,
+      "book": 200,
+      "paragraph": 10176,
+      "paliTitle": "Uttaravinicchayo",
+      "tags": [
+        {
+          "name": "uttaravinicchaya"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinicchaya"
+        },
+        {
+          "name": "org"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 92,
+      "count": 18,
+      "paragraphs": 15,
+      "book": 86,
+      "paragraph": 3,
+      "paliTitle": "Tikanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "tikanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 233,
+      "count": 15,
+      "paragraphs": 14,
+      "book": 192,
+      "paragraph": 3,
+      "paliTitle": "(MN)Mūlapaṇṇāsa-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "mūlapaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 93,
+      "count": 20,
+      "paragraphs": 13,
+      "book": 87,
+      "paragraph": 3,
+      "paliTitle": "Catukkanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "catukkanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 241,
+      "count": 13,
+      "paragraphs": 13,
+      "book": 200,
+      "paragraph": 2,
+      "paliTitle": "Vinayavinicchayo",
+      "tags": [
+        {
+          "name": "vinayavinicchaya"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinicchaya"
+        },
+        {
+          "name": "org"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 183,
+      "count": 31,
+      "paragraphs": 12,
+      "book": 164,
+      "paragraph": 3,
+      "paliTitle": "(MN)Mūlapaṇṇāsapāḷi",
+      "tags": [
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "mūlapaṇṇāsa"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 32,
+      "count": 11,
+      "paragraphs": 11,
+      "book": 27,
+      "paragraph": 2,
+      "paliTitle": "Kavidappaṇanīti",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "nīti-ganthasaṅgaha"
+        },
+        {
+          "name": "kavidappaṇanīti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 100,
+      "count": 16,
+      "paragraphs": 11,
+      "book": 94,
+      "paragraph": 3,
+      "paliTitle": "(DN) Mahāvaggapāḷi",
+      "tags": [
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "mahāvagga"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 141,
+      "count": 13,
+      "paragraphs": 11,
+      "book": 123,
+      "paragraph": 3,
+      "paliTitle": "Udāna-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "udāna"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 229,
+      "count": 17,
+      "paragraphs": 11,
+      "book": 188,
+      "paragraph": 3,
+      "paliTitle": "(DN)Sīlakkhandhavaggaabhinavaṭīkā",
+      "tags": [
+        {
+          "name": "sādhuvilāsinī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "sīlakkhandhavagga"
+        },
+        {
+          "name": "abhinavaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 272,
+      "count": 12,
+      "paragraphs": 11,
+      "book": 211,
+      "paragraph": 3,
+      "paliTitle": "Vinayālaṅkāra-ṭīkā",
+      "tags": [
+        {
+          "name": "vinayālaṅkāra"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinayasaṅgaha"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 72,
+      "count": 11,
+      "paragraphs": 10,
+      "book": 66,
+      "paragraph": 2,
+      "paliTitle": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "visuddhimagga"
+        },
+        {
+          "name": "añña"
+        },
+        {
+          "name": "visuddhimaggamahāṭīkā"
+        },
+        {
+          "name": "paṭhamo bhāgo"
+        },
+        {
+          "name": "ṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 126,
+      "count": 11,
+      "paragraphs": 10,
+      "book": 109,
+      "paragraph": 3,
+      "paliTitle": "Cariyāpiṭaka-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "cariyāpiṭaka"
+        },
+        {
+          "name": "carita"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 102,
+      "count": 20,
+      "paragraphs": 9,
+      "book": 96,
+      "paragraph": 4,
+      "paliTitle": "Dhammasaṅgaṇī-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhasālinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "dhammasaṅgaṇī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 108,
+      "count": 24,
+      "paragraphs": 9,
+      "book": 98,
+      "paragraph": 1880,
+      "paliTitle": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "pañcapakaraṇa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 143,
+      "count": 15,
+      "paragraphs": 9,
+      "book": 125,
+      "paragraph": 3,
+      "paliTitle": "Suttanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "paramatthajotika"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "suttanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 243,
+      "count": 10,
+      "paragraphs": 9,
+      "book": 201,
+      "paragraph": 2,
+      "paliTitle": "Vinayavinicchaya-ṭīkā",
+      "tags": [
+        {
+          "name": "vinayavinicchaya"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinicchaya"
+        },
+        {
+          "name": "vinayavinicchayaṭīkā"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 2,
+      "count": 11,
+      "paragraphs": 8,
+      "book": 1,
+      "paragraph": 159,
+      "paliTitle": "Namakkāraṭīkā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "buddha-vandanā ganthasaṅgaha"
+        },
+        {
+          "name": "namakkāraṭīkā"
+        },
+        {
+          "name": "namakkāra"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 22,
+      "count": 8,
+      "paragraphs": 8,
+      "book": 17,
+      "paragraph": 2,
+      "paliTitle": "Padarūpasiddhi",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "padarūpasiddhi"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 120,
+      "count": 9,
+      "paragraphs": 8,
+      "book": 103,
+      "paragraph": 3,
+      "paliTitle": "(DN) Sīlakkhandhavaggaṭṭhakathā",
+      "tags": [
+        {
+          "name": "sumaṅgalavilāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "sīlakkhandhavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 127,
+      "count": 13,
+      "paragraphs": 8,
+      "book": 110,
+      "paragraph": 4,
+      "paliTitle": "Jātaka-aṭṭhakathā(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 136,
+      "count": 9,
+      "paragraphs": 8,
+      "book": 118,
+      "paragraph": 3,
+      "paliTitle": "Mahāniddesa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "mahāniddesa"
+        },
+        {
+          "name": "niddesa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 138,
+      "count": 10,
+      "paragraphs": 8,
+      "book": 120,
+      "paragraph": 3,
+      "paliTitle": "Paṭisambhidāmagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "saddhammappakāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "paṭisambhidāmagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 151,
+      "count": 10,
+      "paragraphs": 8,
+      "book": 133,
+      "paragraph": 3,
+      "paliTitle": "(SN) Sagāthāvagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "sāratthappakāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "sagāthāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 248,
+      "count": 11,
+      "paragraphs": 8,
+      "book": 203,
+      "paragraph": 2361,
+      "paliTitle": "Khuddasikkhā-abhinavaṭīkā",
+      "tags": [
+        {
+          "name": "khuddasikkhā"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "abhinavaṭīkā"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 251,
+      "count": 10,
+      "paragraphs": 8,
+      "book": 204,
+      "paragraph": 3,
+      "paliTitle": "Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "sāratthadīpanī"
+        },
+        {
+          "name": "paṭhamo bhāgo"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "pārājikapāḷi"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 12,
+      "count": 7,
+      "paragraphs": 7,
+      "book": 9,
+      "paragraph": 2,
+      "paliTitle": "Abhidhānappadīpikāṭīkā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "abhidhānappadīpikā"
+        },
+        {
+          "name": "nirutti"
+        },
+        {
+          "name": "abhidhānappadīpikāṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 74,
+      "count": 7,
+      "paragraphs": 7,
+      "book": 68,
+      "paragraph": 2,
+      "paliTitle": "Visuddhimagga nidānakathā",
+      "tags": [
+        {
+          "name": "visuddhimagga"
+        },
+        {
+          "name": "añña"
+        },
+        {
+          "name": "nidānakathā"
+        },
+        {
+          "name": "ṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 103,
+      "count": 9,
+      "paragraphs": 7,
+      "book": 97,
+      "paragraph": 4,
+      "paliTitle": "Vibhaṅga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "sammohavinodanī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "vibhaṅga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 130,
+      "count": 8,
+      "paragraphs": 7,
+      "book": 113,
+      "paragraph": 4,
+      "paliTitle": "Jātaka-aṭṭhakathā(Catuttho bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 142,
+      "count": 8,
+      "paragraphs": 7,
+      "book": 124,
+      "paragraph": 3,
+      "paliTitle": "Itivuttaka-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "itivuttaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 186,
+      "count": 15,
+      "paragraphs": 7,
+      "book": 167,
+      "paragraph": 3,
+      "paliTitle": "(SN)Sagāthāvaggo",
+      "tags": [
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "sagāthāvagga"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 214,
+      "count": 8,
+      "paragraphs": 7,
+      "book": 180,
+      "paragraph": 1221,
+      "paliTitle": "Mohavicchedanī",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "abhidhammamātikā"
+        },
+        {
+          "name": "mātikā"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "mohavicchedanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 246,
+      "count": 8,
+      "paragraphs": 7,
+      "book": 203,
+      "paragraph": 3,
+      "paliTitle": "Khuddasikkhā",
+      "tags": [
+        {
+          "name": "khuddasikkhā"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "org"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 26,
+      "count": 6,
+      "paragraphs": 6,
+      "book": 21,
+      "paragraph": 2,
+      "paliTitle": "Abhidhānappadīpikā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "abhidhānappadīpikā"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 70,
+      "count": 6,
+      "paragraphs": 6,
+      "book": 64,
+      "paragraph": 2,
+      "paliTitle": "Visuddhimaggo(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "visuddhimagga"
+        },
+        {
+          "name": "añña"
+        },
+        {
+          "name": "paṭhamo bhāgo"
+        },
+        {
+          "name": "aṭṭhakathā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 101,
+      "count": 9,
+      "paragraphs": 6,
+      "book": 95,
+      "paragraph": 3,
+      "paliTitle": "(DN) Pāthikavaggapāḷi",
+      "tags": [
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "pāthikavagga"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 133,
+      "count": 6,
+      "paragraphs": 6,
+      "book": 115,
+      "paragraph": 3,
+      "paliTitle": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 134,
+      "count": 6,
+      "paragraphs": 6,
+      "book": 116,
+      "paragraph": 3,
+      "paliTitle": "Khuddakapāṭha-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "paramatthajotika"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "khuddakapāṭha"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 167,
+      "count": 7,
+      "paragraphs": 6,
+      "book": 148,
+      "paragraph": 3,
+      "paliTitle": "Jātakapāḷi(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 185,
+      "count": 20,
+      "paragraphs": 6,
+      "book": 166,
+      "paragraph": 3,
+      "paliTitle": "(MN)Uparipaṇṇāsapāḷi",
+      "tags": [
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "uparipaṇṇāsa"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 191,
+      "count": 6,
+      "paragraphs": 6,
+      "book": 172,
+      "paragraph": 3,
+      "paliTitle": "Dhammasaṅgaṇī-mūlaṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "dhammasaṅgaṇī"
+        },
+        {
+          "name": "mūlaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 212,
+      "count": 17,
+      "paragraphs": 6,
+      "book": 179,
+      "paragraph": 872,
+      "paliTitle": "Abhidhammāvatāra-abhinavaṭīkā",
+      "tags": [
+        {
+          "name": "abhidhammāvatāra"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "avatāra"
+        },
+        {
+          "name": "abhinavaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 215,
+      "count": 8,
+      "paragraphs": 6,
+      "book": 181,
+      "paragraph": 3,
+      "paliTitle": "Ekakanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "ekakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 278,
+      "count": 10,
+      "paragraphs": 6,
+      "book": 216,
+      "paragraph": 3,
+      "paliTitle": "(VN)Cūḷavaggapāḷi",
+      "tags": [
+        {
+          "name": "cūḷavagga"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 28,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 23,
+      "paragraph": 2,
+      "paliTitle": "Paramatthadīpanī",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "abhidhammatthasaṅgaha"
+        },
+        {
+          "name": "paramatthadīpanī"
+        },
+        {
+          "name": "leḍī sayādo"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 47,
+      "count": 7,
+      "paragraphs": 5,
+      "book": 41,
+      "paragraph": 3,
+      "paliTitle": "(saṅgayana-puccha vissajjanā) Saṃyuttanikāye",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṅgayana-puccha vissajjanā"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 73,
+      "count": 7,
+      "paragraphs": 5,
+      "book": 67,
+      "paragraph": 2,
+      "paliTitle": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "visuddhimagga"
+        },
+        {
+          "name": "añña"
+        },
+        {
+          "name": "visuddhimaggamahāṭīkā"
+        },
+        {
+          "name": "dutiyo bhāgo"
+        },
+        {
+          "name": "ṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 88,
+      "count": 9,
+      "paragraphs": 5,
+      "book": 82,
+      "paragraph": 3,
+      "paliTitle": "Dasakanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dasakanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 124,
+      "count": 6,
+      "paragraphs": 5,
+      "book": 107,
+      "paragraph": 3,
+      "paliTitle": "Apadāna-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "apadāna"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "therāpadāna"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 128,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 111,
+      "paragraph": 3,
+      "paliTitle": "Jātaka-aṭṭhakathā(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 139,
+      "count": 6,
+      "paragraphs": 5,
+      "book": 121,
+      "paragraph": 3,
+      "paliTitle": "Nettippakaraṇa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "nettippakaraṇa"
+        },
+        {
+          "name": "netti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 140,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 122,
+      "paragraph": 3,
+      "paliTitle": "Dhammapada-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "dhammapada"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 169,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 150,
+      "paragraph": 3,
+      "paliTitle": "Cūḷaniddesapāḷi",
+      "tags": [
+        {
+          "name": "cūḷaniddesa"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "niddesa"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 221,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 183,
+      "paragraph": 793,
+      "paliTitle": "Sattakanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "sattakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 226,
+      "count": 6,
+      "paragraphs": 5,
+      "book": 185,
+      "paragraph": 3,
+      "paliTitle": "(DN)Sīlakkhandhavaggaṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "sīlakkhandhavagga"
+        },
+        {
+          "name": "sīlakkhandhavaggaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 232,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 191,
+      "paragraph": 3,
+      "paliTitle": "Nettivibhāvinī",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "nettivibhāvinī"
+        },
+        {
+          "name": "netti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 234,
+      "count": 6,
+      "paragraphs": 5,
+      "book": 193,
+      "paragraph": 3,
+      "paliTitle": "(MN)Majjhimapaṇṇāsa-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "majjhimapaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 236,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 195,
+      "paragraph": 3,
+      "paliTitle": "(SN)Sagāthāvagga-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "sagāthāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 244,
+      "count": 5,
+      "paragraphs": 5,
+      "book": 201,
+      "paragraph": 4270,
+      "paliTitle": "Uttaravinicchaya-ṭīkā",
+      "tags": [
+        {
+          "name": "uttaravinicchaya"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinicchaya"
+        },
+        {
+          "name": "uttaravinicchayaṭīkā"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 277,
+      "count": 8,
+      "paragraphs": 5,
+      "book": 215,
+      "paragraph": 3,
+      "paliTitle": "(VN)Mahāvaggapāḷi",
+      "tags": [
+        {
+          "name": "mahāvagga"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 15,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 12,
+      "paragraph": 2,
+      "paliTitle": "Bālāvatāra",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "bālāvatāra"
+        },
+        {
+          "name": "nirutti"
+        },
+        {
+          "name": "avatāra"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 57,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 51,
+      "paragraph": 1,
+      "paliTitle": "Samantakūṭavaṇṇanā ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        },
+        {
+          "name": "samantakūṭavaṇṇanā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 71,
+      "count": 6,
+      "paragraphs": 4,
+      "book": 65,
+      "paragraph": 2,
+      "paliTitle": "Visuddhimaggo(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "visuddhimagga"
+        },
+        {
+          "name": "añña"
+        },
+        {
+          "name": "dutiyo bhāgo"
+        },
+        {
+          "name": "aṭṭhakathā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 99,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 93,
+      "paragraph": 3,
+      "paliTitle": "(DN) Sīlakkhandhavaggapāḷi",
+      "tags": [
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "sīlakkhandhavagga"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 111,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 100,
+      "paragraph": 325,
+      "paliTitle": "Tikanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "tikanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 122,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 105,
+      "paragraph": 3,
+      "paliTitle": "(DN) Pāthikavaggaṭṭhakathā",
+      "tags": [
+        {
+          "name": "sumaṅgalavilāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "pāthikavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 132,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 114,
+      "paragraph": 1,
+      "paliTitle": "Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 146,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 128,
+      "paragraph": 3,
+      "paliTitle": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "theragāthā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 149,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 131,
+      "paragraph": 3,
+      "paliTitle": "(MN) Majjhimapaṇṇāsa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "papañcasūdanī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "majjhimapaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 166,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 147,
+      "paragraph": 3,
+      "paliTitle": "Jātakapāḷi(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 168,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 149,
+      "paragraph": 3,
+      "paliTitle": "Mahāniddesapāḷi",
+      "tags": [
+        {
+          "name": "mahāniddesa"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "niddesa"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 171,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 152,
+      "paragraph": 3,
+      "paliTitle": "Milindapañhapāḷi",
+      "tags": [
+        {
+          "name": "milindapañha"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 216,
+      "count": 6,
+      "paragraphs": 4,
+      "book": 182,
+      "paragraph": 3,
+      "paliTitle": "Dukanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "dukanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 217,
+      "count": 7,
+      "paragraphs": 4,
+      "book": 182,
+      "paragraph": 324,
+      "paliTitle": "Tikanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "tikanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 228,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 187,
+      "paragraph": 3,
+      "paliTitle": "(DN)Pāthikavaggaṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "pāthikavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 230,
+      "count": 5,
+      "paragraphs": 4,
+      "book": 189,
+      "paragraph": 3,
+      "paliTitle": "(DN)Sīlakkhandhavaggaabhinavaṭīkā",
+      "tags": [
+        {
+          "name": "sādhuvilāsinī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "sīlakkhandhavagga"
+        },
+        {
+          "name": "abhinavaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 245,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 202,
+      "paragraph": 3,
+      "paliTitle": "Pācityādiyojanā",
+      "tags": [
+        {
+          "name": "pācityādiyojanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "pācittiyapāḷi"
+        },
+        {
+          "name": "yojanā"
+        },
+        {
+          "name": "uttaravinicchayaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 247,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 203,
+      "paragraph": 1620,
+      "paliTitle": "Khuddasikkhā-purāṇaṭīkā",
+      "tags": [
+        {
+          "name": "khuddasikkhā"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "purāṇaṭīkā"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 249,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 203,
+      "paragraph": 3100,
+      "paliTitle": "Mūlasikkhā",
+      "tags": [
+        {
+          "name": "mūlasikkhā"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "org"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 267,
+      "count": 6,
+      "paragraphs": 4,
+      "book": 210,
+      "paragraph": 3,
+      "paliTitle": "Bhikkhuvibhaṅgavaṇṇanā",
+      "tags": [
+        {
+          "name": "vimativinodanī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "pārājikapāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 279,
+      "count": 4,
+      "paragraphs": 4,
+      "book": 217,
+      "paragraph": 3,
+      "paliTitle": "(VN)Parivārapāḷi",
+      "tags": [
+        {
+          "name": "parivāra"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 19,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 14,
+      "paragraph": 715,
+      "paliTitle": "Mahākaccāyanasaddāpāṭha",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "kaccāyanabyākaraṇa"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 24,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 19,
+      "paragraph": 2,
+      "paliTitle": "Payogasiddhipāḷi",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "payogasiddhipāḷi"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 30,
+      "count": 6,
+      "paragraphs": 3,
+      "book": 25,
+      "paragraph": 2,
+      "paliTitle": "Paṭṭhānuddesa dīpanīpāṭha",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "paṭṭhānuddesa dīpanīpāṭha"
+        },
+        {
+          "name": "leḍī sayādo"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 46,
+      "count": 6,
+      "paragraphs": 3,
+      "book": 40,
+      "paragraph": 3,
+      "paliTitle": "(saṅgayana-puccha vissajjanā) Majjhimanikāya",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṅgayana-puccha vissajjanā"
+        },
+        {
+          "name": "majjhimanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 65,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 59,
+      "paragraph": 1,
+      "paliTitle": "Jinavaṃsadīpaṃ ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        },
+        {
+          "name": "jinavaṃsadīpa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 109,
+      "count": 4,
+      "paragraphs": 3,
+      "book": 99,
+      "paragraph": 3,
+      "paliTitle": "Ekakanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "ekakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 112,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 100,
+      "paragraph": 997,
+      "paliTitle": "Catukkanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "catukkanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 114,
+      "count": 4,
+      "paragraphs": 3,
+      "book": 101,
+      "paragraph": 503,
+      "paliTitle": "Chakkanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "chakkanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 121,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 104,
+      "paragraph": 3,
+      "paliTitle": "(DN) Mahāvaggaṭṭhakathā",
+      "tags": [
+        {
+          "name": "sumaṅgalavilāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "mahāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 131,
+      "count": 4,
+      "paragraphs": 3,
+      "book": 113,
+      "paragraph": 5312,
+      "paliTitle": "Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 135,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 117,
+      "paragraph": 3,
+      "paliTitle": "Jātaka-aṭṭhakathā(Sattamo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 152,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 134,
+      "paragraph": 3,
+      "paliTitle": "(SN) Nidānavagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "sāratthappakāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "nidānavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 156,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 138,
+      "paragraph": 3,
+      "paliTitle": "Pārājikakaṇḍa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "samantapāsādikā"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "pārājika"
+        },
+        {
+          "name": "pārājikakaṇḍa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 160,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 142,
+      "paragraph": 3,
+      "paliTitle": "(SP) Parivāra-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "samantapāsādikā"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "parivāra"
+        },
+        {
+          "name": "parivārapāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 161,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 143,
+      "paragraph": 3,
+      "paliTitle": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+      "tags": [
+        {
+          "name": "apadāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "therāpadāna"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 192,
+      "count": 5,
+      "paragraphs": 3,
+      "book": 173,
+      "paragraph": 3,
+      "paliTitle": "Vibhaṅga-mūlaṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "vibhaṅga"
+        },
+        {
+          "name": "mūlaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 204,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 176,
+      "paragraph": 1139,
+      "paliTitle": "Paṭṭhānapakaraṇa-anuṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "pañcapakaraṇa"
+        },
+        {
+          "name": "anuṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 210,
+      "count": 5,
+      "paragraphs": 3,
+      "book": 178,
+      "paragraph": 875,
+      "paliTitle": "Abhidhammatthavibhāvinīṭīkā",
+      "tags": [
+        {
+          "name": "abhidhammatthasaṅgaha"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 220,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 183,
+      "paragraph": 470,
+      "paliTitle": "Chakkanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "chakkanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 250,
+      "count": 4,
+      "paragraphs": 3,
+      "book": 203,
+      "paragraph": 3481,
+      "paliTitle": "Mūlasikkhā-ṭīkā",
+      "tags": [
+        {
+          "name": "mūlasikkhā"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "com"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 261,
+      "count": 3,
+      "paragraphs": 3,
+      "book": 209,
+      "paragraph": 3,
+      "paliTitle": "Vajirabuddhi-ṭīkā",
+      "tags": [
+        {
+          "name": "vajirabuddhi"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 29,
+      "count": 4,
+      "paragraphs": 2,
+      "book": 24,
+      "paragraph": 2,
+      "paliTitle": "Anudīpanīpāṭha",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "abhidhammatthasaṅgaha"
+        },
+        {
+          "name": "anudīpanīpāṭha"
+        },
+        {
+          "name": "leḍī sayādo"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 31,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 26,
+      "paragraph": 2,
+      "paliTitle": "Caturārakkhadīpanī",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "nīti-ganthasaṅgaha"
+        },
+        {
+          "name": "caturārakkhadīpanī"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 41,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 35,
+      "paragraph": 2,
+      "paliTitle": "Naradakkhadīpanī",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "nīti-ganthasaṅgaha"
+        },
+        {
+          "name": "naradakkhadīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 43,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 37,
+      "paragraph": 2,
+      "paliTitle": "Sīmavisodhanī",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "pakiṇṇaka-ganthasaṅgaha"
+        },
+        {
+          "name": "sīmavisodhanī"
+        },
+        {
+          "name": "pakiṇṇaka"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 48,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 42,
+      "paragraph": 3,
+      "paliTitle": "(saṅgayana-puccha vissajjanā) Aṅguttaranikāye",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṅgayana-puccha vissajjanā"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 50,
+      "count": 7,
+      "paragraphs": 2,
+      "book": 44,
+      "paragraph": 2,
+      "paliTitle": "(saṅgayana-puccha vissajjanā) Abhidhammapiṭaka",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "saṅgayana-puccha vissajjanā"
+        },
+        {
+          "name": "abhidhammapiṭaka"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 82,
+      "count": 4,
+      "paragraphs": 2,
+      "book": 76,
+      "paragraph": 3,
+      "paliTitle": "Puggalapaññattipāḷi",
+      "tags": [
+        {
+          "name": "puggalapaññatti"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 105,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 98,
+      "paragraph": 173,
+      "paliTitle": "Puggalapaññatti-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "puggalapaññatti"
+        },
+        {
+          "name": "pañcapakaraṇa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 116,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 102,
+      "paragraph": 3,
+      "paliTitle": "Aṭṭhakanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "aṭṭhakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 125,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 108,
+      "paragraph": 3,
+      "paliTitle": "Buddhavaṃsa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "buddhavaṃsa"
+        },
+        {
+          "name": "vaṃsa ganthasaṅgaha"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 129,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 112,
+      "paragraph": 4,
+      "paliTitle": "Jātaka-aṭṭhakathā(Tatiyo bhāgo)",
+      "tags": [
+        {
+          "name": "jātaka"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 155,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 137,
+      "paragraph": 3,
+      "paliTitle": "(SN) Mahāvagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "sāratthappakāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "mahāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 158,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 140,
+      "paragraph": 3,
+      "paliTitle": "(SP) Mahāvagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "samantapāsādikā"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "mahāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 162,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 144,
+      "paragraph": 3,
+      "paliTitle": "Therāpadānapāḷi(Dutiyo bhāgo)",
+      "tags": [
+        {
+          "name": "apadāna"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "therāpadāna"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 172,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 153,
+      "paragraph": 3,
+      "paliTitle": "Nettippakaraṇapāḷi",
+      "tags": [
+        {
+          "name": "nettippakaraṇa"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "netti"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 178,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 159,
+      "paragraph": 3,
+      "paliTitle": "Suttanipātapāḷi",
+      "tags": [
+        {
+          "name": "suttanipāta"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 181,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 162,
+      "paragraph": 3,
+      "paliTitle": "Theragāthāpāḷi",
+      "tags": [
+        {
+          "name": "theragāthā"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 193,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 173,
+      "paragraph": 1155,
+      "paliTitle": "Vibhaṅga-anuṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "vibhaṅga"
+        },
+        {
+          "name": "anuṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 198,
+      "count": 6,
+      "paragraphs": 2,
+      "book": 174,
+      "paragraph": 1059,
+      "paliTitle": "Paṭṭhānapakaraṇa-mūlaṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paṭṭhāna"
+        },
+        {
+          "name": "pañcapakaraṇa"
+        },
+        {
+          "name": "mūlaṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 199,
+      "count": 7,
+      "paragraphs": 2,
+      "book": 175,
+      "paragraph": 3,
+      "paliTitle": "Dhammasaṅgaṇī-anuṭīkā",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "dhammasaṅgaṇī"
+        },
+        {
+          "name": "anuṭīkā"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 206,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 177,
+      "paragraph": 4805,
+      "paliTitle": "Nāmarūpaparicchedo",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "nāmarūpapariccheda"
+        },
+        {
+          "name": "abhidhammāvatāro"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 219,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 183,
+      "paragraph": 3,
+      "paliTitle": "Pañcakanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "pañcakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 224,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 184,
+      "paragraph": 466,
+      "paliTitle": "Dasakanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "dasakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 227,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 186,
+      "paragraph": 3,
+      "paliTitle": "(DN)Mahāvaggaṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dīghanikāya"
+        },
+        {
+          "name": "mahāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 239,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 198,
+      "paragraph": 3,
+      "paliTitle": "(SN)Saḷāyatanavagga-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "saḷāyatanavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 254,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 206,
+      "paragraph": 717,
+      "paliTitle": "(SAD) Mahāvagga-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthadīpanī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "mahāvagga"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 255,
+      "count": 3,
+      "paragraphs": 2,
+      "book": 206,
+      "paragraph": 1753,
+      "paliTitle": "(SAD) Cūḷavagga-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthadīpanī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "cūḷavagga"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 260,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 208,
+      "paragraph": 3,
+      "paliTitle": "Vinayasaṅgaha-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "vinaya-añña"
+        },
+        {
+          "name": "vinayasaṅgaha"
+        },
+        {
+          "name": "org"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 262,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 209,
+      "paragraph": 166,
+      "paliTitle": "Pārājikavaṇṇanā",
+      "tags": [
+        {
+          "name": "vajirabuddhi"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "pārājikapāḷi"
+        },
+        {
+          "name": "pārājika"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 269,
+      "count": 2,
+      "paragraphs": 2,
+      "book": 210,
+      "paragraph": 1779,
+      "paliTitle": "Mahāvaggavaṇṇanā",
+      "tags": [
+        {
+          "name": "vimativinodanī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "mahāvagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 14,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 11,
+      "paragraph": 2,
+      "paliTitle": "Subodhālaṅkāraṭīkā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "subodhālaṅkāra"
+        },
+        {
+          "name": "subodhālaṅkāraṭīkā"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 17,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 13,
+      "paragraph": 1105,
+      "paliTitle": "Moggallānabyākaraṇaṃ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "moggallānabyākaraṇa"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 18,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 14,
+      "paragraph": 2,
+      "paliTitle": "Kaccāyanabyākaraṇaṃ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "kaccāyanabyākaraṇa"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 23,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 18,
+      "paragraph": 2,
+      "paliTitle": "Moggallāna pañcikā ṭīkā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "byākaraṇa ganthasaṅgaha"
+        },
+        {
+          "name": "moggallāna pañcikā ṭīkā"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 34,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 29,
+      "paragraph": 2,
+      "paliTitle": "Dhammanīti",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "nīti-ganthasaṅgaha"
+        },
+        {
+          "name": "dhammanīti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 42,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 36,
+      "paragraph": 2,
+      "paliTitle": "Rasavāhinī",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "pakiṇṇaka-ganthasaṅgaha"
+        },
+        {
+          "name": "rasavāhinī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 45,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 39,
+      "paragraph": 3,
+      "paliTitle": "(saṅgayana-puccha vissajjanā) Dīghanikāye",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṅgayana-puccha vissajjanā"
+        },
+        {
+          "name": "dīghanikāya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 52,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 46,
+      "paragraph": 1,
+      "paliTitle": "Milidaṭīkā",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "milindapañha"
+        },
+        {
+          "name": "milidaṭīkā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 54,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 48,
+      "paragraph": 1,
+      "paliTitle": "Padasādhanaṃ ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        },
+        {
+          "name": "padasādhana"
+        },
+        {
+          "name": "nirutti"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 64,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 58,
+      "paragraph": 1,
+      "paliTitle": "Jinacaritaya ",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "sihaḷa-ganthasaṅgaha"
+        },
+        {
+          "name": "jinacaritaya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 69,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 63,
+      "paragraph": 2,
+      "paliTitle": "Mahāvaṃsapāḷi",
+      "tags": [
+        {
+          "name": "añña"
+        },
+        {
+          "name": "vaṃsa-ganthasaṅgaha"
+        },
+        {
+          "name": "mahāvaṃsapāḷi"
+        },
+        {
+          "name": "vaṃsa ganthasaṅgaha"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 83,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 77,
+      "paragraph": 3,
+      "paliTitle": "Kathāvatthupāḷi",
+      "tags": [
+        {
+          "name": "kathāvatthu"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 91,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 85,
+      "paragraph": 3,
+      "paliTitle": "Dukanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "dukanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 98,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 92,
+      "paragraph": 3,
+      "paliTitle": "Navakanipātapāḷi",
+      "tags": [
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "navakanipāta"
+        },
+        {
+          "name": "pāḷi"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 115,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 101,
+      "paragraph": 792,
+      "paliTitle": "Sattakanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "sattakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 118,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 102,
+      "paragraph": 409,
+      "paliTitle": "Dasakanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "dasakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 119,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 102,
+      "paragraph": 706,
+      "paliTitle": "Ekādasakanipāta-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "manorathapūraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "ekādasakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 145,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 127,
+      "paragraph": 3,
+      "paliTitle": "Petavatthu-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "petavatthu"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 150,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 132,
+      "paragraph": 3,
+      "paliTitle": "(MN) Uparipaṇṇāsa-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "papañcasūdanī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "uparipaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 154,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 136,
+      "paragraph": 3,
+      "paliTitle": "(SN) Saḷāyatanavagga-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "sāratthappakāsinī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "saḷāyatanavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 165,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 146,
+      "paragraph": 3,
+      "paliTitle": "Cariyāpiṭakapāḷi",
+      "tags": [
+        {
+          "name": "cariyāpiṭaka"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "carita"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 170,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 151,
+      "paragraph": 3,
+      "paliTitle": "Paṭisambhidāmaggapāḷi",
+      "tags": [
+        {
+          "name": "paṭisambhidāmagga"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 177,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 158,
+      "paragraph": 3,
+      "paliTitle": "Itivuttakapāḷi",
+      "tags": [
+        {
+          "name": "itivuttaka"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khuddakanikāya"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 188,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 169,
+      "paragraph": 3,
+      "paliTitle": "(SN)Khandhavaggo",
+      "tags": [
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "khandhavagga"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 205,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 177,
+      "paragraph": 2,
+      "paliTitle": "Abhidhammāvatāro",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "abhidhammāvatāra"
+        },
+        {
+          "name": "abhidhammāvatāro"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 207,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 177,
+      "paragraph": 10627,
+      "paliTitle": "Paramatthavinicchayo",
+      "tags": [
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "abhidhamma"
+        },
+        {
+          "name": "paramatthavinicchaya"
+        },
+        {
+          "name": "abhidhammāvatāro"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 218,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 182,
+      "paragraph": 1023,
+      "paliTitle": "Catukkanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "catukkanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 222,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 184,
+      "paragraph": 3,
+      "paliTitle": "Aṭṭhakanipāta-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthamañjūsā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "aṅguttaranikāya"
+        },
+        {
+          "name": "aṭṭhakanipāta"
+        },
+        {
+          "name": "nipāta"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 235,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 194,
+      "paragraph": 3,
+      "paliTitle": "(MN)Uparipaṇṇāsa-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "majjhimanikāya"
+        },
+        {
+          "name": "uparipaṇṇāsa"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 238,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 197,
+      "paragraph": 3,
+      "paliTitle": "(SN)Khandhavagga-ṭīkā",
+      "tags": [
+        {
+          "name": "līnatthappakāsanā"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "sutta"
+        },
+        {
+          "name": "saṃyuttanikāya"
+        },
+        {
+          "name": "khandhavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 252,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 205,
+      "paragraph": 3,
+      "paliTitle": "(SAD) Pārājika-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthadīpanī"
+        },
+        {
+          "name": "dutiyo bhāgo"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "pārājikapāḷi"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 256,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 206,
+      "paragraph": 2154,
+      "paliTitle": "(SAD) Parivāra-ṭīkā",
+      "tags": [
+        {
+          "name": "sāratthadīpanī"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "parivāra"
+        },
+        {
+          "name": "parivārapāḷi"
+        },
+        {
+          "name": "dīpanī"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 259,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 207,
+      "paragraph": 1215,
+      "paliTitle": "Kaṅkhāvitaraṇī-aṭṭhakathā",
+      "tags": [
+        {
+          "name": "kaṅkhāvitaraṇī"
+        },
+        {
+          "name": "aṭṭhakathā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "pātimokkha"
+        },
+        {
+          "name": "dvemātikāpāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 263,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 209,
+      "paragraph": 992,
+      "paliTitle": "Pācittiyavaṇṇanā",
+      "tags": [
+        {
+          "name": "vajirabuddhi"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "pācittiyapāḷi"
+        },
+        {
+          "name": "pācittiya"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 265,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 209,
+      "paragraph": 2217,
+      "paliTitle": "Cūḷavaggavaṇṇanā",
+      "tags": [
+        {
+          "name": "vajirabuddhi"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "khandhaka"
+        },
+        {
+          "name": "cūḷavagga"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 266,
+      "count": 2,
+      "paragraphs": 1,
+      "book": 209,
+      "paragraph": 2428,
+      "paliTitle": "Parivāravaṇṇanā",
+      "tags": [
+        {
+          "name": "vajirabuddhi"
+        },
+        {
+          "name": "ṭīkā"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "parivāra"
+        },
+        {
+          "name": "parivārapāḷi"
+        }
+      ]
+    },
+    {
+      "pcdBookId": 276,
+      "count": 1,
+      "paragraphs": 1,
+      "book": 214,
+      "paragraph": 3,
+      "paliTitle": "(VN)Pācittiyapāḷi",
+      "tags": [
+        {
+          "name": "mahāvibhaṅga"
+        },
+        {
+          "name": "mūla"
+        },
+        {
+          "name": "vinaya"
+        },
+        {
+          "name": "suttavibhaṅga"
+        },
+        {
+          "name": "pācittiyapāḷi"
+        },
+        {
+          "name": "pāḷi"
+        }
+      ]
+    }
+  ]
+}

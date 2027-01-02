@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 178,
+      "paragraph": 220,
+      "rank": 1010,
+      "paliTitle": "Kiccasaṅgaho",
+      "path": [
+        {
+          "book": 209,
+          "paragraph": 209,
+          "title": "abhidhammatthasaṅgaho",
+          "level": 0
+        },
+        {
+          "book": 178,
+          "paragraph": 2,
+          "title": "Abhidhammatthasaṅgaho",
+          "level": 1
+        },
+        {
+          "book": 178,
+          "paragraph": 191,
+          "title": "3. Pakiṇṇakaparicchedo",
+          "level": 2
+        },
+        {
+          "book": 178,
+          "paragraph": 219,
+          "title": "Kiccasaṅgaho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 220,
+          "title": "abhidhammatthasaṅgaha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/178-219/read#220",
+      "highlight": "18. <b>Kiccasaṅgahe</b> kiccāni nāma paṭisandhibhavaṅgāvajjanadassanasavanaghāyanasāyanaphusanasampaṭicchanasantīraṇavoṭṭhabbanajavanatadārammaṇacutivasena <mark>cuddasavidhāni</mark> bhavanti."
+    }
+  ]
+}

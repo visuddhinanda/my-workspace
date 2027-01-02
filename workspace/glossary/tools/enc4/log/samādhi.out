@@ -1,0 +1,25 @@
+I wrote one entry for samādhi (定). All its checks pass: `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a script confirmed every Pali quote is an exact match in the fetched text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/samādhi.md`
+- `workspace/glossary/tools/enc4/prop/samādhi.tsv`
+- `workspace/glossary/tools/enc4/newterms/samādhi.tsv`
+- Working files are in `tools/enc4/work/samādhi/`.
+
+**Sense decision: one term sense, the untagged main row 定.**
+- **The term sense:** it covers almost all uses in sutta, vinaya and abhidhamma, at mūla, aṭṭhakathā and ṭīkā level. Key evidence: the Visuddhimagga definition "kusalacittekaggatā samādhi" (64-652/653), the Vibhaṅga definition (74-1439), the Vinaya "suññato samādhi…" (213-575), and Saccasaṃyutta "Samādhiṃ, bhikkhave, bhāvetha" (171-2433).
+- **A second, non-meditation use:** the poetics books treat samādhi as a quality of verse: "Sammā ādhīyate’cce’so, ‘samādhī’ti niruccati" (10-531, with the subcommentary at 11-1385). The dictionary also gives a meaning "支持、成立": "Samatthane mato citte, kaggatāyaṃ samādhi ca" (21-2819), but I found no real use of it. The entry mentions both under 非禅修义的用法, without marks.
+- No everyday, non-term use turned up in my sample.
+- The entry is based on the first 60 of 3321 hits, and says so at the end.
+
+**Proposals: 2 lines, 0 AUTO, 2 REVIEW**
+1. `addrow` for the poetics sense: tag 诗文德, Chinese 安置德, category 1.
+2. Change the word's category from 1 to 2, which only applies if you approve the new row.
+
+**Missing terms: 4**
+- upacārasamādhi 近行定 (179-677)
+- animitta 无相 (213-575)
+- appaṇihita 无愿 (213-575)
+- khaṇikasamādhi 刹那定 (66-53)
+
+I wrote these as plain Chinese in the entry.

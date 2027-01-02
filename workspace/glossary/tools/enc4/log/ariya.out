@@ -1,0 +1,18 @@
+I wrote the `ariya` entry and the table proposals. `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a program confirmed every Pali quote is exact text from `wikipali get`.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ariya.md`, with `word: ariya` and `meaning: 圣者`
+- `workspace/glossary/tools/enc4/prop/ariya.tsv`
+- Intermediate files are in `tools/enc4/work/ariya/`. I did not write a new-terms file because no terms were missing.
+
+**Sense decision:** category 3 stands. There is one term sense plus an ordinary use.
+- **Term sense (the untagged row, 圣者):**
+  - As a noun it means "the noble ones": the Vibhaṅga says they are the buddhas and the buddhas' disciples (74-1751, 74-2844), and the Puggalapaññatti says they are the eight ariyapuggala (76-208).
+  - As an adjective it means "noble": the noble eightfold path (171-122), the noble power (151-1883), noble right view and noble virtue (101-536, 103-1345).
+  - Most of the hits I sampled are this sense.
+- **Ordinary use (the 非术语 row):** a sub-commentary says the word also means people who are not barbarians (milakkha) and good people in general (182-1253). The Mahāparinibbāna passage uses it for the land where such people live (94-363). The Jātaka commentary lists four kinds of ariya (good conduct, appearance, outward guise, realization) and says only the last is the noble one in the term sense (111-1820…1829). It also glosses the word as "of good conduct" and "fine" (112-619, 114-2889).
+- **Possible new sense:** in the Dhammapada commentary, verse 270 is told about a fisherman named Ariya (122-3649/3650). The entry covers this only inside the 圣者 sense. I did not write a separate entry for the name, because it is not a table row yet.
+
+**Proposal lines: 4 in total, 2 AUTO and 2 REVIEW. Missing terms: 0.**
+- AUTO: a new 简要解释 for the main row, and a new 简要解释 for the 非术语 row.
+- REVIEW: add a row `ariya@渔夫名` (阿利耶), and change the word's category from 3 to 4.

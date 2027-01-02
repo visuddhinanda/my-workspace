@@ -1,0 +1,18 @@
+**Files written**
+- `workspace/glossary/encyclopedia/sahajāta.md`. It is one entry: `word: sahajāta`, `meaning: 俱生`. `check_marks` prints OK and `check_table` prints 表一致 OK. All 25 Pali quotes match the fetched text. Two of them differ only in a space before the closing quote mark, which I normalised.
+- `workspace/glossary/tools/enc4/prop/sahajāta.tsv`
+- `workspace/glossary/tools/enc4/newterms/sahajāta.tsv`
+- The working files are in `tools/enc4/work/sahajāta/`.
+
+**Sense decision:** one term sense (category 3, with a non-term use). The untagged main row stays as it is.
+- **Term sense, 俱生:** arising together with another dhamma in the same moment. This is nearly every hit. It runs through all of Abhidhamma. In Paṭṭhāna it is one group under several conditions, such as the existence and kamma conditions, and it also names the "conascence section" (118-119, 70-2869, 71-1348, 98-2292). It is common in the Sutta Piṭaka too, in Mahāniddesa and Paṭisambhidāmagga (149-16, 151-1323).
+- **Non-term use, 同时出生的:** this use exists but is rare. It means a person or thing born on the same day, as in the Bodhisatta's seven co-born (99-967), Channa (128-1772) and the 60,000 ministers in the Jātaka commentary (117-6320). It also appears at 204-1488 and 109-981.
+- No disambiguation page was needed.
+
+**Proposal lines:** 2, both AUTO; none need your review.
+- The main row's 简要解释 is changed so it no longer says the term is used only in Abhidhamma.
+- The 非术语 row's 简要解释 is made more specific.
+
+**Missing terms:** 2.
+- `kāḷudāyī`: the table only has him as `udāyī@卡卢达夷长老名`, so it could become a redirect.
+- `bodhirukkha`: 菩提树.

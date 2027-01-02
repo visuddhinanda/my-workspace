@@ -1,0 +1,19 @@
+**Files written**
+- `workspace/glossary/encyclopedia/kula.md`: one entry, 施主家. `check_marks` printed OK, `check_table` printed 表一致 OK, and every Pali quote was checked by a program as an exact substring of the `wikipali get` text.
+- `tools/enc4/prop/kula.tsv`: table proposals.
+- `tools/enc4/newterms/kula.tsv`: missing terms.
+- Working files are in `tools/enc4/work/kula/`.
+
+**Sense decision**
+- **Single term sense.** `kula` (untagged row) means 施主家, the lay households that bhikkhus and bhikkhunīs visit. The vinaya definition is the four kinds of household: khattiya, brāhmaṇa, vessa and sudda (213-1815, 214-973). Several rules are about this sense: the visiting rule (214-965), the bhikkhunī sitting and lying rules (214-2800/2812/2826), being stingy about a family (214-3227) and the family-corrupter rule (213-1819). It also appears in the "moon" teaching (168-963), in places a bhikkhu should not go (74-1640), in meditation obstacles (64-688) and in family-stinginess (96-2296).
+- **Category 3 is right.** The word also has a non-term use: birth, family, caste (87-880 nīce kule paccājāto; 132-493; 21-3439). In the compound kolaṃkola, the commentaries gloss kula as bhava (100-832, 121-1055). That gloss is not a separate row.
+- **Ordinary use is the majority.** In a sample of 40 sutta mūla hits, only about 4 are the 施主家 sense.
+- No disambiguation page or hatnote was needed.
+
+**Proposals: 4 lines (3 AUTO / 1 REVIEW)**
+- REVIEW: give the main row the tag `施主家`, because ordinary use is the majority (your rule for words like sāmi).
+- AUTO: a new 简要解释 for the main row, a new 简要解释 for the 非术语 row, and 其他释义 `家,家庭,出身,种姓` for the 非术语 row.
+
+**Missing terms: 2**
+- `kolaṃkola` 家家者 (100-832)
+- `cāritta` 走访 (214-965)

@@ -1,0 +1,33 @@
+I wrote one entry for paṭipadā, and its marks and table name check out. I also wrote 3 table corrections and listed 3 missing terms.
+
+**Files written**
+- `workspace/glossary/encyclopedia/paṭipadā.md` (`word: paṭipadā`, `meaning: 行道`)
+- `workspace/glossary/tools/enc4/prop/paṭipadā.tsv`
+- `workspace/glossary/tools/enc4/newterms/paṭipadā.tsv`
+- Working files in `tools/enc4/work/paṭipadā/`
+
+**Checks**
+- `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+- A script matched every Pali quote against the `wikipali get` text. Its one mismatch was fixed, but I didn't rerun it after the fix. The fix only changed quote marks, and the normalised text matches the source.
+- The entry ends with 「本词条基于前 185 / 共 1669 条命中撰写」.
+
+**Sense decision:** one term sense (category 3, untagged main row 行道) plus a non-term use.
+- **Term use:** this is most of the hits in sutta, abhidhamma and the commentaries. It covers:
+  - the fourth truth, "趣苦灭的行道" (74-769, 120-246, 170-1549)
+  - "趣某处的行道" phrases, such as the path to the arising of feeling, or to hell (170-1401, 97-2013, 101-114)
+  - the middle way (171-2475/2476, 130-545)
+  - the four modes of progress (95-1436/1437, 64-668)
+  - the definitions "Paṭipajjati etāyāti paṭipadā" (194-360, 189-1017)
+- **Non-term use:** it exists but is rare. It means a way or method of getting some result, e.g. Jātaka commentary 112-2276 *issariyadāyikāya paṭipadāya ṭhitā*.
+- **Four modes:** I kept them inside the main sense rather than giving them their own tag.
+- **Disambiguation page:** none, since there is only one term sense.
+
+**Proposals:** 3 lines, all AUTO, none for REVIEW.
+- Rewrite the main row's 简要解释.
+- Change the 非术语 row's Chinese from 道路/方法 to 途径/做法, because the corpus shows no "road" sense.
+- Rewrite the 非术语 row's 简要解释.
+
+**Missing terms:** 3.
+- majjhimāpaṭipadā (中道): row 13532 exists but redirects to itself and has no Chinese, so it needs fixing.
+- ariyaphala (圣果)
+- pubbabhāgapaṭipadā (前分行道)

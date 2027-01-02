@@ -1,0 +1,22 @@
+I wrote one entry for **puñña**. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and a script confirmed every Pali quotation word for word against the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/puñña.md`
+- `tools/enc4/prop/puñña.tsv`
+- `tools/enc4/newterms/puñña.tsv`
+- Intermediate files are in `tools/enc4/work/puñña/`.
+
+**Sense decision:** one term sense, so the untagged row (福, class 1) stays as it is and the entry is `puñña.md` with no disambiguation page. I sampled sutta, vinaya and abhidhamma texts at all three levels (mūla, aṭṭhakathā, ṭīkā), and every hit means 福 (merit):
+- The grammar books derive it from "purifies" (16-2221, 181-117).
+- The Mahāniddesa defines it as any three-realm wholesome volitional formation (149-431).
+- The Itivuttaka commentary lists four uses: fruit of merit, good conduct of the sense and form spheres, rebirth existence, and wholesome volition (124-346).
+- Other commentaries read it as the fruit of merit, the merit-making formation, the volition of giving, or supramundane wholesome (192-2010, 134-297, 101-900, 190-520).
+- In the abhidhamma commentaries it means the same as kusala (179-97).
+
+**Non-term use:** none found in the corpus hits. The only evidence is the dictionary Abhidhānappadīpikā, which lists puñña as an adjective meaning "pleasant" or "pure" (21-3179). The entry says so in a short section, and I left the class at 1.
+
+**Proposal lines:** 1 AUTO / 0 REVIEW. The AUTO line replaces the 简要解释 with a definition drawn from the corpus (16-2221, 149-431, 124-346).
+
+**Missing terms:** 2, written as plain Chinese in the entry:
+- puññaphala 福果 (192-2010)
+- puññacetanā 福思 (133-438)

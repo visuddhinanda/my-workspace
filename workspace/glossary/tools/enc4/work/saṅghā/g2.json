@@ -1,0 +1,101 @@
+[
+  {
+    "id": "7d0d319a-cfc1-49f5-8f65-d2a99b7e02c2",
+    "content": "<span>18. Saṅghātherīgāthā</span>",
+    "content_type": "html",
+    "html": "<span><span><span>18. Saṅghātherīgāthā</span></span></span>\n",
+    "book": 163,
+    "paragraph": 92,
+    "word_start": 2,
+    "word_end": 4,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "f8f4ceef-6a8d-46be-be73-19288699ac39",
+    "content": "<span> 18.</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 18.</span></span></span>\n",
+    "book": 163,
+    "paragraph": 93,
+    "word_start": 2,
+    "word_end": 5,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "92fdfd77-2a37-481c-bad7-8e2a1da40745",
+    "content": "<span>‘‘ Hitvā<code>V0.307</code> ghare pabbajitvā [ pabbajitā ( sī . aṭṭha .)], hitvā puttaṃ pasuṃ piyaṃ ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Hitvā<code>V0.307</code> ghare pabbajitvā [ pabbajitā ( sī . aṭṭha .)], hitvā puttaṃ pasuṃ piyaṃ ;</span></span></span>\n",
+    "book": 163,
+    "paragraph": 94,
+    "word_start": 2,
+    "word_end": 22,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:31:17.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

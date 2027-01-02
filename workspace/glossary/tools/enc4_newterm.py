@@ -34,9 +34,14 @@ def one_round():
         if cat == '0': zero.append(l); continue
         if w in H and not any(e.split('\t')[0] == w for e in ed): continue  # 表里已有（别的批次加的）
         ex = ex.replace('|', '／')
+        if ex.startswith('书名'): cat = '1'  # 用户 2027-01-02：全称书名一律 1 类，不用审
         ed.append(f'{w}\t*\taddrow\t{cat}|{tag}|{red}|{zh}|{ex}\tENC4 新术语，worker 查语料：{ev}')
     words = sorted({e.split('\t')[0] for e in ed})
-    ed += [f'{w}\t*\tstatus\t待定\tENC4 新术语，等用户审' for w in words]
+    bookw = {e.split('\t')[0] for e in ed if e.split('\t')[3].split('|')[4].startswith('书名')}
+    cats = {}
+    for e in ed: cats.setdefault(e.split('\t')[0], set()).add(e.split('\t')[3].split('|')[0])
+    bookw |= {w for w, c in cats.items() if c <= {'1', ''}}  # 用户 2027-01-02：所有 1 类直接进表
+    ed += [f'{w}\t*\tstatus\t已审核\t用户 2027-01-02：全称书名直接做，不用审' if w in bookw else f'{w}\t*\tstatus\t待定\tENC4 新术语，等用户审' for w in words]
     if ed:
         f = os.path.join(W, f'newterm_edit_{stamp}.tsv'); open(f, 'w', encoding='utf-8').write('\n'.join(ed) + '\n')
         r = subprocess.run(['python3', os.path.join(D, 'master_edit.py'), f], capture_output=True, text=True).stdout.strip()

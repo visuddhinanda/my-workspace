@@ -1,0 +1,53 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 163,
+      "paragraph": 97,
+      "rank": 1010,
+      "paliTitle": "18.",
+      "path": [
+        {
+          "book": 182,
+          "paragraph": 182,
+          "title": "therīgāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 163,
+          "paragraph": 3,
+          "title": "Therīgāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 163,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 163,
+          "paragraph": 92,
+          "title": "18. Saṅghātherīgāthā",
+          "level": 4
+        },
+        {
+          "book": 163,
+          "paragraph": 93,
+          "title": "18.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 97,
+          "title": "therī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/163-93/read#97",
+      "highlight": "… <mark>Saṅghā</mark> therī…."
+    }
+  ]
+}

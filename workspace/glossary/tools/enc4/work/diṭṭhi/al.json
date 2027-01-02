@@ -1,0 +1,107 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 164,
+      "paragraph": 1310,
+      "rank": 1010,
+      "paliTitle": "8. Mahātaṇhāsaṅkhayasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1103,
+          "title": "4. Mahāyamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1273,
+          "title": "8. Mahātaṇhāsaṅkhayasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 479,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 331,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1310,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1273/read#1310",
+      "highlight": "‘‘Imaṃ  ce tumhe, bhikkhave, diṭṭhiṃ evaṃ parisuddhaṃ evaṃ pariyodātaṃ <mark>allīyetha</mark> kelāyetha dhanāyetha  mamāyetha, api nu me tumhe, bhikkhave, kullūpamaṃ dhammaṃ desitaṃ ājāneyyātha nittharaṇatthāya no gahaṇatthāyā’’ti?"
+    },
+    {
+      "book": 164,
+      "paragraph": 1312,
+      "rank": 1010,
+      "paliTitle": "8. Mahātaṇhāsaṅkhayasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1103,
+          "title": "4. Mahāyamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1273,
+          "title": "8. Mahātaṇhāsaṅkhayasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 261,
+          "title": "Mn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1312,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1273/read#1312",
+      "highlight": "‘‘Imaṃ ce tumhe, bhikkhave, diṭṭhiṃ evaṃ parisuddhaṃ evaṃ pariyodātaṃ  na <mark>allīyetha</mark> na kelāyetha na dhanāyetha na mamāyetha, api nu me tumhe, bhikkhave, kullūpamaṃ dhammaṃ desitaṃ ājāneyyātha nittharaṇatthāya no gahaṇatthāyā’’ti?"
+    }
+  ]
+}

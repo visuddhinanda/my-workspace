@@ -1,0 +1,20 @@
+`senāsana` has one sense, the untagged main row 坐卧处, so I wrote one entry. `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a script confirmed every Pali quote appears in the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/senāsana.md` (`meaning: 坐卧处`). It covers:
+  - the word's origin (卧 + 坐) and the Vibhaṅga list of what counts as a 坐卧处;
+  - the commentary's four kinds;
+  - its place among the four requisites, reflective use, and contentment as one of the 圣种;
+  - the five-factor 坐卧处 in the sutta and which places to use or avoid;
+  - the vinaya rules and duties, and the Paṭṭhāna use.
+  
+  It ends with 本词条基于前 60 / 共 1366 条命中撰写.
+- `tools/enc4/prop/senāsana.tsv`
+- `tools/enc4/newterms/senāsana.tsv`
+- Intermediate files are in `tools/enc4/work/senāsana/`.
+
+**Sense decision:** The sampled hits across sutta, vinaya and abhidhamma (mūla, aṭṭhakathā and ṭīkā) all mean a place or furnishing for lying down and sitting: a dwelling, or a bed, seat and the like (e.g. 74-1658, 100-1634, 87-310, 214-391, 70-5673). I found no ordinary non-term use, so the row stays as it is: category 1, no tag. The Paṭṭhāna passage (70-5673) uses the word generically, outside a monks' setting, but still in this same sense.
+
+**Proposals:** 1 line, `senāsana * OK` (AUTO: 1, REVIEW: 0).
+
+**Missing terms:** 5, written as plain Chinese in the entry and listed for your approval: māḷa 圆厅, tiṇasanthāra 草席, masāraka 马萨拉咖, bundikābaddha 榫接床, kuḷīrapādaka 蟹足床.

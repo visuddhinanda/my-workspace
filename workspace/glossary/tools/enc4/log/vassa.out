@@ -1,0 +1,21 @@
+I wrote one entry for `vassa`, with one REVIEW proposal and two missing terms.
+
+**Files written**
+- `encyclopedia/vassa.md` — `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and every Pali quote was checked by a program as an exact substring of the fetched text.
+- `tools/enc4/prop/vassa.tsv`
+- `tools/enc4/newterms/vassa.tsv`
+- Intermediate files are in `tools/enc4/work/vassa/`.
+
+**Sense decision: one term sense, plus a non-term use**
+- **Term sense, 雨安居 (the untagged row):** the entry is based on the first 177 of 2762 hits.
+  - This sense is concentrated in the vinaya. Most `vassaṃ` hits in vinaya mūla (the Vinaya canon itself) are 入/住雨安居 (e.g. 215-1062, 215-1067, 213-533, 216-2685).
+  - It also appears in suttas and commentaries: 94-407, 166-605, 108-41, 122-2799.
+  - The ṭīkā (sub-commentary) 203-2818 explains the shift in meaning: the word for rain is used for the rainy season, and then for the stay during that season.
+- **Non-term use (年、雨、雨季):** this is the majority of hits. The form `vassāni` alone has 1025 hits, mostly meaning "years". Evidence: 82-354 (年), 118-1449 (雨季), 100-598 and 99-1189 (雨). 166-605 uses both senses in one sentence.
+
+**Proposals: 1 line (0 AUTO, 1 REVIEW)**
+- Retag the untagged row to `vassa@雨安居`, because the non-term use is the majority. Your rule (the sāmi case, from memory) says a term row then needs a tag.
+- The entry keeps the file name `vassa.md` until you approve this.
+
+**Missing terms: 2**
+- `purimikā` 前安居 and `pacchimikā` 后安居 (215-1064). The entry writes them in plain Chinese, without marks.

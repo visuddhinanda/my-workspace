@@ -4,6 +4,8 @@ meaning: 脓
 summary: 脓（pubba）见于观察[[kāya]]充满种种不净的定型句，与胆汁、[[semha]]、[[lohita]]、[[seda@禅修]]、[[meda]]并列({{para|id=94-1358|style=reference}}{{para|id=74-1320|style=reference}})；在[[dhātu]]的分析中，它属于内在的[[āpodhātu]]({{para|id=164-1042|style=reference}}{{para|id=153-589|style=reference}})。[[visuddhimagga]]说脓没有固定的处所，身体受伤或生疮之处[[lohita]]凝聚化脓，它就住在那里，是无思、[[abyākata]]、[[suñña]]的[[āpodhātu]]({{para|id=64-2144|style=reference}})。pubba 更常见的用法是“以前、先前”，那时不是术语({{para|id=153-1496|style=reference}}{{para|id=192-1064|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 pubba 作名词时指脓。在三藏中它几乎都出现在列举身体各部分的定型句里：或是观察[[kāya]]充满种种不净，或是分析内在的[[āpodhātu]]。同一拼写更常见的用法是“以前、先前”，那不是术语（见下文“非术语用法”）。

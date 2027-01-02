@@ -1,0 +1,68 @@
+[
+  {
+    "id": "d8f20dc4-ec5f-448c-aade-84832f2ab9e8",
+    "content": "<span> 90. Vipāko dhammo vipākassa dhammassa hetupaccayena paccayo – vipākā hetū sampayuttakānaṃ khandhānaṃ hetupaccayena paccayo ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span> 90. Vipāko dhammo vipākassa dhammassa hetupaccayena paccayo – vipākā hetū sampayuttakānaṃ khandhānaṃ hetupaccayena paccayo ;</span></span></span>\n",
+    "book": 81,
+    "paragraph": 3433,
+    "word_start": 2,
+    "word_end": 18,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:50:38.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "4266d1eb-8dc9-4d83-9d3a-cd5282a94d49",
+    "content": "<span>paṭisandhikkhaṇe vipākā hetū sappayuttakānaṃ khandhānaṃ hetupaccayena paccayo .(1)</span>",
+    "content_type": "html",
+    "html": "<span><span><span>paṭisandhikkhaṇe vipākā hetū sappayuttakānaṃ khandhānaṃ hetupaccayena paccayo .(1)</span></span></span>\n",
+    "book": 81,
+    "paragraph": 3433,
+    "word_start": 19,
+    "word_end": 29,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:50:38.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

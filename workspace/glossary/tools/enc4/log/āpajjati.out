@@ -1,0 +1,31 @@
+I wrote one entry for āpajjati, with meaning 犯. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」.
+
+**Files written**
+- `workspace/glossary/encyclopedia/āpajjati.md`
+- `workspace/glossary/tools/enc4/prop/āpajjati.tsv`
+- `workspace/glossary/tools/enc4/newterms/āpajjati.tsv`
+- Working files are in `tools/enc4/work/āpajjati/`.
+
+**Sense decision:** the word has one term sense, so it stays category 3.
+- **Term use (犯, the untagged row):** "commits an offence", written *āpattiṃ āpajjati*. It is the main use in the Vinaya:
+  - the Parivāra's four ways of committing an offence (217-2011);
+  - its "atthāpatti … āpajjati" lists (217-1976/1977/3097);
+  - its "how many offences does one commit" question-and-answer lists (217-447);
+  - the Cūḷavagga on combined probation, *samodhānaparivāsa* (216-931);
+  - the Parivāra commentary and the later Vinaya summaries (142-112/113/147, 201-4777).
+  
+  It also appears in the sutta texts: the five drawbacks of a monk who frequents lay families (88-1465, explained in the ṭīkā at 183-462) and the Milindapañha (152-1051).
+- **Non-term use:** this use exists and is well attested. The word means "fall into, give rise to, reach":
+  - *saṃvegaṃ* / *santāsaṃ āpajjati*, "is stirred / falls into fear" (164-1041, 87-1439);
+  - *anayaṃ* / *byasanaṃ āpajjanti*, "fall into misfortune / ruin" (157-713, 100-752);
+  - the Dhammapada commentary glosses it as *pāpuṇāti*, "reaches" (122-4027).
+  
+  Two more ordinary uses: inside the Vinaya itself, *vikappaṃ* / *cārittaṃ āpajjati*, where the offence is named separately (213-2083, 214-978); and in commentarial arguments, "it would follow that…" (173-1549).
+- There is no disambiguation page, and no hatnote was needed.
+
+**Proposals:** 3 lines, all AUTO and none REVIEW:
+- a new 简要解释 for the main row;
+- the 非术语 row's Chinese changed from 进入/成为 to 陷入/达到;
+- a new 简要解释 for the 非术语 row.
+
+**Missing terms:** 1, *saṃvega* (悚惧).

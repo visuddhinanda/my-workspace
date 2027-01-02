@@ -1,0 +1,25 @@
+I wrote one entry for `deseti` (忏悔). `deseti` has one term sense, so there is no disambiguation page.
+
+**Files written**
+- `workspace/glossary/encyclopedia/deseti.md`
+- `workspace/glossary/tools/enc4/prop/deseti.tsv`
+- `workspace/glossary/tools/enc4/newterms/deseti.tsv`
+- Intermediate files are in `tools/enc4/work/deseti/`.
+
+**Checks:** a script confirmed every Pali quote is an exact substring of the `wikipali get` text. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」.
+
+**Sense decision**
+- **Term sense (the untagged 忏悔 row, class 3 stays):** in the vinaya, `deseti` with āpatti, dukkaṭa or accaya as object means confessing an offence.
+  - 216-2706: at the first council the elders tell Ānanda 「Desehi taṃ dukkaṭan」.
+  - 138-2549: the formal formula 「āpattiṃ sarati vivarati uttāniṃ karoti deseti」.
+  - 217-2371 and 217-2375: the Parivāra verses on thullaccaya and nissaggiya.
+  - Also 142-139, 140-502 and 140-503 (confessing and clearing the offence, who it may be confessed to), 216-1194 (both parties present), and 142-287 (some offences cannot be confessed).
+  - This sense is mostly in the vinaya texts and their commentaries, roughly one hit in ten overall (a rough estimate from the hits sampled).
+- **Ordinary use (the 非术语 row):** the most common use is teaching dhamma (214-214, 130-124, 123-1279, 173-1926). The vinaya also uses it for the saṅgha designating a hut's building site, 「kuṭivatthuṃ deseti」 (213-1503).
+- **Marks not printed by the term lookup:** `thullaccaya`, `tiṇavatthāraka`, `vikālabhojana`, `anatirittabhojana` and `gaṇa@律学` appear inside Pali compounds the lookup didn't split. I used them as marks after confirming each row exists in `master-terms.md`.
+
+**Proposals:** 2 lines, both AUTO and both rewriting 简要解释: one for the 忏悔 row and one for the 非术语 row (adding the "designate a site" use). No REVIEW lines.
+
+**Missing terms:** 2, `puggalasammukhatā` (人现前, 216-1194) and `sāvasesāpatti` (有余罪, 142-287). They are written as plain Chinese in the entry.
+
+That notice only means a background wait has finished. Nothing changed, and the `deseti` results I reported stand.

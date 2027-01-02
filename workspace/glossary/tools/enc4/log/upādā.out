@@ -1,0 +1,16 @@
+I wrote one entry for `upādā`, under the untagged main row (所造). Both check tools pass: `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `encyclopedia/upādā.md`
+- `tools/enc4/prop/upādā.tsv`
+- `tools/enc4/newterms/upādā.tsv` (empty)
+- Intermediate files are in `tools/enc4/work/upādā/`.
+
+**Sense decision:** a single term sense, 所造 (derived matter, the untagged main row). The category stays 3 and no disambiguation page is needed.
+- **Term use:** nearly all of the 184 paragraphs with the form `upādā` use it this way, in the Abhidhamma books and their commentaries (Dhammasaṅgaṇī, Vibhaṅga, Dhātukathā, Paṭṭhāna, the Dhammasaṅgaṇī commentary and Mohavicchedanī). There are no vinaya hits. The only sutta hit is a ṭīkā (187-795), and it also uses the term sense.
+- **Non-term use:** it exists but is rare. The grammar text Niruttidīpanī lists upādā as an absolutive form next to ādāya and upādāya (22-5505). So the 非术语 row 依于 stays.
+- **Not checked:** 26-1465 (「upādā vayadhammino」) is unclear, and I did not classify it.
+
+**Proposals:** 2 lines, both AUTO and both `ex`: better 简要解释 for the main row and the 非术语 row. None are REVIEW.
+
+**Missing terms:** 0.

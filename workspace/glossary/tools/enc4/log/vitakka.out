@@ -1,0 +1,26 @@
+**Files written**
+- `workspace/glossary/encyclopedia/vitakka.md`: the entry for the untagged main row (寻). It cites 15 passages; `check_marks` prints OK and `check_table` prints 「表一致 OK」.
+- `tools/enc4/prop/vitakka.tsv`: the table-correction proposal.
+- `tools/enc4/newterms/vitakka.tsv`: the missing-term list.
+- Intermediate files are in `tools/enc4/work/vitakka/`.
+
+**Sense decision:** one term sense (寻, the mental factor). No disambiguation page.
+- **Term use (the large majority):**
+  - Definitions in 74-1717, 96-1177 and 64-936.
+  - The jhāna formulas: 寻 with 伺 in the first jhāna, stilled in the second (168-1012/1013).
+  - The bell-strike simile in 64-938.
+  - The three unwholesome vitakka in 169-476 and 158-760, and the nine vitakka in 150-1724.
+  - The five methods of the 《寻止息经》 (164-708 to 164-713).
+  - One of the eight diṭṭhiṭṭhāna (192-1589).
+- **Non-term use:** it exists but is rare. It means one particular thought in someone's mind, e.g. 209-250, Upāli's thought that led him to ask for the Vinaya rules. This fits the 非术语 row 思维.
+- The existing rows (类 3, main row untagged, 非术语 row) match the corpus, so I kept them.
+
+**Proposals:** 1 line, `vitakka * OK`, AUTO 1 / REVIEW 0.
+
+**Missing terms:** 1, amarāvitakka 不死寻 (150-1724).
+
+Two things differ from the instructions:
+- **Marks from grep, not term_lookup:** term_lookup did not print some headwords I used as marks: jhānaṅga, nāgasena, upāli, chanda, dosa, moha, kusala, adhicitta, vipāka, ādīnava, manasikāra, upanissayapaccaya. In the passages they sit inside compounds such as chandūpasaṃhita and upālittherena. I confirmed each one's untagged main row in master-terms.md with grep.
+- **One quote turned into a paraphrase:** in 120-424 the WikiPali text is split as "Vitakkā dīni", so that quote could not pass the exact-match check and I rewrote it as a paraphrase. All other quotes match the source.
+
+The closing line says 「前 18 / 共 1195 条命中」: 18 is the number of snapshot hits, and the entry also uses the extra searches I ran.

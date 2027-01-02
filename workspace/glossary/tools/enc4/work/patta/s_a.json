@@ -1,0 +1,689 @@
+{
+  "count": 27,
+  "rows": [
+    {
+      "book": 9,
+      "paragraph": 2279,
+      "rank": 2009,
+      "paliTitle": "783.",
+      "path": [
+        {
+          "book": 12,
+          "paragraph": 12,
+          "title": "abhidhānappadīpikāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 9,
+          "paragraph": 2,
+          "title": "Abhidhānappadīpikāṭīkā",
+          "level": 1
+        },
+        {
+          "book": 9,
+          "paragraph": 1869,
+          "title": "3. Sāmaññakaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 9,
+          "paragraph": 2085,
+          "title": "3. Anekatthavaggavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 9,
+          "paragraph": 2096,
+          "title": "783.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2279,
+          "title": "abhidhāna.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/9-2096/read#2279",
+      "highlight": "<mark>Aṭṭhete</mark> vasavo matā’’ti [cintāmaṇiṭīkā 1.10]. –"
+    },
+    {
+      "book": 46,
+      "paragraph": 885,
+      "rank": 2009,
+      "paliTitle": "Pakiṇṇakathavivaraṇaṃ",
+      "path": [
+        {
+          "book": 52,
+          "paragraph": 52,
+          "title": "milidaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 46,
+          "paragraph": 1,
+          "title": "Milidaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 46,
+          "paragraph": 18,
+          "title": "Pakiṇṇakathavivaraṇaṃ",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 885,
+          "title": "milinda.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/46-18/read#885",
+      "highlight": "Patho ca saṅkamo tithaṃ <mark>aṭṭhete</mark> parivajjiyā;"
+    },
+    {
+      "book": 63,
+      "paragraph": 10577,
+      "rank": 2009,
+      "paliTitle": "103.",
+      "path": [
+        {
+          "book": 69,
+          "paragraph": 69,
+          "title": "mahāvaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 63,
+          "paragraph": 2,
+          "title": "Mahāvaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 63,
+          "paragraph": 10268,
+          "title": "Cattālīsatima pariccheda",
+          "level": 2
+        },
+        {
+          "book": 63,
+          "paragraph": 10269,
+          "title": "Aṭṭharājako",
+          "level": 4
+        },
+        {
+          "book": 63,
+          "paragraph": 10576,
+          "title": "103.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 10577,
+          "title": "mahāvaṃsa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/63-10576/read#10577",
+      "highlight": "<mark>Aṭṭhete</mark> kuṭṭhacittā’parimitavibhavā rājarājenarūpā;"
+    },
+    {
+      "book": 100,
+      "paragraph": 1620,
+      "rank": 2009,
+      "paliTitle": "8. Attantapasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 112,
+          "paragraph": 112,
+          "title": "manorathapūraṇī",
+          "level": 0
+        },
+        {
+          "book": 100,
+          "paragraph": 997,
+          "title": "Catukkanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 100,
+          "paragraph": 1567,
+          "title": "(20) 5. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 100,
+          "paragraph": 1597,
+          "title": "8. Attantapasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1620,
+          "title": "a.ni.aṭṭha.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/100-1597/read#1620",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti."
+    },
+    {
+      "book": 103,
+      "paragraph": 901,
+      "rank": 2009,
+      "paliTitle": "Santosakathā",
+      "path": [
+        {
+          "book": 120,
+          "paragraph": 120,
+          "title": "sumaṅgalavilāsinī",
+          "level": 0
+        },
+        {
+          "book": 103,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggaṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 103,
+          "paragraph": 637,
+          "title": "2. Sāmaññaphalasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 103,
+          "paragraph": 891,
+          "title": "Santosakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 901,
+          "title": "dī.ni.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/103-891/read#901",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti."
+    },
+    {
+      "book": 107,
+      "paragraph": 758,
+      "rank": 2009,
+      "paliTitle": "2. Avidūrenidānakathā",
+      "path": [
+        {
+          "book": 124,
+          "paragraph": 124,
+          "title": "apadāna-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 107,
+          "paragraph": 3,
+          "title": "Apadāna-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 107,
+          "paragraph": 5,
+          "title": "Ganthārambhakathā",
+          "level": 3
+        },
+        {
+          "book": 107,
+          "paragraph": 652,
+          "title": "Gotamo buddho",
+          "level": 4
+        },
+        {
+          "book": 107,
+          "paragraph": 708,
+          "title": "2. Avidūrenidānakathā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 758,
+          "title": "apa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/107-708/read#758",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhūno’’ti. –"
+    },
+    {
+      "book": 108,
+      "paragraph": 3961,
+      "rank": 2009,
+      "paliTitle": "Avidūrenidānakathā",
+      "path": [
+        {
+          "book": 125,
+          "paragraph": 125,
+          "title": "buddhavaṃsa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 108,
+          "paragraph": 3,
+          "title": "Buddhavaṃsa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 108,
+          "paragraph": 53,
+          "title": "Abbhantaranidānaṃ",
+          "level": 2
+        },
+        {
+          "book": 108,
+          "paragraph": 3867,
+          "title": "27. Gotamabuddhavaṃsavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 108,
+          "paragraph": 3895,
+          "title": "Avidūrenidānakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3961,
+          "title": "buddhavaṃ.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/108-3895/read#3961",
+      "highlight": "Parissāvanañca <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti. (dī. ni. aṭṭha. 1.215; ma. ni. aṭṭha. 1.294; 2.349; a. ni. aṭṭha. 2.4.198; pārā. aṭṭha. 1.45 padabhājanīyavaṇṇanā; apa. aṭṭha. 1.avidūrenidānakathā; jā. aṭṭha. 1.avidūrenidānakathā; mahāni. aṭṭha. 206) –"
+    },
+    {
+      "book": 110,
+      "paragraph": 714,
+      "rank": 2009,
+      "paliTitle": "2. Avidūrenidānakathā",
+      "path": [
+        {
+          "book": 127,
+          "paragraph": 127,
+          "title": "jātaka-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 110,
+          "paragraph": 4,
+          "title": "Jātaka-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 110,
+          "paragraph": 28,
+          "title": "Nidānakathā",
+          "level": 2
+        },
+        {
+          "book": 110,
+          "paragraph": 665,
+          "title": "2. Avidūrenidānakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 714,
+          "title": "jā.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/110-665/read#714",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti. –"
+    },
+    {
+      "book": 112,
+      "paragraph": 3401,
+      "rank": 2009,
+      "paliTitle": "[408] 3. Kumbhakārajātakavaṇṇanā",
+      "path": [
+        {
+          "book": 129,
+          "paragraph": 129,
+          "title": "jātaka-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 112,
+          "paragraph": 4,
+          "title": "Jātaka-aṭṭhakathā(Tatiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 112,
+          "paragraph": 2867,
+          "title": "7. Sattakanipāto",
+          "level": 2
+        },
+        {
+          "book": 112,
+          "paragraph": 3306,
+          "title": "2. Gandhāravaggo",
+          "level": 3
+        },
+        {
+          "book": 112,
+          "paragraph": 3395,
+          "title": "[408] 3. Kumbhakārajātakavaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3401,
+          "title": "jā.aṭṭha.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/112-3395/read#3401",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti. –"
+    },
+    {
+      "book": 118,
+      "paragraph": 1794,
+      "rank": 2009,
+      "paliTitle": "16. Sāriputtasuttaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 136,
+          "paragraph": 136,
+          "title": "mahāniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 118,
+          "paragraph": 3,
+          "title": "Mahāniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 118,
+          "paragraph": 62,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 118,
+          "paragraph": 1671,
+          "title": "16. Sāriputtasuttaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1794,
+          "title": "mahāni.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/118-1671/read#1794",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti. (dī. ni. aṭṭha. 1.215; ma. ni. aṭṭha. 1.294; 2.349; a. ni. aṭṭha. 2.4.198);"
+    },
+    {
+      "book": 130,
+      "paragraph": 2216,
+      "rank": 2009,
+      "paliTitle": "7. Cūḷahatthipadopamasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 148,
+          "paragraph": 148,
+          "title": "papañcasūdanī",
+          "level": 0
+        },
+        {
+          "book": 130,
+          "paragraph": 3,
+          "title": "(MN) Mūlapaṇṇāsa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 130,
+          "paragraph": 1849,
+          "title": "3. Opammavaggo",
+          "level": 2
+        },
+        {
+          "book": 130,
+          "paragraph": 2167,
+          "title": "7. Cūḷahatthipadopamasuttavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2216,
+          "title": "ma.ni.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/130-2167/read#2216",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti."
+    },
+    {
+      "book": 131,
+      "paragraph": 1012,
+      "rank": 2009,
+      "paliTitle": "6. Aṅgulimālasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 149,
+          "paragraph": 149,
+          "title": "papañcasūdanī",
+          "level": 0
+        },
+        {
+          "book": 131,
+          "paragraph": 3,
+          "title": "(MN) Majjhimapaṇṇāsa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 131,
+          "paragraph": 839,
+          "title": "4. Rājavaggo",
+          "level": 2
+        },
+        {
+          "book": 131,
+          "paragraph": 996,
+          "title": "6. Aṅgulimālasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1012,
+          "title": "ma.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/131-996/read#1012",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti. –"
+    },
+    {
+      "book": 138,
+      "paragraph": 1007,
+      "rank": 2009,
+      "paliTitle": "Bhikkhupadabhājanīyavaṇṇanā",
+      "path": [
+        {
+          "book": 156,
+          "paragraph": 156,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 138,
+          "paragraph": 3,
+          "title": "Pārājikakaṇḍa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 138,
+          "paragraph": 860,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 138,
+          "paragraph": 861,
+          "title": "1. Paṭhamapārājikaṃ",
+          "level": 3
+        },
+        {
+          "book": 138,
+          "paragraph": 1001,
+          "title": "Bhikkhupadabhājanīyavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1007,
+          "title": "pārā.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/138-1001/read#1007",
+      "highlight": "Parissāvanena <mark>aṭṭhete</mark>, yuttayogassa bhikkhuno’’ti."
+    },
+    {
+      "book": 177,
+      "paragraph": 415,
+      "rank": 2009,
+      "paliTitle": "93.",
+      "path": [
+        {
+          "book": 205,
+          "paragraph": 205,
+          "title": "abhidhammāvatāro",
+          "level": 0
+        },
+        {
+          "book": 177,
+          "paragraph": 2,
+          "title": "Abhidhammāvatāro",
+          "level": 1
+        },
+        {
+          "book": 177,
+          "paragraph": 398,
+          "title": "3. Tatiyo paricchedo",
+          "level": 2
+        },
+        {
+          "book": 177,
+          "paragraph": 399,
+          "title": "Cetasikavibhāganiddeso",
+          "level": 4
+        },
+        {
+          "book": 177,
+          "paragraph": 413,
+          "title": "93.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 415,
+          "title": "abhidhammāvatāra."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/177-413/read#415",
+      "highlight": "<mark>Aṭṭhete</mark> avinibbhogā, ekuppādā sahakkhayā."
+    },
+    {
+      "book": 177,
+      "paragraph": 11543,
+      "rank": 2009,
+      "paliTitle": "291.",
+      "path": [
+        {
+          "book": 207,
+          "paragraph": 207,
+          "title": "paramatthavinicchayo",
+          "level": 0
+        },
+        {
+          "book": 177,
+          "paragraph": 10627,
+          "title": "Paramatthavinicchayo",
+          "level": 1
+        },
+        {
+          "book": 177,
+          "paragraph": 11524,
+          "title": "Aṭṭhamo paricchedo",
+          "level": 2
+        },
+        {
+          "book": 177,
+          "paragraph": 11525,
+          "title": "2. Cetasikavibhāgo",
+          "level": 3
+        },
+        {
+          "book": 177,
+          "paragraph": 11526,
+          "title": "8. Cetasikasampayogakathā",
+          "level": 4
+        },
+        {
+          "book": 177,
+          "paragraph": 11542,
+          "title": "291.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 29,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 11543,
+          "title": "paramatthavinicchaya."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/177-11542/read#11543",
+      "highlight": "<mark>Aṭṭhete</mark>  uttamā nāma, dhammā uttamasādhanā;"
+    }
+  ]
+}

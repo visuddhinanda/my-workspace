@@ -1,0 +1,24 @@
+I wrote one entry for `anantara`, plus three table proposals. I found no missing terms.
+
+**Files written**
+- `encyclopedia/anantara.md` (word `anantara`, meaning 无间). It has the 无间缘 sense and the ordinary sense, each with citations. All 13 Pali quotes were checked by a program against `wikipali get` output. `check_marks` prints OK and `check_table` prints 表一致 OK.
+- `tools/enc4/prop/anantara.tsv`
+- Fetched passages are in `tools/enc4/work/anantara/`.
+
+**Sense decision:** category 3 (sometimes a term, one term sense). I kept the two existing rows and wrote no disambiguation page.
+- **Term sense:** in the Paṭṭhāna counting sentences, the locative `anantare` is the short name of the condition `anantarapaccaya` (无间缘), e.g. `naadhipatipaccayā anantare satta` (81-2537). A search limited to Paṭṭhāna mūla found 552 paragraphs with `anantare`.
+- **Non-term use:** yes, and it is the majority. It means "immediately after / right next to," in time or place:
+  - Kathāvatthu: `byāpādassa anantarā mettā uppajjati` (77-2649).
+  - Visuddhimagga: `anantare attabhāve vipākaṃ deti` (65-1408).
+  - Sāratthappakāsinī separates two kinds, near and far (135-150).
+  - Jātaka-aṭṭhakathā 117-1603 and Pācityādiyojanā 202-298 have more examples.
+  - Yamaka and the Kathāvatthu main text also use only this ordinary sense.
+
+**Proposals: 3 lines (2 AUTO / 1 REVIEW)**
+- AUTO: new 简要解释 for the untagged row, describing it as the short name of 无间缘 in the Paṭṭhāna counts.
+- AUTO: new 简要解释 for the 非术语 row, with examples of the ordinary sense.
+- REVIEW: redirect `anantara` to `anantarapaccaya`, the same way the `aññamañña` proposal was handled.
+
+I did not propose adding a tag to the term row, even though the ordinary use is the majority. The similar shorthand rows `aññamañña`, `natthi` and `atthi` all stay untagged, and I followed them. If you want the tag added (e.g. `anantara@无间缘`), the entry file would need renaming to match.
+
+**Missing terms:** 0.

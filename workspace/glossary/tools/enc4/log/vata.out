@@ -1,0 +1,17 @@
+**Files written**
+- `workspace/glossary/encyclopedia/vata.md`: one entry, `word: vata`, `meaning: 禁戒`. All quotes matched the `wikipali get` text when checked by a script. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+- `tools/enc4/prop/vata.tsv`: table proposals.
+- `tools/enc4/newterms/vata.tsv`: empty, no missing terms.
+- Intermediate files are in `tools/enc4/work/vata/`.
+
+**Sense decision:** one term sense, the untagged row 禁戒. The word stays in category 3, so no disambiguation page is needed.
+- **Term sense (禁戒):** a practice someone takes on and keeps.
+  - The Mahāniddesa says "samādānaṭṭhena vataṃ" (149-324) and calls the eight dhutaṅga and taking on vīriya "vataṃ, na sīlaṃ" (149-324, 149-327).
+  - Outsiders' vows such as hatthivata and govata (149-1737, 149-428, 96-2242, 97-2163).
+  - The Cetokhila sutta (164-643), whose commentaries explain the word as vatasamādāna or dhutaṅga (130-1746, 173-1081).
+  - Jātaka and commentaries also call dāna, a king's conduct and Sakka's conduct vata (189-211, 114-58, 195-642).
+- **Non-term use exists and is the large majority.** It is the particle vata, meaning "indeed" (e.g. 94-561, "ahañca vatamhi sekho"). The commentaries explain it as okappana (98-561), parivitakka (138-2670) or nipātamatta (117-4115). In the snapshot the bare form vata alone has 3454 of about 4047 occurrences.
+
+**Proposals:** 2 lines, 2 AUTO and 0 REVIEW. Both reword the 简要解释: one for the main row and one for the 非术语 row.
+
+**Missing terms:** 0.

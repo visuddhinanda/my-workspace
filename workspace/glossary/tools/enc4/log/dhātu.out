@@ -1,0 +1,27 @@
+I wrote 3 entries and a disambiguation page for `dhātu`. All Pali quotes match the fetched text exactly (checked with a script), and `check_table.py` printed 「表一致 OK」 and `check_marks.py` printed OK.
+
+**Files written**
+- `encyclopedia/dhātu.md` (界)
+- `encyclopedia/dhātu@舍利.md` (舍利)
+- `encyclopedia/dhātu@语法.md` (词根)
+- `encyclopedia/dhātu@消歧义.md`
+- `tools/enc4/prop/dhātu.tsv`
+- `tools/enc4/newterms/dhātu.tsv`
+- Intermediate files in `tools/enc4/work/dhātu/`
+
+**Sense decision:** all three term rows are real senses, so the word is ambiguous and each gets an entry, and each entry opens with the hatnote line.
+- **界** is the main sense, carried mostly by the abhidhamma and sutta hits. It covers the 18, 6, 4 and 3 界 and 有为/无为界 (74-3109, 166-344…349). In 相应部 it also means 意乐 (168-733, 134-536).
+- **舍利** appears in the commentaries and histories (104-780, 138-436, 99-351).
+- **词根** appears in the grammar books, where it is frequent, and in commentary explanations of word meanings (17-2613, 15-35, 211-521).
+- **Non-term use exists:** dhātu can mean a mineral or mineral pigment such as 赭土 or 雌黄 (21-2012, 66-635, 9-1684). Dictionaries and grammar books also use it for body parts such as blood, flesh and bone (9-2145, 15-2083). The 界 entry has a section on this.
+
+The entries cite 48 passages out of about 178 sampled hits, from 5311 in total. Each entry says so at the end.
+
+**Proposals: 5 lines (2 AUTO, 3 REVIEW)**
+- AUTO: new 简要解释 for the main row and for the 舍利 row.
+- REVIEW:
+  - Rename the tag 语法 → 词根. 「语法」 is a field label, not a sense. If you approve, the entry file and marks need renaming too.
+  - Add a 非术语 row for 矿物 / 身体成分.
+  - Change the category from 2 to 4, because non-term uses exist.
+
+**Missing terms: 4**, written as plain Chinese in the entries and listed in the newterms file: saṅkhatadhātu (有为界), nirodhadhātu (灭界), dhātuparinibbāna (舍利般涅槃), ajjhāsaya (意乐).

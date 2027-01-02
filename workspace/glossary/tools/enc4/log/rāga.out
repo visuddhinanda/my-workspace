@@ -1,0 +1,15 @@
+I wrote the `rāga` entry. `check_marks` printed OK, `check_table` printed 表一致 OK, and a program confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/rāga.md`: the main untagged row, meaning 贪. It cites 19 passages across sutta, vinaya and abhidhamma, at mūla, aṭṭhakathā and ṭīkā level. It ends with 「本词条基于前 19 / 共 2044 条命中（另取黑体 40 / 213 条）撰写」.
+- `tools/enc4/prop/rāga.tsv`: the table proposals.
+- `tools/enc4/newterms/rāga.tsv`: the missing terms.
+- Intermediate files are in `tools/enc4/work/rāga/`.
+
+**Sense decision:** one term sense, so category 3 stays. There is no disambiguation page and no hatnote.
+- **Term sense (贪):** nearly all hits use it. It is the defilement marked by attachment, listed with dosa and moha as three things (86-713) and abandoned by the noble eightfold path (86-805). It is listed alongside lobha and the roots of unwholesomeness (150-2746, 96-2264) and treated as a grade of lobha (210-215). In the Vinaya it is the lust of bodily contact in the saṅghādisesa rule (138-2124), and in the Paṭṭhāna commentary it is a strong support for actions (98-2369, 98-2372).
+- **Non-term use (red, dyeing, stain):** it does exist but is a small share, found in dictionaries, grammar and poetics books, and in similes. Evidence: 21-3275 *rāgo ca rañjane*, 11-2516 *Rāgaṃ rattavaṇṇaṃ*, 16-381 *Haliddirāgo*, 103-438 *haliddirāgo viya*, 100-742 *Telamasirāgo viya*. This supports the existing 非术语 row.
+
+**Proposal lines:** 2 AUTO, 0 REVIEW. Both rewrite 简要解释: one for the main row and one for the 非术语 row.
+
+**Missing terms:** 1, `upanissaya` (亲依止), from 98-2369.

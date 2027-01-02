@@ -1,0 +1,29 @@
+I wrote one entry for `suta` (闻). I also propose a second term sense, 所闻, which needs your approval (REVIEW) before it gets its own entry.
+
+**Files written**
+- `workspace/glossary/encyclopedia/suta.md`: `check_marks` prints OK and `check_table` prints 表一致 OK. A program confirmed every Pali quote is an exact substring of the `wikipali get` text, after stripping page anchors and variant notes.
+- `tools/enc4/prop/suta.tsv`
+- `tools/enc4/newterms/suta.tsv`
+- Intermediate files are in `tools/enc4/work/suta/`.
+
+**How the senses come out**
+- **闻 (untagged main row):** teaching learned by hearing. This is the main term sense. Evidence:
+  - The commentaries define it as the teaching to be learned (`sotabbato sutaṃ, pariyattidhammo` 206-168; `Sutanti pariyattiṃ` 112-1942).
+  - Suttas use it in "bahussuta, sutadhara, sutasannicaya" (82-103), in the four kinds of person (87-70…73), and listed with saddhā, sīla, cāga, paññā (90-607).
+  - Vibhaṅga and Dīgha use it in sutamayā paññā (74-2350, 95-1385).
+  - Paṭṭhāna lists it as a strong support for wholesome acts (81-1463).
+- **所闻 (not in the table yet):** the "heard" of diṭṭha-suta-muta-viññāta, meaning the sound base (`saddāyatanaṃ sutaṃ nāma` 65-363; 74-3370, 130-222, 105-391; Vinaya 214-14). It belongs with diṭṭha (所见), muta (所觉) and viññāta@所知. Until you approve the row, the entry covers it in one section as plain Chinese, with no mark.
+- **Ordinary use (非术语):** yes, there is plenty of it:
+  - "heard" in "evaṃ me sutaṃ" (103-208, 103-210) and "sutā kho pana" in the pātimokkha recitation (202-1401);
+  - "famous" (111-2903);
+  - "son" (Abhidhānappadīpikā 21-2638).
+
+**Proposal lines: 5 (3 AUTO, 2 REVIEW)**
+- AUTO: a new 简要解释 for the main row; a new 简要解释 for the 非术语 row; 其他释义 for the 非术语 row = 闻名的.
+- REVIEW:
+  - add row `4|所闻||所闻|…` (见闻觉知之闻, the sound base);
+  - change the category from 3 to 4, since the word now has two term senses.
+
+**Missing terms: 2** (written as plain Chinese in the entry)
+- `āgama` (传承, 120-1557)
+- `abbhutadhamma` (未曾有法, 87-71)

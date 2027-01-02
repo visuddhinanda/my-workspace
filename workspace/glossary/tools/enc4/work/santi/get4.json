@@ -1,0 +1,68 @@
+[
+  {
+    "id": "3ded6460-0147-493d-86db-2969d8c57cd2",
+    "content": "<span>Etaṃ ca nibbānaṃ nāma tayidaṃ santilakkhaṇaṃ , accutirasaṃ , assāsakaraṇarasaṃ vā , animittapaccupaṭṭhānaṃ , nissaraṇapaccupaṭṭhānaṃ vāti veditabbaṃ .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Etaṃ ca nibbānaṃ nāma tayidaṃ santilakkhaṇaṃ , accutirasaṃ , assāsakaraṇarasaṃ vā , animittapaccupaṭṭhānaṃ , nissaraṇapaccupaṭṭhānaṃ vāti veditabbaṃ .</span></span></span>\n",
+    "book": 177,
+    "paragraph": 2600,
+    "word_start": 2,
+    "word_end": 19,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:47:58.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "10bcff3a-16d6-4bdc-980d-cad8d3024cc4",
+    "content": "<span>‘‘ Na hi jātu so mamaṃ hiṃse , aññaṃ vā pana kiñci naṃ [ kañci naṃ ( sī . syā . kaṃ . pī .), kañcanaṃ (?)];</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Na hi jātu so mamaṃ hiṃse , aññaṃ vā pana kiñci naṃ [ kañci naṃ ( sī . syā . kaṃ . pī .), kañcanaṃ (?)];</span></span></span>\n",
+    "book": 165,
+    "paragraph": 1064,
+    "word_start": 2,
+    "word_end": 35,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:34:14.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

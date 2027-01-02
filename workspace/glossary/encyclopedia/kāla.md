@@ -4,6 +4,8 @@ meaning: 食时
 summary: 在律中，kāla 专指[[bhikkhu]]可以进食的时段，与[[vikāla]]相对。[[pācittiyapāḷi]]把[[vikāla]]定义为“过了正午直到明相出现”，在[[vikāla]]吃[[khādanīya]]或[[bhojana]]犯[[pācittiya]]。复注说从明相出现到正午是诸[[buddha]]等[[ariya]]惯行的进食之时，正午本身也算在时内，又说这个时就是[[bhikkhu]]们的进食时。律的注释把“时”解为饭前、“非时”解为饭后；[[yāvakālika]]只能在这个时段内受用，过了时段即有过失；药品若在非时受取、煮、滤而食用，犯三个[[dukkaṭa]]。经中施主请[[buddha]]应供，也以“时到了，饭已备好”通报。kāla 在三藏中绝大多数用例是普通的“时间、时机”，不是这个术语。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 > 该词是食时（律中[[bhikkhu]]可以进食的时段，从明相出现到正午）。关于本词的其他义项参阅 [[kāla@消歧义]]

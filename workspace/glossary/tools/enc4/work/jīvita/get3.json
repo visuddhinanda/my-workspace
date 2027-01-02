@@ -1,0 +1,68 @@
+[
+  {
+    "id": "8a727f8f-90e7-4542-9575-4522c346aafb",
+    "content": "<span>Tattha katamāni pañca kammāni ānantarikāni ?</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Tattha katamāni pañca kammāni ānantarikāni ?</span></span></span>\n",
+    "book": 74,
+    "paragraph": 2924,
+    "word_start": 2,
+    "word_end": 7,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:41:56.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "d727a2a5-3c01-4417-b214-98cd1ac10b35",
+    "content": "<span>Mātā jīvitā voropitā hoti , pitā jīvitā voropito hoti , arahanto jīvitā voropito hoti , duṭṭhena cittena tathāgatassa lohitaṃ uppāditaṃ hoti<code>T0.511</code> , saṅgho bhinno hoti – imāni pañca kammāni ānantarikāni .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Mātā jīvitā voropitā hoti , pitā jīvitā voropito hoti , arahanto jīvitā voropito hoti , duṭṭhena cittena tathāgatassa lohitaṃ uppāditaṃ hoti<code>T0.511</code> , saṅgho bhinno hoti – imāni pañca kammāni ānantarikāni .</span></span></span>\n",
+    "book": 74,
+    "paragraph": 2924,
+    "word_start": 8,
+    "word_end": 39,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:41:56.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+I wrote one entry for `sāvaka` under its existing main row. `check_marks` printed OK and `check_table` printed 「表一致 OK」. A program confirmed that all 38 Pali quotes are exact substrings of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/sāvaka.md` (word `sāvaka`, meaning 弟子; 19 cited passages; ends with 「本词条基于前 190 / 共 1708 条命中撰写」)
+- `tools/enc4/prop/sāvaka.tsv`
+- `tools/enc4/newterms/sāvaka.tsv`
+- Intermediate files are in `tools/enc4/work/sāvaka/`.
+
+**Sense decision: one term sense, plus a non-term use**
+- **Term sense (the untagged row, 弟子):** the Buddha's disciple. This is the great majority of hits in sutta, vinaya and abhidhamma, and in mūla, aṭṭhakathā and ṭīkā. Key evidence:
+  - Definition: 116-864, 16-2132.
+  - In the strict sense only the noble ones count: 66-982, 184-102.
+  - Disciples by going for refuge: 192-1799.
+  - Monastic and lay disciples: 165-661, 82-864, 125-1661.
+  - The three grades (ordinary, great, chief disciples): 204-1444, 186-14, 209-700.
+  - Training rules laid down for disciples: 217-3586, 91-237.
+  - How a disciple differs from the Buddha: 130-333, 98-871.
+- **Non-term use (the 非术语 row):** disciples of other teachers (Nigaṇṭha Nāṭaputta, Pūraṇa Kassapa, and others): 165-200, 165-648, 170-1779, 88-740, 125-661. In a 100-hit sample of the sutta mūla texts, about a quarter of the hits matched names of other teachers or sects. That is an upper bound, since several of those passages also speak of the Buddha's own disciples. The use is much rarer in the commentaries.
+- I found no independent use meaning a plain "listener". That reading appears only as etymology (116-864).
+- Category 3 stays, and no disambiguation page is needed.
+
+**Proposals: 3 lines, all AUTO (0 REVIEW)**
+- Untagged row, 简要解释: covers monastic and lay disciples, the three grades, and the strict noble-ones sense.
+- 非术语 row, 中文: 听者、外道门徒 → 门徒.
+- 非术语 row, 简要解释: "disciples of other teachers".
+
+**Missing terms: 5**
+aggasāvaka (上首弟子), mahāsāvaka (大弟子), pakatisāvaka (普通弟子), agāriyasāvaka (在家弟子), nigaṇṭhasāvaka (尼干陀弟子). The entry writes these in plain Chinese, without marks.

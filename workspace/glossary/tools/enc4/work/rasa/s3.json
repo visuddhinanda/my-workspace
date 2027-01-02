@@ -1,0 +1,185 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 46,
+      "paragraph": 1087,
+      "rank": 2009,
+      "paliTitle": "Saṃkhyāsarūpaṃ",
+      "path": [
+        {
+          "book": 52,
+          "paragraph": 52,
+          "title": "milidaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 46,
+          "paragraph": 1,
+          "title": "Milidaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 46,
+          "paragraph": 18,
+          "title": "Pakiṇṇakathavivaraṇaṃ",
+          "level": 2
+        },
+        {
+          "book": 46,
+          "paragraph": 1066,
+          "title": "Saṃkhyāsarūpaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1087,
+          "title": "milinda.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/46-1066/read#1087",
+      "highlight": "<mark>Āhaccapadena</mark> rasena ācariyavaṃsatāya adhippāyākāratāya ñāṇuttaratāyā’ti imehi pañcaguṇehi atho paṭiggahetabbo cā’ti cattāro pañcakā vuttā."
+    },
+    {
+      "book": 138,
+      "paragraph": 963,
+      "rank": 1010,
+      "paliTitle": "Catubbidhavinayakathā",
+      "path": [
+        {
+          "book": 156,
+          "paragraph": 156,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 138,
+          "paragraph": 3,
+          "title": "Pārājikakaṇḍa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 138,
+          "paragraph": 860,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 138,
+          "paragraph": 861,
+          "title": "1. Paṭhamapārājikaṃ",
+          "level": 3
+        },
+        {
+          "book": 138,
+          "paragraph": 959,
+          "title": "Catubbidhavinayakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 963,
+          "title": "pārā.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/138-959/read#963",
+      "highlight": "Katamaṃ catubbidhaṃ? Suttaṃ, suttānulomaṃ, ācariyavādaṃ, attanomatinti. Yaṃ sandhāya vuttaṃ – ‘‘<mark>āhaccapadena</mark> rasena ācariyavaṃsena adhippāyā’’ti, ettha hi <b>āhaccapada</b>nti suttaṃ adhippetaṃ, <b>raso</b>ti suttānulomaṃ, <b>ācariyavaṃso</b>ti ācariyavādo, <b>adhippāyo</b>ti attanomati."
+    },
+    {
+      "book": 152,
+      "paragraph": 848,
+      "rank": 1010,
+      "paliTitle": "3. Maccubhāyanābhāyanapañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 683,
+          "title": "4. Meṇḍakapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 825,
+          "title": "2. Abhejjavaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 841,
+          "title": "3. Maccubhāyanābhāyanapañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 149,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 848,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-841/read#848",
+      "highlight": "‘‘Pañcavidhehi, mahārāja, kāraṇehi attho sampaṭicchitabbo <mark>āhaccapadena</mark> rasena ācariyavaṃsena [ācariyavaṃsatāya (pī. ka.)] adhippāyā kāraṇuttariyatāya. Ettha hi <b>āhaccapada</b>nti suttaṃ adhippetaṃ. <b>Raso</b>ti suttānulomaṃ. <b>Ācariyavaṃso</b>ti ācariyavādo. <b>Adhippāyo</b>ti attano mati. <b>Kāraṇuttariyatā</b>ti imehi  catūhi samentaṃ [sametaṃ (sī.)] kāraṇaṃ. Imehi kho, mahārāja, pañcahi kāraṇehi attho sampaṭicchitabbo. Evameso pañho suvinicchito hotī’’ti."
+    },
+    {
+      "book": 208,
+      "paragraph": 973,
+      "rank": 1010,
+      "paliTitle": "31. Codanādivinicchayakathā",
+      "path": [
+        {
+          "book": 260,
+          "paragraph": 260,
+          "title": "vinayasaṅgaha-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 208,
+          "paragraph": 3,
+          "title": "Vinayasaṅgaha-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 208,
+          "paragraph": 927,
+          "title": "31. Codanādivinicchayakathā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 973,
+          "title": "vi.saṅga.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/208-927/read#973",
+      "highlight": "Katamaṃ catubbidhaṃ? Suttaṃ suttānulomaṃ ācariyavādaṃ attanomatinti. Yaṃ sandhāya vuttaṃ ‘‘<mark>āhaccapadena</mark> kho, mahārāja, rasena ācariyavaṃsena adhippāyā’’ti (mi. pa. 4.2.3). Ettha hi <b>āhaccapada</b>nti suttaṃ adhippetaṃ. <b>Raso</b>ti suttānulomaṃ. <b>Ācariyavaṃso</b>ti ācariyavādo. <b>Adhippāyo</b>ti attanomati."
+    }
+  ]
+}

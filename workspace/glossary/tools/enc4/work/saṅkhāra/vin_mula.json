@@ -1,0 +1,497 @@
+{
+  "count": 9,
+  "rows": [
+    {
+      "book": 215,
+      "paragraph": 149,
+      "rank": 11110,
+      "paliTitle": "6. Pañcavaggiyakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 114,
+          "title": "6. Pañcavaggiyakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 25,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 19,
+          "title": "vi 2"
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 14,
+          "title": "Vin I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 149,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-114/read#149",
+      "highlight": "[saṃ. ni. 3.59 ādayo] ‘‘Rūpaṃ, bhikkhave, anattā. Rūpañca hidaṃ, bhikkhave, attā abhavissa, nayidaṃ rūpaṃ ābādhāya saṃvatteyya, labbhetha ca rūpe – ‘evaṃ me rūpaṃ  hotu, evaṃ me rūpaṃ mā ahosī’ti. Yasmā ca kho, bhikkhave, rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvattati, na ca labbhati rūpe – ‘evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosī’ti. Vedanā, anattā. Vedanā ca hidaṃ, bhikkhave, attā abhavissa, nayidaṃ vedanā ābādhāya saṃvatteyya, labbhetha ca vedanāya – ‘evaṃ me vedanā hotu, evaṃ me vedanā mā ahosī’ti. Yasmā ca kho, bhikkhave, vedanā anattā, tasmā vedanā ābādhāya saṃvattati, na ca labbhati vedanāya – ‘evaṃ me vedanā hotu, evaṃ me vedanā mā ahosī’ti. Saññā, anattā. Saññā ca hidaṃ, bhikkhave, attā abhavissa, nayidaṃ saññā ābādhāya saṃvatteyya, labbhetha  ca saññāya – ‘evaṃ me saññā hotu, evaṃ me saññā mā ahosī’ti. Yasmā ca kho, bhikkhave, saññā anattā, tasmā saññā ābādhāya saṃvattati, na ca labbhati saññāya – ‘evaṃ me saññā hotu, evaṃ me saññā mā ahosī’ti. <mark>Saṅkhārā</mark>, anattā. <mark>Saṅkhārā</mark> ca hidaṃ, bhikkhave, attā abhavissaṃsu, nayidaṃ [nayime (ka.)] <mark>saṅkhārā</mark> ābādhāya saṃvatteyyuṃ, labbhetha ca <mark>saṅkhāresu</mark> – ‘evaṃ me <mark>saṅkhārā</mark> hontu, evaṃ me <mark>saṅkhārā</mark> mā ahesu’nti. Yasmā ca kho, bhikkhave, <mark>saṅkhārā</mark> anattā, tasmā <mark>saṅkhārā</mark> ābādhāya saṃvattanti, na ca labbhati <mark>saṅkhāresu</mark> – ‘evaṃ me <mark>saṅkhārā</mark> hontu, evaṃ me <mark>saṅkhārā</mark> mā ahesu’nti. Viññāṇaṃ, anattā. Viññāṇañca hidaṃ, bhikkhave, attā abhavissa, nayidaṃ viññāṇaṃ ābādhāya saṃvatteyya, labbhetha ca viññāṇe – ‘evaṃ me viññāṇaṃ hotu, evaṃ me viññāṇaṃ mā ahosī’ti. Yasmā ca kho, bhikkhave, viññāṇaṃ anattā, tasmā viññāṇaṃ ābādhāya saṃvattati, na ca labbhati viññāṇe – ‘evaṃ me viññāṇaṃ hotu, evaṃ me viññāṇaṃ mā ahosī’ti."
+    },
+    {
+      "book": 215,
+      "paragraph": 151,
+      "rank": 2020,
+      "paliTitle": "6. Pañcavaggiyakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 114,
+          "title": "6. Pañcavaggiyakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 20,
+          "title": "vi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 28,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 151,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-114/read#151",
+      "highlight": "22. ‘‘Tasmātiha, bhikkhave, yaṃ kiñci rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre [yaṃ dūre vā (syā.)] santike vā, sabbaṃ rūpaṃ – netaṃ mama, nesohamasmi, na meso attāti – evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ. Yā kāci vedanā atītānāgatapaccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā vedanā – netaṃ mama, nesohamasmi, na meso attāti – evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ. Yā kāci saññā atītānāgatapaccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbā saññā – netaṃ mama, nesohamasmi, na meso attāti – evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ. Ye keci <mark>saṅkhārā</mark> atītānāgatapaccuppannā ajjhattaṃ vā bahiddhā vā oḷārikā vā sukhumā vā hīnā  vā paṇītā vā ye dūre santike vā, sabbe <mark>saṅkhārā</mark> – netaṃ mama, nesohamasmi, na meso attāti – evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ. Yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā, sabbaṃ viññāṇaṃ – netaṃ mama, nesohamasmi, na meso attāti – evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ."
+    },
+    {
+      "book": 217,
+      "paragraph": 1334,
+      "rank": 2009,
+      "paliTitle": "257.",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 1331,
+          "title": "Samuṭṭhānasīsasaṅkhepo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 1332,
+          "title": "Samuṭṭhānassuddānaṃ",
+          "level": 4
+        },
+        {
+          "book": 217,
+          "paragraph": 1333,
+          "title": "257.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 224,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 86,
+          "title": "Vin V"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 157,
+          "title": "vi 3"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 178,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1334,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-1333/read#1334",
+      "highlight": "Aniccā  sabbe <mark>saṅkhārā</mark>, dukkhānattā ca saṅkhatā;"
+    },
+    {
+      "book": 215,
+      "paragraph": 6,
+      "rank": 1010,
+      "paliTitle": "1. Bodhikathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 5,
+          "title": "1. Bodhikathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 1,
+          "title": "Vin I"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 1,
+          "title": "vi 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 1,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 1,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 6,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-5/read#6",
+      "highlight": "1. [udā. 1 ādayo] Tena  samayena buddho bhagavā uruvelāyaṃ viharati najjā nerañjarāya tīre bodhirukkhamūle paṭhamābhisambuddho. Atha kho bhagavā bodhirukkhamūle sattāhaṃ ekapallaṅkena nisīdi vimuttisukhapaṭisaṃvedī [vimuttisukhaṃ paṭisaṃvedī (ka.)]. Atha kho bhagavā rattiyā paṭhamaṃ yāmaṃ paṭiccasamuppādaṃ anulomapaṭilomaṃ manasākāsi – ‘‘avijjāpaccayā <mark>saṅkhārā</mark>, saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti – evametassa  kevalassa dukkhakkhandhassa samudayo hoti. ‘‘Avijjāyatveva asesavirāganirodhā saṅkhāranirodho, saṅkhāranirodhā viññāṇanirodho, viññāṇanirodhā nāmarūpanirodho, nāmarūpanirodhā saḷāyatananirodho, saḷāyatananirodhā phassanirodho, phassanirodhā vedanānirodho, vedanānirodhā taṇhānirodho, taṇhānirodhā upādānanirodho, upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti – evametassa kevalassa dukkhakkhandhassa nirodho  hotī’’ti."
+    },
+    {
+      "book": 215,
+      "paragraph": 12,
+      "rank": 1010,
+      "paliTitle": "1. Bodhikathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 5,
+          "title": "1. Bodhikathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 3,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 12,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-5/read#12",
+      "highlight": "2. [udā. 2] Atha kho bhagavā rattiyā majjhimaṃ yāmaṃ paṭiccasamuppādaṃ anulomapaṭilomaṃ manasākāsi – ‘‘avijjāpaccayā <mark>saṅkhārā</mark>, saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ…pe…  evametassa kevalassa dukkhakkhandhassa samudayo hotī…pe… nirodho hotī’’ti."
+    },
+    {
+      "book": 215,
+      "paragraph": 18,
+      "rank": 1010,
+      "paliTitle": "1. Bodhikathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 5,
+          "title": "1. Bodhikathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 4,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 18,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-5/read#18",
+      "highlight": "3. [udā. 3] Atha kho bhagavā rattiyā pacchimaṃ yāmaṃ paṭiccasamuppādaṃ anulomapaṭilomaṃ manasākāsi – ‘‘avijjāpaccayā <mark>saṅkhārā</mark>, saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ…pe…  evametassa kevalassa dukkhakkhandhassa samudayo hoti…pe… nirodho hotī’’ti."
+    },
+    {
+      "book": 215,
+      "paragraph": 150,
+      "rank": 1010,
+      "paliTitle": "6. Pañcavaggiyakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 114,
+          "title": "6. Pañcavaggiyakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 18,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 27,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 150,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-114/read#150",
+      "highlight": "21. ‘‘Taṃ kiṃ maññatha, bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? Aniccaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ – etaṃ mama, esohamasmi, eso me attāti? No hetaṃ, bhante. Vedanā niccā vā aniccā vāti? Aniccā, bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ – etaṃ mama, esohamasmi, eso me attāti? No hetaṃ, bhante. Saññā niccā vā aniccā vāti? Aniccā, bhante. Yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ – etaṃ mama, esohamasmi, eso me attāti? No hetaṃ, bhante. <mark>Saṅkhārā</mark> niccā vā aniccā vāti? Aniccā, bhante. Yaṃ panāniccaṃ, dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ  vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ – etaṃ mama, esohamasmi, eso me attāti? No hetaṃ, bhante. Viññāṇaṃ niccaṃ vā aniccaṃ vāti? Aniccaṃ, bhante. Yaṃ panāniccaṃ, dukkhaṃ vā taṃ sukhaṃ vāti? Dukkhaṃ, bhante. Yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ – etaṃ mama, esohamasmi, eso me attāti? No hetaṃ, bhante."
+    },
+    {
+      "book": 215,
+      "paragraph": 152,
+      "rank": 1010,
+      "paliTitle": "6. Pañcavaggiyakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 114,
+          "title": "6. Pañcavaggiyakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 19,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 152,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-114/read#152",
+      "highlight": "23. ‘‘Evaṃ  passaṃ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, <mark>saṅkhāresupi</mark> nibbindati, viññāṇasmimpi nibbindati; nibbindaṃ virajjati; virāgā vimuccati; vimuttasmiṃ vimuttamiti ñāṇaṃ hoti, ‘khīṇā jāti, vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā’ti pajānātī’’ti."
+    },
+    {
+      "book": 216,
+      "paragraph": 2679,
+      "rank": 1010,
+      "paliTitle": "1. Saṅgītinidānaṃ",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2676,
+          "title": "11. Pañcasatikakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2677,
+          "title": "1. Saṅgītinidānaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2679,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2677/read#2679",
+      "highlight": "[dī. ni. 2.231] ‘‘Tena kho pana samayena aññataro ājīvako kusinārāya mandāravapupphaṃ gahetvā pāvaṃ addhānamaggappaṭipanno hoti. Addasaṃ kho ahaṃ, āvuso, taṃ ājīvakaṃ dūratova āgacchantaṃ. Disvāna taṃ ājīvakaṃ etadavocaṃ – ‘apāvuso, amhākaṃ satthāraṃ jānāsī’ti? ‘Āmāvuso, jānāmi. Ajja sattāhaparinibbuto samaṇo gotamo. Tato me idaṃ mandāravapupphaṃ gahita’nti. Tatrāvuso, ye te bhikkhū avītarāgā appekacce bāhā paggayha kandanti, chinnapātaṃ papatanti, āvaṭṭanti, vivaṭṭanti – atikhippaṃ bhagavā parinibbuto, atikhippaṃ sugato parinibbuto, atikhippaṃ cakkhuṃ loke antarahitanti. Ye pana te bhikkhū vītarāgā te satā sampajānā adhivāsenti – aniccā <mark>saṅkhārā</mark>, taṃ kutettha labbhāti."
+    }
+  ]
+}

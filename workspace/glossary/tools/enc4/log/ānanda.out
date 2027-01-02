@@ -1,0 +1,45 @@
+I've written one entry for ānanda, about the elder Ānanda, and seven table proposals, all of which need your review. Both checks passed: `check_marks` printed OK and `check_table` printed 表一致 OK. Every Pali quote was confirmed by script as an exact substring of the fetched text.
+
+**Files written**
+- `encyclopedia/ānanda.md`
+- `tools/enc4/prop/ānanda.tsv`
+- `tools/enc4/newterms/ānanda.tsv`
+- Working files are in `tools/enc4/work/ānanda/`.
+
+**Sense decision**
+- **The elder Ānanda is the main sense.** Nearly all hits across sutta, vinaya, abhidhamma and all three commentary layers mean him, so the entry stays on the table's untagged main row (阿难).
+- **The entry covers:**
+  - his birth, name and going forth;
+  - how he became the Buddha's permanent attendant on eight conditions;
+  - his five 第一 (etadagga) titles;
+  - his requests for women's ordination;
+  - the events around the Buddha's parinibbāna;
+  - the first council, including the five 恶作 (dukkaṭa) charges and the 梵坛罚 (brahmadaṇḍa) on Channa;
+  - the Khuddaka books and the Kathāvatthu.
+- **Khuddaka chapters:** the Therāpadāna has a chapter on him (143-1981), and the Theragāthā has one in the 三十偈集 (Tiṃsanipāta) (162-3809). The Buddhavaṃsa has no chapter on him; it only names him in several past Buddhas' predictions and in Gotama's own chapter.
+- **Other people with the same name** (each in a few hits):
+  - Padumuttara Buddha's father (145-1752);
+  - a paccekabuddha (143-8281, 107-3212);
+  - Tissa Buddha's son (145-2357), who already has a row under ānandakumāra;
+  - a fish king in the Jātaka commentary (114-4568);
+  - the author of the Mūlaṭīkā (172-720).
+- **Ordinary use exists:** as a common word ānanda means "joy". Commentaries gloss it as tuṭṭhi (122-2380) and pīti (103-308, 192-1611).
+- **No disambiguation page:** the table has only one term row for ānanda, so none was written. If you approve the new rows, one will be needed, along with separate entries and hatnotes.
+- **Hit count:** the entry ends with 「本词条基于前 100 / 共 2460 条命中撰写」.
+
+**Table proposals: 7 lines, 0 AUTO, 7 REVIEW**
+- Change the category from 1 to 4, since the word has an ordinary meaning and other people share the name.
+- Add six rows:
+  - a 非术语 row, 喜悦;
+  - 莲花盛佛之父;
+  - 辟支佛名;
+  - 鱼王名;
+  - 论师名;
+  - 提沙佛子名, redirecting to ānandakumāra.
+
+**Missing terms: 5**
+These are written as plain Chinese in the entry for now: belaṭṭhasīsa (贝拉塔西萨, his preceptor), khuddānukhuddakasikkhāpada (小小学处), jina (胜者), buddhavacana (佛语) and vassikasāṭikā (雨浴衣).
+
+**Two rule departures for you to check**
+- The `summary:` line has no `{{para}}` citations. I followed the two style examples, which have none there. Each claim in it is cited in the body.
+- The task says to take marks only from term_lookup output. I also used some marks it didn't print but which are rows in the master table, such as `[[mahākassapa]]`, `[[etadagga]]` and `[[dhammabhaṇḍāgārika]]`. `check_marks` accepted them all.

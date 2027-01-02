@@ -1,0 +1,18 @@
+I wrote two entries for `bāla`, one for each term row. `check_marks` printed OK, `check_table` printed 表一致 OK, and every Pali quote matches the `wikipali get` text when checked by script.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bāla.md` (愚人, the untagged main row)
+- `workspace/glossary/encyclopedia/bāla@愚法.md` (愚法)
+- `tools/enc4/prop/bāla.tsv`
+- `tools/enc4/newterms/bāla.tsv`
+- Working files are in `tools/enc4/work/bāla/`.
+
+**Sense decision: two term senses plus one non-term use.** The three existing rows all hold up, so no rows are added or removed. With only two term senses there is no disambiguation page and no hatnote.
+- **愚人 (untagged main row):** by far the most common use, across sutta, vinaya and commentaries. Key passages: the three marks of a fool (86-16, 166-732), the definition "lives only by breathing, not by wisdom" (116-568), Dhammapada verse 63 (156-207), and the Vinaya rules that bar a fool from giving dependence or receiving the exhortation (215-467, 216-2489, 217-2036).
+- **愚法:** appears only in the Dhammasaṅgaṇī matrix (73-306) and its definition (73-2104: lack of shame, lack of fear of wrongdoing, and all unwholesome states), plus the commentaries (96-891, 172-156, 180-1702).
+- **幼童 (non-term):** real but rare. It shows up in dictionaries and in the compound bāladāraka, e.g. 9-2325 "Ādivayasā paṭhamavayena samaṅgini" and 16-795. The main entry has a section stating this.
+- 类 4 stays as it is.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It clarifies the 简要解释 of the 非术语 row.
+
+**Missing terms:** 1, `avinaya` 非律 (from 217-1951). It is written as plain Chinese in the entry until you approve it.

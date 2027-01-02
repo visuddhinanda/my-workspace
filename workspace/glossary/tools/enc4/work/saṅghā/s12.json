@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 106,
+      "paragraph": 267,
+      "rank": 1010,
+      "paliTitle": "18. Saṅghātherīgāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 266,
+          "title": "18. Saṅghātherīgāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 267,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-266/read#267",
+      "highlight": "<b>Hitvā ghare pabbajitvā</b>ti saṅghāya theriyā gāthā. Tassā vatthu <mark>dhīrātheriyā</mark> vatthusadisaṃ. Gāthā pana –"
+    }
+  ]
+}

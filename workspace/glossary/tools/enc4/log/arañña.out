@@ -1,0 +1,24 @@
+**Files written**
+- `workspace/glossary/encyclopedia/arañña.md`: `word: arañña`, `meaning: 林野`. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. A program confirmed every Pali quote is an exact substring of the `wikipali get` text.
+- `tools/enc4/prop/arañña.tsv`: table proposals.
+- `tools/enc4/newterms/arañña.tsv`: missing terms.
+- Working files are in `tools/enc4/work/arañña/`.
+
+**Sense decision:** one term sense, so there is one entry for the untagged 林野 row and no disambiguation page. The commentaries give three definitions of arañña:
+- **Vinaya:** everything except the village (gāma) and its surroundings (gāmūpacāra) (213-200, 97-1658).
+- **Suttas:** the āraññaka lodging, at least 500 bow-lengths away (97-1658, 100-1635).
+- **Abhidhamma:** everything outside the village-gate post (indakhīla) (74-1660, 180-2014).
+
+In the Vinaya it sets where offences apply: the second pārājika (theft), the bhikkhunī saṅghādisesa 3 and several pācittiya rules. In the suttas it is the first of the secluded lodgings.
+
+A non-term use also exists. In stories, similes and verses the word just means "forest, wilderness" (168-491, 77-1129, 147-9558), and the entry covers this in its own section. It is based on the first 99 of 1,515 hits.
+
+**Proposals: 3 lines (1 AUTO, 2 REVIEW)**
+- AUTO: rewrite the 简要解释 to state the three definitions (Vinaya, suttas, Abhidhamma).
+- REVIEW: change 类 from 1 to 3, because a non-term use exists.
+- REVIEW: add a 非术语 row, 森林、荒野.
+
+**Missing terms: 3**
+- indakhīla 门柱
+- araññaṭṭha 在林野之物
+- nippariyāyadesanā 非方便说

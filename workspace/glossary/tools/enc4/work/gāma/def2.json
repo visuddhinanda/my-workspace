@@ -1,0 +1,95 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 212,
+      "paragraph": 108,
+      "rank": 1010,
+      "paliTitle": "2. Dutiyapārājikavaṇṇanā",
+      "path": [
+        {
+          "book": 273,
+          "paragraph": 273,
+          "title": "kaṅkhāvitaraṇī",
+          "level": 0
+        },
+        {
+          "book": 212,
+          "paragraph": 2,
+          "title": "Kaṅkhāvitaraṇīpurāṇa-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 212,
+          "paragraph": 40,
+          "title": "Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 212,
+          "paragraph": 90,
+          "title": "2. Dutiyapārājikavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 34,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 108,
+          "title": "kaṅkhā.purāṇaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/212-90/read#108",
+      "highlight": "‘‘<mark>Gonisādiniviṭṭhopi</mark> gāmo’’ti ettha sace tassa gāmassa gāmakhettaparicchedo atthi, sabbopi eko gāmo. No ce, upacārena vā parikkhepena vā paricchinditabbo. Sace gāmakhette sati kānici tāni gharāni aññamaññaupacārappahonakaṃ ṭhānaṃ atikkamitvā dūre dūre katāni honti, vikāle gāmappavese upacārova pamāṇaṃ. Antaragharappaṭisaṃyuttesu sekhiyesu,  bhikkhuniyā gāmantarāpattīsu ca gharānaṃ parikkhepārahaṭṭhānaṃ pamāṇaṃ, uposathādikammānaṃ gāmakhettaṃ pamāṇaṃ, āraññakasenāsanassa āsannagharassa dutiyaleḍḍupātato paṭṭhāya pañcadhanusatantaratā pamāṇanti evaṃ no paṭibhānanti ācariyā."
+    },
+    {
+      "book": 213,
+      "paragraph": 198,
+      "rank": 1010,
+      "paliTitle": "2. Dutiyapārājikaṃ",
+      "path": [
+        {
+          "book": 275,
+          "paragraph": 275,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 213,
+          "paragraph": 3,
+          "title": "(VN)Pārājikapāḷi",
+          "level": 1
+        },
+        {
+          "book": 213,
+          "paragraph": 34,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 213,
+          "paragraph": 185,
+          "title": "2. Dutiyapārājikaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 198,
+          "title": "pārā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/213-185/read#198",
+      "highlight": "<b>Gāmo</b> nāma ekakuṭikopi gāmo, dvikuṭikopi gāmo, tikuṭikopi gāmo, catukuṭikopi gāmo, samanussopi gāmo, amanussopi gāmo, parikkhittopi gāmo, aparikkhittopi gāmo, <mark>gonisādiniviṭṭhopi</mark> gāmo, yopi sattho atirekacatumāsaniviṭṭho sopi vuccati gāmo."
+    }
+  ]
+}

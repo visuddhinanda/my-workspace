@@ -1,0 +1,18 @@
+I wrote one entry for aññamañña (the untagged 相互 row). `check_marks` printed OK and `check_table` printed 「表一致 OK」.
+
+**Files written**
+- `workspace/glossary/encyclopedia/aññamañña.md`
+- `workspace/glossary/tools/enc4/prop/aññamañña.tsv`
+- `workspace/glossary/tools/enc4/newterms/aññamañña.tsv` (empty)
+- Working files in `tools/enc4/work/aññamañña/`
+
+**Sense decision:** one term sense plus a non-term use, so category 3 stays. No disambiguation page.
+- **Term sense (相互):** only in the Paṭṭhāna counting sentences. There the locative aññamaññe is short for [[aññamaññapaccaya]], as in "sahajāte sattatiṃsa, aññamaññe aṭṭhavīsa" (69-115, 69-316). The Paṭṭhāna books hold about 515 of the 3,230 occurrences in the snapshot, and even that figure also includes ordinary uses.
+- **Non-term use (互相):** by far most uses. Sutta: 164-1678 "aññamaññaṃ mukhasattīhi". Vinaya: 215-2664 "aññamaññaṃ piyacakkhūhi", 215-1264 "catunnaṃ aññamaññaṃ pavāretuṃ". Even in the sahajātapaccaya definition, aññamaññaṃ just means "mutually": the commentary glosses it "añño aññassa" (98-1994).
+
+**Proposals: 3 lines (2 AUTO / 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of the main row.
+- AUTO: rewrite the 简要解释 of the 非术语 row.
+- REVIEW: redirect the main row to `aññamaññapaccaya`, as was proposed for natthi.
+
+**Missing terms:** 0.

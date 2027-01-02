@@ -1,0 +1,431 @@
+{
+  "count": 8,
+  "rows": [
+    {
+      "book": 153,
+      "paragraph": 607,
+      "rank": 4029,
+      "paliTitle": "15. Parikkhārahāravibhaṅgo",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 602,
+          "title": "15. Parikkhārahāravibhaṅgo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 80,
+          "title": "Nett"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 607,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-602/read#607",
+      "highlight": "Avupacchedattho <mark>santati</mark> attho, nibbatti attho phalattho, paṭisandhi attho punabbhavattho, palibodhattho pariyuṭṭhānattho, asamugghātattho anusayattho, asampaṭivedhattho avijjattho, apariññātattho viññāṇassa bījattho. Yattha avupacchedo tattha <mark>santati</mark>, yattha <mark>santati</mark> tattha nibbatti, yattha nibbatti tattha phalaṃ, yattha phalaṃ tattha paṭisandhi, yattha paṭisandhi tattha punabbhavo, yattha punabbhavo tattha palibodho, yattha palibodho tattha pariyuṭṭhānaṃ, yattha pariyuṭṭhānaṃ tattha asamugghāto. Yattha asamugghāto tattha anusayo, yattha anusayo tattha asampaṭivedho, yattha asampaṭivedho tattha avijjā, yattha avijjā tattha sāsavaṃ viññāṇaṃ apariññātaṃ, yattha sāsavaṃ viññāṇaṃ apariññātaṃ tattha bījattho."
+    },
+    {
+      "book": 149,
+      "paragraph": 108,
+      "rank": 1010,
+      "paliTitle": "6.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 5,
+          "title": "1. Kāmasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 105,
+          "title": "6.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 19,
+          "title": "Mnd I"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 15,
+          "title": "mahāni"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 108,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-105/read#108",
+      "highlight": "<b>Tasmā jantu sadā sato</b>ti. <b>Tasmā</b>ti tasmā taṃkāraṇā taṃhetu tappaccayā taṃnidānā etaṃ ādīnavaṃ sampassamāno kāmesūti – tasmā. <b>Jantū</b>ti satto naro mānavo poso puggalo jīvo jāgu jantu indagu manujo. <b>Sadā</b>ti sadā sabbadā sabbakālaṃ niccakālaṃ dhuvakālaṃ satataṃ samitaṃ abbokiṇṇaṃ poṅkhānupoṅkhaṃ udakūmikajātaṃ avīci <mark>santati</mark> sahitaṃ phassitaṃ [phusitaṃ (sī. syā.)], purebhattaṃ pacchābhattaṃ  purimayāmaṃ majjhimayāmaṃ pacchimayāmaṃ, kāḷe juṇhe vasse hemante gimhe, purime vayokhandhe majjhime vayokhandhe pacchime vayokhandhe. <b>Sato</b>ti catūhi kāraṇehi sato – kāye kāyānupassanāsatipaṭṭhānaṃ bhāvento sato, vedanāsu… citte… dhammesu dhammānupassanāsatipaṭṭhānaṃ bhāvento sato. Aparehi catūhi  kāraṇehi sato…pe… so vuccati satoti – tasmā jantu sadā sato."
+    },
+    {
+      "book": 152,
+      "paragraph": 281,
+      "rank": 1010,
+      "paliTitle": "2. Purimakoṭipañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 109,
+          "title": "2-3. Milindapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 275,
+          "title": "3. Vicāravaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 280,
+          "title": "2. Purimakoṭipañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 51,
+          "title": "Mil"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 51,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 281,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-280/read#281",
+      "highlight": "2. Rājā āha ‘‘bhante nāgasena, yaṃ panetaṃ brūsi ‘purimā koṭi na paññāyatī’ti, tassa opammaṃ karohī’’ti. ‘‘Yathā, mahārāja, puriso parittaṃ [paripakkaṃ (ka.)] bījaṃ pathaviyaṃ nikkhipeyya, tato aṅkuro uṭṭhahitvā anupubbena vuḍḍhiṃ virūḷhiṃ vepullaṃ āpajjitvā phalaṃ dadeyya. Tato bījaṃ  gahetvā puna ropeyya, tatopi aṅkuro uṭṭhahitvā anupubbena vuḍḍhiṃ virūḷhiṃ vepullaṃ āpajjitvā  phalaṃ dadeyya. Evametissā <mark>santatiyā</mark> atthi anto’’ti? ‘‘Natthi bhante’’ti. ‘‘Evameva kho, mahārāja, addhānassāpi purimā koṭi na paññāyatī’’ti."
+    },
+    {
+      "book": 152,
+      "paragraph": 282,
+      "rank": 1010,
+      "paliTitle": "2. Purimakoṭipañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 109,
+          "title": "2-3. Milindapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 275,
+          "title": "3. Vicāravaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 280,
+          "title": "2. Purimakoṭipañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 282,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-280/read#282",
+      "highlight": "‘‘Bhiyyo opammaṃ karohī’’ti. ‘‘Yathā, mahārāja, kukkuṭiyā aṇḍaṃ bhaveyya, aṇḍato kukkuṭī kukkuṭiyā aṇḍanti. Evametissā <mark>santatiyā</mark> atthi anto’’ti? ‘‘Natthi bhante’’ti. ‘‘Evameva kho, mahārāja, addhānassāpi purimā koṭi na paññāyatī’’ti."
+    },
+    {
+      "book": 152,
+      "paragraph": 283,
+      "rank": 1010,
+      "paliTitle": "2. Purimakoṭipañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 109,
+          "title": "2-3. Milindapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 275,
+          "title": "3. Vicāravaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 280,
+          "title": "2. Purimakoṭipañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 52,
+          "title": "milinda"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 283,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-280/read#283",
+      "highlight": "‘‘Bhiyyo  opammaṃ karohī’’ti. Thero pathaviyā cakkaṃ likhitvā milindaṃ rājānaṃ etadavoca ‘‘atthi, mahārāja, imassa cakkassa anto’’ti? ‘‘Natthi bhante’’ti. ‘‘Evameva kho, mahārāja, imāni cakkāni vuttāni bhagavatā ‘cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṃ, tiṇṇaṃ saṅgati phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā kammaṃ, kammato puna cakkhuṃ jāyatī’ti. Evametissā <mark>santatiyā</mark> atthi anto’’ti? ‘‘Natthi bhante’’ti."
+    },
+    {
+      "book": 152,
+      "paragraph": 284,
+      "rank": 1010,
+      "paliTitle": "2. Purimakoṭipañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 109,
+          "title": "2-3. Milindapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 275,
+          "title": "3. Vicāravaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 280,
+          "title": "2. Purimakoṭipañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 284,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-280/read#284",
+      "highlight": "‘‘‘Sotañca paṭicca sadde ca…pe… manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ, tiṇṇaṃ saṅgati phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā kammaṃ, kammato puna mano jāyatī’ti. Evametissā <mark>santatiyā</mark> atthi anto’’ti? ‘‘Natthi bhante’’ti. ‘‘Evameva kho, mahārāja, addhānassāpi purimā koṭi na paññāyatī’’ti."
+    },
+    {
+      "book": 152,
+      "paragraph": 469,
+      "rank": 1010,
+      "paliTitle": "8. Kammaphalaatthibhāvapañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 109,
+          "title": "2-3. Milindapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 436,
+          "title": "5. Buddhavaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 467,
+          "title": "8. Kammaphalaatthibhāvapañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 78,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 469,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-467/read#469",
+      "highlight": "‘‘Opammaṃ  karohī’’ti. ‘‘Taṃ kiṃ maññasi, mahārāja, yānimāni rukkhāni anibbattaphalāni, sakkā tesaṃ phalāni dassetuṃ ‘idha vā idha vā tāni phalāni tiṭṭhantī’’’ti. ‘‘Na hi, bhante’’ti. ‘‘Evameva kho, mahārāja, abbocchinnāya <mark>santatiyā</mark> na sakkā tāni kammāni dassetuṃ ‘idha vā idha vā tāni kammāni tiṭṭhantī’ti."
+    },
+    {
+      "book": 152,
+      "paragraph": 894,
+      "rank": 1010,
+      "paliTitle": "7. Bhikkhusaṅghapariharaṇapañho",
+      "path": [
+        {
+          "book": 171,
+          "paragraph": 171,
+          "title": "milindapañhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 152,
+          "paragraph": 3,
+          "title": "Milindapañhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 152,
+          "paragraph": 683,
+          "title": "4. Meṇḍakapañho",
+          "level": 2
+        },
+        {
+          "book": 152,
+          "paragraph": 825,
+          "title": "2. Abhejjavaggo",
+          "level": 3
+        },
+        {
+          "book": 152,
+          "paragraph": 891,
+          "title": "7. Bhikkhusaṅghapariharaṇapañho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 161,
+          "title": "milinda"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 894,
+          "title": "milinda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/152-891/read#894",
+      "highlight": "‘‘Yathā, mahārāja, pathavī bhūmaṭṭhānaṃ sattānaṃ patiṭṭhā hoti upassayaṃ, pathaviṭṭhā cete sattā, na ca mahāpathaviyā ‘mayhete’ti apekkhā hoti, evameva kho, mahārāja, tathāgato sabbasattānaṃ patiṭṭhā hoti  upassayaṃ, tathāgataṭṭhā [tathāgatapatiṭṭhā eva (sī.)] cete sattā, na ca tathāgatassa ‘mayhete’ti apekkhā hoti. Yathā vā pana, mahārāja, mahatimahāmegho abhivassanto tiṇarukkhapasumanussānaṃ vuḍḍhiṃ deti <mark>santatiṃ</mark> anupāleti. Vuṭṭhūpajīvino cete sattā sabbe, na ca mahāmeghassa ‘mayhete’ti apekkhā hoti. Evameva kho, mahārāja, tathāgato sabbasattānaṃ kusaladhamme janeti anupāleti, satthūpajīvino cete sattā sabbe, na ca tathāgatassa ‘mayhete’ti apekkhā hoti. Taṃ kissa hetu? Attānudiṭṭhiyā pahīnattā’’ti."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 213,
+      "paragraph": 86,
+      "rank": 1010,
+      "paliTitle": "Santhatabhāṇavāro",
+      "path": [
+        {
+          "book": 275,
+          "paragraph": 275,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 213,
+          "paragraph": 3,
+          "title": "(VN)Pārājikapāḷi",
+          "level": 1
+        },
+        {
+          "book": 213,
+          "paragraph": 34,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 213,
+          "paragraph": 35,
+          "title": "1. Paṭhamapārājikaṃ",
+          "level": 3
+        },
+        {
+          "book": 213,
+          "paragraph": 68,
+          "title": "Santhatabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 27,
+          "title": "Vin III"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 49,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 86,
+          "title": "pārā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/213-68/read#86",
+      "highlight": "‘‘Atha vā pana ukkaṇṭhito anabhirato sāmaññā cavitukāmo bhikkhubhāvaṃ aṭṭīyamāno harāyamāno jigucchamāno gihibhāvaṃ patthayamāno…pe… asakyaputtiyabhāvaṃ patthayamāno – ‘dhammaṃ paccakkhāmī’ti vadati viññāpeti… ‘saṅghaṃ  paccakkhāmī’ti vadati viññāpeti… ‘sikkhaṃ paccakkhāmī’ti vadati viññāpeti… ‘vinayaṃ paccakkhāmī’ti vadati viññāpeti… ‘pātimokkhaṃ paccakkhāmī’ti vadati viññāpeti… ‘uddesaṃ paccakkhāmī’ti vadati viññāpeti… ‘upajjhāyaṃ paccakkhāmī’ti vadati viññāpeti… ‘ācariyaṃ paccakkhāmī’ti vadati viññāpeti… ‘saddhivihārikaṃ paccakkhāmī’ti vadati viññāpeti… ‘antevāsikaṃ paccakkhāmī’ti vadati viññāpeti… ‘samānupajjhāyakaṃ paccakkhāmī’ti vadati viññāpeti… ‘samānācariyakaṃ paccakkhāmī’ti vadati viññāpeti… ‘sabrahmacāriṃ paccakkhāmī’ti vadati viññāpeti… ‘gihīti maṃ dhārehī’ti vadati viññāpeti… ‘<mark>upāsakoti</mark> maṃ dhārehī’ti  vadati viññāpeti… ‘ārāmikoti maṃ dhārehī’ti vadati viññāpeti… ‘sāmaṇeroti maṃ dhārehī’ti vadati viññāpeti… ‘titthiyoti maṃ dhārehī’ti vadati viññāpeti… ‘titthiyasāvakoti maṃ dhārehī’ti vadati viññāpeti… ‘assamaṇoti maṃ dhārehī’ti vadati viññāpeti… ‘asakyaputtiyoti maṃ dhārehī’ti vadati viññāpeti. Evampi, bhikkhave, dubbalyāvikammañceva hoti sikkhā ca paccakkhātā."
+    }
+  ]
+}

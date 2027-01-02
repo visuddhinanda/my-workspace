@@ -1,0 +1,25 @@
+I wrote one entry for `ceta` (心) and 4 table proposals (2 AUTO, 2 REVIEW), and listed 2 missing terms. The entry passes `check_marks.py` (OK) and `check_table.py` (表一致 OK), and all 21 Pali quotes matched the `wikipali get` text when checked by program.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ceta.md`: the main (untagged) row, meaning 心. It ends with 「本词条基于前 130 / 共 2709 条命中（另取黑体 40 条）撰写」.
+- `workspace/glossary/tools/enc4/prop/ceta.tsv`
+- `workspace/glossary/tools/enc4/newterms/ceta.tsv`
+- Intermediate files are in `tools/enc4/work/ceta/` (search results, fetched texts, term-lookup output).
+
+**Sense decision**
+- **Term sense 心:** this is the only sense of the noun. It is by far the most common use, almost always as cetasā, ceto or cetaso. The commentaries gloss it directly with citta ("Cetasāti cittena", 97-1720; "Cetoti tassa puggalassa cittaṃ", 121-878). Main contexts: knowing another's mind with one's own (89-606, 65-160), the four immeasurables and cetovimutti (74-1855, 166-657, 206-2257), and the mind overcome by defilements (165-360, 100-900).
+- **Ceti country:** plural cetā and locative cetesu refer to the Ceti country or people, a second term sense the table lacks. The clearest case is 171-2580, "cetesu [cetiyesu (syā.)] viharanti sahañcanike". I proposed it as a new row redirecting to `cetiya@国名` for your review, and wrote no entry for it.
+- **Non-term material:** the noun has no ordinary-language use of its own. What a lemma search mixes in is:
+  - the separate verb ceteti, 思量 (86-424);
+  - sandhi forms of ca + eta (cetaṃ / cete / cetā = ca etaṃ / ca ete / ca etā), e.g. "natthi cete ti natthi ca ete dhammāti attho" (98-799) and 180-2017.
+- **Spelling:** `ceta` is a dictionary headword (mano group), so no `moveto`.
+
+**Proposals (2 AUTO / 2 REVIEW)**
+- AUTO: rewrite the 简要解释 of the main row.
+- AUTO: rewrite the 简要解释 of the 非术语 row so it covers the verb ceteti and the ca + eta sandhi forms.
+- REVIEW: add row `4|国名|cetiya@国名|支提国|…`.
+- REVIEW: change the category of all rows from 3 to 4, which follows if the Ceti row is added.
+
+**Missing terms (2)**
+- cetoparivitakka 心之所思 (215-247)
+- cetovandanā 心礼敬 (212-8)

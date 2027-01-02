@@ -1,9 +1,12 @@
 ---
-word: kāla@长老名
+word: kāla
+tag: 长老名
 meaning: 咖拉长老
 summary: 咖拉长老是[[dhammapada@书名]]第 164 偈的缘起人物，[[satthā]]住在[[jetavana]]时因他说此偈。[[sāvatthi]]一位妇人像母亲一样供养他；她想去听[[satthā]]说法，长老怕她听法后就离开自己，三次阻止。一天妇人持[[uposatha]]去[[vihāra]]听法，长老赶去对[[satthā]]说她愚钝，只应为她讲布施论或[[sīlakathā]]。[[satthā]]知其用心，说他依恶[[diṭṭhi]]毁谤诸[[buddha]]的[[sāsana]]，只是自害，于是说偈：毁谤[[arahanta]]、[[ariya]]教法的愚人，如竹结果而自灭。说法结束时妇人证[[sotāpattiphala]]。[[theragāthāpāḷi]]与[[apadāna]]中没有以他命名的篇章。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 > 该词是咖拉长老（[[dhammapada@书名]]第 164 偈缘起故事中的长老）。关于本词的其他义项参阅 [[kāla@消歧义]]

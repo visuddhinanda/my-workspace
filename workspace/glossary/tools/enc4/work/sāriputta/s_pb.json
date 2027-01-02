@@ -1,0 +1,311 @@
+{
+  "count": 7,
+  "rows": [
+    {
+      "book": 184,
+      "paragraph": 850,
+      "rank": 231010,
+      "paliTitle": "Nigamanakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 225,
+          "paragraph": 225,
+          "title": "ekādasakanipāta-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 184,
+          "paragraph": 776,
+          "title": "Ekādasakanipāta-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 184,
+          "paragraph": 782,
+          "title": "2. Anussativaggo",
+          "level": 2
+        },
+        {
+          "book": 184,
+          "paragraph": 844,
+          "title": "Nigamanakathāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 850,
+          "title": "a.ni.ṭī.11."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/184-844/read#850",
+      "highlight": "Ajjhesito narindena, sohaṃ <b><mark>parakkamabāhunā</mark></b>;"
+    },
+    {
+      "book": 204,
+      "paragraph": 9,
+      "rank": 231010,
+      "paliTitle": "Ganthārambhakathā",
+      "path": [
+        {
+          "book": 251,
+          "paragraph": 251,
+          "title": "sāratthadīpanī-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 204,
+          "paragraph": 3,
+          "title": "Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 204,
+          "paragraph": 4,
+          "title": "Ganthārambhakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 2,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9,
+          "title": "sārattha.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/204-4/read#9",
+      "highlight": "Nissāya  sīhaḷindena, yaṃ <b><mark>parakkamabāhunā</mark></b>;"
+    },
+    {
+      "book": 206,
+      "paragraph": 2383,
+      "rank": 231010,
+      "paliTitle": "Nigamanakathā",
+      "path": [
+        {
+          "book": 256,
+          "paragraph": 256,
+          "title": "sāratthadīpanī-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 206,
+          "paragraph": 2154,
+          "title": "(SAD) Parivāra-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 206,
+          "paragraph": 2355,
+          "title": "Pañcavaggo",
+          "level": 2
+        },
+        {
+          "book": 206,
+          "paragraph": 2377,
+          "title": "Nigamanakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2383,
+          "title": "sārattha.ṭī.3.pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/206-2377/read#2383",
+      "highlight": "Ajjhesito narindena, sohaṃ <b><mark>parakkamabāhunā</mark></b>;"
+    },
+    {
+      "book": 208,
+      "paragraph": 1659,
+      "rank": 231010,
+      "paliTitle": "Nigamanakathā",
+      "path": [
+        {
+          "book": 260,
+          "paragraph": 260,
+          "title": "vinayasaṅgaha-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 208,
+          "paragraph": 3,
+          "title": "Vinayasaṅgaha-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 208,
+          "paragraph": 1452,
+          "title": "34. Pakiṇṇakavinicchayakathā",
+          "level": 2
+        },
+        {
+          "book": 208,
+          "paragraph": 1658,
+          "title": "Nigamanakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1659,
+          "title": "vi.saṅga.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/208-1658/read#1659",
+      "highlight": "Ajjhesito narindena, sohaṃ <b><mark>parakkamabāhunā</mark></b>;"
+    },
+    {
+      "book": 63,
+      "paragraph": 15390,
+      "rank": 2009,
+      "paliTitle": "52.",
+      "path": [
+        {
+          "book": 69,
+          "paragraph": 69,
+          "title": "mahāvaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 63,
+          "paragraph": 2,
+          "title": "Mahāvaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 63,
+          "paragraph": 15233,
+          "title": "Saṭṭhima pariccheda",
+          "level": 2
+        },
+        {
+          "book": 63,
+          "paragraph": 15234,
+          "title": "Kumārodayo",
+          "level": 4
+        },
+        {
+          "book": 63,
+          "paragraph": 15388,
+          "title": "52.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 15390,
+          "title": "mahāvaṃsa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/63-15388/read#15390",
+      "highlight": "So <mark>parakkamabāhū</mark>’ti, anvatthanāmamaggahī."
+    },
+    {
+      "book": 211,
+      "paragraph": 2335,
+      "rank": 2009,
+      "paliTitle": "Nigamanakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 272,
+          "paragraph": 272,
+          "title": "vinayālaṅkāra-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 211,
+          "paragraph": 3,
+          "title": "Vinayālaṅkāra-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 211,
+          "paragraph": 1892,
+          "title": "34. Pakiṇṇakavinicchayakathā",
+          "level": 2
+        },
+        {
+          "book": 211,
+          "paragraph": 2334,
+          "title": "Nigamanakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 429,
+          "title": "vi.laṅ.-ṭī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2335,
+          "title": "vinayālaṅkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/211-2334/read#2335",
+      "highlight": "Nigamagāthāsu  paṭhamagāthāyaṃ saddhammaṭṭhitikāmena sāsanujjotakārinā <mark>parakkamabāhunā</mark> narindena ajjhesito so ahaṃ vinayasaṅgahaṃ akāsinti yojanā."
+    },
+    {
+      "book": 61,
+      "paragraph": 56,
+      "rank": 1010,
+      "paliTitle": "Ga. dhammapālācariyena-ganthadīpanā",
+      "path": [
+        {
+          "book": 67,
+          "paragraph": 67,
+          "title": "cūḷaganthavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 61,
+          "paragraph": 2,
+          "title": "Cūḷaganthavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 61,
+          "paragraph": 42,
+          "title": "4. Āyāyakācariya-paricchedo",
+          "level": 2
+        },
+        {
+          "book": 61,
+          "paragraph": 51,
+          "title": "Ga. dhammapālācariyena-ganthadīpanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 56,
+          "title": "cūḷaganthavaṃsa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/61-51/read#56",
+      "highlight": "Paramatthavinicchayaṃ nāma gantho saṅgharakkhitena therena āyācitena anuruddhācariyena kato. Nāmarūpa-paricchedo nāma gantho attano matiyā anuruddhācariyena kato. Abhidhammatthasaṅgahaṃ nāma gantho namma nāmena upāsakena āyācitena anuruddhācariyena kato. Khemo nāma gantho attano matiyā khemācariyena kato. Sāratthadīpanī nāma vinayaṭṭhakathāya ṭīkā gantho, vinayasaṅgahaṃ, vinayasaṅgahassa ṭīkā gantho, aṅguttaraṭṭhakathāya navo ṭīkā ganthoti ime cattāro ganthā <mark>parakkamabāhu</mark> nāmena laṅkādīpissarena raññā āyācitena sāriputtācariyena kato. Sakaṭasaddasatthassa pañcikāya ṭīkā gantho attano matiyā sāriputtācariyena kato. Kaṅkhāvitaraṇiyā vinayatthamañjūsā nāma ṭīkā gantho sumedhā nāmatherena āyācitena buddhanāgācariyena kato. Abhidhānappadīpiko nāma gantho attano matiyā cūlamoggalānācariyena kato. Subodhālaṅkārassa mahāsāmi nāma ṭīkā, vuttodaya vivaraṇañcāti ime dve ganthā attano matiyā vācissarena katā. Khuddasikkhāya sumaṅgalappasādani nāma navo ṭīkā gantho sumaṅgalena āyācitena navācissarena kato. Sambandhacintāṭīkā bālāvatāro, moggalānabyākaraṇassa ṭīkā cāti ime tayo ganthā, sumaṅgala, buddhamitta, mahākassapa saṅkhātehi tīhi therehi ca, dhammakitti nāma upāsakena, vānijjā bhātu upāsakena ca āyācitena vācissarena kato. Nāmarūpaparicchedassa vibhāgo, saddatthassa padarūpa-vibhāvanaṃ, khemapakaraṇassa ṭīkā, sīmālaṅkāro, mūlasikkhāya ṭīkā, rūpavibhāgo, paccayasaṅgaho cāti ime satta ganthā attano matiyā vācissarena katā. Saccasaṅkhepassa ṭīkā gantho sāriputta-nāmena therena āyācitena vācissarena kato. Abhidhammāvatārassa ṭīkā, abhidhammatthasaṅgahassa ṭīkā cāti ime dve ganthā attano matiyā sumaṅgalācariyena katā. Sāratthasaṅgahaṃ nāma gantho attano matiyā buddhappiyena kato dantadhātuvaṇṇanā nāma pakaraṇaṃ"
+    }
+  ]
+}

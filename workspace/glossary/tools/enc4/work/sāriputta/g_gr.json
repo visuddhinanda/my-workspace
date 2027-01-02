@@ -1,0 +1,101 @@
+[
+  {
+    "id": "85060433-af9c-4e84-86a2-24ee0cebbacd",
+    "content": "<span>Anu sāriputtaṃ paññavanto , anugatā pacchato gatāti attho , sabbe paññavanto sāriputtato hīnāti vuttaṃ hoti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Anu sāriputtaṃ paññavanto , anugatā pacchato gatāti attho , sabbe paññavanto sāriputtato hīnāti vuttaṃ hoti .</span></span></span>\n",
+    "book": 22,
+    "paragraph": 1971,
+    "word_start": 2,
+    "word_end": 17,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T16:07:21.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "56b455d5-d246-47ce-8ce4-35ac26bfcd4d",
+    "content": "<span>Hīnatthe-nunā yuttamhā dutiyā hoti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Hīnatthe-nunā yuttamhā dutiyā hoti .</span></span></span>\n",
+    "book": 13,
+    "paragraph": 1268,
+    "word_start": 2,
+    "word_end": 6,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T15:57:18.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "b941b05f-3cfb-42a5-a63a-2a84d016d78a",
+    "content": "<span>Anu sāriputtaṃ paññavanto .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Anu sāriputtaṃ paññavanto .</span></span></span>\n",
+    "book": 13,
+    "paragraph": 1268,
+    "word_start": 7,
+    "word_end": 10,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T15:57:18.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

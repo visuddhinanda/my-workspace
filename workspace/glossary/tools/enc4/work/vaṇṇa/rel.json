@@ -1,0 +1,207 @@
+[
+  {
+    "book": 137,
+    "para": [
+      891,
+      892
+    ],
+    "book_title_pali": "sāratthappakāsinī",
+    "cs6_para": 1089,
+    "tags": [
+      {
+        "id": "1aee676d-f247-11ec-a021-071605bf5101",
+        "name": "sutta",
+        "color": 10592673
+      },
+      {
+        "id": "1aee67ad-f247-11ec-a021-cf34303f432c",
+        "name": "aṭṭhakathā",
+        "color": 10592673
+      },
+      {
+        "id": "1fb2d639-f247-11ec-a021-1faed061e8ce",
+        "name": "mahāvagga",
+        "color": 10592673
+      },
+      {
+        "id": "23465f6e-f247-11ec-a021-8f180aa816f3",
+        "name": "sāratthappakāsinī",
+        "color": 10592673
+      },
+      {
+        "id": "23465f72-f247-11ec-a021-0f4ccc27daec",
+        "name": "saṃyuttanikāya",
+        "color": 10592673
+      }
+    ],
+    "path": [
+      {
+        "book": 155,
+        "paragraph": 155,
+        "title": "sāratthappakāsinī",
+        "level": 0
+      },
+      {
+        "book": 137,
+        "paragraph": 3,
+        "title": "(SN) Mahāvagga-aṭṭhakathā",
+        "level": "1"
+      },
+      {
+        "book": 137,
+        "paragraph": 864,
+        "title": "12. Saccasaṃyuttaṃ",
+        "level": "2"
+      },
+      {
+        "book": 137,
+        "paragraph": 880,
+        "title": "2. Dhammacakkappavattanavaggo",
+        "level": "3"
+      },
+      {
+        "book": 137,
+        "paragraph": 890,
+        "title": "9. Saṅkāsanasuttavaṇṇanā",
+        "level": "4"
+      }
+    ]
+  },
+  {
+    "book": 171,
+    "para": [
+      2523,
+      2524,
+      2525
+    ],
+    "book_title_pali": "saṃyuttanikāyapāḷi",
+    "cs6_para": 1089,
+    "tags": [
+      {
+        "id": "1aee676d-f247-11ec-a021-071605bf5101",
+        "name": "sutta",
+        "color": 10592673
+      },
+      {
+        "id": "1c1f4135-f247-11ec-a021-4f0f33de712c",
+        "name": "mūla",
+        "color": 10592673
+      },
+      {
+        "id": "1c1f413a-f247-11ec-a021-27a192dc2970",
+        "name": "pāḷi",
+        "color": 10592673
+      },
+      {
+        "id": "1fb2d639-f247-11ec-a021-1faed061e8ce",
+        "name": "mahāvagga",
+        "color": 10592673
+      },
+      {
+        "id": "23465f72-f247-11ec-a021-0f4ccc27daec",
+        "name": "saṃyuttanikāya",
+        "color": 10592673
+      }
+    ],
+    "path": [
+      {
+        "book": 190,
+        "paragraph": 190,
+        "title": "saṃyuttanikāyapāḷi",
+        "level": 0
+      },
+      {
+        "book": 171,
+        "paragraph": 3,
+        "title": "(SN)Mahāvaggo",
+        "level": "1"
+      },
+      {
+        "book": 171,
+        "paragraph": 2430,
+        "title": "12. Saccasaṃyuttaṃ",
+        "level": "2"
+      },
+      {
+        "book": 171,
+        "paragraph": 2473,
+        "title": "2. Dhammacakkappavattanavaggo",
+        "level": "3"
+      },
+      {
+        "book": 171,
+        "paragraph": 2522,
+        "title": "9. Saṅkāsanasuttaṃ",
+        "level": "4"
+      }
+    ]
+  },
+  {
+    "book": 199,
+    "para": [
+      770,
+      771
+    ],
+    "book_title_pali": "līnatthappakāsanā",
+    "cs6_para": 1089,
+    "tags": [
+      {
+        "id": "19ec2513-f247-11ec-a021-7342bd20e270",
+        "name": "ṭīkā",
+        "color": 10592673
+      },
+      {
+        "id": "1aee676d-f247-11ec-a021-071605bf5101",
+        "name": "sutta",
+        "color": 10592673
+      },
+      {
+        "id": "1fb2d639-f247-11ec-a021-1faed061e8ce",
+        "name": "mahāvagga",
+        "color": 10592673
+      },
+      {
+        "id": "23465f72-f247-11ec-a021-0f4ccc27daec",
+        "name": "saṃyuttanikāya",
+        "color": 10592673
+      },
+      {
+        "id": "2a6d56b9-f247-11ec-a021-f38f13ddf85f",
+        "name": "līnatthappakāsanā",
+        "color": 10592673
+      }
+    ],
+    "path": [
+      {
+        "book": 240,
+        "paragraph": 240,
+        "title": "līnatthappakāsanā",
+        "level": 0
+      },
+      {
+        "book": 199,
+        "paragraph": 3,
+        "title": "(SN)Mahāvagga-ṭīkā",
+        "level": "1"
+      },
+      {
+        "book": 199,
+        "paragraph": 751,
+        "title": "12. Saccasaṃyuttaṃ",
+        "level": "2"
+      },
+      {
+        "book": 199,
+        "paragraph": 761,
+        "title": "2. Dhammacakkappavattanavaggo",
+        "level": "3"
+      },
+      {
+        "book": 199,
+        "paragraph": 769,
+        "title": "9. Saṅkāsanasuttavaṇṇanā",
+        "level": "4"
+      }
+    ]
+  }
+]

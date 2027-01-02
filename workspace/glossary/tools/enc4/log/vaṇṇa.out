@@ -1,0 +1,20 @@
+I wrote one entry for vaṇṇa, for the grammar sense (字母), and proposed five table changes.
+
+**Files written**
+- `workspace/glossary/encyclopedia/vaṇṇa@语法.md`: `check_marks` printed OK and `check_table` printed 表一致 OK. A program confirmed that all 20 Pali quotes appear exactly in the `wikipali get` text.
+- `workspace/glossary/tools/enc4/prop/vaṇṇa.tsv`: the table proposals.
+- `workspace/glossary/tools/enc4/newterms/vaṇṇa.tsv`: the missing terms.
+- Intermediate files are in `tools/enc4/work/vaṇṇa/`.
+
+**Sense decision**
+- **Grammar term (字母):** confirmed. Grammar books define "a 等四十三是字母" and say the letters are also called akkhara (13-4, 22-21, 22-22). The SN Mahāvagga subcommentary says vowels and consonants are both called vaṇṇa (199-770). In the sutta phrase *aparimāṇā vaṇṇā* (171-2523), the commentary reads vaṇṇa as akkhara (137-891). The word-derivation rules *vaṇṇāgamo vaṇṇavipariyayo* also use this sense (16-2603, 1-828, 64-1297).
+- **Ordinary use:** the great majority of hits. The commentaries list shape, caste, visible object, reason, measure, virtue, praise and gold (103-260, 16-2600). The Vimānavatthu *abhikkantena vaṇṇena* hits are complexion or beauty, and the vinaya commentary uses vaṇṇa for praise (201-768).
+- **Possible second term sense (needs your decision):** in abhidhamma, the *vaṇṇo gandho raso ojā* list uses vaṇṇa as the name for the visible object (23-1056, 16-2598). I proposed a new row for it, tagged 色所缘, but wrote no entry, because that row is not in the table yet.
+- No disambiguation page was needed, since the table has only one term row.
+
+**Proposal lines: 5 (3 AUTO, 2 REVIEW)**
+- AUTO: rewrite the 简要解释 of the 语法 row; rewrite the 简要解释 of the 非术语 row; add 其他释义 to the 非术语 row.
+- REVIEW: add the row 色所缘 / 颜色; if that row is added, change the word's 类 from 3 to 4.
+
+**Missing terms: 5**
+sara (元音), vaṇṇāgama (增字), vaṇṇavipariyaya (倒字), vaṇṇavikāra (变字), vaṇṇavināsa (灭字).

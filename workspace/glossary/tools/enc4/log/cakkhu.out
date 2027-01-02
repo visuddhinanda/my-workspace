@@ -1,0 +1,26 @@
+I wrote a single entry for `cakkhu` (眼, category 3). The table's one-term-sense-plus-ordinary-use split holds, and I proposed one AUTO fix to the 简要解释 plus 5 missing terms.
+
+**Files written**
+- `workspace/glossary/encyclopedia/cakkhu.md`: 17 cited passages. It ends with 「本词条基于前 17 / 共 3122 条命中撰写」. `check_marks` printed OK, `check_table` printed 表一致 OK, and a script confirmed every Pali quote appears in the `wikipali get` text.
+- `tools/enc4/prop/cakkhu.tsv`
+- `tools/enc4/newterms/cakkhu.tsv`
+- Intermediate files are in `tools/enc4/work/cakkhu/`.
+
+**Sense decision**
+- **Term sense (untagged row, 眼):** This covers most hits, across sutta, vinaya and abhidhamma and their commentaries.
+  - 73-1326 defines the eye as a sensitive matter derived from the four great elements (the eye-base). Synonyms include cakkhāyatana, cakkhudhātu and cakkhundriya.
+  - 65-544 gives the etymology "cakkhatīti cakkhu".
+  - 206-1042 and 198-7 split the eye into the "eye of knowledge" (five kinds) and the physical eye. The physical eye is either the whole eyeball or the sensitive matter that sees.
+  - 215-137 and 206-947 explain "cakkhuṃ udapādi" in the first sermon as knowledge.
+  - 132-793 and 122-4524 use it for guarding the eye door.
+  - No second term sense is needed: the knowledge and physical eyes are subdivisions of this one sense, so there is no new row and no disambiguation page.
+- **Ordinary use (非术语 row, 眼睛) exists:** a woman's eyes (183-905), King Sivi giving away his eyes (152-754, 109-550), and a man blind from birth who cannot get eyes (165-610, 131-695).
+
+**Proposals:** 1 line, all AUTO, no REVIEW. It corrects 简要解释 to 「眼净色、眼处；亦指智眼（佛眼、法眼、普眼、天眼、慧眼）。」 The current text lists five eyes that include the physical eye and leave out the dhamma-eye (法眼). 206-1042 lists the five eyes of knowledge as buddha, dhamma, samanta, dibba and paññā, with the physical eye separate.
+
+**Missing terms:** 5, written as plain Chinese in the entry:
+- samantacakkhu 普眼
+- ñāṇacakkhu 智眼
+- sasambhāracakkhu 具资眼
+- pasādacakkhu 净色眼
+- cakkhudvāra 眼门

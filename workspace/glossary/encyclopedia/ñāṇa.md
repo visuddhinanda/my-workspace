@@ -4,6 +4,8 @@ meaning: 智
 summary: 智（ñāṇa）以“了知”之义得名：[[samantapāsādikā]]说世间与[[lokuttara]]的[[paññā]]都以了知之义称为智，[[dhammasaṅgaṇīanuṭīkā]]解为如实了知({{para|id=138-1929|style=reference}}{{para|id=175-592|style=reference}})。[[vibhaṅgapāḷi]]以[[paññā]]、[[pajānanā]]、[[amoha]]、[[dhammavicaya]]、[[sammādiṭṭhi]]界定“于[[dukkha]]之智”等诸智，又列法智、类智、他心之智与[[sammutiñāṇa]]四种({{para|id=74-2405|style=reference}}{{para|id=74-2408|style=reference}}{{para|id=105-842|style=reference}})；[[sammohavinodanī]]说[[iddhividha]]等前五种智是[[rūpāvacara]]的[[appanā]][[paññā]]，[[āsava]][[khaya]]之智则唯是[[lokuttara]]({{para|id=97-1906|style=reference}})。[[paṭisambhidāmaggapāḷi]]列举[[tathāgata]]的[[indriyaparopariyatta]]之智、[[mahākaruṇā]]等至之智等({{para|id=151-624|style=reference}}{{para|id=151-648|style=reference}})。律中[[uttarimanussadhamma]]词释的“智”指三[[vijjā]]({{para|id=138-1929|style=reference}})。[[visuddhimagga]]把[[vipassanāñāṇa]]列为观的杂染之一({{para|id=65-1620|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 智（ñāṇa）是了知诸法的[[paññā]]。[[samantapāsādikā]]说：“*lokiyalokuttarā paññā jānanaṭṭhena ñāṇaṃ*”（世间与[[lokuttara]]的[[paññā]]，以了知之义为智）。({{para|id=138-1929|style=reference}})

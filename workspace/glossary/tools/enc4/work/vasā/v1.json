@@ -1,0 +1,971 @@
+{
+  "count": 20,
+  "rows": [
+    {
+      "book": 211,
+      "paragraph": 646,
+      "rank": 232010,
+      "paliTitle": "18. Kālikavinicchayakathā",
+      "path": [
+        {
+          "book": 272,
+          "paragraph": 272,
+          "title": "vinayālaṅkāra-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 211,
+          "paragraph": 3,
+          "title": "Vinayālaṅkāra-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 211,
+          "paragraph": 613,
+          "title": "18. Kālikavinicchayakathā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 646,
+          "title": "vinayālaṅkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/211-613/read#646",
+      "highlight": "<b>Acchavasa</b>nti dukkaṭavatthuno vasāya anuññātattā taṃsadisānaṃ dukkaṭavatthūnaṃyeva akappiyamaṃsasattānaṃ vasā anuññātā, na thullaccayavatthu manussānaṃ vasāti āha <b>‘‘ṭhapetvā manussavasa’’</b>nti. <b>Saṃsaṭṭha</b>nti parissāvitaṃ. <b>Tiṇṇaṃ dukkaṭāna</b>nti ajjhohāre ajjhohāre tīṇi dukkaṭāni sandhāya vuttaṃ. Kiñcāpi paribhogatthāya vikāle paṭiggahaṇapacanaparissāvanādīsu pubbapayogesu pāḷiyaṃ, aṭṭhakathāyañca āpatti na vuttā, tathāpi ettha āpattiyā eva bhavitabbaṃ paṭikkhittassa karaṇato āhāratthāya vikāle yāmakālikādīnaṃ paṭiggahaṇe viya. ‘‘Kāle paṭiggahitaṃ vikāle anupasampannenāpi nipakkaṃ saṃsaṭṭhañca paribhuñjantassa dvepi dukkaṭāni hontiyevā’’ti vadanti."
+    },
+    {
+      "book": 140,
+      "paragraph": 635,
+      "rank": 231010,
+      "paliTitle": "Pañcabhesajjādikathā",
+      "path": [
+        {
+          "book": 158,
+          "paragraph": 158,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 140,
+          "paragraph": 3,
+          "title": "(SP) Mahāvagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 140,
+          "paragraph": 631,
+          "title": "6. Bhesajjakkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 140,
+          "paragraph": 632,
+          "title": "Pañcabhesajjādikathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 1090,
+          "title": "VinA V"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 635,
+          "title": "mahāva.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/140-632/read#635",
+      "highlight": "262. <b>Acchavasa</b>ntiādīsu nissaggiyavaṇṇanāyaṃ vuttanayeneva vinicchayo veditabbo. <b>Kāle paṭiggahita</b>ntiādīsu majjhanhike avītivatte paṭiggahetvā pacitvā parissāvetvā cāti attho. <b>Telaparibhogena</b>  <b>paribhuñjitu</b>nti sattāhakālikatelaparibhogena paribhuñjituṃ."
+    },
+    {
+      "book": 202,
+      "paragraph": 1570,
+      "rank": 231010,
+      "paliTitle": "160. Pañcabhesajjādikathā",
+      "path": [
+        {
+          "book": 245,
+          "paragraph": 245,
+          "title": "pācityādiyojanā",
+          "level": 0
+        },
+        {
+          "book": 202,
+          "paragraph": 3,
+          "title": "Pācityādiyojanā",
+          "level": 1
+        },
+        {
+          "book": 202,
+          "paragraph": 1006,
+          "title": "Mahāvaggayojanā",
+          "level": 2
+        },
+        {
+          "book": 202,
+          "paragraph": 1566,
+          "title": "6. Bhesajjakkhandhakaṃ",
+          "level": 3
+        },
+        {
+          "book": 202,
+          "paragraph": 1567,
+          "title": "160. Pañcabhesajjādikathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1570,
+          "title": "pācityādiyojanā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/202-1567/read#1570",
+      "highlight": "262. <b>Acchavasa</b>ntiādīsu vinicchayo veditabboti yojanā. Pāḷiyaṃ ‘‘paṭiggahitaṃ nippakkaṃ saṃsaṭṭha’’nti padānaṃ kiriyāvisesanaṃ katvā ‘‘paribhuñjitu’’nti padena sambandhitabbabhāvaṃ dassetuṃ vuttaṃ ‘‘kāle paṭiggahitanti ādīsū’’tiādi. <b>Telaparibhogena paribhuñjitu</b>nti ettha kittakaṃ kālaṃ telaparibhogena paribhuñjitabbanti āha ‘‘sattāhakāla’’nti."
+    },
+    {
+      "book": 205,
+      "paragraph": 1582,
+      "rank": 231010,
+      "paliTitle": "3. Bhesajjasikkhāpadavaṇṇanā",
+      "path": [
+        {
+          "book": 252,
+          "paragraph": 252,
+          "title": "sāratthadīpanī-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 205,
+          "paragraph": 3,
+          "title": "(SAD) Pārājika-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 205,
+          "paragraph": 1398,
+          "title": "4. Nissaggiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 205,
+          "paragraph": 1559,
+          "title": "3. Pattavaggo",
+          "level": 3
+        },
+        {
+          "book": 205,
+          "paragraph": 1578,
+          "title": "3. Bhesajjasikkhāpadavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 382,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 432,
+          "title": "sārattha 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1582,
+          "title": "sārattha.ṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/205-1578/read#1582",
+      "highlight": "623. <b>Acchavasa</b>nti dukkaṭavatthuno vasāya anuññātattā taṃsadisānaṃ dukkaṭavatthūnaṃyeva akappiyamaṃsasattānaṃ vasā anuññātā, na thullaccayavatthūnaṃ manussānaṃ vasāti āha <b>‘‘ṭhapetvā manussavasa’’</b>nti. <b>Saṃsaṭṭha</b>nti parissāvitaṃ. ‘‘Kāle paṭiggahitaṃ vikāle anupasampannenapi nippakkaṃ saṃsaṭṭhañca paribhuñjantassa dvepi dukkaṭāni hontiyevā’’ti vadanti. Yasmā khīradadhiādīni pakkhipitvā telaṃ pacanti, tasmā kasaṭaṃ na vaṭṭati, telameva  vaṭṭati. Tena vuttaṃ <b>‘‘pakkatelakasaṭe viya kukkuccāyatī’’</b>ti. ‘‘Sace vasāya saddhiṃ pakkattā na vaṭṭati, idaṃ kasmā vaṭṭatī’’ti pucchantā <b>‘‘bhante’’</b>tiādimāhaṃsu. <b>Etaṃ vaṭṭatī</b>ti nanu etaṃ dadhiguḷikādīhi pakkaṃ navanītaṃ vaṭṭatīti attho."
+    },
+    {
+      "book": 210,
+      "paragraph": 1131,
+      "rank": 231010,
+      "paliTitle": "3. Bhesajjasikkhāpadavaṇṇanā",
+      "path": [
+        {
+          "book": 267,
+          "paragraph": 267,
+          "title": "vimativinodanī-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 210,
+          "paragraph": 3,
+          "title": "Bhikkhuvibhaṅgavaṇṇanā",
+          "level": 1
+        },
+        {
+          "book": 210,
+          "paragraph": 960,
+          "title": "4. Nissaggiyakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 210,
+          "paragraph": 1110,
+          "title": "3. Pattavaggo",
+          "level": 3
+        },
+        {
+          "book": 210,
+          "paragraph": 1122,
+          "title": "3. Bhesajjasikkhāpadavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 353,
+          "title": "vimati 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1131,
+          "title": "vimati.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/210-1122/read#1131",
+      "highlight": "623. <b>Acchavasa</b>nti dukkaṭavatthūnaññeva upalakkhaṇanti āha <b>‘‘ṭhapetvā manussavasa’’</b>nti. <b>Saṃsaṭṭha</b>nti parissāvitaṃ. <b>Tiṇṇaṃ dukkaṭāna</b>nti ajjhohāre ajjhohāre tīṇi dukkaṭāni sandhāya vuttaṃ. Kiñcāpi paribhogatthāya vikāle paṭiggahaṇapacanaparissāvanādīsu pubbapayogesu pāḷiyaṃ, aṭṭhakathāyañca āpatti na vuttā, tathāpi ettha āpattiyā eva bhavitabbaṃ paṭikkhittassa karaṇato āhāratthāya vikāle yāmakālikādīnaṃ paṭiggahaṇe viya. Yasmā khīrādiṃ pakkhipitvā pakkabhesajjatele kasaṭaṃ āmisagatikaṃ, tena saha telaṃ paṭiggahetuṃ, pacituṃ vā bhikkhuno na vaṭṭati. Tasmā vuttaṃ <b>‘‘pakkatelakasaṭe viya kukkuccāyatī’’</b>ti. Sace vasāya saha pakkattā na vaṭṭati, idaṃ kasmā na vaṭṭatīti pucchantā <b>‘‘bhante</b>  <b>…pe… vaṭṭatī’’</b>ti āhaṃsu. Thero atikukkuccatāya ca <b>‘‘etampi, āvuso, na vaṭṭatī’’</b>ti āha. Roganiggahatthāya eva vasāya anuññātattaṃ sallakkhetvā pacchā <b>‘‘sādhū’’</b>ti sampaṭicchi."
+    },
+    {
+      "book": 211,
+      "paragraph": 2235,
+      "rank": 231010,
+      "paliTitle": "Paṇṇabhesajjakathā",
+      "path": [
+        {
+          "book": 272,
+          "paragraph": 272,
+          "title": "vinayālaṅkāra-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 211,
+          "paragraph": 3,
+          "title": "Vinayālaṅkāra-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 211,
+          "paragraph": 1892,
+          "title": "34. Pakiṇṇakavinicchayakathā",
+          "level": 2
+        },
+        {
+          "book": 211,
+          "paragraph": 2234,
+          "title": "Paṇṇabhesajjakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2235,
+          "title": "vinayālaṅkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/211-2234/read#2235",
+      "highlight": "Paṇṇabhesajjakathāyaṃ ‘‘anujānāmi, bhikkhave, paṇṇāni bhesajjāni nimbapaṇṇaṃ kuṭajapaṇṇaṃ paṭolapaṇṇaṃ nattamālapaṇṇaṃ phaggavapaṇṇaṃ sulasipaṇṇaṃ kappāsapaṇṇaṃ, yāni vā panaññānipi atthi paṇṇāni bhesajjāni neva khādanīye khādanīyatthaṃ pharanti, na bhojanīye bhojanīyatthaṃ pharanti, tāni paṭiggahetvā yāvajīvaṃ pariharituṃ, sati paccaye paribhuñjituṃ, asati paccaye paribhuñjantassa āpatti dukkaṭassā’’ti (mahāva. 263) vacanato khādanīyabhojanīyatthaṃ apharantāni tānipi paṇṇāni paṭiggahetvā yāvajīvaṃ pariharituṃ, sati paccaye paribhuñjituṃ vaṭṭati. <b>Acchavasa</b>ntiādīsu nissaggiyavaṇṇanāyaṃ (pārā. aṭṭha. 2.623) vuttanayeneva attho veditabbo. Mūlabhesajjādivinicchayopi khuddakavaṇṇanāyaṃ vuttoyeva, tasmā idha yaṃ yaṃ pubbe avuttaṃ, taṃ tadeva vaṇṇayissāma."
+    },
+    {
+      "book": 212,
+      "paragraph": 1396,
+      "rank": 3030,
+      "paliTitle": "3. Bhesajjasikkhāpadavaṇṇanā",
+      "path": [
+        {
+          "book": 274,
+          "paragraph": 274,
+          "title": "kaṅkhāvitaraṇī",
+          "level": 0
+        },
+        {
+          "book": 212,
+          "paragraph": 671,
+          "title": "Kaṅkhāvitaraṇī-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 212,
+          "paragraph": 1183,
+          "title": "Nissaggiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 212,
+          "paragraph": 1380,
+          "title": "3. Pattavaggo",
+          "level": 3
+        },
+        {
+          "book": 212,
+          "paragraph": 1394,
+          "title": "3. Bhesajjasikkhāpadavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 303,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1396,
+          "title": "kaṅkhā.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/212-1394/read#1396",
+      "highlight": "<b>Vasātela</b>nti (pārā. aṭṭha. 2.623) ‘‘anujānāmi, bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasa’’nti (mahāva. 262) evaṃ anuññātavasānaṃ telaṃ. <b>Yānī</b>ti yāni bhesajjāni. ‘‘Anujānāmi, bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasaṃ kāle paṭiggahitaṃ kāle nippakkaṃ  kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjitu’’nti evaṃ telatthaṃ vasāpaṭiggahaṇassa anuññātattā <b>‘‘vasātelaṃ panā’’</b>tiādi vuttaṃ. <b>Kāle</b>ti purebhattaṃ. <b>Saṃsaṭṭha</b>nti parissāvitaṃ. <b>Tasmā</b>ti yasmā anuññātaṃ, tasmā. ‘‘Acchavasa’’nti vacanena ṭhapetvā manussavasaṃ sabbesaṃ akappiyamaṃsānaṃ vasāya anuññātattā <b>‘‘ṭhapetvā manussavasa’’</b>nti vuttaṃ."
+    },
+    {
+      "book": 138,
+      "paragraph": 2865,
+      "rank": 2020,
+      "paliTitle": "3. Bhesajjasikkhāpadavaṇṇanā",
+      "path": [
+        {
+          "book": 156,
+          "paragraph": 156,
+          "title": "samantapāsādikā",
+          "level": 0
+        },
+        {
+          "book": 138,
+          "paragraph": 3,
+          "title": "Pārājikakaṇḍa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 138,
+          "paragraph": 2532,
+          "title": "4. Nissaggiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 138,
+          "paragraph": 2821,
+          "title": "3. Pattavaggo",
+          "level": 3
+        },
+        {
+          "book": 138,
+          "paragraph": 2852,
+          "title": "3. Bhesajjasikkhāpadavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 714,
+          "title": "VinA I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2865,
+          "title": "pārā.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/138-2852/read#2865",
+      "highlight": "623. <b>Vasātela</b>nti  ‘‘anujānāmi, bhikkhave, vasāni bhesajjāni, <mark>acchavasaṃ</mark>, macchavasaṃ, susukāvasaṃ, sūkaravasaṃ, gadrabhavasa’’nti (mahāva. 262) evaṃ anuññātavasānaṃ telaṃ. Ettha ca ‘‘acchavasa’’nti vacanena ṭhapetvā manussavasaṃ sabbesaṃ akappiyamaṃsāna vasā anuññātā. Macchaggahaṇena ca susukāpi gahitā honti, vāḷamacchattā pana visuṃ vuttaṃ. Macchādiggahaṇena cettha sabbesampi kappiyamaṃsānaṃ vasā anuññātā. Maṃsesu hi dasamanaussa-hatthi-assa-sunakha-ahi-sīha-byaggha-dīpi-accha-taracchānaṃ maṃsāni akappiyāni. Vasāsu ekā manussavasāva. Khīrādīsu akappiyaṃ nāma natthi."
+    },
+    {
+      "book": 201,
+      "paragraph": 1362,
+      "rank": 2020,
+      "paliTitle": "Nissaggiyakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 243,
+          "paragraph": 243,
+          "title": "vinayavinicchaya-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 201,
+          "paragraph": 2,
+          "title": "Vinayavinicchaya-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 201,
+          "paragraph": 211,
+          "title": "Bhikkhuvibhaṅgo",
+          "level": 3
+        },
+        {
+          "book": 201,
+          "paragraph": 1049,
+          "title": "Nissaggiyakathāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 262,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 349,
+          "title": "vi.vi.-ṭī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1362,
+          "title": "vinayavinicchaya.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/201-1049/read#1362",
+      "highlight": "805. <b>Kappiyākappiyassa cā</b>ti kappiyākappiyamaṃsassa sattassāti vuttaṃ hoti, sabbameva  vasātelaṃ vaṭṭatīti iminā sambandho. Ettha ‘‘anujānāmi bhikkhave vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasa’’nti (mahāva. 262) anuññātapāṭhe <b>acchavasā</b>ggahaṇena manussehi aññesaṃ sabbākappiyamaṃsasattānaṃ vasāya anuññātattā  taṃ saṅgahetuṃ <b>akappiya</b>ggahaṇaṃ katanti daṭṭhabbaṃ. Yathāha <b>aṭṭhakathāyaṃ</b> ‘‘acchavasa’nti vacanena ṭhapetvā manussavasaṃ sabbesaṃ akappiyamaṃsānaṃ vasā anuññātā’’ti (pārā. aṭṭha. 2.623). Ettha akappiyamaṃsasattānaṃ maṃsānaṃ akappiyabhāvo ‘‘maṃsesu hi dasa manussahatthiassasunakhaahisīhabyagghadīpiacchataracchānaṃ maṃsāni akappiyāni. Vasāsu ekā manussavasāva. Khīrādīsu akappiyaṃ nāma natthī’’ti (pārā. aṭṭha. 2.623) <b>aṭṭhakathā</b>vacanato veditabbo. Akappiyavacanena manussavasāyapi gayhamānattā tasmiṃ nīharitumāha <b>‘‘ṭhapetvā’’</b>ti."
+    },
+    {
+      "book": 208,
+      "paragraph": 336,
+      "rank": 2020,
+      "paliTitle": "18. Kālikavinicchayakathā",
+      "path": [
+        {
+          "book": 260,
+          "paragraph": 260,
+          "title": "vinayasaṅgaha-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 208,
+          "paragraph": 3,
+          "title": "Vinayasaṅgaha-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 208,
+          "paragraph": 301,
+          "title": "18. Kālikavinicchayakathā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 336,
+          "title": "vi.saṅga.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/208-301/read#336",
+      "highlight": "Vasātelaṃ nāma ‘‘anujānāmi, bhikkhave, pañca vasāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasa’’nti (mahāva. 262) evaṃ anuññātavasānaṃ telaṃ. Ettha ca ‘‘acchavasa’’nti vacanena ṭhapetvā manussavasaṃ sabbesaṃ akappiyamaṃsānaṃ vasā anuññātā. Macchaggahaṇena ca susukāpi gahitā honti, vāḷamacchattā pana visuṃ vuttaṃ. Macchādiggahaṇena cettha sabbesampi kappiyamaṃsānaṃ vasā anuññātā. Maṃsesu hi dasa manussahatthiassasunakhaahisīhabyagghadīpiacchataracchānaṃ maṃsāni akappiyāni, vasāsu ekā manussavasā. Khīrādīsu akappiyaṃ nāma natthi. Anupasampannehi kataṃ nibbaṭṭitaṃ vasātelaṃ purebhattaṃ paṭiggahitaṃ purebhattaṃ sāmisampi vaṭṭati, pacchābhattato paṭṭhāya sattāhaṃ nirāmisameva vaṭṭati. Yaṃ pana tattha sukhumarajasadisaṃ maṃsaṃ vā nhāru vā aṭṭhi vā lohitaṃ vā hoti, taṃ abbohārikaṃ. Sace pana vasaṃ paṭiggahetvā sayaṃ karoti, purebhattaṃ paṭiggahetvā pacitvā parissāvetvā sattāhaṃ nirāmisaparibhogena paribhuñjitabbaṃ. Nirāmisaparibhogañhi sandhāya idaṃ vuttaṃ ‘‘kāle paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjitu’’nti (mahāva. 262). Tatrāpi abbohārikaṃ abbohārikameva, pacchābhattaṃ pana paṭiggahetuṃ vā kātuṃ vā na vaṭṭatiyeva. Vuttañhetaṃ –"
+    },
+    {
+      "book": 182,
+      "paragraph": 1827,
+      "rank": 1010,
+      "paliTitle": "8. Attantapasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 218,
+          "paragraph": 218,
+          "title": "catukkanipāta-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 182,
+          "paragraph": 1023,
+          "title": "Catukkanipāta-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 182,
+          "paragraph": 1768,
+          "title": "(20) 5. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 182,
+          "paragraph": 1810,
+          "title": "8. Attantapasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1827,
+          "title": "a.ni.ṭī.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/182-1810/read#1827",
+      "highlight": "<b>Dārumāsakoti ye vohāraṃ gacchantī</b>ti <b>iti</b>-saddena evaṃpakāre dasseti. Aññehi gāhāpane upanikkhittasādiyane ca paṭiggahaṇattho labbhatīti <b>‘‘neva taṃ uggaṇhāti, na uggahāpeti, na upanikkhittaṃ sādiyatī’’</b>ti vuttaṃ. Atha vā tividhaṃ paṭiggahaṇaṃ kāyena, vācāya, manasāti. Tattha kāyena paṭiggahaṇaṃ <b>uggaṇhanaṃ,</b> vācāya paṭiggahaṇaṃ <b>uggahāpanaṃ,</b> manasā paṭiggahaṇaṃ <b>sādiyana</b>nti tividhampi paṭiggahaṇaṃ ekajjhaṃ gahetvā paṭiggahaṇāti vuttanti āha <b>‘‘neva taṃ uggaṇhātī’’</b>tiādi. Esa nayo <b>āmakadhaññapaṭiggahaṇā</b>tiādīsupi. Nīvārādiupadhaññassa sāliādimūladhaññantogadhattā vuttaṃ <b>‘‘sattavidhassā’’</b>ti. ‘‘Anujānāmi, bhikkhave, pañca vasāni bhesajjāni <mark>acchavasaṃ</mark>, macchavasaṃ, susukāvasaṃ, sūkaravasaṃ, gadrabhavasa’’nti (mahāva. 262) vuttattā idaṃ <b>odissa anuññātaṃ</b> nāma. Tassa pana ‘‘kāle paṭiggahita’’nti (mahāva. 262) vuttattā paṭiggahaṇaṃ vaṭṭati sati paccayeti āha <b>‘‘aññatra odissa anuññātā’’</b>ti."
+    },
+    {
+      "book": 185,
+      "paragraph": 405,
+      "rank": 1010,
+      "paliTitle": "Cūḷasīlavaṇṇanā",
+      "path": [
+        {
+          "book": 226,
+          "paragraph": 226,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 185,
+          "paragraph": 3,
+          "title": "(DN)Sīlakkhandhavaggaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 185,
+          "paragraph": 121,
+          "title": "1. Brahmajālasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 185,
+          "paragraph": 203,
+          "title": "Cūḷasīlavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 405,
+          "title": "dī.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/185-203/read#405",
+      "highlight": "Aññehi gāhāpane upanikkhittasādiyane ca paṭiggahaṇattho labbhatīti āha <b>‘‘na uggaṇhāpeti, na upanikkhittaṃ sādīyatī’’</b>ti. Atha vā tividhaṃ paṭiggahaṇaṃ kāyena vācāya manasā. Tattha kāyena paṭiggahaṇaṃ uggaṇhanaṃ, vācāya paṭiggahaṇaṃ uggahāpanaṃ, manasā paṭiggahaṇaṃ sādiyananti tividhampi paṭiggahaṇaṃ sāmaññaniddesena, ekasesanayena vā gahetvā ‘‘paṭiggahaṇā’’ti vuttanti āha <b>‘‘neva naṃ uggaṇhātī’’</b>tiādi. Esa nayo <b>‘‘āmakadhaññapaṭiggahaṇā’’</b>tiādīsupi. Nīvārādiupadhaññassa sāliyādimūladhaññantogadhattā vuttaṃ <b>‘‘sattavidhassā’’</b>ti. ‘‘Anujānāmi bhikkhave pañca vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasa’’nti (mahāva. 262) vuttattā idaṃ odissa anuññātaṃ nāma, tassa pana ‘‘kāle paṭiggahita’’nti (mahāva. 262) vuttattā paṭiggahaṇaṃ vaṭṭatīti āha <b>‘‘aññatra odissa anuññātā’’</b>ti."
+    },
+    {
+      "book": 188,
+      "paragraph": 1133,
+      "rank": 1010,
+      "paliTitle": "Cūḷasīlavaṇṇanā",
+      "path": [
+        {
+          "book": 229,
+          "paragraph": 229,
+          "title": "sādhuvilāsinī",
+          "level": 0
+        },
+        {
+          "book": 188,
+          "paragraph": 3,
+          "title": "(DN)Sīlakkhandhavaggaabhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 188,
+          "paragraph": 459,
+          "title": "1. Brahmajālasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 188,
+          "paragraph": 688,
+          "title": "Cūḷasīlavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1133,
+          "title": "dī.ni.abhi.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/188-688/read#1133",
+      "highlight": "Vuttaṃ. Vahati, brūheti vā sattānaṃ jīvitanti <b>vīhi,</b> sassaṃ. Yuvitabbo missitabboti <b>yavo.</b> So hi atilūkhatāya aññena missetvā paribhuñjīyati. Gudhati parivedhati palibuddhatīti <b>godhūmo,</b> yaṃ ‘‘milakkhabhojana’’ntipi vadanti. Sobhanattā kamanīyabhāvaṃ gacchatīti <b>kaṅgu,</b> atisukhumadhaññaviseso. Varīyati atilūkhatāya nivārīyati, khuddāpaṭivinayanato vā bhajīyatīti <b>varako.</b> Koraṃ rudhiraṃ dūsatīti <b>kudrūsako,</b> vaṇṇasaṅkamanena yo ‘‘govaḍḍhano’’tipi vuccati. Tāni sattapi sappabhedā nidhāne posane sādhuttena ‘‘dhaññānī’’ti vuccanti. <b>‘‘Na kevalañcā’’</b>tiādinā sampaṭicchanaṃ, parāmasanañca idha paṭiggahaṇasaddena vuttanti dasseti. Evamīdisesu. ‘‘Anujānāmi bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasa’’nti (mahāva. 262) vuttattā idaṃ pañcavidhampi bhesajjaṃ odissa anuññātaṃ nāma. Tassa pana ‘‘kāle paṭiggahita’’nti vuttattā paṭiggahaṇaṃ vaṭṭatīti āha <b>‘‘aññatra odissa anuññātā’’</b>ti. Maṃsa-saddena macchānampi maṃsaṃ gahitaṃ evāti dassetuṃ <b>‘‘āmakamaṃsamacchāna’’</b>nti vuttaṃ, tikoṭiparisuddhaṃ macchamaṃsaṃ anuññātaṃ adiṭṭhaṃ, asutaṃ, aparisaṅkitanti vā payogassa dassanato virūpekasesanayo dassito anenāti veditabbaṃ."
+    },
+    {
+      "book": 192,
+      "paragraph": 1837,
+      "rank": 1010,
+      "paliTitle": "7. Cūḷahatthipadopamasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 233,
+          "paragraph": 233,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 192,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsa-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 192,
+          "paragraph": 1551,
+          "title": "3. Opammavaggo",
+          "level": 2
+        },
+        {
+          "book": 192,
+          "paragraph": 1791,
+          "title": "7. Cūḷahatthipadopamasuttavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1837,
+          "title": "ma.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/192-1791/read#1837",
+      "highlight": "<b>Dārumāsakoti ye vohāraṃ gacchantī</b>ti <b>iti</b>-saddena evaṃpakāre dasseti. Aññehi gāhāpane upanikkhittasādiyane ca paṭiggahaṇattho labbhatīti āha <b>‘‘neva naṃ uggaṇhāti, na uggaṇhāpeti, na upanikkhittaṃ sādiyatī’’</b>ti. Atha vā tividhaṃ paṭiggahaṇaṃ kāyena vācāya manasāti. Tattha kāyena paṭiggahaṇaṃ <b>uggaṇhanaṃ,</b> vācāya paṭiggahaṇaṃ <b>uggahāpanaṃ,</b> manasā paṭiggahaṇaṃ <b>sādiyana</b>nti tividhampi paṭiggahaṇaṃ ekajjhaṃ gahetvā ‘‘paṭiggahaṇā’’ti vuttanti āha <b>‘‘neva naṃ uggaṇhātī’’</b>tiādi. Esa nayo <b>āmakadhaññapaṭiggahaṇā</b>tiādīsupi. Nīvārādiupadhaññassa sāliādimūladhaññantogadhattā vuttaṃ <b>‘‘sattavidhassā’’</b>ti. ‘‘Anujānāmi, bhikkhave, pañca vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sukaravasaṃ gadrabhavasa’’nti (mahāva. 262) vuttattā idaṃ odissa anuññātaṃ nāma, tassa pana ‘‘kāle paṭiggahita’’nti (mahāva. 262) vuttattā paṭiggahaṇaṃ vaṭṭati. Sati paccayeti āha <b>‘‘aññatra odissa anuññātā’’</b>ti."
+    },
+    {
+      "book": 199,
+      "paragraph": 833,
+      "rank": 1010,
+      "paliTitle": "5. Āmakamaṃsasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 240,
+          "paragraph": 240,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 199,
+          "paragraph": 3,
+          "title": "(SN)Mahāvagga-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 199,
+          "paragraph": 751,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 199,
+          "paragraph": 823,
+          "title": "9. Tatiyaāmakadhaññapeyyālavaggo",
+          "level": 3
+        },
+        {
+          "book": 199,
+          "paragraph": 832,
+          "title": "5. Āmakamaṃsasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 833,
+          "title": "saṃ.ni.ṭī.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/199-832/read#833",
+      "highlight": "1155. ‘‘Anujānāmi, bhikkhave, pañca vasāni bhesajjāni – <mark>acchavasaṃ</mark>, macchavasaṃ, susukāvasaṃ, sūkaravasaṃ, gadrabhavasa’’nti (mahāva. 262; pārā. aṭṭha. 623) vuttattā idaṃ uddissa anuññātaṃ nāma. Tassa pana ‘‘kāle paṭiggahita’’nti (mahāva. 262) vuttattā paṭiggahaṇaṃ vaṭṭatīti āha – <b>‘‘aññatra uddissa anuññātā’’</b>ti. Vinayavasena upaparikkhitabbo, tasmā samantapāsādikāya vinayaṭṭhakathāya vuttanayenettha vinicchayo veditabbo."
+    },
+    {
+      "book": 203,
+      "paragraph": 1799,
+      "rank": 1010,
+      "paliTitle": "8. Kālikaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 247,
+          "paragraph": 247,
+          "title": "khuddasikkhā",
+          "level": 0
+        },
+        {
+          "book": 203,
+          "paragraph": 1620,
+          "title": "Khuddasikkhā-purāṇaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 203,
+          "paragraph": 1789,
+          "title": "8. Kālikaniddesavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 114,
+          "title": "khudda pu ṭī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1799,
+          "title": "khuddasikkhā.purāṇaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/203-1789/read#1799",
+      "highlight": "Pāṭho gahetabbo. Evaṃ pana gahite vasā telaggahaṇena gahitāva hoti ‘‘telaṃ nāma tilatelaṃ sāsapatelaṃ madhukatelaṃ eraṇḍatelaṃ vasātela’’nti (pārā. 623; pāci. 260) evaṃ <b>pāḷiyaṃ</b> vitthāritattā. Evaṃ pana aggahetvā vasā ca ‘‘madhuphāṇita’’nti pāṭhe gahite yāvakālikabhūtā vasā sattāhakālikāti āpajjeyya, ‘‘yāni kho pana tāni gilānānaṃ  bhikkhūnaṃ paṭisāyanīyāni bhesajjāni, seyyathidaṃ – sappi navanītaṃ telaṃ madhu phāṇita’’nti (pārā. 622) evaṃ pañceva bhagavatā sattāhakālikabhesajjāni anuññātāni, tato uttari chaṭṭhassa sattāhakālikabhesajjassa atthitāpi āpajjati, <b>bhesajjakkhandhakepi</b> bhagavatā ‘‘anujānāmi, bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasaṃ kāle paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjitu’’nti (mahāva. 262) evaṃ sattāhakālikavasena vasaṃ ananujānitvā tato nibbattatelameva anuññātaṃ, tasmā ‘‘madhuphāṇitameva cā’’ti pāṭhe aggahite pāḷiyā aṭṭhakathāya ca virujjhati. Therena pana uttaravihāravāsīnaṃ khuddasikkhāya āgatanayena vuttaṃ. Tesaṃ pana –"
+    },
+    {
+      "book": 203,
+      "paragraph": 2533,
+      "rank": 1010,
+      "paliTitle": "8. Kālikaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 248,
+          "paragraph": 248,
+          "title": "khuddasikkhā",
+          "level": 0
+        },
+        {
+          "book": 203,
+          "paragraph": 2361,
+          "title": "Khuddasikkhā-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 203,
+          "paragraph": 2523,
+          "title": "8. Kālikaniddesavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 302,
+          "title": "khudda abh ṭī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2533,
+          "title": "khuddasikkhā.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/203-2523/read#2533",
+      "highlight": "<b>Ṭīkāyaṃ</b> pana vasāya ‘‘sattāhakālike āgataṭṭhānaṃ natthīti vadantī’’ti vatvā ‘‘taṃ upaparikkhitabba’’nti vasāya sattāhakālikattamāsaṃkiyaṃ vuttaṃ. Kimettha upaparikkhitabbaṃ? Bhesajjaṃ anujānatā bhagavatā ‘‘yāni kho pana tāni gilānānaṃ bhikkhūnaṃ paṭisāyanīyāni bhesajjāni, seyyathidaṃ – sappi navanītaṃ telaṃ madhu phāṇitaṃ, tāni paṭiggahetvā  sattāhaparamaṃ sannidhikārakaṃ paribhuñjitabbānī’’ti (pārā. 622) sappiādīnameva sattāhakālikattaṃ vuttaṃ. <b>Bhesajjakkhandhake</b>pi ‘‘anujānāmi, bhikkhave, tāni pañca bhesajjāni paṭiggahetvā kālepi vikālepi paribhuñjitu’’nti (mahāva. 260) tāni pañceva ‘‘bhesajjānī’’ti vatvā telaṃ niyamato ‘‘anujānāmi, bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasaṃ kāle paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjitu’’nti (mahāva. 262) vuttaṃ. <b>Bhesajjasikkhāpadaṭṭhakathāya</b>ñca (kaṅkhā. aṭṭha. bhesajjasikkhāpadavaṇṇanā) ‘‘ṭhapetvā manussavasaṃ aññaṃ yaṃ kiñci vasa’’ntiādinā vasātelassa vidhānaṃ dassetvā ‘‘aññesaṃ yāvakālikavatthūnaṃ vatthuṃ pacituṃ na vaṭṭatiyevā’’ti vadatā aṭṭhakathācariyena yāvakālikesu vasaṃ ṭhapetvā aññesaṃ yāvakālikavatthūnaṃ vatthuṃ pacituṃ na vaṭṭatīti ayamettha attho dīpitoti vasā ‘‘yāvakālikāyevā’’ti viññāyatīti ko ettha sukhumo nayoti."
+    },
+    {
+      "book": 211,
+      "paragraph": 2227,
+      "rank": 1010,
+      "paliTitle": "Vasābhesajjakathā",
+      "path": [
+        {
+          "book": 272,
+          "paragraph": 272,
+          "title": "vinayālaṅkāra-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 211,
+          "paragraph": 3,
+          "title": "Vinayālaṅkāra-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 211,
+          "paragraph": 1892,
+          "title": "34. Pakiṇṇakavinicchayakathā",
+          "level": 2
+        },
+        {
+          "book": 211,
+          "paragraph": 2226,
+          "title": "Vasābhesajjakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 299,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 405,
+          "title": "vi.laṅ.-ṭī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2227,
+          "title": "vinayālaṅkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/211-2226/read#2227",
+      "highlight": "Vasābhesajjakathāyaṃ ‘‘anujānāmi, bhikkhave, vasāni bhesajjāni <mark>acchavasaṃ</mark> macchavasaṃ susukāvasaṃ sūkaravasaṃ gadrabhavasaṃ kāle paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjituṃ. Vikāle ce, bhikkhave, paṭiggahitaṃ vikāle nippakkaṃ vikāle saṃsaṭṭhaṃ, tañce paribhuñjeyya, āpatti tiṇṇaṃ dukkaṭānaṃ. Kāle ce, bhikkhave, paṭiggahitaṃ vikāle nippakkaṃ vikāle saṃsaṭṭhaṃ, tañce paribhuñjeyya, āpatti dvinnaṃ dukkaṭānaṃ. Kāle ce, bhikkhave, paṭiggahitaṃ kāle nippakkaṃ vikāle saṃsaṭṭhaṃ, tañce paribhuñjeyya, āpatti dukkaṭassa. Kāle ce, bhikkhave, paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ, tañce paribhuñjeyya, anāpattī’’ti (mahāva. 262). Tattha <b>‘‘kāle paṭiggahita</b>ntiādīsu majjhanhike avītivatte paṭiggahetvā pacitvā parissāvetvā cāti attho. <b>Telaparibhogena paribhuñjitu</b>nti  sattāhakālikatelaparibhogena paribhuñjitu’’nti aṭṭhakathāyaṃ (mahāva. aṭṭha. 262) vuttaṃ, ṭīkāsu (sārattha. ṭī. mahāvagga 3.262; vi. vi. ṭī. mahāvagga 2.261-262) pana <b>‘‘susukā</b>ti  samudde bhavā ekā macchajāti, kumbhilātipi vadanti. <b>Saṃsaṭṭha</b>nti parissāvitaṃ. <b>Telaparibhogenā</b>ti sattāhakālikaparibhogaṃ sandhāya vutta’’nti vuttaṃ. Ayamettha saṅkhepo, vitthāro pana heṭṭhā catukālikakathāyaṃ vuttoyeva."
+    },
+    {
+      "book": 215,
+      "paragraph": 1567,
+      "rank": 1010,
+      "paliTitle": "160. Pañcabhesajjakathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 1563,
+          "title": "6. Bhesajjakkhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 1564,
+          "title": "160. Pañcabhesajjakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 41,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 292,
+          "title": "vi 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 276,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1567,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-1564/read#1567",
+      "highlight": "262. Tena  kho pana samayena gilānānaṃ bhikkhūnaṃ vasehi bhesajjehi attho hoti. Bhagavato etamatthaṃ ārocesuṃ. Anujānāmi, bhikkhave, vasāni bhesajjāni – <mark>acchavasaṃ</mark>, macchavasaṃ, susukāvasaṃ, sūkaravasaṃ, gadrabhavasaṃ – kāle paṭiggahitaṃ kāle nippakkaṃ [nipakkaṃ (ka.)] kāle saṃsaṭṭhaṃ telaparibhogena paribhuñjituṃ. Vikāle ce, bhikkhave, paṭiggahitaṃ vikāle nippakkaṃ vikāle saṃsaṭṭhaṃ, taṃ ce paribhuñjeyya, āpatti tiṇṇaṃ dukkaṭānaṃ. Kāle ce, bhikkhave, paṭiggahitaṃ vikāle nippakkaṃ vikāle saṃsaṭṭhaṃ, taṃ ce paribhuñjeyya, āpatti dvinnaṃ dukkaṭānaṃ. Kāle ce, bhikkhave, paṭiggahitaṃ  kāle nippakkaṃ vikāle saṃsaṭṭhaṃ, taṃ ce paribhuñjeyya, āpatti dukkaṭassa. Kāle ce, bhikkhave, paṭiggahitaṃ kāle nippakkaṃ kāle saṃsaṭṭhaṃ, taṃ ce paribhuñjeyya, anāpattīti."
+    },
+    {
+      "book": 217,
+      "paragraph": 2035,
+      "rank": 1010,
+      "paliTitle": "5. Pañcakavāro",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 1934,
+          "title": "Ekuttarikanayo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2034,
+          "title": "5. Pañcakavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 230,
+          "title": "vi 3"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 325,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 129,
+          "title": "Vin V"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 253,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2035,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2034/read#2035",
+      "highlight": "325. Pañca  āpattiyo. Pañca āpattikkhandhā. Pañca vinītavatthūni. Pañca kammāni ānantarikāni. Pañca puggalā niyatā. Pañca chedanakā āpattiyo. Pañcahākārehi āpattiṃ āpajjati. Pañca āpattiyo. Musāvādapaccayā pañcahākārehi kammaṃ na upeti – sayaṃ vā kammaṃ na karoti, paraṃ vā na ajjhesati, chandaṃ vā pārisuddhiṃ vā na deti, kayiramāne kamme paṭikkosati, kate vā pana kamme adhammadiṭṭhi hoti. Pañcahākārehi kammaṃ upeti  – sayaṃ vā kammaṃ karoti, paraṃ vā ajjhesati, chandaṃ vā pārisuddhiṃ vā deti, kayiramāne kamme nappaṭikkosati, kate vā pana kamme dhammadiṭṭhi hoti. Pañca piṇḍapātikassa bhikkhuno kappanti – anāmantacāro, gaṇabhojanaṃ, paramparabhojanaṃ, anadhiṭṭhānaṃ, avikappanā. [a. ni. 5.102] Pañcahaṅgehi samannāgato bhikkhu ussaṅkitaparisaṅkito  hoti – pāpabhikkhupi akuppadhammopi vesiyāgocaro vā hoti, vidhavāgocaro vā hoti, thullakumārigocaro vā hoti, paṇḍakagocaro vā hoti, bhikkhunigocaro vā hoti. Pañca telāni – tilatelaṃ, sāsapatelaṃ, madhukatelaṃ, eraṇḍakatelaṃ, vasātelaṃ. Pañca vasāni – <mark>acchavasaṃ</mark>, macchavasaṃ, susukāvasaṃ, sūkaravasaṃ, gadrabhavasaṃ. [a. ni. 5.130; dī. ni. 3.316] Pañca byasanāni – ñātibyasanaṃ, bhogabyasanaṃ, rogabyasanaṃ, sīlabyasanaṃ, diṭṭhibyasanaṃ. [a. ni. 5.130; dī. ni. 3.316] Pañca sampadā – ñātisampadā, bhogasampadā, arogasampadā, sīlasampadā, diṭṭhisampadā. Pañca nissayapaṭippassaddhiyo upajjhāyamhā – upajjhāyo pakkanto vā hoti, vibbhanto vā, kālaṅkato vā, pakkhasaṅkanto vā, āṇattiyeva pañcamī. Pañca puggalā na upasampādetabbā – addhānahīno, aṅgahīno, vatthuvipanno, karaṇadukkaṭako, aparipūro. Pañca paṃsukūlāni – sosānikaṃ, pāpaṇikaṃ, undūrakkhāyikaṃ, upacikakkhāyikaṃ, aggidaḍḍhaṃ. Aparānipi pañca paṃsukūlāni – gokhāyikaṃ, ajakkhāyikaṃ, thūpacīvaraṃ, ābhisekikaṃ, gatapaṭiyāgataṃ [bhatapaṭiyābhataṃ (ka.)]. Pañca avahārā – theyyāvahāro, pasayhāvahāro, parikappāvahāro, paṭicchannāvahāro, kusāvahāro. Pañca mahācorā santo saṃvijjamānā lokasmiṃ. Pañca avissajjaniyāni. Pañca avebhaṅgiyāni. Pañcāpattiyo kāyato samuṭṭhanti, na vācato na cittato. Pañcāpattiyo kāyato ca vācato ca samuṭṭhanti,  cittato. Pañcāpattiyo desanāgāminiyo. Pañca saṅghā. Pañca pātimokkhuddesā. Sabbapaccantimesu janapadesu vinayadharapañcamena gaṇena upasampādetabbaṃ. Pañcānisaṃsā kathinatthāre. Pañca kammāni. Yāvatatiyake pañca āpattiyo. Pañcahākārehi adinnaṃ ādiyantassa āpatti pārājikassa. Pañcahākārehi adinnaṃ ādiyantassa āpatti thullaccayassa. Pañcahākārehi adinnaṃ ādiyantassa āpatti dukkaṭassa. Pañca akappiyāni na paribhuñjitabbāni – adinnañca hoti, aviditañca hoti, akappiyañca hoti, appaṭiggahitañca hoti, akatātirittañca hoti. Pañca kappiyāni paribhuñjitabbāni – dinnañca hoti, viditañca hoti, kappiyañca hoti, paṭiggahitañca hoti, katātirittañca hoti. Pañca dānāni apuññāni puññasammatāni lokasmiṃ [lokassa (syā.)] – majjadānaṃ, samajjadānaṃ, itthidānaṃ, usabhadānaṃ, cittakammadānaṃ. Pañca uppannā duppaṭivinodayā [vinodiyā (syā.)] – uppanno rāgo duppaṭivinodayo, uppanno doso duppaṭivinodayo, uppanno moho duppaṭivinodayo, uppannaṃ paṭibhānaṃ duppaṭivinodayaṃ, uppannaṃ gamiyacittaṃ duppaṭivinodayaṃ. Pañcānisaṃsā sammajjaniyā – sakacittaṃ pasīdati, paracittaṃ pasīdati, devatā attamanā honti, pāsādikasaṃvattanikakammaṃ  upacinati, kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjati. Aparepi pañcānisaṃsā sammajjaniyā – sakacittaṃ pasīdati, paracittaṃ pasīdati, devatā attamanā honti, satthusāsanaṃ kataṃ hoti, pacchimā janatā diṭṭhānugatiṃ āpajjati."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 106,
+      "paragraph": 273,
+      "rank": 2009,
+      "paliTitle": "18.",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 266,
+          "title": "18. Saṅghātherīgāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 106,
+          "paragraph": 268,
+          "title": "18.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 273,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-268/read#273",
+      "highlight": "<mark>Saṅghātherīgāthāvaṇṇanā</mark> niṭṭhitā."
+    },
+    {
+      "book": 106,
+      "paragraph": 266,
+      "rank": 1010,
+      "paliTitle": "18. Saṅghātherīgāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 266,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-266/read",
+      "highlight": "18. <mark>Saṅghātherīgāthāvaṇṇanā</mark>"
+    }
+  ]
+}

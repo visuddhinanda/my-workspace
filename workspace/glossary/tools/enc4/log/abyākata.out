@@ -1,0 +1,21 @@
+I wrote both entries; each passed the required checks with no errors.
+
+**Files written**
+- `workspace/glossary/encyclopedia/abyākata.md` (meaning: 无记)
+- `workspace/glossary/encyclopedia/abyākata@未答问题.md` (meaning: 未记说)
+- `workspace/glossary/tools/enc4/prop/abyākata.tsv` (proposals)
+- Intermediate files are in `tools/enc4/work/abyākata/`. I wrote no disambiguation page, because the word has only two senses.
+
+**Sense decision:** two term senses, so category 2 stays correct.
+- **无记, the untagged main row, about 96% of hits.** It means not classed as wholesome or unwholesome, and carrying no kammic result. It is the third item of the wholesome/unwholesome/indeterminate triad. The four kinds are results of kamma, functional consciousness, matter and nibbāna. It runs through the Abhidhamma (especially Paṭṭhāna, Yamaka, Dhammasaṅgaṇī), the commentaries and sub-commentaries, and also the Vinaya, where disputes and offences are classed this way (216-1087, 216-1092, 141-205).
+  - Key citations: 67-366, 172-98, 204-417, 120-2104.
+- **未记说, tag 未答问题, about 2–3% of hits.** These are the ten questions the Buddha declined to answer. They occur mainly in the Saṃyutta's Abyākata chapter, the Cūḷamālukya, Poṭṭhapāda and Pāsādika suttas and the AN Uttiya sutta.
+  - Key citations: 165-353, 93-797, 170-1933, 170-1975, 136-790.
+- The Kathāvatthu commentary (98-1335) explicitly separates the two senses. Both entries cite it.
+- **Non-term use:** I found none. Every hit in the roughly 180 sampled (sutta, vinaya and abhidhamma; root texts, commentaries and sub-commentaries) falls under one of the two senses. The only odd case is 90-552, a verse listing sutta titles, which uses the word as the name of a sutta.
+
+**Proposal lines:** 2 AUTO, 0 REVIEW. Both rewrite the 简要解释 (`ex`) of a row:
+- the main row, whose current text is just 「非善非不善。」
+- the 未答问题 row, whose current text is 「未答问题义：未记说。」
+
+**Missing terms:** 0. A few marks (`andhakā`, `paṭisandhi`, `sekkha`, `puthujjana`, `bhikkhunī`) were not printed by the first term lookup, but they are all in the master table. `bhikkhunī` came up in the second lookup; the other four did not, because the Pali only has them inside compounds.

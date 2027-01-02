@@ -1,0 +1,25 @@
+saṅkhāra 的处理已完成：写了三篇义项词条和一篇消歧义页。四个检查都通过：`check_marks.py` 输出 OK，`check_table.py` 输出「表一致 OK」，全部巴利引文都用程序核对过，确认是 `wikipali get` 原文的子串，最后的术语查核也没有发现缺漏的标记。
+
+**写入的文件**
+- `encyclopedia/saṅkhāra.md`（行，行蕴）
+- `encyclopedia/saṅkhāra@缘起.md`（行，缘起第二支）
+- `encyclopedia/saṅkhāra@有为.md`（诸行，一切有为法）
+- `encyclopedia/saṅkhāra@消歧义.md`
+- `tools/enc4/prop/saṅkhāra.tsv`（修正提案）
+- `tools/enc4/newterms/saṅkhāra.tsv`（缺失术语）
+
+中间文件放在 `tools/enc4/work/saṅkhāra/`。各义项词条开头都有顶注，三篇都注明「本词条基于前 300 / 共 2917 条命中撰写」。
+
+**义项判定：有歧义，三个术语义项都有语料支持，现有 tag 都保留**
+- **行蕴（无 tag 主义项）：** 例如 169-291 把诸行界定为六思身（cetanākāyā），120-1550 说与思相应的触等都属行蕴。
+- **缘起：** 例如 215-12、168-23；65-893 说这一支“只是世间善、不善思”（lokiyakusalākusalacetanāmattameva）。
+- **有为：** 例如 86-1194「Sabbe saṅkhārā aniccā」；118-799 释为「sabbe sappaccayā dhammā」。
+- 三个义项比例大致相当，没有哪个占绝大多数，所以不提议去掉主义项以外的 tag。
+- **有非术语用法：** 一是“努力”（166-28「saṅkhāraṃ padahato」，132-26 注为 sampayogavīriya），二是“以花等熏制”（9-2075）。表中的“装饰”义在语料里只有 9-2075「Sundaraṃ karīyate」一句勉强接近，没有其他用例。
+
+**修正提案：6 行（AUTO 5 / REVIEW 1）**
+- **AUTO：** 三个术语行的简要解释按语料改写；非术语行的中文由「准备/装饰」改为「努力/熏制」，解释相应改写。
+- **REVIEW：** 建议新增一行 `saṅkhāra@身语心三行`，指入出息、寻伺、想与受三者的合称，也就是灭尽定中依次灭去的三行。依据是 120-204、180-640、67-841，后者明确说这三行不是缘起支的身语心三行。这个义项在提案通过之前没有写词条。
+
+**缺失术语：6 个**
+saṅkhatasaṅkhāra、abhisaṅkhatasaṅkhāra、abhisaṅkharaṇakasaṅkhāra、payogābhisaṅkhāra、tebhūmaka、catubhūmaka。正文里它们都写成普通中文，没有加标记。

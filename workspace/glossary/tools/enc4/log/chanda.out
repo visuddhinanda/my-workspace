@@ -1,0 +1,28 @@
+I wrote four entries for chanda, and all the checks pass.
+
+**Files written**
+- `workspace/glossary/encyclopedia/chanda.md` (欲, the main sense)
+- `workspace/glossary/encyclopedia/chanda@律学.md` (欲, the Vinaya consent sense)
+- `workspace/glossary/encyclopedia/chanda@偏私.md` (偏私)
+- `workspace/glossary/encyclopedia/chanda@消歧义.md` (disambiguation page; each sense entry opens with the hatnote line)
+- `workspace/glossary/tools/enc4/prop/chanda.tsv` (table proposals)
+- `workspace/glossary/tools/enc4/newterms/chanda.tsv` (empty)
+- Intermediate files are in `tools/enc4/work/chanda/`.
+
+`check_marks` prints OK and `check_table` prints 表一致 OK. A script confirmed that every Pali quote appears in the paragraph it cites.
+
+**Sense decision:** the word is ambiguous, with three term senses, and all three existing rows are supported by the corpus.
+- **Main sense (欲):** the mental factor "wish to act" (kattukamyatā), and also craving. It is the large majority of hits. Evidence: 74-1438, 65-448, 23-443, 210-215, 120-2315.
+- **律学 (consent):** the consent a bhikkhu who cannot attend sends to the saṅgha for a kamma. It appears in the Chandadāna section (215-890 to 893) and in two pācittiya rules (214-1437/1441, 214-1445/1449/1450).
+- **偏私 (partiality):** the form chandāya in the Ujjhāpanaka rule (214-381, 139-140, 212-1528), and chanda in chandāgati (182-1115, 187-528).
+- **Ordinary use exists:** the Jātaka commentary glosses chando as ajjhāsayo, "intention" (113-5323). The Abhidhānappadīpikā dictionary also lists a metre sense (21-3085, 21-1384).
+
+**Proposals: 4 lines (1 AUTO, 3 REVIEW)**
+- AUTO: rewrite the 简要解释 (short explanation) of the 偏私 row.
+- REVIEW: change the category from 2 to 4.
+- REVIEW: add a 非术语 row 意向 (intention).
+- REVIEW: add a new sense row 诗律 (metre).
+
+I did not propose renaming the domain tag 律学, because your standing rule holds other domain tags until you say otherwise.
+
+**Missing terms:** 0

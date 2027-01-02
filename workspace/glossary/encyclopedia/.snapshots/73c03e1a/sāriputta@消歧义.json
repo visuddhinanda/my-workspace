@@ -1,0 +1,51 @@
+{
+  "id": "1d69d23d-837f-47bc-9bfc-5172767a92c5",
+  "word": "sāriputta",
+  "tag": "消歧义",
+  "meaning": "沙利子（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "sāriputta 在语料中有 3 个术语义项：佛的上首弟子沙利子、应波罗迦摩巴忽王之请作律与增支部复注的斯里兰卡沙利子、受封 dhammavilāsa 称号的缅甸沙利子长老。",
+  "note": "{{ai}}\n**sāriputta** 通常指 [[sāriputta]]：沙利子，佛的上首弟子，大慧第一。sāriputta 也可以指：\n\n## 比库\n* [[sāriputta@斯里兰卡长老名]]：沙利子，斯里兰卡的后世论师，应波罗迦摩巴忽王之请作律与增支部的复注及律摄\n* [[sāriputta@缅甸长老名]]：沙利子，教史灯所载达拉城出身、受封 dhammavilāsa 称号、往罗曼那国弘法的缅甸长老\n\n## 参见\n* [[sāriputtamoggallānā]]\n* [[sāriputtasutta]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T135646Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=f7aacf6bed56e2dce368346105e8be4bbc118ac76800ba9eb9b0c3da6a7e1b33"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798898200000\"",
+  "created_at": "2027-01-02T13:56:40Z",
+  "updated_at": "2027-01-02T13:56:40Z",
+  "deleted_at": null
+}

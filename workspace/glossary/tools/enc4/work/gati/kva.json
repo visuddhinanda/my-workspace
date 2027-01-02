@@ -1,0 +1,341 @@
+{
+  "count": 6,
+  "rows": [
+    {
+      "book": 98,
+      "paragraph": 1091,
+      "rank": 2020,
+      "paliTitle": "1. Chagatikathāvaṇṇanā",
+      "path": [
+        {
+          "book": 106,
+          "paragraph": 106,
+          "title": "kathāvatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 474,
+          "title": "Kathāvatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 1089,
+          "title": "8. Aṭṭhamavaggo",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 1090,
+          "title": "1. Chagatikathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 104,
+          "title": "KvA"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 200,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 205,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1091,
+          "title": "kathā.vatthu.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-1090/read#1091",
+      "highlight": "503-504. Idāni  chagatikathā nāma hoti. Tattha asurakāyena saddhiṃ chagatiyoti yesaṃ laddhi, seyyathāpi andhakānañceva uttarāpathakānañca; te sandhāya pucchā sakavādissa, paṭiññā itarassa. Atha naṃ sakavādī ‘‘pañca kho panimā, sāriputta, <mark>gatiyo</mark>’’ti (ma. ni. 1.153) lomahaṃsanapariyāye paricchinnānaṃ gatīnaṃ vasena codetuṃ <b>nanu pañca <mark>gatiyo</mark></b>tiādimāha. Itaro suttavirodhabhayena paṭijānāti. Kasmā pana sakavādī cha <mark>gatiyo</mark> na sampaṭicchati, nanu ‘‘catūhāpāyehi ca vippamutto’’ti ettha asurakāyopi gahitoti. Saccaṃ gahito, na panesā gati. Kasmā? Visuṃ abhāvato. Asurakāyasmiñhi kālakañcikā asurā petagatiyā saṅgahitā, vepacittiparisā devagatiyā, asurakāyoti visuṃ ekā gati nāma natthi."
+    },
+    {
+      "book": 97,
+      "paragraph": 525,
+      "rank": 2009,
+      "paliTitle": "4. Maggasaccaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 314,
+          "title": "4. Saccavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 315,
+          "title": "1. Suttantabhājanīyavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 97,
+          "paragraph": 513,
+          "title": "4. Maggasaccaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 525,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-513/read#525",
+      "highlight": "Yasmā pana evaṃ suppatiṭṭhitā sati samādhissa upakārānupakārānaṃ dhammānaṃ <mark>gatiyo</mark> samanvesitvā pahoti ekattārammaṇe cittaṃ samādhātuṃ, tasmā sammāsatianantaraṃ sammāsamādhi desitoti veditabbo."
+    },
+    {
+      "book": 96,
+      "paragraph": 1205,
+      "rank": 1010,
+      "paliTitle": "Indriyarāsivaṇṇanā",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 831,
+          "title": "1. Cittuppādakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 898,
+          "title": "Kāmāvacarakusalapadabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 1150,
+          "title": "Dhammuddesavāro",
+          "level": 4
+        },
+        {
+          "book": 96,
+          "paragraph": 1192,
+          "title": "Indriyarāsivaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 165,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 122,
+          "title": "DhsA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1205,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-1192/read#1205",
+      "highlight": "Yathā  pana rañño cakkavattissa pariṇāyakaratanaṃ rañño ahite ca hite ca ñatvā ahite apayāpeti, hite upayāpeti, evameva sati hitāhitānaṃ dhammānaṃ <mark>gatiyo</mark> samanvesitvā ‘ime kāyaduccaritādayo dhammā ahitā’ti ahite dhamme apanudeti, ‘ime kāyasucaritādayo dhammā hitā’ti hite dhamme upaggaṇhāti. Tenāha thero –"
+    },
+    {
+      "book": 96,
+      "paragraph": 1206,
+      "rank": 1010,
+      "paliTitle": "Indriyarāsivaṇṇanā",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 831,
+          "title": "1. Cittuppādakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 898,
+          "title": "Kāmāvacarakusalapadabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 1150,
+          "title": "Dhammuddesavāro",
+          "level": 4
+        },
+        {
+          "book": 96,
+          "paragraph": 1192,
+          "title": "Indriyarāsivaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 167,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1206,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-1192/read#1206",
+      "highlight": "‘‘Yathā, mahārāja, rañño cakkavattissa pariṇāyakaratanaṃ rañño hitāhite jānāti ‘ime rañño hitā ime ahitā, ime upakārā ime anupakārā’ti, tato ahite apanudeti hite upaggaṇhāti, evameva kho, mahārāja, sati uppajjamānā hitāhitānaṃ dhammānaṃ <mark>gatiyo</mark> samanvesati ‘ime dhammā hitā ime dhammā ahitā, ime dhammā upakārā ime dhammā anupakārā’ti, tato ahite dhamme apanudeti hite dhamme upaggaṇhāti. Evaṃ kho, mahārāja, upaggaṇhanalakkhaṇā satī’’ti (mi. pa. 2.1.13)."
+    },
+    {
+      "book": 97,
+      "paragraph": 774,
+      "rank": 1010,
+      "paliTitle": "Viññāṇapadaniddeso",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 580,
+          "title": "6. Paṭiccasamuppādavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 581,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 97,
+          "paragraph": 690,
+          "title": "Viññāṇapadaniddeso",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 166,
+          "title": "VibhA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 774,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-690/read#774",
+      "highlight": "Tattha  tayo bhavā, catasso yoniyo, pañca <mark>gatiyo</mark>, satta viññāṇaṭṭhitiyo, nava sattāvāsāti ete bhavādayo nāma. Etesu bhavādīsu paṭisandhiyaṃ pavatte ca ete yesaṃ vipākaviññāṇānaṃ paccayā yathā ca paccayā honti tathā vijānitabbāti attho."
+    },
+    {
+      "book": 98,
+      "paragraph": 961,
+      "rank": 1010,
+      "paliTitle": "7. Lakkhaṇakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 106,
+          "paragraph": 106,
+          "title": "kathāvatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 474,
+          "title": "Kathāvatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 926,
+          "title": "4. Catutthavaggo",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 960,
+          "title": "7. Lakkhaṇakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 177,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 961,
+          "title": "kathā.vatthu.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-960/read#961",
+      "highlight": "400. Idāni  lakkhaṇakathā nāma hoti. Tattha ‘‘yehi samannāgatassa mahāpurisassa dveva <mark>gatiyo</mark> bhavantī’’ti (dī. ni. 1.258) imaṃ suttaṃ ayoniso gahetvā lakkhaṇasamannāgato bodhisattova hotīti yesaṃ laddhi, seyyathāpi etarahi uttarāpathakānaṃ; te sandhāya pucchā sakavādissa, paṭiññā itarassa."
+    }
+  ]
+}

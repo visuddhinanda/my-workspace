@@ -1,0 +1,19 @@
+I wrote one entry for bhojana: the word has one term sense (the five proper foods), plus an ordinary-language use.
+
+**Files written**
+- `encyclopedia/bhojana.md` (word `bhojana`, meaning 正食). It passes the quote check against the `wikipali get` text, and `check_marks.py` and `check_table.py` both print OK.
+- `tools/enc4/prop/bhojana.tsv`
+- `tools/enc4/newterms/bhojana.tsv`
+- Intermediate files are in `tools/enc4/work/bhojana/`.
+
+**Sense decision**
+- **Term sense:** in the Vinaya, bhojana means the five proper foods: rice (odana), kummāsa, sattu, fish and meat (214-790). It sets the scope of several training rules: almsfood (piṇḍapāta), rest-house food (āvasathapiṇḍa), consecutive meals (paramparabhojana), the refused-food rule (pavārita), group meals (gaṇabhojana) and the bhikkhunī-arranged-food rule. The Samantapāsādikā separates rice from gruel (yāgu) by whether the portion keeps a visible edge when taken (139-372/373).
+- **Non-term use exists and is the majority:** bhojana as plain "food", e.g. 73-2152 (knowing the measure in food), 152-1596 (Milinda's five qualities of food), 213-51. In the compound vikālabhojana, the sub-commentary (vimativinodanī-ṭīkā) reads bhojana more widely as swallowing any time-medicine (yāvakālika), so it is not limited to the five foods (210-1967).
+
+**Proposal lines: 3 (2 AUTO, 1 REVIEW)**
+- **REVIEW:** give the main row the tag 五种正食. Your rule says a word whose ordinary use is the majority should not keep an untagged main row. If you approve, the entry file will need renaming to match.
+- **AUTO:** rewrite the 简要解释 of the main row and of the 非术语 row.
+
+**Missing terms: 2**
+- odana (饭)
+- kummāsa: the table's current 简要解释 calls it 粥饭; I chose 干饭 (the usual Chinese Vinaya name), which needs your confirmation.

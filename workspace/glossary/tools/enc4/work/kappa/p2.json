@@ -1,0 +1,521 @@
+{
+  "count": 11,
+  "rows": [
+    {
+      "book": 100,
+      "paragraph": 941,
+      "rank": 2020,
+      "paliTitle": "5. Hatthakasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 111,
+          "paragraph": 111,
+          "title": "manorathapūraṇī",
+          "level": 0
+        },
+        {
+          "book": 100,
+          "paragraph": 325,
+          "title": "Tikanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 100,
+          "paragraph": 923,
+          "title": "(13) 3. Kusināravaggo",
+          "level": 2
+        },
+        {
+          "book": 100,
+          "paragraph": 935,
+          "title": "5. Hatthakasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 240,
+          "title": "aṃ-ṭṭha 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 232,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 941,
+          "title": "a.ni.aṭṭha.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/100-935/read#941",
+      "highlight": "<b>Kappa</b>saddo panāyaṃ abhisaddahanavohārakālapaññattichedanavikappalesasamantabhāvādianekattho. Tathā hissa ‘‘okappaniyametaṃ bhoto gotamassa, yathā taṃ arahato sammāsambuddhassā’’ti evamādīsu (ma. ni. 1.387) abhisaddahanamattho. ‘‘Anujānāmi, bhikkhave, pañcahi samaṇakappehi phalaṃ paribhuñjitu’’nti evamādīsu (cūḷava. 250) vohāro. ‘‘Yena sudaṃ niccakappaṃ viharāmī’’ti evamādīsu (ma. ni. 1.387) kālo. ‘‘Iccāyasmā kappo’’ti evamādīsu (su. ni. 1098; cūḷani. <mark>kappamāṇavapucchā</mark> 117, <mark>kappamāṇavapucchāniddeso</mark> 61) paññatti. ‘‘Alaṅkato kappitakesamassū’’ti evamādīsu (jā. 2.22.1368; vi. va. 1094) chedanaṃ. ‘‘Kappati dvaṅgulakappo’’ti evamādīsu (cūḷava. 446) vikappo. ‘‘Atthi kappo nipajjitu’’nti evamādīsu (a. ni. 8.80) leso. ‘‘Kevalakappaṃ veḷuvanaṃ  obhāsetvā’’ti evamādīsu (saṃ. ni. 1.94) samantabhāvo. Idha panassa samantabhāvo attho adhippeto. Tasmā <b>kevalakappaṃ jetavana</b>nti ettha anavasesaṃ samantato jetavananti attho."
+    },
+    {
+      "book": 150,
+      "paragraph": 446,
+      "rank": 2009,
+      "paliTitle": "120.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 430,
+          "title": "10. Kappamāṇavapucchā",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 443,
+          "title": "120.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 446,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-443/read#446",
+      "highlight": "<mark>Kappamāṇavapucchā</mark> dasamā."
+    },
+    {
+      "book": 150,
+      "paragraph": 1553,
+      "rank": 2009,
+      "paliTitle": "64.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 1501,
+          "title": "10. Kappamāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 1543,
+          "title": "64.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1553,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1543/read#1553",
+      "highlight": "<mark>Kappamāṇavapucchāniddeso</mark> dasamo."
+    },
+    {
+      "book": 159,
+      "paragraph": 3784,
+      "rank": 2009,
+      "paliTitle": "1101.",
+      "path": [
+        {
+          "book": 178,
+          "paragraph": 178,
+          "title": "suttanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 159,
+          "paragraph": 3,
+          "title": "Suttanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 159,
+          "paragraph": 3345,
+          "title": "5. Pārāyanavaggo",
+          "level": 2
+        },
+        {
+          "book": 159,
+          "paragraph": 3768,
+          "title": "10. Kappamāṇavapucchā",
+          "level": 4
+        },
+        {
+          "book": 159,
+          "paragraph": 3781,
+          "title": "1101.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3784,
+          "title": "suttani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/159-3781/read#3784",
+      "highlight": "<mark>Kappamāṇavapucchā</mark> dasamā niṭṭhitā."
+    },
+    {
+      "book": 108,
+      "paragraph": 708,
+      "rank": 1010,
+      "paliTitle": "1-2.",
+      "path": [
+        {
+          "book": 125,
+          "paragraph": 125,
+          "title": "buddhavaṃsa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 108,
+          "paragraph": 3,
+          "title": "Buddhavaṃsa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 108,
+          "paragraph": 53,
+          "title": "Abbhantaranidānaṃ",
+          "level": 2
+        },
+        {
+          "book": 108,
+          "paragraph": 695,
+          "title": "2. Sumedhapatthanākathāvaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 108,
+          "paragraph": 697,
+          "title": "1-2.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 78,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 87,
+          "title": "buddhavaṃsa-ṭṭha"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 66,
+          "title": "BvA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 708,
+          "title": "buddhavaṃ.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/108-697/read#708",
+      "highlight": "Tattha <b>kappe ca satasahasse</b>ti ettha <b>kappa</b>-saddo panāyaṃ abhisaddahanavohārakālapaññattichedanavikappanalesasamantabhāvaāyukappamahākappādīsu dissati. Tathā hi ‘‘okappanīyametaṃ bhoto gotamassa. Yathā taṃ arahato sammāsambuddhassā’’tiādīsu (ma. ni. 1.387) abhisaddahane dissati. ‘‘Anujānāmi, bhikkhave, pañcahi samaṇakappehi phalaṃ paribhuñjitu’’nti evamādīsu (cūḷava. 250) vohāre. ‘‘Yena sudaṃ niccakappaṃ viharāmī’’tiādīsu (ma. ni. 1.387) kāle. ‘‘Iccāyasmā kappo’’ti (su. ni. 1098; cūḷani. <mark>kappamāṇavapucchā</mark> 117; kappamāṇavapucchāniddesa 61) ca, ‘‘nigrodhakappo iti tassa nāmaṃ, tayā kataṃ bhagavā brāhmaṇassā’’ti ca evamādīsu (su. ni. 346) paññattiyaṃ. ‘‘Alaṅkato kappitakesamassū’’ti evamādīsu (jā. 2.22.1368) chedane. ‘‘Kappati dvaṅgulakappo’’tiādīsu (cūḷava. 446) vikappe. ‘‘Atthi kappo nipajjitu’’ntiādīsu (a. ni. 8.80) lese. ‘‘Kevalakappaṃ jetavanaṃ obhāsetvā’’tiādīsu samantabhāve. ‘‘Tiṭṭhatu, bhante, bhagavā kappaṃ, tiṭṭhatu sugato kappa’’nti (dī. ni. 2.178; udā. 51) ettha āyukappe. ‘‘Kīva dīgho nu kho, bhante, kappo’’ti (saṃ. ni. 2.128-129) ettha mahākappe. Ādisaddena ‘‘satthukappena vata kira, bho, mayaṃ sāvakena saddhiṃ mantayamānā na jānimhā’’ti (ma. ni. 1.260) ettha paṭibhāge. ‘‘Kappo naṭṭho hoti. Kappakatokāso jiṇṇo hotī’’ti (pāci. 371) ettha vinayakappe. Idha pana mahākappe daṭṭhabbo. Tasmā kappe ca satasahasseti mahākappānaṃ satasahassānanti attho (dī. ni. aṭṭha. 1.29; 3.275; saṃ. ni. aṭṭha. 1.1.1; a. ni. aṭṭha. 2.3.128; khu. pā. aṭṭha. 5.maṅgalasutta, evamiccādipāṭhavaṇṇanā; su. ni. aṭṭha. 2.maṅgalasuttavaṇṇanā; cariyā. aṭṭha. nidānakathā.1; cūḷani. aṭṭha. khaggavisāṇasuttaniddesavaṇṇanā).  <b>Caturo ca asaṅkhiye</b>ti ‘‘catunnaṃ asaṅkhyeyyānaṃ matthake’’ti vacanaseso daṭṭhabbo. Kappasatasahassādhikānaṃ catunnaṃ asaṅkhyeyyānaṃ matthaketi attho. <b>Amaraṃ nāma nagara</b>nti ‘‘amara’’nti ca ‘‘amaravatī’’ti  ca laddhanāmaṃ nagaraṃ ahosi. Keci panettha aññenāpi pakārena vaṇṇayanti, kiṃ tehi, nāmamattaṃ panetaṃ tassa nagarassa. <b>Dassaneyya</b>nti suvibhattavicitra-caccaradvāra-catukkasiṅghāṭika-pākāra-parikkhepapāsāda- hammiya-bhavana-samalaṅkatattā dassanīyaṃ. <b>Manorama</b>nti samasuciparamaramaṇīyabhūmibhāgattā chāyūdakasampannattā  sulabhāhārattā sabbopakaraṇayuttattā ca samiddhattā devamanussādīnaṃ mano ramayatīti manoramaṃ."
+    },
+    {
+      "book": 116,
+      "paragraph": 537,
+      "rank": 1010,
+      "paliTitle": "Evamiccādipāṭhavaṇṇanā",
+      "path": [
+        {
+          "book": 134,
+          "paragraph": 134,
+          "title": "khuddakapāṭha-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 116,
+          "paragraph": 3,
+          "title": "Khuddakapāṭha-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 116,
+          "paragraph": 406,
+          "title": "5. Maṅgalasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 116,
+          "paragraph": 460,
+          "title": "Evamiccādipāṭhavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 98,
+          "title": "khuddakapāṭha-ṭṭha"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 116,
+          "title": "KhpA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 537,
+          "title": "khuddaka.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/116-460/read#537",
+      "highlight": "<b>Kappa</b>saddo panāyaṃ abhisaddahanavohārakālapaññattichedanavikappalesasamantabhāvādianekattho. Tathā hissa ‘‘okappanīyametaṃ  bhoto gotamassa, yathā taṃ arahato sammāsambuddhassā’’ti evamādīsu (ma. ni. 1.387) abhisaddahanamattho. ‘‘Anujānāmi, bhikkhave, pañcahi samaṇakappehi phalaṃ paribhuñjitu’’nti evamādīsu (cūḷava. 250)  vohāro. ‘‘Yena sudaṃ niccakappaṃ viharāmī’’ti evamādīsu (ma. ni. 1.387) kālo. ‘‘Iccāyasmā kappo’’ti evamādīsu (su. ni. 1098; cūḷani. <mark>kappamāṇavapucchā</mark> 117, kappamāṇavapucchāniddesa 61) paññatti. ‘‘Alaṅkato kappitakesamassū’’ti evamādīsu (jā. 2.22.1368) chedanaṃ. ‘‘Kappati dvaṅgulakappo’’ti evamādīsu (cūḷava. 446) vikappo. ‘‘Atthi kappo nipajjitu’’nti evamādīsu (a. ni. 8.80) leso. ‘‘Kevalakappaṃ veḷuvanaṃ obhāsetvā’’ti evamādīsu (saṃ. ni. 1.94) samantabhāvo. Idha panassa samantabhāvo attho adhippeto. Yato <b>kevalakappaṃ jetavana</b>nti ettha anavasesaṃ samantato jetavananti evamattho daṭṭhabbo."
+    },
+    {
+      "book": 119,
+      "paragraph": 509,
+      "rank": 1010,
+      "paliTitle": "1. Paṭhamavaggavaṇṇanā",
+      "path": [
+        {
+          "book": 137,
+          "paragraph": 137,
+          "title": "cūḷaniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 119,
+          "paragraph": 3,
+          "title": "Cūḷaniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 119,
+          "paragraph": 497,
+          "title": "Khaggavisāṇasuttaniddeso",
+          "level": 2
+        },
+        {
+          "book": 119,
+          "paragraph": 498,
+          "title": "Khaggavisāṇasuttaniddesavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 119,
+          "paragraph": 499,
+          "title": "1. Paṭhamavaggavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 85,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 90,
+          "title": "cūḷani-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 509,
+          "title": "cūḷani.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/119-499/read#509",
+      "highlight": "<b>Kappa</b>  -saddo panāyaṃ abhisaddahanavohārakālapaññatticchedavikappalesasamantabhāvasadisādianekattho. Tathā hissa ‘‘okappanīyametaṃ bhoto gotamassa. Yathā taṃ arahato sammāsambuddhassā’’ti evamādīsu (ma. ni. 1.387) abhisaddahanattho. ‘‘Anujānāmi, bhikkhave, pañcahi samaṇakappehi phalaṃ paribhuñjitu’’nti evamādīsu (cūḷava. 250) vohāro. ‘‘Yena sudaṃ niccakappaṃ viharāmī’’ti evamādīsu (ma. ni. 1.387) kālo. ‘‘Iccāyasmā kappo’’ti evamādīsu (su. ni. 1098; cūḷani. <mark>kappamāṇavapucchā</mark> 117, kappamāṇavapucchāniddesa 61) paññatti. ‘‘Alaṅkato kappitakesamassū’’ti evamādīsu (jā. 2.22.1368) chedanaṃ. ‘‘Kappati dvaṅgulakappo’’ti evamādīsu (cūḷava. 446) vikappo. ‘‘Atthi kappo nipajjitu’’nti evamādīsu (a. ni. 8.80) leso. ‘‘Kevalakappaṃ veḷuvanaṃ obhāsetvā’’ti evamādīsu (saṃ. ni. 1.94) samantabhāvo. ‘‘Satthukappena vata kira, bho, sāvakena saddhiṃ mantayamānā na jānimhā’’ti evamādīsu (ma. ni. 1.260) sadiso, paṭibhāgoti attho. Idha panassa sadiso paṭibhāgoti attho veditabbo, khaggavisāṇasadisoti vuttaṃ hoti. Ayaṃ tāvettha padato atthavaṇṇanā."
+    },
+    {
+      "book": 125,
+      "paragraph": 1185,
+      "rank": 1010,
+      "paliTitle": "4. Maṅgalasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 143,
+          "paragraph": 143,
+          "title": "suttanipāta-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 125,
+          "paragraph": 3,
+          "title": "Suttanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 125,
+          "paragraph": 1001,
+          "title": "2. Cūḷavaggo",
+          "level": 2
+        },
+        {
+          "book": 125,
+          "paragraph": 1162,
+          "title": "4. Maṅgalasuttavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1185,
+          "title": "suttani.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/125-1162/read#1185",
+      "highlight": "<b>Kappa</b>saddo panāyaṃ abhisaddahanavohārakālapaññattichedanavikappalesasamantabhāvādianekattho. Tathā hissa ‘‘okappaniyametaṃ bhoto gotamassa, yatā taṃ arahato sammāsambuddhassā’’ti evamādīsu (ma. ni. 1.387) abhisaddahanamattho. ‘‘Anujānāmi, bhikkhave, pañcahi samaṇakappehi phalaṃ paribhuñjitu’’nti evamādīsu (cūḷava. 250) vohāro. ‘‘Yena sudaṃ niccakappaṃ viharāmī’’ti evamādīsu (ma. ni. 1.387) kālo. ‘‘Iccāyasmā kappo’’ti evamādīsu (su. ni. 1098; cūḷani. <mark>kappamāṇavapucchā</mark> 117) paññatti. ‘‘Alaṅkato kappitakesamassū’’ti evamādīsu (jā. 2.22.1368) chedanaṃ. ‘‘Kappati dvaṅgulakappo’’ti evamādīsu (cūḷava. 446) vikappo. ‘‘Atthi kappo nipajjitu’’nti evamādīsu (a. ni. 8.80) leso. ‘‘Kevalakappaṃ veḷuvanaṃ obhāsetvā’’ti evamādīsu (saṃ. ni. 1.94) samantabhāvo. Idha panassa samantabhāvo atthoti adhippeto. Yato <b>kevalakappaṃ jetavana</b>nti ettha anavasesaṃ samantato jetavananti evamattho daṭṭhabbo."
+    },
+    {
+      "book": 150,
+      "paragraph": 430,
+      "rank": 1010,
+      "paliTitle": "10. Kappamāṇavapucchā",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 430,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-430/read",
+      "highlight": "10. <mark>Kappamāṇavapucchā</mark>"
+    },
+    {
+      "book": 150,
+      "paragraph": 1501,
+      "rank": 1010,
+      "paliTitle": "10. Kappamāṇavapucchāniddeso",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1501,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1501/read",
+      "highlight": "10. <mark>Kappamāṇavapucchāniddeso</mark>"
+    },
+    {
+      "book": 159,
+      "paragraph": 3768,
+      "rank": 1010,
+      "paliTitle": "10. Kappamāṇavapucchā",
+      "path": [
+        {
+          "book": 178,
+          "paragraph": 178,
+          "title": "suttanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 159,
+          "paragraph": 3,
+          "title": "Suttanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 159,
+          "paragraph": 3345,
+          "title": "5. Pārāyanavaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3768,
+          "title": "suttani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/159-3768/read",
+      "highlight": "10. <mark>Kappamāṇavapucchā</mark>"
+    }
+  ]
+}

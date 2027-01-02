@@ -1,0 +1,227 @@
+{
+  "count": 4,
+  "rows": [
+    {
+      "book": 168,
+      "paragraph": 734,
+      "rank": 6060,
+      "paliTitle": "3. Giñjakāvasathasuttaṃ",
+      "path": [
+        {
+          "book": 187,
+          "paragraph": 187,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 168,
+          "paragraph": 3,
+          "title": "(SN)Nidānavaggo",
+          "level": 1
+        },
+        {
+          "book": 168,
+          "paragraph": 668,
+          "title": "3. Dhātusaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 168,
+          "paragraph": 712,
+          "title": "2. Dutiyavaggo",
+          "level": 3
+        },
+        {
+          "book": 168,
+          "paragraph": 730,
+          "title": "3. Giñjakāvasathasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 136,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 734,
+          "title": "saṃ.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/168-730/read#734",
+      "highlight": "‘‘Majjhimaṃ, kaccāna, dhātuṃ paṭicca uppajjati <mark>majjhimā</mark> saññā, <mark>majjhimā</mark> diṭṭhi, majjhimo vitakko, <mark>majjhimā</mark> cetanā, <mark>majjhimā</mark> patthanā, majjhimo paṇidhi, majjhimo puggalo, <mark>majjhimā</mark> vācā; majjhimaṃ ācikkhati deseti paññapeti paṭṭhapeti vivarati vibhajati uttānīkaroti; <mark>majjhimā</mark> tassa upapattīti vadāmi."
+    },
+    {
+      "book": 170,
+      "paragraph": 1809,
+      "rank": 3030,
+      "paliTitle": "12. Rāsiyasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 1748,
+          "title": "8. Gāmaṇisaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 1807,
+          "title": "12. Rāsiyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 331,
+          "title": "Sn IV"
+        },
+        {
+          "type": "Thai",
+          "volume": 4,
+          "page": 408,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1809,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-1807/read#1809",
+      "highlight": "‘‘Dveme, gāmaṇi, antā pabbajitena na sevitabbā – yo cāyaṃ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṃhito, yo cāyaṃ attakilamathānuyogo dukkho anariyo anatthasaṃhito. Ete te, gāmaṇi, ubho ante anupagamma <mark>majjhimā</mark> paṭipadā tathāgatena abhisambuddhā  – cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati. Katamā ca sā, gāmaṇi, <mark>majjhimā</mark> paṭipadā tathāgatena abhisambuddhā – cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṃ – sammādiṭṭhi…pe… sammāsamādhi. Ayaṃ kho sā, gāmaṇi, <mark>majjhimā</mark> paṭipadā  tathāgatena abhisambuddhā – cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati."
+    },
+    {
+      "book": 171,
+      "paragraph": 2476,
+      "rank": 2020,
+      "paliTitle": "1. Dhammacakkappavattanasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 2430,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 2473,
+          "title": "2. Dhammacakkappavattanavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 2474,
+          "title": "1. Dhammacakkappavattanasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2476,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-2474/read#2476",
+      "highlight": "‘‘Katamā ca sā, bhikkhave, <mark>majjhimā</mark> paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṃ – sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi. Ayaṃ kho sā, bhikkhave, <mark>majjhimā</mark> paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati."
+    },
+    {
+      "book": 171,
+      "paragraph": 2475,
+      "rank": 1010,
+      "paliTitle": "1. Dhammacakkappavattanasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 2430,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 2473,
+          "title": "2. Dhammacakkappavattanavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 2474,
+          "title": "1. Dhammacakkappavattanasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 5,
+          "page": 528,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 421,
+          "title": "Sn V"
+        },
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 369,
+          "title": "saṃ 3"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2475,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-2474/read#2475",
+      "highlight": "1081. Ekaṃ  samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. Tatra  kho bhagavā pañcavaggiye bhikkhū āmantesi – ‘‘dveme, bhikkhave, antā pabbajitena  na sevitabbā. Katame dve? Yo cāyaṃ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasaṃhito, yo cāyaṃ attakilamathānuyogo dukkho anariyo anatthasaṃhito. Ete kho, bhikkhave, ubho ante anupagamma <mark>majjhimā</mark> paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṃvattati’’."
+    }
+  ]
+}

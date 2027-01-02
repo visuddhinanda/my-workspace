@@ -1,0 +1,491 @@
+{
+  "count": 10,
+  "rows": [
+    {
+      "book": 151,
+      "paragraph": 1441,
+      "rank": 11099,
+      "paliTitle": "1. Paṭhamasuttantaniddeso",
+      "path": [
+        {
+          "book": 170,
+          "paragraph": 170,
+          "title": "paṭisambhidāmaggapāḷi",
+          "level": 0
+        },
+        {
+          "book": 151,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 151,
+          "paragraph": 1361,
+          "title": "2. Yuganaddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 151,
+          "paragraph": 1418,
+          "title": "2. Saccakathā",
+          "level": 3
+        },
+        {
+          "book": 151,
+          "paragraph": 1420,
+          "title": "1. Paṭhamasuttantaniddeso",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 456,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1441,
+          "title": "paṭi.ma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/151-1420/read#1441",
+      "highlight": "Siyā tīṇi saccāni ekasaccena <mark>saṅgahitāni</mark>, ekasaccaṃ tīhi saccehi <mark>saṅgahitaṃ</mark>? Vatthuvasena pariyāyena siyāti. Kathañca siyā? Yaṃ dukkhasaccaṃ akusalaṃ, samudayasaccaṃ akusalaṃ – evaṃ akusalaṭṭhena dve saccāni ekasaccena <mark>saṅgahitāni</mark>, ekasaccaṃ dvīhi saccehi <mark>saṅgahitaṃ</mark>. Yaṃ dukkhasaccaṃ kusalaṃ, maggasaccaṃ kusalaṃ – evaṃ kusalaṭṭhena dve saccāni ekasaccena <mark>saṅgahitāni</mark>, ekasaccaṃ dvīhi saccehi <mark>saṅgahitaṃ</mark>. Yaṃ dukkhasaccaṃ abyākataṃ, nirodhasaccaṃ abyākataṃ – evaṃ abyākataṭṭhena dve saccāni ekasaccena <mark>saṅgahitāni</mark>, ekasaccaṃ dvīhi saccehi <mark>saṅgahitaṃ</mark>. Evaṃ siyā tīṇi saccāni ekasaccena <mark>saṅgahitāni</mark>, ekasaccaṃ tīhi saccehi <mark>saṅgahitaṃ</mark> vatthuvasena pariyāyenāti."
+    },
+    {
+      "book": 164,
+      "paragraph": 1583,
+      "rank": 5050,
+      "paliTitle": "4. Cūḷavedallasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1568,
+          "title": "4. Cūḷavedallasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 550,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1583,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1568/read#1583",
+      "highlight": "‘‘Na kho, āvuso visākha, ariyena aṭṭhaṅgikena maggena tayo khandhā <mark>saṅgahitā</mark>; tīhi ca kho, āvuso visākha, khandhehi ariyo aṭṭhaṅgiko maggo <mark>saṅgahito</mark>. Yā cāvuso visākha, sammāvācā yo ca sammākammanto yo ca sammāājīvo ime dhammā  sīlakkhandhe <mark>saṅgahitā</mark>. Yo ca sammāvāyāmo yā ca sammāsati yo ca sammāsamādhi ime dhammā samādhikkhandhe <mark>saṅgahitā</mark>. Yā ca sammādiṭṭhi yo ca sammāsaṅkappo, ime dhammā paññākkhandhe <mark>saṅgahitā</mark>’’ti."
+    },
+    {
+      "book": 155,
+      "paragraph": 199,
+      "rank": 2020,
+      "paliTitle": "Tattha imā uddānagāthā",
+      "path": [
+        {
+          "book": 174,
+          "paragraph": 174,
+          "title": "peṭakopadesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 155,
+          "paragraph": 3,
+          "title": "Peṭakopadesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 155,
+          "paragraph": 4,
+          "title": "1. Ariyasaccappakāsanapaṭhamabhūmi",
+          "level": 2
+        },
+        {
+          "book": 155,
+          "paragraph": 36,
+          "title": "Tattha imā uddānagāthā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 182,
+          "title": "peṭakopadesa"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 20,
+          "title": "Peṭ"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 199,
+          "title": "peṭako."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/155-36/read#199",
+      "highlight": "Tatthāyaṃ saṅkhepo. Sabbaṃ dukkhaṃ sattahi padehi samosaraṇaṃ gacchati. Katarehi sattahi? Appiyasampayogo ca piyavippayogo ca, imehi dvīhi  padehi sabbaṃ dukkhaṃ niddisitabbaṃ. Tassa dve nissayā – kāyo ca cittañca. Tena vuccati ‘‘kāyikaṃ dukkhaṃ cetasikañce’’ti, natthi taṃ dukkhaṃ na kāyikaṃ vā na cetasikaṃ, sabbaṃ dukkhaṃ dvīhi dukkhehi niddisitabbaṃ kāyikena ca cetasikena ca. Tīhi dukkhatāhi <mark>saṅgahitaṃ</mark> dukkhadukkhatāya saṅkhāradukkhatāya vipariṇāmadukkhatāya. Iti taṃ sabbaṃ dukkhaṃ tīhi dukkhatāhi <mark>saṅgahitaṃ</mark>. Iti idañca dukkhaṃ tividhaṃ. Duvidhaṃ dukkhaṃ kāyikañca cetasikañca. Duvidhaṃ appiyasampayogo ca piyavippayogo ca. Idaṃ sattavidhaṃ dukkhaṃ."
+    },
+    {
+      "book": 155,
+      "paragraph": 200,
+      "rank": 2020,
+      "paliTitle": "Tattha imā uddānagāthā",
+      "path": [
+        {
+          "book": 174,
+          "paragraph": 174,
+          "title": "peṭakopadesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 155,
+          "paragraph": 3,
+          "title": "Peṭakopadesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 155,
+          "paragraph": 4,
+          "title": "1. Ariyasaccappakāsanapaṭhamabhūmi",
+          "level": 2
+        },
+        {
+          "book": 155,
+          "paragraph": 36,
+          "title": "Tattha imā uddānagāthā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 200,
+          "title": "peṭako."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/155-36/read#200",
+      "highlight": "Tattha tividho samudayo acatuttho apañcamo. Katamo tividho? Taṇhā ca diṭṭhi ca kammaṃ. Tattha taṇhā ca bhavasamudayo kammaṃ. Tathā [tattha (pī.)] nibbattassa hīnapaṇītatā [hīnapaṇītatāya (pī.)], ayaṃ samudayo. Iti yāpi bhavagatīsu hīnatā ca paṇītatā ca, yāpi tīhi dukkhatāhi <mark>saṅgahitā</mark>, yopi dvīhi mūlehi samudānīto avijjāya nivutassa bhavataṇhāsaṃyuttassa saviññāṇako kāyo, sopi tīhi dukkhatāhi <mark>saṅgahito</mark>."
+    },
+    {
+      "book": 164,
+      "paragraph": 1582,
+      "rank": 2020,
+      "paliTitle": "4. Cūḷavedallasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1568,
+          "title": "4. Cūḷavedallasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1582,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1568/read#1582",
+      "highlight": "‘‘Ariyena nu kho, ayye, aṭṭhaṅgikena maggena tayo khandhā <mark>saṅgahitā</mark> udāhu tīhi khandhehi ariyo aṭṭhaṅgiko maggo <mark>saṅgahito</mark>’’ti?"
+    },
+    {
+      "book": 153,
+      "paragraph": 492,
+      "rank": 2009,
+      "paliTitle": "12. Otaraṇahāravibhaṅgo",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 486,
+          "title": "12. Otaraṇahāravibhaṅgo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 55,
+          "title": "nettippakaraṇa"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 492,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-486/read#492",
+      "highlight": "Tāniyeva  asekkhāni pañcindriyāni tīhi khandhehi <mark>saṅgahitāni</mark> – sīlakkhandhena samādhikkhandhena paññākkhandhena, ayaṃ khandhehi otaraṇā."
+    },
+    {
+      "book": 153,
+      "paragraph": 736,
+      "rank": 2009,
+      "paliTitle": "12. Otaraṇahārasampāto",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 732,
+          "title": "12. Otaraṇahārasampāto",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 736,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-732/read#736",
+      "highlight": "Tāniyeva pañcindriyāni tīhi khandhehi <mark>saṅgahitāni</mark> – sīlakkhandhena samādhikkhandhena paññākkhandhena. Ayaṃ khandhehi otaraṇā."
+    },
+    {
+      "book": 143,
+      "paragraph": 1099,
+      "rank": 1010,
+      "paliTitle": "361.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 433,
+          "title": "3-1. Sāriputtattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 1097,
+          "title": "361.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1099,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-1097/read#1099",
+      "highlight": "Yaṃ saddhāsaṅgahitaṃ [saddhāya <mark>saṅgahitaṃ</mark> (sī.), saddāsaṅgahitaṃ (syā.)] cittaṃ, sadā sabrahmacārīsu."
+    },
+    {
+      "book": 148,
+      "paragraph": 4049,
+      "rank": 1010,
+      "paliTitle": "2.",
+      "path": [
+        {
+          "book": 167,
+          "paragraph": 167,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 148,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 148,
+          "paragraph": 4041,
+          "title": "7. Sattakanipāto",
+          "level": 2
+        },
+        {
+          "book": 148,
+          "paragraph": 4042,
+          "title": "1. Kukkuvaggo",
+          "level": 3
+        },
+        {
+          "book": 148,
+          "paragraph": 4043,
+          "title": "396. Kukkujātakaṃ (7-1-1)",
+          "level": 4
+        },
+        {
+          "book": 148,
+          "paragraph": 4047,
+          "title": "2.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 4049,
+          "title": "jā.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/148-4047/read#4049",
+      "highlight": "Tāhi susaṅgahitā balasā pīḷitā [tā <mark>saṅgahitā</mark> balasā ca pīḷitā (sī.), tāhi susaṅgahitā balasā ca pīḷitā (syā.), tāhi saṅgahītā balasā ca pīḷitā (pī.)], samaṃ ṭhitā upparito na dhaṃsati."
+    },
+    {
+      "book": 153,
+      "paragraph": 648,
+      "rank": 1010,
+      "paliTitle": "2. Vicayahārasampāto",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 642,
+          "title": "2. Vicayahārasampāto",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 75,
+          "title": "nettippakaraṇa"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 90,
+          "title": "Nett"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 648,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-642/read#648",
+      "highlight": "55. Dasa  kasiṇāyatanāni pathavīkasiṇaṃ āpokasiṇaṃ tejokasiṇaṃ vāyokasiṇaṃ nīlakasiṇaṃ pītakasiṇaṃ lohitakasiṇaṃ odātakasiṇaṃ ākāsakasiṇaṃ viññāṇakasiṇaṃ. Tattha yañca pathavīkasiṇaṃ yañca āpokasiṇaṃ evaṃ sabbaṃ, yañca odātakasiṇaṃ. Imāni aṭṭha kasiṇāni samatho. Yañca ākāsakasiṇaṃ yañca viññāṇakasiṇaṃ, ayaṃ vipassanā. Evaṃ sabbo ariyo maggo yena yena ākārena vutto, tena tena samathavipassanena yojayitabbo. Te  tīhi dhammehi <mark>saṅgahitā</mark> aniccatāya dukkhatāya anattatāya. So samathavipassanaṃ bhāvayamāno tīṇi vimokkhamukhāni bhāvayati. Tīṇi vimokkhamukhāni bhāvayanto tayo khandhe bhāvayati. Tayo khandhe bhāvayanto ariyaṃ aṭṭhaṅgikaṃ maggaṃ bhāvayati."
+    }
+  ]
+}

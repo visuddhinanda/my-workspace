@@ -1,0 +1,569 @@
+{
+  "count": 51,
+  "rows": [
+    {
+      "book": 73,
+      "paragraph": 468,
+      "rank": 483540,
+      "paliTitle": "Koṭṭhāsavāro",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 388,
+          "title": "1. Cittuppādakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 389,
+          "title": "Kāmāvacarakusalaṃ",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 451,
+          "title": "Koṭṭhāsavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 468,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-451/read#468",
+      "highlight": "71. Katamo tasmiṃ samaye <mark>phassāhāro</mark> hoti? Yo tasmiṃ samaye phasso phusanā saṃphusanā saṃphusitattaṃ – ayaṃ tasmiṃ samaye <mark>phassāhāro</mark> hoti."
+    },
+    {
+      "book": 192,
+      "paragraph": 971,
+      "rank": 231010,
+      "paliTitle": "Āhāravāravaṇṇanā",
+      "path": [
+        {
+          "book": 233,
+          "paragraph": 233,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 192,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsa-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 192,
+          "paragraph": 90,
+          "title": "1. Mūlapariyāyavaggo",
+          "level": 2
+        },
+        {
+          "book": 192,
+          "paragraph": 926,
+          "title": "9. Sammādiṭṭhisuttavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 192,
+          "paragraph": 964,
+          "title": "Āhāravāravaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 971,
+          "title": "ma.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/192-964/read#971",
+      "highlight": "Evaṃ yadipi paccayaṭṭho āhāraṭṭho, visesapaccayatāya pana ime eva āhārāti vuttāti taṃ nesaṃ visesapaccayataṃ avibhāgato dassetvā idāni vibhāgato dassetuṃ <b>‘‘ko panetthā’’</b>tiādi āraddhaṃ. <b>Mukhe ṭhapitamattoyeva</b> asaṅkhādito, tattakenapi abbhantarassa āhārassa paccayo hoti eva. Tenāha <b>‘‘aṭṭha rūpāni samuṭṭhāpetī’’</b>ti. Sukhavedanāya hito <b>sukhavedaniyo. Sabbathāpī</b>ti cakkhusamphassādivasena. Yattakā phassassa pakārabhedā, tesaṃ vasena sabbappakāropi <b><mark>phassāhāro</mark></b>. Yathārahaṃ <b>tisso vedanā āharati,</b> anāhārako natthi."
+    },
+    {
+      "book": 196,
+      "paragraph": 89,
+      "rank": 231010,
+      "paliTitle": "1. Āhārasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 237,
+          "paragraph": 237,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 196,
+          "paragraph": 3,
+          "title": "(SN)Nidānavagga-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 196,
+          "paragraph": 4,
+          "title": "1. Nidānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 196,
+          "paragraph": 81,
+          "title": "2. Āhāravaggo",
+          "level": 3
+        },
+        {
+          "book": 196,
+          "paragraph": 82,
+          "title": "1. Āhārasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 25,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 89,
+          "title": "saṃ.ni.ṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/196-82/read#89",
+      "highlight": "Evaṃ yadipi paccayattho āhārattho, visesapaccayattā pana imeva āhārāti vuttāti taṃ nesaṃ  visesapaccayataṃ avibhāgato dassetvā idāni vibhāgato dassetuṃ <b>‘‘ko panetthā’’</b>tiādi āraddhaṃ. <b>Mukhe ṭhapitamatto eva</b> asaṅkhādito, tattakenāpi abbhantarassa āhārassa paccayo hoti eva. Tenāha <b>‘‘aṭṭha rūpāni samuṭṭhāpetī’’</b>ti. Sukhavedanāya hito <b>sukhavedanīyo. Sabbathāpī</b>ti cakkhusamphassādivasena. Yattakā phassassa pakārabhedā, tesaṃ vasena sabbappakāropi <b><mark>phassāhāro</mark></b> yathārahaṃ <b>tisso vedanā āharati,</b> anāhārako natthi."
+    },
+    {
+      "book": 66,
+      "paragraph": 1473,
+      "rank": 3310,
+      "paliTitle": "Āhārepaṭikkūlabhāvanāvaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 1467,
+          "title": "11. Samādhiniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 1468,
+          "title": "Āhārepaṭikkūlabhāvanāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1473,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-1468/read#1473",
+      "highlight": "<b>Puttamaṃsūpamena</b> ovādena <b>dīpetabbo</b> nicchandarāgaparibhogāya. Evaṃ hi tattha nikantibhayaṃ na hoti. Niccammā gāvī yaṃ yaṃ ṭhānaṃ upagacchati, tattha tattheva naṃ pāṇino khādantiyeva. Evaṃ phasse sati vedanā uppajjati, vedanā ca dukkhasallādito daṭṭhabbāti phasse ādīnavaṃ passantassa upagamanabhayaṃ na hotīti āha <b>‘‘<mark>phassāhāro</mark> niccammagāvūpamena dīpetabbo’’</b>ti. Ekādasahi aggīhi sabbaso ādittā bhavā aṅgārakāsusadisāti passato upapattibhayaṃ na hotīti āha <b>‘‘manosañcetanāhāro aṅgārakāsūpamena dīpetabbo’’</b>ti. Corasadisaṃ viññāṇaṃ anatthapātato, pahārasadisī vedanā duradhivāsatoti sammadeva passato paṭisandhibhayaṃ na hotīti āha <b>‘‘viññāṇāhāro sattisatūpamena dīpetabbo’’</b>ti."
+    },
+    {
+      "book": 130,
+      "paragraph": 991,
+      "rank": 3019,
+      "paliTitle": "Āhāravāravaṇṇanā",
+      "path": [
+        {
+          "book": 148,
+          "paragraph": 148,
+          "title": "papañcasūdanī",
+          "level": 0
+        },
+        {
+          "book": 130,
+          "paragraph": 3,
+          "title": "(MN) Mūlapaṇṇāsa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 130,
+          "paragraph": 47,
+          "title": "1. Mūlapariyāyavaggo",
+          "level": 2
+        },
+        {
+          "book": 130,
+          "paragraph": 934,
+          "title": "9. Sammādiṭṭhisuttavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 130,
+          "paragraph": 979,
+          "title": "Āhāravāravaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 991,
+          "title": "ma.ni.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/130-979/read#991",
+      "highlight": "<mark>Phassāhāro</mark> pana sukhavedaniyo phasso uppajjamāno sukhavedanaṃ āharati, tathā dukkhavedaniyo dukkhaṃ, adukkhamasukhavedaniyo adukkhamasukhanti evaṃ sabbathāpi <mark>phassāhāro</mark> tisso vedanā āharati."
+    },
+    {
+      "book": 64,
+      "paragraph": 2067,
+      "rank": 2020,
+      "paliTitle": "Āhārepaṭikkūlabhāvanā",
+      "path": [
+        {
+          "book": 70,
+          "paragraph": 70,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 64,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 64,
+          "paragraph": 2063,
+          "title": "11. Samādhiniddeso",
+          "level": 2
+        },
+        {
+          "book": 64,
+          "paragraph": 2064,
+          "title": "Āhārepaṭikkūlabhāvanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2067,
+          "title": "visuddhi.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/64-2064/read#2067",
+      "highlight": "Tesu kabaḷīkārāhāre nikantibhayaṃ. <mark>Phassāhāre</mark> upagamanabhayaṃ. Manosañcetanāhāre upapattibhayaṃ. Viññāṇāhāre paṭisandhibhayaṃ. Evaṃ sappaṭibhayesu ca tesu kabaḷīkārāhāro <b>puttamaṃsūpamena</b> (saṃ. ni. 2.63) dīpetabbo. <mark>Phassāhāro</mark> <b>niccammagāvūpamena</b> (saṃ. ni. 2.63). Manosañcetanāhāro <b>aṅgārakāsūpamena</b> (saṃ. ni. 2.63). Viññāṇāhāro <b>sattisatūpamenā</b>ti (saṃ. ni. 2.63). Imesu pana catūsu āhāresu asitapītakhāyitasāyitappabhedo <b>kabaḷīkāro āhārova</b> imasmiṃ atthe <b>āhāro</b>ti adhippeto. Tasmiṃ āhāre paṭikkūlākāraggahaṇavasena uppannā saññā āhāre paṭikkūlasaññā."
+    },
+    {
+      "book": 134,
+      "paragraph": 91,
+      "rank": 2020,
+      "paliTitle": "1. Āhārasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 152,
+          "paragraph": 152,
+          "title": "sāratthappakāsinī",
+          "level": 0
+        },
+        {
+          "book": 134,
+          "paragraph": 3,
+          "title": "(SN) Nidānavagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 134,
+          "paragraph": 4,
+          "title": "1. Nidānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 134,
+          "paragraph": 82,
+          "title": "2. Āhāravaggo",
+          "level": 3
+        },
+        {
+          "book": 134,
+          "paragraph": 83,
+          "title": "1. Āhārasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 91,
+          "title": "saṃ.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/134-83/read#91",
+      "highlight": "Kathaṃ? Kabaḷīkārāhāro tāva mukhe ṭhapitamatteyeva aṭṭha rūpāni samuṭṭhāpeti, dantavicuṇṇitaṃ pana ajjhohariyamānaṃ ekekaṃ sitthaṃ aṭṭhaṭṭharūpāni samuṭṭhāpetiyeva. Evaṃ kabaḷīkārāhāro ojaṭṭhamakarūpāni āharati. <mark>Phassāhāro</mark> pana sukhavedanīyo phasso uppajjamānoyeva sukhaṃ vedanaṃ āharati, dukkhavedanīyo dukkhaṃ, adukkhamasukhavedanīyo adukkhamasukhanti evaṃ sabbathāpi <mark>phassāhāro</mark> tisso vedanā āharati."
+    },
+    {
+      "book": 168,
+      "paragraph": 471,
+      "rank": 2020,
+      "paliTitle": "3. Puttamaṃsūpamasuttaṃ",
+      "path": [
+        {
+          "book": 187,
+          "paragraph": 187,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 168,
+          "paragraph": 3,
+          "title": "(SN)Nidānavaggo",
+          "level": 1
+        },
+        {
+          "book": 168,
+          "paragraph": 4,
+          "title": "1. Nidānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 168,
+          "paragraph": 453,
+          "title": "7. Mahāvaggo",
+          "level": 3
+        },
+        {
+          "book": 168,
+          "paragraph": 467,
+          "title": "3. Puttamaṃsūpamasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 88,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 471,
+          "title": "saṃ.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/168-467/read#471",
+      "highlight": "‘‘Kathañca, bhikkhave, <mark>phassāhāro</mark> daṭṭhabbo? Seyyathāpi, bhikkhave, gāvī niccammā kuṭṭaṃ ce [kuḍḍañce (sī. syā. kaṃ. pī.)]  nissāya tiṭṭheyya. Ye kuṭṭanissitā pāṇā te naṃ khādeyyuṃ. Rukkhaṃ ce nissāya tiṭṭheyya, ye rukkhanissitā pāṇā te naṃ khādeyyuṃ. Udakaṃ ce nissāya tiṭṭheyya, ye udakanissitā pāṇā te naṃ khādeyyuṃ. Ākāsaṃ ce nissāya tiṭṭheyya, ye ākāsanissitā pāṇā te naṃ khādeyyuṃ. Yaṃ yadeva hi sā, bhikkhave, gāvī niccammā nissāya tiṭṭheyya, ye tannissitā [ye tannissitā tannissitā (sī. syā. kaṃ. pī.)] pāṇā te naṃ khādeyyuṃ. Evameva khvāhaṃ, bhikkhave, ‘‘<mark>phassāhāro</mark> daṭṭhabbo’’ti vadāmi. Phasse, bhikkhave, āhāre pariññāte tisso vedanā pariññātā honti. Tīsu vedanāsu pariññātāsu ariyasāvakassa natthi kiñci uttarikaraṇīyanti [uttariṃkaraṇīyanti (sī. pī.)] vadāmi."
+    },
+    {
+      "book": 180,
+      "paragraph": 1329,
+      "rank": 2020,
+      "paliTitle": "Kusalapadattho",
+      "path": [
+        {
+          "book": 214,
+          "paragraph": 214,
+          "title": "mohavicchedanī",
+          "level": 0
+        },
+        {
+          "book": 180,
+          "paragraph": 1221,
+          "title": "Mohavicchedanī",
+          "level": 1
+        },
+        {
+          "book": 180,
+          "paragraph": 1246,
+          "title": "1. Dhammasaṅgaṇīmātikā",
+          "level": 2
+        },
+        {
+          "book": 180,
+          "paragraph": 1247,
+          "title": "Tikapadatthavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 180,
+          "paragraph": 1269,
+          "title": "Kusalapadattho",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 26,
+          "title": "mohavicchedanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1329,
+          "title": "mohavicchedanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/180-1269/read#1329",
+      "highlight": "Tathā āhārānāhāravasena. Tattha phasso cetanā cittanti ime tayo dhammā visesapaccayattena yathākkamaṃ ‘‘<mark>phassāhāro</mark> manosañcetanāhāro viññāṇāhāro’’ti vuccanti, avasesā na āhārāti. Kiṃ panete paccayā na honti, ye na āhārāti vucceyyunti? No na honti, visesapaccayā pana na honti, phassādayo pana tesaṃ dhammānaṃ visesapaccayā honti, visesato vedanādayo  ca āharanti. <mark>Phassāhāro</mark> hi tisso vedanāyo āharati, manosañcetanāhāro tayo bhave, viññāṇāhāro paṭisandhināmarūpaṃ. Nanu ca so vipāko, idaṃ pana kusalaviññāṇanti? Kiñcāpi evaṃ, taṃsarikkhatāya pana viññāṇāhārotveva vuttaṃ. Yasmā vā ime ‘‘arūpino āhārā sampayuttakānaṃ dhammānaṃ taṃsamuṭṭhānānañca rūpānaṃ āhārapaccayena paccayo’’ti (paṭṭhā. 1.1.15) vacanato kabaḷīkārāhāro viya rūpakāyassa upatthambhakaṭṭhena nāmakāyassa āhārapaccayā honti, tasmā imeva ‘‘āhārā’’ti vuttāti veditabbaṃ. Evaṃ āhārānāhāravasena duvidhā."
+    },
+    {
+      "book": 191,
+      "paragraph": 673,
+      "rank": 2020,
+      "paliTitle": "5. Lakkhaṇahāravibhaṅgavibhāvanā",
+      "path": [
+        {
+          "book": 232,
+          "paragraph": 232,
+          "title": "nettivibhāvinī",
+          "level": 0
+        },
+        {
+          "book": 191,
+          "paragraph": 3,
+          "title": "Nettivibhāvinī",
+          "level": 1
+        },
+        {
+          "book": 191,
+          "paragraph": 321,
+          "title": "4. Paṭiniddesavāraatthavibhāvanā",
+          "level": 2
+        },
+        {
+          "book": 191,
+          "paragraph": 662,
+          "title": "5. Lakkhaṇahāravibhaṅgavibhāvanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 138,
+          "title": "nett-vi"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 673,
+          "title": "netti.vibhā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/191-662/read#673",
+      "highlight": "Tattha  <b>catūsu…pe… pariññaṃ gacchantī</b>ti kāyāgatāsatipaṭṭhāne yogāvacarena bhāviyamāne sati tena yogāvacarena asubhe kesādike rūpakāye ‘‘subha’’nti vipallāso pahīyati, assa yogāvacarassa kabaḷīkārāhāro pariññaṃ gacchati, ‘‘āhārasamudayā rūpasamudayo’’ti (saṃ. ni. 3.56) vuttattā rūpakāye chandarāgaṃ pajahantassa tassa samudaye kabaḷīkārāhārepi chandarāgo pahīyatīti attho. Vedanāgatāsatipaṭṭhāne bhāviyamāne sati dukkhe ‘‘sukha’’nti vipallāso pahīyati, assa yogāvacarassa <mark>phassāhāro</mark> pariññaṃ gacchati, ‘‘phassapaccayā vedanā’’ti (ma. ni. 3.126; saṃ. ni. 2.1, 39; mahāva. 1; udā. 1; vibha. 225) vuttattā vedanāya chandarāgaṃ pajahantassa tassa paccaye <mark>phassāhāre</mark> chandarāgo pahīyati. Cittagatāsatipaṭṭhāne bhāviyamāne anicce ‘‘nicca’’nti vipallāso pahīyati, assa yogāvacarassa viññāṇāhāro pariññaṃ gacchati. Dhammagatāsatipaṭṭhāne bhāviyamāne anattani ‘‘attā’’ti vipallāso pahīyati, assa yogāvacarassa manosañcetanāhāro pariññaṃ gacchatīti visuṃ visuṃ yojetvā ekekasmiṃ pahātabbe vutte tadavasesā pahātabbā vuttā bhavanti pahātabbabhāvena ekalakkhaṇattāti attho gahetabbo."
+    },
+    {
+      "book": 25,
+      "paragraph": 139,
+      "rank": 2009,
+      "paliTitle": "15. Āhārapaccayo",
+      "path": [
+        {
+          "book": 30,
+          "paragraph": 30,
+          "title": "paṭṭhānuddesa dīpanīpāṭha",
+          "level": 0
+        },
+        {
+          "book": 25,
+          "paragraph": 2,
+          "title": "Paṭṭhānuddesa dīpanīpāṭha",
+          "level": 1
+        },
+        {
+          "book": 25,
+          "paragraph": 136,
+          "title": "15. Āhārapaccayo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 139,
+          "title": "paṭṭhānuddesadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/25-136/read#139",
+      "highlight": "Arūpāhāro pana tividho <mark>phassāhāro</mark> manosañcetanā hāro viññāṇāhāro ca. Tayopete dhammā sahajātānaṃ nāmarūpadhammānaṃ āhārapaccayo honti. Sahajātā ca nāmarūpa dhammā tesaṃ paccayuppannā."
+    },
+    {
+      "book": 25,
+      "paragraph": 142,
+      "rank": 2009,
+      "paliTitle": "15. Āhārapaccayo",
+      "path": [
+        {
+          "book": 30,
+          "paragraph": 30,
+          "title": "paṭṭhānuddesa dīpanīpāṭha",
+          "level": 0
+        },
+        {
+          "book": 25,
+          "paragraph": 2,
+          "title": "Paṭṭhānuddesa dīpanīpāṭha",
+          "level": 1
+        },
+        {
+          "book": 25,
+          "paragraph": 136,
+          "title": "15. Āhārapaccayo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 488,
+          "title": "paṭṭhānuddesa dīpanīpāṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 142,
+          "title": "paṭṭhānuddesadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/25-136/read#142",
+      "highlight": "<mark>Phassāhāro</mark>  ārammaṇesu iṭṭhāniṭṭharasaṃ nīharanto sampayuttadhamme bhusaṃ harati. Manosañcetanāhāro kāyavacī manokammesu ussāhaṃ janento sampayuttadhamme bhusaṃ harati. Viññāṇāhāro ārammaṇavijānanaṭṭhena pubbaṅgamakiccaṃ vahanto sampayuttadhamme bhusaṃ harati, daḷhaṃ pavatteti, ciraṃ addhānaṃ gametīti āhāro. Sampayuttadhamme bhusaṃ haranto sahajātarūpadhammepi bhusaṃ haratiyeva."
+    }
+  ]
+}

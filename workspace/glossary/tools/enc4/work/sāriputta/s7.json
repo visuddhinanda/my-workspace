@@ -1,0 +1,233 @@
+{
+  "count": 5,
+  "rows": [
+    {
+      "book": 145,
+      "paragraph": 155,
+      "rank": 2009,
+      "paliTitle": "50.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 4,
+          "title": "1. Ratanacaṅkamanakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 153,
+          "title": "50.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 155,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-153/read#155",
+      "highlight": "<mark>Sāriputto</mark> mahāpañño, iddhiyā upasaṅkami."
+    },
+    {
+      "book": 145,
+      "paragraph": 175,
+      "rank": 2009,
+      "paliTitle": "57.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 4,
+          "title": "1. Ratanacaṅkamanakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 174,
+          "title": "57.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 175,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-174/read#175",
+      "highlight": "<mark>Sāriputto</mark> mahāpañño, koraṇḍasamasādiso;"
+    },
+    {
+      "book": 145,
+      "paragraph": 228,
+      "rank": 2009,
+      "paliTitle": "74.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 4,
+          "title": "1. Ratanacaṅkamanakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 227,
+          "title": "74.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 293,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 6,
+          "title": "Bv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 228,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-227/read#228",
+      "highlight": "<mark>Sāriputto</mark>  mahāpañño, samādhijjhānakovido;"
+    },
+    {
+      "book": 145,
+      "paragraph": 133,
+      "rank": 1010,
+      "paliTitle": "43.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 4,
+          "title": "1. Ratanacaṅkamanakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 132,
+          "title": "43.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 133,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-132/read#133",
+      "highlight": "‘‘<mark>Sāriputto</mark> mahāpañño, samādhijjhānakovido;"
+    },
+    {
+      "book": 145,
+      "paragraph": 157,
+      "rank": 1010,
+      "paliTitle": "51.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 4,
+          "title": "1. Ratanacaṅkamanakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 156,
+          "title": "51.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 304,
+          "title": "buddhavaṃsa 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 157,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-156/read#157",
+      "highlight": "Tehi  bhikkhūhi parivuto, <mark>sāriputto</mark> mahāgaṇī;"
+    }
+  ]
+}

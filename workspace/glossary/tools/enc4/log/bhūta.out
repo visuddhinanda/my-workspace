@@ -1,0 +1,28 @@
+bhūta 已完成：写了两篇词条，提了 6 条总表修正，另报 3 个缺失术语。
+
+**写入的文件**
+- `workspace/glossary/encyclopedia/bhūta.md`（众生，无 tag 的主义项）
+- `workspace/glossary/encyclopedia/bhūta@大种.md`（大种）
+- `workspace/glossary/tools/enc4/prop/bhūta.tsv`（修正提案）
+- `workspace/glossary/tools/enc4/newterms/bhūta.tsv`（缺失术语）
+- 中间文件在 `workspace/glossary/tools/enc4/work/bhūta/`
+
+两篇词条 `check_marks` 和 `check_table` 都通过（OK / 表一致 OK）。引文已用程序逐条对照 `wikipali get` 原文，全部是原文子串。
+
+**义项判定**：表里现有两个术语义项，都有语料支持，所以按有歧义的情况处理。术语义项只有两个，不需要写消歧义页。
+- **众生**（主义项）：指已出生的有情。例如相应部《食经》「bhūtānaṃ vā sattānaṃ ṭhitiyā」（168-83），义注解为「jātā nibbattā」（134-84），另一解说指漏尽者。
+- **大种**：多见于论书、注释和语法书，单用时是 mahābhūta 的简称。例如「Bhūteti cattāro mahābhūte」（179-1517）和 97-847、98-2229 等处。
+- **非术语用法**：作「真实的」（「bhūtaṃ tacchaṃ」76-135、98-363）或过去分词「已生的」（「jātā bhūtā」73-1809）时是普通词。抽查的论藏根本典籍 16 条全部是这种用法。
+- 语料里还有「非人」（《宝经》，116-804）和「五蕴」（「bhūtamidaṃ」，134-221、124-866）两个用法，表里没有对应行。我在主词条「其他用法」一节用普通中文写了，同时作为待审项提出。
+
+**提案：6 条（3 条 AUTO，3 条 REVIEW）**
+- AUTO：三行的简要解释依语料改写。
+- REVIEW：
+  - 把 bhūta@大种 改为重定向到 mahābhūta。你的「复合词作主词头」规则本来说可以直接办，但其他 worker 的 redir 提案都标了 REVIEW，这里保持一致。批准后 `bhūta@大种.md` 需要另行处理。
+  - 新增「非人」义项行。
+  - 新增「五蕴」义项行。
+
+**缺失术语：3 个**，正文里都写成了普通中文：
+- amanussa 非人
+- sambhavesī 求生者
+- khandhapañcaka 五蕴（与 pañcakkhandha 同义）

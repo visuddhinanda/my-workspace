@@ -1,0 +1,25 @@
+I wrote one entry for santika, because the corpus shows only one term sense. It passes all three checks: `check_marks` printed OK, `check_table` printed 「表一致 OK」, and every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/santika.md` (word `santika`, meaning 近; no disambiguation page or hatnote is needed)
+- `tools/enc4/prop/santika.tsv`
+- `tools/enc4/newterms/santika.tsv`
+- Intermediate files are in `tools/enc4/work/santika/`: the fetched passages, the term lookup output and `chk.py`.
+
+**Sense decision**
+- **Term sense (untagged row, 近, category 3 stays):** the "near" of the near/far pair (dūre santike) used to analyse the five aggregates.
+  - The suttas use it in the stock formula "yaṃ dūre santike vā" (166-197).
+  - Vibhaṅga counts eye-base through touch-base as near matter (74-19), and treats feelings of the same kind as near to each other (74-30).
+  - Dhammasaṅgaṇī says the same of matter (73-1411), and its commentary adds that near is about being easy to know, not about distance (96-2158).
+  - The Vibhaṅga commentary separates near by characteristic from near by place, and puts the line at the 12-cubit hearing range (97-50, 97-51, 97-69).
+  - The sense covers all five aggregates, not only matter, so the table's explanation 「近色」 is too narrow.
+- **Non-term use, which is the great majority of hits:**
+  - santike, "in someone's presence / at someone's place" (166-112, 138-2186)
+  - santikā, "from someone" (88-1321)
+  - plain physical nearness (93-903)
+  - the name of a game (103-487)
+- The entry is based on a sample of 93 out of 4492 hits.
+
+**Proposals:** 2 lines, 2 AUTO and 0 REVIEW. Both rewrite 简要解释 (`ex`): the main row now covers all five aggregates, and the 非术语 row adds the santike/santikā uses.
+
+**Missing terms:** 1, savanūpacāra (听闻范围, 97-50).

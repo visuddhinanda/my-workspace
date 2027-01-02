@@ -1,0 +1,20 @@
+写好了两篇词条和表修正提案。引文已用程序核对，都与原文逐字一致。`check_marks` 输出 OK，`check_table` 输出「表一致 OK」。
+
+**写入的文件**
+- `workspace/glossary/encyclopedia/ācariya.md`（阿闍梨，无 tag 主义项）
+- `workspace/glossary/encyclopedia/ācariya@注释.md`（论师）
+- `workspace/glossary/tools/enc4/prop/ācariya.tsv`
+- `workspace/glossary/tools/enc4/newterms/ācariya.tsv`
+- 中间文件放在 `tools/enc4/work/ācariya/`
+
+**义项判定：两个术语义项，外加普通用法**
+- **阿闍梨（主义项，约三成）**：律中弟子请立、为弟子作依止并加以教导的比库，须聪明有能、满十年或以上。依据有律藏大品 215-418/419/467/472，复注 211-1194 分四种，律注 142-419 列五种。
+- **论师（@注释，约两成多）**：注释、复注中其说法被引述的论师，多用复数 ācariyā，也可敬称一人。依据有 175-634、172-255、179-1718、178-1387、205-572、68-392。
+- **普通用法确实存在，占比最大（约四成多）**：指婆罗门、技艺的世间老师，例如 95-995/997 辛嘎拉经、110-1908 本生中「名闻四方的老师」。佛说「我没有老师」也属此类（130-2150）。
+- 只有两个术语义项，所以没有写消歧义页，也不加顶注。类 4 判断正确，不改。
+
+**提案共 4 条（AUTO 3 / REVIEW 1）**
+- AUTO：三行的简要解释都按语料改写。主义项补上「十年」资格和四种、五种分类；论师行说明所指对象；非术语行补上「对医师的称呼」（215-2037）。
+- REVIEW：建议把 tag「注释」改名为「论师」。「注释」是领域标签，一眼看不出是哪个义项。
+
+**缺失术语 11 个**：nissayācariya、pabbajjācariya、upasampadācariya、dhammācariya、uddesācariya、ovādācariya、nissayapaṭippassaddhi、revatācariya、saṅgahakāra、mūlaṭīkākāra、sabhāvanirutti。正文里这些都写成普通中文，没有加标记。

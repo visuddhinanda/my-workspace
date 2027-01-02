@@ -4,6 +4,8 @@ meaning: 不善
 summary: 不善（akusala）是与[[kusala]]相对的法。[[dhammasaṅgaṇī-aṭṭhakathā]]说“非[[kusala]]为不善”，这里的“非”如同非友之于友，是相对、相违之义，不善以[[sāvajja]]、有苦[[vipāka]]为特相({{para|id=96-846|style=reference}}))；复注强调它不是单纯的[[kusala]]缺无，而是[[kusala]]的对立面({{para|id=172-96|style=reference}})；经的义注把它解为由不善巧所生者({{para|id=137-142|style=reference}}{{para|id=131-1048|style=reference}})。[[dhammasaṅgaṇīpāḷi]]以不善[[citta]]生起时的诸法界定不善法({{para|id=73-902|style=reference}})，后世总为十二种不善[[cittuppāda]]、十四不善[[cetasika]]，只属[[kāmāvacara]]，依根分三种({{para|id=204-422|style=reference}}{{para|id=178-88|style=reference}}{{para|id=65-375|style=reference}})。经中佛陀劝[[bhikkhu]]舍断不善({{para|id=85-55|style=reference}})；论与义注又以不善的思为不善业、以十[[akusalakammapatha]]为不善({{para|id=74-2726|style=reference}}{{para|id=104-945|style=reference}})。律中用以判别诤事的性质({{para|id=216-1086|style=reference}}{{para|id=216-1091|style=reference}})。此词也有“不熟练、不精通”的普通用法，这时不是术语({{para|id=164-1172|style=reference}}{{para|id=130-2389|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不善（akusala）是 kusala 加否定前缀 a- 而成的词，在经、律、论中都与[[kusala]]、[[abyākata]]并列，是判别诸法性质的基本范畴({{para|id=96-846|style=reference}}{{para|id=216-1091|style=reference}}{{para|id=85-55|style=reference}})。它绝大多数用作术语，少数经文与注释中另有“不熟练、不精通”的普通用法({{para|id=164-1172|style=reference}}{{para|id=197-516|style=reference}})。

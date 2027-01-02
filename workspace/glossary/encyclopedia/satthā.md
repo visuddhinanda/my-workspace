@@ -4,6 +4,8 @@ meaning: 大师
 summary: 大师（satthā）是[[bhagavā]]的称号。[[visuddhimagga]]释为以现法、来世与[[paramattha@经]]随其所应而教诫者，又以商队主喻之：如商队主带商队度过险路，[[bhagavā]]带[[satta]]度过生等险路；[[bhagavā]]连[[tiracchānagata]]也教诫，所以也是它们的大师。义注故事中多单称佛陀为“大师”，过去佛如[[paduma]]也称大师。复注说大师不摄在[[saṅgha]]之内，因为[[saṅgha]]是弟子之众。[[bhagavā]]临入灭时说，所说的[[dhamma]]与[[vinaya]]在他灭后就是大师，复注解为[[dhammavinaya]]代行大师之事。泛指各派之师（如三种大师、[[pūraṇakassapa]]等六师）时，此词是普通词。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 大师（satthā）是[[bhagavā]]的称号，在“天人师”（satthā devamanussānaṃ）一句中列为佛陀的德号之一。[[visuddhimagga]]在佛随念中解释：“*Diṭṭhadhammikasamparāyikaparamatthehi yathārahaṃ anusāsatīti satthā*”（以现法、来世与[[paramattha@经]]，随其所应而教诫，所以是大师）。({{para|id=64-1276|style=reference}}{{para|id=138-581|style=reference}})义注故事中，“大师”常单独用来称佛陀。({{para|id=122-297|style=reference}})

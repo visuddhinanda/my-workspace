@@ -1,0 +1,24 @@
+I wrote one entry for gahapati (居士). It passes both checks: `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. Every Pali quote was checked by a program as an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/gahapati.md`
+- `tools/enc4/prop/gahapati.tsv`
+- `tools/enc4/newterms/gahapati.tsv`
+- Intermediate files are in `tools/enc4/work/gahapati/`.
+
+**Sense decision**
+- **居士 (term, untagged main row):** this is the dominant sense.
+  - Vinaya: anyone living the household life (213-2035, *yo koci agāraṃ ajjhāvasati*). In the rules it means any lay person, i.e. anyone except the 同法者 (212-1287, 207-1484, 209-1627).
+  - Suttas: a lay class listed beside 刹帝利 and 婆罗门 (103-818), usually in the phrase "gahapati vā gahapatiputto vā" (86-1124).
+  - It is also how the Buddha addresses lay followers (123-1593), and it follows personal names, e.g. *uttiyo gahapati*, *citto gahapati* (77-1489, 77-1611).
+- **家主 (non-term):** this use exists. It means the head of a house or a husband (105-721 *gehasāmiko*, 111-1187 *gehe adhipatibhūtā*). The entry covers it in a 非术语 section, unmarked.
+- **居士地 (possible new term sense, not in the table):** in the Vinaya, gahapati is also the name of one of the four 净地, meaning a building rather than a person (212-1665, 140-677, 203-1889). The entry mentions it in one short section that links to `[[kappiyabhūmi]]`. I proposed the row for review and wrote no separate entry for it.
+- **转轮王七宝:** the current 简要解释 mentions this, but it belongs to `gahapatiratana`, which already has its own row.
+
+**Proposals: 4 lines (2 AUTO, 2 REVIEW)**
+- AUTO: a new 简要解释 for the main row (removes the 转轮王七宝 wording); a new 简要解释 for the 非术语 row.
+- REVIEW: add the row `gahapati@净地` (居士地); change 类 from 3 to 4 if that row is approved.
+
+**Missing terms: 4** (bhojanīya, gahapatānī, ussāvanantikā, gonisādikā). The entry writes them as plain Chinese with no mark.
+
+The entry ends with 「本词条基于前 91 条黑体命中及抽样命中 / 共 2778 条撰写」.

@@ -1,0 +1,27 @@
+I wrote the entry for `phassa` with one term sense (触), and proposed 3 table changes (1 automatic, 2 for you to decide) plus 2 missing terms.
+
+**Files written**
+- `encyclopedia/phassa.md`: `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. Every Pali quote was checked by program against the `wikipali get` text. The only differences are two version notes (`( saṃ . ni …)`) that were dropped, as the citation rules allow.
+- `tools/enc4/prop/phassa.tsv`: the table change proposals.
+- `tools/enc4/newterms/phassa.tsv`: the missing terms.
+- Working files are in `tools/enc4/work/phassa/`.
+
+**Sense decision**
+- **One term sense:** 触, the table's untagged main row. It is the mental factor by which the mind touches its object. It covers the meeting of sense base, object and consciousness (`164-680`), the six kinds of contact (`168-19`), its place in dependent origination (`168-38`, `94-238`, `94-257`, `74-966`) and contact as nutriment (`73-468`, `168-471`). It also covers its place as one of the seven mental factors present in every mind (`178-84`).
+- **There is also a small non-term use:**
+  - contact of illness (`149-2077`: *Phassoti rogaphasso*; `118-1512`);
+  - a touchable object, glossed as *phoṭṭhabbesu* (`149-2894`, `9-481`);
+  - bodily contact in a Vinaya commentary (`201-758`);
+  - "encounters" in a Jātaka verse (`148-7143`).
+- No second term sense was found, so I wrote no disambiguation page.
+
+**Table proposals: 3 lines (1 AUTO / 2 REVIEW)**
+- **AUTO:** rewrite the row's 简要解释 to cover contact, the six kinds, dependent origination, nutriment and the every-mind role.
+- **REVIEW:** change 类 from 1 to 3, because the non-term use above exists.
+- **REVIEW:** add a 非术语 row, 接触/遭遇.
+
+**Missing terms: 2**
+- `paṭighasamphassa`, 有对触 (`118-1258`)
+- `phassakāya`, 触身 (`168-19`)
+
+Both are written as plain Chinese in the entry for now.

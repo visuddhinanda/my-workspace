@@ -1,0 +1,34 @@
+I wrote one entry for `mūla`, and its checks pass. I also wrote 4 table proposals (2 AUTO, 2 REVIEW) and listed 3 missing terms.
+
+**Files written**
+- `workspace/glossary/encyclopedia/mūla@善恶根.md` (meaning 根). All 31 quoted Pali segments matched the `wikipali get` text when checked by a program. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+- `tools/enc4/prop/mūla.tsv`
+- `tools/enc4/newterms/mūla.tsv`
+- Intermediate files are in `tools/enc4/work/mūla/`.
+
+**Sense decision**
+- **Term sense (one, 善恶根):** mūla means the three unwholesome roots (lobha, dosa, moha) and the three wholesome roots (alobha, adosa, amoha), i.e. the Abhidhamma hetu.
+  - Samantapāsādikā calls this use 不共的因 (138-507).
+  - Visuddhimagga says 根被称为因 and explains 因缘 by the root sense (65-917, 65-919).
+  - In the suttas: Snp 159-46, with its commentary 125-123.
+  - The commentaries use it to analyse the courses of action (96-1129, 96-1141 and the parallel commentaries).
+- **Non-term use exists and is the large majority:**
+  - the root of a plant (122-4317)
+  - "near" (138-507, *mūlan ti samīpaṃ*)
+  - the root of something in general, e.g. the root of kodha (149-2787) or of suffering (130-326), and the two roots of the wheel of becoming (65-1262)
+  - the grounds of a dispute (216-1073, 217-2433)
+  - goods given in exchange (206-297)
+
+  In a sample of 60 bold hits, about a quarter were the term sense.
+- Because the non-term use dominates, the term row keeps its tag 善恶根, as your note on such words requires. There is only one term sense now, so I wrote no disambiguation page.
+
+**Proposals: 4 lines (AUTO 2, REVIEW 2)**
+- AUTO: correct the 简要解释 of the 善恶根 row, removing the vague "根本" sense from it.
+- AUTO: correct the 简要解释 of the 非术语 row so it lists "near", the general root-of-something sense and goods in exchange.
+- REVIEW: add a row `4|星宿||尾宿|…` for mūla as the name of a lunar mansion. It appears in 21-2798 (*Mūlaṃ bhe …*) and 9-162, listed right after jeṭṭhā (心宿); the table already has rows like citta@星宿 and jeṭṭhā@星宿.
+- REVIEW: if that row is added, change all mūla rows to category 4.
+
+**Missing terms: 3**
+- vivādamūla (诤根)
+- kappiyabhaṇḍa (允许物)
+- bhavacakka (有轮)

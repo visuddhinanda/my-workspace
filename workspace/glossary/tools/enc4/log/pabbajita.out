@@ -1,0 +1,17 @@
+**Files written**
+- `workspace/glossary/encyclopedia/pabbajita.md`: one entry, `word: pabbajita`, `meaning: 出家人`. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. A program confirmed every Pali quote appears exactly in the `wikipali get` text. The entry ends with 「本词条基于前 330 / 共 2087 条命中撰写」.
+- `tools/enc4/prop/pabbajita.tsv`: table correction proposals.
+- `tools/enc4/newterms/pabbajita.tsv`: missing terms.
+- Working files: `tools/enc4/work/pabbajita/` (bold hits, mūla hits, fetched Pali, lookup output).
+
+**Sense decision:** one term sense, so the word stays category 3.
+- **Term sense, the untagged row 出家人:** the noun for a person who has gone forth, usually contrasted with someone living at home. Evidence: 156-1257 (Dhammapada 388, "drives out his own stain"), 85-105/106, 74-1657 and 82-363. The word also covers non-Buddhist renunciants: an Ājīvaka calls himself a pabbajita at 214-713, and the Vinaya commentary at 202-519 explains it as a wandering ascetic or a novice.
+- **Non-term use:** the past participle meaning "has gone forth", which names the act rather than a class of person. Evidence: 128-3259 *yassatthāya pabbajito*, 106-3804 *ajjaṭṭhamī pabbajitā*, 214-713 *ājīvakesu pabbajito hoti*.
+
+**Proposals:** 2 lines, both AUTO and both 简要解释 fixes (`ex`):
+- The untagged row now says it means a person who has gone forth, the opposite of a householder, and includes non-Buddhist renunciants.
+- The 非术语 row now says the past participle "has gone forth" is not a term.
+
+There are no REVIEW lines.
+
+**Missing terms:** 1, `gihī` 在家人 (85-105). The entry writes it as plain Chinese.

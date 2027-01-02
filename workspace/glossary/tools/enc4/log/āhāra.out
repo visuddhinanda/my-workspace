@@ -1,0 +1,17 @@
+I wrote one entry for `āhāra` and one table proposal. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and a script confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/āhāra.md`: `word: āhāra`, `meaning: 食`. It cites 30 passages and ends with 「本词条基于前 280 / 共 2129 条命中撰写」.
+- `workspace/glossary/tools/enc4/prop/āhāra.tsv`: one proposal line.
+- Intermediate files are in `tools/enc4/work/āhāra/`.
+
+**Sense decision: one term sense plus ordinary use (category 3 stays)**
+- **Term sense (the untagged row 食):** the four nutriments that sustain beings, plus the 食缘 (āhāra as a condition) of Paṭṭhāna. It is the main use in sutta and abhidhamma (168-83, 95-1432, 164-245, 74-3255, 73-467, 81-48, 81-1577, 65-1514). The commentaries explain it as 缘 (134-84, 120-453, 130-994).
+  - The sutta also uses it loosely for whatever feeds the hindrances and the awakening factors (171-625). I treat that as part of this sense and cover it in the entry; no separate tag is needed.
+- **Ordinary use (the 非术语 row 食物):** yes, it exists. It means everyday food (96-2381, 102-686). In the vinaya it is a defined ordinary word: anything swallowed except water and tooth-sticks (207-225, 214-870, 212-1682). Ordinary uses are not marked.
+- There is only one term sense, so no disambiguation page and no hatnote.
+
+**Proposal lines: 1 AUTO, 0 REVIEW**
+- The AUTO line rewrites the 简要解释 of the untagged row. It says the four nutriments sustain beings, and it adds the looser use as the 食 of the hindrances and awakening factors (evidence: 168-83, 81-48, 171-625).
+
+**Missing terms: 0.** Every term I needed was in the master table, so I wrote no `newterms/āhāra.tsv`.

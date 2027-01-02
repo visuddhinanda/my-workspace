@@ -1,0 +1,22 @@
+I wrote one entry for paññā (慧). The corpus shows a single term sense, so the table row stays as it is (category 1). `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and a script confirmed every Pali quote is an exact match in the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/paññā.md`
+- `tools/enc4/prop/paññā.tsv`
+- `tools/enc4/newterms/paññā.tsv`
+- Intermediate files are in `tools/enc4/work/paññā/`.
+
+**Sense decision**
+- **One term sense:** every use of the noun I found means 慧, in the suttas, the Vinaya, the Abhidhamma and the commentaries. The entry follows the definitions in the Majjhima (Mahāvedalla sutta), the Visuddhimagga, the Dhammasaṅgaṇī commentary, the Cūḷaniddesa and the Vibhaṅga. It covers how paññā differs from saññā and viññāṇa, its characteristic, function, manifestation and proximate cause, its synonyms, its kinds, the sīla–paññā pair, paññāvimutti, and the ploughshare and "light of wisdom" similes.
+- **No ordinary-word use of the noun:** I found none. Some forms spelled paññā- in the corpus belong to other words, and the entry says so:
+  - the verb paññāyati, "is seen, appears" (169-192); its form paññāyanti alone accounts for 212 of the 7390 hits;
+  - the vocative of the adjective pañña, "wise one" (117-3198);
+  - a grammar book's "paññā" as the stem of paññāsa, fifty (17-2558).
+- No disambiguation page, because there is only one sense.
+
+**Proposals: 1 line (1 AUTO, 0 REVIEW)**
+- The AUTO line rewrites the 简要解释 from 「智慧。」 to a definition based on 65-283 and 150-703.
+
+**Missing terms: 9**
+- adhipaññā, cintāmaya, sutamaya, maggapaññā, paññāpajjota, paññāpāsāda, paññāāloka, paññāobhāsa, pariṇāyikā.
+- In the entry these are written in plain Chinese, not as term marks.

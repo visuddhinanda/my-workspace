@@ -1,0 +1,137 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "book": 74,
+      "paragraph": 2350,
+      "rank": 928020,
+      "paliTitle": "3. Tikaniddeso",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 2083,
+          "title": "16. Ñāṇavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 2276,
+          "title": "Mātikā",
+          "level": 3
+        },
+        {
+          "book": 74,
+          "paragraph": 2347,
+          "title": "3. Tikaniddeso",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2350,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-2347/read#2350",
+      "highlight": "(Kha) tattha katamā <mark>sutamayā</mark> paññā? Yogavihitesu vā kammāyatanesu yogavihitesu vā sippāyatanesu yogavihitesu vā vijjāṭṭhānesu kammassakataṃ vā saccānulomikaṃ vā rūpaṃ aniccanti vā vedanā…pe… saññā… saṅkhārā… viññāṇaṃ aniccanti vā, yaṃ evarūpiṃ anulomikaṃ khantiṃ diṭṭhiṃ ruciṃ mudiṃ pekkhaṃ dhammanijjhānakkhantiṃ parato sutvā paṭilabhati – ayaṃ vuccati ‘‘<mark>sutamayā</mark> paññā’’."
+    },
+    {
+      "book": 74,
+      "paragraph": 2153,
+      "rank": 1010,
+      "paliTitle": "3. Tikamātikā",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 2083,
+          "title": "16. Ñāṇavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 2151,
+          "title": "3. Tikamātikā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2153,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-2151/read#2153",
+      "highlight": "(1) Cintāmayā paññā, <mark>sutamayā</mark> paññā, bhāvanāmayā paññā"
+    },
+    {
+      "book": 95,
+      "paragraph": 1385,
+      "rank": 1010,
+      "paliTitle": "Tikaṃ",
+      "path": [
+        {
+          "book": 101,
+          "paragraph": 101,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 95,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 95,
+          "paragraph": 1292,
+          "title": "10. Saṅgītisuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 95,
+          "paragraph": 1341,
+          "title": "Tikaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1385,
+          "title": "dī.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/95-1341/read#1385",
+      "highlight": "‘‘Aparāpi tisso paññā – cintāmayā paññā, <mark>sutamayā</mark> paññā, bhāvanāmayā paññā."
+    }
+  ]
+}

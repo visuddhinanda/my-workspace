@@ -1,0 +1,22 @@
+`nirodha` now has one entry. Its quotes match the fetched Pali exactly (checked by script), and `check_marks.py` and `check_table.py` both pass.
+
+**Files written**
+- `workspace/glossary/encyclopedia/nirodha.md` (word `nirodha`, meaning 灭)
+- `tools/enc4/prop/nirodha.tsv`
+- `tools/enc4/newterms/nirodha.tsv`
+- Working files in `tools/enc4/work/nirodha/`
+
+**Sense decision: one term sense, category 3 unchanged**
+- **Term sense (untagged row, 灭):** things stopping and not arising again. This covers the third noble truth (130-419, 168-98), the reverse order of dependent origination (149-2478, 67-824) and the 「为灭」 formula (134-128, 100-159). The commentaries also use it as a name for nibbāna (100-1054, 121-939, 21-57). Lists of kinds of cessation are in 151-1925 and 153-585.
+- **Cessation-attainment use stays under the main row.** Used alone, the word can mean the attainment of cessation (201-4193, 110-1564). There is already a separate headword `nirodhasamāpatti`, so I did not propose a new tag.
+- **Non-term use exists but is rare.** It shows up mainly in the dictionary and grammar books: 21-3217 gives 毁灭 and 阻止 as senses, and 16-2080 glosses it as 趋于不存在 (going to non-existence), with the example "aggi sammati" (the fire goes out). In the sutta, vinaya, abhidhamma and Jātaka hits I sampled, the word is almost always the term. So the 非术语 row stays.
+
+**Proposals: 2 lines, 2 AUTO and 0 REVIEW**
+- Rewrite 简要解释 for the untagged row.
+- Rewrite 简要解释 for the 非术语 row.
+
+**Missing terms: 6**
+- `vikkhambhananirodha`, `tadaṅganirodha`, `samucchedanirodha`, `paṭippassaddhinirodha`, `nissaraṇanirodha` (the five kinds of cessation in 151-1925)
+- `paḷāsa` (153-585)
+
+In the entry these are plain Chinese with no mark until you approve them.

@@ -1,0 +1,449 @@
+{
+  "count": 10,
+  "rows": [
+    {
+      "book": 128,
+      "paragraph": 3262,
+      "rank": 2009,
+      "paliTitle": "9. Gotamattheragāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 3033,
+          "title": "2. Dukanipāto",
+          "level": 2
+        },
+        {
+          "book": 128,
+          "paragraph": 3034,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 128,
+          "paragraph": 3261,
+          "title": "9. Gotamattheragāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 277,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 15,
+          "title": "ThA I"
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 325,
+          "title": "theragāthā-ṭṭha 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3262,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-3261/read#3262",
+      "highlight": "<b>Sukhaṃ</b>  <b>supantī</b>ti āyasmato <mark>gotamattherassa</mark> gāthā. Kā uppatti? Ayampi purimabuddhesu katādhikāro tattha tattha bhave vivaṭṭūpanissayaṃ puññaṃ upacinanto vipassissa bhagavato kāle kulagehe nibbattitvā viññutaṃ patto ekadivasaṃ bhagavantaṃ disvā pasannamānaso āmodaphalamadāsi. Tena puññakammena devaloke nibbattitvā aparāparaṃ puññāni katvā sugatīsuyeva saṃsaranto imasmiṃ buddhuppāde rājagahe brāhmaṇakule nibbattitvā <b>gotamo</b>ti laddhanāmo sattavassikakāle upanayanaṃ katvā ratanabhikkhaṃ caritvā sahassaṃ labhitvā taṃ tādise ṭhāne ṭhapetvā vataṃ caranto soḷasasattarasavassuddesikakāle akalyāṇamittehi kāmesu parinīyamāno ekissā rūpūpajīviniyā taṃ sahassabhaṇḍikaṃ datvā brahmacariyavināsaṃ patvā tāya cassa brahmacārirūpaṃ disvā virattākāre dassite ekarattivāseneva nibbinnarūpo attano brahmacariyanivāsaṃ dhanajāniñca saritvā ‘‘ayuttaṃ mayā kata’’nti vippaṭisārī ahosi. Satthā tassa hetusampattiṃ cittācārañca ñatvā  tassa āsannaṭṭhāne  attānaṃ dassesi. So satthāraṃ disvā pasannamānaso upasaṅkami, tassa bhagavā dhammaṃ desesi. So dhammaṃ sutvā paṭiladdhasaddho pabbajanto khuraggeyeva arahattaṃ pāpuṇi. Tena vuttaṃ <b>apadāne</b> (apa. thera 2.51.80-84) –"
+    },
+    {
+      "book": 128,
+      "paragraph": 3271,
+      "rank": 2009,
+      "paliTitle": "9. Gotamattheragāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 3033,
+          "title": "2. Dukanipāto",
+          "level": 2
+        },
+        {
+          "book": 128,
+          "paragraph": 3034,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 128,
+          "paragraph": 3261,
+          "title": "9. Gotamattheragāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3271,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-3261/read#3271",
+      "highlight": "<mark>Gotamattheragāthāvaṇṇanā</mark> niṭṭhitā."
+    },
+    {
+      "book": 128,
+      "paragraph": 5360,
+      "rank": 2009,
+      "paliTitle": "14. Gotamattheragāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 4631,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 128,
+          "paragraph": 5359,
+          "title": "14. Gotamattheragāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 408,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 106,
+          "title": "ThA I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5360,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-5359/read#5360",
+      "highlight": "<b>Saṃsara</b>nti  āyasmato <mark>gotamattherassa</mark> gāthā. Kā uppatti? Ayaṃ kira purimabuddhesu katādhikāro tattha tattha bhave puññāni karonto sikhimhi bhagavati parinibbute tassa citakaṃ devamanussesu pūjentesu aṭṭhahi campakapupphehi citakaṃ pūjesi. So tena puññakammena devamanussesu saṃsaranto imasmiṃ buddhuppāde sakyarājakule nibbattitvā <b>gotamo</b>ti gottavaseneva abhilakkhitanāmo vayappatto satthu ñātisamāgame paṭiladdhasaddho pabbajitvā vipassanāya kammaṃ karonto chaḷabhiñño ahosi. Tena vuttaṃ <b>apadāne</b> (apa. thera 2.47.6-10) –"
+    },
+    {
+      "book": 128,
+      "paragraph": 5380,
+      "rank": 2009,
+      "paliTitle": "260.",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 4631,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 128,
+          "paragraph": 5359,
+          "title": "14. Gotamattheragāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 128,
+          "paragraph": 5373,
+          "title": "260.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5380,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-5373/read#5380",
+      "highlight": "<mark>Gotamattheragāthāvaṇṇanā</mark> niṭṭhitā."
+    },
+    {
+      "book": 53,
+      "paragraph": 365,
+      "rank": 1010,
+      "paliTitle": "Tadatthadīpanatthaṃ ayamanupubbakathā",
+      "path": [
+        {
+          "book": 59,
+          "paragraph": 59,
+          "title": "thupavaṃsa",
+          "level": 0
+        },
+        {
+          "book": 53,
+          "paragraph": 1,
+          "title": "Thupavaṃso ",
+          "level": 1
+        },
+        {
+          "book": 53,
+          "paragraph": 356,
+          "title": "Tadatthadīpanatthaṃ ayamanupubbakathā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 365,
+          "title": "thupavaṃsa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/53-356/read#365",
+      "highlight": "Iti so rājā therassa paripuṇṇa bhattapattaṃ adāsi. Thero pattaṃ gahetvā gantvā <mark>gotamattherassa</mark> nāma adāsi. So pañcasata bhikkhu bhojetvā puna tato laddhehi bhāgehi pattapūretvā ākāse khipi patto gantvā rañño purato aṭṭhāsi tisso pattaṃ gahetvā rājānaṃ bhojetvā tato sayaṃ bhuñjitvā vaḷavaṃ bhojesi. Tato rājā sannāhaṃ cumbaṭakaṃ katvā pattaṃ vissajjesi. Tato gantvā therassa hatthe patiṭṭhāsi, rājā puna mahāgāmaṃ āgantvā senaṃ saṅkaḍḍivo saṭṭhisahassabalā gahetvā puna bhātarā saddhiṃ yujjhi tadā kumārassa aneka sahassaṃ manussā patiṃsu."
+    },
+    {
+      "book": 128,
+      "paragraph": 3261,
+      "rank": 1010,
+      "paliTitle": "9. Gotamattheragāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 3033,
+          "title": "2. Dukanipāto",
+          "level": 2
+        },
+        {
+          "book": 128,
+          "paragraph": 3034,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3261,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-3261/read",
+      "highlight": "9. <mark>Gotamattheragāthāvaṇṇanā</mark>"
+    },
+    {
+      "book": 128,
+      "paragraph": 5359,
+      "rank": 1010,
+      "paliTitle": "14. Gotamattheragāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 146,
+          "paragraph": 146,
+          "title": "theragāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 128,
+          "paragraph": 3,
+          "title": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 128,
+          "paragraph": 4631,
+          "title": "3. Tikanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5359,
+          "title": "thera.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/128-5359/read",
+      "highlight": "14. <mark>Gotamattheragāthāvaṇṇanā</mark>"
+    },
+    {
+      "book": 162,
+      "paragraph": 769,
+      "rank": 1010,
+      "paliTitle": "9. Gotamattheragāthā",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 703,
+          "title": "2. Dukanipāto",
+          "level": 2
+        },
+        {
+          "book": 162,
+          "paragraph": 704,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 769,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-769/read",
+      "highlight": "9. <mark>Gotamattheragāthā</mark>"
+    },
+    {
+      "book": 162,
+      "paragraph": 1283,
+      "rank": 1010,
+      "paliTitle": "14. Gotamattheragāthā",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 1139,
+          "title": "3. Tikanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1283,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-1283/read",
+      "highlight": "14. <mark>Gotamattheragāthā</mark>"
+    },
+    {
+      "book": 162,
+      "paragraph": 2441,
+      "rank": 1010,
+      "paliTitle": "7. (Apara)-gotamattheragāthā",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 2246,
+          "title": "10. Dasakanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2441,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-2441/read",
+      "highlight": "7. (Apara)-<mark>gotamattheragāthā</mark>"
+    }
+  ]
+}

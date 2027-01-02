@@ -1,0 +1,449 @@
+{
+  "count": 22,
+  "rows": [
+    {
+      "book": 214,
+      "paragraph": 1729,
+      "rank": 2009,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 1723,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1724,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 244,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1729,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1724/read#1729",
+      "highlight": "<mark>Parimaṇḍalaṃ</mark>  nivāsetabbaṃ nābhimaṇḍalaṃ jāṇumaṇḍalaṃ paṭicchādentena. Yo anādariyaṃ paṭicca purato vā pacchato vā olambento nivāseti, āpatti dukkaṭassa."
+    },
+    {
+      "book": 214,
+      "paragraph": 1735,
+      "rank": 2009,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 1723,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1724,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 186,
+          "title": "Vin IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1735,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1724/read#1735",
+      "highlight": "<mark>Parimaṇḍalaṃ</mark> pārupitabbaṃ ubho kaṇṇe samaṃ katvā. Yo  anādariyaṃ paṭicca purato vā pacchato vā olambento pārupati, āpatti dukkaṭassa."
+    },
+    {
+      "book": 214,
+      "paragraph": 3668,
+      "rank": 2009,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 281,
+          "paragraph": 281,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 2162,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 3662,
+          "title": "6. Sekhiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 3663,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 265,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3668,
+          "title": "pāci.bhikkhunī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-3663/read#3668",
+      "highlight": "<mark>Parimaṇḍalaṃ</mark> nivāsetabbaṃ nābhimaṇḍalaṃ jāṇumaṇḍalaṃ paṭicchādentiyā. Yā anādariyaṃ paṭicca purato vā pacchato vā olambentī  nivāseti, āpatti dukkaṭassa."
+    },
+    {
+      "book": 217,
+      "paragraph": 425,
+      "rank": 2009,
+      "paliTitle": "7. Pādukavaggo",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 4,
+          "title": "1. Bhikkhuvibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 5,
+          "title": "Soḷasamahāvāro",
+          "level": 3
+        },
+        {
+          "book": 217,
+          "paragraph": 6,
+          "title": "1. Katthapaññattivāro",
+          "level": 4
+        },
+        {
+          "book": 217,
+          "paragraph": 333,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 5
+        },
+        {
+          "book": 217,
+          "paragraph": 406,
+          "title": "7. Pādukavaggo",
+          "level": 6
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 425,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-406/read#425",
+      "highlight": "<mark>Parimaṇḍalaṃ</mark> paṭicchannaṃ, susaṃvutokkhittacakkhu;"
+    },
+    {
+      "book": 214,
+      "paragraph": 1728,
+      "rank": 1240,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 1723,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1724,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1728,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1724/read#1728",
+      "highlight": "<b>‘‘<mark>Parimaṇḍalaṃ</mark> nivāsessāmīti sikkhā karaṇīyā’’</b>ti."
+    },
+    {
+      "book": 214,
+      "paragraph": 1734,
+      "rank": 1240,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 1723,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1724,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1734,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1724/read#1734",
+      "highlight": "<b>‘‘<mark>Parimaṇḍalaṃ</mark> pārupissāmīti sikkhā karaṇīyā’’</b>ti."
+    },
+    {
+      "book": 214,
+      "paragraph": 3667,
+      "rank": 1240,
+      "paliTitle": "1. Parimaṇḍalavaggo",
+      "path": [
+        {
+          "book": 281,
+          "paragraph": 281,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 2162,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 3662,
+          "title": "6. Sekhiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 3663,
+          "title": "1. Parimaṇḍalavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3667,
+          "title": "pāci.bhikkhunī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-3663/read#3667",
+      "highlight": "<b>‘‘<mark>Parimaṇḍalaṃ</mark> nivāsessāmīti sikkhā karaṇīyā’’</b>ti."
+    },
+    {
+      "book": 214,
+      "paragraph": 1940,
+      "rank": 1033,
+      "paliTitle": "4. Sakkaccavaggo",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 1723,
+          "title": "7. Sekhiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1889,
+          "title": "4. Sakkaccavaggo",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1940,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1889/read#1940",
+      "highlight": "<b>‘‘<mark>Parimaṇḍalaṃ</mark> ālopaṃ karissāmīti sikkhā karaṇīyā’’</b>ti."
+    },
+    {
+      "book": 207,
+      "paragraph": 354,
+      "rank": 1010,
+      "paliTitle": "Sekhiyā",
+      "path": [
+        {
+          "book": 257,
+          "paragraph": 257,
+          "title": "pātimokkhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 207,
+          "paragraph": 3,
+          "title": "Bhikkhupātimokkhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 207,
+          "paragraph": 351,
+          "title": "Sekhiyā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 354,
+          "title": "pātimokkha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/207-351/read#354",
+      "highlight": "1. <mark>Parimaṇḍalaṃ</mark> nivāsessāmīti sikkhā karaṇīyā."
+    },
+    {
+      "book": 207,
+      "paragraph": 355,
+      "rank": 1010,
+      "paliTitle": "Sekhiyā",
+      "path": [
+        {
+          "book": 257,
+          "paragraph": 257,
+          "title": "pātimokkhapāḷi",
+          "level": 0
+        },
+        {
+          "book": 207,
+          "paragraph": 3,
+          "title": "Bhikkhupātimokkhapāḷi",
+          "level": 1
+        },
+        {
+          "book": 207,
+          "paragraph": 351,
+          "title": "Sekhiyā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 355,
+          "title": "pātimokkha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/207-351/read#355",
+      "highlight": "2. <mark>Parimaṇḍalaṃ</mark> pārupissāmīti sikkhā karaṇīyā."
+    }
+  ]
+}

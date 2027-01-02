@@ -1,0 +1,15 @@
+atīta is finished: it has one term sense, so I wrote a single entry, and it passes every check.
+
+**Files written**
+- `workspace/glossary/encyclopedia/atīta.md`: `word: atīta`, `meaning: 过去`. `check_marks` printed OK, `check_table` printed 「表一致 OK」, and every Pali quote is an exact substring of the `wikipali get` text (checked by program). It is based on the first 80 of 3737 hits.
+- `workspace/glossary/tools/enc4/prop/atīta.tsv`: the table proposals.
+- Working files are in `tools/enc4/work/atīta/`.
+
+**Sense decision:** category 3 is correct. The word is sometimes a term, and the term sense is not ambiguous.
+- **Term sense (untagged row, 过去):** the past in the triad past / future / present, meaning dhammas that have passed through arising, standing and dissolving. The core evidence is 73-1812, 96-868, 96-2256 and 74-9. The sutta and Abhidhamma ways of dividing time are at 105-702 and 67-497. Teaching uses are in the Bhaddekaratta sutta (166-844/845, 132-714) and at 86-1057 and 65-1484. The debate on whether the past exists is at 77-723 and 98-767. Roughly the 27% of hits in Abhidhamma books are this sense.
+- **Non-term use exists:** "in the past" or "having passed." Jātaka commentaries make up about 29% of hits, mostly stories opening with 「过去……」 (110-921). Other examples are 215-1655 (two months had passed) and 107-952. Grammar books use the word for past tense (17-2796); I put that in the non-term section and marked it with `kāla@时态`.
+- No disambiguation page or hatnote, since there is only one term sense.
+
+**Proposal lines:** 2 AUTO, 0 REVIEW. Both rewrite 简要解释 (`ex`): one for the untagged main row and one for the 非术语 row.
+
+**Missing terms:** 0. Three marks in the entry are table headwords that `term_lookup` did not print: `upādāyarūpa` and `pañcakkhandha` (both in the cited Pali at 74-9 and 132-714), and `taṇhā`. `check_marks` accepts all three.

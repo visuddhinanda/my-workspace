@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 216,
+      "paragraph": 1309,
+      "rank": 1010,
+      "paliTitle": "Khuddakavatthūni",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 1198,
+          "title": "5. Khuddakavatthukkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 1199,
+          "title": "Khuddakavatthūni",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 263,
+          "title": "vi 2"
+        },
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 42,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1309,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-1199/read#1309",
+      "highlight": "Atha  kho bhagavā etasmiṃ nidāne etasmiṃ pakaraṇe bhikkhusaṅghaṃ sannipātāpetvā āyasmantaṃ dabbaṃ mallaputtaṃ paṭipucchi – ‘‘sarasi  tvaṃ, dabba, evarūpaṃ kattā yathāyaṃ vaḍḍho āhā’’ti? ‘‘Yathā maṃ, bhante, bhagavā jānātī’’ti. Dutiyampi kho bhagavā…pe… tatiyampi kho bhagavā āyasmantaṃ dabbaṃ mallaputtaṃ etadavoca – ‘‘sarasi tvaṃ, dabba, evarūpaṃ kattā yathāyaṃ vaḍḍho āhā’’ti? ‘‘Yathā maṃ, bhante, bhagavā jānātī’’ti. ‘‘Na kho, dabba, dabbā evaṃ nibbeṭhenti. Sace tayā kataṃ, katanti vadehi; sace akataṃ, akatanti vadehī’’ti. ‘‘Yato ahaṃ, bhante, jāto nābhijānāmi supinantenapi methunaṃ dhammaṃ paṭisevitā, pageva jāgaro’’ti. Atha kho bhagavā bhikkhū āmantesi – ‘‘tena hi, bhikkhave, saṅgho vaḍḍhassa licchavissa pattaṃ <mark>nikkujjatu</mark>, asambhogaṃ saṅghena karotu."
+    }
+  ]
+}

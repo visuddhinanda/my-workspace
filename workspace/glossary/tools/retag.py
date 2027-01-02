@@ -54,7 +54,7 @@ for w, o, n, _ in ok:
         if os.path.exists(os.path.join(ENC, '.snapshots', '73c03e1a', os.path.basename(a)[:-3] + '.json')):
             print(f'⚠ {w}@{o}.md 已推送到 WikiPali（tag 不能改），文件未改名'); continue
         if os.path.exists(b): print(f'⚠ {b} 已存在，{a} 未改名'); continue
-        subprocess.run(['git', 'mv', a, b], check=True, cwd=ENC)
+        if subprocess.run(['git', 'mv', a, b], cwd=ENC, capture_output=True).returncode: os.rename(a, b)  # 未入 git 的新文件
         s = open(b, encoding='utf-8').read()
         s = re.sub(rf'^word: {re.escape(w)}' + (f'@{re.escape(o)}' if o else '') + '$', f'word: {w}@{n}' if n else f'word: {w}', s, count=1, flags=re.M)
         s = re.sub(rf'^tag: {re.escape(o)}\n', f'tag: {n}\n' if n else '', s, count=1, flags=re.M)

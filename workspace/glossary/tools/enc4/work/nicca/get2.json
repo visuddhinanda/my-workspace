@@ -1,0 +1,101 @@
+[
+  {
+    "id": "8417b5c3-fd9b-4b91-883a-ccf682e05a33",
+    "content": "<span>Bhūdhātuto ntassa aṃ hoti simhi niccaṃ punabbidhānā , bhavaṃ .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Bhūdhātuto ntassa aṃ hoti simhi niccaṃ punabbidhānā , bhavaṃ .</span></span></span>\n",
+    "book": 13,
+    "paragraph": 1559,
+    "word_start": 2,
+    "word_end": 11,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T15:57:23.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "9a6da33b-79c6-4e00-a310-ff3bf93390b7",
+    "content": "<span>Kussa purise kā hoti vā .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Kussa purise kā hoti vā .</span></span></span>\n",
+    "book": 13,
+    "paragraph": 1968,
+    "word_start": 2,
+    "word_end": 7,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T15:57:31.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "2d58973d-591f-41df-9872-5833c8a782ad",
+    "content": "<span>Kāpuriso kupuriso , ayamappattavibhāsā , appatthe tu pubbena niccaṃ hoti īsaṃ puriso kāpuriso .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Kāpuriso kupuriso , ayamappattavibhāsā , appatthe tu pubbena niccaṃ hoti īsaṃ puriso kāpuriso .</span></span></span>\n",
+    "book": 13,
+    "paragraph": 1968,
+    "word_start": 8,
+    "word_end": 21,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T15:57:31.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 217,
+      "paragraph": 2400,
+      "rank": 2009,
+      "paliTitle": "339.",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 2201,
+          "title": "Gāthāsaṅgaṇikaṃ",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2359,
+          "title": "5. Pārājikādiāpatti",
+          "level": 4
+        },
+        {
+          "book": 217,
+          "paragraph": 2360,
+          "title": "339.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 285,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2400,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2360/read#2400",
+      "highlight": "Ādi  <mark>cetaṃ</mark> caraṇañca, mukhaṃ saññamasaṃvaro;"
+    }
+  ]
+}

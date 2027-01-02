@@ -1,0 +1,18 @@
+I wrote both entries for `taṇhā`. Table check prints 表一致 OK, check_marks prints OK, and a script confirmed all 44 Pali quotes appear in the fetched source text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/taṇhā.md` (爱)
+- `workspace/glossary/encyclopedia/taṇhā@魔女名.md` (渴爱)
+- `tools/enc4/prop/taṇhā.tsv`
+- `tools/enc4/newterms/taṇhā.tsv`
+- Intermediate files are in `tools/enc4/work/taṇhā/`.
+
+**Sense decision:** there are two term senses, matching the two existing rows, and category 2 stays.
+- **Main sense (爱, no tag):** covers almost every hit across sutta, vinaya and abhidhamma, at mūla, aṭṭhakathā and ṭīkā level. It is the cause of suffering in the four truths, split into sense-craving, craving for existence and craving for non-existence (171-2477). In dependent origination it arises with feeling as its condition, in six kinds (74-917/968). Nibbāna is called taṇhakkhaya, "the end of craving" (64-1725).
+- **魔女名:** Taṇhā, one of Māra's three daughters. The source is the Māradhītusutta (167-1913 to 1965); the commentaries, the Dhammapada and Jātaka commentaries, and the Mahāniddesa retell the story. She has no chapter of her own in Buddhavaṃsa, Apadāna, Theragāthā or Therīgāthā.
+- **Non-term use:** the dictionary Abhidhānappadīpikā (21-3430) lists a plain "thirst" meaning, but none of the hits I sampled use it that way.
+- **No disambiguation page:** there are only two senses, so I wrote no disambiguation page and no hatnote.
+
+**Proposal lines: 2 (2 AUTO / 0 REVIEW)**, both rewording 简要解释: the 魔女名 row now names arati and ragā, and the main row's explanation is rewritten from the corpus.
+
+**Missing terms: 5.** In the Māra's-daughter entry, her sister Arati appears as plain 阿拉蒂 without a mark. The table's only `arati` row means 不乐 (dislike of wholesome states), so I listed a new `arati@魔女名` row for your approval. The other four are upadhisaṅkhaya, esanataṇhā, esitataṇhā and abbūḷhesika.

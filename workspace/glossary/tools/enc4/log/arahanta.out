@@ -1,0 +1,17 @@
+I wrote the entry for `arahanta` and one proposal line. `check_marks.py` prints OK and `check_table.py` prints 「表一致 OK」, and a script matched every Pali quote against the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/arahanta.md`, with intermediate files in `tools/enc4/work/arahanta/`
+- `tools/enc4/prop/arahanta.tsv`
+
+**Sense decision: one term sense.** This matches the existing untagged row (阿拉汉), so there is one entry and no disambiguation page.
+- **Main use:** a saint who has destroyed the taints. The commentaries gloss it as `arahanto ti khīṇāsavā` (127-49, 150-724) and explain the name four ways (118-674, 127-49). The Jātaka commentary also calls paccekabuddhas arahanto (112-3726).
+- **Title of the Buddhas:** the fixed phrase `arahantaṃ / arahanto sammāsambuddha-` (165-806, 94-572, 171-2559) uses the same sense. It is not a separate row.
+- **Non-term uses exist:**
+  - `arahanti` and `arahantīti` (about 167 hits) are mostly the verb arahati, "they deserve" (173-1195).
+  - The Jātaka commentary once uses arahante literally for "those worthy of special honour", here the parents (115-1934).
+- The entry is based on 19 of the 1029 hits.
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the row's 简要解释: it drops 「第四果」, which names the fruit rather than the person, and says the arahanti forms are the verb. I left the category at 1 because the noun itself is practically always a term.
+
+**Missing terms:** 0, so I wrote no newterms file.

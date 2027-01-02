@@ -38,6 +38,7 @@ def work(w):
         if new: subprocess.run(['python3', os.path.join(D, 'fix_format.py')] + new, capture_output=True)
         subprocess.run(['python3', os.path.join(D, 'hatnote.py')], capture_output=True)
         if new: subprocess.run(['python3', os.path.join(D, 'set_other_meaning.py')] + new, capture_output=True)
+        subprocess.run(['python3', os.path.join(D, 'fix_meaning.py')], capture_output=True)  # AUTO 改译名后旧词条跟上总表
         chk = subprocess.run(['python3', os.path.join(D, 'check_marks.py')] + new, capture_output=True, text=True).stdout.strip().split('\n')[-1] if new else '-'
         tc = subprocess.run(['python3', os.path.join(D, 'check_table.py')] + new, capture_output=True, text=True).stdout.strip().split('\n')[-1] if new else '-'
         np_ = sum(1 for _ in open(prop)) if os.path.exists(prop) else 0

@@ -1,0 +1,30 @@
+I wrote four entries for bhāva and logged three table fixes (all AUTO) and one missing term. `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and every Pali quote matched the fetched text when I checked it with a script.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bhāva@性别.md`
+- `workspace/glossary/encyclopedia/bhāva@无人称.md`
+- `workspace/glossary/encyclopedia/bhāva@抽象名词.md`
+- `workspace/glossary/encyclopedia/bhāva@消歧义.md`
+- `tools/enc4/prop/bhāva.tsv`
+- `tools/enc4/newterms/bhāva.tsv`
+- Working files are in `tools/enc4/work/bhāva/`.
+
+**Sense decision:** the corpus has three term senses, so the word stays in category 4 and gets a disambiguation page. Each sense entry starts with the hatnote.
+- **性别 (性):** the sex-determining matter in Abhidhamma texts. Evidence: 178-515 *Itthattaṃ purisattaṃ bhāvarūpaṃ nāma*; 178-1440; 23-1009; the sex decad at 97-88/89/90, which people of no sex lack.
+- **无人称:** in grammar books, action without an agent or patient, as in *Bhāvakammesu yo* (17-2707). Evidence also at 17-2716, 17-3392 and 17-3394/3395.
+- **抽象名词 (性质):** the "tassa bhāvo" meaning of the ṇya/tta/tā suffixes, as in *Ṇya tta tā bhāve tu* (14-2337/2338/2339). Evidence also at 17-2433 and 48-742.
+- **Non-term use exists, and most noun uses are ordinary:**
+  - "state" in commentary glosses: 211-2328 *Kukatassa bhāvo kukkuccaṃ*
+  - "existence": 210-330 *kāraṇassa bhāve abhāve ca*
+  - "self": 192-2218 *bhāvo, attā*
+  - "own nature": 120-2244
+
+  Many corpus hits are actually forms of the verb bhāveti (to develop), which is a different word.
+- The entries draw on the first 18 of 2345 hits in the snapshot, plus my own searches.
+
+**Proposals:** 3 lines, 3 AUTO and 0 REVIEW.
+- Add 其他释义 to the 非术语 row: 存在,本性,自我.
+- Rewrite the 简要解释 of the 非术语 row.
+- Rewrite the 简要解释 of the 无人称 row.
+
+**Missing terms:** 1, bhāvadasaka (性十法), cited at 97-88.

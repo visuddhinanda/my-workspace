@@ -1,0 +1,21 @@
+I wrote one entry for `dhammadesanā` (说法). `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/dhammadesanā.md`: 26 Pali quotes from 20 passages. A script confirmed every quote is an exact substring of the `wikipali get` text.
+- `workspace/glossary/tools/enc4/prop/dhammadesanā.tsv`
+- `workspace/glossary/tools/enc4/newterms/dhammadesanā.tsv`
+- Intermediate files are in `enc4/work/dhammadesanā/` (bold hits, mūla hits, fetched texts, term lookup).
+
+**Sense decision:** the word has a single term sense, matching the untagged row (类 1, 说法). I checked sutta, vinaya and abhidhamma texts, at mūla, aṭṭhakathā and ṭīkā level. In every case it means teaching the Dhamma:
+- The commentaries define it (178-1363, 173-1161, 182-1759).
+- The Buddha's teaching comes in a brief and a detailed form (85-42), and the commentary on the Paṭisambhidāmagga divides it into four kinds (120-294).
+- The sub-commentary on the Abhidhammattha treats it as a wholesome volition, listed with the other meritorious deeds (178-1365).
+- The discourses and the Vinaya separate pure from impure teaching (168-968, 216-1845).
+
+There is no ordinary non-term use. Even when the teacher is from another sect (216-1845), the word still means teaching a doctrine. No tag or disambiguation page is needed.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It rewrites the 简要解释 from the corpus (85-42, 178-1365).
+
+**Missing terms:** 2, written as plain Chinese in the entry: dhammacakkappavattana 转法轮 (108-913) and anusāsanīpāṭihāriya 教诫神变 (189-1236).
+
+That notification only means an old waiting command of mine has finished; the `dhammadesanā` task isn't affected. The entry, the proposal file and the new-terms file all stand as I reported them in my last reply.

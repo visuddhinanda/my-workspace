@@ -1,0 +1,25 @@
+I wrote one entry for `vipāka`, with 3 table proposals (1 AUTO, 2 REVIEW) and 3 missing terms. `check_marks` printed OK and `check_table` printed 表一致 OK. Every Pali quote matched the `wikipali get` text by program.
+
+**Files written**
+- `encyclopedia/vipāka.md`
+- `tools/enc4/prop/vipāka.tsv`
+- `tools/enc4/newterms/vipāka.tsv`
+- Intermediate files are in `tools/enc4/work/vipāka/`.
+
+**Sense decision**
+- **One term sense: 异熟, the untagged main row.** Sampled hits across sutta, vinaya and abhidhamma, in mūla, aṭṭhakathā and ṭīkā, all use it as the result of kamma (73-1759, 96-853, 180-1542, 65-380, 89-653, 82-151). No second term sense exists, so there is no disambiguation page.
+- **A non-term use does exist, but it is rare (under 1% of the hits I checked).** The word sometimes means a general result or outcome:
+  - a prophecy coming true: 95-22 *tatheva taṃ vipākaṃ*, glossed at 187-23 *Vipākan ti phalaṃ, atthanibbattīti attho*
+  - the outcome of a dream: 149-2128 and 152-1523
+  - the bad outcome of acting rashly: 148-8842, glossed at 109-1337 *Vipākoti nipphatti*
+- The entry is based on the first 160 of 3209 hits.
+
+**Proposal lines: 1 AUTO / 2 REVIEW**
+- AUTO: rewrite the 简要解释 from the corpus: the ripened result of wholesome and unwholesome dhammas, the four mental aggregates, in all four planes. Kamma-born matter is called upādinna, not vipāka.
+- REVIEW: change 类 from 1 to 3.
+- REVIEW: add a 非术语 row with 中文 「结果」.
+
+**Missing terms: 3**
+- arūpadhamma（无色法）
+- rūpadhamma（色法）
+- akusalavipāka（不善异熟）

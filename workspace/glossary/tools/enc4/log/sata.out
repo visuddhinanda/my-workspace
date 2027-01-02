@@ -1,0 +1,28 @@
+`sata` has one term sense, so I wrote a single entry. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK, and a script confirmed all 32 Pali quotes are exact substrings of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/sata.md` (word `sata`, meaning 具念)
+- `tools/enc4/prop/sata.tsv`
+- `tools/enc4/newterms/sata.tsv`
+- Working files in `tools/enc4/work/sata/`
+
+**Sense decision**
+- **Term sense (the untagged row, 具念, "mindful"):** the large majority of hits.
+  - It appears mostly in the formula sato sampajāno: in the third-jhāna formula (213-17, 74-1690/1691), in the Buddha's instruction to dwell mindful and clearly knowing, which the sutta explains as the four satipaṭṭhāna (94-399, 171-884), and in ānāpānassati, "satova assasati" (213-380).
+  - The Niddesa explains it by four causes (150-747).
+  - It occurs across sutta, vinaya and abhidhamma, in mūla, aṭṭhakathā and ṭīkā alike.
+  - No disambiguation page or hatnote is needed.
+- **Non-term uses exist:**
+  - The number "hundred": 14-2448 *dasa dasakassa sataṃ*, 207-1208 *chasaṭṭhi satā*.
+  - Forms of santa: "being / existing" at 93-142 and 103-583 *satoti vijjamānassa*, and at 215-283; "of the good" at 118-1451 *satānanti santaguṇavantānaṃ*.
+  - These are described in the entry's last section, with no marks.
+- **Category:** 3 stays correct.
+
+**Proposals: 3 lines (3 AUTO / 0 REVIEW)**
+- Rewrite the 简要解释 of the untagged 具念 row.
+- Change the 中文 of the 非术语 row from 「百/有念的」 to 「百」: 「有念的」 repeats the term row's meaning.
+- Rewrite the 简要解释 of the 非术语 row.
+
+**Missing terms: 1.** satokārī (念而作者), from 151-915. The entry writes it as plain Chinese.
+
+The entry is based on 279 of 2730 hits, and the last line of the entry says so.

@@ -1,0 +1,27 @@
+I wrote one entry for `sāsana`, because the corpus shows only one term sense. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and every Pali quote was checked by a program as an exact substring of the fetched text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/sāsana.md` (word `sāsana`, meaning 教法)
+- `workspace/glossary/tools/enc4/prop/sāsana.tsv`
+- `workspace/glossary/tools/enc4/newterms/sāsana.tsv`
+- Intermediate files are in `tools/enc4/work/sāsana/`.
+
+**Sense decision: category 3 stays (sometimes a term, one term sense).**
+- **Term sense, 教法:** the Buddha's teaching. This is by far the main use in the sampled hits, in the canon (mūla), the commentaries (aṭṭhakathā) and the sub-commentaries (ṭīkā).
+  - Commentaries split it into 教理 / 行持 / 通达 (pariyatti / paṭipatti / paṭivedha), or describe it as the three trainings (204-156, 210-25, 149-758).
+  - Dhammapada 183 calls it "the teaching of the Buddhas" (156-599, 191-966).
+  - A disciple who fully understands it ends the āsavas (94-962).
+  - The teaching lasts as long as the Vinaya lasts (215-718, 173-957).
+- **Non-term uses exist:**
+  - A spoken message, letter or order: 188-1139 "Sāsanan ti mukhasāsanaṃ", 213-423 "dūtassa sāsanaṃ āroceti", 201-805, 201-965, 196-1014, 16-1640, 21-3227.
+  - The teaching of non-Buddhist teachers: 94-959 (Mahāgovinda's disciples), 172-81 "tāpasasāsanaṃ".
+- No second term sense was found, so there is no disambiguation page.
+- The entry says it is based on the first 140 of 3,759 hits. The table's frequency is 5,323 because it also counts books outside the Tipiṭaka; 3,759 is the Tipiṭaka total from the search snapshot.
+
+**Proposals: 3 lines, all AUTO (0 REVIEW)**
+- New 简要解释 for the main row.
+- New 简要解释 for the 非术语 row, adding the use for other teachers' teachings.
+- 其他释义 for the 非术语 row: 口信, 书信, 教导.
+
+**Missing terms: 1**
+- `adhisīla` 增上戒 (16-1640). It is written as plain Chinese in the entry.

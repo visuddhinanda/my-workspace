@@ -1,0 +1,527 @@
+{
+  "count": 42,
+  "rows": [
+    {
+      "book": 95,
+      "paragraph": 9,
+      "rank": 3030,
+      "paliTitle": "Sunakkhattavatthu",
+      "path": [
+        {
+          "book": 101,
+          "paragraph": 101,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 95,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 95,
+          "paragraph": 4,
+          "title": "1. Pāthikasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 95,
+          "paragraph": 5,
+          "title": "Sunakkhattavatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 3,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 3,
+          "title": "dī 3"
+        },
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 4,
+          "title": "Dn III"
+        },
+        {
+          "type": "Thai",
+          "volume": 3,
+          "page": 4,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9,
+          "title": "dī.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/95-5/read#9",
+      "highlight": "4. ‘Na hi pana me, bhante, bhagavā uttarimanussadhammā iddhipāṭihāriyaṃ karotī’ti. ‘Api nu tāhaṃ, sunakkhatta, evaṃ avacaṃ – ehi tvaṃ, sunakkhatta, mamaṃ uddissa viharāhi, ahaṃ te uttarimanussadhammā iddhipāṭihāriyaṃ karissāmī’ti? ‘No hetaṃ, bhante’. ‘Tvaṃ vā pana maṃ evaṃ avaca – ahaṃ, bhante, bhagavantaṃ uddissa viharissāmi, bhagavā me uttarimanussadhammā iddhipāṭihāriyaṃ karissatī’ti? ‘No hetaṃ, bhante’. ‘Iti kira, sunakkhatta, nevāhaṃ taṃ vadāmi – ehi tvaṃ, sunakkhatta, mamaṃ uddissa viharāhi, ahaṃ te uttarimanussadhammā iddhipāṭihāriyaṃ karissāmī’ti; napi kira maṃ tvaṃ vadesi – ahaṃ, bhante, bhagavantaṃ uddissa viharissāmi, bhagavā me uttarimanussadhammā iddhipāṭihāriyaṃ karissatī’ti. Evaṃ sante, moghapurisa, ko santo kaṃ paccācikkhasi? Taṃ kiṃ maññasi, sunakkhatta, kate vā uttarimanussadhammā iddhipāṭihāriye akate vā uttarimanussadhammā  iddhipāṭihāriye yassatthāya mayā dhammo desito so niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāyā’ti? ‘Kate  vā, bhante, uttarimanussadhammā iddhipāṭihāriye akate vā uttarimanussadhammā iddhipāṭihāriye yassatthāya bhagavatā dhammo desito so niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāyā’ti. ‘Iti kira, sunakkhatta, kate vā uttarimanussadhammā iddhipāṭihāriye, akate vā uttarimanussadhammā iddhipāṭihāriye, yassatthāya mayā dhammo desito, so niyyāti <mark>takkarassa</mark>  sammā dukkhakkhayāya. Tatra, sunakkhatta, kiṃ uttarimanussadhammā iddhipāṭihāriyaṃ kataṃ karissati? Passa, moghapurisa, yāvañca te idaṃ aparaddha’nti."
+    },
+    {
+      "book": 95,
+      "paragraph": 10,
+      "rank": 3030,
+      "paliTitle": "Sunakkhattavatthu",
+      "path": [
+        {
+          "book": 101,
+          "paragraph": 101,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 95,
+          "paragraph": 3,
+          "title": "(DN) Pāthikavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 95,
+          "paragraph": 4,
+          "title": "1. Pāthikasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 95,
+          "paragraph": 5,
+          "title": "Sunakkhattavatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 5,
+          "title": "Dn III"
+        },
+        {
+          "type": "Thai",
+          "volume": 3,
+          "page": 5,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 10,
+          "title": "dī.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/95-5/read#10",
+      "highlight": "5. ‘Na hi pana me, bhante, bhagavā aggaññaṃ paññapetī’ti [paññāpetīti (pī.)]? ‘Api nu tāhaṃ, sunakkhatta, evaṃ avacaṃ – ehi tvaṃ, sunakkhatta, mamaṃ uddissa viharāhi, ahaṃ te aggaññaṃ paññapessāmī’ti? ‘No hetaṃ, bhante’. ‘Tvaṃ vā pana maṃ evaṃ avaca – ahaṃ, bhante, bhagavantaṃ uddissa viharissāmi, bhagavā me aggaññaṃ paññapessatī’ti? ‘No hetaṃ, bhante’. ‘Iti kira, sunakkhatta, nevāhaṃ taṃ vadāmi – ehi tvaṃ, sunakkhatta, mamaṃ uddissa viharāhi, ahaṃ te aggaññaṃ paññapessāmīti. Napi kira maṃ tvaṃ vadesi – ahaṃ, bhante, bhagavantaṃ uddissa viharissāmi, bhagavā me aggaññaṃ paññapessatī’ti. Evaṃ sante, moghapurisa, ko santo kaṃ paccācikkhasi? Taṃ kiṃ maññasi, sunakkhatta, paññatte vā aggaññe, apaññatte vā aggaññe, yassatthāya mayā dhammo desito, so niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāyā’ti? ‘Paññatte vā, bhante, aggaññe, apaññatte vā aggaññe, yassatthāya bhagavatā dhammo desito, so niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāyā’ti. ‘Iti  kira, sunakkhatta, paññatte vā aggaññe, apaññatte vā aggaññe, yassatthāya mayā dhammo desito, so niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāya. Tatra, sunakkhatta, kiṃ aggaññaṃ paññattaṃ  karissati? Passa, moghapurisa, yāvañca te idaṃ aparaddhaṃ’."
+    },
+    {
+      "book": 93,
+      "paragraph": 995,
+      "rank": 2020,
+      "paliTitle": "13. Tevijjasuttaṃ",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 992,
+          "title": "13. Tevijjasuttaṃ",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 236,
+          "title": "Dn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 995,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-992/read#995",
+      "highlight": "520. Atha kho vāseṭṭhabhāradvājānaṃ māṇavānaṃ jaṅghavihāraṃ anucaṅkamantānaṃ anuvicarantānaṃ maggāmagge kathā udapādi. Atha kho vāseṭṭho māṇavo evamāha – ‘‘ayameva ujumaggo, ayamañjasāyano niyyāniko niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena pokkharasātinā’’ti. Bhāradvājopi māṇavo evamāha – ‘‘ayameva ujumaggo, ayamañjasāyano  niyyāniko, niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena tārukkhenā’’ti. Neva kho asakkhi vāseṭṭho māṇavo bhāradvājaṃ māṇavaṃ saññāpetuṃ, na pana asakkhi bhāradvājo māṇavopi vāseṭṭhaṃ māṇavaṃ saññāpetuṃ."
+    },
+    {
+      "book": 93,
+      "paragraph": 998,
+      "rank": 2020,
+      "paliTitle": "Maggāmaggakathā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 992,
+          "title": "13. Tevijjasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 997,
+          "title": "Maggāmaggakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 998,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-997/read#998",
+      "highlight": "522. Atha kho vāseṭṭhabhāradvājā māṇavā yena bhagavā tenupasaṅkamiṃsu; upasaṅkamitvā bhagavatā saddhiṃ sammodiṃsu. Sammodanīyaṃ kathaṃ sāraṇīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinno kho vāseṭṭho māṇavo bhagavantaṃ etadavoca – ‘‘idha, bho gotama, amhākaṃ jaṅghavihāraṃ anucaṅkamantānaṃ anuvicarantānaṃ maggāmagge kathā udapādi. Ahaṃ evaṃ vadāmi – ‘ayameva ujumaggo, ayamañjasāyano niyyāniko niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena pokkharasātinā’ti. Bhāradvājo māṇavo evamāha – ‘ayameva ujumaggo ayamañjasāyano niyyāniko niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena tārukkhenā’ti. Ettha, bho gotama, attheva viggaho, atthi vivādo, atthi nānāvādo’’ti."
+    },
+    {
+      "book": 93,
+      "paragraph": 999,
+      "rank": 2020,
+      "paliTitle": "Maggāmaggakathā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 992,
+          "title": "13. Tevijjasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 997,
+          "title": "Maggāmaggakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 237,
+          "title": "Dn I"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 297,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 999,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-997/read#999",
+      "highlight": "523. ‘‘Iti  kira, vāseṭṭha, tvaṃ evaṃ vadesi – ‘‘ayameva ujumaggo, ayamañjasāyano niyyāniko niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena pokkharasātinā’’ti. Bhāradvājo māṇavo evamāha – ‘‘ayameva ujumaggo ayamañjasāyano niyyāniko niyyāti <mark>takkarassa</mark> brahmasahabyatāya, yvāyaṃ akkhāto brāhmaṇena tārukkhenā’’ti. Atha kismiṃ pana vo, vāseṭṭha, viggaho, kismiṃ vivādo, kismiṃ nānāvādo’’ti?"
+    },
+    {
+      "book": 153,
+      "paragraph": 655,
+      "rank": 2020,
+      "paliTitle": "2. Vicayahārasampāto",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 642,
+          "title": "2. Vicayahārasampāto",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 655,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-642/read#655",
+      "highlight": "Ye kho pana dhammā antarāyikā, te paṭisevato nālaṃ antarāyāyāti netaṃ ṭhānaṃ vijjati. Ye kho pana dhammā aniyyānikā, te niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāyāti netaṃ ṭhānaṃ vijjati. Ye kho pana dhammā niyyānikā, te niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāyāti ṭhānametaṃ vijjati. Sāvako kho pana te saupādiseso anupādisesaṃ nibbānadhātuṃ anupāpuṇissatīti netaṃ ṭhānaṃ vijjati."
+    },
+    {
+      "book": 164,
+      "paragraph": 1686,
+      "rank": 2020,
+      "paliTitle": "8. Kosambiyasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1677,
+          "title": "8. Kosambiyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 323,
+          "title": "Mn I"
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 398,
+          "title": "ma 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1686,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1677/read#1686",
+      "highlight": "‘‘Ime kho, bhikkhave, cha sāraṇīyā dhammā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattanti. Imesaṃ kho, bhikkhave, channaṃ sāraṇīyānaṃ dhammānaṃ etaṃ aggaṃ etaṃ saṅgāhikaṃ [saṅgāhakaṃ (?)] etaṃ saṅghāṭanikaṃ – yadidaṃ yāyaṃ diṭṭhi ariyā niyyānikā niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāya. Seyyathāpi, bhikkhave, kūṭāgārassa etaṃ aggaṃ etaṃ saṅgāhikaṃ etaṃ saṅghāṭanikaṃ yadidaṃ kūṭaṃ; evameva kho, bhikkhave, imesaṃ channaṃ sāraṇīyānaṃ dhammānaṃ etaṃ aggaṃ etaṃ saṅgāhikaṃ etaṃ saṅghāṭanikaṃ  yadidaṃ yāyaṃ diṭṭhi ariyā niyyānikā niyyāti <mark>takkarassa</mark> sammā dukkhakkhayāya."
+    },
+    {
+      "book": 171,
+      "paragraph": 517,
+      "rank": 2020,
+      "paliTitle": "9. Ariyasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 415,
+          "title": "2. Bojjhaṅgasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 477,
+          "title": "2. Gilānavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 516,
+          "title": "9. Ariyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 517,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-516/read#517",
+      "highlight": "200. ‘‘Sattime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā ariyā niyyānikā nīyanti <mark>takkarassa</mark> sammā dukkhakkhayāya. Katame satta? Satisambojjhaṅgo…pe… upekkhāsambojjhaṅgo – ime kho, bhikkhave, satta bojjhaṅgā bhāvitā bahulīkatā ariyā niyyānikā nīyanti <mark>takkarassa</mark> sammā dukkhakkhayāyā’’ti. Navamaṃ."
+    },
+    {
+      "book": 171,
+      "paragraph": 972,
+      "rank": 2020,
+      "paliTitle": "7. Ariyasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 876,
+          "title": "3. Satipaṭṭhānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 939,
+          "title": "2. Nālandavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 971,
+          "title": "7. Ariyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 242,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 167,
+          "title": "Sn V"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 972,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-971/read#972",
+      "highlight": "383. ‘‘Cattārome, bhikkhave, satipaṭṭhānā bhāvitā bahulīkatā ariyā niyyānikā niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāya. Katame cattāro? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ; vedanāsu…pe… citte…pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ. Ime  kho, bhikkhave, cattāro satipaṭṭhānā bhāvitā bahulīkatā ariyā niyyānikā niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāyā’’ti. Sattamaṃ."
+    },
+    {
+      "book": 171,
+      "paragraph": 1553,
+      "rank": 2020,
+      "paliTitle": "3. Ariyasuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 1546,
+          "title": "7. Iddhipādasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 1547,
+          "title": "1. Cāpālavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 1552,
+          "title": "3. Ariyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 329,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 223,
+          "title": "saṃ 3"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1553,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-1552/read#1553",
+      "highlight": "815. ‘‘Cattārome, bhikkhave, iddhipādā bhāvitā bahulīkatā ariyā niyyānikā niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāya. Katame cattāro? Idha, bhikkhave, bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti, vīriyasamādhi…pe… cittasamādhi…pe… iddhipādaṃ bhāveti, vīmaṃsāsamādhippadhānasaṅkhārasamannāgataṃ iddhipādaṃ bhāveti. Ime kho, bhikkhave, cattāro iddhipādā bhāvitā  bahulīkatā ariyā niyyānikā niyyanti <mark>takkarassa</mark> sammā dukkhakkhayāyā’’ti. Tatiyaṃ."
+    }
+  ]
+}

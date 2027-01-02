@@ -1,0 +1,23 @@
+I wrote one entry: santati is a single term sense, 相续, which matches the untagged main row. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. Every Pali quote was checked by a script as an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/santati.md` (word: santati, meaning: 相续)
+- `tools/enc4/prop/santati.tsv`
+- `tools/enc4/newterms/santati.tsv`
+- working files in `tools/enc4/work/santati/`
+
+**Sense decision**
+- **Term sense (相续), the main one:**
+  - In the Abhidhamma texts it is one of the kinds of rūpa (色): 73-1372, 96-2119, 65-352.
+  - It is also the series of dhammas linked as cause and effect: 153-607, 121-539, 67-1245.
+  - Related topics: 色相续/无色相续 and 相续现在 (65-258), and the idea that the series hides the mark of impermanence (65-1655, 97-198).
+  - In the Vinaya, "santatiṃ vikopeti" (213-391, 138-1790, 209-543) also uses this sense.
+  - It appears in Abhidhamma root texts, commentaries and sub-commentaries, and in the Vinaya.
+- **Non-term use exists and matches the 非术语 row (延续/后代):**
+  - Lineage and children in the dictionary: 9-924, 9-926.
+  - Everyday continuation in the hen-and-egg simile: 152-282.
+- No tags are needed and no disambiguation page. The 类 3 rating holds.
+
+**Proposal lines:** 1 line, `santati * OK` (AUTO 1, REVIEW 0).
+
+**Missing terms:** 6, all listed in the newterms file and written as plain Chinese in the entry: udayabbaya 生灭, santatipaccuppanna 相续现在, addhāpaccuppanna 时分现在, rūpasantati 色相续, arūpasantati 无色相续, cittasantati 心相续.

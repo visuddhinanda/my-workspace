@@ -1,0 +1,25 @@
+I wrote one entry, `sampayutta.md` (相应), and the table keeps both rows. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and a script confirmed that all 30 Pali quotes are exact substrings of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/sampayutta.md`
+- `workspace/glossary/tools/enc4/prop/sampayutta.tsv`
+- `workspace/glossary/tools/enc4/newterms/sampayutta.tsv`
+- Intermediate files are in `tools/enc4/work/sampayutta/`.
+
+**Sense decision:** one term sense, the untagged main row (category 3, 相应). There is no second term sense, so no disambiguation page.
+- **Term use:** mainly in the Abhidhamma books and their commentaries, with some in sutta and vinaya commentaries. Cited: the definition 118-113 and 118-119, 受三法 73-1756, 界论义注 98-97, 相应缘 81-53, 相应与相杂 98-2331 and 176-1394, 178-1120, 155-817, 149-1404, and the vinaya sub-commentary 205-1014.
+- **Non-term use exists:** 「结合、具有」 in 168-127 (与爱结合), 148-9608 (具有安乐与天界) and 149-875 (专注于谈论).
+- The entry is based on the first 196 of 1775 hits.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It rewrites the 简要解释 of the 非术语 row with corpus examples.
+
+**Missing terms:** 4, all from 118-113. They are written as plain Chinese in the entry:
+- ekuppāda 同生
+- ekanirodha 同灭
+- ekavatthuka 同依处
+- ekārammaṇa 同所缘
+
+**Marks to check**
+- I marked mosavajja (149-1404) as `[[musāvāda]]`, because the table has no mosavajja headword or redirect.
+- `[[navanīta]]` in 118-119 is the butter in the 乳与油 simile, not the medicine its row describes.
+- I used `[[cetanā]]`, `[[saññā]]`, `[[saṅkhāra]]`, `[[nibbāna]]`, `[[hadayavatthu]]`, `[[kosajja]]`, `[[dhammāyatana]]` and `[[dhammadhātu]]` from the master table, because term_lookup did not print them (they appear in the passages only inside compounds). `check_marks.py` accepted them.

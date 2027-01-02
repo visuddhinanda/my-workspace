@@ -1,0 +1,21 @@
+`vasā` is done: I wrote one entry for the fat sense, and both checks pass (`check_marks.py` prints OK, `check_table.py` prints 表一致 OK).
+
+**Files written**
+- `encyclopedia/vasā.md` (word `vasā`, meaning 脂). Working files are in `tools/enc4/work/vasā/`.
+- `tools/enc4/prop/vasā.tsv`
+
+**Sense decision: one term sense (脂), category 3, tag empty; the table is right on this.**
+- **Body fat, one of the 32 parts of the body.** It is listed in the 32 parts (Khp 154-34). The Abhidhamma commentary defines it as "vilīnasneho", melted fat (97-1204). The Visuddhimagga counts it as part of the water element (64-2149).
+- **Fat as medicine in the Vinaya.** The Buddha allows five animal fats as medicine for sick monks (Mahāvagga 215-1567). Oil made from fat counts as one of the oils (213-2353, 214-845). The Samantapāsādikā says every fat except human fat is allowed (138-2865). The Khuddasikkhā says the fat itself is a before-noon food, and only the oil made from it counts as oil (203-2532).
+- **Ordinary (non-term) uses do exist:**
+  - Most hits for the spelling `vasā` are the ablative of *vasa*, "by force of, because of" (201-4044, 11-1552).
+  - An untamed, grown calf, in the Dhaniya sutta commentary (125-179).
+  - A barren cow, in the Abhidhānappadīpikā (21-1641).
+
+  The entry covers these in a section on non-term uses, with no term marks.
+
+**Proposals: 2 lines, 2 AUTO / 0 REVIEW.** Both only correct the 简要解释 of the existing rows:
+- The main row now states what the corpus shows: body fat in the water element, the five fats allowed as medicine, and fat oil counted as oil.
+- The 非术语 row now names the ablative of *vasa* and the two cow senses.
+
+**Missing terms: 0**, so I wrote no newterms file.

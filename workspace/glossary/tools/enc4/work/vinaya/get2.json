@@ -1,0 +1,101 @@
+[
+  {
+    "id": "abe4150b-f83e-4b74-b3f8-d5ea69374bc4",
+    "content": "<span>Dhammasaṅgaho , vibhaṅgo , dhātukathā , puggalapaññatti , kathāvatthu , yamakaṃ , paṭṭhānanti idaṃ <strong>abhidhammapiṭakaṃ</strong> nāma .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Dhammasaṅgaho , vibhaṅgo , dhātukathā , puggalapaññatti , kathāvatthu , yamakaṃ , paṭṭhānanti idaṃ <strong>abhidhammapiṭakaṃ</strong> nāma .</span></span></span>\n",
+    "book": 138,
+    "paragraph": 133,
+    "word_start": 2,
+    "word_end": 18,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:06:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "45fe6e11-6102-4b5d-9cbd-5047b7b9ef39",
+    "content": "<span>Tattha –</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Tattha –</span></span></span>\n",
+    "book": 138,
+    "paragraph": 133,
+    "word_start": 19,
+    "word_end": 20,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:06:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "50c17183-ed80-4d05-966b-b9e9a219e84e",
+    "content": "<span>Vividhavisesanayattā<code>V1.15</code> , vinayanato ceva kāyavācānaṃ ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Vividhavisesanayattā<code>V1.15</code> , vinayanato ceva kāyavācānaṃ ;</span></span></span>\n",
+    "book": 138,
+    "paragraph": 134,
+    "word_start": 2,
+    "word_end": 8,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:06:00.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

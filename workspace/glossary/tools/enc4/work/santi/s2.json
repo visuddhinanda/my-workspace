@@ -1,0 +1,605 @@
+{
+  "count": 12,
+  "rows": [
+    {
+      "book": 179,
+      "paragraph": 2012,
+      "rank": 231010,
+      "paliTitle": "Nibbānaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 212,
+          "paragraph": 212,
+          "title": "abhidhammāvatāra-abhinavaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 179,
+          "paragraph": 872,
+          "title": "Abhidhammāvatāra-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 179,
+          "paragraph": 1513,
+          "title": "(Dutiyo bhāgo)",
+          "level": 2
+        },
+        {
+          "book": 179,
+          "paragraph": 2007,
+          "title": "11. Ekādasamo paricchedo",
+          "level": 3
+        },
+        {
+          "book": 179,
+          "paragraph": 2008,
+          "title": "Nibbānaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 141,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2012,
+          "title": "abhidhammāvatāra.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/179-2008/read#2012",
+      "highlight": "Rāgakkhayādibhāvena sabbadukkhasantiyā paccayatāya, kilesasantāpābhāvena ca <b><mark>santilakkhaṇaṃ</mark>. Accutirasa</b>nti sabhāvāpariccajanato acavanasampattikaṃ. <b>Assāsakaraṇarasa</b>nti assāsakaraṇakiccaṃ. Tañhi pānabhojanādisuññe sabhayakantāre paribbhamanena parissantassa addhikapurisassa assāsajanakabhāvena upaṭṭhitaṃ vanantodakaṃ viya sabbaññubuddhānampi vacanapathātikkantamahādukkhabherave saṃsārakantāre paribbhamanena parissantassa yathānurūpaṃ paṭipattimaggaṃ paṭipannassa yogāvacarassa anādimati saṃsāre supinantenapi adiṭṭhapubbatāya dassanasamakālameva  paramassāsaṃ janeti. Khandhanimittavicittatāya aviggahaṃ hutvā gayhatīti <b>animittapaccupaṭṭhānaṃ</b>. Sabbasaṅkhatanissaraṇupāyabhāvato nissaraṇaṃ paccupaṭṭhāpetīti <b>nissaraṇapaccupaṭṭhānaṃ</b>."
+    },
+    {
+      "book": 177,
+      "paragraph": 2600,
+      "rank": 2009,
+      "paliTitle": "770.",
+      "path": [
+        {
+          "book": 205,
+          "paragraph": 205,
+          "title": "abhidhammāvatāro",
+          "level": 0
+        },
+        {
+          "book": 177,
+          "paragraph": 2,
+          "title": "Abhidhammāvatāro",
+          "level": 1
+        },
+        {
+          "book": 177,
+          "paragraph": 2588,
+          "title": "11. Ekādasamo paricchedo",
+          "level": 2
+        },
+        {
+          "book": 177,
+          "paragraph": 2589,
+          "title": "Nibbānaniddeso",
+          "level": 4
+        },
+        {
+          "book": 177,
+          "paragraph": 2597,
+          "title": "770.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2600,
+          "title": "abhidhammāvatāra."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/177-2597/read#2600",
+      "highlight": "Etaṃ ca nibbānaṃ nāma tayidaṃ <mark>santilakkhaṇaṃ</mark>, accutirasaṃ, assāsakaraṇarasaṃ vā, animittapaccupaṭṭhānaṃ, nissaraṇapaccupaṭṭhānaṃ vāti veditabbaṃ."
+    },
+    {
+      "book": 177,
+      "paragraph": 5000,
+      "rank": 2009,
+      "paliTitle": "63.",
+      "path": [
+        {
+          "book": 206,
+          "paragraph": 206,
+          "title": "nāmarūpaparicchedo",
+          "level": 0
+        },
+        {
+          "book": 177,
+          "paragraph": 4805,
+          "title": "Nāmarūpaparicchedo",
+          "level": 1
+        },
+        {
+          "book": 177,
+          "paragraph": 4813,
+          "title": "1. Paṭhamo paricchedo",
+          "level": 2
+        },
+        {
+          "book": 177,
+          "paragraph": 4814,
+          "title": "Nāmattayavibhāgo",
+          "level": 4
+        },
+        {
+          "book": 177,
+          "paragraph": 4999,
+          "title": "63.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5000,
+          "title": "nāmarūpapariccheda."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/177-4999/read#5000",
+      "highlight": "Tadetaṃ vānanikkhantamaccantaṃ <mark>santilakkhaṇaṃ</mark>;"
+    },
+    {
+      "book": 1,
+      "paragraph": 212,
+      "rank": 1010,
+      "paliTitle": "1.",
+      "path": [
+        {
+          "book": 2,
+          "paragraph": 2,
+          "title": "namakkāraṭīkā",
+          "level": 0
+        },
+        {
+          "book": 1,
+          "paragraph": 159,
+          "title": "Namakkāraṭīkā",
+          "level": 1
+        },
+        {
+          "book": 1,
+          "paragraph": 183,
+          "title": "1.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 212,
+          "title": "namakkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/1-183/read#212",
+      "highlight": "Puna <b>amata</b>nti amatanibbānasamannāgataṃ. Natthi mataṃ maraṇaṃ etthāti amataṃ, nibbānaṃ. Taṃ pana <mark>santilakkhaṇaṃ</mark>, accutarasaṃ, animittapaccupaṭṭhānaṃ, nissaraṇapaccupaṭṭhānaṃ vā, nibbānassa pana padaṭṭhānaṃ na labbhati."
+    },
+    {
+      "book": 1,
+      "paragraph": 474,
+      "rank": 1010,
+      "paliTitle": "11.",
+      "path": [
+        {
+          "book": 2,
+          "paragraph": 2,
+          "title": "namakkāraṭīkā",
+          "level": 0
+        },
+        {
+          "book": 1,
+          "paragraph": 159,
+          "title": "Namakkāraṭīkā",
+          "level": 1
+        },
+        {
+          "book": 1,
+          "paragraph": 465,
+          "title": "11.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 474,
+          "title": "namakkāra.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/1-465/read#474",
+      "highlight": "Tesaṃ pana lakkhaṇādīni evaṃ veditabbāni. Ettha hi bādhanalakkhaṇaṃ dukkhasaccaṃ, santāpanarasaṃ, pavattipaccupaṭṭhānaṃ, pabhavalakkhaṇaṃ samudayasaccaṃ, anupacchedakaraṇarasaṃ, palibodhapaccupaṭṭhānaṃ. <mark>Santilakkhaṇaṃ</mark> nirodhasaccaṃ, accutirasaṃ, animittapaccupaṭṭhānaṃ. Niyyānalakkhaṇaṃ maggasaccaṃ, kilesappahāna karaṇarasaṃ, vuṭṭhānapaccupaṭṭhānanti. Etesu pana catūsu saccesu paṭhamatatiyasaccāni phalāni honti. Dutiya catutthasaccāni hetūni honti. Purimāni dvesaccāni dudda sattā gambhīrāni. Pacchimāni dvesaccāni gambhīrattā duddasāni."
+    },
+    {
+      "book": 65,
+      "paragraph": 621,
+      "rank": 1010,
+      "paliTitle": "Saccavitthārakathā",
+      "path": [
+        {
+          "book": 71,
+          "paragraph": 71,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 65,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 65,
+          "paragraph": 591,
+          "title": "16. Indriyasaccaniddeso",
+          "level": 2
+        },
+        {
+          "book": 65,
+          "paragraph": 607,
+          "title": "Saccavitthārakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 123,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 621,
+          "title": "visuddhi.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/65-607/read#621",
+      "highlight": "532. Kathaṃ <b>lakkhaṇādippabhedato</b>? Ettha hi bādhanalakkhaṇaṃ <b>dukkhasaccaṃ,</b> santāpanarasaṃ, pavattipaccupaṭṭhānaṃ. Pabhavalakkhaṇaṃ <b>samudayasaccaṃ,</b> anupacchedakaraṇarasaṃ, palibodhapaccupaṭṭhānaṃ. <mark>Santilakkhaṇaṃ</mark>  <b>nirodhasaccaṃ,</b> accutirasaṃ, animittapaccupaṭṭhānaṃ. Niyyānalakkhaṇaṃ <b>maggasaccaṃ,</b> kilesappahānarasaṃ, vuṭṭhānapaccupaṭṭhānaṃ. Apica pavattipavattananivattinivattanalakkhaṇāni paṭipāṭiyā. Tathā saṅkhatataṇhā asaṅkhatadassanalakkhaṇāni cāti evamettha lakkhaṇādippabhedato vinicchayo veditabbo."
+    },
+    {
+      "book": 65,
+      "paragraph": 773,
+      "rank": 1010,
+      "paliTitle": "Nirodhaniddesakathā",
+      "path": [
+        {
+          "book": 71,
+          "paragraph": 71,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 65,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 65,
+          "paragraph": 591,
+          "title": "16. Indriyasaccaniddeso",
+          "level": 2
+        },
+        {
+          "book": 65,
+          "paragraph": 765,
+          "title": "Nirodhaniddesakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 773,
+          "title": "visuddhi.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/65-765/read#773",
+      "highlight": "556. Tayidaṃ <mark>santilakkhaṇaṃ</mark>, accutirasaṃ, assāsakaraṇarasaṃ vā, animittapaccupaṭṭhānaṃ, nippapañcapaccupaṭṭhānaṃ vā."
+    },
+    {
+      "book": 97,
+      "paragraph": 327,
+      "rank": 1010,
+      "paliTitle": "",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 314,
+          "title": "4. Saccavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 315,
+          "title": "1. Suttantabhājanīyavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 97,
+          "paragraph": 316,
+          "title": "",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 80,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 327,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-316/read#327",
+      "highlight": "Kathaṃ <b>‘lakkhaṇādippabhedato’</b>? Ettha hi bādhanalakkhaṇaṃ dukkhasaccaṃ, santāpanarasaṃ, pavattipaccupaṭṭhānaṃ. Pabhavalakkhaṇaṃ samudayasaccaṃ, anupacchedakaraṇarasaṃ, palibodhapaccupaṭṭhānaṃ. <mark>Santilakkhaṇaṃ</mark> nirodhasaccaṃ, accutirasaṃ, animittapaccupaṭṭhānaṃ. Niyyānalakkhaṇaṃ maggasaccaṃ, kilesappahānakaraṇarasaṃ, vuṭṭhānapaccupaṭṭhānaṃ. Apica pavattipavattakanivattinivattakalakkhaṇāni paṭipāṭiyā. Tathā saṅkhatataṇhāasaṅkhatadassanalakkhaṇāni cāti evamettha ‘lakkhaṇādippabhedato’ vinicchayo veditabbo."
+    },
+    {
+      "book": 120,
+      "paragraph": 800,
+      "rank": 1010,
+      "paliTitle": "Saccapakiṇṇakavaṇṇanā",
+      "path": [
+        {
+          "book": 138,
+          "paragraph": 138,
+          "title": "paṭisambhidāmagga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 120,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 120,
+          "paragraph": 72,
+          "title": "(1) Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 120,
+          "paragraph": 73,
+          "title": "1. Ñāṇakathā",
+          "level": 3
+        },
+        {
+          "book": 120,
+          "paragraph": 264,
+          "title": "1. Sutamayañāṇaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 120,
+          "paragraph": 799,
+          "title": "Saccapakiṇṇakavaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 167,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 197,
+          "title": "PaṭisA I"
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 183,
+          "title": "paṭisaṃ-ṭṭha 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 800,
+          "title": "paṭi.ma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/120-799/read#800",
+      "highlight": "Catūsu  pana saccesu bādhanalakkhaṇaṃ dukkhasaccaṃ, pabhavalakkhaṇaṃ samudayasaccaṃ, <mark>santilakkhaṇaṃ</mark> nirodhasaccaṃ, niyyānalakkhaṇaṃ maggasaccaṃ, apica pavattipavattakanivattinivattakalakkhaṇāni paṭipāṭiyā. Tathā saṅkhatataṇhāasaṅkhatadassanalakkhaṇāni ca."
+    },
+    {
+      "book": 177,
+      "paragraph": 15238,
+      "rank": 1010,
+      "paliTitle": "304.",
+      "path": [
+        {
+          "book": 208,
+          "paragraph": 208,
+          "title": "saccasaṅkhepo",
+          "level": 0
+        },
+        {
+          "book": 177,
+          "paragraph": 14272,
+          "title": "Saccasaṅkhepo",
+          "level": 1
+        },
+        {
+          "book": 177,
+          "paragraph": 15235,
+          "title": "5. Pañcamo paricchedo",
+          "level": 2
+        },
+        {
+          "book": 177,
+          "paragraph": 15236,
+          "title": "Nibbānapaññattiparidīpano",
+          "level": 4
+        },
+        {
+          "book": 177,
+          "paragraph": 15237,
+          "title": "304.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 30,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 15238,
+          "title": "saccasaṅkhepa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/177-15237/read#15238",
+      "highlight": "Rāgādīnaṃ  khayaṃ vuttaṃ, nibbānaṃ <mark>santilakkhaṇaṃ</mark>;"
+    },
+    {
+      "book": 180,
+      "paragraph": 1521,
+      "rank": 1010,
+      "paliTitle": "Nibbānābyākatavaṇṇanā",
+      "path": [
+        {
+          "book": 214,
+          "paragraph": 214,
+          "title": "mohavicchedanī",
+          "level": 0
+        },
+        {
+          "book": 180,
+          "paragraph": 1221,
+          "title": "Mohavicchedanī",
+          "level": 1
+        },
+        {
+          "book": 180,
+          "paragraph": 1246,
+          "title": "1. Dhammasaṅgaṇīmātikā",
+          "level": 2
+        },
+        {
+          "book": 180,
+          "paragraph": 1247,
+          "title": "Tikapadatthavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 180,
+          "paragraph": 1520,
+          "title": "Nibbānābyākatavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 103,
+          "title": "mohavicchedanī"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 77,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1521,
+          "title": "mohavicchedanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/180-1520/read#1521",
+      "highlight": "Nibbānābyākataṃ pana bhūmito lokuttarameva, dhammatopi ca ekameva, bhedo natthi, lakkhaṇādito pana <mark>santilakkhaṇaṃ</mark>  nibbānaṃ, nivattilakkhaṇaṃ, asaṅkhatalakkhaṇaṃ vā, accutirasaṃ, animittapaccupaṭṭhānaṃ, asaṅkhatatāya panassa kārakahetuvirahato padaṭṭhānaṃ natthi, pāpakahetuvasena panetaṃ ‘‘dukkhanirodhagāminipaṭipadā’’tiādivacanato (vibha. 206) ‘‘ariyamaggapadaṭṭhāna’’nti vattuṃ vaṭṭati. Saṅgahato pana bhedābhāvā khandhesu saṅgahaṃ na gacchati, āyatanādīsu dhammāyatanadhammadhātūsu saṅgahaṃ gacchati. Suññato pana attasuññaṃ, salakkhaṇadhāraṇato anattakaṃ dhammamattaṃ, asaṅkhatatāya vā accantattā ca aniccatāsuññaṃ, dukkhatāsuññaṃ, rāgādisuññaṃ, nimittasuññanti pavattaṃ suññanti gahetabbaṃ."
+    },
+    {
+      "book": 180,
+      "paragraph": 1855,
+      "rank": 1010,
+      "paliTitle": "Saccavibhaṅgamātikatthavaṇṇanā",
+      "path": [
+        {
+          "book": 214,
+          "paragraph": 214,
+          "title": "mohavicchedanī",
+          "level": 0
+        },
+        {
+          "book": 180,
+          "paragraph": 1221,
+          "title": "Mohavicchedanī",
+          "level": 1
+        },
+        {
+          "book": 180,
+          "paragraph": 1741,
+          "title": "2. Vibhaṅgamātikā",
+          "level": 2
+        },
+        {
+          "book": 180,
+          "paragraph": 1821,
+          "title": "Saccavibhaṅgamātikatthavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 149,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1855,
+          "title": "mohavicchedanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/180-1821/read#1855",
+      "highlight": "<b>Lakkhaṇādīhi</b> panettha lakkhaṇato bādhanalakkhaṇaṃ dukkhasaccaṃ, santāpanarasaṃ, pavattipaccupaṭṭhānaṃ. Pabhavalakkhaṇaṃ samudayasaccaṃ, anupacchedakaraṇarasaṃ, palibodhapaccupaṭṭhānaṃ. <mark>Santilakkhaṇaṃ</mark>  nirodhasaccaṃ, accutirasaṃ, animittapaccupaṭṭhānaṃ. Niyyānalakkhaṇaṃ maggasaccaṃ, kilesapahānakaraṇarasaṃ, vuṭṭhānapaccupaṭṭhānaṃ. Apica pavattipavattakanivattinivattakalakkhaṇāni paṭipāṭiyā, tathā saṅkhatataṇhāasaṅkhatadassanalakkhaṇāni cāti imānettha lakkhaṇāni."
+    }
+  ]
+}

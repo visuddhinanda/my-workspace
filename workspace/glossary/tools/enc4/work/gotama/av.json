@@ -1,0 +1,65 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 162,
+      "paragraph": 2443,
+      "rank": 1010,
+      "paliTitle": "587.",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 2246,
+          "title": "10. Dasakanipāto",
+          "level": 2
+        },
+        {
+          "book": 162,
+          "paragraph": 2441,
+          "title": "7. (Apara)-gotamattheragāthā",
+          "level": 4
+        },
+        {
+          "book": 162,
+          "paragraph": 2442,
+          "title": "587.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 306,
+          "title": "theragāthā"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 241,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2443,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-2442/read#2443",
+      "highlight": "‘‘Vijāneyya  sakaṃ atthaṃ, <mark>avalokeyyātha</mark> pāvacanaṃ;"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "e3418d89-c885-43b6-947f-a6eb61ff7ff7",
+  "word": "satthā",
+  "tag": "辟支佛名",
+  "meaning": "萨塔辟支佛",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "萨塔（Satthā）是[[majjhimanikāyapāḷi]]《[[isigilisutta]]》偈中列名的一位[[paccekabuddha]]，与[[pavattā@辟支佛名]]、[[sarabhaṅga@辟支佛名]]等并举；[[papañcasūdanī]]说偈中“Satthā、Pavattā、Sarabhaṅga、Lomahaṃsa、Uccaṅgamāya”是五个人。[[apadāna-aṭṭhakathā]]所列辟支佛名中未见此名。",
+  "note": "{{ai}}\n萨塔（Satthā）是[[paccekabuddha]]的名字，见于[[majjhimanikāyapāḷi]][[isigilisutta]]的辟支佛名录偈。({{para|id=166-391|style=reference}}{{para|id=132-362|style=reference}})\n\n{{toc}}\n\n## [[isigilisutta]]中的名录\n\n[[isigilisutta]]的偈颂开头说，要称念那些各自证得[[bodhi]]的人的名字：“*Paccekamevajjhagamaṃsu bodhiṃ*”（各自证得了[[bodhi]]）({{para|id=166-372|style=reference}})；“*Nāmāni me kittayato suṇātha*”（请听我称念[他们的]名字）。({{para|id=166-374|style=reference}})名录中有一句：“*Satthā pavattā sarabhaṅgo lomahaṃso*”（萨塔、[[pavattā@辟支佛名]]、[[sarabhaṅga@辟支佛名]]、罗摩杭萨）。({{para|id=166-391|style=reference}})\n\n## 注释\n\n[[papañcasūdanī]]注这一句：“*Satthā pavattā sarabhaṅgo lomahaṃso uccaṅgamāyoti ime pañca janā*”（“萨塔、[[pavattā@辟支佛名]]、[[sarabhaṅga@辟支佛名]]、罗摩杭萨、乌詹嘎马亚”：这是五个人）。({{para|id=132-362|style=reference}})可见这里的 satthā 是人名，不是“大师”的称号。\n\n## 小部诸书中的记载\n\n[[apadāna-aṭṭhakathā]]在《辟支佛譬喻》注中列举了大量辟支佛名，其中有 sarabhaṅgo、lomahaṃso、uccaṅgamāyo，却没有 satthā 与 pavattā。({{para|id=107-1097|style=reference}})在检得的语料中未见关于萨塔辟支佛的专章或事迹。\n\n## 相关条目\n\n- [[paccekabuddha]]\n- [[isigilisutta]]\n- [[isigili]]\n- [[pavattā@辟支佛名]]\n- [[sarabhaṅga@辟支佛名]]\n- [[satthā]]\n\n# 分类标签\n\n{{category|人物}} {{category|佛}} {{category|独觉佛}}",
+  "redirect": null,
+  "categories": [
+    "人物",
+    "佛",
+    "独觉佛"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T124918Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=df8e4ef2f5d2ce44432ee77e562cf99df7d4ed2c4abddab4d273f705f99a756c"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798894151000\"",
+  "created_at": "2027-01-02T12:49:11Z",
+  "updated_at": "2027-01-02T12:49:11Z",
+  "deleted_at": null
+}

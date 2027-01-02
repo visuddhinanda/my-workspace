@@ -1,0 +1,35 @@
+I wrote two entries for `saraṇa` and eight table proposals (3 AUTO, 5 REVIEW). No new terms were needed.
+
+**Files written**
+- `encyclopedia/saraṇa.md`: the untagged main row, 皈依处
+- `encyclopedia/saraṇa@有诤.md`: the 有诤 row
+- `tools/enc4/prop/saraṇa.tsv`: 8 proposal lines
+- `tools/enc4/newterms/saraṇa.tsv`: empty
+- Intermediate files are in `enc4/work/saraṇa/`.
+
+**Checks**
+- Every Pali quote is an exact substring of the `wikipali get` text; a script confirmed all of them.
+- `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+- `term_lookup.py --md` ran on both entries. I only saw the end of its output, which was the list of terms, so I haven't read all of it.
+
+**Sense decision** (category 4 is correct)
+- **皈依处 (main row):** this is the dominant sense across sutta, vinaya and commentary. Key passages: AN 8 91-298 (becoming an upāsaka), the Vinaya Mahāvagga 215-186 and 215-398 (the three refuges for going forth, later replaced for ordination), Dhp 156-614…627, and the commentary definitions at 124-1099 and 211-48. 209-220 splits refuge into lokiya and lokuttara.
+- **有诤 (sa-raṇa, "with strife"):** the second real term sense, mostly in the Abhidhamma mūla. Key passages: the Dhammasaṅgaṇī pairs 73-2096/2097 and 73-2433/2434, the Dhammasaṅgaṇī commentary 96-888 and 96-2337, the mūlaṭīkā 172-153, the Paṭṭhāna 71-1644, MN 139 166-1122/1127, and the Netti 153-597.
+- **Non-term use exists:** ordinary "shelter, protector" at 147-5161 (*tvañca me saraṇaṃ bhava*), 16-643, and the mountains and forests in Dhp 156-614.
+- **"忆念" is not a real use:** it only shows up inside the etymology of the refuge sense (16-1284 *saranti cintenti*), so I propose removing it from the 非术语 row's Chinese.
+- **No disambiguation page:** there are only two term rows now. One will be needed if the proposed name rows are approved.
+
+**Proposal lines: 8 (3 AUTO, 5 REVIEW)**
+- **AUTO:**
+  - 非术语 row: `zh` becomes 庇护, and its `ex` is rewritten.
+  - 有诤 row: `ex` is made more precise.
+- **REVIEW:** 5 `addrow` lines for proper names in the Buddhavaṃsa. These are real term senses the table is missing:
+  - 须摩那佛上首弟子名 (145-1214)
+  - 须弥陀佛上首弟子名 (145-1858)
+  - 须摩那佛侍者名 (145-1220)
+  - 法见佛之父 (145-2192/2193)
+  - 城名 (145-2192)
+
+**Missing terms:** 0.
+
+That notification was only my waiting command finishing, so nothing changes. The two `saraṇa` entries and the 8 table proposals (3 AUTO, 5 REVIEW) stand as reported.

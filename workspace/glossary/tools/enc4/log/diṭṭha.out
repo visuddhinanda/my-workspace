@@ -1,0 +1,20 @@
+**Files written**
+- `workspace/glossary/encyclopedia/diṭṭha.md`
+- `workspace/glossary/tools/enc4/prop/diṭṭha.tsv`
+- `workspace/glossary/tools/enc4/newterms/diṭṭha.tsv`
+- Intermediate files are in `tools/enc4/work/diṭṭha/` (`get.json`, `get2.json`)
+
+All checks pass: the program found every quote in the `wikipali get` text (0 failures), `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+
+**Sense decision:** there is one term sense, so this is a category 3 word and the table's category is already right. I wrote one entry, the untagged main row `diṭṭha`, 所见.
+- **Term sense:** the 所见 of the four 见、闻、觉、知.
+  - In the Abhidhamma, Dhammasaṅgaṇī 73-1279 and Vibhaṅga 74-3370 assign it to the visible-form base (色处) only.
+  - The commentaries and sub-commentaries read it the same way (135-421, 130-221, 179-1236).
+  - In the suttas it appears in the Mūlapariyāya (164-23) and in 于所见只是所见, taught to Bāhiya and Mālukyaputta (157-80, 170-510).
+  - In the Vinaya it is defined as what is seen with the eye (214-14). 见、闻、疑 are also the grounds for 自恣 and for 举罪 (215-1233, 217-2555, 213-1627, 138-2342).
+- **Non-term use exists and is the majority:** the ordinary "seen". Examples are dukkhaṃ diṭṭhaṃ (77-471), paṭo diṭṭho (209-1001), and the common diṭṭheva dhamme (the form diṭṭheva alone has 878 occurrences; 198-219). The entry has a section on it.
+- The entry ends with 「本词条基于前 106 / 共 3915 条命中撰写」.
+
+**Proposal lines:** 2 AUTO / 0 REVIEW. Both rewrite 简要解释 (`ex`): one for the main row, one for the 非术语 row.
+
+**Missing terms:** 2, parisaṅkā (所疑) and amūlaka (无根). The entry writes them as plain Chinese.

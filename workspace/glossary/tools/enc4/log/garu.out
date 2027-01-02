@@ -1,0 +1,22 @@
+**Files written**
+- `workspace/glossary/encyclopedia/garu.md` (meaning 重). `check_marks` prints OK, `check_table` prints 表一致 OK, and a script confirmed that all 14 Pali quotes appear exactly in the `wikipali get` text.
+- `tools/enc4/prop/garu.tsv`
+- Working files are in `tools/enc4/work/garu/`.
+
+**Sense decision:** there is one term sense in the current table, so there is one entry, `garu.md`, with no disambiguation page.
+- **Term use (rare):** in the vinaya commentaries garu is short for grave offence. 203-2434 says *Garu hotīti garukāpatti hotīti attho*. It mostly means saṅghādisesa (203-1693, 201-4378, and the Parivāra verse with its summary verse at 217-3543/3564), and it also appears as "garu thullaccaya" (201-4832).
+- **Non-term use is the great majority:** heavy, worthy of respect, and teacher (102-576, 188-548, 203-2823, where the teachers are ācariya and upajjhāya). It is also "garuṃ katvā", "making it weighty", which is about 800 of the hits in Paṭṭhāna (71-1209).
+- **Two senses missing from the table, both sent for review:**
+  - garu as short for garubhaṇḍa, goods that are heavy (201-3884, 203-2107).
+  - garu as a heavy syllable in prosody (Vuttodaya 20-23).
+
+**Proposal lines:** 8 in total, 3 AUTO and 5 REVIEW.
+- **AUTO:** a new 简要解释 for the main row, and a new 中文 and 简要解释 for the 非术语 row.
+- **REVIEW:**
+  - Give the main row the tag 重罪, because ordinary use is far more common (your rule for such words).
+  - Redirect the main row to garukāpatti, under the rule that the compound is the main headword.
+  - Change 类 to 4.
+  - Add a row for 重物 that redirects to garubhaṇḍa.
+  - Add a row for 重音节.
+
+**Missing terms:** none, so no newterms file was written.

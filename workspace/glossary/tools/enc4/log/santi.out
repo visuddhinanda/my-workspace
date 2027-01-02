@@ -1,0 +1,27 @@
+santi 的词条已写好，检查都通过：`check_marks.py` 输出 OK，`check_table.py` 输出「表一致 OK」，正文 34 处巴利引文都用程序和 `wikipali get` 原文对过。
+
+**写了这些文件**
+- `workspace/glossary/encyclopedia/santi.md`（`word: santi`，`meaning: 寂静`）
+- `workspace/glossary/tools/enc4/prop/santi.tsv`
+- `workspace/glossary/tools/enc4/newterms/santi.tsv`
+- 中间文件放在 `tools/enc4/work/santi/`，包括检索结果、取回的原文、术语查询结果和引文核对脚本 `qcheck.py`
+
+**义项判断：只有一个术语义**
+- **术语义「寂静」**（总表第 307 行，tag 为空）：阴性名词，多作涅槃的名称，出处有 150-1565 和 118-1445。
+  - `mahāniddesapāḷi`（149-357）、`mahāniddesa-aṭṭhakathā`（118-741）、`suttanipāta-aṭṭhakathā`（125-1518）把寂静分为三种：究竟寂静指涅槃，彼分寂静指禅那，世俗寂静指六十二见。
+  - 义释和注释把它解为贪、瞋、痴等烦恼的寂静、熄灭（150-1169、149-2213、133-1327）。
+  - 也用来指阿拉汉果（102-482）。
+  - `visuddhimagga` 说涅槃以寂静为相（65-773、177-2600）。
+  - 这个用法主要见于小部（义释、经集、长老偈）、中部的偈句和各部注释；律、论本典的抽样里没有出现。
+- **确实有非术语用法，而且占绝大多数**（总表第 308 行，tag 为非术语）：
+  - 最常见的是 atthi 的复数「有、存在」，例如 103-530、207-589（巴帝摩卡）、74-2480（分别论）。
+  - santiṃ 也可以是现在分词 santī 的宾格，例如 106-3548 的 rūpavatiṃ santiṃ「是美貌的」。
+  - 复注中还指持咒供养的祈神作法（188-1220）。
+- 只有一个术语义，所以没有写消歧义页，也不加顶注。
+
+**总表修正提案：共 2 行，都是 AUTO，没有 REVIEW**
+- 两行都只改简要解释（`ex`），一行针对主义项，一行针对非术语行。
+- 类别都保持 3，不用改。
+
+**缺失术语：4 个**
+`santipada`（寂静之境）、`accantasanti`（究竟寂静）、`tadaṅgasanti`（彼分寂静）、`sammutisanti`（世俗寂静）。正文里这几个词都写成普通中文，没有加标记。

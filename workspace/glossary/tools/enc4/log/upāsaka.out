@@ -1,0 +1,11 @@
+**Files written**
+- `workspace/glossary/encyclopedia/upāsaka.md`: one entry, `word: upāsaka`, `meaning: 近事男`. `check_marks.py` printed OK, `check_table.py` printed 「表一致 OK」, and a script confirmed every Pali quote appears exactly in the fetched text.
+- `workspace/glossary/tools/enc4/prop/upāsaka.tsv`
+- `workspace/glossary/tools/enc4/newterms/upāsaka.tsv`
+- Intermediate files are in `enc4/work/upāsaka/`.
+
+**Sense decision:** there is only one term sense, the lay follower who has gone for refuge to the Buddha, Dhamma and Saṅgha. The existing untagged row (类 1) is correct. It is supported in the suttas (91-298/299, 88-1186/1187/1194), the Vinaya (215-41, 215-160, 213-86), the Abhidhamma (77-605), the commentaries (100-101~111, 140-42, 138-1070) and the sub-commentaries (210-260). There is also a rare non-term use: monks call any lay person "upāsaka" as a polite form of address. For example, an elder says "Ahaṃ dakkhiṇadisaṃ, upāsakā" to a tree deity disguised as a traveller (97-1992). I covered this in its own section of the entry and did not propose a separate row for it. The entry is based on about 30 of the 1,374 hits.
+
+**Proposal lines:** 1 AUTO (`OK`: the table row needs no change), 0 REVIEW.
+
+**Missing terms:** 6. These are bhallika, ājīvasampadā, upāsakacaṇḍāla, upāsakaratana, dvevācika and tevācika. The entry writes them as plain Chinese.

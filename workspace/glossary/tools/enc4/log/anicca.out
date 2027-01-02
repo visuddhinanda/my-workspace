@@ -1,0 +1,13 @@
+**Files written**
+- `workspace/glossary/encyclopedia/anicca.md` (`word: anicca`, `meaning: 无常`). It has 19 citations, and a program confirmed all 26 Pali quotes are exact substrings of the `wikipali get` text. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+- `workspace/glossary/tools/enc4/prop/anicca.tsv`
+- `workspace/glossary/tools/enc4/newterms/anicca.tsv`
+- Intermediate files are in `tools/enc4/work/anicca/`.
+
+**Sense decision:** one term sense, 无常 (one of the three characteristics), on the untagged main row. Category 1 is correct. No disambiguation page or hatnote is needed.
+- The evidence covers sutta, vinaya and abhidhamma, at the mūla, aṭṭhakathā and ṭīkā levels. For example: 169-927, where the Buddha answers Rādha that the five aggregates are anicca; the definitions at 134-148, 97-192 and 179-2002; the split between anicca and aniccalakkhaṇa at 97-199 and 64-1708; and 215-150 and 77-3444.
+- **Non-term use:** I found none in about 135 hits (40 of them bold). In the vinaya the word appears only in quoted doctrinal sentences (214-165, 215-150).
+
+**Proposal lines:** 1 in total, 1 AUTO and 0 REVIEW. It is an `ex` fix: the 简要解释 would say that anicca is the five aggregates, which arise, pass away and change, and that this differs from aniccalakkhaṇa (the mark of impermanence).
+
+**Missing terms:** 1, `aparinipphanna` (不完成, from 77-3444). It is written as plain Chinese in the entry.

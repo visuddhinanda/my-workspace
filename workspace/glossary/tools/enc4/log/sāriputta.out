@@ -1,0 +1,25 @@
+I wrote all four files for `sāriputta`. `check_marks` printed OK, `check_table` printed 表一致 OK, and every Pali quote matched the `wikipali get` text exactly.
+
+**Files written**
+- `encyclopedia/sāriputta.md`: the Buddha's chief disciple.
+- `encyclopedia/sāriputta@斯里兰卡长老名.md`: the later Sri Lankan elder and author.
+- `encyclopedia/sāriputta@缅甸长老名.md`: the Burmese elder titled dhammavilāsa.
+- `encyclopedia/sāriputta@消歧义.md`: the disambiguation page.
+- `tools/enc4/prop/sāriputta.tsv` and `tools/enc4/newterms/sāriputta.tsv`.
+- Work files are in `enc4/work/sāriputta/`.
+
+**Sense decision:** the corpus supports all three existing rows, so no rows were added or deleted.
+- **Main row (no tag), the chief disciple:** almost all of the 3,169 hits, across sutta, vinaya and abhidhamma, and in mūla, aṭṭhakathā and ṭīkā. Examples: 215-305/324, 165-586, 84-165, 171-953. The entry uses 56 of the hits.
+  - **Khuddaka chapters:** Therāpadāna has his own chapter, 3-1 Sāriputtattheraapadāna, and Theragāthā has one as chapter 2 of the Tiṃsanipāta. Buddhavaṃsa has no chapter for him, but his question starts the book (145-228).
+- **斯里兰卡长老名:** 61-31 lists his five works, and the colophons say they were written at the request of King Parakkamabāhu (206-2383, 208-1659, 184-850).
+  - 61-35 names a Sāriputta who wrote a ṭīkā on the Saddavuttippakāsaka. The corpus doesn't say whether he is the same person, so the entry says so and I proposed no row.
+  - Dedications in 203-2365 and 179-877 honour a teacher called Sāriputta. The entry includes them with a note that they give only his name and rank, not his works or king.
+- **缅甸长老名:** only 62-274 and 62-275 (Sāsanavaṃsappadīpikā), plus 62-276 for the surrounding context.
+- **Non-term use:** none. The word is only ever a personal name; grammar books use it as an example sentence (13-1268), but it still refers to him.
+
+**Proposals: 2 lines (2 AUTO, 0 REVIEW)**
+- **斯里兰卡长老名:** new 简要解释. "Polonnaruwa era" isn't in the corpus, so the new text lists his works and the request from Parakkamabāhu instead.
+- **缅甸长老名:** new 简要解释 with his birthplace, ordination, the dhammavilāsa title and his mission to Rāmañña.
+
+**Missing terms: 10**
+aggasāvaka, ādesanāpāṭihāriya, nālakagāma, kolita, narapaticaññisū, dalanagara, padīpajeyya, ānanda (a new sense: the Sri Lankan elder who ordained the Burmese Sāriputta), saddavuttippakāsaka, mahāpañña.

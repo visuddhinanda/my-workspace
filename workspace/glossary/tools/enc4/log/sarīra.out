@@ -1,0 +1,18 @@
+**Files written**
+- `workspace/glossary/encyclopedia/sarīra.md`: the entry for the 舍利 sense. Every quote was checked by a program against the fetched Pali text. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」.
+- `tools/enc4/prop/sarīra.tsv`: the table proposal.
+- `tools/enc4/newterms/sarīra.tsv`: the missing terms.
+- Intermediate files are in `tools/enc4/work/sarīra/`.
+
+**Sense decision**
+- **One term sense: 舍利 (the untagged row).** The word means the Buddha's bones left after cremation, almost always in the plural `sarīrāni`. The evidence is in the 《大般涅槃经》 (94-625, 627, 634–648) and its commentary (104-780, 794, 795). 104-780 explains why the plural is used: the body was one solid mass before and has now broken apart. It also glosses `sarīrāni` as `dhātuyo`.
+- **A non-term use exists and is by far the most common:** `sarīra` as "body". All 18 hits in the snapshot are this sense; 185-1046 defines it as a collection of hands, feet, neck, head and so on. The untreated corpse in `tathāgatassa sarīrapūjāya` (94-552) is also this ordinary "body" sense.
+- So the current rows stand: 类 3, the empty-tag row 舍利, and the 非术语 row 身体. Only one term sense, so no disambiguation page.
+
+**Proposal lines: 1 (AUTO 1 / REVIEW 0)**
+- An `ex` fix that adds the points above to the 简要解释: the relics mostly appear as plural `sarīrāni`, and the commentary explains them as `dhātu`.
+
+**Missing terms: 2**
+- `thūpa` (塔) and `veṭṭhadīpa` (韦塔岛). The entry writes them as plain Chinese.
+
+The entry ends with 「本词条基于前 18 / 共 1938 条命中撰写」; the relic passages come from the sutta chapter and its commentary, which I read separately.

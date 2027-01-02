@@ -1,0 +1,19 @@
+I wrote one entry for `phala`. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」. I did not rerun `term_lookup.py --md` on the finished entry, because no citations were added after the lookup.
+
+**Files written**
+- `encyclopedia/phala.md` (untagged main row, meaning 果)
+- `tools/enc4/prop/phala.tsv`
+- `tools/enc4/newterms/phala.tsv`
+- Intermediate files are in `tools/enc4/work/phala/`.
+
+**Sense decision:** one term sense, so the table's 类 3 stays.
+- **Term sense:** the four sāmañña-fruits and the fruit-consciousness (果心) that arises right after each path. Evidence: SN 171-151, DN 95-1716, Netti 153-408, Visuddhimagga 65-1892, Paṭṭhāna 70-1436, Vibhaṅga 74-2453, Paṭisambhidāmagga 151-467, and in the Vinaya "phalasacchikiriyā" as part of uttarimanussadhamma (213-572).
+- **Non-term uses exist:**
+  - tree fruit: 212-1683 "Phalaṃ nāma panasalabujādīnaṃ", 9-2469
+  - result in general: 190-116 "Yaṃ nibbattetabbaṃ, taṃ phalaṃ", 126-3123 "Phalan ti puññaphalaṃ", 173-171
+- **Not split out:** I did not propose a separate "因果 / result" term sense, because `hetuphala` (因果) and `vipāka` (异熟) already cover it in the table.
+- The entry's last line reads 「本词条基于前 187 / 共 4479 条命中撰写」. The 187 is the total of all the search hits I looked through, not an exact count of hits I read closely.
+
+**Proposals:** 2 lines, both AUTO (rewritten 简要解释 for the main row and the 非术语 row), no REVIEW.
+
+**Missing terms:** 2 (`phalacitta` 果心, `maggacitta` 道心). The entry writes 果心 in plain Chinese. `maggacitta` doesn't appear in the entry; I listed it from a passage I read (120-166).

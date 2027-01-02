@@ -1,0 +1,995 @@
+{
+  "count": 20,
+  "rows": [
+    {
+      "book": 97,
+      "paragraph": 427,
+      "rank": 233019,
+      "paliTitle": "Maraṇaniddeso",
+      "path": [
+        {
+          "book": 103,
+          "paragraph": 103,
+          "title": "vibhaṅga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 97,
+          "paragraph": 4,
+          "title": "Vibhaṅga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 97,
+          "paragraph": 314,
+          "title": "4. Saccavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 97,
+          "paragraph": 315,
+          "title": "1. Suttantabhājanīyavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 97,
+          "paragraph": 374,
+          "title": "1. Dukkhasaccaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 97,
+          "paragraph": 423,
+          "title": "Maraṇaniddeso",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 427,
+          "title": "vibha.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/97-423/read#427",
+      "highlight": "Apicettha <mark>khaṇikamaraṇaṃ</mark>, sammutimaraṇaṃ, samucchedamaraṇanti ayampi bhedo veditabbo. Tattha <b>‘<mark>khaṇikamaraṇaṃ</mark>’</b> nāma pavatte rūpārūpadhammānaṃ bhedo. ‘Tisso mato, phusso mato’ti idaṃ <b>‘sammutimaraṇaṃ’</b> nāma. Khīṇāsavassa appaṭisandhikā kālakiriyā <b>‘samucchedamaraṇaṃ’</b> nāma. Imasmiṃ panatthe sammutimaraṇaṃ adhippetaṃ. Jātikkhayamaraṇaṃ, upakkamamaraṇaṃ, sarasamaraṇaṃ, āyukkhayamaraṇaṃ, puññakkhayamaraṇantipi tasseva nāmaṃ. Tayidaṃ cutilakkhaṇaṃ, viyogarasaṃ, vippavāsapaccupaṭṭhānaṃ."
+    },
+    {
+      "book": 118,
+      "paragraph": 274,
+      "rank": 232020,
+      "paliTitle": "1. Kāmasuttaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 136,
+          "paragraph": 136,
+          "title": "mahāniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 118,
+          "paragraph": 3,
+          "title": "Mahāniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 118,
+          "paragraph": 62,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 118,
+          "paragraph": 63,
+          "title": "1. Kāmasuttaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 57,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 274,
+          "title": "mahāni.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/118-63/read#274",
+      "highlight": "<b>Maraṇadukkha</b>nti etthāpi duvidhaṃ maraṇaṃ saṅkhatalakkhaṇañca, yaṃ sandhāya vuttaṃ ‘‘jarāmaraṇaṃ dvīhi  khandhehi saṅgahita’’nti (dhātu. 71). Ekabhavapariyāpannajīvitindriyapabandhavicchedo ca, yaṃ sandhāya vuttaṃ ‘‘niccaṃ maraṇato bhaya’’nti (su. ni. 581; jā. 1.11.88). Taṃ idha adhippetaṃ. Jātipaccayā maraṇaṃ upakkamamaraṇaṃ sarasamaraṇaṃ āyukkhayamaraṇaṃ puññakkhayamaraṇantipi tasseva nāmaṃ. Puna <mark>khaṇikamaraṇaṃ</mark> sammutimaraṇaṃ samucchedamaraṇanti ayampi bhedo veditabbo. Pavatte rūpārūpadhammānaṃ bhedo <b><mark>khaṇikamaraṇaṃ</mark></b> nāma. Tisso mato phusso matoti idaṃ paramatthato sattassa abhāvā, sassaṃ mataṃ, rukkho matoti idampi jīvitindriyassa abhāvā <b>sammutimaraṇaṃ</b> nāma. Khīṇāsavassa appaṭisandhikā kālakiriyā <b>samucchedamaraṇaṃ</b> nāma. Bāhirasammutimaraṇaṃ ṭhapetvā itaraṃ sammutimaraṇañca idha yathāvuttappabandhavicchedanabhāvena saṅgahitaṃ, dukkhassa pana vatthubhāvato dukkhaṃ. Tenetaṃ vuccati –"
+    },
+    {
+      "book": 120,
+      "paragraph": 597,
+      "rank": 232020,
+      "paliTitle": "Dukkhasaccaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 138,
+          "paragraph": 138,
+          "title": "paṭisambhidāmagga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 120,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 120,
+          "paragraph": 72,
+          "title": "(1) Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 120,
+          "paragraph": 73,
+          "title": "1. Ñāṇakathā",
+          "level": 3
+        },
+        {
+          "book": 120,
+          "paragraph": 264,
+          "title": "1. Sutamayañāṇaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 120,
+          "paragraph": 553,
+          "title": "Dukkhasaccaniddesavaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 136,
+          "title": "paṭisaṃ-ṭṭha 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 597,
+          "title": "paṭi.ma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/120-553/read#597",
+      "highlight": "<b>Maraṇampi dukkha</b>nti etthāpi duvidhaṃ maraṇaṃ – saṅkhatalakkhaṇañca, yaṃ sandhāya vuttaṃ – ‘‘jarāmaraṇaṃ dvīhi khandhehi saṅgahita’’nti (dhātu. 71). Ekabhavapariyāpannajīvitindriyappabandhavicchedo ca, yaṃ sandhāya vuttaṃ – ‘‘niccaṃ maraṇato bhaya’’nti (su. ni. 581). Taṃ idha adhippetaṃ. Jātipaccayamaraṇaṃ upakkamamaraṇaṃ sarasamaraṇaṃ āyukkhayamaraṇaṃ puññakkhayamaraṇantipi tasseva nāmaṃ. Puna <mark>khaṇikamaraṇaṃ</mark> sammutimaraṇaṃ samucchedamaraṇanti ayampettha bhedo veditabbo. Pavatte rūpārūpadhammānaṃ bhedo  <b><mark>khaṇikamaraṇaṃ</mark></b> nāma. ‘‘Tisso mato, phusso mato’’ti idaṃ paramatthato sattassa abhāvā, ‘‘sassaṃ mataṃ, rukkho mato’’ti idaṃ jīvitindriyassa abhāvā <b>sammutimaraṇaṃ</b> nāma. Khīṇāsavassa appaṭisandhikā kālakiriyā <b>samucchedamaraṇaṃ</b> nāma. Bāhirakaṃ sammutimaraṇaṃ ṭhapetvā itaraṃ sammutimaraṇañca samucchedamaraṇañca yathāvuttapabandhavicchedeneva saṅgahitaṃ. Dukkhassa pana vatthubhāvato dukkhaṃ. Tenetaṃ vuccati –"
+    },
+    {
+      "book": 64,
+      "paragraph": 1397,
+      "rank": 231010,
+      "paliTitle": "Maraṇassatikathā",
+      "path": [
+        {
+          "book": 70,
+          "paragraph": 70,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 64,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 64,
+          "paragraph": 1395,
+          "title": "8. Anussatikammaṭṭhānaniddeso",
+          "level": 2
+        },
+        {
+          "book": 64,
+          "paragraph": 1396,
+          "title": "Maraṇassatikathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 222,
+          "title": "visuddhi 1"
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 220,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1397,
+          "title": "visuddhi.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/64-1396/read#1397",
+      "highlight": "167. Idāni  ito anantarāya maraṇassatiyā bhāvanāniddeso anuppatto. Tattha <b>maraṇa</b>nti ekabhavapariyāpannassa jīvitindriyassa upacchedo. Yaṃ panetaṃ arahantānaṃ vaṭṭadukkhasamucchedasaṅkhātaṃ <b>samucchedamaraṇaṃ,</b> saṅkhārānaṃ khaṇabhaṅgasaṅkhātaṃ <b><mark>khaṇikamaraṇaṃ</mark>,</b> rukkho mato lohaṃ matantiādīsu <b>sammutimaraṇañca,</b> na taṃ idha adhippetaṃ."
+    },
+    {
+      "book": 66,
+      "paragraph": 1017,
+      "rank": 231010,
+      "paliTitle": "Maraṇassatikathāvaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 1015,
+          "title": "8. Anussatikammaṭṭhānaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 1016,
+          "title": "Maraṇassatikathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 287,
+          "title": "mahāṭī 1"
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 271,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1017,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-1016/read#1017",
+      "highlight": "167. <b>Ito</b>ti  devatānussatiyā. Sā hi chasu anussatīsu sabbapacchā niddiṭṭhattā āsannā, paccakkhā ca. <b>Anantarāyā</b>ti tadanantaraṃ uddiṭṭhattā vuttaṃ. Maraṇassa sati maraṇassatīti maraṇaṃ tāva dassetuṃ <b>‘‘tattha maraṇa’’</b>ntiādi vuttaṃ. Kāmañcettha khandhānaṃ bhedo ‘‘jarāmaraṇaṃ dvīhi khandhehi saṅgahita’’nti (dhātu. 71) vacanato cutikhandhānaṃ vināso maraṇanti vattabbaṃ, visesato pana taṃ jīvitindriyassa vināsabhāvena kammaṭṭhānikānaṃ paccupatiṭṭhatīti <b>‘‘jīvitindriyassa upacchedo’’</b>ti vuttaṃ. Tenevāha <b>niddese</b> ‘‘kaḷevarassa nikkhepo jīvitindriyassupacchedo’’ti (vibha. 236; dī. ni. 2.390; ma. ni. 1.92, 123). Tattha <b>ekabhavapariyāpannassā</b>ti ekena bhavena paricchinnassa. <b>Jīvitindriyassa upacchedo</b>ti jīvitindriyappabandhassa vicchedo āyukkhayādivasena antaradhānaṃ. <b>Samucchedamaraṇa</b>nti arahato santānassa sabbaso ucchedabhūtaṃ maraṇaṃ. <b>Saṅkhārānaṃ khaṇabhaṅgasaṅkhāta</b>nti saṅkhatadhammānaṃ udayavayaparicchinnassa pavattikhaṇassa bhaṅgo nirodhoti saṅkhaṃ gataṃ. <b>Khaṇikamaraṇa</b>nti yathāvuttakhaṇavantaṃ tasmiṃyeva khaṇe labbhamānaṃ maraṇaṃ. Yaṃ khandhappabandhaṃ upādāya rukkhādisamaññā, tasmiṃ anupacchinnepi allatādivigamanaṃ nissāya matavohāro <b>sammutimaraṇaṃ. Na taṃ idha adhippeta</b>nti taṃ samucchedakhaṇikasammutimaraṇaṃ idha maraṇānussatiyaṃ nādhippetaṃ abāhullato, anupaṭṭhahanato, asaṃvegavatthuto cāti adhippāyo."
+    },
+    {
+      "book": 181,
+      "paragraph": 1121,
+      "rank": 231010,
+      "paliTitle": "18. Aparaaccharāsaṅghātavaggavaṇṇanā",
+      "path": [
+        {
+          "book": 215,
+          "paragraph": 215,
+          "title": "ekakanipāta-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 181,
+          "paragraph": 3,
+          "title": "Ekakanipāta-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 181,
+          "paragraph": 994,
+          "title": "18. Aparaaccharāsaṅghātavaggavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 273,
+          "title": "aṃ-ṭī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1121,
+          "title": "a.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/181-994/read#1121",
+      "highlight": "‘‘Rukkho mato, lohaṃ mata’’ntiādīsu yaṃ khandhappabandhaṃ upādāya rukkhādisamaññā, tasmiṃ anupacchinnepi allatādivigamanaṃ nissāya matavohāro <b>sammutimaraṇaṃ</b>. Saṅkhārānaṃ khaṇabhaṅgasaṅkhātaṃ <b><mark>khaṇikamaraṇaṃ</mark>. Samucchedamaraṇa</b>nti arahato santānassa sabbaso ucchedabhūtaṃ maraṇaṃ. Vipassanābhāvanāvasena cetaṃ vuttaṃ. Maraṇānussatibhāvanāyaṃ pana tividhampetaṃ nādhippetaṃ  asaṃvegavatthuto anupaṭṭhahanato abāhullato ca. Maraṇānussatiyañhi ekena bhavena paricchinnassa jīvitindriyappabandhassa vicchedo maraṇanti adhippeto saṃvegavatthuto upaṭṭhahanato bāhullato ca. Idāni imameva maraṇaṃ sandhāya vikappantaraṃ dassento, <b>‘‘heṭṭhā vuttalakkhaṇā vā’’</b>tiādimāha."
+    },
+    {
+      "book": 190,
+      "paragraph": 267,
+      "rank": 231010,
+      "paliTitle": "3. Yuttihāravibhaṅgavaṇṇanā",
+      "path": [
+        {
+          "book": 231,
+          "paragraph": 231,
+          "title": "nettippakaraṇa-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 190,
+          "paragraph": 3,
+          "title": "Nettippakaraṇa-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 190,
+          "paragraph": 178,
+          "title": "4. Paṭiniddesavāravaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 190,
+          "paragraph": 259,
+          "title": "3. Yuttihāravibhaṅgavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 267,
+          "title": "netti.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/190-259/read#267",
+      "highlight": "20. <b>Jarāyaṃ ṭhitassa aññathatta</b>nti ṭhitassa yaṃ aññathattaṃ aññathābhāvo, ayaṃ jarā nāma. <b><mark>Khaṇikamaraṇaṃ</mark></b> khaṇikanirodho. <b>Samucchedamaraṇaṃ</b> khīṇāsavānaṃ khandhaparinibbānaṃ."
+    },
+    {
+      "book": 186,
+      "paragraph": 1404,
+      "rank": 24010,
+      "paliTitle": "Dukkhasaccaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 227,
+          "paragraph": 227,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 186,
+          "paragraph": 3,
+          "title": "(DN)Mahāvaggaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 186,
+          "paragraph": 1204,
+          "title": "9. Mahāsatipaṭṭhānasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 186,
+          "paragraph": 1321,
+          "title": "Dhammānupassanā",
+          "level": 3
+        },
+        {
+          "book": 186,
+          "paragraph": 1399,
+          "title": "Dukkhasaccaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 312,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 338,
+          "title": "dī-ṭī 2"
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 427,
+          "title": "DnT II"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1404,
+          "title": "dī.ni.ṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/186-1399/read#1404",
+      "highlight": "390. Cavanameva  <b>cavanatā,</b> cavantassa vā ākāro <b>tā</b>-saddena vutto. <b>Khandhā bhijjantī</b>ti ekabhavapariyāpannassa khandhasantānassa pariyosānabhūtā khandhā bhijjanti, teneva bhedena nirodhanaṃ <b>adassanaṃ gacchanti, tasmā bhedo antaradhānaṃ</b> maraṇaṃ. <b>Maccumaraṇa</b>nti maccusaṅkhātaṃ ekabhavapariyāpannajīvitindriyupacchedabhūtaṃ maraṇaṃ. Tenāha <b>‘‘na khaṇikamaraṇa’’</b>nti. ‘‘Maccu  maraṇa’’nti samāsaṃ akatvā yo ‘‘maccū’’ti vuccati bhedo, yañca maraṇaṃ pāṇacāgo, idaṃ vuccati maraṇanti visuṃ sambandho na na yujjati. <b>Kālakiriyā</b>ti maraṇakālo, anatikkamanīyattā visesena ‘‘kālo’’ti vuttoti tassa kiriyā, atthato  cutikhandhānaṃ bhedappattiyeva, kālassa vā antakassa kiriyāti yā loke vuccati, sā cuti, maraṇanti attho. <b>Ayaṃ sabbāpi sammutikathāva</b> ‘‘yaṃ tesaṃ tesaṃ sattāna’’ntiādinā sattavasena vuttattā. <b>Ayaṃ paramatthakathā</b> paramatthato labbhamānānaṃ ruppanādisabhāvānaṃ dhammānaṃ vinassanajotanābhāvato."
+    },
+    {
+      "book": 24,
+      "paragraph": 296,
+      "rank": 1010,
+      "paliTitle": "6. Rūpasaṅgahaanudīpanā",
+      "path": [
+        {
+          "book": 29,
+          "paragraph": 29,
+          "title": "anudīpanīpāṭha",
+          "level": 0
+        },
+        {
+          "book": 24,
+          "paragraph": 2,
+          "title": "Anudīpanīpāṭha",
+          "level": 1
+        },
+        {
+          "book": 24,
+          "paragraph": 284,
+          "title": "6. Rūpasaṅgahaanudīpanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 203,
+          "title": "anudīpanīpāṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 296,
+          "title": "anudīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/24-284/read#296",
+      "highlight": "Viññatti dvaye. ‘‘Sayañcā’’ti viññatti saṅkhātaṃ sayañca. ‘‘Tenā’’ti calamānena kāyaṅgena. ‘‘Tehī’’ti paccakkhe ṭhitehi janehi. Tatthātiādīsu. ‘‘Kāyaṅgavikāraṃ karontassā’’ti abhikkamanādi atthāya hatthapādādīnaṃ kāyaṅgānaṃ calana saṅkhātaṃ vikāraṃ karontassa. Uppajjantā ca sabbete cittajavātakalāpā yathādhippeta disābhimukhā eva uppajjantīti yojanā. ‘‘Yathā vā tathā vā anuppajjitvā’’ti aniyamato anuppajjitvāti vuttaṃ hoti. Yassa copana kāyassa. ‘‘Tehī’’ti cittajavātakalāpehi. Niyāmako nāvāniyojako. ‘‘Te cā’’ti tecittajavātakalāpasaṅghāṭā. Etena sakalaṃ kāyaṅgaṃ nidasseti. Sakalakāyaṅgaṃ nāvāsadisanti vuttaṃ hoti. ‘‘Cāretvā’’ti viyūhitvā. Kathaṃ pana sā niyāmakasadisī hotīti āha  ‘‘yathāhī’’tiādi. Yadetaṃ sakkotīti vacanaṃ vuttanti sambandho. ‘‘Katīpayajavana vārehī’’ti dvatti javanavārehi. ‘‘Tato’’ti yasmiṃ vāre calana saṅkhātaṃ desantara pāpanaṃ jāyati. Tato calanavārato. Santhambhana sandhāraṇāni eva sampajjanti, na calanasaṅkhātaṃ desantara pāpanaṃ. ‘‘Etthā’’ti etissaṃ aṭṭhakathāyaṃ. Nānājavanavīthīsu. La. Upatthambhane ca yujjatiyeva. Na ekissāya javanavīthiyaṃ eva yujjatīti adhippāyo. Yadi nānājavanavīthīsu tathā upatthambhanañca gayheyya. Evaṃsati, antarantarā bahū bhavaṅgavārāpi santi. Tattha kathaṃ tadupatthambhanaṃ sampajjeyyāti āha ‘‘tathāhī’’tiādiṃ. Tattha ‘‘utujarūpasaṅghāṭāni pī’’ti bhavaṅgasamaye pavattāni utujarūpakalāpasandhānakāni. ‘‘Tadākāra vantānī’’ti tassā cittajarūpasantatiyā ākāra vantāni. Pacchima pacchimānaṃ rūpakalā pasaṅghāṭānaṃ aparāparaṃ uppajjananti sambandho. Purimapurimānaṃ rūpakalāpasaṅghāṭānaṃ khaṇikadhammatā ca tesaṃ na siyā. Na ca te khaṇikadhammā na honti. Aññathā desantara saṅkamanasaṅkhātaṃ calanaṃ eva na siyā. Calanaṃ tihi nānākriyānaṃ pātubbhāvo vuccati. Nānākriyā ca nāma nānādhammā eva. Yasmā ca aṅgapaccaṅgānaṃ khaṇekhaṇe calanaṃ nāma loke paccakkhato diṭṭhaṃ. Tasmā tesaṃ khaṇikadhammatāpi daṭṭhabbā hotīti. Etena tesaṃ <mark>khaṇikamaraṇaṃ</mark> dasseti, yaṃ rūpārūpadhammānaṃ aniccalakkhaṇanti vuccati. Abyāpāra dhammatā ca avasavattitā ca tesaṃ na siyā. Na ca te abyāpāra dhammā, na avasavatti dhammā ca na honti. Aññathā paccayāyatta vuttitā eva tesaṃ na siyā. Paccayāyatta vuttitāti ca paccaye sati, te vattanti, asati na vattantīti evaṃ pavattā paccayāyatta vuttitā yasmā ca paccayasāmaggiyaṃ sati, te vattantiyeva. Tesaṃ vattanatthāya kenacibyāpārena kiccaṃ natthi. Te māvattantūti ca attano vasena vattanti. Paccaye asati, na vattantiyeva. Tesaṃ avattanatthāya kenacibyāpārena kiccaṃ natthi. Temāvattantūti ca attano vasenavattanti. Yasmā ca tesaṃ paccayāyatta vuttitā nāma loke viññūnaṃ paccakkhatodiṭṭhā. Tasmā tesaṃ abyāpāratā ca  avasavattitā ca daṭṭhabbā hoti. Etena tesaṃ sabbehi sattapuggala attākārehi sabbaso suññaṃ dasseti, yaṃ rūpārūpadhammānaṃ anattalakkhaṇanti vuccatīti."
+    },
+    {
+      "book": 64,
+      "paragraph": 1402,
+      "rank": 1010,
+      "paliTitle": "Maraṇassatikathā",
+      "path": [
+        {
+          "book": 70,
+          "paragraph": 70,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 64,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 64,
+          "paragraph": 1395,
+          "title": "8. Anussatikammaṭṭhānaniddeso",
+          "level": 2
+        },
+        {
+          "book": 64,
+          "paragraph": 1396,
+          "title": "Maraṇassatikathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1402,
+          "title": "visuddhi.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/64-1396/read#1402",
+      "highlight": "Tattha <b>vadhakapaccupaṭṭhānato</b>ti vadhakassa viya paccupaṭṭhānato. Yathā hi imassa sīsaṃ chindissāmīti asiṃ gahetvā gīvāya cārayamāno vadhako paccupaṭṭhitova hoti, evaṃ maraṇampi paccupaṭṭhitamevāti anussaritabbaṃ. Kasmā? Saha jātiyā āgatato, jīvitaharaṇato ca. Yathā hi ahicchattakamakuḷaṃ matthakena paṃsuṃ gahetvāva uggacchati, evaṃ sattā jarāmaraṇaṃ gahetvāva nibbattanti. Tathā hi nesaṃ paṭisandhicittaṃ uppādānantarameva jaraṃ patvā pabbatasikharato patitasilā viya bhijjati saddhiṃ sampayuttakhandhehi. Evaṃ <mark>khaṇikamaraṇaṃ</mark> tāva saha jātiyā āgataṃ. Jātassa pana avassaṃ maraṇato idhādhippetamaraṇampi saha jātiyā āgataṃ. Tasmā esa satto jātakālato paṭṭhāya yathā nāma uṭṭhito sūriyo atthābhimukho gacchateva, gatagataṭṭhānato īsakampi na nivattati. Yathā vā nadī pabbateyyā sīghasotā hārahārinī sandateva vattateva īsakampi na nivattati, evaṃ īsakampi anivattamāno maraṇābhimukhova yāti. Tena vuttaṃ –"
+    },
+    {
+      "book": 66,
+      "paragraph": 1022,
+      "rank": 1010,
+      "paliTitle": "Maraṇassatikathāvaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 1015,
+          "title": "8. Anussatikammaṭṭhānaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 1016,
+          "title": "Maraṇassatikathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1022,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-1016/read#1022",
+      "highlight": "<b>Vadhakapaccupaṭṭhānato</b>ti ettha viya-saddo luttaniddiṭṭhoti dassento <b>‘‘vadhakassa viya paccupaṭṭhānato’’</b>ti vatvā tamevatthaṃ vivaranto <b>‘‘yathā hī’’</b>tiādimāha. Tattha <b>cārayamāno</b>ti āgurento paharaṇākāraṃ karonto. <b>Paccupaṭṭhitova</b> upagantvā ṭhito samīpe eva. <b>Jarāmaraṇaṃ gahetvāva nibbatta</b>nti ‘‘yathā hi ahicchattakamakuḷaṃ uggacchantaṃ paṃsuvirahitaṃ na hoti, evaṃ sattā nibbattantā jarāmaraṇavirahitā na hontī’’ti ettakena upamā. Ahicchattakamakuḷaṃ kadāci katthaci paṃsuvirahitampi bhaveyya, sattā pana kathañcipi jarāmaraṇavirahitā na hontīti <mark>khaṇikamaraṇaṃ</mark> tāva upamābhāvena dassetvā idhādhippetaṃ maraṇaṃ dassetuṃ <b>‘‘tathā hī’’</b>tiādi vuttaṃ. Atha vā yadime sattā jarāmaraṇaṃ gahetvāva nibbattanti, nibbattisamanantarameva maritabbanti codanaṃ sandhāyāha <b>‘‘tathā hī’’</b>tiādi. <b>Avassaṃ maraṇato</b>ti avassaṃ maritabbato, ekantena maraṇasabbhāvato vā. <b>Pabbateyyā</b>ti pabbatato āgatā. <b>Hārahārinī</b>ti pavāhe patitassa tiṇapaṇṇādikassa ativiya haraṇasīlā. <b>Sandatevā</b>ti savati eva. <b>Vattatevā</b>ti pavāhavasena vattati eva na tiṭṭhati."
+    },
+    {
+      "book": 67,
+      "paragraph": 645,
+      "rank": 1010,
+      "paliTitle": "Maraṇaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 589,
+          "title": "16. Indriyasaccaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 624,
+          "title": "Dukkhaniddesakathāvaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 67,
+          "paragraph": 644,
+          "title": "Maraṇaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 645,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-644/read#645",
+      "highlight": "543. <b>Saṅkhatalakkhaṇa</b>nti saṅkhārānaṃ vayasaññitaṃ khaṇikamaraṇamāha. <b>Yaṃ sandhāyā</b>ti yaṃ <mark>khaṇikamaraṇaṃ</mark> sandhāya, ‘‘jīrāmaraṇaṃ dvīhi khandhehi saṅgahita’’nti (dhātu. 71) ettha ‘‘maraṇa’’nti vuttanti attho. <b>Ta</b>nti jīvitindriyupaccedasaññitaṃ pākaṭamaraṇaṃ. ‘‘Cavana’’nti lakkhitabbatāya <b>cutilakkhaṇaṃ. Viyogarasa</b>nti yathādhigatehi sattasaṅkhārehi viyojanarasaṃ. Yathūpapannāya gatiyā vippavāsavasena gayhatīti <b>gativippavāsapaccupaṭṭhānaṃ</b>."
+    },
+    {
+      "book": 99,
+      "paragraph": 1588,
+      "rank": 1010,
+      "paliTitle": "18. Aparaaccharāsaṅghātavaggavaṇṇanā",
+      "path": [
+        {
+          "book": 109,
+          "paragraph": 109,
+          "title": "manorathapūraṇī",
+          "level": 0
+        },
+        {
+          "book": 99,
+          "paragraph": 3,
+          "title": "Ekakanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 99,
+          "paragraph": 1494,
+          "title": "18. Aparaaccharāsaṅghātavaggavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 409,
+          "title": "aṃ-ṭṭha 1"
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 78,
+          "title": "AnA I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1588,
+          "title": "a.ni.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/99-1494/read#1588",
+      "highlight": "453. <b>Asubhasaññaṃ bhāvetī</b>ti asubhasaññā vuccati uddhumātakādīsu dasasu ārammaṇesu uppannā paṭhamajjhānasahagatā saññā, taṃ bhāveti brūheti vaḍḍheti, anuppannaṃ uppādeti, uppannaṃ anurakkhatīti attho. Dasannaṃ pana asubhānaṃ bhāvanānayo sabbo visuddhimagge (visuddhi. 1.102 ādayo) vitthāritoyeva. <b>Maraṇasaññaṃ bhāvetī</b>ti sammutimaraṇaṃ, <mark>khaṇikamaraṇaṃ</mark>, samucchedamaraṇanti tividhampi maraṇaṃ ārammaṇaṃ katvā uppajjanakasaññaṃ bhāveti, anuppannaṃ uppādeti, uppannaṃ anurakkhatīti attho. Heṭṭhā vuttalakkhaṇā vā maraṇassatiyeva idha maraṇasaññāti vuttā, taṃ bhāveti uppādeti vaḍḍhetīti attho. Bhāvanānayo panassā visuddhimagge (visuddhi. 1.167 ādayo) vitthāritoyeva. <b>Āhāre paṭikūlasaññaṃ bhāvetī</b>ti asitapītādibhede kabaḷīkāre āhāre gamanapaṭikūlādīni nava paṭikūlāni paccavekkhantassa uppajjanakasaññaṃ bhāveti, uppādeti vaḍḍhetīti attho. Tassāpi bhāvanānayo visuddhimagge vitthāritoyeva. <b>Sabbaloke anabhiratisaññaṃ bhāvetī</b>ti sabbasmimpi tedhātuke loke anabhiratisaññaṃ ukkaṇṭhitasaññaṃ bhāvetīti attho. <b>Aniccasaññaṃ</b>  <b>bhāvetī</b>ti pañcannaṃ upādānakkhandhānaṃ udayabbayaññathattapariggāhikaṃ pañcasu khandhesu aniccanti uppajjanakasaññaṃ bhāveti. <b>Anicce dukkhasaññaṃ bhāvetī</b>ti anicce khandhapañcake paṭipīḷanasaṅkhātadukkhalakkhaṇapariggāhikaṃ dukkhanti uppajjanakasaññaṃ bhāveti. <b>Dukkhe anattasaññaṃ bhāvetī</b>ti paṭipīḷanaṭṭhena dukkhe khandhapañcake avasavattanākārasaṅkhātaanattalakkhaṇapariggāhikaṃ anattāti uppajjanakasaññaṃ bhāveti. <b>Pahānasaññaṃ bhāvetī</b>ti pañcavidhaṃ pahānaṃ ārammaṇaṃ katvā uppajjanakasaññaṃ bhāveti. <b>Virāgasaññaṃ bhāvetī</b>ti pañcavidhameva virāgaṃ ārammaṇaṃ katvā uppajjanakasaññaṃ bhāveti. <b>Nirodhasaññaṃ bhāvetī</b>ti saṅkhāranirodhaṃ ārammaṇaṃ katvā uppajjanakasaññaṃ bhāveti. Nibbānaṃ ārammaṇaṃ katvā uppajjanakasaññantipi vadanti. Ettha ca sabbaloke anabhiratasaññā, aniccasaññā, anicce dukkhasaññāti imāhi tīhi saññāhi balavavipassanā kathitā. Puna aniccasaññaṃ bhāvetītiādikāhi dasahi saññāhi vipassanāsamārambhova kathito."
+    },
+    {
+      "book": 104,
+      "paragraph": 1628,
+      "rank": 1010,
+      "paliTitle": "Dukkhasaccaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 121,
+          "paragraph": 121,
+          "title": "sumaṅgalavilāsinī",
+          "level": 0
+        },
+        {
+          "book": 104,
+          "paragraph": 3,
+          "title": "(DN) Mahāvaggaṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 104,
+          "paragraph": 1373,
+          "title": "9. Mahāsatipaṭṭhānasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 104,
+          "paragraph": 1624,
+          "title": "Dukkhasaccaniddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 349,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 799,
+          "title": "DnA II"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1628,
+          "title": "dī.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/104-1624/read#1628",
+      "highlight": "390. Maraṇaniddese  <b>ya</b>nti maraṇaṃ sandhāya napuṃsakaniddeso, yaṃ maraṇaṃ cutīti vuccati, cavanatāti vuccatīti ayamettha yojanā. Tattha <b>cutī</b>ti sabhāvaniddeso. <b>Cavanatā</b>ti ākārabhāvaniddeso. Maraṇaṃ pattassa khandhā bhijjanti ceva antaradhāyanti ca adassanaṃ gacchanti, tasmā taṃ <b>bhedo antaradhāna</b>nti vuccati. <b>Maccumaraṇa</b>nti maccumaraṇaṃ, na <mark>khaṇikamaraṇaṃ</mark>. <b>Kālakiriyā</b>ti maraṇakālakiriyā. Ayaṃ sabbāpi sammutikathāva. <b>Khandhānaṃ bhedo</b>ti ayaṃ pana paramatthakathā. Ekavokārabhavādīsu ekacatupañcabhedānaṃ khandhānaṃyeva bhedo, na  puggalassa, tasmiṃ pana sati puggalo matoti vohāramattaṃ hoti."
+    },
+    {
+      "book": 118,
+      "paragraph": 946,
+      "rank": 1010,
+      "paliTitle": "6. Jarāsuttaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 136,
+          "paragraph": 136,
+          "title": "mahāniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 118,
+          "paragraph": 3,
+          "title": "Mahāniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 118,
+          "paragraph": 62,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 118,
+          "paragraph": 913,
+          "title": "6. Jarāsuttaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 252,
+          "title": "MndA I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 946,
+          "title": "mahāni.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/118-913/read#946",
+      "highlight": "<b>Tesaṃ tesaṃ sattāna</b>nti anekesaṃ sattānaṃ sādhāraṇaniddeso. ‘‘Yaññadattassa maraṇaṃ, somadattassa maraṇa’’nti evañhi divasampi kathiyamāne neva sattā pariyādānaṃ gacchanti, na sabbaṃ aparattadīpanaṃ sijjhati. Imehi pana dvīhi padehi na koci satto apariyādinno hoti, na kiñci aparattādīpanaṃ na sijjhati. <b>Tamhā tamhā</b>ti ayaṃ gativasena anekesaṃ nikāyānaṃ sādhāraṇaniddeso. <b>Sattanikāyā</b>ti sattānaṃ nikāyā, sattaghaṭā sattasamūhāti attho. <b>Cutī</b>ti  cavanavasena vuttaṃ. Ekacatupañcakkhandhāya cutiyā sāmaññavacanametaṃ. <b>Cavanatā</b>ti bhāvavacanena lakkhaṇanidassanaṃ. <b>Bhedo</b>ti cutikhandhānaṃ bhaṅguppattiparidīpanaṃ. <b>Antaradhāna</b>nti ghaṭassa viya bhinnassa bhinnānaṃ khandhānaṃ yena kenaci pariyāyena ṭhānābhāvaparidīpanaṃ. <b>Maccumaraṇa</b>nti maccusaṅkhātaṃ maraṇaṃ, na <mark>khaṇikamaraṇaṃ</mark>. Kālo nāma antako, tassa kiriyāti <b>kālaṃkiriyā</b>. Ettāvatā sammutimaraṇaṃ dīpitaṃ. Idāni paramatthena dīpetuṃ <b>‘‘khandhānaṃ bhedo’’</b>tiādimāha. Paramatthena hi khandhāyeva bhijjanti, na satto nāma koci marati. Khandhesu pana bhijjamānesu satto marati, bhinnesu ‘‘mato’’ti vohāro hoti."
+    },
+    {
+      "book": 120,
+      "paragraph": 648,
+      "rank": 1010,
+      "paliTitle": "Dukkhasaccaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 138,
+          "paragraph": 138,
+          "title": "paṭisambhidāmagga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 120,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 120,
+          "paragraph": 72,
+          "title": "(1) Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 120,
+          "paragraph": 73,
+          "title": "1. Ñāṇakathā",
+          "level": 3
+        },
+        {
+          "book": 120,
+          "paragraph": 264,
+          "title": "1. Sutamayañāṇaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 120,
+          "paragraph": 553,
+          "title": "Dukkhasaccaniddesavaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 648,
+          "title": "paṭi.ma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/120-553/read#648",
+      "highlight": "Maraṇaniddese <b>cutī</b>ti cavanavasena vuttaṃ. Ekacatupañcakkhandhānaṃ sāmaññavacanametaṃ. <b>Cavanatā</b>ti bhāvavacanena lakkhaṇanidassanaṃ. <b>Bhedo</b>ti cutikhandhānaṃ bhaṅguppattiparidīpanaṃ. <b>Antaradhāna</b>nti ghaṭassa viya bhinnassa bhinnānaṃ cutikhandhānaṃ yena kenaci pariyāyena ṭhānābhāvaparidīpanaṃ. <b>Maccu maraṇa</b>nti maccusaṅkhātaṃ maraṇaṃ, na <mark>khaṇikamaraṇaṃ</mark>. Kālo nāma antako, tassa kiriyāti <b>kālakiriyā</b>. Ettāvatā ca sammutiyā maraṇaṃ dīpitaṃ."
+    },
+    {
+      "book": 121,
+      "paragraph": 358,
+      "rank": 1010,
+      "paliTitle": "3. Yuttihāravibhaṅgavaṇṇanā",
+      "path": [
+        {
+          "book": 139,
+          "paragraph": 139,
+          "title": "nettippakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 121,
+          "paragraph": 3,
+          "title": "Nettippakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 121,
+          "paragraph": 199,
+          "title": "4. Paṭiniddesavāravaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 121,
+          "paragraph": 347,
+          "title": "3. Yuttihāravibhaṅgavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 84,
+          "title": "netti-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 358,
+          "title": "netti.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/121-347/read#358",
+      "highlight": "20. <b>Tatthā</b>ti vissajjanagāthāyaṃ dutiyapāde vuttā <b>jarā ca</b> paṭhamapāde vuttaṃ <b>maraṇañcā</b>ti <b>imāni dve saṅkhatassa</b> pañcakkhandhassa ‘‘saṅkhato’’ti lakkhīyati etehīti <b>saṅkhatalakkhaṇāni</b>. Vuttañhetaṃ bhagavatā – ‘‘tīṇimāni, bhikkhave, saṅkhatassa saṅkhatalakkhaṇāni. Katamāni tīṇi? Uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyatī’’ti (a. ni. 3.47; kathā. 214). Tena vuttaṃ – <b>‘‘jarāyaṃ ṭhitassa aññathattaṃ, maraṇaṃ vayo’’</b>ti. Ettha ca ‘‘ṭhitassa aññathatta’’nti etena khandhappabandhassa pubbāparaviseso idha jarā, na khaṇaṭṭhitīti dasseti. ‘‘Maraṇaṃ vayo’’ti iminā ca ‘‘tisso mato, phusso  mato’’ti evaṃ loke vuttaṃ sammutimaraṇaṃ dasseti, na <mark>khaṇikamaraṇaṃ</mark>, samucchedamaraṇaṃ vā."
+    },
+    {
+      "book": 191,
+      "paragraph": 607,
+      "rank": 1010,
+      "paliTitle": "3. Yuttihāravibhaṅgavibhāvanā",
+      "path": [
+        {
+          "book": 232,
+          "paragraph": 232,
+          "title": "nettivibhāvinī",
+          "level": 0
+        },
+        {
+          "book": 191,
+          "paragraph": 3,
+          "title": "Nettivibhāvinī",
+          "level": 1
+        },
+        {
+          "book": 191,
+          "paragraph": 321,
+          "title": "4. Paṭiniddesavāraatthavibhāvanā",
+          "level": 2
+        },
+        {
+          "book": 191,
+          "paragraph": 594,
+          "title": "3. Yuttihāravibhaṅgavibhāvanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 121,
+          "title": "nett-vi"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 607,
+          "title": "netti.vibhā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/191-594/read#607",
+      "highlight": "20. ‘‘Katamaṃ maccu, katamā jarā’’ti pucchitabbattā <b>‘‘tattha jarā’’</b>tiādi vuttaṃ. Tattha <b>tatthā</b>ti tissaṃ vissajjanagāthāyaṃ. Dutiyapade vuttā <b>jarā</b> ca paṭhamapade  vuttaṃ <b>maraṇa</b>ñca imāni dve <b>saṅkhatassa</b> khandhapañcakassa saṅkhatalakkhaṇāni honti, saṅkhataṃ khandhapañcakaṃ muñcitvā visuṃ na upalabbhatīti attho. ‘‘Saṅkhatalakkhaṇānaṃ jarāmaraṇānaṃ kathaṃ bhedo jānitabbo’’ti vattabbattā <b>‘‘jarāyaṃ ṭhitassā’’</b>tiādi vuttaṃ. Tattha <b>jarāyaṃ ṭhitassa aññathatta</b>nti ṭhitassa khandhappabandhassa yaṃ aññathattaṃ, ayaṃ pākaṭajarā nāma, na khaṇaṭṭhitijarā. <b>Maraṇaṃ vayo</b>ti sammutimaraṇaṃ cutiyeva hoti, na <mark>khaṇikamaraṇaṃ</mark>, na samucchedamaraṇaṃ. Tena vuttaṃ ‘‘uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyatī’’ti (saṃ. ni. 3.38; a. ni. 3.47; kathā. 214)."
+    },
+    {
+      "book": 196,
+      "paragraph": 44,
+      "rank": 1010,
+      "paliTitle": "2. Vibhaṅgasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 237,
+          "paragraph": 237,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 196,
+          "paragraph": 3,
+          "title": "(SN)Nidānavagga-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 196,
+          "paragraph": 4,
+          "title": "1. Nidānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 196,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 3
+        },
+        {
+          "book": 196,
+          "paragraph": 38,
+          "title": "2. Vibhaṅgasuttavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 13,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 44,
+          "title": "saṃ.ni.ṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/196-38/read#44",
+      "highlight": "<b>Cavanakavasenā</b>ti cavanakānaṃ khandhānaṃ vasena. Ekacatupañcakkhandhāya cutiyā cavanameva cavanatāti āha <b>‘‘bhāvavacanena lakkhaṇanidassana’’</b>nti, pāḷiyaṃ ‘‘cutī’’ti vuttassa maraṇassa sabhāvadassananti  attho. <b>Bhaṅguppatti</b> bhijjamānatā. Tena ‘‘bhedo’’ti iminā khandhānaṃ bhijjamānatā bhedasamaṅgitā vuttāti dasseti. <b>Ṭhānābhāvaparidīpana</b>nti kenacipi ākārena avaṭṭhānābhāvadīpanaṃ. <b>Ghaṭassevā</b>ti hi visadisūdāharaṇaṃ. Yathā ghaṭe bhinne kapālādiavayavaseso labbhati, na evaṃ cutikkhandhesu bhaṅgesu, na koci viseso tiṭṭhatīti dassetuṃ <b>‘‘antaradhāna’’</b>nti vuttaṃ. <b>Maccusaṅkhātaṃ maraṇa</b>nti maccusaññitaṃ maraṇaṃ. ‘‘Kālamaraṇa’’nti vadanti. Santānassa accantasamucchedabhūtaṃ khīṇāsavānaṃ maraṇaṃ <b>samucchedamaraṇaṃ. Ādi</b>-saddena <mark>khaṇikamaraṇaṃ</mark> saṅgaṇhāti. <b>Tassa kiriyā</b>ti antakassa kiriyā, yā loke vuccati ‘‘maccū’’ti, maraṇanti attho. Cavanakālo eva vā anatikkamanīyattā visesena kāloti vuttoti tassa kiriyā atthato cutikkhandhānaṃ bhedapavattiyeva. ‘‘Maccu maraṇa’’nti vā ettha samāsaṃ akatvā yo ‘‘maccū’’ti vuccati bhedo, tameva maraṇaṃ ‘‘pāṇacāgo’’ti evamettha attho daṭṭhabbo."
+    },
+    {
+      "book": 203,
+      "paragraph": 2305,
+      "rank": 1010,
+      "paliTitle": "49. Caturārakkhaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 247,
+          "paragraph": 247,
+          "title": "khuddasikkhā",
+          "level": 0
+        },
+        {
+          "book": 203,
+          "paragraph": 1620,
+          "title": "Khuddasikkhā-purāṇaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 203,
+          "paragraph": 2272,
+          "title": "49. Caturārakkhaniddesavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 199,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2305,
+          "title": "khuddasikkhā.purāṇaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/203-2272/read#2305",
+      "highlight": "468. Yaṃ panetaṃ arahantānaṃ vaṭṭadukkhasamucchedasaṅkhātaṃ samucchedamaraṇaṃ (visuddhi. 1.167), saṅkhārānaṃ khaṇabhaṅgasaṅkhātaṃ <mark>khaṇikamaraṇaṃ</mark>, ‘‘rukkho mato, lohaṃ mata’’ntiādi sammutimaraṇañca, na taṃ idha adhippetaṃ. Idha pana <b>maraṇa</b>nti ekabhavapariyāpannassa jīvitindriyassa upacchedo adhippeto. Tampi kālamaraṇaṃ akālamaraṇanti duvidhaṃ hoti. Tattha kālamaraṇaṃ puññakkhayena vā āyukkhayena vā ubhayakkhayena vā hoti, akālamaraṇaṃ upapīḷakaupacchedakakammavasena. ‘‘Maraṇaṃ me bhavissatī’’ti vā ‘‘jīvitaṃ ucchijjissatī’’ti vā ‘‘maraṇaṃ maraṇa’’nti vā yoniso bhāvayitvānāti sambandho."
+    }
+  ]
+}

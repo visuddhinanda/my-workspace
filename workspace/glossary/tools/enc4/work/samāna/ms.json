@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 104,
+      "paragraph": 1174,
+      "rank": 2009,
+      "paliTitle": "Devatāsannipātavaṇṇanā",
+      "path": [
+        {
+          "book": 121,
+          "paragraph": 121,
+          "title": "sumaṅgalavilāsinī",
+          "level": 0
+        },
+        {
+          "book": 104,
+          "paragraph": 3,
+          "title": "(DN) Mahāvaggaṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 104,
+          "paragraph": 1091,
+          "title": "7. Mahāsamayasuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 104,
+          "paragraph": 1117,
+          "title": "Devatāsannipātavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1174,
+          "title": "dī.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/104-1117/read#1174",
+      "highlight": "<b>Samānā <mark>mahāsamānā</mark></b>ti samānā ca <mark>mahāsamānā</mark> ca. <b>Mānusā mānusuttamā</b>ti mānusā ca mānusuttamā ca. <b>Khiḍḍāpadosikā āguṃ, āguṃ manopadosikā</b>ti khiḍḍāpadosikā manopadosikā ca devā āgatā."
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 ---
-word: kāla@消歧义
+word: kāla
+tag: 消歧义
 meaning: 食时（消歧义）
 summary: kāla 在语料中有 3 个术语义项：食时（律）、时（语法书中的时态、时点）、咖拉长老（法句第 164 偈缘起）。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 **kāla** 通常指 [[kāla]]：食时，律中可进食的时段，从明相出现到正午，与非时相对。kāla 也可以指：

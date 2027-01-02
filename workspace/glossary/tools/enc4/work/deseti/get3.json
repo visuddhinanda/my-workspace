@@ -1,0 +1,68 @@
+[
+  {
+    "id": "65d59e3b-12ac-42a0-9625-cf4c4dfdf99d",
+    "content": "<span>Pañcamagāthāya<code>M0.192</code> <strong>nissajjitvāna</strong> <strong>deseti</strong> <strong>tenetan</strong> ti nissajjitvā desetabbato <strong>nissaggiyan</strong> ti vuccatīti attho .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Pañcamagāthāya<code>M0.192</code> <strong>nissajjitvāna</strong> <strong>deseti</strong> <strong>tenetan</strong> ti nissajjitvā desetabbato <strong>nissaggiyan</strong> ti vuccatīti attho .</span></span></span>\n",
+    "book": 142,
+    "paragraph": 256,
+    "word_start": 2,
+    "word_end": 14,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:10:56.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "c554d595-fb91-43af-88d1-48573f7c8b5a",
+    "content": "<span>‘ Nissaggiyan ’ ti yaṃ vuttaṃ , taṃ suṇohi yathātathaṃ ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘ Nissaggiyan ’ ti yaṃ vuttaṃ , taṃ suṇohi yathātathaṃ ;</span></span></span>\n",
+    "book": 217,
+    "paragraph": 2373,
+    "word_start": 2,
+    "word_end": 12,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:52:45.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+I wrote one entry for `anāgata` and two proposed table fixes; no new terms. Both `check_marks` and `check_table` pass ("OK" / "表一致 OK"), and every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/anāgata.md`
+- `tools/enc4/prop/anāgata.tsv`
+- `tools/enc4/newterms/anāgata.tsv` (empty)
+- Working files are in `tools/enc4/work/anāgata/`
+
+**Sense decision:** the word has a single term sense, so the current 类 3 setup (main row 未来 plus a 非术语 row) is right. There is no disambiguation page and no hatnote.
+- **Term sense:** 未来, one of the three periods together with past and present. It means dharmas or the five aggregates that have not yet arisen (73-1813, 74-10, 96-868). The Dīgha commentary gives two readings: in the suttas the future means after death; in the Abhidhamma it means before arising (105-702). The Visuddhimagga subcommentary compares the two ways of dividing time (67-497). In the Bhaddekaratta verse, the commentaries read the future as the five aggregates (166-836, 166-846, 121-936, 125-1625). The Kathāvatthu commentary discusses knowledge of the future (98-1002).
+- **Non-term uses exist:**
+  - "in the future" or "a task for later" (113-1535)
+  - "before midnight has come" (110-3035)
+  - "not yet reached the end" (117-1503)
+  - in the vinaya, a monk who has not come within arm's reach of the assembly, or who has not entered the rains (201-4043, 202-2090, 201-3479)
+  - the future tense in grammar books (14-2590)
+- In the top 80 of 1,980 hits, roughly 60% are the term sense and 40% ordinary use. That is my own count, so it isn't written in the entry. Because the term sense is the majority, the main row stays untagged.
+
+I marked 五蕴 as `[[khandha]]` and the Abhidhamma reading as `[[abhidhamma]]`, although term_lookup didn't print them: the Pali has them only inside compounds. Both are real master-table rows and `check_marks` accepts them.
+
+**Proposals: 2 lines, both AUTO, no REVIEW**
+- Rewrite the 简要解释 of the main row: one of the three periods, things not yet arisen, with the sutta and Abhidhamma definitions.
+- Rewrite the 简要解释 of the 非术语 row to add the "not yet arrived" sense and the grammar tense use.
+
+**Missing terms:** none.

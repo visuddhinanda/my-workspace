@@ -1,0 +1,95 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 73,
+      "paragraph": 2104,
+      "rank": 558630,
+      "paliTitle": "Suttantikadukanikkhepaṃ",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 1751,
+          "title": "3. Nikkhepakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 2099,
+          "title": "Suttantikadukanikkhepaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2104,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-2099/read#2104",
+      "highlight": "1307. Katame dhammā <mark>bālā</mark>? Ahirīkañca anottappañca – ime dhammā <mark>bālā</mark>. Sabbepi akusalā dhammā <mark>bālā</mark>."
+    },
+    {
+      "book": 73,
+      "paragraph": 306,
+      "rank": 1010,
+      "paliTitle": "Suttantikadukamātikā",
+      "path": [
+        {
+          "book": 79,
+          "paragraph": 79,
+          "title": "dhammasaṅgaṇīpāḷi",
+          "level": 0
+        },
+        {
+          "book": 73,
+          "paragraph": 3,
+          "title": "Dhammasaṅgaṇīpāḷi",
+          "level": 1
+        },
+        {
+          "book": 73,
+          "paragraph": 4,
+          "title": "Mātikā",
+          "level": 2
+        },
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "2. Dukamātikā",
+          "level": 3
+        },
+        {
+          "book": 73,
+          "paragraph": 301,
+          "title": "Suttantikadukamātikā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 306,
+          "title": "dha.sa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/73-301/read#306",
+      "highlight": "103. (Ka) <mark>bālā</mark> dhammā."
+    }
+  ]
+}

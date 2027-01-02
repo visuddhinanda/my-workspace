@@ -1,0 +1,26 @@
+I wrote one entry for Saccā as a person. The sense is settled from the corpus, but the master table's tag 离差维女名 is wrong and I've proposed a new one for your review.
+
+**Files written**
+- `encyclopedia/saccā@离差维女名.md`. `check_marks` printed OK and `check_table` printed 表一致 OK. A program confirmed all 7 Pali quotes appear exactly in the `wikipali get` output.
+- `tools/enc4/prop/saccā.tsv`
+- `tools/enc4/newterms/saccā.tsv`
+- Working files are in `tools/enc4/work/saccā/`.
+
+**Sense decision**
+- **One term sense:** Saccā is a personal name, found in only two commentary stories: on 《Cūḷasaccakasutta》 (130-2397~2400) and on 《Cūḷakāliṅgajātaka》 (112-9~11). She is the daughter of a Nigaṇṭha couple in Vesālī and Saccaka's elder sister. She and her sisters lost a debate to Sāriputta, went forth, and became arahants.
+- **The tag is wrong:** she is not a Licchavi woman; the Licchavis only gave her parents a house. I proposed 女游方者名, which matches the existing lolā@女游方者名 row for her sister. I kept the entry under the current tag so it matches the table until you decide.
+- **Khuddaka check:** I found no chapter on her in Therīgāthā, Therī-apadāna or their commentaries.
+- **Non-term use exists and dominates:** almost all other hits are the feminine adjective "true" (42-879 *saccā ca bhāsitā hoti*) or the plural of sacca, "truths" (120-1132 *tathaṭṭhena saccā*). Category 3 is kept.
+
+**Proposal lines: 3 (1 REVIEW, 2 AUTO)**
+- REVIEW: rename the tag 离差维女名 to 女游方者名.
+- AUTO: rewrite the 简要解释 of the person row.
+- AUTO: rewrite the 简要解释 of the 非术语 row.
+
+**Missing terms: 6**
+- paribbājikā (女游方者)
+- paṭācārā as a second person, the sister, who is not the Vinaya-expert elder nun
+- ācāravatī
+- avadhārikā
+- paṭicchādā
+- dhammasabhā (法堂)

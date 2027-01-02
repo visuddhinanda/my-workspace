@@ -1,0 +1,14 @@
+**Files written**
+- `workspace/glossary/encyclopedia/nibbatti.md`: the entry for the untagged main row (投生). It cites 18 Pali quotes, and a script confirmed each one word-for-word against the `wikipali get` text. check_marks prints OK and check_table prints 表一致 OK.
+- `tools/enc4/prop/nibbatti.tsv`: the table proposals.
+- `tools/enc4/newterms/nibbatti.tsv`: the missing terms.
+- My working files are in `tools/enc4/work/nibbatti/`.
+
+**Sense decision:** one term sense, so category 3 stays. No disambiguation page.
+- **Term (投生, untagged row):** the noun is a synonym of jāti (birth): the arising of the aggregates and birth into a class of beings. It appears in the sutta definition of jāti (168-14), in the Paṭisambhidāmagga lists of what insight must know and see as fearful (151-120, 151-126, 151-363), and in the Cūḷaniddesa list describing the round of rebirth (150-1507). The commentaries define it as "khandhānaṃ nibbattanaṃ" (the arising of the aggregates) and say it means the same as uppāda (arising) and paṭisandhi (rebirth-linking) (120-415, 65-1733, 96-1405, 119-195).
+- **Non-term (产生):** this use is real and the entry shows it: a sprout's arising (153-604), the repeated arising of material form (65-353, 96-2119), and the arising of phenomena or of form (74-971, 149-1413, 179-2428).
+- **Verb, not noun:** most aṭṭhakathā hits spelled *nibbatti* are the past tense of the verb nibbattati ("was reborn"), as in 110-2720. The entry points this out.
+
+**Proposal lines:** 2, both AUTO, 0 REVIEW. Both rewrite the 简要解释 from the corpus evidence, one for the main row and one for the 非术语 row.
+
+**Missing terms:** 2. upapatti (往生) and byādhi (病) are not in the master table, so the entry writes them in plain Chinese.

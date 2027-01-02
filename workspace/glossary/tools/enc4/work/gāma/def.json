@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 213,
+      "paragraph": 198,
+      "rank": 2009,
+      "paliTitle": "2. Dutiyapārājikaṃ",
+      "path": [
+        {
+          "book": 275,
+          "paragraph": 275,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 213,
+          "paragraph": 3,
+          "title": "(VN)Pārājikapāḷi",
+          "level": 1
+        },
+        {
+          "book": 213,
+          "paragraph": 34,
+          "title": "1. Pārājikakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 213,
+          "paragraph": 185,
+          "title": "2. Dutiyapārājikaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 198,
+          "title": "pārā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/213-185/read#198",
+      "highlight": "<b>Gāmo</b> nāma <mark>ekakuṭikopi</mark> gāmo, dvikuṭikopi gāmo, tikuṭikopi gāmo, catukuṭikopi gāmo, samanussopi gāmo, amanussopi gāmo, parikkhittopi gāmo, aparikkhittopi gāmo, gonisādiniviṭṭhopi gāmo, yopi sattho atirekacatumāsaniviṭṭho sopi vuccati gāmo."
+    }
+  ]
+}

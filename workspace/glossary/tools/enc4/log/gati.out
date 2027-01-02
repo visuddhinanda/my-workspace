@@ -1,0 +1,25 @@
+**Files written**
+- `workspace/glossary/encyclopedia/gati.md`: the entry for the untagged main row (`meaning: 趣`). It uses 45 Pali quotes. A script checked each one against the `wikipali get` text and all were exact substrings. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. I did not run `term_lookup.py --md` on the finished entry, because it cites only passages that the earlier lookup had already covered.
+- `tools/enc4/prop/gati.tsv`: the proposal lines.
+- `tools/enc4/newterms/gati.tsv`: left empty, because no terms were missing.
+- The working files are in `tools/enc4/work/gati/`.
+
+**Sense decision:** one term sense, so the word stays in category 3 (sometimes a term, unambiguous).
+- **Term sense, 趣:** the five destinations (niraya, tiracchānayoni, pettivisaya, manussā, devā). It appears across the three piṭakas:
+  - **Sutta:** 164-474, 92-456, 95-1473
+  - **Vinaya:** 215-2158, "tassa kā gati ko abhisamparāyo"
+  - **Abhidhamma:** the 六趣论 in 77-2028/2032 and its commentary 98-1091, plus 97-774 and 179-205
+  - **Definitions in the commentaries:** 105-881 and 67-983
+- **Ordinary use exists:** the word also means outcome, intention, refuge, wisdom or going. Evidence:
+  - 189-613 says the word has many senses (gati-saddo anekattho).
+  - 188-1281 and 94-57: the great man has "dveva gatiyo" (only two possible courses).
+  - 217-2404/2405 and 142-263: "gati migānaṃ pavanaṃ" (the forest is the deer's refuge).
+  - 125-1634 gives both readings side by side.
+  - 152-191, 114-3841 and 16-905 are further ordinary uses.
+- The entry ends with 「本词条基于约 40 / 共 5012 条命中撰写」.
+
+**Proposals:** 2 lines, both AUTO and both on the 非术语 row, with no REVIEW lines:
+- `ex`: rewrite the 简要解释 as 去路、结局、意向、依归、行走.
+- `other`: set 其他释义 to 结局,意向,依归.
+
+**Missing terms:** 0.

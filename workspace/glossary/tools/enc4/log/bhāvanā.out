@@ -1,0 +1,18 @@
+I wrote one entry for `bhāvanā`, the 修习 sense. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and a script confirmed all 24 Pali quotes appear word for word in the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bhāvanā.md`
+- `workspace/glossary/tools/enc4/prop/bhāvanā.tsv`
+- `workspace/glossary/tools/enc4/newterms/bhāvanā.tsv`
+- Working files are in `workspace/glossary/tools/enc4/work/bhāvanā/`.
+
+**Sense decision**
+- **One term sense (修习), category 1 stays.** `bhāvanā` means making wholesome states arise and grow ("Bhāvanāti uppādanā, vaḍḍhanā ca.", 66-496; 192-2182). It has this meaning in all three piṭakas and in mūla, aṭṭhakathā and ṭīkā. Examples: AN 7 (90-660), MN Mahārāhulovāda (165-337), Paṭisambhidāmagga (151-180, 151-187), Dhammasaṅgaṇī "bhāvanāya pahātabbā" (73-2401), and the Samantapāsādikā (140-143). In the abhidhamma, where bhāvanā is paired with dassana (见), it means the remaining three paths (96-858).
+- **No ordinary (non-term) use found.** The only outlier is at 201-279, where bhāvana is a masculine adjective ("bhāvanīyoti vuttaṃ hoti", "to be cultivated"), a different word form. The entry mentions it and gives it no mark.
+- The entry was written from the first 60 of 1519 hits.
+
+**Proposals: 1 line (1 AUTO, 0 REVIEW)**
+- AUTO, field `ex`: replace the 简要解释 with 「令善法生起并增长（生起、增长二义）；经中指止观诸法的修习，论中与「见」相对时指后三道。」 The current text 「心的开发，止与观的修习」 is not how the corpus defines the word.
+
+**Missing terms: 3**
+- kāyabhāvanā 身修习, cittabhāvanā 心修习, paññābhāvanā 慧修习, all from 105-750. The entry writes them as plain Chinese for now.

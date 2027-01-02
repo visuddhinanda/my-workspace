@@ -1,0 +1,65 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 86,
+      "paragraph": 713,
+      "rank": 2020,
+      "paliTitle": "8. Aññatitthiyasuttaṃ",
+      "path": [
+        {
+          "book": 92,
+          "paragraph": 92,
+          "title": "tikanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 86,
+          "paragraph": 3,
+          "title": "Tikanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 86,
+          "paragraph": 400,
+          "title": "2. Dutiyapaṇṇāsakaṃ",
+          "level": 2
+        },
+        {
+          "book": 86,
+          "paragraph": 533,
+          "title": "(7) 2. Mahāvaggo",
+          "level": 3
+        },
+        {
+          "book": 86,
+          "paragraph": 711,
+          "title": "8. Aññatitthiyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 230,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 200,
+          "title": "An I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 713,
+          "title": "a.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/86-711/read#713",
+      "highlight": "‘‘Sace, bhikkhave, aññatitthiyā paribbājakā evaṃ puccheyyuṃ – ‘tayome, āvuso, dhammā. Katame tayo? Rāgo, doso, moho – ime kho, āvuso, tayo dhammā; imesaṃ, āvuso, tiṇṇaṃ  dhammānaṃ ko viseso ko adhippayāso kiṃ nānākaraṇa’nti? Evaṃ puṭṭhā tumhe, bhikkhave, tesaṃ aññatitthiyānaṃ paribbājakānaṃ evaṃ byākareyyātha – ‘rāgo kho, āvuso, appasāvajjo dandhavirāgī, doso <mark>mahāsāvajjo</mark> khippavirāgī, moho <mark>mahāsāvajjo</mark> dandhavirāgī’’’ ti."
+    }
+  ]
+}

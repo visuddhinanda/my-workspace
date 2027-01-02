@@ -1,0 +1,21 @@
+**Sense decision:** udaka has one term sense, the person. The table's type 3 (sometimes a term, one term sense) is right.
+- **As a name** it means Udaka Rāmaputta, the teacher the Bodhisatta visited before his awakening. It almost always appears together with rāmaputta (Majjhima 164-921/922/927/957, Dīgha 95-417, Saṃyutta 170-613, Milinda 152-1259). Only one passage uses udaka alone as his name: "Udakoti tassa nāmaṃ" (206-829). I found 29 hits for this sense.
+- **As an ordinary word (water)**, udaka covers almost everything else. All 50 hits I sampled meant water, e.g. 213-231 "Udakaṃ nāma bhājanagataṃ vā…" and 202-296 "Undati pasavati vaḍḍhatīti udakaṃ".
+- **Khuddaka check:** Buddhavaṃsa, Apadāna, Theragāthā and Therīgāthā have no chapter on him. He is only mentioned in the origin stories of the Jātaka, Apadāna and Buddhavaṃsa commentaries (110-719, 107-763, 108-3969).
+- No disambiguation page is needed.
+
+**Files written:**
+- `workspace/glossary/encyclopedia/udaka@人名.md` (word `udaka@人名`, meaning 乌达迦). `check_marks` prints OK, `check_table` prints 表一致 OK, and all 29 quotes match the fetched Pali.
+- `tools/enc4/prop/udaka.tsv`
+- `tools/enc4/newterms/udaka.tsv`
+- Intermediate files are in `tools/enc4/work/udaka/`.
+
+**Proposals: 5 lines (3 AUTO / 2 REVIEW)**
+- AUTO: 人名 row 中文 乌达迦 → 郁陀迦, to match the rāmaputta and uddaka rows.
+  - If this is applied, the entry's `meaning` (still 乌达迦) has to be changed to match.
+- AUTO: rewrite the 人名 row's 简要解释.
+- AUTO: uddaka → redirect to rāmaputta. It only appears as a variant reading in the editions' notes.
+- REVIEW: retag 人名 → 沙门名, from "samaṇe rāmaputte" (87-1470).
+- REVIEW: make udaka@人名 a redirect to rāmaputta, the main headword for this person, which already has an entry.
+
+**Missing terms: 1.** eḷeyya (厄雷耶王), 87-1470. The entry writes it as plain Pali.

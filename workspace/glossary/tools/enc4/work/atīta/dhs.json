@@ -1,0 +1,473 @@
+{
+  "count": 10,
+  "rows": [
+    {
+      "book": 67,
+      "paragraph": 1479,
+      "rank": 231010,
+      "paliTitle": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 1439,
+          "title": "21. Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 1474,
+          "title": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1479,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-1474/read#1479",
+      "highlight": "751. <b>Na bhāyati</b> ñāṇassa bhāyanākārena appavattanato. Paṭighacittuppādavasena hi bhāyanaṃ, ñāṇaṃ pana bhāyitabbavatthuṃ bhāyitabbanti yāthāvato jānāti. Tenāha <b>‘‘<mark>atītā</mark>…pe… tīraṇamattamevā’’</b>ti, tisso aṅgārakāsuyo atitāpena tikkhamajjhamudubhedāti adhippāyo. Kāmabhavādīnañhi tiṇṇaṃ bhavānaṃ nidassanabhāvena tāsaṃ gahaṇaṃ, tathā khadirādisūlattayassa appaṇītādibhāvato. Tenāha <b>‘‘kevalaṃ hī’’</b>tiādi. <b>Assā</b>ti ñāṇassa. <b>Byasanāpannā</b>ti nānāvidhavipulānatthapatitā. <b>Bhayato</b>ti bhāyitabbato."
+    },
+    {
+      "book": 67,
+      "paragraph": 1480,
+      "rank": 231010,
+      "paliTitle": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 1439,
+          "title": "21. Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 1474,
+          "title": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 447,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1480,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-1474/read#1480",
+      "highlight": "<b>Saṅkhāranimitta</b>nti  ‘‘saṅkhārānaṃ samūhādighanavasena, sakiccaparicchedatāya ca saviggahānaṃ viya upaṭṭhāna’’nti vuttovāyamattho. Saṅkhārānaṃ pana tathā upaṭṭhānaṃ saṅkhāravinimuttaṃ na hotīti āha <b>‘‘<mark>atītā</mark>…pe… adhivacana’’</b>nti. <b>Maraṇamevā</b>ti bhaṅgameva. <b>Tenā</b>ti bhaṅgadassanena. Khaṇe khaṇe bhaṅgameva passato hi nimittasaññitaṃ saṅkhāragataṃ aniccatāya vuttanayena sappaṭibhayaṃ hutvā upaṭṭhāti. Pavattaṃ nāma kāmaṃ sabbā bhavapavatti, matthakappattāya pana bhaṅgānupassanāya sabbabhavesu abhiṇhasampaṭipīḷanassa suṭṭhutaraṃ upaṭṭhānato santasukhābhimatāpi bhavā dukkhasabhāvatāya bhayato upaṭṭhahantīti dassanatthaṃ <b>‘‘pavattanti rūpārūpabhavapavattī’’</b>tiādi vuttaṃ. <b>Ubhaya</b>nti nimittaṃ, pavattañca. Dvayampi hi taṃ attasuññameva hutvā upaṭṭhahatīti."
+    },
+    {
+      "book": 67,
+      "paragraph": 926,
+      "rank": 2009,
+      "paliTitle": "Paṭṭhānapaccayakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 759,
+          "title": "17. Paññābhūminiddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 877,
+          "title": "Paṭṭhānapaccayakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 926,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-877/read#926",
+      "highlight": "Anantarasamanantarāsevananatthivigatapaccayā <mark>atītā</mark> eva. Ārammaṇārammaṇādhipatiārammaṇūpanissayā tikālikā, kālavinimuttā ca. Kammapaccayo atītapaccuppannavasena dvikāliko. Sesā pañcadasa paccuppannāva."
+    },
+    {
+      "book": 67,
+      "paragraph": 169,
+      "rank": 1010,
+      "paliTitle": "Pubbenivāsānussatiñāṇakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 134,
+          "title": "13. Abhiññāniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 152,
+          "title": "Pubbenivāsānussatiñāṇakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 49,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 169,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-152/read#169",
+      "highlight": "<b>Pubbenivāsañāṇaṃ</b>  <b>nāma na hoti</b> atītāsu jātīsu nivutthadhammārammaṇattābhāvā. <b>Ta</b>nti pacchimanisajjato pabhuti yāva paṭisandhi pavattaṃ ñāṇaṃ pubbenivāsānussatiñāṇassa parikammabhāvena pavattasamādhinā sampayuttañāṇaṃ <b>parikammasamādhiñāṇaṃ. Taṃ rūpāvacaraṃ sandhāya na yujjatī</b>ti taṃ tesaṃ vacanaṃ atītaṃsañāṇaṃ ce, rūpāvacaraṃ adhippetaṃ na yujjati parikammasamādhiñāṇassa kāmāvacarabhāvato. Na hi anantaracuticittassa orato pavattikkhandhe ārabbha rūpāvacaraṃ cittaṃ uppajjatīti pāḷiyaṃ, aṭṭhakathāyaṃ vā āgataṃ atthi. Yesaṃ javanānaṃ purimānīti yojanā. Yadā pana appanācittaṃ hoti, tadāssāti sambandho. <b>Idaṃ pubbenivāsānussatiñāṇaṃ nāmā</b>ti kāmaṃ anantarassa bhavassa cutikkhaṇe pavattitanāmarūpaṃ ārammaṇaṃ katvā pavattañāṇaṃ dassitaṃ, taṃ pana nidassanamattaṃ daṭṭhabbaṃ ñāṇasāmaññassa jotitabhāvato. Yatheva hi tato nāmarūpato pabhuti sabbe <mark>atītā</mark> khandhā, khandhapaṭibaddhā ca sabbo pubbenivāso, evaṃ tassa paṭivijjhanavasena pavattañāṇaṃ pubbenivāsānussatiñāṇaṃ. Tenāha <b>‘‘tena ñāṇena sampayuttāya satiyā anekavihitaṃ pubbenivāsaṃ anussaratī’’</b>ti."
+    },
+    {
+      "book": 67,
+      "paragraph": 244,
+      "rank": 1010,
+      "paliTitle": "Pakiṇṇakakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 134,
+          "title": "13. Abhiññāniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 228,
+          "title": "Pakiṇṇakakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 68,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 244,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-228/read#244",
+      "highlight": "Tattha yasmā santānassa santānaggahaṇato ekattavasena āvajjanādīni ‘‘citta’’ntveva pavattāni. Tañca cittameva, yaṃ cetopariyañāṇena vibhāvitaṃ. Tasmā samānākārappavattito na aniṭṭhe maggaphalavīthito aññasmiṃ ṭhāne nānārammaṇatā āvajjanajavanānaṃ hoti. Paccuppannārammaṇañca parikammaṃ paccuppannārammaṇassa cetopariyañāṇassa āsevanapaccayena paccayoti siddhaṃ hoti. Atītattiko ca evaṃ upapanno hoti. Aññathā santatipaccuppanne, addhāpaccuppanne ca ‘‘paccuppanna’’nti idha vuccamāne atītānāgatānañca paccuppannatā āpajjeyya. Tathā ca sati ‘‘paccuppanno dhammo paccuppannassa dhammassa anantarapaccayena paccayo’’ti vattabbaṃ siyā, na ca taṃ vuttaṃ. ‘‘Atīto dhammo paccuppannassa dhammassa anantarapaccayena paccayo. Purimā purimā <mark>atītā</mark> khandhā pacchimānaṃ pacchimānaṃ paccuppannānaṃ khandhānaṃ anantara  …pe… anulomaṃ gotrabhussā’’tiādi vacanato (paṭṭhā. 2.18.5) na addhāsantatipaccuppannesveva ca anantarātītā cattāro khandhā atītāti viññāyanti. Na ca <b>abhidhammamātikāyaṃ</b> (dha. sa. tikamātikā 18-19) āgatassa paccuppannapadassa addhāsantatipaccuppannapadatthatā katthaci pāḷiyaṃ vuttā. Tasmā tehi iddhimassa ca parassa ca ekakkhaṇe cittuppattiyā cetopariyañāṇassa paccuppannārammaṇatā vuttā. Yadā pana ‘‘yaṃ imassa cittaṃ pavattaṃ, taṃ jānāmi. Yaṃ bhavissati, taṃ jānāmī’’ti vā ābhogaṃ katvā pādakajjhānasamāpajjanādīni karoti, tadā āvajjanaparikammāni, cetopariyañāṇañca atītānāgatārammaṇāneva honti āvajjaneneva vibhāgassa katattā."
+    },
+    {
+      "book": 67,
+      "paragraph": 246,
+      "rank": 1010,
+      "paliTitle": "Pakiṇṇakakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 134,
+          "title": "13. Abhiññāniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 228,
+          "title": "Pakiṇṇakakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 66,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 246,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-228/read#246",
+      "highlight": "Kasmā panevaṃ cetopariyañāṇassa paccuppannārammaṇatā vicāritā, nanu ‘‘atīto dhammo paccuppannassa dhammassa, anāgato dhammo paccuppannassa dhammassa ārammaṇapaccayena paccayo’’ti (paṭṭhā. 2.18.2) etesaṃ vibhaṅgesu ‘‘<mark>atītā</mark> khandhā iddhividhañāṇassa cetopariyañāṇassa pubbenivāsānussatiñāṇassa yathākammūpagañāṇassa āvajjanāya ārammaṇapaccayena paccayo, anāgatā khandhā iddhividhañāṇassa cetopariyañāṇassa anāgataṃsañāṇassa āvajjanāya ārammaṇapaccayena paccayo’’ti, uppannattike ca ‘‘anuppannā khandhā uppādino khandhā iddhividhañāṇassa cetopariyañāṇassa anāgataṃsañāṇassa āvajjanāya ārammaṇapaccayena paccayo’’ti (paṭṭhā. 2.17.3) cetopariyañāṇaggahaṇaṃ katvā ‘‘paccuppanno dhammo paccuppannassa dhammassā’’ti (paṭṭhā. 2.18.3) etassa vibhaṅge ‘‘paccuppannā khandhā iddhividhañāṇassa āvajjanāya ārammaṇapaccayena paccayo’’ti (paṭṭhā. 2.18.3), uppannattike ca ‘‘uppannā khandhā  iddhividhañāṇassa āvajjanāya ārammaṇapaccayena paccayo’’ti (paṭṭhā. 2.17.2) ettakasseva vuttattā paccuppanne citte cetopariyañāṇaṃ nappavattatīti viññāyati. Yadi hi pavatteyya, purimesu viya itaresu ca cetopariyañāṇaggahaṇaṃ kattabbaṃ siyāti? Saccaṃ kattabbaṃ, nayadassanavasena pana taṃ saṃkhittanti aññāya pāḷiyā viññāyati."
+    },
+    {
+      "book": 67,
+      "paragraph": 497,
+      "rank": 1010,
+      "paliTitle": "Atītādivibhāgakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 255,
+          "title": "14. Khandhaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 491,
+          "title": "Atītādivibhāgakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 156,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 146,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 497,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-491/read#497",
+      "highlight": "<b>Tato</b>  <b>pubbe</b>ti tato khaṇattayassa pariyāpattito pubbe. Anuppannattā <b>anāgataṃ. Pacchā</b>ti tato pacchā. Khaṇattayaṃ atikkantattā <b>atītaṃ</b>. Yassa hetukiccaṃ, paccayakiccañca niṭṭhitattā atikkantaṃ, taṃ <b>atītaṃ</b> uppādakkhaṇe hetukiccaṃ, uppannaphalattā niṭṭhitañcāti daṭṭhabbaṃ. Tīsupi khaṇesu paccayakiccaṃ. Pathavīādīnaṃ sandhāraṇādikaṃ, phassādīnaṃ phusanādikañca attano kiccaṃ sakiccaṃ, sakiccassa karaṇakkhaṇo <b>sakiccakkhaṇo,</b> saha vā kiccena sakiccaṃ, yasmiṃ khaṇe sakiccaṃ rūpaṃ vā arūpaṃ vā hoti, so <b>sakiccakkhaṇo,</b> tasmiṃ khaṇe paccuppannaṃ. Ettha ca khaṇādikathāyaṃ <b>‘‘tato pubbe anāgataṃ, pacchā atīta’’</b>nti vacanaṃ addhādīsu viya bhedābhāvato nippariyāyaṃ. Addhādivasena hi aññeva dhammā <mark>atītā</mark> aññe anāgatā aññe paccuppannā labbhanti, khaṇādivasena pana natthi dhammato bhedo, kālato eva bhedo. Uppādato pubbe anāgato, khaṇattaye vattamāno, tato paraṃ atītoti nippariyāyā, addhāpaccuppannādi viya kenaci pariyāyena atītamanāgatanti ca vattabbatābhāvato."
+    },
+    {
+      "book": 67,
+      "paragraph": 868,
+      "rank": 1010,
+      "paliTitle": "Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 759,
+          "title": "17. Paññābhūminiddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 859,
+          "title": "Avijjāpaccayāsaṅkhārapadakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 868,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-859/read#868",
+      "highlight": "Evampi te imasmiṃ tike ‘‘navattabbā’’ti vattabbā āpajjantīti? Nāpajjanti, cittuppādakaṇḍe dassitānaṃ dvādasaakusalacittuppādānaṃ dvīhi padehi saṅgahitattā. Yathā hi dhammavasena sabbe saṅkhatadhammā saṅgahitāti uppannattike kālavasena asaṅgahitāpi <mark>atītā</mark> ‘‘navattabbā’’ti na vuttā cittuppādarūpabhāvena gahitesu navattabbassa abhāvā, evamidhāpi cittuppādabhāvena gahitesu navattabbassa asaṅgahitassa abhāvā navattabbatā navuttāti veditabbā. Yattha hi cittuppādo koci niyogato navattabbo atthi, tattha tesaṃ catuttho koṭṭhāso atthīti yathāvuttapadesu viya tatthāpi bhinditvā bhajāpetabbacittuppāde bhinditvā bhajāpeti ‘‘siyā navattabbā parittārammaṇā’’tiādinā (dha. sa. 1422). Tadabhāvā uppannattike, idha ca tathā na vuttā."
+    },
+    {
+      "book": 67,
+      "paragraph": 1256,
+      "rank": 1010,
+      "paliTitle": "Paccayapariggahakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 1212,
+          "title": "19. Kaṅkhāvitaraṇavisuddhiniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 1213,
+          "title": "Paccayapariggahakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 359,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1256,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-1213/read#1256",
+      "highlight": "691. Nāmarūpaggahaṇena, tassa ca paccayadhammaggahaṇena aggahitassa tebhūmakadhammassa abhāvato <b>‘‘viditasabbadhammassā’’</b>ti vuttaṃ. Na cettha lokuttaradhammā adhigatā. <b>Thāmagataṃ</b> hoti anekākāravokārapaccayapariggahavidhino anuṭṭhitattā. <b>Suṭṭhutaraṃ pahīyati</b> tiyaddhagatadhammappavattiyā vigatasammohattā. <b>Sā evā</b>ti soḷasavidhā kaṅkhā eva. Yasmā ettha ‘‘buddho, dhammo, saṅgho, sikkhā’’ti ca kaṅkhāya gocarabhūtā lokiyā dhammā adhippetā. Na hi lokuttaradhamme ārabbha kilesā pavattituṃ sakkonti. <b>Pubbanto</b>ti <mark>atītā</mark> khandhāyatanadhātuyo. <b>Aparanto</b>ti anāgatā. <b>Pubbantāparanto</b>ti tadubhayaṃ, addhāpaccuppannaṃ vā tadubhayabhāgayuttattā. Evaṃ buddhādiggahaṇena, paṭiccasamuppannadhammaggahaṇena ca gahito aṭṭhamo kaṅkhāvisayo nāmarūpamattaṃ, idappaccayatāggahaṇena pana tassa paccayo gahito, tasmā soḷasavatthukāya kaṅkhāya pahīnāya aṭṭhavatthukā kaṅkhā appatiṭṭhāva hotīti āha <b>‘‘na kevalañca…pe… pahīyatiyevā’’</b>ti."
+    },
+    {
+      "book": 67,
+      "paragraph": 1478,
+      "rank": 1010,
+      "paliTitle": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 1439,
+          "title": "21. Paṭipadāñāṇadassanavisuddhiniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 1474,
+          "title": "Bhayatupaṭṭhānañāṇakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 420,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1478,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-1474/read#1478",
+      "highlight": "Tattha yathā tassā nava puttā matā, evaṃ ajjhattādippabhedā <mark>atītā</mark> saṅkhārā, vusitapubbā vā nava sattāvāsā daṭṭhabbā, mīyamānaputto viya paccuppannā saṅkhārā, pavattamāno vā sattāvāso daṭṭhabbo. Ajātaputto viya anāgatā saṅkhārā, bhāvī vā sattāvāso daṭṭhabbo. Evamavaṭṭhite yadeke dasaputtamātaraṃ aggahetvā navaputtamātuggahaṇaṃ sātthakanti vadanti, tadapāhataṃ hoti. Dārakānaṃ maraṇassa cirakālikattā <b>maraṇānussaraṇa</b>nti vuttaṃ. Gabbhagato appaccakkhatāya bhāvīpakkheyeva tiṭṭhatīti adhippāyena kucchigato anāgatasaṅkhāraṭṭhāniyo vutto. <b>Etasmiṃ khaṇe</b>ti bhaṅgadassanamukhena saṅkhārānaṃ bhayānakabhāvena upaṭṭhānakkhaṇe."
+    }
+  ]
+}

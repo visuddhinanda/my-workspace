@@ -1,0 +1,17 @@
+**Files written**
+- `workspace/glossary/encyclopedia/pārājika.md`
+- `tools/enc4/prop/pārājika.tsv`
+- `tools/enc4/newterms/pārājika.tsv`
+- Working files in `tools/enc4/work/pārājika/` (lookup output, fetched passages)
+
+All Pali quotes match the `wikipali get` text (checked by a script). `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+
+**Sense decision: one term sense.** The word names the gravest vinaya offence, and that fits the untagged row (类 1, 巴拉基咖). The commentaries say the one word covers the training rule, the offence and the person who commits it (138-1097, 212-894). These are aspects of one term, so I did not split them into rows. The same offence also appears in the suttas (87-1824, 166-94, 102-519) and the abhidhamma (96-2359, 77-3419).
+
+There is one non-term use. The Jātaka commentary at 115-1934 uses the literal sense "defeated" ("Pārājikāti parājitā") for laypeople who killed their parents. It is a single case among about 1811 hits, so I kept 类 1 and explained it in its own section of the entry.
+
+**Deviation from the lookup rule:** `pavāraṇā@自恣` was not in the term lookup output, but the row exists in the master table. I marked 自恣 with it in two places rather than leave an unmarked term.
+
+**Proposals:** 1 line, `pārājika * OK` (AUTO). There are no REVIEW lines.
+
+**Missing terms:** 1, `asaṃvāsa` 不共住 (from 207-23). It is written as plain Chinese in the entry.

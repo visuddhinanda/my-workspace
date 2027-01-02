@@ -1,0 +1,19 @@
+`niraya` has one sense, so I wrote one entry for it. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」.
+
+**Files written**
+- `workspace/glossary/encyclopedia/niraya.md`, with `word: niraya` and `meaning: 地狱`
+- `tools/enc4/prop/niraya.tsv`
+- `tools/enc4/newterms/niraya.tsv`
+- Intermediate files are in `tools/enc4/work/niraya/`.
+
+**Sense decision**
+- **One term sense: 地狱.** It matches the untagged main row, category 1. I sampled hits from sutta, vinaya and abhidhamma, in mūla, aṭṭhakathā and ṭīkā, and every one means the hell realm. The uses are: first of the five gati (164-474, 77-2028); word definitions (130-1605, 124-337, 178-1304); rebirth there through misconduct (166-780, 166-735); the Devadūta account (166-801, 166-806); the named hells and their life spans in the Kokālika sutta (82-787/788); the Kathāvatthu debate on whether hell guards exist (77-3268, 98-1525); and the vinaya passages (213-56; 207-710; 139-1172).
+- **Non-term use:** none found in the sample.
+- The entry covers 180 of the 1510 hits, and it says so at the end.
+
+**Proposal lines: 1 (AUTO 1 / REVIEW 0)**
+- The single line is `niraya * OK`. The current row is correct as it stands.
+
+**Missing terms: 2**
+- `nirayapāla`: 地狱卒 (166-801)
+- `abbudaniraya`: 阿浮陀地狱 (82-788)

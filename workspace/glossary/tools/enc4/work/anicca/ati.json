@@ -1,0 +1,737 @@
+{
+  "count": 13,
+  "rows": [
+    {
+      "book": 170,
+      "paragraph": 923,
+      "rank": 4040,
+      "paliTitle": "2. Aniccanibbānasappāyasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 4,
+          "title": "1. Saḷāyatanasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 919,
+          "title": "15. Navapurāṇavaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 922,
+          "title": "2. Aniccanibbānasappāyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 134,
+          "title": "Sn IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 923,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-922/read#923",
+      "highlight": "147. ‘‘Nibbānasappāyaṃ vo, bhikkhave, paṭipadaṃ desessāmi. Taṃ suṇātha…pe… katamā ca sā, bhikkhave, nibbānasappāyā paṭipadā? Idha, bhikkhave, bhikkhu cakkhuṃ aniccanti passati, rūpā <mark>aniccāti</mark> passati, cakkhuviññāṇaṃ aniccanti passati, cakkhusamphasso aniccoti passati. Yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti passati…pe… jivhā <mark>aniccāti</mark> passati, rasā <mark>aniccāti</mark> passati, jivhāviññāṇaṃ aniccanti passati, jivhāsamphasso aniccoti passati, yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti passati…pe… mano aniccoti passati, dhammā <mark>aniccāti</mark> passati, manoviññāṇaṃ aniccanti passati, manosamphasso aniccoti passati, yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti passati. Ayaṃ kho sā, bhikkhave, nibbānasappāyā paṭipadā’’ti. Dutiyaṃ."
+    },
+    {
+      "book": 164,
+      "paragraph": 1039,
+      "rank": 3030,
+      "paliTitle": "8. Mahāhatthipadopamasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 720,
+          "title": "3. Opammavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1032,
+          "title": "8. Mahāhatthipadopamasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 351,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 186,
+          "title": "Mn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1039,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1032/read#1039",
+      "highlight": "‘‘Tañce, āvuso, bhikkhuṃ pare akkosanti paribhāsanti rosenti vihesenti, so evaṃ pajānāti – ‘uppannā kho me ayaṃ sotasamphassajā dukkhavedanā. Sā ca kho paṭicca, no apaṭicca. Kiṃ paṭicca? Phassaṃ  paṭicca’. So [sopikho (syā.), sopi (ka.)] phasso aniccoti passati, vedanā <mark>aniccāti</mark> passati, saññā <mark>aniccāti</mark> passati, saṅkhārā <mark>aniccāti</mark> passati, viññāṇaṃ aniccanti passati. Tassa dhātārammaṇameva cittaṃ pakkhandati pasīdati santiṭṭhati adhimuccati."
+    },
+    {
+      "book": 164,
+      "paragraph": 1048,
+      "rank": 3030,
+      "paliTitle": "8. Mahāhatthipadopamasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 720,
+          "title": "3. Opammavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1032,
+          "title": "8. Mahāhatthipadopamasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 357,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 250,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1048,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1032/read#1048",
+      "highlight": "‘‘Tañce, āvuso, bhikkhuṃ pare akkosanti paribhāsanti rosenti vihesenti. So evaṃ pajānāti, uppannā kho me ayaṃ sotasamphassajā dukkhā vedanā. Sā ca kho paṭicca, no apaṭicca. Kiṃ paṭicca? Phassaṃ paṭicca. Sopi phasso aniccoti passati, vedanā <mark>aniccāti</mark>  passati, saññā <mark>aniccāti</mark> passati, saṅkhārā <mark>aniccāti</mark> passati, viññāṇaṃ aniccanti passati. Tassa dhātārammaṇameva cittaṃ pakkhandati pasīdati santiṭṭhati adhimuccati."
+    },
+    {
+      "book": 168,
+      "paragraph": 400,
+      "rank": 3030,
+      "paliTitle": "1. Parivīmaṃsanasuttaṃ",
+      "path": [
+        {
+          "book": 187,
+          "paragraph": 187,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 168,
+          "paragraph": 3,
+          "title": "(SN)Nidānavaggo",
+          "level": 1
+        },
+        {
+          "book": 168,
+          "paragraph": 4,
+          "title": "1. Nidānasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 168,
+          "paragraph": 389,
+          "title": "6. Dukkhavaggo",
+          "level": 3
+        },
+        {
+          "book": 168,
+          "paragraph": 390,
+          "title": "1. Parivīmaṃsanasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 100,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 400,
+          "title": "saṃ.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/168-390/read#400",
+      "highlight": "‘‘So sukhaṃ ce vedanaṃ vedayati, sā <mark>aniccāti</mark> pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti. Dukkhaṃ ce vedanaṃ vedayati, sā <mark>aniccāti</mark> pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti. Adukkhamasukhaṃ ce vedanaṃ vedayati, sā <mark>aniccāti</mark>  pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti. So sukhaṃ ce vedanaṃ vedayati, visaṃyutto naṃ vedayati. Dukkhaṃ ce vedanaṃ vedayati, visaṃyutto naṃ [taṃ vedanaṃ (sī. pī.), vedanaṃ (ka.)] vedayati. Adukkhamasukhaṃ ce vedanaṃ vedayati, visaṃyutto naṃ vedayati."
+    },
+    {
+      "book": 170,
+      "paragraph": 983,
+      "rank": 3030,
+      "paliTitle": "5. Jīvakambavanasamādhisuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 4,
+          "title": "1. Saḷāyatanasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 973,
+          "title": "16. Nandikkhayavaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 982,
+          "title": "5. Jīvakambavanasamādhisuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 356,
+          "title": "saṃ 2"
+        },
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 144,
+          "title": "Sn IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 983,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-982/read#983",
+      "highlight": "160. Ekaṃ  samayaṃ bhagavā rājagahe viharati jīvakambavane. Tatra kho bhagavā bhikkhū āmantesi – ‘‘bhikkhavo’’ti…pe… ‘‘samādhiṃ, bhikkhave, bhāvetha. Samāhitassa, bhikkhave, bhikkhuno yathābhūtaṃ okkhāyati. Kiñca yathābhūtaṃ okkhāyati? Cakkhuṃ aniccanti yathābhūtaṃ okkhāyati, rūpā <mark>aniccāti</mark> yathābhūtaṃ okkhāyati, cakkhuviññāṇaṃ aniccanti yathābhūtaṃ okkhāyati, cakkhusamphasso aniccoti yathābhūtaṃ okkhāyati, yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti yathābhūtaṃ okkhāyati…pe… jivhā <mark>aniccāti</mark> yathābhūtaṃ okkhāyati…pe… mano aniccoti yathābhūtaṃ okkhāyati, dhammā <mark>aniccāti</mark> yathābhūtaṃ okkhāyati…pe… yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti yathābhūtaṃ okkhāyati. Samādhiṃ, bhikkhave, bhāvetha. Samāhitassa, bhikkhave, bhikkhuno yathābhūtaṃ okkhāyatī’’ti. Pañcamaṃ."
+    },
+    {
+      "book": 170,
+      "paragraph": 1319,
+      "rank": 3030,
+      "paliTitle": "7. Paṭhamagelaññasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 1253,
+          "title": "2. Vedanāsaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 1254,
+          "title": "1. Sagāthāvaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 1311,
+          "title": "7. Paṭhamagelaññasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 213,
+          "title": "Sn IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1319,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-1311/read#1319",
+      "highlight": "‘‘So  sukhañce vedanaṃ vedayati, sā <mark>aniccāti</mark> pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti; dukkhañce vedanaṃ vedayati, sā <mark>aniccāti</mark> pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti; adukkhamasukhañce vedanaṃ vedayati, sā <mark>aniccāti</mark> pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti. So sukhañce vedanaṃ vedayati, visaññutto naṃ vedayati; dukkhañce vedanaṃ vedayati, visaññutto naṃ vedayati; adukkhamasukhañce vedanaṃ vedayati, visaññutto naṃ vedayati. So kāyapariyantikaṃ vedanaṃ vedayamāno ‘kāyapariyantikaṃ vedanaṃ vedayāmī’ti pajānāti, jīvitapariyantikaṃ vedanaṃ vedayamāno ‘jīvitapariyantikaṃ vedanaṃ vedayāmī’ti pajānāti. ‘Kāyassa bhedā uddhaṃ jīvitapariyādānā idheva sabbavedayitāni anabhinanditāni sītībhavissantī’ti [sītibhavissantīti (sī. pī. ka.)] pajānāti."
+    },
+    {
+      "book": 170,
+      "paragraph": 977,
+      "rank": 2020,
+      "paliTitle": "2. Bāhiranandikkhayasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 4,
+          "title": "1. Saḷāyatanasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 973,
+          "title": "16. Nandikkhayavaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 976,
+          "title": "2. Bāhiranandikkhayasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 355,
+          "title": "saṃ 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 977,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-976/read#977",
+      "highlight": "157. ‘‘Anicceyeva, bhikkhave, bhikkhu rūpe <mark>aniccāti</mark> passati, sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo; rāgakkhayā nandikkhayo. Nandirāgakkhayā cittaṃ suvimuttanti vuccati. Anicceyeva, bhikkhave, bhikkhu sadde… gandhe… rase… phoṭṭhabbe… dhamme <mark>aniccāti</mark> passati, sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo; rāgakkhayā nandikkhayo. Nandirāgakkhayā cittaṃ suvimuttanti vuccatī’’ti. Dutiyaṃ."
+    },
+    {
+      "book": 149,
+      "paragraph": 455,
+      "rank": 1010,
+      "paliTitle": "27.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 395,
+          "title": "4. Suddhaṭṭhakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 446,
+          "title": "27.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 94,
+          "title": "Mnd I"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 112,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 73,
+          "title": "mahāni"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 68,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 455,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-446/read#455",
+      "highlight": "<b>Vidvā</b>  <b>ca vedehi samecca dhamma</b>nti. Samecca abhisamecca dhammaṃ. Sabbe saṅkhārā <mark>aniccāti</mark> samecca abhisamecca dhammaṃ; sabbe saṅkhārā dukkhāti samecca abhisamecca dhammaṃ; sabbe dhammā anattāti samecca abhisamecca dhammaṃ; avijjāpaccayā saṅkhārāti samecca abhisamecca dhammaṃ; saṅkhārapaccayā viññāṇanti samecca abhisamecca dhammaṃ; viññāṇapaccayā  nāmarūpanti…pe… nāmarūpapaccayā saḷāyatananti… saḷāyatanapaccayā phassoti… phassapaccayā vedanāti… vedanāpaccayā taṇhāti… taṇhāpaccayā upādānanti… upādānapaccayā bhavoti… bhavapaccayā jātīti… jātipaccayā jarāmaraṇanti samecca abhisamecca dhammaṃ; avijjānirodhā saṅkhāranirodhoti samecca abhisamecca dhammaṃ; saṅkhāranirodhā viññāṇanirodhoti samecca abhisamecca dhammaṃ; viññāṇanirodhā nāmarūpanirodhoti… nāmarūpanirodhā saḷāyatananirodhoti… saḷāyatananirodhā phassanirodhoti… phassanirodhā vedanānirodhoti… vedanānirodhā taṇhānirodhoti… taṇhānirodhā upādānanirodhoti… upādānanirodhā bhavanirodhoti… bhavanirodhā jātinirodhoti… jātinirodhā jarāmaraṇanirodhoti samecca abhisamecca dhammaṃ; idaṃ dukkhanti samecca abhisamecca dhammaṃ; ayaṃ dukkhasamudayoti… ayaṃ dukkhanirodhoti… ayaṃ dukkhanirodhagāminī paṭipadāti samecca abhisamecca dhammaṃ; ime āsavāti samecca abhisamecca dhammaṃ; ayaṃ āsavasamudayoti… ayaṃ āsavanirodhoti… ayaṃ āsavanirodhagāminī paṭipadāti samecca abhisamecca dhammaṃ; ime dhammā abhiññeyyāti samecca abhisamecca dhammaṃ; ime dhammā pariññeyyāti… ime dhammā pahātabbāti… ime dhammā bhāvetabbāti … ime dhammā sacchikātabbāti samecca abhisamecca dhammaṃ. Channaṃ phassāyatanānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca samecca  abhisamecca dhammaṃ. Pañcannaṃ upādānakkhandhānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca samecca abhisamecca  dhammaṃ. Catunnaṃ mahābhūtānaṃ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca samecca abhisamecca dhammaṃ. Yaṃ kiñci samudayadhammaṃ  sabbaṃ taṃ nirodhadhammanti samecca abhisamecca dhammanti – vidvā ca vedehi samecca dhammaṃ."
+    },
+    {
+      "book": 150,
+      "paragraph": 1008,
+      "rank": 1010,
+      "paliTitle": "22.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 912,
+          "title": "4. Mettagūmāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 1003,
+          "title": "22.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1008,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1003/read#1008",
+      "highlight": "<b>Diṭṭhe dhamme anītiha</b>nti. <b>Diṭṭhe dhamme</b>ti diṭṭhe dhamme ñāte dhamme tulite dhamme tīrite dhamme vibhūte dhamme vibhāvite dhamme sabbe saṅkhārā <mark>aniccāti</mark>…pe… yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhammanti diṭṭhe dhamme ñāte dhamme tulite dhamme tīrite dhamme vibhūte dhamme vibhāvite dhammeti – evampi diṭṭhe dhamme kathayissāmi. Atha vā, dukkhe diṭṭhe dukkhaṃ kathayissāmi, samudaye diṭṭhe samudayaṃ kathayissāmi, magge diṭṭhe maggaṃ kathayissāmi, nirodhe diṭṭhe nirodhaṃ kathayissāmīti – evampi diṭṭhe dhamme kathayissāmi. Atha vā, diṭṭhe dhamme sandiṭṭhikaṃ akālikaṃ ehipassikaṃ opaneyyikaṃ paccattaṃ veditabbaṃ viññūhīti – evampi diṭṭhe dhamme kathayissāmīti diṭṭhe dhamme. <b>Anītiha</b>nti na itihītihaṃ na itikirāya na paramparāya na piṭakasampadāya na takkahetu na nayahetu na ākāraparivitakkena na diṭṭhinijjhānakkhantiyā, sāmaṃ sayamabhiññātaṃ attapaccakkhadhammaṃ, taṃ kathayissāmīti – diṭṭhe dhamme anītihaṃ."
+    },
+    {
+      "book": 150,
+      "paragraph": 1171,
+      "rank": 1010,
+      "paliTitle": "35.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 1099,
+          "title": "5. Dhotakamāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 1165,
+          "title": "35.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 121,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 88,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1171,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1165/read#1171",
+      "highlight": "<b>Diṭṭhe dhamme anītiha</b>nti. <b>Diṭṭhe dhamme</b>ti diṭṭhe dhamme  ñāte dhamme tulite dhamme tīrite dhamme vibhūte dhamme vibhāvite dhamme sabbe saṅkhārā <mark>aniccāti</mark>…pe… yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhammanti diṭṭhe dhamme ñāte dhamme tulite dhamme tīrite dhamme vibhāvite dhamme vibhūte  dhammeti, evampi – diṭṭhe dhamme…pe…. Atha vā, dukkhe diṭṭhe dukkhaṃ kathayissāmi, samudaye diṭṭhe samudayaṃ kathayissāmi, magge diṭṭhe maggaṃ kathayissāmi, nirodhe diṭṭhe nirodhaṃ kathayissāmīti, evampi – diṭṭhe dhamme…pe…. Atha vā, sandiṭṭhikaṃ akālikaṃ ehipassikaṃ opaneyyikaṃ [opanayikaṃ (syā. ka.)] paccattaṃ veditabbaṃ viññūhīti, evampi – diṭṭhe dhamme. <b>Anītiha</b>nti na itihītihaṃ na itikirāya na paramparāya na piṭakasampadāya na takkahetu na nayahetu na ākāraparivitakkena na diṭṭhinijjhānakkhantiyā sāmaṃ sayamabhiññātaṃ attapaccakkhadhammaṃ, taṃ kathayissāmīti – diṭṭhe dhamme anītihaṃ."
+    },
+    {
+      "book": 162,
+      "paragraph": 2752,
+      "rank": 1010,
+      "paliTitle": "676.",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 2740,
+          "title": "15. Soḷasakanipāto",
+          "level": 2
+        },
+        {
+          "book": 162,
+          "paragraph": 2741,
+          "title": "1. Aññāsikoṇḍaññattheragāthā",
+          "level": 4
+        },
+        {
+          "book": 162,
+          "paragraph": 2751,
+          "title": "676.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2752,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-2751/read#2752",
+      "highlight": "[dha. pa. 277 dhammapade] ‘‘Sabbe saṅkhārā <mark>aniccāti</mark>, yadā paññāya passati;"
+    },
+    {
+      "book": 169,
+      "paragraph": 246,
+      "rank": 1010,
+      "paliTitle": "9. Nandikkhayasuttaṃ",
+      "path": [
+        {
+          "book": 188,
+          "paragraph": 188,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 169,
+          "paragraph": 3,
+          "title": "(SN)Khandhavaggo",
+          "level": 1
+        },
+        {
+          "book": 169,
+          "paragraph": 4,
+          "title": "1. Khandhasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 169,
+          "paragraph": 213,
+          "title": "5. Attadīpavaggo",
+          "level": 3
+        },
+        {
+          "book": 169,
+          "paragraph": 245,
+          "title": "9. Nandikkhayasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 3,
+          "page": 64,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 246,
+          "title": "saṃ.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/169-245/read#246",
+      "highlight": "51. Sāvatthinidānaṃ. ‘‘Aniccaññeva, bhikkhave, bhikkhu rūpaṃ aniccanti passati. Sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo, rāgakkhayā nandikkhayo. Nandirāgakkhayā cittaṃ vimuttaṃ suvimuttanti vuccati. Aniccaññeva, bhikkhave, bhikkhu vedanaṃ aniccanti passati. Sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo, rāgakkhayā  nandikkhayo. Nandirāgakkhayā cittaṃ vimuttaṃ suvimuttanti vuccati. Anicceyeva, bhikkhave, bhikkhu saññaṃ aniccanti passati…pe… anicceyeva bhikkhave, bhikkhu saṅkhāre <mark>aniccāti</mark> passati. Sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo, rāgakkhayā nandikkhayo. Nandirāgakkhayā cittaṃ vimuttaṃ suvimuttanti vuccati. Aniccaññeva, bhikkhave, bhikkhu viññāṇaṃ aniccanti passati. Sāssa hoti sammādiṭṭhi. Sammā passaṃ nibbindati. Nandikkhayā rāgakkhayo, rāgakkhayā nandikkhayo. Nandirāgakkhayā cittaṃ vimuttaṃ suvimuttanti vuccatī’’ti. Navamaṃ."
+    },
+    {
+      "book": 170,
+      "paragraph": 985,
+      "rank": 1010,
+      "paliTitle": "6. Jīvakambavanapaṭisallānasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 4,
+          "title": "1. Saḷāyatanasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 973,
+          "title": "16. Nandikkhayavaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 984,
+          "title": "6. Jīvakambavanapaṭisallānasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 147,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 4,
+          "page": 182,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 145,
+          "title": "Sn IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 985,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-984/read#985",
+      "highlight": "161. Ekaṃ  samayaṃ bhagavā rājagahe viharati jīvakambavane. Tatra kho bhagavā bhikkhū āmantesi…pe… ‘‘paṭisallāne, bhikkhave, yogamāpajjatha. Paṭisallīnassa, bhikkhave, bhikkhuno yathābhūtaṃ okkhāyati. Kiñca yathābhūtaṃ okkhāyati? Cakkhuṃ aniccanti yathābhūtaṃ okkhāyati, rūpā <mark>aniccāti</mark> yathābhūtaṃ okkhāyati, cakkhuviññāṇaṃ aniccanti  yathābhūtaṃ okkhāyati, cakkhusamphasso aniccoti yathābhūtaṃ okkhāyati, yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi aniccanti yathābhūtaṃ okkhāyati…pe… mano aniccoti yathābhūtaṃ okkhāyati, dhammā… manoviññāṇaṃ… manosamphasso… yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā  adukkhamasukhaṃ vā tampi aniccanti yathābhūtaṃ okkhāyati. Paṭisallāne bhikkhave, yogamāpajjatha. Paṭisallīnassa, bhikkhave, bhikkhuno yathābhūtaṃ okkhāyatī’’ti. Chaṭṭhaṃ."
+    }
+  ]
+}

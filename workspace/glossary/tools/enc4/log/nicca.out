@@ -1,0 +1,20 @@
+I wrote one entry for `nicca`. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. Every Pali quote matches the fetched `wikipali get` text exactly.
+
+**Files written**
+- `encyclopedia/nicca.md`: the main sense, 常, with an empty tag
+- `tools/enc4/prop/nicca.tsv`
+- working files are in `tools/enc4/work/nicca/`
+
+**Sense decision**
+- **Term sense, 常:** the opposite of anicca (無常). This is most of the doctrinal hits across sutta, vinaya and abhidhamma and their commentaries: the "rūpaṃ niccaṃ vā aniccaṃ vā" questions (215-150), the commentaries' definitions (192-252, 173-132), the eternalist view (97-2244, 130-2829), the perception that takes the impermanent as permanent (100-1250), and the Visuddhimagga calling what the path attains permanent (65-779). So the main row keeps its empty tag.
+- **Ordinary use exists:** the adverb niccaṃ means "always, constantly" (194-374, 193-7). In vinaya commentary it also stands for niccabhatta, 常食 (201-3903). The 非术语 row is correct.
+- **Grammar use:** in grammar books niccaṃ means a rule that always applies, as opposed to vā / vibhāsā (optional) (13-1968, 17-348). This looks like a real technical sense, so I proposed it for your review. The entry mentions it without a term mark.
+- There is only one term sense for now, so I wrote no disambiguation page and no hatnote.
+
+**Proposals: 5 lines, 3 AUTO and 2 REVIEW**
+- AUTO: a new 简要解释 for the main row; a new 简要解释 for the 非术语 row; 其他释义 "经常,一直,总是" for the 非术语 row.
+- REVIEW: a new row `nicca@语法规则必用` (Chinese 必定) for the grammar sense; and, if you accept it, changing the category from 3 to 4.
+
+**Missing terms:** 0. 常食 (niccabhatta) is already in the table, but the term lookup didn't print it, so the entry writes it as plain Chinese.
+
+The entry is based on the first 160 of 1,837 hits.

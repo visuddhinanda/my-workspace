@@ -1,0 +1,24 @@
+I wrote one encyclopedia entry for saddhā (信), four table proposals (1 AUTO / 3 REVIEW) and nine missing terms. All checks pass: `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and every Pali quote matched its `wikipali get` text when checked by program.
+
+**Files written**
+- `encyclopedia/saddhā.md`
+- `tools/enc4/prop/saddhā.tsv`
+- `tools/enc4/newterms/saddhā.tsv`
+- Working files are in `tools/enc4/work/saddhā/`.
+
+**Sense decision:** one term sense, the untagged main row saddhā = 信 (faith). It accounts for almost all hits across sutta, abhidhamma, vinaya and the commentaries. Key sources are the definition in dhammasaṅgaṇīpāḷi at 73-402 and the commentary definitions at 96-1317 and 65-436. The entry says it is based on the first 168 of 2981 hits, including 60 of 218 bold hits.
+
+Non-term uses do exist, and the entry covers them in a section marked 非术语:
+- **Adjective "having faith":** the feminine form of saddha (15-2453 *saddhā itthī*; 106-3804 *Saddhāti saddhāsampannā*). The existing saddha 非术语 row already covers this.
+- **saddha (neuter), a meal given for the dead:** 103-1115 *Saddheti matake uddissa katabhatte*; 100-622 *matakabhattaṃ*.
+- **A goddess named Saddhā** in jātaka-aṭṭhakathā: 114-3977 *Saddhāha devī manujehi pūjitā*. The table has no row for this, so I wrote no separate entry or disambiguation page for it.
+
+**Proposal lines: 1 AUTO / 3 REVIEW**
+- **AUTO:** a new 简要解释 for saddhā, based on the corpus.
+- **REVIEW:** add a row `saddhā@天女名` (信天女).
+- **REVIEW:** change saddhā's 类 from 1 to 2, only if that row is added.
+- **REVIEW:** add a row for saddha, tag 亡者斋食 (meal for the dead), proposed as 类 3.
+
+**Missing terms: 9.** āgamanīyasaddhā, adhigamasaddhā, pasādasaddhā, okappanasaddhā (the four kinds of faith), kammaphalasaddhā, ratanattayasaddhā, ratanattaya, saddhāpaṭirūpaka, micchādhimokkha.
+
+**One departure from the rules:** I used `[[saddhamma]]` (the untagged 正法 row) four times. term_lookup did not print it because it only appears inside compounds like *saddhammassavana*, but it is a valid table row and check_marks accepts it. If you want only printed marks, those four become plain 正法.

@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 187,
+      "paragraph": 795,
+      "rank": 1010,
+      "paliTitle": "Tikavaṇṇanā",
+      "path": [
+        {
+          "book": 228,
+          "paragraph": 228,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 187,
+          "paragraph": 3,
+          "title": "(DN)Pāthikavaggaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 187,
+          "paragraph": 636,
+          "title": "10. Saṅgītisuttavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 187,
+          "paragraph": 701,
+          "title": "Tikavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 282,
+          "title": "DnT III"
+        },
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 193,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 795,
+          "title": "dī.ni.ṭī.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/187-701/read#795",
+      "highlight": "<b>Kathāvatthūnī</b>ti kathāya pavattiṭṭhānāni. Yasmā  tehi vinā kathā nappavattati, tasmā <b>‘‘kathākāraṇānī’’</b>ti vuttaṃ. Addhāna-saddassa attho heṭṭhā vutto eva, so panatthato dhammappavattimattaṃ. <b>Dhammā</b> cettha khandhā eva, tabbinimuttā ca tesaṃ gati natthīti āha <b>‘‘atītaṃ dhammaṃ, atītakkhandheti attho’’</b>ti. Ayañca addhā nāma disādi viya atthato dhammappavattiṃ upādāya paññattimattaṃ, na <mark>upādā</mark> na bhūtadhammoti tamatthaṃ dassetuṃ <b>‘‘apicā’’</b>tiādi vuttaṃ."
+    }
+  ]
+}

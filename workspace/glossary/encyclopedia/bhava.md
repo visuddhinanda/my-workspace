@@ -4,6 +4,8 @@ meaning: 有
 summary: 有（bhava）指有情所处的存在。经中把有分为[[kāmabhava]]、[[rūpabhava]]、[[arūpabhava]]三种，说以[[upādāna]]为缘而有[[bhava]]、以[[bhava]]为缘而有[[jāti]]，又说三有应断、以[[ariya]][[aṭṭhaṅgika]][[magga]]遍知诸有({{para|id=168-15|style=reference}}{{para|id=89-805|style=reference}}{{para|id=94-243|style=reference}}{{para|id=170-1557|style=reference}})。[[vibhaṅgapāḷi]]把缘起中的有分为[[kammabhava]]与[[upapattibhava]]，[[upapattibhava]]含[[kāmabhava]]至[[pañcavokārabhava]]九种({{para|id=74-919|style=reference}}{{para|id=74-920|style=reference}})；[[vibhaṅga-aṭṭhakathā]]以“*bhavatīti bhavo*”释名，说业是依果而称为有({{para|id=97-919|style=reference}})。“*bhavaṃ gotamo*”中的敬称、“*kiṃsu katamā bhave*”中的祈愿式动词，以及注释中“兴盛、增长”等义的 bhavo，都是普通用法({{para|id=204-222|style=reference}}{{para|id=191-1596|style=reference}}{{para|id=141-496|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 有（bhava）是经论中指有情所处之存在的词，经中最常见的分法是三有。[[saṃyuttanikāyapāḷi]]在缘起的分别中说：“*Katamo ca, bhikkhave, bhavo? Tayo me, bhikkhave, bhavā – kāmabhavo, rūpabhavo, arūpabhavo. Ayaṃ vuccati, bhikkhave, bhavo.*”（诸[[bhikkhu]]，什么是[[bhava]]？诸[[bhikkhu]]，有这三有：[[kāmabhava]]、[[rūpabhava]]、[[arūpabhava]]。诸[[bhikkhu]]，这称为[[bhava]]。）({{para|id=168-15|style=reference}})

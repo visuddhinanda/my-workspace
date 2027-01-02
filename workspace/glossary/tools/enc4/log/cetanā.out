@@ -1,0 +1,24 @@
+**写了这些文件**
+- `workspace/glossary/encyclopedia/cetanā.md`：`word: cetanā`，`meaning: 思`。共引 15 处段落，覆盖经、律、论的根本、义注、复注和论母。每段巴利引文都用程序核过，确认是 `wikipali get` 原文的子串。`check_marks.py` 输出 OK，`check_table.py` 输出「表一致 OK」。
+- `tools/enc4/prop/cetanā.tsv`：修正提案。
+- `tools/enc4/newterms/cetanā.tsv`：缺失术语。
+- 中间文件放在 `tools/enc4/work/cetanā/`。
+
+**义项判定：只有一个术语义项，即表中无 tag 的主行「思」**
+- 在经、律、论三藏里抽样，命中的都是同一个心所「思」：
+  - 论藏给出定义：73-395、96-1168、65-431；遍一切心：178-84、178-102。
+  - 经中说「思即业」：89-650；以六思身说明行：169-291；名的成分之一：168-21。
+  - 律中梦中之思不算数：213-807、138-2036。
+- 没有找到普通用法。律里「意图、故意」一类的用例，指的仍是这个心所，所以不用加「非术语」行，也不用消歧义页。
+- 第 1 类和现在的中文都对。
+
+**提案：1 行**，AUTO 1 行（`cetanā * OK`），REVIEW 0 行。
+
+**缺失术语：3 个**
+- manoviññāṇadhātusamphassaja（意识界触所生）
+- cetanākāya（思身）
+- cetayitatta（思性）
+
+另外，正文里有几处标记不是 term_lookup 打出来的：[[sabbacittasādhāraṇa]]、[[cittuppāda]]，以及书名 [[pārājikapāḷi]]、[[visuddhimagga]]、[[abhidhammatthasaṅgaho]]。这两个术语词头已用 grep 确认在总表里，书名取自 book_titles.tsv 或 books.json，`check_marks.py` 也通过了。
+
+相反，相、作用、现起、造作这几个词总表里有，但 term_lookup 没打出来，按规则在正文里写了普通中文，没有加标记。

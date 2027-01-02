@@ -1,0 +1,22 @@
+I wrote one entry for `pavattā`: it is a paccekabuddha's name, and everywhere else it is an ordinary word. The table's category 3 is correct. `check_table` prints 「表一致 OK」 and `check_marks` prints OK. Every Pali quote was checked by a program as an exact substring of the fetched text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/pavattā@辟支佛名.md` (word `pavattā@辟支佛名`, meaning 巴瓦达辟支佛)
+- `workspace/glossary/tools/enc4/prop/pavattā.tsv`
+- `workspace/glossary/tools/enc4/newterms/pavattā.tsv`
+- Working files in `tools/enc4/work/pavattā/`
+
+**Sense decision**
+- **Term sense (辟支佛名):** only two corpus passages. One is the name list in the verses of the Isigili sutta (`Satthā pavattā sarabhaṅgo lomahaṃso`, 166-391). The other is its commentary, which says those names are five people (`… ime pañca janā`, 132-362).
+  - Pavattā has no chapter of its own in the Khuddaka books, and no story about this paccekabuddha turned up.
+  - The list of paccekabuddha names in the Apadāna commentary (107-1097) includes sarabhaṅgo, lomahaṃso and uccaṅgamāyo but not pavattā.
+- **Non-term sense:** almost every other hit is the plural or feminine form of the past participle pavatta, meaning "having arisen, going on". Example: `bhāvanāvaseneva pavattā` (67-863).
+
+**Proposals: 2 lines, 2 AUTO, 0 REVIEW**
+- 辟支佛名 row: reword 简要解释 to say where the name comes from (the Isigili verse and the commentary's "five people").
+- 非术语 row: reword 简要解释 to say this is the past participle pavatta, and that it accounts for most uses.
+
+**Missing terms: 1**
+- `lomahaṃsa`, rendered 罗摩杭萨, a paccekabuddha name in the same verse. The table has only the ordinary-word row (汗毛竖立), so the entry writes it as plain Chinese.
+
+`uccaṅgamāya` is also written as plain Chinese. It is in the table but marked 待定, and the term lookup did not list it.

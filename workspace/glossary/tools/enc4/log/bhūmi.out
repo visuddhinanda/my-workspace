@@ -1,0 +1,30 @@
+I wrote the `bhūmi` entry and found only one term sense, matching the existing 地 row, so I propose no change to 类 or the tags. Both checks pass (`check_marks` printed OK, `check_table` printed 表一致 OK), and every Pali quote matched its `wikipali get` source text in a program check.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bhūmi.md` (`word: bhūmi`, `meaning: 地`, 22 citations; ends with 「本词条基于前 122 / 共 2029 条命中撰写」)
+- `workspace/glossary/tools/enc4/prop/bhūmi.tsv`
+- `workspace/glossary/tools/enc4/newterms/bhūmi.tsv`
+- Intermediate files are in `tools/enc4/work/bhūmi/`.
+
+**Sense decision: category 3 (sometimes a term, one term sense)**
+- **Term sense (地):** a level or place where dhammas arise or belong. It has several uses:
+  - the four planes 欲界、色界、无色界、非所系 (151-456…459). The Dhammasaṅgaṇī sub-commentary says that in Abhidhamma the word is fixed to these planes (172-575).
+  - the "ground of pleasure" (乐地), meaning the mind in which pleasure arises (73-1756, 96-2197)
+  - the first to fourth "grounds", meaning the supramundane paths and fruits; the first is 入流果 (73-1102, 96-1643)
+  - 见地 / 修地 and the other grounds the Netti commentary lists (121-188)
+  - the four jhānas as the four grounds of 神变 (151-1866)
+  - the ground of wisdom, and the five aggregates of the three planes as the object of insight (65-317, 65-1987)
+
+  These are all uses of one sense, so I wrote a single untagged entry and no disambiguation page.
+- **Ordinary use (most hits):** the earth, ground or a field (215-1773, 109-1681). Commentaries also use it for a realm or range (120-183), a place where something occurs (204-1485) and a cause (182-146). In the Cūḷavagga it is a friendly form of address (216-2776), which the commentaries gloss as "a word of affection" and "friend" (141-657, 202-2409).
+- I did not examine the redirect row `bhūmiya` and left it unchanged.
+
+**Proposals: 3 lines, all AUTO, none for REVIEW**
+- A rewritten 简要解释 for the main row.
+- A rewritten 简要解释 for the 非术语 row.
+- 其他释义 for the 非术语 row: 大地,地面,境域,处所,原因,贤友.
+
+**Missing terms: 2**
+- `dassanabhūmi` 见地 and `bhāvanābhūmi` 修地 (121-188). The entry writes them as plain Chinese.
+
+One thing from another headword: the table's `sabbakāmī` row gives the Chinese 一切欲, but in this passage it is an elder's name. I left him unmarked as "长老 Sabbakāmī"; that row may need checking separately.

@@ -1,0 +1,23 @@
+I wrote one entry for `vinaya`, under the untagged 律 row. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」.
+
+**Files written**
+- `encyclopedia/vinaya.md` (`word: vinaya`, `meaning: 律`)
+- `tools/enc4/prop/vinaya.tsv`: the table proposals
+- `tools/enc4/newterms/vinaya.tsv`: the missing terms
+- Working files are in `tools/enc4/work/vinaya/`: search results, fetched Pali, and `lookup.txt` / `lookup2.txt`.
+
+**Sense decision**
+- **One term sense, 律 (untagged row).** It covers the rules the Buddha made for monastics, the 律藏, and 律 in the pairing 法与律. Evidence: the definition at 138-134/135; what 律 covers at 105-987, 182-1736 and 172-651; the Buddha's last words at 94-586 and 210-46; the test for the Buddha's teaching at 216-2465; the purpose of 律 at 217-2653 and 204-812; 持律者 at 217-2036 and 211-2322.
+- **There is also a non-term use, 调伏 (taming, removing).** Examples: 调伏贪瞋痴 at 153-272, and the "sutta reading" of the word at 132-119 and 202-2300. The entry describes it as ordinary usage, with no term mark.
+- The commentaries do classify this 调伏 sense: two kinds of five each at 96-2227, and four kinds at 102-517. That could justify making it a term row, so I sent it to review instead of deciding it myself.
+- The entry says it is based on the first 18 of 1522 hits, plus targeted searches.
+
+**Proposals: 3 lines (2 AUTO, 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of both the main row and the 非术语 row.
+- REVIEW: change the 非术语 row's tag to 调伏 and the word's 类 to 4, making 调伏 a term sense.
+
+**Missing terms: 9**, written as plain Chinese in the entry:
+- anusāvanasampatti, sīmāsampatti, parisasampatti
+- vimuttiñāṇadassana, avippaṭisāra
+- paṭippassaddhipahāna
+- saṃvaravinaya, pahānavinaya, paññattivinaya

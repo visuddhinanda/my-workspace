@@ -1,0 +1,425 @@
+{
+  "count": 8,
+  "rows": [
+    {
+      "book": 82,
+      "paragraph": 181,
+      "rank": 1010,
+      "paliTitle": "3. Kāyasuttaṃ",
+      "path": [
+        {
+          "book": 88,
+          "paragraph": 88,
+          "title": "dasakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 82,
+          "paragraph": 3,
+          "title": "Dasakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 82,
+          "paragraph": 146,
+          "title": "3. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 82,
+          "paragraph": 175,
+          "title": "3. Kāyasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 5,
+          "page": 43,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 289,
+          "title": "aṃ 3"
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 41,
+          "title": "An V"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 181,
+          "title": "a.ni.10."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/82-175/read#181",
+      "highlight": "‘‘Pāpikā, bhikkhave, icchā neva kāyena pahātabbā no vācāya, paññāya disvā pahātabbā. Katamā ca, bhikkhave, pāpikā icchā? [vibha. 851] Idha, bhikkhave, ekacco assaddho samāno ‘saddhoti maṃ jāneyyu’nti icchati; dussīlo samāno ‘sīlavāti maṃ jāneyyu’nti icchati; appassuto samāno ‘bahussutoti maṃ jāneyyu’nti icchati; saṅgaṇikārāmo samāno ‘pavivittoti  maṃ jāneyyu’nti icchati; kusīto samāno ‘āraddhavīriyoti maṃ jāneyyu’nti icchati; muṭṭhassati samāno ‘upaṭṭhitassatīti maṃ jāneyyu’nti icchati; asamāhito samāno ‘samāhitoti maṃ  jāneyyu’nti icchati; duppañño samāno ‘<mark>paññavāti</mark> maṃ jāneyyu’nti icchati; akhīṇāsavo samāno ‘khīṇāsavoti maṃ jāneyyu’nti icchati. Ayaṃ  vuccati, bhikkhave, pāpikā icchā. Ime vuccanti, bhikkhave, dhammā neva kāyena pahātabbā no vācāya, paññāya disvā pahātabbā."
+    },
+    {
+      "book": 91,
+      "paragraph": 363,
+      "rank": 1010,
+      "paliTitle": "10. Anuruddhamahāvitakkasuttaṃ",
+      "path": [
+        {
+          "book": 97,
+          "paragraph": 97,
+          "title": "aṭṭhakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 91,
+          "paragraph": 3,
+          "title": "Aṭṭhakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 91,
+          "paragraph": 259,
+          "title": "3. Gahapativaggo",
+          "level": 2
+        },
+        {
+          "book": 91,
+          "paragraph": 348,
+          "title": "10. Anuruddhamahāvitakkasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 66,
+          "title": "aṃ 3"
+        },
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 66,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 4,
+          "page": 237,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 363,
+          "title": "a.ni.8."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/91-348/read#363",
+      "highlight": "‘‘‘Appicchassāyaṃ, bhikkhave, dhammo, nāyaṃ dhammo mahicchassā’ti, iti kho panetaṃ vuttaṃ. Kiñcetaṃ paṭicca vuttaṃ? Idha, bhikkhave, bhikkhu appiccho samāno ‘appicchoti maṃ jāneyyu’nti na icchati, santuṭṭho samāno ‘santuṭṭhoti maṃ jāneyyu’nti na icchati, pavivitto samāno ‘pavivittoti maṃ jāneyyu’nti na icchati, āraddhavīriyo samāno ‘āraddhavīriyoti maṃ jāneyyu’nti na icchati, upaṭṭhitassati samāno ‘upaṭṭhitassatīti maṃ jāneyyu’nti na icchati, samāhito samāno ‘samāhitoti  maṃ jāneyyu’nti na icchati, <mark>paññavā</mark> samāno ‘<mark>paññavāti</mark> maṃ jāneyyu’nti na icchati, nippapañcārāmo samāno ‘nippapañcārāmoti maṃ jāneyyu’nti na icchati. ‘Appicchassāyaṃ, bhikkhave, dhammo, nāyaṃ dhammo mahicchassā’ti, iti yaṃ taṃ vuttaṃ idametaṃ paṭicca vuttaṃ."
+    },
+    {
+      "book": 149,
+      "paragraph": 580,
+      "rank": 1010,
+      "paliTitle": "38.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 500,
+          "title": "5. Paramaṭṭhakasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 568,
+          "title": "38.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 116,
+          "title": "Mnd I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 580,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-568/read#580",
+      "highlight": "Kathaṃ arahā taṃniddesā tādī? Arahā sīle sati sīlavāti taṃniddesā tādī; saddhāya sati saddhoti taṃniddesā tādī; vīriye sati vīriyavāti taṃniddesā tādī; satiyā sati satimāti taṃniddesā tādī; samādhimhi sati samāhitoti taṃniddesā tādī; paññāya sati <mark>paññavāti</mark> taṃniddesā tādī; vijjāya sati tevijjoti taṃniddesā tādī; abhiññāya sati chaḷabhiññoti taṃniddesā tādī. Evaṃ arahā taṃniddesā  tādīti – pāraṅgato na pacceti tādī."
+    },
+    {
+      "book": 149,
+      "paragraph": 2617,
+      "rank": 1010,
+      "paliTitle": "192.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 2533,
+          "title": "16. Sāriputtasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 2603,
+          "title": "192.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 367,
+          "title": "mahāni"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2617,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-2603/read#2617",
+      "highlight": "Kathaṃ bhagavā taṃniddesā tādī? Bhagavā sīle sati sīlavāti taṃniddesā tādī, saddhāya sati saddhoti taṃniddesā tādī, vīriye sati vīriyavāti taṃniddesā tādī, satiyā sati satimāti taṃniddesā tādī, samādhismiṃ sati samāhitoti taṃniddesā tādī, paññāya sati <mark>paññavāti</mark> taṃniddesā tādī, vijjāya sati tevijjoti taṃniddesā tādī, abhiññāya  sati chaḷabhiññoti taṃniddesā tādī, dasabale sati dasabaloti taṃniddesā tādī. Evaṃ bhagavā taṃniddesā tādīti – taṃ buddhaṃ asitaṃ tādiṃ."
+    },
+    {
+      "book": 150,
+      "paragraph": 780,
+      "rank": 1010,
+      "paliTitle": "10.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 759,
+          "title": "2. Tissametteyyamāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 776,
+          "title": "10.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 36,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 780,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-776/read#780",
+      "highlight": "<b>Kāmesu brahmacariyavā</b>ti. <b>Kāmā</b>ti uddānato dve kāmā – vatthukāmā ca kilesakāmā ca…pe… ime vuccanti vatthukāmā…pe… ime vuccanti kilesakāmā. Brahmacariyaṃ vuccati asaddhammasamāpattiyā ārati virati paṭivirati veramaṇī akiriyā akaraṇaṃ anajjhāpatti velāanatikkamo. Api ca, nippariyāyena brahmacariyaṃ vuccati ariyo aṭṭhaṅgiko maggo, seyyathidaṃ – sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi. Yo iminā ariyena aṭṭhaṅgikena maggena upeto samupeto upāgato samupāgato upapanno samupapanno samannāgato, so vuccati brahmacariyavā. Yathā ca dhanena dhanavāti vuccati, bhogena bhogavāti vuccati, yasena yasavāti  vuccati, sippena sippavāti vuccati, sīlena sīlavāti vuccati, vīriyena vīriyavāti vuccati, paññāya <mark>paññavāti</mark> vuccati, vijjāya vijjavāti vuccati – evameva yo iminā ariyena aṭṭhaṅgikena maggena upeto samupeto upāgato samupāgato upapanno samupapanno samannāgato, so vuccati brahmacariyavāti – kāmesu brahmacariyavā."
+    },
+    {
+      "book": 164,
+      "paragraph": 1493,
+      "rank": 1010,
+      "paliTitle": "3. Mahāvedallasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1487,
+          "title": "3. Mahāvedallasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1493,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1487/read#1493",
+      "highlight": "‘‘‘<mark>Paññavā</mark> <mark>paññavā</mark>’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, <mark>paññavāti</mark> vuccatī’’ti?"
+    },
+    {
+      "book": 164,
+      "paragraph": 1494,
+      "rank": 1010,
+      "paliTitle": "3. Mahāvedallasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1487,
+          "title": "3. Mahāvedallasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1494,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1487/read#1494",
+      "highlight": "‘‘‘Pajānāti pajānātī’ti kho, āvuso, tasmā <mark>paññavāti</mark> vuccati."
+    },
+    {
+      "book": 164,
+      "paragraph": 1495,
+      "rank": 1010,
+      "paliTitle": "3. Mahāvedallasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 1424,
+          "title": "5. Cūḷayamakavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 1487,
+          "title": "3. Mahāvedallasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 537,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 371,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1495,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-1487/read#1495",
+      "highlight": "‘‘Kiñca pajānāti? ‘Idaṃ dukkha’nti pajānāti, ‘ayaṃ dukkhasamudayo’ti pajānāti, ‘ayaṃ dukkhanirodho’ti  pajānāti, ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti pajānāti. ‘Pajānāti pajānātī’ti kho, āvuso, tasmā <mark>paññavāti</mark> vuccatī’’ti."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+`dassana` is done. I wrote one entry, proposed two table fixes, and listed two missing terms.
+
+**Files written**
+- `workspace/glossary/encyclopedia/dassana.md` (word `dassana`, meaning 见). `check_marks` prints OK and `check_table` prints 表一致 OK. A script confirmed every Pali quotation appears in the `wikipali get` text. The entry ends with 「本词条基于前 148 / 共 2314 条命中撰写」.
+- `workspace/glossary/tools/enc4/prop/dassana.tsv`
+- `workspace/glossary/tools/enc4/newterms/dassana.tsv`
+- Working files are in `tools/enc4/work/dassana/`.
+
+**Sense decision: one term sense plus an ordinary use, so category 3 stays correct**
+- **Term sense, 见 (empty-tag row):** dassana means the stream-entry path (sotāpattimagga). It is named "seeing" because it is the first to see nibbāna, and it is paired with bhāvanā, which means the other three paths.
+  - Definitions: 96-858, 120-1122, 67-1746, 16-1570.
+  - Canonical uses: Dhammasaṅgaṇī "dassanena pahātabbā" = the three fetters (73-1774); Netti (153-1431).
+  - The commentaries read the Ratana Sutta's "dassanasampadā" (116-882) and "dassanamūlikā" (130-2783) as this path. One commentary adds the view that all four paths are dassana (136-516).
+  - This sense is concentrated in the abhidhamma and its commentaries.
+- **Non-term use, 看见 (非术语 row):** ordinary seeing, visiting and watching. This is probably the larger share in the suttas and vinaya. Examples: going to see the Buddha (93-476), the vinaya rule against watching an army (214-1009), taking sights as good or bad omens (149-425), and the Saddanīti's plain meanings "act of seeing" and "eye-consciousness" (16-1570).
+- **Not a separate row:** in the compound ñāṇadassana ("knowledge and vision"), dassana is explained as knowledge (138-1929). I treated that compound as a missing term rather than a new sense of dassana.
+- **No disambiguation page or hatnote:** the word has only one term sense.
+
+**Proposal lines: 2 AUTO, 0 REVIEW.** Both rewrite the 简要解释 of the existing rows from the corpus: one for the empty-tag row, one for the 非术语 row.
+
+**Missing terms: 2.** `phassāyatana` 触处 (170-1216) and `ñāṇadassana` 知见 (138-1929). Both are written as plain Chinese in the entry.

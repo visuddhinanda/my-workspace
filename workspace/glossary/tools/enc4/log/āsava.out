@@ -1,0 +1,14 @@
+I wrote one entry for āsava (漏). Every quote matches the source text (checked by a script), `check_marks.py` printed OK, and `check_table.py` printed 表一致 OK.
+
+**Files written**
+- `encyclopedia/āsava.md`: the main row, untagged, 漏. It covers the word's derivation, the three and four āsavas, their cause, kinds, result and cessation, the seven ways of removing them, the four paths destroying them in order, the knowledge of their destruction and the stock phrase for liberation from them, what the word refers to (defilements, kamma or dangers), and a section on the non-term use. It cites 23 paragraphs and ends with 「本词条基于前 23 / 共 1783 条命中撰写」.
+- `tools/enc4/prop/āsava.tsv`: one OK line.
+- Working files are in `tools/enc4/work/āsava/`.
+
+**Sense decision:** one term sense, so no disambiguation page. The 漏 sense makes up almost all of the hits across sutta, vinaya and abhidhamma, at mūla, aṭṭhakathā and ṭīkā level. A non-term use does exist, and the entry states it with evidence:
+- **Liquor:** 113-2056, 207-1812, 137-943.
+- **Discharge from a wound:** 100-428.
+
+This matches the table's 非术语 row, so category 3 and both rows stand as they are.
+
+**Proposal lines:** 1 AUTO (OK) and 0 REVIEW. No missing terms, so I did not write a `newterms` file.

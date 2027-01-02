@@ -1,0 +1,55 @@
+{
+  "id": "8972cc0c-261b-4f07-b47b-2af66542f78c",
+  "word": "pavattā",
+  "tag": "辟支佛名",
+  "meaning": "巴瓦达辟支佛",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "巴瓦达（Pavattā）是[[majjhimanikāyapāḷi]][[isigilisutta]]偈中列名的一位[[paccekabuddha]]，与[[satthā@辟支佛名]]、[[sarabhaṅga@辟支佛名]]等并举({{para|id=166-391|style=reference}})；[[papañcasūdanī]]说偈中 Satthā、Pavattā、Sarabhaṅga、Lomahaṃsa、Uccaṅgamāya 是五个人({{para|id=132-362|style=reference}})。[[apadāna-aṭṭhakathā]]所列辟支佛名中未见此名({{para|id=107-1097|style=reference}})。",
+  "note": "{{ai}}\n巴瓦达（Pavattā）是一位[[paccekabuddha]]的名字，见于[[majjhimanikāyapāḷi]][[isigilisutta]]的辟支佛名录偈。({{para|id=166-391|style=reference}}{{para|id=132-362|style=reference}})\n\n{{toc}}\n\n## [[isigilisutta]]中的名录\n\n[[isigilisutta]]说[[bhagavā]]住在[[rājagaha]]的[[isigili]]山时，对诸[[bhikkhu]]说话。({{para|id=166-362|style=reference}})经中偈颂说，要称念那些各自证得[[bodhi]]的人的名字：“*Paccekamevajjhagamaṃsu bodhiṃ*”（各自证得了[[bodhi]]）({{para|id=166-372|style=reference}})；“*Nāmāni me kittayato suṇātha*”（请听我称念[他们的]名字）。({{para|id=166-374|style=reference}})名录中有一句：“*Satthā pavattā sarabhaṅgo lomahaṃso*”（[[satthā@辟支佛名]]、巴瓦达、[[sarabhaṅga@辟支佛名]]、罗摩杭萨）。({{para|id=166-391|style=reference}})\n\n## 注释\n\n[[papañcasūdanī]]注这一句：“*Satthā pavattā sarabhaṅgo lomahaṃso uccaṅgamāyoti ime pañca janā*”（“[[satthā@辟支佛名]]、巴瓦达、[[sarabhaṅga@辟支佛名]]、罗摩杭萨、乌詹嘎马亚”：这是五个人）。({{para|id=132-362|style=reference}})可见这里的 pavattā 是人名，不是 pavatta（转起的、进行的）的复数或阴性形。\n\n## 非术语用法\n\n同形的 pavattā 在语料中绝大多数是过去分词 pavatta 的复数或阴性形，意为“转起的、进行的”，例如[[visuddhimagga-mahāṭīkā]]中的“*bhāvanāvaseneva pavattā*”（唯以修习的方式而转起的）。({{para|id=67-863|style=reference}})这种用法不是术语。\n\n## 小部诸书中的记载\n\n[[apadāna-aṭṭhakathā]]注“*Paccekabuddhānaṃ samāgatānan*”时列举了大量辟支佛名，其中有 sarabhaṅgo、lomahaṃso、uccaṅgamāyo，却没有 pavattā。({{para|id=107-1097|style=reference}})在检得的语料中未见关于巴瓦达辟支佛的专章或事迹。\n\n## 相关条目\n\n- [[paccekabuddha]]\n- [[isigilisutta]]\n- [[isigili]]\n- [[satthā@辟支佛名]]\n- [[sarabhaṅga@辟支佛名]]\n\n# 分类标签\n\n{{category|人物}} {{category|佛}} {{category|独觉佛}}",
+  "redirect": null,
+  "categories": [
+    "人物",
+    "佛",
+    "独觉佛"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T132528Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=a588df536a12dfad58abd873924a9526ac1b9a339a962f29d7d84e9d805ef6ba"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798896317000\"",
+  "created_at": "2027-01-02T13:25:17Z",
+  "updated_at": "2027-01-02T13:25:17Z",
+  "deleted_at": null
+}

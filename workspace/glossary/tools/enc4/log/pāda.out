@@ -1,0 +1,22 @@
+I wrote two entries for `pāda`, one for each term sense. No disambiguation page, because there are only two term senses.
+
+**Files written**
+- `workspace/glossary/encyclopedia/pāda.md`: 巴达, the value unit in the theft rule.
+- `workspace/glossary/encyclopedia/pāda@诗律.md`: 句, one line of a verse.
+- `tools/enc4/prop/pāda.tsv`
+- `tools/enc4/newterms/pāda.tsv`
+- Working files are in `tools/enc4/work/pāda/`.
+
+All 26 quoted Pali passages were checked by a program as exact substrings of the `wikipali get` text. `check_marks` printed OK and `check_table` printed 表一致 OK.
+
+**Sense decision** (case 4: sometimes a term, with more than one term sense)
+- **Non-term, 脚 (foot):** this is the use in most hits. The snapshot's word forms are mostly pāde, pādehi, pādena and similar, and the hits are about washing or bowing at the feet (123-1579, 210-1842, 97-1587).
+- **巴达, the untagged main row:** used in the Vinaya rule and its commentaries: "pādaṃ vā pādārahaṃ vā atirekapādaṃ vā" (213-204, 213-214, 215-697). It is defined as a quarter of an old kahāpaṇa (212-951, 138-1292, 207-1352), equal to five māsaka (202-2816). 209-443 discusses how to count it where coin values differ. This sense is a small share of the hits, concentrated in Vinaya texts.
+- **句, tag 诗律:** one line of a verse, a quarter of a gāthā, usually eight syllables (202-31, 192-80). In the Vinaya it is the unit for counting recitation and teaching: in the word-by-word teaching rule (padasodhamma) and the rule on teaching women, one verse line counts as one unit (139-38, 139-69, 207-1621, 201-1485). It mostly appears in the compound gāthāpāda and is also a small share.
+- pāda in iddhipāda ("basis") belongs to the separate headword iddhipāda, so I did not add a row for it.
+
+**Proposals: 3 lines (2 AUTO, 1 REVIEW)**
+- AUTO: a more precise 简要解释 for the 巴达 row and for the 诗律 row.
+- REVIEW: rename the tag 诗律 to 偈句, because 诗律 is a domain label rather than the sense.
+
+**Missing terms: 4**, written as plain Chinese in the entries: kahāpaṇa 咖哈巴那, māsaka 马沙咖, nīlakahāpaṇa 蓝咖哈巴那, bhāṇavāra 诵分.

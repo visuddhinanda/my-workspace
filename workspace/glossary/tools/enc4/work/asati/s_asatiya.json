@@ -1,0 +1,95 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 213,
+      "paragraph": 1146,
+      "rank": 1010,
+      "paliTitle": "2. Kāyasaṃsaggasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 275,
+          "paragraph": 275,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 213,
+          "paragraph": 3,
+          "title": "(VN)Pārājikapāḷi",
+          "level": 1
+        },
+        {
+          "book": 213,
+          "paragraph": 798,
+          "title": "2. Saṅghādisesakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 213,
+          "paragraph": 1030,
+          "title": "2. Kāyasaṃsaggasikkhāpadaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1146,
+          "title": "pārā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/213-1030/read#1146",
+      "highlight": "280. Anāpatti asañcicca, <mark>asatiyā</mark>, ajānantassa, asādiyantassa, ummattakassa, khittacittassa, vedanāṭṭassa, ādikammikassāti."
+    },
+    {
+      "book": 214,
+      "paragraph": 340,
+      "rank": 1010,
+      "paliTitle": "10. Pathavīkhaṇanasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 5,
+          "title": "1. Musāvādavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 327,
+          "title": "10. Pathavīkhaṇanasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 340,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-327/read#340",
+      "highlight": "88. Anāpatti – ‘‘imaṃ jāna, imaṃ dehi, imaṃ āhara, iminā attho, imaṃ kappiyaṃ karohī’’ti bhaṇati, asañcicca, <mark>asatiyā</mark>, ajānantassa, ummattakassa, ādikammikassāti."
+    }
+  ]
+}

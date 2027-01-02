@@ -1,0 +1,15 @@
+I wrote the `uppanna` entry (已生). Its quotes all match the fetched Pali, and `check_marks` and `check_table` both print OK.
+
+**Files written**
+- `encyclopedia/uppanna.md`: the entry (row 185, no tag, 已生), with 21 citations.
+- `tools/enc4/prop/uppanna.tsv`: the table proposal.
+- `tools/enc4/newterms/uppanna.tsv`: the missing terms.
+- Working files are in `tools/enc4/work/uppanna/` (search results, fetched Pali, the quote checker).
+
+**Sense decision:** one term sense plus an ordinary use, so 类 3 stays and no disambiguation page is needed.
+- **Term sense (已生):** the first item of the abhidhamma 已生三法, the set with 未生 (`anuppanna`) and 将生 (`uppādī`) (180-6, 73-54). The Dhammasaṅgaṇī defines it at 73-1809 and applies it at 73-2230. The commentaries say it runs from arising to dissolution (96-867). They also split it into four kinds: present, arisen-and-gone, with its chance made, and grounded. The three-item set means only the first, present kind (65-1986, 96-962). Under the right-effort (`sammappadhāna`) passage, the Vibhaṅga commentary lists eight kinds and says four of them are removed by the path (97-1406 to 97-1409).
+- **Non-term use:** the large majority of hits just mean "has arisen, has appeared". Examples: gains that have come up (216-1931), painful bodily feeling (171-1806), the Buddha appearing in the world (204-890), and glosses such as *uppannan ti jātaṃ* (138-1786). A vinaya sub-commentary notes the word can also mean "already made" (205-1402).
+
+**Proposals:** 1 line, AUTO: a rewrite of the main row's 简要解释 so it also covers the commentarial kinds of 已生. There are no REVIEW lines.
+
+**Missing terms:** 9, all names for the kinds of 已生, such as vattamānuppanna, okāsakatuppanna, bhūmiladdhuppanna and asamugghātituppanna. One of them, bhutvāvigatuppanna, is the Vibhaṅga commentary's name for bhūtāpagatuppanna. The entry writes these in plain Chinese for now.

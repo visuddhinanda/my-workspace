@@ -1,0 +1,20 @@
+I wrote one entry for `sīla`, and `check_marks` and `check_table` both print OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/sīla.md` — one main entry (`word: sīla`, `meaning: 戒`). Every Pali quote was checked by a script as an exact substring of the `wikipali get` text for its cited paragraph.
+- `tools/enc4/prop/sīla.tsv` — table proposals.
+- `tools/enc4/newterms/sīla.tsv` — missing terms.
+- Working files are in `tools/enc4/work/sīla/` (bold-hit search, fetched Pali, term lookup output).
+
+**Sense decision**
+- **Term sense (戒):** one term sense only, matching the untagged main row, and it is by far the main use. This covers its definition, its nature, 戒 versus 增上戒, lay and monastic 戒, 五戒/十戒/四遍净戒, limited and unlimited 戒, the 戒定慧 triad and its place in the noble path. No disambiguation page was needed.
+- **Non-term use (本性、习性):** this use does exist, and the 非术语 row is right. Evidence:
+  - 21-3543 *Sīlaṃ sabhāve subbate*
+  - 17-3621 *Sīlaṃ pakati*
+  - 192-172 *bhikkhanasīlatā…*, *sīlaṃ nāma pakatisabhāvo*
+- **Outsiders' 戒:** the commentaries gloss outsiders' 戒 as ascetic practice (103-738 *acelakasīlena*). I kept this inside the entry and did not propose a new sense.
+- The entry is based on the first 60 of 388 bold hits, and the entry says so at the end.
+
+**Proposals:** one line, `sīla * OK` (AUTO). Both rows, the categories and the explanations are supported by the corpus, so nothing needs changing. REVIEW: 0.
+
+**Missing terms:** 8, written as plain Chinese in the entry: adhisīla, dasasīla, uposathasīla, niccasīla, satisaṃvara, ñāṇasaṃvara, khantisaṃvara, vīriyasaṃvara.

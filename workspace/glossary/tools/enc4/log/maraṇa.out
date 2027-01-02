@@ -1,0 +1,30 @@
+I wrote the entry for `maraṇa` as one term sense plus ordinary use. The quote check, `check_marks.py` and `check_table.py` all pass.
+
+**Files written**
+- `encyclopedia/maraṇa.md`
+- `tools/enc4/prop/maraṇa.tsv`
+- `tools/enc4/newterms/maraṇa.tsv`
+- Working files in `tools/enc4/work/maraṇa/` (fetched Pali text and the script that checks quotes against it)
+
+**Sense decision:** one term sense and an ordinary use, so category 3 is right and the table's two rows stand.
+- **Term sense (untagged row, 死):** the entry covers:
+  - the definition of death in Vibhaṅga (74-700), with its commentary (97-424…427);
+  - Vibhaṅga's other definition, the ending of phenomena (74-972);
+  - the kinds of death: momentary, conventional and final; timely and untimely (97-427, 64-1397/1398/1399);
+  - its characteristic, function and manifestation (65-694, 206-896);
+  - "death is suffering" in the noble truth of suffering (94-1419);
+  - mindfulness of death in the Aṅguttara suttas and the Visuddhimagga (89-111…123, 91-887/888, 64-1399…1402).
+- **Ordinary use exists:** in the Mahādukkhakkhandha sutta people die fighting over sense pleasures (164-513); in the Biḷāra sutta a mouse dies (168-1326); and in the stock phrase "paraṃ maraṇā", "after death" (206-1547). These are written unmarked.
+- No disambiguation page is needed.
+
+**Proposal lines:** one line, `maraṇa * OK`, AUTO (0 REVIEW).
+
+**Missing terms:** 6, written as plain Chinese in the entry and listed in the new-terms file:
+- maraṇassati 念死. The table only has maraṇānussati (死随念), so I suggested it could be a redirect to that.
+- khaṇikamaraṇa 刹那死
+- sammutimaraṇa 世俗死
+- samucchedamaraṇa 正断死
+- kālamaraṇa 时死
+- akālamaraṇa 非时死
+
+The entry ends with 「本词条基于前 60 / 共 4027 条命中撰写」.

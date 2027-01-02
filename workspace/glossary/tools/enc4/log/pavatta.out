@@ -1,0 +1,32 @@
+I wrote one entry for `pavatta`, under the 转起 row. It passes `check_table.py` (表一致 OK) and `check_marks.py` (OK), and a script matched every Pali quote against the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/pavatta@转起.md`
+- `tools/enc4/prop/pavatta.tsv`
+- `tools/enc4/newterms/pavatta.tsv`
+- Working files in `tools/enc4/work/pavatta/`
+
+**Sense decision**
+- **转起 (term):** the sense is real. It mostly appears as the locative *pavatte* ("at the 转起 stage"), set against *paṭisandhiyaṃ* ("at rebirth-linking").
+  - Visuddhimagga: 65-1070, 65-1072, 65-1092
+  - Abhidhammatthasaṅgaha: 178-458, 178-736
+  - Yamaka: 80-241
+  - Yamaka commentary and sub-commentary: 98-1857, 174-952
+  - Other commentaries: 179-555, 204-1394
+- **Non-term use:** it exists and is the commonest use. *pavatta* is the past participle "occurring, going on" (191-843, 205-950). The agent noun *pavattā* "one who sets going" (172-52) is a separate word that already has its own row.
+- **Possible new sense, a mountain named Pavatta:** Mahākaccāna lived on it, at Kuraraghara in Avanti.
+  - 82-199 reads "kuraraghare pavatte pabbate".
+  - The Udāna commentary 123-1215 says "pavattanāmake pabbate" (a mountain named Pavatta).
+  - Saṃyutta 170-826 and the Vinaya 215-1530 read *papāte* / *papatake*, with *pavatte* only as a variant reading.
+
+  There is no table row for it yet, so I wrote no entry for it. The 转起 entry mentions the mountain once in plain Chinese, without a mark.
+- With only the one term row in the table for now, no disambiguation page or hatnote was needed.
+
+**Proposals: 3 lines (1 AUTO / 2 REVIEW)**
+- REVIEW: add a row `4|山名||巴瓦达山|…`.
+- REVIEW: change the word's category from 3 to 4, which follows if the mountain row is added.
+- AUTO: rewrite the 简要解释 (short explanation) of the 转起 row from the corpus evidence.
+
+**Missing terms: 2**, both written as plain Chinese in the entry:
+- *santīraṇa* 推度 (179-555)
+- *tihetuka* 三因 (178-458)

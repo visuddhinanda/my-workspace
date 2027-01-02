@@ -1,0 +1,26 @@
+ṭhiti is done: one entry, with the table rows left as they are. Every Pali quote matches the fetched source text, checked by script. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ṭhiti.md`
+- `workspace/glossary/tools/enc4/prop/ṭhiti.tsv`
+- `workspace/glossary/tools/enc4/newterms/ṭhiti.tsv`
+- Working files are in `tools/enc4/work/ṭhiti/`.
+
+**Sense decision: one term sense plus ordinary use (category 3 and both rows stay)**
+- **Term: 住, the untagged main row.** In Abhidhamma commentaries and sub-commentaries it means the middle of the three stages of a mind-moment: arising, ṭhiti, dissolution.
+  - 178-306 *uppādaṭhitibhaṅgavasena khaṇattayaṃ*
+  - 178-1207 *bhaṅgābhimukhappavatti ṭhiti nāma*
+  - Also used in 97-104, 65-1092, 179-1717, and once in a vinaya sub-commentary (201-605).
+  - The entry also covers the commentators' dispute over whether mind has a ṭhiti moment at all (173-77, 179-1988/1991, 178-1207).
+- **Ordinary use: the 非术语 row 持续.** This is most hits, roughly 5 in 6 of the sampled ṭhiti forms. It means continuance or maintenance:
+  - food sustains beings (130-983)
+  - wholesome states, once arisen, continue (180-1962)
+  - the true Dhamma endures (190-51)
+  - listed as a synonym in the definitions of one-pointedness of mind and of the life faculty (96-1314, 77-2158)
+  - glossed as "cause" (120-986)
+- No disambiguation page was needed.
+- The entry ends with 「本词条基于前 60 / 共 538 条命中撰写」.
+
+**Proposals: 2 lines, 2 AUTO / 0 REVIEW.** Both sharpen the 简要解释 (`ex`) of the two existing rows.
+
+**Missing terms: 1.** khaṇapaccuppanna 刹那现在 (201-605). It is written as plain Chinese in the entry.

@@ -1,0 +1,479 @@
+{
+  "count": 20,
+  "rows": [
+    {
+      "book": 106,
+      "paragraph": 2783,
+      "rank": 2009,
+      "paliTitle": "208.",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 2759,
+          "title": "9. Navakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 2760,
+          "title": "1. Vaḍḍhamātutherīgāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 106,
+          "paragraph": 2781,
+          "title": "208.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2783,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-2781/read#2783",
+      "highlight": "Aṇūpi <mark>aṇumattopi</mark>, vanatho me na vijjati."
+    },
+    {
+      "book": 110,
+      "paragraph": 2426,
+      "rank": 2009,
+      "paliTitle": "96.",
+      "path": [
+        {
+          "book": 127,
+          "paragraph": 127,
+          "title": "jātaka-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 110,
+          "paragraph": 4,
+          "title": "Jātaka-aṭṭhakathā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 110,
+          "paragraph": 863,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 110,
+          "paragraph": 2322,
+          "title": "10. Littavaggo",
+          "level": 3
+        },
+        {
+          "book": 110,
+          "paragraph": 2392,
+          "title": "[96] 6. Telapattajātakavaṇṇanā",
+          "level": 5
+        },
+        {
+          "book": 110,
+          "paragraph": 2409,
+          "title": "96.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2426,
+          "title": "jā.aṭṭha.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/110-2409/read#2426",
+      "highlight": "<mark>Puññapāpapahīnassa</mark>, natthi jāgarato bhayaṃ’’. (dha. pa. 39);"
+    },
+    {
+      "book": 118,
+      "paragraph": 1714,
+      "rank": 2009,
+      "paliTitle": "16. Sāriputtasuttaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 136,
+          "paragraph": 136,
+          "title": "mahāniddesa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 118,
+          "paragraph": 3,
+          "title": "Mahāniddesa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 118,
+          "paragraph": 62,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 118,
+          "paragraph": 1671,
+          "title": "16. Sāriputtasuttaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1714,
+          "title": "mahāni.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/118-1671/read#1714",
+      "highlight": "<mark>Puññapāpapahīnassa</mark>, natthi jāgarato bhayaṃ’’. (dha. pa. 39);"
+    },
+    {
+      "book": 122,
+      "paragraph": 915,
+      "rank": 2009,
+      "paliTitle": "39.",
+      "path": [
+        {
+          "book": 140,
+          "paragraph": 140,
+          "title": "dhammapada-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 122,
+          "paragraph": 3,
+          "title": "Dhammapada-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 122,
+          "paragraph": 850,
+          "title": "3. Cittavaggo",
+          "level": 2
+        },
+        {
+          "book": 122,
+          "paragraph": 903,
+          "title": "5. Cittahatthattheravatthu",
+          "level": 4
+        },
+        {
+          "book": 122,
+          "paragraph": 913,
+          "title": "39.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 915,
+          "title": "dhamma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/122-913/read#915",
+      "highlight": "<mark>Puññapāpapahīnassa</mark>, natthi jāgarato bhaya’’nti."
+    },
+    {
+      "book": 122,
+      "paragraph": 3772,
+      "rank": 2009,
+      "paliTitle": "284.",
+      "path": [
+        {
+          "book": 140,
+          "paragraph": 140,
+          "title": "dhammapada-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 122,
+          "paragraph": 3,
+          "title": "Dhammapada-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 122,
+          "paragraph": 3672,
+          "title": "20. Maggavaggo",
+          "level": 2
+        },
+        {
+          "book": 122,
+          "paragraph": 3760,
+          "title": "8. Pañcamahallakattheravatthu",
+          "level": 4
+        },
+        {
+          "book": 122,
+          "paragraph": 3770,
+          "title": "284.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3772,
+          "title": "dhamma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/122-3770/read#3772",
+      "highlight": "<mark>Aṇumattopi</mark> narassa nārisu;"
+    },
+    {
+      "book": 156,
+      "paragraph": 131,
+      "rank": 2009,
+      "paliTitle": "39.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 110,
+          "title": "3. Cittavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 129,
+          "title": "39.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 131,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-129/read#131",
+      "highlight": "<mark>Puññapāpapahīnassa</mark>, natthi jāgarato bhayaṃ."
+    },
+    {
+      "book": 163,
+      "paragraph": 785,
+      "rank": 2009,
+      "paliTitle": "208.",
+      "path": [
+        {
+          "book": 182,
+          "paragraph": 182,
+          "title": "therīgāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 163,
+          "paragraph": 3,
+          "title": "Therīgāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 163,
+          "paragraph": 769,
+          "title": "9. Navakanipāto",
+          "level": 2
+        },
+        {
+          "book": 163,
+          "paragraph": 770,
+          "title": "1. Vaḍḍhamātutherīgāthā",
+          "level": 4
+        },
+        {
+          "book": 163,
+          "paragraph": 783,
+          "title": "208.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 785,
+          "title": "therī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/163-783/read#785",
+      "highlight": "Aṇūpi <mark>aṇumattopi</mark>, vanatho me na vijjati."
+    },
+    {
+      "book": 106,
+      "paragraph": 2780,
+      "rank": 1010,
+      "paliTitle": "207.",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 2759,
+          "title": "9. Navakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 2760,
+          "title": "1. Vaḍḍhamātutherīgāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 106,
+          "paragraph": 2776,
+          "title": "207.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2780,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-2776/read#2780",
+      "highlight": "Taṃ sutvā therī ‘‘<mark>aṇumattopi</mark> kileso katthacipi visaye mama na vijjatī’’ti vatvā attano katakiccataṃ pakāsentī –"
+    },
+    {
+      "book": 106,
+      "paragraph": 2788,
+      "rank": 1010,
+      "paliTitle": "209.",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 2759,
+          "title": "9. Navakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 2760,
+          "title": "1. Vaḍḍhamātutherīgāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 106,
+          "paragraph": 2784,
+          "title": "209.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2788,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-2784/read#2788",
+      "highlight": "Tattha <b>ye kecī</b>ti aniyamavacanaṃ. <b>Saṅkhārā</b>ti saṅkhatadhammā. <b>Hīnā</b>ti lāmakā patikuṭṭhā. <b>Ukkaṭṭhamajjhimā</b>ti paṇītā ceva majjhimā ca. Tesu vā asaṅkhatā hīnā jātisaṅkhatā ukkaṭṭhā, ubhayavimissitā majjhimā. Hīnehi vā chandādīhi nibbattitā hīnā, majjhimehi majjhimā, paṇītehi ukkaṭṭhā. Akusalā dhammā vā hīnā, lokuttarā dhammā ukkaṭṭhā, itarā majjhimā. <b>Aṇūpi aṇumattopī</b>ti na kevalaṃ tayi eva, atha kho ye keci hīnādibhedabhinnā saṅkhārā. Tesu sabbesu aṇūpi <mark>aṇumattopi</mark> atiparittakopi vanatho mayhaṃ na vijjati."
+    },
+    {
+      "book": 106,
+      "paragraph": 2789,
+      "rank": 1010,
+      "paliTitle": "209.",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 2759,
+          "title": "9. Navakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 2760,
+          "title": "1. Vaḍḍhamātutherīgāthāvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 106,
+          "paragraph": 2784,
+          "title": "209.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2789,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-2784/read#2789",
+      "highlight": "Tattha kāraṇamāha – <b>‘‘sabbe me āsavā khīṇā, appamattassa jhāyato’’</b>ti. Tattha <b>appamattassa jhāyato</b>ti appamattāya jhāyantiyā, liṅgavipallāsena hetaṃ vuttaṃ. Ettha ca yasmā tisso vijjā anuppattā, tasmā kataṃ buddhassa sāsanaṃ. Yasmā appamattā jhāyinī, tasmā sabbe me āsavā khīṇā, aṇūpi <mark>aṇumattopi</mark> vanatho me na vijjatīti yojanā."
+    }
+  ]
+}

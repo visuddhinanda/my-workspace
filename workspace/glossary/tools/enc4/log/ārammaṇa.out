@@ -1,0 +1,19 @@
+I wrote one entry for `ārammaṇa` (所缘) and two AUTO fixes for its non-term row. Nothing needs your review, and no new terms came up.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ārammaṇa.md`
+- `workspace/glossary/tools/enc4/prop/ārammaṇa.tsv`
+- Working files in `tools/enc4/work/ārammaṇa/`
+
+**Sense decision:** category 3 is right: one term sense plus an ordinary use.
+- **Term sense, 所缘 (the untagged main row):** the object that mind and mental factors take, by far the most common use. It is heaviest in the Abhidhamma texts but also common in sutta and vinaya commentaries. The entry cites a definition (178-1661), a list of synonyms and the six objects (9-244), 所缘 equated with 行境 (151-931), and uses in Dhammasaṅgaṇī, Peṭakopadesa, Vibhaṅga and Visuddhimagga, and commentary explanations of the ten courses of action (业道). Because there is only one term sense, I wrote no disambiguation page and no hatnote.
+- **Ordinary use, the 非术语 row:** a real but small share. It means a foothold or opening (labhati māro ārammaṇaṃ, 166-491 and 170-1200), "for the sake of" (bhikkhuṃ ārammaṇaṃ karitvā, which 138-2667 glosses as paccayaṃ katvā), or support (the Upasīva verse, 150-1203, glossed as nissaya in 119-148). In one verse Mahāniddesa explains it as another name for craving (149-2409).
+- The redirect `ārammana` (a misspelling, 1 hit) needs no change.
+
+**Checks:** every quote matched the `wikipali get` text when checked by program. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. The final `term_lookup --md` run reported no missing terms.
+
+**Proposal lines:** 2 AUTO, 0 REVIEW, both for the 非术语 row:
+- 中文: 依据、理由 → 依据、机会
+- 简要解释: rewritten to "a place of support, an opening, or a reason", with examples from the corpus.
+
+**Missing terms:** 0, so I did not create `newterms/ārammaṇa.tsv`.

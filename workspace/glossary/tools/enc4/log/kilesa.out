@@ -1,0 +1,27 @@
+I wrote one entry for `kilesa` with a single term sense, 烦恼. `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a script confirmed every Pali quote appears word for word in the fetched text.
+
+**Files written**
+- `encyclopedia/kilesa.md`
+- `tools/enc4/prop/kilesa.tsv`
+- `tools/enc4/newterms/kilesa.tsv`
+- Working files are in `tools/enc4/work/kilesa/`.
+
+**Sense decision**
+- **Term sense (烦恼):** this covers nearly all hits across sutta, vinaya and abhidhamma, in mūla, aṭṭhakathā and ṭīkā alike. Main sources:
+  - 73-2382: the ten kilesas listed in [[dhammasaṅgaṇīpāḷi]].
+  - 178-1577: the definition "Cittaṃ kilissati upatappati".
+  - 177-4618: which path abandons which kilesa.
+  - 213-562: the vinaya question "katame te kilesā pahīnā".
+  - 149-2155: coarse, middling and subtle kilesas.
+- **Ordinary use:** it exists but is very rare and means "suffering, weariness". Evidence: 114-4963 "Kilesan ti dukkhaṃ", 113-2357 "saṅkamāno kilissati kilamati", and 16-2247 "kilesoti rāgādayopi dukkhampi vuccati". I describe it in a short 普通用法 section of the entry.
+- The entry states it is based on the first 117 of 2962 hits, of which 60 of the 148 bold definitions were used.
+
+**Proposals: 3 lines, 1 AUTO and 2 REVIEW**
+- AUTO: rewrite the 简要解释, which currently reads only 十烦恼。
+- REVIEW: add a row tagged 非术语 with the Chinese 苦、劳累.
+- REVIEW: if you accept that row, change the category from 1 to 3.
+
+**Missing terms: 3**
+- `kilesavatthu` 烦恼事
+- `diṭṭhekaṭṭha` 与见同处
+- `kilesavaṭṭa` 烦恼轮转

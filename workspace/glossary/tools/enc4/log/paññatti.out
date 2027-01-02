@@ -1,0 +1,22 @@
+I wrote two entries for `paññatti`, both passing the checks: `check_table.py` prints 表一致 OK, `check_marks.py` prints OK, and a script confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/paññatti@十七特征.md` (制戒)
+- `workspace/glossary/encyclopedia/paññatti@施设.md` (施设)
+- `workspace/glossary/tools/enc4/prop/paññatti.tsv`
+- `workspace/glossary/tools/enc4/newterms/paññatti.tsv`
+- Intermediate files are in `enc4/work/paññatti/`.
+
+**Sense decision:** the word has two term senses plus an ordinary use, so there is no disambiguation page and no hatnote.
+- **十七特征 (制戒), the larger share, mostly in vinaya:** the Buddha's laying down of a training rule (学处), and the nine kinds of it (paññattividhi), which is one of the seventeen features. Evidence: 207-1318, 201-4142, 212-909, the Parivāra question pattern at 217-9, and the First Council at 216-2694.
+- **施设, in abhidhamma and the Netti/Peṭakopadesa:** names and designations for phenomena. Evidence: Dhs 1315 at 73-2112, 96-892, 177-2636, 98-181, and the paññatti mode of explanation at 153-453/454 and 155-713.
+- **Ordinary use exists:** "arranged, laid out" for seats and beds, e.g. *paññatte āsane nisīdi* (93-769, 103-289, 98-181). Both entries have a section on it, unmarked.
+- **Row 298 (tag 十七要素分析):** it is a duplicate of the 十七特征 sense, so I wrote no entry for it.
+
+**Proposals: 4 lines (3 AUTO / 1 REVIEW)**
+- **REVIEW:** delete row 298 (十七要素分析), since it duplicates 十七特征.
+- **AUTO:** change the 非术语 row's Chinese to 敷设、安置, because the old 制定 repeated a term row's Chinese. Also rewrite the 简要解释 of the 非术语 row and the 施设 row.
+
+**Missing terms: 6**, written as plain Chinese in the entries: paññattihāra (施设导则), paññattipatha (施设路), nikkhepapaññatti (安置施设), paṭhamapaññatti (最初制戒), abhivinaya (增上律), adhipātimokkha (增上巴帝摩卡).
+
+Four words are in the master table but `term_lookup` did not print them, so I left them as plain Chinese rather than marks: mahākassapa (大迦叶), āṇatti (命令), aṭṭhagarudhamma (八敬法), dukkha (苦).

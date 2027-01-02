@@ -1,0 +1,24 @@
+I wrote two entries for `khaṇa`, plus a proposals file and a new-terms list. Every quote matches the fetched Pali exactly (49 checked by a script), `check_table.py` printed 「表一致 OK」 and `check_marks.py` printed OK.
+
+**Files written**
+- `encyclopedia/khaṇa.md` (刹那)
+- `encyclopedia/khaṇa@经.md` (机缘)
+- `tools/enc4/prop/khaṇa.tsv`
+- `tools/enc4/newterms/khaṇa.tsv`
+- Intermediate files are in `tools/enc4/work/khaṇa/`.
+
+**Sense decision:** two term senses, so the word is ambiguous and stays at 类 4. With only two senses, no disambiguation page or hatnote was needed.
+- **刹那 (untagged main row):** the moments in which the mind and phenomena arise, stand and dissolve. Evidence: 97-104 and 178-1494 (three moments per mind), Yamaka 79-3302 with its commentaries 98-1834 and 180-2581, Mahāniddesa 149-201 with 118-566, and Kathāvatthu 77-2775. Its commentary at 120-2165 separates this ultimate moment from the everyday sense 「须臾」.
+- **机缘 (tag 经):** the rare chance to live the holy life. Evidence: the Akkhaṇa sutta 91-326, the Khaṇa sutta 170-878, and the commentaries calling it the ninth chance after the eight unfit times (121-1019, 106-4434, 188-543). The sub-commentaries gloss it as 「机会」 and equate it with 「时节」 (172-170, 204-822). The verse line 「莫让机缘错过」 appears in Dhp, Thag, Thig and AN.
+- **Non-term use exists and is the majority.** In narrative, 「那时」 (tasmiṃ khaṇe), 「立即」 (khaṇena) and 「时时」 (khaṇe khaṇe) are far more common than the term senses (99-1314, 122-3391, 109-1645, 114-4406). Some search hits are forms of the different verb khaṇati 「挖」 that look the same (206-66); they are not this word.
+
+**Proposals:** 5 lines, 3 AUTO and 2 REVIEW.
+- **AUTO:** rewritten 简要解释 for all three rows, based on the corpus.
+- **REVIEW 1:** give the main row the tag `刹那`. Ordinary uses outnumber term uses, and your rule is that the term rows then get tags.
+- **REVIEW 2:** rename the tag `经` to `修行机缘`, because 「经」 names a domain, not the sense.
+
+I wrote both entries under the current table names. If you approve either tag change, the entry file names will need to follow.
+
+**Missing terms:** 4, written as plain Chinese in the entries: akkhaṇa 无暇, uppādakkhaṇa 生刹那, ṭhitikkhaṇa 住刹那, bhaṅgakkhaṇa 坏刹那.
+
+A few marks come from the master table, not from `term_lookup`'s printout: brahmacariya, jīvita, cittakkhaṇa, paṭisandhicitta and a few others. `check_marks.py` accepted them.

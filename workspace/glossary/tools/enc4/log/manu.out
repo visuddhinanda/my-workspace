@@ -1,0 +1,22 @@
+I wrote one entry for `manu`. It is the Manu person sense. A rarer ordinary use meaning "person" also exists.
+
+**Files written**
+- `workspace/glossary/encyclopedia/manu@人名.md`. `check_marks` printed OK and `check_table` printed 表一致 OK.
+- `workspace/glossary/tools/enc4/prop/manu.tsv`
+- `workspace/glossary/tools/enc4/newterms/manu.tsv`
+- Intermediate files are in `tools/enc4/work/manu/`.
+
+**Sense decision:** one term sense, so no disambiguation page and no hatnote.
+- **Search:** all word forms of manu returned only 50 hits, and I read all of them. The table's frequency of 2883 counts manussa forms too. None of the hits is in the canonical texts (mūla); they are all in commentaries, sub-commentaries and grammar books.
+- **Term sense, Manu (摩奴):** over 40 of the 50 hits. He is the first ancestor at the start of the world-age, and the commentaries identify him with [[mahāsammata]] (126-93, 22-2932). The Buddha is called [[ādiccabandhu]] because he was born in Manu's line (201-3323). Commentaries and grammar books explain manussa ("person") as "Manu's offspring" (116-562, 125-1197, 17-2335, 19-1498). The Buddhavaṃsa, Apadāna, Theragāthā, Therīgāthā and their commentaries have no hits for Manu and no chapter on him.
+- **Ordinary use:** yes, "manū ti macco" (a mortal, a person), in only 2 hits (67-311, 179-1842). Grammar books also list manu as a verbal root meaning "to know" (manu bodhane, 17-4032).
+- **Quotes:** a program confirmed every one as an exact substring of the fetched Pali.
+
+**Proposal lines: 3, all AUTO, 0 REVIEW**
+1. Change the 简要解释 of the 人名 row, based on 126-93 and 22-2932.
+2. Add 其他释义「知」 to the 非术语 row (the verbal root, 17-4032).
+3. Remove the 人名 tag, because this sense is most of the hits and 人名 also breaks the tag rule.
+
+The lines are ordered so the tag removal runs last; the explanation change targets the 人名 tag and would not match after it. Once the tag is removed, the entry file should become `manu.md`; `retag.py` is expected to rename it.
+
+**Missing terms: 1.** `manvantara` 摩奴期 (the period ruled by one Manu, 9-219). It is written as plain Chinese in the entry.

@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 156,
+      "paragraph": 387,
+      "rank": 2009,
+      "paliTitle": "118.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 379,
+          "title": "9. Pāpavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 386,
+          "title": "118.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 387,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-386/read#387",
+      "highlight": "<mark>Puññañce</mark> puriso kayirā, kayirā naṃ [kayirāthetaṃ (sī. syā.), kayirāthenaṃ (pī.)] punappunaṃ;"
+    }
+  ]
+}

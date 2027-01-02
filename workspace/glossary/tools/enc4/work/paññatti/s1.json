@@ -1,0 +1,107 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 200,
+      "paragraph": 12852,
+      "rank": 1010,
+      "paliTitle": "838.",
+      "path": [
+        {
+          "book": 242,
+          "paragraph": 242,
+          "title": "uttaravinicchayo",
+          "level": 0
+        },
+        {
+          "book": 200,
+          "paragraph": 10176,
+          "title": "Uttaravinicchayo",
+          "level": 1
+        },
+        {
+          "book": 200,
+          "paragraph": 10721,
+          "title": "Bhikkhunīvibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 200,
+          "paragraph": 12847,
+          "title": "Lakkhaṇakathā",
+          "level": 4
+        },
+        {
+          "book": 200,
+          "paragraph": 12851,
+          "title": "838.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 12852,
+          "title": "uttaravinicchaya."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/200-12851/read#12852",
+      "highlight": "Nidānaṃ puggalo vatthu, <mark>paññattividhimeva</mark> ca;"
+    },
+    {
+      "book": 207,
+      "paragraph": 1318,
+      "rank": 1010,
+      "paliTitle": "1. Paṭhamapārājikavaṇṇanā",
+      "path": [
+        {
+          "book": 259,
+          "paragraph": 259,
+          "title": "kaṅkhāvitaraṇī",
+          "level": 0
+        },
+        {
+          "book": 207,
+          "paragraph": 1215,
+          "title": "Kaṅkhāvitaraṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 207,
+          "paragraph": 1296,
+          "title": "Bhikkhupātimokkhavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 207,
+          "paragraph": 1297,
+          "title": "Pārājikakaṇḍo",
+          "level": 3
+        },
+        {
+          "book": 207,
+          "paragraph": 1299,
+          "title": "1. Paṭhamapārājikavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 22,
+          "title": "Kkh"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1318,
+          "title": "kaṅkhā.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/207-1299/read#1318",
+      "highlight": "Nidānaṃ  puggalaṃ vatthuṃ, <mark>paññattividhimeva</mark> ca;"
+    }
+  ]
+}

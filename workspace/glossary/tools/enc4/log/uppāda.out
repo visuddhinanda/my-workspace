@@ -1,0 +1,19 @@
+I wrote one entry for `uppāda`, and `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. A script confirmed that all 27 Pali quotes are exact substrings of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/uppāda.md`: the term entry for row 581 (生), with no tag.
+- `tools/enc4/prop/uppāda.tsv`: 4 proposal lines.
+- `tools/enc4/newterms/uppāda.tsv`: empty, because no new terms were needed.
+- Working files are in `tools/enc4/work/uppāda/`.
+
+**Sense decision:** there is one term sense, the 生 of 生住灭, and there is also real non-term use, so no disambiguation page.
+- **Term sense:** one of the three marks of conditioned things, alongside vaya and "change of what stands" (169-195, 178-1207). The commentary glosses it "Uppādoti jāti" (100-572), and a sub-commentary defines it as arising when causes and conditions meet, "attalābho" (182-571). Abhidhamma sub-commentaries split each mind-moment into arising, standing and breaking (178-1207). In the insight-knowledge lists it means arising in this life conditioned by past kamma (65-1733), and its opposite, anuppāda, is nibbāna (67-1491).
+- **Non-term use:** ordinary "arising, producing". Examples: the right-effort formula's uppādāya = uppādanatthāya (97-1377), a hindrance arising (86-1108), and Buddhas appearing in the world (182-997, 191-1549). Other ordinary uses are the sources of robe-cloth (201-3606) and an omen (21-1332).
+- **Dominance:** I kept the term row untagged. The ranked and bold hits are mostly the technical sense, but I could not show that ordinary use outnumbers it.
+- **Separate sense:** in the nine ways a condition works in dependent origination, uppāda means "the cause the result arises from" (185-453). The entry describes it in its own section and I proposed it as a new row.
+
+**Proposal lines: 3 AUTO, 1 REVIEW**
+- AUTO: new explanation (`ex`) for the main row, new explanation for the 非术语 row, and `other` = 生起,出世,来源,征兆 for the 非术语 row.
+- REVIEW: `addrow` with tag 缘起九行相 and Chinese 生起因.
+
+**Missing terms:** 0. For 过患智 and 有为相 I wrote plain Chinese with no mark, because the term lookup did not print them, though the table has them as `ādīnavānupassanāñāṇa` and `saṅkhatalakkhaṇa`.

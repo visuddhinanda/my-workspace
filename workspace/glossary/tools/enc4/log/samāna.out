@@ -1,0 +1,23 @@
+I wrote one entry for `samāna`, the "等天" (deva-group) sense. It passes both `check_marks.py` and `check_table.py`, and every quoted Pali passage matches the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/samāna@天众.md` (`word: samāna@天众`, `meaning: 等天`)
+- `tools/enc4/prop/samāna.tsv`
+- `tools/enc4/newterms/samāna.tsv`
+- Working files are in `tools/enc4/work/samāna/`.
+
+**Sense decision:** one term sense, and the existing rows are correct (category 3).
+- **Term sense (天众):** it appears only in the Mahāsamayasutta and its commentaries:
+  - root verse 94-1084, where the partner name is spelled *mahāsamanā*
+  - 义注 104-1174, which reads *mahāsamānā*
+  - 复注 186-1023 and 186-1024, which list *samānā* as the first of ten deva groups, ending with *mahāpāragā*
+- **Ordinary use:** this is the great majority of hits. It is either the participle "being", glossed with *hutvā* (105-930), or the adjective "same", where *eka* is glossed as *samāna* (190-125).
+- **Sense left out of the table:** *samāna* as one of the five winds appears only in a lexicon commentary (9-129). I didn't propose a row for it.
+
+The entry uses the first 100 of 348 *samānā* hits and the first 50 of 96 bold *samāna* hits, and its closing line says so.
+
+**Proposals:** 1 line, `samāna * OK` (AUTO). 0 REVIEW.
+
+**Missing terms:** 2, written as plain Pali or Chinese in the entry instead of marks.
+- `mahāsamāna` 大等天
+- `mānusuttamā` 上人天

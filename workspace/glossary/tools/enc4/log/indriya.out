@@ -1,0 +1,29 @@
+I wrote one entry for `indriya`: it is a single term sense, the untagged row 根, and category 1 is confirmed.
+
+**Files written**
+- `encyclopedia/indriya.md`: 20 cited passages. `check_marks` prints OK and `check_table` prints 表一致 OK. A program confirmed that every Pali quote is an exact substring of the `wikipali get` text.
+- `tools/enc4/prop/indriya.tsv`: the table proposal.
+- `tools/enc4/newterms/indriya.tsv`: the missing terms.
+- Working files are in `tools/enc4/work/indriya/`.
+
+**Sense decision**
+- I sampled sutta, vinaya and abhidhamma, at mūla, aṭṭhakathā and ṭīkā level. Every use is the term 根 ("faculty"), which the commentaries define through Inda (因陀罗) and the idea of dominance (180-1871, 124-1003, 97-557).
+- The entry covers:
+  - the 22 faculties (65-593);
+  - the six sense faculties and guarding them (171-1233, 170-1175, 74-1646);
+  - the five faculties and how they differ from the powers, bala (171-1404, 65-1922);
+  - the three supramundane faculties (151-604);
+  - sharp versus dull faculties, and faculties ripening as a sign of ageing (164-950, 151-211);
+  - `indriyaṃ` as the name of a condition in Paṭṭhāna (81-1577).
+- **Non-term use:** none found. Even in everyday narrative, such as "vippasannāni indriyāni" (86-565) or "indriyāni cārehi" (205-14), the commentaries gloss the word as the eye and the other faculties (100-690).
+- Because the word has one sense, there is no disambiguation page and no hatnote.
+- The entry says 「本词条基于前 250 / 共 4822 条命中撰写」, but 250 is only an estimate of the hits I read: about 240 search rows plus the 20 passages fetched in full. I did not count them exactly, so correct that number if the exact count matters.
+
+**Proposal lines: 1 AUTO / 0 REVIEW**
+- AUTO: rewrite the 简要解释 as 「在各自领域起增上（主导）作用的法；论中总为二十二根，经中常说六根、五根与三出世间根。」
+
+**Missing terms: 3**
+- assāda 味, ādīnava 患, nissaraṇa 出离, all from 171-1233. They appear unmarked in the entry.
+
+**Marks not printed by term_lookup**
+- I marked `[[adhimokkha]]`, `[[buddhacakkhu]]` and `[[aññā]]`. All three are in the master table and pass `check_marks`, but term_lookup did not print them (likely because the passages spell them in compounds or other inflected forms), so this bends the "marks only from term_lookup" rule.

@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 120,
+      "paragraph": 529,
+      "rank": 1010,
+      "paliTitle": "Bhāvetabbaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 138,
+          "paragraph": 138,
+          "title": "paṭisambhidāmagga-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 120,
+          "paragraph": 3,
+          "title": "Paṭisambhidāmagga-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 120,
+          "paragraph": 72,
+          "title": "(1) Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 120,
+          "paragraph": 73,
+          "title": "1. Ñāṇakathā",
+          "level": 3
+        },
+        {
+          "book": 120,
+          "paragraph": 264,
+          "title": "1. Sutamayañāṇaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 120,
+          "paragraph": 509,
+          "title": "Bhāvetabbaniddesavaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 529,
+          "title": "paṭi.ma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/120-509/read#529",
+      "highlight": "<b>Vīriyaṃ vāhetī</b>ti yogāvacaro vīriyaṃ pavatteti. Heṭṭhā esanāpaṭilābhaekarasaāsevanavacanāni bhāvanānaṃ visesadassanatthaṃ vuttāni ‘‘evaṃbhūtā ca bhāvanā’’ti. Idha ‘‘tattha jātānaṃ dhammānaṃ anativattanaṭṭhena indriyānaṃ ekarasaṭṭhena tadupagavīriyavāhanaṭṭhena āsevanaṭṭhenā’’ti vacanāni bhāvanāhetudassanatthaṃ vuttāni ‘‘iminā ca iminā ca hetunā bhāvanā’’ti. Heṭṭhā āsevanābhāvanāti nānākkhaṇavasena vuttā, idha āsevanaṭṭhena bhāvanāti ekakkhaṇavasenāti viseso. <b>Rūpaṃ passanto bhāvetī</b>tiādīsu rūpādīni passitabbākārena passanto bhāvetabbaṃ bhāvanaṃ bhāvetīti attho. <b>Ekarasā hontī</b>ti vimuttirasena, <mark>kiccarasena</mark> vā ekarasā honti. <b>Vimuttiraso</b>ti sampattiraso. Kiccasampattiatthena raso nāma pavuccatīti hi vuttanti."
+    }
+  ]
+}

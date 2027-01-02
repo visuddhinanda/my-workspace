@@ -1,0 +1,353 @@
+{
+  "count": 6,
+  "rows": [
+    {
+      "book": 87,
+      "paragraph": 370,
+      "rank": 1010,
+      "paliTitle": "4. Aggappasādasuttaṃ",
+      "path": [
+        {
+          "book": 93,
+          "paragraph": 93,
+          "title": "catukkanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 87,
+          "paragraph": 3,
+          "title": "Catukkanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 87,
+          "paragraph": 4,
+          "title": "1. Paṭhamapaṇṇāsakaṃ",
+          "level": 2
+        },
+        {
+          "book": 87,
+          "paragraph": 340,
+          "title": "4. Cakkavaggo",
+          "level": 3
+        },
+        {
+          "book": 87,
+          "paragraph": 366,
+          "title": "4. Aggappasādasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 41,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 45,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 35,
+          "title": "An II"
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 344,
+          "title": "aṃ 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 370,
+          "title": "a.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/87-366/read#370",
+      "highlight": "‘‘Yāvatā, bhikkhave, <mark>saṅghā</mark> vā gaṇā vā, tathāgatasāvakasaṅgho tesaṃ aggamakkhāyati, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassa. Ye, bhikkhave, saṅghe pasannā, agge te pasannā. Agge kho pana pasannānaṃ aggo vipāko hoti. Ime kho, bhikkhave, cattāro aggappasādā’’ti."
+    },
+    {
+      "book": 88,
+      "paragraph": 166,
+      "rank": 1010,
+      "paliTitle": "2. Cundīsuttaṃ",
+      "path": [
+        {
+          "book": 94,
+          "paragraph": 94,
+          "title": "pañcakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 88,
+          "paragraph": 3,
+          "title": "Pañcakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 88,
+          "paragraph": 140,
+          "title": "4. Sumanavaggo",
+          "level": 2
+        },
+        {
+          "book": 88,
+          "paragraph": 160,
+          "title": "2. Cundīsuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 166,
+          "title": "a.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/88-160/read#166",
+      "highlight": "‘‘Yāvatā, cundi, <mark>saṅghā</mark> vā gaṇā vā, tathāgatasāvakasaṅgho tesaṃ aggamakkhāyati, yadidaṃ – cattāri purisayugāni aṭṭha purisapuggalā, esa bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassa. Ye kho, cundi, saṅghe pasannā, agge te pasannā. Agge kho pana pasannānaṃ aggo vipāko hoti."
+    },
+    {
+      "book": 93,
+      "paragraph": 472,
+      "rank": 1010,
+      "paliTitle": "Campeyyakabrāhmaṇagahapatikā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 470,
+          "title": "Campeyyakabrāhmaṇagahapatikā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 143,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 112,
+          "title": "Dn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 472,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-470/read#472",
+      "highlight": "301. Assosuṃ kho campeyyakā brāhmaṇagahapatikā – ‘‘samaṇo khalu bho gotamo sakyaputto sakyakulā pabbajito aṅgesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi campaṃ anuppatto campāyaṃ viharati gaggarāya pokkharaṇiyā tīre. Taṃ kho pana bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato – ‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti. So imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedeti. So dhammaṃ deseti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāseti. Sādhu kho pana tathārūpānaṃ arahataṃ dassanaṃ  hotī’’ti. Atha  kho campeyyakā brāhmaṇagahapatikā campāya nikkhamitvā saṅghasaṅghī [<mark>saṅghā</mark> saṅghī (sī. syā. pī.)] gaṇībhūtā yena gaggarā pokkharaṇī tenupasaṅkamanti."
+    },
+    {
+      "book": 93,
+      "paragraph": 473,
+      "rank": 1010,
+      "paliTitle": "Campeyyakabrāhmaṇagahapatikā",
+      "path": [
+        {
+          "book": 99,
+          "paragraph": 99,
+          "title": "dīghanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 93,
+          "paragraph": 3,
+          "title": "(DN) Sīlakkhandhavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 93,
+          "paragraph": 469,
+          "title": "4. Soṇadaṇḍasuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 93,
+          "paragraph": 470,
+          "title": "Campeyyakabrāhmaṇagahapatikā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 98,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 105,
+          "title": "dī 1"
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 144,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 113,
+          "title": "Dn I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 473,
+          "title": "dī.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/93-470/read#473",
+      "highlight": "302. Tena kho pana samayena soṇadaṇḍo brāhmaṇo uparipāsāde divāseyyaṃ upagato hoti. Addasā kho soṇadaṇḍo brāhmaṇo campeyyake brāhmaṇagahapatike campāya nikkhamitvā saṅghasaṅghī  [saṅghe saṅghī (sī. pī.) <mark>saṅghā</mark> saṅghī (syā.)] gaṇībhūte yena gaggarā pokkharaṇī tenupasaṅkamante. Disvā khattaṃ āmantesi – ‘‘kiṃ nu kho, bho khatte, campeyyakā brāhmaṇagahapatikā campāya  nikkhamitvā saṅghasaṅghī gaṇībhūtā yena gaggarā pokkharaṇī tenupasaṅkamantī’’ti? ‘‘Atthi kho, bho, samaṇo gotamo sakyaputto sakyakulā pabbajito aṅgesu cārikaṃ caramāno mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi campaṃ anuppatto campāyaṃ viharati gaggarāya pokkharaṇiyā tīre. Taṃ kho pana bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato – ‘itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti. Tamete bhavantaṃ gotamaṃ dassanāya upasaṅkamantī’’ti. ‘‘Tena hi, bho khatte, yena campeyyakā brāhmaṇagahapatikā tenupasaṅkama, upasaṅkamitvā campeyyake brāhmaṇagahapatike evaṃ vadehi – ‘soṇadaṇḍo, bho, brāhmaṇo evamāha – āgamentu kira bhavanto, soṇadaṇḍopi brāhmaṇo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī’’’ti. ‘‘Evaṃ, bho’’ti kho so khattā soṇadaṇḍassa  brāhmaṇassa paṭissutvā yena campeyyakā brāhmaṇagahapatikā tenupasaṅkami; upasaṅkamitvā campeyyake brāhmaṇagahapatike etadavoca – ‘‘soṇadaṇḍo  bho brāhmaṇo evamāha – ‘āgamentu kira bhavanto, soṇadaṇḍopi brāhmaṇo samaṇaṃ gotamaṃ dassanāya upasaṅkamissatī’’’ti."
+    },
+    {
+      "book": 158,
+      "paragraph": 897,
+      "rank": 1010,
+      "paliTitle": "1. Aggappasādasuttaṃ",
+      "path": [
+        {
+          "book": 177,
+          "paragraph": 177,
+          "title": "itivuttakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 158,
+          "paragraph": 3,
+          "title": "Itivuttakapāḷi",
+          "level": 1
+        },
+        {
+          "book": 158,
+          "paragraph": 463,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 158,
+          "paragraph": 892,
+          "title": "5. Pañcamavaggo",
+          "level": 3
+        },
+        {
+          "book": 158,
+          "paragraph": 893,
+          "title": "1. Aggappasādasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 64,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 299,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 255,
+          "title": "itivuttaka"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 897,
+          "title": "itivutta."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/158-893/read#897",
+      "highlight": "‘‘Yāvatā, bhikkhave, <mark>saṅghā</mark> vā gaṇā vā, tathāgatasāvakasaṅgho tesaṃ aggamakkhāyati, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā  esa  bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassa. Ye, bhikkhave, saṅghe pasannā, agge te pasannā. Agge kho pana pasannānaṃ aggo vipāko hoti. Ime kho, bhikkhave, tayo aggappasādā’’ti. Etamatthaṃ bhagavā avoca. Tatthetaṃ iti vuccati –"
+    },
+    {
+      "book": 163,
+      "paragraph": 97,
+      "rank": 1010,
+      "paliTitle": "18.",
+      "path": [
+        {
+          "book": 182,
+          "paragraph": 182,
+          "title": "therīgāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 163,
+          "paragraph": 3,
+          "title": "Therīgāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 163,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 163,
+          "paragraph": 92,
+          "title": "18. Saṅghātherīgāthā",
+          "level": 4
+        },
+        {
+          "book": 163,
+          "paragraph": 93,
+          "title": "18.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 97,
+          "title": "therī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/163-93/read#97",
+      "highlight": "… <mark>Saṅghā</mark> therī…."
+    }
+  ]
+}

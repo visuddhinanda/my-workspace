@@ -1,0 +1,935 @@
+{
+  "count": 19,
+  "rows": [
+    {
+      "book": 127,
+      "paragraph": 220,
+      "rank": 2009,
+      "paliTitle": "29.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 31,
+          "title": "1. Uragavaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 203,
+          "title": "6. Pañcaputtakhādakapetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 217,
+          "title": "29.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 220,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-217/read#220",
+      "highlight": "Imā <mark>tisso</mark> gāthā abhāsi."
+    },
+    {
+      "book": 127,
+      "paragraph": 385,
+      "rank": 2009,
+      "paliTitle": "65.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 31,
+          "title": "1. Uragavaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 348,
+          "title": "10. Khallāṭiyapetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 382,
+          "title": "65.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 385,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-382/read#385",
+      "highlight": "<mark>Tisso</mark> gāthāyo avocuṃ."
+    },
+    {
+      "book": 127,
+      "paragraph": 569,
+      "rank": 2009,
+      "paliTitle": "103.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 530,
+          "title": "1. Saṃsāramocakapetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 565,
+          "title": "103.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 569,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-565/read#569",
+      "highlight": "Athāyasmā sāriputto taṃ petiṃ pīṇindriyaṃ parisuddhachavivaṇṇaṃ dibbavatthābharaṇālaṅkāraṃ samantato attano pabhāya obhāsentiṃ attano santikaṃ upagantvā ṭhitaṃ disvā paccakkhato kammaphalaṃ tāya vibhāvetukāmo hutvā <mark>tisso</mark> gāthā abhāsi –"
+    },
+    {
+      "book": 127,
+      "paragraph": 904,
+      "rank": 2009,
+      "paliTitle": "211.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 881,
+          "title": "6. Kaṇhapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 901,
+          "title": "211.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 904,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-901/read#904",
+      "highlight": "<mark>Tisso</mark> gāthāyo abhāsi."
+    },
+    {
+      "book": 127,
+      "paragraph": 1053,
+      "rank": 2009,
+      "paliTitle": "246.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1047,
+          "title": "8. Cūḷaseṭṭhipetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1049,
+          "title": "246.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1053,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1049/read#1053",
+      "highlight": "Evaṃ raññā puṭṭho peto attano pavattiṃ kathento <mark>tisso</mark> gāthā abhāsi –"
+    },
+    {
+      "book": 127,
+      "paragraph": 1145,
+      "rank": 2009,
+      "paliTitle": "265.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1100,
+          "title": "9. Aṅkurapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1142,
+          "title": "265.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1145,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1142/read#1145",
+      "highlight": "Imā <mark>tisso</mark> gāthā abhāsi."
+    },
+    {
+      "book": 127,
+      "paragraph": 1235,
+      "rank": 2009,
+      "paliTitle": "286.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1100,
+          "title": "9. Aṅkurapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1232,
+          "title": "286.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1235,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1232/read#1235",
+      "highlight": "<mark>Tisso</mark> gāthā abhāsi."
+    },
+    {
+      "book": 127,
+      "paragraph": 1687,
+      "rank": 2009,
+      "paliTitle": "382.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1618,
+          "title": "13. Ḍhubbaripetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1684,
+          "title": "382.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1687,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1684/read#1687",
+      "highlight": "<mark>Tisso</mark> gāthā abhāsi. Tāsaṃ attho heṭṭhā vuttoyeva."
+    },
+    {
+      "book": 127,
+      "paragraph": 3198,
+      "rank": 2009,
+      "paliTitle": "813.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 2283,
+          "title": "4. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 3163,
+          "title": "16. Saṭṭhikūṭapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 3195,
+          "title": "813.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3198,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-3195/read#3198",
+      "highlight": "<mark>Tisso</mark> gāthāyo abhāsi."
+    },
+    {
+      "book": 127,
+      "paragraph": 544,
+      "rank": 1010,
+      "paliTitle": "97.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 530,
+          "title": "1. Saṃsāramocakapetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 541,
+          "title": "97.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 544,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-541/read#544",
+      "highlight": "Katakammaṃ puṭṭhā ‘‘adānasīlā maccharinī hutvā petayoniyaṃ nibbattitvā evaṃ mahādukkhaṃ anubhavāmī’’ti dassentī <mark>tisso</mark> gāthā abhāsi –"
+    },
+    {
+      "book": 127,
+      "paragraph": 557,
+      "rank": 1010,
+      "paliTitle": "100.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 530,
+          "title": "1. Saṃsāramocakapetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 551,
+          "title": "100.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 557,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-551/read#557",
+      "highlight": "Evaṃ petiyā vutte yathā so thero paṭipajji, taṃ dassetuṃ saṅgītikārehi <mark>tisso</mark> gāthā vuttā –"
+    },
+    {
+      "book": 127,
+      "paragraph": 680,
+      "rank": 1010,
+      "paliTitle": "3. Mattāpetivatthuvaṇṇanā",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 679,
+          "title": "3. Mattāpetivatthuvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 71,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 680,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-679/read#680",
+      "highlight": "<b>Naggā dubbaṇṇarūpāsī</b>ti idaṃ satthari jetavane viharante mattaṃ nāma petiṃ ārabbha vuttaṃ. Sāvatthiyaṃ kira aññataro kuṭumbiko saddho pasanno ahosi. Tassa bhariyā assaddhā appasannā kodhanā vañjhā ca ahosi nāmena mattā nāma. Atha so kuṭumbiko kulavaṃsūpacchedanabhayena sadisakulato <mark>tissaṃ</mark> nāma aññaṃ kaññaṃ ānesi. Sā ahosi saddhā pasannā  sāmino ca piyā manāpā, sā nacirasseva gabbhinī hutvā dasamāsaccayena puttaṃ vijāyi, ‘‘bhūto’’tissa nāmaṃ ahosi. Sā gehassāminī hutvā cattāro bhikkhū sakkaccaṃ upaṭṭhahi, vañjhā pana taṃ usūyati."
+    },
+    {
+      "book": 127,
+      "paragraph": 798,
+      "rank": 1010,
+      "paliTitle": "167.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 679,
+          "title": "3. Mattāpetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 789,
+          "title": "167.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 82,
+          "title": "petavatthu-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 798,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-789/read#798",
+      "highlight": "152. Evaṃ sā petī tissāya pucchitamatthaṃ katthetvā puna pubbe tassā vacanaṃ akatvā attanā kataṃ aparādhaṃ pakāsentī <b>‘‘tadeva maṃ tva’’</b>ntiādimāha. Tattha <b>tadevā</b>ti tadā eva, mayhaṃ manussattabhāve ṭhitakāleyeva. Tathevāti vā pāṭho, yathā etarahi jātaṃ, taṃ tathā evāti attho. <b>Ma</b>nti attānaṃ niddisati, <b>tva</b>nti <mark>tissaṃ</mark>. <b>Avacā</b>ti abhaṇi. Yathā pana avaca, taṃ dassetuṃ <b>‘‘pāpakamma’’</b>ntiādi vuttaṃ. ‘‘Pāpakammānī’’ti  pāḷi. ‘‘Tvaṃ pāpakammāniyeva karosi, pāpehi pana kammehi sugati sulabhā na hoti, atha kho duggati eva sulabhā’’ti yathā maṃ tvaṃ pubbe avaca ovadi, taṃ tathevāti vadati."
+    },
+    {
+      "book": 127,
+      "paragraph": 799,
+      "rank": 1010,
+      "paliTitle": "167.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 679,
+          "title": "3. Mattāpetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 789,
+          "title": "167.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 799,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-789/read#799",
+      "highlight": "153. Taṃ sutvā tissā <b>‘‘vāmato maṃ tvaṃ paccesī’’</b>tiādinā <mark>tisso</mark> gāthā āha. Tattha <b>vāmato maṃ tvaṃ paccesī</b>ti vilomato maṃ tvaṃ adhigacchasi, tuyhaṃ hitesimpi vipaccanīkakāriniṃ katvā maṃ gaṇhāsi. <b>Maṃ usūyasī</b>ti mayhaṃ usūyasi, mayi issaṃ karosi. <b>Passa pāpānaṃ kammānaṃ, vipāko hoti yādiso</b>ti pāpakānaṃ nāma kammānaṃ vipāko yādiso yathā ghorataro, taṃ paccakkhato passāti vadati."
+    },
+    {
+      "book": 127,
+      "paragraph": 805,
+      "rank": 1010,
+      "paliTitle": "167.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 679,
+          "title": "3. Mattāpetivatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 789,
+          "title": "167.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 805,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-789/read#805",
+      "highlight": "159-161. Taṃ sutvā tissā tamatthaṃ attano sāmikassa ārocetvā dutiyadivase aṭṭha bhikkhū bhojetvā tassā dakkhiṇamādisi, sā tāvadeva paṭiladdhadibbasampattikā puna tissāya santikaṃ upasaṅkami. Tamatthaṃ dassetuṃ saṅgītikārehi <b>‘‘sādhūti sā paṭissutvā’’</b>tiādikā <mark>tisso</mark> gāthā ṭhapitā."
+    },
+    {
+      "book": 127,
+      "paragraph": 1375,
+      "rank": 1010,
+      "paliTitle": "316.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 529,
+          "title": "2. Ubbarivaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1100,
+          "title": "9. Aṅkurapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1372,
+          "title": "316.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 137,
+          "title": "PvA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1375,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1372/read#1375",
+      "highlight": "314-5. Tattha <b>rūpe</b>ti rūpahetu, attano rūpasampattinimittanti attho. <b>Sadde</b>tiādīsupi eseva nayo. <b>Āyunā</b>ti jīvitena. Nanu ca devānaṃ jīvitaṃ paricchinnappamāṇaṃ vuttaṃ. Saccaṃ vuttaṃ, taṃ pana yebhuyyavasena. Tathā hi ekaccānaṃ devānaṃ yogavipattiādinā antarāmaraṇaṃ hotiyeva. Indako pana <mark>tisso</mark> vassakoṭiyo saṭṭhi ca vassasahassāni paripūretiyeva. Tena vuttaṃ ‘‘āyunā atirocatī’’ti. <b>Yasasā</b>ti mahatiyā parivārasampattiyā. <b>Vaṇṇenā</b>ti saṇṭhānasampattiyā. Vaṇṇadhātusampadā pana ‘‘rūpe’’ti iminā vuttāyeva. <b>Ādhipaccenā</b>ti issariyena."
+    },
+    {
+      "book": 127,
+      "paragraph": 1836,
+      "rank": 1010,
+      "paliTitle": "415.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 1708,
+          "title": "3. Cūḷavaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 1803,
+          "title": "2. Sāṇavāsittherapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 1829,
+          "title": "415.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 158,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1836,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-1829/read#1836",
+      "highlight": "413-5. Yathā pana viññāpayi, taṃ dassetuṃ <b>‘‘mātā pitā cā’’</b>tiādinā <mark>tisso</mark> gāthā vuttā. Tattha <b>mātā pitā ca te</b>ti tava mātā ca pitā ca. <b>Anukampassū</b>ti anuggaṇha anudayaṃ  karohi. <b>Anvādisāhī</b>ti ādisa. <b>No</b>ti amhākaṃ. <b>Tava dinnenā</b>ti tayā dinnena."
+    },
+    {
+      "book": 127,
+      "paragraph": 2434,
+      "rank": 1010,
+      "paliTitle": "550.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 2283,
+          "title": "4. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 2284,
+          "title": "1. Ambasakkarapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 2432,
+          "title": "550.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2434,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-2432/read#2434",
+      "highlight": "Nirūpadhī sabbapapañcakhīṇo, <mark>tisso</mark> vijjā anuppatto jutimā."
+    },
+    {
+      "book": 127,
+      "paragraph": 2844,
+      "rank": 1010,
+      "paliTitle": "713.",
+      "path": [
+        {
+          "book": 145,
+          "paragraph": 145,
+          "title": "petavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 127,
+          "paragraph": 3,
+          "title": "Petavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 127,
+          "paragraph": 2283,
+          "title": "4. Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 127,
+          "paragraph": 2643,
+          "title": "3. Nandakapetavatthuvaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 127,
+          "paragraph": 2817,
+          "title": "713.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2844,
+          "title": "peta.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/127-2817/read#2844",
+      "highlight": "709-12. Evaṃ petena saraṇesu sīlesu ca samādapito rājā pasannamānaso tena attano kataṃ upakāraṃ tāva kittetvā saraṇādīsu patiṭṭhahanto <b>‘‘atthakāmo’’</b>tiādikā <mark>tisso</mark> gāthā vatvā pubbe attanā gahitāya pāpikāya diṭṭhiyā paṭinissaṭṭhabhāvaṃ pakāsento <b>‘‘ophuṇāmī’’</b>ti gāthamāha."
+    }
+  ]
+}

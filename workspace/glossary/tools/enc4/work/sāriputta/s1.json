@@ -1,0 +1,89 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 215,
+      "paragraph": 309,
+      "rank": 1010,
+      "paliTitle": "14. Sāriputtamoggallānapabbajjākathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 304,
+          "title": "14. Sāriputtamoggallānapabbajjākathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 309,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-304/read#309",
+      "highlight": "[apa. 1.1.286 therāpadānepi] ‘‘Ye dhammā <mark>hetuppabhavā</mark>, tesaṃ hetuṃ tathāgato āha;"
+    },
+    {
+      "book": 215,
+      "paragraph": 318,
+      "rank": 1010,
+      "paliTitle": "14. Sāriputtamoggallānapabbajjākathā",
+      "path": [
+        {
+          "book": 277,
+          "paragraph": 277,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 215,
+          "paragraph": 3,
+          "title": "(VN)Mahāvaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 215,
+          "paragraph": 4,
+          "title": "1. Mahākhandhako",
+          "level": 2
+        },
+        {
+          "book": 215,
+          "paragraph": 304,
+          "title": "14. Sāriputtamoggallānapabbajjākathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 318,
+          "title": "mahāva."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/215-304/read#318",
+      "highlight": "‘‘Ye dhammā <mark>hetuppabhavā</mark>, tesaṃ hetuṃ tathāgato āha;"
+    }
+  ]
+}

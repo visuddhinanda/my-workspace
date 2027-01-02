@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 96,
+      "paragraph": 2107,
+      "rank": 1010,
+      "paliTitle": "Upādābhājanīyakathā",
+      "path": [
+        {
+          "book": 102,
+          "paragraph": 102,
+          "title": "dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 96,
+          "paragraph": 4,
+          "title": "Dhammasaṅgaṇī-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 96,
+          "paragraph": 1968,
+          "title": "2. Rūpakaṇḍo",
+          "level": 2
+        },
+        {
+          "book": 96,
+          "paragraph": 2040,
+          "title": "Rūpavibhatti",
+          "level": 3
+        },
+        {
+          "book": 96,
+          "paragraph": 2046,
+          "title": "Dukaniddesavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 96,
+          "paragraph": 2047,
+          "title": "Upādābhājanīyakathā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2107,
+          "title": "dha.sa.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/96-2047/read#2107",
+      "highlight": "634. Jīvitindriyaniddese yaṃ vattabbaṃ taṃ heṭṭhā arūpajīvitindriye vuttameva. Kevalañhi tattha <b>yo tesaṃ arūpīnaṃ dhammāna</b>nti vuttaṃ, idha rūpajīvitindriyattā <b>yo tesaṃ rūpīnaṃ dhammāna</b>nti ayameva viseso. Lakkhaṇādīni panassa evaṃ veditabbāni – <mark>sahajātarūpānupālanalakkhaṇaṃ</mark> <b>jīvitindriyaṃ,</b> tesaṃ pavattanarasaṃ, tesaṃ yeva ṭhapanapaccupaṭṭhānaṃ, yāpayitabbabhūtapadaṭṭhānanti."
+    }
+  ]
+}

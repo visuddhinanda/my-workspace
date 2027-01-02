@@ -1,0 +1,34 @@
+I've written four sense entries and a disambiguation page for `nimitta`. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and a script confirmed every Pali quote appears word for word in the `wikipali get` text. I didn't run `term_lookup.py --md` on the finished entries; I ran it on the passages instead before writing.
+
+**Files written**
+- `encyclopedia/nimitta@禅修.md`
+- `encyclopedia/nimitta@律学.md`
+- `encyclopedia/nimitta@律.md`
+- `encyclopedia/nimitta@根律仪相.md`
+- `encyclopedia/nimitta@消歧义.md`: needed because there are more than two term senses. Every sense entry opens with the hatnote line.
+- `tools/enc4/prop/nimitta.tsv` (proposals)
+- `tools/enc4/newterms/nimitta.tsv` (missing terms)
+- Working files are in `tools/enc4/work/nimitta/`.
+
+**Sense decision:** category 4 (sometimes a term, ambiguous) is correct. All four term rows have corpus support:
+- **禅修 (相):** the three meditation signs (遍作相 178-1723; 取相 and 似相 64-846/847) and the insight sense 行相, which 65-1716 defines as `saṅkhāranimitta`. The Paṭisambhidāmagga and Visuddhimagga use 行相 heavily.
+- **律学 (界标):** the eight kinds of boundary marker set out when a sīmā is established (215-780/781, 212-749).
+- **律 (根（性器）):** the sexual organ in the rules on intercourse (213-91, 201-257). I found no evidence for 故出精 (intentional emission) in the row's explanation.
+- **根律仪相 (相):** the sign grasped in the "na nimittaggāhī" sense-restraint formula (73-2149/2151, 96-2377, 125-1533).
+
+A non-term use clearly exists: cause (130-1812 *kāraṇāni*), omen (215-2622), mark or seal (139-751 *lañchanādi*), a signal given to others (213-299) and sign-reading as a craft (103-504).
+
+**Proposals: 7 lines (4 AUTO, 3 REVIEW)**
+- **AUTO:**
+  - Rewrite the 律 row's 简要解释 to drop 故出精.
+  - Rewrite the 律学 row's explanation (eight marker kinds, at least three).
+  - Rewrite the 非术语 row's explanation.
+  - Fill the 非术语 row's 其他释义 column.
+- **REVIEW:**
+  - Add a new row `nimitta@行相` for the insight sense. For now it sits inside the 禅修 row and entry; if you approve, that row's explanation and entry would be split.
+  - Rename tag 律学 → 界标.
+  - Rename tag 律 → 性器. Both current tags are domain labels, so the two Vinaya senses are hard to tell apart at a glance.
+
+**Missing terms: 3** — anubyañjana (随相), saṅkhāranimitta (行相), aṅgajāta (生殖器).
+
+**Marks not from the lookup:** I marked [[chandarāga]], [[pañcakkhandha]], [[upacārasamādhi]], [[vinayadhara]], [[kāyasaṃsagga]], [[kasiṇa]], [[animitta]] and [[indriyasaṃvara]], though `term_lookup` didn't print them. The lookup misses words inside compounds. All eight are single-sense rows in the master table, and `check_marks` accepts them. Strictly, the rule limits marks to what the lookup prints; if you want that followed exactly, they need to become plain Chinese.

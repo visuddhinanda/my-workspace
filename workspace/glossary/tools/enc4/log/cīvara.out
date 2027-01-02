@@ -1,0 +1,21 @@
+I wrote the entry for `cīvara`. `check_marks.py` and `check_table.py` both pass, and a script confirmed every Pali quote is an exact substring of the fetched source paragraph.
+
+**Files written**
+- `workspace/glossary/encyclopedia/cīvara.md`
+- `workspace/glossary/tools/enc4/prop/cīvara.tsv`
+- `workspace/glossary/tools/enc4/newterms/cīvara.tsv`
+- Working files (search results, fetched text, quote-check script) are in `tools/enc4/work/cīvara/`.
+
+**Sense decision:** one term sense, so one entry, `cīvara.md`, with an empty tag and meaning 衣. In the hits I sampled across sutta, vinaya and abhidhamma (mūla, aṭṭhakathā and ṭīkā), every use means the robe of someone who has gone forth. The Vinaya defines it strictly: one of six cloths, with a minimum size (213-1926, 138-2545).
+- **Non-term use:** none found. No hit uses the word for a layperson's everyday clothes.
+- **Closest case:** the Jātaka commentary uses it for the robe the Bodhisatta wears as an ascetic (113-203). I treated that as an extension of the same sense, not a separate row.
+
+**Proposal lines:** 1 (1 AUTO, 0 REVIEW). It is the single "OK" line: 类 1 and the current 简要解释 both match the corpus.
+
+**Missing terms:** 4, written as plain Chinese in the entry and listed for your approval:
+- ticīvara 三衣
+- gahapaticīvara 居士衣
+- kappabindu 净点
+- arahaddhaja 阿拉汉幢
+
+**Check before accepting the entry:** four marks did not come from the term lookup, because the lookup did not print them: `[[pācittiya]]`, `[[kaṭhina@律学]]` (the corpus spells it kathina), `[[sāketa]]` and `[[sāriputta]]`. All four rows exist in the master table and `check_marks` accepted them.

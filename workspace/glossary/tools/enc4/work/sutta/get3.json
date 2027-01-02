@@ -1,0 +1,233 @@
+[
+  {
+    "id": "a13e7aa3-5111-40d3-af89-7c28b4f902d6",
+    "content": "<span>Tasmā <strong>sutte</strong>ti tepiṭake buddhavacane otāretabbāni .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Tasmā <strong>sutte</strong>ti tepiṭake buddhavacane otāretabbāni .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 2,
+    "word_end": 8,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "3a92030a-2785-4b62-a685-5bd4c2ff7f49",
+    "content": "<span><strong>Vinaye</strong>ti etasmiṃ rāgādivinayakāraṇe saṃsandetabbānīti ayamettha attho .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Vinaye</strong>ti etasmiṃ rāgādivinayakāraṇe saṃsandetabbānīti ayamettha attho .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 9,
+    "word_end": 16,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "4a15d68f-8f50-4a9f-9d40-25bbcecc5c4a",
+    "content": "<span><strong>Na</strong> <strong>ceva</strong> <strong>sutte</strong> <strong>osarantī</strong>ti suttapaṭipāṭiyā katthaci anāgantvā challiṃ uṭṭhapetvā guḷhavessantara-guḷhaummagga-guḷhavinaya-vedallapiṭakānaṃ aññatarato āgatāni paññāyantīti attho .</span>",
+    "content_type": "html",
+    "html": "<span><span><span><strong>Na</strong> <strong>ceva</strong> <strong>sutte</strong> <strong>osarantī</strong>ti suttapaṭipāṭiyā katthaci anāgantvā challiṃ uṭṭhapetvā guḷhavessantara-guḷhaummagga-guḷhavinaya-vedallapiṭakānaṃ aññatarato āgatāni paññāyantīti attho .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 17,
+    "word_end": 32,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "fa6413ee-3944-4506-84ff-b06265b6ca92",
+    "content": "<span>Evaṃ āgatāni hi rāgādivinaye ca na paññāyamānāni chaḍḍetabbāni honti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Evaṃ āgatāni hi rāgādivinaye ca na paññāyamānāni chaḍḍetabbāni honti .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 33,
+    "word_end": 42,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "247dacc3-b166-4d2c-9f7c-0633b07cca75",
+    "content": "<span>Tena vuttaṃ –</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Tena vuttaṃ –</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 43,
+    "word_end": 45,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "9b6ef958-1c04-42f3-918b-4be894dc37d3",
+    "content": "<span>‘‘ iti hetaṃ , bhikkhave , chaḍḍeyyāthā ’’ ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ iti hetaṃ , bhikkhave , chaḍḍeyyāthā ’’ ti .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 46,
+    "word_end": 57,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "a552ffc1-986f-49b0-a881-e2bfa69b467f",
+    "content": "<span>Etenupāyena sabbattha attho veditabbo .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Etenupāyena sabbattha attho veditabbo .</span></span></span>\n",
+    "book": 104,
+    "paragraph": 617,
+    "word_start": 58,
+    "word_end": 62,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:14:37.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

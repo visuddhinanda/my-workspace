@@ -1,0 +1,107 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 84,
+      "paragraph": 164,
+      "rank": 1010,
+      "paliTitle": "1. Paṭhamavaggo",
+      "path": [
+        {
+          "book": 90,
+          "paragraph": 90,
+          "title": "ekakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 84,
+          "paragraph": 3,
+          "title": "Ekakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 84,
+          "paragraph": 162,
+          "title": "14. Etadaggavaggo",
+          "level": 2
+        },
+        {
+          "book": 84,
+          "paragraph": 163,
+          "title": "1. Paṭhamavaggo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 31,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 31,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 164,
+          "title": "a.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/84-163/read#164",
+      "highlight": "188. ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ bhikkhūnaṃ <mark>rattaññūnaṃ</mark> yadidaṃ aññāsikoṇḍañño’’ [aññātakoṇḍaññoti (ka.), aññākoṇḍañño (sī. syā. kaṃ. pī.)]."
+    },
+    {
+      "book": 84,
+      "paragraph": 219,
+      "rank": 1010,
+      "paliTitle": "5. Pañcamavaggo",
+      "path": [
+        {
+          "book": 90,
+          "paragraph": 90,
+          "title": "ekakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 84,
+          "paragraph": 3,
+          "title": "Ekakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 84,
+          "paragraph": 162,
+          "title": "14. Etadaggavaggo",
+          "level": 2
+        },
+        {
+          "book": 84,
+          "paragraph": 218,
+          "title": "5. Pañcamavaggo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 1,
+          "page": 33,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 219,
+          "title": "a.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/84-218/read#219",
+      "highlight": "235. ‘‘Etadaggaṃ, bhikkhave, mama sāvikānaṃ bhikkhunīnaṃ <mark>rattaññūnaṃ</mark> yadidaṃ mahāpajāpatigotamī’’."
+    }
+  ]
+}

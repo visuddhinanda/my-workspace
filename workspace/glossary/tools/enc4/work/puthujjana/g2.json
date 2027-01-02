@@ -1,0 +1,134 @@
+[
+  {
+    "id": "aa8f5f46-ab94-4872-a090-c24d10506453",
+    "content": "<span>‘‘ Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span></span></span>\n",
+    "book": 103,
+    "paragraph": 352,
+    "word_start": 2,
+    "word_end": 9,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:12:34.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "41a20413-3d73-4223-ae8e-e3c08771c921",
+    "content": "<span>Andho puthujjano eko , kalyāṇeko puthujjano ’’ ti .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Andho puthujjano eko , kalyāṇeko puthujjano ’’ ti .</span></span></span>\n",
+    "book": 103,
+    "paragraph": 353,
+    "word_start": 2,
+    "word_end": 11,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:12:34.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "f8d08098-2a7d-4ede-b2f2-6a1faf8dce01",
+    "content": "<span>‘‘ Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>‘‘ Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span></span></span>\n",
+    "book": 205,
+    "paragraph": 156,
+    "word_start": 2,
+    "word_end": 9,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:29:29.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "4f0f8976-7acd-4c34-8b57-43b1eb630335",
+    "content": "<span>Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Duve puthujjanā vuttā , buddhenādiccabandhunā ;</span></span></span>\n",
+    "book": 130,
+    "paragraph": 140,
+    "word_start": 2,
+    "word_end": 7,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:56:59.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

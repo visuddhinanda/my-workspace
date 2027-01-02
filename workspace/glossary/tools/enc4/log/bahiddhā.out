@@ -1,0 +1,26 @@
+I wrote one entry for bahiddhā and proposed two AUTO fixes to its table explanations. `check_marks.py` prints OK and `check_table.py` prints 「表一致 OK」. A script confirmed every Pali quote is an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bahiddhā.md`
+- `workspace/glossary/tools/enc4/prop/bahiddhā.tsv`
+- `workspace/glossary/tools/enc4/newterms/bahiddhā.tsv`
+- Intermediate files are in `tools/enc4/work/bahiddhā/`.
+
+**Sense decision**
+- **One term sense (untagged main row 「外」, category 3):** no disambiguation page. The term use is the most common one: it is concentrated in 发趣论, 法集论, 分别论, 无碍解道 and the 念处 suttas. The entry covers these uses:
+  - the second member of the 论母 triad 内、外、内外 (73-1819, 73-2235, 74-13, 96-870);
+  - 念处 "bahiddhā vā kāye", which the commentary explains as another person's body (94-1352, 97-1116, 104-1490);
+  - in the two kinds of 结, 外 = 色有 and 无色有, or the five 上分结 (97-2183, 100-151);
+  - 种姓智 "从外出起", where 外 = 行之相 (120-134, 120-1110);
+  - 解脱 and 胜处 "bahiddhā rūpāni passati" (104-406, 99-1579).
+- **A non-term use exists** and is written in the entry without marks:
+  - outside the teaching (100-605, 133-1050);
+  - outside the assembly (131-1157);
+  - outside the 界 (202-1361);
+  - the other party in the roots of dispute (142-80);
+  - turning a conversation aside (100-734).
+- The entry is based on the first 150 of 1287 search hits.
+
+**Proposals:** 2 lines, 2 AUTO and 0 REVIEW. Both rewrite the 简要解释: one for the main row, one for the 非术语 row. The category stays 3.
+
+**Missing terms:** 3, written as plain Chinese in the entry — anindriyabaddha 无根系, bahiddhāsaṃyojana 外结, ajjhattasaṃyojana 内结.

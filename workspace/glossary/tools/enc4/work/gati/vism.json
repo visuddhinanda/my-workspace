@@ -1,0 +1,41 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 59,
+      "paragraph": 7104,
+      "rank": 1010,
+      "paliTitle": "6. ",
+      "path": [
+        {
+          "book": 65,
+          "paragraph": 65,
+          "title": "jinavaṃsadīpaṃ",
+          "level": 0
+        },
+        {
+          "book": 59,
+          "paragraph": 1,
+          "title": "Jinavaṃsadīpaṃ ",
+          "level": 1
+        },
+        {
+          "book": 59,
+          "paragraph": 7101,
+          "title": "6. ",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 7104,
+          "title": "jinavaṃsadīpa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/59-7101/read#7104",
+      "highlight": "Satte yathākammu’page <mark>gatīsu</mark>"
+    }
+  ]
+}

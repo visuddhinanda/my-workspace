@@ -1,0 +1,41 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 143,
+      "paragraph": 1981,
+      "rank": 1010,
+      "paliTitle": "3-10. Ānandattheraapadānaṃ",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1981,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-1981/read",
+      "highlight": "3-10. <mark>Ānandattheraapadānaṃ</mark>"
+    }
+  ]
+}

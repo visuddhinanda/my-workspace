@@ -1,0 +1,31 @@
+I wrote one entry for `bala`. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. A program checked every Pali quote against the `wikipali get` text and found no mismatches.
+
+**Files written**
+- `workspace/glossary/encyclopedia/bala.md`
+- `workspace/glossary/tools/enc4/prop/bala.tsv`
+- `workspace/glossary/tools/enc4/newterms/bala.tsv`
+- Intermediate files are in `tools/enc4/work/bala/`.
+
+**Sense decision**
+- **One term sense, so I wrote one entry.** The term is 力, meaning the powers in practice that opposing states cannot shake (100-39, 23-1248, 65-1922). It covers:
+  - the five powers (171-1498, 88-65), which the canon also counts as the five faculties (171-1317);
+  - the seven powers (95-1548, 73-536);
+  - the five powers of one in training, 有学力 (88-11);
+  - the two powers, 省察力 and 修习力 (85-36);
+  - the Tathāgata's ten powers (164-449);
+  - the list of 68 powers (151-1728).
+- **There is no second term sense and no disambiguation page.**
+- **An ordinary use exists and is the larger share.** It means bodily strength (130-1863, 127-200), power or influence (170-1505), and army (21-2929, 63-8273). In my sample of 380 out of 1,425 hits, these ordinary uses outnumber the term use.
+
+**Proposals: 3 lines (2 AUTO, 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of the untagged term row.
+- AUTO: rewrite the 简要解释 of the 非术语 row.
+- REVIEW: add the tag 「五力等诸力」 to the untagged term row. Your note says a term row gets a tag when ordinary use is the majority, which is the case here. The tag wording is my suggestion. If you approve, the entry will need to be renamed to match.
+
+**Missing terms: 4**
+- hirībala 惭力
+- ottappabala 愧力
+- sekhabala 有学力
+- ñāṇabala 智力
+
+They appear as plain Chinese in the entry for now.

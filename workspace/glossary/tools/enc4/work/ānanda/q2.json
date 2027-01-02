@@ -1,0 +1,101 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 162,
+      "paragraph": 3809,
+      "rank": 1010,
+      "paliTitle": "3. Ānandattheragāthā",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 3597,
+          "title": "17. Tiṃsanipāto",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3809,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-3809/read",
+      "highlight": "3. <mark>Ānandattheragāthā</mark>"
+    },
+    {
+      "book": 181,
+      "paragraph": 720,
+      "rank": 1010,
+      "paliTitle": "Ānandattheravatthu",
+      "path": [
+        {
+          "book": 215,
+          "paragraph": 215,
+          "title": "ekakanipāta-ṭīkā",
+          "level": 0
+        },
+        {
+          "book": 181,
+          "paragraph": 3,
+          "title": "Ekakanipāta-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 181,
+          "paragraph": 561,
+          "title": "14. Etadaggavaggo",
+          "level": 2
+        },
+        {
+          "book": 181,
+          "paragraph": 718,
+          "title": "4. Catutthaetadaggavaggavaṇṇanā",
+          "level": 3
+        },
+        {
+          "book": 181,
+          "paragraph": 719,
+          "title": "Ānandattheravatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 168,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 1,
+          "page": 183,
+          "title": "aṃ-ṭī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 720,
+          "title": "a.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/181-719/read#720",
+      "highlight": "219-223. Catutthavaggassa  paṭhame <b>heṭṭhā vuttappamāṇa</b>nti heṭṭhā koṇḍaññattherassa vatthumhi ‘‘tassa dhurapattāni navutihatthāni honti, kesaraṃ tiṃsahatthaṃ, kaṇṇikā dvādasahatthā, pādena patiṭṭhitaṭṭhānaṃ ekādasahattha’’nti evaṃ vuttappamāṇaṃ. <b>Rañño pesesī</b>ti paccantassa kupitabhāvaṃ ārocetvā pesesi. <b>Theragāthāsaṃvaṇṇanāyaṃ</b> (theragā. aṭṭha. 2.1016 <mark>ānandattheragāthāvaṇṇanā</mark>) pana ‘‘paccantassa kupitabhāvaṃ rañño anārocetvā sayameva taṃ vūpasamesi, taṃ sutvā rājā tuṭṭhamānaso puttaṃ pakkosāpetvā ‘varaṃ te, sumana, dammi, gaṇhāhī’ti āhā’’ti vuttaṃ. <b>Na metaṃ cittaṃ atthī</b>ti mama evarūpaṃ cittaṃ natthi. <b>Avañjha</b>nti atucchaṃ. <b>Aññaṃ varehī</b>ti aññaṃ patthehi, aññaṃ gaṇhāhīti vuttaṃ hoti. <b>Udakaṃ adhiṭṭhāyā</b>ti ‘‘udakaṃ hotū’’ti adhiṭṭhahitvā. <b>Gatenā</b>ti gamanena. <b>Na āmisacakkhukā</b>ti cīvarādipaccayasaṅkhātaṃ āmisaṃ na olokenti."
+    }
+  ]
+}

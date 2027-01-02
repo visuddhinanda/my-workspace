@@ -1,0 +1,101 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 106,
+      "paragraph": 84,
+      "rank": 231010,
+      "paliTitle": "5-10. Tissāditherīgāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 83,
+          "title": "5-10. Tissāditherīgāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 12,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 12,
+          "title": "ThīA"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 84,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-83/read#84",
+      "highlight": "<b>Tisse</b>  <b>yuñjassu dhammehī</b>ti tissāya theriyā gāthā. Tassā vatthu <b>tissā</b>sikkhamānāya vatthusadisaṃ. Ayaṃ pana therī hutvā arahattaṃ pāpuṇi. Yathā ca ayaṃ, evaṃ ito paraṃ <b><mark>dhīrā</mark>, vīrā, mittā, bhadrā, upasamā</b>ti pañcannaṃ therīnaṃ vatthu ekasadisameva. Sabbāpi imā kapilavatthuvāsiniyo bodhisattassa orodhabhūtā mahāpajāpatigotamiyā saddhiṃ nikkhantā obhāsagāthāya ca arahattaṃ pattā ṭhapetvā sattamiṃ. Sā pana obhāsagāthāya vinā pageva satthu santike laddhaṃ ovādaṃ nissāya vipassanaṃ ussukkāpetvā arahattaṃ pāpuṇitvā udānavasena ‘‘vīrā vīrehī’’ti gāthaṃ abhāsi. Itarāpi arahattaṃ patvā –"
+    },
+    {
+      "book": 106,
+      "paragraph": 206,
+      "rank": 1010,
+      "paliTitle": "12. Dhammadinnātherīgāthāvaṇṇanā",
+      "path": [
+        {
+          "book": 123,
+          "paragraph": 123,
+          "title": "therīgāthā-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 106,
+          "paragraph": 3,
+          "title": "Therīgāthā-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 106,
+          "paragraph": 4,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 106,
+          "paragraph": 147,
+          "title": "12. Dhammadinnātherīgāthāvaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 206,
+          "title": "therī.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/106-147/read#206",
+      "highlight": "‘‘Dhammadinnā yathā <mark>dhīrā</mark>, evaṃ dhāretha bhikkhavo;"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+I wrote one entry for `ānandā`, as the princess Ānandā. `check_marks` prints OK, `check_table` prints 表一致 OK, and every Pali quote matched the fetched text when checked by script.
+
+**Files written**
+- `encyclopedia/ānandā@人名.md` (meaning 阿难达)
+- `tools/enc4/prop/ānandā.tsv`
+- `tools/enc4/newterms/ānandā.tsv`
+- working files in `tools/enc4/work/ānandā/`
+
+**Sense decision:** one term sense, plus a real ordinary use.
+- **The term:** a person. She is one of the five daughters of the third Okkāka king, in the story of how the Sakyans began (103-1088, 125-1578). The entry follows her: she leaves the kingdom with her brothers (103-1089/1090). They found Kapilavatthu (103-1091/1092). Then the brothers set the eldest sister in their mother's place and live as husbands with the other sisters (103-1093).
+- **Khuddaka check:** none of the 38 hits is a chapter about her in the Buddhavaṃsa, Apadāna, Thera-/Therīgāthā or their commentaries.
+- **Non-term use:** the 非术语 row (欢喜) is right. One hit uses the word as the plural of ānanda "joy": *sokā ānandā rogā* (11-2685).
+- **Most hits are neither sense:** they are the vocative *ānanda* joined to *ti*, addressing Ven. Ānanda (e.g. 94-551). Those belong to the `ānanda` headword.
+
+**Proposal lines:** 3 in total, 2 AUTO and 1 REVIEW.
+- AUTO: new 简要解释 for both rows. I took out the table's claim that "vocative ānandā" refers to Ānanda, because these forms are really sandhi with *ti*.
+- REVIEW: rename the tag 人名 → 公主名. That matches `piyā` and `suppiyā`, which already use 公主名. If you approve it, the entry file needs renaming to `ānandā@公主名.md`.
+
+**Missing terms:** 2, both names from the same family list.
+- `vijitasenā` 维吉达塞那 (princess)
+- `karakaṇḍu` 卡拉甘杜 (prince)

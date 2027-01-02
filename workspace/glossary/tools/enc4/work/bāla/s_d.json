@@ -1,0 +1,101 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 216,
+      "paragraph": 2491,
+      "rank": 1010,
+      "paliTitle": "2. Dutiyabhāṇavāro",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2476,
+          "title": "2. Dutiyabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2491,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2476/read#2491",
+      "highlight": "Tena kho pana samayena aññataro bhikkhu gamiko hoti. Taṃ bhikkhuniyo upasaṅkamitvā etadavocuṃ – ‘‘ovādaṃ, ayya, gaṇhāhī’’ti. ‘‘Ahañhi, bhaginī, gamiko; kathāhaṃ ovādaṃ gaṇhāmī’’ti? ‘‘Gaṇhāhayya, ovādaṃ; evañhi bhagavatā paññattaṃ – ṭhapetvā bālaṃ, ṭhapetvā gilānaṃ, avasesehi ovādo gahetabbo’’ti. Bhagavato etamatthaṃ ārocesuṃ. ‘‘Anujānāmi, bhikkhave, ṭhapetvā bālaṃ, ṭhapetvā gilānaṃ, ṭhapetvā <mark>gamikaṃ</mark>, avasesehi ovādaṃ gahetu’’nti."
+    },
+    {
+      "book": 216,
+      "paragraph": 2492,
+      "rank": 1010,
+      "paliTitle": "2. Dutiyabhāṇavāro",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2476,
+          "title": "2. Dutiyabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 343,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 457,
+          "title": "vi 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2492,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2476/read#2492",
+      "highlight": "Tena kho pana samayena aññataro bhikkhu araññe viharati. Taṃ bhikkhuniyo upasaṅkamitvā etadavocuṃ – ‘‘ovādaṃ, ayya, gaṇhāhī’’ti. ‘‘Ahañhi, bhaginī, araññe viharāmi; kathāhaṃ ovādaṃ  gaṇhāmī’’ti? ‘‘Gaṇhāhayya, ovādaṃ; evañhi bhagavatā paññattaṃ – ṭhapetvā bālaṃ, ṭhapetvā gilānaṃ, ṭhapetvā <mark>gamikaṃ</mark>, avasesehi ovādo gahetabbo’’ti. Bhagavato etamatthaṃ ārocesuṃ. ‘‘Anujānāmi, bhikkhave, āraññikena bhikkhunā ovādaṃ gahetuṃ, saṅketañca kātuṃ – atra patiharissāmī’’ti."
+    }
+  ]
+}

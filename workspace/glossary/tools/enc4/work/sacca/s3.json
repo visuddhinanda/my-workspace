@@ -1,0 +1,113 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 67,
+      "paragraph": 618,
+      "rank": 1010,
+      "paliTitle": "Saccavitthārakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 73,
+          "paragraph": 73,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 67,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 67,
+          "paragraph": 589,
+          "title": "16. Indriyasaccaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 67,
+          "paragraph": 604,
+          "title": "Saccavitthārakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 195,
+          "title": "mahāṭī 2"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 618,
+          "title": "visuddhi.mahāṭī.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/67-604/read#618",
+      "highlight": "534. Saccasaddassa sambhavantānaṃ atthānaṃ uddharaṇaṃ, sambhavante vā atthe vatvā adhippetassa atthassa uddharaṇaṃ niddhāraṇaṃ <b>atthudvāro. Viratisacce</b>ti musāvādaviratiyaṃ. Na hi aññaviratīsu saccasaddo niruḷho. Ye pana ‘‘viratisaccaṃ samādānaviratī’’ti vadanti, tesampi na samādānamattaṃ viratisaccaṃ, atha kho samādānāvisaṃvādanaṃ. Taṃ pana paṭiññāsaccaṃ musāvādaviratiyeva hoti. ‘‘Idameva saccaṃ, moghamañña’’nti (ma. ni. 2.187, 202-203, 427; 3.27-29) pavattā diṭṭhi ‘‘sacca’’nti abhinivisanavuttiyā <b>diṭṭhisaccaṃ</b>. Amosadhammattā nibbānaṃ <b>paramatthasaccaṃ</b>. ‘‘Amosadhammaṃ nibbānaṃ, tadariyā saccato vidū’’ti (su. ni. 763) hi vuttaṃ, tassa pana taṃsampāpakassa  ca maggassa pajānanā paṭivedho avivādakāraṇanti dvayampi ‘‘ekaṃ hi saccaṃ na <mark>dutiyamatthi</mark>, yasmiṃ pajā no vivade pajāna’’nti imissā (su. ni. 890; mahāni. 119) gāthāya ‘‘sacca’’nti vuttaṃ."
+    },
+    {
+      "book": 173,
+      "paragraph": 200,
+      "rank": 1010,
+      "paliTitle": "Uddesavaṇṇanā",
+      "path": [
+        {
+          "book": 192,
+          "paragraph": 192,
+          "title": "mūlaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 173,
+          "paragraph": 3,
+          "title": "Vibhaṅga-mūlaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 173,
+          "paragraph": 188,
+          "title": "4. Saccavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 173,
+          "paragraph": 189,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        },
+        {
+          "book": 173,
+          "paragraph": 190,
+          "title": "Uddesavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 54,
+          "title": "mūlaṭī"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 54,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 200,
+          "title": "vibha.mūlaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/173-190/read#200",
+      "highlight": "Sacca-saddassa  sambhavantānaṃ atthānaṃ uddharaṇaṃ, sambhavante vā atthe vatvā adhippetatthassa uddharaṇaṃ <b>atthuddhāro. Viratisacce</b>ti musāvādaviratiyaṃ. Na hi aññaviratīsu sacca-saddo niruḷhoti. ‘‘Idameva saccaṃ, moghamañña’’nti gahitā diṭṭhi <b>diṭṭhisaccaṃ</b>. ‘‘Amosadhammaṃ nibbānaṃ, tadariyā saccato vidū’’ti (su. ni. 763) amosadhammattā nibbānaṃ <b>paramatthasaccaṃ</b> vuttaṃ. Tassa pana taṃsampāpakassa ca maggassa pajānanā paṭivedho avivādakāraṇanti dvayampi ‘‘ekañhi saccaṃ na <mark>dutiyamatthi</mark>, yasmiṃ pajā no vivade pajāna’’nti (su. ni. 890; mahāni. 119) missā gāthāya saccanti vuttaṃ."
+    }
+  ]
+}

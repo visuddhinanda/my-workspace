@@ -1,0 +1,31 @@
+I wrote two entries for `brahmacariya`, one for each term row, plus the proposals and new-term list. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and every Pali quote was checked by program as an exact substring of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/brahmacariya.md` — 梵行 (the untagged main row)
+- `encyclopedia/brahmacariya@不淫.md` — 净行
+- `tools/enc4/prop/brahmacariya.tsv`
+- `tools/enc4/newterms/brahmacariya.tsv`
+- Intermediate files are in `tools/enc4/work/brahmacariya/`
+
+**Sense decision:** the word has two term senses, so both existing rows stay. With only two senses there is no disambiguation page and no hatnote.
+- **Main row (梵行), the dominant sense:**
+  - Most often it means the whole teaching covered by the three trainings (150-780, 171-91, 130-2196, 104-566).
+  - Just as often it means the noble eightfold path, as in the formula "vusitaṃ brahmacariyaṃ" (100-618, 123-793).
+  - It also means the recluse's practice, 沙门法 (125-2102).
+  - The commentaries list further uses: giving, service, the five precepts, the immeasurables, content with one's own wife, uposatha, intention and effort (130-1629, 103-809, 103-817).
+- **不淫 row (净行), a clearly real minor sense:** it means abstaining from sexual intercourse (methunavirati).
+  - The Cūḷaniddesa defines it this way (150-780).
+  - The Methuna sutta shows what breaks it (90-328 to 90-330).
+  - The commentaries read it this way for the Cetokhila formula (164-643, 130-1746, 97-2226) and for the brahmacariya of brahmins and ascetics (125-1459, 125-1698, 112-3531).
+  - On the same verse, the Papañcasūdanī reads it as abstinence (131-1304) and the Suttanipāta-aṭṭhakathā reads it more broadly (125-2040); the entry notes this.
+- **Non-term use:** none found. Every use I sampled names some kind of praised practice, so both rows stay in category 2.
+
+**Proposal lines: 3, all AUTO, no REVIEW.**
+- A new 简要解释 for each of the two rows.
+- A 其他释义 value for the main row: 布施,服务,五学处,无量,自妻知足,布萨,意乐,精进.
+
+**Missing terms: 7.** sikkhattaya, samaṇadhamma, sadārasantosa, veyyāvacca, maggabrahmacariya, sāsanabrahmacariya, brahmacārī.
+
+**Two small points:**
+- For the Vinaya passage (213-25) I used the book title `[[vinayapitaka]]` as `books.json` spells it. `book_titles.tsv` spells it `vinayapiṭaka`, so one of the two may need aligning.
+- The entries are based on 80 of the 181 bold hits, plus a sample from about 2,204 hits across sutta, vinaya and abhidhamma texts; each entry ends with this note.

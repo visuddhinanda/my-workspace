@@ -1,0 +1,83 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 62,
+      "paragraph": 274,
+      "rank": 1010,
+      "paliTitle": "3. Suvaṇṇabhūmisāsanavaṃsakathāmaggo",
+      "path": [
+        {
+          "book": 68,
+          "paragraph": 68,
+          "title": "sāsanavaṃsappadīpikā",
+          "level": 0
+        },
+        {
+          "book": 62,
+          "paragraph": 2,
+          "title": "Sāsanavaṃsappadīpikā",
+          "level": 1
+        },
+        {
+          "book": 62,
+          "paragraph": 244,
+          "title": "3. Suvaṇṇabhūmisāsanavaṃsakathāmaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 46,
+          "title": "sāsanavaṃsappadīpikā"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 274,
+          "title": "sāsanavaṃsappadīpikā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/62-244/read#274",
+      "highlight": "Tasmiñca  kāle dalanagare padīpajeyyagāme jāto sāriputto nāma mahallakassamaṇero eko arimaddananagaraṃ gantvā ānandattherassa santike upasampajjitvā pariyatti pariyapuṇi. So bahussuto ahosi dakkho thāmasampanno ca. Tamatthaṃ sutvā narapaticaññisūrājā cintesi,- saceso aṅgapaccaṅgasampanno bhaveyya, ācariyaṃ katvā ṭhapessāmi anuggahessāmīti. Rājā evaṃ cintetvā rājapurise pesetvā vīmaṃsāpesi. Rājapurisā ca tassa chinnapādaṅguṭṭhaggataṃ passitvā tamatthaṃ rañño ārocesuṃ. Rājā taṃ sutvā evaṃ vikalaṅgapaccaṅgo bhaveyya, padhānācariyaṭṭhāne ṭhapetuṃ na yuttoti katvā padhānācariyabhāvaṃ na akāsi. Pūjāsakkā ramatteneva anuggahaṃ akāsi. Ekasmiñca kāle <mark>dhammavilāsoti</mark> lañchaṃ datvā rāmaññaraṭṭhe sāsanaṃ sodhetvā parisuddhaṃ karohīti rāmaññaraṭṭhaṃ pesesi."
+    },
+    {
+      "book": 62,
+      "paragraph": 275,
+      "rank": 1010,
+      "paliTitle": "3. Suvaṇṇabhūmisāsanavaṃsakathāmaggo",
+      "path": [
+        {
+          "book": 68,
+          "paragraph": 68,
+          "title": "sāsanavaṃsappadīpikā",
+          "level": 0
+        },
+        {
+          "book": 62,
+          "paragraph": 2,
+          "title": "Sāsanavaṃsappadīpikā",
+          "level": 1
+        },
+        {
+          "book": 62,
+          "paragraph": 244,
+          "title": "3. Suvaṇṇabhūmisāsanavaṃsakathāmaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 275,
+          "title": "sāsanavaṃsappadīpikā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/62-244/read#275",
+      "highlight": "Soca rāmaññaraṭṭhaṃ gantvā dalanagare bahunaṃ bhikkhūnaṃ dhamma vinayaṃ vācetvā sāsanaṃ paggahesi. Tattha ca rāmaññamanussā tassa dhammavilāsattherassa sissānusissā sīhaḷabhikkhu gaṇāti vohāranti. Iccevaṃ sīhaḷadīpikassa ānandattherassa sissaṃ <mark>dhammavilāsaṃ</mark> paṭicca rāmaññaraṭṭhe sīhaḷadīpato sāsanassa āgatamaggoti."
+    }
+  ]
+}

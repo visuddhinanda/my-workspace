@@ -1,0 +1,24 @@
+I wrote two entries for tathāgata. All 38 Pali quotes match the `wikipali get` text when checked by program, `check_marks.py` prints OK, and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/tathāgata.md` (如来)
+- `workspace/glossary/encyclopedia/tathāgata@有情.md` (众生（死后有无之问）)
+- `tools/enc4/prop/tathāgata.tsv`
+- `tools/enc4/newterms/tathāgata.tsv`
+- Intermediate files are in `tools/enc4/work/tathāgata/`.
+
+**Sense decision:** the word is always a term and has two term senses, so category 2 stays as it is. With only two senses there is no disambiguation page and no hatnote.
+- **Main sense, the Buddha's title (the large majority of hits):** it appears across sutta, vinaya and abhidhamma and in all three text layers, e.g. 84-154, 87-253, 74-2459 and 138-837.
+- **有情 sense:** in the "does the tathāgata exist after death" questions, the commentaries say "tathāgatoti satto" (134-758, 101-906, 123-1327). A minority of commentaries read the word here as arahant (阿拉汉) or khīṇāsava (漏尽者) instead (118-716, 130-1917, 198-710). I included this inside the 有情 entry rather than proposing a new row.
+- **Ordinary (non-term) use:** none in the hits I sampled. The only places the word is split as tathā + gata are the commentaries explaining its etymology.
+- **Redirect:** the tathāgatena redirect row is correct.
+
+**Proposals:** 1 line: 1 AUTO, 0 REVIEW. It rewrites the 有情 row's 简要解释 so it is based on the corpus.
+
+**Missing terms:** 3 (amarāvikkhepavāda 捕鳗论, ekaccasassatavāda 一分常论, saññīvāda 有想论), all from 123-1327.
+
+**Marks to check:**
+- In the 有情 entry I used `[[bhagavā]]` and `[[kassapa@长老名]]` (for mahākassapa). Both are existing table rows, but the lookup did not print `bhagavā` for those passages, and the entry has no row for mahākassapa itself.
+- I left 阿拉汉 and 一切知智 as plain Chinese because the lookup did not print them, although arahanta and sabbaññutaññāṇa exist in the table.
+
+Both entries say they are based on 65 of 3788 hits.

@@ -1,0 +1,26 @@
+I wrote one entry for `aggi` with a single term sense. Three table changes are proposed (2 AUTO / 1 REVIEW), and three missing terms are listed.
+
+**Files written**
+- `encyclopedia/aggi.md` (word `aggi`, meaning 火). `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. A program confirmed every Pali quote is an exact substring of its cited paragraph.
+- `tools/enc4/prop/aggi.tsv`
+- `tools/enc4/newterms/aggi.tsv`
+- Working files in `tools/enc4/work/aggi/`
+
+**Sense decision**
+- **Term sense:** only one, the untagged row 537 (火). It is the figurative "fire" in two lists, and the entry covers both:
+  - The three fires to abandon: 贪火、瞋火、痴火 (74-2784, 95-1374, 90-296, 158-931). The commentaries explain the name by "burning" (anudahana) (97-2199, 124-1434). The Ādittapariyāya sutta says everything burns with these fires (170-85, 215-260).
+  - The three fires to honour: 应供火、家主火、应施火, standing for parents, wife/children/servants, and samaṇa-brāhmaṇas (95-1375, 90-300 to 303).
+- **Non-term use:** yes, and it is by far the majority, about 3 term uses in the snapshot's 18 sample hits out of 1315 in all. Examples: everyday fire (165-1633), brahmins' sacrificial fire (133-1042), arson in the vinaya commentary (201-514), the fire that ends an aeon (204-1112). It is written in plain Chinese with no mark.
+- **Not written:** no other entries and no disambiguation page.
+
+**Proposal lines: 3 (2 AUTO / 1 REVIEW)**
+- **REVIEW:** tag the main row `三火`. Your rule for words whose ordinary use dominates (as with sāmi) calls for a tag. If you approve it, `aggi.md` needs renaming to `aggi@三火.md`.
+- **AUTO:** rewrite the 简要解释 of the term row so it covers both lists of three fires.
+- **AUTO:** rewrite the 简要解释 of the 非术语 row.
+
+**Missing terms: 3.** `āhuneyyaggi` 应供火, `gahapataggi` 家主火, `dakkhiṇeyyaggi` 应施火. The entry writes them in plain Chinese for now.
+
+**Check before approving:**
+- Three book-title marks are not in the master table: `[[vibhaṅga-aṭṭhakathā]]`, `[[itivuttaka-aṭṭhakathā]]` and `[[dhammapada-aṭṭhakathā]]`. I took them from books.json as the rules say, and `check_marks` accepted them. The table lists the Vibhaṅga commentary as `sammohavinodanī`, so you may want that mark instead.
+- For book 215, books.json only gives the generic `vinayapitaka`. I used the table's `[[mahāvaggapāḷi@律藏]]` instead.
+- I did not rerun `term_lookup.py --md` on the finished entry, because I only cited paragraphs already looked up.

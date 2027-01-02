@@ -1,0 +1,27 @@
+I wrote one entry for `pahāna`, under its untagged main row. All its quotes match the `wikipali get` text when checked by a program, `check_marks.py` prints OK, and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/pahāna.md` (word: pahāna, meaning: 断)
+- `workspace/glossary/tools/enc4/prop/pahāna.tsv`
+- `workspace/glossary/tools/enc4/newterms/pahāna.tsv`
+- Intermediate files are in `tools/enc4/work/pahāna/`.
+
+**Sense decision:** the word has one term sense, so no disambiguation page or hatnote is needed.
+- **Term use (断):** almost all hits, in sutta, vinaya and abhidhamma, across mūla, aṭṭhakathā and ṭīkā. It covers:
+  - the abandoning-effort of the four right efforts (87-796, 100-1053);
+  - the abandoning of the origin among the four truths (151-175, 155-805, 65-1998);
+  - the two, three, four and five kinds of abandoning (151-175, 65-2019, 204-272);
+  - abandoning through the path (165-364, 96-1643);
+  - abandoning defilements in the vinaya (213-580, 213-55, 216-1073).
+- **Non-term use:** it exists but is rare. It means giving up or renouncing, as in 201-1070: 「Pahānenāti paccakkhānena」 (giving up the training). This matches the existing 非术语 row.
+- The entry is based on the first 60 of 2485 hits.
+
+**Proposal lines:** 1 AUTO / 0 REVIEW. Both rows (cat 3) match the corpus, so I wrote only the OK line.
+
+**Missing terms:** 6, written as plain Chinese in the entry and listed for your approval:
+- samucchedappahāna 正断. The table has this word only as `samucchedapahāna`, but the corpus spells it with -pp-.
+- paṭippassaddhippahāna 安息断
+- pahānappadhāna 断勤
+- bhāvanāppadhāna 修勤
+- anurakkhaṇāppadhāna 随护勤
+- pahānābhisamaya 断现观

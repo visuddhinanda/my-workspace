@@ -4,6 +4,8 @@ meaning: 我
 summary: 我（atta）在经论中主要指被执为我的对象：[[assutavā]][[puthujjana]]把[[rūpa]]、[[vedanā]]、[[saññā]]、[[saṅkhāra]]、[[viññāṇa]]看作我，或看我具有它们、它们在我中、我在它们中，这就是[[sakkāyadiṭṭhi]]({{para|id=166-200|style=reference}})，[[paṭisambhidāmaggapāḷi]]称之为二十行相的[[attānudiṭṭhi]]({{para|id=151-713|style=reference}})。[[tathāgata]]不这样看待五蕴({{para|id=170-1991|style=reference}})，[[diṭṭhisampanna]]之人也不可能把任何[[dhamma@诸法]]执为我({{para|id=84-262|style=reference}})。经中以“如果[[vedanā]]是我，就不会导致病苦”论证诸蕴是[[anatta]]({{para|id=150-1874|style=reference}})。[[mahāniddesapāḷi]]以“我”指[[attadiṭṭhi]]({{para|id=149-1316|style=reference}})；义注把诸见所执的对象说为我与[[loka]]，以此显示[[sassatavāda]]、[[ucchedavāda]]等({{para|id=123-1340|style=reference}}{{para|id=97-2258|style=reference}})。复注说“我”是对[[jīva]]的惯用世间语，[[jīva]]虽不存在，诸[[sammāsambuddha]]也随俗使用({{para|id=176-326|style=reference}})。作反身代词“自己”或指“自己的利益”时，此词不是术语({{para|id=156-523|style=reference}}{{para|id=214-2851|style=reference}}{{para|id=173-1013|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 我（atta）在经论中作为术语，是指凡夫在五蕴上执取的自我。[[majjhimanikāyapāḷi]]的《满月大经（Mahāpuṇṇamasutta）》说明[[sakkāyadiṭṭhi]]如何产生：“*Idha, bhikkhu, assutavā puthujjano ariyānaṃ adassāvī…rūpaṃ attato samanupassati rūpavantaṃ vā attānaṃ attani vā rūpaṃ rūpasmiṃ vā attānaṃ*”（[[bhikkhu]]，在此，[[assutavā]][[puthujjana]]不见诸[[ariya]]……把[[rūpa]]看作我，或看我具有[[rūpa]]，或看[[rūpa]]在我中，或看我在[[rūpa]]中），[[vedanā]]、[[saññā]]、[[saṅkhāra]]、[[viññāṇa]]也一样，“*Evaṃ kho, bhikkhu, sakkāyadiṭṭhi hotī*”（[[bhikkhu]]，[[sakkāyadiṭṭhi]]就是这样产生的）。({{para|id=166-200|style=reference}})

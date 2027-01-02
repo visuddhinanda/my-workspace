@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 9,
+      "paragraph": 892,
+      "rank": 1010,
+      "paliTitle": "3. Naravaggavaṇṇanā",
+      "path": [
+        {
+          "book": 12,
+          "paragraph": 12,
+          "title": "abhidhānappadīpikāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 9,
+          "paragraph": 2,
+          "title": "Abhidhānappadīpikāṭīkā",
+          "level": 1
+        },
+        {
+          "book": 9,
+          "paragraph": 546,
+          "title": "2. Bhūkaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 9,
+          "paragraph": 647,
+          "title": "3. Naravaggavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 892,
+          "title": "abhidhāna.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/9-647/read#892",
+      "highlight": "Ummādo vātādipakopo rogaviseso, tabbati ummatto, <b>mada</b> ummāde, uggatehi <mark>vātādidosehi</mark> madayatīti <b>ummādo,</b> ṇo. <b>Khujjā</b>dayo <b>ummatta</b>ntā vāccaliṅge yuttatāya vāccaliṅgikā, yathā – khujjo puriso, khujjā itthī, khujjaṃ napuṃsakaṃ. Ummatto puriso, ummattā itthī, ummattaṃ napuṃsakaṃ."
+    }
+  ]
+}

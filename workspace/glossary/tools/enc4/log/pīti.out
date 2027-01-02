@@ -1,0 +1,21 @@
+I wrote one entry for pīti (喜), one table correction (AUTO) and six missing terms. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. All quotes were checked by a program against the `wikipali get` text. Two differed only in the spacing around quote marks, which is normal clean-up of the source text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/pīti.md`
+- `workspace/glossary/tools/enc4/prop/pīti.tsv`
+- `workspace/glossary/tools/enc4/newterms/pīti.tsv`
+- Intermediate files are in `tools/enc4/work/pīti/`.
+
+**Sense decision:** pīti has one term sense, the untagged main row 喜 (category 1), so there is no disambiguation page. Every sampled hit uses this sense, across sutta, vinaya and abhidhamma and across mūla, aṭṭhakathā and ṭīkā. The existing redirect pītigata → pīti is fine.
+- **Non-term use:** only dictionaries give pīti a second meaning, "drinking" (21-3679 *Pāne pamode pīti’tthī*; 9-2590 *Pītiyaṃ pivanakriyāyaṃ*). I found no passage that uses it that way, so I did not propose a 非术语 row.
+- **Search noise:** forms like pītaṃ and pīte in the hits belong to a different word (pīta, "drunk" or "yellow"), not to pīti.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It replaces the 简要解释 with a fuller one backed by the corpus: the definition at 96-1180, the 行蕴 classification at 64-945, and 离喜 in the third jhāna at 74-1744.
+
+**Missing terms:** 6, written as plain Chinese in the entry:
+- khuddikāpīti 小喜
+- khaṇikāpīti 刹那喜
+- okkantikāpīti 继起喜
+- ubbegāpīti 踊跃喜
+- pharaṇāpīti 遍满喜
+- cittapassaddhi 心轻安

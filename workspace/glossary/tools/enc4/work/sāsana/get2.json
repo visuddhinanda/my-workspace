@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0fc34963-ee7f-41bf-af35-1f1bbed23c3a",
+    "content": "<span>Pamuṭṭhamhi ca suttante , abhidhamme ca tāvade ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Pamuṭṭhamhi ca suttante , abhidhamme ca tāvade ;</span></span></span>\n",
+    "book": 215,
+    "paragraph": 717,
+    "word_start": 2,
+    "word_end": 9,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T19:47:29.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

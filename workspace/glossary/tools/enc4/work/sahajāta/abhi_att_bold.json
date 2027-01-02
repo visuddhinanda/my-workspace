@@ -1,0 +1,347 @@
+{
+  "count": 7,
+  "rows": [
+    {
+      "book": 98,
+      "paragraph": 2392,
+      "rank": 232010,
+      "paliTitle": "Hetumūlakaṃ",
+      "path": [
+        {
+          "book": 108,
+          "paragraph": 108,
+          "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 1880,
+          "title": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 2219,
+          "title": "1. Kusalattikavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 2385,
+          "title": "Pañhāvārassa ghaṭane anulomagaṇanā",
+          "level": 3
+        },
+        {
+          "book": 98,
+          "paragraph": 2386,
+          "title": "Hetumūlakaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 449,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 453,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2392,
+          "title": "paṭṭhāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-2386/read#2392",
+      "highlight": "<b><mark>Sahajāte</mark></b>  <b>sattā</b>ti hetuyā laddhāneva. <b>Aññamaññe tīṇī</b>ti suddhikaaññamaññe laddhāneva. <b>Nissaye sattā</b>ti hetuyā laddhāneva. <b>Vipāke eka</b>nti suddhikavipāke laddhameva. <b>Indriyamaggesu cattārī</b>ti heṭṭhā vuttanayāneva. <b>Sampayutte tīṇī</b>ti suddhikasampayutte laddhāneva. <b>Vippayutte tīṇī</b>ti kusalādicittasamuṭṭhānaṃ rūpaṃ paccayuppannaṃ katvā veditabbāni. <b>Atthiavigatesu sattā</b>ti hetuyā laddhāneva."
+    },
+    {
+      "book": 98,
+      "paragraph": 1051,
+      "rank": 231010,
+      "paliTitle": "3. Cetasikakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 106,
+          "paragraph": 106,
+          "title": "kathāvatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 474,
+          "title": "Kathāvatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 1043,
+          "title": "7. Sattamavaggo",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 1050,
+          "title": "3. Cetasikakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1051,
+          "title": "kathā.vatthu.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-1050/read#1051",
+      "highlight": "475-477. Idāni cetasikakathā nāma hoti. Tattha yasmā phassikādayo nāma natthi, tasmā ‘‘cetasikenāpi na bhavitabbaṃ, iti natthi cetasiko dhammo’’ti yesaṃ laddhi, seyyathāpi rājagirikasiddhatthikānaṃ; te sandhāya pucchā sakavādissa, paṭiññā itarassa. <b><mark>Sahajāto</mark></b>ti sampayuttasahajātaṃ sandhāya vuttaṃ. <b>Phassikā</b>ti tādisaṃ vohāraṃ apassantassa pucchā paravādissa. Kiṃ vohārena, yathā cittanissitakoti cetasiko, evaṃ sopi phassanissitattā phassikoti vutte doso natthīti paṭiññā sakavādissa. Sesaṃ uttānatthamevāti."
+    },
+    {
+      "book": 98,
+      "paragraph": 1377,
+      "rank": 231010,
+      "paliTitle": "11. Kammūpacayakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 106,
+          "paragraph": 106,
+          "title": "kathāvatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 474,
+          "title": "Kathāvatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 1341,
+          "title": "15. Pannarasamavaggo",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 1375,
+          "title": "11. Kammūpacayakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 249,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1377,
+          "title": "kathā.vatthu.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-1375/read#1377",
+      "highlight": "738-739. <b>Kammena</b>  <b><mark>sahajāto</mark></b>ti pañhesu cittavippayuttaṃ sandhāya paṭikkhipati, cittasampayuttaṃ sandhāya paṭijānāti. <b>Kusalo</b>ti pañhesupi cittavippayuttaṃ sandhāya paṭijānāti. Parato <b>akusalo</b>tipañhesupi eseva nayo."
+    },
+    {
+      "book": 98,
+      "paragraph": 2387,
+      "rank": 24010,
+      "paliTitle": "Hetumūlakaṃ",
+      "path": [
+        {
+          "book": 108,
+          "paragraph": 108,
+          "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 1880,
+          "title": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 2219,
+          "title": "1. Kusalattikavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 2385,
+          "title": "Pañhāvārassa ghaṭane anulomagaṇanā",
+          "level": 3
+        },
+        {
+          "book": 98,
+          "paragraph": 2386,
+          "title": "Hetumūlakaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 447,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2387,
+          "title": "paṭṭhāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-2386/read#2387",
+      "highlight": "<b>Anantare sattā</b>ti kusalamūlakāni dve, tathā akusalamūlakāni, abyākatamūlakāni tīṇīti evaṃ satta. Samanantarepi etāneva. <b><mark>Sahajāte</mark> navā</b>ti kusalamūlakāni tīṇi, akusalamūlakāni tīṇi, abyākatamūlakaṃ ekaṃ, tathā kusalābyākatamūlakaṃ, akusalābyākatamūlakañcāti evaṃ nava. <b>Aññamaññe tīṇī</b>ti kusalena kusalaṃ, akusalena akusalaṃ, abyākatena abyākatanti evaṃ tīṇi. <b>Nissaye terasā</b>ti <mark>sahajātatova</mark> kusalamūlakāni tīṇi, tathā akusalamūlakāni, tathā abyākatamūlakāni. Ettha pana purejātampi labbhati. Abyākatañhi abyākatassa <mark>sahajātampi</mark> hoti purejātampi; kusalassa purejātameva tathā akusalassa. Puna kusalābyākato sahajātapurejātato kusalassa, <mark>sahajātatova</mark> abyākatassa, tathā akusalābyākatoti evaṃ terasa. <b>Upanissaye navā</b>ti ekamūlakekāvasānā nava. Tesaṃ vibhaṅge tevīsati bhedā dassitā. Tesu ārammaṇūpanissaye satta, anantarūpanissaye satta, pakatūpanissaye nava honti. <b>Purejāte tīṇī</b>ti abyākato abyākatassa, kusalassa, akusalassāti evaṃ tīṇi."
+    },
+    {
+      "book": 98,
+      "paragraph": 2400,
+      "rank": 24010,
+      "paliTitle": "Hetumūlakaṃ",
+      "path": [
+        {
+          "book": 108,
+          "paragraph": 108,
+          "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 1880,
+          "title": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 2219,
+          "title": "1. Kusalattikavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 2385,
+          "title": "Pañhāvārassa ghaṭane anulomagaṇanā",
+          "level": 3
+        },
+        {
+          "book": 98,
+          "paragraph": 2386,
+          "title": "Hetumūlakaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2400,
+          "title": "paṭṭhāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-2386/read#2400",
+      "highlight": "446. Adhipatimūlake <b><mark>sahajāte</mark> sattā</b>ti sahajātādhipativasena kusalamūlāni tīṇi, akusalamūlāni tīṇi, abyākatamūlaṃ ekaṃ. <mark>Sahajātena</mark> pana saddhiṃ ārammaṇādhipati, ārammaṇādhipatinā ca saddhiṃ <mark>sahajātaṃ</mark> na labbhati. <b>Aññamaññe tīṇī</b>ti sahajātādhipativaseneva. <b>Nissaye aṭṭhā</b>ti kusalamūlāni tīṇi, akusalamūlāni tīṇi, abyākatamūlāni dve. Abyākato hi adhipati abyākatassa <mark>sahajātato</mark> ceva ārammaṇato ca nissayo hoti, akusalassa ārammaṇatova. Kusalassa pana ubhayathāpi na hotīti abyākatamūlāni dveyevāti evaṃ aṭṭha. <b>Upanissaye satta</b> ārammaṇasadisāneva. <b>Purejāte eka</b>nti abyākatādhipati ārammaṇavasena akusalassa. <b>Vipāke ekaṃ</b> abyākatena abyākataṃ lokuttaraṃ. Āhārādīsu satta heṭṭhā ekamūlake laddhāneva. <b>Vippayutte cattārī</b>ti kusalena abyākataṃ, tathā akusalena, abyākatena abyākatañca kusalañca. Atthiavigatesu aṭṭha nissayasadisāneva."
+    },
+    {
+      "book": 98,
+      "paragraph": 2473,
+      "rank": 24010,
+      "paliTitle": "Paccanīyānulomavaṇṇanā",
+      "path": [
+        {
+          "book": 108,
+          "paragraph": 108,
+          "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 1880,
+          "title": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 2219,
+          "title": "1. Kusalattikavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 2466,
+          "title": "Paccanīyānulomavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2473,
+          "title": "paṭṭhāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-2466/read#2473",
+      "highlight": "636. Nārammaṇamūlakādīsu naaññamaññamūlake <b>naaññamaññapaccayā hetuyā tīṇī</b>ti kusalādīni cittasamuṭṭhānānaṃ. <b>Adhipatiyā aṭṭhā</b>ti adhipatiyā vuttesu dasasu ‘‘kusalo kusalābyākatassa, akusalo akusalābyākatassā’’ti dve apanetvā sesāni aṭṭha. <b><mark>Sahajāte</mark> pañcā</b>ti hetuyā vuttehi tīhi saddhiṃ ‘‘kusalo ca abyākato ca abyākatassa, akusalo ca abyākato ca abyākatassā’’ti ime dve. <b>Nissaye sattā</b>ti tehi pañcahi saddhiṃ ‘‘abyākato kusalassa, abyākato akusalassā’’ti ime dve vatthuvasena. <b>Kamme tīṇī</b>ti hetuyā vuttāneva. Sesatikesupi eseva nayo. <b>Adhipatiyā tīṇī</b>ti heṭṭhā vuttāneva."
+    },
+    {
+      "book": 98,
+      "paragraph": 2292,
+      "rank": 3310,
+      "paliTitle": "2. Sahajātavāravaṇṇanā",
+      "path": [
+        {
+          "book": 108,
+          "paragraph": 108,
+          "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 1880,
+          "title": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 2219,
+          "title": "1. Kusalattikavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 2291,
+          "title": "2. Sahajātavāravaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 426,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2292,
+          "title": "paṭṭhāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-2291/read#2292",
+      "highlight": "234-242. Sahajātavāre  <b>kusalaṃ dhammaṃ <mark>sahajāto</mark></b>ti kusalaṃ dhammaṃ paṭicca tena <mark>sahajāto</mark> hutvāti attho. Sesamettha paṭiccavāre vuttanayeneva veditabbaṃ. Avasāne panassa ‘‘paṭiccattaṃ nāma sahajātattaṃ, sahajātattaṃ nāma paṭiccatta’’nti idaṃ ubhinnampi etesaṃ vārānaṃ atthato ninnānākaraṇabhāvadassanatthaṃ vuttaṃ. Atthato hi ete dvepi ninnānākaraṇā. Evaṃ santepi aññamaññassa atthaniyamanatthaṃ vuttā. ‘‘Cakkhuñca paṭicca rūpe cā’’tiādīsu hi asahajātampi paṭicca uppajjatīti vuccati. <mark>Sahajātampi</mark> ca upādārūpaṃ bhūtarūpassa paccayo na hoti. Iti paṭiccavārena sahajātapaccayabhāvaṃ, sahajātavārena ca paṭiccāti vuttassa sahajātabhāvaṃ niyametuṃ ubhopete vuttā. Apica tathā bujjhanakānaṃ ajjhāsayavasena desanāvilāsena niruttipaṭisambhidāppabhedajānanavasena cāpi ete ubhopi vuttāti."
+    }
+  ]
+}

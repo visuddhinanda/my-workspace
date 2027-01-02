@@ -1,0 +1,557 @@
+{
+  "count": 11,
+  "rows": [
+    {
+      "book": 214,
+      "paragraph": 3251,
+      "rank": 2009,
+      "paliTitle": "8. Aṭṭhamasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 281,
+          "paragraph": 281,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 2162,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 2635,
+          "title": "4. Pācittiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 3174,
+          "title": "6. Ārāmavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 3247,
+          "title": "8. Aṭṭhamasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3251,
+          "title": "pāci.bhikkhunī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-3247/read#3251",
+      "highlight": "<b>Ovādo</b> nāma aṭṭha <mark>garudhammā</mark>."
+    },
+    {
+      "book": 214,
+      "paragraph": 3259,
+      "rank": 2009,
+      "paliTitle": "9. Navamasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 281,
+          "paragraph": 281,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 2162,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 2635,
+          "title": "4. Pācittiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 3174,
+          "title": "6. Ārāmavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 3255,
+          "title": "9. Navamasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 431,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3259,
+          "title": "pāci.bhikkhunī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-3255/read#3259",
+      "highlight": "<b>Ovādo</b>  nāma aṭṭha <mark>garudhammā</mark>. ‘‘Uposathampi na pucchissāmi ovādampi na yācissāmī’’ti dhuraṃ nikkhittamatte āpatti pācittiyassa."
+    },
+    {
+      "book": 216,
+      "paragraph": 2454,
+      "rank": 2009,
+      "paliTitle": "Aṭṭhagarudhammā",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2426,
+          "title": "Aṭṭhagarudhammā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2454,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2426/read#2454",
+      "highlight": "Bhikkhunīnaṃ aṭṭha <mark>garudhammā</mark> niṭṭhitā."
+    },
+    {
+      "book": 216,
+      "paragraph": 2599,
+      "rank": 2009,
+      "paliTitle": "3. Tatiyabhāṇavāro",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2517,
+          "title": "3. Tatiyabhāṇavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2599,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2517/read#2599",
+      "highlight": "Pavāraṇā <mark>garudhammā</mark>, dve vassā anakkosanā."
+    },
+    {
+      "book": 217,
+      "paragraph": 2113,
+      "rank": 2009,
+      "paliTitle": "8. Aṭṭhakavāro",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 1934,
+          "title": "Ekuttarikanayo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2107,
+          "title": "8. Aṭṭhakavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2113,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2107/read#2113",
+      "highlight": "Lokadhammā <mark>garudhammā</mark>, pāṭidesanīyā musā;"
+    },
+    {
+      "book": 214,
+      "paragraph": 514,
+      "rank": 1010,
+      "paliTitle": "1. Ovādasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 495,
+          "title": "3. Ovādavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 496,
+          "title": "1. Ovādasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 270,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 76,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 75,
+          "title": "vi 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 514,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-496/read#514",
+      "highlight": "149. Tena  sammatena bhikkhunā pariveṇaṃ sammajjitvā pānīyaṃ paribhojanīyaṃ upaṭṭhāpetvā āsanaṃ paññapetvā dutiyaṃ gahetvā nisīditabbaṃ. Bhikkhunīhi tattha gantvā taṃ bhikkhuṃ abhivādetvā ekamantaṃ nisīditabbaṃ. Tena bhikkhunā pucchitabbā – ‘‘samaggāttha, bhaginiyo’’ti? Sace ‘‘samaggāmhāyyā’’ti bhaṇanti, ‘‘vattanti, bhaginiyo, aṭṭha <mark>garudhammā</mark>’’ti? Sace ‘‘vattantāyyā’’ti bhaṇanti, ‘‘eso, bhaginiyo, ovādo’’ti niyyādetabbo [niyyātetabbo (itipi)]. Sace ‘‘na vattantāyyā’’ti bhaṇanti, osāretabbā. ‘‘Vassasatūpasampannāya bhikkhuniyā tadahupasampannassa bhikkhuno abhivādanaṃ paccuṭṭhānaṃ añjalikammaṃ sāmīcikammaṃ kātabbaṃ; ayampi dhammo sakkatvā garukatvā mānetvā pūjetvā  yāvajīvaṃ anatikkamanīyo. Na bhikkhuniyā abhikkhuke āvāse vassaṃ vasitabbaṃ; ayampi dhammo sakkatvā garukatvā mānetvā pūjetvā yāvajīvaṃ anatikkamanīyo. Anvaddhamāsaṃ bhikkhuniyā bhikkhusaṅghato dve dhammā paccāsīsitabbā [paccāsiṃsitabbā (itipi)] uposathapucchakañca ovādupasaṅkamanañca, ayampi dhammo…pe… vassaṃ vuṭṭhāya bhikkhuniyā ubhatosaṅghe tīhi ṭhānehi pavāretabbaṃ diṭṭhena vā sutena vā parisaṅkāya vā; ayampi dhammo…pe… garudhammaṃ ajjhāpannāya bhikkhuniyā ubhatosaṅghe pakkhamānattaṃ caritabbaṃ; ayampi  dhammo…pe… dve vassāni chasu dhammesu sikkhitasikkhāya sikkhamānāya ubhatosaṅghe upasampadā pariyesitabbā; ayampi dhammo…pe… na bhikkhuniyā kena ci pariyāyena bhikkhu akkositabbo paribhāsitabbo; ayampi dhammo…pe… ajjatagge ovaṭo bhikkhunīnaṃ bhikkhūsu vacanapatho, anovaṭo bhikkhūnaṃ bhikkhunīsu vacanapatho; ayampi dhammo sakkatvā garukatvā mānetvā pūjetvā yāvajīvaṃ anatikkamanīyo’’ti."
+    },
+    {
+      "book": 214,
+      "paragraph": 531,
+      "rank": 1010,
+      "paliTitle": "2. Atthaṅgatasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 495,
+          "title": "3. Ovādavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 530,
+          "title": "2. Atthaṅgatasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 2,
+          "page": 274,
+          "title": null
+        },
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 54,
+          "title": "Vin IV"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 77,
+          "title": "vi 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 531,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-530/read#531",
+      "highlight": "153. Tena  samayena buddho bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena therā bhikkhū bhikkhuniyo ovadanti pariyāyena. Tena kho pana samayena āyasmato cūḷapanthakassa pariyāyo hoti bhikkhuniyo ovadituṃ. Bhikkhuniyo evamāhaṃsu – ‘‘na dāni ajja ovādo iddho bhavissati, taññeva dāni udānaṃ ayyo cūḷapanthako punappunaṃ bhaṇissatī’’ti. Atha kho tā bhikkhuniyo yenāyasmā cūḷapanthako tenupasaṅkamiṃsu; upasaṅkamitvā āyasmantaṃ cūḷapanthakaṃ abhivādetvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho tā bhikkhuniyo āyasmā cūḷapanthako etadavoca – ‘‘samaggāttha, bhaginiyo’’ti? ‘‘Samaggāmhāyyā’’ti. ‘‘Vattanti, bhaginiyo, aṭṭha <mark>garudhammā</mark>’’ti? ‘‘Vattantāyyā’’ti. ‘‘Eso, bhaginiyo, ovādo’’ti niyyādetvā imaṃ udānaṃ punappunaṃ abhāsi –"
+    },
+    {
+      "book": 216,
+      "paragraph": 2448,
+      "rank": 1010,
+      "paliTitle": "Aṭṭhagarudhammā",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2426,
+          "title": "Aṭṭhagarudhammā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2448,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2426/read#2448",
+      "highlight": "Atha kho āyasmā ānando yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca – ‘‘paṭiggahitā, bhante, mahāpajāpatiyā gotamiyā aṭṭha <mark>garudhammā</mark>, upasampannā bhagavato mātucchā’’ti."
+    },
+    {
+      "book": 216,
+      "paragraph": 2453,
+      "rank": 1010,
+      "paliTitle": "Aṭṭhagarudhammā",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2426,
+          "title": "Aṭṭhagarudhammā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2453,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2426/read#2453",
+      "highlight": "‘‘Seyyathāpi, ānanda, puriso mahato taḷākassa paṭikacceva āḷiṃ bandheyya yāvadeva udakassa anatikkamanāya; evameva kho, ānanda, mayā paṭikacceva bhikkhunīnaṃ aṭṭha <mark>garudhammā</mark> paññattā yāvajīvaṃ anatikkamanīyā’’ti."
+    },
+    {
+      "book": 216,
+      "paragraph": 2459,
+      "rank": 1010,
+      "paliTitle": "Bhikkhunīupasampadānujānanaṃ",
+      "path": [
+        {
+          "book": 278,
+          "paragraph": 278,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 216,
+          "paragraph": 3,
+          "title": "(VN)Cūḷavaggapāḷi",
+          "level": 1
+        },
+        {
+          "book": 216,
+          "paragraph": 2419,
+          "title": "10. Bhikkhunikkhandhakaṃ",
+          "level": 2
+        },
+        {
+          "book": 216,
+          "paragraph": 2455,
+          "title": "Bhikkhunīupasampadānujānanaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2459,
+          "title": "cūḷava."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/216-2455/read#2459",
+      "highlight": "‘‘Yadaggena, ānanda, mahāpajāpatiyā gotamiyā aṭṭha <mark>garudhammā</mark> paṭiggahitā, tadeva sā [tadevassā (ka.)] upasampannā’’ti."
+    },
+    {
+      "book": 217,
+      "paragraph": 2108,
+      "rank": 1010,
+      "paliTitle": "8. Aṭṭhakavāro",
+      "path": [
+        {
+          "book": 279,
+          "paragraph": 279,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 217,
+          "paragraph": 3,
+          "title": "(VN)Parivārapāḷi",
+          "level": 1
+        },
+        {
+          "book": 217,
+          "paragraph": 1934,
+          "title": "Ekuttarikanayo",
+          "level": 2
+        },
+        {
+          "book": 217,
+          "paragraph": 2107,
+          "title": "8. Aṭṭhakavāro",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 244,
+          "title": "vi 3"
+        },
+        {
+          "type": "PTS",
+          "volume": 5,
+          "page": 137,
+          "title": "Vin V"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 346,
+          "title": null
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 265,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2108,
+          "title": "pari."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/217-2107/read#2108",
+      "highlight": "328. Aṭṭhānisaṃse sampassamānena na so bhikkhu āpattiyā adassane ukkhipitabbo. Aṭṭhānisaṃse sampassamānena paresampi saddhāya sā āpatti desetabbā. Aṭṭha yāvatatiyakā. Aṭṭhahākārehi kulāni dūseti. Aṭṭha mātikā cīvarassa uppādāya. Aṭṭha mātikā kathinassa ubbhārāya. Aṭṭha pānāni. [cūḷava. 348; a. ni. 8.7] Aṭṭhahi asaddhammehi abhibhūto pariyādinnacitto devadatto āpāyiko nerayiko kappaṭṭho atekiccho. Aṭṭha lokadhammā. Aṭṭha <mark>garudhammā</mark>. Aṭṭha pāṭidesanīyā. Aṭṭhaṅgiko musāvādo. Aṭṭha uposathaṅgāni. Aṭṭha dūteyyaṅgāni. Aṭṭha titthiyavattāni. Aṭṭha acchariyā abbhutadhammā mahāsamudde. Aṭṭha acchariyā abbhutadhammā imasmiṃ dhammavinaye. Aṭṭha anatirittā. Aṭṭha atirittā. Aṭṭhame aruṇuggamane nissaggiyaṃ hoti. Aṭṭha pārājikā. Aṭṭhamaṃ vatthuṃ paripūrentī nāsetabbā. Aṭṭhamaṃ vatthuṃ paripūrentiyā desitāpi adesitā hoti. Aṭṭhavācikā  upasampadā. Aṭṭhannaṃ paccuṭṭhātabbaṃ. Aṭṭhannaṃ  āsanaṃ dātabbaṃ. Upāsikā aṭṭha varāni yācati. Aṭṭhahaṅgehi samannāgato bhikkhu bhikkhunovādako sammannitabbo [sammanitabbo (ka.)]. Aṭṭhānisaṃsā vinayadhare. Aṭṭha paramāni. Tassapāpiyasikakammakatena bhikkhunā aṭṭhasu dhammesu sammā vattitabbaṃ. Aṭṭha adhammikāni pātimokkhaṭṭhapanāni aṭṭha dhammikāni pātimokkhaṭṭhapanānīti."
+    }
+  ]
+}

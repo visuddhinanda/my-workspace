@@ -1,0 +1,44 @@
+I wrote all 25 entries and the disambiguation page. The three checks pass: `check_marks` prints OK, `check_table` prints 表一致 OK, and a script confirmed every quoted Pali passage against the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/`: `tissa@消歧义.md` plus one entry per table row:
+  - 佛名, 佛表弟名, 卢卢瓦王子名, 王舍城长老名, 梵天名, 长老名, 阿育王弟名
+  - 迦叶佛弟子名, 毗婆尸佛弟子名, 林住沙马内拉名, 舍卫城族姓子名, 莲池比库名, 精进长老名
+  - 沙瓦提长老名, 宝匠家长老名, 憍赏弥长老名, 斯里兰卡长老名, 山住长老名, 质多罗山长老名
+  - 支提山长老名, 揭德林比库名, 渡海沙马内拉名, 书师名, 律师承长老名, 例名
+- `tools/enc4/prop/tissa.tsv` (13 lines) and `tools/enc4/newterms/tissa.tsv` (4 lines).
+- Working files are in `tools/enc4/work/tissa/`.
+
+**Sense decision**
+- The word is always a term (a personal name) and has many senses. All 25 table rows have corpus support; each entry is cited, and every sense row starts with the hatnote.
+- There is no real ordinary use of *tissa* itself. Most of the 755 hits are other words with the same spelling:
+  - *tisso*, the feminine of the numeral *ti* ("three"), e.g. *tissopi jātiyo* (74-2507);
+  - *'…'tissa vacanīyaṃ*, which is *iti assa* ("it should be called…"), e.g. 82-472;
+  - *tissaṃ*, the feminine locative of *ta* ("in that"), e.g. 164-1202.
+- Khuddaka chapters:
+  - Tissa Buddha has his own chapter in the Buddhavaṃsa, the seventeenth lineage (145-2388).
+  - The Theragāthā commentary has chapters for three Tissas: the Buddha's cousin, the Roruva prince, and the Rājagaha thera.
+  - The Rājagaha thera also has an Apadāna chapter, which the commentary refers to (128-3514).
+
+**Proposals: 13 lines (6 AUTO / 7 REVIEW)**
+- **AUTO** (fixes to 简要解释):
+  - 揭德林比库名: he lived at Dakkhiṇārāma and tried to abolish the Mahāvihāra boundary.
+  - 斯里兰卡长老名: the "swept the cetiya courtyard" story belongs to a different young monk Tissa (142-160).
+  - 山住长老名, 梵天名, 沙瓦提长老名, 长老名.
+- **REVIEW**:
+  - Add a 非术语 row for the same-spelling words above, so they don't get marked as the name.
+  - Rename tag 长老名 to 目犍连子长老名.
+  - Add three new sense rows:
+    - 燃灯佛弟子名: a chief disciple of Dīpaṅkara (108-1631).
+    - 杜多伽摩尼王弟名: Duṭṭhagāmaṇī's brother, as a redirect to saddhātissa.
+    - 谤施比库名: a young monk in the Dhammapada commentary (122-3472).
+  - Redirect 质多罗山长老名 and 支提山长老名 to `mahātissa`. The same passages call them Mahātissa, or refer to the Visuddhimagga story about him.
+
+**Missing terms: 4** — khaṇḍa, bhāradvāja, samaṅga, and kuṇḍalā (the princess in the Kuṇḍalī story; the table only has her as a nun).
+
+Three related table problems are outside this word's rows, so I made no proposal for them:
+- Row 13720 `moggaliputtatissa` has a wrong explanation.
+- `nārada@法句苦行者名` says Nārada was Tissa's past life. The text says Devila was Tissa and Nārada was the Buddha (122-234).
+- `vanavāsī@比库名` overlaps with the 林住沙马内拉名 row.
+
+Some people such as siggava, punabbasu and roruva are in the table, but I left them as plain Chinese. The term lookup did not print them, because the passages spell them inside compounds.

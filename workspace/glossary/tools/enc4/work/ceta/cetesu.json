@@ -1,0 +1,791 @@
+{
+  "count": 16,
+  "rows": [
+    {
+      "book": 143,
+      "paragraph": 512,
+      "rank": 2009,
+      "paliTitle": "166.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 5,
+          "title": "1. Buddhavaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 433,
+          "title": "3-1. Sāriputtattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 510,
+          "title": "166.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 512,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-510/read#512",
+      "highlight": "<mark>Cetā</mark> ca luddakā ceva, upajīvanti taṃ saraṃ."
+    },
+    {
+      "book": 147,
+      "paragraph": 2687,
+      "rank": 2009,
+      "paliTitle": "118.",
+      "path": [
+        {
+          "book": 166,
+          "paragraph": 166,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 147,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 147,
+          "paragraph": 2326,
+          "title": "21. Asītinipāto",
+          "level": 2
+        },
+        {
+          "book": 147,
+          "paragraph": 2594,
+          "title": "534. Mahāhaṃsajātakaṃ (2)",
+          "level": 4
+        },
+        {
+          "book": 147,
+          "paragraph": 2685,
+          "title": "118.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2687,
+          "title": "jā.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/147-2685/read#2687",
+      "highlight": "Kharā ca bandhanā <mark>cetā</mark>, maccupāsā guhāsayā [paccupāso guhāsayo (sī. pī.)];"
+    },
+    {
+      "book": 147,
+      "paragraph": 9782,
+      "rank": 2009,
+      "paliTitle": "1889.",
+      "path": [
+        {
+          "book": 166,
+          "paragraph": 166,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 147,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 147,
+          "paragraph": 3894,
+          "title": "22. Mahānipāto",
+          "level": 2
+        },
+        {
+          "book": 147,
+          "paragraph": 9715,
+          "title": "Vanapavesanaṃ",
+          "level": 4
+        },
+        {
+          "book": 147,
+          "paragraph": 9780,
+          "title": "1889.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9782,
+          "title": "jā.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/147-9780/read#9782",
+      "highlight": "Yāva <mark>cetā</mark> gamissanti, rañño santika yācituṃ."
+    },
+    {
+      "book": 147,
+      "paragraph": 9785,
+      "rank": 2009,
+      "paliTitle": "1890.",
+      "path": [
+        {
+          "book": 166,
+          "paragraph": 166,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 147,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 147,
+          "paragraph": 3894,
+          "title": "22. Mahānipāto",
+          "level": 2
+        },
+        {
+          "book": 147,
+          "paragraph": 9715,
+          "title": "Vanapavesanaṃ",
+          "level": 4
+        },
+        {
+          "book": 147,
+          "paragraph": 9783,
+          "title": "1890.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9785,
+          "title": "jā.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/147-9783/read#9785",
+      "highlight": "Taṃ taṃ <mark>cetā</mark> purakkhatvā, patītā laddhapaccayā;"
+    },
+    {
+      "book": 148,
+      "paragraph": 268,
+      "rank": 2009,
+      "paliTitle": "48.",
+      "path": [
+        {
+          "book": 167,
+          "paragraph": 167,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 148,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 148,
+          "paragraph": 5,
+          "title": "1. Ekakanipāto",
+          "level": 2
+        },
+        {
+          "book": 148,
+          "paragraph": 229,
+          "title": "5. Atthakāmavaggo",
+          "level": 3
+        },
+        {
+          "book": 148,
+          "paragraph": 265,
+          "title": "48. Vedabbajātakaṃ",
+          "level": 4
+        },
+        {
+          "book": 148,
+          "paragraph": 266,
+          "title": "48.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 268,
+          "title": "jā.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/148-266/read#268",
+      "highlight": "<mark>Cetā</mark> haniṃsu vedabbaṃ [vedabbhaṃ (sī. pī.)], sabbe te byasanamajjhagūti."
+    },
+    {
+      "book": 147,
+      "paragraph": 9804,
+      "rank": 1010,
+      "paliTitle": "1896.",
+      "path": [
+        {
+          "book": 166,
+          "paragraph": 166,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 147,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 147,
+          "paragraph": 3894,
+          "title": "22. Mahānipāto",
+          "level": 2
+        },
+        {
+          "book": 147,
+          "paragraph": 9715,
+          "title": "Vanapavesanaṃ",
+          "level": 4
+        },
+        {
+          "book": 147,
+          "paragraph": 9802,
+          "title": "1896.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9804,
+          "title": "jā.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/147-9802/read#9804",
+      "highlight": "Pabbājitassa raṭṭhasmā, <mark>cetā</mark> rajjebhisecayuṃ."
+    },
+    {
+      "book": 147,
+      "paragraph": 9822,
+      "rank": 1010,
+      "paliTitle": "1902.",
+      "path": [
+        {
+          "book": 166,
+          "paragraph": 166,
+          "title": "jātakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 147,
+          "paragraph": 3,
+          "title": "Jātakapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 147,
+          "paragraph": 3894,
+          "title": "22. Mahānipāto",
+          "level": 2
+        },
+        {
+          "book": 147,
+          "paragraph": 9715,
+          "title": "Vanapavesanaṃ",
+          "level": 4
+        },
+        {
+          "book": 147,
+          "paragraph": 9821,
+          "title": "1902.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9822,
+          "title": "jā.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/147-9821/read#9822",
+      "highlight": "‘‘Taṃ <mark>cetā</mark> anusāsiṃsu, assunettā rudaṃmukhā;"
+    },
+    {
+      "book": 158,
+      "paragraph": 486,
+      "rank": 1010,
+      "paliTitle": "3. Paṭhamavedanāsuttaṃ",
+      "path": [
+        {
+          "book": 177,
+          "paragraph": 177,
+          "title": "itivuttakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 158,
+          "paragraph": 3,
+          "title": "Itivuttakapāḷi",
+          "level": 1
+        },
+        {
+          "book": 158,
+          "paragraph": 463,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 158,
+          "paragraph": 464,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 158,
+          "paragraph": 480,
+          "title": "3. Paṭhamavedanāsuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 486,
+          "title": "itivutta."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/158-480/read#486",
+      "highlight": "‘‘Yattha <mark>cetā</mark> nirujjhanti, maggañca khayagāminaṃ;"
+    },
+    {
+      "book": 158,
+      "paragraph": 502,
+      "rank": 1010,
+      "paliTitle": "5. Paṭhamaesanāsuttaṃ",
+      "path": [
+        {
+          "book": 177,
+          "paragraph": 177,
+          "title": "itivuttakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 158,
+          "paragraph": 3,
+          "title": "Itivuttakapāḷi",
+          "level": 1
+        },
+        {
+          "book": 158,
+          "paragraph": 463,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 158,
+          "paragraph": 464,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 158,
+          "paragraph": 497,
+          "title": "5. Paṭhamaesanāsuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 502,
+          "title": "itivutta."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/158-497/read#502",
+      "highlight": "‘‘Yattha <mark>cetā</mark> nirujjhanti, maggañca khayagāminaṃ;"
+    },
+    {
+      "book": 158,
+      "paragraph": 519,
+      "rank": 1010,
+      "paliTitle": "7. Paṭhamaāsavasuttaṃ",
+      "path": [
+        {
+          "book": 177,
+          "paragraph": 177,
+          "title": "itivuttakapāḷi",
+          "level": 0
+        },
+        {
+          "book": 158,
+          "paragraph": 3,
+          "title": "Itivuttakapāḷi",
+          "level": 1
+        },
+        {
+          "book": 158,
+          "paragraph": 463,
+          "title": "3. Tikanipāto",
+          "level": 2
+        },
+        {
+          "book": 158,
+          "paragraph": 464,
+          "title": "1. Paṭhamavaggo",
+          "level": 3
+        },
+        {
+          "book": 158,
+          "paragraph": 514,
+          "title": "7. Paṭhamaāsavasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 268,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 519,
+          "title": "itivutta."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/158-514/read#519",
+      "highlight": "‘‘Yattha  <mark>cetā</mark> nirujjhanti, maggañca khayagāminaṃ;"
+    },
+    {
+      "book": 159,
+      "paragraph": 1021,
+      "rank": 1010,
+      "paliTitle": "299.",
+      "path": [
+        {
+          "book": 178,
+          "paragraph": 178,
+          "title": "suttanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 159,
+          "paragraph": 3,
+          "title": "Suttanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 159,
+          "paragraph": 759,
+          "title": "2. Cūḷavaggo",
+          "level": 2
+        },
+        {
+          "book": 159,
+          "paragraph": 978,
+          "title": "7. Brāhmaṇadhammikasuttaṃ",
+          "level": 4
+        },
+        {
+          "book": 159,
+          "paragraph": 1020,
+          "title": "299.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 129,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1021,
+          "title": "suttani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/159-1020/read#1021",
+      "highlight": "‘‘Annadā  baladā <mark>cetā</mark>, vaṇṇadā sukhadā tathā [sukhadā ca tā (ka.)];"
+    },
+    {
+      "book": 162,
+      "paragraph": 1993,
+      "rank": 1010,
+      "paliTitle": "457.",
+      "path": [
+        {
+          "book": 181,
+          "paragraph": 181,
+          "title": "theragāthāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 162,
+          "paragraph": 3,
+          "title": "Theragāthāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 162,
+          "paragraph": 1715,
+          "title": "6. Chakkanipāto",
+          "level": 2
+        },
+        {
+          "book": 162,
+          "paragraph": 1979,
+          "title": "14. Sabbakāmittheragāthā",
+          "level": 4
+        },
+        {
+          "book": 162,
+          "paragraph": 1992,
+          "title": "457.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1993,
+          "title": "theragāthā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/162-1992/read#1993",
+      "highlight": "‘‘Yo <mark>cetā</mark> parivajjeti, sappasseva padā siro;"
+    },
+    {
+      "book": 164,
+      "paragraph": 215,
+      "rank": 1010,
+      "paliTitle": "8. Sallekhasuttaṃ",
+      "path": [
+        {
+          "book": 183,
+          "paragraph": 183,
+          "title": "majjhimanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 164,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 164,
+          "paragraph": 4,
+          "title": "1. Mūlapariyāyavaggo",
+          "level": 2
+        },
+        {
+          "book": 164,
+          "paragraph": 213,
+          "title": "8. Sallekhasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 215,
+          "title": "ma.ni.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/164-213/read#215",
+      "highlight": "82. ‘‘Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti – attavādapaṭisaṃyuttā vā lokavādapaṭisaṃyuttā vā – yattha <mark>cetā</mark> diṭṭhiyo uppajjanti yattha ca anusenti yattha ca samudācaranti taṃ ‘netaṃ mama, nesohamasmi, na me so attā’ti – evametaṃ yathābhūtaṃ sammappaññā passato evametāsaṃ diṭṭhīnaṃ pahānaṃ hoti, evametāsaṃ diṭṭhīnaṃ paṭinissaggo hoti."
+    },
+    {
+      "book": 170,
+      "paragraph": 1259,
+      "rank": 1010,
+      "paliTitle": "1. Samādhisuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 1253,
+          "title": "2. Vedanāsaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 1254,
+          "title": "1. Sagāthāvaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 1255,
+          "title": "1. Samādhisuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1259,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-1255/read#1259",
+      "highlight": "‘‘Yattha <mark>cetā</mark> nirujjhanti, maggañca khayagāminaṃ;"
+    },
+    {
+      "book": 170,
+      "paragraph": 1285,
+      "rank": 1010,
+      "paliTitle": "4. Pātālasuttaṃ",
+      "path": [
+        {
+          "book": 189,
+          "paragraph": 189,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 170,
+          "paragraph": 3,
+          "title": "(SN)Saḷāyatanavaggo",
+          "level": 1
+        },
+        {
+          "book": 170,
+          "paragraph": 1253,
+          "title": "2. Vedanāsaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 170,
+          "paragraph": 1254,
+          "title": "1. Sagāthāvaggo",
+          "level": 3
+        },
+        {
+          "book": 170,
+          "paragraph": 1279,
+          "title": "4. Pātālasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 4,
+          "page": 207,
+          "title": "Sn IV"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1285,
+          "title": "saṃ.ni.4."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/170-1279/read#1285",
+      "highlight": "‘‘Yo  <mark>cetā</mark> adhivāseti, uppannā vedanā dukhā;"
+    },
+    {
+      "book": 171,
+      "paragraph": 2580,
+      "rank": 1010,
+      "paliTitle": "10. Gavampatisuttaṃ",
+      "path": [
+        {
+          "book": 190,
+          "paragraph": 190,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 171,
+          "paragraph": 3,
+          "title": "(SN)Mahāvaggo",
+          "level": 1
+        },
+        {
+          "book": 171,
+          "paragraph": 2430,
+          "title": "12. Saccasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 171,
+          "paragraph": 2532,
+          "title": "3. Koṭigāmavaggo",
+          "level": 3
+        },
+        {
+          "book": 171,
+          "paragraph": 2579,
+          "title": "10. Gavampatisuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2580,
+          "title": "saṃ.ni.5."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/171-2579/read#2580",
+      "highlight": "1100. Ekaṃ samayaṃ sambahulā therā bhikkhū <mark>cetesu</mark> [cetiyesu (syā.)] viharanti sahañcanike [sahajaniye (sī. syā. kaṃ.)]. Tena kho pana samayena sambahulānaṃ therānaṃ bhikkhūnaṃ pacchābhattaṃ piṇḍapātapaṭikkantānaṃ maṇḍalamāḷe sannisinnānaṃ sannipatitānaṃ ayamantarākathā udapādi – ‘‘yo nu kho, āvuso, dukkhaṃ passati dukkhasamudayampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṃ paṭipadampi passatī’’ti."
+    }
+  ]
+}

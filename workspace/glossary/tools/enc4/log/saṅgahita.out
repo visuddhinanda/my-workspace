@@ -1,0 +1,19 @@
+**Files written**
+- `workspace/glossary/encyclopedia/saṅgahita@所摄.md` (`word: saṅgahita@所摄`, `meaning: 所摄`). term_lookup `--md` was run on it. check_marks prints OK and check_table prints 「表一致 OK」. Every Pali quote was checked by a program as an exact match against the `wikipali get` text.
+- `tools/enc4/prop/saṅgahita.tsv`
+- `tools/enc4/newterms/saṅgahita.tsv` (empty)
+- Working files are in `tools/enc4/work/saṅgahita/`.
+
+**Sense decision: one term sense, which keeps its tag (cat 3)**
+- **所摄 (term):** a thing is included in and counted under a category. This is the technical "saṅgaha" of the 界论 (Dhātukathā), where the word occurs 377 times: it asks by how many aggregates, sense bases and elements something is included or not included (75-6, 75-18, 75-244). The commentaries call this "counting inclusion" (gaṇanasaṅgaha) (180-2260, 105-724, 192-1855). The same use appears in a sutta, where the noble eightfold path is included in the three aggregates of virtue, concentration and wisdom (164-1582/1583). It also appears in the Vinaya's Parivāra, where offences are included in the classes of offence and disputes in the kinds of dispute (217-1635, 217-1813). This fits the existing row 所摄.
+- **Non-term use: yes.** In the commentaries the word often means:
+  - a word "includes" something (124-1208);
+  - "treated kindly, won over" by the means of favour (102-9, 107-1313);
+  - "strung together" on a thread (103-129).
+
+  From the hits I sampled, ordinary uses look like the majority, though I did not count them. So by your rule for words whose ordinary use dominates, the term row keeps its tag 所摄. The 非术语 row stays.
+- There is only one term sense, so I wrote no disambiguation page.
+
+**Proposals:** 2 lines, 2 AUTO / 0 REVIEW. Both rewrite the 简要解释: the 所摄 row now also covers the sutta and Vinaya uses, and the 非术语 row now names the three ordinary uses. The category, tags and Chinese stay as they are.
+
+**Missing terms:** 0

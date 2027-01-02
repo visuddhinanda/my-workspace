@@ -1,0 +1,17 @@
+**Files written**
+- `workspace/glossary/encyclopedia/dukkaṭa.md`: the entry for the untagged main row, meaning 恶作. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and a script confirmed every Pali quote appears in the `wikipali get` output.
+- `tools/enc4/prop/dukkaṭa.tsv`: the table proposal.
+- `tools/enc4/newterms/dukkaṭa.tsv`: empty, because the entry needed no missing terms.
+- Working files are in `tools/enc4/work/dukkaṭa/`.
+
+**Sense decision:** dukkaṭa has one term sense. It is category 3 and the table's current setup stays.
+- **Term sense (恶作, the Vinaya offence):** almost all hits are in Vinaya texts (about 4,569 of the search hits). The evidence:
+  - The offence lists in 96-2359: last of the five, and between pāṭidesanīya and dubbhāsita in the seven.
+  - The Parivāra verse on the name (217-2391 to 2394) and its commentary explaining "done badly or done wrongly" (142-259).
+  - Rules ending in "āpatti dukkaṭassa", such as 214-1729.
+  - The commentary's eight kinds of dukkaṭa (138-1302).
+- **Ordinary use (the 非术语 row, 恶行):** this exists, mainly in verses and their commentaries, where the word means a badly done deed or misconduct. Examples: 124-1478, 127-228, 136-739 and 122-4051. The entry has a section on it, and those uses are not marked as the term.
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the main row's 简要解释. The current text calls dukkaṭa "最轻的罪类" (the lightest offence class), but in the seven-class list dubbhāsita ranks below it (96-2359).
+
+**Missing terms:** 0.

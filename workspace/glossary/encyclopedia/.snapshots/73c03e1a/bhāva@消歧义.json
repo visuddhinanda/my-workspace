@@ -1,0 +1,51 @@
+{
+  "id": "2510954b-a520-482e-b09c-b6b80ceef35d",
+  "word": "bhāva",
+  "tag": "消歧义",
+  "meaning": "性（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "bhāva 在语料中有 3 个术语义项：性（阿毗达摩中的性色）、无人称（语法中的单纯动作义）、性质（语法中抽象名词后缀所表之义）；作普通词时义为状态、存在。",
+  "note": "{{ai}}\n**bhāva**（性）可以指：\n\n## 术语\n* [[bhāva@性别]]：性，阿毗达摩中使有情为女性或男性的色法，即性色，如性十法。\n\n## 语法\n* [[bhāva@无人称]]：无人称，语法书中不涉及施事、受事的单纯动作义，与 kamma 并列。\n* [[bhāva@抽象名词]]：性质，语法书中 ṇya、tta、tā 等后缀所表的「tassa bhāvo」义。\n\n## 普通词义\n* 作普通词时义为状态、存在、本性等，如注疏「……的状态」式释词（非术语）。\n\n## 参见\n* [[bhāvarūpa]]\n* [[itthibhāva]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T132053Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=e7dffa82f53f3f0012c55fbc906380c65db1420367c60a0f27a520e229392548"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798896048000\"",
+  "created_at": "2027-01-02T13:20:48Z",
+  "updated_at": "2027-01-02T13:20:48Z",
+  "deleted_at": null
+}

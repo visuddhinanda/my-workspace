@@ -1,0 +1,20 @@
+`mana` has one term sense (意, mind), so I wrote one entry. There is also a rare same-form word, the indeclinable *manaṃ* ("slightly"), which is not a term. `check_marks.py` prints OK and `check_table.py` prints 表一致 OK. All 18 Pali quotations match the `wikipali get` text when compared letters-only (spacing, punctuation and bold markers ignored). The Dhammapada verse spans two paragraphs, so I checked its two lines separately.
+
+**Files written**
+- `encyclopedia/mana.md` (`word: mana`, `meaning: 意`). It covers the meaning as a synonym of *citta* (73-396, 96-1300, 172-271) and *mana* as the sixth inner base, which the commentary reads as *bhavaṅgacitta* (164-680, 130-1779, 179-1684, 94-1402). It also covers *mana* as the third door of action, "by body, speech, mind", with Dhammapada verse 1 and its commentary (87-1531, 156-6/7, 122-101), and *manasi karoti* (169-771). A last section gives the non-term evidence. It ends with 本词条基于前 16 / 共 3498 条命中撰写.
+- `tools/enc4/prop/mana.tsv`
+- `tools/enc4/newterms/mana.tsv` (empty)
+- Working files are in `tools/enc4/work/mana/`.
+
+**Sense decision**
+- **Term sense:** 意 (mind), the untagged main row. It is dominant across sutta, vinaya and abhidhamma, and across mūla, aṭṭhakathā and ṭīkā.
+- **Non-term use:** the indeclinable *manaṃ* means "slightly, almost" and is a different word that happens to look the same. Evidence: the Vinaya Mahāvagga line *manaṃ vūḷho ahosi*, "was almost swept away" (215-799). The commentary 202-1378 says *manan ti nipāto īsakattho*, and the Saddanīti passage 15-1073 says *Manan ti hi nipātapadaṃ*.
+- **Duplicate headword:** the table has both `mana` and `mano` for this one word. WikiPali's dictionary analyses *mano* as *mana* + *o*, and the two rows have nearly identical counts and distribution. A separate worker is handling `mano` and may propose the opposite direction. Older entries such as `khandha.md` already mark the word as `[[mano]]`, so merging would mean changing or redirecting those marks.
+
+**Proposals: 4 lines (1 AUTO / 3 REVIEW)**
+- **AUTO:** rewrite the main row's 简要解释, which currently just says "同 mano".
+- **REVIEW:** change 类 from 1 to 3.
+- **REVIEW:** add a 非术语 row for *manaṃ* = 稍微.
+- **REVIEW:** make `mano` redirect to `mana`.
+
+**Missing terms:** 0.

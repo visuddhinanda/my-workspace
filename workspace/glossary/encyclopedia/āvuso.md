@@ -4,6 +4,8 @@ meaning: 贤友
 summary: 贤友（āvuso）是一个称呼语。佛陀在世时，诸[[bhikkhu]]彼此以“贤友”相称；佛陀临入灭时规定，此后资历较深的[[bhikkhu]]可以名、姓或“贤友”称呼[[navakatara]]，[[navakatara]]则应称资历较深者为“尊者”或“[[āyasmā]]”({{para|id=94-586|style=reference}}{{para|id=104-730|style=reference}})。成道后的[[bhagavā]]禁止[[pañcavaggiyā]]以名字和“贤友”称呼[[tathāgata]]({{para|id=164-973|style=reference}})；[[pukkusāti]]也曾为以“贤友”称呼[[bhagavā]]而悔过({{para|id=166-1168|style=reference}})。义注说，“诸[[bhikkhu]]”是佛的称呼，弟子出于对大师的尊敬改称“贤友”({{para|id=100-146|style=reference}})。经律中，[[bhikkhu]]也用它称呼在家的使者与执事人({{para|id=213-2121|style=reference}})，长老尼用它称呼男子({{para|id=106-3921|style=reference}})，[[paribbājaka]]用它称呼[[bhikkhu]]({{para|id=100-777|style=reference}})。语法书说此词后面的格尾一律省去({{para|id=17-1513|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 贤友（āvuso）是巴利三藏中极常见的称呼语，用于称呼对方。它的用法受到佛陀的明确规定：佛在世时[[bhikkhu]]之间互称“贤友”，佛入灭后改为依资历区分称呼({{para|id=94-586|style=reference}})。语料中未见此词有称呼以外的用法。

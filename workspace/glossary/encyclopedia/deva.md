@@ -4,6 +4,8 @@ meaning: 天人
 summary: 天人（deva）在经论中主要指投生于天界的众生，义注称之为[[upapattideva]]({{para|id=124-1240|style=reference}}{{para|id=97-2301|style=reference}})。义注以“以五[[kāmaguṇa]]嬉戏、以自身光辉照耀”解释其名，[[kāmāvacara]]诸天以[[kāmaguṇa]]与[[iddhi]]、其余诸天只以[[iddhi]]而“嬉戏”({{para|id=116-560|style=reference}}{{para|id=205-52|style=reference}})。[[cūḷaniddesapāḷi]]把 deva 分为三种：[[sammutideva]]是[[rājā]]、王子与王后，[[upapattideva]]是从[[cātumahārājika]]到[[brahmakāyika]]及其上的诸天，[[visuddhideva]]是[[arahanta]]与[[paccekabuddha]]；[[bhagavā]]则是三种天的[[devātideva]]({{para|id=150-1127|style=reference}})。义注说一般经文里的 deva 指[[upapattideva]]，且多指[[kāmāvacaradeva]]，有时也包括[[brahmā]]({{para|id=124-1240|style=reference}}{{para|id=113-689|style=reference}}{{para|id=120-1650|style=reference}})。天人是五[[gati]]之一({{para|id=179-205|style=reference}})；[[navakanipātapāḷi]]说[[tāvatiṃsa]]诸天以天的[[āyu]]、容色、快乐胜过人，而人以勇、念与[[brahmacariya]]胜过诸天({{para|id=92-178|style=reference}}{{para|id=92-179|style=reference}})。天人也会死，[[itivuttakapāḷi]]讲述天人将从[[devakāya]]死没时出现的五种前兆({{para|id=158-794|style=reference}})。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 天人（deva）在三藏及注释中最常指投生于天界的众生。经与义注把 deva 分为三种，其中“生天”就是本词条所说的天人({{para|id=150-1127|style=reference}}{{para|id=97-2301|style=reference}})；对[[rājā]]的称呼[[deva@对国王的称呼]]，以及指雨云、天空的普通用法({{para|id=204-529|style=reference}}{{para|id=101-58|style=reference}})，见下文“其他用法”一节。

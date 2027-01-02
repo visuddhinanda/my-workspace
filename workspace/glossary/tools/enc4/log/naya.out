@@ -1,0 +1,22 @@
+I wrote one entry for `naya`. The quote check and `check_marks.py` both passed.
+
+**Files written**
+- `workspace/glossary/encyclopedia/naya.md`
+- `workspace/glossary/tools/enc4/prop/naya.tsv`
+- `workspace/glossary/tools/enc4/newterms/naya.tsv`
+- Intermediate files are in `tools/enc4/work/naya/`.
+
+**Sense decision: one term sense**, so a single entry with no tag.
+- **Term sense, 理趣 (the current untagged row):** a method of interpreting and penetrating the meaning of a text. It covers:
+  - the five nayas of the Netti and the Peṭakopadesa, with the Netti commentary's definitions (153-25, 155-23, 121-105/106/760/761/856, 191-1172, 190-538);
+  - the four nayas of dependent origination in the Visuddhimagga (65-1290/1291, 16-947, 173-1666);
+  - question-and-answer patterns in the Dhātukathā and Paṭṭhāna, and arrangements such as cakkapeyyāla in the vinaya texts (176-18, 176-1308, 201-708).
+
+  I treated these as one sense because each is a method of exposition, not a separate meaning. No tag is needed and no disambiguation page.
+- **Non-term use exists and is the large majority.** Stock commentary phrases such as "iminā nayena" and "eseva nayo" make up most of the 5,681 nayo and 3,147 nayena hits (my rough reading of the sample, not a count). Examples: 97-2188, 201-660. The Jātaka commentary also glosses the word as upāya, kāraṇa and paññā (111-336, 112-4291, 114-3284), and 192-1305 explains it as ñāya. The entry has a section on this use.
+
+The two existing rows (category 3, 理趣 and 非术语 方法) fit the corpus, so I proposed no change to category or tags. The entry is based on the first 80 of 589 bold hits, plus the 30 general hits in the snapshot and 3 targeted searches.
+
+**Proposal lines: 2 (2 AUTO, 0 REVIEW).** Both rewrite the 简要解释 text, one for the 理趣 row and one for the 非术语 row.
+
+**Missing terms: 11.** These are written as plain Chinese in the entry and listed for your approval: saṃkilesa, hāra, atthanaya, ekattanaya, nānattanaya, abyāpāranaya, evaṃdhammatānaya, tipukkhala, sīhavikkīḷita, disālocana, aṅkusa.

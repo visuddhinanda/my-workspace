@@ -26,6 +26,7 @@ def log(*x):
         f.write('\t'.join([datetime.datetime.now().strftime('%F %T'), *map(str, x)]) + '\n')
 
 import json
+import check_table as CT
 sys.path.insert(0, os.path.join(REPO, 'tools')); import termsync as TS
 def find_rec(w, t):
     r = subprocess.run(['wikipali', 'my-terms', w, '--channel', CH, '--json', '--limit', '200'], capture_output=True, text=True); time.sleep(2)
@@ -57,6 +58,8 @@ for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
         NH[k] = w if k == 'word' else v
         if k == 'word' and t: NH['tag'] = t
     newhead = yaml.safe_dump(NH, allow_unicode=True, sort_keys=False, width=10 ** 6).rstrip('\n').split('\n')
+    ce = CT.check(w, t, H.get('meaning', ''), H.get('other_meaning', ''))
+    if ce: log(name, 'MISMATCH', '；'.join(ce)); continue  # 与总表不一致的不推
     cmd = ['wikipali', 'term-add', w, H['meaning'], '--channel', CH, '--note', body.strip('\n'),
            '--quality', H.get('quality', 'draft'), '--content-type', H.get('content_type', 'markdown-e2'), '-y']
     if t: cmd += ['--tag', t]
@@ -74,6 +77,8 @@ for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
     hd['channels'] = (hd.get('channels') or []) + ([CH] if CH not in (hd.get('channels') or []) else [])
     TS.write_md(fn, hd, bd)
     TS.save_snapshot(TS.snapshot_path(fn, CH, ENC), rec)
+    rb = CT.check(rec.get('word'), rec.get('tag'), rec.get('meaning'), rec.get('other_meaning'), rec.get('redirect'))
+    if rb: log(name, 'READBACK_MISMATCH', rec['id'], '；'.join(rb))
     diff = TS.local_changes(hd, bd, rec)
     log(name, 'OK' if not diff else 'DIFF', rec['id'], ','.join(diff) if diff else '')
     n += 1

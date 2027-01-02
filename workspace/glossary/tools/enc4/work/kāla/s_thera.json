@@ -1,0 +1,137 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "book": 122,
+      "paragraph": 2580,
+      "rank": 2009,
+      "paliTitle": "8. Kālattheravatthu",
+      "path": [
+        {
+          "book": 140,
+          "paragraph": 140,
+          "title": "dhammapada-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 122,
+          "paragraph": 3,
+          "title": "Dhammapada-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 122,
+          "paragraph": 2492,
+          "title": "12. Attavaggo",
+          "level": 2
+        },
+        {
+          "book": 122,
+          "paragraph": 2579,
+          "title": "8. Kālattheravatthu",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 87,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2580,
+          "title": "dhamma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/122-2579/read#2580",
+      "highlight": "<b>Yo</b>  <b>sāsana</b>nti imaṃ dhammadesanaṃ satthā jetavane viharanto <mark>kālattheraṃ</mark> ārabbha kathesi."
+    },
+    {
+      "book": 122,
+      "paragraph": 2590,
+      "rank": 2009,
+      "paliTitle": "164.",
+      "path": [
+        {
+          "book": 140,
+          "paragraph": 140,
+          "title": "dhammapada-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 122,
+          "paragraph": 3,
+          "title": "Dhammapada-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 122,
+          "paragraph": 2492,
+          "title": "12. Attavaggo",
+          "level": 2
+        },
+        {
+          "book": 122,
+          "paragraph": 2579,
+          "title": "8. Kālattheravatthu",
+          "level": 4
+        },
+        {
+          "book": 122,
+          "paragraph": 2582,
+          "title": "164.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2590,
+          "title": "dhamma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/122-2582/read#2590",
+      "highlight": "<mark>Kālattheravatthu</mark> aṭṭhamaṃ."
+    },
+    {
+      "book": 122,
+      "paragraph": 2579,
+      "rank": 1010,
+      "paliTitle": "8. Kālattheravatthu",
+      "path": [
+        {
+          "book": 140,
+          "paragraph": 140,
+          "title": "dhammapada-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 122,
+          "paragraph": 3,
+          "title": "Dhammapada-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 122,
+          "paragraph": 2492,
+          "title": "12. Attavaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2579,
+          "title": "dhamma.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/122-2579/read",
+      "highlight": "8. <mark>Kālattheravatthu</mark>"
+    }
+  ]
+}

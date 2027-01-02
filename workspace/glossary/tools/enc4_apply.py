@@ -40,6 +40,10 @@ if nt: open(os.path.join(W, 'newterms_all.tsv'), 'a', encoding='utf-8').write('\
 subprocess.run(['python3', os.path.join(D, 'set_other_meaning.py')], capture_output=True)
 for w in todo:
     if w in hasrev: continue  # 有 REVIEW 的词等用户审完再推送（tag 推送后不能改）
+    import glob as _g
+    fs = _g.glob(os.path.join(D, '..', 'encyclopedia', _g.escape(w) + '.md')) + _g.glob(os.path.join(D, '..', 'encyclopedia', _g.escape(w) + '@*.md'))
+    ck = subprocess.run(['python3', os.path.join(D, 'check_table.py')] + fs, capture_output=True, text=True)
+    if ck.returncode: open(os.path.join(W, 'table_mismatch.log'), 'a', encoding='utf-8').write(ck.stdout); continue  # 与总表不一致：不放行推送
     try: os.remove(os.path.join(W, 'hold', w))
     except FileNotFoundError: pass
 open(os.path.join(W, 'applied.txt'), 'a').write(''.join(w + '\n' for w in todo))

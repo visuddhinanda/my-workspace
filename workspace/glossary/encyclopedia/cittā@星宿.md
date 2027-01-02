@@ -11,15 +11,15 @@ channels:
 {{ai}}
 > 该词是角宿（二十七星宿之一，[[citta@历法]]依它命名）。关于本词的其他义项参阅 [[cittā@消歧义]]
 
-作星宿名的 cittā（角宿）在语料中很少，见于语法书和词典注释讲月份得名的段落。{{para|id=17-2389|style=reference}}{{para|id=9-192|style=reference}}
+作星宿名的 cittā（角宿）在语料中很少，见于语法书和词典注释讲月份得名的段落。({{para|id=17-2389|style=reference}}{{para|id=9-192|style=reference}})
 
 {{toc}}
 
 ## 月份依星宿得名
 
-[[padarūpasiddhi]]在讲各种意义的派生词时，举星宿与月份相合为例，说“*cittāya yutto māso citto*”（与角宿相合的月份是 citta），与 māgha、phagguna、vesākha 等月名并列。{{para|id=17-2389|style=reference}}
+[[padarūpasiddhi]]在讲各种意义的派生词时，举星宿与月份相合为例，说“*cittāya yutto māso citto*”（与角宿相合的月份是 citta），与 māgha、phagguna、vesākha 等月名并列。({{para|id=17-2389|style=reference}})
 
-[[abhidhānappadīpikāṭīkā]]解释十二个月的名称时说：“*Cittāya paripuṇṇenduyuttāya yutto, upalakkhito vā māso citto*”（与满月所在的角宿相合，或以它为标志的月份，是[[citta@历法]]），并概括说：“*Paripuṇṇenduyuttataṃtaṃnakkhattanāmavasena dvādasannaṃ māsānaṃ nāmāni veditabbāni*”（应知十二个月的名称是依与满月相合的各个星宿之名而来）；又说：“*Cittamāsādayo phaggunamāsapariyantā dvādasa koṭṭhāsā kamena māsāti ñeyyā*”（以[[citta@历法]]为首、以[[phagguna@历法]]为末的十二分，应依次知为诸月）。{{para|id=9-192|style=reference}}
+[[abhidhānappadīpikāṭīkā]]解释十二个月的名称时说：“*Cittāya paripuṇṇenduyuttāya yutto, upalakkhito vā māso citto*”（与满月所在的角宿相合，或以它为标志的月份，是[[citta@历法]]），并概括说：“*Paripuṇṇenduyuttataṃtaṃnakkhattanāmavasena dvādasannaṃ māsānaṃ nāmāni veditabbāni*”（应知十二个月的名称是依与满月相合的各个星宿之名而来）；又说：“*Cittamāsādayo phaggunamāsapariyantā dvādasa koṭṭhāsā kamena māsāti ñeyyā*”（以[[citta@历法]]为首、以[[phagguna@历法]]为末的十二分，应依次知为诸月）。({{para|id=9-192|style=reference}})
 
 {{ref}}
 

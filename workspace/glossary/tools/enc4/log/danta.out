@@ -1,0 +1,24 @@
+`danta` 写了两篇词条，都已过 `check_marks`（OK），引文都用程序核对过，是 `wikipali get` 原文的子串。引文里的版本夹注已删掉，页码锚点和引号也已规整。
+
+**写入的文件**
+- `workspace/glossary/encyclopedia/danta.md`：已调伏者。
+- `workspace/glossary/encyclopedia/danta@三十二身分.md`：牙。
+- `workspace/glossary/tools/enc4/prop/danta.tsv`：修正提案。
+- `workspace/glossary/tools/enc4/newterms/danta.tsv`：空文件，没有缺失术语。
+- 中间文件在 `tools/enc4/work/danta/`。
+
+**义项判定：两个术语义项**
+- **已调伏者**（主义项，约过半命中）：诸根已调伏、烦恼已尽的人，多用来称述佛陀与阿拉汉。依据有 95-183 *danto so bhagavā damathāya dhammaṃ deseti*、159-1779 *bhāvito sa danto*、140-624 *khīṇakilesanti attho*、117-2223 *indriyadamanena samannāgato*。
+- **三十二身分中的牙**（新义项，tag「三十二身分」，待你审）：依据有 94-1358、154-29 *kesā lomā nakhā dantā taco*，义注 116-201、97-1170 按颜色、形色、方位、处所观察，97-230 界作意中说牙是 *pathavīdhātu*。总表里 kesa、loma、nakha、taca 的这一义都是术语行，所以提议补上这一行。
+- **非术语用法存在**：
+  - 牙齿：202-363 *Dantāti dasanā*；
+  - 象牙：214-1562 *Danto nāma hatthidanto vuccati*；
+  - 驯服的牲畜：156-1044 *assatarā dantā*、216-1898 *nāgo danto mahesinā*。
+- 只有两个术语义项，所以没写消歧义页，也没加顶注。
+- 新 tag 还没进总表，`check_marks` 不认 `[[danta@三十二身分]]`。所以 `danta.md` 里提到它时写的是不带标记的纯文本，批准后需要改成标记。
+
+**修正提案：4 行（AUTO 2 / REVIEW 2）**
+- AUTO：主义项行改简要解释；非术语行的简要解释补上象牙和驯服的牲畜。
+- REVIEW：新增「三十二身分」行（牙）；类从 3 改为 4。
+
+**缺失术语：0 个**

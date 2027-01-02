@@ -1,0 +1,55 @@
+{
+  "id": "ce0ef015-da1f-47e2-945d-165dfe03e8bb",
+  "word": "kāmacchanda",
+  "tag": null,
+  "meaning": "欲欲",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "欲欲（kāmacchanda，“对欲的欲求”）是五[[nīvaraṇa]]的第一盖，即对五种欲乐的贪。注释书强调这里的“欲”（chanda）是贪欲之欲，不是想做事的欲，也不是善法欲。经中说不如理作意净相是欲欲生起、增长的食，如理作意不净相则使它不生、使已生者断除；《沙门果经》以“还清债务”比喻断除欲欲。禅修中它以定为对治，以[[nekkhamma]]镇伏；至于由哪一道彻底断除，注释书有不来道与阿拉汉道两种说法，取决于“欲欲”取狭义还是广义。",
+  "note": "{{ai}}\n欲欲（kāmacchanda）由 kāma（欲）与 chanda（欲求）组成，指对欲的欲求、贪著，是障碍定与慧的五盖之首。其余四盖是[[byāpāda]]、昏沉睡眠、掉举恶作与疑。\n\n{{toc}}\n\n## 词源与定义\n\n[[dhammasaṅgaṇīaṭṭhakathā]]解释[[dhammasaṅgaṇīpāḷi]]“对诸欲的欲欲”一句：“*Kāmesūti pañcasu kāmaguṇesu. Kāmacchandoti kāmasaṅkhāto chando, na kattukamyatāchando, na dhammacchando*”（“对诸欲”：对五种欲乐；“欲欲”：名为“欲”的欲求，不是想做〔某事〕的欲，也不是〔对善〕法的欲）。({{para|id=96-2284|style=reference}})[[theragāthāaṭṭhakathā]]给出两种拆解：“*kāmacchandoti kāmesu chando, kāmo ca so chando cātipi kāmacchando, kāmarāgo*”（欲欲：对诸欲的欲求；或者，它既是欲又是欲求，所以是欲欲，即[[kāmarāga]]）。({{para|id=128-1957|style=reference}})\n\n[[cūḷaniddesapāḷi]]列出它的一串同义词：“*Chandoti yo kāmesu kāmacchando kāmarāgo kāmanandī kāmataṇhā kāmasineho kāmapipāsā kāmapariḷāho kāmamucchā kāmajjhosānaṃ kāmogho kāmayogo kāmupādānaṃ kāmacchandanīvaraṇaṃ*”（欲求：对诸欲的欲欲、欲贪、欲喜、欲爱、欲爱着、欲渴、欲热恼、欲迷醉、欲耽著、欲暴流、欲轭、欲取、欲欲盖）。({{para|id=150-1695|style=reference}})\n\n[[paṭisambhidāmaggaaṭṭhakathā]]从修行角度界定：“*kāmacchandoti samādhipaṭipakkho kāmarāgo*”（欲欲是与定对立的欲贪）。({{para|id=120-1238|style=reference}})\n\n## 生起与断除的条件\n\n**净相与不净相。** [[ekakanipātapāḷi]]说：“*Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yena anuppanno vā kāmacchando uppajjati uppanno vā kāmacchando bhiyyobhāvāya vepullāya saṃvattati yathayidaṃ, bhikkhave, subhanimittaṃ*”（诸比库，我不见有其他任何一法，能使未生的欲欲生起、已生的欲欲增长广大，如净相这样）；不如理作意净相，欲欲就生起、增长。({{para|id=84-18|style=reference}})反之：“*Asubhanimittaṃ, bhikkhave, yoniso manasi karoto anuppanno ceva kāmacchando nuppajjati uppanno ca kāmacchando pahīyatī*”（诸比库，如理作意不净相，未生的欲欲不生，已生的欲欲断除）。({{para|id=84-23|style=reference}})\n\n**食与非食。** [[saṃyuttanikāyapāḷi]]《身经》以“食”说明：“*Atthi, bhikkhave, subhanimittaṃ. Tattha ayonisomanasikārabahulīkāro – ayamāhāro anuppannassa vā kāmacchandassa uppādāya, uppannassa vā kāmacchandassa bhiyyobhāvāya vepullāya*”（诸比库，有净相；对它多作不如理作意，这是使未生欲欲生起、已生欲欲增长广大的食）。({{para|id=171-421|style=reference}})《食经》说其“非食”是不净相：“*Atthi, bhikkhave, asubhanimittaṃ. Tattha yonisomanasikārabahulīkāro – ayamanāhāro anuppannassa vā kāmacchandassa uppādāya*”（诸比库，有不净相；对它多作如理作意，这是使未生欲欲不得生起的非食）。({{para|id=171-637|style=reference}})\n\n**六法。** [[manorathapūraṇī]]说：“*cha dhammā kāmacchandassa pahānāya saṃvattanti – asubhanimittassa uggaho, asubhabhāvanānuyogo, indriyesu guttadvāratā, bhojane mattaññutā, kalyāṇamittatā sappāyakathāti*”（六法导致断除欲欲：把握不净相，致力修习不净，守护根门，饮食知量，善友，适宜的谈话）。({{para|id=99-204|style=reference}})\n\n**五种断除。** 同书解释“已生的欲欲断除”时说，它以“*tadaṅgappahānaṃ, vikkhambhanappahānaṃ, samucchedappahānaṃ, paṭipassaddhippahānaṃ, nissaraṇappahānanti imehi pañcahi pahānehi pahīyati*”（彼分断、镇伏断、正断、止息断、出离断这五种断而断除）：观以彼分断除烦恼，等至镇伏烦恼，道正断，果止息，涅槃出离一切烦恼。({{para|id=99-202|style=reference}})\n\n## 禅修中的对治\n\n**与禅支相对。** [[visuddhimagga]]引[[peṭakopadesapāḷi]]说明五盖与五禅支的对立：“*Tathā hi samādhi kāmacchandassa paṭipakkho, pīti byāpādassa, vitakko thinamiddhassa, sukhaṃ uddhaccakukkuccassa, vicāro vicikicchāyāti peṭake vuttaṃ*”（因此[[peṭakopadesapāḷi]]中说：定是欲欲的对治，喜是瞋恚的对治，寻是昏沉睡眠的对治，乐是掉举恶作的对治，伺是疑的对治）。({{para|id=64-934|style=reference}})\n\n**以出离镇伏。** [[paṭisambhidāmaggapāḷi]]说：“*Nirodheti nekkhammena kāmacchandaṃ nirodheti*”（“灭”：以出离灭欲欲）。({{para|id=151-538|style=reference}})\n\n**念处中的观察。** [[dīghanikāyapāḷi]]《大念处经》的法随观中，五盖一节首先观欲欲：“*Idha, bhikkhave, bhikkhu santaṃ vā ajjhattaṃ kāmacchandaṃ ‘atthi me ajjhattaṃ kāmacchando’ti pajānāti, asantaṃ vā ajjhattaṃ kāmacchandaṃ ‘natthi me ajjhattaṃ kāmacchando’ti pajānāti*”（诸比库，在此，比库内有欲欲时，了知“我内有欲欲”；内无欲欲时，了知“我内无欲欲”），并了知它如何生起、如何断除、断除后如何不再生起。({{para|id=94-1385|style=reference}})\n\n**内与外。** [[saṃyuttanikāyapāḷi]]《方便经》说，五盖依方便可说为十：“*Yadapi, bhikkhave, ajjhattaṃ kāmacchando tadapi nīvaraṇaṃ, yadapi bahiddhā kāmacchando tadapi nīvaraṇaṃ*”（诸比库，内在的欲欲是盖，外在的欲欲也是盖）。({{para|id=171-658|style=reference}})\n\n## 断除欲欲的比喻\n\n[[sumaṅgalavilāsinī]]解释《沙门果经》以“无债”比喻已断欲欲的状态：如同借债经营而致富的人，想到“债是障碍的根源”，连本带利还清，撕毁借据，此后见到债主也不惧怕；同样，比库想到“欲欲是障碍的根源”，修习六法而断除欲欲，“*Tassevaṃ pahīnakāmacchandassa yathā iṇamuttassa purisassa iṇassāmike disvā neva bhayaṃ na chambhitattaṃ hoti. Evameva paravatthumhi neva saṅgo na baddho hoti*”（这样断除了欲欲的人，就像脱离债务的人见到债主不害怕、不惊慌一样，对他人之物不黏着、不被系缚）。({{para|id=103-930|style=reference}})\n\n## 由哪一道断除\n\n注释书对欲欲由哪一道彻底断除有两种说法。[[sumaṅgalavilāsinī]]解释《大譬喻经》中净居天“离欲欲”一句：“*Kāmacchandaṃ virājetvāti anāgāmimaggena mūlasamugghātavasena virājetvā*”（离欲欲：以不来道连根拔除而离）。({{para|id=104-277|style=reference}})[[sāratthappakāsinī]]却说：“*arahattamaggena kāmacchando pahīno hoti, anāgāmimaggena byāpādo*”（欲欲由阿拉汉道断除，瞋恚由不来道断除）。({{para|id=133-752|style=reference}})\n\n[[theragāthāaṭṭhakathā]]说明后一说的依据：在某些语境中，“欲欲”指包括阿拉汉道才断的贪在内的一切贪，“*Sabbepi hi tebhūmakadhammā kāmanīyaṭṭhena kāmā, tattha pavatto rāgo kāmacchando*”（一切三地之法因可欲而都是欲，对它们转起的贪就是欲欲），所以经中说在无色界也依欲欲盖而生起其他盖。({{para|id=128-1957|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[nīvaraṇa]]\n- [[kāmarāga]]\n- [[byāpāda]]\n- [[nekkhamma]]\n- [[ayonisomanasikāra]]\n- [[yonisomanasikāra]]\n- [[anāgāmī]]\n\n# 分类标签\n\n{{category|阿毗达摩}} {{category|心所法}} {{category|贪}}",
+  "redirect": null,
+  "categories": [
+    "阿毗达摩",
+    "心所法",
+    "贪"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T095810Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=28963175e679043aa3dcaae94423f10fd0d6ca23b0b65b52d3c7258844692b81"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798883884000\"",
+  "created_at": "2027-01-02T09:58:04Z",
+  "updated_at": "2027-01-02T09:58:04Z",
+  "deleted_at": null
+}

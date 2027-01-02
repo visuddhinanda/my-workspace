@@ -1,0 +1,25 @@
+I wrote one entry for `bhava`, one untagged term sense plus a non-term row. Both checks pass: `check_marks.py` prints OK and `check_table.py` prints 表一致 OK.
+
+**Files written**
+- `encyclopedia/bhava.md` (word `bhava`, meaning 有)
+- `tools/enc4/prop/bhava.tsv`
+- `tools/enc4/newterms/bhava.tsv`
+- Working files in `tools/enc4/work/bhava/`
+
+**Sense decision: category 3 stays as it is, with one term sense and one non-term row.**
+- **Term sense, 有 (untagged main row):**
+  - The three 有 (欲有, 色有, 无色有) in the suttas (168-15, 170-1557, 89-805, 86-836).
+  - The tenth link of dependent origination, with 取 as its condition and as the condition for 生 (94-234, 94-243, 164-255, 151-271).
+  - The Vibhaṅga's split into 业有 and 生有, with nine kinds of 生有, and its 论分别 definition of 有 as the four 蕴 (74-919, 74-920, 74-970).
+  - The commentaries define it as "bhavatīti bhavo" (97-919, 201-183).
+- **Non-term uses do exist**, as the last section of the entry shows with citations:
+  - the honorific "bhavaṃ gotamo" (204-222)
+  - verb forms: the optative "bhave" and "bhavanti" (191-1596, 191-1457)
+  - in the commentaries on "itibhavābhava", bhavo means prosperity, growth, sensual pleasure, eternalism or merit (141-496, 206-495, 209-100)
+- No disambiguation page or hatnote is needed.
+
+**Proposal lines: 2 AUTO, 0 REVIEW.** Both apply to the 非术语 row:
+- `zh`: change 存在/生成/尊者 to 阁下/成为/兴盛.
+- `ex`: rewrite the explanation to cover the honorific, the optative and present verb forms, and the "prosperity/growth" readings.
+
+**Missing terms: 5.** I wrote these as plain Chinese in the entry and listed them in `newterms/bhava.tsv`: adhipaññāsikkhā (增上慧学), asaññābhava (无想有), antarābhava (中有), bhavasamudaya (有集), bhavanirodha (有灭).

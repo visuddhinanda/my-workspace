@@ -1,0 +1,29 @@
+I wrote two entries for `sakka` (帝释 and 释迦族人). Both pass `check_marks.py`, and every Pali quote was checked by a script as an exact match against the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/sakka.md` (帝释)
+- `encyclopedia/sakka@释迦族.md` (释迦族人)
+- `tools/enc4/prop/sakka.tsv`
+- `tools/enc4/newterms/sakka.tsv`
+- Working files are in `tools/enc4/work/sakka/`.
+
+**Sense decision: two term senses, plus a large ordinary use**
+- **帝释 (main row, empty tag):** the king of the Thirty-three, called *sakko devānamindo*. Sources: 167-3346, 167-3358…3360, 167-3334, 94-1295, 157-283, 158-174.
+  - Sakka has no chapter of his own in Buddhavaṃsa, Apadāna, Theragāthā or Therīgāthā. Buddhavaṃsa only mentions him in a verse (145-1179).
+  - The works about him are the Sakkasaṃyutta in the Saṃyutta (133-1402), the Sakkapañhasutta in the Dīgha, and the Sakkudānasutta in the Udāna.
+- **释迦族 (row exists):**
+  - *sakko* after a personal name marks a Sakyan: Mahānāma, Godhā, Daṇḍapāṇi, Vappa, Anuruddha (171-2140, 171-2148, 164-671, 87-1544, 216-1827).
+  - *sakkesu* means "in the Sakyan country" (104-1093, 212-1362).
+  - Used as a form of address, *sakka* also names the Buddha (150-1825, 9-45). I kept this inside the 释迦族 entry and did not propose a new row for it.
+- **Ordinary use exists:** *sakkā* "can", *sakkoti* "is able", and the adjective *sakko* "capable" (100-647, 206-1389, 116-1149/1159). In the snapshot's form counts, *sakkā* (4082) and *sakkoti* (1853) are the most common forms.
+- There are only two term senses, so I wrote no disambiguation page and no hatnote.
+- Class 4 stays as it is.
+
+**Proposals: 5 lines (4 AUTO, 1 REVIEW)**
+- AUTO: new 简要解释 wording for the main row, the 释迦族 row and the 非术语 row; 其他释义 "有能力的" on the 非术语 row.
+- REVIEW: make the `sakka@释迦族` row a redirect to `sakyā`. This is for you to decide because it merges headwords. The `sakkā@族名` row already redirects to `sakyā`.
+
+**Missing terms: 5**
+devānaminda, sakkasaṃyutta, sakkanāmasutta, sakkudānasutta, vatapada.
+
+One point on the marks: I used `[[mahākassapa]]`, `[[mahāmoggallāna]]` and `[[mahānāma]]` after finding them in `master-terms.md` with grep, because `term_lookup` did not print them for those passages. `check_marks` accepts them.

@@ -1,0 +1,55 @@
+{
+  "id": "d278eb7b-d0ad-4d2e-9583-ab12fb29a2cd",
+  "word": "vipassanā",
+  "tag": null,
+  "meaning": "观",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "观（vipassanā），又称内观，是以无常、苦、无我等种种方式观察诸行的智慧，与[[samatha]]并称为“分属于明的二法”。[[aṅguttaranikāya]]说，修止则心得修习而断贪，修观则慧得修习而断[[avijjā]]，前者成就心解脱，后者成就慧解脱。论书与注释书把观归入慧蕴，说它以“彼分”舍断烦恼，最终导向圣道；止与观可以先后修，也可以“双运”。",
+  "note": "{{ai}}\n观（vipassanā）是佛教修行中以智慧观察身心诸法的方法与所得之智，通常与[[samatha]]并举。止使心专一，观则从无常（anicca）、苦（dukkha）、无我（anatta）等方面照见诸行的实相。经中说止观二法是“分属于明”的法，为断除贪与[[avijjā]]而应修习；论书把观归于[[paññā]]，注释书则称之为“遍取诸行的智”。\n\n{{toc}}\n\n## 词源与定义\n\nvipassanā 由前缀 vi-（种种、特别）与 passanā（看见）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Aniccādivasena vividhehi ākārehi dhamme passatīti vipassanā. Paññāvesā atthato*”（依无常等种种方式观见诸法，所以是观；就实义而言，它就是慧）。({{para|id=96-1256|style=reference}})[[abhidhānappadīpikāṭīkā]]把它列为慧的异名，并说：“*Tattha vividhaṃ aniccādikaṃ saṅkhāresu passatīti vipassanā*”（其中，于诸行观见种种无常等，所以是观）。({{para|id=9-489|style=reference}})\n\n[[manorathapūraṇī]]注“分属于明的二法”时给出简要定义：“*Samathoti cittekaggatā. Vipassanāti saṅkhārapariggāhakañāṇaṃ*”（止，是心一境性；观，是遍取诸行的智）。({{para|id=100-128|style=reference}})\n\n## 止与观：分属于明的二法\n\n[[aṅguttaranikāya]][[dukanipātapāḷi]]说明止观各自的功用：“*Dve me, bhikkhave, dhammā vijjābhāgiyā. Katame dve? Samatho ca vipassanā ca*”（诸比库，有二法分属于明。哪二法？止与观）；“*Vipassanā, bhikkhave, bhāvitā kamatthamanubhoti? Paññā bhāvīyati. Paññā bhāvitā kamatthamanubhoti? Yā avijjā sā pahīyati*”（诸比库，观修习了，成就什么？慧得修习。慧修习了，成就什么？无明被断除）。({{para|id=85-71|style=reference}})经末总结：“*Iti kho, bhikkhave, rāgavirāgā cetovimutti, avijjāvirāgā paññāvimuttī*”（诸比库，如是，因离贪而有心解脱，因离无明而有慧解脱）。({{para|id=85-71|style=reference}})\n\n[[manorathapūraṇī]]解释“观修习了”：“*Vipassanā, bhikkhave, bhāvitāti vipassanāñāṇaṃ brūhitaṃ vaḍḍhitaṃ. Paññā bhāvīyatīti maggapaññā bhāvīyati*”（“观修习了”：观智得增长、增广；“慧得修习”：道慧得修习）。({{para|id=100-129|style=reference}})可见经中所说观的果，是由观智引生的圣道之慧。\n\n同集又反复说，为遍知、灭尽、断除贪等，都应修习止与观：“*Rāgassa, bhikkhave, pariññāya dve dhammā bhāvetabbā. Katame dve? Samatho ca vipassanā ca*”（诸比库，为遍知贪，应修二法。哪二法？止与观）。({{para|id=85-314|style=reference}})\n\n[[peṭakopadesapāḷi]]以药喻说明二者的分工：“*Tattha taṇhārogassa samatho bhesajjaṃ, rāgavirāgā cetovimutti arogaṃ. Avijjārogassa vipassanābhesajjaṃ avijjāvirāgā paññāvimutti arogaṃ*”（其中，止是渴爱之病的药，因离贪而有的心解脱是无病；观是无明之病的药，因离无明而有的慧解脱是无病）。({{para|id=155-779|style=reference}})[[nettippakaraṇapāḷi]]则以三蕴配之：“*diṭṭhisaṃkileso vipassanāya visujjhati, sā vipassanā paññākkhandho*”（见的杂染以观而清净，此观是慧蕴）。({{para|id=153-671|style=reference}})\n\n## 修习的次第：止先观后与观先止后\n\n[[aṅguttaranikāya]]《双运经（Yuganaddhasuttaṃ）》中，阿难尊者说阿拉汉证得之道有四种，第一种是：“*Idha, āvuso, bhikkhu samathapubbaṅgamaṃ vipassanaṃ bhāveti. Tassa samathapubbaṅgamaṃ vipassanaṃ bhāvayato maggo sañjāyati*”（贤友，在此，比库修习以止为前导的观；他修习以止为前导的观时，道生起）。({{para|id=87-1319|style=reference}})\n\n[[paṭisambhidāmaggapāḷi]]的《双运论》解释“以观为前导修止”：“*Rūpaṃ aniccato anupassanaṭṭhena vipassanā, rūpaṃ dukkhato anupassanaṭṭhena vipassanā, rūpaṃ anattato anupassanaṭṭhena vipassanā*”（以随观色为无常之义而为观，以随观色为苦之义而为观，以随观色为无我之义而为观）；“*Iti paṭhamaṃ vipassanā, pacchā samatho*”（如是，先观，后止）。({{para|id=151-1382|style=reference}})\n\n[[nettippakaraṇapāḷi]]把两种次第配给不同性向的人：“*Ubho taṇhācaritā samathapubbaṅgamāya vipassanā niyyanti rāgavirāgāya cetovimuttiyā. Ubho diṭṭhicaritā vipassanāpubbaṅgame samathena niyyanti avijjāvirāgāya paññāvimuttiyā*”（两类爱行者，以止为前导的观而出离，〔得〕离贪的心解脱；两类见行者，以观为前导的止而出离，〔得〕离无明的慧解脱）。({{para|id=153-172|style=reference}})\n\n## 观如何舍断烦恼\n\n[[visuddhimagga]]在《入出息念论》中比较观与道舍断烦恼的方式：“*Vipassanā hi tadaṅgavasena saddhiṃ khandhābhisaṅkhārehi kilese pariccajati, saṅkhatadosadassanena ca tabbiparīte nibbāne tanninnatāya pakkhandatīti pariccāgapaṭinissaggo ceva pakkhandanapaṭinissaggoti ca vuccati*”（观以“彼分”的方式，连同诸蕴与造作舍弃烦恼；又因见到有为之过患，倾向于与之相反的涅槃而跃入，所以称为舍遣的舍弃与跃入的舍弃）。({{para|id=64-1711|style=reference}})同段对照说：“*Maggo samucchedavasena saddhiṃ khandhābhisaṅkhārehi kilese pariccajati*”（道则以正断的方式舍弃烦恼）。({{para|id=64-1711|style=reference}})\n\n## 自我省察\n\n[[majjhimanikāyapāḷi]]《乞食清净经（Piṇḍapātapārisuddhisuttaṃ）》中，佛陀教舍利弗以止观自我检查：“*bhikkhunā iti paṭisañcikkhitabbaṃ – ‘ bhāvitā nu kho me samatho ca vipassanā cā ’ ti?*”（比库应如此省察：“我修习了止与观吗？”）若知尚未修习，“*tena, sāriputta, bhikkhunā samathavipassanānaṃ bhāvanāya vāyamitabbaṃ*”（舍利弗，那位比库应为修习止观而精进）。({{para|id=166-1433|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[samatha]]\n- [[paññā]]\n- [[vipassanāñāṇa]]\n- [[anupassanā]]\n- [[tilakkhaṇa]]\n- [[yuganaddha]]\n\n# 分类标签\n\n{{category|禅修}} {{category|观禅}} {{category|毘婆舍那}}",
+  "redirect": null,
+  "categories": [
+    "禅修",
+    "观禅",
+    "毘婆舍那"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T113926Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=5b2c9991fc847a58d26ea96105936d4a61306e9116f6ac30f467898e4ae4a48f"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798889960000\"",
+  "created_at": "2027-01-02T11:39:20Z",
+  "updated_at": "2027-01-02T11:39:20Z",
+  "deleted_at": null
+}

@@ -1,0 +1,22 @@
+I wrote one entry for ṭhāna; all quotes match the source texts exactly and `check_marks.py` prints OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ṭhāna.md` — the entry, with 19 cited passages.
+- `workspace/glossary/tools/enc4/prop/ṭhāna.tsv` — table proposals.
+- `workspace/glossary/tools/enc4/newterms/ṭhāna.tsv` — missing terms.
+- Working files are in `workspace/glossary/tools/enc4/work/ṭhāna/`.
+
+**Sense decision: one term sense, so one entry, no disambiguation page**
+- **Term (the untagged row, 处):** ṭhāna is a term only in "ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato" (处非处). There it means "what can happen", and it is the opposite of aṭṭhāna.
+  - The sutta sources are the aṭṭhāna passages in the Ekakanipāta (84-260) and the Bahudhātukasutta (166-352).
+  - Knowing 处 and 非处 is the first of the Tathāgata's ten powers (164-450, 82-150, 74-2459, 151-1755).
+  - The commentaries explain it as "cause" (kāraṇa) (97-1825, 120-2213, 180-2112).
+  - On the disciples' version of this knowledge: SN 171-1822 and the Kathāvatthu commentary 98-869.
+- **Non-term uses exist and make up most hits.** Examples: "aspect" in *ekena ṭhānena pāsaṃso* (170-1816), "item" in *pañca ṭhānāni gacchati* (217-3582), "place" in *ṭhānato cāveti* (138-1315). The Papañcasūdanī lists four meanings of the word (130-538).
+- The category (类) 3 and both rows' Chinese are correct.
+
+**Proposals: 2 lines, 2 AUTO / 0 REVIEW.** Both only rewrite 简要解释 (`ex`): one for the term row, one for the 非术语 row.
+
+**Missing terms: 3.** ṭhānāṭhānañāṇa (处非处智), ṭhānāṭhānakusala (善巧处非处) and kammalakkhaṇa (甘马相). They appear in the entry as plain Chinese, not as marks.
+
+`check_marks.py` now requires citation templates to be wrapped in brackets, as `({{para|…}})`. So every citation in this entry uses that form, which differs from `abhijjhādomanassa.md`.

@@ -1,0 +1,31 @@
+I wrote three sense entries and a disambiguation page. The proposals are 4 lines (3 AUTO, 1 REVIEW), and 7 missing terms are listed.
+
+**Files written**
+- `encyclopedia/kāya.md` (main sense), `encyclopedia/kāya@名身.md`, `encyclopedia/kāya@净色.md`
+- `encyclopedia/kāya@消歧义.md`
+- `tools/enc4/prop/kāya.tsv`, `tools/enc4/newterms/kāya.tsv`
+- Intermediate files are in `tools/enc4/work/kāya/`.
+
+**Sense decision: three term senses plus an ordinary use.** Each entry starts with the hatnote.
+- **身 (main row, no tag): the physical body, rūpakāya.** This is by far the most common use.
+  - 130-1191 *Kāyeti rūpakāye*; 151-940 *Cattāro ca mahābhūtā … ayaṃ rūpakāyo*; 94-1358.
+  - Commentaries also use kāya for the body as the door of bodily action, i.e. bodily intimation (kāyaviññatti): 67-212, 179-1227.
+  - They also call the in- and out-breaths a kāya, "in the sense of a group": 66-1160.
+- **身 @名身: the group of mental factors.** Used where the texts speak of bodily calm or of feeling pleasure "with the body".
+  - 73-430 / 65-442: *Kāyoti cettha vedanādayo tayo khandhā* (here "body" means the three groups starting with feeling).
+  - 74-1750: in the third jhāna, the body is the groups of perception, formations and consciousness.
+  - 105-907 and 100-858: commentaries on *kāyo passambhati* ("the body becomes calm").
+- **身 @净色 (new tag): the body-sensitivity, one of the five sense faculties.** This sense is not in the table yet.
+  - 73-1342 *Yo kāyo catunnaṃ mahābhūtānaṃ upādāya pasādo …*; 65-328; 65-338; 178-938 *pasādakāyopi tathā vuccati*.
+  - 78-1677 (Yamaka) separates kāya from the body base (kāyāyatana).
+- **Ordinary use exists (非术语: group, heap):** 21-3518 *Kāyo tu deha rāsisu*; 117-1645 *kāyāti samūhā*; 130-1191 *hatthikāya* (a troop of elephants).
+
+Because the 净色 tag is not in the table, `check_marks.py` rejects links to it. As in earlier runs (rūpa@色界), the disambiguation page lists it as plain text, `kāya@净色`, and the other entries do not link to it. Once you approve the new row, those links can be added.
+
+All 50 quotations match the `wikipali get` text exactly (checked by program). `check_marks.py` prints OK for the 4 entry files. The entries were based on a sample, so each ends with 「本词条基于前 318 / 共 6926 条命中撰写」.
+
+**Proposal lines: 4 (3 AUTO / 1 REVIEW)**
+- AUTO: new 简要解释 for the main row, the 名身 row and the 非术语 row.
+- REVIEW: `addrow` for the new sense `4|净色||身|…`.
+
+**Missing terms: 7** — karajakāya, copanakāya, sasambhārakāya, pasādakāya, attabhāva, paccupaṭṭhāna, padaṭṭhāna. They are written as plain Chinese in the entries.

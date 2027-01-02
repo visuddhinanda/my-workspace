@@ -1,0 +1,25 @@
+I wrote one entry for `thera` (single term sense). All 44 Pali quotes matched the `wikipali get` text when checked by a program, and `check_marks.py` printed OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/thera.md`
+- `workspace/glossary/tools/enc4/prop/thera.tsv`
+- `workspace/glossary/tools/enc4/newterms/thera.tsv`
+- Working files are in `workspace/glossary/tools/enc4/work/thera/`.
+
+**Sense decision:** one term sense, so a single entry, with no tag and no disambiguation page.
+- **Term sense (almost all hits):** a bhikkhu with 10 or more years since upasampadā. Evidence: 212-810 *dasavassā, atirekadasavassā ca therā*, 130-538 and 98-316. The commentaries also use "thero" alone for a particular named elder (192-933, 212-9).
+- **Non-term use (rare):** "old" or "eldest". Evidence: 9-2526 *There jiṇṇe*, 16-1391 *thera saddo mahallake*, 113-4047 *jarājiṇṇathero*, and 107-1443 (the *jeṭṭhe* sense, "eldest").
+- The entry is based on 140 of 10950 hits and says so at the end.
+
+**Proposals: 3 lines (1 AUTO / 2 REVIEW)**
+- AUTO: rewrite 简要解释 to say the line is drawn at ten years after upasampadā (five or more is 中座, under five is 新学), plus the commentarial "坚固" reading and the use for a named elder.
+- REVIEW: change 类 from 1 to 3.
+- REVIEW: add a 非术语 row, 年老的/年长的.
+
+**Missing terms: 6**, left as plain Chinese in the entry:
+- saṅghatthera 僧团最上座
+- jātithera 生长老
+- dhammathera 法长老
+- sammutithera 公认长老
+- therakaraṇa 成为长老之法
+- nava 新学比库 (the table has only a non-term row for this word)

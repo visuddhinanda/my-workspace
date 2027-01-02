@@ -1,0 +1,55 @@
+{
+  "id": "74a24a29-66a3-4df7-80ce-3403b9dc39e0",
+  "word": "cetosamatha",
+  "tag": null,
+  "meaning": "心寂止",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "心寂止（cetosamatha）在经中多以“内心寂止”（ajjhattaṃ cetosamatha）的形式出现，常与[[adhipaññādhammavipassanā]]成对。[[puggalapaññattipāḷi]]以是否得到色界、无色界等至来界定得心寂止者；义注释为“在自己内心的安止心定”或“定业处”。[[aṅguttaranikāyapāḷi]]依两者的有无分四种人，说缺哪一方就应立足已得的一方去修另一方，两者皆得则进修漏尽；又说不修习内心寂止，是比库不住于法、有学退失的原因。",
+  "note": "{{ai}}\n心寂止（cetosamatha）在经中多作“内心寂止”（ajjhattaṃ cetosamatha），与[[adhipaññādhammavipassanā]]并举。[[catukkanipātapāḷi]]的《第一定经》说：“*Cattārome, bhikkhave, puggalā santo saṃvijjamānā lokasmiṃ. Katame cattāro? Idha, bhikkhave, ekacco puggalo lābhī hoti ajjhattaṃ cetosamathassa, na lābhī adhipaññādhammavipassanāya*”（诸比库，世间有四种人。哪四种？诸比库，在此，有人得内心寂止，不得增上慧法观……）。({{para|id=87-924|style=reference}})\n\n{{toc}}\n\n## 词源与定义\n\n### 论藏的界定\n\n[[puggalapaññattipāḷi]]在四人施设中列出四种人({{para|id=76-145|style=reference}})，并以等至界定“得内心寂止”：“*Idhekacco puggalo lābhī hoti rūpasahagatānaṃ vā arūpasahagatānaṃ vā samāpattīnaṃ, na lābhī lokuttaramaggassa vā phalassa vā. Evaṃ puggalo lābhī hoti ajjhattaṃ cetosamathassa, na lābhī adhipaññādhammavipassanāya*”（在此，有人得色俱行或无色俱行的等至，不得出世间道或果。如此，此人得内心寂止，不得增上慧法观）。({{para|id=76-471|style=reference}})其余三种依此类推：得道果而不得等至的({{para|id=76-472|style=reference}})，两者都得的({{para|id=76-473|style=reference}})，两者都不得的。({{para|id=76-474|style=reference}})\n\n### 义注的解释\n\n[[puggalapaññattiaṭṭhakathā]]解释：“*Ajjhattaṃ cetosamathassāti niyakajjhattasaṅkhāte attano citte uppannassa cetosamathassa*”（“内心寂止的”：在称为自内的自己心中生起的心寂止），并说四种人依次是“*paṭhamo aṭṭhasamāpattilābhī puthujjano. Dutiyo sukkhavipassakaariyasāvako. Tatiyo aṭṭhasamāpattilābhī ariyasāvako. Catuttho lokiyamahājano*”（第一种是得八等至的凡夫，第二种是干观的圣弟子，第三种是得八等至的圣弟子，第四种是世间大众）。({{para|id=98-414|style=reference}})\n\n[[manorathapūraṇī]]解释《第一定经》：“*ajjhattaṃ cetosamathassāti niyakajjhatte appanācittasamādhissa*”（“内心寂止的”：自内的安止心定的），并说增上慧法观是“*saṅkhārapariggāhakavipassanāñāṇassa*”（摄取诸行的观智的）。({{para|id=100-1351|style=reference}})\n\n在其他经的注释中，义注把心寂止解作定业处。[[manorathapūraṇī]]解释《第一住法经》：“*Anuyuñjati ajjhattaṃ cetosamathan ti niyakajjhatte cittasamādhiṃ āsevati bhāveti, samathakammaṭṭhāne yuttappayutto hoti*”（“致力于内心寂止”：在自内习行、修习心定，专注于止业处）。({{para|id=101-171|style=reference}})解释《第二有学经》：“*Cetosamathan ti samādhikammaṭṭhānaṃ*”（心寂止：即定业处）。({{para|id=101-210|style=reference}})解释《那拘罗父经》：“*Cetosamathassāti samādhikammaṭṭhānassa*”（心寂止的：定业处的）。({{para|id=101-550|style=reference}})\n\n## 心寂止与增上慧法观\n\n### 四种人与修习次第\n\n[[catukkanipātapāḷi]]的《第二定经》说，四种人各有应修之事。得内心寂止而不得增上慧法观的：“*tena, bhikkhave, puggalena ajjhattaṃ cetosamathe patiṭṭhāya adhipaññādhammavipassanāya yogo karaṇīyo*”（诸比库，此人应立足于内心寂止，致力于增上慧法观），后来两者皆得。({{para|id=87-927|style=reference}}{{para|id=87-926|style=reference}})得增上慧法观而不得内心寂止的，应立足于增上慧法观，致力于内心寂止。({{para|id=87-928|style=reference}})两者都不得的，应如头上衣上着火者急于扑灭一样，以强烈的欲、精进、热忱等求得这些善法。({{para|id=87-929|style=reference}})两者皆得的，“*tesuyeva kusalesu dhammesu patiṭṭhāya uttari āsavānaṃ khayāya yogo karaṇīyo*”（应立足于这些善法，进一步致力于诸漏的灭尽）。({{para|id=87-930|style=reference}})\n\n《第三定经》说，缺哪一方就去请教已得的人。只得内心寂止的，去问得增上慧法观的人“*kathaṃ nu kho, āvuso, saṅkhārā daṭṭhabbā? Kathaṃ saṅkhārā sammasitabbā? Kathaṃ saṅkhārā vipassitabbā*”（贤友，诸行应如何看？应如何思触？应如何观察？）({{para|id=87-933|style=reference}}{{para|id=87-932|style=reference}})；只得增上慧法观的，去问得内心寂止的人：“*kathaṃ nu kho, āvuso, cittaṃ saṇṭhapetabbaṃ? Kathaṃ cittaṃ sannisādetabbaṃ? Kathaṃ cittaṃ ekodi kātabbaṃ? Kathaṃ cittaṃ samādahātabban*”（贤友，心应如何安住？应如何安顿？应如何专一？应如何入定？）。({{para|id=87-934|style=reference}})两者都不得的，去问两者皆得的人({{para|id=87-935|style=reference}})；两者皆得的，进修漏尽。({{para|id=87-936|style=reference}})\n\n[[saṅgāyanapucchāvissajjanā]]的增支部部分引述《定经》的这段经文。({{para|id=42-676|style=reference}})\n\n### 自我省察\n\n[[dasakanipātapāḷi]]的《止经》说，比库应像照镜子察看脸上尘垢一样省察自己：“*‘lābhī nu khomhi ajjhattaṃ cetosamathassa, na nu khomhi lābhī ajjhattaṃ cetosamathassa, lābhī nu khomhi adhipaññādhammavipassanāya, na nu khomhi lābhī adhipaññādhammavipassanāyā’ti*”（“我得内心寂止吗？我不得内心寂止吗？我得增上慧法观吗？我不得增上慧法观吗？”）。({{para|id=82-411|style=reference}})省察后的修法与《第二定经》相同：只得心寂止的立足于它修观({{para|id=82-412|style=reference}})，只得观的立足于观修心寂止({{para|id=82-413|style=reference}})，两者都不得的以强烈的欲与精进求得({{para|id=82-414|style=reference}})，两者皆得的进修漏尽。({{para|id=82-415|style=reference}})\n\n同集的《退失经》把“*lābhī nu khomhi ajjhattaṃ cetosamathassa, saṃvijjati nu kho me eso dhammo udāhu no*”（我得内心寂止吗？此法在我身上有还是没有？）列为省察的项目之一。({{para|id=82-430|style=reference}})\n\n## 不修心寂止的过失\n\n### 不住于法\n\n[[pañcakanipātapāḷi]]的《第一住法经》说，比库学法、说法、诵法、思惟法而度过整天，舍弃独处，“*nānuyuñjati ajjhattaṃ cetosamathaṃ*”（不致力于内心寂止），这样的比库分别称为多学者、多施设者、多诵者、多思者，而“*no dhammavihārī*”（不是住于法者）。({{para|id=88-584|style=reference}}{{para|id=88-585|style=reference}}{{para|id=88-586|style=reference}}{{para|id=88-587|style=reference}})反之：“*So tāya dhammapariyattiyā na divasaṃ atināmeti, nāpi riñcati paṭisallānaṃ, anuyuñjati ajjhattaṃ cetosamathaṃ. Evaṃ kho, bhikkhu, bhikkhu dhammavihārī hoti*”（他不以学法度过整天，不舍弃独处，致力于内心寂止。比库，这样比库就是住于法者）。({{para|id=88-588|style=reference}})[[saṅgāyanapucchāvissajjanā]]也引述此经。({{para|id=42-796|style=reference}})\n\n### 有学的退失\n\n[[pañcakanipātapāḷi]]的《第二有学经》列出导致[[sekha]]比库退失的五法，每一法都以“*riñcati paṭisallānaṃ, nānuyuñjati ajjhattaṃ cetosamathaṃ*”（舍弃独处，不致力于内心寂止）作结：事多务多({{para|id=88-700|style=reference}})，以琐事度日({{para|id=88-701|style=reference}})，与在家出家者不当交往({{para|id=88-702|style=reference}})，过早入村、过午才回({{para|id=88-703|style=reference}})，不能随意得到少欲、知足等能削减烦恼的谈话。({{para|id=88-704|style=reference}})相反的五法，以“*na riñcati paṭisallānaṃ, anuyuñjati ajjhattaṃ cetosamathaṃ*”（不舍弃独处，致力于内心寂止）作结，导致不退失。({{para|id=88-705|style=reference}}{{para|id=88-706|style=reference}}{{para|id=88-707|style=reference}}{{para|id=88-708|style=reference}}{{para|id=88-709|style=reference}})\n\n## 在家弟子的心寂止\n\n[[chakkanipātapāḷi]]的《那拘罗父经》记载，那拘罗母（nakulamātā）在丈夫病重时安慰他，说自己是得内心寂止的在家女弟子之一：“*Yāvatā kho, gahapati, tassa bhagavato sāvikā gihī odātavasanā lābhiniyo ajjhattaṃ cetosamathassa, ahaṃ tāsaṃ aññatarā*”（居士，世尊的穿白衣的在家女弟子中，凡是得内心寂止的，我是其中之一）。({{para|id=89-95|style=reference}})佛陀后来对那拘罗父确认：“*Yāvatā kho, gahapati, mama sāvikā gihī odātavasanā lābhiniyo ajjhattaṃ cetosamathassa, nakulamātā gahapatānī tāsaṃ aññatarā*”（居士，我的穿白衣的在家女弟子中，凡是得内心寂止的，那拘罗母主妇是其中之一）。({{para|id=89-98|style=reference}})\n\n## 其他\n\n[[therīgāthāaṭṭhakathā]]解释西哈长老尼（sīhā）的偈“*Samaṃ cittassa na labhiṃ*”（我得不到心的平静），说：“*īsakampi cittassa samaṃ cetosamathaṃ cittekaggataṃ na labhiṃ*”（连一点点心的平静——心寂止、心一境性——都得不到）。({{para|id=106-1175|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[adhipaññādhammavipassanā]]\n- [[samatha]]\n- [[vipassanā]]\n- [[samāpatti]]\n- [[cittekaggatā]]\n- [[kammaṭṭhāna]]\n\n# 分类标签\n\n{{category|禅修}} {{category|止禅}} {{category|禅那}}\n\n本词条检索得 47 条命中（黑体 5 条），全部取全文读过，正文引用其中 47 条。",
+  "redirect": null,
+  "categories": [
+    "禅修",
+    "止禅",
+    "禅那"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T092227Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=a9f6da9dacf81d97336ff4e030c9cfa1e43c48c4a720b0a462bd2d1e79c3c754"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798881740000\"",
+  "created_at": "2027-01-02T09:22:20Z",
+  "updated_at": "2027-01-02T09:22:20Z",
+  "deleted_at": null
+}

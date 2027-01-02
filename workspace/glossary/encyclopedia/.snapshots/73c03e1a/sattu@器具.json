@@ -1,0 +1,55 @@
+{
+  "id": "c4ad5654-9d03-4e8c-878d-5cd5a98efdd2",
+  "word": "sattu",
+  "tag": "器具",
+  "meaning": "防锈粉",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "[[cūḷavaggapāḷi]]《小事篇》记载，[[bhikkhu]]的[[sūci]]放在针筒里仍然生垢，[[bhagavā]]先后允许用[[kiṇṇa]]、用 sattu、用[[saritaka]]填充针筒。[[samantapāsādikā]]解释这里的 sattu 是掺了姜黄的细粉。三藏中这一用法只见于这一处及其注释。",
+  "note": "{{ai}}\n> 该词是防锈粉（拌姜黄、用来防缝衣针生锈的粉）。关于本词的其他义项参阅 [[sattu@消歧义]]\n\nsattu 在[[cūḷavaggapāḷi]]的《小事篇（Khuddakavatthukkhandhaka）》中指填在针筒里保护[[sūci]]的粉，与作为食物的[[sattu]]（麨）是同一个词，用途不同。\n\n{{toc}}\n\n## 律藏的开许\n\n[[cūḷavaggapāḷi]]记载，[[bhikkhu]]们用鸡毛、竹片缝[[cīvara]]，缝得不好，[[bhagavā]]于是允许用[[sūci]]；[[sūci]]生垢，又允许用针筒；放在针筒里仍然生垢，便依次允许填充物：“*‘‘anujānāmi, bhikkhave, kiṇṇena pūretun’’ti. Kiṇṇepi kaṇṇakitāyo honti…pe…‘‘anujānāmi, bhikkhave, sattuyā pūretun’’ti. Sattuyāpi kaṇṇakitāyo honti…pe…‘‘anujānāmi, bhikkhave, saritakan’’ti*”（“诸[[bhikkhu]]，我允许用[[kiṇṇa]]填充。”放在[[kiṇṇa]]里也生垢……“诸[[bhikkhu]]，我允许用 sattu 填充。”放在 sattu 里也生垢……“诸[[bhikkhu]]，我允许[[saritaka]]。”）。({{para|id=216-1268|style=reference}})\n\n## 义注的解释\n\n[[samantapāsādikā]]逐词解释这一段：“*Kaṇṇakitā hontīti malaggahitā honti. Kiṇṇena pūretun ti kiṇṇacuṇṇena pūretuṃ. Sattuyāti haliddimissakena piṭṭhacuṇṇena. Saritakan ti pāsāṇacuṇṇaṃ vuccati*”（“生垢”：沾上了污垢。“用[[kiṇṇa]]填充”：用酒曲粉填充。“用 sattu”：用掺了姜黄的细粉。“[[saritaka]]”：指石粉）。({{para|id=141-250|style=reference}})\n\n本词条基于 2 / 共 174 条命中撰写（174 条为 sattu 各义的全部命中，属本义项的只有这 2 条）。\n\n{{ref}}\n\n## 相关条目\n\n- [[sattu@消歧义]]\n- [[sattu]]\n- [[sūci]]\n- [[kiṇṇa]]\n- [[saritaka]]\n- [[sūcighara]]\n\n# 分类标签\n\n{{category|律学}} {{category|僧侣生活与器具}} {{category|日用器具}}",
+  "redirect": null,
+  "categories": [
+    "律学",
+    "僧侣生活与器具",
+    "日用器具"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T110452Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=927ec1fc417d713b5630ccf7374324f6db277f16979e05f8f192219358c2e243"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798887886000\"",
+  "created_at": "2027-01-02T11:04:46Z",
+  "updated_at": "2027-01-02T11:04:46Z",
+  "deleted_at": null
+}

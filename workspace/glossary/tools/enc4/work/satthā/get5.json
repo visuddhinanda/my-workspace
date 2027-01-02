@@ -1,0 +1,35 @@
+[
+  {
+    "id": "6f0e1b9e-0d20-4560-93b7-83318771c618",
+    "content": "<span>Nāmāni me kittayato suṇātha .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Nāmāni me kittayato suṇātha .</span></span></span>\n",
+    "book": 166,
+    "paragraph": 374,
+    "word_start": 2,
+    "word_end": 6,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:35:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

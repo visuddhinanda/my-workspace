@@ -11,3 +11,15 @@ hetu		addrow	4|致使者||致使者|语法书中指令他人行动的致使者�
 hetu	*	cat	4	若采纳「致使者」语法义项，则有两个术语义项，类改为 4（14-1999 hetvatthe）	REVIEW
 saṅgha		cat	3	185-670 pabbajitasamūhatāmattena saṅgho … gaṇe eva loke saṅgha-saddassa nirūḷhattā；126-3897 saṅgheti sattasamūhe（外道出家者之众、有情之众，非佛教僧团，占比很小）	REVIEW
 saṅgha	*	addrow	3|非术语||群体|作普通词时指一般的集合、群体，如外道的出家者之众、有情之众。	185-670 gaṇe eva loke saṅgha-saddassa nirūḷhattā；126-3897 saṅgheti sattasamūhe	REVIEW
+kamma	律学	retag	僧团甘马	tag「律学」是领域标签，不能一眼看出义项；211-1812 apalokanādicatubbidhavinayakammaṃ；214-1440 Dhammikaṃ nāma kammaṃ apalokanakammaṃ ñattikammaṃ…	REVIEW
+kamma	语法	retag	语法受事	tag「语法」是领域标签；17-1627 Yaṃ karoti taṃ kammaṃ；14-1991 Kammatthe dutiyā	REVIEW
+thera		cat	3	9-2526 There jiṇṇe; 16-1391 thera saddo mahallake; 113-4047 Theroti jarājiṇṇathero（另有「年老、年长」普通义，占比很小）	REVIEW
+thera		addrow	0|非术语||年老的/年长的|作普通词时指年老、衰老（老人）或诸子中最年长者，不指比库。	9-2526 There jiṇṇe; 113-4047 Theroti jarājiṇṇathero; 107-1443 Thero cāyaṃ kumāro mama puttesū…jeṭṭhe	REVIEW
+magga	律	retag	行淫三道	tag「律」是领域标签，按用户 tag 规则应写成一看就懂的义项词；213-96 tayo magge methunaṃ dhammaṃ；201-214 tippakāre magge	REVIEW
+brāhmaṇa	经	retag	真婆罗门	tag「经」是领域标签，看不出义项；此义为断恶的圣者（103-1043 Ariyā pana bāhitapāpattā brāhmaṇāti vuccanti；124-1517 ahaṃ paramatthato brāhmaṇosmīti）	REVIEW
+kāya	*	addrow	4|净色||身|五根之一的身净色（身处、身根），依四大种的净色，能触所触；「以身触所触」的身。	73-1342 Yo kāyo catunnaṃ mahābhūtānaṃ upādāya pasādo … kāyo peso kāyāyatanaṃ petaṃ；65-328 … pasādalakkhaṇo … kāyo；178-938 Taṃsahacaritattā pana pasādakāyopi tathā vuccati；78-1677 Kāyāyatanaṃ ṭhapetvā avaseso kāyo, na kāyāyatanaṃ	REVIEW
+danta	*	addrow	4|三十二身分||牙|身至念所观三十二身分之一（kesā lomā nakhā dantā taco），义注依颜色、形色、方位、处所、界限观察。	94-1358 kesā lomā nakhā dantā taco；154-29 Kesā lomā nakhā dantā taco；116-201 Tato paraṃ dantā yassa paripuṇṇā, tassa dvattiṃsa；97-230 Iti dantā nāma … pathavīdhātūti	REVIEW
+danta	*	cat	4	有「已调伏者」与「三十二身分的牙」两个术语义项，另有非术语义（牙齿、象牙、驯服的牲畜）；同表 kesa、loma、nakha、taca 的三十二身分义均作术语行	REVIEW
+vatthu	律学	retag	犯戒事	tag「律学」是领域标签，不能一眼看出义项；此义项指学处/罪所依的事（217-9 kismiṃ vatthusmiṃ；201-5012 vatthu nāma … ajjhācāro vītikkamo）	REVIEW
+sakka	释迦族	redir	sakyā	212-1362 “sakyā”ti laddhanāmānaṃ nivāso ekopi janapado ruḷhisaddena “sakkā”ti vuccati（sakka 是 sakyā 的异读；sakkā@族名 已重定向到 sakyā，本行可同样重定向，词条 sakka@释迦族 保留为分词形说明）	REVIEW
+pāṭipadika	律学	retag	饭食	律学是领域标签，按 tag 规则应改为义项词；216-1716 pāṭipadikaṃ（一种饭食）	REVIEW

@@ -1,0 +1,503 @@
+{
+  "count": 15,
+  "rows": [
+    {
+      "book": 92,
+      "paragraph": 177,
+      "rank": 2020,
+      "paliTitle": "1. Tiṭhānasuttaṃ",
+      "path": [
+        {
+          "book": 98,
+          "paragraph": 98,
+          "title": "navakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 92,
+          "paragraph": 3,
+          "title": "Navakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 92,
+          "paragraph": 175,
+          "title": "3. Sattāvāsavaggo",
+          "level": 2
+        },
+        {
+          "book": 92,
+          "paragraph": 176,
+          "title": "1. Tiṭhānasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 3,
+          "page": 198,
+          "title": "aṃ 3"
+        },
+        {
+          "type": "VRI",
+          "volume": 3,
+          "page": 207,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 4,
+          "page": 409,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 177,
+          "title": "a.ni.9."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/92-176/read#177",
+      "highlight": "21. ‘‘Tīhi, bhikkhave, ṭhānehi uttarakurukā manussā deve ca tāvatiṃse <mark>adhiggaṇhanti</mark> jambudīpake ca manusse. Katamehi tīhi? Amamā, apariggahā, niyatāyukā, visesaguṇā [visesabhuno (sī. syā. pī.)] – imehi kho, bhikkhave, tīhi ṭhānehi uttarakurukā  manussā deve ca tāvatiṃse <mark>adhiggaṇhanti</mark> jambudīpake ca manusse."
+    },
+    {
+      "book": 92,
+      "paragraph": 178,
+      "rank": 2020,
+      "paliTitle": "1. Tiṭhānasuttaṃ",
+      "path": [
+        {
+          "book": 98,
+          "paragraph": 98,
+          "title": "navakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 92,
+          "paragraph": 3,
+          "title": "Navakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 92,
+          "paragraph": 175,
+          "title": "3. Sattāvāsavaggo",
+          "level": 2
+        },
+        {
+          "book": 92,
+          "paragraph": 176,
+          "title": "1. Tiṭhānasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 178,
+          "title": "a.ni.9."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/92-176/read#178",
+      "highlight": "‘‘Tīhi, bhikkhave, ṭhānehi devā tāvatiṃsā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> jambudīpake ca manusse. Katamehi tīhi? Dibbena āyunā, dibbena vaṇṇena, dibbena sukhena – imehi kho, bhikkhave, tīhi ṭhānehi devā tāvatiṃsā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> jambudīpake ca manusse."
+    },
+    {
+      "book": 92,
+      "paragraph": 179,
+      "rank": 2020,
+      "paliTitle": "1. Tiṭhānasuttaṃ",
+      "path": [
+        {
+          "book": 98,
+          "paragraph": 98,
+          "title": "navakanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 92,
+          "paragraph": 3,
+          "title": "Navakanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 92,
+          "paragraph": 175,
+          "title": "3. Sattāvāsavaggo",
+          "level": 2
+        },
+        {
+          "book": 92,
+          "paragraph": 176,
+          "title": "1. Tiṭhānasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 179,
+          "title": "a.ni.9."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/92-176/read#179",
+      "highlight": "[kathā. 271] ‘‘Tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse. Katamehi tīhi? Sūrā, satimanto, idha brahmacariyavāso – imehi kho, bhikkhave, tīhi ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse’’ti. Paṭhamaṃ."
+    },
+    {
+      "book": 9,
+      "paragraph": 648,
+      "rank": 1010,
+      "paliTitle": "3. Naravaggavaṇṇanā",
+      "path": [
+        {
+          "book": 12,
+          "paragraph": 12,
+          "title": "abhidhānappadīpikāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 9,
+          "paragraph": 2,
+          "title": "Abhidhānappadīpikāṭīkā",
+          "level": 1
+        },
+        {
+          "book": 9,
+          "paragraph": 546,
+          "title": "2. Bhūkaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 9,
+          "paragraph": 647,
+          "title": "3. Naravaggavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 165,
+          "title": "abhidhānappadīpikā-ṭī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 648,
+          "title": "abhidhāna.ṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/9-647/read#648",
+      "highlight": "227-228. <b>Porisa</b>ntāni manussajātiyā nāmāni. Mano ussannamassāti <b>manusso,</b> satisūrabhāvabrahmacariyayogyatādiguṇavasena upacitamānasā ukkaṭṭhaguṇacittā, ke pana te? Jambudīpavāsino sattavisesā. Tenāha bhagavā –  ‘‘tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse. Katamehi tīhi, sūrā satimanto idha brahmacariyavāso’’ti [a. ni. 9.21]. Tathā hi buddhā bhagavanto paccekabuddhā aggasāvakamahāsāvakacakkavattino ca aññe ca mahānubhāvā sattā tattheva uppajjanti. Samānarūpāditāya pana saddhiṃ parittadīpavāsīhi itaramahādīpavāsinopi manussātveva paññāyiṃsūti eke, apare pana bhaṇanti ‘‘lobhādīhi, alobhādīhi ca sahitassa manassa ussadatāya manussā, ye hi sattā manussajātikā, tesu visesato lobhādayo, alobhādayo ca ussadā, te lobhādīhi ussadatāya apāyamaggaṃ, alobhādīhi ussadatāya sugatimaggaṃ, nibbānagāmimaggañca pūrenti, tasmā lobhādīhi, alobhādīhi ca sahitassa manassa ussadatāya parittadīpavāsīhi saddhiṃ catumahādīpavāsino sattavisesā manussāti vuccantī’’ti. Lokiyā pana manuno apaccabhāvena manussāti vadanti, manu nāma paṭhamakappiko lokamariyādāya ādibhūto hitāhitavidhāyako sattānaṃ pituṭṭhāniyo, yo sāsane ‘‘mahāsammato’’ti vuccati, paccakkhato, paramparatāya ca tassa ovādānusāsaniyaṃ ṭhitā tassa puttasadisatāya manussāti vuccanti, tato eva hi te ‘‘mānavā, manujā’’ti ca voharīyanti, <b>ussa</b>paccayo. Manuno apaccaṃ <b>mānuso,</b> uso. <b>Mara</b> pāṇacāge, co, <b>macco, pabbajjā</b>dinā vā tyapaccayo, dhātvantassa lopo ca. Tato ‘‘yavata’’miccādinā co, dvittaṃ. Manuno apaccaṃ <b>mānavo. Māṇavo</b>pyatra, ṇavo. Manumhā jāto <b>manujo.</b> Nī naye, netīti <b>naro,</b> aro. <b>Pusa</b> posane, ṇo, puretīti vā <b>poso. Pura</b> pūraṇe, so, ussottaṃ, <b>ra</b>lopo. Punātīti <b>pumā,</b> <b>pu</b>  pavane, mo, <b>si</b>ssā. Puretīti <b>puriso, poriso</b> ca, iso, rassassa dīghatāya <b>pūriso</b> ca. Ettha ca <b>manussā</b>dipañcakaṃ itthiyampi vattate, <b>narā</b>dayo tu pumeyeva visiṭṭhaliṅgattā. Tatra manussa mānusa manuja māṇavehi <b>nadādi</b>ttā <b>ī</b>paccayo, <b>e</b>ka<b>sa</b>kāralopo, manusī, mānusī, manujī, māṇavī. Maccā, itthiyamato <b>ā</b>paccayo."
+    },
+    {
+      "book": 23,
+      "paragraph": 779,
+      "rank": 1010,
+      "paliTitle": "Vīthimutta saṅgaha paramatthadīpanī",
+      "path": [
+        {
+          "book": 28,
+          "paragraph": 28,
+          "title": "paramatthadīpanī",
+          "level": 0
+        },
+        {
+          "book": 23,
+          "paragraph": 2,
+          "title": "Paramatthadīpanī",
+          "level": 1
+        },
+        {
+          "book": 23,
+          "paragraph": 770,
+          "title": "Vīthimutta saṅgaha paramatthadīpanī",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 196,
+          "title": "paramatthadīpanī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 779,
+          "title": "paramatthadīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/23-770/read#779",
+      "highlight": "Ussito uggato ussannovā mano etesanti manussā. Tehi anantesu cakkavāḷesupi itarabhūmikānaṃ sattānaṃ tikkhatarasūra vicitracittā honti. Paripuṇṇānaṃ kusalākusalakamma pathānaṃ  ānantariyakammānañca ettheva sambhavatoti. Tesupi pana jambudīpavāsinoeva atisayena ussitamanā honti. Itare pana tehi samānavaṇṇāditāya manussā icceva vuccanti. Imasmiṃ cakkavāḷe pana vattabbameva natthi, yathāha-tīhi bhikkhave ṭhāne hi jambudīpakā manussā uttarakuruke manusse <mark>adhiggaṇhanti</mark>. Deveca tāvatiṃse. Katamehi tīhi ṭhānehi. Sūrāca sati mantoca idha brahmacariyavāsocāti. Akkharacintakā pana vadanti manūti mahāsammatarājā vuccati. Imeca janā tena thapitesu mariyādadhammesu ṭhitā tassa puttaṭṭhāniyā honti. Tasmā manuno apaccā puttāti manussāti. Idha pana bhūmipariyāyoti katvā manussāti itthiliṅgaṃ ekavacanañca katanti daṭṭhabbaṃ. Evaṃ sese supi. Yesu pana cattāro mahārājāno rajjaṃ kārenti. Te devā cātumahārājikā. Tattha dhataraṭṭho gandhappānaṃ rājā hoti. Viruḷhako kumbhaṇḍānaṃ. Virūpakkho nāgānaṃ. Kuvero yakkhānaṃ. Tattha paṭisandhivasena gandharukkhesu appenti upagacchantīti gandhappā. Gandharukkhādhivatthā devā. Te mūlagandhādivasena dasadhā pāḷiyaṃ āgatā. Kumbhaṇḍāti dānavarakkhasā. Nāgā yakkhāca pākaṭā. Sabbe te yebhuyyena pāpajjhāsayā kururakammakārino ca honti. Tasmā cattāro mahārājāno aññamaññaṃvā manussānaṃ vā aviheṭhanatthāya tesu nānārājānaṃvā nānāsenāpatiṃvā thapesuṃ."
+    },
+    {
+      "book": 77,
+      "paragraph": 607,
+      "rank": 1010,
+      "paliTitle": "1. Suddhabrahmacariyakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 584,
+          "title": "3. Brahmacariyakathā",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 585,
+          "title": "1. Suddhabrahmacariyakathā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 100,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 607,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-585/read#607",
+      "highlight": "Atthi devesu brahmacariyavāsoti? Āmantā. Nanu vuttaṃ bhagavatā – ‘‘tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse! Katamehi tīhi? Sūrā, satimanto, idha brahmacariyavāso’’ti [a. ni. 9.21]. Attheva suttantoti? Āmantā. Tena  hi natthi devesu brahmacariyavāsoti."
+    },
+    {
+      "book": 98,
+      "paragraph": 741,
+      "rank": 1010,
+      "paliTitle": "1. Suddhabrahmacariyakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 106,
+          "paragraph": 106,
+          "title": "kathāvatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 474,
+          "title": "Kathāvatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 553,
+          "title": "Mahāvaggo",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 739,
+          "title": "3. Brahmacariyakathā",
+          "level": 3
+        },
+        {
+          "book": 98,
+          "paragraph": 740,
+          "title": "1. Suddhabrahmacariyakathāvaṇṇanā",
+          "level": 5
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 41,
+          "title": "KvA"
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 146,
+          "title": "abhi-ṭṭha"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 141,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 741,
+          "title": "kathā.vatthu.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-740/read#741",
+      "highlight": "269. Idāni  brahmacariyakathā hoti. Tattha dve brahmacariyavāsā, maggabhāvanā ca pabbajjā ca. Pabbajjā sabbadevesu natthi. Maggabhāvanā ṭhapetvā asaññasatte sesesu appaṭisiddhā. Tattha ye paranimmitavasavattideve upādāya taduparidevesu maggabhāvanampi na icchanti seyyathāpi sammitiyā, te sandhāya <b>natthi devesū</b>ti pucchā sakavādissa. ‘‘Tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse. Katamehi tīhi? Sūrā satimanto idha brahmacariyavāso’’ti (a. ni. 9.21) idaṃ suttaṃ nissāya dvepi brahmacariyavāsā natthi devesūti uppannaladdhivasena paṭiññā paravādissa. Puna dvinnampi brahmacariyānaṃ antarāyikadhammavaseneva <b>sabbe devā jaḷā</b>ti pucchā sakavādissa. Tattha <b>hatthasaṃvācikā</b>ti mūgā viya hatthamuddhāya vattāro. Parato <b>atthi devesū</b>ti pucchā paravādissa, maggabhāvanaṃ sandhāya paṭiññā sakavādissa. Paṭiññāya adhippāyaṃ asallakkhetvā pabbajjāvasena anuyogo paravādissa."
+    },
+    {
+      "book": 126,
+      "paragraph": 90,
+      "rank": 1010,
+      "paliTitle": "7.",
+      "path": [
+        {
+          "book": 144,
+          "paragraph": 144,
+          "title": "vimānavatthu-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 126,
+          "paragraph": 3,
+          "title": "Vimānavatthu-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 126,
+          "paragraph": 34,
+          "title": "1. Itthivimānaṃ",
+          "level": 2
+        },
+        {
+          "book": 126,
+          "paragraph": 35,
+          "title": "1. Pīṭhavaggo",
+          "level": 3
+        },
+        {
+          "book": 126,
+          "paragraph": 36,
+          "title": "1. Paṭhamapīṭhavimānavaṇṇanā",
+          "level": 4
+        },
+        {
+          "book": 126,
+          "paragraph": 63,
+          "title": "7.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 90,
+          "title": "vimāna.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/126-63/read#90",
+      "highlight": "‘‘Tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse. Katamehi tīhi? Sūrā, satimanto, idha brahmacariyavāso’’ti (a. ni. 9.21)."
+    },
+    {
+      "book": 174,
+      "paragraph": 207,
+      "rank": 1010,
+      "paliTitle": "Nidānakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 196,
+          "paragraph": 196,
+          "title": "mūlaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 174,
+          "paragraph": 201,
+          "title": "Kathāvatthupakaraṇa-mūlaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 174,
+          "paragraph": 204,
+          "title": "Nidānakathāvaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 48,
+          "title": "mūlaṭī"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 207,
+          "title": "kathā.vatthu.mūlaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/174-204/read#207",
+      "highlight": "‘‘Dvepānanda, vedanā vuttā mayā pariyāyenā’’tiādi (ma. ni. 2.89) <b>pariyāyadesitaṃ</b>. Upekkhāvedanā hi santasmiṃ paṇīte sukhe vuttā bhagavatāti ayañhettha pariyāyo. ‘‘Tisso imā, bhikkhave, vedanā sukhā dukkhā upekkhā vedanā’’tiādi (saṃ. ni. 4.249-251) <b>nippariyāyadesitaṃ</b>. Vedanāsabhāvo hi tividhoti ayamettha nippariyāyatā. ‘‘Sukhāpi vedanā aniccā saṅkhatā’’tiādi (dī. ni. 2.123) <b>nītatthaṃ</b>. ‘‘Yaṃ kiñci vedayitaṃ, sabbaṃ taṃ dukkha’’ntiādi (saṃ. ni. 2.32) <b>neyyatthaṃ</b>. ‘‘Tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse’’tiādikaṃ (a. ni. 9.21) <b>aññaṃ sandhāya bhaṇitaṃ</b> gahetvā <b>aññaṃ atthaṃ ṭhapayiṃsu</b>. ‘‘Natthi devesu brahmacariyavāso’’tiādikaṃ (kathā. 270) suttañca aññaṃ sandhāya bhaṇitaṃ atthañca aññaṃ ṭhapayiṃsūti evamettha attho daṭṭhabbo. ‘‘Atthekacco puggalo attahitāya paṭipanno’’tiādi (pu. pa. mātikā 4.24) <b>byañjanacchāyāya</b> saṇhasukhumaṃ suññatādi<b>atthaṃ bahuṃ vināsayuṃ</b>."
+    },
+    {
+      "book": 179,
+      "paragraph": 1045,
+      "rank": 1010,
+      "paliTitle": "Kāmāvacarakusalavaṇṇanā",
+      "path": [
+        {
+          "book": 212,
+          "paragraph": 212,
+          "title": "abhidhammāvatāra-abhinavaṭīkā",
+          "level": 0
+        },
+        {
+          "book": 179,
+          "paragraph": 872,
+          "title": "Abhidhammāvatāra-abhinavaṭīkā",
+          "level": 1
+        },
+        {
+          "book": 179,
+          "paragraph": 891,
+          "title": "Ganthārambhakathāvaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 179,
+          "paragraph": 965,
+          "title": "Cittaniddeso",
+          "level": 3
+        },
+        {
+          "book": 179,
+          "paragraph": 966,
+          "title": "Kāmāvacarakusalavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 156,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1045,
+          "title": "abhidhammāvatāra.abhinavaṭī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/179-966/read#1045",
+      "highlight": "‘‘Tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse <mark>adhiggaṇhanti</mark> deve ca tāvatiṃse. Katamehi tīhi? Sūrā satimanto idha brahmacariyavāso’’ti (a. ni. 9.21)."
+    }
+  ]
+}

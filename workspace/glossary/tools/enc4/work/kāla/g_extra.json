@@ -1,0 +1,68 @@
+[
+  {
+    "id": "f7280c1f-66c2-487a-8d3d-591c214c67d3",
+    "content": "<span>8. Kālattheravatthu</span>",
+    "content_type": "html",
+    "html": "<span><span><span>8. Kālattheravatthu</span></span></span>\n",
+    "book": 122,
+    "paragraph": 2579,
+    "word_start": 2,
+    "word_end": 4,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T17:44:24.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "69201441-ae7b-4325-946f-b86959c171b1",
+    "content": "<span>6. Mahākāḷattheragāthā</span>",
+    "content_type": "html",
+    "html": "<span><span><span>6. Mahākāḷattheragāthā</span></span></span>\n",
+    "book": 162,
+    "paragraph": 833,
+    "word_start": 2,
+    "word_end": 4,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:30:33.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

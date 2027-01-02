@@ -1,0 +1,19 @@
+I wrote two entries for `pāṭipadika`, one per sense, and proposed three table changes plus six missing terms. `check_marks` prints OK and `check_table` prints 表一致 OK for both entries. A script confirmed every Pali quote is an exact substring of the text from `wikipali get`.
+
+**Files written**
+- `encyclopedia/pāṭipadika@律学.md` (伍波萨他后日食)
+- `encyclopedia/pāṭipadika@语法.md` (名词词干)
+- `tools/enc4/prop/pāṭipadika.tsv`
+- `tools/enc4/newterms/pāṭipadika.tsv`
+- Intermediate files are in `tools/enc4/work/pāṭipadika/` (search results, fetched texts, term lookup, quote checker).
+
+**Sense decision:** the word has two term senses, so category 2 stays as it is. With only two senses, I wrote no disambiguation page.
+- **律学 (the meal given the day after uposatha):** every hit in sutta, vinaya and abhidhamma, about 34 in all, uses this sense. The Cūḷavagga grants the meal at 216-1716. The Samantapāsādikā defines it at 141-470. It also appears in the Mahāvagga, the Pācittiya rules, the Visuddhimagga and the Dhammasaṅgaṇī commentary.
+- **语法 (noun stem):** the grammar books use this sense, about 45 hits. 19-188 gives the definition "meaningful, not a root, not a suffix". 22-634 says liṅga, nāma and pāṭipadika mean the same thing. 16-2942 and 1-901 use it for words not derived from a root.
+- **Non-term use:** I found none. Every hit is one of the two senses.
+
+**Proposal lines:** 3 in total (2 AUTO, 1 REVIEW).
+- AUTO: rewrite the 简要解释 of both rows from the corpus (`ex`).
+- REVIEW: rename the tag 律学 to 饭食, because 律学 is a domain label, which your tag rule disallows. If you approve it, the 律学 entry file will need renaming to match.
+
+**Missing terms:** 6. These are āgantukabhatta, atirekalābha, liṅga, kitaka, taddhita and samāsa. The entries write them as plain Chinese or italic Pali, without marks.

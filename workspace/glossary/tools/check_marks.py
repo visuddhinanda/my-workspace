@@ -17,6 +17,11 @@ for l in open(G+'/master-terms.md',encoding='utf-8'):
 import json
 BOOKS={N(b['title']).lower().replace(' ','') for b in json.load(open(D+'/books.json',encoding='utf-8'))}
 BOOK=re.compile(r'(pāḷi|aṭṭhakathā|ṭīkā|vilāsinī|pūraṇī|sūdanī|pakāsinī|dīpanī|magga|vaṃsa|saṅgaho|vinicchayo|pāṭha)$')
+BT={}
+if os.path.exists(D+'/book_titles.tsv'):
+    for l in open(D+'/book_titles.tsv',encoding='utf-8'):
+        x=l.rstrip('\n').split('\t')
+        if len(x)>=2 and x[0] and x[1]: BT[x[0].strip()]=x[1].strip()
 bad=0
 for f in sys.argv[1:]:
     s=open(f,encoding='utf-8').read()
@@ -37,5 +42,12 @@ for f in sys.argv[1:]:
         print(f'{f}: 「{m.group(0)}」中文名与标记并写，应只写标记（如 诸天（[[deva]]）→ 诸[[deva]]）'); bad+=1
     for m in re.finditer(r'\{\{para\|[^}]*\|title=[^}]*\}\}',s):
         print(f'{f}: 「{m.group(0)[:60]}」para 模板不要 title 参数，写 {{{{para|id=…|style=reference}}}}'); bad+=1
+    _i = s.find('\n---\n', 4) + 5 if s.startswith('---\n') else 0
+    _b = s[_i:]
+    for m in re.finditer(r'(?:\{\{para\|[^{}]*\}\})+', _b):
+        if not (m.start() > 0 and _b[m.start()-1] in '(（' and m.end() < len(_b) and _b[m.end()] in ')）'):
+            print(f'{f}: 「{m.group(0)[:50]}」出处模板两端要加括号 ({{{{para|…}}}})'); bad+=1
+    for m in re.finditer(r'《([^《》]{1,40}?)(?:（[^（）《》]{1,80}）)?》', s):
+        if m.group(1).strip() in BT: print(f'{f}: 「{m.group(0)}」书名要写术语标记 [[{BT[m.group(1).strip()]}]]'); bad+=1
 print('OK' if not bad else f'{bad} 处问题')
 sys.exit(1 if bad else 0)

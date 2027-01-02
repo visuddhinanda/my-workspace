@@ -1,0 +1,55 @@
+{
+  "id": "9d02bde0-9182-4dee-a61e-8fe7e677923c",
+  "word": "paccaya",
+  "tag": "后缀",
+  "meaning": "后缀",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "在巴利语法书中，paccaya 指接在词根或名词词干之后的后缀。[[padarūpasiddhi]]说，后缀总是接在[[dhātu@语法]]和名词词干之后，并把 paccaya 解为“依此而意义生起”或“借此而意义被了知”。各家语法的规则常以“后缀在后时”为条件，例如[[mahākaccāyanasaddāpāṭha]]说 a 类元音在后缀 ya 之前脱落，[[moggallānabyākaraṇa]]说 i、u 音在后缀之前变为 e、o。修辞书[[subodhālaṅkāraṭīkā]]把 āya、īya、ka 等后缀称为“后缀词”。辞书[[abhidhānappadīpikā]]也把 ṇa 等后缀列为 paccaya 的一种意义。{{para|id=17-2295|style=reference}}{{para|id=14-1846|style=reference}}{{para|id=13-2412|style=reference}}{{para|id=11-1556|style=reference}}{{para|id=21-2816|style=reference}}",
+  "note": "{{ai}}\n> 该词是后缀（语法书中接在词根或名词词干之后的成分）。关于本词的其他义项参阅 [[paccaya@消歧义]]\n\n后缀（paccaya）是巴利语法书中的术语，指接在词根或名词词干之后、构成派生词与词形的成分。[[padarūpasiddhi]]说：“*Dhātūhi, liṅgehi ca paccayā parāva hontīti paribhāsato*”（根据“后缀总是接在[[dhātu@语法]]与名词词干之后”这条通则）。({{para|id=17-2295|style=reference}})\n\n{{toc}}\n\n## 词源与定义\n\n[[padarūpasiddhi]]为 paccaya 一词给出两种释名：“*Paṭicca etasmā attho etīti paccayo, patīyanti anena atthāti vā paccayo*”（依于此而意义生起，所以是 paccaya；或者，借此而诸义被了知，所以是 paccaya）。({{para|id=17-2295|style=reference}})\n\n辞书[[abhidhānappadīpikā]]列举 paccaya 的各种意义，第一项就是后缀：“*Ṇādo saddhā, cīvarādi, hetvā ’dhāresu paccayo*”（paccaya 用于 ṇa 等〔后缀〕、信、[[cīvara]]等〔资具〕、因与所依诸义）。({{para|id=21-2816|style=reference}})\n\n## 作为规则的条件\n\n语法规则常以“后缀在后时”为变化的条件。[[mahākaccāyanasaddāpāṭha]]说：“*Avaṇṇo ye paccaye pare lopamāpajjate*”（后缀 ya 在后时，a 类元音脱落）。({{para|id=14-1846|style=reference}})[[moggallānabyākaraṇa]]的规则是：“*Yuvaṇṇānameo paccaye*”（在后缀之前，i 类、u 类元音变为 e、o）。({{para|id=13-2412|style=reference}})[[padasādhana]]也有一条以“在后缀之前”为条件、针对 i、u 类元音的规则：“*Yuvaṇṇānamño paccaye*”。({{para|id=48-854|style=reference}})[[niruttidīpanīpāṭha]]说：“*Ṇānubandhe paccaye pare hanassa ghāto hoti*”（带 ṇ 符号的后缀在后时，han 变为 ghāta）。({{para|id=22-5926|style=reference}})\n\n## 修辞书中的“后缀词”\n\n修辞书[[subodhālaṅkāra]]讲比喻时，有一类比喻由后缀表示。[[subodhālaṅkāraṭīkā]]解释：“*Āyādīti āyaīyaka paccayādayo paccayā paccayasaddā nāma, tehi paccayasaddehi gammā upamā vuccati*”（“āya 等”：āya、īya、ka 等后缀叫后缀词，由这些后缀词所表示的比喻就是〔这里〕所说的），例如“*Paṅkajamiva ruciramācarati paṅkajāyate*”（像莲花那样美好，〔所以说〕“如莲”）。({{para|id=11-1556|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[paccaya@消歧义]]\n- [[dhātu@语法]]\n\n# 分类标签\n\n{{category|巴利语言与语法}} {{category|语法术语}} {{category|后缀}}",
+  "redirect": null,
+  "categories": [
+    "巴利语言与语法",
+    "语法术语",
+    "后缀"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T102857Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=2dcadb1de6a28566a54a709dea6b7f11f4b641eab56406e0367ec379c0798777"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798885729000\"",
+  "created_at": "2027-01-02T10:28:49Z",
+  "updated_at": "2027-01-02T10:28:49Z",
+  "deleted_at": null
+}

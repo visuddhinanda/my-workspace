@@ -3916,3 +3916,846 @@
 2027-01-02	rājā		ex	统治国土的君主；律中定义为凡治理王国者，义注以四摄事令大众欢喜释名。亦用于转轮王，以及天王、夜叉之主毗沙门、兽王狮子等引申用法。	213-2123 Rājā nāma yo koci rajjaṃ kāreti；123-358 catūhi saṅgahavatthūhi parisaṃ rañjetīti rājā；125-1636 so yakkho rañjanaṭṭhena rājā；150-2732 sīho migarājā	1
 2027-01-02	rājā		other	王,统治者	21-3025 Rājā tu khattiye vutto, naranāthe pabhumhi ca	1
 2027-01-02	saṅgha		ex	佛陀出家弟子的团体，是三宝之一；分应施僧（八圣者之众）与认定僧（比库之众，律中按人数分四人、五人、十人、二十人、超过二十人五种，人数决定能作的甘马）；比库尼学处中指比库尼僧团。	207-1235 dakkhiṇeyyasaṅgho, sammutisaṅgho cāti duvidho；215-2344 Pañca saṅghā – catuvaggo bhikkhusaṅgho…；214-2300 Saṅgho nāma bhikkhunisaṅgho vuccati	1
+2027-01-02	kamma		ex	造作而能感果的业；经说思即是业（身口意造作），有善恶、黑白等分，论书以思心所为业、为业缘。	89-650 Cetanāhaṃ, bhikkhave, kammaṃ vadāmi；67-1230 Kammanti cetanāva adhippetā, sā ca kho kusalākusalā；87-1757 kammaṃ kaṇhaṃ kaṇhavipākaṃ	1
+2027-01-02	kamma	律学	ex	僧团依律所作的法事，有求听、单白、白二、白四四种；以如法、和合为成立条件，否则为非法甘马、别众甘马。	211-1812 samaggena saṅghena karīyate tanti kammaṃ, apalokanādicatubbidhavinayakammaṃ；217-2686 cattāri apalokanakammāni…ñatticatutthakammāni；215-2330 adhammena vaggakammaṃ…dhammena samaggakammaṃ	1
+2027-01-02	kamma	语法	ex	语法书中六种造者（kāraka）之一，指所作的对象（受事、宾语），用第二格表示；kamme 指被动语态。	17-1627 Yaṃ karoti taṃ kammaṃ；17-1629 Karīyatīti kammaṃ…kārakaṃ chabbidhaṃ；14-1991 Kammatthe dutiyā；17-2852 Kamme gāmo agacchīyittha tena	1
+2027-01-02	kamma	非术语	zh	工作	非术语行中文不含「/」；214-48 Kammaṃ nāma dve kammāni – hīnañca kammaṃ ukkaṭṭhañca kammaṃ	1
+2027-01-02	kamma	非术语	other	事务,职业,活计	214-48 kasi, vaṇijjā, gorakkhā；112-4159 Kammanti kasikammādibhedaṃ ājīvasādhakaṃ kiccaṃ；205-753 kammanti navakammaṃ	1
+2027-01-02	kamma	非术语	ex	作普通词时指工作、职业、劳作、营建等所做之事，如农商牧、木工、建寺，不是术语。	214-48 hīnañca kammaṃ ukkaṭṭhañca kammaṃ；95-931 atisītanti kammaṃ na karoti；74-3000 kammaṃ kātabbaṃ hoti；205-753 kammanti navakammaṃ	1
+2027-01-02	thera		ex	受达上满十年以上的比库（满五年为中座、未满五年为新学）；注释书释为「达到坚固」，也常以「长老」单称某位具名比库。	212-810 dasavassā, atirekadasavassā ca therā; 98-316 Theroti dasavassakālato paṭṭhāya; 101-845 thirabhāvappattā; 192-933 Theroti pana mahāsaṅgharakkhitatthero	1
+2027-01-02	avigata	*	addrow	3|不离去缘|avigatapaccaya|不离去|《发趣论》计数段中不离去缘（avigatapaccaya）的简称。	ENC4 新术语，worker 查语料：69-984 avigate（计数段缘名）	1
+2027-01-02	avigata	*	addrow	3|非术语||未离开|作普通形容词指未消失、未离去。	ENC4 新术语，worker 查语料：169-228 ‘asmī’ti cassa avigataṃ hoti；77-703 paccuppannaṃ aniruddhaṃ avigataṃ	1
+2027-01-02	paṭṭhānappakaraṇaaṭṭhakathā	*	addrow	1|||发趣论义注|《发趣论》的义注（五论义注之一部分）。	ENC4 新术语，worker 查语料：98-2389 paṭṭhānappakaraṇaaṭṭhakathā（语料 2 次）	1
+2027-01-02	nipāta	*	addrow	4|||不变词|语法书中指不随性、数、格变化的词（如 atthi、natthi、pana、dāni）。	ENC4 新术语，worker 查语料：15-2834；205-43 dānīti nipāto	1
+2027-01-02	nipāta	*	addrow	4|经典分集||集|增支部、本生等依法数或偈数所分的集，如一集至十一集。	ENC4 新术语，worker 查语料：99-45 ekādasakanipātoti ekādasa nipātā honti	1
+2027-01-02	nipāta	*	addrow	4|非术语||落下|作普通名词指落下、坠落。	ENC4 新术语，worker 查语料：21-3651 nipātoti ayokaṭāhamhi patanaṃ	1
+2027-01-02	jātakabhāṇaka	*	addrow	1|||本生诵者|专门诵持本生的比库；义注说沙帝比库寡闻，是本生诵者。	ENC4 新术语，worker 查语料：130-2503 jātakabhāṇaka（语料 12 次）	1
+2027-01-02	apuñña	*	addrow	1|||非福|与福相对的不善业。	ENC4 新术语，worker 查语料：164-1276 bahuñca apuññaṃ pasavasi	1
+2027-01-02	attakilamathānuyoga	*	addrow	1|||自苦耽着|二边之一，折磨自身的苦行，与欲乐耽着（kāmasukhallikānuyoga）相对。	ENC4 新术语，worker 查语料：215-134 attakilamathānuyogo dukkho anariyo anatthasaṃhito	1
+2027-01-02	devatā	*	addrow	1|||天神|天界或树木等处的神祇，如树神（rukkhadevatā）。	ENC4 新术语，worker 查语料：66-1338 devatā（语料 3465 次）	1
+2027-01-02	theratara	*	addrow	1|||资历较深者|戒腊较多的比库，与资历较浅者（navakatara）相对。	ENC4 新术语，worker 查语料：94-586 theratara（语料 4 次）	1
+2027-01-02	therī	*	addrow	1|||长老尼|比库尼中的长老；长老尼偈作者等的称号。	ENC4 新术语，worker 查语料：163-140 therī	1
+2027-01-02	nakkhatta	*	addrow	3|||星宿|二十七星宿的总称，月份依与满月相合的星宿命名。	ENC4 新术语，worker 查语料：9-192 paripuṇṇenduyuttataṃtaṃnakkhattanāmavasena dvādasannaṃ māsānaṃ nāmāni	1
+2027-01-02	nakkhatta	*	addrow	3|非术语||节庆|作普通词指民间节日、节庆（nakkhattaṃ kīḷati）。	ENC4 新术语，worker 查语料：122-3241 sattāhaṃ nakkhattaṃ kīḷitabbanti；99-637 nakkhattaṃ saṅghuṭṭhaṃ	1
+2027-01-02	devadhītā	*	addrow	1|||天女|女性天人。	ENC4 新术语，worker 查语料：126-817 devadhītā	1
+2027-01-02	sattapaññatti	*	addrow	1|||有情施设|依诸蕴相续而立的「有情」这一世俗施设。	ENC4 新术语，worker 查语料：205-959 sattapaññatti	1
+2027-01-02	āneñjābhisaṅkhāra	*	addrow	1|||不动行|三行之一，与福行、非福行并列，指无色界善思。	ENC4 新术语，worker 查语料：74-2479 āneñjābhisaṅkhāro	1
+2027-01-02	vinipātika	*	addrow	3|||堕处者|七识住第一种中与人、部分天并列的一类有情，离于四恶道而乏天福者（如夜叉女、饿鬼）。	ENC4 新术语，worker 查语料：104-390 ekacce ca vinipātikāti catuapāyavinimuttā；151-1524 sabbe vinipātikā	1
+2027-01-02	vinipātika	*	addrow	3|非术语||会堕落的|作形容词指自陷堕落的。	ENC4 新术语，worker 查语料：114-113 dussīlo vinipātikoti attānaṃ niraye vinipātento	1
+2027-01-02	rūpāvacarajjhāna	*	addrow	1|||色界禅那|色界的禅那；「atikkamma rūpe」中的 rūpe 即指它。	ENC4 新术语，worker 查语料：130-823 rūpāvacarajjhāna	1
+2027-01-02	mahānāma	*	addrow	2|||摩诃那马|释迦族的摩诃那马，佛的堂兄、阿奴鲁塔之兄，证二果；摩诃那马学处的缘起人。	ENC4 新术语，worker 查语料：214-983 mahānāmo sakko；130-1716 anuruddhattherassa bhātā bhagavato cuḷapituputto	1
+2027-01-02	mahānāma	*	addrow	2|五比库名||摩诃那马|五比库之一的摩诃那马长老，初转法轮后第三日证入流；到摩奢止迦山陀度化质多居士。	ENC4 新术语，worker 查语料：99-1188 pañcavaggiyattherānaṃ abbhantaro mahānāmatthero；99-578	1
+2027-01-02	mahānāma	*	addrow	2|长老偈长老名||摩诃那马|长老偈中沙瓦提婆罗门出身的摩诃那马长老。	ENC4 新术语，worker 查语料：128-2810 sāvatthiyaṃ brāhmaṇakule nibbattitvā mahānāmoti laddhanāmo	1
+2027-01-02	mahānāma	*	addrow	2|斯里兰卡国王名||摩诃那马|觉音到斯里兰卡时在位的国王摩诃那马，又名 siripāla。	ENC4 新术语，worker 查语料：68-309 sīhaḷadīpe mahānāmo nāma rājā；68-394	1
+2027-01-02	mahānāma	*	addrow	2|袈裟禁色||淡红色|律中不许用于袈裟的颜色之一，红色相杂的淡红色（mahānāmaratta）。	ENC4 新术语，worker 查语料：203-1749 mahānāmaṃ nāma rattasambhinnavaṇṇaṃ hoti	1
+2027-01-02	mahākoṭṭhika	*	addrow	1|||大拘絺罗|佛的大弟子，无碍解第一；劝阻象舍利子质多在阿毗达摩讨论中插话的长老。	ENC4 新术语，worker 查语料：89-574 mahākoṭṭhika（语料 82 次）	1
+2027-01-02	mahākoṭṭhita	*	addrow	1||mahākoṭṭhika|大拘絺罗|mahākoṭṭhika 的异读。	ENC4 新术语，worker 查语料：语料 9 次，异读	1
+2027-01-02	haṃsavatī	*	addrow	1|||汉萨瓦蒂|莲花盛佛的城市，许多大弟子前世出生处。	ENC4 新术语，worker 查语料：99-939 tassa haṃsavatī nāma nagaraṃ ahosi；99-1186	1
+2027-01-02	migapathaka	*	addrow	1|||鹿野地|质多居士办事所到的村落，诸长老在此讨论结与所结法。	ENC4 新术语，worker 查语料：170-1679 migapathaka（语料 2 次）	1
+2027-01-02	adhicitta	*	addrow	1|||增上心|三增上学之一，指作观基础的八定之心。	ENC4 新术语，worker 查语料：138-1027 adhicitta	1
+2027-01-02	adhicitta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	apuñña	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	attakilamathānuyoga	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	avigata	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	devadhītā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	devatā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	haṃsavatī	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	jātakabhāṇaka	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahākoṭṭhika	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahākoṭṭhita	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahānāma	*	status	待定	ENC4 新术语，等用户审	5
+2027-01-02	migapathaka	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	nakkhatta	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	nipāta	*	status	待定	ENC4 新术语，等用户审	3
+2027-01-02	paṭṭhānappakaraṇaaṭṭhakathā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	rūpāvacarajjhāna	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sattapaññatti	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	theratara	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	therī	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	vinipātika	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	āneñjābhisaṅkhāra	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	naya		ex	解释、通达经义的方法，如《导论》五理趣、缘起四义理趣、论书的问答方式。	153-25 Tattha katame pañca nayā; 65-1290 cattāro atthanayā; 176-1308 anulomanayādayo	1
+2027-01-02	naya	非术语	ex	注疏中「以此方式」「此理亦同」（iminā nayena、eseva nayo）等泛指方式、方法、原因时不是术语；这是绝大多数用例。	97-2188 ādinā nayena; 201-660 Ayaṃ nayoti; 111-336 nayenāti upāyena	1
+2027-01-02	magga		ex	趣向涅槃的修行之道：以八支圣道为核心，出世间道分入流道至阿拉汉道四道；注释中也指前分的观道，或泛指趣向诸趣的业（思）与方法。	215-134 ayameva ariyo aṭṭhaṅgiko maggo；65-1911 imesu pana catūsu maggesu ñāṇaṃ；104-202 Maggoti vipassanāmaggo；97-2013 maggoti vā paṭipadāti vā kammassevetaṃ nāmaṃ；96-1405 Maggoti upāyo	1
+2027-01-02	magga	律	ex	第一巴拉基咖等学处中可行淫的身体孔道：大便道、小便道、口（对般达咖与男子为二道）；粗恶语学处也以二道为对象。	213-96 tayo magge … vaccamagge, passāvamagge, mukhe；201-214 vaccapassāvamukhamaggānaṃ vasena tippakāre magge；213-1186 Dve magge ādissa	1
+2027-01-02	magga	非术语	ex	指实际的道路、路途（如随商队而行、有盗贼危险的路）时不是术语；语法书称为普通道路（pakatimagga）。	214-614 Satthagamanīyo nāma maggo；214-616 tasmiṃ magge corehi；213-993 maggaṃ gacchantassa；16-650 pakatimaggo	1
+2027-01-02	sadda		ex	注释书、复注、语法书中指被讨论的某个词、语词（如 iti-saddo「iti 一词」）；亦释为言说、称谓（vohāra）。	196-115 iti-saddo ādiattho；97-15 khandha-saddo sambahulesu ṭhānesu dissati；179-2084 Saddoti vohāro	1
+2027-01-02	sadda	声所缘	ex	耳所闻、耳识所缘的声，依四大种而有的色，即声处、声界；五境之一。	73-1353 Yo saddo catunnaṃ mahābhūtānaṃ upādāya anidassano sappaṭigho…saddāyatanaṃ；65-341 Sotapaṭihananalakkhaṇo saddo	1
+2027-01-02	sadda	非术语	ex	泛指声响、喧哗、传言时不是术语；kittisadda 指名声。	216-1392 uccāsaddaṃ mahāsaddaṃ akaṃsu；215-347 sattāhameva so saddo ahosi；210-140 Kittisaddoti kittibhūto saddo	1
+2027-01-02	sadda	非术语	other	喧哗,传言,名声	216-1392 uccāsaddaṃ mahāsaddaṃ；215-347 so saddo ahosi；210-140 kittisaddo	1
+2027-01-02	vedanā		ex	领受所缘之味的心所：三受（乐、苦、不苦不乐）、六受身、受蕴；缘起中为爱之缘。	96-1161 Vedayatīti vedanā … anubhavanarasā; 164-1601 Tisso kho imā … vedanā; 168-18 Chayime vedanākāyā; 74-21 vedanākkhandho	1
+2027-01-02	vedanā	非术语	ex	日常指病痛、剧痛时不是术语，如 bāḷhā vedanā vattanti māraṇantikā。	94-408 bāḷhā vedanā vattanti māraṇantikā; 21-3555 vitti pīḷāsu vedanā	1
+2027-01-02	mahādāṭhikanāgarāja	*	addrow	1|||摩诃达提迦那伽王|斯里兰卡国王，在支提山安巴达拉建大塔并作支提山供养；语料只见复合词 mahādāṭhikanāgarājā（2 次），无 mahādāṭhikanāga 单独形式。	ENC4 新术语，worker 查语料：99-106 mahādāṭhikanāgarājā kira cetiyagirimhi ambatthale mahāthūpaṃ kārāpetvā	1
+2027-01-02	ekaṃsikagaṇa	*	addrow	1|||一肩派|缅甸僧团中主张入村偏袒一肩的派别，与披覆派（pārupanagaṇa）相对。	ENC4 新术语，worker 查语料：62-690 ekaṃsikagaṇo nāma visuṃ bhijji；62-712 pārupanagaṇabhikkhūpi ekaṃsikagaṇaṃ anuvattesuṃ	1
+2027-01-02	bhājanaloka	*	addrow	1|||器世间|空间世间（okāsaloka）的别称，指轮围世界等有情所居之处。	ENC4 新术语，worker 查语料：16-119 bhājanaloka（语料 10 次）	1
+2027-01-02	dukkhadukkhatā	*	addrow	1|||苦苦|三种苦性之一，苦受自性即苦的苦。	ENC4 新术语，worker 查语料：136-671 dukkhadukkhatā（语料 35 次）	1
+2027-01-02	saṅkhāradukkhatā	*	addrow	1|||行苦|三种苦性之一，有为诸行因生灭逼迫而为苦；唯于无余依涅槃界脱离。	ENC4 新术语，worker 查语料：153-210 saṅkhāradukkhatā（语料 56 次）	1
+2027-01-02	vipariṇāmadukkhatā	*	addrow	1|||坏苦|三种苦性之一，乐受因变坏而为苦。	ENC4 新术语，worker 查语料：153-210 vipariṇāmadukkhatā（语料 40 次）	1
+2027-01-02	dukkhalakkhaṇa	*	addrow	1|||苦相|三相之一，五蕴不断受生灭逼迫的特相。	ENC4 新术语，worker 查语料：65-1657 dukkhalakkhaṇa（语料 73 次）	1
+2027-01-02	kumārakassapa	*	addrow	1|||库马拉咖沙巴|连胎满二十而受具足的长老，佛因他制定以入胎最初心为生的起点；即 kassapa 的童子迦叶长老义项。	ENC4 新术语，worker 查语料：139-624 āyasmā kumārakassapo gabbhavīso upasampanno hoti	1
+2027-01-02	gabbhavīsa	*	addrow	1|||连胎满二十者|从入胎算起满二十岁者，律中许其受具足。	ENC4 新术语，worker 查语料：206-403 gabbhe sayitakālena saddhiṃ vīsatimaṃ vassaṃ assāti gabbhavīso；139-624	1
+2027-01-02	caṇḍāla	*	addrow	1|||旃陀罗|律中列为劣种姓之首的种姓（旃陀罗、竹匠、猎师、车匠、除粪者）；骂詈学处以之为种姓骂。	ENC4 新术语，worker 查语料：214-45；139-890 chapakassāti caṇḍālassa；209-1008 ‘‘santi idhekacce caṇḍālā’’	1
+2027-01-02	saṅkhatalakkhaṇa	*	addrow	1|||有为相|有为法的生、老（住异）、灭等相。	ENC4 新术语，worker 查语料：97-381 saṅkhatalakkhaṇa（语料 94 次）	1
+2027-01-02	sabbaññubuddha	*	addrow	1|||一切知佛|四种佛之一，圆满波罗蜜、得一切知智的佛，同一世界同时只有一位出世。	ENC4 新术语，worker 查语料：99-447；133-147 cattāro hi buddhā – sabbaññubuddho, paccekabuddho…	1
+2027-01-02	sutabuddha	*	addrow	1|||多闻佛|四种佛之一，指多闻的比库。	ENC4 新术语，worker 查语料：99-447 sutabuddha（语料 10 次）	1
+2027-01-02	catusaccabuddha	*	addrow	1|||四谛佛|四种佛之一，指漏尽的阿拉汉。	ENC4 新术语，worker 查语料：99-447；100-840 sambuddhanti catusaccabuddhaṃ	1
+2027-01-02	mahākaruṇā	*	addrow	1|||大悲|佛的不共德之一，与一切知智并列；亦指大悲定。	ENC4 新术语，worker 查语料：212-690 mahākaruṇā（语料 166 次）	1
+2027-01-02	sambuddha	*	addrow	4|||等觉者|自己觉悟四谛的佛陀，多指一切知佛（如「我现在是等觉者乔达摩」）。	ENC4 新术语，worker 查语料：1-818 sambuddhoti tathāgato… sāmaṃyeva cattāri saccāni bujjhatīti；145-3089	1
+2027-01-02	sambuddha	*	addrow	4|辟支佛|paccekabuddha|辟支佛|偈中单称 sambuddha 指辟支佛。	ENC4 新术语，worker 查语料：127-3199 sambuddhanti paccekasambuddhaṃ；107-2006 devalo nāma sambuddho paccekasambuddho	1
+2027-01-02	sambuddha	*	addrow	4|漏尽者|catusaccabuddha|四谛佛|指觉悟四谛的漏尽者（阿拉汉）。	ENC4 新术语，worker 查语料：100-840 sambuddhanti catusaccabuddhaṃ；124-771 catusaccasambodhena sambuddhānaṃ	1
+2027-01-02	sambuddha	*	addrow	4|非术语||明智的|作形容词指通晓、有智慧时不是术语。	ENC4 新术语，worker 查语料：113-6296 sambuddhanti sambuddhanto jānanto, sappaññoti attho	1
+2027-01-02	abyākatahetu	*	addrow	1|||无记因|果报心与唯作心中的无贪、无瞋、无痴三因。	ENC4 新术语，worker 查语料：73-1841 abyākatahetu（语料 38 次）	1
+2027-01-02	hetuhetu	*	addrow	1|||因因|四种因之一，即以根为义的无贪等六因，为因缘之因。	ENC4 新术语，worker 查语料：96-2042 hetuhetu paccayahetu uttamahetu sādhāraṇahetūti catubbidho hetu；194-172 hetuhetūti hetupaccayabhūto hetu	1
+2027-01-02	paccayahetu	*	addrow	3|||缘因|四种因之一，作缘的因，如四大种为色蕴施设之因。	ENC4 新术语，worker 查语料：96-2042；132-196 idha paccayahetu adhippeto. tattha pathavīdhātu…	1
+2027-01-02	paccayahetu	*	addrow	3|非术语||为资具故|作「paccaya + hetu（为了）」指为了得资具时不是术语。	ENC4 新术语，worker 查语料：105-384 idhaloke paccayahetu uppajjanakā āsavā；131-1171 natthi buddhānaṃ paccayahetu evarūpaṃ kohaññaṃ	1
+2027-01-02	uttamahetu	*	addrow	1|||最上因|四种因之一，善不善业对其果报为最上因。	ENC4 新术语，worker 查语料：96-2042；132-196 kusalākusalaṃ attano attano vipākadāne uttamahetu	1
+2027-01-02	abyākatahetu	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	bhājanaloka	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	catusaccabuddha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	caṇḍāla	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	dukkhadukkhatā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	dukkhalakkhaṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ekaṃsikagaṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	gabbhavīsa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	hetuhetu	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	kumārakassapa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahādāṭhikanāgarāja	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahākaruṇā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	paccayahetu	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	sabbaññubuddha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sambuddha	*	status	待定	ENC4 新术语，等用户审	4
+2027-01-02	saṅkhatalakkhaṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	saṅkhāradukkhatā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sutabuddha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	uttamahetu	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	vipariṇāmadukkhatā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	brāhmaṇa		ex	依出身属婆罗门种姓的人；义注以“诵梵”即诵习咒语释名，律中定义为就出身而言是婆罗门者。	103-1043 Brahmaṃ aṇatīti brāhmaṇo, mante sajjhāyatīti attho. Idameva hi jātibrāhmaṇānaṃ niruttivacanaṃ；213-2125 Brāhmaṇo nāma jātiyā brāhmaṇo	1
+2027-01-02	brāhmaṇa	经	ex	佛陀所说不由出身、由除去诸恶而成的婆罗门，义注解为漏尽者；佛陀亦自称婆罗门。	149-420 Brāhmaṇoti sattannaṃ dhammānaṃ bāhitattā brāhmaṇo；100-509 Brāhmaṇoti bāhitapāpo khīṇāsavabrāhmaṇo；158-1021 Ahamasmi, bhikkhave, brāhmaṇo yācayogo	1
+2027-01-02	kāya	名身	ex	名法之聚：身轻安、以身受乐、「意喜者身轻安」等处的身，注释解为受想行三蕴等心所（或加识蕴），与色身相对。	65-442 Kāyoti cettha vedanādayo tayo khandhā；74-1750 Saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ayaṃ vuccati kāyo；151-940 Katamo nāmakāyo? Vedanā, saññā, cetanā…	1
+2027-01-02	kāya		ex	肉身，色身：发等身分与四大种、所造色之聚，身念处所观之身；注释也以之指身业之门（身表）及入出息。	130-1191 Kāyeti rūpakāye；151-940 Cattāro ca mahābhūtā … ayaṃ rūpakāyo；67-212 Kāyoti cettha copanakāyo adhippeto	1
+2027-01-02	kāya	非术语	ex	作普通词指聚、群（如象群 hatthikāya、外道所说七身）时不是术语。	21-3518 Kāyo tu deha rāsisu；117-1645 Tattha kāyāti samūhā；130-1191 hatthikāyarathakāyādayo viya	1
+2027-01-02	danta		ex	调伏诸根、断尽烦恼的人，多称述佛陀与阿拉汉（danto so bhagavā damathāya dhammaṃ deseti）；称驯服的牲畜时是普通义。	95-183 danto so bhagavā damathāya dhammaṃ deseti；140-624 dantaṃ; khīṇakilesanti attho；117-2223 dantoti indriyadamanena samannāgato	1
+2027-01-02	danta	非术语	ex	日常指牙齿、象牙，或指驯服的骡马象时不是术语。	202-363 Dantāti dasanā；214-1562 Danto nāma hatthidanto vuccati；156-1044 Varamassatarā dantā；216-1898 nāgo danto mahesinā	1
+2027-01-02	ṭhāna		ex	处非处（ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato）之“处”：可能成立之事；义注解为原因（kāraṇa），了知处非处是如来十力之首。	97-1825 ṭhānañca ṭhānatoti kāraṇañca kāraṇato；84-260 ṭhānañca kho etaṃ vijjati	1
+2027-01-02	ṭhāna	非术语	ex	泛指处所、站立、方面（ekena ṭhānena）、事项（pañca ṭhānāni gacchati）、地位、时机时不是术语；这是绝大多数用例。	170-1816 ekena ṭhānena pāsaṃso；217-3582 pañca ṭhānāni gacchati；138-1315 ṭhānato cāveti；130-538 issariyaṭṭhitikhaṇakāraṇesu	1
+2027-01-02	vatthu	依处	ex	论中指心与心所所依止的色，共六种：眼等五净色与心所依处。	67-353 Vasanti ettha cittacetasikā pavattantīti vatthu … Taṃ pana chabbidhaṃ；65-365 hadayarūpaṃ … vatthu na dvāraṃ	1
+2027-01-02	vatthu	律学	ex	律中学处据以制定、罪据以成立的事件或对象（如盗戒的物品、杀人戒的所杀者），也指甘马的对象（如求受达上者）。	217-9 Kismiṃ vatthusminti；138-1281 vatthun ti bhaṇḍaṃ；207-1301 vatthūti upasampadāpekkho puggalo	1
+2027-01-02	vatthu	非术语	ex	日常指宅地、地块、原因、故事、实物时不是术语。	21-3157 Vatthu’ttaṃ kāraṇe dabbe, bhūbhede ratanattaye；149-56 gharavatthuṃ；103-1244 Tatridaṃ vatthu	1
+2027-01-02	vatthu	非术语	other	宅地,原因,故事	149-56 gharavatthuṃ；184-407 vatthu, kāraṇanti；103-1244 Tatridaṃ vatthu	1
+2027-01-02	aññā	智	tag		改为一看就懂的义项 tag：唯一的术语义项，作主义项去 tag（同 sati/khandha 等类 3 词的写法）；196-763、194-112 aññāti arahattan	1
+2027-01-02	aññā	智	ex	圣者的究竟了知，多指阿拉汉果：aññā byākatā / aññaṃ byākaroti（宣说完全智）即宣说阿拉汉，diṭṭheva dhamme aññā 为现法中的完全智；aññindriya 中泛指入流者等六种圣者。	134-224 Aññā byākatāti arahattaṃ byākataṃ；196-763 aññā, aggamaggapaññā … aññā, arahattaphalaṃ；199-488 Sotāpannādīnaṃ chaariyānaṃ etaṃ nāmaṃ	0
+2027-01-02	aññā	非术语	ex	绝大多数是同形的 añña（另一、其他）阴性/复数；aññā cittaṃ upaṭṭhapeti 中作一般的了知（为了知而置心），都不是本词术语义。	122-1551 aññā eva, aññā nibbānagāminī paṭipadā；103-1470 aññāya ājānanatthāya cittaṃ na upaṭṭhapenti	1
+2027-01-02	aññā	非术语	other	了知	87-1124 aññā cittaṃ upaṭṭhapeti；103-1470 aññāya ājānanatthāya	1
+2027-01-02	sakka		ex	三十三天诸天之王，经中称 sakko devānamindo；前世为摩伽青年，因受持七项禁行得帝释位。	167-3346 Sakko devānamindo devānaṃ tāvatiṃsānaṃ issariyādhipaccaṃ rajjaṃ kāreti; 167-3334 yesaṃ samādinnattā sakko sakkattaṃ ajjhagā	1
+2027-01-02	sakka	释迦族	ex	释迦族人，即 sakyā；单数 sakko 置于人名后（mahānāmo sakko），复数 sakkā/处格 sakkesu 指释迦族国；呼格 sakka 亦用以称佛（从释迦族出家者）。	104-1093 sakkāti laddhanāmānaṃ … nivāso ekopi janapado … sakkā ti vuccati; 171-2140 mahānāmo sakko; 150-1825 Bhagavā sakyakulā pabbajitotipi sakko	1
+2027-01-02	sakka	非术语	ex	不变词 sakkā（可以）、动词 sakkoti（能够）及形容词 sakko（有能力的，如慈经 sakko ujū ca）不是术语；sakkato“受恭敬”属 sakkata 一词。	100-647 paṭisaṃvedituṃ nāma na sakkā; 206-1389 Sampāpuṇituṃ na sakkoti; 116-1149 Sakkotīti sakko, samattho paṭibaloti vuttaṃ hoti	1
+2027-01-02	sakka	非术语	other	有能力的	116-1149 Sakkotīti sakko, samattho paṭibalo; 21-3252 so khame tisu	1
+2027-01-02	sukkavissaṭṭhisikkhāpada		zh	故意出精学处	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	sukkavissaṭṭhisikkhāpada		status	已审核	用户 2027-01-02	1
+2027-01-02	sahapayoga		zh	自作加行	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	sahapayoga		status	已审核	用户 2027-01-02	1
+2027-01-02	bhikkhupātimokkha		zh	比库巴蒂摩卡	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	bhikkhupātimokkha		status	已审核	用户 2027-01-02	1
+2027-01-02	vesāli		zh	韦萨离城	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	vesāli		status	已审核	用户 2027-01-02	1
+2027-01-02	rājagaha		zh	王舍	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	rājagaha		status	已审核	用户 2027-01-02	1
+2027-01-02	bhikkhunipātimokkha		zh	比库尼巴蒂摩卡	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	bhikkhunipātimokkha		status	已审核	用户 2027-01-02	1
+2027-01-02	samantapāsādikā		zh	普端严	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	samantapāsādikā		status	已审核	用户 2027-01-02	1
+2027-01-02	mūlasikkhā		zh	戒训基础	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	mūlasikkhā		status	已审核	用户 2027-01-02	1
+2027-01-02	kaṅkhāvitaraṇī		zh	疑惑度脱	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	kaṅkhāvitaraṇī		status	已审核	用户 2027-01-02	1
+2027-01-02	odhānasamodhāna		zh	抹除合并	用户 2027-01-02：译名与 patimokkha 线上一致	1
+2027-01-02	odhānasamodhāna		status	已审核	用户 2027-01-02	1
+2027-01-02	saṅghabhedasikkhāpada		addrow	1|||破僧学处|saṅghabhedasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第十条sikkhāpada，	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	saṅghabhedasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kuladūsakasikkhāpada		addrow	1|||污家学处|kuladūsakasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第十三条sikkhāpada，	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kuladūsakasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	duṭṭhadosasikkhāpada		addrow	1|||瞋恨学处|duṭṭhadosasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第八条sikkhāpada，禁	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	duṭṭhadosasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dubbacasikkhāpada		addrow	1|||难以劝说学处|dubbacasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第十二条sikkhāpada，属于四	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dubbacasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	bhedānuvattakasikkhāpada		addrow	1|||追随破僧学处|bhedānuvattakasikkhāpada是bhikkhupātimokkha中saṅghādisesa的第十一条[[sikkhā	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	bhedānuvattakasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āpattibheda		addrow	1|||罪种分类|罪种分类（āpattibheda）指同一条学处之下，按加行的阶段、对象、所用之物、想（认知）的不同，分别成立哪一级罪的区分	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āpattibheda		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vematika		addrow	1|||怀疑者|怀疑者（vematika）指对事实心存疑惑、不能确定的人	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vematika		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tivedana		addrow	1|||三受|三受（tivedana）是kaṅkhāvitaraṇī在学处末尾套用十七特征时，第十七项vedanāttika的一种标注：表示犯这一罪	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tivedana		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tikasaṅghādisesa		addrow	1|||三想僧始终|三想僧始终（tikasaṅghādisesa）是律注对“按想区分罪”的简称，指在某一事实之下，行为者无论作如实之想、心存怀疑（vematika）、还是作相反之想	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tikasaṅghādisesa		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tikapācittiya		addrow	1|||三想巴吉帝亚|三想巴吉帝亚（tikapācittiya）是律注中用来概括“按想区分罪”的简称，指在同一事实之下，无论行为者作如实之想、心存怀疑（vematika）、还是作相反	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tikapācittiya		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tikadvaya		addrow	1|||两组三法|两组三法（tikadvaya）是kaṅkhāvitaraṇī论母偈中对十七特征最后两项的合称，即kusalattika与[[vedan	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tikadvaya		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tikadukkaṭa		addrow	1|||三想恶作|三想恶作（tikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者无论作此想、心存怀疑（vematika）、或作彼想，三种情况都犯[[d	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tikadukkaṭa		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	ticitta		addrow	1|||三心|三心（ticitta）是kaṅkhāvitaraṇī在每条学处末尾套用十七特征时，第十六项kusalattika的一种标注：表示这一罪	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	ticitta		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sāṇattika		addrow	1|||有命令的|有命令的（sāṇattika）是律学“十七特征”第五项“āṇatti”的两类之一，指命令他人去做时，命令者同样依这条学处犯罪的学处；与[[an	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sāṇattika		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sikkhāpadasamuṭṭhāna		addrow	1|||学处等起|学处等起（sikkhāpadasamuṭṭhāna）是六种samuṭṭhāna的另一个名称，即身、语、身语、身心、语心、身语心这六种罪的生起原	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sikkhāpadasamuṭṭhāna		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sattarasappakāralakkhaṇa	十七特征	addrow	2|十七特征||十七特征|十七特征（sattarasappakāralakkhaṇa）是律注用来分析每一条学处的十七项共通特征，从nidāna到[[vedanāttik	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sattarasappakāralakkhaṇa	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	payogabheda		addrow	1|||加行区分|加行区分（payogabheda）指按加行（payoga，即为达成某事而作的身语努力）的阶段与次数来区分罪	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	payogabheda		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kāyakamma	十七特征	addrow	2|十七特征||身业|身业（kāyakamma）在律学“十七特征”中，是第十五项“kamma”的一类，指**经由身门而犯**的罪；与“[[vacīkamma@十七特	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kāyakamma	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kusalattika	十七特征	addrow	2|十七特征||善三法|善三法（kusalattika）是律学“十七特征”的第十六项，按犯罪时的心是善、不善还是无记，来判定一条罪属于“一心”“dvicitta”还是“[[ti	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kusalattika	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kiriyā	十七特征项	addrow	2|十七特征项||做|做（kiriyā）是律学“十七特征”的第十一项，指按“作为”来区分一切罪：一条罪是因作出某种行为而犯，还是因没有作该作的事而犯，或两者兼有	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kiriyā	十七特征项	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kamma	十七特征	addrow	2|十七特征||业|业（kamma）是律学“十七特征”中的第十五项，与第十四项“过失”在论母中合称“罪过与业的区分”（vajjakammappabheda），按犯罪所经由的“门”把	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kamma	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dvivedana		addrow	1|||二受|二受（dvivedana）是kaṅkhāvitaraṇī在学处末尾套用十七特征时，第十七项vedanāttika的一种标注：表示犯这一	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dvivedana		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dvikadukkaṭa		addrow	1|||二想恶作|二想恶作（dvikadukkaṭa）是律注对“按想区分罪”的简称之一，指在某一情形下，行为者作错误之想或心存怀疑（vematika）时犯dukkaṭa，	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dvikadukkaṭa		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dvicitta		addrow	1|||二心|二心（dvicitta）是kaṅkhāvitaraṇī在学处末尾套用十七特征时，第十六项kusalattika的一种标注：表示这一罪只	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dvicitta		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	citta	十七特征	addrow	2|十七特征||心|心（citta）是律学“十七特征”中的第十三项，按“心”把一切罪分为两类：sacittaka与acittaka	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	citta	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	chabbaggiya		addrow	1|||六人帮|六群比库（chabbaggiya）是律藏中一个bhikkhu团体，由 Paṇḍuka、Lohitaka、Mettiya、Bhūmajaka、Assaji	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	chabbaggiya		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	aṅga	十七特征	addrow	2|十七特征||支分|支分（aṅga）是律学“十七特征”的第九项，指构成某一罪的必要条件	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	aṅga	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	anāpatti	十七特征	addrow	2|十七特征||不犯|不犯（anāpatti）是律学“十七特征”的第七项，指虽有与学处相关的行为，却不构成罪的情形，如不知、无意、疯狂者、ādikammika等	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	anāpatti	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	acittaka	十七特征	addrow	2|十七特征||无心|无心（acittaka）是律学“十七特征”中第十三项“citta”的两类之一，指**没有心也会犯**的罪，也就是可以由前三种无心的[[samu	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	acittaka	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vihārakārasikkhāpada		addrow	1|||造大精舍学处|vihārakārasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第七条sikkhāpada，规	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vihārakārasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tatiyapārājika		addrow	1|||第三巴拉基咖|tatiyapārājika 是bhikkhupātimokkha中pārājika的第三条sikkhāpada，又称[[manussa	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	tatiyapārājika		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sañcarittasikkhāpada		addrow	1|||做媒学处|sañcarittasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第五条sikkhāpada，禁	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sañcarittasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kāyasaṃsaggasikkhāpada		addrow	1|||身体接触学处|kāyasaṃsaggasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第二条sikkhāpada	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kāyasaṃsaggasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kuṭikārasikkhāpada		addrow	1|||造小屋学处|kuṭikārasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第六条sikkhāpada，规定[	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kuṭikārasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	duṭṭhullavācāsikkhāpada		addrow	1|||粗俗语学处|duṭṭhullavācāsikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第三条[[sikkhāpada]	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	duṭṭhullavācāsikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dutiyapārājika		addrow	1|||第二巴拉基咖|dutiyapārājika 是bhikkhupātimokkha中pārājika的第二条sikkhāpada，禁止[[bhikkhu	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dutiyapārājika		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	catutthapārājika		addrow	1|||第四巴拉基咖|catutthapārājika是bhikkhupātimokkha中pārājika的第四条sikkhāpada，禁止[[bh	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	catutthapārājika		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	attakāmapāricariyasikkhāpada		addrow	1|||自赞求淫学处|attakāmapāricariyasikkhāpada 是bhikkhupātimokkha中saṅghādisesa的第四条[[sikkhā	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	attakāmapāricariyasikkhāpada		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āṇatti	十七特征	addrow	2|十七特征||命令|命令（āṇatti）是律学“十七特征”的第五项，指bhikkhu命令他人去做某事	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āṇatti	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āḷavi		addrow	1|||阿拉威|阿拉威（āḷavi，又作 āḷavī）是佛世的一座城邑，bhagavant到此时住在阿伽阿拉瓦塔庙（aggāḷava cetiya）	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āḷavi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āpatti	十七特征	addrow	2|十七特征||罪|罪（āpatti）是律学“十七特征”的第六项	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āpatti	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vipatti	十七特征	addrow	2|十七特征||失坏|失坏（vipatti）是律学“十七特征”的第八项，指一条学处所犯的罪属于四种失坏——sīlavipatti、ācāravipatti、[[diṭ	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vipatti	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vedanāttika	十七特征	addrow	2|十七特征||受三法|受三法（vedanāttika）是律学“十七特征”的第十七项，也是最后一项	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vedanāttika	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vatthu	十七特征	addrow	2|十七特征||事|事（vatthu）是律学“十七特征”的第三项，指引发制戒的那件**违犯之事**，即始作者所做的越轨行为	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vatthu	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vajja	十七特征	addrow	2|十七特征||过失|过失（vajja）是律学“十七特征”中的第十四项，与第十五项“业”在论母中合称“罪过与业的区分”（vajjakammappabheda），按“过失”把一切罪分为	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vajja	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vacīkamma	十七特征	addrow	2|十七特征||语业|语业（vacīkamma）在律学“十七特征”中，是第十五项“kamma”的一类，指**经由语门而犯**的罪；与“[[kāyakamma@十七特	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vacīkamma	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	udāyi		addrow	1|||伍达夷|伍达夷（udāyi）是律藏中因其行为而制定sikkhāpada最多的bhikkhu之一，属于十七特征中“puggala”一项所	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	udāyi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	saññā	十七特征	addrow	2|十七特征||想|想（saññā）是律学“十七特征”中的第十二项，按“想”把一切罪分为两类：saññāvimokkha与nosaññāvimokkha	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	saññā	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	samuṭṭhānavidhi	十七特征	addrow	2|十七特征||等起的方式|等起的方式（samuṭṭhānavidhi）是律学“十七特征”的第十项	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	samuṭṭhānavidhi	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	samuṭṭhāna	十七特征	addrow	2|十七特征||等起|等起（samuṭṭhāna）在律学“十七特征”中指罪生起的途径，共六种：身、语、身语、身心、语心、身语心	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	samuṭṭhāna	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sacittaka	十七特征	addrow	2|十七特征||有心|有心（sacittaka）是律学“十七特征”中第十三项“citta”的两类之一，指**只能带着心**而犯的罪，也就是只由后三种有心的[[sam	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sacittaka	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	puggala	十七特征	addrow	2|十七特征||人|人（puggala）是律学“十七特征”的第二项，指佛陀**针对哪一个人**而制定某条学处，也就是该学处的“始作者”（ādikammika）	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	puggala	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	paññattividhi	十七特征	addrow	2|十七特征||制戒方式|制戒方式（paññattividhi）是律学“十七特征”的第四项，指一条学处**以何种方式制定**	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	paññattividhi	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kosambi		addrow	1|||高赏比|高赏比（kosambi，又作 kosambī）是佛世的一座大城，bhagavant到此时多住在城中的瞿师多园（ghositārāma）	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kosambi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	dhaniya		addrow	1|||达尼耶|达尼耶（dhaniya）是rājagaha的bhikkhu，因父亲是陶师而称“陶师之子”（kumbhakāraputta）	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	dhaniya		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	bhaggāna		addrow	1|||婆祇|婆祇（bhaggāna）是佛世的一个国（janapada），地名本作 bhagga，bhagavant在此住于苏苏马拉山城（susumāragira）的	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	bhaggāna		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	asādiyanta		addrow	1|||不乐意接受者|不乐意接受者（asādiyanta）是anāpatti中的一类人：他人对自己施加淫行或kāyasaṃsagga时，虽然知道，心里却不乐	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	asādiyanta		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayālaṅkāraṭīkā		addrow	||vinayālaṅkāra-ṭīkā|律庄严复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayālaṅkāraṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayālaṅkāra-ṭīkā		addrow	1|||律庄严复注|律庄严复注（vinayālaṅkāra-ṭīkā）是vinayasaṅgaha-aṭṭhakathā的复注，按原书的三十四章逐章解释，并注释原书的书首偈	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayālaṅkāra-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayavinicchayaṭīkā		addrow	||vinayavinicchaya-ṭīkā|律抉择复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayavinicchayaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayavinicchaya-ṭīkā		addrow	1|||律抉择复注|律抉择复注（vinayavinicchaya-ṭīkā）是vinayavinicchaya的逐偈注释，书末自题《律义精要灯（Vinayatthasāra	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayavinicchaya-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayasaṅgahaaṭṭhakathā		addrow	||vinayasaṅgaha-aṭṭhakathā|律摄义注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayasaṅgahaaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vinayasaṅgaha-aṭṭhakathā		addrow	1|||律摄义注|律摄义注（vinayasaṅgaha-aṭṭhakathā）名为义注，实为律学纲要：它不逐句解释某一部根本典，而是把散见于各处、不在巴利原典中的律学抉择（pāḷ	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vinayasaṅgaha-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vimativinodanīṭīkā		addrow	||vimativinodanī-ṭīkā|除疑|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vimativinodanīṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vimativinodanī-ṭīkā		addrow	1|||除疑|除疑（vimativinodanī-ṭīkā）是samantapāsādikā的复注，书首偈说要为断除比库在律上的疑惑，从前人众多的律注中撷取精要，简要	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vimativinodanī-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vajirabuddhiṭīkā		addrow	||vajirabuddhi-ṭīkā|金刚觉复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vajirabuddhiṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vajirabuddhi-ṭīkā		addrow	1|||金刚觉复注|金刚觉复注（vajirabuddhi-ṭīkā）是samantapāsādikā的复注，书首偈自称要“简要写出”佛音阿阇黎所作[[samantapāsā	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vajirabuddhi-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	uttaravinicchayaṭīkā		addrow	||uttaravinicchaya-ṭīkā|答抉择复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	uttaravinicchayaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	uttaravinicchaya-ṭīkā		addrow	1|||答抉择复注|答抉择复注（uttaravinicchaya-ṭīkā）是uttaravinicchaya的逐偈注释，书末合题为《隐义显明（Līnatthapakāsa	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	uttaravinicchaya-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sāratthadīpanīṭīkā		addrow	||sāratthadīpanī-ṭīkā|精髓义灯|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sāratthadīpanīṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sāratthadīpanī-ṭīkā		addrow	1|||精髓义灯|精髓义灯（sāratthadīpanī-ṭīkā）是samantapāsādikā的复注，逐卷解释律义注中隐晦的精义，从书首的礼敬偈一直注到书末的结语	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sāratthadīpanī-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pārājikapāḷi		addrow	1|||巴拉基咖巴利|巴拉基咖巴利（pārājikapāḷi）是律藏根本典五部中的第一部，与pācittiyapāḷi合为suttavibhaṅga	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pārājikapāḷi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pārājikakaṇḍaaṭṭhakathā		addrow	||pārājikakaṇḍa-aṭṭhakathā|普端严·巴拉基咖注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pārājikakaṇḍaaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pārājikakaṇḍa-aṭṭhakathā		addrow	1|||普端严·巴拉基咖注|普端严·巴拉基咖注（pārājikakaṇḍa-aṭṭhakathā）是samantapāsādikā的第一卷，除全书的序论与外因缘论外，注释[[pār	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pārājikakaṇḍa-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pācityādiyojanā		addrow	1|||巴吉帝亚等注释义|巴吉帝亚等注释义（pācityādiyojanā）是samantapāsādikā从pācittiya-aṭṭhakathā起各卷的“义的连结”	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pācityādiyojanā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pācittiyapāḷi		addrow	1|||巴吉帝亚巴利|巴吉帝亚巴利（pācittiyapāḷi）是律藏根本典五部中的第二部，与pārājikapāḷi合为suttavibhaṅga	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pācittiyapāḷi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pācittiyaaṭṭhakathā		addrow	||pācittiya-aṭṭhakathā|普端严·巴吉帝亚注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pācittiyaaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	pācittiya-aṭṭhakathā		addrow	1|||普端严·巴吉帝亚注|普端严·巴吉帝亚注（pācittiya-aṭṭhakathā）是samantapāsādikā的第二卷，注释pācittiyapāḷi中[[bh	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	pācittiya-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	parivārapāḷi		addrow	1|||附随巴利|附随巴利（parivārapāḷi）是律藏根本典五部中的最后一部，在khandhaka之后结集	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	parivārapāḷi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	parivāraaṭṭhakathā		addrow	||parivāra-aṭṭhakathā|普端严·附随注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	parivāraaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	parivāra-aṭṭhakathā		addrow	1|||普端严·附随注|普端严·附随注（parivāra-aṭṭhakathā）是samantapāsādikā的最后一卷，注释parivārapāḷi，从十六大章到五	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	parivāra-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mūlasikkhāṭīkā		addrow	||mūlasikkhā-ṭīkā|戒训基础复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mūlasikkhāṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mūlasikkhā-ṭīkā		addrow	1|||戒训基础复注|戒训基础复注（mūlasikkhā-ṭīkā）是律学手册mūlasikkhā的注释，散文体，按书首偈与六节逐偈解释，结语自述为新受[[upasampad	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mūlasikkhā-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mahāvaggapāḷi	律藏	addrow	2|律藏||大品巴利|大品巴利（mahāvaggapāḷi）是律藏根本典五部中的第三部，是khandhaka的前半，共十犍度	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mahāvaggapāḷi	律藏	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mahāvaggaaṭṭhakathā		addrow	||mahāvagga-aṭṭhakathā|普端严·大品注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mahāvaggaaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mahāvagga-aṭṭhakathā		addrow	1|||普端严·大品注|普端严·大品注（mahāvagga-aṭṭhakathā）是samantapāsādikā中的一卷，注释mahāvaggapāḷi的十个[	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mahāvagga-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	mahāaṭṭhakathā		addrow	1|||大义注|大义注（mahāaṭṭhakathā）是已佚的僧伽罗文古义注，WikiPali 未收原书，只见于后世注疏的引用	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	mahāaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	khuddasikkhāpurāṇaṭīkā		addrow	||khuddasikkhā-purāṇaṭīkā|戒训精要旧复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	khuddasikkhāpurāṇaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	khuddasikkhāabhinavaṭīkā		addrow	||khuddasikkhā-abhinavaṭīkā|戒训精要新复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	khuddasikkhāabhinavaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	khuddasikkhā-purāṇaṭīkā		addrow	1|||戒训精要旧复注|戒训精要旧复注（khuddasikkhā-purāṇaṭīkā）是律学手册khuddasikkhā的第一部注释，散文体，按书首、论母和五十节依次逐偈解释	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	khuddasikkhā-purāṇaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	khuddasikkhā-abhinavaṭīkā		addrow	1|||戒训精要新复注|戒训精要新复注（khuddasikkhā-abhinavaṭīkā）是律学手册khuddasikkhā的第二部注释，自题 Sumaṅgalappasād	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	khuddasikkhā-abhinavaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kaṅkhāvitaraṇīpurāṇaṭīkā		addrow	||kaṅkhāvitaraṇīpurāṇa-ṭīkā|疑惑度脱旧复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kaṅkhāvitaraṇīpurāṇaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kaṅkhāvitaraṇīpurāṇa-ṭīkā		addrow	1|||疑惑度脱旧复注|疑惑度脱旧复注（kaṅkhāvitaraṇīpurāṇa-ṭīkā）是kaṅkhāvitaraṇī的复注，书首自述为阐明觉音（Buddhaghosa）所	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kaṅkhāvitaraṇīpurāṇa-ṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kaṅkhāvitaraṇīabhinavaṭīkā		addrow	||kaṅkhāvitaraṇī-abhinavaṭīkā|疑惑度脱新复注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kaṅkhāvitaraṇīabhinavaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kaṅkhāvitaraṇī-abhinavaṭīkā		addrow	1|||疑惑度脱新复注|疑惑度脱新复注（kaṅkhāvitaraṇī-abhinavaṭīkā）是kaṅkhāvitaraṇī的复注，书末自题为《律义宝函》（Vinayatth	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kaṅkhāvitaraṇī-abhinavaṭīkā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	cūḷavaggapāḷi		addrow	1|||小品巴利|小品巴利（cūḷavaggapāḷi）是律藏根本典五部中的第四部，是khandhaka的后半，共十二犍度，接续mahāvaggapāḷi的	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	cūḷavaggapāḷi		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	cūḷavaggaaṭṭhakathā		addrow	||cūḷavagga-aṭṭhakathā|普端严·小品注|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	cūḷavaggaaṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	cūḷavagga-aṭṭhakathā		addrow	1|||普端严·小品注|普端严·小品注（cūḷavagga-aṭṭhakathā）是samantapāsādikā中的一卷，注释cūḷavaggapāḷi的十二个[[k	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	cūḷavagga-aṭṭhakathā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	bhikkhunīvibhaṅgavaṇṇanā		addrow	1|||普端严·比库尼分别注|普端严·比库尼分别注（bhikkhunīvibhaṅgavaṇṇanā）是samantapāsādikā中注释bhikkhunīvibhaṅga	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	bhikkhunīvibhaṅgavaṇṇanā		status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	kiriyā	十七特征	addrow	|十七特征|kiriyā@十七特征项|做|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	kiriyā	十七特征	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vedanāttika	十七要素分析	addrow	2|十七要素分析||受三法|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vedanāttika	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	samuṭṭhānavidhi	十七要素分析	addrow	2|十七要素分析||等起的方式|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	samuṭṭhānavidhi	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vipatti	十七要素分析	addrow	2|十七要素分析||失坏|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vipatti	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	sacittaka	十七要素分析	addrow	2|十七要素分析||有心|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	sacittaka	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vacīkamma	十七要素分析	addrow	2|十七要素分析||语业|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vacīkamma	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vajja	十七要素分析	addrow	2|十七要素分析||过失|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vajja	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	saññā	十七要素分析	addrow	2|十七要素分析||想|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	saññā	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	samuṭṭhāna	十七要素分析	addrow	2|十七要素分析||等起|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	samuṭṭhāna	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āpatti	十七要素分析	addrow	2|十七要素分析||罪|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āpatti	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	āṇatti	十七要素分析	addrow	2|十七要素分析||命令|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	āṇatti	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	paññatti	十七要素分析	addrow	2|十七要素分析||制定|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	paññatti	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	paññattividhi	十七要素分析	addrow	2|十七要素分析||制戒方式|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	paññattividhi	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	vatthu	十七要素分析	addrow	2|十七要素分析||事|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	vatthu	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	puggala	十七要素分析	addrow	2|十七要素分析||人|	用户 2027-01-02：patimokkha 线上术语补进总表	1
+2027-01-02	puggala	十七要素分析	status	已审核	用户 2027-01-02：patimokkha 线上术语	1
+2027-01-02	tatha	辟支佛名	addrow	||tatha@辟支佛名|如实辟支佛|线上旧术语（无 tag）重定向到 tatha@辟支佛名	用户 2027-01-02：推错的线上术语改重定向	1
+2027-01-02	rūpa	所缘	addrow	|色界|rūpāvacara|色界|线上旧术语 rūpa@色界 重定向到 rūpāvacara	用户 2027-01-02：推错的线上术语改重定向	1
+2027-01-02	kamma	律学	redir	vinayakamma	用户 2027-01-02：与 patimokkha 线上一致（kamma@律学 → vinayakamma）	1
+2027-01-02	visuddhimagga		addrow	1|||清净道论|书名：觉音所著，依戒、定、慧次第阐述清净之道的论书	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	visuddhimagga		status	待定	新术语，等用户审	1
+2027-01-02	vibhaṅgapāḷi		addrow	1|||分别论|书名：论藏七论第二部，分蕴、处、界等十八分别	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vibhaṅgapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	sumaṅgalavilāsinī		addrow	1|||吉祥悦意|书名：觉音所作长部义注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sumaṅgalavilāsinī		status	待定	新术语，等用户审	1
+2027-01-02	dhammasaṅgaṇīpāḷi		addrow	1|||法集论|书名：论藏七论第一部，依论母分类诸法	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhammasaṅgaṇīpāḷi		status	待定	新术语，等用户审	1
+2027-01-02	manorathapūraṇī		addrow	1|||满足希求|书名：觉音所作增支部义注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	manorathapūraṇī		status	待定	新术语，等用户审	1
+2027-01-02	paṭṭhānapāḷi		addrow	1|||发趣论|书名：论藏七论第七部，以二十四缘论诸法相互关系	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭṭhānapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	visuddhimaggamahāṭīkā		addrow	1|||清净道论大复注|书名：法护所作清净道论复注（Paramatthamañjūsā）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	visuddhimaggamahāṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	dhammasaṅgaṇīaṭṭhakathā		addrow	1|||法集论义注|书名：觉音所作法集论义注，即殊胜义（Aṭṭhasālinī）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhammasaṅgaṇīaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	paṭisambhidāmaggaaṭṭhakathā		addrow	1|||无碍解道义注|书名：大名所作无碍解道义注，即正法明（Saddhammappakāsinī）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭisambhidāmaggaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	vibhaṅgaaṭṭhakathā		addrow	1|||分别论义注|书名：觉音所作分别论义注，即迷惑冰消（Sammohavinodanī）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vibhaṅgaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	saṃyuttanikāyapāḷi		addrow	1|||相应部|书名：经藏五部之三，按主题编集的相应经集	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	saṃyuttanikāyapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	paṭisambhidāmaggapāḷi		addrow	1|||无碍解道|书名：小部所收，传为舍利弗所说，以论式解说智与道	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭisambhidāmaggapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	kathāvatthupāḷi		addrow	1|||论事|书名：论藏七论第五部，目犍连子帝须所作，破斥异部之说	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	kathāvatthupāḷi		status	待定	新术语，等用户审	1
+2027-01-02	majjhimanikāyapāḷi		addrow	1|||中部|书名：经藏五部之二，收中等篇幅的经 152 部	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	majjhimanikāyapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	mahāniddesaaṭṭhakathā		addrow	1|||大义释义注|书名：优波斯那所作正法光明中释大义释的部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	mahāniddesaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	sādhuvilāsinī		addrow	1|||善妙义复注|书名：缅甸智名长老（Ñāṇābhivaṃsa）所作长部戒蕴品新复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sādhuvilāsinī		status	待定	新术语，等用户审	1
+2027-01-02	paramatthadīpanī		addrow	1|||胜义灯注|书名：雷迪大长老所作摄阿毗达摩义论的注释	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paramatthadīpanī		status	待定	新术语，等用户审	1
+2027-01-02	itivuttakaaṭṭhakathā		addrow	1|||如是语义注|书名：法护所作如是语义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	itivuttakaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	dīghanikāyapāḷi		addrow	1|||长部|书名：经藏五部之首，收长经 34 部	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dīghanikāyapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	nettippakaraṇaaṭṭhakathā		addrow	1|||导论义注|书名：法护所作导论义注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	nettippakaraṇaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	nettippakaraṇapāḷi		addrow	1|||导论|书名：传为大迦旃延所作，讲解释经方法的论书	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	nettippakaraṇapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	suttanipātaaṭṭhakathā		addrow	1|||经集义注|书名：觉音所作经集义注，属胜义光明（Paramatthajotikā）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	suttanipātaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	abhidhammāvatāraabhinavaṭīkā		addrow	1|||阿毗达摩入门新复注|书名：妙吉祥（Sumaṅgala）所作，释佛授的阿毗达摩入门	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	abhidhammāvatāraabhinavaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	abhidhammatthavibhāvinīṭīkā		addrow	1|||摄义显扬复注|书名：妙吉祥（Sumaṅgala）所作摄阿毗达摩义论的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	abhidhammatthavibhāvinīṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	udānaaṭṭhakathā		addrow	1|||自说义注|书名：法护所作自说义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	udānaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	puggalapaññattipāḷi		addrow	1|||人施设论|书名：论藏七论第四部，施设各类补特伽罗	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	puggalapaññattipāḷi		status	待定	新术语，等用户审	1
+2027-01-02	mahāniddesapāḷi		addrow	1|||大义释|书名：小部所收，解释经集八颂品的论释	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	mahāniddesapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	aṅguttaranikāyapāḷi		addrow	1|||增支部|书名：经藏五部之四，按法数由一至十一编集	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	aṅguttaranikāyapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	buddhavaṃsapāḷi		addrow	1|||佛种姓|书名：小部所收，叙述燃灯佛等过去诸佛与乔达摩佛的事迹	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	buddhavaṃsapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	nettivibhāvinī		addrow	1|||导论释|书名：缅甸正法护（Saddhammapāla）所作导论复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	nettivibhāvinī		status	待定	新术语，等用户审	1
+2027-01-02	apadānaaṭṭhakathā		addrow	1|||譬喻义注|书名：譬喻的义注，即清净人悦（Visuddhajanavilāsinī）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	apadānaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	dīghanikāyaṭīkā		addrow	1|||长部复注|书名：法护所作长部复注，隐义显明（Līnatthappakāsanā）长部部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dīghanikāyaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	majjhimanikāyaṭīkā		addrow	1|||中部复注|书名：法护所作中部复注，隐义显明（Līnatthappakāsanā）中部部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	majjhimanikāyaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	peṭakopadesapāḷi		addrow	1|||藏释|书名：传为大迦旃延所作，讲解释经方法的论书	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	peṭakopadesapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	cūḷaniddesapāḷi		addrow	1|||小义释|书名：小部所收，解释经集彼岸道品与犀角经的论释	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	cūḷaniddesapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	milindapañhapāḷi		addrow	1|||弥兰陀问经|书名：弥兰陀王与那先长老的问答	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	milindapañhapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	anuṭīkā		addrow	1|||随复注|书名：论藏随复注泛称，释阿难陀根本复注，传为法护所作	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	anuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	theragāthāaṭṭhakathā		addrow	1|||长老偈义注|书名：法护所作长老偈义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	theragāthāaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	saṅgāyanapucchāvissajjanā		addrow	1|||结集问答|书名：缅甸第六次结集时就三藏所作的问答记录	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	saṅgāyanapucchāvissajjanā		status	待定	新术语，等用户审	1
+2027-01-02	kathāvatthuaṭṭhakathā		addrow	1|||论事义注|书名：觉音所作论事义注，五论义注之一	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	kathāvatthuaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	cūḷaniddesaaṭṭhakathā		addrow	1|||小义释义注|书名：优波斯那所作正法光明中释小义释的部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	cūḷaniddesaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	saṃyuttanikāyaṭīkā		addrow	1|||相应部复注|书名：法护所作相应部复注，隐义显明（Līnatthappakāsanā）相应部部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	saṃyuttanikāyaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	apadānapāḷi		addrow	1|||譬喻|书名：小部所收，长老、长老尼自述前世因缘的偈颂	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	apadānapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	puggalapaññattiaṭṭhakathā		addrow	1|||人施设论义注|书名：觉音所作人施设论义注，五论义注之一	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	puggalapaññattiaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	theragāthāpāḷi		addrow	1|||长老偈|书名：小部所收，诸长老的自说偈	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	theragāthāpāḷi		status	待定	新术语，等用户审	1
+2027-01-02	buddhavaṃsaaṭṭhakathā		addrow	1|||佛种姓义注|书名：佛授所作佛种姓义注，即妙义悦（Madhuratthavilāsinī）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	buddhavaṃsaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	yamakapāḷi		addrow	1|||双论|书名：论藏七论第六部，以正反双问辨析诸法	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	yamakapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	dhātukathāpāḷi		addrow	1|||界论|书名：论藏七论第三部，以蕴、处、界论诸法的摄与不摄	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhātukathāpāḷi		status	待定	新术语，等用户审	1
+2027-01-02	cariyāpiṭakaaṭṭhakathā		addrow	1|||所行藏义注|书名：法护所作所行藏义注，属胜义灯，末附波罗蜜论	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	cariyāpiṭakaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	dasakanipātapāḷi		addrow	1|||增支部·十集|书名：增支部第十集，收十法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dasakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	sīmavisodhanī		addrow	1|||界清净论|书名：藏外律学杂著，辨析结界（sīmā）的作法与清净	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sīmavisodhanī		status	待定	新术语，等用户审	1
+2027-01-02	anudīpanīpāṭha		addrow	1|||随灯|书名：雷迪大长老所作，补释其胜义灯注（摄阿毗达摩义论注）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	anudīpanīpāṭha		status	待定	新术语，等用户审	1
+2027-01-02	abhidhammamātikāpāḷi		addrow	1|||阿毗达摩论母|书名：论藏七论的论母（纲目）汇编	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	abhidhammamātikāpāḷi		status	待定	新术语，等用户审	1
+2027-01-02	nettippakaraṇaṭīkā		addrow	1|||导论复注|书名：法护所作导论复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	nettippakaraṇaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	khuddakapāṭhaaṭṭhakathā		addrow	1|||小诵义注|书名：觉音所作小诵义注，属胜义光明（Paramatthajotikā）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	khuddakapāṭhaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	ekakanipātaṭīkā		addrow	1|||增支部一集复注|书名：增支部一集的复注，属心义宝函（Sāratthamañjūsā）	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	ekakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	catukkanipātapāḷi		addrow	1|||增支部·四集|书名：增支部第四集，收四法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	catukkanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	mahāvaṃsapāḷi		addrow	1|||大史|书名：大名长老所作锡兰编年史诗	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	mahāvaṃsapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	abhidhānappadīpikāṭīkā		addrow	1|||名词灯明复注|书名：目犍连长老巴利词典名词灯明的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	abhidhānappadīpikāṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	catukkanipātaṭīkā		addrow	1|||增支部四集复注|书名：增支部四集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	catukkanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	niruttidīpanīpāṭha		addrow	1|||词释灯|书名：雷迪大长老所作巴利文法书，依目犍连文法	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	niruttidīpanīpāṭha		status	待定	新术语，等用户审	1
+2027-01-02	vibhaṅgamūlaṭīkā		addrow	1|||分别论根本复注|书名：阿难陀所作分别论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vibhaṅgamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	vibhaṅgaanuṭīkā		addrow	1|||分别论随复注|书名：分别论的随复注，释根本复注，传为法护所作	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vibhaṅgaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	suttanipātapāḷi		addrow	1|||经集|书名：小部所收，以偈颂为主的经集，分五品	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	suttanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	tikanipātapāḷi		addrow	1|||增支部·三集|书名：增支部第三集，收三法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	tikanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	therīgāthāaṭṭhakathā		addrow	1|||长老尼偈义注|书名：法护所作长老尼偈义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	therīgāthāaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	ekakanipātapāḷi		addrow	1|||增支部·一集|书名：增支部第一集，收一法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	ekakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	udānapāḷi		addrow	1|||自说|书名：小部所收，佛陀有感而说的偈及其因缘，分八品	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	udānapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	dhammasaṅgaṇīmūlaṭīkā		addrow	1|||法集论根本复注|书名：阿难陀所作法集论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhammasaṅgaṇīmūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	pañcakanipātapāḷi		addrow	1|||增支部·五集|书名：增支部第五集，收五法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	pañcakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	jātakapāḷi		addrow	1|||本生|书名：小部所收，佛陀前世故事的偈颂	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	jātakapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	sattakanipātapāḷi		addrow	1|||增支部·七集|书名：增支部第七集，收七法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sattakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	sāsanavaṃsappadīpikā		addrow	1|||教史灯|书名：缅甸所作佛教传承史，述佛教在各地的流传	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sāsanavaṃsappadīpikā		status	待定	新术语，等用户审	1
+2027-01-02	dukanipātapāḷi		addrow	1|||增支部·二集|书名：增支部第二集，收二法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dukanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	vimānavatthuaṭṭhakathā		addrow	1|||天宫事义注|书名：法护所作天宫事义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vimānavatthuaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	saddanītipadamālā		addrow	1|||声律论·词鬘品|书名：缅甸阿嘎旺萨（Aggavaṃsa）所作声律论的词鬘品，论名词与词形	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	saddanītipadamālā		status	待定	新术语，等用户审	1
+2027-01-02	dhammasaṅgaṇīanuṭīkā		addrow	1|||法集论随复注|书名：法集论的随复注，释根本复注，传为法护所作	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhammasaṅgaṇīanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	namakkāraṭīkā		addrow	1|||礼敬复注|书名：礼敬三宝偈（Namakkāra）的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	namakkāraṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	dhammapadapāḷi		addrow	1|||法句|书名：小部所收，423 首法句偈，分二十六品	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhammapadapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	therāpadānapāḷi		addrow	1|||长老譬喻|书名：譬喻中诸长老自述前世因缘的部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	therāpadānapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	therīgāthāpāḷi		addrow	1|||长老尼偈|书名：小部所收，诸长老尼的自说偈	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	therīgāthāpāḷi		status	待定	新术语，等用户审	1
+2027-01-02	chakkanipātapāḷi		addrow	1|||增支部·六集|书名：增支部第六集，收六法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	chakkanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	cūḷaganthavaṃsa		addrow	1|||小典籍史|书名：缅甸所作巴利典籍与作者的目录史	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	cūḷaganthavaṃsa		status	待定	新术语，等用户审	1
+2027-01-02	saddanītidhātumālā		addrow	1|||声律论·词根鬘品|书名：缅甸阿嘎旺萨（Aggavaṃsa）所作声律论的词根鬘品，论动词词根	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	saddanītidhātumālā		status	待定	新术语，等用户审	1
+2027-01-02	aṭṭhakanipātapāḷi		addrow	1|||增支部·八集|书名：增支部第八集，收八法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	aṭṭhakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	paṭṭhānuddesadīpanīpāṭha		addrow	1|||发趣论纲要灯|书名：雷迪大长老所作，扼要解说发趣论二十四缘	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭṭhānuddesadīpanīpāṭha		status	待定	新术语，等用户审	1
+2027-01-02	navakanipātapāḷi		addrow	1|||增支部·九集|书名：增支部第九集，收九法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	navakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	yamakappakaraṇaaṭṭhakathā		addrow	1|||双论义注|书名：觉音所作双论义注，五论义注之一	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	yamakappakaraṇaaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	abhidhammāvatārapurāṇaṭīkā		addrow	1|||阿毗达摩入门古复注|书名：佛授所作阿毗达摩入门的古复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	abhidhammāvatārapurāṇaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	itivuttakapāḷi		addrow	1|||如是语|书名：小部所收，以「世尊如是说」起首的经集	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	itivuttakapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	visuddhimagganidānakathā		addrow	1|||清净道论因缘论|书名：缅甸所作，叙述清净道论与觉音缘起的论书	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	visuddhimagganidānakathā		status	待定	新术语，等用户审	1
+2027-01-02	dukanipātaṭīkā		addrow	1|||增支部二集复注|书名：增支部二集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dukanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	cariyāpiṭakapāḷi		addrow	1|||所行藏|书名：小部所收，以偈颂述菩萨前世行波罗蜜的事迹	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	cariyāpiṭakapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	tikanipātaṭīkā		addrow	1|||增支部三集复注|书名：增支部三集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	tikanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	sattakanipātaṭīkā		addrow	1|||增支部七集复注|书名：增支部七集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sattakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	petavatthuaṭṭhakathā		addrow	1|||饿鬼事义注|书名：法护所作饿鬼事义注，属胜义灯	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	petavatthuaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	jinavaṃsadīpa		addrow	1|||胜者史灯|书名：锡兰近代所作，以偈颂叙述佛陀生平的史诗	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	jinavaṃsadīpa		status	待定	新术语，等用户审	1
+2027-01-02	chakkanipātaṭīkā		addrow	1|||增支部六集复注|书名：增支部六集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	chakkanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	therīapadānapāḷi		addrow	1|||长老尼譬喻|书名：譬喻中诸长老尼自述前世因缘的部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	therīapadānapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	dhātukathāaṭṭhakathā		addrow	1|||界论义注|书名：觉音所作界论义注，五论义注之一	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhātukathāaṭṭhakathā		status	待定	新术语，等用户审	1
+2027-01-02	aṭṭhakanipātaṭīkā		addrow	1|||增支部八集复注|书名：增支部八集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	aṭṭhakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	moggallānabyākaraṇa		addrow	1|||目犍连文法|书名：目犍连长老（锡兰，12 世纪）所作巴利文法	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	moggallānabyākaraṇa		status	待定	新术语，等用户审	1
+2027-01-02	pātimokkhapāḷi		addrow	1|||巴帝摩卡|书名：比库巴帝摩卡的戒条诵本	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	pātimokkhapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	paṭṭhānapakaraṇaanuṭīkā		addrow	1|||发趣论随复注|书名：发趣论的随复注，释根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭṭhānapakaraṇaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	paṭṭhānapakaraṇamūlaṭīkā		addrow	1|||发趣论根本复注|书名：阿难陀所作发趣论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paṭṭhānapakaraṇamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	navakanipātaṭīkā		addrow	1|||增支部九集复注|书名：增支部九集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	navakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	kathāvatthupakaraṇaanuṭīkā		addrow	1|||论事随复注|书名：论事的随复注，释根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	kathāvatthupakaraṇaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	petavatthupāḷi		addrow	1|||饿鬼事|书名：小部所收，述饿鬼业报因缘的故事	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	petavatthupāḷi		status	待定	新术语，等用户审	1
+2027-01-02	dasakanipātaṭīkā		addrow	1|||增支部十集复注|书名：增支部十集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dasakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	puggalapaññattipakaraṇamūlaṭīkā		addrow	1|||人施设论根本复注|书名：阿难陀所作人施设论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	puggalapaññattipakaraṇamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	ekādasakanipātapāḷi		addrow	1|||增支部·十一集|书名：增支部第十一集，收十一法的经	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	ekādasakanipātapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	vimānavatthupāḷi		addrow	1|||天宫事|书名：小部所收，述诸天以何善业得生天宫的故事	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vimānavatthupāḷi		status	待定	新术语，等用户审	1
+2027-01-02	milindaṭīkā		addrow	1|||弥兰陀问经复注|书名：弥兰陀问经的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	milindaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	caturārakkhadīpanī		addrow	1|||四护卫灯|书名：藏外格言类著作，讲四种护卫的修习	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	caturārakkhadīpanī		status	待定	新术语，等用户审	1
+2027-01-02	buddhaguṇagāthāvalī		addrow	1|||佛德偈鬘|书名：藏外礼敬类著作，以偈颂赞佛功德	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	buddhaguṇagāthāvalī		status	待定	新术语，等用户审	1
+2027-01-02	subodhālaṅkāraṭīkā		addrow	1|||善觉庄严复注|书名：僧伽护（Saṅgharakkhita）所作修辞学书善觉庄严的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	subodhālaṅkāraṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	dhātukathāpakaraṇaanuṭīkā		addrow	1|||界论随复注|书名：界论的随复注，释根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhātukathāpakaraṇaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	kathāvatthupakaraṇamūlaṭīkā		addrow	1|||论事根本复注|书名：阿难陀所作论事根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	kathāvatthupakaraṇamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	mahākaccāyanasaddāpāṭha		addrow	1|||大迦旃延文法读本|书名：迦旃延文法的经文读本	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	mahākaccāyanasaddāpāṭha		status	待定	新术语，等用户审	1
+2027-01-02	kaccāyanabyākaraṇa		addrow	1|||大迦旃延文法|书名：传为迦旃延所作的最古巴利文法	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	kaccāyanabyākaraṇa		status	待定	新术语，等用户审	1
+2027-01-02	dhātukathāpakaraṇamūlaṭīkā		addrow	1|||界论根本复注|书名：阿难陀所作界论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	dhātukathāpakaraṇamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	puggalapaññattipakaraṇaanuṭīkā		addrow	1|||人施设论随复注|书名：人施设论的随复注，释根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	puggalapaññattipakaraṇaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	yamakapakaraṇamūlaṭīkā		addrow	1|||双论根本复注|书名：阿难陀所作双论根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	yamakapakaraṇamūlaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	pañcakanipātaṭīkā		addrow	1|||增支部五集复注|书名：增支部五集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	pañcakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	hatthavanagallavihāravaṃsa		addrow	1|||象林石精舍史|书名：锡兰所作象林石精舍的寺史	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	hatthavanagallavihāravaṃsa		status	待定	新术语，等用户审	1
+2027-01-02	vessantarāgīti		addrow	1|||维山达拉之歌|书名：藏外杂著，以诗歌咏维山达拉本生	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	vessantarāgīti		status	待定	新术语，等用户审	1
+2027-01-02	paramatthajotikā		addrow	1|||胜义光明|书名：觉音所作小诵与经集的义注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	paramatthajotikā		status	待定	新术语，等用户审	1
+2027-01-02	naradakkhadīpanī		addrow	1|||人智灯|书名：藏外格言类著作，讲为人处世之道	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	naradakkhadīpanī		status	待定	新术语，等用户审	1
+2027-01-02	suttavandanā		addrow	1|||经礼敬|书名：藏外礼敬类著作，礼敬诸经的偈文	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	suttavandanā		status	待定	新术语，等用户审	1
+2027-01-02	sīlakkhandhavaggaṭīkā		addrow	1|||长部戒蕴品复注|书名：法护所作长部戒蕴品复注，隐义显明的一部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	sīlakkhandhavaggaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	moggallānavuttivivaraṇapañcikā		addrow	1|||目犍连释义疏|书名：目犍连长老为其文法自注所作的释疏	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	moggallānavuttivivaraṇapañcikā		status	待定	新术语，等用户审	1
+2027-01-02	moggallānapañcikāṭīkā		addrow	1|||目犍连文法注复注|书名：目犍连文法释疏（Pañcikā）的复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	moggallānapañcikāṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	bhikkhunīpātimokkhapāḷi		addrow	1|||比库尼巴帝摩卡|书名：比库尼巴帝摩卡的戒条诵本	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	bhikkhunīpātimokkhapāḷi		status	待定	新术语，等用户审	1
+2027-01-02	yamakapakaraṇaanuṭīkā		addrow	1|||双论随复注|书名：双论的随复注，释根本复注	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	yamakapakaraṇaanuṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	padamañjarī		addrow	1|||句花鬘|书名：锡兰所作巴利文法注释	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	padamañjarī		status	待定	新术语，等用户审	1
+2027-01-02	pāthikavaggaṭīkā		addrow	1|||长部波梨品复注|书名：法护所作长部波梨品复注，隐义显明的一部分	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	pāthikavaggaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	mahāpaṇāmapāṭha		addrow	1|||大礼敬文|书名：藏外礼敬类著作，大礼敬文	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	mahāpaṇāmapāṭha		status	待定	新术语，等用户审	1
+2027-01-02	ekādasakanipātaṭīkā		addrow	1|||增支部十一集复注|书名：增支部十一集的复注，属心义宝函	书名标记需在总表（用户规则：书名一律用术语标记）	1
+2027-01-02	ekādasakanipātaṭīkā		status	待定	新术语，等用户审	1
+2027-01-02	sādhāraṇahetu	*	addrow	1|||共因|四种因（因因、缘因、最上因、共因）之一，如无明为福行等诸行的共同因。	ENC4 新术语，worker 查语料：96-2042 hetuhetu paccayahetu uttamahetu sādhāraṇahetūti catubbidho hetu；132-196 avijjā puññābhisaṅkhārādīnaṃ sādhāraṇattā sādhāraṇahetu	1
+2027-01-02	puggalavādī	*	addrow	1|||人论者|论事注中主张人以真实究竟义可得者（跋耆子、正量部等）。	ENC4 新术语，worker 查语料：98-558 puggalavādī（语料 30 次，词形 puggalavādino/puggalavādinopi 等）	1
+2027-01-02	sammutidesanā	*	addrow	1|||世俗说|佛以人、有情、男女等世俗言说所作的说法，与究竟说相对。	ENC4 新术语，worker 查语料：99-369 sammutidesanā paramatthadesanā（语料 23 次，黑体 10）	1
+2027-01-02	paramatthadesanā	*	addrow	1|||究竟说|佛以无常、苦、无我、蕴、界、处等究竟法所作的说法，与世俗说相对。	ENC4 新术语，worker 查语料：99-369 sammutidesanā paramatthadesanā（语料 33 次，黑体 13）	1
+2027-01-02	tattalā	*	addrow	1|||达答拉|《阿吒那智经》所列毗沙门（俱毗罗）治下十二夜叉地方官之一。	ENC4 新术语，worker 查语料：95-1117 tatolā tattalā tatotalā；105-612 eko tattalā nāma	1
+2027-01-02	tatotalā	*	addrow	1|||达多达拉|《阿吒那智经》所列毗沙门（俱毗罗）治下十二夜叉地方官之一。	ENC4 新术语，worker 查语料：95-1117 tatolā tattalā tatotalā；105-612 eko tatotalā nāma	1
+2027-01-02	sūrorājā	*	addrow	1|||须罗罗阇|义注把经中 sūro rājā 分为须罗、罗阇、须罗罗阇三位夜叉地方官，此为其一。	ENC4 新术语，worker 查语料：105-612 sūro rājāti eko sūro nāma, eko rājā nāma, eko sūrorājā nāma（语料仅 1 次）	1
+2027-01-02	ariṭṭhanemi	*	addrow	1|||阿利咤尼弥|义注把经中 ariṭṭho nemi 分为阿利咤、尼弥、阿利咤尼弥三位夜叉地方官，此为其一。	ENC4 新术语，worker 查语料：105-612 ariṭṭho nemīti eko ariṭṭho nāma, eko nemi nāma, eko ariṭṭhanemi nāma（语料仅 1 次）	1
+2027-01-02	yakkharaṭṭhika	*	addrow	1|||夜叉地方官|毗沙门治下统领夜叉地方的十二位夜叉，传达大王命令给夜叉守门者。	ENC4 新术语，worker 查语料：105-612 aññe dvādasa yakkharaṭṭhikā pakāsenti；187-622 yakkharaṭṭhikāti yakkharaṭṭhādhipatino	1
+2027-01-02	yakkhadovārika	*	addrow	1|||夜叉守门者|驻守毗沙门王宫门的十二位夜叉，接受夜叉地方官的消息转报大王。	ENC4 新术语，worker 查语料：105-612 dvādasannaṃ yakkhadovārikānaṃ nivedenti；187-622 vessavaṇassa rañño nivesanadvāre niyuttā cāti yakkhadovārikā	1
+2027-01-02	mahārāja	*	addrow	3|||大天王|四大天王（持国、增长、广目、毗沙门）的称号，如 vessavaṇo mahārājā。	ENC4 新术语，worker 查语料：104-1144；105-612 yakkhadovārikā taṃ sāsanaṃ mahārājassa nivedenti（语料 6927 次，多为对国王的呼格）	1
+2027-01-02	mahārāja	*	addrow	3|非术语||大王|作普通词时是对人间国王的尊称，多为呼格 mahārāja，不是术语。	ENC4 新术语，worker 查语料：语料 6927 次，大多为呼格 mahārāja（本生、义注故事中对国王）	1
+2027-01-02	saṅgharatana	*	addrow	1|||僧宝|三宝中的僧，指四双八辈的圣者僧团。	ENC4 新术语，worker 查语料：96-2240 saṅgharatana（语料 43 次）	1
+2027-01-02	sāvakasaṅgha	*	addrow	1|||弟子僧团|世尊（及过去诸佛）的弟子僧团，随念僧定型句中指四双八辈。	ENC4 新术语，worker 查语料：89-40 supaṭipanno bhagavato sāvakasaṅgho（语料 195 次）	1
+2027-01-02	saṅghānussati	*	addrow	1|||僧随念|十随念之一，以僧团的功德为所缘的随念。	ENC4 新术语，worker 查语料：89-40 saṅghānussati（语料 36 次，黑体 5）	1
+2027-01-02	adhammakamma	*	addrow	1|||非法甘马|不依法、不依律所作的僧团甘马，可被推翻；与如法甘马相对。	ENC4 新术语，worker 查语料：217-3569；203-2693 vaggena adhammakammañca samaggena adhammakammañca（语料 361 次，几乎全在律及律注）	1
+2027-01-02	vaggakamma	*	addrow	1|||别众甘马|有权参与的比库未全到、未送欲或有人反对而作的甘马，可被推翻。	ENC4 新术语，worker 查语料：215-2330（语料 138 次）	1
+2027-01-02	samaggakamma	*	addrow	1|||和合甘马|有权参与者全到或送欲、无人反对而作的甘马。	ENC4 新术语，worker 查语料：215-2330（语料 103 次）	1
+2027-01-02	dhammakamma	*	addrow	1|||如法甘马|依法、依律所作的僧团甘马；律中 dhammakamme dhammakammasaññī 等句式。	ENC4 新术语，worker 查语料：215-2388 dhammakammaṃ taṃ, upāli, vinayakammanti；139-615 dhammakamme dhammakammasaññī（语料 267 次，全在律及律注）	1
+2027-01-02	kammapatta	*	addrow	1|||有权参与甘马者|在四人众等甘马中有资格参与、须到场的清净比库（对送欲者、受甘马者）。	ENC4 新术语，worker 查语料：217-3574 catuvaggakaraṇe kamme cattāro bhikkhū pakatattā kammapattā, avasesā pakatattā chandārahā	1
+2027-01-02	adhammakamma	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ariṭṭhanemi	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	dhammakamma	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	kammapatta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	mahārāja	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	paramatthadesanā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	puggalavādī	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	samaggakamma	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sammutidesanā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	saṅgharatana	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	saṅghānussati	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sādhāraṇahetu	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sāvakasaṅgha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sūrorājā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	tatotalā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	tattalā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	vaggakamma	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	yakkhadovārika	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	yakkharaṭṭhika	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	pāṭipadika	律学	ex	在伍波萨他日的次日（初一）施给比库的饭食；律中开许的七种食之一，与伍波萨他食同属行筹食类，常乞食者不受。	216-1716 anujānāmi…pāṭipadikan; 141-470 pāṭipade diyyanakadānaṃ…salākabhattagatikameva	1
+2027-01-02	pāṭipadika	语法	ex	语法书中指有义、非词根、非后缀、未接格尾的名词原形，与 nāma、liṅga 同义；kita、taddhita 派生词与复合词亦属之。	19-188 atthavanta+madhātuka+mapaccayaṃ pāṭipadikaṃ; 22-634 Liṅgaṃ, nāmaṃ, pāṭipadikanti atthato ekaṃ	1
+2027-01-02	āciṇṇa	*	addrow	3|||惯业|四种业（重业、近业、惯业、已作业）之一：经常造作、或作一次后反复修习的业；语料作 āciṇṇaṃ（kammaṃ），无 āciṇṇakamma 复合词。	ENC4 新术语，worker 查语料：178-1347 Āciṇṇan ti abhiṇhaso kataṃ, ekavāraṃ katvāpi vā abhiṇhaso samāsevitaṃ; 23-820	1
+2027-01-02	āciṇṇa	*	addrow	3|非术语||惯常/惯行|作「惯常的做法、惯例」（如 buddhāciṇṇa 诸佛惯例）时不是术语。	ENC4 新术语，worker 查语料：138-833 Āciṇṇanti caritaṃ vattaṃ anudhammatā; 99-445	1
+2027-01-02	karaṇa	*	addrow	3|||工具|语法书六种造者（kāraka）之一，动作借以完成的工具（具格）。	ENC4 新术语，worker 查语料：17-1629 kārakaṃ chabbidhaṃ kammaṃ kattā karaṇaṃ sampadānamapādānamokāso cāti	1
+2027-01-02	karaṇa	*	addrow	3|非术语||做/作|作「做、作、造作、原因」等一般义时不是术语；这是绝大多数用例。	ENC4 新术语，worker 查语料：278 Cūḷavaggapāḷi 等（ukkhepanīyakammaṃ karaṇa 等）；233 Mūlapaṇṇāsa-ṭīkā	1
+2027-01-02	sampadāna	*	addrow	3|||所与|语法书六种造者（kāraka）之一，动作所给予的对象（为格）。	ENC4 新术语，worker 查语料：17-1629 kammaṃ kattā karaṇaṃ sampadānamapādānamokāso cāti; 134-21 vo-saddo ...karaṇa-sampadāna-sāmivacana...	1
+2027-01-02	sampadāna	*	addrow	3|非术语||成就/具足|作 sampadā 的同义、成就义时不是术语。	ENC4 新术语，worker 查语料：102-145 Sampadānanti tividhaṃ kusalasampadaṃ	1
+2027-01-02	apādāna	*	addrow	1|||所离|语法书六种造者（kāraka）之一，动作所离开的起点（从格）；语料几乎只见于语法书与语法式注释。	ENC4 新术语，worker 查语料：17-1629 kammaṃ kattā karaṇaṃ sampadānamapādānamokāso cāti	1
+2027-01-02	saṅghatthera	*	addrow	1|||僧团最上座|僧团中戒腊最高的长老比库。	ENC4 新术语，worker 查语料：192-933 Saṅghassa thero saṅghatthero; 202-2145 Saṅghattheroti āvāsikasaṅghatthero	1
+2027-01-02	jātithera	*	addrow	1|||生长老|三种长老之一：出生上年老的在家人。	ENC4 新术语，worker 查语料：105-733 jātimahallako gihī jātitthero nāma	1
+2027-01-02	jātitthera	*	addrow	1||jātithera|生长老|jātithera 的异读（叠 t）。	ENC4 新术语，worker 查语料：105-733 jātimahallako gihī jātitthero nāma	1
+2027-01-02	dhammathera	*	addrow	1|||法长老|三种长老之一：具足成为长老之四法（具戒、多闻、得四禅、漏尽）之一或多者。	ENC4 新术语，worker 查语料：105-733 ekena vā anekehi vā samannāgato dhammathero nāma	1
+2027-01-02	sammutithera	*	addrow	1|||公认长老|三种长老之一：名为长老者，或年老出家而被沙马内拉等称为长老者。	ENC4 新术语，worker 查语料：105-733 yaṃ vā pana mahallakakāle pabbajitaṃ sāmaṇerādayo disvā thero theroti vadanti, ayaṃ sammutithero nāma	1
+2027-01-02	therakaraṇa	*	addrow	1|||成为长老之法|使比库成为长老的四法：具戒、多闻、得四禅、漏尽（多作 therakaraṇā dhammā）。	ENC4 新术语，worker 查语料：87-241 Cattārome, bhikkhave, therakaraṇā dhammā; 105-733	1
+2027-01-02	saṃkilesa	*	addrow	1|||杂染|烦恼染污之法，《导论》等与 vodāna（净化）相对；语料通行拼写（442 词次）。	ENC4 新术语，worker 查语料：121-105; 134 等 saṃkilesa / vodāna	1
+2027-01-02	hāra	*	addrow	3|||导则|《导论》十六种从文句方面解释经义的方法（desanāhāra），与理趣（naya）相对。	ENC4 新术语，worker 查语料：121-87 Tattha kenaṭṭhena hārā? Harīyanti etehi...; 191-470 tattha katamo vicayo hāro	1
+2027-01-02	hāra	*	addrow	3|非术语||项链/携带|作项链（muttāhāra 等）、携带、取走时不是术语。	ENC4 新术语，worker 查语料：hāra 全部 710 词次中《导论》系以外的用例	1
+2027-01-02	atthanaya	*	addrow	1|||义理趣|《导论》的三种义理趣（nandiyāvatta、tipukkhala、sīhavikkīḷita）及缘起的四种义理趣。	ENC4 新术语，worker 查语料：191-1172; 65-1290 cattāro atthanayā	1
+2027-01-02	ekattanaya	*	addrow	1|||一性理趣|缘起四义理趣之一：因果相续不断、视为一体。	ENC4 新术语，worker 查语料：65-1291; 65-1290	1
+2027-01-02	nānattanaya	*	addrow	1|||种种性理趣|缘起四义理趣之一：见无明等各支各自差别。	ENC4 新术语，worker 查语料：65-1290	1
+2027-01-02	abyāpāranaya	*	addrow	1|||无作用理趣|缘起四义理趣之一：见诸支无有作意、无作用者。	ENC4 新术语，worker 查语料：65-1290	1
+2027-01-02	evaṃdhammatānaya	*	addrow	1|||如是法性理趣|缘起四义理趣之一：如是因生如是果的法性。	ENC4 新术语，worker 查语料：65-1290	1
+2027-01-02	tipukkhala	*	addrow	1|||三善|《导论》五理趣之一（tipukkhalo nayo），以贪等三不善根与无贪等三善根解说。	ENC4 新术语，worker 查语料：121-106; 172/174 Nettippakaraṇa、Peṭakopadesa	1
+2027-01-02	sīhavikkīḷita	*	addrow	1|||狮子游戏|《导论》五理趣之一（sīhavikkīḷito nayo），以四颠倒与信等四根等配合解说；语料用例皆属《导论》系。	ENC4 新术语，worker 查语料：121-106; 226 sīhavikkīḷitassa nayassa bhūmi	1
+2027-01-02	disālocana	*	addrow	1|||观方|《导论》五理趣之一（disālocano nayo），观察十八根句为诸方。	ENC4 新术语，worker 查语料：121-856; 172 Nettippakaraṇapāḷi	1
+2027-01-02	aṅkusa	*	addrow	3|||钩|《导论》五理趣之一（aṅkuso nayo），把诸方（诸法）引入三义理趣的配合。	ENC4 新术语，worker 查语料：121-856; 172 Nettippakaraṇapāḷi aṅkuso nayo	1
+2027-01-02	aṅkusa	*	addrow	3|非术语||驱象钩/约束|作驱象的铁钩，或喻为约束、引导（如 nimittāni aṅkuse katvā）时不是术语。	ENC4 新术语，worker 查语料：128-750 yāni nimittāni aṅkuse katvā; 128-1123 aṅkusaṃ katvā	1
+2027-01-02	abyāpāranaya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	apādāna	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	atthanaya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	aṅkusa	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	dhammathera	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	disālocana	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ekattanaya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	evaṃdhammatānaya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	hāra	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	jātithera	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	jātitthera	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	karaṇa	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	nānattanaya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sammutithera	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sampadāna	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	saṃkilesa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	saṅghatthera	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sīhavikkīḷita	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	therakaraṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	tipukkhala	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	āciṇṇa	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	paccupaṭṭhāna	*	addrow	1|||现起|相、作用、现起、近因四门中的现起：法如何显现于智。	ENC4 新术语，worker 查语料：96-1161; 24-148 sannipātapaccupaṭṭhāno	1
+2027-01-02	padaṭṭhāna	*	addrow	2|||近因|相、作用、现起、近因四门中的近因：法生起的直接条件。	ENC4 新术语，worker 查语料：96-1161; 24-148 āpātāgatavisayapadaṭṭhāno	1
+2027-01-02	padaṭṭhāna	*	addrow	2|近因方式|padaṭṭhānahāra|近因方式|《导论》十六方式之一的近因方式，论中作 padaṭṭhāno hāro。	ENC4 新术语，worker 查语料：153-294 Tattha katamo padaṭṭhāno hāro; 121-382 padaṭṭhānahāravibhaṅgo	1
+2027-01-02	padaṭṭhānahāra	*	addrow	1|||近因方式|《导论》（Netti）十六方式之一：指出所说之法的近因；根本论作 padaṭṭhāno hāro，注释与章名作复合词。	ENC4 新术语，worker 查语料：121-382 Tattha katamo padaṭṭhāno hāro…padaṭṭhānahāravibhaṅgo; 191-632	1
+2027-01-02	sukhavedanā	*	addrow	1|||乐受|三受之一，与 dukkhavedanā、adukkhamasukhavedanā 并列；亦常分写作 sukhā vedanā。	ENC4 新术语，worker 查语料：96-1140	1
+2027-01-02	veda	*	addrow	3|||吠陀|婆罗门的圣典，三吠陀（iru、yaju、sāma）；通达三吠陀是婆罗门资格之一。	ENC4 新术语，worker 查语料：108-727 iruvedayajuvedasāmavedānaṃ tiṇṇaṃ vedānaṃ; 93-527	1
+2027-01-02	veda	*	addrow	3|非术语||智慧/喜悦|注释说 veda 一词用于智、喜、典籍三义；作智（如 maggañāṇavedehi）、喜（vedajāta）时不是术语。	ENC4 新术语，worker 查语料：108-727 veda-saddo ñāṇasomanassaganthesu dissati	1
+2027-01-02	tāpasa	*	addrow	1|||苦行者|出家修苦行的行者，多为结发、住林的外道出家人；注释书有时以「婆罗门」称之。	ENC4 新术语，worker 查语料：113-5323	1
+2027-01-02	rājasikkhāpada	*	addrow	1|||王学处|尼萨耆巴吉帝亚衣品第十条：国王等遣使送衣资给比库时的处理规定。	ENC4 新术语，worker 查语料：213-2125	1
+2027-01-02	karajakāya	*	addrow	1|||业生身|由业所生的肉身，与神变所化的意成身相对。	ENC4 新术语，worker 查语料：82-1564	1
+2027-01-02	copanakāya	*	addrow	1|||动身|作为身业之门的身，即身表（kāyaviññatti）。	ENC4 新术语，worker 查语料：67-212	1
+2027-01-02	sasambhārakāya	*	addrow	1|||具资身|具足诸构成部分的整个肉身，与其中的身净色相对。	ENC4 新术语，worker 查语料：23-1000	1
+2027-01-02	pasādakāya	*	addrow	1|||净色身|作为五根之一的身净色，因与具资身相伴而称为身。	ENC4 新术语，worker 查语料：178-938	1
+2027-01-02	attabhāva	*	addrow	3|||自体|有情的自身、个体存在；论中说净色「属于自体」。	ENC4 新术语，worker 查语料：73-1342	1
+2027-01-02	attabhāva	*	addrow	3|非术语||身躯|指身体、体型大小（如巨大的身躯）时不是术语。	ENC4 新术语，worker 查语料：73-1342; 1709 词次多为此类	1
+2027-01-02	ṭhānāṭṭhānañāṇa	*	addrow	1|||处非处智|如实了知处与非处（可能与不可能）之智，如来十力之第一；语料通行拼写（17 词次）。	ENC4 新术语，worker 查语料：102-472 tathāgato paṭhamaṃyeva ṭhānāṭṭhānañāṇena; 97-1825; 1-264	1
+2027-01-02	ṭhānāṭhānañāṇa	*	addrow	1||ṭhānāṭṭhānañāṇa|处非处智|ṭhānāṭṭhānañāṇa 的异读（单 ṭ，仅 1 词次）。	ENC4 新术语，worker 查语料：180-2112 idampi ṭhānāṭhānañāṇaṃ tathāgatassa tathāgatabalaṃ	1
+2027-01-02	ṭhānāṭhānakusala	*	addrow	1|||善巧处非处|《多界经》四种善巧之一：能如实了知何者可能、何者不可能的比库（10 词次）。	ENC4 新术语，worker 查语料：166-352	1
+2027-01-02	ṭhānāṭṭhānakusala	*	addrow	1||ṭhānāṭhānakusala|善巧处非处|ṭhānāṭhānakusala 的异读（叠 ṭ，7 词次）。	ENC4 新术语，worker 查语料：wikipali count ṭhānāṭṭhānakusala 7	1
+2027-01-02	kammalakkhaṇa	*	addrow	3|||甘马相|律中僧团甘马适用的事项之一（如表白甘马、白四甘马等的诸处之末项）。	ENC4 新术语，worker 查语料：217-3582; 207-1929 …paccukkaḍḍhanaṃ kammalakkhaṇanti; 211-1880 kammaññeva lakkhaṇamassāti kammalakkhaṇaṃ	1
+2027-01-02	kammalakkhaṇa	*	addrow	3|非术语||以业为特征|经中「愚者以业为相」（kammalakkhaṇo bālo），形容词，不是术语。	ENC4 新术语，worker 查语料：192-1960 attanā kataṃ duccaritakammaṃ lakkhaṇaṃ etassāti kammalakkhaṇo, bālo; 184-822	1
+2027-01-02	dvāra	*	addrow	3|||门|论中心识转起、业所经之门，如眼等净色是依处又是门、二表是门而非依处。	ENC4 新术语，worker 查语料：65-365 Viññattidvayaṃ dvāraṃ na vatthu. Pasādarūpaṃ vatthu ceva dvārañca	1
+2027-01-02	dvāra	*	addrow	3|非术语||门户|房屋、城市的门户、入口时不是术语。	ENC4 新术语，worker 查语料：2209 词次中大量 nagaradvāra、gehadvāra 等	1
+2027-01-02	hadayarūpa	*	addrow	1||hadayavatthu|心所依处|hadayavatthu 的异称：意界、意识界所依的色，是依处而非门。	ENC4 新术语，worker 查语料：65-365 Yaṃ panettha hadayarūpaṃ nāma, taṃ vatthu na dvāraṃ; 67-353; 97-1840	1
+2027-01-02	vatthusaṅgaha	*	addrow	1|||依处摄|《阿毗达摩概要》第三章中按六依处汇集诸心的一节。	ENC4 新术语，worker 查语料：178-1181	1
+2027-01-02	susima	*	addrow	2||susīma|苏西马|相应部《苏西马经》中的游方者苏西马（后为具寿）；根本经典作 susimo（异读 susīmo sī. ka.），总表词头为 susīma。	ENC4 新术语，worker 查语料：168-535 susimo [susīmo (sī. ka.)] paribbājako; 168-546 āyasmā susimo; 134-458	1
+2027-01-02	aññabyākaraṇa	*	addrow	1|||宣说完全智|宣称自己已证阿拉汉；律《附随》分五种。	ENC4 新术语，worker 查语料：217-2910	1
+2027-01-02	aṭṭhikasaññā	*	addrow	1|||骨想|对骨的想；修习、多修可期现法完全智或有余依时的不来。	ENC4 新术语，worker 查语料：171-738	1
+2027-01-02	attabhāva	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	aññabyākaraṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	aṭṭhikasaññā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	copanakāya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	dvāra	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	hadayarūpa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	kammalakkhaṇa	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	karajakāya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	paccupaṭṭhāna	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	padaṭṭhāna	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	padaṭṭhānahāra	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	pasādakāya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	rājasikkhāpada	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sasambhārakāya	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sukhavedanā	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	susima	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	tāpasa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	vatthusaṅgaha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	veda	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	ṭhānāṭhānakusala	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ṭhānāṭhānañāṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ṭhānāṭṭhānakusala	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	ṭhānāṭṭhānañāṇa	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	devānaminda	*	addrow	1|||诸天之主|帝释的称号，意为诸天之主，常作 sakko devānamindo 或呼格 devānaminda；语料所见皆指帝释。	ENC4 新术语，worker 查语料：167-3346 sakko devānamindo；114-272 paramissaratāya devānamindo（语料 781 次）	1
+2027-01-02	sakkasaṃyutta	*	addrow	1|||帝释相应|相应部有偈品中专讲帝释的相应。	ENC4 新术语，worker 查语料：133-1402 sakkasaṃyutta（语料 7 次）	1
+2027-01-02	sakkanāmasutta	*	addrow	1|||帝释名经|相应部帝释相应中说帝释诸名号（摩伽婆、婆娑婆等）由来的经。	ENC4 新术语，worker 查语料：167-3346 Sakkanāmasuttaṃ（语料 2 次）	1
+2027-01-02	sakkudānasutta	*	addrow	1|||帝释自说经|自说经中帝释化作织工布施大迦叶、佛说优陀那的经。	ENC4 新术语，worker 查语料：157-283 sakkudānasutta（语料 1 次）	1
+2027-01-02	vatapada	*	addrow	1|||禁行|所受持的各项禁行；经中指帝释前世为人时受持的七项禁行（奉养父母、敬长、柔语、不两舌、离悭、实语、不忿），亦指裸形者卡拉摩陀迦的七项禁行。	ENC4 新术语，worker 查语料：167-3334 satta vatapadāni samattāni samādinnāni；105-25 Vatapadānīti vatāniyeva, vatakoṭṭhāsā vā	1
+2027-01-02	āgantukabhatta	*	addrow	1|||客来食|施给新来客比库的饭食，律中维萨卡所请施的食之一。	ENC4 新术语，worker 查语料：105-809 āgantukabhatta（语料 53 次，黑体 8）	1
+2027-01-02	atirekalābha	*	addrow	1|||额外所得|四依中依止乞食之外所得的僧食、差次食、邀请食、行筹食等；头陀支常乞食者拒受。	ENC4 新术语，worker 查语料：215-689 atirekalābho – saṅghabhattaṃ, uddesabhattaṃ, nimantanaṃ；Atirekalābhoti bhikkhāhārato adhikalābho	1
+2027-01-02	liṅga	*	addrow	4|||性|语法书中名词的性（阳性、阴性、中性），如 pulliṅga、itthiliṅga。	ENC4 新术语，worker 查语料：17-712 Padarūpasiddhi Nāmakaṇḍa › Pulliṅga：yathā yathā jinavacanayuttañhi liṅgaṃ, tathā tathā idha liṅgaṃ nipaccate	1
+2027-01-02	liṅga	*	addrow	4|语基||语基|语法书中与 nāma、pāṭipadika 同义，指名词未接格尾的原形。	ENC4 新术语，worker 查语料：22-634 Liṅgaṃ, nāmaṃ, pāṭipadikanti atthato ekaṃ；17-712 Liṅgaṃ pāṭipadikaṃ	1
+2027-01-02	liṅga	*	addrow	4|身形||身形|律中辱骂学处所列骂辞依据之一：身材高矮黑白等外相（hīna/ukkaṭṭha liṅga）。	ENC4 新术语，worker 查语料：214-51 Liṅgaṃ nāma dve liṅgāni – hīnañca liṅgaṃ ukkaṭṭhañca liṅgaṃ. Hīnaṃ nāma liṅgaṃ – atidīghaṃ	1
+2027-01-02	liṅga	*	addrow	4|非术语||标志/特征|作一般的标志、特征、相状时不是术语（如 tehi liṅgehi tehi nimittehi、清净道论 liṅgato）。	ENC4 新术语，worker 查语料：138-1077 tehi ākārehi tehi liṅgehi tehi nimittehi；64-1122 vaṇṇatopi liṅgatopi saṇṭhānatopi	1
+2027-01-02	kitaka	*	addrow	1|||kita 派生词|语法书中由词根接 kita 后缀所成的词；亦为语法书中一篇（kitakakaṇḍa）之名。	ENC4 新术语，worker 查语料：19-188；Taddhita samāsa kitakā nāmaṃ…；Ākhyātaṃ kitakaṃ kaṇḍā, sattime rūpasiddhiyaṃ（语料 11 次）	1
+2027-01-02	taddhita	*	addrow	1|||taddhita 派生词|语法书中由名词接 taddhita 后缀所成的派生词；亦为语法书中一篇（taddhitakaṇḍa）之名。	ENC4 新术语，worker 查语料：19-188；17-2290 Padarūpasiddhi Taddhitakaṇḍa（语料 54 次）	1
+2027-01-02	samāsa	*	addrow	3|||复合词|语法书中两个以上词结合而成的词。	ENC4 新术语，worker 查语料：19-188；Taddhita samāsa kitakā nāmaṃ…（语料 813 次，黑体 48）	1
+2027-01-02	samāsa	*	addrow	3|非术语||简略|作 samāsato / samāsena「简略地、概括地」时不是术语。	ENC4 新术语，worker 查语料：64-641 samāsato tīṇi sīsaṅgāni；179-117 samāsato saṅkhepato ekavīsasataṃ	1
+2027-01-02	atirekalābha	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	devānaminda	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	kitaka	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	liṅga	*	status	待定	ENC4 新术语，等用户审	4
+2027-01-02	sakkanāmasutta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sakkasaṃyutta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	sakkudānasutta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	samāsa	*	status	待定	ENC4 新术语，等用户审	2
+2027-01-02	taddhita	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	vatapada	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	āgantukabhatta	*	status	待定	ENC4 新术语，等用户审	1
+2027-01-02	bhava	非术语	zh	阁下/成为/兴盛	204-222 so bhavaṃ gotamo（敬称）；191-1596 kiṃsu katamā bhave（祈愿式）；141-496 bhavoti vuḍḍhi（兴盛、增长）	1
+2027-01-02	bhava	非术语	ex	作敬称 bhavaṃ（bhavant）“阁下、尊者”，作动词 bhave（祈愿式）、bhavanti（现在式）“是、成为”，或注释释 itibhavābhava 时义为兴盛、增长、欲乐、常（与 vibhava/abhava 衰败、减损相对）时不是术语。	204-222 bhavaṃ gotamo；191-1596 katamā bhave；191-1457 avippamuttā bhavantīti；141-496 bhavoti sampatti…bhavoti vuḍḍhi；206-495 bhavoti kāmasukhaṃ	1
+2027-01-02	āvuso		ex	称呼语：佛在世时比库之间互称；佛入灭后资深比库称资浅比库用，资浅者须称 bhante/āyasmā；不可用于称佛；也用于比库称在家人、长老尼称男子、游方者称比库；格尾省去。	94-586 theratarena…navakataro bhikkhu…āvusovādena vā samudācaritabbo；164-973 mā…tathāgataṃ…āvusovādena…samudācaratha；213-2121 na kho mayaṃ, āvuso；106-3921 āvuso suvaṇṇakāraputta；100-777 channaparibbājako…tumhepi, āvuso；17-1513 āvuso saddato…vibhattīnaṃ lopo	1
+2027-01-02	pubba		ex	身体组成部分之一：受伤或生疮处血凝聚化成的脓；列于身不净观与内水界的定型句中。	94-1358 pittaṃ semhaṃ pubbo lohitaṃ; 164-1042 ajjhattikā āpodhātu … pubbo; 120-366 paripakkalohitapariṇāmo	1
+2027-01-02	pubba	非术语	ex	作“以前、先前、在前”时不是术语（pubbe、pubbā koṭi 等），这是绝大多数用例。	153-1496 Pubbā, bhikkhave, koṭi na paññāyati; 192-1064 Pubbeti purimakā buddhā, pubbe vā atītakāle	1
+2027-01-02	ñāṇa		ex	了知诸法的慧，含世间与出世间慧：神通之智、观智、道智果智等。	138-1929 lokiyalokuttarā paññā jānanaṭṭhena ñāṇaṃ；97-1906 appanāpaññāva … āsavānaṃ khaye ñāṇan … lokuttarameva	1
+2027-01-02	atta		ex	凡夫于五蕴执取的自我（rūpaṃ attato samanupassati 等二十句有身见），经中以无我否定之。	166-200 rūpaṃ attato samanupassati…sakkāyadiṭṭhi hotī; 150-1874 vedanā ca hidaṃ attā abhavissa	1
+2027-01-02	atta	非术语	ex	作反身代词“自己”（attānaṃ、attā hi attano nātho）或指自己的利益时不是术语。	156-523 Attā hi attano nātho; 173-1013 Attano hitaṃ attāti vuttaṃ	1
+2027-01-02	satthā		ex	佛陀的称号：以现法、来世与最高利益随宜教诫众生者，又喻为带众生度过生死险路的商队主；义注叙事中常单称佛陀为大师。	64-1276 yathārahaṃ anusāsatīti satthā；150-2222 satthāti bhagavā satthavāho；122-297 satthā bhikkhusaṅghaparivuto	1
+2027-01-02	satthā	非术语	ex	泛指各派之师（如三种大师、富兰那迦叶等六师）时不是术语；同形 satthaṃ/satthe 多属 sattha（刀、商队）。	86-1140 tayo…satthāro santo saṃvijjamānā lokasmiṃ；206-1852 pūraṇakassapādayo cha satthāro	1
+2027-01-02	satthā	辟支佛名	ex	《仙人隐没山经》偈所列辟支佛之一；中部义注说 satthā、pavattā 等是五个人。	166-391 satthā pavattā sarabhaṅgo lomahaṃso；132-362 ime pañca janā	1
+2027-01-02	deva		ex	投生于天界的众生（生天 upapattideva），从四大王天到梵众天及其上诸天；经中三种天（世俗天、生天、清净天）之一，一般经文多指欲界天。	150-1127 Upapattidevā vuccanti cātumahārājikā devā…; 124-1240 Devoti upapattidevo… Idha pana kāmāvacaradevo adhippeto	1
+2027-01-02	deva	对国王的称呼	ex	呼格 deva/devā 对国王的称呼；与世俗天（sammutideva）相应。	204-529 Devāti rājānaṃ ālapanti; 127-1610 devāti rājānaṃ ālapati; 105-139 na hi devā	1
+2027-01-02	deva	非术语	zh	天空/雨云	101-58 Devoti megho; 100-854 Deveti ākāse	1
+2027-01-02	deva	非术语	ex	注释解为雨云（devo ti megho，如“天降雨”）或天空（deve ti ākāse）时不是术语；喻人貌美（devasadiso）亦是普通用法。	101-58 Devoti megho; 210-3118 Devoti megho; 100-854 Deveti ākāse; 100-1349 Devoti devasadiso	1
+2027-01-02	kāla	非术语	other	时机,季节,命终	90-609 ayaṃ kālo uddesassa; 141-628 kālaṃ karoti	1
+2027-01-02	kāla	长老名	ex	法句义注所载长老，阻止供养他的沙瓦提妇人听法而被佛呵责，为法句第 164 偈的缘起。	122-2580 kālattheraṃ ārabbha kathesi; 122-2581 Sāvatthiyaṃ kirekā itthī … taṃ theraṃ upaṭṭhahi	1

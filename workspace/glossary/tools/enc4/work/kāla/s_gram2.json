@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 12,
+      "paragraph": 593,
+      "rank": 1010,
+      "paliTitle": "Aliṅga",
+      "path": [
+        {
+          "book": 15,
+          "paragraph": 15,
+          "title": "bālāvatāra",
+          "level": 0
+        },
+        {
+          "book": 12,
+          "paragraph": 2,
+          "title": "Bālāvatāra",
+          "level": 1
+        },
+        {
+          "book": 12,
+          "paragraph": 182,
+          "title": "2. Nāmakaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 12,
+          "paragraph": 574,
+          "title": "Aliṅga",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 593,
+          "title": "bālāvatāra."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/12-574/read#593",
+      "highlight": "‘‘Kiṃsabbaññekayakuhi dādācana’’nti kiṃ ādito dā, dācanaṃ ca. Kasmiṃ <mark>kāle</mark> kadā, kudācanaṃ."
+    }
+  ]
+}

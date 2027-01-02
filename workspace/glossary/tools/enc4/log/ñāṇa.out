@@ -1,0 +1,24 @@
+I wrote one entry for ñāṇa; it passes `check_marks` (OK) and `check_table` (表一致 OK).
+
+**Files written**
+- `workspace/glossary/encyclopedia/ñāṇa.md` is the entry. Every Pali quote was checked by a program as an exact substring of the `wikipali get` text, with no misses.
+- `workspace/glossary/tools/enc4/prop/ñāṇa.tsv` has the table proposal.
+- `workspace/glossary/tools/enc4/newterms/ñāṇa.tsv` lists the missing terms.
+- The intermediate files are in `tools/enc4/work/ñāṇa/`.
+
+**Sense decision:** one term sense, so I kept the untagged main row (类 1, 智). Across sutta, vinaya and abhidhamma, and in mūla, aṭṭhakathā and ṭīkā, the word always means knowing as paññā:
+- 138-1929: *lokiyalokuttarā paññā jānanaṭṭhena ñāṇaṃ*
+- 74-2405: defined as *paññā pajānanā … amoho dhammavicayo sammādiṭṭhi*
+- In vinaya it means the three vijjā (213-558) and the knowledge in the insight defilements (65-1620).
+
+I found no non-term use. The closest is the grammar books' root gloss *Vida ñāṇe. Ñāṇaṃ jānanaṃ* (16-874), which only explains "knowing" and is not a separate sense. So no 非术语 row is needed.
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the 简要解释, because the current "观智等智慧" is too narrow: the corpus also uses the word for the knowledge of the higher powers, path and fruit knowledge, and worldly knowledge.
+
+**Missing terms (6):** these are written as plain Chinese in the entry.
+- maggañāṇa 道智
+- phalañāṇa 果智
+- anvayañāṇa 类智
+- dhammañāṇa 法智
+- kalāpasammasanañāṇa 聚思惟智
+- vipassanupakkilesa 观染

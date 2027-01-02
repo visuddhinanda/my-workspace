@@ -17,21 +17,21 @@ channels:
 
 ## 摩伽青年的四位妻子
 
-[[sumaṅgalavilāsinī]]的《摩伽青年事（Maghamāṇavavatthu）》说：“*Maghassa gehe sujātā, sudhammā, cittā, nandāti catasso bhariyāyo ahesuṃ*”（[[magha]]家中有[[sujātā@帝释妃名]]、[[sudhammā@摩伽之妻]]、吉达、[[nandā@帝释妃名]]四位妻子）。{{para|id=104-1268|style=reference}}
+[[sumaṅgalavilāsinī]]的《摩伽青年事（Maghamāṇavavatthu）》说：“*Maghassa gehe sujātā, sudhammā, cittā, nandāti catasso bhariyāyo ahesuṃ*”（[[magha]]家中有[[sujātā@帝释妃名]]、[[sudhammā@摩伽之妻]]、吉达、[[nandā@帝释妃名]]四位妻子）。({{para|id=104-1268|style=reference}})
 
 ## 种植花园
 
-[[magha]]与同伴建好公堂后，各位妻子各自作福：“*Nandā nāmassa bhariyā avidūre pokkharaṇiṃ khaṇāpesi, cittā mālāvacche ropāpesi*”（他名叫[[nandā@帝释妃名]]的妻子在附近让人挖了[[pokkharaṇī]]，吉达让人种了花木）。[[magha]]劝最年长的妻子作福时也说：“*nandā pokkharaṇiṃ khaṇāpesi, cittā mālāvacche ropāpesi*”（[[nandā@帝释妃名]]让人挖了[[pokkharaṇī]]，吉达让人种了花木）。{{para|id=104-1273|style=reference}}
+[[magha]]与同伴建好公堂后，各位妻子各自作福：“*Nandā nāmassa bhariyā avidūre pokkharaṇiṃ khaṇāpesi, cittā mālāvacche ropāpesi*”（他名叫[[nandā@帝释妃名]]的妻子在附近让人挖了[[pokkharaṇī]]，吉达让人种了花木）。[[magha]]劝最年长的妻子作福时也说：“*nandā pokkharaṇiṃ khaṇāpesi, cittā mālāvacche ropāpesi*”（[[nandā@帝释妃名]]让人挖了[[pokkharaṇī]]，吉达让人种了花木）。({{para|id=104-1273|style=reference}})
 
 ## 天界的福果
 
-同书接着说：“*Magho yāvatāyukaṃ ṭhatvā tato cavitvā tāvatiṃsabhavane sakko hutvā nibbatti*”（[[magha]]尽其寿命而住，从那里死后，在[[tāvatiṃsa]]天宫生为[[sakka]]）；其后各人所作的福各有果报，其中“*Cittāya mālāvacchavatthunissandena saṭṭhiyojanikaṃ cittalatāvanaṃ nāma uyyānaṃ nibbatti*”（由于吉达种植花木的等流果，出现了六十由旬、名为[[cittalatāvana]]的园林）。{{para|id=104-1274|style=reference}}
+同书接着说：“*Magho yāvatāyukaṃ ṭhatvā tato cavitvā tāvatiṃsabhavane sakko hutvā nibbatti*”（[[magha]]尽其寿命而住，从那里死后，在[[tāvatiṃsa]]天宫生为[[sakka]]）；其后各人所作的福各有果报，其中“*Cittāya mālāvacchavatthunissandena saṭṭhiyojanikaṃ cittalatāvanaṃ nāma uyyānaṃ nibbatti*”（由于吉达种植花木的等流果，出现了六十由旬、名为[[cittalatāvana]]的园林）。({{para|id=104-1274|style=reference}})
 
-[[sakka]]在天界观看自己的大福报，“*tā tisso itthiyo disvā*”（见到那三位女子），却不见最年长的妻子；找到她后对她说：“*Sudhammāya ca nandāya ca cittāya ca mahāsampatti nibbattā*”（[[sudhammā@摩伽之妻]]、[[nandā@帝释妃名]]和吉达都得到了大福报），并带她到天界观看。{{para|id=104-1275|style=reference}}
+[[sakka]]在天界观看自己的大福报，“*tā tisso itthiyo disvā*”（见到那三位女子），却不见最年长的妻子；找到她后对她说：“*Sudhammāya ca nandāya ca cittāya ca mahāsampatti nibbattā*”（[[sudhammā@摩伽之妻]]、[[nandā@帝释妃名]]和吉达都得到了大福报），并带她到天界观看。({{para|id=104-1275|style=reference}})
 
-## 《天宫事义注》的解释
+## [[vimānavatthuaṭṭhakathā]]的解释
 
-[[vimānavatthuaṭṭhakathā]]解释“*Cittalatāvane*”一词说，[[cittalatāvana]]是“*cittāya nāma devadhītāya puññānubhāvena nibbatte*”（依名叫吉达的天女的福德威力而生的），又提出另一种解释：“*cittānaṃ vā vicittapupphaphalādivisesayuttānaṃ santānakavalliādīnaṃ tattha yebhuyyatāya cittalatāvananti laddhanāme devuyyāne*”（或者，因为那里多有具备种种奇花异果的彩色蔓草等，而得名[[cittalatāvana]]的天园）。{{para|id=126-817|style=reference}}
+[[vimānavatthuaṭṭhakathā]]解释“*Cittalatāvane*”一词说，[[cittalatāvana]]是“*cittāya nāma devadhītāya puññānubhāvena nibbatte*”（依名叫吉达的天女的福德威力而生的），又提出另一种解释：“*cittānaṃ vā vicittapupphaphalādivisesayuttānaṃ santānakavalliādīnaṃ tattha yebhuyyatāya cittalatāvananti laddhanāme devuyyāne*”（或者，因为那里多有具备种种奇花异果的彩色蔓草等，而得名[[cittalatāvana]]的天园）。({{para|id=126-817|style=reference}})
 
 {{ref}}
 

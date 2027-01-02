@@ -1,0 +1,24 @@
+I wrote entries for `kamma`: three sense entries and a disambiguation page. Every quote matches the `wikipali get` text when checked by a program, and `check_marks.py` prints OK on all four files.
+
+**Files written**
+- `encyclopedia/kamma.md` — 业
+- `encyclopedia/kamma@律学.md` — 甘马
+- `encyclopedia/kamma@语法.md` — 受事
+- `encyclopedia/kamma@消歧义.md` — the disambiguation page
+- `tools/enc4/prop/kamma.tsv` — table proposals
+- `tools/enc4/newterms/kamma.tsv` — missing terms
+- Working files are in `tools/enc4/work/kamma/`.
+
+**Senses: 4 is the right category.** There are three term senses plus an ordinary-word use, so each sense got its own entry, each starts with the hatnote line, and there is a disambiguation page.
+- **业 (main sense, empty tag):** nearly every hit in the sutta and abhidhamma mūla texts, and most commentary hits. Key passages: 89-650 *Cetanāhaṃ, bhikkhave, kammaṃ vadāmi*; 67-1230 *Kamman ti cetanāva adhippetā*.
+- **甘马 (tag 律学):** almost all vinaya mūla hits (49 of the first 50 I looked at). Key passages: 211-1812 *samaggena saṅghena karīyate tanti kammaṃ*; 217-2686.
+- **受事 (tag 语法):** only in the grammar books. Key passages: 17-1627 *Yaṃ karoti taṃ kammaṃ*; 14-1991 *Kammatthe dutiyā*; 17-2852, where *kamme* means the passive voice.
+- **Ordinary use exists** (work, occupation, labour). Evidence: 214-48 *hīnañca kammaṃ ukkaṭṭhañca kammaṃ* (farming, trade, herding); 95-931; 74-3000; 112-4159; 205-753 (*kammanti navakammaṃ*); 173-916. It is described in a 非术语用法 section of `kamma.md` and left unmarked.
+
+**Proposals: 8 lines, 6 AUTO and 2 REVIEW.**
+- AUTO: new 简要解释 for all four rows; the 非术语 row's Chinese changed from 工作/事务 to 工作; its 其他释义 set to 事务,职业,活计.
+- REVIEW: rename tag 律学 → 僧团甘马, and 语法 → 语法受事, because both are field labels rather than sense names. Your earlier note said to leave these field tags alone for now, so you may prefer to reject these two.
+
+**Missing terms: 10.** adhammakamma, vaggakamma, samaggakamma, dhammakamma, kammapatta, āsannakamma, āciṇṇakamma, and the grammar terms karaṇa, sampadāna, apādāna.
+
+**Marks not printed by `term_lookup`:** the lookup missed some words in compounds or with a trailing *ti*. For these I checked the headword directly in `master-terms.md` before marking it: arahanta, tiracchānayoni, pettivisaya, kaṭattākamma, nigaṇṭha, upālisutta, cūḷakammavibhaṅgasutta and vinayakamma.

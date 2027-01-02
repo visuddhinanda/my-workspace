@@ -1,0 +1,55 @@
+{
+  "id": "b0c8b462-bf55-4c38-8d18-04dace61d944",
+  "word": "nāma",
+  "tag": "名词",
+  "meaning": "名词",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "名词（nāma）是巴利语法书的术语，指表示实体、有性与格变化的词。[[niruttidīpanīpāṭha]]说 liṅga、nāma、pāṭipadika 意义相同；[[padarūpasiddhi]]以“朝向意义而倾向、使意义倾向于自身”释其字义，并按性别分为阳、阴、中三类。[[milindaṭīkā]]引语法家的说法，把词分为前缀、不变词、名词、动词四类，名词又分五种。[[mahākaccāyanasaddāpāṭha]]的复合词与人称规则都以名词为对象。[[saddanīti]]还把 nāma 解为使词语指向意义的依据，与“施设”相通。",
+  "note": "{{ai}}\n> 该词是名词（语法书中指表示实体、有性与格变化的词，与前缀、不变词、动词并列为四类词之一）。关于本词的其他义项参阅 [[nāma@消歧义]]\n\n名词（nāma）在巴利语法书中指表示实体、带有性与格变化的词。[[niruttidīpanīpāṭha]]说：“*Liṅgaṃ, nāmaṃ, pāṭipadikanti atthato ekaṃ, dabbābhidhānassa purisādikassa pakatirūpassetaṃ nāmaṃ*”（liṅga、nāma、pāṭipadika，意义上是同一个；这是表示实体的 purisa 等词的原形的名称）。({{para|id=22-634|style=reference}})\n\n{{toc}}\n\n## 词源与定义\n\n[[padarūpasiddhi]]在名词变格一章的开头界定：“*Atthābhimukhaṃ namanato, attani catthassa nāmanato nāmaṃ, dabbābhidhānaṃ*”（因为朝向意义而倾向，又使意义倾向于自身，所以叫 nāmaṃ，即表示实体的词）。({{para|id=17-699|style=reference}})接着分类：“*Taṃ pana duvidhaṃ anvattharuḷhīvasena, tividhaṃ pumitthinapuṃsakaliṅgavasena. Yathā – rukkho, mālā, dhanaṃ*”（它依随义与惯用分为两种，依阳性、阴性、中性分为三种，例如 rukkho、mālā、dhanaṃ）。({{para|id=17-700|style=reference}})\n\n[[saddanīti]]的[[saddanītipadamālā]]以偈说同一字义：“*Yadatthe’ttani nāmeti, para’matthesu vā sayaṃ*”（使意义倾向于自身，或自身倾向于诸意义）({{para|id=15-845|style=reference}})，“*Namatīti tadāhaṃsu, nāmaṃ iti vibhāvino*”（因为它倾向，智者称之为 nāma）。({{para|id=15-846|style=reference}})\n\n[[niruttidīpanīpāṭha]]又解释它何以也叫 nāma：“*Tadeva kiñci saddaliṅgānurūpaṃ, kiñci atthaliṅgānurūpañca pariṇamantaṃ pavattati, tasmā nāman ti ca vuccati*”（同一个词干，有的随词的性、有的随义的性而变化，所以也叫 nāma）。({{para|id=22-635|style=reference}})该书在第一格一章再次说：“*Liṅgaṃ, nāmaṃ, pāṭipadikan ti atthato ekaṃ*”（liṅga、nāma、pāṭipadika，意义上是同一个）。({{para|id=22-1868|style=reference}})\n\n## 四类词中的名词\n\n[[milindaṭīkā]]解释[[pada]]：“*Padanti upasagga nipātanāmaākhyātapadavasena catubbidhaṃ*”（词依前缀、不变词、名词、动词之词分为四种）。同段先按论的方式把名词分为通称、德名、人为、自然四种名，并说明：“*idaṃ nāmacatukkaṃ abhidhammapariyāyena vuttaṃ*”（这四种名是依[[abhidhamma]]的方式说的）；语法家则另有分法：“*Saddasathe pana nāmanāma-sabbanāma-samāsanāma-taddhitanāma-kitanāmavasena pañcavidhaṃ vuttaṃ*”（而在语法论中，依名词、代词、复合名词、taddhita 名词、kita 名词说有五种）。({{para|id=46-22|style=reference}})\n\n## 语法规则中的名词\n\n[[mahākaccāyanasaddāpāṭha]]的复合词一章以名词为对象：“*Nāmānaṃ samāso yuttattho*”（诸名词的复合，是意义相连的）。({{para|id=14-2111|style=reference}})同书的人称规则说：“*Nāma mhi payujjamānepi appayujjamānepi tulyādhikaraṇe paṭhamapuriso hoti*”（与名词同指时，无论名词用或不用，都用 paṭhamapurisa）。({{para|id=14-2551|style=reference}})\n\n## 名词与施设\n\n[[saddanīti]]的[[saddanītidhātumālā]]讨论“说 nāma，nāma 是什么”时，把 nāma 解为词语指向意义的依据：“*īdise ṭhāne atthesu saddappavattinimittaṃ ‘nāman’ti gahitaṃ, yaṃ ‘liṅgan’tipi vuccati*”（在这种地方，词语用于诸意义的依据被称为“nāma”，它也叫“liṅga”）；又说：“*So hi tasmiṃ tasmiṃ atthe saddaṃ nāmeti tassa tassa atthassa nāmasaññaṃ karotīti nāmaṃ, pakārehi ñāpanato paññatti ca*”（它使词语倾向于各个意义，给各个意义作名称，所以叫 nāma；以种种方式使人了知，所以也叫施设）。({{para|id=16-756|style=reference}})\n\n本词条基于黑体命中前 80 / 共 1951 条及语法书多词检索前 30 条撰写。\n\n{{ref}}\n\n## 相关条目\n\n- [[nāma@消歧义]]\n- [[nāma]]\n- [[pada]]\n- [[sadda]]\n\n# 分类标签\n\n{{category|巴利语言与语法}} {{category|语法术语}} {{category|名词}}",
+  "redirect": null,
+  "categories": [
+    "巴利语言与语法",
+    "语法术语",
+    "名词"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T102557Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=4217f1bc0b73172c29164748710c51ea4e1d613fb137a55cfec4696034bf9a8e"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798885550000\"",
+  "created_at": "2027-01-02T10:25:50Z",
+  "updated_at": "2027-01-02T10:25:50Z",
+  "deleted_at": null
+}

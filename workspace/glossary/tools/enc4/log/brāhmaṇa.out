@@ -1,0 +1,29 @@
+I wrote two entries for brāhmaṇa, and the corpus supports both senses already in the table. All Pali quotes were checked against the `wikipali get` text by script, and `check_marks.py` prints OK.
+
+**Files written**
+- `glossary/encyclopedia/brāhmaṇa.md` — 婆罗门, the caste sense
+- `glossary/encyclopedia/brāhmaṇa@经.md` — 婆罗门, the "true brahmin" sense
+- `glossary/tools/enc4/prop/brāhmaṇa.tsv`
+- `glossary/tools/enc4/newterms/brāhmaṇa.tsv`
+- Work files are in `enc4/work/brāhmaṇa/`.
+
+**Sense decision:** two term senses, so the category stays 2. There is no disambiguation page or hatnote, since those are only for more than two senses.
+- **Main row (婆罗门 by birth), about 90% of hits by my rough estimate.**
+  - The Pārājikapāḷi defines it as "Brāhmaṇo nāma jātiyā brāhmaṇo" (213-2125).
+  - The DN commentary explains the name as "Brahmaṃ aṇatīti brāhmaṇo" (103-1043).
+  - The Aggañña, Soṇadaṇḍa and Tikaṇṇa suttas support it too.
+- **经 row (婆罗门 as one who has removed evil, i.e. the arahant; the Buddha also calls himself one), about 10%.**
+  - Mahāniddesa: removing seven things makes one a brahmin (149-420).
+  - Commentaries gloss it as khīṇāsava (100-509, 121-983, 122-4771).
+  - "Na jaccā brāhmaṇo hoti" appears in Sn and MN (159-2239, 165-1592).
+  - The Buddha says "Ahamasmi, bhikkhave, brāhmaṇo" in the Itivuttaka (158-1021), and the commentary reads it as paramatthato brāhmaṇo (124-1517).
+- **Non-term use:** I found none. Commentaries note that the vocative brāhmaṇa is sometimes just a form of address, for a maternal uncle or an ascetic (111-2043, 150-2145, 113-5323). That is still the same word used politely, not a separate ordinary sense. I covered it in the main entry and proposed no non-term row.
+
+**Proposals: 3 lines (2 AUTO / 1 REVIEW)**
+- AUTO: new 简要解释 for the main row.
+- AUTO: new 简要解释 for the 经 row.
+- REVIEW: rename tag 经 → 真婆罗门. 经 is a domain label, not a sense. Until this is approved, the second entry stays named `brāhmaṇa@经.md` so its marks still resolve.
+
+**Missing terms: 3** — veda 吠陀, tāpasa 苦行者, rājasikkhāpada 王学处.
+
+I also noticed that the master-table row for `tikaṇṇasutta` redirects to itself and has no Chinese. So the entry names that sutta in plain text, with no mark. I did not write a proposal for it, because it belongs to another headword.

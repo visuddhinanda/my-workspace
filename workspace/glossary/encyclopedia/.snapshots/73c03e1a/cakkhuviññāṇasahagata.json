@@ -1,0 +1,54 @@
+{
+  "id": "07354ab3-e7f8-4e44-8913-88f088f9c9ed",
+  "word": "cakkhuviññāṇasahagata",
+  "tag": null,
+  "meaning": "眼识俱",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "眼识俱（cakkhuviññāṇasahagata）是[[paṭṭhāna]]中修饰“蕴”（khandha）的复合词，指与[[cakkhuviññāṇa]]一起生起的名蕴，常见句式是“缘眼识俱的一蕴，生起二蕴”。语料中此词只见于[[paṭṭhānapāḷi]]，常与[[cakkhāyatana]]并举。论中说眼识俱的诸蕴以[[cakkhundriya]]与[[upekkhindriya]]为[[indriyapaccaya]]，以[[rūpāyatana]]为所缘前生、以[[cakkhāyatana]]为依处前生；它们属于异熟，可以[[nahetupaccaya]]、[[najhānapaccaya]]而生起。[[paṭṭhānappakaraṇaaṭṭhakathā]]说，五识中的受与心一境性力弱，达不到近观（upanijjhāna）的特相，所以不取为[[jhānapaccaya]]。",
+  "note": "{{ai}}\n眼识俱（cakkhuviññāṇasahagata）意为“与眼识俱行的”，在[[paṭṭhānapāḷi]]中修饰“蕴”（khandha），与[[kāyaviññāṇasahagata]]等组成一组，常以“*cakkhuviññāṇasahagataṃ … pe … kāyaviññāṇasahagataṃ*”（眼识俱……身识俱）的方式略说五识。如[[paṭṭhānapāḷi]]说：“*Bāhiraṃ dhammaṃ paṭicca bāhiro dhammo uppajjati najhānapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā , dve khandhe … pe … kāyaviññāṇasahagataṃ*”（缘外法，以非禅那缘生起外法：缘眼识俱的一蕴，生起二蕴；〔缘〕二蕴……身识俱……）。({{para|id=70-4983|style=reference}})\n\n{{toc}}\n\n## 词义与用法\n\ncakkhuviññāṇasahagata 由 cakkhuviññāṇa（[[cakkhuviññāṇa]]）与 sahagata（俱行）组成。语料中此词的全部用例都在[[paṭṭhānapāḷi]]，修饰的对象都是“蕴”，以单数“一蕴”（ekaṃ khandhaṃ）或复数“诸蕴”（khandhā）出现。\n\n### 与眼识分开计时\n\n在《内二法（Ajjhattikaduka）》、《心所二法（Cetasikaduka）》等以心与非心所相区分的二法中，眼识本身与“眼识俱的诸蕴”分开说。如《内二法》：“*Bāhiraṃ dhammaṃ paṭicca ajjhattiko dhammo uppajjati najhānapaccayā – cakkhuviññāṇasahagate khandhe paṭicca cakkhuviññāṇaṃ*”（缘外法，以非禅那缘生起内法：缘眼识俱的诸蕴，生起眼识）；“*Bāhiraṃ dhammaṃ paṭicca ajjhattiko ca bāhiro ca dhammā uppajjanti najhānapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhaṃ paṭicca dve khandhā cakkhuviññāṇañca*”（缘外法，以非禅那缘生起内法与外法：缘眼识俱的一蕴，生起二蕴与眼识）。({{para|id=70-4983|style=reference}})《心所二法》中：“*Cetasikañca acetasikañca dhammaṃ paccayā cetasiko dhammo uppajjati ārammaṇapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhuviññāṇañca paccayā dve khandhā*”（依心所法与非心所法，以所缘缘生起心所法：依眼识俱的一蕴与眼识，生起二蕴）({{para|id=70-4131|style=reference}})；“*cakkhuviññāṇasahagate khandhe ca cakkhāyatanañca paccayā cakkhuviññāṇaṃ*”（依眼识俱的诸蕴与眼处，〔生起〕眼识）。({{para|id=70-4132|style=reference}})\n\n### 与眼识合计时\n\n在《有色二法（Rūpīduka）》、《有对二法（Sappaṭighaduka）》等二法中，则说“依眼识俱的一蕴与眼处，生起三蕴”。如《有色二法》：“*Rūpiñca arūpiñca dhammaṃ paccayā arūpī dhammo uppajjati ārammaṇapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā tayo khandhā*”（依有色法与无色法，以所缘缘生起无色法：依眼识俱的一蕴与眼处，生起三蕴）。({{para|id=70-1221|style=reference}})《有对二法》({{para|id=70-1075|style=reference}})、《有所缘二法（Sārammaṇaduka）》({{para|id=70-3768|style=reference}})与《所造二法（Upādāduka）》({{para|id=70-5221|style=reference}})也以同样的句子说。\n\n## 在诸缘中的地位\n\n### 所缘缘与依处\n\n[[paṭṭhānapāḷi]]以“依（paccayā）……以所缘缘生起”的句式，常把眼识俱的蕴与眼处并举为所依。除上引各二法外，《心相应二法》：“*Cittasampayuttañca cittavippayuttañca dhammaṃ paccayā cittasampayutto dhammo uppajjati ārammaṇapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā dve khandhā*”（依与心相应法与心不相应法，以所缘缘生起与心相应法：依眼识俱的一蕴与眼处，生起二蕴）。({{para|id=70-4311|style=reference}})单独依眼处而生的，如：“*Cittavippayuttaṃ dhammaṃ paccayā cittasampayutto dhammo uppajjati ārammaṇapaccayā – cakkhāyatanaṃ paccayā cakkhuviññāṇasahagatā khandhā*”（依心不相应法，以所缘缘生起与心相应法：依眼处，〔生起〕眼识俱的诸蕴）。({{para|id=70-4310|style=reference}})《心所二法》({{para|id=70-4129|style=reference}}{{para|id=70-4133|style=reference}})、《心二法》({{para|id=70-3941|style=reference}}{{para|id=70-3944|style=reference}})、《心等起二法》({{para|id=70-4492|style=reference}}{{para|id=70-4495|style=reference}}{{para|id=70-4496|style=reference}})、《心相杂等起二法》({{para|id=70-4831|style=reference}}{{para|id=70-4833|style=reference}}{{para|id=70-4834|style=reference}})与《内二法》({{para|id=70-5002|style=reference}}{{para|id=70-5004|style=reference}}{{para|id=70-5005|style=reference}})中都有同类的句子。\n\n### 前生缘\n\n在“以前生缘为……之缘”的句式中，色处是眼识俱诸蕴的所缘前生，眼处是它们的依处前生。《心二法》说：“*Rūpāyatanaṃ cakkhuviññāṇasahagatānaṃ khandhānaṃ … pe … phoṭṭhabbāyatanaṃ kāyaviññāṇasahagatānaṃ khandhānaṃ purejātapaccayena paccayo . Vatthupurejātaṃ – cakkhāyatanaṃ cakkhuviññāṇasahagatānaṃ khandhānaṃ*”（色处以前生缘为眼识俱诸蕴之缘……触处〔以前生缘为〕身识俱诸蕴〔之缘〕；依处前生：眼处〔为〕眼识俱诸蕴〔之缘〕）。({{para|id=70-4011|style=reference}})《心所二法》({{para|id=70-4204|style=reference}})、《心相应二法》({{para|id=70-4362|style=reference}})、《心等起二法》({{para|id=70-4554|style=reference}}{{para|id=70-4558|style=reference}}{{para|id=70-4560|style=reference}})与《内二法》({{para|id=70-5056|style=reference}}{{para|id=70-5062|style=reference}})所说相同。\n\n在“以所缘缘为……之缘”的句式中，色处是眼识俱诸蕴的所缘。《内二法》说：“*rūpāyatanaṃ cakkhuviññāṇasahagatānaṃ khandhānaṃ ārammaṇapaccayena paccayo*”（色处以所缘缘为眼识俱诸蕴之缘）。({{para|id=70-5037|style=reference}})《心二法》({{para|id=70-3987|style=reference}})、《心所二法》({{para|id=70-4182|style=reference}})、《心相应二法》({{para|id=70-4350|style=reference}})与《心等起二法》({{para|id=70-4532|style=reference}})都在所缘缘一节中这样列出。\n\n### 根缘\n\n眼识俱的诸蕴以眼根为根缘。《有见三法（Sanidassanattika）》说：“*cakkhundriyañca cakkhuviññāṇañca cakkhuviññāṇasahagatānaṃ khandhānaṃ indriyapaccayena paccayo*”（眼根与眼识以根缘为眼识俱诸蕴之缘）。({{para|id=69-4158|style=reference}})《有对二法》({{para|id=70-1127|style=reference}})、《有色二法》({{para|id=70-1298|style=reference}})、《有所缘二法》({{para|id=70-3840|style=reference}})、《所造二法》({{para|id=70-5303|style=reference}})与《异熟三法》({{para|id=81-3552|style=reference}})所说全同。《心相应二法》并列舍根：“*cakkhundriyañca upekkhindriyañca cakkhuviññāṇasahagatānaṃ khandhānaṃ indriyapaccayena paccayo*”（眼根与舍根以根缘为眼识俱诸蕴之缘），而身识俱诸蕴则与乐根或苦根并列。({{para|id=70-4377|style=reference}})《心相应二法》({{para|id=70-4376|style=reference}})、《心等起二法》({{para|id=70-4576|style=reference}}{{para|id=70-4577|style=reference}})与《内二法》({{para|id=70-5081|style=reference}}{{para|id=70-5087|style=reference}})也说眼根为眼识俱诸蕴的根缘。\n\n### 存在缘、依止缘与相互缘\n\n在存在缘下，眼识俱的一蕴与眼处作为俱生的存在缘。《心相应二法》说：“*Sahajāto – cakkhuviññāṇasahagato eko khandho ca cakkhāyatanañca dvinnaṃ khandhānaṃ*”（俱生：眼识俱的一蕴与眼处，〔为〕二蕴〔之缘〕）。({{para|id=70-4388|style=reference}})《有见三法》({{para|id=69-4179|style=reference}})、《有对二法》({{para|id=70-1141|style=reference}})、《有色二法》({{para|id=70-1311|style=reference}})、《有所缘二法》({{para|id=70-3852|style=reference}})、《心所二法》({{para|id=70-4230|style=reference}}{{para|id=70-4231|style=reference}}{{para|id=70-4232|style=reference}})、《心等起二法》({{para|id=70-4596|style=reference}}{{para|id=70-4597|style=reference}}{{para|id=70-4598|style=reference}})、《心俱有二法》({{para|id=70-4743|style=reference}}{{para|id=70-4744|style=reference}}{{para|id=70-4745|style=reference}})、《心相杂等起二法》({{para|id=70-4899|style=reference}}{{para|id=70-4900|style=reference}}{{para|id=70-4901|style=reference}})、《内二法》({{para|id=70-5109|style=reference}}{{para|id=70-5110|style=reference}}{{para|id=70-5111|style=reference}})、《所造二法》({{para|id=70-5319|style=reference}})与《异熟三法》({{para|id=81-3578|style=reference}})都有同样的句子。\n\n《异熟三法》的依止缘：“*Vipāko ca nevavipākanavipākadhammadhammo ca dhammā vipākassa dhammassa nissayapaccayena paccayo – cakkhuviññāṇasahagato eko khandho ca cakkhāyatanañca*”（异熟法与非异熟非异熟法法，以依止缘为异熟法之缘：眼识俱的一蕴与眼处……）。({{para|id=81-3492|style=reference}})同书的相互缘：“*Vipākañca nevavipākanavipākadhammadhammañca dhammaṃ paccayā vipāko dhammo uppajjati aññamaññapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā tayo khandhā*”（依异熟法与非异熟非异熟法法，以相互缘生起异熟法：依眼识俱的一蕴与眼处，生起三蕴）。({{para|id=81-3324|style=reference}})\n\n### 不相应缘\n\n在不相应缘下，眼处以前生的方式为眼识俱诸蕴的不相应缘。《心相应二法》说：“*Purejātaṃ – cakkhāyatanaṃ cakkhuviññāṇasahagatānaṃ khandhānaṃ vippayuttapaccayena paccayo*”（前生：眼处以不相应缘为眼识俱诸蕴之缘）。({{para|id=70-4381|style=reference}})这也见于《心二法》({{para|id=70-4027|style=reference}})、《心所二法》({{para|id=70-4220|style=reference}})、《心俱有二法》({{para|id=70-4731|style=reference}})、《心相杂等起二法》({{para|id=70-4891|style=reference}})与《内二法》。({{para|id=70-5093|style=reference}})\n\n## 异熟、无因与非禅那\n\n### 属于异熟\n\n《异熟三法》把眼识俱的蕴归入异熟法：“*Vipākañca nevavipākanavipākadhammadhammañca dhammaṃ paccayā vipāko dhammo uppajjati ārammaṇapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā tayo khandhā*”（依异熟法与非异熟非异熟法法，以所缘缘生起异熟法：依眼识俱的一蕴与眼处，生起三蕴）。({{para|id=81-3298|style=reference}})\n\n### 以非因缘生起\n\n眼识俱的诸蕴可以非因缘生起。《有色二法》说：“*Rūpiñca arūpiñca dhammaṃ paccayā arūpī dhammo uppajjati nahetupaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā tayo khandhā*”（依有色法与无色法，以非因缘生起无色法：依眼识俱的一蕴与眼处，生起三蕴）。({{para|id=70-1237|style=reference}})《有所缘二法》({{para|id=70-3780|style=reference}})、《心二法》({{para|id=70-3952|style=reference}}{{para|id=70-3955|style=reference}})、《心相应二法》({{para|id=70-4321|style=reference}}{{para|id=70-4323|style=reference}})与《所造二法》({{para|id=70-5231|style=reference}})亦同。\n\n### 以非禅那缘生起\n\n眼识俱的诸蕴也可以非禅那缘生起，见于《内二法》({{para|id=70-4983|style=reference}}{{para|id=70-4984|style=reference}})与《所造二法》：“*Upādā ca noupādā ca dhammaṃ paccayā noupādā dhammo uppajjati najhānapaccayā – cakkhuviññāṇasahagataṃ ekaṃ khandhañca cakkhāyatanañca paccayā tayo khandhā*”（依所造法与非所造法，以非禅那缘生起非所造法：依眼识俱的一蕴与眼处，生起三蕴）。({{para|id=70-5245|style=reference}})[[paṭṭhānappakaraṇaaṭṭhakathā]]解释原因：“*Najhānapaccaye pañcaviññāṇadhammā ceva ekaccañca rūpaṃ paccayuppannaṃ . Pañcaviññāṇasmiñhi vedanā ca cittekaggatā ca dubbalattā upanijjhānalakkhaṇaṃ na pāpuṇantīti jhānapaccaye na gahitā*”（在非禅那缘中，五识之法与一部分色是缘所生。因为五识中的受与心一境性力弱，达不到近观的特相，所以不取为禅那缘）。({{para|id=98-2270|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[kāyaviññāṇasahagata]]\n- [[cakkhuviññāṇa]]\n- [[cakkhāyatana]]\n- [[pañcaviññāṇa]]\n- [[paṭṭhāna]]\n\n# 分类标签\n\n{{category|阿毗达摩}} {{category|心路与心类}}",
+  "redirect": null,
+  "categories": [
+    "阿毗达摩",
+    "心路与心类"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T092039Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=a867e5554235daab4052c75b41cf88c44c8f1c15c15a45d90f0683f348cdd48a"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798881633000\"",
+  "created_at": "2027-01-02T09:20:33Z",
+  "updated_at": "2027-01-02T09:20:33Z",
+  "deleted_at": null
+}

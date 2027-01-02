@@ -1,0 +1,149 @@
+{
+  "count": 3,
+  "rows": [
+    {
+      "book": 214,
+      "paragraph": 817,
+      "rank": 232010,
+      "paliTitle": "7. Vikālabhojanasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 676,
+          "title": "4. Bhojanavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 813,
+          "title": "7. Vikālabhojanasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 817,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-813/read#817",
+      "highlight": "<b><mark>Vikālo</mark></b> nāma majjhanhike vītivatte yāva aruṇuggamanā."
+    },
+    {
+      "book": 214,
+      "paragraph": 1550,
+      "rank": 232010,
+      "paliTitle": "3. Vikālagāmappavisanasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 276,
+          "paragraph": 276,
+          "title": "vinayapitaka",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 3,
+          "title": "(VN)Pācittiyapāḷi",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 4,
+          "title": "5. Pācittiyakaṇḍaṃ",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 1484,
+          "title": "9. Ratanavaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 1534,
+          "title": "3. Vikālagāmappavisanasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1550,
+          "title": "pāci."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-1534/read#1550",
+      "highlight": "<b><mark>Vikālo</mark></b> nāma majjhanhike vītivatte yāva aruṇuggamanā."
+    },
+    {
+      "book": 214,
+      "paragraph": 2828,
+      "rank": 232010,
+      "paliTitle": "7. Sattamasikkhāpadaṃ",
+      "path": [
+        {
+          "book": 281,
+          "paragraph": 281,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 0
+        },
+        {
+          "book": 214,
+          "paragraph": 2162,
+          "title": "(VN)Bhikkhunīvibhaṅgo",
+          "level": 1
+        },
+        {
+          "book": 214,
+          "paragraph": 2635,
+          "title": "4. Pācittiyakaṇḍaṃ (bhikkhunīvibhaṅgo)",
+          "level": 2
+        },
+        {
+          "book": 214,
+          "paragraph": 2747,
+          "title": "2. Andhakāravaggo",
+          "level": 3
+        },
+        {
+          "book": 214,
+          "paragraph": 2824,
+          "title": "7. Sattamasikkhāpadaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2828,
+          "title": "pāci.bhikkhunī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/214-2824/read#2828",
+      "highlight": "<b><mark>Vikālo</mark></b> nāma atthaṅgate sūriye yāva aruṇuggamanā."
+    }
+  ]
+}

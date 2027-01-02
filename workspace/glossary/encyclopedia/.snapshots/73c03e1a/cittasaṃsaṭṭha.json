@@ -1,0 +1,54 @@
+{
+  "id": "54426edf-393b-4ec5-9d25-3508079883d9",
+  "word": "cittasaṃsaṭṭha",
+  "tag": null,
+  "meaning": "心相杂",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "心相杂（cittasaṃsaṭṭha）是阿毗达摩论母“大中间二法”中的一项，与[[cittavisaṃsaṭṭha]]相对。[[dhammasaṅgaṇīpāḷi]]定义心相杂法为受蕴、想蕴、行蕴。义注解释为“从生起到坏灭，以无间隔地结合而与心混合”；心不相杂者则虽同时存在，却不达到这种无间隔的结合。心本身既不能说与心相杂，也不能说与心不相杂。[[vibhaṅgapāḷi]]在各分别的“问答”中逐一判定蕴、处、界、谛、根等是否心相杂；[[dhātukathāpāḷi]]与[[paṭṭhānapāḷi]]也以此二法为门展开论述。由此又组成“心相杂等起”“心相杂等起俱有”“心相杂等起随转”三个二法。",
+  "note": "{{ai}}\n心相杂（cittasaṃsaṭṭha）是阿毗达摩论母中的一个二法项目，指与心混合的法。[[dhammasaṅgaṇīpāḷi]]（[[dhammasaṅgaṇī]]）定义：“*Katame dhammā cittasaṃsaṭṭhā? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho – ime dhammā cittasaṃsaṭṭhā*”（哪些法是心相杂的？受蕴、想蕴、行蕴——这些法是心相杂的）。({{para|id=73-1988|style=reference}})\n\n{{toc}}\n\n## 词源与定义\n\ncittasaṃsaṭṭha 由 citta（心）与 saṃsaṭṭha（混合、结合）组成。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Nirantarabhāvūpagamanatāya, uppādato yāva bhaṅgā, cittena saṃsaṭṭhāti cittasaṃsaṭṭhā. Ekato vattamānāpi nirantarabhāvaṃ anupagamanatāya cittena visaṃsaṭṭhāti cittavisaṃsaṭṭhā*”（由于达到无间隔的状态，从生起直到坏灭都与心混合，所以是心相杂；虽然同时存在，却未达到无间隔的状态，与心不混合，所以是心不相杂）。({{para|id=96-885|style=reference}})[[mohavicchedanī]]（[[mohavicchedanī]]）所说全同：“*Nirantarabhāvūpagamanatāya uppādato yāva bhaṅgācittena saṃsaṭṭhāti cittasaṃsaṭṭhā*”（由于达到无间隔的状态，从生起直到坏灭都与心混合，所以是心相杂）。({{para|id=180-1661|style=reference}})\n\n[[mahāniddesaaṭṭhakathā]]（Mahāniddesa-aṭṭhakathā）把论母中的心相杂解释为与心相应：“*“Cittasaṃsaṭṭhā dhammā” ti ettha cittasampayuttadhamme*”（在“心相杂法”这里，〔指〕与心相应的法）；并说〔《义释》〕在“俱生”之后又说“相杂”（saṃsaṭṭha），是为了表明它不像同时生起的色与非色那样。({{para|id=118-118|style=reference}})\n\n心本身不属于心相杂。[[nettivibhāvinī]]以此为比喻：“*Yathā hi cittaṃ “cittasaṃsaṭṭhan” ti na vattabbaṃ*”（正如心不可说为“心相杂”）。({{para|id=191-800|style=reference}})\n\n## 论母中的位置\n\n[[dhammasaṅgaṇīpāḷi]]的二法论母把它列在“大中间二法”（mahantaraduka）中：“*cittasaṃsaṭṭhā dhammā*”（心相杂法）。({{para|id=73-209|style=reference}})[[abhidhammamātikāpāḷi]]的大中间二法中，在心相应二法之后列出心相杂二法，又在心等起、心俱有、随心转三个二法之后列出三个复合二法：“*Cittasaṃsaṭṭhā dhammā, cittavisaṃsaṭṭhā dhammā … Cittasaṃsaṭṭhasamuṭṭhānā dhammā, no cittasaṃsaṭṭhasamuṭṭhānā dhammā. Cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā, no cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā. Cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā, no cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā*”（心相杂法、心不相杂法……心相杂等起法、非心相杂等起法；心相杂等起俱有法、非心相杂等起俱有法；心相杂等起随转法、非心相杂等起随转法）。({{para|id=180-28|style=reference}})[[mohavicchedanī]]称这一组为“*Cittasaṃsaṭṭhadukaṃ*”（心相杂二法）。({{para|id=180-1661|style=reference}})[[dhammasaṅgaṇīaṭṭhakathā]]说，在二法论母中，“*“cittasampayuttā dhammā, cittavippayuttā dhammā” “cittasaṃsaṭṭhā dhammā, cittavisaṃsaṭṭhā dhammā” ti dve mahantaradukā*”（“与心相应法、与心不相应法”“心相杂法、心不相杂法”是两个大中间二法）。({{para|id=96-840|style=reference}})\n\n《法集论·义注品》对心相杂法的界定与《概要品》相同。({{para|id=73-2348|style=reference}})\n\n## 复合项\n\n心相杂与“心等起”（[[cittasamuṭṭhāna]]）、“心俱有”（[[cittasahabhū]]）、“随心转”（[[cittānuparivatti]]）组合成三个二法。[[dhammasaṅgaṇīaṭṭhakathā]]解释：“*Cittasaṃsaṭṭhā ca te cittasamuṭṭhānā cāti cittasaṃsaṭṭhasamuṭṭhānā. Cittasaṃsaṭṭhā ca te cittasamuṭṭhānā ca cittasahabhuno eva cāti cittasaṃsaṭṭhasamuṭṭhānasahabhuno. Cittasaṃsaṭṭhā ca te cittasamuṭṭhānā ca cittānuparivattino eva cāti cittasaṃsaṭṭhasamuṭṭhānānuparivattino*”（既是心相杂又是心等起，所以是心相杂等起；既是心相杂、心等起，又是心俱有，所以是心相杂等起俱有；既是心相杂、心等起，又是随心转，所以是心相杂等起随转）。({{para|id=96-885|style=reference}})[[mohavicchedanī]]所说全同。({{para|id=180-1665|style=reference}})[[dhammasaṅgaṇīmūlaṭīkā]]（Dhammasaṅgaṇī-mūlaṭīkā）说明这样拆解的理由：“*saṃsaṭṭhasamuṭṭhānādisaddā cittasaddāpekkhāti paccekaṃ cittasaddasambandhattā cittasaṃsaṭṭhā ca te cittasamuṭṭhānā cāti paccekaṃ yojetvā attho vutto*”（saṃsaṭṭha、samuṭṭhāna 等词都依待 citta 一词，各自与 citta 相连，所以分别连接，解释为“既是心相杂又是心等起”）。({{para|id=172-150|style=reference}})\n\n## [[vibhaṅgapāḷi]]的判定\n\n[[vibhaṅgapāḷi]]（[[vibhaṅga@分别论]]）各分别的“问答”部分，都以这一组二法判定所分别的法。\n\n**蕴。**“*Tayo khandhā cittasaṃsaṭṭhā*”（三蕴是心相杂的）；在三个复合项上，也是三蕴属之、二蕴不属。({{para|id=74-531|style=reference}})\n\n**处。**“*Dasāyatanā cittavisaṃsaṭṭhā. Dhammāyatanaṃ siyā cittasaṃsaṭṭhaṃ, siyā cittavisaṃsaṭṭhaṃ. Manāyatanaṃ na vattabbaṃ – “cittena saṃsaṭṭhan” tipi, “cittena visaṃsaṭṭhan” tipi*”（十处是心不相杂的；法处或是心相杂，或是心不相杂；意处则不可说“与心相杂”，也不可说“与心不相杂”）。({{para|id=74-593|style=reference}})\n\n**界。**“*Dhammadhātu siyā cittasaṃsaṭṭhā, siyā cittavisaṃsaṭṭhā*”（法界或是心相杂，或是心不相杂）。({{para|id=74-682|style=reference}})\n\n**谛。**“*Dve saccā cittasaṃsaṭṭhā. Nirodhasaccaṃ cittavisaṃsaṭṭhaṃ. Dukkhasaccaṃ siyā cittasaṃsaṭṭhaṃ, siyā cittavisaṃsaṭṭhaṃ, siyā na vattabbaṃ*”（二谛是心相杂的；灭谛是心不相杂的；苦谛或是心相杂，或是心不相杂，或不可说）。({{para|id=74-822|style=reference}})\n\n**根。**“*Terasindriyā cittasaṃsaṭṭhā. Sattindriyā cittavisaṃsaṭṭhā. Jīvitindriyaṃ siyā cittasaṃsaṭṭhaṃ, siyā cittavisaṃsaṭṭhaṃ. Manindriyaṃ na vattabbaṃ*”（十三根是心相杂的；七根是心不相杂的；命根或是心相杂，或是心不相杂；意根不可说）。({{para|id=74-890|style=reference}})\n\n**神足。**“*Tayo iddhipādā cittasaṃsaṭṭhā, cittiddhipādo na vattabbo cittena saṃsaṭṭhotipi, cittena visaṃsaṭṭhotipi*”（三神足是心相杂的；心神足既不可说与心相杂，也不可说与心不相杂）。({{para|id=74-1516|style=reference}})\n\n念处({{para|id=74-1378|style=reference}})、正勤({{para|id=74-1430|style=reference}})、觉支({{para|id=74-1568|style=reference}})、道支({{para|id=74-1624|style=reference}})的“问答”都直接判为“*Cittasaṃsaṭṭhā*”（心相杂的）。禅那({{para|id=74-1849|style=reference}})、无量({{para|id=74-1958|style=reference}})、学处({{para|id=74-1996|style=reference}})、无碍解({{para|id=74-2079|style=reference}})的“问答”则在“*no cittā, cetasikā, cittasampayuttā, cittasaṃsaṭṭhā*”（非心、是心所、与心相应、心相杂）这一串判定中列出。({{para|id=74-2079|style=reference}})\n\n## [[dhātukathāpāḷi]]中的用法\n\n[[dhātukathāpāḷi]]（[[dhātukathā]]）以心相杂法为题，说明它在蕴、处、界中的摄与不摄。第一法门说：“*cittasaṃsaṭṭhā dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā*”（心相杂法为三蕴、一处、一界所摄）。({{para|id=75-175|style=reference}})第六法门说心相杂法等“*ekena khandhena ekenāyatanena sattahi dhātūhi sampayuttā*”（与一蕴、一处、七界相应）。({{para|id=75-368|style=reference}})其余各法门也以心相杂法与诸复合项为题目：第三法门({{para|id=75-234|style=reference}})、第五法门({{para|id=75-287|style=reference}})、第七法门({{para|id=75-399|style=reference}})、第九法门({{para|id=75-451|style=reference}})、第十法门({{para|id=75-509|style=reference}})、第十二法门({{para|id=75-572|style=reference}})与第十四法门。({{para|id=75-652|style=reference}}{{para|id=75-653|style=reference}})\n\n## [[paṭṭhānapāḷi]]中的用法\n\n[[paṭṭhānapāḷi]]（[[paṭṭhāna]]）以“心相杂二法”为门，说明诸法依[[hetupaccaya]]等而生起。在单独的二法中，“*Cittasaṃsaṭṭhaṃ dhammaṃ paṭicca cittasaṃsaṭṭho dhammo uppajjati hetupaccayā – cittasaṃsaṭṭhaṃ ekaṃ khandhaṃ paṭicca dve khandhā*”（缘心相杂法，心相杂法以因缘而生起：缘一个心相杂的蕴，〔生起〕两个蕴）({{para|id=70-4416|style=reference}})；“*cittasaṃsaṭṭhe khandhe paṭicca cittasamuṭṭhānaṃ rūpaṃ*”（缘心相杂的诸蕴，〔生起〕心等起色）。({{para|id=70-4417|style=reference}})在“相杂品”中，心相杂的相应诸蕴也被举为心等起法的例子。({{para|id=70-4515|style=reference}})\n\n在二法与三法的组合中，[[paṭṭhānapāḷi]]把心相杂二法与善三法组合：“*Cittasaṃsaṭṭhaṃ kusalaṃ dhammaṃ paṭicca cittasaṃsaṭṭho kusalo dhammo uppajjati hetupaccayā*”（缘心相杂的善法，心相杂的善法以因缘而生起）({{para|id=71-4766|style=reference}})，不善({{para|id=71-4768|style=reference}})、无记({{para|id=71-4770|style=reference}}{{para|id=71-4772|style=reference}})亦然；也有以善三法为首、与心相杂二法组合的。({{para|id=71-7372|style=reference}})与因二法组合的见于({{para|id=72-750|style=reference}}{{para|id=72-883|style=reference}})。\n\n在“顺逆”“逆顺”的组合中，[[paṭṭhānapāḷi]]也以“非心相杂”（nacittasaṃsaṭṭha）为项目，例如：“*Cittasaṃsaṭṭhaṃ dhammaṃ paṭicca nacittasaṃsaṭṭho dhammo uppajjati hetupaccayā*”（缘心相杂法，非心相杂法以因缘而生起）({{para|id=72-2598|style=reference}})；又与善三法({{para|id=72-2884|style=reference}}{{para|id=72-2885|style=reference}}{{para|id=72-3187|style=reference}}{{para|id=72-3188|style=reference}}{{para|id=72-3189|style=reference}})、有见三法({{para|id=72-3397|style=reference}}{{para|id=72-4641|style=reference}})、因二法({{para|id=72-3712|style=reference}}{{para|id=72-3809|style=reference}}{{para|id=72-5029|style=reference}})、有诤二法({{para|id=72-5141|style=reference}})组合；“*Nacittasaṃsaṭṭhaṃ dhammaṃ paṭicca cittasaṃsaṭṭho dhammo uppajjati hetupaccayā*”（缘非心相杂法，心相杂法以因缘而生起）。({{para|id=72-4054|style=reference}}{{para|id=72-4202|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[cittavisaṃsaṭṭha]]\n- [[cittasampayutta]]\n- [[cittasamuṭṭhāna]]\n- [[cittasahabhū]]\n- [[cittānuparivatti]]\n- [[cittasaṃsaṭṭhasamuṭṭhāna]]\n- [[cetasika]]\n\n# 分类标签\n\n{{category|阿毗达摩}} {{category|心所法}}",
+  "redirect": null,
+  "categories": [
+    "阿毗达摩",
+    "心所法"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T092531Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=7541f589d4b265cb450bb979d0480959c205bf796e37f38453d09a2a87d994f4"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798881926000\"",
+  "created_at": "2027-01-02T09:25:26Z",
+  "updated_at": "2027-01-02T09:25:26Z",
+  "deleted_at": null
+}

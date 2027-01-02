@@ -1,0 +1,18 @@
+The āvuso entry is written. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and every Pali quote is confirmed as an exact substring of the `wikipali get` text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/āvuso.md`
+- `workspace/glossary/tools/enc4/prop/āvuso.tsv`
+- `workspace/glossary/tools/enc4/newterms/āvuso.tsv` (empty)
+- Intermediate files are in `tools/enc4/work/āvuso/`. There was no corpus snapshot for āvuso, so I ran `wikipali dist`, `search` and `get` myself.
+
+**Sense decision:** one term sense. āvuso is always a form of address (贤友), so the row stays category 1 with an empty tag, and there is no disambiguation page. The corpus shows no non-term use. The entry covers:
+- the Buddha's rule before his death about how senior and junior 比库 address each other (94-586, with the commentary at 104-730);
+- the ban on calling the Tathāgata "āvuso" (164-973, 166-1168);
+- the commentary's distinction between the Buddha's form of address and the disciples' (100-146);
+- use outside the Saṅgha: a 比库 to a lay messenger and helper (213-2121, 207-1501), a nun to a man (106-3921), and a wandering ascetic to a 比库 (100-777);
+- the grammar rule that āvuso drops its case endings (17-1513).
+
+**Proposals:** 1 line, AUTO 1 and REVIEW 0. It rewrites the 简要解释: the current text says only "between 比库, elder to younger", while the corpus also shows the uses listed above.
+
+**Missing terms:** 0. Three words that are already in the master table, bhante, theratara and veyyāvaccakara, were not printed by `term_lookup`, so I left them as plain Chinese instead of marking them.

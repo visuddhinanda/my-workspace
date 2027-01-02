@@ -1,0 +1,695 @@
+{
+  "count": 22,
+  "rows": [
+    {
+      "book": 74,
+      "paragraph": 920,
+      "rank": 3030,
+      "paliTitle": "1. Suttantabhājanīyaṃ",
+      "path": [
+        {
+          "book": 80,
+          "paragraph": 80,
+          "title": "vibhaṅgapāḷi",
+          "level": 0
+        },
+        {
+          "book": 74,
+          "paragraph": 3,
+          "title": "Vibhaṅgapāḷi",
+          "level": 1
+        },
+        {
+          "book": 74,
+          "paragraph": 903,
+          "title": "6. Paṭiccasamuppādavibhaṅgo",
+          "level": 2
+        },
+        {
+          "book": 74,
+          "paragraph": 904,
+          "title": "1. Suttantabhājanīyaṃ",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 920,
+          "title": "vibha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/74-904/read#920",
+      "highlight": "Tattha katamo upapattibhavo? <mark>Kāmabhavo</mark>, rūpabhavo, arūpabhavo, <mark>saññābhavo</mark>, asaññābhavo, nevasaññānāsaññābhavo, ekavokārabhavo, <mark>catuvokārabhavo</mark>, pañcavokārabhavo – ayaṃ vuccati ‘‘upapattibhavo’’. Iti ayañca kammabhavo, ayañca upapattibhavo. Ayaṃ vuccati ‘‘upādānapaccayā bhavo’’."
+    },
+    {
+      "book": 77,
+      "paragraph": 2039,
+      "rank": 3030,
+      "paliTitle": "(74) 2. Antarābhavakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 2026,
+          "title": "8. Aṭṭhamavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 2035,
+          "title": "(74) 2. Antarābhavakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 363,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2039,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-2035/read#2039",
+      "highlight": "507. Atthi <mark>kāmabhavo</mark>, <mark>kāmabhavo</mark> bhavo gati sattāvāso saṃsāro yoni viññāṇaṭṭhiti attabhāvapaṭilābhoti? Āmantā. Atthi antarābhavo, antarābhavo bhavo gati sattāvāso saṃsāro yoni viññāṇaṭṭhiti attabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe… atthi kāmabhavūpagaṃ kammanti? Āmantā. Atthi antarābhavūpagaṃ kammanti? Na hevaṃ vattabbe…pe… atthi kāmabhavūpagā sattāti? Āmantā. Atthi  antarābhavūpagā sattāti? Na hevaṃ vattabbe…pe… kāmabhave sattā jāyanti jīyanti mīyanti cavanti upapajjantīti? Āmantā. Antarābhave sattā jāyanti jīyanti mīyanti cavanti upapajjantīti? Na hevaṃ vattabbe…pe… kāmabhave atthi rūpaṃ vedanā saññā saṅkhārā viññāṇanti? Āmantā. Antarābhave atthi rūpaṃ vedanā saññā saṅkhārā viññāṇanti? Na hevaṃ vattabbe…pe… <mark>kāmabhavo</mark> pañcavokārabhavoti? Āmantā. Antarābhavo pañcavokārabhavoti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1455,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 199,
+          "title": "abhi 5"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1455,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1455",
+      "highlight": "Nanu  <mark>saññābhavo</mark> saññāgati saññāsattāvāso saññāsaṃsāro saññāyoni saññattabhāvapaṭilābhoti? Āmantā. Hañci <mark>saññābhavo</mark> saññāgati…pe… saññattabhāvapaṭilābho, no ca vata re vattabbe – ‘‘nevasaññānāsaññāyatane na vattabbaṃ – ‘saññā atthī’’’ti."
+    },
+    {
+      "book": 77,
+      "paragraph": 1457,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1457,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1457",
+      "highlight": "Nanu <mark>catuvokārabhavo</mark> gati…pe… attabhāvapaṭilābhoti? Āmantā. Hañci <mark>catuvokārabhavo</mark> gati…pe… attabhāvapaṭilābho, no ca vata re vattabbe – ‘‘nevasaññānāsaññāyatane na vattabbaṃ – ‘saññā atthī’’’ti."
+    },
+    {
+      "book": 77,
+      "paragraph": 1464,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1464,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1464",
+      "highlight": "Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, nevasaññānāsaññāyatane na vattabbaṃ – ‘‘saññā atthī’’ti? Āmantā. Viññāṇañcāyatanaṃ…pe… ākiñcaññāyatanaṃ <mark>catuvokārabhavo</mark>, ākiñcaññāyatane na vattabbaṃ – ‘‘saññā atthī’’ti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1465,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 265,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1465,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1465",
+      "highlight": "Ākāsānañcāyatanaṃ  <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Āmantā. Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1468,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1468,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1468",
+      "highlight": "Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, nevasaññānāsaññāyatane na vattabbaṃ – ‘‘saññā atthī’’ti vā ‘‘natthī’’ti vāti? Āmantā. Ākāsānañcāyatanaṃ…pe… viññāṇañcāyatanaṃ…pe… ākiñcaññāyatanaṃ <mark>catuvokārabhavo</mark>, ākiñcaññāyatane na vattabbaṃ – ‘‘saññā atthī’’ti vā ‘‘natthī’’ti vāti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1469,
+      "rank": 3019,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 201,
+          "title": "abhi 5"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1469,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1469",
+      "highlight": "Ākāsānañcāyatanaṃ  <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Āmantā. Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 75,
+      "paragraph": 101,
+      "rank": 2020,
+      "paliTitle": "6. Paṭiccasamuppādādi",
+      "path": [
+        {
+          "book": 81,
+          "paragraph": 81,
+          "title": "dhātukathāpāḷi",
+          "level": 0
+        },
+        {
+          "book": 75,
+          "paragraph": 3,
+          "title": "Dhātukathāpāḷi",
+          "level": 1
+        },
+        {
+          "book": 75,
+          "paragraph": 15,
+          "title": "1. Paṭhamanayo",
+          "level": 2
+        },
+        {
+          "book": 75,
+          "paragraph": 16,
+          "title": "1. Saṅgahāsaṅgahapadaniddeso",
+          "level": 3
+        },
+        {
+          "book": 75,
+          "paragraph": 94,
+          "title": "6. Paṭiccasamuppādādi",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 13,
+          "title": "abhi 3"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 101,
+          "title": "dhātu.kathā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/75-94/read#101",
+      "highlight": "67. Upapattibhavo … <mark>kāmabhavo</mark>… <mark>saññābhavo</mark>… pañcavokārabhavo pañcahi khandhehi ekādasahāyatanehi sattarasahi dhātūhi saṅgahito. Katihi asaṅgahito? Na kehici khandhehi ekenāyatanena ekāya dhātuyā asaṅgahito."
+    },
+    {
+      "book": 77,
+      "paragraph": 1442,
+      "rank": 2020,
+      "paliTitle": "(31) 11. Asaññakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1436,
+          "title": "(31) 11. Asaññakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 285,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1442,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1436/read#1442",
+      "highlight": "382. Manussesu saññā atthi, so ca <mark>saññābhavo</mark> saññāgati saññāsattāvāso  saññāsaṃsāro saññāyoni saññattabhāvapaṭilābhoti? Āmantā. Asaññasattesu saññā atthi, so ca <mark>saññābhavo</mark> saññāgati sattāvāso saṃsāro yoni attabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1460,
+      "rank": 2020,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 222,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1460,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1460",
+      "highlight": "Nevasaññānāsaññāyatane na vattabbaṃ – ‘‘saññā atthi,’’ so ca <mark>saññābhavo</mark> saññāgati…pe… saññattabhāvapaṭilābhoti? Āmantā. Asaññasattesu na vattabbaṃ – ‘‘saññā  atthi,’’ so ca <mark>saññābhavo</mark> saññāgati…pe… saññattabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1461,
+      "rank": 2020,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1461,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1461",
+      "highlight": "Nevasaññānāsaññāyatane na vattabbaṃ – ‘‘saññā atthi,’’ so ca <mark>catuvokārabhavo</mark> gati…pe… attabhāvapaṭilābhoti? Āmantā. Asaññasattesu na vattabbaṃ – ‘‘saññā atthi,’’ so ca <mark>catuvokārabhavo</mark> gati…pe… attabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1463,
+      "rank": 2020,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 289,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1463,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1463",
+      "highlight": "386. Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark> nevasaññānāsaññāyatane  na vattabbaṃ – ‘‘saññā atthī’’ti? Āmantā. Ākāsānañcāyatanaṃ <mark>catuvokārabhavo</mark> ākāsānañcāyatane na vattabbaṃ – ‘‘saññā atthī’’ti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1466,
+      "rank": 2020,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1466,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1466",
+      "highlight": "Viññāṇañcāyatanaṃ…pe… ākiñcaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Āmantā. Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Na hevaṃ vattabbe…pe…."
+    },
+    {
+      "book": 77,
+      "paragraph": 1470,
+      "rank": 2020,
+      "paliTitle": "(32) 12. Nevasaññānāsaññāyatanakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 1239,
+          "title": "3. Tatiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 1453,
+          "title": "(32) 12. Nevasaññānāsaññāyatanakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 266,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1470,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-1453/read#1470",
+      "highlight": "Viññāṇañcāyatanaṃ…pe… ākiñcaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Āmantā. Nevasaññānāsaññāyatanaṃ <mark>catuvokārabhavo</mark>, atthi tattha saññāti? Na  hevaṃ vattabbe…pe…."
+    }
+  ]
+}

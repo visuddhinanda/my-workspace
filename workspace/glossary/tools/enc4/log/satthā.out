@@ -1,0 +1,17 @@
+I wrote two entries for satthā. `check_marks.py` printed OK and `check_table.py` printed 「表一致 OK」 for both. A script checked every Pali quote against the `wikipali get` text. All match once quote marks and spacing are normalized.
+
+**Files written**
+- `encyclopedia/satthā.md` — 大师
+- `encyclopedia/satthā@辟支佛名.md` — 萨塔辟支佛
+- `tools/enc4/prop/satthā.tsv`
+- `tools/enc4/newterms/satthā.tsv`
+- Intermediate files are in `tools/enc4/work/satthā/`
+
+**Sense decision:** two term senses plus an ordinary use. The rows and category 4 stay as they are. With only two term senses there is no disambiguation page and no hatnote.
+- **大师 (main row, about 95% of hits):** the Buddha's title. Cited from the sutta, vinaya and abhidhamma commentaries, e.g. 64-1276 *yathārahaṃ anusāsatīti satthā*, 122-297, 94-586, 194-732.
+- **辟支佛名:** a real but rare sense. 166-391 lists *Satthā pavattā sarabhaṅgo lomahaṃso*, and 132-362 comments *ime pañca janā* ("these are five people"). The list of paccekabuddha names in the Apadāna commentary (107-1097) does not include Satthā, and I found no chapter about him in the Khuddaka books.
+- **Non-term use (the 非术语 row):** teachers of any school. Examples: the three kinds of teacher (86-1140, 76-336/337/339) and the six outside teachers led by Pūraṇa Kassapa (206-1852). The same-looking forms satthaṃ/satthe mostly belong to the separate word sattha, meaning knife or caravan (188-1073, 204-1160).
+
+**Proposal lines:** 3 AUTO and 0 REVIEW. All three rewrite the 简要解释 (`ex`). For the paccekabuddha row the sutta name becomes 《仙人隐没山经》, as in the table's isigilisutta row.
+
+**Missing terms:** 2. Lomahaṃsa and uccaṅgamāya are paccekabuddha names with no 辟支佛名 row in the table. In the text they are plain transliterations, not marks.

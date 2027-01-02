@@ -5,6 +5,7 @@
 import os, sys, json, glob, subprocess, time, datetime
 D = os.path.dirname(os.path.abspath(__file__)); ENC = os.path.normpath(os.path.join(D, '..', 'encyclopedia'))
 sys.path.insert(0, os.path.normpath(os.path.join(D, '..', '..', '..', 'tools'))); import termsync as TS
+sys.path.insert(0, D); import check_table as CT
 CH = '73c03e1a-f333-11f0-808a-438f0af4b9e9'; SN = os.path.join(ENC, '.snapshots', CH[:8])
 dry = '--dry' in sys.argv; only = [a for a in sys.argv[1:] if a != '--dry']
 def mine(w, t):
@@ -22,6 +23,8 @@ for sp in sorted(glob.glob(SN + '/*.json')):
     base = TS.load_snapshot(sp); hd, bd = TS.read_md(fn)
     diff = [f for f in TS.local_changes(hd, bd, base) if f in ('note', 'summary', 'meaning', 'other_meaning')]
     if not diff: continue
+    ce = CT.check_md(fn)
+    if ce: log(name, 'MISMATCH', '；'.join(ce)); continue
     if dry: print(name, diff); n += 1; continue
     cur = mine(base['word'], base.get('tag'))
     if not cur: log(name, 'NOTFOUND'); continue
@@ -35,6 +38,8 @@ for sp in sorted(glob.glob(SN + '/*.json')):
     rec = mine(base['word'], base.get('tag'))
     if r.returncode or not rec: log(name, 'FAIL', (r.stdout + r.stderr).strip().replace('\n', ' ')[-300:]); continue
     TS.save_snapshot(sp, rec)
+    rb = CT.check(rec.get('word'), rec.get('tag'), rec.get('meaning'), rec.get('other_meaning'), rec.get('redirect'))
+    if rb: log(name, 'READBACK_MISMATCH', '；'.join(rb))
     left = TS.local_changes(hd, bd, rec)
     log(name, 'OK' if not left else 'DIFF', ','.join(diff), ','.join(left)); n += 1
 print('done', n)

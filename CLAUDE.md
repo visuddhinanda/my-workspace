@@ -14,6 +14,7 @@
 - patimokkha 项目：**只有工作目录 channel `c75c0c2d-9603-4509-b8a5-473b36e0bcdb`（草稿）可写**；参考译文 channel、巴利原文、nissaya 只读，严禁修改。详见 `workspace/projects/patimokkha/README.md`。
 - 所有后台任务（subagent / workflow）都使用与聊天相同的模型，不降级、不换模型。
 - 写入 WikiPali 的签名（`wikipali ensure-model --name/--model`）必须与实际产出译文的模型一致；写入前核对，不一致就重新 ensure-model。
+- 凡是有队列、预估超过 20 分钟的长时间后台任务（如 ENC4 百科 worker、推送、同步），启动时必须同时设监控（如定时巡检，约 30 分钟一次）：查进程与 worker 数、队列文件是否完好、进度与失败项；有问题就修或重新拉起进程，并简短汇报。重启后要确认队列条数和实际 worker 数。
 
 ## 术语规则（新建、修改译文时）
 

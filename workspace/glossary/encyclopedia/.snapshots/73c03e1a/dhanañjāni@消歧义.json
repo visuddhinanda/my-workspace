@@ -1,0 +1,51 @@
+{
+  "id": "89df23f5-149a-45b1-a77d-81574eb40159",
+  "word": "dhanañjāni",
+  "tag": "消歧义",
+  "meaning": "檀那阇尼（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "dhanañjāni 在语料中有 3 个术语义项：檀那阇尼（王舍城婆罗门）、檀那阇尼（巴拉德瓦加族婆罗门之妻）、檀那阇尼（族姓名及其他同名者）。",
+  "note": "{{ai}}\n**dhanañjāni**（檀那阇尼）可以指：\n\n## 在家人\n* [[dhanañjāni]]：檀那阇尼，王舍城的婆罗门，沙利子临终前为他宣说梵住\n* [[dhanañjāni@婆罗门女名]]：檀那阇尼，巴拉德瓦加族婆罗门之妻，入流者\n\n## 其他\n* [[dhanañjāni@其他]]：檀那阇尼，族姓名，以及其他同名者\n\n## 参见\n* [[dhānañjāni]]\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T093225Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=39ddd7888793c6c64f356fcb95c268a6dc9a433634dc37a023dba47ec776a4b8"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798882338000\"",
+  "created_at": "2027-01-02T09:32:18Z",
+  "updated_at": "2027-01-02T09:32:18Z",
+  "deleted_at": null
+}

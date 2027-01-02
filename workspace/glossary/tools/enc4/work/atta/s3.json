@@ -1,0 +1,461 @@
+{
+  "count": 16,
+  "rows": [
+    {
+      "book": 156,
+      "paragraph": 523,
+      "rank": 3019,
+      "paliTitle": "160.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 512,
+          "title": "12. Attavaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 522,
+          "title": "160.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 523,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-522/read#523",
+      "highlight": "Attā hi attano <mark>nātho</mark>, ko hi <mark>nātho</mark> paro siyā;"
+    },
+    {
+      "book": 156,
+      "paragraph": 1228,
+      "rank": 3019,
+      "paliTitle": "380.",
+      "path": [
+        {
+          "book": 175,
+          "paragraph": 175,
+          "title": "dhammapadapāḷi",
+          "level": 0
+        },
+        {
+          "book": 156,
+          "paragraph": 3,
+          "title": "Dhammapadapāḷi",
+          "level": 1
+        },
+        {
+          "book": 156,
+          "paragraph": 1164,
+          "title": "25. Bhikkhuvaggo",
+          "level": 2
+        },
+        {
+          "book": 156,
+          "paragraph": 1227,
+          "title": "380.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1228,
+          "title": "dhamma."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/156-1227/read#1228",
+      "highlight": "Attā hi attano <mark>nātho</mark>, (ko hi <mark>nātho</mark> paro siyā) [( ) videsapotthakesu natthi]"
+    },
+    {
+      "book": 144,
+      "paragraph": 4530,
+      "rank": 2009,
+      "paliTitle": "220.",
+      "path": [
+        {
+          "book": 162,
+          "paragraph": 162,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 3863,
+          "title": "54. Kaccāyanavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 4404,
+          "title": "6. Bāhiyattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 4528,
+          "title": "220.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 4530,
+          "title": "apa.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-4528/read#4530",
+      "highlight": "Iccevaṃ abhaṇī <mark>nātho</mark>, tilokasaraṇo muni’’."
+    },
+    {
+      "book": 144,
+      "paragraph": 5083,
+      "rank": 2009,
+      "paliTitle": "36.",
+      "path": [
+        {
+          "book": 162,
+          "paragraph": 162,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 4970,
+          "title": "55. Bhaddiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 5074,
+          "title": "2. Kaṅkhārevatattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 5081,
+          "title": "36.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5083,
+          "title": "apa.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-5081/read#5083",
+      "highlight": "Mahākāruṇiko <mark>nātho</mark>, mahātamapanūdano [mahātamavidhaṃsano (syā.), mahātamanisūdano (pī.)]."
+    },
+    {
+      "book": 144,
+      "paragraph": 5576,
+      "rank": 2009,
+      "paliTitle": "198.",
+      "path": [
+        {
+          "book": 162,
+          "paragraph": 162,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Dutiyo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 4970,
+          "title": "55. Bhaddiyavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 5564,
+          "title": "7. Abhayattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 5574,
+          "title": "198.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 5576,
+          "title": "apa.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-5574/read#5576",
+      "highlight": "Deti kassaci <mark>nātho</mark> so, catasso paṭisambhidā."
+    },
+    {
+      "book": 144,
+      "paragraph": 7455,
+      "rank": 2009,
+      "paliTitle": "172.",
+      "path": [
+        {
+          "book": 163,
+          "paragraph": 163,
+          "title": "therīapadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 6534,
+          "title": "Therīapadānapāḷi",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 6937,
+          "title": "2. Ekūposathikavaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 7226,
+          "title": "7. Mahāpajāpatigotamītherīapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 7453,
+          "title": "172.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 7455,
+          "title": "therī.apa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-7453/read#7455",
+      "highlight": "Samaggaparisaṃ <mark>nātho</mark>, rodhesi tibhavantago."
+    },
+    {
+      "book": 144,
+      "paragraph": 9199,
+      "rank": 2009,
+      "paliTitle": "238.",
+      "path": [
+        {
+          "book": 163,
+          "paragraph": 163,
+          "title": "therīapadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 144,
+          "paragraph": 6534,
+          "title": "Therīapadānapāḷi",
+          "level": 1
+        },
+        {
+          "book": 144,
+          "paragraph": 8479,
+          "title": "3. Kuṇḍalakesīvaggo",
+          "level": 2
+        },
+        {
+          "book": 144,
+          "paragraph": 9142,
+          "title": "6. Soṇātherīapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 144,
+          "paragraph": 9197,
+          "title": "238.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 9199,
+          "title": "therī.apa."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/144-9197/read#9199",
+      "highlight": "Taṃ sutvā mudito <mark>nātho</mark>, imaṃ gāthaṃ abhāsatha."
+    },
+    {
+      "book": 145,
+      "paragraph": 851,
+      "rank": 2009,
+      "paliTitle": "8.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 827,
+          "title": "3. Dīpaṅkarabuddhavaṃso",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 849,
+          "title": "8.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 851,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-849/read#851",
+      "highlight": "Dutiyābhisamaye <mark>nātho</mark>, navutikoṭimabodhayi."
+    },
+    {
+      "book": 145,
+      "paragraph": 1744,
+      "rank": 2009,
+      "paliTitle": "16.",
+      "path": [
+        {
+          "book": 164,
+          "paragraph": 164,
+          "title": "buddhavaṃsapāḷi",
+          "level": 0
+        },
+        {
+          "book": 145,
+          "paragraph": 3,
+          "title": "Buddhavaṃsapāḷi",
+          "level": 1
+        },
+        {
+          "book": 145,
+          "paragraph": 1697,
+          "title": "12. Padumuttarabuddhavaṃso",
+          "level": 2
+        },
+        {
+          "book": 145,
+          "paragraph": 1742,
+          "title": "16.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1744,
+          "title": "buddhavaṃ."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/145-1742/read#1744",
+      "highlight": "Tuvaṃ <mark>nātho</mark> mahāvīra, saraṇaṃ hohi cakkhuma."
+    },
+    {
+      "book": 143,
+      "paragraph": 2998,
+      "rank": 1010,
+      "paliTitle": "157.",
+      "path": [
+        {
+          "book": 161,
+          "paragraph": 161,
+          "title": "therāpadānapāḷi",
+          "level": 0
+        },
+        {
+          "book": 143,
+          "paragraph": 3,
+          "title": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 143,
+          "paragraph": 2509,
+          "title": "3. Subhūtivaggo",
+          "level": 2
+        },
+        {
+          "book": 143,
+          "paragraph": 2989,
+          "title": "5. Annasaṃsāvakattheraapadānaṃ",
+          "level": 4
+        },
+        {
+          "book": 143,
+          "paragraph": 2996,
+          "title": "157.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2998,
+          "title": "apa.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/143-2996/read#2998",
+      "highlight": "Mahākāruṇiko loke [<mark>nātho</mark> (sī.)], anumodi mamaṃ tadā."
+    }
+  ]
+}

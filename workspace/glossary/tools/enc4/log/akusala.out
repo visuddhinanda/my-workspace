@@ -1,0 +1,26 @@
+**Files written**
+- `workspace/glossary/encyclopedia/akusala.md`: one entry (`word: akusala`, `meaning: 不善`). `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and a script confirmed every Pali quote is an exact substring of the `wikipali get` text. The entry says it is based on the first 60 of 4635 hits.
+- `tools/enc4/prop/akusala.tsv`
+- `tools/enc4/newterms/akusala.tsv`
+- Intermediate files are in `tools/enc4/work/akusala/`.
+
+**Sense decision**
+The word has one term sense, so I wrote no disambiguation page or hatnote. The table's category 3 is correct.
+- **不善 (the untagged main row):** nearly all hits across sutta, vinaya and abhidhamma, and across mūla, aṭṭhakathā and ṭīkā. Key passages:
+  - Definition as the opposite of kusala, not just its absence: 96-846, 172-96.
+  - Glossed as arising from lack of skill (akosallasambhūta): 137-142, 131-1048, 100-1037.
+  - Abhidhamma: 73-902 (Dhammasaṅgaṇī definition), 204-422 (twelve unwholesome mind-arisings), 178-88 (fourteen unwholesome mental factors), 65-375 (only in the sense sphere; three roots).
+  - Suttas: 85-55 (abandon the unwholesome), 74-1715, 74-2726, 104-945.
+  - Vinaya: 216-1086 and 216-1091 (types of dispute).
+- **Non-term use exists (the 非术语 row 不熟练), well under 1% of hits:**
+  - MN 34 at 164-1172: *akusalā imassa lokassa…*. Its commentary at 130-2389 glosses it as *akusalā achekā* (not expert).
+  - Ṭīkā uses: 197-516 *jhānaṃ ṭhapetuṃ akusalo*, and 66-563 *samāpattikosallābhāvena akusalo*.
+
+In the entry these are written in plain Chinese, with no mark.
+
+**Proposals:** 1 line, AUTO (`akusala * OK`); 0 REVIEW. Both rows match the corpus.
+
+**Missing terms:** 3, in `newterms/akusala.tsv`:
+- thina (昏沉), 178-88
+- dosamūla (瞋根), 65-375
+- māradheyya (魔域), 130-2389

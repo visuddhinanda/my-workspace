@@ -1,0 +1,21 @@
+I wrote two entries for `vatthu`, one for each term sense. Every quoted Pali passage matches the `wikipali get` text when checked by script, and `check_marks.py` prints OK for both files.
+
+**Files written**
+- `encyclopedia/vatthu@依处.md`
+- `encyclopedia/vatthu@律学.md`
+- `tools/enc4/prop/vatthu.tsv`
+- `tools/enc4/newterms/vatthu.tsv`
+- Intermediate files in `tools/enc4/work/vatthu/`
+
+**Sense decision:** two term senses, so the word stays category 4 and gets one entry per sense. With only two senses there is no disambiguation page and no hatnote.
+- **依处:** the material base that mind and mental factors rest on. There are six kinds: the five sense organs (pasādarūpa) plus the heart-base (hadayavatthu). It is heavily used in Abhidhamma and its commentaries (65-365, 67-353, 73-1412, 69-660, 178-1181, 177-2254).
+- **律学 (事):** the event or object on which a training rule is laid down or an offence is established. Examples are the matter of each rule (217-9, 216-2694), the stolen item (138-1281), the person killed (138-1818), the woman in the bodily-contact rule (138-2124), and the candidate in an ordination act (207-1301).
+- **Non-term use exists:** house-site or plot of land (149-56, 213-228), story (103-1244), cause (184-407), and the dictionary's list "cause, thing, piece of land, Triple Gem" (21-3157). Each entry ends with a section on these uses, with citations.
+
+**Proposals:** 5 lines, 4 AUTO and 1 REVIEW.
+- **AUTO:** new 简要解释 for all three rows, and 其他释义 `宅地,原因,故事` for the 非术语 row.
+- **REVIEW:** rename the tag 律学 to 犯戒事. 律学 is a domain label and doesn't say which sense it means.
+
+**Missing terms:** 3 — `dvāra` (门), `hadayarūpa` (心色), `vatthusaṅgaha` (依处摄).
+
+Some marks I used are real table headwords that `term_lookup` did not print: `manodhātu`, `viññatti@身语表`, `mahākassapa`, `kāyasaṃsagga`, `saṅgha`, `upasampadā`, `sampaṭicchanacitta`. Most appear inside compounds in the source. `check_marks.py` accepts them all.

@@ -1,0 +1,21 @@
+I wrote two entries for `magga`. Every Pali quote was checked by a script as an exact substring of the fetched text, and `check_marks.py` prints OK for both files.
+
+**Files written**
+- `workspace/glossary/encyclopedia/magga.md` (main sense, 道)
+- `workspace/glossary/encyclopedia/magga@律.md` (vinaya sense)
+- `workspace/glossary/tools/enc4/prop/magga.tsv`
+- `workspace/glossary/tools/enc4/newterms/magga.tsv` (empty)
+- Working files are in `tools/enc4/work/magga/`
+
+**Sense decision: two term senses plus a non-term use. No disambiguation page or hatnote, since there are not more than two term senses.**
+- **Main sense (untagged), by far the most common:** the path to nibbāna. This covers the noble eightfold path (215-134, 97-514), the four paths from sotāpattimagga to arahattamagga (65-1911, 120-442, 96-1719), and the path of insight before them (104-202). The commentaries also use it for the "path" leading to any destination, where it means kamma or volition (153-584, 97-2013, 96-1405), and for "method" (64-27, 16-2453). It dominates the Abhidhamma, the commentaries and the sutta hits.
+- **律:** the three orifices in the first pārājika: vaccamagga, passāvamagga and the mouth; two for paṇḍaka and men (213-96, 213-123, 201-214, 138-1113). The third saṅghādisesa rule on lewd speech also uses "the two paths" as its object (213-1181, 213-1186). This is a small share, limited to the vinaya.
+- **Non-term use (exists):** an actual road or route, common in narrative and in vinaya rules (214-614, 214-616, 213-993, and 16-650 on pakatimagga). It is not marked in either entry.
+
+**Proposals: 4 lines (3 AUTO, 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of the untagged row, the 律 row and the 非术语 row.
+- REVIEW: rename the tag 律 to 行淫三道, because 律 is a domain label rather than a sense.
+
+**Missing terms:** 0.
+
+I broke one rule: I marked `[[sammāājīva]]` (正命) even though the term lookup did not print it. It is in the master table (row 14377, status 未核), so the lookup index may be missing it. I wrote 自苦耽着 (attakilamathānuyoga) as plain Chinese, because its table row is still 待定.

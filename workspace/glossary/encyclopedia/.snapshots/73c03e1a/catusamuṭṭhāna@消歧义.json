@@ -1,0 +1,51 @@
+{
+  "id": "a1bb6cf2-d208-4fc7-a16c-f002097c95be",
+  "word": "catusamuṭṭhāna",
+  "tag": "消歧义",
+  "meaning": "四重等起（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "catusamuṭṭhāna 字面是“有四种等起的”，在语料中有两个术语义项：律注中指从六种[[samuṭṭhāna]]里的四种生起的[[āpatti]]（[[catusamuṭṭhāna]]）；论书与经注中指由业、[[citta]]、[[utu]]、[[āhāra]]四因生起的[[rūpa]]（[[catusamuṭṭhāna@四因生色]]）。未见非术语用法。",
+  "note": "{{ai}}\ncatusamuṭṭhāna 字面是“有四种等起的”，在语料中有两个术语义项，所检 74 段中没有作普通词使用的例子。\n\n### [[catusamuṭṭhāna]]（律学：四重等起）\n\n指从四种[[samuṭṭhāna]]生起的[[āpatti]]。[[kaṅkhāvitaraṇī]]说：“*Catusamuṭṭhānā nāma paṭhamatatiyacatutthachaṭṭhehi ca dutiyatatiyapañcamachaṭṭhehi ca samuṭṭhānehi samuṭṭhāti, na aññehi*”（所谓[[catusamuṭṭhāna]]，是从第一、三、四、六种，以及从第二、三、五、六种[[samuṭṭhāna]]生起，不从别的生起）。({{para|id=207-1325|style=reference}})约 23 段，见于律的义注、复注与律纲要。\n\n### [[catusamuṭṭhāna@四因生色]]（论：四等起）\n\n指由业、[[citta]]、[[utu]]、[[āhāra]]四因生起的[[rūpa]]。[[dhammasaṅgaṇī]]的义注说：“*Avasesāni nava rūpāni tehi kammena cāti catūhi samuṭṭhahantīti nava ‘catusamuṭṭhānāni’ nāma*”（其余九种色由那三者和业这四者生起，所以这九种叫“[[catusamuṭṭhāna@四因生色]]”）。({{para|id=96-2174|style=reference}})约 51 段，见于论的义注、复注，[[visuddhimagga]]及经的义注。",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T092115Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=cca3d01eb4e5ee9de0193eadba978e479a40a21ded43c80300e14ffa88ca2029"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798881669000\"",
+  "created_at": "2027-01-02T09:21:09Z",
+  "updated_at": "2027-01-02T09:21:09Z",
+  "deleted_at": null
+}

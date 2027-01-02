@@ -1,0 +1,35 @@
+I wrote one entry for `aññā`, since the corpus shows only one term sense. `check_marks.py` prints OK, and a script confirmed that every quoted Pali passage matches the `wikipali get` text exactly.
+
+**Files written**
+- `workspace/glossary/encyclopedia/aññā.md`
+- `workspace/glossary/tools/enc4/prop/aññā.tsv`
+- `workspace/glossary/tools/enc4/newterms/aññā.tsv`
+- Intermediate files in `workspace/glossary/tools/enc4/work/aññā/`
+
+**Sense decision**
+- **Term sense: 完全智 (final knowledge).** Cited across sutta, vinaya, commentary and sub-commentary:
+  - Sutta uses: "aññā byākatā / aññaṃ byākaroti" (declaring final knowledge, 168-537, 171-1336) and "diṭṭheva dhamme aññā" (final knowledge in this life, 171-738, 88-854).
+  - The commentary reads "aññā byākatā" as declaring arahantship (134-224).
+  - In the Vinaya, a declaration made from overestimation does not count (213-551), and the Parivāra lists five kinds of declaration (217-2910).
+  - Sub-commentaries define aññā as the highest path-knowledge and the arahant fruit (196-763, 194-112, 183-220, 9-1222). In the compound aññindriya it covers all six noble persons from stream-enterer upward (199-488).
+- **Non-term uses exist and are far more common:**
+  - Mostly aññā is the feminine or plural of añña ("other"), e.g. Dhammapada 75 and its commentary (156-243, 122-1551).
+  - Occasionally it means ordinary understanding: "aññā cittaṃ upaṭṭhapeti", glossed as "ājānanatthāya", to set the mind on understanding (87-1124, 103-1470).
+- Category 3 stays as it is. No disambiguation page or hatnote is needed.
+- The entry is based on 22 of the 767 hits for the form aññā. Other forms such as aññaṃ and aññāya were not reviewed one by one.
+
+**Proposal lines: 4 (4 AUTO / 0 REVIEW)**
+- Remove the 智 tag so the only term row becomes the main sense, matching sati and khandha. The entry's file name and marks already assume this change.
+- Rewrite 简要解释 for the term row and for the 非术语 row.
+- Add 了知 to 其他释义 on the 非术语 row.
+
+**Missing terms: 3**
+- susima (苏西马)
+- aññabyākaraṇa (宣说完全智)
+- aṭṭhikasaññā (骨想)
+
+In the entry these are written in plain Chinese. 宾头卢跋罗堕阇 is also left unmarked: the table has a piṇḍola row, but the term lookup did not print it.
+
+**Mark-rule note:** I used four marks that `term_lookup` did not print: [[sotāpanna]], [[anāgāmī]], [[arahattamagga]] and [[māna]]. The first three occur in the Pali only inside compounds, and the lookup missed them; I confirmed each has an untagged row in `master-terms.md`. `check_marks.py` accepts all four.
+
+**Rule change picked up:** `check_marks.py` now requires parentheses around `{{para}}` citations, so I wrapped all 19 citation groups as `({{para|…}})`.

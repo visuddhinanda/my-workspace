@@ -1,0 +1,101 @@
+[
+  {
+    "id": "7beda95d-0f3f-4fc3-a4df-9c4fba9e3c57",
+    "content": "<span>Aṅgo ca paṅgo ca guttijito ca ;</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Aṅgo ca paṅgo ca guttijito ca ;</span></span></span>\n",
+    "book": 166,
+    "paragraph": 388,
+    "word_start": 2,
+    "word_end": 8,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:35:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "46dbe2d5-5bc5-476e-8fec-18087d797dc0",
+    "content": "<span>Passi jahi upadhidukkhamūlaṃ [ passī jahī upadhiṃ dukkhamūlaṃ ( sī . syā . kaṃ . pī .)],</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Passi jahi upadhidukkhamūlaṃ [ passī jahī upadhiṃ dukkhamūlaṃ ( sī . syā . kaṃ . pī .)],</span></span></span>\n",
+    "book": 166,
+    "paragraph": 389,
+    "word_start": 2,
+    "word_end": 21,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:35:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  },
+  {
+    "id": "235cead0-6188-467e-940e-39456ff3a599",
+    "content": "<span>Aparājito mārabalaṃ ajesi .</span>",
+    "content_type": "html",
+    "html": "<span><span><span>Aparājito mārabalaṃ ajesi .</span></span></span>\n",
+    "book": 166,
+    "paragraph": 390,
+    "word_start": 2,
+    "word_end": 5,
+    "editor": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "userName": "admin",
+      "realName": "admin",
+      "sn": 0
+    },
+    "fork_at": null,
+    "updated_at": "2023-10-06T18:35:12.000000Z",
+    "channel": {
+      "id": "00b577c0-13b9-11ee-a05a-b7307efd9ee6",
+      "name": "_System_Pali_VRI_",
+      "type": "original",
+      "lang": "pali",
+      "studio_id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "status": 10
+    },
+    "studio": {
+      "id": "6e12f8ea-ee4d-4e0f-a6b0-472f2d99a814",
+      "nickName": "Administrator",
+      "realName": "admin",
+      "studioName": "admin"
+    }
+  }
+]

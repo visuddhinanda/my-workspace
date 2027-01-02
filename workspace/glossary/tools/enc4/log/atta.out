@@ -1,0 +1,22 @@
+`atta` has one term sense, so I wrote one entry. `check_marks` printed OK and `check_table` printed 「表一致 OK」.
+
+**Files written**
+- `workspace/glossary/encyclopedia/atta.md`: `word: atta`, `meaning: 我`, 14 cited passages.
+- `workspace/glossary/tools/enc4/prop/atta.tsv`: the proposal lines below.
+- `workspace/glossary/tools/enc4/newterms/atta.tsv`: empty, because no terms were missing.
+- `workspace/glossary/tools/enc4/work/atta/`: search results, fetched Pali and the term lookup output.
+
+**Quote check:** 13 of the 14 cited passages matched exactly. One did not: `Attānanti paccattaṃ` (214-2851). The text `wikipali get` returns there has a page-number anchor inside the word, so after stripping it the program read `Attānan ti` and my quote failed the strict match. The search hit shows the text as `Attānanti`, so I kept that spelling.
+
+**Sense decision:** category 3, one term sense plus ordinary use. The two existing rows are correct and need no change.
+- **Term 我 (untagged main row):** about 40% of uses, in sutta, abhidhamma and their commentaries. It means the self people wrongly take the five aggregates to be.
+  - The twenty-fold identity view (sakkāyadiṭṭhi), `rūpaṃ attato samanupassati …` (166-200, 151-713, 170-1991).
+  - The not-self argument, `Vedanā ca hidaṃ, bhikkhave, attā abhavissa` (150-1874).
+  - Views about the self, `Attāti attadiṭṭhi` (149-1316, 123-1340, 97-2258).
+  - A sub-commentary calls "attā" a customary everyday word for the soul (jīva) that Buddhas also use (176-326).
+- **Ordinary use, not a term (自己):** about 55%, the largest share. The word is the reflexive "oneself": `Attā hi attano nātho` (156-523), `Attānanti paccattaṃ` (214-2851). It can also mean one's own welfare: `Attano hitaṃ attāti vuttaṃ` (173-1013).
+- No disambiguation page is needed.
+
+**Proposals:** 2 lines, both AUTO and 0 REVIEW. Both rewrite the 简要解释 (`ex`) of the existing rows, one for the main row and one for the 非术语 row.
+
+**Missing terms:** 0.

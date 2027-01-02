@@ -1,0 +1,22 @@
+All four files pass `check_marks.py` (OK) and `check_table.py` (表一致 OK). A script also confirmed that every quoted Pali passage appears exactly in the `wikipali get` text.
+
+**Files written** (in `workspace/glossary/`)
+- `encyclopedia/kāla.md` (食时)
+- `encyclopedia/kāla@时态.md` (时)
+- `encyclopedia/kāla@长老名.md` (咖拉长老)
+- `encyclopedia/kāla@消歧义.md` (new disambiguation page; each sense entry has the hatnote)
+- `tools/enc4/prop/kāla.tsv`
+- `tools/enc4/newterms/kāla.tsv`
+- Intermediate files are in `tools/enc4/work/kāla/`
+
+**Sense decision:** category 4, ambiguous, with three term senses. All four existing rows are kept.
+- **食时 (untagged main row):** the commonest term sense, mainly in the Vinaya. Evidence: 214-815/817 (the non-time eating rule and its definition of vikāla), 212-1656, 211-632, 201-1955, 202-2530, 140-635, 203-1814, and the meal-time announcement in the Dīgha at 94-405.
+- **时态:** the grammar books use kāla for tense (present, past, future) and for a point in time: 17-2633, 17-2776, 17-2796, 17-2860, 17-2874, 17-1960, 13-2621. A Vinaya sub-commentary (vinayālaṅkāra-ṭīkā, 211-614) uses the same word origin.
+- **长老名:** the origin story of Dhammapada verse 164 in the Dhammapada commentary (122-2580 to 2590). No chapter in the Theragāthā or Apadāna is named after him. The summary verse of the Theragāthā lists "kālo" (162-877), but the chapter it points to is Mahākāḷattheragāthā, spelled kāḷa (162-833).
+- **Ordinary use (非术语):** by far the most frequent use. The `kāla.md` entry gives examples, all unmarked: knowing the right time (90-609), the time for developing an awakening factor (171-673), kālaṃ karoti "to die" (141-628), the time of a theft (138-1284), speaking at the proper time (98-392).
+
+**Proposals:** 2 lines, 2 AUTO and 0 REVIEW.
+- 非术语 row: fill 其他释义 with 时机,季节,命终.
+- 长老名 row: rewrite 简要解释 from the Dhammapada commentary story, with 沙瓦提 replacing 舍卫城.
+
+**Missing terms:** 8 — purebhatta, kālatthambha, vibhatti, vattamānā, hiyyattanī, parokkhā, kālātipatti, bhavissantī. The entries write these in plain Chinese.

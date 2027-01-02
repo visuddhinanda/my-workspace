@@ -24,7 +24,7 @@ You are editing one Chinese encyclopedia entry: `{ENTRY}`. Replace Chinese rende
    - Never mark a 非术语 sense.
 
    A term row with an empty tag is the dominant default sense: write `[[w]]` for it; only the other senses take `[[w@tag]]`.
-   If the headword has only one non-非术语 row, write `[[w]]` without a tag, even when that row carries a tag.
+   The mark must name an existing table row exactly: `[[w]]` only for the untagged row; if the only term row carries a tag, write `[[w@tag]]`.
 4. **Pali in brackets after a mark.** When Chinese is immediately followed by its Pali in brackets, e.g. `贪忧（abhijjhādomanassa）`, replace the whole thing with `[[abhijjhādomanassa]]` and drop the bracketed Pali. Exception: keep the brackets when the bracketed Pali is a different inflected or compound form that the sentence is discussing.
 4b. **Chinese followed by a bracketed mark.** `诸天（[[deva]]）` or `毗摩质多罗（[[vepacitti]]）` is wrong (user rule 2027-01-02). Replace the Chinese name and the bracket with the mark alone: `诸[[deva]]`, `[[vepacitti]]`; keep grammar words like 诸、之、的. Fix every such case you see, including marks that were already in the entry.
 5. **Marks already in the entry.** Keep any existing `[[...]]`. If one carries a tag that doesn't exist in the master table, fix it to a tag that exists. Do not remove existing marks.

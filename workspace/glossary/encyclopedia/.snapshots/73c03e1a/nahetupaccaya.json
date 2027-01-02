@@ -1,0 +1,55 @@
+{
+  "id": "972fe486-6dd3-4978-80f9-8f55d99fdc6b",
+  "word": "nahetupaccaya",
+  "tag": null,
+  "meaning": "非因缘",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "非因缘（nahetupaccaya）是[[paṭṭhāna]]“否定”（paccanīya）诸门中对[[hetupaccaya]]的否定，即“不以因缘〔而生〕”。注释书解释为“排除因缘，意思是不靠因缘、以其他缘而生起”。在[[paṭṭhānapāḷi]]中，以非因缘而生的法是无因的心心所及其所生的色等：不善中只有与疑、掉举相应的痴，因为它本身是因，却没有别的相应因；无记中则是无因的果报心、唯作心、结生时的蕴与心所依处，以及诸大种与所造色。善法不能以非因缘生起。",
+  "note": "{{ai}}\n非因缘（nahetupaccaya）是阿毗达摩[[paṭṭhāna]]中的一个否定缘名。[[paṭṭhānapāḷi]]对二十四缘先作“顺”（anuloma）的列举，再作“逆”（paccanīya，否定）的列举：“以因缘而生”的反面就是“以非因缘而生”，即某法的生起不依赖[[hetupaccaya]]，只靠其余的缘。非因缘也与其他顺缘、逆缘组合，构成“逆顺”“顺逆”等计数门。\n\n{{toc}}\n\n## 词源与定义\n\nnahetupaccaya 由否定词 na（非）与 hetupaccaya（因缘）组成，在论中多以从格 nahetupaccayā（“以非因缘”）出现。[[paṭṭhānappakaraṇaaṭṭhakathā]]在《缘逆》的注释中定义：“*Tattha nahetupaccayāti hetupaccayapaṭikkhepo hetupaccayaṃ vinā aññena paccayena uppajjatīti attho*”（此中“以非因缘”是对因缘的否定，意思是不靠因缘，以其他的缘而生起）。({{para|id=98-2262|style=reference}})[[anuṭīkā]]也说此处的 na 表示“其他”：“*Nahetupaccayenāti ettha na-kāro aññatthoti dassento “ hetupaccayato aññena paccayenā ” ti āha*”（在“以非因缘”中，为了显示 na 字是“其他”的意思，〔注释〕说“以因缘以外的缘”）。({{para|id=176-1435|style=reference}})\n\n## 论中的用例\n\n[[paṭṭhānapāḷi]]的《缘起分（Paṭiccavāra）》在“逆”的部分立“非因缘”一节：({{para|id=81-283|style=reference}})\n\n不善一类只有一种情形：“*Akusalaṃ dhammaṃ paṭicca akusalo dhammo uppajjati nahetupaccayā – vicikicchāsahagate uddhaccasahagate khandhe paṭicca vicikicchāsahagato uddhaccasahagato moho*”（缘不善法，以非因缘生起不善法：缘与疑俱、与掉举俱的诸蕴，生起与疑俱、与掉举俱的痴）。({{para|id=81-284|style=reference}})\n\n无记一类范围较广：“*Abyākataṃ dhammaṃ paṭicca abyākato dhammo uppajjati nahetupaccayā – ahetukaṃ vipākābyākataṃ kiriyābyākataṃ ekaṃ khandhaṃ paṭicca tayo khandhā cittasamuṭṭhānañca rūpaṃ*”（缘无记法，以非因缘生起无记法：缘无因的果报无记、唯作无记的一蕴，生起三蕴与心生色）；其下还包括无因结生刹那的蕴与业生色、蕴与心所依处的互缘、大种与所造色，乃至无想有情的大种。({{para|id=81-285|style=reference}})在《缘依分（Paccayavāra）》中又加上依心所依处而生的情形：“*Abyākataṃ dhammaṃ paccayā akusalo dhammo uppajjati nahetupaccayā – vatthuṃ paccayā vicikicchāsahagato uddhaccasahagato moho*”（依无记法，以非因缘生起不善法：依心所依处，生起与疑俱、与掉举俱的痴）。({{para|id=81-805|style=reference}})\n\n## 为什么痴属于非因缘\n\n[[paṭṭhānappakaraṇaaṭṭhakathā]]解释“与疑俱、与掉举俱的痴”为何列在此处：“*ayañhi sampayuttadhammānañceva cittasamuṭṭhānarūpassa ca sayaṃ hetupaccayo hoti, aññassa pana sampayuttahetuno abhāvā na hetupaccayā uppajjatīti ṭhapetvā hetupaccayaṃ sesehi attano anurūpapaccayehi uppajjati*”（这〔痴〕本身是相应法与心生色的因缘，但因为没有别的相应因，它自己不以因缘生起；所以它除了因缘之外，以其余适合于自己的缘而生起）；并说“*Iminā nayena sabbapaccayapaṭikkhepesu attho veditabbo*”（应依此方式理解一切否定缘的意义）。({{para|id=98-2262|style=reference}})\n\n同书又说明善法何以不出现在此门：“*Paccayapaccanīyaṃ pana yasmā kusalapade na labbhati kusaladhammassa hetupaccayena vinā anuppattito, tasmā akusalaṃ dhammaṃ paṭiccātiādi āraddhaṃ*”（缘逆门在善的一项中不可得，因为善法离了因缘就不会生起，所以〔论文〕从“缘不善法”等开始）。({{para|id=98-2262|style=reference}})\n\n## 与其他缘的组合\n\n在“逆顺”（paccanīyānuloma）门中，非因缘与各种顺缘配对。[[paṭṭhānapāḷi]]问：“*Siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya nahetupaccayā ārammaṇapaccayā*”（可否缘善法，以非因缘、以所缘缘生起善法）？({{para|id=81-139|style=reference}})[[paṭṭhānappakaraṇaaṭṭhakathā]]说此门的问数与“顺逆”门相同：“*Tattha anulomapaccanīyapucchāhi samappamāṇo eva pucchāparicchedo*”（此中问的范围与顺逆门的问相等）。({{para|id=98-2215|style=reference}})\n\n计数时，“非因缘、所缘二”的“二”就是上述两类：“*nahetupaccayā ārammaṇe dveti ettha tāva ahetukamoho ceva ahetukavipākakiriyā ca paccayuppannaṃ, tasmā akusalenākusalaṃ, abyākatena abyākataṃ sandhāyettha dveti vuttaṃ*”（在“非因缘、所缘二”中，缘所生法是无因的痴与无因的果报、唯作，所以这里说“二”，是就以不善〔缘〕不善、以无记〔缘〕无记而言）。({{para|id=98-2285|style=reference}})在以非因缘而生的法中，唯有无因的痴能得禅缘与道缘：“*Paccanīyānulome nahetupaccayuppannesu ahetukamohova jhānamaggapaccayaṃ labhati, sesā na labhanti*”（在逆顺门中，以非因缘所生的法里，只有无因的痴得禅缘、道缘，其余的不得）。({{para|id=98-2328|style=reference}})\n\n在《果报三法（Vipākattika）》等章中，非因缘的情形以数目略说。[[paṭṭhānappakaraṇaaṭṭhakathā]]说：“*vipākaṃ dhammaṃ paṭicca vipāko dhammo uppajjati nahetupaccayāti ye nahetupaccaye dasa vārā vuttā, te saṅkhipitvā gaṇanāya dassetuṃ nahetuyā dasāti vuttaṃ*”（“缘果报法，以非因缘生起果报法”，在非因缘中所说的十个分句，为了总括以数目显示，说为“非因十”）。({{para|id=98-2497|style=reference}})\n\n{{ref}}\n\n## 相关条目\n\n- [[hetupaccaya]]\n- [[paṭṭhāna]]\n- [[ahetuka]]\n- [[ārammaṇapaccaya]]\n- [[adhipatipaccaya]]\n\n# 分类标签\n\n{{category|阿毗达摩}} {{category|缘起与发趣法}} {{category|因缘}}",
+  "redirect": null,
+  "categories": [
+    "阿毗达摩",
+    "缘起与发趣法",
+    "因缘"
+  ],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T101956Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=4a7c2195006a90bce84dc6d0aa620e003809114e9660668ec8fbe9ac29ccc69f"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798885190000\"",
+  "created_at": "2027-01-02T10:19:50Z",
+  "updated_at": "2027-01-02T10:19:50Z",
+  "deleted_at": null
+}

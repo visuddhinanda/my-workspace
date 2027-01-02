@@ -1,0 +1,51 @@
+{
+  "id": "41c3646b-fc2e-48e9-8ef3-64b67b1b6b46",
+  "word": "pāveyyakā",
+  "tag": "消歧义",
+  "meaning": "波利耶比库（消歧义）",
+  "other_meaning": null,
+  "language": "zh-Hans",
+  "channel_id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+  "channel": {
+    "id": "73c03e1a-f333-11f0-808a-438f0af4b9e9",
+    "name": "Claude",
+    "type": "translation",
+    "lang": "zh-Hans",
+    "studio_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "status": 20
+  },
+  "owner_id": "ba5463f3-72d1-4410-858e-eadd10884713",
+  "quality": "draft",
+  "content_type": "markdown-e2",
+  "summary": "pāveyyakā 在语料中有 3 个术语义项：巴瓦末罗人（巴瓦城的末罗族）、波利耶比库（卡提那缘起中的三十比库）、波利耶比库（第二结集中的西方比库）。",
+  "note": "{{ai}}\n**pāveyyakā**（波利耶比库）可以指：\n\n## 比库、比库尼、沙马内拉\n* [[pāveyyakā@比库]]：波利耶比库，拘萨罗西部波利耶国的三十位比库，卡提那的缘起人物\n* [[pāveyyakā@结集]]：波利耶比库，第二结集中的西方比库\n\n## 在家人\n* [[pāveyyakā@末罗]]：巴瓦末罗人，巴瓦城的末罗族\n\n## 参见\n* *pāṭheyyakā*：pāveyyakā 的异读，各义项同上\n\n{{disambig}}",
+  "redirect": null,
+  "categories": [],
+  "editor": {
+    "id": "ba5463f3-72d1-4410-858e-eadd10884713",
+    "nickName": "visuddhinanda",
+    "userName": "visuddhinanda",
+    "realName": "visuddhinanda",
+    "sn": 4,
+    "roles": [
+      "administrator",
+      "uploader"
+    ],
+    "avatar": "https://assets.wikipali.cc/attachments-staging/cedb4506-ee39-4056-a733-a0a33f396fda_s.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bOZMvHvGeL9geUZncgi7%2F20270102%2Fhk%2Fs3%2Faws4_request&X-Amz-Date=20270102T104427Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=31bdf9a7189ddc148685d1f5247abf95573b9ce0e23eef35f5070dac917c15a6"
+  },
+  "co_editor": {
+    "id": "24f30508-db90-4f86-acb1-701347515393",
+    "nickName": "claude-opus-5-5",
+    "userName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "realName": "6a835b8f-9a88-496c-a55f-7606b27ae694",
+    "roles": [
+      "ai"
+    ],
+    "sn": 0,
+    "avatar": "https://next.wikipali.cc/assets/images/avatar/claude-color.png"
+  },
+  "etag": "\"1.1798886661000\"",
+  "created_at": "2027-01-02T10:44:21Z",
+  "updated_at": "2027-01-02T10:44:21Z",
+  "deleted_at": null
+}

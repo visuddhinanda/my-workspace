@@ -1,0 +1,25 @@
+I wrote one entry for hetupaccaya (因缘). Every quote matches the `wikipali get` text, and `check_marks.py` prints OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/hetupaccaya.md`
+- `tools/enc4/prop/hetupaccaya.tsv`
+- `tools/enc4/newterms/hetupaccaya.tsv` (empty)
+- Working files are in `tools/enc4/work/hetupaccaya/`.
+
+**Sense decision: one term sense, so one entry (category 3 stays).**
+- **Term sense (因缘, the first of the 24 conditions):** this covers nearly all hits. They sit almost entirely in the Abhidhamma canon, mainly the Paṭṭhāna, which has about 8,700 of them, plus its commentaries and sub-commentaries. The entry is built on:
+  - the canonical definition (81-10) and the Paṭṭhāna's own sentence patterns (81-1391, 70-74);
+  - the commentaries' explanation of the word (65-916/917, 98-1917, 180-2604, 178-1660, 67-882, 174-1100, 176-1186);
+  - the six roots that act as this condition (177-4709);
+  - the idea that it makes the states it supports stable, like a deep-rooted tree (65-918/919);
+  - passages in the Vinaya sub-commentaries and the Milindapañha (209-179, 206-777, 152-55).
+- **Non-term use: yes, but rare.** Here the word is a pair meaning "causes and conditions" in general (因与缘). Evidence: 121-536 and 191-947 (commentaries on the Netti), 186-1284 (a Dīgha Nikāya sub-commentary) and 202-2733 (a Vinaya sub-commentary). The existing 非术语 row already covers this.
+
+**Proposals:** 1 line, AUTO: `hetupaccaya * OK`. No table changes, 0 REVIEW.
+
+**Missing terms:** 0.
+
+**Differences from your template:**
+- `check_marks.py` now requires brackets around citations, so every citation is written `({{para|…}})`.
+- The `summary:` line has no `{{para}}` citations, as in the two style examples. Each of its claims is cited in the body.
+- The entry uses four marks that the first term lookup did not print, because those words appeared there only as inflected forms: `sahajātapaccaya`, `kammasamuṭṭhāna`, `yonisomanasikāra` and `sabbaññutaññāṇa`. All four are master-table headwords, and `check_marks.py` accepts them.

@@ -1,0 +1,28 @@
+I wrote one entry for paccuppanna (the untagged 现在 row); the table's two rows are right and need only wording fixes.
+
+**Files written**
+- `workspace/glossary/encyclopedia/paccuppanna.md`: `meaning: 现在`, no hatnote, because the word has only one term sense and no disambiguation page. Based on the first 60 of 906 hits.
+- `workspace/glossary/tools/enc4/prop/paccuppanna.tsv`: the two proposal lines below.
+- `workspace/glossary/tools/enc4/newterms/paccuppanna.tsv`: left empty, because no terms were missing.
+- Intermediate files are in `enc4/work/paccuppanna/`.
+
+`check_marks` printed OK and `check_table` printed 表一致 OK. A script confirmed every quoted Pali passage matches the fetched text exactly.
+
+**Sense decision: single term sense, and it is the large majority of uses**
+- **Term (无 tag row, 现在):** "present" as one of the three times, alongside atīta and anāgata.
+  - The Dhammasaṅgaṇī lists and defines the present dhammas and 现在所缘 (73-59, 73-1814, 73-62, 73-1817). The Vibhaṅga does the same for each aggregate (74-11).
+  - The commentaries explain the word as "arisen in dependence on its causes" (96-868).
+  - The sutta and abhidhamma ways of dividing the times differ (105-702), and the Vibhaṅga commentary gives four ways of dividing the present (97-35).
+  - The Visuddhimagga names three kinds: khaṇa-, santati- and addhā-paccuppanna (65-257, 65-259, 65-261).
+  - The Bhaddekaratta sutta verses (166-836 to 839) and the Majjhima commentary on them (132-722) are also cited.
+- **Non-term use exists (非术语 row kept, not marked):** "current, at hand", a small minority.
+  - Living on what is at hand: paccuppannena yāpenti (106-3447, 203-3027).
+  - When a matter arrives: tasmiṃ paccuppanne sīdanti (113-1534).
+  - The grammars' present tense (14-2568). I counted this as non-term, the same way the anāgata row already treats the future tense.
+- **Redirect:** the paṭuppanna redirect row stays as it is.
+
+**Proposal lines: 2 (2 AUTO, 0 REVIEW)**
+- **Main row, new `ex`:** drops "现在所缘", which is already a separate table term (paccuppannārammaṇa). The new text names the three times, the sutta/abhidhamma definitions and the three kinds of present from the Visuddhimagga.
+- **非术语 row, new `ex`:** lists the "at hand" and "when it arrives" uses and the grammars' present tense.
+
+**Missing terms: 0**

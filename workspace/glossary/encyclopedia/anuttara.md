@@ -28,7 +28,7 @@ content_type: markdown-e2
 
 ## 佛陀的称号
 
-“无上”是佛陀功德之一，见于[[buddhānussati]]的定型句：“*itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā*”（那位[[bhagavā]]是阿拉汉、[[sammāsambuddha]]、[[vijjācaraṇasampanna]]、[[sugata]]、[[lokavidū]]、无上、[[purisadammasārathi]]、[[devamanussa]]的[[satthā]]、[[buddha]]、[[bhagavā]]）({{para|id=64-1186|style=reference}})。
+“无上”是佛陀功德之一，见于[[buddhānussati]]的定型句：“*itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā*”（那位[[bhagavā]]是[[arahanta]]、[[sammāsambuddha]]、[[vijjācaraṇasampanna]]、[[sugata]]、[[lokavidū]]、无上、[[purisadammasārathi]]、[[devamanussa]]的[[satthā]]、[[buddha]]、[[bhagavā]]）({{para|id=64-1186|style=reference}})。
 
 [[visuddhimagga]]解释这一称号：“*Attanā pana guṇehi visiṭṭhatarassa kassaci abhāvato natthi etassa uttaroti anuttaro*”（因为没有任何人在功德上比他更殊胜，他没有更上者，所以称为无上）；“*Tathā hesa sīlaguṇenāpi sabbaṃ lokamabhibhavati, samādhipaññāvimuttivimuttiñāṇadassanaguṇenāpi*”（因为他以[[sīla]]的功德胜过一切[[loka]]，也以[[samādhi]]、[[paññā]]、[[vimutti]]、[[vimuttiñāṇadassana]]的功德胜过一切[[loka]]）({{para|id=64-1272|style=reference}})。[[samantapāsādikā]]的解释文字几乎相同({{para|id=138-577|style=reference}})。
 

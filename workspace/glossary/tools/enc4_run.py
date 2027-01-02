@@ -7,6 +7,8 @@ import os, sys, subprocess, threading, time, datetime, glob, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(D); ENC = os.path.join(G, 'encyclopedia'); W = os.path.join(D, 'enc4')
 MODEL = 'claude-opus-5-5'
 a = sys.argv; nw = int(a[a.index('--workers') + 1]) if '--workers' in a else 10
+_wf = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'enc4', 'workers.txt')
+if os.path.exists(_wf): nw = int(open(_wf).read().strip())  # 并发数以 enc4/workers.txt 为准（用户可随时改）
 limit = int(a[a.index('--limit') + 1]) if '--limit' in a else 10 ** 9
 N = lambda s: unicodedata.normalize('NFC', s)
 done = {l.split('\t')[0] for l in open(os.path.join(W, 'status.tsv'), encoding='utf-8')} if os.path.exists(os.path.join(W, 'status.tsv')) else set()

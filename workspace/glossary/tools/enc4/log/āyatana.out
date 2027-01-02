@@ -1,0 +1,21 @@
+I wrote one entry for āyatana under its existing untagged 处 row; the table needs only two wording fixes and nothing for you to review. Every Pali quote is an exact match to the fetched text, and `check_marks.py` and `check_table.py` both pass.
+
+**Files written**
+- `workspace/glossary/encyclopedia/āyatana.md`
+- `workspace/glossary/tools/enc4/prop/āyatana.tsv`
+- `workspace/glossary/tools/enc4/newterms/āyatana.tsv`
+- working files in `tools/enc4/work/āyatana/` (`texts.json`, `texts2.json`, `terms.txt`)
+
+**Sense decision**
+- **One term sense, category 3 confirmed, no tag.** The term use is 处, above all the twelve sense bases. Sutta, vinaya commentary and abhidhamma all use it this way (74-541, 95-1504, 89-593, 73-2139, 206-736), and the commentaries explain why the word means this (97-183, 124-1625). The Udāna's "tadāyatanaṃ" for nibbāna is covered in the same entry: the commentary reads it as "cause", because nibbāna is the object-condition of path and fruit knowledge (157-824, 123-1490).
+- **Ordinary use exists.** The word also means birthplace or meeting place, for example "kambojo assānaṃ āyatanaṃ" (100-641) and "ariyaṃ āyatanaṃ … samosaraṇaṭṭhānattho" (202-1601). The entry does not mark these.
+- The word only has one term sense, so I wrote no disambiguation page.
+- The entry is based on 75 of the 1011 hits; it says so at the end.
+
+**Proposals:** 2 lines, both AUTO and no REVIEW. Each rewrites the 简要解释 (`ex`) of one row:
+- the untagged main row, to cover what makes the bases "places" and the nibbāna use;
+- the 非术语 row, to list birthplace, meeting place, dwelling, mine and cause.
+
+**Missing terms:** 2, both from 178-1616. The entry writes them as plain Chinese:
+- ajjhattikāyatana 内处
+- bāhirāyatana 外处

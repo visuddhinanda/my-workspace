@@ -1,0 +1,26 @@
+I wrote 4 entries for `rasa`. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and a program found every Pali quote as an exact substring of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/rasa.md` (味)
+- `encyclopedia/rasa@作用.md` (作用)
+- `encyclopedia/rasa@律.md` (随顺经)
+- `encyclopedia/rasa@消歧义.md`, the disambiguation page (there are 3 term senses)
+- `tools/enc4/prop/rasa.tsv`
+- `tools/enc4/newterms/rasa.tsv`
+- Intermediate files are in `tools/enc4/work/rasa/`.
+
+**Sense decision:** the word has three term senses and an ordinary use, so category 4 stays.
+- **味 (main row, no tag):** the taste that the tongue tastes. This is the most common sense (73-1358, 97-182, 96-2096, 170-237, 150-2657). Yamaka 78-1721 says 义味、法味、解脱味 are rasa but not rasāyatana, so the entry treats them as figurative uses.
+- **作用:** one of the four gates 相、作用、现起、近因. Visuddhimagga 64-75 and 64-76 define it as 作用 or 成就 (kicca / sampatti). The entry also cites its use in the Abhidhamma texts and the sutta commentaries.
+- **律 (随顺经):** only in Milindapañha 152-848 and the Vinaya commentaries and subcommentaries that quote it (138-963, 208-973, 211-1645, 210-344). This sense is rare but real.
+- **Non-term use exists:** rasa means broth or juice in 202-293 (Rasanti dravaṃ) and 202-1626, and essence in 211-1645 (Rasoti sāro).
+
+**Proposals: 5 lines (4 AUTO, 1 REVIEW)**
+- **REVIEW:** rename the tag 律 to 随顺经. 「律」 is a domain label, not a sense.
+- **AUTO:**
+  - Rewrite the 简要解释 of the 律 row: the Milindapañha lists five grounds, not the four of the Vinaya commentary.
+  - Rewrite the 简要解释 of the main row.
+  - Rewrite the 简要解释 of the 非术语 row.
+  - Add 精华 to the 其他释义 of the 非术语 row.
+
+**Missing terms: 1.** āhaccapada (亲说句, 152-848) is not in the master table, so the entry writes it in plain Chinese.

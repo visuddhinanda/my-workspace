@@ -1,0 +1,77 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 100,
+      "paragraph": 279,
+      "rank": 231010,
+      "paliTitle": "(14) 4. Santhāravaggavaṇṇanā",
+      "path": [
+        {
+          "book": 110,
+          "paragraph": 110,
+          "title": "manorathapūraṇī",
+          "level": 0
+        },
+        {
+          "book": 100,
+          "paragraph": 3,
+          "title": "Dukanipāta-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 100,
+          "paragraph": 273,
+          "title": "(14) 4. Santhāravaggavaṇṇanā",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 279,
+          "title": "a.ni.aṭṭha.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/100-273/read#279",
+      "highlight": "159. Aṭṭhame āmisaṃ ijjhanakasamijjhanakavasena <b><mark>āmisiddhi</mark>,</b> dhammopi ijjhanakasamijjhanakavasena <b>dhammiddhi</b>."
+    },
+    {
+      "book": 85,
+      "paragraph": 267,
+      "rank": 1010,
+      "paliTitle": "(14) 4. Santhāravaggo",
+      "path": [
+        {
+          "book": 91,
+          "paragraph": 91,
+          "title": "dukanipātapāḷi",
+          "level": 0
+        },
+        {
+          "book": 85,
+          "paragraph": 3,
+          "title": "Dukanipātapāḷi",
+          "level": 1
+        },
+        {
+          "book": 85,
+          "paragraph": 259,
+          "title": "(14) 4. Santhāravaggo",
+          "level": 2
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 267,
+          "title": "a.ni.2."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/85-259/read#267",
+      "highlight": "159. ‘‘Dvemā, bhikkhave, iddhiyo. Katamā dve? <mark>Āmisiddhi</mark> ca dhammiddhi ca. Imā kho, bhikkhave, dve iddhiyo. Etadaggaṃ, bhikkhave, imāsaṃ dvinnaṃ iddhīnaṃ yadidaṃ <mark>dhammiddhī</mark>’’ti."
+    }
+  ]
+}

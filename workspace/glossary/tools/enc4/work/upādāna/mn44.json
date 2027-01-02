@@ -1,0 +1,59 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 169,
+      "paragraph": 496,
+      "rank": 2020,
+      "paliTitle": "10. Puṇṇamasuttaṃ",
+      "path": [
+        {
+          "book": 188,
+          "paragraph": 188,
+          "title": "saṃyuttanikāyapāḷi",
+          "level": 0
+        },
+        {
+          "book": 169,
+          "paragraph": 3,
+          "title": "(SN)Khandhavaggo",
+          "level": 1
+        },
+        {
+          "book": 169,
+          "paragraph": 4,
+          "title": "1. Khandhasaṃyuttaṃ",
+          "level": 2
+        },
+        {
+          "book": 169,
+          "paragraph": 410,
+          "title": "8. Khajjanīyavaggo",
+          "level": 3
+        },
+        {
+          "book": 169,
+          "paragraph": 492,
+          "title": "10. Puṇṇamasuttaṃ",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 3,
+          "page": 101,
+          "title": "Sn III"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 496,
+          "title": "saṃ.ni.3."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/169-492/read#496",
+      "highlight": "‘‘Ime kho pana, bhante, pañcupādānakkhandhā kiṃmūlakā’’ti? ‘‘Ime kho, bhikkhu, pañcupādānakkhandhā chandamūlakā’’ti…pe… taññeva nu kho, bhante, upādānaṃ te pañcupādānakkhandhā udāhu aññatra pañcahi <mark>upādānakkhandhehi</mark> upādānanti? ‘‘Na kho, bhikkhu, taññeva upādānaṃ te pañcupādānakkhandhā  nāpi aññatra pañcahi <mark>upādānakkhandhehi</mark> upādānaṃ, api ca yo tattha chandarāgo taṃ tattha upādāna’’nti. ‘‘Sādhu, bhante’’ti kho so bhikkhu…pe… uttariṃ pañhaṃ apucchi –"
+    }
+  ]
+}

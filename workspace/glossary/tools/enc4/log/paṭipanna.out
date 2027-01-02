@@ -1,0 +1,25 @@
+I wrote one entry for `paṭipanna` (the untagged 行者 row) and 3 table proposals. `check_marks` printed OK, `check_table` printed 表一致 OK, and a program confirmed every Pali quote is in the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/paṭipanna.md`, with `meaning: 行者`. It ends with 「本词条基于前 318 / 共 1705 条命中撰写」.
+- `tools/enc4/prop/paṭipanna.tsv`
+- `tools/enc4/newterms/paṭipanna.tsv`
+- Intermediate files are in `tools/enc4/work/paṭipanna/`.
+
+**Sense decision: one term sense plus a non-term sense (category 3 stays).**
+- **Term (行者):** the four people on their way to a fruit of the path (四向): "sotāpattiphalasacchikiriyāya paṭipanno … arahattāya paṭipanno" and "cattāro ca paṭipannā, cattāro ca phale ṭhitā". The commentary explains it as "paṭipajjamānā, maggaṭṭhāti attho". Main sources: 76-231…234, 76-543, 91-768/775, 157-544, 171-1207, 166-1210, 77-1650, 126-1574, 123-1210. This sense is most of the hits in the abhidhamma mūla, but a minority in sutta and vinaya.
+- **Non-term:** this is the majority use.
+  - Practising for some aim: attahitāya paṭipanno (87-943); nibbidāya … paṭipanno hoti (85-89, 134-128).
+  - Setting out on a road or street: 140-57, 118-1497, 117-836.
+  - The word lists and commentaries also gloss it as "covered (by craving)" (119-432) and as "known" (9-2032).
+
+**Proposal lines: 3 (2 AUTO, 1 REVIEW)**
+- **REVIEW:** retag the term row from empty to `向道者`. Your rule is that a term row gets a tag when the ordinary use is the majority. If you approve it, the entry has to be renamed to `paṭipanna@向道者.md`.
+- **AUTO:** new 简要解释 for the term row.
+- **AUTO:** new 简要解释 for the 非术语 row.
+
+**Missing terms: 3.** `maggaṭṭha` 住道者, `phalaṭṭha` 住果者 and `aṭṭhamaka` 第八者 are written as plain Chinese in the entry.
+
+**Unmarked in the text:** 阿拉汉 (arahā) and 凡夫 are plain Chinese, because `term_lookup` did not print `arahanta` or `puthujjana` for these passages.
+
+**Outside the lookup:** the 相关条目 list links `[[ariyapuggala]]` and `[[paṭipatti]]`. Both are in the master table, but `term_lookup` did not print them.

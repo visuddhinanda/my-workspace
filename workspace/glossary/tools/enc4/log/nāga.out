@@ -1,0 +1,28 @@
+I wrote entries for all four term senses of `nāga` plus a disambiguation page. `check_table` printed 表一致 OK, `check_marks` printed OK, and a script confirmed every Pali quote is an exact substring of its cited paragraph.
+
+**Files written**
+- `encyclopedia/nāga@龙.md`
+- `encyclopedia/nāga@圣者.md`
+- `encyclopedia/nāga@律师名.md`
+- `encyclopedia/nāga@长老名.md`
+- `encyclopedia/nāga@消歧义.md` (needed because there are more than two term senses; each sense entry has the hatnote line)
+- `tools/enc4/prop/nāga.tsv`
+- `tools/enc4/newterms/nāga.tsv`
+- Intermediate files are in `tools/enc4/work/nāga/`.
+
+**Sense decision**
+The snapshot had only the distribution line, so I ran the searches myself (bold hits, a general sample, vinaya mūla, and targeted searches). The word is category 4, and the corpus supports all four existing term rows plus the 非术语 row:
+- **龙** (beings): the four births of nāgas in the Saṃyutta (169-1253/1255); supaṇṇas seizing nāgas (169-1292); in the vinaya, the nāga that ordained in disguise (215-624), the fire-hall nāga (215-203) and Maṇikaṇṭha (213-1463).
+- **圣者 / 龙象**: an epithet for khīṇāsavas (164-815); the Niddesa's three glosses "not doing wrong, not going (the wrong ways), not coming back" (149-1111, 150-2523/2527/2528, 150-1058).
+- **律师名**: the Nāga in the Sri Lankan vinaya lineage verses (217-21, 138-324, 62-152).
+- **长老名**: the brother of Nāgā therī in the brāhmaṇatissa-famine story (101-531, 104-485, 130-2812, 206-2184).
+- **Non-term use exists**: "elephant" is the commonest use (121-896 Nāgāti hatthino, 209-2113, 150-2523); the Abhidhānappadīpikā also lists snake, the nāga tree and "best" (21-2792). By the user's rule for words where the ordinary use dominates, every term row keeps its tag.
+- None of the Khuddaka books has a chapter on either Nāga thera. Both person entries say so.
+- I used about 100 of the 1315 hits; the 圣者 entry ends with that note.
+
+**Proposals: 5 lines (4 AUTO / 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of the 圣者, 律师名, 长老名 and 非术语 rows.
+- REVIEW: retag 圣者 → 漏尽者的称号, following the rule that titles are written 「某某的称号」. If you approve it, the file `nāga@圣者.md` and its marks need renaming.
+
+**Missing terms: 7**
+supaṇṇa, aṇḍaja, jalābuja, saṃsedaja, kāḷasumana, nāgā (as a new 长老尼名 sense), brāhmaṇatissabhaya. The entries write these as plain Chinese.

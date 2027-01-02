@@ -1,0 +1,27 @@
+**Files written**
+- `workspace/glossary/encyclopedia/sota@五根.md` (耳)
+- `workspace/glossary/encyclopedia/sota@经.md` (流)
+- `workspace/glossary/tools/enc4/prop/sota.tsv`
+- Working files are in `tools/enc4/work/sota/`.
+
+Both entries pass the checks: `check_marks.py` printed OK, `check_table.py` printed 表一致 OK, and a script confirmed every Pali quote appears word for word in the `wikipali get` text.
+
+**Sense decision**
+The word has two term senses, so both existing term rows stay. With only two senses, no disambiguation page or hatnote is needed.
+- **耳 (tag 五根):** the largest share of hits, about 60%. It is the ear-faculty defined as the ear sense-base, element and faculty (73-1330, 74-547, 65-325). Commentaries also use it for ear-consciousness (98-832) and for the "knowledge-ear" of the divine ear (16-2140, 67-141). It also covers "lending an ear" to the Dhamma (165-1409, 131-1241).
+- **流 (tag 经):** about 15%. It covers two uses:
+  - the five streams of craving, views, defilements, misconduct and ignorance, usually glossed simply as craving (150-680, 149-2439, 158-1116);
+  - the noble eightfold path, the "stream" that the stream-enterer (sotāpanna) enters (171-2042, 98-248, 187-872).
+- **Non-term uses do exist:**
+  - a river's current itself (170-1186, 140-399);
+  - the nine bodily openings (125-931);
+  - sotā as a form of sotar, "listener" (87-1063, 102-85).
+
+  I found no standalone use of "ear" as a plain body part; every ear use is the ear-faculty.
+- Each entry ends with 「本词条基于前 80 / 共 1363 条命中撰写」.
+
+**Proposals:** 5 lines, 4 AUTO and 1 REVIEW.
+- **REVIEW:** rename the tag 经 → 流. 经 is a domain label that doesn't say which sense is meant.
+- **AUTO:** rewrite the 简要解释 of the 经 row, the 五根 row and the 非术语 row, and change the 非术语 row's Chinese from 耳朵/水流/听者 to 水流/孔窍/听者.
+
+**Missing terms:** none, so I wrote no `newterms/sota.tsv`.

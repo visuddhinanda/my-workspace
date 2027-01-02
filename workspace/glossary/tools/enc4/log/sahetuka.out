@@ -1,0 +1,25 @@
+I wrote one entry for `sahetuka`, and the table rows turned out to be right, so there are no changes to propose.
+
+**Files written**
+- `encyclopedia/sahetuka.md`
+- `tools/enc4/prop/sahetuka.tsv`
+- `tools/enc4/newterms/sahetuka.tsv`
+- Working files in `enc4/work/sahetuka/`
+
+**Checks**
+- `check_marks.py` printed OK.
+- `check_table.py` printed 「表一致 OK」.
+- Every Pali quote matched the `wikipali get` text exactly, checked by a script.
+
+**Sense decision:** one term sense. I wrote only the untagged main row (有因, category 3), so no disambiguation page was needed.
+- **Term use (the large majority):** the Abhidhamma pair "with roots / without roots" (sahetuka / ahetuka).
+  - Most hits are in 发趣论 (the Paṭṭhāna books), with more in 法集论, 分别论, 双论, their commentaries, and 清净道论.
+  - Key passages: 73-2249, 73-1853, 73-1857 (法集论); 96-875, 96-2279 (its commentary); 180-1589, 74-523, 72-574, 70-396.
+- **Ordinary use also exists, as the 非术语 row says.** It is a small share, mostly in sutta sub-commentaries and vinaya commentaries:
+  - "reasoned, well-grounded": 192-1705, 185-994, 189-764, 192-2179.
+  - In the vinaya commentaries, a person "with the past conditions for path and fruit", glossing bhabbarūpo: 140-76, 202-1069.
+- The entry ends with 「本词条基于前 100 / 共 848 条命中（另取黑体 33 条）撰写」.
+
+**Proposals:** 1 line, the AUTO `OK` line (0 REVIEW).
+
+**Missing terms:** 1 — `hetugocchaka` 因组 (96-875), the group in the Abhidhamma matrix that opens with the root pairs.

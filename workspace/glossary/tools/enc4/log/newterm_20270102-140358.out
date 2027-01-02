@@ -1,0 +1,11 @@
+I wrote 37 lines to `tools/enc4/newterm_rows_20270102-140358.tsv`.
+
+- **Two candidates were already covered:**
+  - amarāvitakka is in the table as `amaravitakka`, so it is a redirect row.
+  - The corpus never writes `abbudaniraya` as one word, only *abbudo nirayo*. It became the row abbuda@地狱 instead.
+- **Sets completed:**
+  - the seven noble-wealth compounds (saddhādhana … paññādhana). The corpus has 9 `hiridhana` and 5 `hirīdhana`, so hirīdhana is a redirect to hiridhana.
+  - `nirodhakkhaṇa` (灭刹那), the other name for 坏刹那.
+  - the missing hell names `abbuda`, `ababa` and `uppalaka`.
+- **Left out:** the last three of the nine vitakka (parānudayatā‑, lābhasakkārasiloka‑, anavaññatti‑paṭisaṃyutta). The corpus only writes them as two words, so there is no headword to add.
+- **Rows with 类 other than 1:** `akkhaṇa` and `avinaya` (3, each with a 非术语 row), `abbuda` (4) and `ababa` (2).

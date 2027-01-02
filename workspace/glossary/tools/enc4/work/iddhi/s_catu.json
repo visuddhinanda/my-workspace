@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 66,
+      "paragraph": 1031,
+      "rank": 25010,
+      "paliTitle": "Maraṇassatikathāvaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 1015,
+          "title": "8. Anussatikammaṭṭhānaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 1016,
+          "title": "Maraṇassatikathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1031,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-1016/read#1031",
+      "highlight": "<b>Saha <mark>iddhīhī</mark></b>ti vejayantakampananandopanandadamanādīsu diṭṭhānubhāvāhi attano iddhīhi saddhiṃ <b>maccumukhaṃ paviṭṭho</b>."
+    }
+  ]
+}

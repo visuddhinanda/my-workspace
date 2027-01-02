@@ -1,0 +1,24 @@
+paṇīta is done: I wrote one entry, and both checks pass (`check_marks` prints OK, `check_table` prints 「表一致 OK」).
+
+**Files written**
+- `workspace/glossary/encyclopedia/paṇīta.md`: a single entry with `word: paṇīta` and `meaning: 胜`. A program confirmed every Pali quote is an exact substring of the `wikipali get` text. It ends with 「本词条基于前 100 / 共 471 条三藏原典命中撰写」, plus a number of commentary and subcommentary passages.
+- `tools/enc4/prop/paṇīta.tsv`: the table proposals.
+- `tools/enc4/newterms/paṇīta.tsv`: left empty because no new terms were needed.
+- Working files are in `tools/enc4/work/paṇīta/`.
+
+**Sense decision:** one term sense, category 3, which confirms the existing rows.
+- **Term sense (胜, the untagged main row):** the third member of the hīna/majjhima/paṇīta triad.
+  - 73-47 is the triad in the abhidhamma mātikā.
+  - 73-2225 and 73-1802 define paṇītā dhammā as the unincluded (apariyāpanna) four paths, four fruits and nibbāna.
+  - 96-864 explains this as uttamaṭṭhena atappakaṭṭhena.
+  - The same contrast runs through the five-aggregate formula hīnaṃ vā paṇītaṃ vā (166-197, with the Vibhaṅga at 74-17 and 74-28), the faculties (74-870), jhāna and kusala (120-522, 179-1009, 179-1089) and Paṭṭhāna (69-2979).
+  - In a sample of 100 mūla hits, about 76 use the hīna/paṇīta contrast and about 20 are ordinary, so the term sense dominates. The main row therefore keeps no tag.
+- **Non-term use exists:** "fine, excellent" for food, robes and seats, as in paṇītaṃ khādanīyaṃ bhojanīyaṃ (215-1749). The commentaries gloss it as uttama (138-844, 202-336).
+- **Redirect:** the panīta row is left as it is.
+
+**Proposals:** 3 lines, all AUTO, none for REVIEW.
+- Main row: a new 简要解释 describing the triad sense.
+- 非术语 row: change 中文 from 美味 to 上好. The corpus uses the ordinary sense for robes and seats too, not only food.
+- 非术语 row: a new 简要解释 to match.
+
+**Missing terms:** 0.

@@ -1,0 +1,33 @@
+I wrote all five `jetavana` entries, the disambiguation page, the proposals file and the new-terms list. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and every Pali quote matches the `wikipali get` text when checked by a script.
+
+**Files written**
+- `workspace/glossary/encyclopedia/jetavana.md`
+- `workspace/glossary/encyclopedia/jetavana@斯里兰卡寺.md`
+- `workspace/glossary/encyclopedia/jetavana@蒲甘寺.md`
+- `workspace/glossary/encyclopedia/jetavana@缅甸附属寺.md`
+- `workspace/glossary/encyclopedia/jetavana@缅甸寺.md`
+- `workspace/glossary/encyclopedia/jetavana@消歧义.md`
+- `tools/enc4/prop/jetavana.tsv`
+- `tools/enc4/newterms/jetavana.tsv`
+- Intermediate files are in `tools/enc4/work/jetavana/`.
+
+**Sense decision**
+The word is ambiguous (类 2) and all five term rows have corpus support, so I kept them. There is no non-term use: every hit I checked names a monastery.
+- **Untagged main row (沙瓦提 Jetavana):** almost all of the 1920 hits. Sources include the Pārājika/Pācittiya and Cūḷavagga rules, the commentaries' explanation of the name (99-94, 130-365), and the purchase of the park (216-1599).
+- **斯里兰卡寺:** 62-175 (built by King Mahāsena; origin of the Jetavanavāsī school), the building account at 63-9073/9074, and kings' grants of villages in the Mahāvaṃsa.
+- **蒲甘寺:** 62-391 to 62-394. Anuruddha built it at Arimaddana for a thera from Sri Lanka.
+- **缅甸附属寺:** 62-537 to 62-540. King Ujana gave it to Guṇārāma Thera.
+- **缅甸寺:** 62-625/626 and 62-900. In Jeyyapura, the Jetavana Thera handed it to Tisāsanadhaja Thera.
+
+The main entry is based on about 60 of the 1920 hits and says so at the end.
+
+**Proposals: 8 lines (4 AUTO, 4 REVIEW)**
+- **AUTO:** rewrites of the 简要解释 for the four tagged rows (斯里兰卡寺, 蒲甘寺, 缅甸附属寺, 缅甸寺).
+- **REVIEW:**
+  - rename tag 缅甸寺 → 实皆寺;
+  - rename tag 缅甸附属寺 → 胜城附属寺;
+  - add a row 补拉提城寺, for the Jetavana King Parakkamabāhu built at Polonnaruwa (178-1814 to 1816);
+  - add a row 帝利耶山寺, for the Jetavana built in a cave on Tiriyapabbata (62-682).
+
+**Missing terms: 11**
+guṇārāma, tisāsanadhaja, haṃsāvatī, ñāṇadhaja, ujana, sudhammamahāsāmi, saddhammakitti, mahāariyavaṃsa, sirikhetta, kosambakakuṭi, jetavanavāsī.

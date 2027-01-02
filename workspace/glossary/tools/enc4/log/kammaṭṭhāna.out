@@ -1,0 +1,21 @@
+I wrote one entry for `kammaṭṭhāna`; the table rows are correct as they stand, so there is one OK proposal line and 3 new terms listed. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+
+**Files written**
+- `workspace/glossary/encyclopedia/kammaṭṭhāna.md` (word `kammaṭṭhāna`, meaning 业处)
+- `workspace/glossary/tools/enc4/prop/kammaṭṭhāna.tsv`
+- `workspace/glossary/tools/enc4/newterms/kammaṭṭhāna.tsv`
+- Intermediate files are in `enc4/work/kammaṭṭhāna/`.
+
+**Sense decision:** one term sense plus an ordinary use, so category 3 is right. No disambiguation page is needed.
+- **Term sense (业处, untagged main row):** this is almost every hit in the commentaries and subcommentaries, across sutta, vinaya and abhidhamma and in the Visuddhimagga. It means the object meditation works on, or the meditation itself (201-4172, 173-639, 66-405, 189-241). The entry also covers the list of forty (64-770), the split into calm and insight (178-1711, 23-1440), and the two kinds, general and personal (64-708, 64-711, 138-1710).
+- **Ordinary use (职业/事业, the 非术语 row):** an occupation or line of work. All 10 hits in the canonical texts themselves (mūla) are this sense: the Subha sutta (165-1611 to 1613) and AN 8 Dīghajāṇu sutta (91-716), kasi / vaṇijjā; AN 10 Sakka sutta (82-348). The Subha sutta commentary (131-1311) and its subcommentary (193-882) explain it the same way.
+- The entry ends with 「本词条基于前 100 / 共 1136 条命中撰写」, plus targeted searches for the Subha sutta, the two kinds of meditation subject and the list of forty.
+
+**Proposal lines:** 1 (`kammaṭṭhāna * OK`, AUTO), 0 REVIEW.
+
+**Missing terms (3):** written as plain Chinese in the entry and listed for your approval:
+- sabbatthakakammaṭṭhāna 一切处业处
+- pārihāriyakammaṭṭhāna 应守护业处
+- yogakamma 修行之业
+
+All quotes match the fetched text exactly except one. In the 91-716 quote I dropped the variant-reading note 「[jīvitaṃ (ka.)]」, as the skill says to.

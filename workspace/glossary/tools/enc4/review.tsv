@@ -160,3 +160,21 @@ viññāṇakicca	*	redir	kicca@作用	181-152 sutanti viññāṇakiccaniddeso�
 ākāra	*	addrow	4|文句六分||句分|《导论》文句（byañjana）六分之一：以词对句子所作的分解。	153-370 akkharaṃ padaṃ byañjanaṃ ākāro nirutti niddeso; 121-156 Padehi vākyassa vibhāgo ākāro	REVIEW
 ākāra	*	cat	4	若增文句六分行，则有行相、句分两个术语义项且非术语为主（153-370, 176-1159）	REVIEW
 duggati	*	cat	1	删去误混的 duggata 行后无非术语用法，恒为术语、无歧义：86-1083、88-162 sugatiṃyeva upapajjati, no duggatiṃ；148-6051/113-1071 tiracchānabhūtā duggati；191-771 cattāro apāyā…duggati	REVIEW
+dūra		retag	五蕴远近	非术语用法占多数（经藏根本典籍 dūre 前 100 条命中中定型句约 28 条；dūrato/dūratova 等形几乎全是普通义，如 125-1824 dūrato āgatosī、130-532 dūratopi），按「非术语占多数则术语行加 tag」规则；santika 宜同步	REVIEW
+rasa	律	retag	随顺经	152-848 Rasoti suttānulomaṃ；138-963 rasoti suttānulomaṃ（tag「律」是领域标签，应改为义项式 tag）	REVIEW
+māra		cat	1	语料所见 māra 均指魔（天子魔及五魔，含以诸蕴/死为魔）：104-564 satte anatthe niyojento māretīti māro; 169-923 rūpaṃ kho, rādha, māro; 16-1363 pañca mārā。所谓非术语用例实为动词 māreti/mārehi（24-261 tvaṃ asukaṃsattaṃ mārehīti），不是本词	REVIEW
+māra	非术语	cat	DEL	该行描述的 māreti/mārehi 是动词「杀」，非 māra 的词义，仅是检索词形展开混入（24-261 asukaṃsattaṃ mārehīti；14-1658 pitādīnam ārādeso 亦为误切）；本词无普通义用例	REVIEW
+nāga	圣者	retag	漏尽者的称号	按用户 tag 规则称号类写「某某的称号」：164-815 'Nāgo'ti kho, bhikkhu, khīṇāsavassetaṃ bhikkhuno adhivacanaṃ；150-1058 nāgo ca bhagavā；150-2523 Paccekasambuddhopi nāgo（佛、辟支佛皆为漏尽者）	REVIEW
+samudaya	非术语	zh	积聚	语料中诸法、世间、苦的“生起”都在集（术语）义内（97-616 Samudayoti nibbatti；182-1069 khaṇikasamudaya），普通用法是业等的积聚（100-898 piṇḍakaraṇatthāya）	REVIEW
+dīgha		addrow	4|长音||长音|语法书中与短音（rassa）相对的长元音：两个同类元音中后者称长音，发音时长为短音的两倍；律注说羯磨文当长读而短读则为过失。	22-34 so so dīgho nāma hoti … dīghakālo nāma rassehi diguṇakālo；142-539 dīghe vattabbe rassaṃ；语法书约 451/1766 次	REVIEW
+dīgha		addrow	4|长老名||迪伽长老|斯里兰卡持律师承中迦拉苏摩那之后的长老（thero ca dīghanāmako），其后为迪伽须摩那。	138-322 Visārado kāḷasumano, thero ca dīghanāmako；217-19；62-152 tassa sisso dīgho, tassa sisso dīgha sumano	REVIEW
+pabbata	人名	retag	国王名	108-3689 mithilanagare pabbato nāma rājā ahosi；人物 tag 须为身份+名，且另有同名辟支佛	REVIEW
+pabbata	*	addrow	3|辟支佛名||巴巴达辟支佛|《仙人隐没山经》偈所列辟支佛之一。	166-412 Padumuttaro rakkhito pabbato ca; 166-416 Paccekabuddhā bhavanettikhīṇā	REVIEW
+khattiya		cat	1	所有抽样用例（种姓、灌顶王、王子、刹帝利群体）都指刹帝利种姓：95-266 Cattārome vaṇṇā – khattiyā, brāhmaṇā, vessā, suddā；150-821 Khattiyāti ye keci khattiyajātikā；131-1177 jātikhattiyā；无非术语用法	REVIEW
+sota	经	retag	流	171-2042 ariyo aṭṭhaṅgiko maggo soto; 149-2439 Sotaṃ vuccati taṇhā（tag「经」是领域标签，不能一眼看出义项；此行两类用法都是「流」）	REVIEW
+paṭipanna		retag	向道者	非术语用法占多数（用户规则：此时术语行也加 tag）：非术语如 87-943 attahitāya paṭipanno、140-57 addhānamaggaṃ paṭipannaṃ、85-89 nibbidāya…paṭipanno hoti；术语义只见于 X-phalasacchikiriyāya/arahattāya paṭipanno 与 cattāro paṭipannā（76-543、91-768）	REVIEW
+jetavana	缅甸寺	retag	实皆寺	62-625 jeyyapuranagaraṃ … jetavanavihārasamīpe（tag「缅甸寺」与「缅甸附属寺」分不清，改为地名）	REVIEW
+jetavana	缅甸附属寺	retag	胜城附属寺	62-535 vijayapure sāsanavaṃsaṃ; 62-540 Jetavanaṃ nāma parivāravihāraṃ（属胜城一系七寺）	REVIEW
+jetavana	*	addrow	2|补拉提城寺||揭德林|斯里兰卡波罗迦摩巴忽王在补拉提城所建的揭德林寺，摄义解明复注等的作者住此著述。	178-1814 Ramme pulatthi nagare; 178-1815 Raññā parakkama bhujena; 178-1816 Kārāpite vasati jetavane vihāre	REVIEW
+jetavana	*	addrow	2|帝利耶山寺||揭德林|缅甸苏拉基帝王在帝利耶山洞中所建、施给林居长老的揭德林寺。	62-681 sace tvaṃ vane theraṃ paṭhamaṃ passasi, tvaṃyeva vihāraṃ kārāpetvā; 62-682 tiriyapabbatakandare jetavanaṃ nāma vihāraṃ kārāpetvā adāsi	REVIEW
+hīna		retag	劣中胜	普通义占多数（经律 214-45 hīnā jāti、125-1822 hīnāya、74-2611 hīno hoti jātiyā 等；前 100 条命中约六成非术语），按「非术语占多数则术语行加 tag」规则，术语行加自解释 tag；术语义见 73-1800、73-2223 ime dhammā hīnā	REVIEW

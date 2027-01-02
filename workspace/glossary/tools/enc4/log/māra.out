@@ -1,0 +1,25 @@
+I wrote the `māra` entry and the proposal files. `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and a program confirmed every Pali quote is an exact substring of the fetched text.
+
+**Files written**
+- `workspace/glossary/encyclopedia/māra.md`: `word: māra`, `meaning: 魔`
+- `workspace/glossary/tools/enc4/prop/māra.tsv`
+- `workspace/glossary/tools/enc4/newterms/māra.tsv`
+- Intermediate files are in `tools/enc4/work/māra/`.
+
+**Sense decision:** there is one term sense, so I wrote one untagged entry and no disambiguation page.
+- Every corpus use of māra I found across sutta, vinaya and abhidhamma (mūla, aṭṭhakathā, ṭīkā) means Māra. That covers Māra the devaputta, the five Māras (kilesa-, khandha-, abhisaṅkhāra-, maccu-, devaputtamāra; 16-1363, 121-569, 204-1200), and the aggregates or death called Māra (169-923, 135-410).
+- **Non-term use:** the word itself has none. The verbs māreti/mārehi (杀, 令死) only show up because the search expands the lemma to those forms; they are a different word (e.g. 24-261 *tvaṃ asukaṃsattaṃ mārehīti*). The entry says this in its own section.
+- None of the Khuddaka books has a chapter about Māra (Buddhavaṃsa, Therī-apadāna, Thera- and Therīgāthā). He appears only in verses that answer him, e.g. 144-8308.
+
+**Proposal lines: 2 (0 AUTO / 2 REVIEW)**
+- Change the main row's category from 3 to 1.
+- Delete the 非术语 row, because it describes the verb forms rather than a sense of māra.
+
+**Missing terms: 5**
+- khandhamāra 蕴魔
+- abhisaṅkhāramāra 行作魔
+- maccumāra 死魔
+- namuci 那牟质
+- pāpimant 波旬
+
+In the entry these are written as plain Chinese with no mark.

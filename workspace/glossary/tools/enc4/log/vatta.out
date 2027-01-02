@@ -1,0 +1,26 @@
+I wrote one entry for `vatta` (duty): `check_marks.py` prints OK, `check_table.py` prints 「表一致 OK」, and all 34 Pali quotations were checked by a program against the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/vatta.md`
+- `tools/enc4/prop/vatta.tsv`
+- `tools/enc4/newterms/vatta.tsv`
+- Intermediate files in `tools/enc4/work/vatta/`
+
+**Sense decision:** one term sense, the untagged row 义务. Category 3 stays.
+- **Term use (most hits, mainly vinaya):** the duties the Buddha laid down for bhikkhus:
+  - the fourteen duties of the Vattakkhandhaka (216-1986, 216-2267, 211-1185);
+  - the 43 duties of bhikkhus under probation, which are undertaken and set aside (216-485, 201-3684, 141-65);
+  - the duty tied to a saṅgha act (217-2881, 142-378).
+
+  The commentaries define it as conduct "to be carried out" and say breaking a duty is a lapse of custom, not an offence (205-1244). The Vattakkhandhaka verses say that without fulfilling the duties one cannot fulfil sīla (216-2268).
+- **Non-term use exists:**
+  - "custom, practice" in general, as in Maghadeva's "good custom" (165-917);
+  - forms of other words that the search also returns: vattā "speaker" (101-869), and verb forms of vattati (189-638).
+- The earlier guess of a separate "vow" sense is not in the entry: the one such hit I saw (195-1586, a vow of resolve) was not enough to settle it, and I proposed no row for it.
+
+**Proposal lines:** 3 (3 AUTO / 0 REVIEW)
+- Rewrite the 简要解释 of the main row.
+- Change the 非术语 row's Chinese to 惯例/说者/转起.
+- Rewrite the 非术语 row's 简要解释.
+
+**Missing terms:** 9 — ābhisamācārikasīla, ābhisamācārika, ācariyavatta, saddhivihārikavatta, antevāsikavatta, vaccakuṭivatta, mahāvatta, pārivāsikavatta, paṭivatta.

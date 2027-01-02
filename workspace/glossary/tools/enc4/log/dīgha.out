@@ -1,0 +1,33 @@
+I wrote three sense entries and a disambiguation page for dīgha. Every Pali quote matches the fetched corpus text, `check_marks.py` prints OK and `check_table.py` prints 「表一致 OK」.
+
+**Files written**
+- `encyclopedia/dīgha@将军名.md` (长迦罗衍那)
+- `encyclopedia/dīgha@夜叉名.md` (迪伽)
+- `encyclopedia/dīgha@书名.md` (长部)
+- `encyclopedia/dīgha@消歧义.md`
+- `tools/enc4/prop/dīgha.tsv`
+- `tools/enc4/newterms/dīgha.tsv`
+- Intermediate files are in `tools/enc4/work/dīgha/`.
+
+Each sense entry opens with the hatnote line.
+
+**Sense decision:** the word is ambiguous, and 类 4 stays. All three term rows have corpus support.
+- **将军名:** the general dīgho kārāyano in 165-1138 and 165-1139. The commentary at 131-1057 says he was Bandhula's nephew, made general by the king.
+- **夜叉名:** dīgho parajano yakkho in 164-1119 to 164-1121, and the yakkha-leader list in 95-1153. The commentary at 130-2317 calls him one of the 28 yakkha generals.
+- **书名:** only in commentary prefaces and a later text: 103-14 (Dīghassa dīghasuttaṅkitassa), 99-26 (Dīghassa majjhimassa ca) and the five-nikāya list at 4-118.
+
+**Non-term use:** it is the large majority. Examples are dīghaṃ assasati (64-1619), dīgho kappo (168-879) and dīgho bālānaṃ saṃsāro (156-198).
+
+**Two term senses missing from the table (proposed for review):**
+- **长音 (long vowel):** the grammar term. Grammar books hold about 451 of the 1766 occurrences, e.g. 22-34 (so so dīgho nāma hoti … rassehi diguṇakālo). The vinaya commentary also uses it at 142-539 (dīghe vattabbe rassaṃ).
+- **长老名 (Elder Dīgha):** an elder in the Sri Lankan vinaya lineage, at 138-322 and 217-19 (thero ca dīghanāmako) and 62-152.
+
+I wrote no entries for these two, because their rows don't exist yet.
+
+**Proposal lines:** 5 in total, 3 AUTO and 2 REVIEW.
+- **AUTO:** corrected 简要解释 for the 夜叉名, 将军名 and 书名 rows.
+- **REVIEW:** the two addrow lines above (长音 and 长老名).
+
+**Missing terms:** 2.
+- medāḷupa (梅达卢巴, 165-1139)
+- yakkhasenāpati (夜叉将, 130-2317)

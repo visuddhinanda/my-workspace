@@ -1,0 +1,21 @@
+**Files written**
+- `encyclopedia/samāpatti.md`: one entry, `word: samāpatti`, `meaning: 等至`, with 24 citations. All 34 quoted Pali segments were checked by program against the `wikipali get` text. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. Intermediate files are in `tools/enc4/work/samāpatti/`.
+- `tools/enc4/prop/samāpatti.tsv`
+- `tools/enc4/newterms/samāpatti.tsv`
+
+**Sense decision: one term sense, plus a real non-term use.** So there is one entry and no disambiguation page. The category 3 rows are correct as they stand.
+- **Term (等至, untagged row), the large majority of hits:**
+  - Kinds of attainment: Netti 153-595; the three kinds by jhāna factors, Dhs 73-2135.
+  - The eight attainments: Pp 76-197, Vism 64-988, 65-1943.
+  - The three attainments in the Vinaya's "上人法", which the commentary explains as 果等至: 214-237, 138-1942.
+  - Fruit and cessation attainments: MN 164-1549, 166-247; Vism 65-2076, 64-2231.
+- **Non-term (陷入/生起某法):** clearly present in the sutta mūla stock phrases and in the commentaries.
+  - "avijjā pubbaṅgamā akusalānaṃ dhammānaṃ samāpattiyā" (171-8) and "hirīyati … akusalānaṃ dhammānaṃ samāpattiyā" (88-12).
+  - The commentaries gloss it as samāpajjanā / uppatti (137-7, 101-13).
+  - In the vinaya ṭīkā, kayavikkayasamāpatti means simply engaging in buying and selling (211-450).
+
+**Proposals:** 1 line, 1 AUTO / 0 REVIEW. It updates the 简要解释 of the 非术语 row with the corpus examples.
+
+**Missing terms:** 1, hirībala 惭力 (88-12). It is written as plain Chinese in the entry.
+
+I based the entry on 224 of the 1,116 hits and noted that at its end. I used the 80 mūla hits, the 74 bold hits, the Visuddhimagga hits and one extra sutta search.

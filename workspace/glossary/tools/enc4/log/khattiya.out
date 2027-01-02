@@ -1,0 +1,16 @@
+I wrote one entry for khattiya. Every passage I sampled uses the word for a member of the khattiya caste, so I'm proposing to delete the ordinary-use row and, pending your review, make it category 1.
+
+**Files written**
+- `encyclopedia/khattiya.md` (`word: khattiya`, `meaning: 刹帝利`). It has 37 Pali quotes across 30 passages, and a program confirmed each quote appears exactly in the `wikipali get` text. `check_marks.py` printed OK and `check_table.py` printed 表一致 OK.
+- `tools/enc4/prop/khattiya.tsv`
+- `tools/enc4/newterms/khattiya.tsv`
+- Intermediate files are in `tools/enc4/work/khattiya/`.
+
+**Sense decision:** one term sense, the untagged main row 刹帝利. No disambiguation page. In the 148 hits I sampled (68 bold commentary hits and 80 mūla hits, out of 1177), the word always means a member of the khattiya caste. That covers the caste itself, an anointed king, a prince and khattiya groups. The commentaries say so directly: "jātikhattiyā" (131-1177), "abhisittā ca anabhisittā ca khattiyajātikā" (104-706) and "Khattiyoti rājakumāro" (133-624). I found no non-term use, meaning none that refers to nobility in general without the caste. The entry says this in its own section.
+
+**Proposals: 3 lines (2 AUTO, 1 REVIEW)**
+- AUTO: delete the 非术语 row (王族人), since the corpus doesn't support it.
+- AUTO: rewrite the main row's 简要解释 (short explanation) from the corpus.
+- REVIEW: change the main row's 类 (category) from 3 to 1.
+
+**Missing terms: 1.** `muddhāvasitta` is a variant spelling of `muddhābhisitta` and is common in the suttas (e.g. 86-47). It isn't in the master table, so I left it as plain Chinese in the entry and suggested it as a redirect.

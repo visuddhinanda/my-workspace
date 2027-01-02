@@ -20,7 +20,7 @@ rasa 作为作用，是注释书界定诸法的四门之一，与[[lakkhaṇa]]�
 
 ## 在论中的运用
 
-论的注释依四门界定诸法。[[dhammasaṅgaṇīaṭṭhakathā]]说味（[[rasa]]）“*jivhāviññāṇassa visayabhāvaraso*”（以作为[[jivhāviññāṇa]]的境为作用）({{para|id=96-2096|style=reference}})；[[abhidhammāvatāra]]也这样说。({{para|id=177-2217|style=reference}})
+论的注释依四门界定诸法。[[dhammasaṅgaṇīaṭṭhakathā]]说[[rasa]]“*jivhāviññāṇassa visayabhāvaraso*”（以作为[[jivhāviññāṇa]]的境为作用）({{para|id=96-2096|style=reference}})；[[abhidhammāvatāra]]也这样说。({{para|id=177-2217|style=reference}})
 
 [[abhidhammatthasaṅgaha]]把四门用于观禅：“*Lakkhaṇarasapaccupaṭṭhānapadaṭṭhānavasena nāmarūpa pariggaho diṭṭhivisuddhi nāma*”（依[[lakkhaṇa]]、作用、[[paccupaṭṭhāna]]、[[padaṭṭhāna]]把握[[nāma]]与[[rūpa]]，名为[[diṭṭhivisuddhi]]）。({{para|id=178-820|style=reference}})
 

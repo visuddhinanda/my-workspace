@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "rows": [
+    {
+      "book": 22,
+      "paragraph": 27,
+      "rank": 231010,
+      "paliTitle": "Garusaññārāsi",
+      "path": [
+        {
+          "book": 27,
+          "paragraph": 27,
+          "title": "niruttidīpanīpāṭha",
+          "level": 0
+        },
+        {
+          "book": 22,
+          "paragraph": 2,
+          "title": "Niruttidīpanīpāṭha",
+          "level": 1
+        },
+        {
+          "book": 22,
+          "paragraph": 16,
+          "title": "1. Sandhikaṇḍa",
+          "level": 2
+        },
+        {
+          "book": 22,
+          "paragraph": 18,
+          "title": "Garusaññārāsi",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 27,
+          "title": "niruttidīpanī."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/22-18/read#27",
+      "highlight": "A, ā avaṇṇo, i, ī ivaṇṇo, u, ū uvaṇṇo, eta, e etavaṇṇo, ota, o otavaṇṇo. Samāno vaṇṇo suti etesanti savaṇṇā, <b><mark>sarūpā</mark></b>ti ca vuccanti, samānaṃ rūpaṃ suti etesanti <mark>sarūpā</mark>."
+    }
+  ]
+}

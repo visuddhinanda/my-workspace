@@ -1,0 +1,11 @@
+**Files written**
+- `workspace/glossary/encyclopedia/sampayuttaka.md`: passes `check_marks.py` (OK) and `check_table.py` (表一致 OK). A script confirmed all 18 Pali quotes are exact substrings of the `wikipali get` text, after tidying the spacing and quote marks.
+- `tools/enc4/prop/sampayuttaka.tsv`
+- `tools/enc4/newterms/sampayuttaka.tsv`: left empty, no missing terms.
+- Intermediate files are in `tools/enc4/work/sampayuttaka/`.
+
+**Sense decision:** there is one term sense, so I wrote one untagged entry with meaning 相应. The word means "the states associated with a given state" and usually appears as sampayuttakā khandhā or sampayuttakā dhammā. It is concentrated in the Abhidhamma, especially the Paṭṭhāna (e.g. 70-4003, 70-4029). In the sutta and vinaya collections it appears only in commentaries and sub-commentaries, with the same meaning (104-359, 138-655, 209-478). None of the sampled hits is an ordinary use. The entry ends with 「本词条基于前 40 / 共 1655 条命中撰写」.
+
+**Proposals:** 1 line, 1 AUTO and 0 REVIEW. It rewrites the 简要解释, because the current text 「相应心所」 is too narrow. The corpus uses the word for all the states associated with something: touch (phassa), mind (citta), roots (hetu), nutriments (āhāra) and so on (118-1351, 70-4029, 98-2485).
+
+**Missing terms:** 0.

@@ -1,0 +1,21 @@
+I wrote one entry for ārāma (园). `check_marks.py` printed OK and `check_table.py` printed 表一致 OK. A script confirmed that all 28 Pali quotes are exact substrings of the fetched texts.
+
+**Files written**
+- `workspace/glossary/encyclopedia/ārāma.md`
+- `workspace/glossary/tools/enc4/prop/ārāma.tsv`
+- `workspace/glossary/tools/enc4/newterms/ārāma.tsv`
+- Working files are in `enc4/work/ārāma/`.
+
+**Sense decision:** one term sense, the untagged main row 园 (category 3 stays as it is). No disambiguation page was needed.
+- **Term sense, the large majority of hits:** a garden or the Sangha's monastery park.
+  - The Vinaya defines it as a flower or fruit garden (213-225, 141-360).
+  - The bhikkhunī rules define it as a place made for people's amusement (214-3081).
+  - It is a Sangha monastery park, as with Veḷuvana (215-302) and Anāthapiṇḍika's Jetavana (216-1599, 123-223, 77-3067).
+  - It is the first class of items that may not be given away (216-1669), and it sets the boundaries in several training rules (213-1967, 214-1526, 214-3187).
+- **Ordinary use (the 非术语 row 喜乐), a small share:** in the sub-commentaries ārāma also means "delight", mostly in compounds such as bhāvanārāma and dhammārāma (182-1278, 24-343). I left these unmarked.
+
+**Proposals:** 1 line, AUTO 1 / REVIEW 0. It rewrites the 简要解释 of the main row to include the bhikkhunī-rule definition and how a park given to the Sangha becomes a monastery park.
+
+**Missing terms:** 2.
+- ārāmaṭṭha 园中物 (213-225)
+- ajjhārāma 园内 (214-1526)

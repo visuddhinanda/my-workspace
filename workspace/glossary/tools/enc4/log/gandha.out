@@ -1,0 +1,22 @@
+I wrote one entry for `gandha` and two AUTO table corrections. `check_marks.py` prints OK, `check_table.py` prints 表一致 OK, and all 25 quotes were checked by a program as exact substrings of the `wikipali get` text.
+
+**Files written**
+- `encyclopedia/gandha.md`: the entry for the untagged main row, with `meaning: 香`.
+- `tools/enc4/prop/gandha.tsv`: the two proposals.
+- Working files are in `tools/enc4/work/gandha/` (search results, fetched texts, lookup output, `verify.py`).
+
+**Sense decision: one term sense, category 3 is correct.**
+- **Term sense (the untagged row, 香):** the thing the nose smells, one of the twelve sense bases (十二处) next to sights, sounds, tastes and touches.
+  - This is the main use in the sutta and abhidhamma root texts (149-705, 170-682, 88-931, 73-1354).
+  - The commentaries define it (97-182, 177-2218, 65-342), and the Vinaya uses it in the frightening rule (214-1085).
+  - The term sense is the main one, so the main row keeps no tag.
+- **Ordinary use exists (the 非术语 row, 气味):**
+  - perfume used for offerings or on the body (100-770, 214-3567, 216-1303);
+  - smell in general, and the "fragrance of virtue" figure of speech (86-848/852/855). The Yamaka says this kind of fragrance is not the sense base: *Sīlagandho … gandho, na gandhāyatanaṃ* (78-1685);
+  - in one Vinaya commentary, "vulture" (202-485, *gandheti gijjhe*).
+
+**Proposals: 2 lines, 2 AUTO / 0 REVIEW.** Both change the 非术语 row: a clearer 简要解释 (`ex`), and 其他释义 (`other`) = 香料,鹫.
+
+**Missing terms: 0.** I did not create `newterms/gandha.tsv`. Five marks (sīla, samādhi, paññā, paccupaṭṭhāna, kāmaguṇa) were not printed by `term_lookup`, because in the cited Pali they appear only inside compounds. I checked that they are master-table rows with empty tags, and `check_marks` accepts them.
+
+The entry ends with 「本词条基于前 196 / 共 1195 条命中撰写」.

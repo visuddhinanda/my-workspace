@@ -1,0 +1,21 @@
+I wrote one entry for `hīna`, because the corpus supports only one term sense. Its Pali quotes all match the fetched text (checked by script), and `check_marks.py` and `check_table.py` both pass.
+
+**Files written**
+- `workspace/glossary/encyclopedia/hīna.md`: the entry for the untagged 劣 row.
+- `tools/enc4/prop/hīna.tsv`: table corrections.
+- `tools/enc4/newterms/hīna.tsv`: one missing term.
+- Working files are in `tools/enc4/work/hīna/`.
+
+**Sense decision**
+- **Term sense (劣):** the first item of the 劣三法 (劣·中·胜). [[dhammasaṅgaṇīpāḷi]] defines the inferior dhammas as the three unwholesome roots with their associated states and the three kinds of action they produce. It then sums them up as the twelve unwholesome consciousnesses (73-1800, 73-2223).
+  - The same three grades are applied to the aggregates, the truths and the faculties in [[vibhaṅgapāḷi]] (74-28, 74-813, 74-870).
+  - They are also used to grade wholesome consciousness by the strength of desire, energy, mind or investigation (73-744, 96-1635, 64-117).
+- **Ordinary use (低贱), not a term:** exists and is common. Examples are low birth, name and trade in the insult rule (214-45), the person "low by birth" in the conceit passages (74-2611), and "returning to the low life", meaning lay life (125-1822).
+- **Ordinary use is the majority.** Roughly 60% of the first 100 hits are ordinary, so your rule that the term row must then carry a tag applies (proposed below).
+- There are only two rows, so no disambiguation page.
+
+**Proposals: 4 lines (3 AUTO, 1 REVIEW)**
+- AUTO: rewrite the 简要解释 of both rows, and add 其他释义 `低下,卑劣,下劣` to the 非术语 row.
+- REVIEW: give the term row the tag `劣中胜`. If you approve, the entry file needs renaming to `hīna@劣中胜.md`.
+
+**Missing terms: 1** — ñāṇasampayutta 智相应 (73-744). The entry writes it as plain Chinese for now.

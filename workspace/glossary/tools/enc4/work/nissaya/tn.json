@@ -1,0 +1,959 @@
+{
+  "count": 17,
+  "rows": [
+    {
+      "book": 149,
+      "paragraph": 2606,
+      "rank": 930040,
+      "paliTitle": "192.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 2533,
+          "title": "16. Sāriputtasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 2603,
+          "title": "192.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 458,
+          "title": "Mnd I"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 561,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 364,
+          "title": "mahāni"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2606,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-2603/read#2606",
+      "highlight": "<b>Taṃ buddhaṃ asitaṃ tādi</b>nti. <b>Buddho</b>ti yo so bhagavā sayambhū anācariyako pubbe ananussutesu dhammesu sāmaṃ saccāni abhisambujjhi, tattha ca sabbaññutaṃ pāpuṇi [patto (syā.)], balesu ca vasībhāvaṃ pāpuṇi. <b>Buddho</b>ti kenaṭṭhena buddho? Bujjhitā saccānīti buddho, bodhetā pajāyāti buddho, sabbaññutāya buddho, sabbadassāvitāya buddho, anaññaneyyatāya buddho, visavitāya buddho, khīṇāsavasaṅkhātena buddho, nirupakkilesasaṅkhātena buddho, ekantavītarāgoti buddho, ekantavītadosoti buddho, ekantavītamohoti buddho, ekantanikkilesoti buddho, ekāyanamaggaṃ gatoti buddho, eko anuttaraṃ sammāsambodhiṃ abhisambuddhoti buddho, abuddhivihatattā  buddhipaṭilābhattā buddho. Buddhoti netaṃ  mātarā kataṃ na pitarā kataṃ, na bhātarā kataṃ, na bhaginiyā kataṃ, na mittāmaccehi kataṃ, na ñātisālohitehi  kataṃ, na samaṇabrāhmaṇehi kataṃ, na devatāhi kataṃ. Vimokkhantikametaṃ buddhānaṃ bhagavantānaṃ bodhiyā mūle saha sabbaññutañāṇassa paṭilābhā sacchikā paññatti, yadidaṃ buddhoti – taṃ buddhaṃ. <b>Asita</b>nti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca. Katamo <mark>taṇhānissayo</mark>? Yāva taṇhāsaṅkhātena sīmakataṃ odhikataṃ [pariyādikataṃ (syā.)] pariyantakataṃ pariggahitaṃ mamāyitaṃ – idaṃ mama, etaṃ mama, ettakaṃ mama, ettāvatā mama, mama rūpā saddā gandhā rasā phoṭṭhabbā, attharaṇā pāvuraṇā dāsidāsā ajeḷakā kukkuṭasūkarā hatthigavāssavaḷavā, khettaṃ vatthuṃ hiraññaṃ suvaṇṇaṃ, gāmanigamarājadhāniyo raṭṭhañca janapado ca koso ca koṭṭhāgārañca, kevalampi mahāpathaviṃ taṇhāvasena mamāyati, yāvatā aṭṭhasataṃ taṇhāvicaritaṃ – ayaṃ <mark>taṇhānissayo</mark>."
+    },
+    {
+      "book": 149,
+      "paragraph": 2607,
+      "rank": 557620,
+      "paliTitle": "192.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 2533,
+          "title": "16. Sāriputtasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 2603,
+          "title": "192.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 345,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 562,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2607,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-2603/read#2607",
+      "highlight": "Katamo  <mark>diṭṭhinissayo</mark>? Vīsativatthukā sakkāyadiṭṭhi, dasavatthukā micchādiṭṭhi, dasavatthukā antaggāhikā diṭṭhi. Yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ diṭṭhivipphanditaṃ diṭṭhisaññojanaṃ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho viparītaggāho vipallāsaggāho  micchāgāho ‘‘ayāthāvakasmiṃ yāthāvaka’’nti gāho yāvatā dvāsaṭṭhi diṭṭhigatāni – ayaṃ <mark>diṭṭhinissayo</mark>."
+    },
+    {
+      "book": 66,
+      "paragraph": 98,
+      "rank": 462020,
+      "paliTitle": "Sīlappabhedakathāvaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 71,
+          "title": "1. Sīlaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 91,
+          "title": "Sīlappabhedakathāvaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 32,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 98,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-91/read#98",
+      "highlight": "‘‘Nissitānissitavasenā’’ti ettha labbhamānanissayaṃ tāva dassetuṃ <b>‘‘nissayo’’</b>tiādi vuttaṃ. Tattha taṇhācaritena nissayitabbato taṇhāva <b><mark>taṇhānissayo</mark></b>. Tathā <b><mark>diṭṭhinissayo</mark></b>. Diṭṭhicarito hi asatipi diṭṭhiyā taṇhāvirahe diṭṭhinissitova pavattati. <b>Devo</b>ti catumahārājasakkasuyāmādipākaṭadevamāha. <b>Devaññataro</b>ti apākaṭaṃ. Taṇhaṃ eva nissitanti <b>taṇhānissitaṃ</b>. Taṇhāya nissitanti ca keci vadanti. Tesaṃ ‘‘dve nissayā’’tiādinā virujjhati. <b>Suddhidiṭṭhiyā</b>ti ‘‘iti saṃsārasuddhi bhavissatī’’ti evaṃ pavattadiṭṭhiyā, lokuttaraṃ sīlanti adhippāyo. <b>Tassevā</b>ti lokuttarasseva sambhārabhūtaṃ kāraṇabhūtaṃ, vivaṭṭūpanissayanti attho."
+    },
+    {
+      "book": 191,
+      "paragraph": 895,
+      "rank": 462020,
+      "paliTitle": "12. Otaraṇahāravibhaṅgavibhāvanā",
+      "path": [
+        {
+          "book": 232,
+          "paragraph": 232,
+          "title": "nettivibhāvinī",
+          "level": 0
+        },
+        {
+          "book": 191,
+          "paragraph": 3,
+          "title": "Nettivibhāvinī",
+          "level": 1
+        },
+        {
+          "book": 191,
+          "paragraph": 321,
+          "title": "4. Paṭiniddesavāraatthavibhāvanā",
+          "level": 2
+        },
+        {
+          "book": 191,
+          "paragraph": 887,
+          "title": "12. Otaraṇahāravibhaṅgavibhāvanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 325,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 199,
+          "title": "nett-vi"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 895,
+          "title": "netti.vibhā."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/191-887/read#895",
+      "highlight": "<b>Nissitassa</b>  <b>calita</b>nti ettha ‘‘nissayo katividho’’ti pucchitabbattā <b>‘‘nissitassa calitanti nissayo nāmā’’</b>tiādi vuttaṃ. <b>Tatthā</b>ti tesu duvidhesu taṇhānissayadiṭṭhinissayesu  yā cetanā <b>rattassa</b> puggalassa niddhāritā, <b>ayaṃ</b> cetanādhammo <b><mark>taṇhānissayo</mark></b> nāma. Yā cetanā <b>mūḷhassa</b> puggalassa niddhāritā. <b>Ayaṃ</b> cetanādhammo <b><mark>diṭṭhinissayo</mark></b> nāma. Sā duvidhā cetanā pana saṅkhārā nāma. Saṅkhārapaccayā viññāṇaṃ…pe… sabbo paṭiccasamuppādo niddhārito. <b>Ayaṃ</b> vuttappakārā otaraṇā paṭiccasamuppādehi otaraṇā nāma."
+    },
+    {
+      "book": 121,
+      "paragraph": 504,
+      "rank": 279030,
+      "paliTitle": "12. Otaraṇahāravibhaṅgavaṇṇanā",
+      "path": [
+        {
+          "book": 139,
+          "paragraph": 139,
+          "title": "nettippakaraṇa-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 121,
+          "paragraph": 3,
+          "title": "Nettippakaraṇa-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 121,
+          "paragraph": 199,
+          "title": "4. Paṭiniddesavāravaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 121,
+          "paragraph": 501,
+          "title": "12. Otaraṇahāravibhaṅgavaṇṇanā",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 127,
+          "title": "netti-ṭṭha"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 504,
+          "title": "netti.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/121-501/read#504",
+      "highlight": "43. <b>Nissitassa calita</b>nti taṇhādiṭṭhivasena kammaṃ anavaṭṭhānaṃ. <b>Cutūpapāto</b>ti aparāparaṃ cavanaṃ upapatanañca. Nissitapade labbhamānaṃ nissayanaṃ uddharanto āha – <b>‘‘nissayo nāmā’’</b>ti. <b><mark>Taṇhānissayo</mark></b>ti taṇhābhiniveso. So hi taṇhācaritassa patiṭṭhābhāvena tathā vutto. Evaṃ  <b><mark>diṭṭhinissayo</mark></b>pi daṭṭhabbo. <b>Rattassa cetanā</b>ti cetanāpadhānattā saṅkhārakkhandhadhammānaṃ cetanāsīsena taṇhaṃ eva vadati. Tenevāha – <b>‘‘ayaṃ <mark>taṇhānissayo</mark>’’</b>ti. Yasmā pana viparītābhiniveso mohassa balavabhāve eva hoti, tasmā <b>‘‘yā mūḷhassa cetanā, ayaṃ <mark>diṭṭhinissayo</mark>’’</b>ti vuttaṃ."
+    },
+    {
+      "book": 192,
+      "paragraph": 1596,
+      "rank": 231010,
+      "paliTitle": "2. Alagaddūpamasuttavaṇṇanā",
+      "path": [
+        {
+          "book": 233,
+          "paragraph": 233,
+          "title": "līnatthappakāsanā",
+          "level": 0
+        },
+        {
+          "book": 192,
+          "paragraph": 3,
+          "title": "(MN)Mūlapaṇṇāsa-ṭīkā",
+          "level": 1
+        },
+        {
+          "book": 192,
+          "paragraph": 1551,
+          "title": "3. Opammavaggo",
+          "level": 2
+        },
+        {
+          "book": 192,
+          "paragraph": 1568,
+          "title": "2. Alagaddūpamasuttavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 2,
+          "page": 88,
+          "title": null
+        },
+        {
+          "type": "My",
+          "volume": 2,
+          "page": 93,
+          "title": "ma-ṭī 1"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1596,
+          "title": "ma.ni.ṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/192-1568/read#1596",
+      "highlight": "243. <b>Ettāvatā</b>ti ‘‘evaṃ vutte’’tiādinā, pucchānusandhivasena pavattāya ‘‘chayimāni, bhikkhave, diṭṭhiṭṭhānānī’’tiādinā (ma. ni. 1.241) vā. Sāpi hi ajjhattakhandhavināse paritassanakaṃ dassetvā aparitassanakaṃ dassentī pavattāti tassanakassa suññatādassanaṃ akiccasādhakampi suññatādassanamevāti imesaṃ vasena <b>‘‘catukkoṭikā suññatā kathitā’’</b>ti vuttaṃ. <b>Bahiddhā parikkhāra</b>nti bāhiraṃ saviññāṇakaṃ aviññāṇakañca sattopakaraṇaṃ. Tañhi jīvitavuttiyā parikkhārakaṭṭhena ‘‘parikkhāro’’ti vuttaṃ. <b>Pariggahaṃ nāma katvā</b>ti <b>‘‘mama</b> ida’’nti pariggahetabbatāya pariggahitaṃ nāma katvā. Sabbopi diṭṭhiggāho ‘‘attā nicco dhuvo sassato, attā ucchijjati vinassatī’’tiādinā attadiṭṭhisannissayoyevāti vuttaṃ <b>‘‘sakkāyadiṭṭhipamukhā dvāsaṭṭhidiṭṭhiyo’’</b>ti. Ayāthāvaggāhinā abhinivesanapaññāpanānaṃ upatthambhabhāvato diṭṭhi eva nissayoti <b><mark>diṭṭhinissayo</mark>. Pariggaṇheyyā</b>ti niccādivisesayuttaṃ katvā  pariggaṇheyya. Kimevaṃ pariggahetuṃ sakkuṇeyya? <b>Sabbatthā</b>ti ‘‘taṃ, bhikkhave, attavādupādānaṃ upādiyetha, taṃ, bhikkhave, diṭṭhinissayaṃ nissayethā’’ti etesupi."
+    },
+    {
+      "book": 149,
+      "paragraph": 1296,
+      "rank": 6060,
+      "paliTitle": "91.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 1151,
+          "title": "10. Purābhedasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 1293,
+          "title": "91.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 1,
+          "page": 245,
+          "title": "Mnd I"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 179,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1296,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-1293/read#1296",
+      "highlight": "<b>Yassa</b>  <b>nissayatā natthī</b>ti. <b>Yassā</b>ti arahato khīṇāsavassa. <b>Nissayā</b>ti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. Tassa <mark>taṇhānissayo</mark> pahīno, <mark>diṭṭhinissayo</mark> paṭinissaṭṭho; taṇhānissayassa pahīnattā diṭṭhinissayassa paṭinissaṭṭhattā nissayatā yassa natthi na santi na saṃvijjati nupalabbhati, pahīnā samucchinnā vūpasantā paṭipassaddhā abhabbuppattikā ñāṇagginā daḍḍhāti – yassa nissayatā natthi."
+    },
+    {
+      "book": 149,
+      "paragraph": 705,
+      "rank": 4040,
+      "paliTitle": "46.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 585,
+          "title": "6. Jarāsuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 702,
+          "title": "46.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 103,
+          "title": "mahāni"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 96,
+          "title": null
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 161,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 705,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-702/read#705",
+      "highlight": "<b>Sabbattha</b>  <b>munī anissito</b>ti. Sabbaṃ vuccati dvādasāyatanāni – cakkhuñceva rūpā ca, sotañca saddā ca, ghānañca gandhā ca, jivhā ca rasā ca, kāyo ca phoṭṭhabbā ca, mano ca dhammā ca. <b>Munī</b>ti. Monaṃ vuccati ñāṇaṃ…pe… saṅgajālamaticca so muni. <b>Anissito</b>ti. Dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. Muni taṇhānissayaṃ pahāya diṭṭhinissayaṃ paṭinissajjitvā cakkhuṃ anissito sotaṃ anissito ghānaṃ anissito jivhaṃ anissito kāyaṃ anissito manaṃ anissito rūpe… sadde… gandhe… rase… phoṭṭhabbe… dhamme… kulaṃ… gaṇaṃ… āvāsaṃ… lābhaṃ… yasaṃ… pasaṃsaṃ… sukhaṃ… cīvaraṃ… piṇḍapātaṃ… senāsanaṃ… gilānapaccayabhesajjaparikkhāraṃ… kāmadhātuṃ… rūpadhātuṃ… arūpadhātuṃ… kāmabhavaṃ… rūpabhavaṃ… arūpabhavaṃ… saññābhavaṃ… asaññābhavaṃ … nevasaññānāsaññābhavaṃ… ekavokārabhavaṃ… catuvokārabhavaṃ… pañcavokārabhavaṃ… atītaṃ… anāgataṃ… paccuppannaṃ… diṭṭhaṃ… sutaṃ… mutaṃ… viññātaṃ… sabbe dhamme anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo vippamutto visaññutto vimariyādikatena cetasā viharatīti – sabbattha muni anissito."
+    },
+    {
+      "book": 149,
+      "paragraph": 1028,
+      "rank": 4040,
+      "paliTitle": "74.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 971,
+          "title": "9. Māgaṇḍiyasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 1015,
+          "title": "74.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 147,
+          "title": "mahāni"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 230,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1028,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-1015/read#1028",
+      "highlight": "<b>Anissāyā</b>ti  dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. Taṇhānissayaṃ pahāya diṭṭhinissayaṃ paṭinissajjitvā cakkhuṃ anissāya, sotaṃ anissāya, ghānaṃ anissāya, jivhaṃ anissāya, kāyaṃ anissāya, manaṃ anissāya, rūpe… sadde… gandhe… rase… phoṭṭhabbe… kulaṃ… gaṇaṃ… āvāsaṃ… lābhaṃ… yasaṃ… pasaṃsaṃ… sukhaṃ… cīvaraṃ… piṇḍapātaṃ… senāsanaṃ… gilānapaccayabhesajjaparikkhāraṃ… kāmadhātuṃ… rūpadhātuṃ… arūpadhātuṃ… kāmabhavaṃ… rūpabhavaṃ… arūpabhavaṃ… saññābhavaṃ… asaññābhavaṃ… nevasaññānāsaññābhavaṃ… ekavokārabhavaṃ… catuvokārabhavaṃ… pañcavokārabhavaṃ… atītaṃ… anāgataṃ… paccuppannaṃ… diṭṭhasutamutaviññātabbe dhamme anissāya aggaṇhitvā aparāmasitvā anabhinivisitvāti – santo  anissāya. <b>Bhavaṃ na jappe</b>ti kāmabhavaṃ na jappeyya, rūpabhavaṃ na jappeyya, arūpabhavaṃ na jappeyya nappajappeyya na abhijappeyyāti – santo anissāya bhavaṃ na jappe."
+    },
+    {
+      "book": 149,
+      "paragraph": 1297,
+      "rank": 4040,
+      "paliTitle": "91.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 1151,
+          "title": "10. Purābhedasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 1293,
+          "title": "91.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 294,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1297,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-1293/read#1297",
+      "highlight": "<b>Ñatvā</b>  <b>dhammaṃ anissito</b>ti. <b>Ñatvā</b>ti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā, ‘‘sabbe saṅkhārā aniccā’’ti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā, ‘‘sabbe saṅkhārā dukkhā’’ti… ‘‘sabbe dhammā anattā’’ti…pe… ‘‘yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhamma’’ntntti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā. <b>Anissito</b>ti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. Taṇhānissayaṃ pahāya diṭṭhinissayaṃ paṭinissajjitvā cakkhuṃ anissito, sotaṃ anissito, ghānaṃ anissito, jivhaṃ anissito, kāyaṃ anissito, manaṃ anissito, rūpe… sadde… gandhe… rase… phoṭṭhabbe… kulaṃ… gaṇaṃ… āvāsaṃ…pe… diṭṭhasutamutaviññātabbe dhamme anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo vippamutto visaññutto vimariyādikatena cetasā viharatīti – ñatvā dhammaṃ anissito."
+    },
+    {
+      "book": 149,
+      "paragraph": 2428,
+      "rank": 4040,
+      "paliTitle": "182.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 2229,
+          "title": "15. Attadaṇḍasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 2424,
+          "title": "182.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 341,
+          "title": "mahāni"
+        },
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 322,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2428,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-2424/read#2428",
+      "highlight": "<b>Ñatvā</b>  <b>dhammaṃ anissito</b>ti. <b>Ñatvā</b>ti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā. ‘‘Sabbe saṅkhārā aniccā’’ti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā, ‘‘sabbe saṅkhārā dukkhā’’ti…pe… ‘‘yaṃ kiñci samudayadhammaṃ sabbaṃ taṃ nirodhadhamma’’ntntti ñatvā jānitvā tulayitvā tīrayitvā vibhāvayitvā vibhūtaṃ katvā. <b>Anissito</b>ti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. Taṇhānissayaṃ pahāya diṭṭhinissayaṃ paṭinissajjitvā cakkhuṃ anissito… sotaṃ anissito… ghānaṃ anissito…pe… diṭṭhasutamutaviññātabbe  dhamme anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo vippamutto visaññutto vimariyādikatena cetasā viharatīti – ñatvā dhammaṃ anissito."
+    },
+    {
+      "book": 150,
+      "paragraph": 1162,
+      "rank": 4040,
+      "paliTitle": "34.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 649,
+          "title": "Pārāyanavagganiddeso",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 1099,
+          "title": "5. Dhotakamāṇavapucchāniddeso",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 1156,
+          "title": "34.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 87,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 1162,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-1156/read#1162",
+      "highlight": "<b>Idheva santo asito careyya</b>nti. <b>Idheva santo</b>ti idheva santo idheva samāno idheva nisinno samāno imasmiṃyeva āsane nisinno samāno imissāyeva parisāya nisinno samānoti, evampi – idheva santo. Atha vā, idheva santo upasanto vūpasanto nibbuto paṭippassaddhoti, evampi – idheva santo. <b>Asito</b>ti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>… taṇhānissayaṃ pahāya diṭṭhinissayaṃ paṭinissajjitvā cakkhuṃ anissito, sotaṃ anissito, ghānaṃ anissito, jivhaṃ anissito, kāyaṃ anissito, manaṃ anissito, rūpe… sadde… gandhe … rase… phoṭṭhabbe… dhamme… kulaṃ… gaṇaṃ… āvāsaṃ… lābhaṃ… yasaṃ… pasaṃsaṃ… sukhaṃ… cīvaraṃ… piṇḍapātaṃ… senāsanaṃ… gilānapaccayabhesajjaparikkhāraṃ… kāmadhātuṃ… rūpadhātuṃ… arūpadhātuṃ… kāmabhavaṃ… rūpabhavaṃ… arūpabhavaṃ… saññābhavaṃ… asaññābhavaṃ… nevasaññānāsaññābhavaṃ… ekavokārabhavaṃ… catuvokārabhavaṃ… pañcavokārabhavaṃ… atītaṃ… anāgataṃ… paccuppannaṃ… diṭṭhasutamutaviññātabbe [diṭṭhaṃ, sutaṃ, mutaṃ, viññātaṃ, sabbe. mahāni. 46 passitabbaṃ] dhamme asito anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo [nissaṭṭho (syā.)] vippamutto visaṃyutto vimariyādikatena cetasā. <b>Careyya</b>nti careyyaṃ vihareyyaṃ iriyeyyaṃ vatteyyaṃ yapeyyaṃ yāpeyyanti – idheva santo asito careyyaṃ. Tenāha so brāhmaṇo –"
+    },
+    {
+      "book": 150,
+      "paragraph": 2674,
+      "rank": 4040,
+      "paliTitle": "152.",
+      "path": [
+        {
+          "book": 169,
+          "paragraph": 169,
+          "title": "cūḷaniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 150,
+          "paragraph": 3,
+          "title": "Cūḷaniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 150,
+          "paragraph": 2239,
+          "title": "Khaggavisāṇasutto",
+          "level": 2
+        },
+        {
+          "book": 150,
+          "paragraph": 2240,
+          "title": "Khaggavisāṇasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 150,
+          "paragraph": 2653,
+          "title": "Catutthavaggo",
+          "level": 4
+        },
+        {
+          "book": 150,
+          "paragraph": 2669,
+          "title": "152.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 295,
+          "title": "cūḷani"
+        },
+        {
+          "type": "Thai",
+          "volume": 0,
+          "page": 412,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2674,
+          "title": "cūḷani."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/150-2669/read#2674",
+      "highlight": "<b>Anissito</b>  <b>chetva sinehadosa</b>nti. <b>Anissito</b>ti dve nissayā – <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca…pe… ayaṃ <mark>taṇhānissayo</mark>…pe… ayaṃ <mark>diṭṭhinissayo</mark>. <b>Sineho</b>ti dve snehā – taṇhāsneho ca diṭṭhisneho ca…pe… ayaṃ taṇhāsneho…pe… ayaṃ diṭṭhisneho. <b>Doso</b>ti yo cittassa āghāto paṭighāto paṭighaṃ paṭivirodho kopo pakopo sampakopo doso padoso sampadoso cittassa byāpatti manopadoso kodho kujjhanā kujjhitattaṃ doso dussanā dussitattaṃ byāpatti byāpajjanā byāpajjitattaṃ caṇḍikkaṃ asuropo anattamanatā cittassa. <b>Anissito chetva sinehadosa</b>nti so paccekasambuddho taṇhāsnehañca diṭṭhisnehañca dosañca chetvā ucchinditvā samucchinditvā pajahitvā vinodetvā byantīkaritvā anabhāvaṃ gametvā cakkhuṃ anissito, sotaṃ anissito…pe… diṭṭhasutamutaviññātabbe dhamme anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo vippamutto visaññutto vimariyādikatena cetasā viharatīti – anissito chetva sinehadosaṃ, eko care khaggavisāṇakappo. Tenāha so paccekasambuddho –"
+    },
+    {
+      "book": 153,
+      "paragraph": 502,
+      "rank": 4040,
+      "paliTitle": "12. Otaraṇahāravibhaṅgo",
+      "path": [
+        {
+          "book": 172,
+          "paragraph": 172,
+          "title": "nettippakaraṇapāḷi",
+          "level": 0
+        },
+        {
+          "book": 153,
+          "paragraph": 3,
+          "title": "Nettippakaraṇapāḷi",
+          "level": 1
+        },
+        {
+          "book": 153,
+          "paragraph": 125,
+          "title": "4. Paṭiniddesavāro",
+          "level": 2
+        },
+        {
+          "book": 153,
+          "paragraph": 486,
+          "title": "12. Otaraṇahāravibhaṅgo",
+          "level": 4
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 56,
+          "title": "nettippakaraṇa"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 502,
+          "title": "netti."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/153-486/read#502",
+      "highlight": "‘‘Nissitassa calita’’nti nissayo nāma duvidho <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca. Tattha yā rattassa cetanā, ayaṃ <mark>taṇhānissayo</mark>; yā mūḷhassa cetanā, ayaṃ <mark>diṭṭhinissayo</mark>. Cetanā pana saṅkhārā, saṅkhārapaccayā  viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, evaṃ sabbo paṭiccasamuppādo. Ayaṃ paṭiccasamuppādehi otaraṇā."
+    },
+    {
+      "book": 64,
+      "paragraph": 113,
+      "rank": 4018,
+      "paliTitle": "11.",
+      "path": [
+        {
+          "book": 70,
+          "paragraph": 70,
+          "title": "visuddhimagga",
+          "level": 0
+        },
+        {
+          "book": 64,
+          "paragraph": 2,
+          "title": "Visuddhimaggo(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 64,
+          "paragraph": 60,
+          "title": "1. Sīlaniddeso",
+          "level": 2
+        },
+        {
+          "book": 64,
+          "paragraph": 104,
+          "title": "Sīlappabhedakathā",
+          "level": 3
+        },
+        {
+          "book": 64,
+          "paragraph": 110,
+          "title": "11.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 13,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 113,
+          "title": "visuddhi.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/64-110/read#113",
+      "highlight": "Catutthaduke nissayoti dve nissayā <mark>taṇhānissayo</mark> ca <mark>diṭṭhinissayo</mark> ca. Tattha yaṃ ‘‘imināhaṃ sīlena devo vā bhavissāmi devaññataro vā’’ti (dī. ni. 3.320; ma. ni. 1.186; a. ni. 5.206; 7.50) evaṃ  bhavasampattiṃ ākaṅkhamānena pavattitaṃ, idaṃ <b>taṇhānissitaṃ</b>. Yaṃ ‘‘sīlena suddhī’’ti evaṃ suddhidiṭṭhiyā pavattitaṃ, idaṃ <b>diṭṭhinissitaṃ</b>. Yaṃ pana lokuttaraṃ lokiyañca tasseva sambhārabhūtaṃ, idaṃ <b>anissita</b>nti evaṃ nissitānissitavasena duvidhaṃ."
+    },
+    {
+      "book": 149,
+      "paragraph": 2608,
+      "rank": 3019,
+      "paliTitle": "192.",
+      "path": [
+        {
+          "book": 168,
+          "paragraph": 168,
+          "title": "mahāniddesapāḷi",
+          "level": 0
+        },
+        {
+          "book": 149,
+          "paragraph": 3,
+          "title": "Mahāniddesapāḷi",
+          "level": 1
+        },
+        {
+          "book": 149,
+          "paragraph": 4,
+          "title": "1. Aṭṭhakavaggo",
+          "level": 2
+        },
+        {
+          "book": 149,
+          "paragraph": 2533,
+          "title": "16. Sāriputtasuttaniddeso",
+          "level": 3
+        },
+        {
+          "book": 149,
+          "paragraph": 2603,
+          "title": "192.",
+          "level": 8
+        }
+      ],
+      "ref": [
+        {
+          "type": "PTS",
+          "volume": 2,
+          "page": 459,
+          "title": "Mnd I"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 2608,
+          "title": "mahāni."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/149-2603/read#2608",
+      "highlight": "Buddhassa bhagavato <mark>taṇhānissayo</mark> pahīno, <mark>diṭṭhinissayo</mark> paṭinissaṭṭho; taṇhānissayassa pahīnattā diṭṭhinissayassa paṭinissaṭṭhattā bhagavā cakkhuṃ asito, sotaṃ… ghānaṃ… jivhaṃ… kāyaṃ… manaṃ asito, rūpe… sadde… gandhe… rase… phoṭṭhabbe… kulaṃ… gaṇaṃ… āvāsaṃ… lābhaṃ… yasaṃ… pasaṃsaṃ… sukhaṃ… cīvaraṃ… piṇḍapātaṃ… senāsanaṃ… gilānapaccayabhesajjaparikkhāraṃ… kāmadhātuṃ… rūpadhātuṃ… arūpadhātuṃ … kāmabhavaṃ… rūpabhavaṃ… arūpabhavaṃ… saññābhavaṃ… asaññābhavaṃ… nevasaññānāsaññābhavaṃ… ekavokārabhavaṃ… catuvokārabhavaṃ… pañcavokārabhavaṃ… atītaṃ… anāgataṃ… paccuppannaṃ… diṭṭhasutamutaviññātabbe dhamme asito anissito anallīno anupagato anajjhosito anadhimutto nikkhanto nissaṭo vippamutto visaññutto vimariyādikatena cetasā viharatīti – taṃ buddhaṃ asitaṃ."
+    },
+    {
+      "book": 66,
+      "paragraph": 144,
+      "rank": 1010,
+      "paliTitle": "Ājīvapārisuddhisīlavaṇṇanā",
+      "path": [
+        {
+          "book": 72,
+          "paragraph": 72,
+          "title": "visuddhimagga-mahāṭīkā",
+          "level": 0
+        },
+        {
+          "book": 66,
+          "paragraph": 2,
+          "title": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+          "level": 1
+        },
+        {
+          "book": 66,
+          "paragraph": 71,
+          "title": "1. Sīlaniddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 66,
+          "paragraph": 141,
+          "title": "Ājīvapārisuddhisīlavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 1,
+          "page": 49,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 144,
+          "title": "visuddhi.mahāṭī.1."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/66-141/read#144",
+      "highlight": "17. Cīvarādipaccayā labbhantīti lābhā. Te eva sakkaccaṃ ādaravasena diyyamānā sakkārā. Patthaṭayasatā kittisaddo. Taṃ <b>lābhañca sakkārañca kittisaddañca. Sannissitassā</b>ti ettha <mark>taṇhānissayo</mark> adhippetoti āha <b>‘‘patthayantassā’’</b>ti. <b>Asantaguṇadīpanakāmassā</b>ti asante attani avijjamāne saddhādiguṇe sambhāvetukāmassa. Asantaguṇasambhāvanatālakkhaṇā, paṭiggahaṇe  ca amattaññutālakkhaṇā hi pāpicchatā. <b>Icchāya apakatassā</b>ti pāpikāya icchāya sammāājīvato apeto katoti apakato. Tathābhūto ca ājīvūpaddavena upaddutoti katvā āha <b>‘‘upaddutassāti attho’’</b>ti."
+    }
+  ]
+}

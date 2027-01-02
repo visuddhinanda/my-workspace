@@ -4,6 +4,8 @@ meaning: 无量
 summary: 无量（appamaññā）指[[mettā]]（慈）、[[karuṇā]]（悲）、[[muditā]]（喜）、[[upekkhā@心所]]（舍）四法，经中称“四无量”，与四梵住（brahmavihāra）所指相同。注释书说它们因所缘的众生无量、遍满而不取限量，所以称为无量。《分别论》有《无量分别》专章；阿毗达摩纲要书又把悲与喜两个心所单独称为“无量心所”。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无量（appamaññā）是慈、悲、喜、舍四法的总称，经中称“四无量”，注释书说它们与四梵住是同一组法。

@@ -70,7 +70,7 @@ adinnādāyī 由 adinna（未给予的）与 ādāyin（取者）组成。注�
 
 ### 其他论辩
 
-《长部·弊宿经》中，弊宿王说他的亲友是[[pāṇātipāta]]者、[[adinnādāyī]]……临终时他请他们死后回来报告，却没有人回来{{para|id=94-1487|title=dīghanikāyapāḷi 1487|style=reference}}；[[kassapa@童子迦叶]]以盗贼之喻回答：被押到刑场的盗贼，尚且不能请求刽子手“等我去向村里的亲友交代后再回来”，那些[[adinnādāyī]]等堕入[[niraya]]后，又怎能请求狱卒放他们回来报告。{{para|id=94-1489|title=dīghanikāyapāḷi 1489|style=reference}}《增支部·三集·外道处经》说，若一切都是宿作因或自在天创造所致，人们就会因宿作因而成为[[adinnādāyī]]等。{{para|id=86-536|title=tikanipātapāḷi 536|style=reference}}{{para|id=86-538|title=tikanipātapāḷi 538|style=reference}}
+《长部·弊宿经》中，弊宿王说他的亲友是[[pāṇātipāta]]者、[[adinnādāyī]]……临终时他请他们死后回来报告，却没有人回来{{para|id=94-1487|title=dīghanikāyapāḷi 1487|style=reference}}；[[kassapa@童子迦叶长老名]]以盗贼之喻回答：被押到刑场的盗贼，尚且不能请求刽子手“等我去向村里的亲友交代后再回来”，那些[[adinnādāyī]]等堕入[[niraya]]后，又怎能请求狱卒放他们回来报告。{{para|id=94-1489|title=dīghanikāyapāḷi 1489|style=reference}}《增支部·三集·外道处经》说，若一切都是宿作因或自在天创造所致，人们就会因宿作因而成为[[adinnādāyī]]等。{{para|id=86-536|title=tikanipātapāḷi 536|style=reference}}{{para|id=86-538|title=tikanipātapāḷi 538|style=reference}}
 
 《相应部·刀匠之子经》说，[[adinnādāyī]]等即使众人祈祷他生[[sagga]]，死后仍堕[[apāya]]，就像投入深湖的大石，不会因众人祈祷而浮起。{{para|id=170-1769|title=saṃyuttanikāyapāḷi 1769|style=reference}}{{para|id=170-1770|title=saṃyuttanikāyapāḷi 1770|style=reference}}《导论》引用此经。{{para|id=153-399|title=nettippakaraṇapāḷi 399|style=reference}}《相应部·吹螺经》问：[[adinnādāyī]]日夜之中，偷盗的时候多，还是不偷盗的时候多？{{para|id=170-1781|title=saṃyuttanikāyapāḷi 1781|style=reference}}《相应部·巴达利亚经》说[[bhagavā]]了知[[adinnādāna]]与[[adinnādāna]]的[[vipāka]]，也了知[[adinnādāyī]]以何种行为而堕[[apāya]]。{{para|id=170-1834|title=saṃyuttanikāyapāḷi 1834|style=reference}}
 

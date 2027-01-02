@@ -4,6 +4,8 @@ meaning: 证不来果
 summary: 证不来果（anāgāmiphalasacchikiriyā）指作证[[anāgāmiphala]]（不来果）。语料中最常见的形式是“为证不来果而行道者”（anāgāmiphalasacchikiriyāya paṭipanno）。《人施设论》界定：为无余舍断欲贪与瞋恚而行道的人，是为证不来果而行道者；欲贪与瞋恚已无余舍断的人，是不来者。《增支部》说，如来出现时有证不来果等事出现，修习身至念导致证不来果。经中把此人与不来者等列为法与律这大海中的“大众生”、应供养的人，并列为十四种个人布施中的第六种。《论事》在多处论辩中以此人为例，讨论他以不来道舍断欲贪与瞋恚、是否具有前两果、是否有五根、其解脱智是否为解脱等问题。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 证不来果（anāgāmiphalasacchikiriyā）指作证不来果。语料中多见于“为证不来果而行道者”这一圣者的名称。《人施设论》说：“*Kāmarāgabyāpādānaṃ anavasesappahānāya paṭipanno puggalo anāgāmiphalasacchikiriyāya paṭipanno . Yassa puggalassa kāmarāgabyāpādā anavasesā pahīnā – ayaṃ vuccati puggalo ‘‘ anāgāmī ’’*”（为无余舍断欲贪与瞋恚而行道的人，是为证不来果而行道者；欲贪与瞋恚已无余舍断的人，称为不来者）。{{para|id=76-233|title=puggalapaññattipāḷi 233|style=reference}}

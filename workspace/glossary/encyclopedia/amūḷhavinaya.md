@@ -4,6 +4,8 @@ meaning: 不痴维那亚
 summary: 不痴维那亚（amūḷhavinaya）是七种[[samatha@律学]]之一，用于曾经癫狂、在癫狂中做了许多非沙门行为的比库：他已恢复清醒（不痴），却仍被人以当时所犯之罪指控，于是向僧团请求，僧团以[[ñatticatutthakamma]]给予不痴维那亚，此后不得再以此事指控他。律藏的缘起是嘎嘎比库，并列出三种如法、三种非法的给予。它与[[sammukhāvinaya]]一起平息[[anuvādādhikaraṇa]]；平息之后当事者翻案或给欲者抱怨，犯[[pācittiya]]。义注说它是“先痴而后不痴者所应得的维那亚”。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不痴维那亚（amūḷhavinaya）是七种灭诤（[[samatha@律学]]）之一。《满足希求（增支部义注）》列举七灭诤制定的目的时说：“*Ummattakassa bhikkhuno amūḷhavinayo paññatto*”（不痴维那亚是为癫狂的比库而制定的）。{{para|id=100-315|title=manorathapūraṇī 315|style=reference}}

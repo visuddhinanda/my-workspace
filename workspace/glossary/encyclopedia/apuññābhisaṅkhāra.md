@@ -4,6 +4,8 @@ meaning: 非福行
 summary: 非福行（apuññābhisaṅkhāra）是三种行作（[[abhisaṅkhāra]]）之一，与福行（[[puññābhisaṅkhāra]]）、不动行（āneñjābhisaṅkhāra）并列。《分别论》在“无明缘行”中界定：欲界的不善思称为非福行。义注说它就是与十二种不善心相应的十二种思，以杀生等方式转起；名称的意思是“与福相对的非福，造作果报，所以是行作”。它可以是身行、语行或心行，属于业有（[[kammabhava]]）；在结生时只在欲界的恶趣产生果报，在生起时期则在欲界善趣、色界也产生不善果报识。《清净道论》说，愚人看不见欲乐的过患，为乐想与烦恼所制而造非福行，好比小孩玩粪、想死的人吃毒。经与《大义释》说，福行、非福行、不动行被断除时，便不再造作行。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 非福行（apuññābhisaṅkhāra）是“无明缘行”所说的三种行作之一。《分别论》（Vibhaṅga）界定：“*Tattha katamo apuññābhisaṅkhāro? Akusalā cetanā kāmāvacarā – ayaṃ vuccati ‘apuññābhisaṅkhāro’*”（其中什么是非福行？欲界的不善思——这称为“非福行”）。{{para|id=74-909|title=vibhaṅgapāḷi 909|style=reference}}

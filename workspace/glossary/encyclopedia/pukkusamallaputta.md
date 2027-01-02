@@ -12,7 +12,7 @@ content_type: markdown-e2
 
 ## 名称与身份
 
-[[sumaṅgalavilāsinī]]说：“*Pukkusoti tassa nāmaṃ . Mallaputtoti mallarājaputto . Mallā kira vārena rajjaṃ kārenti . Yāva nesaṃ vāro na pāpuṇāti , tāva vaṇijjaṃ karonti*”（补羯娑是他的名字；末罗子，即末罗王子。据说末罗人轮流执政，未轮到时就经商），他当时也在经商，带着五百辆车从[[kusinārā]]出发，要往[[pāvā@专名]]去。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}
+[[sumaṅgalavilāsinī]]说：“*Pukkusoti tassa nāmaṃ . Mallaputtoti mallarājaputto . Mallā kira vārena rajjaṃ kārenti . Yāva nesaṃ vāro na pāpuṇāti , tāva vaṇijjaṃ karonti*”（补羯娑是他的名字；末罗子，即末罗王子。据说末罗人轮流执政，未轮到时就经商），他当时也在经商，带着五百辆车从[[kusinārā]]出发，要往[[pāvā@城市名]]去。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}
 
 ## 生平
 
@@ -45,7 +45,7 @@ content_type: markdown-e2
 - [[āḷārakālāma]]
 - [[mahāparinibbānasutta]]
 - [[kusinārā]]
-- [[pāvā@专名]]
+- [[pāvā@城市名]]
 
 # 分类标签
 

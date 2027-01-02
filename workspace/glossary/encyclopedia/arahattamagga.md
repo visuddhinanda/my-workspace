@@ -4,6 +4,8 @@ meaning: 阿拉汉道
 summary: 阿拉汉道（arahattamagga）是四道中的第四道，即证得阿拉汉果（[[arahattaphala]]）之道。不来者（[[anāgāmī]]）为无余断除色贪、无色贪、慢、掉举、无明而修观，于种姓智之后生起阿拉汉道。注释书说它断除八种烦恼（色贪、无色贪、慢、掉举、无明、慢随眠、有贪随眠、无明随眠），在十结中断慢、有贪、无明，在四漏中断有漏、无明漏，在不善心中断四种与见不相应的贪俱心与掉举俱心，并从色界、无色界之有出离。注释书以金刚比喻阿拉汉道智。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿拉汉道（arahattamagga）是入流道（[[sotāpattimagga]]）、一来道（[[sakadāgāmimagga]]）、不来道（[[anāgāmimagga]]）、阿拉汉道这四种出世间道中的最后一道。前三道所未断的烦恼，由它无余断尽；它的果是阿拉汉果，证得者即阿拉汉（[[arahanta]]）。

@@ -72,7 +72,7 @@ vassūpanāyikā 由 vassa（雨季、雨安居）与 upanāyikā（进入）组
 
 - [[vassa]]
 - [[vassāvāsa]]
-- [[pavāraṇā]]
+- [[pavāraṇā@自恣]]
 - [[sattāhakaraṇīya]]
 - [[senāsana]]
 

@@ -1,7 +1,7 @@
 ---
 word: gandhabba
 meaning: 乾达婆
-summary: 乾达婆（gandhabba）是一类[[deva]]。[[saṃyuttanikāyapāḷi]]的乾达婆相应说，[[gandhabbakāyikā]]就是依住于根香、心材香、花香、果香等香中的[[deva]]{{para|id=169-1308|title=saṃyuttanikāyapāḷi 1308|style=reference}}，行身、语、意[[sucarita]]者可以投生其中。{{para|id=169-1310|title=saṃyuttanikāyapāḷi 1310|style=reference}}复注说他们属于[[cātumahārājikadeva]]{{para|id=197-502|title=līnatthappakāsanā 502|style=reference}}，[[jātakaaṭṭhakathā]]说他们是在[[cātumahārājikadeva]]之下、具四生的[[deva]]。{{para|id=114-61|title=jātaka-aṭṭhakathā 61|style=reference}}东方的[[dhataraṭṭha@天王]]是诸乾达婆之主，在歌舞中受乾达婆簇拥。{{para|id=95-1047|title=dīghanikāyapāḷi 1047|style=reference}}经中列名的乾达婆有[[cittasena]]、[[pañcasikha]]、乾达婆[[devarāja]][[timbaru@专名]]等。{{para|id=104-1159|title=sumaṅgalavilāsinī 1159|style=reference}}{{para|id=94-1172|title=dīghanikāyapāḷi 1172|style=reference}}乾达婆常与[[deva]]、[[asura]]、[[nāga@龙]]、[[yakkha]]并列为众生的一类{{para|id=94-1260|title=dīghanikāyapāḷi 1260|style=reference}}；[[bhagavā]]曾对婆罗门说自己不会成为乾达婆，因为令他成为乾达婆的[[āsava]]已断。{{para|id=87-394|title=catukkanipātapāḷi 394|style=reference}}
+summary: 乾达婆（gandhabba）是一类[[deva]]。[[saṃyuttanikāyapāḷi]]的乾达婆相应说，[[gandhabbakāyikā]]就是依住于根香、心材香、花香、果香等香中的[[deva]]{{para|id=169-1308|title=saṃyuttanikāyapāḷi 1308|style=reference}}，行身、语、意[[sucarita]]者可以投生其中。{{para|id=169-1310|title=saṃyuttanikāyapāḷi 1310|style=reference}}复注说他们属于[[cātumahārājikadeva]]{{para|id=197-502|title=līnatthappakāsanā 502|style=reference}}，[[jātakaaṭṭhakathā]]说他们是在[[cātumahārājikadeva]]之下、具四生的[[deva]]。{{para|id=114-61|title=jātaka-aṭṭhakathā 61|style=reference}}东方的[[dhataraṭṭha@天王名]]是诸乾达婆之主，在歌舞中受乾达婆簇拥。{{para|id=95-1047|title=dīghanikāyapāḷi 1047|style=reference}}经中列名的乾达婆有[[cittasena]]、[[pañcasikha]]、乾达婆[[devarāja]][[timbaru@乾闼婆王名]]等。{{para|id=104-1159|title=sumaṅgalavilāsinī 1159|style=reference}}{{para|id=94-1172|title=dīghanikāyapāḷi 1172|style=reference}}乾达婆常与[[deva]]、[[asura]]、[[nāga@龙]]、[[yakkha]]并列为众生的一类{{para|id=94-1260|title=dīghanikāyapāḷi 1260|style=reference}}；[[bhagavā]]曾对婆罗门说自己不会成为乾达婆，因为令他成为乾达婆的[[āsava]]已断。{{para|id=87-394|title=catukkanipātapāḷi 394|style=reference}}
 quality: draft
 content_type: markdown-e2
 ---
@@ -34,11 +34,11 @@ content_type: markdown-e2
 
 ### 持国天王为乾达婆之主
 
-[[dīghanikāyapāḷi]]的《阿达那帝亚经（Āṭānāṭiyasutta）》说东方的天王：“*Gandhabbānaṃ adhipati, ‘dhataraṭṭho’ti nāmaso*”（诸乾达婆之主，名为[[dhataraṭṭha@天王]]）{{para|id=95-1046|title=dīghanikāyapāḷi 1046|style=reference}}，“*Ramatī naccagītehi, gandhabbehi purakkhato*”（他以歌舞为乐，受诸乾达婆簇拥）。{{para|id=95-1047|title=dīghanikāyapāḷi 1047|style=reference}}[[sumaṅgalavilāsinī]]解释：“*Gandhabbānaṃ adhipatīti catūsupi disāsu gandhabbānaṃ jeṭṭhako. Sabbe te tassa vase vattanti*”（“诸乾达婆之主”：是四方一切乾达婆之长，他们都受他支配）。{{para|id=104-1144|title=sumaṅgalavilāsinī 1144|style=reference}}《长部复注》说他是“*‘gandhabbā’ti laddhanāmānaṃ cātumahārājikadevānaṃ adhipati*”（得名为“乾达婆”的[[cātumahārājikadeva]]之主），并解释得名的缘由：因为他们享用檀香树等中的药草、草木之香，并因此而显耀。{{para|id=187-606|title=līnatthappakāsanā 606|style=reference}}
+[[dīghanikāyapāḷi]]的《阿达那帝亚经（Āṭānāṭiyasutta）》说东方的天王：“*Gandhabbānaṃ adhipati, ‘dhataraṭṭho’ti nāmaso*”（诸乾达婆之主，名为[[dhataraṭṭha@天王名]]）{{para|id=95-1046|title=dīghanikāyapāḷi 1046|style=reference}}，“*Ramatī naccagītehi, gandhabbehi purakkhato*”（他以歌舞为乐，受诸乾达婆簇拥）。{{para|id=95-1047|title=dīghanikāyapāḷi 1047|style=reference}}[[sumaṅgalavilāsinī]]解释：“*Gandhabbānaṃ adhipatīti catūsupi disāsu gandhabbānaṃ jeṭṭhako. Sabbe te tassa vase vattanti*”（“诸乾达婆之主”：是四方一切乾达婆之长，他们都受他支配）。{{para|id=104-1144|title=sumaṅgalavilāsinī 1144|style=reference}}《长部复注》说他是“*‘gandhabbā’ti laddhanāmānaṃ cātumahārājikadevānaṃ adhipati*”（得名为“乾达婆”的[[cātumahārājikadeva]]之主），并解释得名的缘由：因为他们享用檀香树等中的药草、草木之香，并因此而显耀。{{para|id=187-606|title=līnatthappakāsanā 606|style=reference}}
 
 ### 来会的乾达婆
 
-[[dīghanikāyapāḷi]]的《大会经（Mahāsamayasutta）》列举来会的[[deva]]：“*Cittaseno ca gandhabbo, naḷorājā janesabho*”（乾达婆[[cittasena]]、那拉王、[[janesabha@专名]]）{{para|id=94-1044|title=dīghanikāyapāḷi 1044|style=reference}}，接着说：“*Ete caññe ca rājāno, gandhabbā saha rājubhi*”（这些及其他诸王，诸乾达婆与诸王一同〔前来〕）。{{para|id=94-1046|title=dīghanikāyapāḷi 1046|style=reference}}[[sumaṅgalavilāsinī]]解释：“*Gandhabboti ayaṃ cittaseno gandhabbakāyiko devaputto, na kevalaṃ cesa, sabbe pete panādādayo gandhabbā eva*”（“乾达婆”：这位[[cittasena]]是[[gandhabbakāyikā]]的[[devaputta]]；不只是他，潘那达等这一切都是乾达婆），又说“*Timbarūti timbarū nāma gandhabbadevarājā. Sūriyavacchasāti tasseva dhītā*”（“[[timbaru@专名]]”：名为[[timbaru@专名]]的乾达婆[[devarāja]]；“苏利亚瓦差莎”：是他的女儿）。{{para|id=104-1159|title=sumaṅgalavilāsinī 1159|style=reference}}
+[[dīghanikāyapāḷi]]的《大会经（Mahāsamayasutta）》列举来会的[[deva]]：“*Cittaseno ca gandhabbo, naḷorājā janesabho*”（乾达婆[[cittasena]]、那拉王、[[janesabha@天子名]]）{{para|id=94-1044|title=dīghanikāyapāḷi 1044|style=reference}}，接着说：“*Ete caññe ca rājāno, gandhabbā saha rājubhi*”（这些及其他诸王，诸乾达婆与诸王一同〔前来〕）。{{para|id=94-1046|title=dīghanikāyapāḷi 1046|style=reference}}[[sumaṅgalavilāsinī]]解释：“*Gandhabboti ayaṃ cittaseno gandhabbakāyiko devaputto, na kevalaṃ cesa, sabbe pete panādādayo gandhabbā eva*”（“乾达婆”：这位[[cittasena]]是[[gandhabbakāyikā]]的[[devaputta]]；不只是他，潘那达等这一切都是乾达婆），又说“*Timbarūti timbarū nāma gandhabbadevarājā. Sūriyavacchasāti tasseva dhītā*”（“[[timbaru@乾闼婆王名]]”：名为[[timbaru@乾闼婆王名]]的乾达婆[[devarāja]]；“苏利亚瓦差莎”：是他的女儿）。{{para|id=104-1159|title=sumaṅgalavilāsinī 1159|style=reference}}
 
 ### 五髻乾达婆天子
 
@@ -50,7 +50,7 @@ content_type: markdown-e2
 
 《大因缘经（Mahānidānasutta）》解释“以[[jāti]]为缘有[[jarāmaraṇa]]”时，列举诸类众生：“*devānaṃ vā devattāya, gandhabbānaṃ vā gandhabbattāya, yakkhānaṃ vā yakkhattāya*”（或[[deva]]之成为[[deva]]，或乾达婆之成为乾达婆，或[[yakkha]]之成为[[yakkha]]）——若一切都没有[[jāti]]，就不会有[[jarāmaraṇa]]。{{para|id=94-242|title=dīghanikāyapāḷi 242|style=reference}}《帝释所问经》中[[sakka]]的第一问也这样列举：“*Kiṃ saṃyojanā nu kho, mārisa, devā manussā asurā nāgā gandhabbā ye caññe santi puthukāyā*”（贤友，[[deva]]、人、[[asura]]、[[nāga@龙]]、乾达婆以及其他各类众生，被什么[[saṃyojana]]所缚？）。{{para|id=94-1260|title=dīghanikāyapāḷi 1260|style=reference}}
 
-《阿达那帝亚经》的[[paritta@经律]]中，乾达婆与[[yakkha]]、[[kumbhaṇḍa]]、[[nāga@龙]]并列，各有男女、子女、大臣、随从：“*gandhabbo vā gandhabbī vā gandhabbapotako vā gandhabbapotikā vā gandhabbamahāmatto vā gandhabbapārisajjo vā gandhabbapacāro vā*”（或男乾达婆，或女乾达婆，或乾达婆之子，或乾达婆之女，或乾达婆大臣，或乾达婆眷属，或乾达婆侍从）——若心怀恶意追随善持此[[paritta@经律]]的[[bhikkhu]]、[[bhikkhunī]]、[[upāsaka]]、[[upāsikā]]，就会受到非人们的惩治。{{para|id=95-1142|title=dīghanikāyapāḷi 1142|style=reference}}
+《阿达那帝亚经》的护卫经中，乾达婆与[[yakkha]]、[[kumbhaṇḍa]]、[[nāga@龙]]并列，各有男女、子女、大臣、随从：“*gandhabbo vā gandhabbī vā gandhabbapotako vā gandhabbapotikā vā gandhabbamahāmatto vā gandhabbapārisajjo vā gandhabbapacāro vā*”（或男乾达婆，或女乾达婆，或乾达婆之子，或乾达婆之女，或乾达婆大臣，或乾达婆眷属，或乾达婆侍从）——若心怀恶意追随善持此护卫经的[[bhikkhu]]、[[bhikkhunī]]、[[upāsaka]]、[[upāsikā]]，就会受到非人们的惩治。{{para|id=95-1142|title=dīghanikāyapāḷi 1142|style=reference}}
 
 ### 世尊不成为乾达婆
 
@@ -70,9 +70,9 @@ content_type: markdown-e2
 
 - gandhabba@消歧义
 - [[gandhabbakāyikā]]
-- [[dhataraṭṭha@天王]]
+- [[dhataraṭṭha@天王名]]
 - [[pañcasikha]]
-- [[timbaru@专名]]
+- [[timbaru@乾闼婆王名]]
 - [[cātumahārājikadeva]]
 
 本词条基于前 238 / 共 238 条命中撰写（天众义约占七成）。

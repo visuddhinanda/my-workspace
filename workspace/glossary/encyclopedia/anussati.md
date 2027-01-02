@@ -4,6 +4,8 @@ meaning: 随念
 summary: 随念（anussati）意为“一再忆念”，在阿毗达摩中是[[sati]]（念）的同义词之一；作为业处，指以佛、法、僧、戒、舍、天等为所缘反复生起的念。注释书列十随念：[[buddhānussati]]、[[dhammānussati]]、僧随念、戒随念、舍随念、[[devatānussati]]、[[maraṇānussati]]、身至念、入出息念、[[upasamānussati]]；其中前六种又称六随念处，注释书说主要为圣弟子所成就。除身至念与入出息念外，其余八种随念只能导向近行定。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 随念（anussati）意为“一再忆念”，既是念的同义词，又是以佛、法、僧等为所缘的一组禅修业处的总称。

@@ -52,7 +52,7 @@ content_type: markdown-e2
 
 ### 桑嘎拉瓦经（Saṅgāravasutta，《中部》）
 
-佛陀向桑嘎拉瓦（[[saṅgārava@学童]]）婆罗门讲述同一经历。{{para|id=165-1660|title=majjhimanikāyapāḷi 1660|style=reference}}{{para|id=165-1661|title=majjhimanikāyapāḷi 1661|style=reference}}
+佛陀向桑嘎拉瓦（[[saṅgārava@学童名]]）婆罗门讲述同一经历。{{para|id=165-1660|title=majjhimanikāyapāḷi 1660|style=reference}}{{para|id=165-1661|title=majjhimanikāyapāḷi 1661|style=reference}}
 
 ### 五比库论（Pañcavaggiyakathā，《律藏·大品》）
 
@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 清净经（Pāsādikasutta，《长部》）
 
-佛陀告诉准德（[[cunda@长老]]）：郁陀迦罗摩子曾说“*passaṃ na passatī*”（见而不见），指的是见到磨利剃刀的刀面而不见刀刃；佛陀说这是低劣、凡俗之说，并以圆满梵行为“见而不见”的正确所指。{{para|id=95-417|title=dīghanikāyapāḷi 417|style=reference}}
+佛陀告诉准德（[[cunda@长老名]]）：郁陀迦罗摩子曾说“*passaṃ na passatī*”（见而不见），指的是见到磨利剃刀的刀面而不见刀刃；佛陀说这是低劣、凡俗之说，并以圆满梵行为“见而不见”的正确所指。{{para|id=95-417|title=dīghanikāyapāḷi 417|style=reference}}
 
 ### 郁陀迦经（Udakasutta，《相应部·六处相应》）
 

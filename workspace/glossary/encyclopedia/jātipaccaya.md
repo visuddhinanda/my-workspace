@@ -18,7 +18,7 @@ content_type: markdown-e2
 
 [[sumaṅgalavilāsinī]]解释《大因缘经》的问答：“*kiṃ paccayā jarāmaraṇaṃ, ko nāma so paccayo, yato jarāmaraṇaṃ hotīti vutte jātipaccayā jarāmaraṇan ti iccassa vacanīyaṃ*”（若问：“以什么为缘而有老死，那使老死生起的缘是什么？”应当回答：“生缘老死”）。{{para|id=104-344|title=sumaṅgalavilāsinī 344|style=reference}}《大因缘经》本身说：“*‘Jātipaccayā jarāmaraṇan’ti iti kho panetaṃ vuttaṃ, tadānanda, imināpetaṃ pariyāyena veditabbaṃ, yathā jātipaccayā jarāmaraṇaṃ. Jāti ca hi, ānanda, nābhavissa sabbena sabbaṃ sabbathā sabbaṃ kassaci kimhici*”（“生缘老死”，这是这样说的；阿难，应以这种方式了知生缘老死：阿难，如果完全、彻底、一切都没有任何人在任何处的生……）。{{para|id=94-242|title=dīghanikāyapāḷi 242|style=reference}}[[sumaṅgalavilāsinī]]说这是为了显示诸缘真实、不虚、不异的缘性。{{para|id=104-346|title=sumaṅgalavilāsinī 346|style=reference}}
 
-《声律论》（[[saddanītippakaraṇaṃ (padamālā)]]）说在“*Bhave kho sati jāti hoti, jātipaccayā jarāmaraṇan*”（有有，故有生，生缘老死）这句中，“有”指业有。{{para|id=15-484|title=saddanītippakaraṇaṃ (padamālā) 484|style=reference}}《声律论·词根鬘品》与[[visuddhimaggamahāṭīkā]]则以《大因缘经》的问答为“iti”表“限定”之例。{{para|id=16-31|title=saddanītippakaraṇaṃ (dhātumālā) 31|style=reference}}{{para|id=66-28|title=visuddhimagga-mahāṭīkā 28|style=reference}}
+《声律论》（[[saddanītippakaraṇa]]）说在“*Bhave kho sati jāti hoti, jātipaccayā jarāmaraṇan*”（有有，故有生，生缘老死）这句中，“有”指业有。{{para|id=15-484|title=saddanītippakaraṇaṃ (padamālā) 484|style=reference}}《声律论·词根鬘品》与[[visuddhimaggamahāṭīkā]]则以《大因缘经》的问答为“iti”表“限定”之例。{{para|id=16-31|title=saddanītippakaraṇaṃ (dhātumālā) 31|style=reference}}{{para|id=66-28|title=visuddhimagga-mahāṭīkā 28|style=reference}}
 
 ## 缘起的末支
 

@@ -4,6 +4,8 @@ meaning: 无常性
 summary: 无常性（aniccatā）是“无常”（[[anicca]]）的抽象名词，注释书解作“非常故无常，其性为无常性”。它有两个用法：一是在阿毗达摩色法中，“色的无常性”是四种相色之一，《法集论》界定为色的尽、灭、坏、破坏、无常性、隐没，注释书说它以破坏为相、以沉没为作用、以尽灭为现起；二是在观禅中，注释书把五蕴称为“无常”，把五蕴的生、灭、变异或“有已还无”称为“无常性”，依此无常性观色等为无常就是[[aniccānupassanā]]。经中常说“了知诸行的无常性”，《论事》则驳斥案达派“无常性是完成法”的主张。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无常性（aniccatā）是“无常”（[[anicca]]）的抽象名词，在阿毗达摩中指色法的灭坏相{{para|id=73-1374|title=dhammasaṅgaṇīpāḷi 1374|style=reference}}，在观禅中指五蕴“有已还无”的性质。{{para|id=64-1708|title=visuddhimagga 1708|style=reference}}

@@ -85,7 +85,7 @@ content_type: markdown-e2
 - [[vassāvāsa]]
 - [[vassaccheda]]
 - [[ratticcheda]]
-- [[pavāraṇā]]
+- [[pavāraṇā@自恣]]
 - [[sahadhammika]]
 - [[bhikkhugatika]]
 

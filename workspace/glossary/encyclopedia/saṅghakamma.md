@@ -1,7 +1,7 @@
 ---
 word: saṅghakamma
 meaning: 僧团甘马
-summary: 僧团甘马（saṅghakamma）是僧团所作的法定事务，律注总为四种：[[apalokanakamma]]、[[ñattikamma]]、[[ñattidutiyakamma]]、[[ñatticatutthakamma]]，四种诤事中的[[kiccādhikaraṇa]]就是它们的名称。它须由同一[[sīmā]]内未犯[[pārājika]]、未被举罪的比库一起作；四人、五人、十人、二十人僧团各有可作与不可作的甘马。[[uposatha]]与[[pavāraṇā]]也属僧团甘马。与被举罪者共作僧团甘马犯[[pācittiya]]；在同一界内另作伍波萨他与僧团甘马，是[[saṅghabheda]]的标志，律藏记载天赐即以此破僧。
+summary: 僧团甘马（saṅghakamma）是僧团所作的法定事务，律注总为四种：[[apalokanakamma]]、[[ñattikamma]]、[[ñattidutiyakamma]]、[[ñatticatutthakamma]]，四种诤事中的[[kiccādhikaraṇa]]就是它们的名称。它须由同一[[sīmā]]内未犯[[pārājika]]、未被举罪的比库一起作；四人、五人、十人、二十人僧团各有可作与不可作的甘马。[[uposatha]]与[[pavāraṇā@自恣]]也属僧团甘马。与被举罪者共作僧团甘马犯[[pācittiya]]；在同一界内另作伍波萨他与僧团甘马，是[[saṅghabheda]]的标志，律藏记载天赐即以此破僧。
 quality: draft
 content_type: markdown-e2
 ---

@@ -4,6 +4,8 @@ meaning: 无喜
 summary: 无喜（appītika）是阿毗达摩论母“有喜二法”（sappītikaduka）的后一项，与[[sappītika]]（有喜）相对，指不与[[pīti]]相应的法。《法集论》把与喜不相应的心、心所，以及喜本身、一切色与无为界都归入无喜；《分别论》以此分析诸禅、觉支、慧等，说四禅中后两禅是无喜的，[[pītisambojjhaṅga]]本身也是无喜的。《发趣论》专设“有喜二法”一品论其诸缘。此词在语料中几乎只见于根本论典。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无喜（appītika）是阿毗达摩的分类术语，为论母“有喜二法”（sappītikaduka）的后一项，与[[sappītika]]（有喜）相对。

@@ -4,6 +4,8 @@ meaning: 内外所缘
 summary: 内外所缘（ajjhattabahiddhārammaṇa）是阿毗达摩“内所缘三法”的第三项，与[[ajjhattārammaṇa]]、[[bahiddhārammaṇa]]并列。《法集论》界定为以内外之法为所缘而生起的心与心所。注释书说，这是指时而以内、时而以外为所缘的法；能如此的只有有限法与广大法，无量法不会。《法集论》说除色以外的一切欲界善、不善、无记法及色界第四禅（善、唯作）可以是内外所缘；义注逐一说明善心、不善心、五识、神通等怎样成为内外所缘。关于“内外所缘”是否可以一刹那同时以内外为所缘，律的复注记载了不同意见。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 内外所缘（ajjhattabahiddhārammaṇa）是阿毗达摩“内所缘三法”（ajjhattārammaṇattika）的第三项。《法集论（Dhammasaṅgaṇī）》论母列为“*(Ga) ajjhattabahiddhārammaṇā dhammā*”（〔三〕内外所缘法），{{para|id=73-68|title=dhammasaṅgaṇīpāḷi 68|style=reference}}并界定：“*Katame dhammā ajjhattabahiddhārammaṇā? Ajjhattabahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattabahiddhārammaṇā*”（哪些法是内外所缘？以内外之法为所缘而生起的心与心所法——这些法是内外所缘）。{{para|id=73-1823|title=dhammasaṅgaṇīpāḷi 1823|style=reference}}

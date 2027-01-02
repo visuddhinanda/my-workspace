@@ -4,6 +4,8 @@ meaning: 不离去缘
 summary: 不离去缘（avigatapaccaya）是[[paṭṭhāna]]二十四缘的最后一缘，指以“未离去、未灭”的状态资助他法的缘。《发趣论·缘的解说》对它的说明与[[atthipaccaya]]逐字相同：无色四蕴互为、四大种互为、入胎刹那名色互为、心心所对心生色、大种对所造色、五处对五识、五境对五识与意界、所依色对意界意识界。注释书一致说，不离去缘的法就是存在缘的法，只因“未离去”而资助，佛陀为说法的庄严或随顺所化众生而另立此缘，正如说了无因二法又说因不相应二法。复注区分两者的资助方式：存在缘以“有自性”资助，不离去缘以“不趋于灭”资助。它与[[vigatapaccaya]]相对。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不离去缘（avigatapaccaya）是阿毗达摩[[paṭṭhāna]]所说二十四缘中的第二十四缘，也是最后一缘。[[paṭṭhānapāḷi]]的《缘的总说》以它收尾：“*atthipaccayo, natthipaccayo, vigatapaccayo, avigatapaccayoti*”（存在缘、不存在缘、离去缘、不离去缘）。{{para|id=81-8|title=paṭṭhānapāḷi 8|style=reference}}[[abhidhammamātikāpāḷi]]{{para|id=180-1206|title=abhidhammamātikāpāḷi 1206|style=reference}}、[[visuddhimagga]]{{para|id=65-915|title=visuddhimagga 915|style=reference}}与[[abhidhammatthasaṅgaho]]{{para|id=178-709|title=abhidhammatthasaṅgaho 709|style=reference}}所列相同。

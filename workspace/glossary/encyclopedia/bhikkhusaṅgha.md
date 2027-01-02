@@ -1,7 +1,7 @@
 ---
 word: bhikkhusaṅgha
 meaning: 比库僧团
-summary: 比库僧团（bhikkhusaṅgha）即“比库们的僧团”，与比库尼僧团（[[bhikkhunisaṅgha]]）合称两部僧（ubhatosaṅgha）。在皈依文中，它是三宝之一的僧宝所指；在律中，它是羯磨的主体，律藏按人数分为四人众、五人众、十人众、二十人众与超过二十人众五种，各有可作与不可作的羯磨，如出罪（abbhāna）须二十人众。比库尼须在比库僧团前作[[pavāraṇā]]。
+summary: 比库僧团（bhikkhusaṅgha）即“比库们的僧团”，与比库尼僧团（[[bhikkhunisaṅgha]]）合称两部僧（ubhatosaṅgha）。在皈依文中，它是三宝之一的僧宝所指；在律中，它是羯磨的主体，律藏按人数分为四人众、五人众、十人众、二十人众与超过二十人众五种，各有可作与不可作的羯磨，如出罪（abbhāna）须二十人众。比库尼须在比库僧团前作[[pavāraṇā@自恣]]。
 quality: draft
 content_type: markdown-e2
 ---

@@ -4,6 +4,8 @@ meaning: 无贪求
 summary: 无贪求（anabhijjhā）是[[abhijjhā]]（贪求）的否定。经中把它列为十善业道中意业的第一项，与[[abyāpāda]]、[[sammādiṭṭhi]]并列；又列为四法句的第一句。《法集论》把它列为[[alobha]]（无贪）的同义词之一，并在善心中单独列出；义注说它就是无贪的名称，从根的角度称无贪善根，从业道的角度称无贪求。复注说，对意恶行并无“离”，断除贪求就是靠无贪求本身。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无贪求（anabhijjhā）是[[abhijjhā]]（贪求）的否定，经中列为十善业道中意业的第一项，在阿毗达摩中是[[alobha]]（无贪）的同义词。

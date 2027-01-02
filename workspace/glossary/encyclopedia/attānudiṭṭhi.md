@@ -4,6 +4,8 @@ meaning: 我随见
 summary: 我随见（attānudiṭṭhi）是“随我而起的见”，与[[assādadiṭṭhi]]、[[micchādiṭṭhi]]合为一组三法。《分别论》界定为未闻法的凡夫视色为我、视我有色、视色在我中、视我在色中，乃至受、想、行、识各四种的见；注释书称之为“二十事的有身见”，并说我随见、有身见、与我论相应之见，义同而名异。《增支部·六集》说为断我随见应修无我想；《相应部》说缘五蕴而执取才生起我随见，见六处等为无我则舍断。《经集·彼岸道品》中世尊教摩咖拉嘉“观世间为空，拔除我随见，如此可度死”，此偈为诸论书广引。注释书又以“执取”指我随见，以增上慧法观对治之。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 我随见（attānudiṭṭhi）是视五蕴为我、或以我与五蕴相关的见。《分别论》界定：“*Tattha katamā attānudiṭṭhi? Idha assutavā puthujjano ariyānaṃ adassāvī ariyadhammassa akovido ariyadhamme avinīto, sappurisānaṃ adassāvī sappurisadhammassa akovido sappurisadhamme avinīto – rūpaṃ attato samanupassati*”（其中，什么是我随见？在此，未闻法的[[puthujjana]]，不见圣者，不熟悉圣法，不受圣法调伏，不见善士，不熟悉善士法，不受善士法调伏，视色为我……）。{{para|id=74-2792|title=vibhaṅgapāḷi 2792|style=reference}}

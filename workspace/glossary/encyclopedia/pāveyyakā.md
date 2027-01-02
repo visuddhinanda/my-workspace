@@ -1,14 +1,14 @@
 ---
 word: pāveyyakā
 meaning: 波利耶人
-summary: 波利耶人（pāveyyakā）指“波利耶地方的居民”，在文献中有三组所指：一是住在巴瓦（[[pāvā@专名]]）的[[mallā]]族，他们曾请佛陀为新建的会堂开堂，佛陀般涅槃后也派使者分得舍利，在巴瓦建塔；二是律藏《迦絺那犍度》与《相应部·三十人经》中的三十位波利耶比库，义注说他们是住在寇瑟拉西部波利耶国、同父所生的[[bhaddavaggiyā]]诸长老，佛陀因他们而允许迦絺那衣的敷展；三是第二次[[saṅgīti]]中与东方比库对立的西方比库，经中称他们为“说法者”。
+summary: 波利耶人（pāveyyakā）指“波利耶地方的居民”，在文献中有三组所指：一是住在巴瓦（[[pāvā@城市名]]）的[[mallā]]族，他们曾请佛陀为新建的会堂开堂，佛陀般涅槃后也派使者分得舍利，在巴瓦建塔；二是律藏《迦絺那犍度》与《相应部·三十人经》中的三十位波利耶比库，义注说他们是住在寇瑟拉西部波利耶国、同父所生的[[bhaddavaggiyā]]诸长老，佛陀因他们而允许迦絺那衣的敷展；三是第二次[[saṅgīti]]中与东方比库对立的西方比库，经中称他们为“说法者”。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
 > 该词是波利耶人。关于本词的其他义项参阅 [[pāveyyakā@消歧义]]
 
-波利耶人（pāveyyakā）是“波利耶地方的居民”。《显扬心髓》解释：“*pāveyyakāti pāveyyadesavāsino*”（波利耶人，即住在波利耶地方的人）。{{para|id=134-643|title=sāratthappakāsinī 643|style=reference}}文献中用这个名称的有三组人：巴瓦（[[pāvā@专名]]）的[[mallā]]族、三十位波利耶比库，以及第二次[[saṅgīti]]时的西方比库。另有一头名为 pāveyyaka 的象，与本条无关。
+波利耶人（pāveyyakā）是“波利耶地方的居民”。《显扬心髓》解释：“*pāveyyakāti pāveyyadesavāsino*”（波利耶人，即住在波利耶地方的人）。{{para|id=134-643|title=sāratthappakāsinī 643|style=reference}}文献中用这个名称的有三组人：巴瓦（[[pāvā@城市名]]）的[[mallā]]族、三十位波利耶比库，以及第二次[[saṅgīti]]时的西方比库。另有一头名为 pāveyyaka 的象，与本条无关。
 
 {{toc}}
 
@@ -22,7 +22,7 @@ content_type: markdown-e2
 
 ### 新建堂
 
-《长部·等诵经》开头记载，佛陀率五百比库在[[mallā]]国游行，到了巴瓦，住在铁匠子[[cunda@铁匠]]的芒果林；那时巴瓦的末罗人刚建好一座名为新建堂（[[ubbhataka]]）的会堂，还没有沙门、婆罗门住过，他们来请佛陀先使用：“*Tañca kho, bhante, bhagavā paṭhamaṃ paribhuñjatu, bhagavatā paṭhamaṃ paribhuttaṃ pacchā pāveyyakā mallā paribhuñjissanti*”（尊者，请世尊先使用它；世尊先用过之后，波利耶末罗人再用）。{{para|id=95-1295|title=dīghanikāyapāḷi 1295|style=reference}}佛陀默然接受，末罗人便铺设会堂、安置座位、水瓮和油灯。{{para|id=95-1296|title=dīghanikāyapāḷi 1296|style=reference}}佛陀与比库众入堂，末罗人坐在东墙边面向佛陀；佛陀为他们说法到深夜，然后让他们回去。{{para|id=95-1297|title=dīghanikāyapāḷi 1297|style=reference}}他们走后，佛陀说背痛，请[[sāriputta]]为比库众说法。{{para|id=95-1298|title=dīghanikāyapāḷi 1298|style=reference}}
+《长部·等诵经》开头记载，佛陀率五百比库在[[mallā]]国游行，到了巴瓦，住在铁匠子[[cunda@铁匠名]]的芒果林；那时巴瓦的末罗人刚建好一座名为新建堂（[[ubbhataka]]）的会堂，还没有沙门、婆罗门住过，他们来请佛陀先使用：“*Tañca kho, bhante, bhagavā paṭhamaṃ paribhuñjatu, bhagavatā paṭhamaṃ paribhuttaṃ pacchā pāveyyakā mallā paribhuñjissanti*”（尊者，请世尊先使用它；世尊先用过之后，波利耶末罗人再用）。{{para|id=95-1295|title=dīghanikāyapāḷi 1295|style=reference}}佛陀默然接受，末罗人便铺设会堂、安置座位、水瓮和油灯。{{para|id=95-1296|title=dīghanikāyapāḷi 1296|style=reference}}佛陀与比库众入堂，末罗人坐在东墙边面向佛陀；佛陀为他们说法到深夜，然后让他们回去。{{para|id=95-1297|title=dīghanikāyapāḷi 1297|style=reference}}他们走后，佛陀说背痛，请[[sāriputta]]为比库众说法。{{para|id=95-1298|title=dīghanikāyapāḷi 1298|style=reference}}
 
 《吉祥悦意》说佛陀当晚所说的是与新会堂随喜相关的杂论，“*pāveyyakānaṃ mallānaṃ hitasukhāvahaṃ pakiṇṇakakathaṃ kathesi*”（说了能为波利耶末罗人带来利益安乐的杂论）{{para|id=105-635|title=sumaṅgalavilāsinī 635|style=reference}}，并描写佛陀在八十大长老围绕下为他们说法的情景。{{para|id=105-634|title=sumaṅgalavilāsinī 634|style=reference}}
 
@@ -58,7 +58,7 @@ content_type: markdown-e2
 
 律藏《七百犍度（Sattasatikakkhandhaka）》记载，[[yasa]]·咖坎达咖子为平息[[vajjiputtakā]]的十事之诤，“*pāveyyakānañca avantidakkhiṇāpathakānañca bhikkhūnaṃ santike dūtaṃ pāhesi*”（向波利耶比库与阿槃提南路的比库遣使）。{{para|id=216-2758|title=vinayapitaka 2758|style=reference}}于是“*saṭṭhimattā pāveyyakā bhikkhū – sabbe āraññikā, sabbe piṇḍapātikā, sabbe paṃsukūlikā, sabbe tecīvarikā, sabbeva arahanto – ahogaṅge pabbate sannipatiṃsu*”（约六十位波利耶比库，都是林住者、乞食者、粪扫衣者、三衣者，都是阿拉汉，聚集在阿浩甘格山（Ahogaṅga））。{{para|id=216-2759|title=vinayapitaka 2759|style=reference}}
 
-萨拉（[[sāḷha]]）长老独处思惟东方比库与波利耶比库谁是说法者，自己得出结论：“*adhammavādino pācīnakā bhikkhū, dhammavādino pāveyyakā bhikkhū*”（东方比库是说非法者，波利耶比库是说法者）。{{para|id=216-2767|title=vinayapitaka 2767|style=reference}}一位净居天神也来对他说同样的话。{{para|id=216-2768|title=vinayapitaka 2768|style=reference}}跋耆子比库则拉拢瑞瓦德（[[revata@二结集长老]]）长老的侍者伍达拉，要他请长老在僧中宣称“东方比库是说法者，波利耶比库是说非法者”，被长老斥退。{{para|id=216-2770|title=vinayapitaka 2770|style=reference}}瑞瓦德长老与一切欲（[[sabbakāmī]]）长老相见时，也互相说出“东方比库说非法、波利耶比库说法”的看法。{{para|id=216-2776|title=vinayapitaka 2776|style=reference}}
+萨拉（[[sāḷha]]）长老独处思惟东方比库与波利耶比库谁是说法者，自己得出结论：“*adhammavādino pācīnakā bhikkhū, dhammavādino pāveyyakā bhikkhū*”（东方比库是说非法者，波利耶比库是说法者）。{{para|id=216-2767|title=vinayapitaka 2767|style=reference}}一位净居天神也来对他说同样的话。{{para|id=216-2768|title=vinayapitaka 2768|style=reference}}跋耆子比库则拉拢瑞瓦德（[[revata@二结集长老名]]）长老的侍者伍达拉，要他请长老在僧中宣称“东方比库是说法者，波利耶比库是说非法者”，被长老斥退。{{para|id=216-2770|title=vinayapitaka 2770|style=reference}}瑞瓦德长老与一切欲（[[sabbakāmī]]）长老相见时，也互相说出“东方比库说非法、波利耶比库说法”的看法。{{para|id=216-2776|title=vinayapitaka 2776|style=reference}}
 
 由于僧中议论纷纭，僧团以断事人（ubbāhikā）处理此事，选出东方比库四人、波利耶比库四人；波利耶一方是瑞瓦德、桑布达·沙那瓦西、亚思·咖坎达咖子与须摩那。{{para|id=216-2778|title=vinayapitaka 2778|style=reference}}其白二甘马的白文{{para|id=216-2779|title=vinayapitaka 2779|style=reference}}、甘马文{{para|id=216-2780|title=vinayapitaka 2780|style=reference}}与结文{{para|id=216-2781|title=vinayapitaka 2781|style=reference}}中都称“*cattāro pācīnake bhikkhū, cattāro pāveyyake bhikkhū*”（四位东方比库、四位波利耶比库）。{{para|id=216-2779|title=vinayapitaka 2779|style=reference}}《度疑古复注》讨论这次选任是否算作对此八人所作的甘马。{{para|id=212-60|title=kaṅkhāvitaraṇī 60|style=reference}}
 
@@ -81,7 +81,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[mallā]]
-- [[pāvā@专名]]
+- [[pāvā@城市名]]
 - [[ubbhataka]]
 - [[bhaddavaggiyā]]
 - [[kathinakkhandhaka]]

@@ -4,6 +4,8 @@ meaning: 阿拉汉果位
 summary: 阿拉汉果位（arahatta）即“阿拉汉的状态”，是四沙门果中最高的一果，又称“最上果”（aggaphala）。[[saṃyuttanikāyapāḷi]]以贪尽、瞋尽、痴尽定义它，并说八支圣道是证得它的道路。经中列出须先断除的种种法，把“向阿拉汉果位者”（arahattāya paṭipanno）与已证的[[arahanta]]分为两种圣者；注释书又以“完全的解脱”“了知”（aññā）等语指称它。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿拉汉果位（arahatta）指成为[[arahanta]]的状态，是佛教修行所证的最高果位。它在四沙门果（预流、一来、不还、阿拉汉）中居末位，所以称为“最上果”（aggaphala）；证得此果者断尽一切烦恼，不再受后有。经中常说“证悟阿拉汉果位”（arahattaṃ sacchikātuṃ）、“达到阿拉汉果位”（arahattaṃ pāpuṇāti），注释书则以“道”与“果”区分向此果而行的阶段与已证的阶段。

@@ -49,7 +49,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[khuddakanikāya]]
-- [[navaṅgabuddha]]
+- [[navaṅga]]
 - [[udāna]]
 - [[jātaka]]
 - [[vedalla]]

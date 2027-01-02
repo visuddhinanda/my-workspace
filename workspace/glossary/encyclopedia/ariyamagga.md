@@ -4,6 +4,8 @@ meaning: 圣道
 summary: 圣道（ariyamagga）指以涅槃为所缘、断除烦恼的出世间道，通常说为“四圣道”。[[cūḷaniddesapāḷi]]以四圣道释“决定”（niyāma），[[mahāniddesapāḷi]]说以四圣道战胜魔军与烦恼。[[dhammasaṅgaṇīpāḷi]]把下三圣道的慧比作闪电、阿拉汉道的慧比作金刚，又以圣道为所缘、为增上而立“缘道”“道增上”等法。注释书说圣道可先止后观或先观后止而修，善友是圣道生起的前兆，如黎明之于日出。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 圣道（ariyamagga）是“圣”（ariya）与“道”（magga）组成的复合词，指以涅槃为所缘的出世间道，与念处等世间的前分行道相对。作为一个复合词，ariyamagga 多见于论藏、[[niddesa]]与注释书。

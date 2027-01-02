@@ -40,7 +40,7 @@ content_type: markdown-e2
 
 ## 受罚者的正行
 
-受举罪甘马者须遵守四十三条正行：“*Āpattiyā adassane ukkhepanīyakammakatena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā – na upasampādetabbaṃ, na nissayo dātabbo, na sāmaṇero upaṭṭhāpetabbo, na bhikkhunovādakasammuti sāditabbā, sammatenapi bhikkhuniyo na ovaditabbā*”（诸比库，受不见罪举罪甘马的比库应当正行。其中的正行是：不应授[[upasampadā]]，不应给[[nissaya]]，不应让沙马内拉侍奉，不应接受教诫比库尼的差定，即使已受差定也不应教诫比库尼）；又不应接受清净比库（pakatatta）的礼敬、起迎、合掌等。{{para|id=216-273|title=vinayapitaka 273|style=reference}}
+受举罪甘马者须遵守四十三条正行：“*Āpattiyā adassane ukkhepanīyakammakatena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā – na upasampādetabbaṃ, na nissayo dātabbo, na sāmaṇero upaṭṭhāpetabbo, na bhikkhunovādakasammuti sāditabbā, sammatenapi bhikkhuniyo na ovaditabbā*”（诸比库，受不见罪举罪甘马的比库应当正行。其中的正行是：不应授[[upasampadā]]，不应给[[nissaya@律学]]，不应让沙马内拉侍奉，不应接受教诫比库尼的差定，即使已受差定也不应教诫比库尼）；又不应接受清净比库（pakatatta）的礼敬、起迎、合掌等。{{para|id=216-273|title=vinayapitaka 273|style=reference}}
 
 “僧团不与共住”在实际中的表现，律藏记载阐陀被举后：“*So saṅghena, āpattiyā adassane, ukkhepanīyakammakato tamhā āvāsā aññaṃ āvāsaṃ agamāsi. Tattha bhikkhū neva abhivādesuṃ, na paccuṭṭhesuṃ, na añjalikammaṃ na sāmīcikammaṃ akaṃsu*”（他受僧团不见罪的举罪甘马后，从那个住处去到另一个住处；那里的比库们不向他礼敬，不起迎，不合掌，不行恭敬）。{{para|id=216-276|title=vinayapitaka 276|style=reference}}
 

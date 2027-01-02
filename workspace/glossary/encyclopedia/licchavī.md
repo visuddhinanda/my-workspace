@@ -135,7 +135,7 @@ content_type: markdown-e2
 - [[ambapālī]]
 - [[mahāli]]
 - [[oṭṭhaddha]]
-- [[sīha@将军]]
+- [[sīha@将军名]]
 - [[sunakkhatta]]
 - [[ambasakkhara]]
 

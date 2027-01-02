@@ -4,6 +4,8 @@ meaning: 存在缘
 summary: 存在缘（atthipaccaya）是[[paṭṭhāna]]二十四缘的第二十一缘，指一法以“现在存在”的状态支持同样现存的他法。《发趣论·缘的解说》以七类说明：无色四蕴互为、四大种互为、入胎刹那名色互为、心心所对心生色、大种对所造色、五处对五识、所依色对意界意识界。问答分则归为俱生、前生、后生、食、根五种。注释书说它的作用主要在“住”时的支持；它与[[natthipaccaya]]正相对，与[[avigatapaccaya]]实为同一；涅槃不是存在缘。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 存在缘（atthipaccaya）是阿毗达摩[[paṭṭhāna]]所说二十四缘中的第二十一缘。作为缘的法以“现在存在”（paccuppanna）的状态，支持同样存在的缘所生法；缘法一旦不在，这种资助也就不成立。它与第二十二缘[[natthipaccaya]]（不存在缘）相对，与第二十四缘[[avigatapaccaya]]（不离去缘）所指相同。

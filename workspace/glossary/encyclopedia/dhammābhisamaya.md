@@ -42,7 +42,7 @@ dhammābhisamaya 由 dhamma（法）与 abhisamaya（现观）组成。[[puggala
 
 ## 诸佛说法的成果
 
-[[buddhavaṃsapāḷi]]以法现观的人数记述过去诸佛的说法，如：“*Dasavīsasahassānaṃ, dhammābhisamayo ahu*”（一万、两万人得法现观）。{{para|id=145-865|title=buddhavaṃsapāḷi 865|style=reference}}[[buddhavaṃsaaṭṭhakathā]]解释燃灯佛（[[dīpaṅkara]]）的情形：“*Dīpaṅkare kira bhagavati dhammaṃ desente dasasahassānañca vīsatisahassānañca dhammābhisamayo ahosiyeva. Ekassa pana dvinnaṃ tiṇṇaṃ catunnanti ca ādivasena abhisamayānaṃ anto natthi*”（据说燃灯世尊说法时，一万人、两万人都得了法现观；至于一人、二人、三人、四人等的现观，则无法计数）。{{para|id=108-1608|title=buddhavaṃsa-aṭṭhakathā 1608|style=reference}}同书记苏阇多佛（[[sujāta@佛]]）的第二、第三次现观：“*tadā sattattiṃsasatasahassānaṃ dhammābhisamayo ahosi. Ayaṃ dutiyo abhisamayo ahosi*”（那时三百七十万人得法现观，这是第二次现观）。{{para|id=108-2740|title=buddhavaṃsa-aṭṭhakathā 2740|style=reference}}
+[[buddhavaṃsapāḷi]]以法现观的人数记述过去诸佛的说法，如：“*Dasavīsasahassānaṃ, dhammābhisamayo ahu*”（一万、两万人得法现观）。{{para|id=145-865|title=buddhavaṃsapāḷi 865|style=reference}}[[buddhavaṃsaaṭṭhakathā]]解释燃灯佛（[[dīpaṅkara]]）的情形：“*Dīpaṅkare kira bhagavati dhammaṃ desente dasasahassānañca vīsatisahassānañca dhammābhisamayo ahosiyeva. Ekassa pana dvinnaṃ tiṇṇaṃ catunnanti ca ādivasena abhisamayānaṃ anto natthi*”（据说燃灯世尊说法时，一万人、两万人都得了法现观；至于一人、二人、三人、四人等的现观，则无法计数）。{{para|id=108-1608|title=buddhavaṃsa-aṭṭhakathā 1608|style=reference}}同书记苏阇多佛（[[sujāta@佛名]]）的第二、第三次现观：“*tadā sattattiṃsasatasahassānaṃ dhammābhisamayo ahosi. Ayaṃ dutiyo abhisamayo ahosi*”（那时三百七十万人得法现观，这是第二次现观）。{{para|id=108-2740|title=buddhavaṃsa-aṭṭhakathā 2740|style=reference}}
 
 [[dīghanikāyapāḷi]]《大譬喻经》（Mahāpadānasutta）有“*Purimapabbajitānaṃ dhammābhisamayo*”（先前出家者的法现观）一节{{para|id=94-197|title=dīghanikāyapāḷi 197|style=reference}}，叙述八万四千出家者前往维巴西佛（[[vipassī]]）处。{{para|id=94-198|title=dīghanikāyapāḷi 198|style=reference}}
 

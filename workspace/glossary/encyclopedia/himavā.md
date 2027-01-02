@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 雪山夜叉
 
-《满足希求》在《索那俱胝耳长老事》中说，雪山夜叉（[[hemavata@专名]]）“*tiyojanasahassaṃ himavantaṃ akālapupphitaṃ disvā*”（见三千由旬的雪山非时开花），想与朋友[[sātāgira]]一同游赏雪山。{{para|id=99-800|title=manorathapūraṇī 800|style=reference}}复注说，雪山非时开花是佛陀转法轮时的瑞相。{{para|id=181-643|title=ekakanipāta-ṭīkā 643|style=reference}}
+《满足希求》在《索那俱胝耳长老事》中说，雪山夜叉（[[hemavata@夜叉名]]）“*tiyojanasahassaṃ himavantaṃ akālapupphitaṃ disvā*”（见三千由旬的雪山非时开花），想与朋友[[sātāgira]]一同游赏雪山。{{para|id=99-800|title=manorathapūraṇī 800|style=reference}}复注说，雪山非时开花是佛陀转法轮时的瑞相。{{para|id=181-643|title=ekakanipāta-ṭīkā 643|style=reference}}
 
 ## 相关经文
 
@@ -119,7 +119,7 @@ content_type: markdown-e2
 - [[jambudīpa]]
 - [[anotatta]]
 - [[gandhamādana]]
-- [[hemavata@专名]]
+- [[hemavata@夜叉名]]
 - [[gaṅgā]]
 - [[sineru]]
 - [[kapilavatthu]]

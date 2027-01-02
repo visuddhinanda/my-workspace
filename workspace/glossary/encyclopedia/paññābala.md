@@ -42,7 +42,7 @@ paññābala 由 paññā（[[paññā]]，慧）与 bala（[[bala]]，力）组
 
 《佛种姓》在佛陀示现宝经行处时，述诸天欲知佛陀的力量：“*Iddhibalaṃ paññābalañca kīdisaṃ , buddhabalaṃ lokahitassa kīdisaṃ*”（世间利益者的神通力、慧力是怎样的，佛力是怎样的？）{{para|id=145-13|title=buddhavaṃsapāḷi 13|style=reference}}《佛种姓义注》解释：“*Paññābalan ti sabbalokiyalokuttaraguṇavisesadāyakaṃ arahattamaggapaññābalaṃ adhippetaṃ*”（“慧力”：意指能给予一切世间、出世间殊胜功德的阿拉汉道慧之力），又引异说：“*Keci ‘‘ channaṃ asādhāraṇañāṇānametaṃ adhivacanaṃ paññābalan ’’ ti vadanti*”（有人说：“慧力是六种不共智的名称。”）{{para|id=108-370|title=buddhavaṃsa-aṭṭhakathā 370|style=reference}}
 
-《经集》的[[munisutta]]以慧力称述牟尼：“*Paññābalaṃ sīlavatūpapannaṃ , samāhitaṃ jhānarataṃ satīmaṃ*”（具慧力、具戒与禁行、得定、乐禅、具念）。{{para|id=159-721|title=suttanipātapāḷi 721|style=reference}}《经集义注》说此偈是因[[revata@佉提罗林长老]]长老而说的：“*Ayaṃ gāthā revatattheraṃ ārabbha vuttā*”（此偈是就瑞瓦德长老而说）{{para|id=125-963|title=suttanipāta-aṭṭhakathā 963|style=reference}}；有比库议论他只顾营建、何时修沙门法，佛陀说他已是漏尽阿拉汉，义注据此解释：“*So hi paññābalena taṃ vihāraṃ niṭṭhāpesi , na navakammakaraṇena*”（他是以慧力完成那座精舍的，不是靠营建工作）。{{para|id=125-964|title=suttanipāta-aṭṭhakathā 964|style=reference}}
+《经集》的[[munisutta]]以慧力称述牟尼：“*Paññābalaṃ sīlavatūpapannaṃ , samāhitaṃ jhānarataṃ satīmaṃ*”（具慧力、具戒与禁行、得定、乐禅、具念）。{{para|id=159-721|title=suttanipātapāḷi 721|style=reference}}《经集义注》说此偈是因[[revata@佉提罗林长老名]]长老而说的：“*Ayaṃ gāthā revatattheraṃ ārabbha vuttā*”（此偈是就瑞瓦德长老而说）{{para|id=125-963|title=suttanipāta-aṭṭhakathā 963|style=reference}}；有比库议论他只顾营建、何时修沙门法，佛陀说他已是漏尽阿拉汉，义注据此解释：“*So hi paññābalena taṃ vihāraṃ niṭṭhāpesi , na navakammakaraṇena*”（他是以慧力完成那座精舍的，不是靠营建工作）。{{para|id=125-964|title=suttanipāta-aṭṭhakathā 964|style=reference}}
 
 本词条基于检索排序前 80 段与全部 14 条黑体命中（共 191 段命中）撰写，引用其中 23 段。
 

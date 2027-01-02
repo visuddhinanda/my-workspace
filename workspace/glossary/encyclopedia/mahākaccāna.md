@@ -104,7 +104,7 @@ content_type: markdown-e2
 
 **《佛种姓》与《长老尼偈》。** 检索两书均未见其名，三书中《佛种姓》未见专章。
 
-**其他。** 《长老偈义注》说伊西达达长老（[[isidatta@长老]]）生于阿槃提，“*therassa mahākaccānassa santike pabbajitvā vipassanaṃ ārabhitvā nacirasseva chaḷabhiñño ahosi*”（在大咖吒那长老座下出家，修观，不久即具六神通）。{{para|id=128-3017|title=theragāthā-aṭṭhakathā 3017|style=reference}}《弥兰陀问经》引“*Bhāsitampetaṃ, mahārāja, therena mahākaccāyanena*”（大王，大咖吒亚那长老也这样说过）以说明守护根门。{{para|id=152-1947|title=milindapañhapāḷi 1947|style=reference}}
+**其他。** 《长老偈义注》说伊西达达长老（[[isidatta@长老名]]）生于阿槃提，“*therassa mahākaccānassa santike pabbajitvā vipassanaṃ ārabhitvā nacirasseva chaḷabhiñño ahosi*”（在大咖吒那长老座下出家，修观，不久即具六神通）。{{para|id=128-3017|title=theragāthā-aṭṭhakathā 3017|style=reference}}《弥兰陀问经》引“*Bhāsitampetaṃ, mahārāja, therena mahākaccāyanena*”（大王，大咖吒亚那长老也这样说过）以说明守护根门。{{para|id=152-1947|title=milindapañhapāḷi 1947|style=reference}}
 
 ## 所说与所传的论著
 

@@ -4,6 +4,8 @@ meaning: 不犯
 summary: 不犯（anāpatti）即“没有罪”。律藏每条学处之后都有一段“不犯”（anāpattivāra），列出虽有相似行为却不成罪的情形，最常见的是不知者、不受用者、疯狂者、心乱者、为痛苦所逼者与[[ādikammika]]（始作俑者）。义注说“不犯”也包括散见于判例中的世尊判语，如“诸比库，有神通者在神通范围内不犯”。复注常提醒：某处说“不犯”，往往只是就该学处的某种[[āpatti]]（罪）而言，其他的罪仍可能成立。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不犯（anāpatti）即“没有罪”，是[[āpatti]]（罪）的否定。《律抉择复注（Vinayavinicchaya-ṭīkā）》说：“*āpattiyā abhāvo anāpatti*”（罪的不存在是不犯）。{{para|id=201-683|title=vinayavinicchaya-ṭīkā 683|style=reference}}

@@ -4,6 +4,8 @@ meaning: 无我随观
 summary: 无我随观（anattānupassanā）是把诸行观为“无我”的[[vipassanā]]，义注定义为“观为无我，即无我随观”，其作用是对治我想（attasaññā）。它属于七种[[anupassanā]]与《清净道论》所说的十八大观，位列[[aniccānupassanā]]、[[dukkhānupassanā]]之后。《无碍解道》说它与[[suññatānupassanā]]义同而名异；以无我随观出离而得的圣道称为空（suññata）解脱，与无常、苦随观分别对应无相、无愿解脱。注释书又说它特别能拔除我见，修习多作能圆满大慧，修习者以慧根为增上。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无我随观（anattānupassanā）是以“无我”之相观察诸行的[[vipassanā]]。《无碍解道义注》定义：“*Anattāti anupassanā anattānupassanā . Sā attasaññāpaṭipakkhā*”（观为“无我”，即无我随观；它是我想的对治）。{{para|id=120-413|title=paṭisambhidāmagga-aṭṭhakathā 413|style=reference}}《清净道论》说：“*anattānupassanaṃ bhāvento attasaññaṃ pajahati*”（修习无我随观者舍断我想）。{{para|id=65-1586|title=visuddhimagga 1586|style=reference}}

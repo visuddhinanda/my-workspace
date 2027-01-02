@@ -1,7 +1,7 @@
 ---
 word: accekacīvara
 meaning: 急施衣
-summary: 急施衣（accekacīvara）是施主因急迫的缘故——将要从军或远行、生病、怀孕、新生信心——而在[[pavāraṇā]]前提早施给[[bhikkhu]]的雨安居衣。律藏第二十八条[[nissaggiyapācittiya]]规定：在第一个[[kattikā@月]]满月前十天内得到的[[accekacīvara]]，可以接受并保存到[[cīvarakāla]]终了；超过[[cīvarakāla]]期限仍保存的，犯尼萨耆巴吉帝亚。义注据此算出它的保存期：未受[[kaṭhina@律学]]者为一个月又十一天，已受卡提那者为五个月又十一天。
+summary: 急施衣（accekacīvara）是施主因急迫的缘故——将要从军或远行、生病、怀孕、新生信心——而在[[pavāraṇā@自恣]]前提早施给[[bhikkhu]]的雨安居衣。律藏第二十八条[[nissaggiyapācittiya]]规定：在第一个[[kattikā@月]]满月前十天内得到的[[accekacīvara]]，可以接受并保存到[[cīvarakāla]]终了；超过[[cīvarakāla]]期限仍保存的，犯尼萨耆巴吉帝亚。义注据此算出它的保存期：未受[[kaṭhina@律学]]者为一个月又十一天，已受卡提那者为五个月又十一天。
 quality: draft
 content_type: markdown-e2
 channels:
@@ -40,11 +40,11 @@ channels:
 
 ### 经分别的解释
 
-《经分别》解释条文中的词语：“*Dasāhānāgatan ti dasāhānāgatāya pavāraṇāya*”（“前十天”：距[[pavāraṇā]]还有十天）{{para|id=213-2427|title=vinayapitaka 2427|style=reference}}；“*Kattikatemāsikapuṇṇaman ti pavāraṇā kattikā vuccati*”（“三个月的[[kattikā@月]]满月”：指[[pavāraṇā]]的[[kattikā@月]]）{{para|id=213-2428|title=vinayapitaka 2428|style=reference}}；“知道是[[accekacīvara]]而接受，接受后保存到[[cīvarakāla]]期限”是说“*saññāṇaṃ katvā nikkhipitabbaṃ – ‘idaṃ accekacīvaran’ti*”（应作标记而保存：“这是[[accekacīvara]]”）{{para|id=213-2430|title=vinayapitaka 2430|style=reference}}；“*Cīvarakālasamayo nāma anatthate kathine vassānassa pacchimo māso, atthate kathine pañcamāsā*”（[[cīvarakāla]]期限：未受卡提那的，是雨季的最后一个月；已受卡提那的，是五个月）。{{para|id=213-2431|title=vinayapitaka 2431|style=reference}}“若超过期限仍保存”：未受卡提那而超过雨季最后一天的，犯尼萨耆巴吉帝亚；已受卡提那而超过卡提那撤除之日的，犯尼萨耆。{{para|id=213-2432|title=vinayapitaka 2432|style=reference}}
+《经分别》解释条文中的词语：“*Dasāhānāgatan ti dasāhānāgatāya pavāraṇāya*”（“前十天”：距[[pavāraṇā@自恣]]还有十天）{{para|id=213-2427|title=vinayapitaka 2427|style=reference}}；“*Kattikatemāsikapuṇṇaman ti pavāraṇā kattikā vuccati*”（“三个月的[[kattikā@月]]满月”：指[[pavāraṇā@自恣]]的[[kattikā@月]]）{{para|id=213-2428|title=vinayapitaka 2428|style=reference}}；“知道是[[accekacīvara]]而接受，接受后保存到[[cīvarakāla]]期限”是说“*saññāṇaṃ katvā nikkhipitabbaṃ – ‘idaṃ accekacīvaran’ti*”（应作标记而保存：“这是[[accekacīvara]]”）{{para|id=213-2430|title=vinayapitaka 2430|style=reference}}；“*Cīvarakālasamayo nāma anatthate kathine vassānassa pacchimo māso, atthate kathine pañcamāsā*”（[[cīvarakāla]]期限：未受卡提那的，是雨季的最后一个月；已受卡提那的，是五个月）。{{para|id=213-2431|title=vinayapitaka 2431|style=reference}}“若超过期限仍保存”：未受卡提那而超过雨季最后一天的，犯尼萨耆巴吉帝亚；已受卡提那而超过卡提那撤除之日的，犯尼萨耆。{{para|id=213-2432|title=vinayapitaka 2432|style=reference}}
 
 ### 义注的计算
 
-《一切善见律注》解释：“*yato paṭṭhāya paṭhamamahāpavāraṇā dasāhānāgatā’ti vuccati, sacepi tāni divasāni accantameva bhikkhuno accekacīvaraṃ uppajjeyya, ‘accekaṃ idan’ti jānamānena bhikkhunā sabbampi paṭiggahetabban*”（从第一个大[[pavāraṇā]]“还有十天”起，在这些天里[[bhikkhu]]若得到[[accekacīvara]]，知道“这是[[accekacīvara]]”的[[bhikkhu]]可以全部接受）；所以这显示了“*pavāraṇāmāsassa juṇhapakkhapañcamito paṭhāya uppannassa cīvarassa nidhānakālo*”（[[pavāraṇā]]月白半月初五起所得之[[cīvara]]的保存期）。注释又说，这一点本可由“[[atirekacīvara]]最多持有十天”的规定推出，但因有制戒因缘，才像新义一样另立[[sikkhāpada]]。{{para|id=138-2938|title=samantapāsādikā 2938|style=reference}}《度疑》所说全同。{{para|id=207-1579|title=kaṅkhāvitaraṇī 1579|style=reference}}
+《一切善见律注》解释：“*yato paṭṭhāya paṭhamamahāpavāraṇā dasāhānāgatā’ti vuccati, sacepi tāni divasāni accantameva bhikkhuno accekacīvaraṃ uppajjeyya, ‘accekaṃ idan’ti jānamānena bhikkhunā sabbampi paṭiggahetabban*”（从第一个大[[pavāraṇā@自恣]]“还有十天”起，在这些天里[[bhikkhu]]若得到[[accekacīvara]]，知道“这是[[accekacīvara]]”的[[bhikkhu]]可以全部接受）；所以这显示了“*pavāraṇāmāsassa juṇhapakkhapañcamito paṭhāya uppannassa cīvarassa nidhānakālo*”（[[pavāraṇā@自恣]]月白半月初五起所得之[[cīvara]]的保存期）。注释又说，这一点本可由“[[atirekacīvara]]最多持有十天”的规定推出，但因有制戒因缘，才像新义一样另立[[sikkhāpada]]。{{para|id=138-2938|title=samantapāsādikā 2938|style=reference}}《度疑》所说全同。{{para|id=207-1579|title=kaṅkhāvitaraṇī 1579|style=reference}}
 
 《一切善见律注》由此算出[[accekacīvara]]的保存期：“*accekacīvarassa anatthate kathine ekādasadivasādhiko māso, atthate kathine ekādasadivasādhikā pañca māsā, tato paraṃ ekadivasampi parihāro natthīti veditabbaṃ*”（[[accekacīvara]]，未受卡提那的，〔保存期〕是一个月又十一天；已受卡提那的，是五个月又十一天；此后一天也不得保存）。{{para|id=138-2941|title=samantapāsādikā 2941|style=reference}}《戒训精要新复注》{{para|id=203-2929|title=khuddasikkhā 2929|style=reference}}与《律抉择复注》{{para|id=201-1427|title=vinayavinicchaya-ṭīkā 1427|style=reference}}的计算相同，后者并说明[[cīvarakāla]]期限内可以[[adhiṭṭhāna@律学]]、[[vikappanā]]。{{para|id=201-1426|title=vinayavinicchaya-ṭīkā 1426|style=reference}}
 

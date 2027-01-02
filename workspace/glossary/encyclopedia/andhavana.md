@@ -4,6 +4,8 @@ meaning: 安陀林
 summary: 安陀林（andhavana，意为“盲林”）是[[sāvatthi]]附近的一片林地。《显扬心髓》说它在沙瓦提南面约一伽浮多处，受王家守护，想要独处的比库、比库尼常到那里去；《破斥犹疑》说它在揭德林（[[jetavana]]）背后，是求远离的善男子的精勤处。义注说此名从迦叶佛时代沿用下来，起因是为迦叶佛塔募款的一位圣弟子在林中遇盗。经中记载佛陀在此为罗睺罗说《小教诫罗睺罗经》；童子迦叶、富楼那·曼达尼子、沙利子、阿那律等曾住或日间休息于此；比库尼相应中多位比库尼在此遇魔；律藏有数条判例与学处的缘起也发生在这里。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 安陀林（andhavana）是沙瓦提附近的一片林地。《破斥犹疑》说：“*Andhavaneti evaṃnāmake vane*”（在安陀林，即在这样命名的林中）。{{para|id=130-1938|title=papañcasūdanī 1938|style=reference}}

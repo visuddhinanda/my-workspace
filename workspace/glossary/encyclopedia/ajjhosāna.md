@@ -4,6 +4,8 @@ meaning: 耽着
 summary: 耽着（ajjhosāna）在论藏中是[[lobha]]的同义词之一；在经中是九种以爱为根之法的第五支，由[[chandarāga]]而生，又生起执取（pariggaha）。诸义注把它解释为“吞下、彻底完成地执取”，或“以‘我、我的’而作的强力决定”；复注说它是以爱与见而起的固执，并区分弱贪的欲贪与强的耽着。《象迹喻大经》以对五取蕴的欲、执着、随顺、耽着为苦集；《导论》说在有色诸有中有耽着，《导论解析》据此解释色身为何是爱的近因。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 耽着（ajjhosāna）是表示强烈贪执的名词。《法集论》解释[[lobha]]时，把它列在一长串同义词中：“*Yo rāgo sārāgo anunayo anurodho nandī nandīrāgo cittassa sārāgo icchā mucchā ajjhosānaṃ gedho paligedho*”（凡是贪、染、随顺、随从、喜、喜贪、心的染着、欲求、迷醉、耽着、贪求、遍贪求……）。{{para|id=73-1837|title=dhammasaṅgaṇīpāḷi 1837|style=reference}}

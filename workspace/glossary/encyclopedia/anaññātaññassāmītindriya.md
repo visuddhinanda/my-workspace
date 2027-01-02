@@ -4,6 +4,8 @@ meaning: 未知当知根
 summary: 未知当知根（anaññātaññassāmītindriya）是三种出世间根中的第一种，也是二十二根中的第二十根。经中佛陀说有三根：未知当知根、[[aññindriya]]、[[aññātāvindriya]]。注释书解释其名为“在无始轮回中，‘我要了知未曾知的不死之境或四谛法’，以此前分的意向而行道者所生起的根”，并指明它是[[sotāpattimagga]]智的名称。《法集论》《分别论》把它界定为为证未知之法而生起的慧，具择法觉支与道支。《无碍解道》说它只出现于入流道一处，有信等八根为眷属。《分别论》说它是正性决定、出离的。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 未知当知根（anaññātaññassāmītindriya）是三种出世间的根（[[indriya]]）之一，指[[sotāpattimagga]]刹那的慧。{{para|id=171-1223|title=saṃyuttanikāyapāḷi 1223|style=reference}}{{para|id=105-746|title=sumaṅgalavilāsinī 746|style=reference}}

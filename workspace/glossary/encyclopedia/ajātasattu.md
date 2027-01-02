@@ -4,6 +4,8 @@ meaning: 阿阇世王
 summary: 阿阇世王（ajātasattu）是[[magadha]]国王，[[bimbisāra]]之子，经中常称“[[māgadha]]王[[vedehiputta]]阿阇世”。注释书说他在母胎中时，占相者预言他将是国王之敌，所以名为“未生怨”。他为王子时受[[devadatta]][[iddhi]]所感而供养之，又受其唆使谋害父王，被发觉后，父王把王位让给他；他后来杀死父王，并应[[devadatta]]之请派人去刺杀[[buddha]]。《沙门果经》记载他在月夜由[[jīvaka]]引见[[buddha]]，听[[dhamma]]后[[saraṇa]]，并忏悔弑父之罪；[[buddha]]说他若未杀父，当时就会得法眼。他曾与舅父[[pasenadi]]争夺[[kāsigāma]]，先胜后被俘；又派大臣[[vassakāra]]向[[buddha]]询问征伐[[vajjī]]之事。佛灭后他以“[[bhagavā]]是[[khattiya]]，我也是[[khattiya]]”分得舍利，又为第一次结集修葺[[vihāra]]、在[[sattapaṇṇiguhā]]前建会堂。注释书说他后来为儿子[[udāyibhadda]]所杀。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿阇世王（ajātasattu）是[[buddha]]晚年的[[magadha]]国王，[[bimbisāra]]之子。经中通常称他为“*rājā māgadho ajātasattu vedehiputto*”（[[māgadha]]王[[vedehiputta]]阿阇世）。{{para|id=93-219|title=dīghanikāyapāḷi 219|style=reference}}

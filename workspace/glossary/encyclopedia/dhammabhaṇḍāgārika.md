@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 《增支部五集义注》解释《灭经》（[[nirodhasutta]]）中佛陀为何只责备阿难：“*Dhammabhaṇḍāgārikattā. Dhammabhaṇḍāgārikassa hi evaṃ vadanto paṭibāhituṃ bhāro*”（因为他是法藏官。对法藏官来说，阻止〔这样的〕说话者是他的责任）。{{para|id=101-343|title=manorathapūraṇī 343|style=reference}}
 
-《相应部大品义注》解释《纯陀经》（[[cundasutta]]）说，准德（[[cunda@长老]]）想：“*upajjhāyo me dhammabhaṇḍāgāriko jeṭṭhabhātikattherassa uttamasahāyo*”（我的戒师法藏官是我长兄长老的至交），出于对佛陀和长老的尊敬，于是先去见阿难。{{para|id=137-456|title=sāratthappakāsinī 456|style=reference}}
+《相应部大品义注》解释《纯陀经》（[[cundasutta]]）说，准德（[[cunda@长老名]]）想：“*upajjhāyo me dhammabhaṇḍāgāriko jeṭṭhabhātikattherassa uttamasahāyo*”（我的戒师法藏官是我长兄长老的至交），出于对佛陀和长老的尊敬，于是先去见阿难。{{para|id=137-456|title=sāratthappakāsinī 456|style=reference}}
 
 《本生义注》中，《大精本生》（[[mahāsārajātaka]]）说国王的宫女们商议后，在八十大弟子中选定法藏官阿难长老为她们说法{{para|id=110-2339|title=jātaka-aṭṭhakathā 2339|style=reference}}，后来宝珠的窃贼心想法藏官受理此事，不让宝珠现身是不会罢手的，于是把宝珠偷偷丢进水缸。{{para|id=110-2341|title=jātaka-aṭṭhakathā 2341|style=reference}}《豺本生（Siṅgālajātaka）》说佛陀以柔和的声音呼唤法藏官阿难长老，让他召集比库。{{para|id=110-3065|title=jātaka-aṭṭhakathā 3065|style=reference}}《乞食相承本生》（[[bhikkhāparamparajātaka]]）说一位居士想恭敬法宝，佛陀告诉他“*dhammabhaṇḍāgārikassa ānandassa sakkāraṃ karohī*”（去恭敬法藏官阿难）{{para|id=113-3717|title=jātaka-aṭṭhakathā 3717|style=reference}}；阿难把供养转给法将，法将又转给佛陀。{{para|id=113-3718|title=jātaka-aṭṭhakathā 3718|style=reference}}
 

@@ -4,6 +4,8 @@ meaning: 无因结生刹那
 summary: 无因结生刹那（ahetukapaṭisandhikkhaṇa）是《发趣论》中的用语，语料中只以处格 ahetukapaṭisandhikkhaṇe（“在无因结生刹那”）出现，指以无因的果报心结生（[[ahetukapaṭisandhi]]）的那一刹那。它主要出现在“缘逆”部分的[[nahetupaccaya]]与[[namaggapaccaya]]两节：在这一刹那，果报无记的一蕴缘其余三蕴与[[kaṭattārūpa]]而生，诸蕴与心所依处互为缘。在受三法中，无因结生刹那的诸蕴与不苦不乐受相应。复注据此指出，与舍俱的推度心能作结生，而与乐俱的推度心不能，因为论中说乐俱之处只讲转起，不提无因结生刹那。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无因结生刹那（ahetukapaṭisandhikkhaṇa）是阿毗达摩[[paṭṭhāna]]中的用语。语料中它只以处格 ahetukapaṭisandhikkhaṇe（“在无因结生刹那”）出现，绝大多数在《发趣论》“缘逆”部分的[[nahetupaccaya]]与[[namaggapaccaya]]两节。例如《善三法·缘起分》说：“*ahetukapaṭisandhikkhaṇe vipākābyākataṃ ekaṃ khandhaṃ paṭicca tayo khandhā kaṭattā ca rūpaṃ*”（在无因结生刹那，缘果报无记的一蕴，生起三蕴与业所造色）。{{para|id=81-285|title=paṭṭhānapāḷi 285|style=reference}}

@@ -1,12 +1,12 @@
 ---
 word: diṭṭhamaṅgalikā
 meaning: 见吉祥女
-summary: 见吉祥女（diṭṭhamaṅgalikā）是义注所载[[mātaṅga]]故事中的女子，[[bārāṇasī]]人。《摩登伽本生》与《中部义注》说她是波罗奈财官之女，《经集义注》与《所行藏义注》说她是婆罗门大富家之女。她因视所见丑陋者为不吉而得此名；因她而遭殴打的旃陀罗摩登伽卧于其父门前，七日后得她为妻。摩登伽出家得定与神通，化作大梵天降临，以拇指触她的脐使她怀孕，她由此被尊为“大梵天之妻”，生子[[maṇḍabya@婆罗门青年]]。后来曼达维亚轻慢摩登伽而受诸天惩治，她前往求摩登伽宽恕。
+summary: 见吉祥女（diṭṭhamaṅgalikā）是义注所载[[mātaṅga]]故事中的女子，[[bārāṇasī]]人。《摩登伽本生》与《中部义注》说她是波罗奈财官之女，《经集义注》与《所行藏义注》说她是婆罗门大富家之女。她因视所见丑陋者为不吉而得此名；因她而遭殴打的旃陀罗摩登伽卧于其父门前，七日后得她为妻。摩登伽出家得定与神通，化作大梵天降临，以拇指触她的脐使她怀孕，她由此被尊为“大梵天之妻”，生子[[maṇḍabya@婆罗门青年名]]。后来曼达维亚轻慢摩登伽而受诸天惩治，她前往求摩登伽宽恕。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-见吉祥女（diṭṭhamaṅgalikā）是义注所载[[mātaṅga]]（摩登伽）故事中的女子，[[bārāṇasī]]（波罗奈）人，摩登伽之妻，[[maṇḍabya@婆罗门青年]]（曼达维亚）之母。《摩登伽本生》说：“*Tadā bārāṇasiseṭṭhino dhītā diṭṭhamaṅgalikā nāma ekamāsadvemāsavārena mahāparivārā uyyānaṃ kīḷituṃ gacchati*”（那时波罗奈财官之女，名为见吉祥女，每隔一两个月带着大批随从去园林游玩）。{{para|id=113-3801|title=jātaka-aṭṭhakathā 3801|style=reference}}
+见吉祥女（diṭṭhamaṅgalikā）是义注所载[[mātaṅga]]（摩登伽）故事中的女子，[[bārāṇasī]]（波罗奈）人，摩登伽之妻，[[maṇḍabya@婆罗门青年名]]（曼达维亚）之母。《摩登伽本生》说：“*Tadā bārāṇasiseṭṭhino dhītā diṭṭhamaṅgalikā nāma ekamāsadvemāsavārena mahāparivārā uyyānaṃ kīḷituṃ gacchati*”（那时波罗奈财官之女，名为见吉祥女，每隔一两个月带着大批随从去园林游玩）。{{para|id=113-3801|title=jātaka-aṭṭhakathā 3801|style=reference}}
 
 {{toc}}
 
@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ### 受尊崇与生子
 
-梵天的信众把她抬上金轿入城，以“大梵天之妻”的名义供养，礼拜者按距离远近施钱，共得十八亿财物。{{para|id=113-3804|title=jātaka-aṭṭhakathā 3804|style=reference}}《经集义注》说婆罗门们宣称“*diṭṭhamaṅgalikā mahābrahmuno pajāpati amhākaṃ mātā jātā*”（见吉祥女是大梵天之妻，成了我们的母亲）{{para|id=125-682|title=suttanipāta-aṭṭhakathā 682|style=reference}}。人们在城中央为她建大棚，她在棚中生子，因生于棚中（maṇḍapa）而取名[[maṇḍabya@婆罗门青年]]。{{para|id=113-3805|title=jātaka-aṭṭhakathā 3805|style=reference}}{{para|id=125-682|title=suttanipāta-aṭṭhakathā 682|style=reference}}《所行藏义注》说，她被迎入城中，住在如天宫般的宅邸，一万六千婆罗门常与她的儿子一同受食。{{para|id=109-1104|title=cariyāpiṭaka-aṭṭhakathā 1104|style=reference}}
+梵天的信众把她抬上金轿入城，以“大梵天之妻”的名义供养，礼拜者按距离远近施钱，共得十八亿财物。{{para|id=113-3804|title=jātaka-aṭṭhakathā 3804|style=reference}}《经集义注》说婆罗门们宣称“*diṭṭhamaṅgalikā mahābrahmuno pajāpati amhākaṃ mātā jātā*”（见吉祥女是大梵天之妻，成了我们的母亲）{{para|id=125-682|title=suttanipāta-aṭṭhakathā 682|style=reference}}。人们在城中央为她建大棚，她在棚中生子，因生于棚中（maṇḍapa）而取名[[maṇḍabya@婆罗门青年名]]。{{para|id=113-3805|title=jātaka-aṭṭhakathā 3805|style=reference}}{{para|id=125-682|title=suttanipāta-aṭṭhakathā 682|style=reference}}《所行藏义注》说，她被迎入城中，住在如天宫般的宅邸，一万六千婆罗门常与她的儿子一同受食。{{para|id=109-1104|title=cariyāpiṭaka-aṭṭhakathā 1104|style=reference}}
 
 ### 为子求情
 
@@ -81,7 +81,7 @@ diṭṭhamaṅgalika 也作普通名词，指“以所见为吉祥者”，与�
 ## 相关条目
 
 - [[mātaṅga]]
-- [[maṇḍabya@婆罗门青年]]
+- [[maṇḍabya@婆罗门青年名]]
 - [[bārāṇasī]]
 - [[mātaṅgajātaka]]
 

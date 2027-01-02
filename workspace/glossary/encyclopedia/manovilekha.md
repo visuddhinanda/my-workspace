@@ -1,12 +1,12 @@
 ---
 word: manovilekha
 meaning: 心乱
-summary: 心乱（manovilekha，又作 manovilekhā）字面义为“心的刮划”，是论藏与《义释》在界定法义时所用的一个同义词。它出现在两组定义中：一组是[[vicikicchā]]（疑），以“疑、疑惑……心的僵硬、心乱”收尾；另一组是[[kukkucca@恶作]]（恶作），以“恶作……心的悔恨、心乱”收尾。注释书解释，疑生起时仿佛刮划着心，恶作生起时如锥子刮铜钵般刮划着心，所以都称为心乱。律注在解释诋毁学处时，也把疑称为心乱。
+summary: 心乱（manovilekha，又作 manovilekhā）字面义为“心的刮划”，是论藏与《义释》在界定法义时所用的一个同义词。它出现在两组定义中：一组是[[vicikicchā]]（疑），以“疑、疑惑……心的僵硬、心乱”收尾；另一组是[[kukkucca@五盖]]（恶作），以“恶作……心的悔恨、心乱”收尾。注释书解释，疑生起时仿佛刮划着心，恶作生起时如锥子刮铜钵般刮划着心，所以都称为心乱。律注在解释诋毁学处时，也把疑称为心乱。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-心乱（manovilekha）是“心的刮划”，在论藏与《义释》中，用作[[vicikicchā]]与[[kukkucca@恶作]]两种法的同义词。《大义释义注》说：“*Manovilekhoti cittassa vilekho*”（心乱，即心的刮划）。{{para|id=118-1219|title=mahāniddesa-aṭṭhakathā 1219|style=reference}}
+心乱（manovilekha）是“心的刮划”，在论藏与《义释》中，用作[[vicikicchā]]与[[kukkucca@五盖]]两种法的同义词。《大义释义注》说：“*Manovilekhoti cittassa vilekho*”（心乱，即心的刮划）。{{para|id=118-1219|title=mahāniddesa-aṭṭhakathā 1219|style=reference}}
 
 {{toc}}
 
@@ -49,7 +49,7 @@ manovilekha 由 mano（意、心）与 vilekha（刮划）组成。《名词灯�
 ## 相关条目
 
 - [[vicikicchā]]
-- [[kukkucca@恶作]]
+- [[kukkucca@五盖]]
 - [[vippaṭisāra]]
 - [[kaṅkhā]]
 - [[uddhaccakukkucca]]

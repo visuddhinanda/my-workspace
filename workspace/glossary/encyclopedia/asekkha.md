@@ -4,6 +4,8 @@ meaning: 无学
 summary: 无学（asekkha，又作 asekha）指学已完成、再无须修学的圣者，即阿拉汉（[[arahanta]]）；与之相对，四道者与前三果者称为有学（[[sekkha]]），其余凡夫称为“非有学非无学”。《法集论》以最上的阿拉汉果为无学法，《人施设论》说“阿拉汉是无学”。经中说成就无学的正见乃至无学的正解脱十法，就是无学；律中规定具足无学的戒蕴、定蕴、慧蕴、解脱蕴、解脱智见蕴者可以授具足戒、给依止。注释书解释：因上面再无可学，所以是无学；或者是已达圆满的有学。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无学（asekkha）是“有学、无学、非有学非无学”三分中的第二项，用于人，也用于法、戒、慧等。作为人，无学就是已证阿拉汉果的漏尽者；作为法，无学法是阿拉汉果的诸法。经藏写本多作 asekha，论藏与注释多作 asekkha，两者同义。{{para|id=82-1021|title=dasakanipātapāḷi 1021|style=reference}}{{para|id=73-1792|title=dhammasaṅgaṇīpāḷi 1792|style=reference}}

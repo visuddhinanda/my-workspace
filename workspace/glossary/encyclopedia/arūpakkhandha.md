@@ -4,6 +4,8 @@ meaning: 无色蕴
 summary: 无色蕴（arūpakkhandha）是注释书对五蕴中除[[rūpakkhandha]]以外的[[vedanākkhandha]]、[[saññākkhandha]]、[[saṅkhārakkhandha]]、[[viññāṇakkhandha]]四蕴的合称，常说“四无色蕴”。义注把四无色蕴称为“名”，与色蕴之“色”合为[[nāmarūpa]]，修观者以此分别名色。四无色蕴同生同灭，只有它们彼此“相应”，色法与涅槃都不与之相应；复注说它们变化极快，不像色法那样因冷热等而显著变坏，所以不称为“变坏”。在有的分类中，只有四无色蕴的存在称为[[catuvokārabhava]]，即无色有；无想有情则没有四无色蕴。灭尽定中四无色蕴毫无残余。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无色蕴（arūpakkhandha）是注释书对五蕴中受、想、行、识四蕴的合称。[[manorathapūraṇī]]说：“*Viññāṇadhātūti cittaṃ viññāṇakkhandho hoti, tena sahajātā vedanā vedanākkhandho, saññā saññākkhandho, phasso ca cetanā ca saṅkhārakkhandhoti ime cattāro arūpakkhandhā nāma*”（识界即心，是识蕴；与它俱生的受是受蕴，想是想蕴，触与思是行蕴，这些名为四无色蕴）。{{para|id=100-655|title=manorathapūraṇī 655|style=reference}}

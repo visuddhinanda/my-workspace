@@ -1,7 +1,7 @@
 ---
 word: kalandakanivāpa
 meaning: 喂松鼠处
-summary: 喂松鼠处（kalandakanivāpa）是[[rājagaha]]竹林（Veḷuvana）中的一处地方，经律中常以“住王舍城竹林喂松鼠处”（rājagahe viharati veḷuvane kalandakanivāpe）作为说法地。竹林原是[[bimbisāra]]的园林，他把它施给以佛为首的比库僧，佛陀因此开许僧园。义注说，从前有国王在此园中醉卧，树神化为松鼠（kāḷaka）鸣叫把他唤醒，使他避开毒蛇，国王便在此设立喂松鼠之处，此地由此得名。律藏中有多条学处在此制定，雨安居、精舍的开许也在此发生；佛陀在此为[[siṅgāla]]、[[vassakāra]]、[[sabhiya]]、[[rāhula]]等人说法，[[sāriputta]]、大迦叶、[[ānanda]]等弟子也曾住此。
+summary: 喂松鼠处（kalandakanivāpa）是[[rājagaha]]竹林（Veḷuvana）中的一处地方，经律中常以“住王舍城竹林喂松鼠处”（rājagahe viharati veḷuvane kalandakanivāpe）作为说法地。竹林原是[[bimbisāra]]的园林，他把它施给以佛为首的比库僧，佛陀因此开许僧园。义注说，从前有国王在此园中醉卧，树神化为松鼠（kāḷaka）鸣叫把他唤醒，使他避开毒蛇，国王便在此设立喂松鼠之处，此地由此得名。律藏中有多条学处在此制定，雨安居、精舍的开许也在此发生；佛陀在此为[[siṅgāla@居士子名]]、[[vassakāra]]、[[sabhiya]]、[[rāhula]]等人说法，[[sāriputta]]、大迦叶、[[ānanda]]等弟子也曾住此。
 quality: draft
 content_type: markdown-e2
 ---
@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 #### 教诫悉嘎拉经（Siṅgālasutta）
 
-辛嘎拉（[[siṅgāla]]）清早出城，湿衣湿发，合掌礼拜六方，佛陀住在竹林喂松鼠处时为他说礼六方的真义。{{para|id=95-902|title=dīghanikāyapāḷi 902|style=reference}}义注说他的父母都是入流者，他本人却不信佛法。{{para|id=105-517|title=sumaṅgalavilāsinī 517|style=reference}}
+辛嘎拉（[[siṅgāla@居士子名]]）清早出城，湿衣湿发，合掌礼拜六方，佛陀住在竹林喂松鼠处时为他说礼六方的真义。{{para|id=95-902|title=dīghanikāyapāḷi 902|style=reference}}义注说他的父母都是入流者，他本人却不信佛法。{{para|id=105-517|title=sumaṅgalavilāsinī 517|style=reference}}
 
 ### 中部
 
@@ -82,7 +82,7 @@ content_type: markdown-e2
 
 #### 无畏王子经（Abhayarājakumārasutta）
 
-[[nātaputta]]唆使无畏王子（[[abhaya@王子]]）去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
+[[nātaputta]]唆使无畏王子（[[abhaya@王子名]]）去向佛陀发难。{{para|id=165-249|title=majjhimanikāyapāḷi 249|style=reference}}
 
 #### 庵婆罗林教诫罗睺罗经（Ambalaṭṭhikarāhulovādasutta）
 

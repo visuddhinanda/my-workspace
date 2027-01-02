@@ -88,7 +88,7 @@ content_type: markdown-e2
 - [[bījaka@人名]]
 - [[pārājika]]
 - [[sudinnabhāṇavāra]]
-- [[kalandakagāma]]
+- [[kalandagāma]]
 
 # 分类标签
 

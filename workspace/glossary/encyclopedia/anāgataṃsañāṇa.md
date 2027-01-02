@@ -4,6 +4,8 @@ meaning: 未来分智
 summary: 未来分智（anāgataṃsañāṇa）是知晓未来之分的智，注释书解释为“于未来诸分（koṭṭhāsa）之智”。它与[[yathākammūpagañāṇa]]同为[[dibbacakkhu]]的附属智（paribhaṇḍañāṇa）：没有单独的遍作，得天眼时就随之成就，所以《清净道论》在五神通之外加上这两种，合为七种神通智。它的所缘一定是未来的，按《清净道论》可在有限、广大、无量、道、未来、内、外、不可说八种所缘上转起；在未来之中没有它不能缘的，于自己的范围内如同一切知智。《发趣论》在所缘缘、无间缘、重复缘等处列出它。注释书讲述过去诸佛以未来分智观察发愿者的愿能否成就，然后为之授记。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 未来分智（anāgataṃsañāṇa）是知晓未来之事的智。《阿毗达摩入门古复注（Abhidhammāvatāra-purāṇaṭīkā）》解释：“*na āgato anāgato , na tāva sampattoti attho , anāgate aṃsā koṭṭhāsā tesaṃ ñāṇaṃ anāgataṃsañāṇaṃ*”（未来，即尚未到来、尚未到达之意；未来中的诸分、诸部分，关于它们的智就是未来分智）。{{para|id=179-744|title=abhidhammāvatāra-purāṇaṭīkā 744|style=reference}}

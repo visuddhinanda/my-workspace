@@ -4,6 +4,8 @@ meaning: 无闻
 summary: 无闻（assutavā，语干 assutavant）意为“没有听闻的”，在经中几乎总是作“无闻凡夫”（assutavā puthujjano）出现，与“有闻圣弟子”（sutavā ariyasāvako）相对。注释书以古偈“因无教、无证，应知是无闻”解释：对蕴、界、处、缘起、念处等没有学习、请问、抉择，所以没有能遮止邪见的“教”；也没有经由修行而证得的“证”。复注说 sutavā 的 -vā 后缀表示值得称赞或多闻，否定之后即无闻，并说“无闻”一词点出了凡夫的“盲”。论藏以“无闻凡夫……观色为我”等句界定[[sakkāyadiṭṭhi]]与[[attavādupādāna]]；经中说无闻凡夫不知心本光明而被客尘所染、遇受时既受身苦又受心苦、执心为我而不能厌离。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无闻（assutavā）是“没有听闻的”，经中多与[[puthujjana]]连用，称“无闻凡夫”（assutavā puthujjano），与“有闻圣弟子”（sutavā ariyasāvako）相对。《相应部·箭经》说：“*Assutavā, bhikkhave, puthujjano sukhampi vedanaṃ vedayati, dukkhampi vedanaṃ vedayati, adukkhamasukhampi vedanaṃ vedayati. Sutavā, bhikkhave, ariyasāvako sukhampi vedanaṃ vedayati, dukkhampi vedanaṃ vedayati, adukkhamasukhampi vedanaṃ vedayati*”（诸比库，无闻凡夫感受乐受、苦受、不苦不乐受；诸比库，有闻圣弟子也感受乐受、苦受、不苦不乐受）。{{para|id=170-1296|title=saṃyuttanikāyapāḷi 1296|style=reference}}

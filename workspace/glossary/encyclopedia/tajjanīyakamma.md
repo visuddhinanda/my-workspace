@@ -38,7 +38,7 @@ content_type: markdown-e2
 
 ## 十八项行持
 
-受呵责甘马的比库须正当行持：“*Tajjanīyakammakatena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā – na upasampādetabbaṃ, na nissayo dātabbo, na sāmaṇero upaṭṭhāpetabbo, na bhikkhunovādakasammuti sāditabbā, sammatenapi bhikkhuniyo na ovaditabbā*”（诸比库，受呵责甘马的比库应当正当行持。其正当行持如下：不得授[[upasampadā]]，不得给予[[nissaya]]，不得受沙马内拉侍奉，不得接受比库尼教诫者的委任，即使已受委任也不得教诫比库尼）；又不得再犯同一罪或类似、更重的罪，不得批评甘马与作甘马者，不得中止清净比库的[[uposatha]]与[[pavāraṇā]]，不得对他人举发、令忆念、与比库争执等。{{para|id=216-51|title=vinayapitaka 51|style=reference}}律藏称之为“*Tajjanīyakamme aṭṭhārasavattaṃ niṭṭhitaṃ*”（呵责甘马中的十八项行持完）。{{para|id=216-52|title=vinayapitaka 52|style=reference}}
+受呵责甘马的比库须正当行持：“*Tajjanīyakammakatena, bhikkhave, bhikkhunā sammā vattitabbaṃ. Tatrāyaṃ sammāvattanā – na upasampādetabbaṃ, na nissayo dātabbo, na sāmaṇero upaṭṭhāpetabbo, na bhikkhunovādakasammuti sāditabbā, sammatenapi bhikkhuniyo na ovaditabbā*”（诸比库，受呵责甘马的比库应当正当行持。其正当行持如下：不得授[[upasampadā]]，不得给予[[nissaya@律学]]，不得受沙马内拉侍奉，不得接受比库尼教诫者的委任，即使已受委任也不得教诫比库尼）；又不得再犯同一罪或类似、更重的罪，不得批评甘马与作甘马者，不得中止清净比库的[[uposatha]]与[[pavāraṇā@自恣]]，不得对他人举发、令忆念、与比库争执等。{{para|id=216-51|title=vinayapitaka 51|style=reference}}律藏称之为“*Tajjanīyakamme aṭṭhārasavattaṃ niṭṭhitaṃ*”（呵责甘马中的十八项行持完）。{{para|id=216-52|title=vinayapitaka 52|style=reference}}
 
 ## 解除
 

@@ -1,7 +1,7 @@
 ---
 word: sattu@器具
 meaning: 防锈粉
-summary: [[cūḷavaggapāḷi]]《小事篇》记载，[[bhikkhu]]的[[sūci]]放在针筒里仍然生垢，[[bhagavā]]先后允许用[[kiṇṇa]]、用 sattu、用[[saritaka]]填充针筒。[[samantapāsādikā]]解释这里的 sattu 是掺了姜黄的细粉。三藏中这一用法只见于这一处及其注释。
+summary: '[[cūḷavaggapāḷi]]《小事篇》记载，[[bhikkhu]]的[[sūci]]放在针筒里仍然生垢，[[bhagavā]]先后允许用[[kiṇṇa]]、用 sattu、用[[saritaka]]填充针筒。[[samantapāsādikā]]解释这里的 sattu 是掺了姜黄的细粉。三藏中这一用法只见于这一处及其注释。'
 quality: draft
 content_type: markdown-e2
 ---

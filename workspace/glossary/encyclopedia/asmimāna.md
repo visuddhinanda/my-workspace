@@ -4,6 +4,8 @@ meaning: 我慢
 summary: 我慢（asmimāna）是对五蕴起“我是”（asmi）的[[māna]]。《分别论》把它界定为“色是我”乃至“识是我”的慢、欲、随眠，并列为七慢之一；注释书说它是“以‘我是’而转起、以我为对象的慢”，有九种，由[[arahattamagga]]断除，所以[[arahatta]]称为我慢的止息调伏。经中称它为“应断的一法”，说观五取蕴的生灭、修无常想、修身至念能断除它；《凯马咖经》说即使不来者，对五取蕴仍残存微细的“我是”之慢，要以观生灭才能根除。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 我慢（asmimāna）是对五蕴起“我是”（asmi）的[[māna]]，是七慢之一，由[[arahattamagga]]断除。

@@ -1,5 +1,5 @@
 ---
-word: dhammā@长老尼
+word: dhammā@长老尼名
 meaning: 达摩长老尼
 summary: 达摩长老尼（Dhammā）是[[therīgāthā]]中一首偈的作者，一集第十七首题为《达摩长老尼偈》。据《长老尼偈义注》，她曾在过去诸[[buddha]]处立下誓愿，此佛出世时生于[[sāvatthi]]的良家，婚后想出家而丈夫不许，丈夫去世后才出家；某日乞食回[[vihāra]]时跌倒，就以此为所缘增长[[vipassanā]]，与[[paṭisambhidā]]一同证得[[arahatta]]，并以感兴说出这首偈。未见她的譬喻篇。
 quality: draft

@@ -1,9 +1,12 @@
 ---
-word: attha@果义
+word: attha
+tag: 果义
 meaning: 义
 summary: 作“义”讲的 attha，是[[atthapaṭisambhidā]]的对象。[[visuddhimagga]]说，简略地说 attha 是[[hetuphala]]的名称，因为它随[[hetu]]而被达到；细分则有五种：凡是缘所生的、[[nibbāna]]、所说之义、[[vipāka]]、唯作。与它相对的“法”是缘、是[[hetu]]。[[vibhaṅgapāḷi]]说，对[[hetuphala]]的智是[[atthapaṭisambhidā]]，对[[hetu]]的智是[[dhammapaṭisambhidā]]；又说，知道所说之语的意义也是[[atthapaṭisambhidā]]。经中“知义者”就是知道所说之语的意义的人；[[dīghanikāyapāḷi]]要[[bhikkhu]]们“以义对义、以文对文”共同合诵。语法书[[saddanīti]]说，attha 作[[nibbāna]]讲时是中性。{{para|id=65-302|title=visuddhimagga 302|style=reference}}{{para|id=74-2007|title=vibhaṅgapāḷi 2007|style=reference}}{{para|id=74-2015|title=vibhaṅgapāḷi 2015|style=reference}}{{para|id=90-606|title=sattakanipātapāḷi 606|style=reference}}{{para|id=95-419|title=dīghanikāyapāḷi 419|style=reference}}{{para|id=15-2456|title=saddanītippakaraṇaṃ (padamālā) 2456|style=reference}}
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 > 该词是义（义无碍解之义）。关于本词的其他义项参阅 [[attha@消歧义]]

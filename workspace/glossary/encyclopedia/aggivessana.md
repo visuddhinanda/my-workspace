@@ -4,6 +4,8 @@ meaning: 阿吉韦思那
 summary: 阿吉韦思那（aggivessana）是经中用来称呼数位人物的名号，[[buddha]]与他人以此称呼对方，而非这些人的本名。见于《中部》的有：在[[vesāli]]与[[buddha]]论辩的尼干陀子萨迦格（[[saccaka]]），在[[gijjhakūṭa]]野猪洞向[[buddha]]自陈“一切我都不认可”的[[paribbājaka]][[dīghanakha]]，在竹林与[[jayasena]]谈论心一境性的[[samaṇuddesa]][[aciravata]]；《长部·沙门果经》中，阿阇世王（[[ajātasattu]]）也以此称呼尼干陀·纳塔子。[[buddha]]对[[saccaka]]讲述自己[[pabbajjā]]、[[dukkarakārika]]与成道的经过，对[[dīghanakha]]讲三[[vedanā]][[anicca]]，都以“阿吉韦思那”相称。《佛种姓》《譬喻》《长老偈》三书未见以此为名的专章。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿吉韦思那（aggivessana）是经中称呼数位人物所用的名号，常以呼格出现，例如[[buddha]]对尼干陀子萨迦格（[[saccaka]]）说：“*Puccha, aggivessana, yadākaṅkhasī*”（阿吉韦思那，你想问什么就问吧）。{{para|id=164-1193|title=majjhimanikāyapāḷi 1193|style=reference}}以此名被称呼的人，在经中另有本名；文献中未见对这一名号本身来历的解释。

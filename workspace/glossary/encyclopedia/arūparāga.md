@@ -4,6 +4,8 @@ meaning: 无色贪
 summary: 无色贪（arūparāga）是五上分结之一，与色贪（[[rūparāga]]）、慢（[[māna]]）、掉举（[[uddhacca]]）、无明（[[avijjā]]）并列。义注释为“对无色有的欲贪”。经论都说它由阿拉汉道（[[arahattamagga]]）断尽，断尽者称为阿拉汉。《相应部·大品》以多组同样的经文说，为了证知、遍知、灭尽、舍断五上分结，应修八圣道、七觉支、四念处等。《论事》辩论了“无色贪是否属于无色界”这一论题，义注说持此论者是案达派。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无色贪（arūparāga）是五种上分结之一。《分别论》的《小事分别》说：“*Tattha katamāni pañcuddhambhāgiyāni saṃyojanāni? Rūparāgo, arūparāgo, māno, uddhaccaṃ, avijjā – imāni pañcuddhambhāgiyāni saṃyojanāni*”（其中什么是五上分结？色贪、无色贪、慢、掉举、无明——这是五上分结）。{{para|id=74-2910|title=vibhaṅgapāḷi 2910|style=reference}}

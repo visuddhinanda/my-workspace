@@ -66,7 +66,7 @@ content_type: markdown-e2
 
 - [[paṃsukūlika]]
 - [[paṃsukūlikaṅga]]
-- [[nissaya]]
+- [[nissaya@律学]]
 - [[cīvara]]
 - [[dhutaṅga]]
 - [[ariyavaṃsa]]

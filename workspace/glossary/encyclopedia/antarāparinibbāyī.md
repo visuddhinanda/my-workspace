@@ -4,6 +4,8 @@ meaning: 中般涅槃者
 summary: 中般涅槃者（antarāparinibbāyī）是五种[[anāgāmī]]中的第一种：断除五下分结后化生于[[suddhāvāsa]]，在寿量未过一半之前就生起圣道、断尽烦恼而般涅槃。《人施设论》说他在化生后不久或未到寿量中间时生起圣道；义注据此分为三种：生后即般涅槃、未到寿量中间而般涅槃、到达中间而般涅槃。《增支部》的《人趣经》以铁锅上迸出的火星为喻。经中多把中般涅槃者列为修习诸根、觉支、神足等的果报之一，并说他的五根比阿拉汉稍弱、比其他不来者强。《论事》记载有人据此名称主张有“中有”，注释书则说“中间”是指寿量的中间，而不是中有。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 中般涅槃者（antarāparinibbāyī）是五种不来者之一。《人施设论》（[[puggalapaññatti@书名]]）说：“*Katamo ca puggalo antarāparinibbāyī? Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So upapannaṃ vā samanantarā appattaṃ vā vemajjhaṃ āyuppamāṇaṃ ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo ‘‘ antarāparinibbāyī ’’*”（什么样的人是中般涅槃者？在此，某人因五下分结已尽而化生，在那里般涅槃，具[[anāvattidhamma]]，不从那世间返回。他在化生后不久，或未到寿量的中间，就为了断除上分诸结而生起圣道——这样的人称为中般涅槃者）。{{para|id=76-226|title=puggalapaññattipāḷi 226|style=reference}}

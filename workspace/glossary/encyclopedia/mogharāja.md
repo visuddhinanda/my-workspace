@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 过去世
 
-《譬喻义注》说，他在莲花盛佛（[[padumuttara]]）时，见佛陀把一位比库立为着粗衣者第一，便发愿求得此位；义见佛（[[atthadassī]]）时生于婆罗门家，以六偈赞叹佛陀，以一器蜂蜜供养；迦叶佛（[[kassapa@佛]]）时作运木王（[[kaṭṭhavāhana]]）的大臣，受王派遣去请佛陀，闻法后出家，修沙门法两万年。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《长老偈义注》所说的迦叶佛时以后的经历相同。{{para|id=128-4486|title=theragāthā-aṭṭhakathā 4486|style=reference}}
+《譬喻义注》说，他在莲花盛佛（[[padumuttara]]）时，见佛陀把一位比库立为着粗衣者第一，便发愿求得此位；义见佛（[[atthadassī]]）时生于婆罗门家，以六偈赞叹佛陀，以一器蜂蜜供养；迦叶佛（[[kassapa@佛名]]）时作运木王（[[kaṭṭhavāhana]]）的大臣，受王派遣去请佛陀，闻法后出家，修沙门法两万年。{{para|id=107-2458|title=apadāna-aṭṭhakathā 2458|style=reference}}《长老偈义注》所说的迦叶佛时以后的经历相同。{{para|id=128-4486|title=theragāthā-aṭṭhakathā 4486|style=reference}}
 
 《长老譬喻》第四品的摩咖拉嘉譬喻记他对义见佛的供养：“*Puṭakaṃ pūrayitvāna , madhukhuddamaneḷakaṃ*”（我把无蝇卵的小蜂蜜装满一器）{{para|id=143-3344|title=therāpadānapāḷi 3344|style=reference}}，“*Ubho hatthehi paggayha , upanesiṃ mahesino*”（双手捧着，献给大仙）。{{para|id=143-3345|title=therāpadānapāḷi 3345|style=reference}}义见佛预言他将来“*Ajjhāyako mantadharo , tiṇṇaṃ vedāna pāragū*”（是诵习者、持咒者、通达三吠陀）{{para|id=143-3362|title=therāpadānapāḷi 3362|style=reference}}，“*Gotamassa bhagavato , sāsane pabbajissati*”（将在乔达摩世尊的教中出家）{{para|id=143-3363|title=therāpadānapāḷi 3363|style=reference}}；“*Mogharājāti nāmena , hessati satthu sāvako*”（他将以摩咖拉嘉之名，成为导师的弟子）{{para|id=143-3366|title=therāpadānapāḷi 3366|style=reference}}{{para|id=128-4520|title=theragāthā-aṭṭhakathā 4520|style=reference}}，并且“*Gotamo satthavāhaggo , etadagge ṭhapessati*”（商队首领乔达摩将把他立于第一之位）。{{para|id=143-3368|title=therāpadānapāḷi 3368|style=reference}}{{para|id=143-3369|title=therāpadānapāḷi 3369|style=reference}}
 

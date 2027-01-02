@@ -42,7 +42,7 @@ manoduccarita 由 mano（意）与 duccarita（恶行）组成。[[mahāniddesaa
 
 [[itivuttakapāḷi]]的偈颂反复说到：“*Manoduccaritaṃ katvā , yañcaññaṃ dosasañhitaṃ*”（作了意恶行，以及其他带过失的〔行为〕）{{para|id=158-270|title=itivuttakapāḷi 270|style=reference}}，《恶行经》作“*Manoduccaritaṃ katvā , yañcaññaṃ dosasaṃhitaṃ*”{{para|id=158-590|title=itivuttakapāḷi 590|style=reference}}；与之相对的偈作：“*Manoduccaritaṃ hitvā , yañcaññaṃ dosasañhitaṃ*”（舍弃意恶行，以及其他带过失的〔行为〕）{{para|id=158-278|title=itivuttakapāḷi 278|style=reference}}{{para|id=158-804|title=itivuttakapāḷi 804|style=reference}}，《善行经》作“*Manoduccaritaṃ hitvā , yañcaññaṃ dosasaṃhitaṃ*”。{{para|id=158-598|title=itivuttakapāḷi 598|style=reference}}
 
-[[kukkucca@恶作]]也由此生起。[[paramatthadīpanī]]引经说：“*Kataṃ manoduccaritanti uppajjati kukkuccaṃ*”（〔想到〕“我作了意恶行”，就生起恶作）。{{para|id=23-465|title=paramatthadīpanī 465|style=reference}}[[aṅguttaranikāya]]六集《负债经》说恶人想隐藏自己的恶行：“*Manoduccaritaṃ katvā ,‘ mā maṃ jaññū ’ ti icchati*”（作了意恶行，希望“别人不要知道我”）。{{para|id=89-368|title=chakkanipātapāḷi 368|style=reference}}
+[[kukkucca@五盖]]也由此生起。[[paramatthadīpanī]]引经说：“*Kataṃ manoduccaritanti uppajjati kukkuccaṃ*”（〔想到〕“我作了意恶行”，就生起恶作）。{{para|id=23-465|title=paramatthadīpanī 465|style=reference}}[[aṅguttaranikāya]]六集《负债经》说恶人想隐藏自己的恶行：“*Manoduccaritaṃ katvā ,‘ mā maṃ jaññū ’ ti icchati*”（作了意恶行，希望“别人不要知道我”）。{{para|id=89-368|title=chakkanipātapāḷi 368|style=reference}}
 
 ## 断除与修习
 

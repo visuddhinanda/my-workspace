@@ -4,6 +4,8 @@ meaning: 不可见无对
 summary: 不可见无对（anidassanaappaṭigha）是阿毗达摩“可见三法”（sanidassanattika）的第三项，与可见有对（[[sanidassanasappaṭigha]]）、不可见有对（[[anidassanasappaṭigha]]）并列，意为既不可见、又无撞击性。《法集论》界定为受、想、行、识四蕴，法处所摄的不可见无对色，以及无为界；注释书概括为细色、心、心所与涅槃。此三法是“无余三法”，一切法都可归入其中。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不可见无对（anidassanaappaṭigha）是阿毗达摩论母（mātikā）二十二组三法中“可见三法”的第三项。可见三法从“是否可被眼识所见”与“是否有撞击性”两方面分类一切法：只有色处是可见有对，其余粗色是不可见有对，此外的一切法——细色、名法与涅槃——都是不可见无对。{{para|id=180-1583|title=mohavicchedanī 1583|style=reference}}异读作 anidassanāppaṭigha。{{para|id=73-71|title=dhammasaṅgaṇīpāḷi 71|style=reference}}

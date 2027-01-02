@@ -38,7 +38,7 @@ bhikkhunisaṅgha 由 bhikkhunī（比库尼）与 saṅgha（僧团）组成。
 
 ### 自恣
 
-比库尼僧团也向比库僧团作[[pavāraṇā]]。因全体比库尼自恣时喧哗，佛陀允许选定一位比库尼：“*Anujānāmi, bhikkhave, ekaṃ bhikkhuniṃ byattaṃ paṭibalaṃ sammannituṃ – bhikkhunisaṅghassa atthāya bhikkhusaṅghaṃ pavāretuṃ*”（诸比库，我允许选定一位能干、有能力的比库尼，为比库尼僧团向比库僧团自恣）。{{para|id=216-2548|title=vinayapitaka 2548|style=reference}}她带着比库尼僧团到比库僧团前说：“*bhikkhunīsaṅgho, ayyā, bhikkhusaṅghaṃ pavāreti – diṭṭhena vā, sutena vā parisaṅkāya vā. Vadatu, ayyā, bhikkhusaṅgho bhikkhunisaṅghaṃ anukampaṃ upādāya, passanto paṭikarissati*”（诸贤，比库尼僧团就所见、所闻或所疑邀请比库僧团〔指出过失〕；愿比库僧团出于悲悯告诉比库尼僧团，〔比库尼僧团〕见到了就会改正）。{{para|id=216-2552|title=vinayapitaka 2552|style=reference}}
+比库尼僧团也向比库僧团作[[pavāraṇā@自恣]]。因全体比库尼自恣时喧哗，佛陀允许选定一位比库尼：“*Anujānāmi, bhikkhave, ekaṃ bhikkhuniṃ byattaṃ paṭibalaṃ sammannituṃ – bhikkhunisaṅghassa atthāya bhikkhusaṅghaṃ pavāretuṃ*”（诸比库，我允许选定一位能干、有能力的比库尼，为比库尼僧团向比库僧团自恣）。{{para|id=216-2548|title=vinayapitaka 2548|style=reference}}她带着比库尼僧团到比库僧团前说：“*bhikkhunīsaṅgho, ayyā, bhikkhusaṅghaṃ pavāreti – diṭṭhena vā, sutena vā parisaṅkāya vā. Vadatu, ayyā, bhikkhusaṅgho bhikkhunisaṅghaṃ anukampaṃ upādāya, passanto paṭikarissati*”（诸贤，比库尼僧团就所见、所闻或所疑邀请比库僧团〔指出过失〕；愿比库僧团出于悲悯告诉比库尼僧团，〔比库尼僧团〕见到了就会改正）。{{para|id=216-2552|title=vinayapitaka 2552|style=reference}}
 
 ### 两部僧的供养
 

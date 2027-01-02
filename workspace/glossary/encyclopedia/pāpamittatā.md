@@ -64,7 +64,7 @@ content_type: markdown-e2
 
 ### 恶友的六种过患
 
-《长部·教诫悉嘎拉经》（[[siṅgālovāda]]）有“*Pāpamittatāya cha ādīnavā*”（恶友性的六种过患）一节{{para|id=95-928|title=dīghanikāyapāḷi 928|style=reference}}：“*Cha khome, gahapatiputta, ādīnavā pāpamittānuyoge. Ye dhuttā, ye soṇḍā, ye pipāsā, ye nekatikā, ye vañcanikā, ye sāhasikā. Tyāssa mittā honti te sahāyā*”（居士子，结交恶友有这六种过患：赌徒、贪食者、酒徒、欺诈者、骗子、暴徒，这些人成为他的朋友、同伴）。{{para|id=95-929|title=dīghanikāyapāḷi 929|style=reference}}《吉祥悦意》逐一解释了这六种人。{{para|id=105-536|title=sumaṅgalavilāsinī 536|style=reference}}{{para|id=105-537|title=sumaṅgalavilāsinī 537|style=reference}}《显隐义复注》也有此节。{{para|id=187-540|title=līnatthappakāsanā 540|style=reference}}
+《长部·教诫悉嘎拉经》（[[siṅgālasutta]]）有“*Pāpamittatāya cha ādīnavā*”（恶友性的六种过患）一节{{para|id=95-928|title=dīghanikāyapāḷi 928|style=reference}}：“*Cha khome, gahapatiputta, ādīnavā pāpamittānuyoge. Ye dhuttā, ye soṇḍā, ye pipāsā, ye nekatikā, ye vañcanikā, ye sāhasikā. Tyāssa mittā honti te sahāyā*”（居士子，结交恶友有这六种过患：赌徒、贪食者、酒徒、欺诈者、骗子、暴徒，这些人成为他的朋友、同伴）。{{para|id=95-929|title=dīghanikāyapāḷi 929|style=reference}}《吉祥悦意》逐一解释了这六种人。{{para|id=105-536|title=sumaṅgalavilāsinī 536|style=reference}}{{para|id=105-537|title=sumaṅgalavilāsinī 537|style=reference}}《显隐义复注》也有此节。{{para|id=187-540|title=līnatthappakāsanā 540|style=reference}}
 
 《弥兰陀问经复注》（Milinda-ṭīkā）把恶友性列为使心衰弱的二十五法之一。{{para|id=46-1142|title=milidaṭīkā 1142|style=reference}}
 

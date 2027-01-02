@@ -4,6 +4,8 @@ meaning: 无明暴流
 summary: 无明暴流（avijjogha）是四暴流（[[ogha]]）中的第四种，其余三种是欲暴流、有暴流、见暴流。义注说“无明本身就是暴流，这是对苦等的无知的名称”，并解释暴流是“使〔众生〕沉没于轮回中”的强力烦恼。论中，无明暴流是痴、[[avijjā]]、无明漏、无明轭、无明随眠等一连串同义词中的一项。义注一致说无明暴流以[[arahattamagga]]渡过；《清净道论》说，观识为无常的人渡过无明暴流。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无明暴流（avijjogha）是四暴流中的第四种。《无碍解道义注》（Paṭisambhidāmagga-aṭṭhakathā）说：“*Avijjā eva ogho avijjogho , dukkhādīsu aññāṇassetaṃ nāmaṃ*”（无明本身就是暴流，所以是无明暴流，这是对苦等的无知的名称）。{{para|id=120-493|title=paṭisambhidāmagga-aṭṭhakathā 493|style=reference}}

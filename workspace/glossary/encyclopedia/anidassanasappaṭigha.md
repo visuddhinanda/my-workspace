@@ -4,6 +4,8 @@ meaning: 不可见有对
 summary: 不可见有对（anidassanasappaṭigha）是阿毗达摩“可见三法”的第二项，与可见有对（[[sanidassanasappaṭigha]]）、不可见无对（[[anidassanaappaṭigha]]）并列，意为不可见、却有撞击性。《法集论》以眼、耳、鼻、舌、身五处和声、香、味、触四处共九处界定它，注释书称之为“九粗处”，也就是色处以外的其余粗色。《长部·合诵经》以此三分色法。《界论》说它为一蕴、九处、九界所摄；《发趣论》以它推演诸缘，例如缘不可见有对的大种生起心生色、业生色等。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不可见有对（anidassanasappaṭigha）是阿毗达摩“可见三法”（sanidassanattika）的第二项。《法集论》界定：“*Katame dhammā anidassanasappaṭighā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, saddāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, phoṭṭhabbāyatanaṃ – ime dhammā anidassanasappaṭighā*”（哪些法是不可见有对？眼处、耳处、鼻处、舌处、身处、声处、香处、味处、[[phoṭṭhabbāyatana]]——这些法是不可见有对）。{{para|id=73-1825|title=dhammasaṅgaṇīpāḷi 1825|style=reference}}

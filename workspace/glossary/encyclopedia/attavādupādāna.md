@@ -4,6 +4,8 @@ meaning: 我语取
 summary: 我语取（attavādupādāna）是四取之一，与[[kāmupādāna]]、[[diṭṭhupādāna]]、[[sīlabbatupādāna]]并列。《法集论》以凡夫把五蕴看作我、我有五蕴、我中有五蕴、五蕴中有我的见来界定它，义注称之为二十事的[[sakkāyadiṭṭhi]]。义注释其名为“对我的言说与执取”，或“仅凭‘我’这一言说而执取为我”；复注补充说，因为我并不存在，“我”只是一个言说。《清净道论》说四取在一生中以我语取最先生起，而在宣说次第上因最微细而列于最后；《断痴论》说后三取都是见，由第一道断除。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 我语取（attavādupādāna）是四种[[upādāna]]之一。《长部·等诵经》说：“*Cattāri upādānāni – kāmupādānaṃ , diṭṭhupādānaṃ , sīlabbatupādānaṃ , attavādupādānaṃ*”（四取：欲取、见取、戒禁取、我语取）。{{para|id=95-1450|title=dīghanikāyapāḷi 1450|style=reference}}

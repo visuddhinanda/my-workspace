@@ -4,6 +4,8 @@ meaning: 顺逆
 summary: 顺逆（anulomapaccanīya）是《发趣论》四种说法方式之一，与顺（anuloma）、逆（paccanīya）、[[paccanīyānuloma]]（逆顺）并列。它把一项肯定的缘（如“以因缘”）与一项否定的缘（如“以非所缘缘”）配合起来提问与计数，例如“以因缘、以非所缘缘，有五”。义注区分法的顺逆与缘的顺逆两种，并说顺、逆、顺逆、逆顺各有三法发趣等六种发趣，合为二十四种“普遍发趣”。义注偈“于顺逆中，六种方法甚深”被多部注释书引用。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 顺逆（anulomapaccanīya）是[[paṭṭhāna]]（发趣论）在顺（anuloma）、逆（paccanīya）之后的第三种说法方式。[[paṭṭhānappakaraṇaaṭṭhakathā]]在《问分》的《顺逆释》中说：“*Idāni anulomapaccanīyaṃ hoti . Taṃ dassetuṃ siyā kusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjeyya hetupaccayā naārammaṇapaccayātiādi āraddhaṃ*”（现在是顺逆。为了显示它，开始说“缘善法，以因缘、以非所缘缘，可生起善法吗”等）。{{para|id=98-2211|title=paṭṭhānappakaraṇa-aṭṭhakathā 2211|style=reference}}

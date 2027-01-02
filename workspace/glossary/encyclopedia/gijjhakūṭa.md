@@ -76,7 +76,7 @@ content_type: markdown-e2
 
 **其他比库。** 沙利子、大准德（Mahācunda）与阐那（[[channa]]）同住灵鹫山时，阐那病重，二人前往探视。{{para|id=166-1288|title=majjhimanikāyapāḷi 1288|style=reference}}{{para|id=170-392|title=saṃyuttanikāyapāḷi 392|style=reference}}大摩嘎喇那住在灵鹫山时病重，世尊前往为他说七觉支。{{para|id=171-493|title=saṃyuttanikāyapāḷi 493|style=reference}}[[papañcasūdanī]]说，雨行（[[vassakāra]]）曾见大迦旃延（Mahākaccāyana）从灵鹫山下来，说他“像猴子”。{{para|id=132-183|title=papañcasūdanī 183|style=reference}}
 
-**比库尼。** 檀提迦长老尼（[[dantikā]]）饭后登上灵鹫山昼住，见到一头象伸脚让人骑上，以此为所缘修观，证得阿拉汉。{{para|id=106-692|title=therīgāthā-aṭṭhakathā 692|style=reference}}她的偈说：“*Divāvihārā nikkhamma , gijjhakūṭamhi pabbate*”（从昼住处出来，在灵鹫山上）{{para|id=163-223|title=therīgāthāpāḷi 223|style=reference}}{{para|id=106-712|title=therīgāthā-aṭṭhakathā 712|style=reference}}，跋陀昆达拉凯西（[[kuṇḍalakesā]]）的偈句相同。{{para|id=163-437|title=therīgāthāpāḷi 437|style=reference}}{{para|id=106-1638|title=therīgāthā-aṭṭhakathā 1638|style=reference}}世尊住在灵鹫山时，因吉萨果德弥（[[kisāgotamī]]）{{para|id=122-4883|title=dhammapada-aṭṭhakathā 4883|style=reference}}、凯玛长老尼（[[khemā]]）{{para|id=122-4963|title=dhammapada-aṭṭhakathā 4963|style=reference}}、婢女富那（[[puṇṇā@王舍城婢]]）{{para|id=122-3292|title=dhammapada-aṭṭhakathā 3292|style=reference}}而说《法句》偈。
+**比库尼。** 檀提迦长老尼（[[dantikā]]）饭后登上灵鹫山昼住，见到一头象伸脚让人骑上，以此为所缘修观，证得阿拉汉。{{para|id=106-692|title=therīgāthā-aṭṭhakathā 692|style=reference}}她的偈说：“*Divāvihārā nikkhamma , gijjhakūṭamhi pabbate*”（从昼住处出来，在灵鹫山上）{{para|id=163-223|title=therīgāthāpāḷi 223|style=reference}}{{para|id=106-712|title=therīgāthā-aṭṭhakathā 712|style=reference}}，跋陀昆达拉凯西（[[kuṇḍalakesā]]）的偈句相同。{{para|id=163-437|title=therīgāthāpāḷi 437|style=reference}}{{para|id=106-1638|title=therīgāthā-aṭṭhakathā 1638|style=reference}}世尊住在灵鹫山时，因吉萨果德弥（[[kisāgotamī]]）{{para|id=122-4883|title=dhammapada-aṭṭhakathā 4883|style=reference}}、凯玛长老尼（[[khemā]]）{{para|id=122-4963|title=dhammapada-aṭṭhakathā 4963|style=reference}}、婢女富那（[[puṇṇā@王舍城婢名]]）{{para|id=122-3292|title=dhammapada-aṭṭhakathā 3292|style=reference}}而说《法句》偈。
 
 ### 诸天与非人的来访
 
@@ -96,7 +96,7 @@ content_type: markdown-e2
 
 ### 优昙婆罗经（Udumbarikasuttaṃ）
 
-世尊住在灵鹫山，以天耳听到散达那（[[sandhāna@居士]]）居士与尼拘律游方者的谈话，下山来到善摩揭陀池（[[sumāgadhā]]）岸边的孔雀林（[[moranivāpa]]）。{{para|id=95-119|title=dīghanikāyapāḷi 119|style=reference}}{{para|id=95-124|title=dīghanikāyapāḷi 124|style=reference}}
+世尊住在灵鹫山，以天耳听到散达那（[[sandhāna@居士名]]）居士与尼拘律游方者的谈话，下山来到善摩揭陀池（[[sumāgadhā]]）岸边的孔雀林（[[moranivāpa]]）。{{para|id=95-119|title=dīghanikāyapāḷi 119|style=reference}}{{para|id=95-124|title=dīghanikāyapāḷi 124|style=reference}}
 
 ### 阿吒那智护经（Āṭānāṭiyasuttaṃ）
 
@@ -164,7 +164,7 @@ content_type: markdown-e2
 
 ### 无畏经（Abhayasuttaṃ）
 
-无畏王子（[[abhaya@王子]]）在灵鹫山问法，听后说：“*Yopi me , bhante , gijjhakūṭaṃ pabbataṃ ārohantassa kāyakilamatho cittakilamatho , sopi me paṭippassaddho*”（尊者，我登灵鹫山时的身疲劳、心疲劳，也都平息了）。{{para|id=171-723|title=saṃyuttanikāyapāḷi 723|style=reference}}{{para|id=171-729|title=saṃyuttanikāyapāḷi 729|style=reference}}{{para|id=171-733|title=saṃyuttanikāyapāḷi 733|style=reference}}
+无畏王子（[[abhaya@王子名]]）在灵鹫山问法，听后说：“*Yopi me , bhante , gijjhakūṭaṃ pabbataṃ ārohantassa kāyakilamatho cittakilamatho , sopi me paṭippassaddho*”（尊者，我登灵鹫山时的身疲劳、心疲劳，也都平息了）。{{para|id=171-723|title=saṃyuttanikāyapāḷi 723|style=reference}}{{para|id=171-729|title=saṃyuttanikāyapāḷi 729|style=reference}}{{para|id=171-733|title=saṃyuttanikāyapāḷi 733|style=reference}}
 
 ### 悬崖经（Papātasuttaṃ）
 
@@ -176,11 +176,11 @@ content_type: markdown-e2
 
 ### 其他增支部经
 
-迦叶族比库来灵鹫山向世尊忏悔（《商卡瓦经》）{{para|id=86-933|title=tikanipātapāḷi 933|style=reference}}；《游方者经》{{para|id=87-326|title=catukkanipātapāḷi 326|style=reference}}、《婆罗门谛经》{{para|id=87-1450|title=catukkanipātapāḷi 1450|style=reference}}、《伍巴格经》{{para|id=87-1476|title=catukkanipātapāḷi 1476|style=reference}}、《六生类经》{{para|id=89-538|title=chakkanipātapāḷi 538|style=reference}}、《多闻经》{{para|id=92-76|title=navakanipātapāḷi 76|style=reference}}、《萨奢经》{{para|id=92-80|title=navakanipātapāḷi 80|style=reference}}都以灵鹫山为说法地。达弥咖（[[dhammika@长老]]）比库在故乡辱骂来访的比库，后来到灵鹫山见世尊。{{para|id=89-448|title=chakkanipātapāḷi 448|style=reference}}{{para|id=89-454|title=chakkanipātapāḷi 454|style=reference}}索那在寒林思惟还俗时，世尊从灵鹫山前往教诫（《索那经》）。{{para|id=89-495|title=chakkanipātapāḷi 495|style=reference}}帝思梵天之事中，大摩嘎喇那从灵鹫山前往梵天界。{{para|id=90-389|title=sattakanipātapāḷi 389|style=reference}}{{para|id=90-396|title=sattakanipātapāḷi 396|style=reference}}
+迦叶族比库来灵鹫山向世尊忏悔（《商卡瓦经》）{{para|id=86-933|title=tikanipātapāḷi 933|style=reference}}；《游方者经》{{para|id=87-326|title=catukkanipātapāḷi 326|style=reference}}、《婆罗门谛经》{{para|id=87-1450|title=catukkanipātapāḷi 1450|style=reference}}、《伍巴格经》{{para|id=87-1476|title=catukkanipātapāḷi 1476|style=reference}}、《六生类经》{{para|id=89-538|title=chakkanipātapāḷi 538|style=reference}}、《多闻经》{{para|id=92-76|title=navakanipātapāḷi 76|style=reference}}、《萨奢经》{{para|id=92-80|title=navakanipātapāḷi 80|style=reference}}都以灵鹫山为说法地。达弥咖（[[dhammika@长老名]]）比库在故乡辱骂来访的比库，后来到灵鹫山见世尊。{{para|id=89-448|title=chakkanipātapāḷi 448|style=reference}}{{para|id=89-454|title=chakkanipātapāḷi 454|style=reference}}索那在寒林思惟还俗时，世尊从灵鹫山前往教诫（《索那经》）。{{para|id=89-495|title=chakkanipātapāḷi 495|style=reference}}帝思梵天之事中，大摩嘎喇那从灵鹫山前往梵天界。{{para|id=90-389|title=sattakanipātapāḷi 389|style=reference}}{{para|id=90-396|title=sattakanipātapāḷi 396|style=reference}}
 
 ### 摩伽经（Māghasuttaṃ）
 
-青年摩伽（[[māgha@青年]]）到灵鹫山向世尊请问布施。{{para|id=159-1656|title=suttanipātapāḷi 1656|style=reference}}
+青年摩伽（[[māgha@青年名]]）到灵鹫山向世尊请问布施。{{para|id=159-1656|title=suttanipātapāḷi 1656|style=reference}}
 
 工作集共 73 组经藏原典章节（其中《相品》21 经），此处列出约 45 部。
 

@@ -4,6 +4,8 @@ meaning: 随观
 summary: 随观（anupassanā）是“随（anu）＋观（passanā）”，注释书解作以智眼一再地审视。《分别论》在念处分别中把“随观”界定为慧，具此随观者名为“随观者”（anupassī）。四念处的身、受、心、法随观，注释书解作只观身之为身而不见其中有“我”“我所”。观禅中最常见的是七随观——无常、苦、无我、厌离、离染、灭、舍遣随观，注释书逐一说明各自对治常想、乐想等，又说其中前三种是根本，三随观属于道前的前分修行。《无碍解道》把“随观”说成智，注释书并把道智也称为随观，因为它随前面的智之后而见涅槃。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 随观（anupassanā）指以慧对所缘一再观察，是[[satipaṭṭhāna]]与观禅（[[vipassanā]]）的核心用语。{{para|id=74-1323|title=vibhaṅgapāḷi 1323|style=reference}}{{para|id=130-807|title=papañcasūdanī 807|style=reference}}

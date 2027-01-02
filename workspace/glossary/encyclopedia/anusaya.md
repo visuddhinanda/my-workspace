@@ -4,6 +4,8 @@ meaning: 随眠
 summary: 随眠（anusaya）指尚未被道断除、潜伏在相续中，一遇适当因缘便会生起的烦恼。经、论都列为七种：[[kāmarāgānusaya]]、[[paṭighānusaya]]、[[diṭṭhānusaya]]、[[vicikicchānusaya]]、[[mānānusaya]]、[[bhavarāgānusaya]]、[[avijjānusaya]]。注释书以“未断”与“得力”（thāmagata）两义解释“随眠”，并依论藏判定随眠是与心相应、有所缘的不善法，反对部派“随眠与心不相应、无所缘”之说。经中说乐受随眠贪随眠、苦受随眠瞋恚随眠、不苦不乐受随眠无明随眠；梵行的目的在于断除七随眠，诸随眠依四道次第断尽。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 随眠（anusaya）是巴利三藏中描述烦恼潜伏状态的术语。烦恼未被圣道断除之前，即使当下没有现起，也潜在于有情的相续中，一旦遇到合适的条件就会生起，这种状态的烦恼称为随眠。经、论一致列为七种，《双论》专设《随眠双论（Anusayayamaka）》加以论究。

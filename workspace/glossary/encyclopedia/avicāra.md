@@ -4,6 +4,8 @@ meaning: 无伺
 summary: 无伺（avicāra）是“没有[[vicāra]]”的意思，多与[[avitakka]]连用为“无寻无伺”。在经中它是第二禅定型句的一项，注释书释为“由修习而断，所以其中没有寻、伺”，并说明它与前句“寻伺寂止”各有所表。经中又分三种定：有寻有伺、无寻唯伺、无寻无伺。在阿毗达摩的论母中，“无伺法”与“有伺法”成对，包括双五识、第二禅以上诸禅、无色定、伺本身、一切色与涅槃。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无伺（avicāra）是“没有伺”的。[[visuddhimagga]]在《第二禅论》（Dutiyajjhānakathā）中解释第二禅定型句的“无寻无伺”：“*Avitakkaṃ avicāran ti bhāvanāya pahīnattā etasmiṃ, etassa vā vitakko natthīti avitakkaṃ. Imināva nayena avicāraṃ*”（“无寻无伺”：因为由修习而断除，在此〔禅〕中、或此〔禅〕没有寻，所以是无寻；依同样的方式〔理解〕无伺）。{{para|id=64-994|title=visuddhimagga 994|style=reference}}

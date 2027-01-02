@@ -60,7 +60,7 @@ sakyaputtiya 由 sakyaputta（释迦之子，指佛陀）加表示所属的后�
 - 《自说·孙达瑞经》中，外道杀害孙达瑞后嫁祸，令人在城中宣扬：“*Passathāyyā samaṇānaṃ sakyaputtiyānaṃ kammaṃ !*”（诸位看看释子沙门的所作所为！）{{para|id=157-435|title=udānapāḷi 435|style=reference}}后来人们想：“*akārakā ime samaṇā sakyaputtiyā*”（这些释子沙门没有做那件事）。{{para|id=157-450|title=udānapāḷi 450|style=reference}}《法句义注》{{para|id=122-3987|title=dhammapada-aṭṭhakathā 3987|style=reference}}、《自说义注》{{para|id=123-968|title=udāna-aṭṭhakathā 968|style=reference}}{{para|id=123-973|title=udāna-aṭṭhakathā 973|style=reference}}与《本生义注》{{para|id=111-2663|title=jātaka-aṭṭhakathā 2663|style=reference}}所述相同。
 - 《律藏·大犍度》“名门子弟出家”一节记载，人们后来说：“*dhammena kira samaṇā sakyaputtiyā nenti no adhammenāti*”（据说释子沙门是如法地引导〔人出家〕，不是不如法地）。{{para|id=215-347|title=vinayapitaka 347|style=reference}}
 - 《增支部义注》把“*samaṇā sakyaputtiyā āgataphalā viññātasāsanā*”（已得果、了知教法的释子沙门）列为“既是圣者又是弟子”的例子。{{para|id=99-262|title=manorathapūraṇī 262|style=reference}}
-- 《增支部义注》述[[revata@佉提罗林长老]]长老的父母说：“*vaḍḍhitavaḍḍhite dārake samaṇā sakyaputtiyā netvā pabbājenti*”（孩子一长大，释子沙门就带去出家）。{{para|id=99-768|title=manorathapūraṇī 768|style=reference}}
+- 《增支部义注》述[[revata@佉提罗林长老名]]长老的父母说：“*vaḍḍhitavaḍḍhite dārake samaṇā sakyaputtiyā netvā pabbājenti*”（孩子一长大，释子沙门就带去出家）。{{para|id=99-768|title=manorathapūraṇī 768|style=reference}}
 - 游方者萨拉巴宣称“*aññāto mayā samaṇānaṃ sakyaputtiyānaṃ dhammo*”（我已了知释子沙门的法）。{{para|id=100-703|title=manorathapūraṇī 703|style=reference}}
 - 跋陀·昆达拉凯萨在舍卫城宣告：“*passeyyātha samaṇehi sakyaputtiyehi saddhiṃ mayhaṃ vādan*”（请看我与释子沙门的辩论）。{{para|id=106-1526|title=therīgāthā-aṭṭhakathā 1526|style=reference}}
 - 《声律论·词鬘品》以“*Etha mayaṃ ayyo samaṇesu sakyaputtiyesu pabbajissāmā*”（来，我们到释子沙门中出家吧）为呼格用例。{{para|id=15-1302|title=saddanītippakaraṇaṃ (padamālā) 1302|style=reference}}

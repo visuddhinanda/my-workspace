@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-三十三天（tāvatiṃsa）是佛教宇宙观中欲界（[[kāmāvacara]]）六天的第二层，在四大王天（[[cātumahārājika]]）之上、夜摩天（[[yāma@专名]]）之下，诸天以[[sakka]]为王。巴利文献中常以复数 tāvatiṃsā 指住在这里的天众，以 tāvatiṃsabhavana（三十三天宫）、tidasapura（三十天城）指这处天界。
+三十三天（tāvatiṃsa）是佛教宇宙观中欲界（[[kāmāvacara]]）六天的第二层，在四大王天（[[cātumahārājika]]）之上、夜摩天（[[yāma@天界名]]）之下，诸天以[[sakka]]为王。巴利文献中常以复数 tāvatiṃsā 指住在这里的天众，以 tāvatiṃsabhavana（三十三天宫）、tidasapura（三十天城）指这处天界。
 
 {{toc}}
 

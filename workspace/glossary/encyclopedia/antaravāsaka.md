@@ -4,6 +4,8 @@ meaning: 下衣
 summary: 下衣（antaravāsaka）是佛陀开许比库受用的三衣之一，与[[saṅghāṭi]]（僧伽梨）、[[uttarāsaṅga]]（上衣）并称；它围在腰间、用来“穿着”，另两衣则是“披覆”的。律藏《衣犍度》规定新布作的下衣为单层，旧布作的为双层，并开许下衣割截而成。义注定其最小尺寸为长五拳、宽二肘，因为披着也能遮住肚脐；下衣须以“下衣”之名受持，破洞位于一定范围内即失受持。律藏以“比库尼渡河时下衣被浸湿”界定何谓河，义注据此确定结界用作界相的河。在比库尼方面，律藏《经分别》中优陀夷向非亲属比库尼索取下衣，是制定“从非亲属比库尼受衣”学处的因缘。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 下衣（antaravāsaka）是比库三衣中围在腰间的一件。《一切善见律注》解释“三衣”说：“*ticīvaran ti antaravāsako uttarāsaṅgo saṅghāṭīti idaṃ cīvarattayaṃ paribhuñjituṃ anuññātaṃ hoti*”（“三衣”：下衣、上衣、僧伽梨，开许受用这三件衣）。{{para|id=138-2537|title=samantapāsādikā 2537|style=reference}}

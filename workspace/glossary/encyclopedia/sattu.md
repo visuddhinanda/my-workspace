@@ -1,7 +1,7 @@
 ---
 word: sattu
 meaning: 麨
-summary: 麨（sattu）是把谷物炒过、舂成的粉，律藏把它与饭、酸粥、[[maccha@律学]]、[[maṃsa]]并列为五种[[bhojana]]之一，吃这五种之一而拒绝再递来的食物即成[[pavārita@巴吉帝亚]]。[[samantapāsādikā]]说它是用稻、谷、大麦做成的；诸复注补充说七种谷炒过做成的都算，并分出成团的与散的两种。[[dhammasaṅgaṇīpāḷi]]把它列在[[kabaḷīkārāhāra]]的例子中。律藏与本生故事里，它常是行路人带的[[pātheyya]]。
+summary: 麨（sattu）是把谷物炒过、舂成的粉，律藏把它与饭、酸粥、[[maccha]]、[[maṃsa@正食]]并列为五种[[bhojana]]之一，吃这五种之一而拒绝再递来的食物即成[[pavārita@巴吉帝亚]]。[[samantapāsādikā]]说它是用稻、谷、大麦做成的；诸复注补充说七种谷炒过做成的都算，并分出成团的与散的两种。[[dhammasaṅgaṇīpāḷi]]把它列在[[kabaḷīkārāhāra]]的例子中。律藏与本生故事里，它常是行路人带的[[pātheyya]]。
 quality: draft
 content_type: markdown-e2
 ---
@@ -24,9 +24,9 @@ content_type: markdown-e2
 
 ## 五种正食之一
 
-[[pācittiyapāḷi]]在食品中多条[[sikkhāpada]]的词解里重复同一定义：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[parivārapāḷi]]中[[bhagavā]]答[[upāli]]说：“*Pañcime, upāli, bhojanā. Katame pañca? Odano, kummāso, sattu, maccho, maṃsaṃ*”（[[upāli]]，有这五种[[bhojana]]。哪五种？饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=217-2912|title=vinayapitaka 2912|style=reference}}
+[[pācittiyapāḷi]]在食品中多条[[sikkhāpada]]的词解里重复同一定义：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha]]、[[maṃsa@正食]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[parivārapāḷi]]中[[bhagavā]]答[[upāli]]说：“*Pañcime, upāli, bhojanā. Katame pañca? Odano, kummāso, sattu, maccho, maṃsaṃ*”（[[upāli]]，有这五种[[bhojana]]。哪五种？饭、酸粥、麨、[[maccha]]、[[maṃsa@正食]]）。{{para|id=217-2912|title=vinayapitaka 2912|style=reference}}
 
-[[samantapāsādikā]]据此裁定足食：“*yañca asnāti yañca bhojanaṃ hatthapāse ṭhitena abhihaṭaṃ paṭikkhipati, taṃ ‘‘odano, kummāso, sattu, maccho, maṃsan’’ti imesaṃ aññatarameva veditabbaṃ*”（他所吃的，以及他拒绝的、由站在伸手所及处的人递来的食物，应知都只是“饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]”这几种之一）。{{para|id=139-372|title=samantapāsādikā 372|style=reference}}
+[[samantapāsādikā]]据此裁定足食：“*yañca asnāti yañca bhojanaṃ hatthapāse ṭhitena abhihaṭaṃ paṭikkhipati, taṃ ‘‘odano, kummāso, sattu, maccho, maṃsan’’ti imesaṃ aññatarameva veditabbaṃ*”（他所吃的，以及他拒绝的、由站在伸手所及处的人递来的食物，应知都只是“饭、酸粥、麨、[[maccha]]、[[maṃsa@正食]]”这几种之一）。{{para|id=139-372|title=samantapāsādikā 372|style=reference}}
 
 ### 哪些算麨
 

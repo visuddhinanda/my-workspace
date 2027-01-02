@@ -1,12 +1,12 @@
 ---
 word: uddhaccakukkucca
 meaning: 掉举恶作
-summary: 掉举恶作（uddhaccakukkucca）是五[[nīvaraṇa]]中的第四盖，由[[uddhacca]]（心的浮动不安）与[[kukkucca@恶作]]（对已作、未作之事的追悔）合成。《分别论》以“心的掉举、不寂静、心的散乱、心的迷乱”界定掉举，以“于不如法起如法想……心的追悔、意的刮擦”界定恶作。二法合为一盖，是因为作用、食与对治相同：都使心不寂静，都以亲族寻等为食，都以止为对治。经中说心的不寂静是它的食，以如理作意于心的寂静则能断除；注释书列出断除它的六法，即多闻、多问、通晓律、亲近长老、善友、适宜的谈话，并以奴役为喻。断除时，掉举由阿拉汉道断，恶作由不来道断。在禅那中，乐支被说为它的对治。
+summary: 掉举恶作（uddhaccakukkucca）是五[[nīvaraṇa]]中的第四盖，由[[uddhacca]]（心的浮动不安）与[[kukkucca@五盖]]（对已作、未作之事的追悔）合成。《分别论》以“心的掉举、不寂静、心的散乱、心的迷乱”界定掉举，以“于不如法起如法想……心的追悔、意的刮擦”界定恶作。二法合为一盖，是因为作用、食与对治相同：都使心不寂静，都以亲族寻等为食，都以止为对治。经中说心的不寂静是它的食，以如理作意于心的寂静则能断除；注释书列出断除它的六法，即多闻、多问、通晓律、亲近长老、善友、适宜的谈话，并以奴役为喻。断除时，掉举由阿拉汉道断，恶作由不来道断。在禅那中，乐支被说为它的对治。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-掉举恶作（uddhaccakukkucca）是五盖（[[nīvaraṇa]]）中的第四盖，由掉举（[[uddhacca]]）与恶作（[[kukkucca@恶作]]）二法合成。《分别论》说：“*‘‘ Uddhaccakukkuccaṃ pahāyā ’’ ti atthi uddhaccaṃ , atthi kukkuccaṃ*”（“舍断掉举恶作”：有掉举，有恶作）。{{para|id=74-1696|title=vibhaṅgapāḷi 1696|style=reference}}
+掉举恶作（uddhaccakukkucca）是五盖（[[nīvaraṇa]]）中的第四盖，由掉举（[[uddhacca]]）与恶作（[[kukkucca@五盖]]）二法合成。《分别论》说：“*‘‘ Uddhaccakukkuccaṃ pahāyā ’’ ti atthi uddhaccaṃ , atthi kukkuccaṃ*”（“舍断掉举恶作”：有掉举，有恶作）。{{para|id=74-1696|title=vibhaṅgapāḷi 1696|style=reference}}
 
 {{toc}}
 
@@ -67,7 +67,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[uddhacca]]
-- [[kukkucca@恶作]]
+- [[kukkucca@五盖]]
 - [[nīvaraṇa]]
 - [[kāmacchanda]]
 - [[thīnamiddha]]

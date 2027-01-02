@@ -1,7 +1,7 @@
 ---
 word: dhamma@罪类
 meaning: 法
-summary: [[pātimokkha]]里成类的罪称为“某某法”。[[pātimokkhapāḷi]]在每一篇的开头说“这四[[pārājika]]法来到诵出”，结尾说“四[[pārājika]]法已经诵出”；[[kaṅkhāvitaraṇī]]解释这里的 dhammā 就是诸[[āpatti]]。[[pārājikapāḷi]]的词句分别把“以[[pārājika]]法”解为四条中的任何一条。经注和语法书列举 dhamma 的各种用法时，都单列“用于[[āpatti]]”一项，举“二[[aniyata@律学]]法”“[[pārājika]]法、[[saṅghādisesa]]法”为例。
+summary: '[[pātimokkha]]里成类的罪称为“某某法”。[[pātimokkhapāḷi]]在每一篇的开头说“这四[[pārājika]]法来到诵出”，结尾说“四[[pārājika]]法已经诵出”；[[kaṅkhāvitaraṇī]]解释这里的 dhammā 就是诸[[āpatti]]。[[pārājikapāḷi]]的词句分别把“以[[pārājika]]法”解为四条中的任何一条。经注和语法书列举 dhamma 的各种用法时，都单列“用于[[āpatti]]”一项，举“二[[aniyata@律学]]法”“[[pārājika]]法、[[saṅghādisesa]]法”为例。'
 quality: draft
 content_type: markdown-e2
 ---

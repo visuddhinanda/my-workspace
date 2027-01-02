@@ -1,7 +1,7 @@
 ---
 word: majjhekalyāṇa
 meaning: 中善
-summary: 中善（majjhekalyāṇa）意为“在中间是善的”，是经中称叹佛法的定型句“初善、中善、后善”的第二项，与[[ādikalyāṇa]]（初善）、[[pariyosānakalyāṇa]]（后善）连用。经文以此句形容佛陀与弟子所说的法、多闻比库所持的法。注释书从两个层面解释“中”：就一次说法而言，指偈颂的中间两句、经的正文；就整个教法而言，指[[samatha@经论]]、[[vipassanā]]、道与果，或[[samādhi]]，或“法善法性”。
+summary: 中善（majjhekalyāṇa）意为“在中间是善的”，是经中称叹佛法的定型句“初善、中善、后善”的第二项，与[[ādikalyāṇa]]（初善）、[[pariyosānakalyāṇa]]（后善）连用。经文以此句形容佛陀与弟子所说的法、多闻比库所持的法。注释书从两个层面解释“中”：就一次说法而言，指偈颂的中间两句、经的正文；就整个教法而言，指[[samatha]]、[[vipassanā]]、道与果，或[[samādhi]]，或“法善法性”。
 quality: draft
 content_type: markdown-e2
 ---
@@ -82,7 +82,7 @@ majjhekalyāṇa 由 majjhe（在中间，处格）与 kalyāṇa（善、好）
 - [[pariyosānakalyāṇa]]
 - [[brahmacariya]]
 - [[dhammānussati]]
-- [[samatha@经论]]
+- [[samatha]]
 - [[vipassanā]]
 - [[ariyamagga]]
 

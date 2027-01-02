@@ -4,6 +4,8 @@ meaning: 不来道
 summary: 不来道（anāgāmimagga）是四道中的第三道，即成为[[anāgāmī]]（不再以结生回到欲有者）的道。注释书说一来者为了无余断除欲贪与瞋恚而修观，在行舍智之后，紧接种姓智生起不来道；它从整个欲界“出离”，以正断的方式断除微细的欲贪结、瞋恚结及欲贪随眠、瞋恚随眠，与之相应的六种心（四种见不相应的贪根心、两种忧俱心）从此不再生起。注释书按“烦恼次第”与“道次第”两种方式，列出由它所断的漏、结、盖、系、暴流、求等；对色界、无色界的贪则不由它断，而留给[[arahattamagga]]。《论事》中有人主张“以不来道一并断三结”，注释书说那是就“禅那不来”而言。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不来道（anāgāmimagga）是四种出世间道中的第三道，位于[[sakadāgāmimagga]]之后、[[arahattamagga]]之前。[[visuddhimaggamahāṭīkā]]解释其名：“*Paṭisandhivasena kāmabhavaṃ na āgacchatīti anāgāmī, tassa maggo anāgāmimaggo*”（不以结生的方式回到欲有，所以是不来者；他的道就是不来道）。{{para|id=67-1620|title=visuddhimagga-mahāṭīkā 1620|style=reference}}

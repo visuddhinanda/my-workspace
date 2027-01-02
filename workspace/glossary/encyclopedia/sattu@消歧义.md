@@ -14,7 +14,7 @@ sattu 是多义词。词典[[abhidhānappadīpikā]]的多义品说：“*sattu 
 
 ### [[sattu]]
 
-麨：炒过的谷物舂成的粉，五种[[bhojana]]之一。[[pācittiyapāḷi]]说：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha@律学]]、[[maṃsa]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[samantapāsādikā]]定义：“*Sattu nāma sālivīhiyavehi katasattu*”（麨，是用稻、谷、大麦做的麨）。{{para|id=139-376|title=samantapāsādikā 376|style=reference}}所取 174 条命中里，这一义约占四成。
+麨：炒过的谷物舂成的粉，五种[[bhojana]]之一。[[pācittiyapāḷi]]说：“*Bhojanīyaṃ nāma pañca bhojanāni – odano, kummāso, sattu, maccho, maṃsaṃ*”（“软食”即五种[[bhojana]]：饭、酸粥、麨、[[maccha]]、[[maṃsa@正食]]）。{{para|id=214-790|title=vinayapitaka 790|style=reference}}[[samantapāsādikā]]定义：“*Sattu nāma sālivīhiyavehi katasattu*”（麨，是用稻、谷、大麦做的麨）。{{para|id=139-376|title=samantapāsādikā 376|style=reference}}所取 174 条命中里，这一义约占四成。
 
 ### [[sattu@器具]]
 

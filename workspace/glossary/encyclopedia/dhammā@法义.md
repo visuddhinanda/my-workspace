@@ -58,7 +58,7 @@ dhammā 是 dhamma 的复数形，在语料中出现于一万余段，约四成�
 
 复数 dhammā 也可泛指“这些〔东西〕”，不是术语。[[parivāra]]问两个灭诤名称的关系：“*ime dhammā nānatthā nānābyañjanā udāhu ekatthā byañjanameva nānaṃ*”（这些〔词〕是义不同、文也不同，还是义相同只有文不同？）——这里 dhammā 只指被比较的词语。{{para|id=217-2469|title=vinayapitaka 2469|style=reference}}
 
-另有同形的人名 Dhammā，见 [[dhammā@长老尼]]。
+另有同形的人名 Dhammā，见 [[dhammā@长老尼名]]。
 
 本词条基于前 100 条黑体命中、经律各前 25～30 条命中及针对性检索中的 20 段撰写（dhammā 共 10984 段）。
 
@@ -70,7 +70,7 @@ dhammā 是 dhamma 的复数形，在语料中出现于一万余段，约四成�
 - [[dhamma@诸法]]
 - [[dhamma]]
 - [[dhamma@所缘]]
-- [[dhammā@长老尼]]
+- [[dhammā@长老尼名]]
 
 # 分类标签
 

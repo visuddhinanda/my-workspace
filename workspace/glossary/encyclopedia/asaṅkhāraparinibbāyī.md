@@ -4,6 +4,8 @@ meaning: 无行般涅槃者
 summary: 无行般涅槃者（asaṅkhāraparinibbāyī）是五种[[anāgāmī]]之一，与[[sasaṅkhāraparinibbāyī]]相对。《人施设论》说他断尽五下分结、成为化生者，“以无行生起圣道”以断上分结；义注释为不作过度的努力、少苦而以烦恼般涅槃而般涅槃者。经中以铁片火星落在小堆草木上烧尽而熄来譬喻。《增支部·四集》的《有行经》另把“现法无行般涅槃者”与“身坏无行般涅槃者”分开，以根的强弱区别。义注依净居天与五种不来者相乘，数出四十八种不来者，其中半数是无行般涅槃者。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无行般涅槃者（asaṅkhāraparinibbāyī）是五种不来者（[[anāgāmī]]）之一，与有行般涅槃者（[[sasaṅkhāraparinibbāyī]]）相对。《长部·等诵经》列五种不来者：“*Pañca anāgāmino – antarāparinibbāyī , upahaccaparinibbāyī , asaṅkhāraparinibbāyī , sasaṅkhāraparinibbāyī , uddhaṃsotoakaniṭṭhagāmī*”（五种不来者：中般涅槃者、中途般涅槃者、无行般涅槃者、有行般涅槃者、上流色究竟者）。{{para|id=95-1487|title=dīghanikāyapāḷi 1487|style=reference}}

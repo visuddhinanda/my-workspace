@@ -4,7 +4,7 @@
 - 头部 word: x@t 拆成 word: x / tag: t（termsync 格式）；
 - term-add（AI 身份，正文只传头部以下部分），拿 guid 后 termsync baseline --root encyclopedia；
 - 已建快照的跳过；每次写入后 sleep 2；日志 enc_push/status.tsv。"""
-import os, re, sys, subprocess, time, glob, datetime
+import yaml, os, re, sys, subprocess, time, glob, datetime
 D = os.path.dirname(os.path.abspath(__file__)); ENC = os.path.normpath(os.path.join(D, '..', 'encyclopedia'))
 REPO = os.path.normpath(os.path.join(D, '..', '..', '..'))
 CH = '73c03e1a-f333-11f0-808a-438f0af4b9e9'
@@ -42,21 +42,18 @@ for fn in sorted(glob.glob(os.path.join(ENC, '*.md'))):
     if n >= limit: break
     s = open(fn, encoding='utf-8').read()
     head, body = split(s)
-    H = {}
-    for l in head:
-        k, _, v = l.partition(':')
-        if k in ('word', 'tag', 'meaning', 'summary', 'quality', 'content_type'): H[k] = v.strip()
+    H = yaml.safe_load('\n'.join(head)) or {}
+    H = {k: (v if isinstance(v, str) else str(v)) for k, v in H.items() if v is not None}
     w, _, t = H['word'].partition('@')
     t = t or H.get('tag', '')
     if f'{w}@{t}' != name and w != name: log(name, 'SKIP', f'文件名与头部不符 {H["word"]}'); continue
-    # 头部改成 word / tag 分开
-    newhead = []
-    for l in head:
-        if l.startswith('word:'):
-            newhead.append(f'word: {w}')
-            if t: newhead.append(f'tag: {t}')
-        elif l.startswith('tag:'): continue
-        else: newhead.append(l)
+    # 头部改成 word / tag 分开（用 yaml 输出，避免 [[ 开头的值成为非法 YAML）
+    NH = {}
+    for k, v in (yaml.safe_load('\n'.join(head)) or {}).items():
+        if k == 'tag': continue
+        NH[k] = w if k == 'word' else v
+        if k == 'word' and t: NH['tag'] = t
+    newhead = yaml.safe_dump(NH, allow_unicode=True, sort_keys=False, width=10 ** 6).rstrip('\n').split('\n')
     cmd = ['wikipali', 'term-add', w, H['meaning'], '--channel', CH, '--note', body.strip('\n'),
            '--quality', H.get('quality', 'draft'), '--content-type', H.get('content_type', 'markdown-e2'), '-y']
     if t: cmd += ['--tag', t]

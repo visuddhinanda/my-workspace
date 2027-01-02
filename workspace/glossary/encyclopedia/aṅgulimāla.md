@@ -129,7 +129,7 @@ content_type: markdown-e2
 
 - [[aṅgulimālasutta]]
 - [[pasenadi]]
-- [[hiṃsaka@专名]]
+- [[hiṃsaka@人名]]
 - [[aṅgulimālaparitta]]
 - [[mahāsutasomajātaka]]
 - [[asadisadāna]]

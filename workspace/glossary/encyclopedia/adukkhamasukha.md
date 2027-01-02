@@ -1,9 +1,11 @@
 ---
 word: adukkhamasukha
 meaning: 不苦不乐
-summary: [[adukkhamasukha]]是三[[vedanā]]（乐受、[[dukkha@受]]、[[adukkhamasukha]][[vedanā]]）中的第三种，又称[[upekkhā@受]]。经中定义为“身或心的既非适意也非不适意的感受”，说它“以知为乐、以无知为苦”，[[avijjānusaya]]在其中[[anuseti]]，应在其中断除[[avijjānusaya]]，并应以[[anicca]]来观察它。注释书解释“无苦故不苦、无乐故不乐”，强调它是与苦、乐相对的第三种[[vedanā]]，而非仅是苦乐的缺如；其特相是感受与可意、不可意相异者，作用是中性。第四[[jhāna]]的禅支中所说的“不苦不乐”，即指此[[vedanā]]。
+summary: '[[adukkhamasukha]]是三[[vedanā]]（乐受、[[dukkha@受]]、[[adukkhamasukha]][[vedanā]]）中的第三种，又称[[upekkhā@受]]。经中定义为“身或心的既非适意也非不适意的感受”，说它“以知为乐、以无知为苦”，[[avijjānusaya]]在其中[[anuseti]]，应在其中断除[[avijjānusaya]]，并应以[[anicca]]来观察它。注释书解释“无苦故不苦、无乐故不乐”，强调它是与苦、乐相对的第三种[[vedanā]]，而非仅是苦乐的缺如；其特相是感受与可意、不可意相异者，作用是中性。第四[[jhāna]]的禅支中所说的“不苦不乐”，即指此[[vedanā]]。'
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 [[adukkhamasukha]]是佛教对感受的三分法中的一类，介于乐受（sukhā vedanā）与[[dukkha@受]]之间，在五[[vedanā]]的分法中即是[[upekkhā@受]]。它在日常心中普遍存在，却因不显著而难以察觉；在禅修中，它是第四[[jhāna]]的[[vedanā]]。

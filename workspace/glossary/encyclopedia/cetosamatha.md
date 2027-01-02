@@ -63,7 +63,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[adhipaññādhammavipassanā]]
-- [[samatha@经论]]
+- [[samatha]]
 - [[vipassanā]]
 - [[samāpatti]]
 - [[cittekaggatā]]

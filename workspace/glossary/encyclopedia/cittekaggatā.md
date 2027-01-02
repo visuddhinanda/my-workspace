@@ -62,7 +62,7 @@ content_type: markdown-e2
 
 - [[samādhi]]
 - [[ekaggatā]]
-- [[samatha@经论]]
+- [[samatha]]
 - [[jhānaṅga]]
 - [[samādhindriya]]
 - [[sammāsamādhi]]

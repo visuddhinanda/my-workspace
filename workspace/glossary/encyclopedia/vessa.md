@@ -32,7 +32,7 @@ content_type: markdown-e2
 
 《分别论义注》解释“我是刹帝利”等慢时说：“*abhisekasenāmaccādinā ‘khattiyo ahaṃ’, mantajjhena porohiccādinā ‘brāhmaṇo ahaṃ’, kasigorakkhādinā ‘vesso ahaṃ’, asitabyābhaṅgitāya ‘suddo ahaṃ’*”（以灌顶、军队、大臣等而“我是刹帝利”；以诵咒、任祭司等而“我是婆罗门”；以农耕、畜牧等而“我是吠舍”；以镰刀、扁担而“我是首陀罗”）。{{para|id=97-2277|title=vibhaṅga-aṭṭhakathā 2277|style=reference}}
 
-《中部》《埃苏咖利经》（[[esukārīsutta]]）中，婆罗门埃苏咖利（[[esukārī@婆罗门]]）说婆罗门为四种姓各立“本财”：“*brāhmaṇā vessassa sandhanaṃ paññapenti kasigorakkhaṃ*”（婆罗门为吠舍立农耕畜牧为本财），轻视此本财的吠舍，“*akiccakārī hoti gopova adinnaṃ ādiyamāno*”（就是做不该做的事，如牧牛人取不与之物）。{{para|id=165-1420|title=majjhimanikāyapāḷi 1420|style=reference}}
+《中部》《埃苏咖利经》（[[esukārīsutta]]）中，婆罗门埃苏咖利（[[esukārī@婆罗门名]]）说婆罗门为四种姓各立“本财”：“*brāhmaṇā vessassa sandhanaṃ paññapenti kasigorakkhaṃ*”（婆罗门为吠舍立农耕畜牧为本财），轻视此本财的吠舍，“*akiccakārī hoti gopova adinnaṃ ādiyamāno*”（就是做不该做的事，如牧牛人取不与之物）。{{para|id=165-1420|title=majjhimanikāyapāḷi 1420|style=reference}}
 
 《本生》的偈说：“*Nāññatra vessehi kasiṃ kareyya, suddo na mucce parapesanāya*”（除吠舍外，无人应耕种；首陀罗不得免于受人差遣）{{para|id=147-6812|title=jātakapāḷi 6812|style=reference}}，《本生义注》所载相同。{{para|id=117-669|title=jātaka-aṭṭhakathā 669|style=reference}}《本生义注》记载一种说法，梵天创造四种姓时对吠舍说：“*tumhe kasiṃyeva upetha*”（你们只去从事农耕），“*Tato paṭṭhāya ariyā ajjhenaṃ, janindā pathaviṃ, vessā kasiṃ, suddā pāricariyaṃ upāgatāti vadanti*”（他们说，从此婆罗门从事诵读，刹帝利统治大地，吠舍从事农耕，首陀罗从事侍奉）。{{para|id=117-564|title=jātaka-aṭṭhakathā 564|style=reference}}另一偈则说：“*Khatyā hi vessānaṃ baliṃ haranti*”（刹帝利向吠舍收取赋税）。{{para|id=147-6817|title=jātakapāḷi 6817|style=reference}}
 
@@ -96,7 +96,7 @@ content_type: markdown-e2
 
 《本生》中被射中的苏宛纳沙摩问：“*Khattiyo brāhmaṇo vesso, ko maṃ viddhā nilīyasi*”（是刹帝利、婆罗门还是吠舍，射了我又躲起来？）。{{para|id=147-4816|title=jātakapāḷi 4816|style=reference}}《本生义注》{{para|id=115-1192|title=jātaka-aṭṭhakathā 1192|style=reference}}与《所行藏义注》{{para|id=109-1776|title=cariyāpiṭaka-aṭṭhakathā 1776|style=reference}}引此偈。
 
-《所行藏》中，韦山德勒（Vessantara）自述出生：“*Vessānaṃ vīthiyā majjhe, janesi phussatī mamaṃ*”（普沙蒂（[[phusatī@专名]]）在吠舍街中生下了我）。{{para|id=146-251|title=cariyāpiṭakapāḷi 251|style=reference}}《所行藏义注》{{para|id=109-599|title=cariyāpiṭaka-aṭṭhakathā 599|style=reference}}与《本生义注》{{para|id=117-3588|title=jātaka-aṭṭhakathā 3588|style=reference}}引此偈，《韦山德勒歌（Vessantarāgīti）》亦用此语。{{para|id=38-324|title=vessantarāgīti 324|style=reference}}
+《所行藏》中，韦山德勒（Vessantara）自述出生：“*Vessānaṃ vīthiyā majjhe, janesi phussatī mamaṃ*”（普沙蒂（[[phusatī@王后名]]）在吠舍街中生下了我）。{{para|id=146-251|title=cariyāpiṭakapāḷi 251|style=reference}}《所行藏义注》{{para|id=109-599|title=cariyāpiṭaka-aṭṭhakathā 599|style=reference}}与《本生义注》{{para|id=117-3588|title=jātaka-aṭṭhakathā 3588|style=reference}}引此偈，《韦山德勒歌（Vessantarāgīti）》亦用此语。{{para|id=38-324|title=vessantarāgīti 324|style=reference}}
 
 《本生》的一偈说：“*Pukkusakulesu vā vessesu vā jāyeyyaṃ*”（或生于补羯娑家，或生于吠舍家）。{{para|id=147-7141|title=jātakapāḷi 7141|style=reference}}{{para|id=117-1083|title=jātaka-aṭṭhakathā 1083|style=reference}}《长老偈》说：“*Vessā ca suddā ca bhavāma ekadā*”（我们有时也成为吠舍与首陀罗）。{{para|id=162-4163|title=theragāthāpāḷi 4163|style=reference}}
 

@@ -1,7 +1,7 @@
 ---
 word: ācāravipatti
 meaning: 行失坏
-summary: 行失坏（ācāravipatti）是律藏所说四种[[vipatti]]之一，与[[sīlavipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]并列。律注说七罪聚中前两聚（[[pārājika]]、[[saṅghādisesa]]）是[[sīlavipatti]]，其余五聚是[[ācāravipatti]]；律抉择复注说是从[[thullaccaya]]到[[dubbhāsita]]这五种可以忏悔出罪的[[āpatti]]。《度疑》说两部[[pātimokkha]]中，除[[pārājika]]与[[saṅghādisesa]]外的[[āpatti]]都是[[ācāravipatti]]，并逐条注明各[[sikkhāpada]]属[[ācāravipatti]]。律藏中，行失坏是[[codanā]]、[[pātimokkhaṭṭhapana]]、遮[[pavāraṇā]]、[[anuvādādhikaraṇa]]所依的四（或三）种[[vipatti]]之一：[[anuvijjaka]]要问[[codaka]]是以哪种[[vipatti]]举罪；以无根据的[[ācāravipatti]]诽谤[[bhikkhu]]，犯[[dukkaṭa]]；覆藏他人的[[ācāravipatti]]，也犯[[dukkaṭa]]。经部注释以戒、见、行失坏为三种杂染。
+summary: 行失坏（ācāravipatti）是律藏所说四种[[vipatti]]之一，与[[sīlavipatti]]、[[diṭṭhivipatti]]、[[ājīvavipatti]]并列。律注说七罪聚中前两聚（[[pārājika]]、[[saṅghādisesa]]）是[[sīlavipatti]]，其余五聚是[[ācāravipatti]]；律抉择复注说是从[[thullaccaya]]到[[dubbhāsita]]这五种可以忏悔出罪的[[āpatti]]。《度疑》说两部[[pātimokkha]]中，除[[pārājika]]与[[saṅghādisesa]]外的[[āpatti]]都是[[ācāravipatti]]，并逐条注明各[[sikkhāpada]]属[[ācāravipatti]]。律藏中，行失坏是[[codanā]]、[[pātimokkhaṭṭhapana]]、遮[[pavāraṇā@自恣]]、[[anuvādādhikaraṇa]]所依的四（或三）种[[vipatti]]之一：[[anuvijjaka]]要问[[codaka]]是以哪种[[vipatti]]举罪；以无根据的[[ācāravipatti]]诽谤[[bhikkhu]]，犯[[dukkaṭa]]；覆藏他人的[[ācāravipatti]]，也犯[[dukkaṭa]]。经部注释以戒、见、行失坏为三种杂染。
 quality: draft
 content_type: markdown-e2
 ---
@@ -46,7 +46,7 @@ content_type: markdown-e2
 
 律藏《遮说戒犍度》把以无根据的[[vipatti]]遮止说[[pātimokkha]]列为非法的[[pātimokkhaṭṭhapana]]：“*Amūlikāya sīlavipattiyā pātimokkhaṃ ṭhapeti , amūlikāya ācāravipattiyā pātimokkhaṃ ṭhapeti – imāni dve adhammikāni pātimokkhaṭṭhapanāni*”（以无根的[[sīlavipatti]]遮说戒，以无根的[[ācāravipatti]]遮说戒，这是两种非法的[[pātimokkhaṭṭhapana]]）。{{para|id=216-2315|title=vinayapitaka 2315|style=reference}}三种{{para|id=216-2316|title=vinayapitaka 2316|style=reference}}、四种{{para|id=216-2317|title=vinayapitaka 2317|style=reference}}、八种{{para|id=216-2319|title=vinayapitaka 2319|style=reference}}{{para|id=216-2321|title=vinayapitaka 2321|style=reference}}、九种{{para|id=216-2322|title=vinayapitaka 2322|style=reference}}、十种{{para|id=216-2323|title=vinayapitaka 2323|style=reference}}非法[[pātimokkhaṭṭhapana]]中都有[[ācāravipatti]]一项。同犍度解释何为“以[[ācāravipatti]]被见、被闻、被怀疑”：“*Idha pana , bhikkhave , bhikkhu yehi ākārehi yehi liṅgehi yehi nimittehi ācāravipattiyā diṭṭhasutaparisaṅkito hoti tehi ākārehi tehi liṅgehi tehi nimittehi bhikkhu bhikkhuṃ passati ācāravipattiyā diṭṭhasutaparisaṅkitaṃ*”（诸[[bhikkhu]]，在此，[[bhikkhu]]以某些行相、标记、迹象被见、被闻、被怀疑有[[ācāravipatti]]，〔另一〕[[bhikkhu]]以那些行相、标记、迹象见到此[[bhikkhu]]被见、被闻、被怀疑有[[ācāravipatti]]）。{{para|id=216-2347|title=vinayapitaka 2347|style=reference}}
 
-遮[[pavāraṇā]]亦同。律藏《自恣犍度》中，[[anuvijjaka]]问遮[[pavāraṇā]]者：“*yaṃ kho tvaṃ , āvuso , imassa bhikkhuno pavāraṇaṃ ṭhapesi , kimhi naṃ ṭhapesi , sīlavipattiyā vā ṭhapesi , ācāravipattiyā vā ṭhapesi , diṭṭhivipattiyā vā ṭhapesī*”（贤友，你遮止此[[bhikkhu]]的[[pavāraṇā]]，是以什么遮止？以[[sīlavipatti]]、以[[ācāravipatti]]，还是以[[diṭṭhivipatti]]？）{{para|id=215-1413|title=vinayapitaka 1413|style=reference}}《附随》所载相同。{{para|id=217-2715|title=vinayapitaka 2715|style=reference}}
+遮[[pavāraṇā@自恣]]亦同。律藏《自恣犍度》中，[[anuvijjaka]]问遮[[pavāraṇā@自恣]]者：“*yaṃ kho tvaṃ , āvuso , imassa bhikkhuno pavāraṇaṃ ṭhapesi , kimhi naṃ ṭhapesi , sīlavipattiyā vā ṭhapesi , ācāravipattiyā vā ṭhapesi , diṭṭhivipattiyā vā ṭhapesī*”（贤友，你遮止此[[bhikkhu]]的[[pavāraṇā@自恣]]，是以什么遮止？以[[sīlavipatti]]、以[[ācāravipatti]]，还是以[[diṭṭhivipatti]]？）{{para|id=215-1413|title=vinayapitaka 1413|style=reference}}《附随》所载相同。{{para|id=217-2715|title=vinayapitaka 2715|style=reference}}
 
 ### 受罚比库的义务
 

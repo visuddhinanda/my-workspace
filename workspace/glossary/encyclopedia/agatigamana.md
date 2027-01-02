@@ -4,6 +4,8 @@ meaning: 行不应行
 summary: 行不应行（agatigamana）指因欲、[[dosa]]、[[moha]]、怖而做不该做的事，经论列为四种：[[chandāgati]]、[[dosāgati]]、[[mohāgati]]、[[bhayāgati]]。注释书释为“走不该走的路、做不该做的事”，并以判案与分配物品为典型场合：因亲爱而偏袒、因怨恨而亏待、因愚痴而乱判、因畏惧权势而屈从。律中以“[[agatigamana]]”为[[alajjī]]的特征之一，本生故事以“舍弃不应行”为正法治国之王的标准。注释书说四种[[agatigamana]]由初[[magga]]断除。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 行不应行（agatigamana）是“走入不应走之处”，即出于偏私而做不该做的事。《增支部·四集·第一不应行经》说：“*Cattārimāni, bhikkhave, agatigamanāni. Katamāni cattāri? Chandāgatiṃ gacchati, dosāgatiṃ gacchati, mohāgatiṃ gacchati, bhayāgatiṃ gacchati – imāni kho, bhikkhave, cattāri agatigamanānī*”（诸[[bhikkhu]]，有这四种[[agatigamana]]。哪四种？行[[chandāgati]]、行[[dosāgati]]、行[[mohāgati]]、行[[bhayāgati]]——诸[[bhikkhu]]，这就是四种[[agatigamana]]）。{{para|id=87-189|title=catukkanipātapāḷi 189|style=reference}}《长部·等诵经》也列入四法{{para|id=95-1434|title=dīghanikāyapāḷi 1434|style=reference}}，《分别论》在《小事分别》的四法中列为第七项。{{para|id=74-2523|title=vibhaṅgapāḷi 2523|style=reference}}

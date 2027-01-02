@@ -16,7 +16,7 @@ content_type: markdown-e2
 
 ### 王舍城的婆罗门檀那阇尼
 
-[[rājagaha]]的婆罗门，《中部·檀那阇尼经》（Dhanañjānisutta）的主角。经中说他“*rājānaṃ nissāya brāhmaṇagahapatike vilumpati, brāhmaṇagahapatike nissāya rājānaṃ vilumpati*”（倚仗国王掠夺婆罗门和居士，又倚仗婆罗门和居士掠夺国王）{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}；[[sāriputta]]在他临终时为他说梵住，他死后生于[[brahmaloka]]。{{para|id=165-1464|title=majjhimanikāyapāḷi 1464|style=reference}}详见[[dhanañjānibrāhmaṇa]]。
+[[rājagaha]]的婆罗门，《中部·檀那阇尼经》（Dhanañjānisutta）的主角。经中说他“*rājānaṃ nissāya brāhmaṇagahapatike vilumpati, brāhmaṇagahapatike nissāya rājānaṃ vilumpati*”（倚仗国王掠夺婆罗门和居士，又倚仗婆罗门和居士掠夺国王）{{para|id=165-1437|title=majjhimanikāyapāḷi 1437|style=reference}}；[[sāriputta]]在他临终时为他说梵住，他死后生于[[brahmaloka]]。{{para|id=165-1464|title=majjhimanikāyapāḷi 1464|style=reference}}详见[[dhanañjāni]]。
 
 ### 婆罗门女檀那阇尼
 
@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[dhanañjānibrāhmaṇa]]
+- [[dhanañjāni]]
 - [[dhanañjānībrāhmaṇī]]
 - [[sāriputta]]
 - [[konāgamana]]

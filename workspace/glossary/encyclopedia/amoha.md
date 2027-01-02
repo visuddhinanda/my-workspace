@@ -4,6 +4,8 @@ meaning: 无痴
 summary: 无痴（amoha）是三善根之一，与无贪（[[alobha]]）、无瞋（[[adosa]]）并列，是与痴（[[moha]]）相对的法。[[dhammasaṅgaṇīpāḷi]]以慧（[[paññā]]）、慧根（[[paññindriya]]）、择法（[[dhammavicaya]]）、正见（[[sammādiṭṭhi]]）等一系列同义词界定它，又说它是对四谛、前际后际与缘起之法的智。注释书说无痴以如实通达自性为特相，以照亮境界为作用，以不迷惑为现起；并说它是修习之因，对治堕入畜生道，带来无我的观见与圣住。经中以无痴为业的集起因与善业的因缘。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无痴（amoha）字面意为“非痴”，是阿毗达摩所说三善根（kusalamūla）的第三项，也是六因（[[hetu]]）之一。论与注释书都指出，无痴并不是在慧之外的另一法，而就是与痴相对的慧。

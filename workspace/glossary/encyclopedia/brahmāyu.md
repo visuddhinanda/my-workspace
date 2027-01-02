@@ -20,7 +20,7 @@ content_type: markdown-e2
 
 ### 派遣伍达拉
 
-梵寿听说佛陀带着五百位比库游行毗提诃国，有“世尊、阿拉汉、正自觉者”的美名。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}他的弟子青年伍达拉（[[uttara@梵寿学童]]）也精通吠陀，梵寿叫他去查明佛陀是否名副其实，并说他们的咒文中记载着三十二大人相，具足者只有成为转轮王或成为佛陀两条路。{{para|id=165-1173|title=majjhimanikāyapāḷi 1173|style=reference}}[[papañcasūdanī]]说，他因年老不能亲往，又想到世间有许多人自称是佛，单凭传闻不宜前去，所以先派弟子查明。{{para|id=131-1089|title=papañcasūdanī 1089|style=reference}}
+梵寿听说佛陀带着五百位比库游行毗提诃国，有“世尊、阿拉汉、正自觉者”的美名。{{para|id=165-1172|title=majjhimanikāyapāḷi 1172|style=reference}}他的弟子青年伍达拉（[[uttara@梵寿学童名]]）也精通吠陀，梵寿叫他去查明佛陀是否名副其实，并说他们的咒文中记载着三十二大人相，具足者只有成为转轮王或成为佛陀两条路。{{para|id=165-1173|title=majjhimanikāyapāḷi 1173|style=reference}}[[papañcasūdanī]]说，他因年老不能亲往，又想到世间有许多人自称是佛，单凭传闻不宜前去，所以先派弟子查明。{{para|id=131-1089|title=papañcasūdanī 1089|style=reference}}
 
 伍达拉见到佛陀，看见三十二相中的三十相，对阴藏相与广长舌相有疑；佛陀以神通显示阴藏，又以舌覆面，于是伍达拉跟随佛陀七个月，观察他的威仪。{{para|id=165-1174|title=majjhimanikāyapāḷi 1174|style=reference}}七个月后伍达拉回到弥提罗，向梵寿报告：佛陀名副其实，具足三十二大人相。{{para|id=165-1175|title=majjhimanikāyapāḷi 1175|style=reference}}《结集问答》以问答的方式记述伍达拉所报告的大人相{{para|id=40-454|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 454|style=reference}}{{para|id=40-455|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 455|style=reference}}、行走{{para|id=40-456|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 456|style=reference}}{{para|id=40-457|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 457|style=reference}}、进入人家{{para|id=40-458|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 458|style=reference}}{{para|id=40-459|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 459|style=reference}}、进食{{para|id=40-460|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 460|style=reference}}{{para|id=40-461|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 461|style=reference}}、食后{{para|id=40-462|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 462|style=reference}}{{para|id=40-463|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 463|style=reference}}以及穿衣、在园中、说法与一切威仪中的样子。{{para|id=40-464|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 464|style=reference}}{{para|id=40-465|title=(saṅgayana-puccha vissajjanā) majjhimanikāya 465|style=reference}}
 
@@ -68,7 +68,7 @@ content_type: markdown-e2
 
 - [[mithilā]]
 - [[videha]]
-- [[uttara@梵寿学童]]
+- [[uttara@梵寿学童名]]
 - [[maghadeva]]
 - [[sela]]
 - [[pokkharasāti]]

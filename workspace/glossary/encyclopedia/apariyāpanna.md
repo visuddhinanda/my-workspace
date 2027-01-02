@@ -4,6 +4,8 @@ meaning: 非所系
 summary: 非所系（apariyāpanna）指不包含在三界轮转之中的法，与[[pariyāpanna]]（所系）相对，是[[abhidhamma]]论母“后二法”中的一对。注释书解释为“不包含于三地轮转中的”，即[[lokuttara]]法。《法集论》以诸道、诸道果与无为界为非所系，《义注品》具体列为四道、四沙门果与涅槃；在[[bhūmi]]的分类里，它是与欲界、色界、无色界并列的第四地。《分别论》列出非所系中的四蕴、二处、二界、二谛与十二根等。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 非所系（apariyāpanna）意为“不被包含的、不属于〔三界〕的”。在[[abhidhamma]]里，它常与欲界（kāmāvacara）、色界（rūpāvacara）、无色界（arūpāvacara）并列，作为第四类，内容与[[lokuttara]]相同：四道、四果与涅槃。

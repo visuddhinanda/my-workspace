@@ -4,6 +4,8 @@ meaning: 审问者
 summary: 审问者（anuvijjaka）是在僧团中审理举罪诤事的比库。律藏《附随》说他是“僧团所认可的人”，要依法、依律、依导师之教平息诤事，并详列他审问举罪者的问法与应守的仪轨：不问出身、名、姓，以僧团、正法为重，不随贪、嗔、痴、怖四种不应行。义注与复注把审问者解释为坐在僧团中审理诤事的持律者，并从词源说他推度举罪者与被举罪者的话而了知〔真相〕。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 审问者（anuvijjaka）是在僧团中审理举罪诤事（[[adhikaraṇa]]）的比库。《附随》称他为“*Saṅghena anumatena puggalena anuvijjakena*”（为僧团所认可的人、审问者）。{{para|id=217-2649|title=vinayapitaka 2649|style=reference}}

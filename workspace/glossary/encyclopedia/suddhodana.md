@@ -34,7 +34,7 @@ content_type: markdown-e2
 
 《弥兰陀问经》（[[milindapañha]]）说，菩萨的第二位老师，是净饭王请来的出身高贵的婆罗门萨巴密达（Sabbamitta），国王以金瓶注水把太子交给他：“*imaṃ kumāraṃ sikkhāpehī*”（请教导这位太子）。{{para|id=152-1256|title=milindapañhapāḷi 1256|style=reference}}
 
-《经集·纳拉咖经》记载，阿私陀仙人听见天神欢呼菩萨诞生，急忙下来，进入净饭的宫殿。{{para|id=159-2358|title=suttanipātapāḷi 2358|style=reference}}《天宫事》中，菩萨的马犍陟（[[kaṇḍaka@专名]]）自称：“*Suddhodanassa puttassa, kaṇḍako sahajo ahaṃ*”（我是净饭之子的同生者犍陟）。{{para|id=160-2929|title=vimānavatthupāḷi 2929|style=reference}}{{para|id=126-3507|title=vimānavatthu-aṭṭhakathā 3507|style=reference}}
+《经集·纳拉咖经》记载，阿私陀仙人听见天神欢呼菩萨诞生，急忙下来，进入净饭的宫殿。{{para|id=159-2358|title=suttanipātapāḷi 2358|style=reference}}《天宫事》中，菩萨的马犍陟（[[kaṇḍaka@马名]]）自称：“*Suddhodanassa puttassa, kaṇḍako sahajo ahaṃ*”（我是净饭之子的同生者犍陟）。{{para|id=160-2929|title=vimānavatthupāḷi 2929|style=reference}}{{para|id=126-3507|title=vimānavatthu-aṭṭhakathā 3507|style=reference}}
 
 《经集义注》在《出家经》注中说，菩萨在王舍城想到：若把自己到来的事报告频婆娑罗王，说“净饭之子悉达多太子来了”，他就会供给许多资具。{{para|id=125-1682|title=suttanipāta-aṭṭhakathā 1682|style=reference}}经中菩萨对频婆娑罗王说自己的家乡“*kosalesu niketino*”（住在寇瑟拉国），注释书说这指的就是净饭王。{{para|id=125-1688|title=suttanipāta-aṭṭhakathā 1688|style=reference}}
 

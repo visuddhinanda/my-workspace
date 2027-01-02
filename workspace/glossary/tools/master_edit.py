@@ -4,6 +4,7 @@
 用法：python3 master_edit.py edits.tsv [--dry]
 edits.tsv 每行：巴利<TAB>tag匹配（* = 全部行，空 = tag 为空的行）<TAB>字段<TAB>新值<TAB>依据
 字段：cat / tag / redir / zh / ex / status
+      other   其他释义（线上 other_meaning），多个意思用英文逗号分隔
       addrow  新值 = 类|tag|重定向|中文|解释（词频、分布、来源、状态沿用该词已有行；新词则词频等留空）
       cat 写 DEL = 删除匹配行
       moveto  新值 = 新主词头：原词行改到新词头下，原词留一行重定向
@@ -14,13 +15,16 @@ T = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(T)
 MD = os.path.join(G, 'master-terms.md'); LOG = os.path.join(T, 'master_edit_log.tsv')
 N = lambda s: unicodedata.normalize('NFC', s.strip())
 ROW = re.compile(r'^\| \d+ \|')
-FI = {'cat': 2, 'tag': 3, 'redir': 4, 'zh': 5, 'ex': 6, 'status': 10}
+FI = {'cat': 2, 'tag': 3, 'redir': 4, 'zh': 5, 'ex': 6, 'status': 10, 'other': 11}
+NCOL = 12  # 第 12 列「其他释义」= 线上 other_meaning，多个意思用英文逗号分隔
 esc = lambda s: (s or '').replace('|', '／').strip()
 
 def load():
     head, rows, tail = [], [], []
     for l in open(MD, encoding='utf-8'):
-        if ROW.match(l): rows.append([x.strip() for x in l.rstrip('\n').strip().strip('|').split('|')])
+        if ROW.match(l):
+            r = [x.strip() for x in l.rstrip('\n').strip().strip('|').split('|')]
+            rows.append(r + [''] * (NCOL - len(r)))
         elif rows: tail.append(l)
         else: head.append(l)
     return head, rows, tail
@@ -45,7 +49,7 @@ def apply(rows, w, t, f, v):
         p = (p + [''] * 5)[:5]
         idx = [i for i, r in enumerate(rows) if r[1] == w]
         base = rows[idx[0]] if idx else ['', w, '', '', '', '', '', '', '', '', '未核']
-        new = ['', w] + p + base[7:11]
+        new = ['', w] + p + base[7:11] + ['']
         pos = idx[-1] + 1 if idx else len(rows)
         rows.insert(pos, new); return 1
     if f == 'moveto':
@@ -55,7 +59,7 @@ def apply(rows, w, t, f, v):
         if n:
             src = next(r for r in rows if r[1] == v)
             i = next(i for i, r in enumerate(rows) if r[1] == v)
-            rows.insert(i + n, ['', w, '', '', v, '', '异体拼写，见 ' + v] + src[7:10] + ['未核'])
+            rows.insert(i + n, ['', w, '', '', v, '', '异体拼写，见 ' + v] + src[7:10] + ['未核', ''])
         return n
     hit = [r for r in rows if match(r, w, t)]
     if f == 'cat' and v == 'DEL':

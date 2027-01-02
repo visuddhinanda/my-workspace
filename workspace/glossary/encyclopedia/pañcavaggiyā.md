@@ -1,12 +1,12 @@
 ---
 word: pañcavaggiyā
 meaning: 五比库
-summary: 五比库（pañcavaggiyā）是佛陀最初说法的五位比库：阿若憍陈如（[[koṇḍañña@长老]]）、婆颇（[[vappa@长老]]）、跋提（Bhaddiya）、摩诃那马（Mahānāma）、阿沙基（[[assaji]]）。注释书说他们是为菩萨看相的婆罗门憍陈如及另外几位婆罗门（一说是其子），预知菩萨必成佛而先行出家，在乌鲁韦拉（[[uruvelā]]）侍奉苦行六年，菩萨恢复进食后离去，住在波罗奈（[[bārāṇasī]]）仙人落处（[[isipatana]]）的鹿野苑。佛陀成道后念其“多有助益”，前往为他们说[[dhammacakkappavattanasutta]]；憍陈如当座得法眼，其余四人在其后四天里相继得法眼，都以“善来比库”得达上；第五日佛陀说[[anattalakkhaṇasutta]]，五人皆证阿拉汉，于是世间有了六位阿拉汉。
+summary: 五比库（pañcavaggiyā）是佛陀最初说法的五位比库：阿若憍陈如（[[koṇḍañña@长老名]]）、婆颇（[[vappa@长老名]]）、跋提（Bhaddiya）、摩诃那马（Mahānāma）、阿沙基（[[assaji]]）。注释书说他们是为菩萨看相的婆罗门憍陈如及另外几位婆罗门（一说是其子），预知菩萨必成佛而先行出家，在乌鲁韦拉（[[uruvelā]]）侍奉苦行六年，菩萨恢复进食后离去，住在波罗奈（[[bārāṇasī]]）仙人落处（[[isipatana]]）的鹿野苑。佛陀成道后念其“多有助益”，前往为他们说[[dhammacakkappavattanasutta]]；憍陈如当座得法眼，其余四人在其后四天里相继得法眼，都以“善来比库”得达上；第五日佛陀说[[anattalakkhaṇasutta]]，五人皆证阿拉汉，于是世间有了六位阿拉汉。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-五比库（pañcavaggiyā）是佛陀成道后最先听法、最先出家的五位比库。[[sāratthappakāsinī]]释《无我相经》（[[anattalakkhaṇasutta]]）说：“*pañcavaggiyeti aññāsi koṇḍaññattherādike pañca jane purāṇupaṭṭhāke*”（“五比库”，即阿若憍陈如长老等五位旧日的侍奉者）。{{para|id=135-159|title=sāratthappakāsinī 159|style=reference}}律藏列出这五人：憍陈如（[[koṇḍañña@长老]]）{{para|id=215-144|title=vinayapitaka 144|style=reference}}、婆颇（[[vappa@长老]]）与跋提（Bhaddiya）{{para|id=215-145|title=vinayapitaka 145|style=reference}}、摩诃那马（Mahānāma）与阿沙基（[[assaji]]）。{{para|id=215-147|title=vinayapitaka 147|style=reference}}
+五比库（pañcavaggiyā）是佛陀成道后最先听法、最先出家的五位比库。[[sāratthappakāsinī]]释《无我相经》（[[anattalakkhaṇasutta]]）说：“*pañcavaggiyeti aññāsi koṇḍaññattherādike pañca jane purāṇupaṭṭhāke*”（“五比库”，即阿若憍陈如长老等五位旧日的侍奉者）。{{para|id=135-159|title=sāratthappakāsinī 159|style=reference}}律藏列出这五人：憍陈如（[[koṇḍañña@长老名]]）{{para|id=215-144|title=vinayapitaka 144|style=reference}}、婆颇（[[vappa@长老名]]）与跋提（Bhaddiya）{{para|id=215-145|title=vinayapitaka 145|style=reference}}、摩诃那马（Mahānāma）与阿沙基（[[assaji]]）。{{para|id=215-147|title=vinayapitaka 147|style=reference}}
 
 {{toc}}
 
@@ -98,7 +98,7 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ### 桑嘎拉瓦经（Saṅgāravasutta，《中部》）
 
-佛陀对桑嘎拉瓦（[[saṅgārava@学童]]）讲述五比库因他恢复进食而离去。{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}
+佛陀对桑嘎拉瓦（[[saṅgārava@学童名]]）讲述五比库因他恢复进食而离去。{{para|id=165-1675|title=majjhimanikāyapāḷi 1675|style=reference}}
 
 ### 萨遮迦大经（Mahāsaccakasutta，《中部》）
 
@@ -163,7 +163,7 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 - 《长老偈》的《摩诃那马长老偈》（Mahānāmattheragāthā）中的摩诃那马，义注说是舍卫城婆罗门之子，并非五比库中的摩诃那马。{{para|id=128-2810|title=theragāthā-aṭṭhakathā 2810|style=reference}}
 - 跋提、阿沙基在三书中未见以其为题的专章。
 
-《譬喻》的《迦留陀夷长老譬喻》（Kāḷudāyittheraapadāna）有一偈提到佛陀“*vinetvā pañcavaggiye*”（度化了五比库）。{{para|id=144-5541|title=therāpadānapāḷi 5541|style=reference}}[[saddanītippakaraṇaṃ (dhātumālā)]]引此偈，作“*vinitvā pañcavaggiye*”。{{para|id=16-1848|title=saddanītippakaraṇaṃ (dhātumālā) 1848|style=reference}}
+《譬喻》的《迦留陀夷长老譬喻》（Kāḷudāyittheraapadāna）有一偈提到佛陀“*vinetvā pañcavaggiye*”（度化了五比库）。{{para|id=144-5541|title=therāpadānapāḷi 5541|style=reference}}[[saddanītippakaraṇa]]引此偈，作“*vinitvā pañcavaggiye*”。{{para|id=16-1848|title=saddanītippakaraṇaṃ (dhātumālā) 1848|style=reference}}
 
 ## 后世文献
 
@@ -173,8 +173,8 @@ pañcavaggiya 意为“属于五人一组的”。[[paṭisambhidāmaggaaṭṭh
 
 ## 相关条目
 
-- [[koṇḍañña@长老]]
-- [[vappa@长老]]
+- [[koṇḍañña@长老名]]
+- [[vappa@长老名]]
 - [[assaji]]
 - [[dhammacakkappavattanasutta]]
 - [[anattalakkhaṇasutta]]

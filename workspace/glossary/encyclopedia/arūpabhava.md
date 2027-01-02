@@ -4,6 +4,8 @@ meaning: 无色有
 summary: 无色有（arūpabhava）是三有（[[kāmabhava]]、[[rūpabhava]]、无色有）的第三种，也是九种[[upapattibhava]]之一。注释书说它是与“无色”即无色贪相应的有，或“无色就是有”，指从空无边处到有顶的四个执受蕴，即四个无色界地；在九有中，无色有就是四蕴有，非想非非想有是它的一部分。经中说若没有在无色界成熟的业，就不会有无色有；为生于无色有而修空无边处等定，所造的是不动行。论书说无色有是“名处”，那里只有名法生起，因缘只缘相应法，所缘只有法所缘。《论事》以无色有为例破“中有”与“无色中有色”之说，注释书也驳斥“无色有中有色”的说法。无色有与欲有、色有同属应断之有。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无色有（arūpabhava）是三有的第三种。《长部·等诵经》说：“*Tayo bhavā – kāmabhavo , rūpabhavo , arūpabhavo*”（三有：欲有、色有、无色有）。{{para|id=95-1363|title=dīghanikāyapāḷi 1363|style=reference}}

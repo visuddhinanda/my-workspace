@@ -4,6 +4,8 @@ meaning: 无余离灭
 summary: 无余离灭（asesavirāganirodha）是经中描述“灭”的固定用语，主要见于两处：苦灭圣谛的定义“即是那渴爱的无余离灭、舍、舍遣、解脱、无执着”，以及缘起逆观“然而由无明的无余离灭而行灭”。注释书有两种解释：一以“离贪”为道，说由道而灭、因根除随眠而无余；一以“离贪”与“灭”为同义，即无余的离贪、无余的灭。注释书并说无余离灭等语都是[[nibbāna]]（涅槃）的异名，因为依涅槃，渴爱无余地离去、灭尽。在缘起逆观中，复注说是由阿拉汉道无余断除无明，诸行才不再生起。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无余离灭（asesavirāganirodha）是经中描述“灭”的固定用语。律藏《大品》记载佛陀初成正觉时逆观缘起：“*Avijjāyatveva asesavirāganirodhā saṅkhāranirodho , saṅkhāranirodhā viññāṇanirodho*”（然而由无明的无余离灭而行灭，由行灭而识灭）。{{para|id=215-6|title=vinayapitaka 6|style=reference}}佛陀初转法轮时界定苦灭圣谛：“*yo tassā yeva taṇhāya asesavirāganirodho , cāgo , paṭinissaggo , mutti , anālayo*”（即是那渴爱的无余离灭、舍、舍遣、解脱、无执着）。{{para|id=215-136|title=vinayapitaka 136|style=reference}}

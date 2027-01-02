@@ -4,6 +4,8 @@ meaning: 非执受取所缘
 summary: 非执受取所缘（anupādinnupādāniya，论藏原文多作 anupādiṇṇupādāniya）是[[abhidhamma]]论母“执受三法”的第二项，指不是由业作为果报所执取、却能成为取的所缘的世间法。《法集论》界定为三界的善、不善心与唯作心，以及不是由业所造的色，例如声处、身表、语表、色的轻快性、柔软性、适业性、老性、无常性等。它与[[upādinnupādāniya]]同属有漏，与出世间的[[anupādinnaanupādāniya]]相对。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 非执受取所缘（anupādinnupādāniya）是阿毗达摩论母“执受三法”（upādinnattika）的第二项。它包括三界中一切不属于果报的名法，以及一切非业生的色：这些法不是过去业的果报，但仍是世间法，能成为取的所缘。

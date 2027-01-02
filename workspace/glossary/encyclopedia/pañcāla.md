@@ -107,7 +107,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[uttarapañcāla]]
-- [[kuru@专名]]
+- [[kuru@国名]]
 - [[brahmadatta]]
 - [[kampilla@般遮罗]]
 - [[kosalā]]

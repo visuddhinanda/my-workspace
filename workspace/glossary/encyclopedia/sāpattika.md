@@ -85,7 +85,7 @@ sāpattika 由 sa-（有）、āpatti（罪）与形容词后缀 -ika 组成，�
 - [[āpatti]]
 - [[anāpattika]]
 - [[uposatha]]
-- [[pavāraṇā]]
+- [[pavāraṇā@自恣]]
 - [[pātimokkhaṭṭhapana]]
 - [[pārisuddhi]]
 - [[dukkaṭa]]

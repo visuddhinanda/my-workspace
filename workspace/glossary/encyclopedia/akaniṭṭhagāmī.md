@@ -4,6 +4,8 @@ meaning: 上流色究竟者
 summary: 上流色究竟者（akaniṭṭhagāmī，完整说法为 uddhaṃsoto akaniṭṭhagāmī，“上流、往色究竟者”）是五种[[anāgāmī]]中的最后一种：断五下分结后化生于[[suddhāvāsa]]，在[[aviha]]、[[atappa]]、[[sudassa]]、[[sudassī]]各住满寿量，依次往上投生，最后到[[akaniṭṭha]]，在那里生起圣道而般涅槃。《人施设论》对此有完整定义。注释书释为“以结生而往色究竟有，所以是往色究竟者”，并把“上流”与“往色究竟”交叉，分为四种。经中常以中般涅槃、中途般涅槃、无行般涅槃、有行般涅槃、上流色究竟五者并列，称为“于此舍离而究竟”的五种人；《增支部·人趣经》以铁片迸出的火星落在大草堆、烧遍村城为喻。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 上流色究竟者（akaniṭṭhagāmī）是五种[[anāgāmī]]之一，经论中通常与“上流”连用，作 uddhaṃsoto akaniṭṭhagāmī。《人施设论》定义：“*Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti, tattha parinibbāyī anāvattidhammo tasmā lokā. So avihā cuto atappaṃ gacchati, atappā cuto sudassaṃ gacchati, sudassā cuto sudassiṃ gacchati, sudassiyā cuto akaniṭṭhaṃ gacchati; akaniṭṭhe ariyamaggaṃ sañjaneti upariṭṭhimānaṃ saṃyojanānaṃ pahānāya – ayaṃ vuccati puggalo ‘uddhaṃsoto akaniṭṭhagāmī’*”（在此，某人由于断尽五下分结而成为化生者，在那里般涅槃，不再从那世界返回。他从无烦天死后往无热天，从无热天死后往善现天，从善现天死后往善见天，从善见天死后往色究竟天；在色究竟天生起圣道，以断上分结——此人称为“上流色究竟者”）。{{para|id=76-230|title=puggalapaññattipāḷi 230|style=reference}}

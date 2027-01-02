@@ -4,6 +4,8 @@ meaning: 教诫诤事
 summary: 教诫诤事（anuvādādhikaraṇa）是律藏四种[[adhikaraṇa]]的第二种，指比库们以[[sīlavipatti]]、[[ācāravipatti]]、见失坏、[[ājīvavipatti]]四种失坏指责某位比库而形成的诤事。律藏说它有十四种根源，可为善、不善或无记；它由[[sammukhāvinaya]]、[[sativinaya]]、[[amūḷhavinaya]]、[[tassapāpiyasikā]]四种[[samatha@律学]]平息。它本身不是罪，但以它为缘可能犯罪，也可能引发其余三种诤事。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 教诫诤事（anuvādādhikaraṇa）是律藏所说四种[[adhikaraṇa]]（诤事）中的第二种，即因指责某位比库有所失坏而形成的诤事。

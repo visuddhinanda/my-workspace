@@ -4,6 +4,8 @@ meaning: 义无碍解
 summary: 义无碍解（atthapaṭisambhidā）是四[[paṭisambhidā]]的第一种，《分别论》界定为“于义之智”（atthe ñāṇaṃ）。注释书说“义”略说是因之果，详说有五种：一切缘生法、涅槃、所说之义、异熟、唯作；省察这五种义而于义中达到分析的智，就是义无碍解。《分别论》又以四谛、因果、缘起诸支等方式分判：于苦、于苦灭、于因果、于已生之法的智是义无碍解，与之相对的于集、于道、于因的智则是法无碍解。四无碍解中只有义无碍解兼通世间与出世间，因为以涅槃为所缘的道、果之智也是义无碍解；它生于有学、无学的智相应善心与唯作心以及四道四果。沙利子尊者自说受具足戒半月就证得义无碍解。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 义无碍解（atthapaṭisambhidā）是四[[paṭisambhidā]]中的第一种。[[vibhaṅgapāḷi]]在《无碍解分别》中说：“*Catasso paṭisambhidā – atthapaṭisambhidā , dhammapaṭisambhidā , niruttipaṭisambhidā , paṭibhānapaṭisambhidā . Atthe ñāṇaṃ atthapaṭisambhidā*”（四无碍解：义无碍解、[[dhammapaṭisambhidā]]、[[niruttipaṭisambhidā]]、[[paṭibhānapaṭisambhidā]]。于义之智是义无碍解）。{{para|id=74-2003|title=vibhaṅgapāḷi 2003|style=reference}}

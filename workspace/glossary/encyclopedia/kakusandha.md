@@ -95,13 +95,13 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[konāgamana]]
-- [[kassapa@佛]]
+- [[kassapa@佛名]]
 - [[gotama]]
 - [[vessabhū]]
-- [[sañjīva@弟子]]
-- [[vidhura@长老]]
+- [[sañjīva@弟子名]]
+- [[vidhura@长老名]]
 - [[buddhija]]
-- [[dūsī@专名]]
+- [[dūsī@魔名]]
 - [[ojadīpa]]
 
 # 分类标签

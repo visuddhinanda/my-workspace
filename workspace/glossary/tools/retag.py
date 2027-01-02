@@ -41,22 +41,22 @@ d = datetime.date.today().isoformat()
 with open(M.LOG, 'a', encoding='utf-8') as f:
     for w, o, n, why in ok: f.write(f'{d}\t{w}\t{o}\ttag\t{n}\t改为一看就懂的义项 tag{("：" + why) if why else ""}\t1\n')
 # 百科：文件名、头部 word、正文标记
-pat = re.compile(r'\[\[([^\]@|]+)@([^\]|]+)((?:\|[^\]]*)?)\]\]')
+pat = re.compile(r'\[\[([^\]@|]+)(?:@([^\]|]+))?((?:\|[^\]]*)?)\]\]')
 def sub(m):
-    w, t = M.N(m.group(1)), m.group(2)
+    w, t = M.N(m.group(1)), m.group(2) or ''
     if (w, t) not in M2: return m.group(0)
     n = M2[(w, t)]
-    return f'[[{m.group(1)}@{n}{m.group(3)}]]' if n else f'[[{m.group(1)}{m.group(3)}]]'
+    return f'[[{m.group(1).strip()}@{n}{m.group(3)}]]' if n else f'[[{m.group(1)}{m.group(3)}]]'
 nf = 0
 for w, o, n, _ in ok:
-    a, b = os.path.join(ENC, f'{w}@{o}.md'), os.path.join(ENC, f'{w}@{n}.md' if n else f'{w}.md')
+    a, b = os.path.join(ENC, f'{w}@{o}.md' if o else f'{w}.md'), os.path.join(ENC, f'{w}@{n}.md' if n else f'{w}.md')
     if os.path.exists(a):
-        if os.path.exists(os.path.join(ENC, '.snapshots', '73c03e1a', f'{w}@{o}.json')):
+        if os.path.exists(os.path.join(ENC, '.snapshots', '73c03e1a', os.path.basename(a)[:-3] + '.json')):
             print(f'⚠ {w}@{o}.md 已推送到 WikiPali（tag 不能改），文件未改名'); continue
         if os.path.exists(b): print(f'⚠ {b} 已存在，{a} 未改名'); continue
         subprocess.run(['git', 'mv', a, b], check=True, cwd=ENC)
         s = open(b, encoding='utf-8').read()
-        s = re.sub(rf'^word: {re.escape(w)}@{re.escape(o)}$', f'word: {w}@{n}' if n else f'word: {w}', s, count=1, flags=re.M)
+        s = re.sub(rf'^word: {re.escape(w)}' + (f'@{re.escape(o)}' if o else '') + '$', f'word: {w}@{n}' if n else f'word: {w}', s, count=1, flags=re.M)
         s = re.sub(rf'^tag: {re.escape(o)}\n', f'tag: {n}\n' if n else '', s, count=1, flags=re.M)
         open(b, 'w', encoding='utf-8').write(s); nf += 1
 nm = 0

@@ -14,7 +14,7 @@ content_type: markdown-e2
 
 [[sādhuvilāsinī]]解释其语义：“*Jātaṃ bhūtaṃ purāvutthaṃ bhagavato pubbacaritaṃ kāyati katheti pakāseti etenāti jātakaṃ*”（以此讲述、宣说、显示世尊已生、已有、过去所经历的前世行持，所以是本生）。{{para|id=188-427|title=sādhuvilāsinī 427|style=reference}}[[sāratthadīpanīṭīkā]]所说全同。{{para|id=204-403|title=sāratthadīpanī-ṭīkā 403|style=reference}}
 
-[[saddanītippakaraṇaṃ (dhātumālā)]]给出同样的释义，并区分两种用法：“*jātaṃ bhūtaṃ atītaṃ attano caritaṃ kāyati katheti bhagavā etenāti jātakaṃ. Jātakapāḷi hi idha jātakanti vuttaṃ*”（世尊以此讲述自己已生、已有、过去的行持，所以是本生；这里“本生”是指《本生》圣典）；“*Tathā hi jātaka saddo pariyattiyampi vattati “ itivuttakaṃ jātakaṃ abbhutadhamman ” tiādīsu, jātiyampi vattati “ jātakaṃ samodhānesī ” tiādīsu*”（因为 jātaka 一词既用于教法，如“如是语、本生、未曾有法”等；也用于“生”，如“对应本生”等）。{{para|id=16-1853|title=saddanītippakaraṇaṃ (dhātumālā) 1853|style=reference}}
+[[saddanītippakaraṇa]]给出同样的释义，并区分两种用法：“*jātaṃ bhūtaṃ atītaṃ attano caritaṃ kāyati katheti bhagavā etenāti jātakaṃ. Jātakapāḷi hi idha jātakanti vuttaṃ*”（世尊以此讲述自己已生、已有、过去的行持，所以是本生；这里“本生”是指《本生》圣典）；“*Tathā hi jātaka saddo pariyattiyampi vattati “ itivuttakaṃ jātakaṃ abbhutadhamman ” tiādīsu, jātiyampi vattati “ jātakaṃ samodhānesī ” tiādīsu*”（因为 jātaka 一词既用于教法，如“如是语、本生、未曾有法”等；也用于“生”，如“对应本生”等）。{{para|id=16-1853|title=saddanītippakaraṇaṃ (dhātumālā) 1853|style=reference}}
 
 ## 九分教中的本生
 

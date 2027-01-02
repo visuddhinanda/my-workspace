@@ -4,6 +4,8 @@ meaning: 不来果
 summary: 不来果（anāgāmiphala）是四沙门果中的第三果。注释书解释，不来者“以结生的方式不再来欲有”，不来者的果是不来果。《论事》引佛所说，以欲贪、嗔恚的无余断为不来果；经中摩那迪那居士自称不见五下分结有未断者，得到的答复是“你已记说了不来果”。《增支部》说不断不信、无惭、无愧、懈怠、失念、劣慧六法就不能作证不来果。注释书说得不来果时不善思惟无余灭尽，不来者与漏尽者才能入灭尽定；住于不来果者再修止观，断五上分结而成阿拉汉。《论事》中论主驳斥阿拉汉退失后住立于不来果、阿拉汉具足不来果等主张。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不来果（anāgāmiphala）是四沙门果（[[sāmaññaphala]]）中的第三果，即不来者（[[anāgāmī]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=120-442|title=paṭisambhidāmagga-aṭṭhakathā 442|style=reference}}

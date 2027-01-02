@@ -106,7 +106,7 @@ vassaccheda 由 vassa（雨安居）与 cheda（断、切断）组成，意为�
 - [[vassūpanāyikā]]
 - [[sattāhakaraṇīya]]
 - [[ratticcheda]]
-- [[pavāraṇā]]
+- [[pavāraṇā@自恣]]
 - [[accekacīvara]]
 - [[kaṭhina@律学]]
 

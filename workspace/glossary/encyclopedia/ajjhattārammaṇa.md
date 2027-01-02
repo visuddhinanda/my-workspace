@@ -4,6 +4,8 @@ meaning: 内所缘
 summary: 内所缘（ajjhattārammaṇa）指以自身相续中的内法为所缘的心与心所，是论母三法“内所缘、外所缘、内外所缘”的第一项。《法集论》界定为“缘内法而生起的心、心所法”，并在义摘中说只有识无边处与非想非非想处一定是内所缘，因为两者都以自身相续中的前一定为所缘；欲界善、不善、无记心与第四禅（善、唯作）则随所缘而可为内所缘、外所缘或内外所缘；无所有处不能说是三者中的任何一种。注释书依此逐一分判：缘自己的蕴等而省察、贪著时是内所缘；神变智在以身转心、以心转身时，宿住随念智在忆念自己的蕴时，随业往生智在知自己的业时，都是内所缘。《发趣论》专立“内所缘三法”，详述内所缘法与外所缘法之间的诸缘关系。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 内所缘（ajjhattārammaṇa）是以内法为所缘的心与心所。《法集论》说：“*Katame dhammā ajjhattārammaṇā ? Ajjhatte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattārammaṇā*”（什么法是内所缘？缘内法而生起的心、心所法——这些法是内所缘）。{{para|id=73-1821|title=dhammasaṅgaṇīpāḷi 1821|style=reference}}

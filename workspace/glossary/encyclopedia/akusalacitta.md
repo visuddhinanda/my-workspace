@@ -4,6 +4,8 @@ meaning: 不善心
 summary: 不善心（akusalacitta）是与[[akusala]]心所相应的心。论书说心本身无所谓善恶，与痴等不善法相应才称为不善心；不善心共十二种：以贪为根的八种、以瞋为根的两种、以痴为根的两种，[[moha]]、[[ahirika]]、[[anottappa]]、[[uddhacca]]遍于一切不善心。十二不善心中除掉举相应心外，十一种能牵引恶趣的[[paṭisandhi]]；四道依次断除它们，入流道断五种，阿拉汉道断尽其余。律学中，“不善心”是罪的等起分类之一，指只能以不善心而犯的罪。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不善心（akusalacitta）是与不善法相应的心。[[dhammasaṅgaṇīpāḷi]]以“*Dvādasa akusalacittāni*”（十二不善心）为一节的标题。{{para|id=73-940|title=dhammasaṅgaṇīpāḷi 940|style=reference}}

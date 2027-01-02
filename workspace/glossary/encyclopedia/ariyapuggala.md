@@ -4,6 +4,8 @@ meaning: 圣者
 summary: 圣者（ariyapuggala）指证得圣道、圣果的人。《人施设论》说“八圣者是圣者，其余的人是非圣者”，又说八圣者是“决定”的。注释书说八圣者就是[[saṅgha]]（僧团）的成员，忆念僧团就是忆念八圣者的功德；在八圣者中，入流者是第二位、一来者是第四位。另一种分法是随信行、信解脱、身证、俱分解脱、随法行、见至、慧解脱七圣者。律藏说比库、比库尼中的圣者不会故意犯罪。注释书常以“圣者”解释偈颂中“其人”“我的弟子”等所指，说明圣者以圣道断除了相应的烦恼。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 圣者（ariyapuggala）是与凡夫相对的人。[[puggalapaññattipāḷi]]在《一法人施设》中界定：“*Katamo ca puggalo ariyo ? Aṭṭha ariyapuggalā ariyā . Avasesā puggalā anariyā*”（什么人是圣者？八圣者是圣者，其余的人是非圣者）。{{para|id=76-208|title=puggalapaññattipāḷi 208|style=reference}}

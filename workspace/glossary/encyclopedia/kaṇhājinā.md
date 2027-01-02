@@ -1,12 +1,12 @@
 ---
 word: kaṇhājinā
 meaning: 甘哈吉那
-summary: 甘哈吉那（kaṇhājinā）是《韦山德勒本生》中维山达拉王子与[[maddī@专名]]的女儿，[[jāli]]的妹妹。她出生时被人以黑羚羊皮（kaṇhājina）承接，因而得名。她随父母流放到曲山，后来与哥哥一起被父亲布施给婆罗门[[jūjaka]]；父亲为她定下的赎身价是奴、婢、象、马、牛、金各一百。祖父山吒亚王按此价赎回兄妹，全家终得团聚。本生义注与《所行藏义注》说她就是后来的[[uppalavaṇṇā]]。
+summary: 甘哈吉那（kaṇhājinā）是《韦山德勒本生》中维山达拉王子与[[maddī@王妃名]]的女儿，[[jāli]]的妹妹。她出生时被人以黑羚羊皮（kaṇhājina）承接，因而得名。她随父母流放到曲山，后来与哥哥一起被父亲布施给婆罗门[[jūjaka]]；父亲为她定下的赎身价是奴、婢、象、马、牛、金各一百。祖父山吒亚王按此价赎回兄妹，全家终得团聚。本生义注与《所行藏义注》说她就是后来的[[uppalavaṇṇā]]。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-甘哈吉那（kaṇhājinā）是《韦山德勒本生（Vessantarajātaka）》中维山达拉（Vessantara）王子与[[maddī@专名]]（玛蒂）的女儿，[[jāli]]（阇利）的妹妹。《所行藏》中维山达拉说：“*Jāliṃ kaṇhājinaṃ dhītaṃ , maddideviṃ patibbataṃ*”（阇利、女儿甘哈吉那、忠贞的玛蒂王妃）。{{para|id=146-376|title=cariyāpiṭakapāḷi 376|style=reference}}
+甘哈吉那（kaṇhājinā）是《韦山德勒本生（Vessantarajātaka）》中维山达拉（Vessantara）王子与[[maddī@王妃名]]（玛蒂）的女儿，[[jāli]]（阇利）的妹妹。《所行藏》中维山达拉说：“*Jāliṃ kaṇhājinaṃ dhītaṃ , maddideviṃ patibbataṃ*”（阇利、女儿甘哈吉那、忠贞的玛蒂王妃）。{{para|id=146-376|title=cariyāpiṭakapāḷi 376|style=reference}}
 
 {{toc}}
 
@@ -73,7 +73,7 @@ content_type: markdown-e2
 ## 相关条目
 
 - [[jāli]]
-- [[maddī@专名]]
+- [[maddī@王妃名]]
 - [[jūjaka]]
 - [[uppalavaṇṇā]]
 - [[vessantarajātaka]]

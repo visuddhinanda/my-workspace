@@ -4,6 +4,8 @@ meaning: 过去所缘
 summary: 过去所缘（atītārammaṇa）意为“以过去为所缘的”，是阿毗达摩论母“过去所缘三法”的第一项，与未来所缘（[[anāgatārammaṇa]]）、现在所缘（[[paccuppannārammaṇa]]）相对。注释书解作“过去是它们的所缘，所以是过去所缘”。[[dhammasaṅgaṇīpāḷi]]界定为缘过去法而生起的心与心所，并说[[viññāṇañcāyatana]]与[[nevasaññānāsaññāyatana]]是纯过去所缘。注释书说宿住智、[[yathākammūpagañāṇa]]等以过去为所缘，九种欲界善趣死心与两种无色死心也是过去所缘。《论事》驳斥北道派“过去所缘心无所缘”之说；[[paṭṭhānapāḷi]]以此三法逐缘分析。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 过去所缘（atītārammaṇa）指以过去法为所缘的心与心所，是论母“过去所缘三法”的第一项。{{para|id=180-6|title=abhidhammamātikāpāḷi 6|style=reference}}{{para|id=73-1815|title=dhammasaṅgaṇīpāḷi 1815|style=reference}}

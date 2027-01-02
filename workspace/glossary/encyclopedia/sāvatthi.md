@@ -201,7 +201,7 @@ content_type: markdown-e2
 - [[migāramātupāsāda]]
 - [[visākhā]]
 - [[kaṇḍamba]]
-- [[savattha@专名]]
+- [[savattha@仙人名]]
 - [[sāketa]]
 - [[rājagaha]]
 

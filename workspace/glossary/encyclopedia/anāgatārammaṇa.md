@@ -4,6 +4,8 @@ meaning: 未来所缘
 summary: 未来所缘（anāgatārammaṇa）是阿毗达摩“过去所缘三法”的第二项，与[[atītārammaṇa]]、[[paccuppannārammaṇa]]并列。[[dhammasaṅgaṇīpāḷi]]定义为“缘取未来诸法而生起的心与心所”。论中说没有哪一种心固定只以未来为所缘；注释书则说[[anāgataṃsañāṇa]]一定以未来为所缘，[[cetopariyañāṇa]]、神变的决意等也可以未来为所缘。《论事》记载有部派主张未来所缘心是无所缘的，论主加以破斥。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 未来所缘（anāgatārammaṇa）指以未来的法为[[ārammaṇa]]的心与心所。它与过去所缘、现在所缘合为阿毗达摩论母中的“过去所缘三法”（atītārammaṇattika），用来按所缘的时间区分诸法。

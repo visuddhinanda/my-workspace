@@ -4,6 +4,8 @@ meaning: 少欲
 summary: 少欲（appicchatā）是没有贪求的品质，注释书说它“意即[[alobha]]”，字面上像是“欲少”，实义却是全无欲求。经中说没有其他一法像少欲那样导向大利益。注释书把它与[[atricchatā]]、[[pāpicchatā]]、[[mahicchatā]]对比，界定为“隐藏自己实有的德行，并于受取知量”，并分资具少欲、头陀少欲、教理少欲、证悟少欲等；阿拉汉断尽前三种欲，具足清净的少欲。它与知足等同为头陀法，佛陀为大爱道（果德弥）所说辨别法与律的八条准则中，也以“导向少欲而非大欲”为一条。经中赞叹如来的少欲：具大神通却不显露自己。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 少欲（appicchatā）是对资具、名声等不起贪求的品质。[[manorathapūraṇī]]解释：“*appicchatāti alobho. Appicchassāti anicchassa. Ettha hi byañjanaṃ sāvasesaṃ viya, attho pana niravaseso*”（少欲，即[[alobha]]；少欲者，即无欲者。这里字面上似乎还有剩余，意义却是毫无剩余的）。{{para|id=99-292|title=manorathapūraṇī 292|style=reference}}[[ekakanipātapāḷi]]说：“*Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yo evaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, appicchatā*”（诸比库，我不见其他任何一法像少欲这样导向大利益）。{{para|id=84-108|title=ekakanipātapāḷi 108|style=reference}}

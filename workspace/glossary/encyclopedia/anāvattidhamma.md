@@ -4,6 +4,8 @@ meaning: 不还法
 summary: 不还法（anāvattidhamma）意为“具有不再回来的性质”。经论中它几乎总出现在描述[[anāgāmī]]的定型句里：“断五下分结，化生，在那里般涅槃，不从那个世界回来”。义注解释为“以结生的方式不再回来的性质”，即不再从〔上面的〕梵天界回到这里投生；《人施设论义注》补充说，为了见佛、听法而来则不受阻止。《增支部·慧经》中它另用于心：“我的心不会回到欲有、色有、无色有”，义注说该经讲的是漏尽者。经中佛陀多次以此句宣说某些比库尼、近事男死后的去处。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 不还法（anāvattidhamma）意为“具有不再回来的性质”，是描述[[anāgāmī]]的定型用语。《人施设论》（Puggalapaññatti）定义不来者：“*Idhekacco puggalo pañcannaṃ orambhāgiyānaṃ saṃyojanānaṃ parikkhayā opapātiko hoti , tattha parinibbāyī anāvattidhammo tasmā lokā – ayaṃ vuccati puggalo ‘‘ anāgāmī ’’*”（在此，某人因五下分结的灭尽而化生，在那里般涅槃，具有不从那个世界回来的性质——这人称为“不来者”）。{{para|id=76-225|title=puggalapaññattipāḷi 225|style=reference}}

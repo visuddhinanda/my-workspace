@@ -60,7 +60,7 @@ content_type: markdown-e2
 
 - [[mahaggatārammaṇa]]
 - [[appamāṇārammaṇa]]
-- [[paritta]]
+- 小
 - [[ārammaṇa]]
 - [[ārammaṇapaccaya]]
 - [[tadārammaṇa]]

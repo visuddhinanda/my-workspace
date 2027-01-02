@@ -4,6 +4,8 @@ meaning: 阿努拉德城
 summary: 阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇī]]，即[[sīhaḷadīpa]]）的王都。《大史》说其名来自大臣阿努拉德所建的村落，又因城在阿努拉德星宿下建立。[[mahinda]]长老由空中降于城东的[[missakapabbata]]，佛法自此传入；[[devānampiyatissa]]王把[[mahābodhi]]迎入城中；佛陀生前曾发愿，令自己的右锁骨舍利在城南三佛塔址安置之日显现双神变。城中的[[mahāvihāra]]是觉音撰《清净道论》之处，其界由摩哂陀长老结定，把整座城包含在内。义注常以此城的[[thūpārāma]]、大寺比照印度的拘尸那罗、[[jetavana]]等地，又以此城为铜鍱洲的“中国”。城中僧俗事迹在律注、《清净道论》、《法句义注》及斯里兰卡史书中屡见。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿努拉德城（anurādhapura）是铜鍱洲（[[tambapaṇṇī]]）的王都，有[[mahāvihāra]]，觉音的《清净道论》就在那里写成。《清净道论因缘论（Visuddhimagga-nidānakathā）》说：“*Kattha katoti sīhaḷadīpe anurādhapure mahāvihāre kato*”（〔此论〕在何处所作？在狮子洲阿努拉德城的大寺所作）。{{para|id=68-7|title=visuddhimagga nidānakathā 7|style=reference}}
@@ -36,7 +38,7 @@ content_type: markdown-e2
 
 ### 摩哂陀长老传法
 
-《一切善见律注》的外缘论记载，帝释劝[[mahinda]]长老前往铜鍱洲，长老一行七人从韦提萨山腾空，“*anurādhapurassa puratthimadisāya missakapabbate patiṭṭhahi*”（降立于阿努拉德城东方的弥萨咖山）。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}《塔史》{{para|id=53-292|title=thupavaṃsa 292|style=reference}}、《味流》{{para|id=36-2322|title=rasavāhinī 2322|style=reference}}、《教史灯》{{para|id=62-136|title=sāsanavaṃsappadīpikā 136|style=reference}}所记相同。长老一行后来又从空中降到城东第一塔址{{para|id=138-429|title=samantapāsādikā 429|style=reference}}，《塔史》作城西。{{para|id=53-308|title=thupavaṃsa 308|style=reference}}长老让[[sumana@阿育王孙]]沙马内拉向全铜鍱洲宣告听法时间。{{para|id=138-429|title=samantapāsādikā 429|style=reference}}
+《一切善见律注》的外缘论记载，帝释劝[[mahinda]]长老前往铜鍱洲，长老一行七人从韦提萨山腾空，“*anurādhapurassa puratthimadisāya missakapabbate patiṭṭhahi*”（降立于阿努拉德城东方的弥萨咖山）。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}《塔史》{{para|id=53-292|title=thupavaṃsa 292|style=reference}}、《味流》{{para|id=36-2322|title=rasavāhinī 2322|style=reference}}、《教史灯》{{para|id=62-136|title=sāsanavaṃsappadīpikā 136|style=reference}}所记相同。长老一行后来又从空中降到城东第一塔址{{para|id=138-429|title=samantapāsādikā 429|style=reference}}，《塔史》作城西。{{para|id=53-308|title=thupavaṃsa 308|style=reference}}长老让[[sumana@阿育王孙名]]沙马内拉向全铜鍱洲宣告听法时间。{{para|id=138-429|title=samantapāsādikā 429|style=reference}}
 
 ### 迎请大菩提树
 
@@ -73,7 +75,7 @@ content_type: markdown-e2
 
 ### 一切善见律注·外缘论（Bāhiranidānakathā）
 
-记摩哂陀长老降临、[[sumana@阿育王孙]]宣告、舍利神变与迎请大菩提树。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}{{para|id=138-429|title=samantapāsādikā 429|style=reference}}{{para|id=138-446|title=samantapāsādikā 446|style=reference}}{{para|id=138-465|title=samantapāsādikā 465|style=reference}}复注见《精义明灯》{{para|id=204-774|title=sāratthadīpanī-ṭīkā 774|style=reference}}{{para|id=204-779|title=sāratthadīpanī-ṭīkā 779|style=reference}}{{para|id=204-783|title=sāratthadīpanī-ṭīkā 783|style=reference}}{{para|id=204-660|title=sāratthadīpanī-ṭīkā 660|style=reference}}与《除疑》。{{para|id=210-113|title=vimativinodanī-ṭīkā 113|style=reference}}
+记摩哂陀长老降临、[[sumana@阿育王孙名]]宣告、舍利神变与迎请大菩提树。{{para|id=138-389|title=samantapāsādikā 389|style=reference}}{{para|id=138-429|title=samantapāsādikā 429|style=reference}}{{para|id=138-446|title=samantapāsādikā 446|style=reference}}{{para|id=138-465|title=samantapāsādikā 465|style=reference}}复注见《精义明灯》{{para|id=204-774|title=sāratthadīpanī-ṭīkā 774|style=reference}}{{para|id=204-779|title=sāratthadīpanī-ṭīkā 779|style=reference}}{{para|id=204-783|title=sāratthadīpanī-ṭīkā 783|style=reference}}{{para|id=204-660|title=sāratthadīpanī-ṭīkā 660|style=reference}}与《除疑》。{{para|id=210-113|title=vimativinodanī-ṭīkā 113|style=reference}}
 
 ### 清净道论
 

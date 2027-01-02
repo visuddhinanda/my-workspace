@@ -56,7 +56,7 @@ mahaggatārammaṇa 由 mahaggata（[[mahaggata]]，广大）与 ārammaṇa（[
 
 ## 其他用例
 
-[[saddanītippakaraṇaṃ (padamālā)]]释“种姓”（[[gotrabhu]]）时说：“*Gotrabhūti paññattārammaṇaṃ mahaggatārammaṇaṃ vā gotrabhucittaṃ*”（种姓，是以概念为所缘或以广大为所缘的种姓心），因为它“*kāmāvacaragottamabhibhavati, mahaggatagottañca bhāveti*”（胜过欲界种姓，并生起广大种姓）。{{para|id=15-1139|title=saddanītippakaraṇaṃ (padamālā) 1139|style=reference}}
+[[saddanītippakaraṇa]]释“种姓”（[[gotrabhu]]）时说：“*Gotrabhūti paññattārammaṇaṃ mahaggatārammaṇaṃ vā gotrabhucittaṃ*”（种姓，是以概念为所缘或以广大为所缘的种姓心），因为它“*kāmāvacaragottamabhibhavati, mahaggatagottañca bhāveti*”（胜过欲界种姓，并生起广大种姓）。{{para|id=15-1139|title=saddanītippakaraṇaṃ (padamālā) 1139|style=reference}}
 
 {{ref}}
 

@@ -1,12 +1,12 @@
 ---
 word: mahāpavāraṇā
 meaning: 大自恣邀请
-summary: 大自恣邀请（mahāpavāraṇā）指阿沙于月（assayuja）满月日举行的自恣（[[pavāraṇā]]），复注说因为是受尊崇的自恣，所以称“大”。依前安居入雨的比库在这一天自恣；依后安居入雨的则在一个月后的迦提迦四月满月（[[cātumāsinī]]）自恣。义注以“在大自恣邀请日自恣”作为前安居者安居圆满、称为“已度雨安居者”的标志，也以它为计算年龄、受达上、林野住者寄衣等规定的时间基准。义注、史书还记载佛陀在这一天从天界下降、起程游行，以及多位比库在这一天证得阿拉汉、行清净自恣。
+summary: 大自恣邀请（mahāpavāraṇā）指阿沙于月（assayuja）满月日举行的自恣（[[pavāraṇā@自恣]]），复注说因为是受尊崇的自恣，所以称“大”。依前安居入雨的比库在这一天自恣；依后安居入雨的则在一个月后的迦提迦四月满月（[[cātumāsinī]]）自恣。义注以“在大自恣邀请日自恣”作为前安居者安居圆满、称为“已度雨安居者”的标志，也以它为计算年龄、受达上、林野住者寄衣等规定的时间基准。义注、史书还记载佛陀在这一天从天界下降、起程游行，以及多位比库在这一天证得阿拉汉、行清净自恣。
 quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-大自恣邀请（mahāpavāraṇā）是雨安居结束时、阿沙于月满月日的自恣（[[pavāraṇā]]）。《波逸提等文法解（Pācityādiyojanā）》说：“*Mahāpavāraṇāyāti assayujapuṇṇamiyaṃ. Sā hi pūjitapavāraṇattā mahāpavāraṇāti vuccati*”（“在大自恣邀请日”：即在阿沙于月满月日。因为那是受尊崇的自恣，所以称为大自恣邀请）。{{para|id=202-475|title=pācityādiyojanā 475|style=reference}}
+大自恣邀请（mahāpavāraṇā）是雨安居结束时、阿沙于月满月日的自恣（[[pavāraṇā@自恣]]）。《波逸提等文法解（Pācityādiyojanā）》说：“*Mahāpavāraṇāyāti assayujapuṇṇamiyaṃ. Sā hi pūjitapavāraṇattā mahāpavāraṇāti vuccati*”（“在大自恣邀请日”：即在阿沙于月满月日。因为那是受尊崇的自恣，所以称为大自恣邀请）。{{para|id=202-475|title=pācityādiyojanā 475|style=reference}}
 
 {{toc}}
 
@@ -102,7 +102,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[pavāraṇā]]
+- [[pavāraṇā@自恣]]
 - [[cātumāsinī]]
 - [[pavāraṇāsaṅgaha]]
 - [[vassūpanāyikā]]

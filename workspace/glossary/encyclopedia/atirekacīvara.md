@@ -4,6 +4,8 @@ meaning: 多余的衣
 summary: 多余的衣（atirekacīvara）是律中指未受持（[[adhiṭṭhāna@律学]]）、也未共有（[[vikappanā]]）的衣。律藏《经分别》第一卡提那学处起因于六群比库持用多余的衣，后因阿难欲把多余的衣留给沙利子，佛陀开许多余的衣最多保存十日，过十日即犯尼萨耆巴吉帝亚；在卡提那期间则另有开许。《衣犍度》又开许多余的衣可以共有。义注、复注讨论衣在何种情况下成为多余的衣、如何舍出，以及这条“十日为限”的规定与急施衣、雨浴衣等学处的关系。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 多余的衣（atirekacīvara）是律中对衣的一种界定。律藏《经分别》的第一卡提那学处释词说：“*Atirekacīvaraṃ nāma anadhiṭṭhitaṃ avikappitaṃ*”（多余的衣，即未受持、未共有的〔衣〕）。{{para|id=213-1925|title=vinayapitaka 1925|style=reference}}巴帝摩卡的第一条尼萨耆巴吉帝亚规定：“*Niṭṭhitacīvarasmiṃ bhikkhunā ubbhatasmiṃ kathine dasāhaparamaṃ atirekacīvaraṃ dhāretabbaṃ , taṃ atikkāmayato nissaggiyaṃ pācittiyaṃ*”（衣已作成、卡提那已解除之后，比库可以持有多余的衣最多十日；超过者，尼萨耆巴吉帝亚）。{{para|id=207-76|title=pātimokkhapāḷi 76|style=reference}}

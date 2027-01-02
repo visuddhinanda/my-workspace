@@ -1,7 +1,7 @@
 ---
 word: upapattideva
 meaning: 生天
-summary: 生天（upapattideva）是三种天之一，与世俗天（sammutideva）、清净天（[[visuddhideva]]）并列。《分别论》定义为“从四大王天起，以上诸天”；《小义释》列举四大王天、[[tāvatiṃsa]]、[[yāma@专名]]、[[tusita]]、[[nimmānaratī]]、[[paranimmitavasavattī]]、梵众天及其上诸天。义注释其名为“因投生〔于天界〕而为天”。在义注、复注中，经文里泛说的“天”（deva）常被指明为生天，有时再限定为欲界天或某几层天。
+summary: 生天（upapattideva）是三种天之一，与世俗天（sammutideva）、清净天（[[visuddhideva]]）并列。《分别论》定义为“从四大王天起，以上诸天”；《小义释》列举四大王天、[[tāvatiṃsa]]、[[yāma@天界名]]、[[tusita]]、[[nimmānaratī]]、[[paranimmitavasavattī]]、梵众天及其上诸天。义注释其名为“因投生〔于天界〕而为天”。在义注、复注中，经文里泛说的“天”（deva）常被指明为生天，有时再限定为欲界天或某几层天。
 quality: draft
 content_type: markdown-e2
 ---

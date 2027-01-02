@@ -4,6 +4,8 @@ meaning: 无间亲依止
 summary: 无间亲依止（anantarūpanissaya）是亲依止缘（[[upanissayapaccaya]]）三种中的第二种，另两种是所缘亲依止（[[ārammaṇūpanissaya]]）与自然亲依止（[[pakatūpanissaya]]）。《摄阿毗达摩义论》定义为“无间灭去的心与心所”。《发趣论》以“前前的善蕴以亲依止缘资助后后的善蕴”等句说明它，与无间缘（[[anantarapaccaya]]）的说法不分；注释书说两者实义一致，只是角度不同：就使相应之心紧接生起的能力说是无间缘，就前心作为后心的强力因说是无间亲依止。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无间亲依止（anantarūpanissaya）是阿毗达摩[[paṭṭhāna]]中亲依止缘的一个分类。作为缘的法，是紧前刹那灭去的心与心所；被资助的，是紧接着生起的心与心所。它与无间缘指同一批法，注释书着重说明两者在意义上的分别。

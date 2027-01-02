@@ -108,7 +108,7 @@ content_type: markdown-e2
 
 ## 相关条目
 
-- [[ukkaṭṭhā@专名]]
+- [[ukkaṭṭhā@城镇名]]
 - [[pasenadi]]
 - [[tārukkha]]
 - [[caṅkī]]

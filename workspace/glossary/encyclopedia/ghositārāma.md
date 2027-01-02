@@ -163,7 +163,7 @@ content_type: markdown-e2
 
 ### 增支部·咖古达长老经（Kakudhatherasutta）
 
-佛陀住宏音僧园时，事涉拘利子咖古达（[[kakudha@天子]]）。{{para|id=88-735|title=pañcakanipātapāḷi 735|style=reference}}
+佛陀住宏音僧园时，事涉拘利子咖古达（[[kakudha@天子名]]）。{{para|id=88-735|title=pañcakanipātapāḷi 735|style=reference}}
 
 ### 增支部·五集·阿难经（Ānandasutta）
 

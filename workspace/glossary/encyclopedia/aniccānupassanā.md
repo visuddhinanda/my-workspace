@@ -4,6 +4,8 @@ meaning: 无常随观
 summary: 无常随观（aniccānupassanā）是把三地诸法观为无常的[[vipassanā]]，是七种[[anupassanā]]与十八大观的第一种，以[[niccasaññā]]为所对治。注释书以“无常、无常性、无常随观、无常随观者”四者界定它：五蕴是无常，其生灭变异是无常性，依此在色等之上观为“无常”就是无常随观。它被列为观力之一，能圆满速疾慧；依它而从行出起的道称为无相解脱。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无常随观（aniccānupassanā）是观照诸行无常的[[vipassanā]]。[[visuddhimaggamahāṭīkā]]定义说：“*Aniccassa, aniccanti vā anupassanā aniccānupassanā. Tebhūmikadhammānaṃ aniccataṃ gahetvā pavattāya vipassanāyetaṃ nāmaṃ*”（对无常者的随观，或观为“无常”的随观，就是无常随观；这是把握三地诸法的无常性而转起的观的名称）。{{para|id=66-222|title=visuddhimagga-mahāṭīkā 222|style=reference}}

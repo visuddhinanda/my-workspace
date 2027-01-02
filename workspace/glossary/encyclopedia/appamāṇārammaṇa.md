@@ -4,6 +4,8 @@ meaning: 无量所缘
 summary: 无量所缘（appamāṇārammaṇa）意为“以无量为[[ārammaṇa]]”，在论藏中有两种用法。一是论母“小所缘三法”中的一项，与[[parittārammaṇa]]、[[mahaggatārammaṇa]]并列：缘无量法（[[magga]]、[[phala]]、[[nibbāna]]）而生起的心与心所，《法集论》说即四道与四沙门果；智慧缘涅槃时是出世间的观，[[cetopariyañāṇa]]、[[pubbenivāsānussatiñāṇa]]等缘道果时也属此类。二是禅那依所缘分的四种之一：在扩展了的广大所缘上转起的禅那或定，与在未扩展的所缘上转起的“小所缘”相对。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 无量所缘（appamāṇārammaṇa）是“以无量为所缘”的心与心所。[[dhammasaṅgaṇīpāḷi]]定义：“*Katame dhammā appamāṇārammaṇā? Appamāṇe dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā appamāṇārammaṇā*”（什么法是无量所缘？缘无量法而生起的心与心所法——这些法是无量所缘）。{{para|id=73-1799|title=dhammasaṅgaṇīpāḷi 1799|style=reference}}

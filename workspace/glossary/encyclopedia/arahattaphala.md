@@ -4,6 +4,8 @@ meaning: 阿拉汉果
 summary: 阿拉汉果（arahattaphala）是四沙门果中的最后一果，紧随[[arahattamagga]]之后生起。注释书解作“阿拉汉果位本身就是果”，又以远离烦恼、杀烦恼贼等五义解释“阿拉汉”。《法集论》说最上的阿拉汉果是无学法；注释书称它为不动心解脱，是梵行的心髓与终点，并把阿拉汉果定与阿拉汉果慧分别解为心解脱与慧解脱。注释书说五根圆满即成阿拉汉果根，阿拉汉果也是入灭尽定之前所依的果之一。《论事》中论主主张阿拉汉果是异熟而不是无为。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 阿拉汉果（arahattaphala）是四沙门果（[[sāmaññaphala]]）中的第四果，即阿拉汉（[[arahanta]]）所得的出世间果。{{para|id=95-1430|title=dīghanikāyapāḷi 1430|style=reference}}{{para|id=171-151|title=saṃyuttanikāyapāḷi 151|style=reference}}

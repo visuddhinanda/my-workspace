@@ -4,6 +4,8 @@ meaning: 利益
 summary: 作“利益”讲的 attha，义注以“利益、增长”解释它，复注说这里的 attha 一词与“利益”同义。经中常把利益分为自利、利他、俱利，要[[bhikkhu]]们看到这三种利益而以[[appamāda]]成就；[[nīvaraṇa]]未断、[[paññā]]薄弱的人不能知道这三种利益。[[mahāniddesapāḷi]]与[[cūḷaniddesapāḷi]]在此之外又列出现世利益、来世利益和[[paramattha@经]]。[[dasakanipātapāḷi]]以[[sammādiṭṭhi]]等为缘而圆满的[[kusala]]诸法为利益，以[[micchādiṭṭhi]]等为缘而生的恶[[akusala]]诸法为不利益；[[sappurisa]]生在家中，是为多人的利益、福祉和安乐。{{para|id=125-885|title=suttanipāta-aṭṭhakathā 885|style=reference}}{{para|id=195-1377|title=līnatthappakāsanā 1377|style=reference}}{{para|id=168-150|title=saṃyuttanikāyapāḷi 150|style=reference}}{{para|id=88-437|title=pañcakanipātapāḷi 437|style=reference}}{{para|id=149-898|title=mahāniddesapāḷi 898|style=reference}}{{para|id=150-2582|title=cūḷaniddesapāḷi 2582|style=reference}}{{para|id=82-1080|title=dasakanipātapāḷi 1080|style=reference}}{{para|id=91-435|title=aṭṭhakanipātapāḷi 435|style=reference}}
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 > 该词是利益（自利、利他、现世与来世的利益）。关于本词的其他义项参阅 [[attha@消歧义]]

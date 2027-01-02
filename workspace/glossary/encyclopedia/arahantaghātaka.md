@@ -4,6 +4,8 @@ meaning: 杀阿拉汉者
 summary: 杀阿拉汉者（arahantaghātaka）是故意杀害阿拉汉的人。律藏《大品》规定，杀阿拉汉者未受具足戒的不得为其达上，已受的应予灭摈；律中常把他与杀母者、杀父者等并列为十一种不能者。义注说，只有故意杀害人类的阿拉汉，哪怕是在家的孩童，才成为杀阿拉汉者，触犯无间业，出家受到遮止；杀非人阿拉汉或其余圣者，不是无间业，但业力强大。《论事》以“有杀阿拉汉者”为据，反驳“阿拉汉没有非时死”的主张。
 quality: draft
 content_type: markdown-e2
+channels:
+- 73c03e1a-f333-11f0-808a-438f0af4b9e9
 ---
 {{ai}}
 杀阿拉汉者（arahantaghātaka）是故意杀害阿拉汉的人。《度疑》（Kaṅkhāvitaraṇī）定义：“*Yena antamaso gihiliṅge ṭhitopi manussajātiko khīṇāsavo sañcicca jīvitā voropito, ayaṃ arahantaghātako nāma*”（凡故意夺去人类漏尽者——哪怕他仍处在在家人的形相——之生命的人，名为杀阿拉汉者）。{{para|id=207-1307|title=kaṅkhāvitaraṇī 1307|style=reference}}

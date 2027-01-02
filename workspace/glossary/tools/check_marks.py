@@ -35,5 +35,7 @@ for f in sys.argv[1:]:
         if t is not None and t not in T[w]: print(f'{f}: [[{w}@{t}]] tag 不存在，可用：{"/".join(sorted(x or "（空）" for x in T[w]))}'); bad+=1
     for m in re.finditer(r'([\u4e00-\u9fff]{1,8})（(\[\[[^\]]+\]\])）',s):
         print(f'{f}: 「{m.group(0)}」中文名与标记并写，应只写标记（如 诸天（[[deva]]）→ 诸[[deva]]）'); bad+=1
+    for m in re.finditer(r'\{\{para\|[^}]*\|title=[^}]*\}\}',s):
+        print(f'{f}: 「{m.group(0)[:60]}」para 模板不要 title 参数，写 {{{{para|id=…|style=reference}}}}'); bad+=1
 print('OK' if not bad else f'{bad} 处问题')
 sys.exit(1 if bad else 0)

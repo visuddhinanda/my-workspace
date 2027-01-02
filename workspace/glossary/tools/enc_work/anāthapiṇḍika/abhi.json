@@ -1,0 +1,107 @@
+{
+  "count": 2,
+  "rows": [
+    {
+      "book": 77,
+      "paragraph": 3067,
+      "rank": 1010,
+      "paliTitle": "(177) 1. Manussalokakathā",
+      "path": [
+        {
+          "book": 83,
+          "paragraph": 83,
+          "title": "kathāvatthupāḷi",
+          "level": 0
+        },
+        {
+          "book": 77,
+          "paragraph": 3,
+          "title": "Kathāvatthupāḷi",
+          "level": 1
+        },
+        {
+          "book": 77,
+          "paragraph": 3063,
+          "title": "18. Aṭṭhārasamavaggo",
+          "level": 2
+        },
+        {
+          "book": 77,
+          "paragraph": 3064,
+          "title": "(177) 1. Manussalokakathā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "My",
+          "volume": 0,
+          "page": 406,
+          "title": "abhi 5"
+        },
+        {
+          "type": "PTS",
+          "volume": 0,
+          "page": 560,
+          "title": "Kv"
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 3067,
+          "title": "kathā.vatthu."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/77-3064/read#3067",
+      "highlight": "Na vattabbaṃ – ‘‘buddho bhagavā manussaloke aṭṭhāsī’’ti? Āmantā. Nanu vuttaṃ bhagavatā – ‘‘ekamidāhaṃ, bhikkhave, samayaṃ ukkaṭṭhāyaṃ viharāmi subhagavane sālarājamūle’’ti  [dī. ni. 2.91]; ‘‘ekamidāhaṃ, bhikkhave, samayaṃ uruvelāyaṃ viharāmi ajapālanigrodhe paṭhamābhisambuddho’’ti [a. ni. 4.21]; ‘‘ekamidāhaṃ, bhikkhave, samayaṃ rājagahe viharāmi veḷuvane kaḷandakanivāpe’’ti [dī. ni. 2.180]; ‘‘ekamidāhaṃ, bhikkhave, samayaṃ sāvatthiyaṃ viharāmi jetavane <mark>anāthapiṇḍikassa</mark> ārāme’’ti; ‘‘ekamidāhaṃ, bhikkhave, samayaṃ vesāliyaṃ viharāmi mahāvane kūṭāgārasālāya’’nti [dī. ni. 3.11]! Attheva suttantoti? Āmantā. Tena hi buddho bhagavā manussaloke aṭṭhāsīti."
+    },
+    {
+      "book": 98,
+      "paragraph": 255,
+      "rank": 1010,
+      "paliTitle": "1. Ekakaniddesavaṇṇanā",
+      "path": [
+        {
+          "book": 105,
+          "paragraph": 105,
+          "title": "puggalapaññatti-aṭṭhakathā",
+          "level": 0
+        },
+        {
+          "book": 98,
+          "paragraph": 173,
+          "title": "Puggalapaññatti-aṭṭhakathā",
+          "level": 1
+        },
+        {
+          "book": 98,
+          "paragraph": 196,
+          "title": "2. Niddesavaṇṇanā",
+          "level": 2
+        },
+        {
+          "book": 98,
+          "paragraph": 197,
+          "title": "1. Ekakaniddesavaṇṇanā",
+          "level": 3
+        }
+      ],
+      "ref": [
+        {
+          "type": "VRI",
+          "volume": 0,
+          "page": 47,
+          "title": null
+        },
+        {
+          "type": "WP",
+          "volume": null,
+          "page": 255,
+          "title": "puggala.paññatti.aṭṭha."
+        }
+      ],
+      "link": "https://next.wikipali.cc/library/tipitaka/98-197/read#255",
+      "highlight": "Ekacco hi sotāpanno vaṭṭajjhāsayo hoti, vaṭṭābhirato, punappunaṃ vaṭṭasmiṃyeva vicarati sandissati. <mark>Anāthapiṇḍiko</mark> seṭṭhi, visākhā upāsikā, cūḷarathamahārathā devaputtā, anekavaṇṇo devaputto, sakko devarājā, nāgadatto devaputtoti ime hi ettakā janā vaṭṭajjhāsayā vaṭṭābhiratā ādito paṭṭhāya cha devaloke sodhetvā akaniṭṭhe ṭhatvā parinibbāyissanti, ime idha na gahitā. Na kevalañcime; yopi manussesuyeva sattakkhattuṃ saṃsaritvā arahattaṃ pāpuṇāti, yopi devaloke nibbatto devesuyeva sattakkhattuṃ aparāparaṃ saṃsaritvā arahattaṃ pāpuṇāti, imepi idha na gahitā. Missakabhavavaseneva panettha sattakkhattuparamakolaṃkolā  mānusakabhavanibbattakoyeva ca ekabījī gahitoti veditabbo. Tattha ekeko dukkhāpaṭipadādivasena catubbidhabhāvaṃ āpajjati. Saddhādhureneva cattāro sattakkhattuparamā, cattāro kolaṃkolā, cattāro ekabījinoti dvādasa honti. Sace paññāya sakkā nibbattetuṃ, ‘ahaṃ lokuttaraṃ dhammaṃ nibbattessāmī’ti evaṃ paññaṃ dhuraṃ katvā sattakkhattuparamādibhāvaṃ pattāpi paṭipadāvasena dvādasevāti ime catuvīsati sotāpannā ihaṭṭhakanijjhānikavaseneva imasmiṃ ṭhāne kathitāti veditabbā."
+    }
+  ]
+}

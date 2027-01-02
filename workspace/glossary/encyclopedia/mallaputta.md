@@ -6,7 +6,7 @@ quality: draft
 content_type: markdown-e2
 ---
 {{ai}}
-末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身[[malla@族名]]族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|title=udāna-aṭṭhakathā 1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|title=sumaṅgalavilāsinī 632|style=reference}}语料中此名有以下几种所指。
+末罗族之子（mallaputta）意为“末罗人之子”，是附在人名之后、表示出身[[malla@族名]]族的称号。注释书解释为末罗王之子：[[udānaaṭṭhakathā]]说“*Mallaputtoti mallarājassa putto*”（末罗子，即末罗王之子）{{para|id=123-1645|style=reference}}；[[sumaṅgalavilāsinī]]作“*Mallaputtoti mallarājaputto*”（末罗子，即末罗王子），并说末罗人轮流执政，未轮到时便经商。{{para|id=104-632|style=reference}}语料中此名有以下几种所指。
 
 {{toc}}
 
@@ -14,23 +14,23 @@ content_type: markdown-e2
 
 ### 达巴末罗子（Dabba Mallaputta）
 
-佛陀的阿拉汉弟子，七岁证阿拉汉，受僧团指定为分配住处与差次食者，被佛陀称为“分配住处第一”。[[ekakanipātapāḷi]]说：“*Senāsanapaññāpakānaṃ yadidaṃ dabbo mallaputto*”（〔我的弟子中〕分配住处者〔第一〕，即达巴末罗子）。{{para|id=84-194|title=ekakanipātapāḷi 194|style=reference}}[[manorathapūraṇī]]说明称号的由来：“*Dabbo tissa nāmaṃ . Mallarājakule pana uppannattā mallaputto nāma jāto*”（达巴是他的名字；因生于末罗王族，所以称为末罗子）。{{para|id=99-899|title=manorathapūraṇī 899|style=reference}}详见 [[dabbamallaputta]]。
+佛陀的阿拉汉弟子，七岁证阿拉汉，受僧团指定为分配住处与差次食者，被佛陀称为“分配住处第一”。[[ekakanipātapāḷi]]说：“*Senāsanapaññāpakānaṃ yadidaṃ dabbo mallaputto*”（〔我的弟子中〕分配住处者〔第一〕，即达巴末罗子）。{{para|id=84-194|style=reference}}[[manorathapūraṇī]]说明称号的由来：“*Dabbo tissa nāmaṃ . Mallarājakule pana uppannattā mallaputto nāma jāto*”（达巴是他的名字；因生于末罗王族，所以称为末罗子）。{{para|id=99-899|style=reference}}详见 [[dabbamallaputta]]。
 
-语料中带“末罗子”称号的命中，绝大多数指他：律藏《经分别》的两条“瞋恨”桑咖地谢沙{{para|id=213-1608|title=vinayapitaka 1608|style=reference}}、《轻蔑学处》{{para|id=214-381|title=vinayapitaka 381|style=reference}}、《羸弱学处》{{para|id=214-1454|title=vinayapitaka 1454|style=reference}}，《小品》的《灭诤犍度》{{para|id=216-978|title=vinayapitaka 978|style=reference}}与《小事犍度》{{para|id=216-1308|title=vinayapitaka 1308|style=reference}}，[[udānapāḷi]]的两部《达巴经》{{para|id=157-938|title=udānapāḷi 938|style=reference}}{{para|id=157-948|title=udānapāḷi 948|style=reference}}，以及这些经文的义注、复注。
+语料中带“末罗子”称号的命中，绝大多数指他：律藏《经分别》的两条“瞋恨”桑咖地谢沙{{para|id=213-1608|style=reference}}、《轻蔑学处》{{para|id=214-381|style=reference}}、《羸弱学处》{{para|id=214-1454|style=reference}}，《小品》的《灭诤犍度》{{para|id=216-978|style=reference}}与《小事犍度》{{para|id=216-1308|style=reference}}，[[udānapāḷi]]的两部《达巴经》{{para|id=157-938|style=reference}}{{para|id=157-948|style=reference}}，以及这些经文的义注、复注。
 
 ## 补羯娑末罗子
 
 ### 补羯娑末罗子（Pukkusa Mallaputta）
 
-[[āḷārakālāma]]的弟子，佛陀最后游行途中在拘尸那罗至巴瓦的路上遇见佛陀，听法后皈依为近事男，献上一对金色衣。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|title=dīghanikāyapāḷi 506|style=reference}}详见 [[pukkusamallaputta]]。
+[[āḷārakālāma]]的弟子，佛陀最后游行途中在拘尸那罗至巴瓦的路上遇见佛陀，听法后皈依为近事男，献上一对金色衣。[[dīghanikāyapāḷi]]《大般涅槃经》说：“*pukkuso mallaputto āḷārassa kālāmassa sāvako kusinārāya pāvaṃ addhānamaggappaṭippanno hoti*”（阿罗逻迦兰的弟子补羯娑末罗子正走在从拘尸那罗到巴瓦的大路上）。{{para|id=94-506|style=reference}}详见 [[pukkusamallaputta]]。
 
 ## 世尊前生故事中的末罗子
 
-《譬喻》的《佛譬喻》列举佛陀前生恶业的余报，其中一偈说：“*Nibbuddhe vattamānamhi , mallaputtaṃ niheṭhayiṃ*”（在角力进行时，我伤害了一名末罗子）。{{para|id=143-11218|title=therāpadānapāḷi 11218|style=reference}}[[apadānaaṭṭhakathā]]{{para|id=107-1078|title=apadāna-aṭṭhakathā 1078|style=reference}}与[[dasakanipātaṭīkā]]{{para|id=184-665|title=dasakanipāta-ṭīkā 665|style=reference}}引此偈。[[dasakanipātaṭīkā]]解释佛陀晚年背痛的业因：“*ayameva bhagavā bodhisattabhūto atītajātiyaṃ mallaputto hutvā pāpajanasevī ayonisomanasikārabahulo carati . So ekadivasaṃ nibbuddhe vattamāne ekaṃ mallaputtaṃ gahetvā gāḷhataraṃ nippīḷesi*”（这位世尊在过去生为菩萨时，是一名末罗子，亲近恶人、多不如理作意；有一天在角力时，他抓住另一名末罗子用力挤压），因此业，成佛后也受此苦。{{para|id=184-602|title=dasakanipāta-ṭīkā 602|style=reference}}这里前后两个“末罗子”都是泛称，不指特定的人。
+《譬喻》的《佛譬喻》列举佛陀前生恶业的余报，其中一偈说：“*Nibbuddhe vattamānamhi , mallaputtaṃ niheṭhayiṃ*”（在角力进行时，我伤害了一名末罗子）。{{para|id=143-11218|style=reference}}[[apadānaaṭṭhakathā]]{{para|id=107-1078|style=reference}}与[[dasakanipātaṭīkā]]{{para|id=184-665|style=reference}}引此偈。[[dasakanipātaṭīkā]]解释佛陀晚年背痛的业因：“*ayameva bhagavā bodhisattabhūto atītajātiyaṃ mallaputto hutvā pāpajanasevī ayonisomanasikārabahulo carati . So ekadivasaṃ nibbuddhe vattamāne ekaṃ mallaputtaṃ gahetvā gāḷhataraṃ nippīḷesi*”（这位世尊在过去生为菩萨时，是一名末罗子，亲近恶人、多不如理作意；有一天在角力时，他抓住另一名末罗子用力挤压），因此业，成佛后也受此苦。{{para|id=184-602|style=reference}}这里前后两个“末罗子”都是泛称，不指特定的人。
 
 ## 复数泛称
 
-复数 mallaputtā 泛指末罗族的子弟。[[dīghanikāyapāḷi]]《大般涅槃经》记载，阿难向拘尸那罗的末罗人宣告世尊当夜般涅槃时，“*mallā ca mallaputtā ca mallasuṇisā ca mallapajāpatiyo ca aghāvino dummanā cetodukkhasamappitā*”（末罗人、末罗子弟、末罗媳妇、末罗妻子们都悲痛、忧愁、心中充满苦恼）。{{para|id=94-570|title=dīghanikāyapāḷi 570|style=reference}}后期的[[jinavaṃsadīpaṃ]]也有“*mallaputtā ca mallā*”（末罗子弟与末罗人）之句。{{para|id=59-9463|title=jinavaṃsadīpaṃ 9463|style=reference}}
+复数 mallaputtā 泛指末罗族的子弟。[[dīghanikāyapāḷi]]《大般涅槃经》记载，阿难向拘尸那罗的末罗人宣告世尊当夜般涅槃时，“*mallā ca mallaputtā ca mallasuṇisā ca mallapajāpatiyo ca aghāvino dummanā cetodukkhasamappitā*”（末罗人、末罗子弟、末罗媳妇、末罗妻子们都悲痛、忧愁、心中充满苦恼）。{{para|id=94-570|style=reference}}后期的[[jinavaṃsadīpaṃ]]也有“*mallaputtā ca mallā*”（末罗子弟与末罗人）之句。{{para|id=59-9463|style=reference}}
 
 {{ref}}
 
